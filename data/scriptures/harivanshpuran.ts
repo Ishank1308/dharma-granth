@@ -18,7 +18,7 @@ export const harivanshpuran: Scripture = {
       verses: [
         {
           id: 1,
-          sanskrit: 'नारायणं नमस्कृत्य नरं चैव नरोत्तमम् | देवीं सरस्वतीं चैव ततो जयमुदीरयेत् ||',
+          sanskrit: 'नारायणं नमस्कृत्य नरं चैव नरोत्तमम् । देवीं सरस्वतीं चैव ततो जयमुदीरयेत् ॥',
           transliteration: 'nārāyaṇaṃ namaskṛtya naraṃ caiva narottamam | devīṃ sarasvatīṃ caiva tato jayamudīrayet ||',
           translation: 'Having bowed to Narayana and Nara, the best of men, and to the goddess Sarasvati — then let one recite the word Jaya (victory).',
           hindi: 'नारायण को, नर (सर्वोत्तम मनुष्य) को, और देवी सरस्वती को प्रणाम करके — तब "जय" शब्द का उच्चारण करे।',
@@ -29,7 +29,7 @@ export const harivanshpuran: Scripture = {
         },
         {
           id: 2,
-          sanskrit: 'एको देवः सर्वभूतेषु गूढः सर्वव्यापी सर्वभूतान्तरात्मा | कर्माध्यक्षः सर्वभूताधिवासः साक्षी चेता केवलो निर्गुणश्च ||',
+          sanskrit: 'एको देवः सर्वभूतेषु गूढः सर्वव्यापी सर्वभूतान्तरात्मा । कर्माध्यक्षः सर्वभूताधिवासः साक्षी चेता केवलो निर्गुणश्च ॥',
           transliteration: 'eko devaḥ sarvabhūteṣu gūḍhaḥ sarvavyāpī sarvabhūtāntarātmā | karmādhyakṣaḥ sarvabhūtādhivāsaḥ sākṣī cetā kevalo nirguṇaśca ||',
           translation: 'One God hidden in all beings, all-pervading, the inner self of all beings; the overseer of all actions, the dwelling of all beings, the witness, the consciousness, the one alone, beyond all qualities.',
           hindi: 'एक ही देव सब प्राणियों में छिपे हैं; सर्वव्यापी, सब प्राणियों के अन्तरात्मा; सब कर्मों के अध्यक्ष, सब प्राणियों के निवास-स्थान; साक्षी, चेतना, एकाकी और निर्गुण।',
@@ -41,7 +41,7 @@ export const harivanshpuran: Scripture = {
       
         {
           id: 5,
-          sanskrit: 'कृष्णस्तु भगवान् साक्षात् द्वापरान्ते कलौ युगे | प्रादुर्भूतो महायोगी विष्णुः परमकारणम् ||',
+          sanskrit: 'कृष्णस्तु भगवान् साक्षात् द्वापरान्ते कलौ युगे । प्रादुर्भूतो महायोगी विष्णुः परमकारणम् ॥',
           transliteration: 'kṛṣṇastu bhagavān sākṣāt dvāparānte kalau yuge | prādurbhūto mahāyogī viṣṇuḥ paramakāraṇam ||',
           translation: 'Krishna himself, the Lord, appeared at the end of Dvapara and the beginning of Kali Yuga — the great yogi, Vishnu, the supreme cause.',
           hindi: 'कृष्ण स्वयं भगवान्, द्वापर के अंत और कलियुग के आरम्भ में प्रकट हुए — महायोगी, विष्णु, परम कारण।',
@@ -57,7 +57,7 @@ export const harivanshpuran: Scripture = {
       verses: [
         {
           id: 1,
-          sanskrit: 'अनेन सत्येन सुखी भव | धर्मेण वर्धस्व | कल्याणमस्तु ते नित्यम् ||',
+          sanskrit: 'अनेन सत्येन सुखी भव । धर्मेण वर्धस्व । कल्याणमस्तु ते नित्यम् ॥',
           transliteration: 'anena satyena sukhī bhava | dharmeṇa vardhasva | kalyāṇamastu te nityam ||',
           translation: 'By this truth, be happy. Grow by dharma. May auspiciousness be yours always.',
           hindi: 'इस सत्य के द्वारा सुखी हो। धर्म से बढ़ो। तुम्हारा सदा कल्याण हो।',
@@ -68,7 +68,7 @@ export const harivanshpuran: Scripture = {
         },
         {
           id: 2,
-          sanskrit: 'गोवर्धनं गिरिवरं हस्तेनैकेन लीलया | उत्पाट्य धारयामास मेघच्छत्रमिवाचलम् ||',
+          sanskrit: 'गोवर्धनं गिरिवरं हस्तेनैकेन लीलया । उत्पाट्य धारयामास मेघच्छत्रमिवाचलम् ॥',
           transliteration: 'govardhanam girivaram hastenaikena līlayā | utpāṭya dhārayāmāsa meghacchatramivācalam ||',
           translation: 'He uprooted Govardhana — the best of mountains — with one hand, effortlessly as play, and held it like an umbrella of clouds above the immovable peak.',
           hindi: 'उन्होंने पर्वतश्रेष्ठ गोवर्धन को एक ही हाथ से खेल-खेल में उखाड़कर, मेघमय छत्र की तरह, अविचल धारण किया।',
@@ -80,7 +80,7 @@ export const harivanshpuran: Scripture = {
       
         {
           id: 5,
-          sanskrit: 'कृष्णस्तु भगवान् साक्षात् द्वापरान्ते कलौ युगे | प्रादुर्भूतो महायोगी विष्णुः परमकारणम् ||',
+          sanskrit: 'कृष्णस्तु भगवान् साक्षात् द्वापरान्ते कलौ युगे । प्रादुर्भूतो महायोगी विष्णुः परमकारणम् ॥',
           transliteration: 'kṛṣṇastu bhagavān sākṣāt dvāparānte kalau yuge | prādurbhūto mahāyogī viṣṇuḥ paramakāraṇam ||',
           translation: 'Krishna himself, the Lord, appeared at the end of Dvapara and the beginning of Kali Yuga — the great yogi, Vishnu, the supreme cause.',
           hindi: 'कृष्ण स्वयं भगवान्, द्वापर के अंत और कलियुग के आरम्भ में प्रकट हुए — महायोगी, विष्णु, परम कारण।',
@@ -96,7 +96,7 @@ export const harivanshpuran: Scripture = {
       verses: [
         {
           id: 1,
-          sanskrit: 'यदा यदा हि धर्मस्य ग्लानिर्भवति भारत | अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम् ||',
+          sanskrit: 'यदा यदा हि धर्मस्य ग्लानिर्भवति भारत । अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम् ॥',
           transliteration: 'yadā yadā hi dharmasya glānirbhavati bhārata | abhyutthānamadharmasya tadātmānaṃ sṛjāmyaham ||',
           translation: 'Whenever and wherever dharma declines, O Bharata, and whenever adharma rises — at that time I manifest myself.',
           hindi: 'हे भारत! जब-जब धर्म की हानि होती है और अधर्म का उत्थान होता है — तब-तब मैं अपने आपको प्रकट करता हूँ।',
@@ -107,7 +107,7 @@ export const harivanshpuran: Scripture = {
         },
         {
           id: 2,
-          sanskrit: 'हरिवंशं पुराणं च श्रुत्वा सर्वाघनाशनम् | विष्णोः पदं प्राप्नोति नात्र कार्या विचारणा ||',
+          sanskrit: 'हरिवंशं पुराणं च श्रुत्वा सर्वाघनाशनम् । विष्णोः पदं प्राप्नोति नात्र कार्या विचारणा ॥',
           transliteration: 'harivāṃśaṃ purāṇaṃ ca śrutvā sarvāghanāśanam | viṣṇoḥ padaṃ prāpnoti nātra kāryā vicāraṇā ||',
           translation: 'Having heard the Harivamsha Purana — the destroyer of all sins — one attains the abode of Vishnu. There should be no doubt about this.',
           hindi: 'हरिवंश पुराण को सुनने से — जो सभी पापों का नाशक है — विष्णु के पद की प्राप्ति होती है। इसमें कोई संशय नहीं करना चाहिए।',
@@ -118,7 +118,7 @@ export const harivanshpuran: Scripture = {
         },
         {
           id: 5,
-          sanskrit: 'कृष्णस्तु भगवान् साक्षात् द्वापरान्ते कलौ युगे | प्रादुर्भूतो महायोगी विष्णुः परमकारणम् ||',
+          sanskrit: 'कृष्णस्तु भगवान् साक्षात् द्वापरान्ते कलौ युगे । प्रादुर्भूतो महायोगी विष्णुः परमकारणम् ॥',
           transliteration: 'kṛṣṇastu bhagavān sākṣāt dvāparānte kalau yuge | prādurbhūto mahāyogī viṣṇuḥ paramakāraṇam ||',
           translation: 'Krishna himself, the Lord, appeared at the end of Dvapara and the beginning of Kali Yuga — the great yogi, Vishnu, the supreme cause.',
           hindi: 'कृष्ण स्वयं भगवान्, द्वापर के अंत और कलियुग के आरम्भ में प्रकट हुए — महायोगी, विष्णु, परम कारण।',
@@ -130,7 +130,7 @@ export const harivanshpuran: Scripture = {
       
         {
           id: 3,
-          sanskrit: 'कृष्णस्तु भगवान् साक्षात् द्वापरान्ते कलौ युगे | प्रादुर्भूतो महायोगी विष्णुः परमकारणम् ||',
+          sanskrit: 'कृष्णस्तु भगवान् साक्षात् द्वापरान्ते कलौ युगे । प्रादुर्भूतो महायोगी विष्णुः परमकारणम् ॥',
           transliteration: 'kṛṣṇastu bhagavān sākṣāt dvāparānte kalau yuge | prādurbhūto mahāyogī viṣṇuḥ paramakāraṇam ||',
           translation: 'Krishna himself, the Lord, appeared at the end of Dvapara and the beginning of Kali Yuga — the great yogi, Vishnu, the supreme cause.',
           hindi: 'कृष्ण स्वयं भगवान्, द्वापर के अंत और कलियुग के आरम्भ में प्रकट हुए — महायोगी, विष्णु, परम कारण।',
