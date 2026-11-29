@@ -20,9 +20,13 @@ assert.ok(
 );
 console.log('✓ Katha Upanishad 1.3.3-4 untruncated verse: VERIFIED');
 
-// 2. Verify all 65 scriptures in catalog have unique descriptions (zero duplicate copy-pastes)
-console.log(`Auditing ${scriptureCatalog.length} scriptures in catalog...`);
-assert.equal(scriptureCatalog.length, 65, 'Exactly 65 scriptures must be cataloged');
+// 2. Verify every scripture in the catalog has a unique id and description (zero duplicate copy-pastes).
+// No fixed count here: the catalog changes when a scripture is added or withdrawn, and
+// test:metadata-json already checks the catalog against the published manifests.
+const catalogSize = scriptureCatalog.length;
+console.log(`Auditing ${catalogSize} scriptures in catalog...`);
+assert.ok(catalogSize > 0, 'The scripture catalog must not be empty');
+assert.equal(new Set(scriptureCatalog.map((s) => s.id)).size, catalogSize, 'Scripture ids must be unique');
 
 const descriptions = new Map<string, string>();
 for (const scripture of scriptureCatalog) {
@@ -35,7 +39,7 @@ for (const scripture of scriptureCatalog) {
   }
   descriptions.set(scripture.description, id);
 }
-console.log('✓ 65 scripture descriptions & zero duplicate descriptions: VERIFIED');
+console.log(`✓ ${catalogSize} scripture descriptions & zero duplicate descriptions: VERIFIED`);
 
 // 3. Verify total verse count reconciliation
 const realCount = getRealVerseCount();
@@ -48,7 +52,7 @@ for (const cat of categories) {
   const count = scriptureCatalog.filter((s) => s.category === cat.id).length;
   categoryTotal += count;
 }
-assert.equal(categoryTotal, 65, `Category pill count sum must equal 65 (found ${categoryTotal})`);
-console.log('✓ Category pills sum to 65 scriptures: VERIFIED');
+assert.equal(categoryTotal, catalogSize, `Category pill counts must add up to the catalog (${catalogSize}); found ${categoryTotal}`);
+console.log(`✓ Category pills sum to ${catalogSize} scriptures: VERIFIED`);
 
 console.log('--- ALL DATA INTEGRITY AUDITS PASSED ---');
