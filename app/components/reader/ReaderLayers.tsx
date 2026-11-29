@@ -4,29 +4,23 @@ import dynamic from 'next/dynamic';
 import { useState, useEffect, useRef, type ReactNode } from 'react';
 import { PadaLine } from '@/app/components/PadaLine';
 import {
-  Atom,
-  BookOpen,
   ChevronDown,
   Compass,
   Languages,
   Lightbulb,
-  Quote,
   ScrollText,
   Sparkles,
   Search,
-  Volume2,
 } from 'lucide-react';
 import { cleanVerseField, meaningState, MEANING_COPY, verseLines, verseMarkNumber, formatVerseRef } from '@/lib/verse-format';
 import { parseWordMeanings, type WordGloss } from '@/lib/word-gloss';
-import { ExplainLine } from '@/app/components/study/ExplainLine';
 // Shown only for some reading modes, so each loads when it first renders, not with every verse page.
+const ExplainLine = dynamic(() => import('@/app/components/study/ExplainLine').then((m) => m.ExplainLine));
 const CompareViews = dynamic(() => import('@/app/components/study/CompareViews').then((m) => m.CompareViews));
-const CommentaryCompare = dynamic(() => import('@/app/components/study/CommentaryCompare').then((m) => m.CommentaryCompare));
-import { COMMENTARIES, verseKey } from '@/data/study-review';
 const SanskritWordExplorerDrawer = dynamic(() => import('@/app/components/understand/SanskritWordExplorerDrawer').then((m) => m.SanskritWordExplorerDrawer), { ssr: false });
-import { ReaderDialog } from '@/app/components/reader/ReaderDialog';
+const PadachhedaWordDialog = dynamic(() => import('@/app/components/reader/PadachhedaWordDialog').then((m) => m.PadachhedaWordDialog), { ssr: false });
+const InteractiveSvadhyayaWidget = dynamic(() => import('@/app/components/reader/InteractiveSvadhyayaWidget').then((m) => m.InteractiveSvadhyayaWidget), { ssr: false });
 import type { SanskritLexiconEntry } from '@/data/sanskrit-lexicon';
-import { withSoundscape } from '@/lib/soundscape-lazy';
 import type { ReaderProvenance, ReaderVerseText } from '@/lib/reader-actions';
 import type { ReaderSettings } from '@/lib/useReaderSettings';
 import type { VerseInsight } from '@/lib/verse-insights';
@@ -54,10 +48,10 @@ const TRANSLATION_SIZE = {
   xl: 'text-xl sm:text-2xl',
 } as const;
 
-// Devanagari carries stacked marks above and below the line, so it needs more leading than Latin.
+// Devanagari carries stacked marks above and below the line, so it needs generous leading (>= 1.95 normal) so matras never clip.
 const DEVANAGARI_LEADING = {
-  compact: 'leading-[1.7]',
-  normal: 'leading-[1.85]',
+  compact: 'leading-[1.8]',
+  normal: 'leading-[1.95]',
   relaxed: 'leading-[2.05]',
   loose: 'leading-[2.35]',
 } as const;
@@ -71,65 +65,16 @@ const LATIN_LEADING = {
 
 /* ── The six kinds of content, each with its own frame, chip and icon ─── */
 
-type Kind = 'source' | 'aid' | 'translation' | 'tradition' | 'editorial' | 'reflection' | 'research' | 'sources';
+type Kind = 'source' | 'aid' | 'translation' | 'editorial' | 'reflection' | 'research' | 'sources';
 
-const KINDS: Record<Kind, { chip: string; chipHi: string; frame: string; chipCls: string; Icon: typeof BookOpen }> = {
-  source: {
-    chip: 'Source scripture',
-    chipHi: 'मूल पाठ',
-    frame: 'border-2 border-amber-700/35 bg-amber-50/70 dark:border-amber-500/30 dark:bg-amber-950/25',
-    chipCls: 'border-amber-700/40 bg-amber-100 text-amber-950 dark:border-amber-500/40 dark:bg-amber-900/40 dark:text-amber-100',
-    Icon: ScrollText,
-  },
-  aid: {
-    chip: 'Reading aid for the source',
-    chipHi: 'मूल पाठ सहायक',
-    frame: 'border border-amber-700/25 bg-amber-50/40 dark:border-amber-500/20 dark:bg-amber-950/15',
-    chipCls: 'border-amber-700/30 bg-amber-50 text-amber-950 dark:border-amber-500/30 dark:bg-amber-900/30 dark:text-amber-100',
-    Icon: Languages,
-  },
-  translation: {
-    chip: 'Translation',
-    chipHi: 'अनुवाद',
-    frame: 'border border-dharma-border border-l-4 border-l-saffron-600 bg-dharma-card',
-    chipCls: 'border-saffron-600/40 bg-saffron-100 text-saffron-950 dark:border-saffron-500/40 dark:bg-saffron-900/40 dark:text-saffron-100',
-    Icon: Languages,
-  },
-  tradition: {
-    chip: 'Traditional commentary',
-    chipHi: 'परम्परागत भाष्य',
-    frame: 'border border-stone-400/50 border-l-4 border-l-stone-600 bg-stone-100/70 dark:border-stone-600/50 dark:border-l-stone-400 dark:bg-stone-900/40',
-    chipCls: 'border-stone-500/40 bg-stone-200 text-stone-900 dark:border-stone-500/40 dark:bg-stone-800 dark:text-stone-100',
-    Icon: Quote,
-  },
-  editorial: {
-    chip: 'Editorial explanation',
-    chipHi: 'संपादकीय व्याख्या',
-    frame: 'border border-sky-500/30 border-l-4 border-l-sky-600 bg-sky-50/60 dark:border-sky-500/25 dark:bg-sky-950/20',
-    chipCls: 'border-sky-600/40 bg-sky-100 text-sky-950 dark:border-sky-500/40 dark:bg-sky-900/40 dark:text-sky-100',
-    Icon: Lightbulb,
-  },
-  reflection: {
-    chip: 'Modern reflection · not scripture',
-    chipHi: 'आधुनिक चिंतन',
-    frame: 'border border-emerald-600/30 border-l-4 border-l-emerald-600 bg-emerald-50/60 dark:border-emerald-500/25 dark:bg-emerald-950/20',
-    chipCls: 'border-emerald-600/40 bg-emerald-100 text-emerald-950 dark:border-emerald-500/40 dark:bg-emerald-900/40 dark:text-emerald-100',
-    Icon: Compass,
-  },
-  research: {
-    chip: 'Research context · not scripture',
-    chipHi: 'शोध संदर्भ',
-    frame: 'border border-indigo-500/30 border-l-4 border-l-indigo-600 bg-indigo-50/60 dark:border-indigo-400/25 dark:bg-indigo-950/20',
-    chipCls: 'border-indigo-600/40 bg-indigo-100 text-indigo-950 dark:border-indigo-400/40 dark:bg-indigo-900/40 dark:text-indigo-100',
-    Icon: Atom,
-  },
-  sources: {
-    chip: 'Sources and edition',
-    chipHi: 'स्रोत',
-    frame: 'border border-dharma-border bg-dharma-card/70',
-    chipCls: 'border-dharma-border bg-dharma-bg text-dharma-text',
-    Icon: BookOpen,
-  },
+const KINDS: Record<Kind, { chip: string; chipHi: string }> = {
+  source: { chip: 'Source scripture', chipHi: 'मूल पाठ' },
+  aid: { chip: 'Reading aid for the source', chipHi: 'मूल पाठ सहायक' },
+  translation: { chip: 'Translation', chipHi: 'अनुवाद' },
+  editorial: { chip: 'Editorial explanation', chipHi: 'संपादकीय व्याख्या' },
+  reflection: { chip: 'Modern reflection · not scripture', chipHi: 'आधुनिक चिंतन' },
+  research: { chip: 'Research context · not scripture', chipHi: 'शोध संदर्भ' },
+  sources: { chip: 'Sources and edition', chipHi: 'स्रोत' },
 };
 
 function AiBadge({ children, title }: { children: ReactNode; title?: string }) {
@@ -196,7 +141,7 @@ function Layer({
     <section
       id={id}
       aria-labelledby={`${id}-title`}
-      className={`relative rounded-card ${kind === 'source' ? 'verse-card single-verse px-3 py-4 sm:px-6 sm:py-6' : 'bg-dharma-card'}`}
+      className={`relative rounded-card ${kind === 'source' ? 'verse-card single-verse px-3 py-3 sm:px-5 sm:py-4' : 'bg-dharma-card h-full'}`}
     >
       {collapsible ? (
         <details ref={ref} open className="group">
@@ -221,9 +166,16 @@ function Layer({
 export { parseWordMeanings, type WordGloss } from '@/lib/word-gloss';
 
 const dash = (s: string) => s.replace(/[\s|।॥0-9.]+$/, '');
+const isHi = (s?: string) => /[ऀ-ॿ]/.test(s ?? '');
 
 const aidToggle =
   'focus-ring inline-flex min-h-[44px] items-center gap-2 rounded-full border border-separator/60 bg-dharma-text/[0.06] px-4 py-2 text-footnote font-medium text-dharma-text transition hover:bg-dharma-text/[0.1] active:scale-[0.98] aria-expanded:border-dharma-saffron/40 aria-expanded:bg-dharma-saffron/15 aria-expanded:text-dharma-saffron';
+const guideChip =
+  'focus-ring inline-flex min-h-[44px] shrink-0 snap-start items-center gap-1.5 rounded-full border border-dharma-border bg-dharma-bg/70 px-3 text-xs font-semibold text-dharma-text transition-colors hover:border-saffron-500/60 hover:bg-saffron-500/10';
+const literalBadge =
+  'inline-flex items-center gap-1 rounded-full border border-saffron-500/40 bg-saffron-100/60 dark:bg-saffron-900/30 px-2.5 py-0.5 text-[11px] font-bold text-saffron-900 dark:text-saffron-200';
+const noticeBox = 'rounded-2xl border border-dharma-border bg-dharma-card px-4 py-3 text-sm text-dharma-muted';
+const sourceDt = 'text-[11px] font-semibold uppercase tracking-[0.12em] text-dharma-muted';
 
 /* ── The layers: root shloka, then the अर्थ → व्याख्या → विज्ञान tree ── */
 
@@ -236,6 +188,8 @@ export function ReaderLayers({
   onUpdateSetting,
   insight,
   sourceStatus,
+  selectedWordIndex = 0,
+  onSelectWord,
 }: {
   scriptureId: string;
   verse: ReaderVerseText;
@@ -247,6 +201,9 @@ export function ReaderLayers({
   insight?: VerseInsight;
   /** Status chips rendered by the page (TrustBadges), placed at the top of the Sources card. */
   sourceStatus?: ReactNode;
+  /** Active interactive padachheda pill index, synced with StudyCompanionRail. */
+  selectedWordIndex?: number;
+  onSelectWord?: (index: number) => void;
 }) {
   const [activeLexiconEntry, setActiveLexiconEntry] = useState<SanskritLexiconEntry | null>(null);
   const [selectedWordGloss, setSelectedWordGloss] = useState<{
@@ -283,29 +240,46 @@ export function ReaderLayers({
   const bothPending = showHindiTrans && showEnglishTrans && meaningNow.hi === 'pending' && meaningNow.en === 'pending';
   const hasPadas = Boolean(settings.showCommentary && !isQuick && !settings.liteMode && glosses.length > 0);
   const [showPadas, setShowPadas] = useState(false);
-  // Traditional commentary appears only once a reviewed commentary exists for this verse;
-  // until then the layer would just repeat the text above around an "add commentary" notice.
-  const hasCommentary = (COMMENTARIES[verseKey(scriptureId, chapterId, verse.number)]?.length ?? 0) > 0;
-  const showTradition = settings.showCommentary && !isQuick && !settings.liteMode && hasCommentary;
+  const [showSvadhyayaFlow, setShowSvadhyayaFlow] = useState(false);
+  const svadhyayaTriggerRef = useRef<HTMLButtonElement | null>(null);
+
+  // Listen for keyboard lens toggles dispatched from VersePageLayout
+  useEffect(() => {
+    const onToggleSvadhyaya = () => {
+      if (!settings.liteMode && lines.length > 0) setShowSvadhyayaFlow((v) => !v);
+    };
+    const onTogglePadas = () => {
+      if (hasPadas) setShowPadas((v) => !v);
+    };
+    const onToggleIast = () => {
+      if (verse.transliteration) {
+        onUpdateSetting?.('showTransliteration', !settings.showTransliteration);
+      }
+    };
+    window.addEventListener('dharma:toggle-svadhyaya', onToggleSvadhyaya);
+    window.addEventListener('dharma:toggle-padas', onTogglePadas);
+    window.addEventListener('dharma:toggle-iast', onToggleIast);
+    return () => {
+      window.removeEventListener('dharma:toggle-svadhyaya', onToggleSvadhyaya);
+      window.removeEventListener('dharma:toggle-padas', onTogglePadas);
+      window.removeEventListener('dharma:toggle-iast', onToggleIast);
+    };
+  }, [settings.liteMode, settings.showTransliteration, lines.length, hasPadas, verse.transliteration, onUpdateSetting]);
+  const expHi = isHi(verse.explanation);
+  const comHi = isHi(verse.commentary);
+  const refHi = isHi(verse.reflection);
+  const resHi = isHi(verse.research);
   const showMarma = Boolean(insight?.marma && settings.showCommentary && !settings.liteMode);
-  // Sacred reading order (lib/sacred-reading-order): one Vyakhya branch carries
-  // the core shift (marma), the explanation, the English commentary and the traditional bhashya together;
-  // Modern Context carries the lesson and the research note; Reflection carries
-  // only the चिंतन प्रश्न. Gates are unchanged from the old Vigyan branch.
-  const hasVyakhya = settings.showCommentary && (showMarma || Boolean(verse.explanation) || Boolean(verse.commentary) || showTradition);
+  const hasVyakhya = settings.showCommentary && (showMarma || Boolean(verse.explanation) || Boolean(verse.commentary));
   const modernParsed = verse.reflection ? parseModernContext(verse.reflection) : null;
   const showModernLesson = Boolean(!settings.liteMode && verse.reflection && modernParsed
     && (!modernParsed.hasStructuredFormat || modernParsed.contextText || modernParsed.applicationText));
   const hasModern = settings.showCommentary && (showModernLesson || Boolean(!isQuick && !settings.liteMode && verse.research));
   const hasReflection = Boolean(settings.showCommentary && !settings.liteMode && modernParsed?.hasStructuredFormat && modernParsed.reflectionQuestion);
-  // Only offer links to sections that exist for this verse and reading mode.
   const anchorPrefix = `reader-study-${scriptureId}-${chapterId}-${String(verse.number).replace(/[^A-Za-z0-9_-]/g, '-')}`;
-  const studySteps = [
-    { id: 'arth', hi: SACRED_SECTION_LABEL.arth.hi, en: SACRED_SECTION_LABEL.arth.en, enabled: hasArth },
-    { id: 'vyakhya', hi: SACRED_SECTION_LABEL.vyakhya.hi, en: SACRED_SECTION_LABEL.vyakhya.en, enabled: hasVyakhya },
-    { id: 'modern', hi: SACRED_SECTION_LABEL.modern.hi, en: SACRED_SECTION_LABEL.modern.en, enabled: hasModern },
-    { id: 'reflection', hi: SACRED_SECTION_LABEL.reflection.hi, en: SACRED_SECTION_LABEL.reflection.en, enabled: hasReflection },
-  ].filter((step) => step.enabled);
+  const studySteps = (['arth', 'vyakhya', 'modern', 'reflection'] as const).filter(
+    (_, i) => [hasArth, hasVyakhya, hasModern, hasReflection][i],
+  );
 
   const handleInspectPada = (pada: string) => {
     const entry = verse.lexicon?.[pada];
@@ -315,21 +289,27 @@ export function ReaderLayers({
   };
 
   return (
-    <article id={`verse-${verse.number}`} className="space-y-5" aria-label={`Verse ${verse.number}`}>
+    <article id={`verse-${verse.number}`} className="space-y-3.5 sm:space-y-4" aria-label={`Verse ${verse.number}`}>
       {/* Reading depth and perspective live in the reader's control row (ReaderControlBar). */}
       {settings.liteMode && (
-        <div className="flex items-center justify-between rounded-xl border border-dharma-border/60 bg-dharma-card/50 px-3.5 py-2 text-xs text-dharma-muted">
-          <div className="flex items-center gap-2">
-            <span className="h-2 w-2 rounded-full bg-emerald-500" aria-hidden="true" />
-            <span className="font-semibold text-dharma-text">विशुद्ध पाठ (Reading Lite Mode)</span>
-            <span>· Distraction-free scripture focus</span>
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-dharma-border/60 bg-dharma-card/50 px-3.5 py-2 text-xs text-dharma-muted">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-500" aria-hidden="true" />
+            <span className="font-semibold text-dharma-text">
+              <span lang="hi" data-bi="hi" className="font-devanagari">विशुद्ध पाठ</span>
+              <span data-bi="sep" aria-hidden="true"> · </span>
+              <span data-bi="en">Reading Lite Mode</span>
+            </span>
+            <span className="hidden sm:inline">· Distraction-free scripture focus</span>
           </div>
           <button
             type="button"
             onClick={() => onUpdateSetting?.('liteMode', false)}
-            className="focus-ring inline-flex min-h-[44px] items-center rounded-lg px-3 font-semibold text-saffron-700 dark:text-saffron-400 hover:underline"
+            className="focus-ring inline-flex min-h-[44px] items-center rounded-lg px-3 font-semibold text-saffron-700 dark:text-saffron-300 hover:underline"
           >
-            Exit Lite Mode
+            <span lang="hi" data-bi="hi" className="font-devanagari">पूर्ण दृश्य</span>
+            <span data-bi="sep" aria-hidden="true"> · </span>
+            <span data-bi="en">Exit Lite Mode</span>
           </button>
         </div>
       )}
@@ -348,27 +328,100 @@ export function ReaderLayers({
       >
         {lines.length > 0 ? (
           <>
-          <p id="sanskrit-text" lang="sa" className={`verse-folio min-w-0 rounded-2xl px-2 py-6 text-center font-devanagari font-semibold text-dharma-text sm:px-8 ${SANSKRIT_SIZE[settings.sanskritSize]} ${devLeading}`}>
+          <p id="sanskrit-text" lang="sa" className={`verse-folio min-w-0 rounded-2xl px-2 py-3.5 text-center font-devanagari font-semibold text-dharma-text sm:px-6 sm:py-5 ${SANSKRIT_SIZE[settings.sanskritSize]} ${devLeading}`}>
             {lines.map((line, i) => (
               <span key={i} className="block">
                 <PadaLine line={line} />
               </span>
             ))}
-            <span aria-hidden="true" className="verse-mark mt-2 block text-base font-semibold">
+            <span aria-hidden="true" className="verse-mark mt-1.5 block text-sm font-semibold sm:text-base">
               ॥ {verseMarkNumber(verse.number)} ॥
             </span>
             {/* The light over a chapter photo (scene-photos.css); hidden everywhere else. */}
             <span className="photo-light" />
           </p>
-          {!settings.liteMode && (
+          {/* Interactive Padachheda word pills: updates selectedWordIndex in StudyCompanionRail without layout shift */}
+          {!settings.liteMode && glosses.length > 0 && onSelectWord && (
+            <div className="hidden lg:block mt-3 rounded-2xl border border-amber-700/20 bg-amber-50/45 dark:border-amber-500/20 dark:bg-amber-950/20 px-3 py-2.5 [[data-lite-mode=true]_&]:hidden">
+              <div className="mb-1.5 flex items-center justify-between gap-2 text-[11px] font-semibold text-dharma-muted">
+                <span>
+                  <span lang="hi" className="font-devanagari text-dharma-text">पदच्छेद</span>{' '}
+                  <span>· Tap a word to inspect grammar</span>
+                </span>
+                <span className="hidden xl:inline-flex items-center gap-1 font-mono text-[10px] text-dharma-muted" aria-hidden="true">
+                  <kbd className="rounded border border-amber-700/30 dark:border-amber-500/30 px-1">[</kbd>
+                  <kbd className="rounded border border-amber-700/30 dark:border-amber-500/30 px-1">]</kbd>
+                  <span>Jump</span>
+                </span>
+              </div>
+              <div role="group" aria-label="Interactive padachheda words" className="flex flex-wrap gap-1.5">
+                {glosses.map((g, idx) => {
+                  const isSelected = selectedWordIndex === idx;
+                  const lex = verse.lexicon?.[g.pada];
+                  return (
+                    <button
+                      key={`${g.pada}-${idx}`}
+                      type="button"
+                      aria-pressed={isSelected}
+                      onClick={() => onSelectWord(idx)}
+                      className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
+                        isSelected
+                          ? 'border-amber-700 bg-amber-800 text-amber-50 shadow-2xs dark:border-amber-300 dark:bg-amber-300 dark:text-stone-950'
+                          : 'border-amber-700/30 bg-dharma-card/90 text-dharma-text hover:border-amber-600/60 hover:bg-amber-100/60 dark:border-amber-500/25 dark:hover:bg-amber-900/35'
+                      }`}
+                    >
+                      {lex?.termDevanagari ? (
+                        <span lang="sa" className="font-devanagari">{lex.termDevanagari}</span>
+                      ) : (
+                        <span lang="sa-Latn" className="font-serif italic">{g.pada}</span>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+              {glosses[selectedWordIndex] && (() => {
+                const active = glosses[selectedWordIndex];
+                const lex = verse.lexicon?.[active.pada];
+                return (
+                  <div
+                    aria-live={settings.focusMode ? 'polite' : undefined}
+                    className={`mt-2.5 border-t border-amber-700/15 dark:border-amber-500/15 pt-2 text-xs text-dharma-text ${
+                      settings.focusMode ? '' : 'lg:sr-only'
+                    }`}
+                  >
+                    <p className="leading-relaxed">
+                      {lex?.termDevanagari && (
+                        <span lang="sa" className="font-devanagari font-bold mr-1.5">{lex.termDevanagari}</span>
+                      )}
+                      <span lang="sa-Latn" className="font-serif italic font-semibold text-amber-900 dark:text-amber-200 mr-1.5">
+                        {active.pada}:
+                      </span>
+                      <span>{lex?.simpleHindi || lex?.contextualMeaningHi || active.meaning}</span>
+                    </p>
+                    {lex?.simpleEnglish && lex.simpleEnglish !== active.meaning && (
+                      <p className="mt-0.5 text-[11px] text-dharma-muted">{lex.simpleEnglish}</p>
+                    )}
+                    {(lex?.rootDhatu || lex?.grammarCategory) && (
+                      <p className="mt-0.5 text-[11px] text-dharma-muted">
+                        {lex.rootDhatu ? `धातु: ${lex.rootDhatu}` : ''}
+                        {lex.rootDhatu && lex.grammarCategory ? ' · ' : ''}
+                        {lex.grammarCategory ?? ''}
+                      </p>
+                    )}
+                  </div>
+                );
+              })()}
+            </div>
+          )}
+          {!settings.liteMode && Boolean(verse.lineExplanations?.length) && (
             <ExplainLine lines={lines} scopeId="sanskrit-text" verseLabel={formatVerseRef(scriptureId, chapterId, verse.number)} fullTranslation={cleanVerseField(verse.translation)} entries={verse.lineExplanations} />
           )}
           </>
         ) : (
           <p className="text-center text-sm text-dharma-muted">The Sanskrit text is not available for this verse.</p>
         )}
-        {!isQuick && (verse.transliteration || hasPadas) && (
-          <div className="mt-4 pt-1">
+        {!isQuick && (verse.transliteration || hasPadas || (!settings.liteMode && lines.length > 0)) && (
+          <div className="mt-2.5">
             {/* Reading aids for the shloka: folded until the reader asks for them. */}
             <div className="flex flex-wrap items-center justify-center gap-2">
               {verse.transliteration && (
@@ -382,6 +435,7 @@ export function ReaderLayers({
                   <Languages className="h-3.5 w-3.5" aria-hidden="true" />
                   <span data-bi="en">IAST</span>
                   <span lang="hi" data-bi="hi" className="font-devanagari">लिप्यन्तरण</span>
+                  <kbd aria-hidden="true" className="hidden rounded border border-current/25 px-1 font-mono text-[10px] opacity-70 lg:inline">I</kbd>
                 </button>
               )}
               {hasPadas && (
@@ -395,6 +449,41 @@ export function ReaderLayers({
                   <ScrollText className="h-3.5 w-3.5" aria-hidden="true" />
                   <span lang="hi" data-bi="hi" className="font-devanagari">पदच्छेद</span>
                   <span data-bi="en">Word by word</span>
+                  <kbd aria-hidden="true" className="hidden rounded border border-current/25 px-1 font-mono text-[10px] opacity-70 lg:inline">W</kbd>
+                </button>
+              )}
+              {!settings.liteMode && lines.length > 0 && (
+                <button
+                  ref={svadhyayaTriggerRef}
+                  type="button"
+                  onClick={() => setShowSvadhyayaFlow((v) => !v)}
+                  aria-expanded={showSvadhyayaFlow}
+                  aria-controls={showSvadhyayaFlow ? 'svadhyaya-studio' : undefined}
+                  className={aidToggle}
+                >
+                  <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span lang="hi" data-bi="hi" className="font-devanagari">स्वाध्याय पथ</span>{' '}
+                  <span data-bi="en">4-Step Studio</span>
+                  <kbd aria-hidden="true" className="hidden rounded border border-current/25 px-1 font-mono text-[10px] opacity-70 lg:inline">S</kbd>
+                </button>
+              )}
+              {!settings.liteMode && !settings.focusMode && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    const noteBox = document.querySelector<HTMLTextAreaElement>(
+                      'aside[aria-label="Study companion"] textarea',
+                    );
+                    if (noteBox) {
+                      noteBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                      noteBox.focus();
+                    }
+                  }}
+                  className={`${aidToggle} hidden lg:inline-flex`}
+                >
+                  <span lang="hi" data-bi="hi" className="font-devanagari">टिप्पणी</span>
+                  <span data-bi="en">Note</span>
+                  <kbd aria-hidden="true" className="rounded border border-current/25 px-1 font-mono text-[10px] opacity-70">N</kbd>
                 </button>
               )}
             </div>
@@ -420,21 +509,20 @@ export function ReaderLayers({
         <Layer
           id="layer-padas"
           kind="aid"
-          title="Word by word (पदच्छेद व अन्वय)"
-          titleHi="पदच्छेद"
+          title="Word by word"
+          titleHi="पदच्छेद व अन्वय"
         >
           <div className="mb-2.5 flex items-center justify-between text-xs text-dharma-muted">
-            <span>किसी पद को चुनें — उसका अर्थ, व्याकरण और उच्चारण सुनें:</span>
+            <span>किसी पद को चुनें — उसका अर्थ और व्याकरण देखें:</span>
           </div>
           {glosses.length > 1 ? (
             <ul className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
               {glosses.map((g, i) => {
                 const lexiconMatch = verse.lexicon?.[g.pada] ?? null;
-                const displayTerm = lexiconMatch?.termDevanagari || g.pada;
                 return (
                   <li key={i} className="list-none">
                     {/* The card is a plain container: the word is the button, and its ::after stretches over the
-                        whole card, so a click anywhere still opens the gloss. Pronounce and धातु sit above it
+                        whole card, so a click anywhere still opens the gloss. धातु sits above it
                         (relative z-10) instead of being nested inside an interactive element. */}
                     <div
                       className={`group relative h-full rounded-xl border p-2.5 transition active:scale-[0.99] ${
@@ -466,33 +554,21 @@ export function ReaderLayers({
                             {g.pada}
                           </span>
                         </button>
-                        <div className="relative z-10 flex items-center gap-1">
-                          <button
-                            type="button"
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              withSoundscape((m) => m.speakSanskritTerm(displayTerm, 0.85));
-                            }}
-                            className="focus-ring inline-flex h-7 w-7 items-center justify-center rounded-lg border border-amber-500/30 bg-amber-500/10 text-amber-700 hover:bg-amber-500/20 dark:text-amber-300 transition"
-                            aria-label={`उच्चारण सुनें: ${g.pada}`}
-                            title="उच्चारण सुनें (Pronounce)"
-                          >
-                            <Volume2 className="h-3.5 w-3.5" />
-                          </button>
-                          {lexiconMatch && (
+                        {lexiconMatch && (
+                          <div className="relative z-10 flex items-center gap-1.5">
                             <button
                               type="button"
                               onClick={(e) => {
                                 e.stopPropagation();
                                 handleInspectPada(g.pada);
                               }}
-                              className="focus-ring inline-flex min-h-[28px] items-center gap-1 rounded-md border border-saffron-500/40 bg-saffron-100/70 dark:bg-saffron-900/40 px-2 py-0.5 text-[11px] font-bold text-saffron-800 dark:text-saffron-200 hover:border-saffron-600 transition"
+                              className="focus-ring tap-halo inline-flex min-h-[44px] items-center gap-1 rounded-md border border-saffron-500/40 bg-saffron-100/70 dark:bg-saffron-900/40 px-3 py-1.5 text-[11px] font-bold text-saffron-800 dark:text-saffron-200 hover:border-saffron-600 transition"
                             >
                               <Search className="h-3 w-3" />
                               <span>धातु</span>
                             </button>
-                          )}
-                        </div>
+                          </div>
+                        )}
                       </div>
                       <p className={`mt-1 text-sm text-dharma-text ${latinLeading}`}>{g.meaning}</p>
                     </div>
@@ -507,132 +583,146 @@ export function ReaderLayers({
         </div>
       )}
 
+      {showSvadhyayaFlow && !settings.liteMode && (
+        <InteractiveSvadhyayaWidget
+          scriptureId={scriptureId}
+          chapterId={chapterId}
+          verse={verse}
+          glosses={glosses}
+          onClose={() => {
+            setShowSvadhyayaFlow(false);
+            svadhyayaTriggerRef.current?.focus({ preventScroll: true });
+          }}
+        />
+      )}
 
-      {/* Original Sanskrit stays above navigation, keeping scripture the primary focus. */}
+      {/* 2 · Direct Meaning (भावार्थ): immediately below the shloka so Hindi & English meaning
+          are visible above the fold on both phone and desktop without scrolling past navigation. */}
+      {hasArth && (
+        <div id={`${anchorPrefix}-arth`} className="scroll-mt-32 space-y-3 sm:scroll-mt-24 sm:space-y-4">
+          {bothPending && (
+            <p className={`${noticeBox} italic`}>
+              <span lang="hi" className="font-devanagari">{MEANING_COPY.bothPendingHi}</span>
+              {' · '}
+              <span lang="en">{MEANING_COPY.bothPendingEn}</span>
+            </p>
+          )}
+          {showHindiTrans && !bothPending && meaningNow.hi === 'with' && (
+            <p lang="hi" className={`${noticeBox} font-devanagari`}>
+              <a href={`../${verse.hindiSeeVerse}/`} className="font-semibold text-saffron-800 underline underline-offset-2 dark:text-saffron-300">
+                {MEANING_COPY.hiWith(verse.hindiSeeVerse!)}
+              </a>
+            </p>
+          )}
+          {showHindiTrans && !bothPending && (meaningNow.hi === 'pending' || meaningNow.hi === 'review') && (
+            <p lang="hi" className={`${noticeBox} font-devanagari italic`}>
+              {meaningNow.hi === 'review' ? MEANING_COPY.hiReview : MEANING_COPY.hiPending}
+            </p>
+          )}
+          {((showHindiTrans && meaningNow.hi === 'text') || (showEnglishTrans && meaningNow.en === 'text')) && (
+            <div
+              className={
+                showHindiTrans && meaningNow.hi === 'text' && showEnglishTrans && meaningNow.en === 'text'
+                  ? 'grid grid-cols-1 gap-3 md:grid-cols-2 [[data-ui-lang=hindi]_&]:grid-cols-1 [[data-ui-lang=english]_&]:grid-cols-1'
+                  : 'space-y-3'
+              }
+            >
+              {showHindiTrans && meaningNow.hi === 'text' && (
+                <div className="[[data-ui-lang=english]_&]:hidden h-full">
+                  <Layer
+                    id="layer-hindi"
+                    kind="translation"
+                    title={verse.hindiRange ? `Hindi Translation · verses ${verse.hindiRange.replace('-', '–')}` : 'Hindi Meaning'}
+                    titleHi={verse.hindiRange ? MEANING_COPY.hiRange(verse.hindiRange) : 'भावार्थ (हिन्दी)'}
+                    badge={
+                      p.hindiIsAi ? (
+                        <AiBadge title={EDITORIAL_DRAFT_LABEL.detail}>AI-सहायता प्राप्त प्रारूप</AiBadge>
+                      ) : (
+                        <span className={literalBadge}>मूलानुवाद · Literal</span>
+                      )
+                    }
+                  >
+                    <p lang="hi" className={`whitespace-pre-line font-devanagari text-dharma-text ${tSize} ${devLeading}`}>
+                      {cleanVerseField(verse.hindi)}
+                    </p>
+                  </Layer>
+                </div>
+              )}
+              {showEnglishTrans && meaningNow.en === 'text' && (
+                <div className="[[data-ui-lang=hindi]_&]:hidden h-full">
+                  <Layer
+                    id="layer-english"
+                    kind="translation"
+                    title={verse.translationRange ? MEANING_COPY.enRange(verse.translationRange) : 'English Translation'}
+                    badge={
+                      p.englishIsAi ? (
+                        <AiBadge title={EDITORIAL_DRAFT_LABEL.detail}>AI-assisted draft</AiBadge>
+                      ) : (
+                        <span className={literalBadge}>Literal Text</span>
+                      )
+                    }
+                  >
+                    <p lang="en" className={`whitespace-pre-line font-serif text-dharma-text ${tSize} ${latinLeading}`}>
+                      {cleanVerseField(verse.translation)}
+                    </p>
+                  </Layer>
+                </div>
+              )}
+            </div>
+          )}
+          {showEnglishTrans && !bothPending && meaningNow.en === 'with' && (
+            <p lang="en" className={noticeBox}>
+              <a href={`../${verse.translationSeeVerse}/`} className="font-semibold text-saffron-800 underline underline-offset-2 dark:text-saffron-300">
+                {MEANING_COPY.enWith(verse.translationSeeVerse!)}
+              </a>
+            </p>
+          )}
+          {showEnglishTrans && !bothPending && meaningNow.en === 'pending' && (
+            <p lang="en" className={`${noticeBox} italic`}>
+              {MEANING_COPY.enPending}
+            </p>
+          )}
+        </div>
+      )}
+
+      {/* Study path strip: jumps across Original Sanskrit, Meaning, Vyakhya, Modern Context, Reflection & Sources. */}
       {!settings.liteMode && !settings.focusMode && (
         <nav
           id="reader-study-guide"
           aria-label="श्लोक अध्ययन मार्ग · Verse study guide"
-          className="scroll-mt-28 rounded-[20px] border border-dharma-border/80 bg-dharma-card/85 px-3 py-3 shadow-sm sm:px-4"
+          className="scroll-mt-28 rounded-[18px] border border-dharma-border/80 bg-dharma-card/85 px-3 py-2 shadow-sm sm:px-4"
         >
-          {/* Text size lives in the Aa sheet (ReaderSettingsPanel), with the other reading choices. */}
-          <div className="mb-2.5 min-w-0">
-            <p lang="hi" className="font-devanagari text-sm font-bold text-dharma-text">अध्ययन मार्ग</p>
-            <p className="text-[11px] font-medium text-dharma-muted">Explore this verse · अर्थ से चिंतन तक</p>
-          </div>
-          <div className="-mx-1 flex min-w-0 snap-x snap-proximity gap-2 overflow-x-auto px-1 pb-1">
-            <a href="#layer-sanskrit" aria-label="मूल श्लोक · Original Sanskrit" className="focus-ring inline-flex min-h-[44px] shrink-0 snap-start items-center gap-2 rounded-full border border-amber-500/40 bg-amber-500/10 px-3 text-xs font-semibold text-dharma-text transition-colors hover:border-amber-500/70">
+          <div className="-mx-1 flex min-w-0 snap-x snap-proximity items-center gap-1.5 overflow-x-auto px-1 py-0.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            <span lang="hi" className="mr-1 shrink-0 font-devanagari text-xs font-bold text-dharma-muted">अध्ययन मार्ग:</span>
+            <a href="#layer-sanskrit" aria-label="मूल श्लोक · Original Sanskrit" className="focus-ring inline-flex min-h-[44px] shrink-0 snap-start items-center gap-1.5 rounded-full border border-amber-500/40 bg-amber-500/10 px-3 text-xs font-semibold text-dharma-text transition-colors hover:border-amber-500/70">
               <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-amber-600 dark:bg-amber-400" />
               <span lang="hi" className="font-devanagari">मूल श्लोक</span>
             </a>
-            {studySteps.map((step, i) => (
+            {studySteps.map((id, i) => (
               <a
-                key={step.id}
-                href={'#' + anchorPrefix + '-' + step.id}
-                aria-label={step.hi + ' · ' + step.en}
-                className="focus-ring inline-flex min-h-[44px] shrink-0 snap-start items-center gap-2 rounded-full border border-dharma-border bg-dharma-bg/70 px-3 text-xs font-semibold text-dharma-text transition-colors hover:border-saffron-500/60 hover:bg-saffron-500/10"
+                key={id}
+                href={`#${anchorPrefix}-${id}`}
+                aria-label={`${SACRED_SECTION_LABEL[id].hi} · ${SACRED_SECTION_LABEL[id].en}`}
+                className={guideChip}
               >
                 <span aria-hidden="true" className="font-mono text-[10px] font-bold tabular-nums text-saffron-700 dark:text-saffron-300">{String(i + 1).padStart(2, '0')}</span>
-                <span lang="hi" className="font-devanagari">{step.hi}</span>
+                <span lang="hi" className="font-devanagari">{SACRED_SECTION_LABEL[id].hi}</span>
               </a>
             ))}
-            <a href="#layer-sources" aria-label="स्रोत एवं संस्करण · Sources and edition" className="focus-ring inline-flex min-h-[44px] shrink-0 snap-start items-center rounded-full border border-dharma-border bg-dharma-bg/70 px-3 text-xs font-semibold text-dharma-text transition-colors hover:border-saffron-500/60 hover:bg-saffron-500/10">
+            <a href="#layer-sources" aria-label="स्रोत एवं संस्करण · Sources and edition" className={guideChip}>
               <span lang="hi" className="font-devanagari">स्रोत</span>
             </a>
           </div>
         </nav>
       )}
 
-      {/* 2–9 · The knowledge tree in sacred reading order (lib/sacred-reading-order):
-          अर्थ → व्याख्या → आधुनिक संदर्भ → चिंतन. Native <details> branches, so
-          every layer stays in the server HTML. */}
+      {/* 3–9 · Deeper study tree in sacred reading order (lib/sacred-reading-order):
+          व्याख्या → आधुनिक संदर्भ → चिंतन. Native <details> branches keep every layer in server HTML. */}
       <VerseTreeStructure
         persistent
         anchorPrefix={anchorPrefix}
         branches={(
           [
-          hasArth && {
-            id: 'arth',
-            labelHi: SACRED_SECTION_LABEL.arth.hi,
-            labelEn: SACRED_SECTION_LABEL.arth.en,
-            icon: ScrollText,
-            defaultOpen: true,
-            content: (
-              <div className="space-y-4">
-                {bothPending && (
-                  <p className="rounded-2xl border border-dharma-border bg-dharma-card px-4 py-3 text-sm italic text-dharma-muted">
-                    <span lang="hi" className="font-devanagari">{MEANING_COPY.bothPendingHi}</span>
-                    {' · '}
-                    <span lang="en">{MEANING_COPY.bothPendingEn}</span>
-                  </p>
-                )}
-                {showHindiTrans && !bothPending && meaningNow.hi === 'with' && (
-                  // The edition translates this verse together with others; the passage lives on the first of them.
-                  <p lang="hi" className="rounded-2xl border border-dharma-border bg-dharma-card px-4 py-3 font-devanagari text-sm text-dharma-muted">
-                    <a href={`../${verse.hindiSeeVerse}/`} className="font-semibold text-saffron-800 underline underline-offset-2 dark:text-saffron-300">
-                      {MEANING_COPY.hiWith(verse.hindiSeeVerse!)}
-                    </a>
-                  </p>
-                )}
-                {showHindiTrans && !bothPending && (meaningNow.hi === 'pending' || meaningNow.hi === 'review') && (
-                  <p lang="hi" className="rounded-2xl border border-dharma-border bg-dharma-card px-4 py-3 font-devanagari text-sm italic text-dharma-muted">
-                    {meaningNow.hi === 'review' ? MEANING_COPY.hiReview : MEANING_COPY.hiPending}
-                  </p>
-                )}
-                {showHindiTrans && meaningNow.hi === 'text' && (
-                  <Layer
-                    id="layer-hindi"
-                    kind="translation"
-                    title={verse.hindiRange ? `Hindi Translation · verses ${verse.hindiRange.replace('-', '–')}` : 'Literal Hindi Translation'}
-                    titleHi={verse.hindiRange ? MEANING_COPY.hiRange(verse.hindiRange) : 'मूल हिन्दी अनुवाद (अक्षरशः)'}
-                    badge={
-                      <span className="inline-flex items-center gap-1 rounded-full border border-saffron-500/40 bg-saffron-100/60 dark:bg-saffron-900/30 px-2.5 py-0.5 text-[11px] font-bold text-saffron-900 dark:text-saffron-200">
-                        मूलानुवाद · Literal
-                      </span>
-                    }
-                  >
-                    <p lang="hi" className={`whitespace-pre-line font-devanagari text-dharma-text ${tSize} ${devLeading}`}>
-                      {cleanVerseField(verse.hindi)}
-                    </p>
-                    <p className="mt-2 text-[11px] text-dharma-muted border-t border-dharma-border/50 pt-2">
-                      अक्षरशः अनुवाद — मूल संस्कृत श्लोक के प्रत्येक पद का प्रत्यक्ष अर्थ।
-                    </p>
-                  </Layer>
-                )}
-                {showEnglishTrans && meaningNow.en === 'text' && (
-                  <Layer
-                    id="layer-english"
-                    kind="translation"
-                    title={verse.translationRange ? MEANING_COPY.enRange(verse.translationRange) : 'Literal English Translation'}
-                    badge={
-                      <span className="inline-flex items-center gap-1 rounded-full border border-saffron-500/40 bg-saffron-100/60 dark:bg-saffron-900/30 px-2.5 py-0.5 text-[11px] font-bold text-saffron-900 dark:text-saffron-200">
-                        Literal Text
-                      </span>
-                    }
-                  >
-                    <p lang="en" className={`whitespace-pre-line font-serif text-dharma-text ${tSize} ${latinLeading}`}>
-                      {cleanVerseField(verse.translation)}
-                    </p>
-                    <p className="mt-2 text-[11px] text-dharma-muted border-t border-dharma-border/50 pt-2">
-                      Direct literal rendering preserving Sanskrit philosophical terminology.
-                    </p>
-                  </Layer>
-                )}
-                {showEnglishTrans && !bothPending && meaningNow.en === 'with' && (
-                  <p lang="en" className="rounded-2xl border border-dharma-border bg-dharma-card px-4 py-3 text-sm text-dharma-muted">
-                    <a href={`../${verse.translationSeeVerse}/`} className="font-semibold text-saffron-800 underline underline-offset-2 dark:text-saffron-300">
-                      {MEANING_COPY.enWith(verse.translationSeeVerse!)}
-                    </a>
-                  </p>
-                )}
-                {showEnglishTrans && !bothPending && meaningNow.en === 'pending' && (
-                  <p lang="en" className="rounded-2xl border border-dharma-border bg-dharma-card px-4 py-3 text-sm italic text-dharma-muted">
-                    {MEANING_COPY.enPending}
-                  </p>
-                )}
-              </div>
-            ),
-          },
           hasVyakhya && {
             id: 'vyakhya',
             labelHi: SACRED_SECTION_LABEL.vyakhya.hi,
@@ -660,13 +750,13 @@ export function ReaderLayers({
                     id="layer-explanation"
                     kind="editorial"
                     title={isQuick ? 'Key Message' : 'Vyakhya (व्याख्या)'}
-                    titleHi={isQuick ? 'मुख्य संदेश' : 'व्याख्या'}
+                    titleHi={isQuick ? 'मुख्य संदेश' : undefined}
                     badge={p.explanationIsAi ? <AiBadge title={EDITORIAL_DRAFT_LABEL.detail}>{EDITORIAL_DRAFT_LABEL.en}</AiBadge> : undefined}
                     collapsible={false}
                   >
                     <p
-                      lang={/[ऀ-ॿ]/.test(verse.explanation ?? '') ? 'hi' : 'en'}
-                      className={`whitespace-pre-line text-dharma-text ${tSize} ${/[ऀ-ॿ]/.test(verse.explanation ?? '') ? `${devLeading} font-devanagari` : `${latinLeading} font-serif`}`}
+                      lang={expHi ? 'hi' : 'en'}
+                      className={`whitespace-pre-line text-dharma-text ${tSize} ${expHi ? `${devLeading} font-devanagari` : `${latinLeading} font-serif`}`}
                     >
                       {verse.explanation}
                     </p>
@@ -679,26 +769,12 @@ export function ReaderLayers({
                     title="Commentary & Explanation"
                     collapsible={false}
                   >
-                    <p lang="en" className={`whitespace-pre-line font-serif text-dharma-text ${tSize} ${latinLeading}`}>
+                    <p
+                      lang={comHi ? 'hi' : 'en'}
+                      className={`whitespace-pre-line text-dharma-text ${tSize} ${comHi ? `${devLeading} font-devanagari` : `${latinLeading} font-serif`}`}
+                    >
                       {verse.commentary}
                     </p>
-                  </Layer>
-                )}
-                {showTradition && (
-                  <Layer
-                    id="layer-tradition"
-                    kind="tradition"
-                    title="Traditional Commentary (परम्परागत भाष्य)"
-                    titleHi="परम्परागत भाष्य"
-                    collapsible={!isTraditional && perspective !== 'researcher'}
-                  >
-                    <div className="rounded-xl border border-stone-300 bg-stone-50/70 dark:border-stone-700 dark:bg-stone-900/40 p-3.5 mb-3 text-xs text-stone-700 dark:text-stone-300">
-                      <p className="font-semibold text-stone-900 dark:text-stone-200">Pluralistic Tradition Neutrality (सम्प्रदाय-तटस्थता):</p>
-                      <p className="mt-1 leading-relaxed">
-                        Classical commentaries represent distinct philosophical darshanas (Advaita, Vishishtadvaita, Dvaita). Dharma Granth presents multiple traditional viewpoints without declaring any single tradition as universal or exclusive.
-                      </p>
-                    </div>
-                    <CommentaryCompare scriptureId={scriptureId} chapterId={chapterId} verse={verse} />
                   </Layer>
                 )}
               </div>
@@ -725,8 +801,8 @@ export function ReaderLayers({
                   >
                     <ModernContextBody
                       parsed={modernParsed}
-                      lang={/[ऀ-ॿ]/.test(verse.reflection) ? 'hi' : 'en'}
-                      className={`${tSize} ${/[ऀ-ॿ]/.test(verse.reflection) ? devLeading : latinLeading}`}
+                      lang={refHi ? 'hi' : 'en'}
+                      className={`${tSize} ${refHi ? devLeading : latinLeading}`}
                       hideContextHeading={!isQuick}
                     />
                   </Layer>
@@ -734,8 +810,8 @@ export function ReaderLayers({
                 {!isQuick && !settings.liteMode && verse.research && (
                   <Layer id="layer-research" kind="research" title="Comparative Research Note" titleHi="शोध टिप्पणी" badge={p.researchIsAi ? <AiBadge title={EDITORIAL_DRAFT_LABEL.detail}>{EDITORIAL_DRAFT_LABEL.en}</AiBadge> : aiCommentary} collapsible={perspective !== 'researcher'}>
                     <p
-                      lang={/[ऀ-ॿ]/.test(verse.research) ? 'hi' : 'en'}
-                      className={`whitespace-pre-line text-dharma-text ${tSize} ${/[ऀ-ॿ]/.test(verse.research) ? devLeading : latinLeading} ${/[ऀ-ॿ]/.test(verse.research) ? 'font-devanagari' : 'font-serif'}`}
+                      lang={resHi ? 'hi' : 'en'}
+                      className={`whitespace-pre-line text-dharma-text ${tSize} ${resHi ? `${devLeading} font-devanagari` : `${latinLeading} font-serif`}`}
                     >
                       {verse.research}
                     </p>
@@ -766,8 +842,8 @@ export function ReaderLayers({
               >
                 <ReflectionBody
                   question={modernParsed.reflectionQuestion}
-                  lang={verse.reflection && /[ऀ-ॿ]/.test(verse.reflection) ? 'hi' : 'en'}
-                  className={`${tSize} ${verse.reflection && /[ऀ-ॿ]/.test(verse.reflection) ? devLeading : latinLeading}`}
+                  lang={refHi ? 'hi' : 'en'}
+                  className={`${tSize} ${refHi ? devLeading : latinLeading}`}
                 />
               </Layer>
             ),
@@ -783,7 +859,7 @@ export function ReaderLayers({
             <Link
               key={s.slug}
               href={s.href}
-              className="focus-ring inline-flex min-h-[32px] items-center gap-1 rounded-full border border-indigo-200/80 bg-indigo-50/70 px-2.5 py-0.5 text-xs font-semibold text-indigo-800 transition hover:border-indigo-400 hover:bg-indigo-100 dark:border-indigo-400/30 dark:bg-indigo-500/10 dark:text-indigo-200 dark:hover:bg-indigo-500/20"
+              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-indigo-200/80 bg-indigo-50/70 px-3 py-1 text-xs font-semibold text-indigo-800 transition hover:border-indigo-400 hover:bg-indigo-100 dark:border-indigo-400/30 dark:bg-indigo-500/10 dark:text-indigo-200 dark:hover:bg-indigo-500/20"
             >
               <span lang="en">{s.en}</span>
               <span aria-hidden="true" className="opacity-50">·</span>
@@ -805,19 +881,19 @@ export function ReaderLayers({
         <dl className="grid grid-cols-1 gap-x-6 gap-y-3 text-sm sm:grid-cols-2">
           {p.edition && (
             <div className="sm:col-span-2">
-              <dt className="text-[11px] font-semibold uppercase tracking-[0.12em] text-dharma-muted">Sanskrit edition</dt>
+              <dt className={sourceDt}>Sanskrit edition</dt>
               <dd className="mt-0.5 text-dharma-text">{p.edition}</dd>
             </div>
           )}
           {p.translator && (
             <div>
-              <dt className="text-[11px] font-semibold uppercase tracking-[0.12em] text-dharma-muted">Translation</dt>
+              <dt className={sourceDt}>Translation</dt>
               <dd className="mt-0.5 text-dharma-text">{p.translator}</dd>
             </div>
           )}
           {p.sourceHost && (
             <div>
-              <dt className="text-[11px] font-semibold uppercase tracking-[0.12em] text-dharma-muted">Source</dt>
+              <dt className={sourceDt}>Source</dt>
               <dd className="mt-0.5 text-dharma-text">{p.sourceUrl ? (
                   <a href={p.sourceUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-saffron-800 underline underline-offset-2 dark:text-saffron-300">
                     {p.sourceHost}
@@ -828,18 +904,18 @@ export function ReaderLayers({
             </div>
           )}
           <div>
-            <dt className="text-[11px] font-semibold uppercase tracking-[0.12em] text-dharma-muted">Last updated</dt>
+            <dt className={sourceDt}>Last updated</dt>
             <dd className="mt-0.5 text-dharma-text">{p.lastUpdated ? p.lastUpdated.slice(0, 10) : <span className="text-dharma-muted">Not recorded</span>}</dd>
           </div>
           {p.sourceLicense && (
             <div className="sm:col-span-2">
-              <dt className="text-[11px] font-semibold uppercase tracking-[0.12em] text-dharma-muted">Licence note (as recorded)</dt>
+              <dt className={sourceDt}>Licence note (as recorded)</dt>
               <dd className="mt-0.5 text-dharma-muted">{p.sourceLicense}</dd>
             </div>
           )}
           {p.variantNote && (
             <div className="sm:col-span-2">
-              <dt className="text-[11px] font-semibold uppercase tracking-[0.12em] text-dharma-muted">
+              <dt className={sourceDt}>
                 <span lang="hi" className="font-devanagari normal-case tracking-normal">पाठ-भेद</span> · Variant readings
               </dt>
               <dd className="mt-0.5 text-dharma-text">{p.variantNote}</dd>
@@ -853,95 +929,13 @@ export function ReaderLayers({
         <SanskritWordExplorerDrawer entry={activeLexiconEntry} isOpen onClose={() => setActiveLexiconEntry(null)} />
       )}
 
-      {/* Word-by-Word (पदच्छेद) Audio & Meaning Popover */}
+      {/* Word-by-Word (पदच्छेद) Meaning Popover */}
       {selectedWordGloss && (
-        <ReaderDialog
-          open={selectedWordGloss !== null}
+        <PadachhedaWordDialog
+          selectedWordGloss={selectedWordGloss}
           onClose={() => setSelectedWordGloss(null)}
-          title={selectedWordGloss.lexicon?.termIast || selectedWordGloss.pada}
-          titleHi={selectedWordGloss.lexicon?.termDevanagari || selectedWordGloss.pada}
-          variant="modal"
-        >
-          <div className="space-y-4 text-sm">
-            {/* Word Pronunciation & Heading Card */}
-            <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-amber-500/30 bg-amber-50/60 dark:bg-amber-950/30 p-4">
-              <div>
-                <span lang="sa" className="block font-devanagari text-2xl font-bold text-dharma-text">
-                  {selectedWordGloss.lexicon?.termDevanagari || selectedWordGloss.pada}
-                </span>
-                <span lang="sa-Latn" className="mt-0.5 block font-serif text-sm italic text-amber-900 dark:text-amber-200">
-                  {selectedWordGloss.lexicon?.termIast || selectedWordGloss.pada}
-                </span>
-              </div>
-              <button
-                type="button"
-                onClick={() => {
-                  const term = selectedWordGloss.lexicon?.termDevanagari || selectedWordGloss.pada;
-                  withSoundscape((m) => m.speakSanskritTerm(term, 0.85));
-                }}
-                className="focus-ring inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-amber-500/20 px-3.5 py-2 font-semibold text-amber-900 hover:bg-amber-500/30 dark:text-amber-200 transition active:scale-95 border border-amber-500/40"
-              >
-                <Volume2 className="h-4 w-4 text-amber-600 dark:text-amber-400" />
-                <span>उच्चारण · Hear Word</span>
-              </button>
-            </div>
-
-            {/* Contextual Hindi & English Meanings */}
-            <div className="grid gap-3 sm:grid-cols-2">
-              <div className="rounded-xl border border-dharma-border bg-dharma-card p-3.5">
-                <span className="text-2xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
-                  हिन्दी अर्थ (Hindi Meaning)
-                </span>
-                <p lang="hi" className="mt-1 font-devanagari text-sm font-medium text-dharma-text">
-                  {selectedWordGloss.lexicon?.simpleHindi ||
-                    selectedWordGloss.lexicon?.contextualMeaningHi ||
-                    selectedWordGloss.meaning}
-                </p>
-              </div>
-              <div className="rounded-xl border border-dharma-border bg-dharma-card p-3.5">
-                <span className="text-2xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
-                  English Meaning
-                </span>
-                <p className="mt-1 text-sm font-medium text-dharma-text">
-                  {selectedWordGloss.lexicon?.simpleEnglish ||
-                    selectedWordGloss.lexicon?.contextualMeaning ||
-                    selectedWordGloss.meaning}
-                </p>
-              </div>
-            </div>
-
-            {/* Classical Dhatu & Grammar Details if available */}
-            {selectedWordGloss.lexicon ? (
-              <div className="rounded-xl border border-amber-500/25 bg-amber-500/5 p-3.5">
-                <span className="text-2xs font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300">
-                  मूल धातु व व्याकरण (Root & Grammar)
-                </span>
-                <p className="mt-1 text-xs font-semibold text-dharma-text">
-                  धातु: {selectedWordGloss.lexicon.rootDhatu}
-                </p>
-                <p className="mt-0.5 text-xs text-dharma-muted">
-                  {selectedWordGloss.lexicon.grammarCategory}
-                </p>
-                <button
-                  type="button"
-                  onClick={() => {
-                    const lex = selectedWordGloss.lexicon;
-                    setSelectedWordGloss(null);
-                    if (lex) setActiveLexiconEntry(lex);
-                  }}
-                  className="mt-3 focus-ring inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border border-saffron-500/40 bg-saffron-100/80 dark:bg-saffron-900/40 px-3 py-1 text-xs font-bold text-saffron-800 dark:text-saffron-200 hover:border-saffron-600 transition"
-                >
-                  <Search className="h-3.5 w-3.5" />
-                  <span>विस्तृत धातु अन्वेषण (Deep Dhatu Analysis)</span>
-                </button>
-              </div>
-            ) : (
-              <p className="text-2xs text-dharma-muted italic">
-                श्लोक संदर्भ: यह पद मूल श्लोक के पदच्छेद एवं अन्वय का प्रत्यक्ष भाग है।
-              </p>
-            )}
-          </div>
-        </ReaderDialog>
+          onDeepInspect={(lex) => setActiveLexiconEntry(lex)}
+        />
       )}
     </article>
   );

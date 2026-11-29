@@ -9,7 +9,7 @@ import {
   Search,
   X,
 } from 'lucide-react';
-import { updateReaderScrollProgress, triggerPranaToast } from '@/lib/prana-capsule-store';
+import { updateReaderScrollProgress } from '@/lib/prana-capsule-store';
 import type { ScriptureCategory } from '@/data/types';
 import type { HiCommentaryFragment } from '@/data/hi-commentary/_types';
 import { canonicalVerseId } from '@/lib/canonical-verse-id';
@@ -40,25 +40,7 @@ import { VerseText } from './VerseText';
 import type { VerseInsight } from '@/lib/verse-insights';
 const MobileFocusMode = dynamic(() => import('./MobileFocusMode').then((m) => m.MobileFocusMode), { ssr: false });
 const ConversationModeView = dynamic(() => import('./conversation/ConversationModeView').then((m) => m.ConversationModeView), { ssr: false });
-import { triggerTactileFeedback } from '@/lib/haptics';
-import {
-  startSoundscape,
-  stopSoundscape,
-  setCurrentVerseContext,
-  subscribeSoundscape,
-  setContinuousParayana,
-  setParayanaCadenceMode,
-  strikeTempleBell,
-  getSoundscapeState,
-  type ParayanaCadenceMode,
-  type SoundscapeState,
-} from '@/lib/soundscape-lazy';
-import {
-  saveParayanaChapterProgress,
-  clearParayanaChapterProgress,
-  getParayanaChapterProgress,
-  markChapterCompleteInReadingPlan,
-} from '@/lib/reading-plan-sync';
+import { triggerTactileFeedbackLazy as triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { saveChapterVersesToDB, getCachedChapterVersesFromDB } from '@/lib/db/granth-indexeddb';
 import type { LiteraryVerseMeta } from '@/lib/literary-commentary';
 import type { SvadhyayaTab } from '@/app/components/reader/SvadhyayaSplitDrawer';
@@ -273,12 +255,18 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
   const [focusModeOpen, setFocusModeOpen] = useState(false);
   const closeFocusMode = useCallback(() => setFocusModeOpen(false), []);
   const [focusVerseIndex, setFocusVerseIndex] = useState(0);
-  const [activeRecitingVerse, setActiveRecitingVerse] = useState<number | string | null>(null);
-  const [parayanaActive, setParayanaActive] = useState(false);
-  const [resumeVerse, setResumeVerse] = useState<number | null>(null);
-  const [cadenceMode, setCadenceMode] = useState<ParayanaCadenceMode>(() => getSoundscapeState().parayanaCadenceMode);
-  const [toastMessage, setToastMessage] = useState<string | null>(null);
   const [currentViewportVerse, setCurrentViewportVerse] = useState<string | null>(null);
+  const [visitedVerseNumbers, setVisitedVerseNumbers] = useState<Set<string>>(() => new Set());
+  useEffect(() => {
+    if (!currentViewportVerse) return;
+    const key = String(currentViewportVerse);
+    setVisitedVerseNumbers((prev) => {
+      if (prev.has(key)) return prev;
+      const next = new Set(prev);
+      next.add(key);
+      return next;
+    });
+  }, [currentViewportVerse]);
   // Spatial focus: the lifted verse, and what the dock asks it to open (Anvaya, Bhāṣya or nothing).
   const [focusedVerse, setFocusedVerse] = useState<string | null>(null);
   const [readerMode, setReaderMode] = useState<ReaderMode>('samhita');
@@ -291,7 +279,6 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
     return () => window.removeEventListener('keydown', onKey);
   }, [focusedVerse]);
   const ekagrataMode = readerSettings.spotlightMode;
-  const pendingParayanaRef = useRef(false);
   const showTranslit = readerSettings.showTransliteration;
   const showHindi = readerSettings.showHindi;
   const showEnglish = readerSettings.showEnglish;
@@ -314,8 +301,8 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
     if (!chapterReady || isOnline !== true) return;
     const warm = () => {
       if (document.documentElement.hasAttribute('data-data-saver')) return;
-      void loadReaderSettingsPanel().catch(() => {});
-      void loadReaderDialogImpl().catch(() => {});
+      void loadReaderSettingsPanel().catch(() => { });
+      void loadReaderDialogImpl().catch(() => { });
     };
     if ('requestIdleCallback' in window) {
       const idle = window.requestIdleCallback(warm, { timeout: 10_000 });
@@ -371,14 +358,23 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
   // ── Mobile Reader & Level State ──
   const [{ index: activeVerseIndex, direction: verseDirection }, setActiveVerse] = useState({ index: 0, direction: 0 });
 
-  const handleOpenSvadhyaya = (tab: SvadhyayaTab, data?: unknown) => {
+  const handleOpenSvadhyaya = (tab: SvadhyayaTab, data?: unknown, verse?: FullVerse) => {
     setSvadhyayaTab(tab);
     if (tab === 'concept' && typeof data === 'string') {
       setSvadhyayaConcept(data);
     } else if (tab === 'parallel' && data) {
       setSvadhyayaParallel(data as typeof svadhyayaParallel);
-    } else if (tab === 'manana' && data) {
+    }
+    if (tab === 'manana' && data) {
       setSvadhyayaMananaContext(data as typeof svadhyayaMananaContext);
+    } else if (verse) {
+      setSvadhyayaMananaContext({
+        scriptureSlug: scriptureId,
+        scriptureTitle: scriptureTitle ?? scriptureId,
+        chapter: chapterId,
+        verseNum: verse.number,
+        sanskrit: verse.sanskrit,
+      });
     }
     setSvadhyayaOpen(true);
     triggerTactileFeedback('selection', 'softTap');
@@ -652,57 +648,6 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
     }
   };
 
-  const playVerse = useCallback(
-    (targetVerse: FullVerse) => {
-      scrollToVerse(targetVerse.number);
-      saveParayanaChapterProgress(scriptureId, chapterId, targetVerse.number);
-      setCurrentVerseContext(
-        targetVerse.sanskrit,
-        `${scriptureTitle ?? scriptureId} ${chapterTitle ?? `अध्याय ${chapterId}`}, श्लोक ${targetVerse.number}`,
-        targetVerse.hindi,
-        targetVerse.translation
-      );
-      startSoundscape('recitation');
-      // Setting the context notifies listeners before playback has started.
-      setActiveRecitingVerse(targetVerse.number);
-      triggerTactileFeedback('selection', 'softTap');
-    },
-    [scriptureTitle, scriptureId, chapterTitle, chapterId]
-  );
-
-  const togglePlayVerse = (targetVerse: FullVerse) => {
-    if (String(activeRecitingVerse) === String(targetVerse.number)) {
-      stopSoundscape();
-      setActiveRecitingVerse(null);
-      setParayanaActive(false);
-    } else {
-      playVerse(targetVerse);
-    }
-  };
-
-  // Sync with global soundscape playback status & resume bookmark
-  useEffect(() => {
-    const checkResume = () => {
-      const v = getParayanaChapterProgress(scriptureId, chapterId);
-      setResumeVerse(v);
-    };
-    checkResume();
-
-    const unsub = subscribeSoundscape((st: SoundscapeState) => {
-      setCadenceMode(st.parayanaCadenceMode);
-      if (!st.isPlaying || st.activeTrack !== 'recitation') {
-        setActiveRecitingVerse(null);
-        setParayanaActive(false);
-      }
-    });
-
-    window.addEventListener('dharma:parayana-progress-updated', checkResume);
-    return () => {
-      unsub();
-      window.removeEventListener('dharma:parayana-progress-updated', checkResume);
-    };
-  }, [scriptureId, chapterId]);
-
   // Deep-link auto-scroll if ?verse= or #verse- is present; layout correction handles long chapters.
   useEffect(() => {
     if (state.kind !== 'ready') return;
@@ -811,108 +756,6 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
     return () => io.disconnect();
   }, [hydrated, filteredVerses, richVerses]);
 
-  // Handle continuous recitation (अध्याय पारायण), media keys, and external triggers
-  useEffect(() => {
-    if (state.kind !== 'ready') return;
-
-    if (pendingParayanaRef.current && state.verses.length > 0) {
-      pendingParayanaRef.current = false;
-      setContinuousParayana(true);
-      playVerse(state.verses[0]);
-      setParayanaActive(true);
-    }
-
-    let nextVerseTimer: ReturnType<typeof setTimeout> | undefined;
-    const handleRecitationEnded = () => {
-      const soundState = getSoundscapeState();
-      if (parayanaActive || soundState.continuousParayana) {
-        if (activeRecitingVerse !== null) {
-          const list = filteredVerses.length > 0 ? filteredVerses : state.verses;
-          const currentIndex = list.findIndex(
-            (v) => String(v.number) === String(activeRecitingVerse)
-          );
-          if (currentIndex !== -1 && currentIndex + 1 < list.length) {
-            const nextVerse = list[currentIndex + 1];
-            // 2.5s serene breath pause between verses
-            clearTimeout(nextVerseTimer);
-            nextVerseTimer = setTimeout(() => playVerse(nextVerse), 2500);
-          } else if (currentIndex + 1 >= list.length) {
-            // Reached the end of the chapter
-            strikeTempleBell(3);
-            stopSoundscape();
-            setContinuousParayana(false);
-            setParayanaActive(false);
-            setActiveRecitingVerse(null);
-            clearParayanaChapterProgress(scriptureId, chapterId);
-            setResumeVerse(null);
-
-            const planUpdated = markChapterCompleteInReadingPlan(scriptureId, chapterId);
-            if (planUpdated) {
-              setToastMessage('अध्याय पारायण पूर्ण · Chapter marked complete in your Sadhana Reading Plan');
-              setTimeout(() => setToastMessage(null), 4500);
-              triggerPranaToast({
-                message: 'अध्याय पारायण पूर्ण · Chapter marked complete in your Sadhana Reading Plan',
-                icon: '🔔',
-              });
-            }
-          }
-        }
-      } else {
-        setActiveRecitingVerse(null);
-      }
-    };
-
-    const handlePrev = () => {
-      if (activeRecitingVerse !== null) {
-        const list = filteredVerses.length > 0 ? filteredVerses : state.verses;
-        const idx = list.findIndex((v) => String(v.number) === String(activeRecitingVerse));
-        if (idx > 0) {
-          playVerse(list[idx - 1]);
-        }
-      }
-    };
-
-    const handleNext = () => {
-      if (activeRecitingVerse !== null) {
-        const list = filteredVerses.length > 0 ? filteredVerses : state.verses;
-        const idx = list.findIndex((v) => String(v.number) === String(activeRecitingVerse));
-        if (idx !== -1 && idx + 1 < list.length) {
-          playVerse(list[idx + 1]);
-        }
-      }
-    };
-
-    const handleStartParayana = (e?: Event) => {
-      const customEvent = e as CustomEvent<{ startVerse?: number | string }>;
-      const startVerseId = customEvent?.detail?.startVerse;
-      const list = filteredVerses.length > 0 ? filteredVerses : state.verses;
-      if (list.length > 0) {
-        setContinuousParayana(true);
-        const targetV =
-          (startVerseId
-            ? list.find((v) => String(v.number) === String(startVerseId))
-            : null) || list[0];
-        if (targetV) {
-          playVerse(targetV);
-          setParayanaActive(true);
-        }
-      }
-    };
-
-    window.addEventListener('dharma:recitation-ended', handleRecitationEnded);
-    window.addEventListener('dharma:verse-prev', handlePrev);
-    window.addEventListener('dharma:verse-next', handleNext);
-    window.addEventListener('dharma:start-chapter-parayana', handleStartParayana);
-    return () => {
-      clearTimeout(nextVerseTimer);
-      window.removeEventListener('dharma:recitation-ended', handleRecitationEnded);
-      window.removeEventListener('dharma:verse-prev', handlePrev);
-      window.removeEventListener('dharma:verse-next', handleNext);
-      window.removeEventListener('dharma:start-chapter-parayana', handleStartParayana);
-    };
-  }, [state, parayanaActive, activeRecitingVerse, filteredVerses, playVerse]);
-
-
   const sanskritFontSizeClass = `${{
     sm: 'text-sm md:text-base',
     md: 'text-base md:text-lg',
@@ -994,7 +837,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
           prev.kind === 'ready' ? { ...prev, commentary: { ...loaded, ...(prev.commentary ?? {}) } } : prev,
         );
       })
-      .catch(() => {});
+      .catch(() => { });
     return () => controller.abort();
   }, [deferredUnits, scriptureId, basePath]);
 
@@ -1021,7 +864,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
   if (state.kind === 'idle') {
     return (
       <div className="rounded-2xl border border-dashed border-saffron-300 bg-saffron-500/10 p-6 text-center">
-        <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-saffron-100/80 text-saffron-700 mb-3">
+        <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-saffron-100/80 text-saffron-700 dark:bg-saffron-500/15 dark:text-saffron-300 mb-3">
           <BookOpen className="w-6 h-6" />
         </div>
         <h3 className="text-lg font-serif font-bold text-dharma-text mb-1">पूरा अध्याय पढ़ें</h3>
@@ -1088,8 +931,8 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
     return (
       <div className="rounded-2xl border border-dashed border-dharma-border bg-dharma-card p-6 text-center text-sm text-dharma-muted">
         इस ग्रंथ का पूर्ण-पाठ अभी तैयार नहीं हुआ है। पूर्ण पाठ संग्रहीत करने के लिए{' '}
-        <code className="font-mono text-xs px-1.5 py-0.5 rounded bg-stone-100">npm run seed:all</code> चलाएँ ताकि{' '}
-        <code className="font-mono text-xs px-1.5 py-0.5 rounded bg-stone-100">public/data/scriptures-full/</code> भर जाए।
+        <code className="font-mono text-xs px-1.5 py-0.5 rounded bg-stone-100 dark:bg-stone-800 text-dharma-text">npm run seed:all</code> चलाएँ ताकि{' '}
+        <code className="font-mono text-xs px-1.5 py-0.5 rounded bg-stone-100 dark:bg-stone-800 text-dharma-text">public/data/scriptures-full/</code> भर जाए।
       </div>
     );
   }
@@ -1099,9 +942,9 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
     return (
       <div
         role="alert"
-        className="rounded-2xl border border-rose-200 bg-rose-50/10 p-6 text-center"
+        className="rounded-2xl border border-rose-200 bg-rose-50/10 dark:border-rose-500/30 dark:bg-rose-950/25 p-6 text-center"
       >
-        <p className="font-semibold text-rose-900">
+        <p className="font-semibold text-rose-900 dark:text-rose-200">
           {offline ? 'आप ऑफ़लाइन हैं — अध्याय लोड नहीं हो सका।' : 'अध्याय लोड नहीं हो सका।'}
         </p>
         <p className="mt-1 text-sm text-dharma-muted">
@@ -1157,20 +1000,6 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
     }
   };
 
-  const toggleListening = () => {
-    triggerTactileFeedback('selection', 'click');
-    if (parayanaActive) {
-      stopSoundscape();
-      setParayanaActive(false);
-      setActiveRecitingVerse(null);
-      setContinuousParayana(false);
-      return;
-    }
-    window.dispatchEvent(
-      new CustomEvent('dharma:start-chapter-parayana', { detail: { startVerse: focusedVerse ?? currentViewportVerse ?? undefined } }),
-    );
-  };
-
   if (state.verses.length === 0) {
     return (
       <div className="rounded-2xl border border-dharma-border bg-dharma-card p-6 text-center text-sm text-dharma-muted">
@@ -1216,11 +1045,6 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
                       </span>
                     </span>
                     <span className="text-dharma-muted"> / {toAsciiDigits(state.verses.length)}</span>
-                  </span>
-                )}
-                {parayanaActive && activeRecitingVerse !== null && (
-                  <span className="ml-1.5 hidden sm:inline text-amber-700 dark:text-amber-300 font-medium">
-                    · पारायण {toAsciiDigits(activeRecitingVerse)}
                   </span>
                 )}
               </p>
@@ -1278,7 +1102,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
                     className="min-h-11 max-w-[44vw] cursor-pointer rounded-lg bg-transparent px-2 py-1 text-xs font-semibold text-dharma-text outline-none focus-visible:ring-2 focus-visible:ring-saffron-500"
                   >
                     <option value="" disabled className="bg-dharma-card text-dharma-text">
-                      श्लोक पर जाएं ▾
+                      श्लोक पर जाएं
                     </option>
                     {state.verses.map((v) => (
                       <option key={String(v.number)} value={String(v.number)} className="bg-dharma-card text-dharma-text">
@@ -1370,6 +1194,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
           <div
             className="space-y-8"
             data-verse-size={readerSettings.sanskritSize}
+            data-translation-size={readerSettings.translationSize}
             data-verse-leading={readerSettings.lineSpacing}
             onClickCapture={hydrated ? openPlainVerseInPlace : undefined}
           >
@@ -1387,7 +1212,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
               </div>
             ) : (
               filteredVerses.map((v, index) => {
-                const isSpotlighted = !ekagrataMode || (activeRecitingVerse ? String(activeRecitingVerse) === String(v.number) : (currentViewportVerse ? currentViewportVerse === String(v.number) : index === 0));
+                const isSpotlighted = !ekagrataMode || (currentViewportVerse ? currentViewportVerse === String(v.number) : index === 0);
 
                 // For index >= RICH_BATCH when not in richVerses: render lightweight plain VerseText
                 // with the identical outer wrapper div so container height and child selectors remain stable.
@@ -1502,9 +1327,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
                         }}
                         versePageHref={versePageHref(scriptureId, chapterId, v.number)}
                         studyRequested={studyRequested.has(String(v.number))}
-                        isReciting={String(activeRecitingVerse) === String(v.number)}
-                        onPlayRecitation={() => togglePlayVerse(v)}
-                        onOpenSvadhyaya={handleOpenSvadhyaya}
+                        onOpenSvadhyaya={(tab, data) => handleOpenSvadhyaya(tab, data, v)}
                         isActive={index === activeVerseIndex}
                         meaningNearby={meaningNearby.get(String(v.number))}
                       />
@@ -1514,6 +1337,58 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
               })
             )}
           </div>
+        )}
+
+        {/* Desktop Wide-Screen Shloka Milestone Scrubber Rail (xl+, left margin, zero layout shift) */}
+        {state.kind === 'ready' && !filterQuery.trim() && state.verses.length >= 12 && (
+          <nav
+            aria-label="श्लोक क्रमांक सूचक · Verse milestones"
+            className="hidden xl:flex fixed left-5 top-1/2 -translate-y-1/2 z-30 flex-col items-center gap-1 rounded-full border border-dharma-border/75 bg-dharma-card/80 p-1.5 shadow-raised backdrop-blur-xl"
+          >
+            {(() => {
+              const total = state.verses.length;
+              const step = Math.max(5, Math.ceil(total / 7));
+              const indices: number[] = [0];
+              for (let idx = step - 1; idx < total - 1; idx += step) indices.push(idx);
+              if (indices[indices.length - 1] !== total - 1) indices.push(total - 1);
+              return indices.map((idx) => {
+                const targetV = state.verses[idx];
+                if (!targetV) return null;
+                const nextMilestoneIdx = indices[indices.indexOf(idx) + 1] ?? total;
+                const isCurrentBand = activeVerseIdx >= idx && activeVerseIdx < nextMilestoneIdx;
+                const isVisitedBand =
+                  !isCurrentBand &&
+                  (idx === 0 || state.verses.slice(idx, nextMilestoneIdx).some((v) => visitedVerseNumbers.has(String(v.number))));
+                const asciiLabel = toAsciiDigits(targetV.number);
+                return (
+                  <button
+                    key={String(targetV.number)}
+                    type="button"
+                    onClick={() => {
+                      triggerTactileFeedback('selection', 'softTap');
+                      scrollToVerse(targetV.number, 'smooth', false, 'start');
+                    }}
+                    title={`श्लोक ${asciiLabel} पर जाएँ`}
+                    aria-label={isVisitedBand ? `Jump to verse ${asciiLabel} (visited)` : `Jump to verse ${asciiLabel}`}
+                    className={`focus-ring tap-halo relative inline-flex h-8 min-w-[32px] items-center justify-center rounded-full px-1.5 text-[11px] font-semibold tabular-nums transition ${isCurrentBand
+                      ? 'bg-dharma-saffron text-dharma-bg shadow-2xs font-bold'
+                      : isVisitedBand
+                        ? 'text-dharma-text/85 hover:bg-dharma-bg/80 hover:text-dharma-text'
+                        : 'text-dharma-muted hover:bg-dharma-bg/80 hover:text-dharma-text'
+                      }`}
+                  >
+                    {asciiLabel}
+                    {isVisitedBand && (
+                      <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute right-1 top-1 h-1.5 w-1.5 rounded-full bg-emerald-500"
+                      />
+                    )}
+                  </button>
+                );
+              });
+            })()}
+          </nav>
         )}
 
         {/* Svadhyaya Split Workbench (Desktop sticky workbench / Mobile bottom sheet) */}
@@ -1530,20 +1405,17 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
               if (slug === scriptureId && ch === chapterId) {
                 scrollToVerse(vNum);
               } else {
-                window.location.href = `/scripture/${slug}/?ch=${ch}&verse=${vNum}`;
+                window.location.href = `/scripture/${slug}/chapter/${ch}/#verse-${vNum}`;
               }
             }}
           />
         )}
 
-        {/* The reader's Liquid Glass dock: Saṁhitā, Anvaya, Śravaṇa, Bhāṣya, ⌘K. */}
+        {/* The reader's Liquid Glass dock: Saṁhitā, Anvaya, Bhāṣya, ⌘K. */}
         {state.kind === 'ready' && state.verses.length > 0 && (
           <LiquidGlassDock
             mode={readerMode}
             onModeChange={changeReaderMode}
-            listening={parayanaActive}
-            recitingVerse={activeRecitingVerse !== null ? toAsciiDigits(activeRecitingVerse) : undefined}
-            onToggleListening={toggleListening}
             pinned={focusedVerse !== null}
           />
         )}
@@ -1555,17 +1427,6 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
             </a>
             {state.source.fetchedAt && ` · प्राप्त ${new Date(state.source.fetchedAt).toLocaleDateString('hi-IN', { numberingSystem: 'latn' })}`}
           </p>
-        )}
-
-        {/* Floating toast notification */}
-        {toastMessage && (
-          <div
-            role="status"
-            aria-live="polite"
-            className="fixed bottom-20 left-1/2 -translate-x-1/2 z-40 px-4 py-2 rounded-full bg-stone-950/90 text-amber-400 border border-amber-500/30 backdrop-blur-md text-xs font-medium shadow-2xl animate-fade-in"
-          >
-            {toastMessage}
-          </div>
         )}
 
       </section>
@@ -1612,7 +1473,6 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
             // The sheet holds these chapter choices too, so its reset returns them to how a chapter first opens.
             setChantingMode(false);
             setIsConversationMode(false);
-            setParayanaCadenceMode('sanskrit_only');
           }}
           reducedMotion={reducedMotion}
           theme={theme}
@@ -1621,8 +1481,6 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
           chapter={{
             recitation: chantingMode,
             setRecitation: setChantingMode,
-            cadence: cadenceMode,
-            setCadence: setParayanaCadenceMode,
             ...(scriptureId === 'bhagavadgita' ? { conversation: isConversationMode, setConversation: setIsConversationMode } : null),
             openFocus: () => {
               setFocusVerseIndex(0);

@@ -5,11 +5,12 @@ import { SACRED_MANTRAS, getMantraBySlug } from '@/data/mantras';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { MANTRA_PHOTOS } from '@/lib/page-photos';
 import { PageCover } from '@/app/components/PagePhoto';
-import { clipDescription } from '@/lib/meta-text';
+import { clipDescription, pickTitle } from '@/lib/meta-text';
 import { Breadcrumbs } from '@/app/components/Breadcrumbs';
 import { Copy, MessageCircle, ArrowLeft, ArrowRight, BookOpen, Sparkles, Check, ExternalLink } from 'lucide-react';
 import { MantraDetailClient } from './MantraDetailClient';
 import { NavagrahaMandalam } from '../NavagrahaMandalam';
+import '@/app/styles/long-read.css';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -24,13 +25,21 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const mantra = getMantraBySlug(resolved.slug);
   if (!mantra) return { title: 'Mantra Not Found' };
 
-  const title = `${mantra.title} (${mantra.titleHi}) — Meaning & Lyrics`;
-  const description = clipDescription(`${mantra.sanskrit} — ${mantra.hindiMeaning} ${mantra.englishMeaning}`);
+  const ogTitle = `${mantra.title} (${mantra.titleHi}) — Meaning & Lyrics`;
+  const title = pickTitle([
+    `${mantra.title} (${mantra.titleHi}) — अर्थ व Meaning | Dharma Granth`,
+    `${mantra.title} (${mantra.titleHi}) — श्लोक व हिंदी अर्थ`,
+    `${mantra.title} (${mantra.titleHi}) — अर्थ व Meaning`,
+    `${mantra.title} — ${mantra.titleHi}`,
+    `${mantra.title} — Lyrics & Hindi Meaning | Dharma Granth`,
+    `${mantra.title} — श्लोक व हिंदी अर्थ`,
+  ]);
+  const description = clipDescription(`${mantra.sanskrit} — ${mantra.hindiMeaning} ${mantra.englishMeaning}`, 158);
   const canonical = `/mantras/${mantra.slug}/`;
   const ogImageUrl = `/og/mantra/${mantra.slug}.png`;
 
   return {
-    title,
+    title: { absolute: title },
     description,
     keywords: [
       `${mantra.title} meaning in hindi`,
@@ -47,7 +56,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       type: 'article',
       locale: 'hi_IN',
       alternateLocale: ['en_US'],
-      title: `${title} — Dharma Granth`,
+      title: `${ogTitle} — Dharma Granth`,
       description,
       url: `https://dharmagranth.dev/mantras/${mantra.slug}/`,
       images: [
@@ -61,7 +70,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     },
     twitter: {
       card: 'summary_large_image',
-      title,
+      title: ogTitle,
       description,
       images: [ogImageUrl],
     },
@@ -81,40 +90,14 @@ export default async function MantraDetailPage({ params }: PageProps) {
   const prevMantra = currentIndex > 0 ? SACRED_MANTRAS[currentIndex - 1] : undefined;
   const nextMantra = currentIndex < SACRED_MANTRAS.length - 1 ? SACRED_MANTRAS[currentIndex + 1] : undefined;
 
-  const faqItems = [
-    {
-      '@type': 'Question',
-      name: `${mantra.title} (${mantra.titleHi}) का हिन्दी अर्थ क्या है?`,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: mantra.hindiMeaning,
-      },
+  const faqItems = mantra.faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: f.answer,
     },
-    {
-      '@type': 'Question',
-      name: `What is the English translation and meaning of the ${mantra.title}?`,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: mantra.englishMeaning,
-      },
-    },
-    {
-      '@type': 'Question',
-      name: `What is the scriptural source and coordinates of ${mantra.title}?`,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: `${mantra.sourceCoordinates}. Rishi: ${mantra.rishi || 'Classical Vedic Tradition'}, Devata: ${mantra.devata || 'Parabrahman'}, Chhandas: ${mantra.chhandas || 'Vedic Metre'}.`,
-      },
-    },
-    ...mantra.faqs.map((f) => ({
-      '@type': 'Question',
-      name: f.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: f.answer,
-      },
-    })),
-  ];
+  }));
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -123,7 +106,7 @@ export default async function MantraDetailPage({ params }: PageProps) {
         '@type': 'Article',
         '@id': `${pageUrl}#article`,
         headline: `${mantra.title} (${mantra.titleHi}) — Lyrics, Meaning in Hindi & English`,
-        description: clipDescription(`${mantra.sanskrit} — ${mantra.hindiMeaning}`),
+        description: clipDescription(`${mantra.sanskrit} — ${mantra.hindiMeaning}`, 158),
         abstract: mantra.hindiMeaning,
         text: [mantra.sanskrit, mantra.transliteration, mantra.hindiMeaning, mantra.englishMeaning].join('\n\n'),
         inLanguage: ['sa', 'hi', 'en'],
@@ -138,11 +121,15 @@ export default async function MantraDetailPage({ params }: PageProps) {
           logo: { '@type': 'ImageObject', url: `${siteUrl}/icon-512.png` },
         },
       },
-      {
-        '@type': 'FAQPage',
-        '@id': `${pageUrl}#faq`,
-        mainEntity: faqItems,
-      },
+      ...(faqItems.length > 0
+        ? [
+            {
+              '@type': 'FAQPage',
+              '@id': `${pageUrl}#faq`,
+              mainEntity: faqItems,
+            },
+          ]
+        : []),
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -156,7 +143,7 @@ export default async function MantraDetailPage({ params }: PageProps) {
   };
 
   return (
-    <main className="min-h-screen bg-dharma-bg text-dharma-text pb-24">
+    <main className="long-read min-h-screen bg-dharma-bg text-dharma-text pb-24">
       <script
         type="application/ld+json"
         // eslint-disable-next-line react/no-danger
@@ -202,7 +189,7 @@ export default async function MantraDetailPage({ params }: PageProps) {
         <MantraDetailClient mantra={mantra} pageUrl={pageUrl} />
 
         {/* Padaccheda & Word-by-word meaning table */}
-        <section aria-labelledby="word-meanings-heading" className="my-10">
+        <section aria-labelledby="word-meanings-heading" className="fade-up-on-view my-10">
           <div className="flex items-center gap-2 mb-4">
             <BookOpen className="w-5 h-5 text-saffron-600" />
             <h2 id="word-meanings-heading" className="font-serif text-xl sm:text-2xl font-bold">
@@ -210,7 +197,7 @@ export default async function MantraDetailPage({ params }: PageProps) {
             </h2>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-dharma-border shadow-xs">
+          <div className="long-read-table rounded-2xl border border-dharma-border shadow-xs" tabIndex={0} role="region" aria-label="Word-by-word meaning table">
             <table className="w-full text-left text-sm">
               <thead className="border-b border-dharma-border bg-dharma-card/80 text-xs font-bold uppercase tracking-wider text-dharma-muted">
                 <tr>
@@ -246,7 +233,7 @@ export default async function MantraDetailPage({ params }: PageProps) {
         {mantra.slug === 'navagraha-stotram' && <NavagrahaMandalam />}
 
         {/* Spiritual Significance & Contemplation */}
-        <section aria-labelledby="significance-heading" className="my-10 rounded-3xl border border-dharma-border bg-dharma-card p-6 sm:p-8 space-y-4">
+        <section aria-labelledby="significance-heading" className="fade-up-on-view my-10 rounded-3xl border border-dharma-border bg-dharma-card p-6 sm:p-8 space-y-4">
           <div className="flex items-center gap-2">
             <Sparkles className="w-5 h-5 text-amber-600" />
             <h2 id="significance-heading" className="font-serif text-xl sm:text-2xl font-bold">
@@ -275,7 +262,7 @@ export default async function MantraDetailPage({ params }: PageProps) {
 
         {/* FAQs */}
         {mantra.faqs.length > 0 && (
-          <section aria-labelledby="faq-heading" className="my-10 space-y-4">
+          <section aria-labelledby="faq-heading" className="fade-up-on-view my-10 space-y-4">
             <h2 id="faq-heading" className="font-serif text-xl sm:text-2xl font-bold">
               <span data-bi="en">Frequently Asked Questions</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">जिज्ञासा समाधान</span><span data-bi="sep">)</span>
             </h2>

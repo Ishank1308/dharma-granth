@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { FadeUp } from '@/app/components/motion/primitives';
+import { HeroPhoto } from '@/app/components/PagePhoto';
 import { WisdomClient } from './WisdomClient';
 import { toTopicCard } from '@/lib/wisdom-topic-card';
 import { wisdomTopics, wisdomCategories } from '@/data/wisdom-for-life';
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
     title: 'Wisdom for Life — जीवन के लिए शास्त्रीय मार्गदर्शन — Dharma Granth',
     description:
       'Life questions opened through verses already in the library, without requiring a scripture name first.',
-    url: 'https://dharmagranth.dev/wisdom-for-life',
+    url: 'https://dharmagranth.dev/wisdom-for-life/',
   },
 };
 
@@ -26,9 +27,10 @@ export default function WisdomForLifeIndexPage() {
   return (
     <main className="min-h-screen bg-dharma-bg">
       {/* ── Hero Section ─────────────────────────────────────────── */}
-      <section className="relative bg-gradient-to-br from-saffron-900 via-amber-900 to-stone-950 text-white py-16 sm:py-24 overflow-hidden">
-        <div className="absolute inset-0 mandala-bg opacity-15" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20" />
+      <section className="relative isolate bg-gradient-to-br from-saffron-900 via-amber-900 to-stone-950 text-white py-16 sm:py-24 overflow-hidden">
+        <HeroPhoto photo="yogi" />
+        <div className="pointer-events-none absolute inset-0 mandala-bg opacity-15" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20" />
 
         <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
           <FadeUp>
@@ -80,17 +82,23 @@ export default function WisdomForLifeIndexPage() {
         </div>
       </section>
 
-      <section aria-labelledby="search-phrases" className="mx-auto max-w-6xl px-6 py-8">
+      <section aria-labelledby="search-phrases" className="mx-auto max-w-6xl px-4 sm:px-6 py-8">
         <h2 id="search-phrases" className="font-serif text-2xl font-bold text-dharma-text">
-          <span lang="hi" className="font-devanagari">खोज के वाक्य</span>
+          <span lang="hi" data-bi="hi" className="font-devanagari">खोज के वाक्य</span>
+          <span data-bi="sep" aria-hidden="true"> · </span>
+          <span data-bi="en">Common Life Questions</span>
         </h2>
-        <p lang="hi" className="mt-2 text-sm text-dharma-text">हर वाक्य उसी जीवन-विषय को खोलता है। नया पृष्ठ नहीं बनाया गया।</p>
+        <p className="mt-2 text-sm text-dharma-muted">
+          <span lang="hi" data-bi="hi" className="font-devanagari">हर वाक्य उसी जीवन-विषय को खोलता है। नया पृष्ठ नहीं बनाया गया।</span>
+          <span data-bi="sep" aria-hidden="true"> · </span>
+          <span data-bi="en">Each question opens the matching life-wisdom topic directly.</span>
+        </p>
         <ul className="mt-3 flex flex-wrap gap-2">
           {SEARCH_INTENTS.map((item) => (
             <li key={item.slug}>
               <Link
-                href={`/wisdom-for-life/${item.slug}`}
-                className="inline-flex min-h-[44px] items-center rounded-full border border-dharma-border bg-dharma-card px-3 text-sm font-semibold text-saffron-600"
+                href={`/wisdom-for-life/${item.slug}/`}
+                className="focus-ring inline-flex min-h-[44px] items-center rounded-full border border-dharma-border bg-dharma-card px-3.5 text-sm font-semibold text-saffron-700 dark:text-saffron-300 transition hover:border-saffron-500/60"
               >
                 <span lang="hi" className="font-devanagari">{item.titleHi}</span>
               </Link>

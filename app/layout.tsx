@@ -68,12 +68,19 @@ const THEME_INIT_SCRIPT = `
       document.documentElement.setAttribute('data-data-saver', 'true');
     }
   } catch (e) {}
+  // The time of day, for the home hero's light and greeting (app/styles/colour.css): the
+  // hour before dawn (brahma muhurta), morning, day, the evening sandhya, night.
+  try {
+    var h = new Date().getHours();
+    document.documentElement.setAttribute('data-daypart', h < 4 ? 'night' : h < 6 ? 'brahma' : h < 11 ? 'morning' : h < 16 ? 'day' : h < 19 ? 'sandhya' : 'night');
+  } catch (e) {}
   // The reader's language choice (lib/useLanguagePreference.ts), so two-language labels show
   // in that language from the first paint. द्विभाषी, the default, sets nothing.
   try {
     var lang = JSON.parse(localStorage.getItem('dharma.language_preference') || 'null');
     if (lang === 'hindi' || lang === 'english' || lang === 'sanskrit') {
       document.documentElement.setAttribute('data-ui-lang', lang);
+      document.documentElement.setAttribute('lang', lang === 'english' ? 'en' : lang === 'sanskrit' ? 'sa' : 'hi');
     }
   } catch (e) {}
   // The home-page splash plays once per browser session; later page loads
@@ -194,6 +201,7 @@ const siteJsonLd = {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
       name: SITE_NAME,
+      alternateName: ["Dharm Granth", "Dharam Granth", "Dharmagranth", "DharmaGranth", "धर्म ग्रंथ", "धर्मग्रंथ"],
       url: `${SITE_URL}/`,
       // Square, per Google's logo guidelines (min 112×112). Built by
       // scripts/build-logo.mjs from assets/logo-source.webp.
@@ -206,8 +214,8 @@ const siteJsonLd = {
       "@id": `${SITE_URL}/#website`,
       url: `${SITE_URL}/`,
       name: SITE_NAME,
-      // Spellings readers search with (Search Console, 2026-10): "dharm granth", "dharmgranth", "धर्म ग्रंथ".
-      alternateName: ["Dharm Granth", "Dharmagranth", "DharmaGranth", "धर्म ग्रंथ", "धर्मग्रंथ"],
+      // Spellings readers search with (Search Console, 2026-10): "dharm granth", "dharam granth", "dharmgranth", "धर्म ग्रंथ".
+      alternateName: ["Dharm Granth", "Dharam Granth", "Dharmagranth", "DharmaGranth", "धर्म ग्रंथ", "धर्मग्रंथ"],
       description: DEFAULT_DESCRIPTION,
       publisher: { "@id": `${SITE_URL}/#organization` },
       inLanguage: ["hi", "sa", "en"],

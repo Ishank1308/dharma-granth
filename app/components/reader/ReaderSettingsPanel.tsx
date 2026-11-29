@@ -4,9 +4,8 @@ import { useId, type ReactNode } from 'react';
 import { Maximize2, RotateCcw, SlidersHorizontal } from 'lucide-react';
 import { THEME_NAMES, type Theme } from '@/app/components/ThemeProvider';
 import type { ContrastPref, LineSpacing, NumberFormatPref, ReaderLanguagePref, ReaderSettings, ReadingWidth, SanskritScript, SizeStep } from '@/lib/useReaderSettings';
-import { triggerTactileFeedback } from '@/lib/haptics';
-import type { ParayanaCadenceMode } from '@/lib/soundscape-lazy';
-import { depthForMode, modeForDepth } from '@/lib/reading-depth';
+import { triggerTactileFeedbackLazy as triggerTactileFeedback } from '@/lib/haptics-lazy';
+import { depthForMode, modeForDepth, saveReadingDepth, useReadingDepth, type ReadingDepth } from '@/lib/reading-depth';
 import { ReaderControlBar, VERSE_DEPTH_HINTS } from './ReaderControlBar';
 import { ReaderDialog } from './ReaderDialog';
 import { ReadingDepthSwitch } from './ReadingDepthSwitch';
@@ -16,12 +15,9 @@ import { ReadingDepthSwitch } from './ReadingDepthSwitch';
  * chapter's running head; the chapter page passes its state here so they live in the one Aa sheet.
  */
 export interface ChapterReadingControls {
-  /** Sanskrit only, for reciting the chapter (स्वाध्याय मोड). */
+  /** Sanskrit only, for focused Sanskrit self-study (स्वाध्याय मोड). */
   recitation: boolean;
   setRecitation: (on: boolean) => void;
-  /** What the chapter's read-aloud (पारायण) speaks after each shloka. */
-  cadence: ParayanaCadenceMode;
-  setCadence: (mode: ParayanaCadenceMode) => void;
   /** Only for a scripture that is a dialogue (the Gita): the chapter by speaker. */
   conversation?: boolean;
   setConversation?: (on: boolean) => void;
@@ -142,7 +138,7 @@ const CONTRASTS: Array<Choice<ContrastPref>> = [
 
 /** Sample sized exactly like the verse, so a change can be judged before closing the panel. */
 const PREVIEW_SIZE: Record<SizeStep, string> = { sm: 'text-xl', md: 'text-2xl', lg: 'text-[1.75rem]', xl: 'text-3xl' };
-const PREVIEW_LEADING: Record<LineSpacing, string> = { compact: 'leading-[1.7]', normal: 'leading-[1.85]', relaxed: 'leading-[2.05]', loose: 'leading-[2.35]' };
+const PREVIEW_LEADING: Record<LineSpacing, string> = { compact: 'leading-[1.8]', normal: 'leading-[1.95]', relaxed: 'leading-[2.05]', loose: 'leading-[2.35]' };
 
 const SIZES: Array<Choice<SizeStep>> = [
   { id: 'sm', label: 'S' },
@@ -160,12 +156,6 @@ const SCRIPTS: Array<Choice<SanskritScript>> = [
   { id: 'telu', label: 'తెలుగు', hint: 'Telugu' },
   { id: 'knda', label: 'ಕನ್ನಡ', hint: 'Kannada' },
   { id: 'mlym', label: 'മലയാളം', hint: 'Malayalam' },
-];
-
-const CADENCES: Array<Choice<ParayanaCadenceMode>> = [
-  { id: 'sanskrit_only', label: 'संस्कृत', hint: 'Sanskrit only' },
-  { id: 'sanskrit_hindi', label: '+ हिन्दी', hint: 'then Hindi' },
-  { id: 'sanskrit_english', label: '+ English', hint: 'then English' },
 ];
 
 const SPACINGS: Array<Choice<LineSpacing>> = [
@@ -214,6 +204,52 @@ export function ReaderSettingsPanel({
 }) {
   const themeName = useId();
   const depthLabel = useId();
+  const [chapterDepth] = useReadingDepth();
+  const effectiveDepth: ReadingDepth = scope === 'verse' ? depthForMode(settings.readerMode) : chapterDepth;
+
+  const applyPreset = (preset: 'simple' | 'study' | 'scholar') => {
+    triggerTactileFeedback('selection', 'softTap');
+    chapter?.setRecitation(false);
+    if (preset === 'simple') {
+      saveReadingDepth('read');
+      update('readerMode', 'quick');
+      update('perspective', 'beginner');
+      update('showTransliteration', false);
+      update('showHindi', true);
+      update('showEnglish', true);
+      update('showCommentary', true);
+      update('liteMode', false);
+    } else if (preset === 'study') {
+      saveReadingDepth('understand');
+      update('readerMode', 'simple');
+      update('perspective', 'student');
+      update('showTransliteration', false);
+      update('showHindi', true);
+      update('showEnglish', true);
+      update('showCommentary', true);
+      update('liteMode', false);
+    } else {
+      saveReadingDepth('study');
+      update('readerMode', 'deep');
+      update('perspective', 'researcher');
+      update('showTransliteration', true);
+      update('showHindi', true);
+      update('showEnglish', true);
+      update('showCommentary', true);
+      update('liteMode', false);
+    }
+  };
+
+  const activePreset = chapter?.recitation
+    ? null
+    : effectiveDepth === 'study' && settings.showTransliteration && settings.showCommentary
+      ? 'scholar'
+      : effectiveDepth === 'understand' && !settings.showTransliteration && settings.showCommentary
+        ? 'study'
+        : effectiveDepth === 'read' && !settings.showTransliteration
+          ? 'simple'
+          : null;
+
   return (
     <ReaderDialog
       open={open}
@@ -237,11 +273,50 @@ export function ReaderSettingsPanel({
     >
       <div className="space-y-6">
         <div aria-hidden="true" className="rounded-card border border-separator/80 bg-surface-raised p-4 text-center shadow-xs">
-          <p className="mb-1 text-caption-2 font-semibold uppercase tracking-wider text-label-tertiary">Preview · पूर्वावलोकन</p>
+          <p className="mb-1 text-caption-2 font-semibold uppercase tracking-wider text-label-tertiary">
+            <span data-bi="en">Preview</span>
+            <span data-bi="sep" aria-hidden="true"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari normal-case">पूर्वावलोकन</span>
+          </p>
           <p lang="sa" className={`font-devanagari text-label-primary ${PREVIEW_SIZE[settings.sanskritSize]} ${PREVIEW_LEADING[settings.lineSpacing]}`}>
             कर्मण्येवाधिकारस्ते<br />मा फलेषु कदाचन ।
           </p>
         </div>
+
+        {(chapter || scope === 'verse') && (
+          <div role="group" aria-label="One-tap presets">
+            <p className="mb-2 text-subhead font-semibold text-label-primary">
+              <LegendText en="One-tap presets" hi="सहज पठन शैली" />
+            </p>
+            <div className="grid grid-cols-3 gap-1.5">
+              {([
+                { id: 'simple', en: 'Simple', hi: 'सरल' },
+                { id: 'study', en: 'Study', hi: 'स्वाध्याय' },
+                { id: 'scholar', en: 'Scholar', hi: 'विद्वत्' },
+              ] as const).map((preset) => {
+                const isSelected = activePreset === preset.id;
+                return (
+                  <button
+                    key={preset.id}
+                    type="button"
+                    aria-pressed={isSelected}
+                    onClick={() => applyPreset(preset.id)}
+                    className={`focus-ring flex min-h-[46px] flex-col items-center justify-center rounded-xl border px-2 py-1.5 text-center text-subhead font-semibold transition-all ${
+                      isSelected
+                        ? 'border-separator bg-surface-elevated text-label-primary shadow-xs ring-1 ring-accent/40'
+                        : 'border-separator/80 bg-surface-raised text-label-secondary hover:bg-fill-quaternary hover:text-label-primary'
+                    }`}
+                  >
+                    <span>{preset.en}</span>
+                    <span lang="hi" className="font-devanagari text-caption-2 font-normal text-label-secondary">
+                      {preset.hi}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        )}
 
         {(chapter || scope === 'verse') && (
           <div>
@@ -326,7 +401,7 @@ export function ReaderSettingsPanel({
         <Segmented legend="Translation size" legendHi="अनुवाद आकार" value={settings.translationSize} options={SIZES} onChange={(v) => update('translationSize', v)} columns="grid-cols-4" />
         <Segmented legend="Line spacing" legendHi="पंक्ति अंतराल" value={settings.lineSpacing} options={SPACINGS} onChange={(v) => update('lineSpacing', v)} columns="grid-cols-4" />
         {scope === 'verse' && <Segmented legend="Reading width" legendHi="पठन चौड़ाई" value={settings.readingWidth} options={WIDTHS} onChange={(v) => update('readingWidth', v)} columns="grid-cols-3" />}
-        {scope === 'verse' && <Segmented legend="Contrast" legendHi="विरोधाभास" value={settings.contrast} options={CONTRASTS} onChange={(v) => update('contrast', v)} columns="grid-cols-2" />}
+        {scope === 'verse' && <Segmented legend="Contrast" legendHi="उच्च स्पष्टता" value={settings.contrast} options={CONTRASTS} onChange={(v) => update('contrast', v)} columns="grid-cols-2" />}
 
         <fieldset className="rounded-card border border-separator/80 bg-surface-raised/80 p-3 shadow-2xs">
           <legend className="px-1 text-subhead font-semibold text-label-primary">{scope === 'chapter' ? 'Show reading layers' : 'Show elements'}</legend>
@@ -358,7 +433,7 @@ export function ReaderSettingsPanel({
               </legend>
               <Toggle
                 label={<>Recitation view <span lang="hi" className="font-devanagari">स्वाध्याय मोड</span></>}
-                hint="Sanskrit only, for reciting the chapter"
+                hint="Sanskrit text only, for focused self-study"
                 checked={chapter.recitation}
                 onChange={chapter.setRecitation}
               />
@@ -388,12 +463,6 @@ export function ReaderSettingsPanel({
                 <Maximize2 className="h-4 w-4 shrink-0 text-label-secondary" aria-hidden="true" />
               </button>
             </fieldset>
-            <div>
-              <Segmented legend="Read aloud" legendHi="पारायण वाचन" value={chapter.cadence} options={CADENCES} onChange={chapter.setCadence} columns="grid-cols-3" />
-              <p className="mt-2 text-caption-1 text-label-secondary">
-                What is spoken after each shloka when the chapter is read aloud.
-              </p>
-            </div>
           </>
         )}
 

@@ -1,20 +1,111 @@
 'use client';
 
-import { useState } from 'react';
-import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
+import { useMemo, useState } from 'react';
 import { festivals, type Festival } from '@/data/festivals';
-import { X, BookOpen, MapPin, Sparkles, Music, Utensils, Leaf, Clock, AlertCircle } from 'lucide-react';
-
 import Link from 'next/link';
-import { PageHeader } from '@/app/components/apple/PageHeader';
+import { RotateCcw, Search, Sparkles, X } from 'lucide-react';
+import { PageHeader, SectionTitle } from '@/app/components/apple/PageHeader';
 import { PageCover } from '@/app/components/PagePhoto';
+import { FestivalsOpening } from './FestivalsOpening';
+
+const UNIQUE_CATEGORIES = Array.from(new Set(festivals.map((f) => f.category)));
+
+const CATEGORY_EN: Record<string, string> = {
+  'प्रकाश का त्योहार': 'Festival of Lights',
+  'रंगों का त्योहार': 'Festival of Colours',
+  'दुर्गा पूजा — नौ रातों का उत्सव': 'Nine Nights of Shakti',
+  'कृष्ण जन्मोत्सव': 'Krishna Janmotsava',
+  'शिव की रात्रि': 'Sacred Night of Shiva',
+  'गणेश जन्मोत्सव': 'Ganesha Janmotsava',
+  'राम जन्मोत्सव': 'Rama Janmotsava',
+  'ज्ञान एवं शास्त्र पर्व': 'Scripture & Wisdom',
+  'गुरु एवं ज्ञान पर्व': 'Guru & Tradition',
+};
+
+type LensId = 'all' | 'vasanta' | 'varsha' | 'sharad' | 'vrata';
+
+const PARVA_LENSES: Array<{
+  id: LensId;
+  hi: string;
+  en: string;
+  match: (festival: Festival) => boolean;
+}> = [
+  { id: 'all', hi: 'संपूर्ण वर्ष', en: 'Full Year', match: () => true },
+  {
+    id: 'vasanta',
+    hi: 'फाल्गुन–चैत्र (वसंत)',
+    en: 'Phalguna–Chaitra · Spring',
+    match: (f) => /(फाल्गुन|चैत्र)/.test(f.timing),
+  },
+  {
+    id: 'varsha',
+    hi: 'आषाढ़–भाद्रपद (चातुर्मास)',
+    en: 'Ashadha–Bhadrapada · Chaturmas',
+    match: (f) => /(आषाढ़|भाद्रपद)/.test(f.timing),
+  },
+  {
+    id: 'sharad',
+    hi: 'आश्विन–मार्गशीर्ष (शरद–हेमंत)',
+    en: 'Ashwin–Margashirsha · Sharad',
+    match: (f) => /(आश्विन|कार्तिक|मार्गशीर्ष)/.test(f.timing),
+  },
+  {
+    id: 'vrata',
+    hi: 'व्रत व रात्रि जागरण',
+    en: 'Vrata & Night Vigil',
+    match: (f) => f.traditionalPractices.some((p) => /(जागरण|व्रत|उपवास)/.test(p)),
+  },
+];
+
+function normalizeLatin(text: string): string {
+  return text
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase();
+}
+
+function matchesSearch(festival: Festival, rawQuery: string): boolean {
+  const q = rawQuery.trim();
+  if (!q) return true;
+  const qLower = q.toLowerCase();
+  const qAscii = normalizeLatin(q);
+  const fields = [
+    festival.name,
+    festival.sanskrit,
+    festival.shortDesc,
+    festival.category,
+    festival.transliteration,
+    festival.relatedDeity,
+  ];
+  return fields.some(
+    (field) => field.toLowerCase().includes(qLower) || normalizeLatin(field).includes(qAscii),
+  );
+}
 
 export default function FestivalsPage() {
-  const [selectedId, setSelectedId] = useState<string | null>(null);
-  const selected = festivals.find((f) => f.id === selectedId);
+  const [selectedCategory, setSelectedCategory] = useState<string>('all');
+  const [selectedLens, setSelectedLens] = useState<LensId>('all');
+  const [query, setQuery] = useState<string>('');
+
+  const activeLens = PARVA_LENSES.find((lens) => lens.id === selectedLens) ?? PARVA_LENSES[0];
+  const isFiltered = selectedCategory !== 'all' || selectedLens !== 'all' || query.trim().length > 0;
+
+  const filteredFestivals = useMemo(() => {
+    return festivals.filter((festival) => {
+      if (selectedCategory !== 'all' && festival.category !== selectedCategory) return false;
+      if (!activeLens.match(festival)) return false;
+      return matchesSearch(festival, query);
+    });
+  }, [selectedCategory, activeLens, query]);
+
+  const resetAll = () => {
+    setSelectedCategory('all');
+    setSelectedLens('all');
+    setQuery('');
+  };
 
   return (
-    <main className="apple-scope min-h-screen bg-dharma-bg relative overflow-hidden">
+    <main className="apple-scope min-h-screen bg-dharma-bg relative overflow-clip">
       {/* Festive Radiant Halos Backdrop */}
       <div
         aria-hidden="true"
@@ -37,196 +128,215 @@ export default function FestivalsPage() {
         />
       </div>
 
+      {/* The next festival, large, beside the recurring vratas */}
+      <FestivalsOpening />
+
       {/* Festival Grid */}
-      <section className="max-w-6xl mx-auto px-6 pt-6 relative z-10 pb-20">
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          {festivals.map((festival, i) => (
-            // CSS fade-up (globals.css): plays from the server HTML, so the cards are never shipped hidden.
-            <div key={festival.id} className="fade-up-in" style={{ animationDelay: `${Math.min(i, 12) * 50}ms` }}>
-              <Link
-                href={`/festivals/${festival.id}/`}
-                className="card-sacred group block relative overflow-hidden rounded-2xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 text-left shadow-soft hover:shadow-xl hover:border-saffron-400/50 hover:-translate-y-0.5 transition-all h-full"
+      <section aria-labelledby="festivals-all-heading" className="relative z-10 mx-auto max-w-7xl px-gutter pb-20 pt-14">
+        <SectionTitle
+          id="festivals-all-heading"
+          title="The festivals"
+          titleHi="प्रमुख पर्व"
+          sub={<span lang="hi" className="font-devanagari">हर पर्व का अर्थ, कथा, विधि और मंत्र।</span>}
+        />
+
+        {/* Interactive Parva-Chakra Filter & Search Explorer */}
+        <div className="rounded-card border border-dharma-border/80 bg-dharma-card/85 p-4 sm:p-5 mb-6 shadow-sm space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-dharma-saffron">
+              <Sparkles className="h-4 w-4 shrink-0" aria-hidden="true" />
+              <span data-bi="en">Parva-Chakra Explorer</span>
+              <span data-bi="sep" aria-hidden="true">·</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">पर्व-चक्र अन्वेषक</span>
+            </span>
+
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-dharma-border/75 bg-dharma-bg/70 px-3 py-1 text-xs font-semibold text-dharma-text tabular-nums">
+                <span>{filteredFestivals.length} / {festivals.length}</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari font-normal text-dharma-muted">पर्व</span>
+                <span data-bi="en-only" className="font-normal text-dharma-muted">festivals</span>
+              </span>
+              {isFiltered && (
+                <button
+                  type="button"
+                  onClick={resetAll}
+                  className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border border-dharma-saffron/45 bg-dharma-saffron/12 px-3.5 py-2 text-xs font-semibold text-dharma-saffron transition-colors hover:bg-dharma-saffron/20"
+                >
+                  <RotateCcw className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                  <span lang="hi" data-bi="hi" className="font-devanagari">रीसेट करें</span>
+                  <span data-bi="sep" aria-hidden="true">·</span>
+                  <span data-bi="en">Reset</span>
+                </button>
+              )}
+            </div>
+          </div>
+
+          {/* Live Search Input */}
+          <div className="relative">
+            <Search
+              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-dharma-muted"
+              aria-hidden="true"
+            />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="पर्व, संस्कृत नाम या देवता खोजें — दीपावली, शिवरात्रि, गीता… · Search festivals…"
+              aria-label="पर्व खोजें · Search festivals"
+              className="apple-field focus-ring !pl-10 !pr-11 text-sm"
+            />
+            {query.length > 0 && (
+              <button
+                type="button"
+                onClick={() => setQuery('')}
+                aria-label="खोज हटाएँ · Clear search"
+                className="focus-ring absolute right-0.5 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full text-dharma-muted transition-colors hover:bg-dharma-bg/80 hover:text-dharma-text"
               >
-                <div className={`absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r ${festival.gradient}`} />
-                <div className="flex items-start gap-4 mb-3">
-                  <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${festival.gradient} flex items-center justify-center text-3xl shrink-0 shadow-md`}>
-                    {festival.icon}
-                  </div>
-                  <div className="flex-1 min-w-0">
-                    <h3 className="text-lg font-serif font-bold text-dharma-text group-hover:text-saffron-700 dark:group-hover:text-saffron-300 transition">{festival.name}</h3>
-                    <p className="text-sm text-saffron-700 dark:text-saffron-400 font-semibold">{festival.sanskrit}</p>
-                  </div>
-                </div>
-                <p className="text-sm text-dharma-muted leading-relaxed mb-4">{festival.shortDesc}</p>
-                <div className="flex items-center justify-between text-xs pt-2 border-t border-dharma-border/60">
-                  <span className="text-dharma-muted">{festival.category}</span>
-                  <span className="font-semibold text-saffron-700 dark:text-saffron-400 group-hover:translate-x-1 transition-transform">
-                    पूरा विवरण व मंत्र देखें &rarr;
-                  </span>
-                </div>
-              </Link>
+                <X className="h-4 w-4" aria-hidden="true" />
+              </button>
+            )}
+          </div>
+
+          {/* Category Filter Pills */}
+          <div
+            role="group"
+            aria-label="पर्व श्रेणियाँ · Festival categories"
+            className="flex flex-wrap items-center gap-2"
+          >
+            <button
+              type="button"
+              aria-pressed={selectedCategory === 'all'}
+              onClick={() => setSelectedCategory('all')}
+              className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full px-3.5 py-2 text-xs font-semibold transition-colors ${
+                selectedCategory === 'all'
+                  ? 'bg-dharma-saffron text-dharma-bg shadow-sm'
+                  : 'border border-dharma-border/80 bg-dharma-bg/65 text-dharma-text hover:border-dharma-saffron/50 hover:text-dharma-saffron'
+              }`}
+            >
+              <span lang="hi" data-bi="hi" className="font-devanagari">सभी</span>
+              <span data-bi="sep" aria-hidden="true">·</span>
+              <span data-bi="en">All</span>
+              <span className="tabular-nums opacity-85">({festivals.length})</span>
+            </button>
+
+            {UNIQUE_CATEGORIES.map((category) => {
+              const active = selectedCategory === category;
+              return (
+                <button
+                  key={category}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => setSelectedCategory(active ? 'all' : category)}
+                  className={`focus-ring inline-flex min-h-[44px] items-center rounded-full px-3.5 py-2 text-left text-xs font-medium transition-colors ${
+                    active
+                      ? 'bg-dharma-saffron font-semibold text-dharma-bg shadow-sm'
+                      : 'border border-dharma-border/80 bg-dharma-bg/65 text-dharma-text hover:border-dharma-saffron/50 hover:text-dharma-saffron'
+                  }`}
+                >
+                  <span lang="hi" data-bi="hi" className="font-devanagari">{category}</span>
+                  <span data-bi="en-only">{CATEGORY_EN[category] ?? category}</span>
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Interactive Season / Masa & Ritual Aspect Lens Strip */}
+          <div className="border-t border-dharma-border/60 pt-3">
+            <div
+              role="group"
+              aria-label="ऋतु व मास चक्र · Season & ritual lens"
+              className="flex flex-wrap items-center gap-2"
+            >
+              {PARVA_LENSES.map((lens) => {
+                const active = selectedLens === lens.id;
+                const lensCount = festivals.filter((f) => lens.match(f)).length;
+                return (
+                  <button
+                    key={lens.id}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => setSelectedLens(active && lens.id !== 'all' ? 'all' : lens.id)}
+                    className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-xl px-3 py-2 text-left text-xs transition-colors ${
+                      active
+                        ? 'border border-dharma-saffron/60 bg-dharma-saffron/15 font-semibold text-dharma-text'
+                        : 'border border-dharma-border/70 bg-dharma-bg/45 font-medium text-dharma-muted hover:border-dharma-saffron/40 hover:text-dharma-text'
+                    }`}
+                  >
+                    {lens.id === 'all' ? (
+                      <>
+                        <span lang="hi" data-bi="hi" className="font-devanagari">{lens.hi}</span>
+                        <span data-bi="sep" aria-hidden="true">·</span>
+                        <span data-bi="en">{lens.en}</span>
+                      </>
+                    ) : (
+                      <>
+                        <span lang="hi" data-bi="hi" className="font-devanagari">{lens.hi}</span>
+                        <span data-bi="en-only">{lens.en}</span>
+                      </>
+                    )}
+                    <span className="tabular-nums text-[11px] text-dharma-saffron">{lensCount}</span>
+                  </button>
+                );
+              })}
             </div>
-          ))}
+          </div>
         </div>
+
+        <p className="sr-only" role="status" aria-live="polite" aria-atomic="true">
+          {filteredFestivals.length} of {festivals.length} festivals shown.
+        </p>
+
+        {filteredFestivals.length === 0 ? (
+          <div className="rounded-card border border-dharma-border/80 bg-dharma-card/85 p-8 text-center space-y-3">
+            <p lang="hi" className="font-devanagari text-base font-semibold text-dharma-text">
+              इस चयन से मेल खाता कोई पर्व नहीं मिला।
+            </p>
+            <p className="text-xs text-dharma-muted">
+              No festivals matched your active search or season filters.
+            </p>
+            <button
+              type="button"
+              onClick={resetAll}
+              className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-dharma-saffron px-4 py-2 text-xs font-semibold text-dharma-bg transition-opacity hover:opacity-90"
+            >
+              <span lang="hi" data-bi="hi" className="font-devanagari">सभी पर्व दिखाएँ</span>
+              <span data-bi="sep" aria-hidden="true">·</span>
+              <span data-bi="en">Show all festivals</span>
+            </button>
+          </div>
+        ) : (
+          /* The cards cascade in as they scroll into view (.reveal-grid, motion.css); the HTML is never hidden. */
+          <div className="reveal-grid grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {filteredFestivals.map((festival) => (
+              <div key={festival.id}>
+                <Link
+                  href={`/festivals/${festival.id}/`}
+                  data-vt="open"
+                  className="focus-ring card-sacred group block relative overflow-hidden rounded-card border border-dharma-border/80 bg-dharma-card/85 p-6 text-left shadow-raised hover:shadow-lifted hover:border-saffron-400/50 hover:-translate-y-0.5 transition-all h-full"
+                >
+                  <div className={`absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r ${festival.gradient}`} />
+                  <div className="flex items-start gap-4 mb-3">
+                    <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${festival.gradient} flex items-center justify-center text-3xl shrink-0 shadow-md`}>
+                      {festival.icon}
+                    </div>
+                    <div className="flex-1 min-w-0">
+                      <h3 className="text-lg font-serif font-bold text-dharma-text group-hover:text-saffron-700 dark:group-hover:text-saffron-300 transition">{festival.name}</h3>
+                      <p className="text-sm text-saffron-700 dark:text-saffron-400 font-semibold">{festival.sanskrit}</p>
+                    </div>
+                  </div>
+                  <p className="text-sm text-dharma-muted leading-relaxed mb-4">{festival.shortDesc}</p>
+                  <div className="flex items-center justify-between text-xs pt-2 border-t border-dharma-border/60">
+                    <span className="text-dharma-muted">{festival.category}</span>
+                    <span className="font-semibold text-saffron-700 dark:text-saffron-400 group-hover:translate-x-1 transition-transform">
+                      पूरा विवरण व मंत्र देखें &rarr;
+                    </span>
+                  </div>
+                </Link>
+              </div>
+            ))}
+          </div>
+        )}
       </section>
-
-      {/* Detail Modal */}
-      <AnimatePresence>
-        {selected && <FestivalDetail festival={selected} onClose={() => setSelectedId(null)} />}
-      </AnimatePresence>
     </main>
-  );
-}
-
-function FestivalDetail({ festival, onClose }: { festival: Festival; onClose: () => void }) {
-  const reduce = useReducedMotion();
-
-  return (
-    <motion.div
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      exit={{ opacity: 0 }}
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm"
-      onClick={onClose}
-    >
-      <motion.div
-        initial={reduce ? { opacity: 0 } : { opacity: 0, scale: 0.95, y: 20 }}
-        animate={{ opacity: 1, scale: 1, y: 0 }}
-        exit={reduce ? { opacity: 0 } : { opacity: 0, scale: 0.95, y: 20 }}
-        transition={{ duration: 0.3 }}
-        className="bg-dharma-bg rounded-3xl shadow-2xl border border-dharma-border max-w-3xl w-full max-h-[90vh] overflow-y-auto"
-        onClick={(e) => e.stopPropagation()}
-      >
-        {/* Header */}
-        <div className={`relative bg-gradient-to-br ${festival.gradient} text-white p-6 rounded-t-3xl`}>
-          <button onClick={onClose} className="absolute top-4 right-4 text-white/80 hover:text-white">
-            <X className="w-6 h-6" />
-          </button>
-          <div className="flex items-center gap-4">
-            <div className="text-5xl">{festival.icon}</div>
-            <div>
-              <h2 className="text-2xl font-serif font-bold">{festival.name}</h2>
-              <p className="text-lg opacity-90">{festival.sanskrit}</p>
-              <p className="text-sm opacity-80 mt-1">{festival.category}</p>
-            </div>
-          </div>
-        </div>
-
-        <div className="p-6 space-y-6">
-          {/* Timing */}
-          <div className="flex items-start gap-3 bg-blue-50 border border-blue-200 rounded-xl p-4">
-            <Clock className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
-            <div>
-              <p className="text-xs font-bold text-blue-800 uppercase mb-1">समय (Timing)</p>
-              <p className="text-sm text-dharma-text">{festival.timing}</p>
-            </div>
-          </div>
-
-          {/* Meaning */}
-          <Section icon={Sparkles} title="अर्थ (Meaning)">
-            <p className="text-sm text-dharma-text leading-relaxed">{festival.meaning}</p>
-          </Section>
-
-          {/* Scriptural References */}
-          <Section icon={BookOpen} title="शास्त्रीय स्रोत (Scriptural References)">
-            <div className="flex flex-wrap gap-2">
-              {festival.scripturalRefs.map((ref) => (
-                <span key={ref} className="px-3 py-1 bg-saffron-50 text-saffron-800 rounded-full text-xs font-semibold border border-saffron-200">{ref}</span>
-              ))}
-            </div>
-          </Section>
-
-          {/* Related Deity & Narrative */}
-          <Section icon={Sparkles} title="संबंधित देवता और कथा (Related Deity & Narrative)">
-            <p className="text-sm text-dharma-text mb-2"><strong>देवता:</strong> {festival.relatedDeity}</p>
-            <p className="text-sm text-dharma-muted leading-relaxed">{festival.relatedNarrative}</p>
-          </Section>
-
-          {/* Regional Traditions */}
-          <Section icon={MapPin} title="क्षेत्रीय परंपराएँ (Regional Traditions)">
-            <div className="space-y-3">
-              {festival.regionalTraditions.map((rt, i) => (
-                <div key={i} className="bg-dharma-card border border-dharma-border rounded-xl p-3">
-                  <p className="text-xs font-bold text-saffron-700 mb-1">{rt.region}</p>
-                  <p className="text-sm text-dharma-text leading-relaxed">{rt.tradition}</p>
-                </div>
-              ))}
-            </div>
-            <p className="text-xs text-dharma-muted italic mt-3">नोट: कोई भी क्षेत्रीय प्रथा सार्वभौमिक हिंदू प्रथा नहीं है। विविधता हिंदू परंपरा की विशेषता है।</p>
-          </Section>
-
-          {/* Traditional Practices */}
-          <Section icon={Sparkles} title="पारंपरिक अनुष्ठान (Traditional Practices)">
-            <ul className="space-y-1.5">
-              {festival.traditionalPractices.map((practice, i) => (
-                <li key={i} className="text-sm text-dharma-text flex items-start gap-2">
-                  <span className="text-saffron-500 shrink-0">•</span>
-                  {practice}
-                </li>
-              ))}
-            </ul>
-          </Section>
-
-          {/* Common Chants */}
-          <Section icon={Music} title="जप और प्रार्थना (Common Chants & Prayers)">
-            <div className="space-y-3">
-              {festival.commonChants.map((chant, i) => (
-                <div key={i} className="bg-dharma-card border border-dharma-border rounded-xl p-3">
-                  <p className="text-sm font-serif text-saffron-800">{chant.sanskrit}</p>
-                  <p className="text-xs text-dharma-muted italic mt-1">{chant.transliteration}</p>
-                  <p className="text-sm text-dharma-text mt-1">{chant.translation}</p>
-                </div>
-              ))}
-            </div>
-          </Section>
-
-          {/* Food Traditions */}
-          <Section icon={Utensils} title="भोजन परंपरा (Food Traditions)">
-            <ul className="space-y-1.5">
-              {festival.foodTraditions.map((food, i) => (
-                <li key={i} className="text-sm text-dharma-text flex items-start gap-2">
-                  <span className="text-saffron-500 shrink-0">•</span>
-                  {food}
-                </li>
-              ))}
-            </ul>
-          </Section>
-
-          {/* Environmental Considerations */}
-          <Section icon={Leaf} title="पर्यावरणीय विचार (Environmental Considerations)">
-            <p className="text-sm text-dharma-text leading-relaxed">{festival.environmentalConsiderations}</p>
-          </Section>
-
-          {/* Scriptural vs Custom */}
-          <Section icon={AlertCircle} title="शास्त्रीय बनाम सांस्कृतिक रिवाज़ (Scriptural vs Custom)">
-            <div className="space-y-3">
-              {festival.scripturalVsCustom.map((item, i) => (
-                <div key={i} className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-3">
-                    <p className="text-xs font-bold text-emerald-800 uppercase mb-1">शास्त्रीय</p>
-                    <p className="text-sm text-dharma-text">{item.scriptural}</p>
-                  </div>
-                  <div className="bg-amber-50 border border-amber-200 rounded-xl p-3">
-                    <p className="text-xs font-bold text-amber-800 uppercase mb-1">सांस्कृतिक रिवाज़</p>
-                    <p className="text-sm text-dharma-text">{item.custom}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </Section>
-        </div>
-      </motion.div>
-    </motion.div>
-  );
-}
-
-function Section({ icon: Icon, title, children }: { icon: typeof BookOpen; title: string; children: React.ReactNode }) {
-  return (
-    <div>
-      <p className="text-xs font-bold text-dharma-muted uppercase tracking-wider mb-3 flex items-center gap-1.5">
-        <Icon className="w-3.5 h-3.5" /> {title}
-      </p>
-      {children}
-    </div>
   );
 }

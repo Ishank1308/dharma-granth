@@ -5,7 +5,7 @@ import { ContributeClient } from './ContributeClient';
 export const metadata: Metadata = {
   title: 'ऐच्छिक सहयोग व सेवा · Voluntary Contribution',
   description:
-    'धर्म ग्रंथ के निःशुल्क, विज्ञापन-मुक्त और डिजिटल शास्त्र संरक्षण के लिए प्रत्यक्ष UPI व सत्यापित QR द्वारा ऐच्छिक सहयोग। Direct UPI and verified QR for supporting Dharma Granth.',
+    'धर्म ग्रंथ के निःशुल्क, विज्ञापन-मुक्त शास्त्र संरक्षण हेतु प्रत्यक्ष UPI व सत्यापित QR द्वारा ऐच्छिक सहयोग। Direct UPI support for Dharma Granth.',
   alternates: { canonical: '/contribute/' },
   openGraph: {
     title: 'ऐच्छिक सहयोग व सेवा · Voluntary Contribution — Dharma Granth',
@@ -44,7 +44,7 @@ export default function ContributePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(contributeJsonLd) }}
       />
-      <main className="min-h-screen bg-dharma-bg text-dharma-text pb-20 selection:bg-amber-200 selection:text-amber-900">
+      <main className="min-h-screen bg-dharma-bg text-dharma-text pb-20 selection:bg-amber-200 selection:text-amber-900 dark:selection:bg-saffron-700 dark:selection:text-amber-50">
         <ContributeClient />
       </main>
     </>

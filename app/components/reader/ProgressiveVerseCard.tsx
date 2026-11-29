@@ -2,7 +2,7 @@
 
 import { useId, useState, type KeyboardEvent } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { Bookmark, Check, Copy, Volume2 } from 'lucide-react';
+import { Bookmark, Check, Copy } from 'lucide-react';
 
 /** Content that is fetched only after the reader opens a deeper study tab. */
 export interface VerseDeepLayers {
@@ -37,7 +37,6 @@ export interface ProgressiveVerseCardProps {
   loadDeepLayers?: () => Promise<VerseDeepLayers>;
   bookmarked?: boolean;
   onToggleBookmark?: () => void;
-  onListen?: () => void;
 }
 
 /** Illustrative props for a local preview or Storybook story. */
@@ -88,7 +87,6 @@ export function ProgressiveVerseCard({
   loadDeepLayers,
   bookmarked = false,
   onToggleBookmark,
-  onListen,
 }: ProgressiveVerseCardProps) {
   const reduceMotion = useReducedMotion();
   const tabsId = useId();
@@ -160,15 +158,16 @@ export function ProgressiveVerseCard({
       <div className="p-5 sm:p-7 lg:p-8">
         <header className="mb-6 flex items-center justify-between gap-4">
           <div>
-            <p className="font-devanagari text-xs font-semibold tracking-wide text-[#D97706]">श्लोक · Verse</p>
+            <p className="text-xs font-semibold text-[#D97706]">
+              <span lang="hi" data-bi="hi" className="font-devanagari">श्लोक</span>
+              <span data-bi="sep" aria-hidden="true"> · </span>
+              <span data-bi="en" className="tracking-wide">Verse</span>
+            </p>
             <h2 className="mt-1 font-serif text-lg font-semibold text-[#F4E8D2]">{verse.number}</h2>
           </div>
           <div className="flex items-center gap-2" role="toolbar" aria-label="Verse actions">
             <button type="button" onClick={handleCopy} className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#514238] text-[#D8C7AF] transition hover:border-[#D97706] hover:text-[#F3A53B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D97706]" aria-label={copied ? 'Copied Sanskrit verse' : 'Copy Sanskrit verse'} title={copied ? 'Copied' : 'Copy Sanskrit'}>
               {copied ? <Check className="h-4 w-4" aria-hidden="true" /> : <Copy className="h-4 w-4" aria-hidden="true" />}
-            </button>
-            <button type="button" onClick={onListen} disabled={!onListen} className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#514238] text-[#D8C7AF] transition hover:border-[#D97706] hover:text-[#F3A53B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D97706] disabled:cursor-not-allowed disabled:opacity-45" aria-label="Listen to verse" title={onListen ? 'Listen to verse' : 'Audio coming soon'}>
-              <Volume2 className="h-4 w-4" aria-hidden="true" />
             </button>
             <button type="button" onClick={onToggleBookmark} disabled={!onToggleBookmark} aria-pressed={bookmarked} className={`inline-flex h-10 w-10 items-center justify-center rounded-full border transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D97706] disabled:cursor-not-allowed disabled:opacity-45 ${bookmarked ? 'border-[#D97706] bg-[#D97706]/15 text-[#F3A53B]' : 'border-[#514238] text-[#D8C7AF] hover:border-[#D97706] hover:text-[#F3A53B]'}`} aria-label={bookmarked ? 'Remove bookmark' : 'Bookmark verse'} title={bookmarked ? 'Bookmarked' : 'Bookmark'}>
               <Bookmark className={`h-4 w-4 ${bookmarked ? 'fill-current' : ''}`} aria-hidden="true" />
@@ -236,7 +235,11 @@ export function ProgressiveVerseCard({
               )}
               {activeTab === 'modern' && !loading && deepLayers?.modernContext && (
                 <aside className="rounded-xl border-l-2 border-[#D97706] bg-[#D97706]/[0.07] p-4">
-                  <p className="mb-2 text-xs font-bold uppercase tracking-[0.14em] text-[#F3A53B]">जीवन में प्रयोग · In practice</p>
+                  <p className="mb-2 text-xs font-bold uppercase tracking-[0.14em] text-[#F3A53B]">
+                    <span lang="hi" data-bi="hi" className="font-devanagari normal-case">जीवन में प्रयोग</span>
+                    <span data-bi="sep" aria-hidden="true"> · </span>
+                    <span data-bi="en">In practice</span>
+                  </p>
                   <p lang={deepLayers.modernContext.language} className={`${deepLayers.modernContext.language === 'hi' ? 'font-devanagari leading-[2]' : 'font-serif leading-relaxed'} text-sm text-[#E6D5B8] sm:text-base`}>{deepLayers.modernContext.example}</p>
                 </aside>
               )}

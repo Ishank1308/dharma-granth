@@ -10,14 +10,13 @@ import {
   Sparkles,
   ChevronDown,
   ChevronUp,
-  Volume2,
   Search,
   X,
   HelpCircle,
 } from 'lucide-react';
 import { SITE_URL } from '@/lib/jsonld';
-import { speakSanskritTerm } from '@/lib/soundscape-lazy';
 import { NavagrahaMandalam } from './NavagrahaMandalam';
+import { OnThisPage } from '@/app/components/OnThisPage';
 
 type CategoryKey = 'all' | 'vedic' | 'shanti' | 'stotra';
 function preferredScrollBehavior(): ScrollBehavior {
@@ -29,7 +28,6 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
   const [activeCategory, setActiveCategory] = useState<CategoryKey>('all');
   const [query, setQuery] = useState('');
   const [copiedId, setCopiedId] = useState<string | null>(null);
-  const [playingKey, setPlayingKey] = useState<string | null>(null);
   const [expandedSlugs, setExpandedSlugs] = useState<Set<string>>(() => new Set());
 
   const cardRefs = useRef<Record<string, HTMLElement | null>>({});
@@ -137,19 +135,11 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
     }
   };
 
-  const onPlayAudio = (text: string, key: string, rate?: number) => {
-    setPlayingKey(key);
-    speakSanskritTerm(text, rate);
-    setTimeout(() => {
-      setPlayingKey((curr) => (curr === key ? null : curr));
-    }, 3500);
-  };
-
-  const categories: Array<{ key: CategoryKey; label: string }> = [
-    { key: 'all', label: `All Mantras · सभी मन्त्र (${counts.all})` },
-    { key: 'vedic', label: `Vedic Mahamantras · वैदिक मन्त्र (${counts.vedic})` },
-    { key: 'shanti', label: `Shanti Patha · शान्ति पाठ (${counts.shanti})` },
-    { key: 'stotra', label: `Stotras · स्तोत्र (${counts.stotra})` },
+  const categories: Array<{ key: CategoryKey; en: string; hi: string; count: number }> = [
+    { key: 'all', en: 'All Mantras', hi: 'सभी मन्त्र', count: counts.all },
+    { key: 'vedic', en: 'Vedic Mahamantras', hi: 'वैदिक मन्त्र', count: counts.vedic },
+    { key: 'shanti', en: 'Shanti Patha', hi: 'शान्ति पाठ', count: counts.shanti },
+    { key: 'stotra', en: 'Stotras', hi: 'स्तोत्र', count: counts.stotra },
   ];
 
   return (
@@ -167,16 +157,16 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
             onChange={(e) => setQuery(e.target.value)}
             placeholder="मन्त्र खोजें — गायत्री, महामृत्युंजय, शान्ति पाठ, हनुमान चालीसा…"
             aria-label="मन्त्र खोजें (Search sacred mantras)"
-            className="focus-ring w-full min-h-[44px] rounded-2xl border border-dharma-border bg-dharma-card pl-11 pr-10 py-2.5 text-sm text-dharma-text placeholder:text-dharma-muted transition-colors hover:border-saffron-500/50"
+            className="focus-ring w-full min-h-[44px] rounded-2xl border border-dharma-border bg-dharma-card pl-11 pr-11 py-2.5 text-sm text-dharma-text placeholder:text-dharma-muted transition-colors hover:border-saffron-500/50"
           />
           {query && (
             <button
               type="button"
               onClick={() => setQuery('')}
               aria-label="खोज साफ़ करें (Clear search)"
-              className="focus-ring absolute right-2.5 top-1/2 -translate-y-1/2 inline-flex h-8 w-8 items-center justify-center rounded-full text-dharma-muted hover:bg-dharma-bg hover:text-dharma-text"
+              className="focus-ring absolute right-0.5 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full text-dharma-muted hover:bg-dharma-bg hover:text-dharma-text"
             >
-              <X className="h-4 w-4" />
+              <X className="h-4 w-4" aria-hidden="true" />
             </button>
           )}
         </div>
@@ -196,11 +186,16 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                 onClick={() => setActiveCategory(tab.key)}
                 className={`focus-ring inline-flex min-h-[44px] items-center px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
                   active
-                    ? 'bg-dharma-saffron text-dharma-bg shadow-sm'
+                    ? 'bg-saffron-700 text-white shadow-sm hover:bg-saffron-800'
                     : 'border border-dharma-border bg-dharma-card text-dharma-text hover:border-saffron-400'
                 }`}
               >
-                {tab.label}
+                <span>
+                  <span data-bi="en">{tab.en}</span>
+                  <span data-bi="sep" aria-hidden="true"> · </span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">{tab.hi}</span>
+                </span>
+                <span className="ml-1.5 tabular-nums">({tab.count})</span>
               </button>
             );
           })}
@@ -210,6 +205,12 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
       <p className="sr-only" role="status" aria-live="polite" aria-atomic="true">
         {filtered.length} मन्त्र मिले।
       </p>
+
+      {/* The mantras now showing, so a row never points at one the search has hidden. */}
+      <OnThisPage
+        className="mx-auto mb-8"
+        items={filtered.map((m) => ({ id: m.slug, hi: m.titleHi, en: m.title }))}
+      />
 
       {filtered.length === 0 ? (
         <div className="rounded-3xl border border-dharma-border bg-dharma-card p-10 text-center space-y-3">
@@ -225,9 +226,11 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
               setQuery('');
               setActiveCategory('all');
             }}
-            className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-dharma-saffron px-4 py-2 text-xs font-semibold text-dharma-bg"
+            className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-saffron-700 px-4 py-2 text-xs font-semibold text-white transition hover:bg-saffron-800"
           >
-            सभी मन्त्र दिखाएँ · Show all mantras
+            <span lang="hi" data-bi="hi" className="font-devanagari">सभी मन्त्र दिखाएँ</span>
+            <span data-bi="sep" aria-hidden="true">·</span>
+            <span data-bi="en">Show all mantras</span>
           </button>
         </div>
       ) : (
@@ -236,7 +239,6 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
             const whatsappText = `${m.titleHi} (${m.title})\n\n${m.sanskrit}\n\nभावार्थ: ${m.hindiMeaning}\n\nEnglish: ${m.englishMeaning}\n\nस्रोत: ${m.sourceCoordinates}\n${SITE_URL}/mantras/#${m.slug}`;
             const whatsappHref = `https://wa.me/?text=${encodeURIComponent(whatsappText)}`;
             const isCopied = copiedId === m.id;
-            const isPlaying = playingKey === `full-${m.id}`;
             const isExpanded = expandedSlugs.has(m.slug);
             const detailId = `mantra-detail-${m.slug}`;
             const headingId = `mantra-heading-${m.slug}`;
@@ -255,7 +257,9 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
                       <span className="inline-flex items-center gap-1 rounded-full border border-saffron-500/30 bg-saffron-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-saffron-800 dark:text-saffron-300">
-                        {m.categoryLabelHi} · {m.categoryLabel}
+                        <span lang="hi" data-bi="hi" className="font-devanagari">{m.categoryLabelHi}</span>
+                        <span data-bi="sep" aria-hidden="true">·</span>
+                        <span data-bi="en">{m.categoryLabel}</span>
                       </span>
                       <span className="text-xs text-dharma-muted font-medium">
                         {m.sourceCoordinates}
@@ -269,10 +273,12 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                         aria-controls={detailId}
                         className="focus-ring rounded-lg text-left hover:text-saffron-800 dark:hover:text-saffron-300 transition-colors"
                       >
-                        <span>{m.title}</span>{' '}
-                        <span lang="sa" className="font-devanagari font-normal text-dharma-muted">
-                          ({m.titleHi})
+                        <span data-bi="en">{m.title}</span>
+                        <span data-bi="sep" aria-hidden="true"> (</span>
+                        <span lang="sa" data-bi="hi" data-bi-lead className="font-devanagari font-normal text-dharma-muted">
+                          {m.titleHi}
                         </span>
+                        <span data-bi="sep" aria-hidden="true">)</span>
                       </button>
                     </h2>
                   </div>
@@ -280,24 +286,11 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                   <div className="flex flex-wrap items-center gap-2">
                     <button
                       type="button"
-                      onClick={() => onPlayAudio(m.sanskrit, `full-${m.id}`)}
-                      aria-label={`उच्चारण सुनें: ${m.title}`}
-                      className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-dharma-border bg-dharma-bg px-3.5 py-2 text-xs font-semibold text-dharma-text hover:border-saffron-500 transition ${
-                        isPlaying ? '!border-saffron-500 text-saffron-800 dark:text-saffron-300' : ''
-                      }`}
-                    >
-                      <Volume2 className={`h-3.5 w-3.5 ${isPlaying ? 'animate-pulse text-saffron-600' : ''}`} />
-                      <span lang="hi" className="font-devanagari">
-                        {isPlaying ? 'पाठ जारी…' : 'उच्चारण'}
-                      </span>
-                    </button>
-                    <button
-                      type="button"
                       onClick={() => onCopy(m)}
                       aria-label={`Copy ${m.title}`}
                       className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-dharma-border bg-dharma-bg px-3.5 py-2 text-xs font-semibold text-dharma-text hover:border-saffron-500 transition"
                     >
-                      {isCopied ? <Check className="h-3.5 w-3.5 text-emerald-600" /> : <Copy className="h-3.5 w-3.5" />}
+                      {isCopied ? <Check className="h-3.5 w-3.5 text-emerald-600" aria-hidden="true" /> : <Copy className="h-3.5 w-3.5" aria-hidden="true" />}
                       <span>{isCopied ? 'Copied' : 'Copy'}</span>
                     </button>
                     <a
@@ -307,7 +300,7 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                       aria-label={`Share ${m.title} on WhatsApp`}
                       className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-dharma-border bg-dharma-bg px-3.5 py-2 text-xs font-semibold text-emerald-800 dark:text-emerald-300 hover:border-emerald-500 transition"
                     >
-                      <MessageCircle className="h-3.5 w-3.5" />
+                      <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
                       <span>WhatsApp</span>
                     </a>
                   </div>
@@ -329,7 +322,7 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                 {/* Meanings */}
                 <div className="space-y-3 my-4">
                   <div className="rounded-xl border border-dharma-border/80 bg-dharma-bg/60 p-4">
-                    <span className="font-devanagari text-xs font-bold uppercase tracking-wider text-saffron-800 dark:text-saffron-300 block mb-1">
+                    <span lang="hi" className="font-devanagari text-xs font-bold uppercase tracking-wider text-saffron-800 dark:text-saffron-300 block mb-1">
                       हिन्दी भावार्थ
                     </span>
                     <p lang="hi" className="font-devanagari text-sm sm:text-base leading-relaxed text-dharma-text">
@@ -376,11 +369,11 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                     onClick={() => toggleExpanded(m.slug)}
                     className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border border-saffron-500/35 bg-saffron-500/10 px-4 py-2 text-xs font-bold text-saffron-800 dark:text-saffron-300 transition hover:bg-saffron-500/15"
                   >
-                    <span lang="hi" className="font-devanagari">
+                    <span lang="hi" data-bi="hi" className="font-devanagari">
                       {isExpanded ? 'व्याख्या छिपाएँ' : 'पदच्छेद व विस्तृत व्याख्या देखें'}
                     </span>
-                    <span aria-hidden="true">·</span>
-                    <span lang="en">{isExpanded ? 'Hide Explanation' : 'Detailed Explanation'}</span>
+                    <span data-bi="sep" aria-hidden="true">·</span>
+                    <span lang="en" data-bi="en">{isExpanded ? 'Hide Explanation' : 'Detailed Explanation'}</span>
                     {isExpanded ? (
                       <ChevronUp className="h-4 w-4 shrink-0" aria-hidden="true" />
                     ) : (
@@ -413,32 +406,23 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
 
                         {/* Compact mobile padaccheda: short rows, optional IAST/English on demand. */}
                         <div className="grid gap-1.5 sm:hidden">
-                          {m.wordMeanings.map((w, idx) => {
-                            const wordKey = `word-${m.id}-${idx}`;
-                            const wordPlaying = playingKey === wordKey;
-                            return (
-                              <details key={idx} className="group rounded-xl border border-dharma-border/80 bg-dharma-bg/60 px-3 py-2">
-                                <summary className="focus-ring flex cursor-pointer list-none items-center gap-2 rounded-md [&::-webkit-details-marker]:hidden">
-                                  <span lang="sa" className="min-w-0 flex-[0_1_42%] font-devanagari text-sm font-semibold leading-snug text-saffron-900 dark:text-saffron-200">
-                                    {w.sanskrit}
-                                  </span>
-                                  <span lang="hi" className="min-w-0 flex-1 font-devanagari text-xs leading-snug text-dharma-text">
-                                    {w.hindi}
-                                  </span>
-                                  <ChevronDown className="h-3.5 w-3.5 shrink-0 text-dharma-muted transition-transform group-open:rotate-180" aria-hidden="true" />
-                                </summary>
-                                <div className="mt-2 flex items-start gap-2 border-t border-dharma-border/60 pt-2">
-                                  <div className="min-w-0 flex-1 space-y-1">
-                                    <p className="font-serif text-xs italic text-dharma-muted">{w.iast}</p>
-                                    <p className="font-serif text-xs leading-relaxed text-dharma-muted">{w.english}</p>
-                                  </div>
-                                  <button type="button" onClick={() => onPlayAudio(w.sanskrit, wordKey, 0.85)} aria-label={`उच्चारण सुनें: ${w.sanskrit}`} className="focus-ring inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-dharma-border bg-dharma-card text-dharma-muted hover:text-dharma-text">
-                                    <Volume2 className={`h-3.5 w-3.5 ${wordPlaying ? 'animate-pulse text-saffron-600' : ''}`} />
-                                  </button>
-                                </div>
-                              </details>
-                            );
-                          })}
+                          {m.wordMeanings.map((w, idx) => (
+                            <details key={idx} className="group rounded-xl border border-dharma-border/80 bg-dharma-bg/60 px-3 py-2">
+                              <summary className="focus-ring flex min-h-[44px] cursor-pointer list-none items-center gap-2 rounded-md [&::-webkit-details-marker]:hidden">
+                                <span lang="sa" className="min-w-0 flex-[0_1_42%] font-devanagari text-sm font-semibold leading-snug text-saffron-900 dark:text-saffron-200">
+                                  {w.sanskrit}
+                                </span>
+                                <span lang="hi" className="min-w-0 flex-1 font-devanagari text-xs leading-snug text-dharma-text">
+                                  {w.hindi}
+                                </span>
+                                <ChevronDown className="h-3.5 w-3.5 shrink-0 text-dharma-muted transition-transform group-open:rotate-180" aria-hidden="true" />
+                              </summary>
+                              <div className="mt-2 border-t border-dharma-border/60 pt-2 space-y-1">
+                                <p className="font-serif text-xs italic text-dharma-muted">{w.iast}</p>
+                                <p className="font-serif text-xs leading-relaxed text-dharma-muted">{w.english}</p>
+                              </div>
+                            </details>
+                          ))}
                         </div>
 
                         {/* Tablet & Desktop 4-column table */}
@@ -446,51 +430,39 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                           <table className="w-full text-left text-sm">
                             <thead className="border-b border-dharma-border bg-dharma-bg/80 text-xs font-bold uppercase tracking-wider text-dharma-muted">
                               <tr>
-                                <th scope="col" className="p-3.5 sm:px-4">पद (Sanskrit)</th>
+                                <th scope="col" className="p-3.5 sm:px-4">
+                                  <span lang="sa" data-bi="hi" className="font-devanagari">पद</span>
+                                  <span data-bi="sep" aria-hidden="true"> (</span>
+                                  <span data-bi="en">Sanskrit</span>
+                                  <span data-bi="sep" aria-hidden="true">)</span>
+                                </th>
                                 <th scope="col" className="p-3.5 sm:px-4">IAST</th>
-                                <th scope="col" className="p-3.5 sm:px-4">हिन्दी अर्थ</th>
+                                <th scope="col" lang="hi" className="p-3.5 sm:px-4">हिन्दी अर्थ</th>
                                 <th scope="col" className="p-3.5 sm:px-4">English Meaning</th>
                               </tr>
                             </thead>
                             <tbody className="divide-y divide-dharma-border/60 bg-dharma-bg/30">
-                              {m.wordMeanings.map((w, idx) => {
-                                const wordKey = `word-${m.id}-${idx}`;
-                                const wordPlaying = playingKey === wordKey;
-                                return (
-                                  <tr key={idx} className="hover:bg-dharma-bg/70 transition-colors">
-                                    <td className="p-3.5 sm:px-4 whitespace-nowrap">
-                                      <div className="flex items-center gap-2">
-                                        <span
-                                          lang="sa"
-                                          className="font-devanagari font-bold text-saffron-900 dark:text-saffron-200"
-                                        >
-                                          {w.sanskrit}
-                                        </span>
-                                        <button
-                                          type="button"
-                                          onClick={() => onPlayAudio(w.sanskrit, wordKey, 0.85)}
-                                          aria-label={`उच्चारण सुनें: ${w.sanskrit}`}
-                                          title="उच्चारण सुनें (Pronounce)"
-                                          className="focus-ring inline-flex h-7 w-7 items-center justify-center rounded-md border border-dharma-border/70 bg-dharma-card text-dharma-muted hover:border-saffron-400 hover:text-dharma-text transition"
-                                        >
-                                          <Volume2
-                                            className={`h-3 w-3 ${wordPlaying ? 'animate-pulse text-saffron-600' : ''}`}
-                                          />
-                                        </button>
-                                      </div>
-                                    </td>
-                                    <td className="p-3.5 sm:px-4 font-serif text-xs italic text-dharma-muted">
-                                      {w.iast}
-                                    </td>
-                                    <td lang="hi" className="p-3.5 sm:px-4 font-devanagari text-dharma-text">
-                                      {w.hindi}
-                                    </td>
-                                    <td className="p-3.5 sm:px-4 font-serif text-xs text-dharma-muted">
-                                      {w.english}
-                                    </td>
-                                  </tr>
-                                );
-                              })}
+                              {m.wordMeanings.map((w, idx) => (
+                                <tr key={idx} className="hover:bg-dharma-bg/70 transition-colors">
+                                  <td className="p-3.5 sm:px-4 whitespace-nowrap">
+                                    <span
+                                      lang="sa"
+                                      className="font-devanagari font-bold text-saffron-900 dark:text-saffron-200"
+                                    >
+                                      {w.sanskrit}
+                                    </span>
+                                  </td>
+                                  <td className="p-3.5 sm:px-4 font-serif text-xs italic text-dharma-muted">
+                                    {w.iast}
+                                  </td>
+                                  <td lang="hi" className="p-3.5 sm:px-4 font-devanagari text-dharma-text">
+                                    {w.hindi}
+                                  </td>
+                                  <td className="p-3.5 sm:px-4 font-serif text-xs text-dharma-muted">
+                                    {w.english}
+                                  </td>
+                                </tr>
+                              ))}
                             </tbody>
                           </table>
                         </div>
@@ -568,11 +540,11 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                         className="focus-ring inline-flex min-h-[44px] items-center gap-2 rounded-full border border-dharma-border bg-dharma-bg px-4 py-2 text-xs font-semibold text-dharma-muted transition-colors hover:border-saffron-400 hover:text-dharma-text"
                       >
                         <ChevronUp className="h-4 w-4" aria-hidden="true" />
-                        <span lang="hi" className="font-devanagari">
+                        <span lang="hi" data-bi="hi" className="font-devanagari">
                           व्याख्या छिपाएँ
                         </span>
-                        <span aria-hidden="true">·</span>
-                        <span lang="en">Close detailed explanation</span>
+                        <span data-bi="sep" aria-hidden="true">·</span>
+                        <span lang="en" data-bi="en">Close detailed explanation</span>
                       </button>
                     </div>
                   </div>

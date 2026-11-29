@@ -16,6 +16,7 @@ import {
   type LibraryItem,
   type ViewMode,
 } from '@/lib/library';
+import { getCoverEnglishTitle } from '@/lib/gita-press-titles';
 
 const NOT_RECORDED = 'Not yet recorded';
 
@@ -87,30 +88,6 @@ function Detail({ label, children }: { label: string; children: ReactNode }) {
 
 const missing = <span className="text-dharma-muted">{NOT_RECORDED}</span>;
 
-// English cover names follow the local Gita Press editions when that title is
-// present in the source collection; all other scriptures use the catalogue name.
-const GITA_PRESS_COVER_TITLES: Readonly<Record<string, string>> = {
-  ashtavakra: 'Ashtavakra Gita',
-  bhagavadgita: 'Shrimad Bhagavad Gita',
-  ishavasya: 'Ishavashya Upanishad',
-  kena: 'Keno Upanishad',
-  mundaka: 'Mundako Upanishad',
-  chandogya: 'Chandogyo Upanishad',
-  brihadaranyaka: 'Brihadaranyak Upanishad',
-  shvetashvatara: 'Shwetashwatara Upanishad',
-  taittiriya: 'Taitiriya Upanishad',
-  prashna: 'Prashnopanishad',
-  mahabharata: 'Mahabharat',
-  garudpurana: 'Garuda Puran',
-  harivanshpuran: 'Harivansh Puran',
-  naradapuran: 'Narad Puran',
-  padmapuran: 'Padma Puran',
-  brahmasutra: 'Vedant Darshan (Brahma Sutra)',
-  vivekchudamani: 'Vivek Chudamani',
-  viduraniti: 'Vidura Niti',
-  vinayapatrika: 'Vinaya Patrika',
-};
-
 // Spine colour per tradition, shared with the home page's book tiles (lifted on dark themes by .home-book).
 const CATEGORY_COLOURS: Readonly<Record<string, string>> = {
   veda: '#2f6f5e',
@@ -151,8 +128,8 @@ export function LibraryCard({
   const commentary: string[] = [];
   if (item.facts.hindiCommentary) commentary.push('Hindi verse-by-verse commentary');
   if (item.explanation) commentary.push('Book overview (English & Hindi)');
-  const readingHref = item.id === 'ashtavakra' ? '/ashtavakra/' : `/scripture/${item.id}`;
-  const englishTitle = GITA_PRESS_COVER_TITLES[item.id] ?? item.title;
+  const readingHref = item.id === 'ashtavakra' ? '/ashtavakra/' : `/scripture/${item.id}/`;
+  const englishTitle = getCoverEnglishTitle(item.id, item.title);
   // A partial text says how much of the traditional whole the library holds.
   const ofAbout = item.canonicalTotalVerses != null && item.canonicalTotalVerses > item.totalVerses
     ? ` of about ${formatNumber(item.canonicalTotalVerses)}`
@@ -197,6 +174,7 @@ export function LibraryCard({
     <article
       aria-labelledby={headingId}
       data-tilt
+      data-vt-source
       style={{ '--book': CATEGORY_COLOURS[item.category] ?? CATEGORY_COLOURS.other } as CSSProperties}
       className={`home-book card-sacred sheen-sweep group relative flex h-full flex-col overflow-hidden rounded-card bg-dharma-card p-4 pl-6 shadow-raised sm:p-6 sm:pl-8${row('max-sm:py-3')}`}
     >
@@ -279,6 +257,7 @@ export function LibraryCard({
         {/* On a phone row the link covers the row, so the whole row opens the text. */}
         <Link
           href={readingHref}
+          data-vt="open"
           aria-label={`Start reading ${item.title}`}
           className={`inline-flex min-h-[44px] items-center text-body text-dharma-saffron hover:underline${row('max-sm:absolute max-sm:inset-0 max-sm:z-[1] max-sm:min-h-0 max-sm:rounded-card')}`}
         >

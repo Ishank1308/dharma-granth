@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { festivals, type Festival } from '@/data/festivals';
+import { clipDescription, pickTitle } from '@/lib/meta-text';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { FESTIVAL_PHOTOS } from '@/lib/page-photos';
 import { HeroPhoto } from '@/app/components/PagePhoto';
@@ -23,8 +24,12 @@ import {
   AlertCircle,
   CheckCircle2,
   ChevronRight,
+  ListChecks,
 } from 'lucide-react';
 import { ShareCardButton } from '@/app/components/understand/ShareCard';
+import { OnThisPage } from '@/app/components/OnThisPage';
+import { PujaModeLauncher } from '@/app/components/puja/PujaModeLauncher';
+import { splitStep } from '@/app/components/puja/steps';
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -39,12 +44,18 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
   const festival = festivals.find((f) => f.id === params.id);
   if (!festival) return { title: 'उत्सव नहीं मिला (Festival Not Found)' };
 
-  const title = `${festival.name} (${festival.sanskrit}) — अर्थ, कथा, शास्त्रीय स्रोत व पूजा विधि`;
-  const description = `${festival.shortDesc} ${festival.meaning}`.slice(0, 160);
+  const ogTitle = `${festival.name} (${festival.sanskrit}) — अर्थ, कथा, शास्त्रीय स्रोत व पूजा विधि`;
+  const title = pickTitle([
+    `${festival.name} (${festival.sanskrit}) — अर्थ, कथा व पूजा विधि | Dharma Granth`,
+    `${festival.name} (${festival.sanskrit}) — अर्थ, कथा व पूजा विधि`,
+    `${festival.name} — अर्थ, कथा व पूजा विधि | Dharma Granth`,
+    `${festival.name} (${festival.sanskrit}) — कथा व पूजा विधि`,
+  ]);
+  const description = clipDescription(`${festival.shortDesc} ${festival.meaning}`, 158);
   const canonical = `/festivals/${festival.id}/`;
 
   return {
-    title: { absolute: `${title} | Dharma Granth` },
+    title: { absolute: title },
     description,
     keywords: [
       festival.name,
@@ -64,14 +75,14 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
       type: 'article',
       locale: 'hi_IN',
       alternateLocale: ['en_US'],
-      title: `${title} | Dharma Granth`,
+      title: `${ogTitle} | Dharma Granth`,
       description,
       url: `https://dharmagranth.dev${canonical}`,
       images: [DEFAULT_OG_IMAGE],
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${title} | Dharma Granth`,
+      title: `${ogTitle} | Dharma Granth`,
       description,
       images: [DEFAULT_OG_IMAGE.url],
     },
@@ -157,7 +168,7 @@ export default async function FestivalDetailPage(props: PageProps) {
   );
 
   return (
-    <main className="apple-scope min-h-screen bg-dharma-bg pb-20 relative overflow-hidden">
+    <main className="apple-scope long-read long-read-hi min-h-screen bg-dharma-bg pb-20 relative overflow-clip">
       {/* Sacred Festival Halo Backdrop */}
       <div
         aria-hidden="true"
@@ -170,7 +181,7 @@ export default async function FestivalDetailPage(props: PageProps) {
       />
 
       {/* Hero Header */}
-      <section className={`relative isolate overflow-hidden bg-gradient-to-br ${festival.gradient} text-white py-14 sm:py-20`}>
+      <section data-vt-hero className={`relative isolate overflow-hidden bg-gradient-to-br ${festival.gradient} text-white py-14 sm:py-20`}>
         {photo && <HeroPhoto photo={photo} />}
         <div className="absolute inset-0 mandala-bg opacity-15 pointer-events-none" />
         {/* Only the hero's foot fades into the page, so the timing card's white text stays on the hero's colour. */}
@@ -244,13 +255,27 @@ export default async function FestivalDetailPage(props: PageProps) {
 
       {/* Main Content Layout */}
       <section className="relative mx-auto max-w-5xl px-gutter -mt-6 sm:-mt-8 space-y-8 z-10">
+        <OnThisPage
+          items={[
+            { id: 'fest-meaning', hi: 'दार्शनिक अर्थ व महत्व', en: 'Spiritual Significance' },
+            { id: 'fest-sources', hi: 'शास्त्रीय स्रोत व प्रमाण', en: 'Scriptural References' },
+            { id: 'fest-deity', hi: 'संबंधित देवता व पावन कथा', en: 'Deity & Narrative' },
+            festival.commonChants.length > 0 && { id: 'fest-chants', hi: 'जप और प्रार्थना', en: 'Chants & Prayers' },
+            Boolean(festival.observanceSteps?.length) && { id: 'steps', hi: 'घर पर पूजा, चरण-दर-चरण', en: 'Step by step at home' },
+            festival.scripturalVsCustom.length > 0 && { id: 'fest-custom', hi: 'शास्त्रीय बनाम सांस्कृतिक रिवाज़', en: 'Scripture and Custom' },
+            festival.regionalTraditions.length > 0 && { id: 'fest-regions', hi: 'क्षेत्रीय विविधता', en: 'Regional Traditions' },
+            festival.traditionalPractices.length > 0 && { id: 'fest-practices', hi: 'पारंपरिक अनुष्ठान', en: 'Ritual Practices' },
+            festival.foodTraditions.length > 0 && { id: 'fest-food', hi: 'नैवेद्य व भोजन परंपरा', en: 'Sacred Food Offerings' },
+            Boolean(festival.environmentalConsiderations) && { id: 'fest-nature', hi: 'प्रकृति व पर्यावरण संचेतना', en: 'Ecological Mindfulness' },
+          ]}
+        />
         {/* 1. Meaning & Core Philosophy */}
-        <div className="card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
+        <div className="fade-up-on-view card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
             <Sparkles className="h-4 w-4" />
             <span>दार्शनिक अर्थ व महत्व (Spiritual Significance)</span>
           </div>
-          <h2 className="font-serif text-2xl font-bold text-dharma-text">
+          <h2 id="fest-meaning" className="font-serif text-2xl font-bold text-dharma-text">
             {festival.name} क्यों मनाया जाता है?
           </h2>
           <p className="text-sm sm:text-base text-dharma-text leading-relaxed font-devanagari">
@@ -259,12 +284,12 @@ export default async function FestivalDetailPage(props: PageProps) {
         </div>
 
         {/* 2. Scriptural Authority & Sources */}
-        <div className="card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
+        <div className="fade-up-on-view card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
             <BookOpen className="h-4 w-4" />
             <span>शास्त्रीय स्रोत व प्रमाण (Scriptural References)</span>
           </div>
-          <h2 className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
+          <h2 id="fest-sources" className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
             किन शास्त्रों में इस पर्व का उल्लेख है?
           </h2>
           <div className="flex flex-wrap gap-2.5 pt-1">
@@ -281,12 +306,12 @@ export default async function FestivalDetailPage(props: PageProps) {
         </div>
 
         {/* 3. Sacred Narrative & Deities */}
-        <div className="card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
+        <div className="fade-up-on-view card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
             <Heart className="h-4 w-4" />
             <span>संबंधित देवता व पावन कथा (Deity & Narrative)</span>
           </div>
-          <h2 className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
+          <h2 id="fest-deity" className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
             आराध्य देवता: {festival.relatedDeity}
           </h2>
           <div className="rounded-2xl border border-dharma-border/80 bg-dharma-panel/60 p-5">
@@ -298,12 +323,12 @@ export default async function FestivalDetailPage(props: PageProps) {
 
         {/* 4. Common Chants & Mantras */}
         {festival.commonChants.length > 0 && (
-          <div className="card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
+          <div className="fade-up-on-view card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
             <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
               <Music className="h-4 w-4" />
               <span>जप और प्रार्थना (Chants & Prayers)</span>
             </div>
-            <h2 className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
+            <h2 id="fest-chants" className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
               पवित्र मंत्र और ध्यान
             </h2>
             <div className="grid gap-4 sm:grid-cols-2">
@@ -327,14 +352,64 @@ export default async function FestivalDetailPage(props: PageProps) {
           </div>
         )}
 
+        {/* 4b. Step-by-step home observance, with Puja mode */}
+        {festival.observanceSteps && festival.observanceSteps.length > 0 && (
+          <div
+            id="steps"
+            className="card-sacred scroll-mt-24 rounded-3xl border border-saffron-300/70 dark:border-saffron-900/60 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-5"
+          >
+            <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
+              <ListChecks className="h-4 w-4" />
+              <span><span lang="hi" data-bi="hi">घर पर पूजा, चरण-दर-चरण</span><span data-bi="sep"> (</span><span data-bi="en">Step by step at home</span><span data-bi="sep">)</span></span>
+            </div>
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+              <h2 className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
+                {festival.sanskrit} की पूजा कैसे करें?
+              </h2>
+              <PujaModeLauncher
+                title={festival.sanskrit}
+                titleEn={festival.name}
+                steps={festival.observanceSteps}
+                storageKey={`festival:${festival.id}`}
+                className="self-start sm:self-auto"
+              />
+            </div>
+            <ol className="space-y-3">
+              {festival.observanceSteps.map((raw, i) => {
+                const step = splitStep(raw);
+                return (
+                  <li key={i} className="flex items-start gap-3">
+                    <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-saffron-500/15 text-xs font-bold text-saffron-800 dark:text-saffron-300">
+                      {i + 1}
+                    </span>
+                    <p lang="hi" className="font-devanagari text-sm sm:text-base text-dharma-text leading-relaxed">
+                      <strong className="font-semibold">{step.title}</strong>
+                      {step.detail && <> — {step.detail}</>}
+                    </p>
+                  </li>
+                );
+              })}
+            </ol>
+            <p className="text-xs text-dharma-muted leading-relaxed border-t border-dharma-border/60 pt-3">
+              <span lang="hi" data-bi="hi" className="font-devanagari">
+                ये चरण सामान्य गृह-परम्परा का सार हैं और AI की सहायता से तैयार किए गए हैं। विधि परिवार, क्षेत्र और सम्प्रदाय के अनुसार बदलती है; अपनी कुल-परम्परा या आचार्य के निर्देश को प्राथमिकता दें।
+              </span>
+              <span data-bi="sep"> </span>
+              <span data-bi="en">
+                A summary of common household practice, drafted with AI help. Practice differs by family, region and sampradaya; follow your own tradition or acharya first.
+              </span>
+            </p>
+          </div>
+        )}
+
         {/* 5. Scriptural vs Cultural Distinction */}
         {festival.scripturalVsCustom.length > 0 && (
-          <div className="card-sacred rounded-3xl border border-amber-300/80 dark:border-amber-900/60 bg-amber-500/5 backdrop-blur-xl p-6 sm:p-8 space-y-4 shadow-soft">
+          <div className="fade-up-on-view card-sacred rounded-3xl border border-amber-300/80 dark:border-amber-900/60 bg-amber-500/5 backdrop-blur-xl p-6 sm:p-8 space-y-4 shadow-soft">
             <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400">
               <AlertCircle className="h-4 w-4" />
               <span>विवेक दर्शन: शास्त्रीय बनाम सांस्कृतिक रिवाज़</span>
             </div>
-            <h2 className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
+            <h2 id="fest-custom" className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
               शास्त्र क्या कहते हैं और लोक-रिवाज़ क्या हैं?
             </h2>
             <p className="text-xs sm:text-sm text-dharma-muted">
@@ -364,12 +439,12 @@ export default async function FestivalDetailPage(props: PageProps) {
 
         {/* 6. Regional Diversity & Traditions */}
         {festival.regionalTraditions.length > 0 && (
-          <div className="card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
+          <div className="fade-up-on-view card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
             <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
               <MapPin className="h-4 w-4" />
               <span>क्षेत्रीय विविधता (Regional Traditions Across Bharat)</span>
             </div>
-            <h2 className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
+            <h2 id="fest-regions" className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
               भारत के विभिन्न क्षेत्रों में उत्सव का स्वरूप
             </h2>
             <div className="grid gap-3 sm:grid-cols-2">
@@ -393,12 +468,12 @@ export default async function FestivalDetailPage(props: PageProps) {
         {/* 7. Traditional Practices & Food Traditions */}
         <div className="grid gap-6 md:grid-cols-2">
           {festival.traditionalPractices.length > 0 && (
-            <div className="card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
+            <div className="fade-up-on-view card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
                 <CheckCircle2 className="h-4 w-4" />
                 <span>पारंपरिक अनुष्ठान (Ritual Practices)</span>
               </div>
-              <h3 className="font-serif text-lg font-bold text-dharma-text">साधना व विधि</h3>
+              <h3 id="fest-practices" className="font-serif text-lg font-bold text-dharma-text">साधना व विधि</h3>
               <ul className="space-y-2 text-xs sm:text-sm text-dharma-text">
                 {festival.traditionalPractices.map((practice, i) => (
                   <li key={i} className="flex items-start gap-2">
@@ -411,12 +486,12 @@ export default async function FestivalDetailPage(props: PageProps) {
           )}
 
           {festival.foodTraditions.length > 0 && (
-            <div className="card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
+            <div className="fade-up-on-view card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
                 <Utensils className="h-4 w-4" />
                 <span>नैवेद्य व भोजन परंपरा (Sacred Food Offerings)</span>
               </div>
-              <h3 className="font-serif text-lg font-bold text-dharma-text">पारंपरिक प्रसाद</h3>
+              <h3 id="fest-food" className="font-serif text-lg font-bold text-dharma-text">पारंपरिक प्रसाद</h3>
               <ul className="space-y-2 text-xs sm:text-sm text-dharma-text">
                 {festival.foodTraditions.map((food, i) => (
                   <li key={i} className="flex items-start gap-2">
@@ -431,12 +506,12 @@ export default async function FestivalDetailPage(props: PageProps) {
 
         {/* 8. Environmental Considerations */}
         {festival.environmentalConsiderations && (
-          <div className="card-sacred rounded-3xl border border-emerald-300/80 dark:border-emerald-900/80 bg-emerald-500/5 backdrop-blur-xl p-6 sm:p-8 space-y-3 shadow-soft">
+          <div className="fade-up-on-view card-sacred rounded-3xl border border-emerald-300/80 dark:border-emerald-900/80 bg-emerald-500/5 backdrop-blur-xl p-6 sm:p-8 space-y-3 shadow-soft">
             <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
               <Leaf className="h-4 w-4" />
               <span>प्रकृति व पर्यावरण संचेतना (Ecological Mindfulness)</span>
             </div>
-            <h3 className="font-serif text-lg font-bold text-dharma-text">
+            <h3 id="fest-nature" className="font-serif text-lg font-bold text-dharma-text">
               उत्सव में प्रकृति संरक्षण
             </h3>
             <p className="text-xs sm:text-sm text-dharma-text leading-relaxed">

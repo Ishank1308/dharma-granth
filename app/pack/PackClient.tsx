@@ -53,7 +53,37 @@ export function PackClient() {
 
   useEffect(() => {
     setSaved(readBookmarks().map((b) => ({ scriptureId: b.scriptureId, chapter: b.chapterId ?? 1, verse: String(b.verseId), label: `${b.scriptureTitle} ${b.chapterId}.${b.verseId}` })));
-    try { setNotes(JSON.parse(localStorage.getItem('dharma.notes') ?? '[]')); } catch { setNotes([]); }
+    try {
+      const merged: Array<{ scriptureId: string; chapterId: number; verseId: number | string; text: string }> = [];
+      const seen = new Set<string>();
+      const rawNotes = JSON.parse(localStorage.getItem('dharma.notes') ?? '[]');
+      if (Array.isArray(rawNotes)) {
+        for (const n of rawNotes) {
+          if (n && typeof n === 'object' && typeof n.text === 'string' && n.text.trim()) {
+            const k = `${n.scriptureId}:${n.chapterId}:${n.verseId}`;
+            seen.add(k);
+            merged.push(n);
+          }
+        }
+      }
+      for (let i = 0; i < localStorage.length; i++) {
+        const storageKey = localStorage.key(i);
+        if (!storageKey?.startsWith('dharmagranth:note:')) continue;
+        const parts = storageKey.slice('dharmagranth:note:'.length).split(':');
+        if (parts.length !== 3) continue;
+        const [scriptureId, chRaw, verseId] = parts;
+        const chapterId = Number(chRaw);
+        const text = localStorage.getItem(storageKey) ?? '';
+        const k = `${scriptureId}:${chapterId}:${verseId}`;
+        if (chapterId && text.trim() && !seen.has(k)) {
+          seen.add(k);
+          merged.push({ scriptureId, chapterId, verseId, text });
+        }
+      }
+      setNotes(merged);
+    } catch {
+      setNotes([]);
+    }
   }, []);
 
   const add = (list: Item[]) => setItems((prev) => [...prev, ...list.filter((n) => !prev.some((p) => key(p) === key(n)))]);
@@ -65,6 +95,7 @@ export function PackClient() {
       setBusy(true); setError('');
       const cache = new Map<string, unknown>();
       const out: Loaded[] = [];
+      const failed: string[] = [];
       for (const it of items) {
         const ck = `${it.scriptureId}:${it.chapter}`;
         if (!cache.has(ck)) {
@@ -75,7 +106,7 @@ export function PackClient() {
         }
         const d = cache.get(ck) as { source?: { repo?: string; license?: string }; chapter?: { verses?: Array<Record<string, string | number>> } } | null;
         const v = d?.chapter?.verses?.find((x) => String(x.number) === it.verse);
-        if (!v) { setError(`Could not load ${it.label}. It stays out of the pack.`); continue; }
+        if (!v) { failed.push(it.label); continue; }
         out.push({
           item: it,
           sanskrit: cleanVerseField(String(v.sanskrit ?? '')),
@@ -89,7 +120,13 @@ export function PackClient() {
           license: d?.source?.license ?? '',
         });
       }
-      if (!cancelled) { setLoaded(out); setBusy(false); }
+      if (!cancelled) {
+        setLoaded(out);
+        if (failed.length > 0) {
+          setError(`Could not load ${failed.join(', ')}. ${failed.length === 1 ? 'It stays' : 'They stay'} out of the pack.`);
+        }
+        setBusy(false);
+      }
     })();
     return () => { cancelled = true; };
   }, [items]);
@@ -161,12 +198,12 @@ export function PackClient() {
           <span role="status" className="text-sm text-dharma-muted">{busy ? 'Preparing…' : loaded.length === 0 ? 'Add at least one verse to see a preview.' : `${loaded.length} verse${loaded.length === 1 ? '' : 's'} ready.`}</span>
         </div>
         {error && <p role="alert" className="mt-2 text-sm text-rose-700 dark:text-rose-300">{error}</p>}
-        <p className="mt-2 text-sm text-dharma-muted"><Link href="/practice/desk/" className="underline underline-offset-2">Back to my study desk</Link></p>
+        <p className="mt-2 text-sm text-dharma-muted"><Link href="/practice/desk/" className="text-saffron-800 dark:text-saffron-300 underline underline-offset-2">Back to my study desk</Link></p>
       </div>
 
       {loaded.length > 0 && (
-        <article id="pack-print" aria-label="Study pack preview" className="mt-6 rounded-2xl border border-dharma-border bg-white p-6 text-black">
-          <h2 className="font-serif text-2xl font-bold">{title}</h2>
+        <article id="pack-print" aria-label="Study pack preview" className="mt-6 rounded-2xl border border-dharma-border bg-white p-6 text-black shadow-md dark:border-stone-700">
+          <h2 className="font-serif text-2xl font-bold text-neutral-950">{title}</h2>
           <p className="text-sm text-neutral-600">Prepared from Dharma Granth · {new Date().toLocaleDateString(undefined, { numberingSystem: 'latn' })} · Editorial notes are labelled and are not scripture.</p>
 
           {loaded.map((l) => {
@@ -174,7 +211,7 @@ export function PackClient() {
             const note = notes.find((n) => n.scriptureId === l.item.scriptureId && n.chapterId === l.item.chapter && String(n.verseId) === l.item.verse);
             return (
               <section key={key(l.item)} className="pack-verse mt-6 border-t border-neutral-300 pt-4">
-                <h3 className="font-serif text-lg font-bold">{l.item.label}</h3>
+                <h3 className="font-serif text-lg font-bold text-neutral-950">{l.item.label}</h3>
                 {opts.verse && l.sanskrit && (
                   <p lang="sa" className="mt-2 font-devanagari text-xl leading-[2]">{verseLines(l.sanskrit).map((x, i) => <span key={i} className="block">{x}</span>)}</p>
                 )}
