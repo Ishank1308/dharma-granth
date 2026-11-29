@@ -67,10 +67,12 @@
     }
 }
 
-/* Cascade index along a row (0, 1, 2, 3, then again). */
-.reveal-grid > :nth-child(4n + 2) { --reveal-i: 1; }
-.reveal-grid > :nth-child(4n + 3) { --reveal-i: 2; }
-.reveal-grid > :nth-child(4n + 4) { --reveal-i: 3; }
+/* Cascade index along a fluid row (0..5, then again, so 2-, 3-, 4-, and 5-column grids wave smoothly). */
+.reveal-grid > :nth-child(6n + 2) { --reveal-i: 1; }
+.reveal-grid > :nth-child(6n + 3) { --reveal-i: 2; }
+.reveal-grid > :nth-child(6n + 4) { --reveal-i: 3; }
+.reveal-grid > :nth-child(6n + 5) { --reveal-i: 4; }
+.reveal-grid > :nth-child(6n + 6) { --reveal-i: 5; }
 
 /* 3. Home hero ─────────────────────────────────────────────────────────
    Entrance: each line comes into focus in turn (blur + rise). Opacity never starts at 0,
@@ -697,6 +699,12 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
 @keyframes page-settle {
     from { opacity: 0; transform: translate3d(0, 14px, 0) scale(0.985); filter: blur(8px); }
 }
+@keyframes page-back-settle {
+    from { opacity: 0; transform: translate3d(0, -10px, 0) scale(0.988); filter: blur(4px); }
+}
+@keyframes fluid-panel-in {
+    from { opacity: 0; transform: translate3d(0, 10px, 0) scale(0.992); }
+}
 @keyframes page-turn-forward {
     from { opacity: 0; transform: translate3d(24px, 0, 0); }
 }
@@ -718,6 +726,12 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
 .page-settle {
     animation: page-settle var(--duration-deliberate) var(--ease-out) backwards;
 }
+.page-back {
+    animation: page-back-settle var(--duration-base) var(--motion-spring) backwards;
+}
+.fluid-panel-swap {
+    animation: fluid-panel-in var(--duration-base) var(--motion-spring) backwards;
+}
 .page-turn-forward {
     animation: page-turn-forward var(--duration-base) var(--motion-spring) backwards;
 }
@@ -738,6 +752,8 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
     .chrome-rise,
     .chrome-icon-swap,
     .page-settle,
+    .page-back,
+    .fluid-panel-swap,
     .page-turn-forward,
     .page-turn-back {
         animation: none;
@@ -947,4 +963,67 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
 }
 @media print, (prefers-reduced-motion: reduce) {
     .concept-geometry-rotor { animation: none !important; transform: none !important; }
+}
+
+/* 13. Icons that answer ────────────────────────────────────────────────
+   A small spring when an icon's state changes, in CSS on the state the markup already
+   carries: the phone tab bar's icon when its tab becomes the current page, and a bookmark,
+   heart or star when its toggle is switched on. The animation runs once when the selector
+   starts to match, so nothing loops. */
+@keyframes icon-answer {
+    from {
+        transform: scale(0.78);
+    }
+}
+@media (prefers-reduced-motion: no-preference) {
+    :root:not([data-low-power='true']):not([data-lite-mode='true']) nav[aria-label='Mobile quick navigation'] a[aria-current='page'] > svg,
+    :root:not([data-low-power='true']):not([data-lite-mode='true']) button[aria-pressed='true'] > :is(svg.lucide-bookmark, svg.lucide-heart, svg.lucide-star),
+    /* A saved verse swaps its icon for the ticked bookmark, which arrives with the same spring. */
+    :root:not([data-low-power='true']):not([data-lite-mode='true']) svg.lucide-bookmark-check {
+        animation: icon-answer var(--duration-base) var(--motion-spring);
+    }
+}
+
+/* 14. Headings with a little life ─────────────────────────────────────
+   A page title (PageHeader) comes into focus, its English line and then its Hindi line,
+   with the same focus pull as the home headline; it is painted from the first frame.
+   A section heading (SectionTitle) rises as it scrolls into view, ahead of its rule.
+   Whole lines move, never single letters, so Devanagari conjuncts stay whole. Scripture
+   text is not touched. */
+@keyframes heading-arrive {
+    from {
+        opacity: 0;
+        transform: translate3d(0, 0.5em, 0);
+    }
+}
+@media (prefers-reduced-motion: no-preference) {
+    :root:not([data-low-power='true']):not([data-lite-mode='true']):not([data-reading-lite='true']) .title-kinetic > span {
+        animation: hero-focus 0.9s var(--motion-out) both;
+        animation-delay: 40ms;
+    }
+    :root:not([data-low-power='true']):not([data-lite-mode='true']):not([data-reading-lite='true']) .title-kinetic > span + span {
+        animation-delay: 170ms;
+    }
+    :root:not([data-splash='seen']):not([data-low-power='true']):not([data-lite-mode='true']):not([data-reading-lite='true']) .title-kinetic > span {
+        animation-delay: 1.45s;
+    }
+    :root:not([data-splash='seen']):not([data-low-power='true']):not([data-lite-mode='true']):not([data-reading-lite='true']) .title-kinetic > span + span {
+        animation-delay: 1.58s;
+    }
+    @supports (animation-timeline: view()) {
+        .heading-arrive {
+            animation: heading-arrive linear both;
+            animation-timeline: view();
+            animation-range: entry 0px entry 140px;
+        }
+    }
+}
+@media print {
+    .title-kinetic > span,
+    .heading-arrive {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+    }
 }

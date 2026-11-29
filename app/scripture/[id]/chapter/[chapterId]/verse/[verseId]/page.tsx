@@ -3,7 +3,7 @@ import { sceneAttrs } from '@/lib/chapter-scenes';
 import { photoAttrs } from '@/lib/scene-photos';
 import { FolioMotion } from '@/app/components/motion/FolioMotion';
 import { chapterPainting } from '@/lib/chapter-paintings';
-import { clipDescription } from '@/lib/meta-text';
+import { clipDescription, pickTitle } from '@/lib/meta-text';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { ChapterVisitRecorder } from '@/app/components/ChapterVisitRecorder';
@@ -143,6 +143,21 @@ function opening(sanskrit: string | undefined, max = 24): string {
   return plain(phrase, max);
 }
 
+/** Detect classical Sanskrit chandas or sutra form from Devanagari akshara counts. */
+function detectVerseMeter(scriptureId: string, sanskrit: string | undefined): { sa: string; en: string } | undefined {
+  if (!sanskrit) return undefined;
+  if (scriptureId.endsWith('sutra')) return { sa: 'सूत्र', en: 'Sūtra' };
+  if (scriptureId === 'ramcharitmanas') return { sa: 'चौपाई · दोहा', en: 'Chaupai · Doha' };
+  const bodyLines = extractVerseSpeaker(undefined, verseLines(cleanVerseField(sanskrit))).verseLines;
+  const text = bodyLines.join(' ');
+  // Count Devanagari consonant/independent-vowel nuclei (aksharas).
+  const aksharas = (text.match(/[\u0905-\u0914]|[\u0915-\u0939](?!\u094D)/g) ?? []).length;
+  if (aksharas >= 29 && aksharas <= 35) return { sa: 'अनुष्टुभ्', en: 'Anuṣṭubh' };
+  if (aksharas >= 41 && aksharas <= 46) return { sa: 'त्रिष्टुभ्', en: 'Triṣṭubh' };
+  if (aksharas >= 47 && aksharas <= 51) return { sa: 'जगती', en: 'Jagatī' };
+  return undefined;
+}
+
 export function generateStaticParams() {
   return verseStaticParams();
 }
@@ -156,6 +171,7 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
 
   const ref = `${meta.title} ${formatVerseRef(meta.id, chapterId, params.verseId)}`;
   const words = opening(found.verse.sanskrit, 22);
+  const shortWords = opening(found.verse.sanskrit, 14);
   // The title names only the meanings the page really has; a page with none says so and is kept out of the index
   // (and out of the sitemap, see lib/sitemap-sections.ts) until a meaning is written.
   const has = verseMeaningSummary(meta.id, chapterId, found.verse);
@@ -168,12 +184,29 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
     : has.explanation
     ? 'Explanation'
     : 'Original Shloka';
+  const compactPromise = has.hindi && has.english
+    ? 'अर्थ व Meaning'
+    : has.hindi
+    ? 'हिंदी अर्थ'
+    : has.english
+    ? 'Meaning'
+    : has.explanation
+    ? 'व्याख्या'
+    : 'श्लोक';
 
   // Front-load reference and Sanskrit shloka so mobile search results display them without truncation:
-  // e.g. "Bhagavad Gita 2.47 (कर्मण्येवाधिकारस्ते) — Hindi Meaning"
-  const title = words
-    ? `${ref} (${words}) — ${promise}`
-    : `${ref} — ${promise}`;
+  // e.g. "Bhagavad Gita 2.47 (कर्मण्येवाधिकारस्ते) — Hindi & English Meaning"
+  const ogTitle = words ? `${ref} (${words}) — ${promise}` : `${ref} — ${promise}`;
+  const seoTitle = pickTitle([
+    words && `${ref} (${words}) — ${promise} | Dharma Granth`,
+    words && `${ref} (${words}) — ${promise}`,
+    shortWords && `${ref} (${shortWords}) — ${promise}`,
+    words && `${ref} (${words}) — ${compactPromise}`,
+    shortWords && `${ref} (${shortWords}) — ${compactPromise}`,
+    `${ref} — ${promise} | Dharma Granth`,
+    `${ref} — ${promise}`,
+    `${ref} — ${compactPromise}`,
+  ]);
   // Hindi reference stays in the keywords ("श्रीमद्भगवद्गीता 2.47 का हिंदी अर्थ").
   const refHi = `${meta.titleSanskrit ?? meta.title} ${formatVerseRef(meta.id, chapterId, params.verseId)}`;
   const cleanSanskrit = cleanVerseField(found.verse.sanskrit).replace(/\s+/g, ' ').trim();
@@ -183,14 +216,14 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
     cleanSanskrit && cleanTranslation
       ? `${ref}: ${cleanSanskrit} — ${cleanTranslation}`
       : cleanSanskrit || cleanTranslation || `${refHi} का मूल श्लोक, हिंदी अर्थ एवं व्याख्या`,
-    160,
+    158,
   );
   const latin = openingLatin(found.verse.transliteration);
   const canonical = versePageHref(meta.id, chapterId, params.verseId);
   const image = verseOgPath(meta.id, chapterId, params.verseId) ?? `/og/${meta.id}.png`;
 
   return {
-    title: { absolute: `${title} — Dharma Granth` },
+    title: { absolute: seoTitle },
     description,
     keywords: [
       ref,
@@ -220,13 +253,13 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
       type: 'article',
       locale: 'hi_IN',
       alternateLocale: ['en_US'],
-      title,
+      title: ogTitle,
       description,
       url: canonical,
       tags: meta.tags,
       images: [{ url: image, width: 1200, height: 630, alt: ref }],
     },
-    twitter: { card: 'summary_large_image', title, description, images: [image] },
+    twitter: { card: 'summary_large_image', title: ogTitle, description, images: [image] },
   };
 }
 
@@ -375,12 +408,38 @@ export default async function VersePage(props: PageProps) {
     title: c.title,
     titleSanskrit: c.titleSanskrit,
     verseCount: c.verseCount,
-    href: `/scripture/${meta.id}/chapter/${c.id}`,
+    href: `/scripture/${meta.id}/chapter/${c.id}/`,
   }));
   const verseLinks = verses.flatMap((v) => {
     const href = versePageHref(meta.id, chapterId, v.number);
-    return href ? [{ number: v.number, href }] : [];
+    if (!href) return [];
+    const preview = plain(v.translation || v.hindi || opening(v.sanskrit, 32), 36);
+    return [{ number: v.number, href, ...(preview ? { preview } : {}) }];
   });
+
+  const traditionBadge: 'sruti' | 'smriti' =
+    meta.category === 'veda' || meta.category === 'upanishad' ? 'sruti' : 'smriti';
+  const meterLabel = detectVerseMeter(meta.id, verse.sanskrit);
+  const insightData = getVerseInsight(meta.id, chapterId, params.verseId);
+  const parallelLinks = [
+    ...knowledge.verses.map((v) => ({
+      href: v.href,
+      reference: v.reference,
+      subtitleHi: v.sanskrit ? plain(v.sanskrit, 36) : undefined,
+    })),
+    ...knowledge.concepts.map((c) => ({
+      href: c.href,
+      reference: c.labelEn,
+      subtitleHi: c.labelHi,
+    })),
+    ...(insightData?.situations ?? []).map((s) => ({
+      href: s.href.endsWith('/') ? s.href : `${s.href}/`,
+      reference: s.en,
+      subtitleHi: s.hi,
+    })),
+  ]
+    .filter((item, idx, arr) => arr.findIndex((x) => x.href === item.href) === idx)
+    .slice(0, 3);
 
   const pedagogical = getPedagogicalVerse(meta.id, chapterId, params.verseId);
   const sourceMeta = getScriptureSourceMeta(meta.id, meta.title, meta.titleSanskrit);
@@ -389,7 +448,7 @@ export default async function VersePage(props: PageProps) {
   return (
     <>
       {/* The scripture's palette and folio material for everything on the page (display: contents, no box). */}
-      <div className="contents" data-scripture={meta.category} data-scripture-id={meta.id} {...vibeAttrs(scriptureVibe(meta.id, meta.category))} {...sceneAttrs(meta.id, chapterId)} {...photoAttrs(meta.id, chapterId)} data-painting={chapterPainting(meta.id, chapterId)}>
+      <div className="contents" data-scripture={meta.category} data-scripture-id={meta.id} {...vibeAttrs(scriptureVibe(meta.id, meta.category))} {...sceneAttrs(meta.id, chapterId)} {...photoAttrs(meta.id, chapterId, meta.category)} data-painting={chapterPainting(meta.id, chapterId)}>
       <FolioMotion />
       <script
         type="application/ld+json"
@@ -397,6 +456,7 @@ export default async function VersePage(props: PageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <Breadcrumbs
+        className="hidden sm:block"
         items={[
           { label: 'Library', href: '/scriptures/' },
           { label: meta.title, href: `/scripture/${meta.id}/` },
@@ -417,10 +477,12 @@ export default async function VersePage(props: PageProps) {
         scriptureId={meta.id}
         scriptureTitle={meta.title}
         scriptureTitleSanskrit={meta.titleSanskrit}
+        traditionBadge={traditionBadge}
+        meterLabel={meterLabel}
         chapterId={chapterId}
         chapterTitle={chapterName}
-        scriptureHref={`/scripture/${meta.id}`}
-        chapterHref={chapterHref}
+        scriptureHref={`/scripture/${meta.id}/`}
+        chapterHref={`${chapterHref}/`}
         pageUrl={pageUrl}
         chapters={chapterLinks}
         verses={verseLinks}
@@ -471,7 +533,8 @@ export default async function VersePage(props: PageProps) {
             badges={badgesFor({ scriptureId: meta.id, chapter: chapterId, verse: params.verseId, hasEditorial: Boolean(pedagogical), records: REVIEW_RECORDS, corrections: PENDING_CORRECTIONS })}
           />
         }
-        insight={getVerseInsight(meta.id, chapterId, params.verseId)}
+        insight={insightData}
+        parallelLinks={parallelLinks}
       >
         <VerseAnswers scriptureId={meta.id} chapterId={chapterId} verseId={String(params.verseId)} />
         {!pedagogical && !explanation && <ReviewRequiredNotice className="mt-8" />}

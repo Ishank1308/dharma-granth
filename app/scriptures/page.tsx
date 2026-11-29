@@ -110,14 +110,14 @@ export default function ScripturesPage() {
                 badgeClass: 'bg-amber-500/15 border-amber-500/30 text-amber-800 dark:text-amber-300',
               },
               {
-                id: 'shivaswarodaya',
+                id: 'yogasutra',
                 layout: 'lg:col-span-5',
                 gradient: 'bg-gradient-to-br from-emerald-500/10 via-dharma-card to-dharma-card',
-                href: '/scripture/shivaswarodaya/',
-                title: 'शिव स्वरोदय (Shiva Swarodaya)',
-                desc: 'स्वर योग — प्राण, नाड़ी व श्वास-प्रवाह का प्रत्यक्ष विज्ञान (395 श्लोक)',
-                badge: 'स्वर विज्ञान',
-                tag: 'प्राणायाम',
+                href: '/scripture/yogasutra/',
+                title: 'पातञ्जल योगसूत्र (Yoga Sutras)',
+                desc: 'महर्षि पतञ्जलि — अष्टांग योग, चित्त-वृत्ति-निरोध और समाधि का प्रामाणिक सूत्र-ग्रंथ (195 सूत्र)',
+                badge: 'राजयोग',
+                tag: 'ध्यान व समाधि',
                 spineColor: 'bg-emerald-600',
                 badgeClass: 'bg-emerald-500/15 border-emerald-500/30 text-emerald-800 dark:text-emerald-300',
               },
@@ -149,6 +149,7 @@ export default function ScripturesPage() {
               <Link
                 key={item.id}
                 href={item.href}
+                data-vt="open"
                 className={`group card-sacred sheen-sweep relative flex min-h-[215px] flex-col justify-between overflow-hidden rounded-panel border border-dharma-border bg-dharma-card p-5 pl-7 shadow-raised motion-safe:transition-transform motion-safe:duration-base motion-safe:hover:-translate-y-1 hover:border-dharma-saffron/50 sm:p-6 sm:pl-8 ${item.layout} ${item.gradient}`}
               >
                 <span aria-hidden="true" className={`absolute inset-y-0 left-0 w-1.5 ${item.spineColor} rounded-l-card`} />

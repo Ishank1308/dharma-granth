@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import { SCRIPTURE_SOURCES, type ScriptureSourceMeta } from '@/data/sources-registry';
 import { PHOTO_CREDITS } from '@/lib/scene-photos';
+import { OnThisPage } from '@/app/components/OnThisPage';
 
 export default function SourcesPage() {
   const [searchQuery, setSearchQuery] = useState('');
@@ -40,7 +41,7 @@ export default function SourcesPage() {
   }, [sourcesList, searchQuery]);
 
   return (
-    <main className="min-h-screen bg-dharma-bg text-dharma-text pb-20">
+    <main className="long-read min-h-screen bg-dharma-bg text-dharma-text pb-20">
       {/* Header Banner */}
       <section className="border-b border-dharma-border bg-gradient-to-b from-amber-50/70 via-dharma-card to-dharma-bg dark:from-amber-950/20 py-14 px-5 sm:px-8">
         <div className="mx-auto max-w-5xl">
@@ -69,7 +70,7 @@ export default function SourcesPage() {
           </p>
 
           {/* Epistemic Tiers Grid */}
-          <div className="mt-8 grid gap-4 sm:grid-cols-3 text-xs">
+          <div className="mt-8 fluid-grid-md text-xs">
             <div className="rounded-2xl border border-amber-500/30 bg-amber-50/50 dark:bg-amber-950/20 p-4">
               <div className="flex items-center gap-1.5 font-bold uppercase tracking-wide text-amber-900 dark:text-amber-200">
                 <ScrollText className="h-4 w-4 text-amber-700 dark:text-amber-400" />
@@ -100,24 +101,20 @@ export default function SourcesPage() {
               </p>
             </div>
           </div>
-
-          {/* Soundscape & Audio Epistemic Transparency */}
-          <div className="mt-4 rounded-2xl border border-amber-600/30 bg-amber-500/10 p-4 text-xs">
-            <div className="flex items-center gap-1.5 font-bold uppercase tracking-wide text-amber-900 dark:text-amber-200">
-              <Sparkles className="h-4 w-4 text-amber-600 dark:text-amber-400" />
-              <span>Acoustic & Audio Engine Transparency · ध्वनि एवं उच्चारण वास्तुकला</span>
-            </div>
-            <p className="mt-2 text-dharma-text/90 leading-relaxed">
-              Dharma Granth provides 100% offline, client-side procedural soundscapes and recitation aids. Contemplative ambient soundscapes (<code className="font-mono text-2xs bg-dharma-bg px-1 py-0.5 rounded">tanpura</code>, <code className="font-mono text-2xs bg-dharma-bg px-1 py-0.5 rounded">om</code>, <code className="font-mono text-2xs bg-dharma-bg px-1 py-0.5 rounded">flute</code>, <code className="font-mono text-2xs bg-dharma-bg px-1 py-0.5 rounded">temple_bell</code>) are generated via pure mathematical Web Audio API acoustic synthesis using 432Hz/108Hz harmonic overtone ratios—zero network streaming and zero tracking. Sanskrit verse and single-word recitation (<code className="font-mono text-2xs bg-dharma-bg px-1 py-0.5 rounded">recitation</code>) utilizes client-side Devanagari speech synthesis as an accessibility and pronunciation aid, chunked metric-by-metric by dandas (। / ॥).
-            </p>
-          </div>
         </div>
       </section>
 
       {/* Directory of Editions */}
       <section className="mx-auto max-w-5xl px-5 sm:px-8 mt-10">
+        <OnThisPage
+          className="mb-8"
+          items={[
+            { id: 'editions-registry', en: 'Textual Editions Registry' },
+            Object.keys(PHOTO_CREDITS).length > 0 && { id: 'picture-credits', hi: 'श्लोकों के पीछे के चित्र', en: 'Pictures behind the verses' },
+          ]}
+        />
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-dharma-border pb-4 mb-6">
-          <h2 className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
+          <h2 id="editions-registry" className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
             Textual Editions Registry ({filteredSources.length})
           </h2>
 
@@ -143,11 +140,11 @@ export default function SourcesPage() {
           </div>
         </div>
 
-        <div className="space-y-6">
+        <div className="reveal-grid fluid-grid-lg">
           {filteredSources.map((s) => (
             <article
               key={s.id}
-              className="rounded-2xl border border-dharma-border bg-dharma-card p-6 shadow-xs hover:border-saffron-400 transition"
+              className="apple-card fluid-cq rounded-2xl border border-dharma-border bg-dharma-card p-6 shadow-xs hover:border-saffron-400 transition"
             >
               <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-dharma-border/60 pb-3">
                 <div>

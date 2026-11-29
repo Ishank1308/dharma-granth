@@ -4,13 +4,14 @@ import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { Breadcrumbs } from '@/app/components/Breadcrumbs';
 import { PageHeader, SectionTitle } from '@/app/components/apple/PageHeader';
+import { PageCover } from '@/app/components/PagePhoto';
 import { PanchangLimbSwitcher } from '@/app/panchang/components/PanchangLimbSwitcher';
 import { VrataDatesTable, type VrataDateItem } from '@/app/panchang/components/VrataDatesTable';
 import { JsonLd } from '@/app/components/JsonLd';
 import { BookOpen } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'प्रदोष व्रत तिथियाँ 2026–2028 · Pradosh Vrat Dates & Shiva Mahatmya',
+  title: { absolute: 'प्रदोष व्रत तिथियाँ 2026–2028 · Pradosh Vrat Dates | Dharma Granth' },
   description:
     'वर्ष 2026, 2027 एवं 2028 की समस्त प्रदोष व्रत तिथियाँ, प्रदोष काल समय, शिव पुराण के अनुसार व्रत विधि, मंत्र एवं महात्म्य।',
   keywords: [
@@ -166,6 +167,7 @@ export default function PradoshPage() {
         eyebrowHi="शिव सायुज्य एवं प्रदोष काल"
         title="Pradosh Vrat Dates (2026–2028)"
         titleHi="प्रदोष व्रत तिथियाँ व शिव महात्म्य"
+        cover={<PageCover photo="shiva" />}
         lead="शिव पुराण एवं स्कंद पुराण के अनुसार प्रत्येक पक्ष की त्रयोदशी तिथि का प्रदोष काल आशुतोष भगवान शिव की कृपा प्राप्त करने का सर्वश्रेष्ठ मुहूर्त है।"
         width="wide"
       />

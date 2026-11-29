@@ -452,20 +452,21 @@ export function HomeScriptureTabs() {
       </div>
 
       <div
+        key={activeTab}
         id={`${tabsId}-panel`}
         role="tabpanel"
         aria-labelledby={`${tabsId}-${activeTab}`}
         data-library-category={activeTab}
-        className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"
+        className="fluid-grid-md fluid-panel-swap mt-6"
       >
         {currentItems.map((book) => (
           <article
             key={`${activeTab}-${book.id}`}
-            className="library-showcase-book group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-dharma-border/80 bg-dharma-card/75 p-5 shadow-raised backdrop-blur-xl transition-all hover:border-dharma-saffron/40 hover:shadow-hover sm:p-6"
+            data-vt-source
+            className="library-showcase-book fluid-cq group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-dharma-border/80 bg-dharma-card/75 p-5 shadow-raised backdrop-blur-xl transition-all hover:border-dharma-saffron/40 hover:shadow-hover sm:p-6"
             style={{ borderLeftWidth: '5px', borderLeftColor: book.colour }}
           >
-            {/* Archival gallery rhythm, inspired by editorial library and museum UI.
-                The locally hosted image is atmospheric artwork, not a claimed source folio. */}
+            {/* Archival gallery rhythm: still artwork with an isolated cinemagraph sunbeam. */}
             <div
               className="library-book-art relative mb-4 h-28 shrink-0 overflow-hidden rounded-xl border border-dharma-border/50 bg-dharma-bg/80 sm:h-32"
               aria-hidden="true"
@@ -479,15 +480,9 @@ export function HomeScriptureTabs() {
                 loading="lazy"
                 className="library-book-art-image object-cover"
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-amber-100/10 via-white/15 to-amber-100/10" />
-              <div className="pointer-events-none absolute inset-2 rounded-[10px] border border-[#846341]/25" />
-              <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-1.5 px-4 text-center text-[#52381f]">
-                <span lang="hi" className="font-devanagari text-[10px] font-semibold opacity-75">धर्मग्रन्थ · संग्रह</span>
-                <span lang="sa" className="max-w-full font-devanagari text-base font-semibold leading-normal drop-shadow-[0_1px_0_rgba(255,255,255,0.8)] sm:text-lg">
-                  {book.titleSa}
-                </span>
-                <span className="h-px w-12 bg-[#75512b]/40" />
-              </div>
+              <span className="cinemagraph-beam" />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-amber-100/10" />
+              <div className="pointer-events-none absolute inset-2 rounded-[10px] border border-white/25 dark:border-amber-200/15" />
             </div>
 
             {/* Top row: Tags & Tradition */}
@@ -503,10 +498,10 @@ export function HomeScriptureTabs() {
 
               {/* Title Header */}
               <div className="mt-3.5">
-                <h3 lang="sa" className="font-devanagari text-2xl font-bold tracking-tight text-dharma-text sm:text-[26px]">
+                <h3 lang="sa" className="font-devanagari text-2xl font-bold text-dharma-text sm:text-[26px]">
                   {book.titleSa}
                 </h3>
-                <p className="text-xs font-medium text-dharma-muted">
+                <p className="text-[13px] font-medium text-dharma-text/80">
                   {book.titleEn} · <span className="tabular-nums font-sans">{book.metrics}</span>
                 </p>
               </div>
@@ -526,10 +521,13 @@ export function HomeScriptureTabs() {
             <div className="mt-5 pt-3 border-t border-dharma-border/50">
               <Link
                 href={book.href}
+                data-vt="open"
                 className="library-showcase-link chevron-nudge flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-xl border border-dharma-border bg-dharma-bg/80 py-2.5 text-xs font-semibold text-dharma-text transition-all group-hover:border-dharma-saffron/50 group-hover:bg-dharma-saffron/10 group-hover:text-dharma-saffron focus-ring"
               >
-                <span>अध्ययन आरम्भ करें</span>
-                <span aria-hidden="true">· Read ›</span>
+                <span lang="hi" data-bi="hi">अध्ययन आरम्भ करें</span>
+                <span data-bi="sep" aria-hidden="true"> · </span>
+                <span data-bi="en">Read</span>{' '}
+                <span aria-hidden="true">›</span>
               </Link>
             </div>
           </article>

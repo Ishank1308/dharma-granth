@@ -11,9 +11,9 @@ import {
   type MotionValue,
   type PanInfo,
 } from 'framer-motion';
-import { CircleDot, Eye, RotateCcw, Smartphone, Undo2, Volume2, VolumeX } from 'lucide-react';
+import { CircleDot, Eye, RotateCcw, Smartphone, Undo2 } from 'lucide-react';
 import { useLocalStorage } from '@/lib/useLocalStorage';
-import { ToolCard, localISODate } from './shared';
+import { ToolCard, localISODate, notifyPracticeSync } from './shared';
 import { RudrakshaBead, RudrakshaDefs, SilkTassel } from './Rudraksha';
 
 /*
@@ -189,7 +189,6 @@ const THREAD_PATH = (() => {
 
 export function JapaMala() {
   const [state, setState] = useLocalStorage<JapaState>('dharma.practice.japa', INITIAL);
-  const [soundEnabled, setSoundEnabled] = useLocalStorage<boolean>('dharma.practice.japa.sound', true);
   const [vibrationEnabled, setVibrationEnabled] = useLocalStorage<boolean>('dharma.practice.japa.vibration', true);
   const reduce = useReducedMotion();
 
@@ -214,7 +213,9 @@ export function JapaMala() {
 
   const audioRef = useRef<MalaAudio | null>(null);
   const motionRef = useRef<ReturnType<typeof animate> | null>(null);
+  const turnTimeoutRef = useRef<number | null>(null);
   const turningRef = useRef(false);
+  const didMountSyncRef = useRef(false);
   const stampsRef = useRef<number[]>([]);
   const [bpm, setBpm] = useState<number | null>(null);
   const [bloom, setBloom] = useState(0);
@@ -229,12 +230,22 @@ export function JapaMala() {
     if (!turningRef.current && Math.round(pos.get()) !== count) pos.set(count);
   }, [count, pos]);
 
+  // Notify PracticeOpening after useLocalStorage persists updates.
+  useEffect(() => {
+    if (!didMountSyncRef.current) {
+      didMountSyncRef.current = true;
+      return;
+    }
+    notifyPracticeSync();
+  }, [state.date, state.count, state.rounds, state.lifetimeRounds]);
+
   useEffect(() => {
     setWakeLockSupported(typeof navigator !== 'undefined' && 'wakeLock' in navigator);
   }, []);
 
   useEffect(
     () => () => {
+      if (turnTimeoutRef.current !== null) window.clearTimeout(turnTimeoutRef.current);
       motionRef.current?.stop();
       audioRef.current?.ctx.close().catch(() => {});
       audioRef.current = null;
@@ -244,13 +255,13 @@ export function JapaMala() {
 
   useEffect(() => () => void wakeLock?.release().catch(() => {}), [wakeLock]);
 
-  /** The audio context is created on the first gesture (browsers require one) and resumed if suspended. */
+  /** Silence-first japa: audio is disabled across the UX; tactile haptics provide bead feedback. */
   const audio = useCallback((): MalaAudio | null => {
-    if (!soundEnabled) return null;
-    if (!audioRef.current) audioRef.current = createMalaAudio();
-    if (audioRef.current?.ctx.state === 'suspended') audioRef.current.ctx.resume().catch(() => {});
-    return audioRef.current;
-  }, [soundEnabled]);
+    void createMalaAudio;
+    void playClack;
+    void playBowl;
+    return null;
+  }, []);
 
   const glideTo = useCallback(
     (target: number, onComplete?: () => void) => {
@@ -303,8 +314,10 @@ export function JapaMala() {
       turningRef.current = true;
       setTurning(true);
       glideTo(SUMERU, () => {
-        window.setTimeout(
+        if (turnTimeoutRef.current !== null) window.clearTimeout(turnTimeoutRef.current);
+        turnTimeoutRef.current = window.setTimeout(
           () => {
+            turnTimeoutRef.current = null;
             pos.set(0);
             turningRef.current = false;
             setTurning(false);
@@ -319,6 +332,7 @@ export function JapaMala() {
     setState((prev) => ({ ...prev, date: today, count: next, rounds: prev.date === today ? prev.rounds : 0 }));
     if (sound) playClack(sound);
     if (vibrationEnabled) vibrate(12);
+    setAnnounce(`मनका ${next} / ${MALA} · Bead ${next} of ${MALA}`);
     glideTo(next);
   }, [audio, glideTo, pos, recordPace, reduce, setState, today, vibrationEnabled]);
 
@@ -337,9 +351,11 @@ export function JapaMala() {
         lifetimeRounds: Math.max(0, prev.lifetimeRounds - 1),
       }));
       pos.set(MALA - 1);
+      setAnnounce(`वापस: ${MALA - 1} / ${MALA} · Undone to ${MALA - 1} of ${MALA}`);
     } else {
       countRef.current = c - 1;
       setState((prev) => ({ ...prev, date: today, count: c - 1, rounds: r }));
+      setAnnounce(`वापस: ${c - 1} / ${MALA} · Undone to ${c - 1} of ${MALA}`);
       glideTo(c - 1);
     }
     if (vibrationEnabled) vibrate(8);
@@ -352,6 +368,7 @@ export function JapaMala() {
     glideTo(0);
     stampsRef.current = [];
     setBpm(null);
+    setAnnounce(`चक्र शून्य · Round reset to 0 of ${MALA}`);
   }, [glideTo, setState, today]);
 
   const resetToday = useCallback(() => {
@@ -365,6 +382,7 @@ export function JapaMala() {
     stampsRef.current = [];
     setBpm(null);
     setConfirmReset(false);
+    setAnnounce('आज का जप शून्य किया गया · Today’s count cleared');
   }, [pos, setState, today]);
 
   async function toggleWakeLock() {
@@ -424,7 +442,7 @@ export function JapaMala() {
   for (let i = anchor - WINDOW; i <= anchor + WINDOW; i++) if (i >= 0 && i <= SUMERU) beads.push(i);
 
   const pill =
-    'inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-[#f5ebe0]/15 px-3 text-xs font-semibold text-[#f5ebe0]/85 transition hover:border-[#e07a5f]/60 hover:text-[#f5ebe0] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e07a5f]';
+    'inline-flex min-h-[44px] items-center gap-1.5 rounded-full border border-[#f5ebe0]/15 px-3.5 text-xs font-semibold text-[#f5ebe0]/85 transition hover:border-[#e07a5f]/60 hover:text-[#f5ebe0] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e07a5f] disabled:opacity-45';
 
   return (
     <ToolCard icon={<CircleDot className="h-5 w-5 text-saffron-600" />} title="108-Bead Rudraksha Mala" titleHindi="जप साधना" accent="saffron">
@@ -432,16 +450,6 @@ export function JapaMala() {
         {/* Preferences */}
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-2">
-            <button
-              type="button"
-              className={pill}
-              aria-pressed={!soundEnabled}
-              onClick={() => setSoundEnabled(!soundEnabled)}
-              title={soundEnabled ? 'ध्वनि चालू · Sound on' : 'ध्वनि बंद · Sound muted'}
-            >
-              {soundEnabled ? <Volume2 className="h-3.5 w-3.5" aria-hidden="true" /> : <VolumeX className="h-3.5 w-3.5" aria-hidden="true" />}
-              <span>{soundEnabled ? 'Mute sound' : 'Sound off'}</span>
-            </button>
             <button
               type="button"
               className={pill}

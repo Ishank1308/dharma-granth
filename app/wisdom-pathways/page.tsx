@@ -5,6 +5,7 @@ import { STARTER_PATHWAYS } from '@/data/wisdom-pathway-starters';
 import { pathwayDiscovery, questionsForStarter, topicsForStarter } from '@/lib/wisdom-pathways';
 import { StarterCard } from '@/components/pathways/StarterCard';
 import { PageHeader, SectionTitle } from '@/app/components/apple/PageHeader';
+import { PageCover } from '@/app/components/PagePhoto';
 import { JsonLd } from '@/app/components/JsonLd';
 import { BookOpen, Clock, Users } from 'lucide-react';
 
@@ -41,6 +42,7 @@ export default function WisdomPathwaysPage() {
           eyebrow="Wisdom from the Masters"
           eyebrowHi="ज्ञान मार्ग"
           title="Wisdom Pathways"
+          cover={<PageCover photo="forest" />}
           titleHi="जीवन के प्रश्नों से शास्त्र तक"
           lead={
             <>

@@ -7,6 +7,7 @@ import type { CSSProperties } from 'react';
 import { scriptureVibe, vibeAttrs } from '@/lib/scripture-vibes';
 import { Motif } from '@/app/components/vibe/Motif';
 import { ScriptureBook } from '@/app/components/vibe/ScriptureBook';
+import { bookFrontispiece } from '@/lib/book-covers';
 import { ScriptureContents } from '@/app/components/ScriptureContents';
 import { IllustratedChapterHighlights } from '@/app/components/scripture/IllustratedChapterHighlights';
 import { FadeUp } from '@/app/components/motion/primitives';
@@ -16,6 +17,8 @@ import { ChevronRight } from 'lucide-react';
 import { ChapterPreview, readSeededChapterPreviews } from '@/lib/read-seeded-chapters';
 import { getLibraryFacts } from '@/lib/library-server';
 import { OfflineScriptureToggle } from '@/app/components/scripture/OfflineScriptureToggle';
+import { clipDescription, pickTitle } from '@/lib/meta-text';
+import { getCoverEnglishTitle } from '@/lib/gita-press-titles';
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -32,7 +35,14 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
   if (!meta) return {};
 
   // Hindi first, as people search ("भगवद गीता हिंदी अर्थ"); English name kept.
-  const title = `${meta.titleSanskrit} (${meta.title}) — हिंदी अर्थ सहित श्लोक | Hindi & English Meaning`;
+  const title = pickTitle([
+    `${meta.titleSanskrit} (${meta.title}) — श्लोक व हिंदी अर्थ | Dharma Granth`,
+    `${meta.titleSanskrit} (${meta.title}) — हिंदी व English अर्थ`,
+    `${meta.titleSanskrit} (${meta.title}) — श्लोक व हिंदी अर्थ`,
+    `${meta.titleSanskrit} (${meta.title}) — हिंदी अर्थ`,
+    `${meta.title} (${meta.titleSanskrit}) — Meaning`,
+    `${meta.title} — श्लोक व हिंदी अर्थ`,
+  ]);
   const held = readSeededChapterPreviews(params.id).filter((chapter) => chapter.verseCount > 0);
   const heldVerses = held.reduce((sum, chapter) => sum + chapter.verseCount, 0);
   const counts =
@@ -43,10 +53,11 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
     ? `${meta.titleSanskrit} (${meta.title}): ${counts}संस्कृत मूल, हिंदी अर्थ और English translation, श्लोक-दर-श्लोक।`
     : `${meta.titleSanskrit} (${meta.title}) — हमारे बढ़ते ग्रंथालय में।`;
   const room = 158 - lead.length - 1;
-  const description =
+  const rawDescription =
     room > 30
       ? `${lead} ${meta.description.length > room ? `${meta.description.slice(0, room - 1).trimEnd()}…` : meta.description}`
       : lead;
+  const description = clipDescription(rawDescription, 158);
 
   const ogImage = {
     url: `/og/${meta.id}.png`,
@@ -56,7 +67,7 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
   };
 
   return {
-    title,
+    title: { absolute: title },
     description,
     keywords: [
       `${meta.title} verses`,
@@ -212,7 +223,7 @@ export default async function ScripturePage(props: PageProps) {
             </nav>
           </FadeUp>
           <FadeUp delay={0.05}>
-            <p className="editorial-section-eyebrow">Scripture contents · ग्रंथ सूची</p>
+            <p className="editorial-section-eyebrow"><span data-bi="en">Scripture contents</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">ग्रंथ सूची</span></p>
             <h1 className="mt-2 font-serif text-[clamp(1.5rem,11vw,3rem)] font-bold tracking-tight text-dharma-text md:text-5xl">{meta.title}</h1>
           </FadeUp>
           <FadeUp delay={0.1}>
@@ -232,13 +243,13 @@ export default async function ScripturePage(props: PageProps) {
                   href={`/scripture/${meta.id}/chapter/${firstReadableChapter.id}/`}
                   className="focus-ring inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-saffron-700 px-5 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-saffron-800"
                 >
-                  पढ़ना शुरू करें · Start reading <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                  <span lang="hi" data-bi="hi">पढ़ना शुरू करें</span><span data-bi="sep"> · </span><span data-bi="en">Start reading</span> <ChevronRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
                 <a
                   href="#contents-heading"
                   className="focus-ring inline-flex min-h-11 items-center justify-center rounded-full border border-dharma-border bg-dharma-card px-4 py-2.5 text-sm font-semibold text-dharma-text transition hover:border-dharma-saffron"
                 >
-                  अध्याय सूची · Browse chapters
+                  <span lang="hi" data-bi="hi">अध्याय सूची</span><span data-bi="sep"> · </span><span data-bi="en">Browse chapters</span>
                 </a>
               </div>
             )}
@@ -269,7 +280,7 @@ export default async function ScripturePage(props: PageProps) {
             <OfflineScriptureToggle scriptureId={meta.id} title={meta.title} />
           </FadeUp>
         </div>
-        <ScriptureBook vibe={vibe} titleSa={meta.titleSanskrit} titleEn={meta.title} className="mx-auto" />
+        <ScriptureBook vibe={vibe} titleSa={meta.titleSanskrit} titleEn={getCoverEnglishTitle(meta.id, meta.title)} picture={bookFrontispiece(meta.id, meta.category)} className="mx-auto" />
         </div>
       </section>
 
@@ -289,7 +300,7 @@ export default async function ScripturePage(props: PageProps) {
             </div>
             <Link
               href="/practice/gita-sankalpa/"
-              className="shrink-0 inline-flex items-center gap-2 rounded-2xl bg-saffron-600 hover:bg-saffron-700 text-white px-5 py-3 text-xs sm:text-sm font-bold shadow-xs transition"
+              className="shrink-0 inline-flex items-center gap-2 rounded-2xl bg-saffron-700 hover:bg-saffron-800 text-white px-5 py-3 text-xs sm:text-sm font-bold shadow-xs transition"
             >
               <span>संकल्प लें · Begin Sankalpa</span>
               <ChevronRight className="h-4 w-4" />

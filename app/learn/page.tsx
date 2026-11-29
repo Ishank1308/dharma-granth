@@ -1,28 +1,19 @@
 'use client';
 
-import { useState, useMemo, type CSSProperties } from 'react';
+import { useState, useMemo } from 'react';
 import Link from 'next/link';
 import { PageHeader, SectionTitle } from '@/app/components/apple/PageHeader';
 import { PageCover } from '@/app/components/PagePhoto';
-import { learningPaths, type LearningPath, type LearningFormat } from '@/data/learning-paths';
+import { learningPaths, type LearningFormat } from '@/data/learning-paths';
 import { useStudyProgress } from '@/lib/useStudyProgress';
 import { CalmProgress } from '@/app/components/CalmProgress';
 import { SadhanaPortability } from '@/app/components/SadhanaPortability';
 import { BackupRestore } from '@/app/components/BackupRestore';
 import { JsonLd } from '@/app/components/JsonLd';
 import { courseListLd, pageLd } from '@/lib/jsonld';
-import {
-  ChevronDown,
-  ChevronUp,
-  CheckCircle2,
-  Clock,
-  Compass,
-  Flame,
-  GraduationCap,
-  Library,
-  Search,
-  Sparkle,
-} from 'lucide-react';
+import { ChevronDown, ChevronUp, CheckCircle2, Search } from 'lucide-react';
+import { LearnOpening } from './LearnOpening';
+import { InteractiveShravanaStudio } from '@/app/components/learn/InteractiveShravanaStudio';
 
 const FORMAT_NAMES: Record<string, string> = {
   flashcards: 'flashcards',
@@ -36,13 +27,13 @@ const FORMAT_NAMES: Record<string, string> = {
 // the layout also wraps every /learn/* sub-page. Each course's full Course data
 // is on its own /learn/<id> page.
 const LEARN_JSON_LD = pageLd(
-  [{ name: 'Learn', path: '/learn' }],
+  [{ name: 'Learn', path: '/learn/' }],
   courseListLd({
-    path: '/learn',
+    path: '/learn/',
     name: 'Learn Hindu Scriptures — Flashcards, Timelines & Mind Maps',
     description:
       'Interactive ways to study Hindu scriptures: flashcards, slide decks, mind maps, quizzes, and timelines covering the Vedas, Upanishads, Bhagavad Gita, and the epics.',
-    courses: learningPaths.map((c) => ({ path: `/learn/${c.id}`, name: c.title })),
+    courses: learningPaths.map((c) => ({ path: `/learn/${c.id}/`, name: c.title })),
   }),
 );
 
@@ -87,15 +78,6 @@ export default function LearnPage() {
     return learningPaths.reduce((acc, c) => acc + c.lessons.length, 0);
   }, []);
 
-  const PORTALS = [
-    { href: '/learn/start/', en: 'Find your starting point', hi: 'आरम्भ', sub: 'Five short questions, one calm first step', Icon: Sparkle, chip: '#c2410c' },
-    { href: '/learn/journeys/', en: 'Guided journeys', hi: 'स्वाध्याय यात्राएँ', sub: 'Daily lessons with a reflection', Icon: Flame, chip: '#b45309' },
-    { href: '/wisdom-pathways/', en: 'Wisdom pathways', hi: 'ज्ञान मार्ग', sub: 'Begin from fear, anger, grief or purpose', Icon: Compass, chip: '#15803d' },
-    { href: '/learn/plans/', en: 'Reading plans', hi: 'स्वाध्याय योजना', sub: 'Day-by-day schedules and study orders', Icon: Clock, chip: '#1f4e8c' },
-    { href: '/learn/faq/', en: 'Scripture FAQs', hi: 'जिज्ञासा समाधान', sub: 'Canon, schools of thought and ethics', Icon: GraduationCap, chip: '#6b3fa0' },
-    { href: '/sources/', en: 'Sources and editions', hi: 'स्रोत पारदर्शिता', sub: 'Critical editions, recensions and method', Icon: Library, chip: '#57534e' },
-  ];
-
   const PILLARS = [
     { sa: 'श्रवण', iast: 'Śravaṇa', en: 'Hear and read', text: 'Come to the text with full attention, and read the verse itself before any explanation.' },
     { sa: 'मनन', iast: 'Manana', en: 'Reflect', text: 'Turn it over with reason. Flashcards, mind maps and questions clear the doubts that remain.' },
@@ -125,33 +107,19 @@ export default function LearnPage() {
             {totalCompletedLessons > 0 ? ` · ${totalCompletedLessons} read` : ''}
           </span>
           <span aria-hidden="true"> · </span>
-          <Link href="/learn/academy/" className="text-dharma-saffron hover:underline">
-            <span>Course levels</span> <span lang="hi" className="font-devanagari">धर्म अकादमी</span>{' '}
+          <Link href="/learn/academy/" className="focus-ring inline-flex min-h-[44px] items-center rounded text-dharma-saffron hover:underline">
+            <span data-bi="en">Course levels</span>
+            <span data-bi="sep" aria-hidden="true"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">धर्म अकादमी</span>{' '}
             <span aria-hidden="true">›</span>
           </Link>
         </p>
       </PageHeader>
 
-      {/* ── Where to begin: one hub for starting points, journeys, plans and courses ── */}
-      <section aria-labelledby="learn-start-heading" className="mx-auto max-w-content px-gutter pt-10">
-        <h2 id="learn-start-heading" className="sr-only">Where to begin</h2>
-        <ul className="grid grid-cols-2 gap-3 lg:grid-cols-3">
-          {PORTALS.map(({ href, en, hi, sub, Icon, chip }) => (
-            <li key={href}>
-              <Link href={href} style={{ '--chip': chip } as CSSProperties} className="apple-card flex h-full flex-col items-start gap-2 p-4 sm:flex-row sm:gap-3 sm:p-5">
-                <span className="apple-tint-chip mt-0.5" aria-hidden="true">
-                  <Icon className="h-4 w-4" />
-                </span>
-                <span className="min-w-0">
-                  <span className="block text-subhead font-semibold leading-snug tracking-[-0.02em] text-dharma-text sm:text-body">{en}</span>{' '}
-                  <span lang="hi" className="block font-devanagari text-footnote text-dharma-muted">{hi}</span>{' '}
-                  <span className="mt-1 hidden text-[14px] leading-snug text-dharma-muted sm:block">{sub}</span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
+      {/* ── Where to begin: the reader's next step, large, beside the ways to study ── */}
+      <LearnOpening getPathwayProgress={progress.getPathwayProgress} />
+
+      <InteractiveShravanaStudio />
 
       {/* ── Guided Learning Pathways (also the target of the /learn/pathways/ 301) ── */}
       <section id="courses" aria-labelledby="courses-heading" className="mx-auto max-w-content scroll-mt-24 px-gutter pt-16">
@@ -177,6 +145,7 @@ export default function LearnPage() {
                   type="button"
                   aria-pressed={selectedDifficulty === tab.id}
                   onClick={() => setSelectedDifficulty(tab.id as typeof selectedDifficulty)}
+                  className="focus-ring !min-h-[44px]"
                 >
                   <span>{tab.en}</span> <span lang="hi" className="sr-only">{tab.hi}</span>
                 </button>
@@ -207,7 +176,7 @@ export default function LearnPage() {
                 type="button"
                 aria-pressed={selectedFormat === fmt.id}
                 onClick={() => setSelectedFormat(fmt.id)}
-                className={`min-h-9 rounded-full px-3.5 text-footnote transition ${
+                className={`focus-ring min-h-[44px] rounded-full px-3.5 text-footnote transition ${
                   selectedFormat === fmt.id
                     ? 'bg-dharma-text text-dharma-bg'
                     : 'bg-dharma-text/[0.06] text-dharma-text hover:bg-dharma-text/[0.1]'
@@ -219,7 +188,7 @@ export default function LearnPage() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+        <div className="reveal-grid fluid-grid-lg">
           {filteredCourses.map((course) => {
             const pathwayProgress = progress.getPathwayProgress(course.id);
             const completedCount = pathwayProgress?.completedSteps?.length ?? 0;
@@ -285,12 +254,12 @@ export default function LearnPage() {
                     type="button"
                     aria-expanded={isExpanded}
                     onClick={() => setExpandedCourseId(isExpanded ? null : course.id)}
-                    className="inline-flex min-h-11 items-center gap-1 text-subhead text-dharma-saffron"
+                    className="focus-ring rounded-lg inline-flex min-h-[44px] items-center gap-1 text-subhead text-dharma-saffron"
                   >
                     <span>{isExpanded ? 'Hide lessons' : 'Show lessons'}</span>
                     {isExpanded ? <ChevronUp className="h-4 w-4" aria-hidden="true" /> : <ChevronDown className="h-4 w-4" aria-hidden="true" />}
                   </button>
-                  <Link href={`/learn/${course.id}`} className="apple-pill tap-target">
+                  <Link href={`/learn/${course.id}/`} className="focus-ring apple-pill tap-target">
                     <span>{completedCount === 0 ? 'Begin' : isFinished ? 'Review' : 'Continue'}</span>
                     <span className="sr-only"> {course.title}</span>
                   </Link>
@@ -310,7 +279,7 @@ export default function LearnPage() {
                 setSelectedFormat('all');
                 setSearchQuery('');
               }}
-              className="mt-2 min-h-11 text-subhead text-dharma-saffron"
+              className="focus-ring rounded-lg px-3 mt-2 min-h-11 text-subhead text-dharma-saffron"
             >
               Clear filters
             </button>
@@ -326,7 +295,7 @@ export default function LearnPage() {
           titleHi="स्वाध्याय त्रिपदी"
           sub="Progress here is measured in clarity and calm, not certificates."
         />
-        <ol className="mt-8 grid gap-8 md:grid-cols-3">
+        <ol className="reveal-grid mt-8 grid gap-8 md:grid-cols-3">
           {PILLARS.map((p, i) => (
             <li key={p.iast}>
               <p className="text-footnote tabular-nums text-dharma-muted">{i + 1}</p>
