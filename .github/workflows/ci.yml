@@ -118,8 +118,14 @@ jobs:
           path: tsconfig.tsbuildinfo
           key: tsbuildinfo-${{ github.sha }}
 
-      - name: Sitemap tests
-        run: npm run test:sitemap
+      # Several test scripts read the per-chapter reader data, which is generated, not committed.
+      - name: Generate reader data for the tests
+        run: npm run unpack:data && npm run publish:data
+
+      # Every test:* script (scripts/run-unit-tests.mjs), including the sitemap
+      # and Sanskrit lexicon tests that used to be the only ones run here.
+      - name: Unit tests
+        run: npm test
 
       # Evidence-only gaps report. Hindi field coverage is not translation validation.
       - name: Generate Karna Parva missing-Hindi register
@@ -131,9 +137,6 @@ jobs:
           name: karna-missing-hindi
           path: karna-missing-hindi.json
           retention-days: 7
-
-      - name: Sanskrit lexicon integrity
-        run: npm run test:sanskrit-lexicon
 
   build:
     name: Build static export
