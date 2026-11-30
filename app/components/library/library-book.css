@@ -1,0 +1,69 @@
+/* ── A Library card opens like a book (LibraryCard.tsx) ──
+   The card is the book's cover. On a tap it swings open on its spine (the coloured edge on the
+   left) over a block of pages, then lib/view-transition grows the open book into the scripture's
+   page, where the large book's cover opens at once (book-cover.css, .sbook-from-card).
+   Only LibraryCard's click handler sets [data-opening], and only when motion is allowed, so
+   Reduce Motion and the quiet modes keep the plain card and a plain navigation.
+   The paper is the same in both themes, since the book is an object; Dark only dims it a little. */
+
+.lib-book {
+    position: relative;
+    height: 100%;
+    perspective: 1100px;
+    /* Seen from the spine's side, so the turning cover narrows instead of swelling over its neighbours. */
+    perspective-origin: 0% 50%;
+}
+
+.lib-book-pages {
+    position: absolute;
+    inset: 3px 3px 3px 6px;
+    border-radius: 6px var(--radius-card, 18px) var(--radius-card, 18px) 6px;
+    pointer-events: none;
+    opacity: 0;
+    background:
+        /* gilt fore-edge */
+        linear-gradient(90deg, transparent calc(100% - 5px), #c9a45a calc(100% - 5px), #f1d58e calc(100% - 2px), #b38a3e),
+        /* lines of text on the first page */
+        repeating-linear-gradient(180deg, transparent 0 13px, rgba(59, 42, 26, 0.13) 13px 14px) 18% 22% / 68% 56% no-repeat,
+        /* the gutter's shade by the spine */
+        linear-gradient(90deg, rgba(80, 50, 20, 0.28), transparent 14%),
+        linear-gradient(160deg, #fbf5e6, #efe3c7);
+    box-shadow: 0 10px 28px -14px rgba(40, 24, 8, 0.45);
+}
+:root:is([data-theme='night'], [data-theme='dark']) .lib-book-pages {
+    filter: brightness(0.86);
+}
+
+.lib-book[data-opening] .lib-book-pages {
+    opacity: 1;
+    transition: opacity 0.1s linear;
+}
+/* The cover: opaque while it turns (the glass surface would show the pages through it). */
+.lib-book[data-opening] > article.home-book {
+    transform-origin: left center;
+    rotate: y -50deg;
+    background-color: var(--dharma-card) !important;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow:
+        inset -10px 0 18px -12px rgba(0, 0, 0, 0.35),
+        22px 14px 36px -18px rgba(0, 0, 0, 0.5);
+    transition:
+        rotate 0.3s cubic-bezier(0.3, 0.7, 0.2, 1),
+        box-shadow 0.3s var(--ease-out);
+}
+/* A phone row is wide and short, so it opens less far. */
+@media (max-width: 639px) {
+    .lib-book[data-opening] > article.home-book {
+        rotate: y -52deg;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .lib-book[data-opening] > article.home-book {
+        rotate: none;
+        transition: none;
+    }
+    .lib-book[data-opening] .lib-book-pages {
+        opacity: 0;
+    }
+}
