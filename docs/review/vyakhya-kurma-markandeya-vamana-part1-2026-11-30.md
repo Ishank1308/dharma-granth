@@ -1,0 +1,1609 @@
+# Kurma, Markandeya and Vamana Purana व्याख्या, verified parts: review note (30 Nov 2026)
+
+## Status
+
+These are the parts of three books that the book threads had drafted AND independently verified before the weekly usage limit stopped them on 29 November. The rest of each book is still being written and comes in a later pull request.
+
+Total: 3902 new entries.
+
+## Kurma Purana
+
+- 2791 entries (4:1 to 51:18 (files 000 to 186 of 363, final pass done)). High 2766, low 25, none medium.
+- Drafted and verified by the thread "Write Kurma Purana explanations"; batch files and full writer and verifier reports are in /mnt/project-files/vyakhya-drafts/kurmapuran/.
+- Caveats used: HINSA 110, PHAL 155, VARNA 35, STRI 9, NARAK 10, ATMA 35, NINDA 29, BALI 3.
+- 939 entries carry a reviewNote.
+- Low confidence (corrupt or ambiguous Sanskrit): 7:3, 9:35, 11:14, 11:16, 11:41, 11:209, 12:13, 15:38, 20:46, 21:35, 21:57, 22:46, 23:45, 24:24, 28:12, 28:32, 29:25, 31:43, 35:21, 36:3, 36:9, 43:28, 49:13, 49:42, 51:14
+
+## Markandeya Purana
+
+- 721 entries (files 000 to 048 of 281). High 719, low 2, none medium.
+- Drafted and verified by the thread "Write Markandeya Purana explanations"; batch files and full writer and verifier reports are in /mnt/project-files/vyakhya-drafts/markandeypuran/.
+- Caveats used: HINSA 7, PHAL 15, VARNA 29, STRI 8, NARAK 202, SPARSH 8, MAMSA 1.
+- 370 entries carry a reviewNote.
+- Low confidence (corrupt or ambiguous Sanskrit): 15:28, 15:37
+
+## Vamana Purana
+
+- 390 entries (verified files of 000 to 105, minus 890 verses already published on master by another tool). High 378, low 12, none medium.
+- Drafted and verified by the thread "Write Vamana Purana explanations"; batch files and full writer and verifier reports are in /mnt/project-files/vyakhya-drafts/vamanpuran/.
+- Caveats used: HINSA 68, PHAL 22, VARNA 6, STRI 16, NARAK 16.
+- 260 entries carry a reviewNote.
+- Low confidence (corrupt or ambiguous Sanskrit): 32:54, 34:27, 34:61, 35:6, 35:9, 35:11, 35:17, 35:21, 35:24, 35:26, 35:66, 37:54
+
+## How checked
+
+- Each entry was written from the Sanskrit and printed Hindi by one AI writer and then checked against the Sanskrit by a second AI reader who had not written it, on meaning, quoted words, outside quotations, outside story details, invention and sensitive content. Confidence is high or low only.
+- Publisher checks: keys match each book's list; site register check 0 sentences to fix per chapter; no Kurma, Markandeya or Vamana entry already on master is replaced (Vamana: 890 verified entries were held back because master already has an entry for those verses).
+- Not done: review by a human Sanskrit reader.
+
+## Every reviewNote
+
+- kurmapuran 4:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 3; the verse proper is the sages bowing and asking again.
+- kurmapuran 4:2 (high): The site's Hindi adds the vocative 'हे पुरुषोत्तम', which belongs to the next verse (4:3), not to this Sanskrit.
+- kurmapuran 4:7 (high): The Sanskrit reads 'हेनं', evidently a corruption of 'हीनम्' (devoid of); the text notes this.
+- kurmapuran 4:9 (high): The meaning of 'असांप्रतम्' is uncertain; the text gives the literal sense and says so.
+- kurmapuran 4:19 (high): The Sanskrit reads 'ऽबिमानश्च', evidently a misprint for 'ऽभिमानश्च'; noted in the text.
+- kurmapuran 4:21 (high): The site's Hindi glosses 'अव्यक्त' as '(सात्त्विक अहङ्कार)'; the Sanskrit says only 'अव्यक्तज', so the text follows the Sanskrit.
+- kurmapuran 4:37 (high): First half-line is terse; read as the means of further creation and Parameshthin's fulfilment arising in the egg.
+- kurmapuran 4:58 (high): Sanskrit has the misprint 'माहदेव' for महादेव in the second half-line.
+- kurmapuran 5:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 4; the verse proper opens the time-reckoning chapter.
+- kurmapuran 5:9 (high): The printed Sanskrit reads 'कृसन्ध्यांशकं', apparently a slip for 'कृतसन्ध्यांशकं'; the text says so.
+- kurmapuran 5:11 (high): In the Sanskrit साधिकम् qualifies the 12,000-year total; the site's Hindi attaches 'कुछ अधिक' to the manvantara instead.
+- kurmapuran 5:18 (high): Theologically delicate: dissolution of Brahma, Narayana and Isha; read as guna-forms of the one Supreme per ch. 4, without ranking any deity.
+- kurmapuran 5:19 (high): Names Vasudeva and Shankara as created and absorbed by Time; read as functional forms of the one Supreme, without ranking.
+- kurmapuran 6:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 5; the site's Hindi adds 'पूर्व कल्प के अन्त में', which is not in this verse.
+- kurmapuran 6:20 (high): Sanskrit opens with 'तमो ऽस्तु', evidently a scribal slip for 'नमो ऽस्तु'; the text says so.
+- kurmapuran 7:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 6; the verse proper begins the account of the creations.
+- kurmapuran 7:3 (low): Compound 'बीजकम्भुवनावृतः' looks corrupt; meaning given tentatively from the next verse and the site Hindi, and the text says it is uncertain.
+- kurmapuran 7:4 (high): Sanskrit has scribal slips 'वर्हि' and 'मुक्या' for 'बहिः' and 'मुख्याः'; noted in the text.
+- kurmapuran 7:9 (high): Sanskrit opens with the corrupt reading 'ऽबिधायायतः' (OCR ब for भ), read as 'ऽभिध्यायतः' with the site's Hindi.
+- kurmapuran 7:11 (high): The site's Hindi adds '(अनुग्रह)', which is not in the Sanskrit (it says only भूतादिक).
+- kurmapuran 7:12 (high): The site's Hindi adds 'वैकृत' to the summary line; the Sanskrit says only 'पञ्च सर्गाः'.
+- kurmapuran 7:18 (high): Verse 7:1 called the first (tamomaya) creation abuddhipurvaka, while this verse puts the mukhya sarga among the buddhipurvaka ones; the entry notes the tension cautiously.
+- kurmapuran 7:21 (high): 'मायिनः परमेष्ठिनः' (genitive) is read as the Supreme Lord of maya; the site's Hindi is ambiguous and could suggest Brahma himself.
+- kurmapuran 7:27 (high): Sanskrit 'ताम भगवान् ब्रह्मा' is corrupt; read as 'तमाह' (said to him), as the site's Hindi does.
+- kurmapuran 7:34 (high): The site's Hindi carries 'सर्वलोकपितामह', which belongs to the Sanskrit of 7:35.
+- kurmapuran 7:39 (high): Site Hindi renders 'जघन' as 'जङ्घा' (shank); the Sanskrit means the hips/loins, followed here.
+- kurmapuran 7:48 (high): Sanskrit has digitisation errors 'ज्योत्स्त्रा' and 'याबिधीयते' for 'ज्योत्स्ना' and 'याभिधीयते'.
+- kurmapuran 7:51 (high): Sanskrit has 'बूता', a digitisation error for 'भूता'.
+- kurmapuran 7:53 (high): Sanskrit has 'औपध्यः', a digitisation error for 'ओषध्यः'.
+- kurmapuran 7:57 (high): Sanskrit has 'एकविशम्', a digitisation error for 'एकविंशम्'.
+- kurmapuran 8:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 7; the verse proper opens adhyaya 8 and its sentence completes in 8:2.
+- kurmapuran 8:5 (high): The discarded body is called 'bhāsvara' (radiant) in the Sanskrit; the text gives no reason and the entry says so.
+- kurmapuran 8:7 (high): 'mahamnā' in the Sanskrit is read as 'mahimnā' (by greatness).
+- kurmapuran 8:8 (high): Syntax of 'virāḍ avyaktajanmanaḥ' is ambiguous; the site Hindi takes Virāj as the father, the entry gives both readings.
+- kurmapuran 8:13 (high): 'samākyatā' in the Sanskrit is read as 'samākhyātāḥ'.
+- kurmapuran 8:24 (high): 'devānando vyajāyata' may name a further son (as the site Hindi takes it) or describe Harsha; the entry gives both readings.
+- kurmapuran 8:27 (high): Disease and old age are listed as offspring of Death in Adharma's line; the entry says this is allegory, not blame of the sick or the old.
+- kurmapuran 9:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 8; the verse proper is Suta saying the sages bowed to Vishnu and asked.
+- kurmapuran 9:4 (high): The site Hindi adds '(तथा पद्मयोनि)', which is not in the Sanskrit; the entry follows the Sanskrit and explains the link to the answer.
+- kurmapuran 9:9 (high): Sanskrit reads 'नीलजिमूत', a misprint for 'नीलजीमूत'; noted in the text.
+- kurmapuran 9:18 (high): Sanskrit reads 'विश्चात्मा', a misprint for 'विश्वात्मा'; noted in the text.
+- kurmapuran 9:22 (high): Sanskrit reads 'त्रलोक्यम्', a misprint for 'त्रैलोक्यम्'; noted in the text.
+- kurmapuran 9:24 (high): Sanskrit reads 'ममोहरम्', read as 'मम उदरम्' from context; noted in the text.
+- kurmapuran 9:30 (high): Sanskrit 'समन्यमानो' is read as 'सम्मन्यमानः'; noted in the text.
+- kurmapuran 9:31 (high): Sanskrit 'ऽबिभविष्यति' is read as 'अभिभविष्यति'; noted in the text.
+- kurmapuran 9:35 (low): Second half looks corrupt ('sarvam anvaya'), probably 'sarvaṃ marṣaya' (forgive all); the site's Hindi renders it as 'may it all be auspicious'.
+- kurmapuran 9:38 (high): Sanskrit has the typo 'बह्म' for 'ब्रह्म'.
+- kurmapuran 9:41 (high): The site's Hindi adds 'अभिमान के' (ruin of your pride); the Sanskrit says only 'for your ruin'.
+- kurmapuran 9:45 (high): Accusatives continue the sentence of 9:44; the site's Hindi recasts them as 'we alone are Brahma', which is an acceptable paraphrase.
+- kurmapuran 9:61 (high): Echoes Svetashvatara Upanishad 6.18, quoted in the text.
+- kurmapuran 9:62 (high): Vishnu calls himself Shiva's 'other form'; the text notes the chapter's own statement of their non-difference (9:85) to avoid a ranking.
+- kurmapuran 9:72 (high): Site Hindi puts both verbs in the past tense; the Sanskrit (मोहितोऽस्मि, न जाने) is present, and the text follows the Sanskrit.
+- kurmapuran 9:81 (high): The Sanskrit has the digitisation slip श्लोघ्यो for श्लाघ्यो; the text explains श्लाघ्यः.
+- kurmapuran 9:87 (high): The compound मोहितभूतभेदः literally means 'who has deluded the classes of beings by his maya'; the site Hindi renders it as 'creating difference among beings'.
+- kurmapuran 10:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 9; the verse proper opens adhyaya 10.
+- kurmapuran 10:3 (high): Sanskrit says only 'born from within the ears' (कर्णान्तरसमुद्भूतौ); the site Hindi adds 'from the ear-wax' from the well-known story.
+- kurmapuran 10:4 (high): Request to slay the asuras Madhu and Kaitabha; HINSA caveat added.
+- kurmapuran 10:5 (high): Command to slay the asuras; HINSA caveat added. The site Hindi supplies the names Vishnu and Jishnu from the next verse.
+- kurmapuran 10:6 (high): Battle and slaying of Madhu and Kaitabha; HINSA caveat added. In this Purana two emanated persons, Vishnu and Jishnu, slay them.
+- kurmapuran 10:8 (high): Sanskrit prints 'तेजामयं', evidently for 'तेजोमयं'.
+- kurmapuran 10:9 (high): Sanskrit reads 'अवाच', evidently a corruption of 'अवाप' (attained); explained in the text.
+- kurmapuran 10:11 (high): Gives Advaita and theistic readings of 'अद्वैतं स्वात्मानम्' without choosing.
+- kurmapuran 10:13 (high): Lists Ribhu among the first mind-born sons, alongside the usual Kumaras.
+- kurmapuran 10:15 (high): 'परमेष्ठिनः' may denote the Supreme Lord or Brahma himself; both readings given.
+- kurmapuran 10:17 (high): Refers back to Brahma's boon from Shiva at the end of ch 9 (9:71, 9:75).
+- kurmapuran 10:21 (high): Brahma 'gives up his breaths' in anger and self-reproach; read as cosmogonic symbol (Rudra arises from that prana), text states it is no model for a person and points to seeking help; a custom caveat is used because ATMA's tirtha wording does not fit.
+- kurmapuran 10:22 (high): Sanskrit prints 'प्रभीर्मुखात्' for 'प्रभोर्मुखात्'.
+- kurmapuran 10:23 (high): Etymology of 'Rudra' from weeping; the text avoids inventing a reason for Shiva's weeping.
+- kurmapuran 10:26 (high): 'दीक्षितो ब्राह्मणः' explained as the consecrated sacrificer (yajamana), not as a ranking of birth.
+- kurmapuran 10:27 (high): Phala-shruti (supreme state for meditating on the eight forms); PHAL caveat added.
+- kurmapuran 10:30 (high): Sanskrit prints 'काम च', evidently 'कामं च'.
+- kurmapuran 10:31 (high): Sanskrit prints 'आत्मन्याध्य', evidently 'आत्मन्याधाय'; Advaita and theistic readings both given.
+- kurmapuran 10:33 (high): 'ऋष्टिघ्नान्' is of uncertain meaning; the site Hindi glosses it as दैत्यहन्ता/अरिष्टघ्न and the text flags the uncertainty.
+- kurmapuran 10:34 (high): Site Hindi renders 'कोटिकोटिशतान्' as 'सौ करोड़', which understates the Sanskrit (hundreds of crores of crores).
+- kurmapuran 10:50 (high): Site Hindi renders 'मुण्ड' as मुण्डधारी; the Sanskrit means shaven-headed (a tonsured ascetic) and the explanation follows that.
+- kurmapuran 10:61 (high): Sanskrit reads 'माहेश्चरी', apparently a misprint for माहेश्वरी; the line's syntax is loose and the explanation follows the site Hindi's sense.
+- kurmapuran 10:69 (high): The site Hindi attaches 'advaya' to the world; the explanation reads it with the supreme tattva, which the Sanskrit equally allows.
+- kurmapuran 10:73 (high): Sanskrit has the typo 'व्याजहरा' for 'व्याजहार' (he spoke).
+- kurmapuran 10:85 (high): Sanskrit has the typo 'प्रिजापतिः' for 'प्रजापतिः'.
+- kurmapuran 11:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 10 (misprinted 'देशमो'); 'परीच्यादीन्' is a typo for 'मरीच्यादीन्'.
+- kurmapuran 11:5 (high): Sanskrit reads 'कपालोश', probably a misprint for 'कपालीश'.
+- kurmapuran 11:8 (high): Sanskrit reads 'पुररीशानी', a misprint for 'पुनरीशानी'.
+- kurmapuran 11:11 (high): The Hindi adds a parenthetical gloss (giving up her body at Daksha's sacrifice) that is not in the Sanskrit; the explanation marks it as the well-known story.
+- kurmapuran 11:14 (low): As printed the verse says the gods and sages know her power, but the singular वेत्ति with वा suggests a lost negation (only Shankara or Hari knows); both readings are given.
+- kurmapuran 11:16 (low): The second line is metrically short and lacks a main verb (probably 'asked'); the explanation says so and follows the evident sense.
+- kurmapuran 11:21 (high): The Hindi renders अतिलालसा freely as 'अत्यन्त प्रकाशमयी'; the explanation gives the literal sense and notes the uncertainty.
+- kurmapuran 11:27 (high): The first line is grammatically irregular (चेतिताः स्मृतः, probably च इति ताः स्मृताः); the sense is clear.
+- kurmapuran 11:37 (high): The last word अनन्तया is grammatically irregular (probably अनन्ता); the explanation notes it.
+- kurmapuran 11:38 (high): The Hindi reads कालकारः as 'काल के भी काल' (i.e. कालकालः); the explanation gives both.
+- kurmapuran 11:40 (high): Dependent clause (gerund) completed by 11:41, whose text is uncertain; the completion is given with that caveat.
+- kurmapuran 11:41 (low): Text appears corrupt (maya repeated in the first line); the most grammatical construal (maya as subject of the singular verb) is given as uncertain; the site Hindi adds 'माया रूप में स्थित', not in the Sanskrit; completes 11:40.
+- kurmapuran 11:43 (high): Paramarthatah can be construed with either half; the natural reading (with the yogis' non-difference, as the site Hindi takes it) is given first, and the conclusion is the same either way.
+- kurmapuran 11:45 (high): Bhokta/bhogya pairing of Shiva and the Devi; the text says it is a metaphysical metaphor, not a rule about men and women.
+- kurmapuran 11:55 (high): The printed Sanskrit reads 'शरं', evidently for 'शरणं'; Himavan is the implied subject from context.
+- kurmapuran 11:58 (high): The sense of 'अतिलालसा' is uncertain; the text notes the two renderings used on the site.
+- kurmapuran 11:67 (high): The printed Sanskrit reads 'प्रितीकाशं', evidently for 'प्रतीकाशं'.
+- kurmapuran 11:72 (high): Sanskrit has the misprint 'ब्रह्मोन्द्र' for 'ब्रह्मेन्द्र'; the text notes it.
+- kurmapuran 11:73 (high): The Sanskrit epithets in 11:69-73 are masculine, agreeing with 'परमेश्वरम्'; the site's Hindi renders them feminine for the Devi. Text explains both.
+- kurmapuran 11:82 (high): Name 'महामहिषघातिनी' alludes to the slaying of Mahishasura; HINSA caveat added.
+- kurmapuran 11:85 (high): 'सुदुष्पूरा' as a divine name is unclear; the text gives the literal sense and says so.
+- kurmapuran 11:86 (high): Sanskrit misprints 'दुर्निरोक्ष्या' and 'प्रणविद्या' (प्रणवविद्या or प्राणविद्या); text notes both readings.
+- kurmapuran 11:87 (high): 'मूलप्रकृतिसम्भवा' and 'परार्था' are ambiguous; both readings given.
+- kurmapuran 11:94 (high): Sanskrit misprint 'चतुर्विशा' for 'चतुर्विंशा'; text notes it.
+- kurmapuran 11:96 (high): 'महालक्ष्मीसमुद्भावा' (misprint) can mean 'born of' or 'source of' Mahalakshmi; text notes both.
+- kurmapuran 11:100 (high): This verse has three half-lines (six padas) instead of two.
+- kurmapuran 11:103 (high): Epithets 'शङ्करेच्छानुवर्तिनी' and 'पतिव्रता' describe the divine couple; the text says they are not a rule for women. No STRI constant added.
+- kurmapuran 11:104 (high): Site Hindi reads 'सकृद्विभाविता सर्वा' as 'सर्वदात्री'; the Sanskrit has two separate names; text notes it.
+- kurmapuran 11:106 (high): Printed 'सुरार्दिना' looks corrupt; read as 'योगनिद्रा-असुरार्दिनी'; text explains.
+- kurmapuran 11:109 (high): 'नरवाहिनी' left at its literal sense.
+- kurmapuran 11:111 (high): Epithet 'महिषमर्दिनी' refers to the slaying of the buffalo-demon; read symbolically in the text; HINSA caveat added, as on 11:82.
+- kurmapuran 11:113 (high): Sanskrit is word for word identical to 11:112, probably a duplication in the digitised source; text says so.
+- kurmapuran 11:114 (high): Printed 'गौरो' is a misprint for 'गौरी'; 'विवाहना' is ambiguous (bird-mounted or vehicle-less); text notes both.
+- kurmapuran 11:118 (high): 'निःसारा' and 'निरपत्रपा' are hard to construe as praise; text gives the likely senses and says they are uncertain.
+- kurmapuran 11:119 (high): 'महेन्द्रविनिपातिनी' is unclear; site Hindi offers 'दैत्येन्द्रघातिनी', which is not this reading. Text keeps the literal sense.
+- kurmapuran 11:125 (high): 'ब्रह्मवृक्षाश्रयानतिः' can be split as -आश्रया + अनतिः or -आश्रया + नतिः; text gives both.
+- kurmapuran 11:126 (high): 'शांसरी' (site Hindi: 'शंसरी') has no clear sense, possibly corrupt for 'शाङ्करी'; text says it is uncertain.
+- kurmapuran 11:128 (high): 'मरुत्सुता' left at its literal sense; context unclear.
+- kurmapuran 11:129 (high): Compound 'havyavahantaragadih' is hard to divide; the text follows the site Hindi's reading and says so.
+- kurmapuran 11:135 (high): The name 'nirankuravanodbhava' is obscure; the text gives the literal sense and says its meaning is uncertain.
+- kurmapuran 11:139 (high): Source reads 'siharatha', evidently 'simharatha'; noted in the text.
+- kurmapuran 11:140 (high): Source reads 'kundalina'; Hindi gives 'kundalini'; yoga terms explained descriptively.
+- kurmapuran 11:143 (high): Names 'vamshini' and 'vamshaharini' are left untranslated in the Hindi; the text gives the common reading and notes other senses are possible.
+- kurmapuran 11:146 (high): Source runs 'kantakanakabhakalantara' together; the Hindi splits it into separate names, which the text follows.
+- kurmapuran 11:148 (high): Source reads masculine-looking 'yogijneya'; read as the feminine epithet, as the Hindi does.
+- kurmapuran 11:152 (high): Source reads 'gandhayini'; the Hindi reads 'gandhadayini', which the text follows and notes.
+- kurmapuran 11:153 (high): Source reads 'dhanadyaksha', read as 'dhanadhyaksha' as in the Hindi.
+- kurmapuran 11:154 (high): Epithet 'ranapriya' explained briefly as the tradition reads it; source 'gavam mata' (short vowel) read as 'gavam maataa', mother of cows, as the Hindi does.
+- kurmapuran 11:158 (high): Name 'varadarpita' is of uncertain division; the text gives a tentative sense and says so.
+- kurmapuran 11:162 (high): Site Hindi gives 'जगत्सम्पूर्णा' where the Sanskrit reads 'जगत्संपूरणी'; the explanation follows the Sanskrit.
+- kurmapuran 11:163 (high): Epithet 'शुम्भारि' recalls the slaying of the asura Shumbha; HINSA caveat added.
+- kurmapuran 11:164 (high): Printed Sanskrit reads 'गह्विरेष्ठा', evidently for 'गह्वरेष्ठा'; explained in that sense.
+- kurmapuran 11:165 (high): Printed Sanskrit reads 'कलिकल्पष', evidently for 'कलिकल्मष'; explained in that sense.
+- kurmapuran 11:168 (high): Epithet 'दैत्यमथनी' (crusher of daityas); HINSA caveat added. 'अम्बिकापादसंश्रया' is ambiguous and the text says so.
+- kurmapuran 11:171 (high): 'धर्माधर्मार्थवर्जिता' (beyond dharma and adharma) is explained as transcendence of karma, not as licence.
+- kurmapuran 11:173 (high): Six-pada verse, all names covered; 'निरानन्दा' is unclear and the site Hindi's gloss is flagged as one possible reading; epithet 'निशुम्भविनिपातिनी' gets HINSA.
+- kurmapuran 11:174 (high): Here वर्ण means colour/letter, not caste; the text says so, so no VARNA caveat.
+- kurmapuran 11:175 (high): Printed 'गौर्गोर्गव्यप्रिया' seems to repeat 'गोर्'; explained as गौः + गव्यप्रिया, as the site Hindi does.
+- kurmapuran 11:176 (high): Printed 'संख्ययोगसमुद्भवा' read as 'सांख्ययोगसमुद्भवा', as in the site Hindi.
+- kurmapuran 11:180 (high): 'काश्यपी' linked to the Kashyapa genealogy only tentatively ('प्रतीत होता है').
+- kurmapuran 11:182 (high): 'कामुकी' kept to the cosmic sense (creative will, Nasadiya hymn), non-sensual; 'वडवा/बडवा' image from the submarine fire.
+- kurmapuran 11:184 (high): 'भिन्नविषया' is unclear and the text marks its sense as tentative.
+- kurmapuran 11:186 (high): Printed 'दीर्घाककुद्मिनी' split as दीर्घा + ककुद्मिनी (as the site Hindi does); 'ककुद्मिनी' marked unclear.
+- kurmapuran 11:187 (high): Printed 'षडूर्मिपरिर्जिता' read as 'षडूर्मिपरिवर्जिता', as in the site Hindi.
+- kurmapuran 11:191 (high): The epithet चाणूरहन्तृतनया ('daughter of Chanura's slayer') is unclear; the text says so and does not guess.
+- kurmapuran 11:193 (high): विद्याधरनिराकृतिः is unclear and the printed 'पोषणी खिला' is read as अखिला with the site Hindi (likely a dropped letter); the text says both.
+- kurmapuran 11:198 (high): Slaying of daitya hosts, HINSA added; the Sanskrit prints सिहिका सिहवाहना (anusvara missing), read as सिंहिका सिंहवाहना.
+- kurmapuran 11:200 (high): The Sanskrit has वैदेवी while the site Hindi reads वैदेही; the reading is uncertain and the text says so.
+- kurmapuran 11:201 (high): The Sanskrit prints गान्धर्वो, read as गान्धर्वी; मलिना is explained through the site Hindi's own gloss.
+- kurmapuran 11:202 (high): Kamsa's death is credited to the Goddess, HINSA added; कक्ष्या is unclear and the text says so.
+- kurmapuran 11:204 (high): शवासना (seated on a corpse) is explained as a symbol, without tantric detail.
+- kurmapuran 11:205 (high): सुरा can mean liquor; the text notes the ambiguity.
+- kurmapuran 11:208 (high): The Sanskrit prints धर्मत्मा, read as धर्मात्मा.
+- kurmapuran 11:209 (low): The reading शाकला is doubtful (possibly सकला); marked low and the text says so.
+- kurmapuran 11:223 (high): Source prints 'सर्वेभेदाश्रया'; read as सर्वभेदाश्रया.
+- kurmapuran 11:226 (high): Source prints 'परं ब्रह्मा'; read as परं ब्रह्म (neuter), as the site Hindi also does.
+- kurmapuran 11:231 (high): Ranks brahmanas first among varnas; VARNA caveat added. Source prints 'द्विजात्तमः' for द्विजोत्तमः.
+- kurmapuran 11:237 (high): Source has print errors 'तवोशेष' and 'अनन्तामाद्यम्'; read as तवाशेष and अनन्तमाद्यम्.
+- kurmapuran 11:244 (high): Source prints 'रपमेष्ठिसंज्ञं', a letter slip for परमेष्ठिसंज्ञं.
+- kurmapuran 11:249 (high): Sanskrit has digitisation slips (अर्चितापादपद्मम्, विशालशुम्रं for शुभ्रं, final नमासि for नमामि); read as the evident forms.
+- kurmapuran 11:252 (high): Sanskrit वादानवो read as वा दानवो.
+- kurmapuran 11:253 (high): Sanskrit has slips (किलाभूत for किलाभूत्, वुण्यस्य for पुण्यस्य); read as the evident forms.
+- kurmapuran 11:256 (high): Sanskrit संप्रेक्षणमाणो is a slip for संप्रेक्षमाणो.
+- kurmapuran 11:259 (high): Sentence continues into 11:260.
+- kurmapuran 11:261 (high): Sanskrit पद्भावं is a slip for मद्भावं.
+- kurmapuran 11:265 (high): Varnashrama duty prescribed; VARNA caveat added and the text reads the lasting point as duty joined with self-knowledge.
+- kurmapuran 11:269 (high): Brahma creating the varnas to guard the Vedas; VARNA caveat added and the text rejects any birth-based claim to knowledge.
+- kurmapuran 11:270 (high): Hells for those who neglect varna-dharma; NARAK and VARNA caveats added.
+- kurmapuran 11:271 (high): Says one who delights in non-Vedic paths should not be spoken to by the twice-born; NINDA caveat added. Sanskrit second half is run together (यो ऽन्यत्र रमते सो ऽसौ न संभाष्यो).
+- kurmapuran 11:272 (high): Scriptures opposed to shruti and smriti called tamasic; NINDA caveat added.
+- kurmapuran 11:273 (high): Names Kapala, Pancharatra, Yamala, Vama and Arhata (Jaina) scriptures as deluding; NINDA caveat added; editor should read first given living traditions named.
+- kurmapuran 11:274 (high): Says deluding scriptures were created by the Goddess to delude misleaders in a later birth; NINDA caveat added.
+- kurmapuran 11:276 (high): Manu teaching dharmas for the varnas; light VARNA caveat added. Sanskrit has slips (धार्मान्, पूर्वमुक्तवाना).
+- kurmapuran 11:282 (high): Exclusivist claim that dharma exists nowhere outside these fourteen; framed neutrally in the text without a caveat constant.
+- kurmapuran 11:289 (high): Sanskrit reads 'ज्ञानदीपने मा चिरात्', apparently a digitisation slip for 'ज्ञानदीपेन माचिरात्'; noted in the text.
+- kurmapuran 11:298 (high): Sanskrit has 'यास्यासि', apparently a slip for 'यास्यसि'; noted in the text.
+- kurmapuran 11:310 (high): Sanskrit has the misprint 'ब्रह्मणेयवावतिष्ठते' for 'ब्रह्मण्येवावतिष्ठते'; read accordingly.
+- kurmapuran 11:314 (high): Hindi adds '(देह त्यागकर)' from the well-known Sati story; not in the Sanskrit. Sati's self-immolation is only alluded to, with a line that it is not a model to imitate.
+- kurmapuran 11:316 (high): Sanskrit misprint 'प्रिदास्यसे' for 'प्रदास्यसे'; 'ब्रह्मणः परमात्मनः' read as Brahma, following the site Hindi and 11:323.
+- kurmapuran 11:321 (high): Sanskrit runs words together ('व्याजहारेशासाधनानिच' = व्याजहार ईशा साधनानि च).
+- kurmapuran 11:324 (high): Phala-shruti begins (sentence completed in 11:325); PHAL added. Sanskrit misprint 'सुचिः' for 'शुचिः'.
+- kurmapuran 11:325 (high): Phala-shruti (freedom from sin, attaining the Goddess's abode); PHAL added.
+- kurmapuran 11:326 (high): Phala-shruti; 'in the presence of brahmins' explained neutrally as an assembly of the learned; PHAL added.
+- kurmapuran 11:327 (high): Sentence continues to 11:329; 'अष्टसहस्र' taken as 1008 with the site Hindi, though it could literally mean 8000.
+- kurmapuran 11:329 (high): Phala-shruti restricted to the dvija; PHAL and VARNA added.
+- kurmapuran 11:330 (high): Rebirth in a brahmin family promised as merit; PHAL and VARNA added.
+- kurmapuran 11:331 (high): Phala-shruti (Shiva-sayujya); PHAL added. Sanskrit misprints 'सर्वगातो', 'शिवसायुज्यमानप्नुयात्'.
+- kurmapuran 11:332 (high): Promise of freedom from Putana-type child afflictions and planetary afflictions; PHAL added with a line that it does not replace medical care. Misprint 'देषैः' for 'दोषैः'.
+- kurmapuran 11:333 (high): Phala-shruti for prosperity (sentence completed in 11:334); PHAL added.
+- kurmapuran 11:334 (high): Promise of wealth by Mahadeva's grace; PHAL added.
+- kurmapuran 11:335 (high): Recitation enjoined on the dvijas for removal of sin; PHAL and VARNA added. Misprint 'सर्वपापानोदार्थं' for 'सर्वपापापनोदार्थं'.
+- kurmapuran 12:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 11; the verse proper starts Suta's genealogy of Bhrigu.
+- kurmapuran 12:10 (high): The site Hindi makes Vedabahu and Sannati children of Dattatri; the Sanskrit construction makes them further children of Pulastya and Priti.
+- kurmapuran 12:13 (low): The verse says seven sons but names only six; 'रजोह' may be a corruption of 'रजो गात्र/गोत्र'. The site Hindi adds 'गात्र', which is not in this Sanskrit.
+- kurmapuran 12:20 (high): The site Hindi adds 'धारिणी' in brackets, which is not in this Sanskrit.
+- kurmapuran 12:22 (high): 'स्वयोगाग्निबलात्' is ambiguous (Himavat's own yogic power, or the Goddess's yoga-fire as Sati); both readings given.
+- kurmapuran 13:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 12; the verse proper is Shatarupa bearing Priyavrata and Uttanapada.
+- kurmapuran 13:13 (high): Sanskrit 'nitta' is a misprint for 'vitta'; the Sanskrit identifies the speaker with the first Suta, while the site Hindi says 'in his lineage'.
+- kurmapuran 13:15 (high): Sutas described as excluded from the Veda (jati rule); VARNA caveat added.
+- kurmapuran 13:19 (high): Sanskrit misprints 'dhramikau' and 'ekam uktva' read as 'dharmikau' and 'evam uktva'.
+- kurmapuran 13:21 (high): Several misprints in the Sanskrit (tanvango, sucismita, khikhandanam); the son's name is read as 'shikhandanam', as in the next verse and the site Hindi.
+- kurmapuran 13:23 (high): Sanskrit 'samnyam' is truncated; read as 'samnyasam' per context and the site Hindi.
+- kurmapuran 13:28 (high): Sanskrit misprint 'strātvā' for 'snātvā'; sentence runs on into 13:29.
+- kurmapuran 13:32 (high): Sanskrit misprint 'savāṅgaṃ' for 'sarvāṅgaṃ'.
+- kurmapuran 13:36 (high): Sanskrit misprint 'kalpaṣam' for 'kalmaṣam'.
+- kurmapuran 13:39 (high): Disciples listed only by the three twice-born varnas; VARNA caveat added as a precaution.
+- kurmapuran 13:47 (high): The mantra is named only by its first word; the link to the Pashupata 'agnir iti bhasma' mantra is offered as a hedged possibility. PHAL caveat added.
+- kurmapuran 13:51 (high): Sanskrit prints 'bhāgavān' (a digitisation slip for 'bhagavān', as in verse 61), and the site Hindi adds the name Savarna, which this verse does not give.
+- kurmapuran 13:58 (high): Daksha's harsh words to Sati are paraphrased in the third person; the site Hindi uses 'तू'.
+- kurmapuran 13:59 (high): Sati's self-immolation; framed as divine lila and not a model, ATMA caveat added. The Hindi's 'योगाग्नि' is traditional but not in the Sanskrit.
+- kurmapuran 13:60 (high): Site Hindi attributes the tapas to Sati herself; the Sanskrit 'tapasā tasya toṣitā' means she was pleased by Himavat's tapas.
+- kurmapuran 13:62 (high): Curse involves begetting a son on one's own daughter; kept brief and non-graphic, and the text says it is not presented as approval.
+- kurmapuran 13:64 (high): Phala-shruti (destroys the sins of listeners); PHAL caveat added.
+- kurmapuran 14:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 13 (reading 'षट्माहस्त्र्यां', a misprint); the verse proper is the sages' question.
+- kurmapuran 14:3 (high): 'Pāpaghna' (sin-destroying) is phala-shruti; PHAL caveat added.
+- kurmapuran 14:11 (high): Daksha's disparaging words about Shiva's appearance; no speaker tag in the Sanskrit and 'न ह्यं' looks corrupt (for 'न ह्ययं'); framed as the deluded speaker's view.
+- kurmapuran 14:12 (high): Sectarian claim (Narayana alone is Ishvara) voiced by Daksha; written so as not to belittle Vaishnava devotion.
+- kurmapuran 14:20 (high): Daksha's supporters revile Shiva and the Vedic mantras, said to be deluded by Vishnu's maya; framed through the Purana's Shiva-Vishnu unity.
+- kurmapuran 14:21 (high): 'ऋते नारायणं हरिम्' is ambiguous (none but Hari saw Ishana, or the gods saw only Narayana as God); both readings given, as is the Hindi.
+- kurmapuran 14:28 (high): Dadhichi curses the brahmins who backed Daksha; text says the curse concerns their conduct, not any community.
+- kurmapuran 14:29 (high): Opening of Dadhichi's curse (cause clause); context for the NINDA verses that follow.
+- kurmapuran 14:30 (high): Curse condemning those who will follow 'kushastra' outside the Vedas; NINDA caveat added, no tradition named.
+- kurmapuran 14:31 (high): Curse calling the opponents false in learning and knowledge, suffering in Kali; NINDA caveat added.
+- kurmapuran 14:32 (high): Curse sending the opponents to hells; NARAK caveat added.
+- kurmapuran 14:35 (high): 'आत्मानं चापि' can mean 'you too' (as the Hindi takes it) or 'himself'; both noted.
+- kurmapuran 14:36 (high): Devi asks Shiva to destroy Daksha's sacrifice; HINSA caveat added.
+- kurmapuran 14:37 (high): Shiva creates a Rudra to destroy Daksha's sacrifice; HINSA caveat added.
+- kurmapuran 14:41 (high): Shiva orders the destruction of Daksha's sacrifice; HINSA caveat added.
+- kurmapuran 14:42 (high): Summary verse: Virabhadra destroys Daksha's sacrifice; HINSA caveat added.
+- kurmapuran 14:47 (high): Sanskrit reads शंप्राप्य, evidently a digitisation slip for संप्राप्य.
+- kurmapuran 14:49 (high): Sanskrit reads वोरभद्रः, a digitisation slip for वीरभद्रः.
+- kurmapuran 14:54 (high): Sanskrit reads सर्वाभ्युदसिद्धिदः, evidently missing य (सर्वाभ्युदयसिद्धिदः); the text notes this.
+- kurmapuran 14:56 (high): Hindi rendering names the speaker as रुद्र (वीरभद्र); Sanskrit has दधीचं for Dadhichi.
+- kurmapuran 14:57 (high): Virabhadra announces the destruction; HINSA caveat added.
+- kurmapuran 14:58 (high): Burning of the sacrificial hall; HINSA caveat added.
+- kurmapuran 14:59 (high): Priests and the sacrificial horse thrown into the Ganga; HINSA caveat added.
+- kurmapuran 14:60 (high): Indra and the gods are paralysed; HINSA caveat added.
+- kurmapuran 14:61 (high): Violence against Bhaga and Pushan; HINSA caveat added; symbolic reading marked as a reading.
+- kurmapuran 14:62 (high): The moon god is trampled; HINSA caveat added.
+- kurmapuran 14:63 (high): Mutilation of Agni and blows to the sages; HINSA caveat added and the text says it licenses no disrespect.
+- kurmapuran 14:64 (high): Virabhadra wounds Vishnu: sectarian sensitivity, presented neutrally with the Purana's unity teaching; corrupt readings सहरुडं and निशेतैः noted; HINSA added.
+- kurmapuran 14:65 (high): Garuda strikes the gana; HINSA caveat added.
+- kurmapuran 14:66 (high): Battle in the Daksha-yajna episode (Virabhadra against Garuda); HINSA caveat added.
+- kurmapuran 14:67 (high): Battle context (Garuda flees Virabhadra's host); HINSA caveat added.
+- kurmapuran 14:69 (high): Syntax is loose: who propitiates whom 'out of regard for the Parameshthin', and the agent of the gerund samstuya, are not explicit; text gives the usual reading.
+- kurmapuran 14:74 (high): Sanskrit reads kaparde, apparently for kapardi; noted in the text.
+- kurmapuran 14:87 (high): Hell promised to those who hold Vishnu different from Shiva; NARAK and NINDA caveats added, text reads it as the Purana's emphasis on non-difference.
+- kurmapuran 14:93 (high): Sages cursed for hating Shiva are born in the Kali ages (continuation of Dadhichi's curse); NINDA caveat added and the text says it labels no present community.
+- kurmapuran 14:94 (high): The sentence runs from 14:93 through 14:96; this verse is a fragment and the text says so.
+- kurmapuran 14:95 (high): Cursed sages cast into Raurava and other hells; NARAK caveat added. Site Hindi says 'रौरवादि से उद्धार पाकर' but the Sanskrit nipatyamanah means 'being cast into'; text follows the Sanskrit. Sentence continues into 14:96.
+- kurmapuran 14:96 (high): Completes the sentence begun in 14:93-95 about the sages cursed by Dadhichi; the hell reference (Raurava) is in 14:95, not in this verse.
+- kurmapuran 14:97 (high): Names the destruction of Daksha's sacrifice; HINSA caveat added.
+- kurmapuran 15:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 14; the verse proper is Daksha's first creation at Brahma's command.
+- kurmapuran 15:3 (high): Site Hindi adds the name Panchajani in brackets, which is not in this verse's Sanskrit.
+- kurmapuran 15:4 (high): Refers to the well-known story of Narada and Daksha's sons only in general terms; the verse itself gives no details.
+- kurmapuran 15:6 (high): 'nistaram' in the printed Sanskrit is probably a misreading of 'vistaram'; the meaning is clear.
+- kurmapuran 15:15 (high): Sanskrit lists twelve wives of Kashyapa though 15:5 says thirteen; the site Hindi adds 'Khasha', which is not in this verse.
+- kurmapuran 15:19 (high): Last pada of the printed Sanskrit has run-together words and a dropped visarga (stavaiḥ); meaning is clear.
+- kurmapuran 15:20 (high): Oppression of the gods by Hiranyakashipu is described, but no killing; no caveat added.
+- kurmapuran 15:21 (high): Site Hindi adds '(ke saath)', implying the gods went with Brahma; the Sanskrit accusatives describe Brahma, to whom they went.
+- kurmapuran 15:26 (high): Sankhya/Vedanta terms; both Advaita and theistic readings given briefly.
+- kurmapuran 15:27 (high): Vishnu praised as slayer of the enemies of the gods; HINSA caveat added.
+- kurmapuran 15:28 (high): Final word of the printed Sanskrit (pītavāsāsuradviṣaḥ) is grammatically irregular; meaning clear.
+- kurmapuran 15:31 (high): Request to slay Hiranyakashipu; HINSA caveat added.
+- kurmapuran 15:32 (high): Vishnu creates a being to slay the daitya; HINSA caveat added.
+- kurmapuran 15:34 (high): Command to slay Hiranyakashipu; HINSA caveat added.
+- kurmapuran 15:38 (low): Sanskrit 'taṃ jānīmaḥ' literally says 'we know him' while the site Hindi says 'we do not know him'; a negation may be lost, and the text flags the uncertainty.
+- kurmapuran 15:39 (high): Hiranyakashipu marches out with armed sons; HINSA caveat added.
+- kurmapuran 15:42 (high): Asuras shower weapons on the being; HINSA caveat added.
+- kurmapuran 15:43 (high): Battle of Hiranyakashipu's four sons; HINSA caveat added.
+- kurmapuran 15:44 (high): Divine weapons hurled in battle; HINSA caveat added.
+- kurmapuran 15:45 (high): Battle verse, HINSA caveat added; site Hindi has 'बाँध' where the Sanskrit 'बाधितुम्' means to harm.
+- kurmapuran 15:46 (high): Battle verse; HINSA caveat added.
+- kurmapuran 15:47 (high): Battle verse; HINSA caveat added.
+- kurmapuran 15:52 (high): Hiranyakashipu sends Prahlada to kill Narasimha; HINSA caveat added.
+- kurmapuran 15:53 (high): Command to destroy Narasimha; HINSA caveat added.
+- kurmapuran 15:54 (high): Prahlada fights Narasimha; HINSA caveat added.
+- kurmapuran 15:55 (high): Pashupata weapon used in battle; HINSA caveat added.
+- kurmapuran 15:56 (high): Battle verse stating Shiva-Vishnu unity; HINSA caveat added.
+- kurmapuran 15:62 (high): Plural 'gacchadhvam': the appeal addresses all the asuras, not only Hiranyaksha.
+- kurmapuran 15:64 (high): Violence: Hiranyakashipu calls for slaying Nrisimha; HINSA caveat added.
+- kurmapuran 15:65 (high): 'Ishana' (usually Shiva) is applied to Vishnu here; the entry notes the Purana's Shiva-Vishnu unity theme.
+- kurmapuran 15:67 (high): Violence: Hiranyakashipu fights Hari; HINSA caveat added.
+- kurmapuran 15:68 (high): Violence: Nrisimha tears Hiranyakashipu apart; HINSA caveat added. Sanskrit reads 'संरक्तनयनो ऽन्तो', probably a corruption of 'ऽनन्तो'.
+- kurmapuran 15:69 (high): Violence: aftermath of the slaying; HINSA caveat added.
+- kurmapuran 15:70 (high): Violence: asuras killed by lions from Nrisimha's body; HINSA caveat added.
+- kurmapuran 15:72 (high): Prahlada, not Hiranyaksha's own side, consecrates Hiranyaksha as king; the Kurma order differs from the better-known Bhagavata order.
+- kurmapuran 15:73 (high): Violence: Hiranyaksha conquers gods and sages; HINSA caveat added.
+- kurmapuran 15:74 (high): Violence: conquest of the gods and capture of the Earth; HINSA caveat added.
+- kurmapuran 15:76 (high): Violence: planning the slaying of Hiranyaksha; HINSA caveat added.
+- kurmapuran 15:77 (high): Violence: slaying of Hiranyaksha; HINSA caveat added. Kurma order (Hiranyaksha slain after Hiranyakashipu) noted.
+- kurmapuran 15:79 (high): Sanskrit has 'प्रह्रादौ', an obvious misprint for 'प्रह्रादो'.
+- kurmapuran 15:83 (high): The curse concerns dishonouring brahmins (plural 'brahmanan'); stated plainly, framed through hospitality to an ascetic guest; VARNA caveat added.
+- kurmapuran 15:85 (high): Prahlada oppressing brahmins under the curse; described in the verse's terms.
+- kurmapuran 15:86 (high): Violence: battle between Narayana and Prahlada; HINSA caveat added.
+- kurmapuran 15:87 (high): Violence: the battle ends in Prahlada's defeat and surrender; HINSA caveat added.
+- kurmapuran 15:90 (high): Site Hindi adds 'पसीने' and 'दत्तक' from the wider Andhaka story; the Sanskrit only says he was born of Shambhu's body; Andhaka's desire for Uma kept brief and non-graphic.
+- kurmapuran 15:104 (high): Gautama's curse makes the sages 'outside the Veda'; it frames the following moha-shastra passage, and the text says it is no judgement on any community.
+- kurmapuran 15:109 (high): Vishnu says no merit stays in one outside the Veda; NINDA caveat added and the text frames it as a historical dispute.
+- kurmapuran 15:110 (high): Mentions the sages as bound for hells; NARAK caveat added.
+- kurmapuran 15:111 (high): Opens the moha-shastra passage (scriptures made to delude those outside the Veda); NINDA caveat added.
+- kurmapuran 15:112 (high): Rudra and Keshava compose 'moha-shastras'; NINDA caveat added and the text notes these are living traditions.
+- kurmapuran 15:113 (high): Names Kapala, Nakula, Vama, Bhairava, Pancharatra, Pashupata as moha-shastras; NINDA caveat; sense of 'पूर्वपश्चिम' is uncertain and said so; notes the Ishvara Gita's praise of Pashupata yoga.
+- kurmapuran 15:114 (high): Followers of these shastras said to fall into hells for many kalpas; sentence completes in 15:115; NARAK and NINDA caveats added.
+- kurmapuran 15:115 (high): Completes the sentence of 15:114; note the singular 'मत्प्रसादेन' although both gods speak (dual ऊचतुः).
+- kurmapuran 15:116 (high): The sages accept the command to follow the moha-shastras; part of the sensitive passage, no caveat needed on this verse alone.
+- kurmapuran 15:117 (high): The cursed sages spread further non-Vedic shastras; NINDA caveat added.
+- kurmapuran 15:118 (high): Shiva's Bhikshatana/Kapalin form begins here; the plural 'मोहयन्तः' likely refers to the sages, while the site Hindi attributes the deluding to Shankara; NINDA caveat added.
+- kurmapuran 15:119 (high): Context is the moha-shastra episode that labels Kapala, Pashupata and other paths delusive; NINDA caveat added and the Kapalin form is presented respectfully.
+- kurmapuran 15:127 (high): Battle description; HINSA caveat added.
+- kurmapuran 15:128 (high): Battle; HINSA caveat. The site Hindi adds '(के रक्त आदि)', which is not in the Sanskrit; the text says so.
+- kurmapuran 15:130 (high): Battle; HINSA caveat added.
+- kurmapuran 15:131 (high): Battle; HINSA caveat added.
+- kurmapuran 15:132 (high): Battle; HINSA caveat added.
+- kurmapuran 15:133 (high): Battle; HINSA caveat added.
+- kurmapuran 15:135 (high): Battle context; HINSA caveat. Site Hindi glosses the goddesses as 'मातृकाओं'; this verse does not name them so, but later verses of the chapter do.
+- kurmapuran 15:136 (high): Slaying of the Andhaka host; HINSA caveat added.
+- kurmapuran 15:137 (high): Battle aftermath; HINSA caveat added.
+- kurmapuran 15:145 (high): Site Hindi renders 'द्विजाः' as a vocative ('हे द्विजो'); the Sanskrit reads more naturally as 'the twice-born led by Marichi', noted in the text; 'द्रुष्टं' is an OCR slip for 'द्रष्टुं'.
+- kurmapuran 15:146 (high): 'ईश्दर्शन' is a typo for 'ईशदर्शन' ('येन' agrees with the collective 'शतम्'); meaning is clear.
+- kurmapuran 15:150 (high): Sanskrit has the corrupt reading 'भ्ति' (probably भाति); text notes it.
+- kurmapuran 15:153 (high): 'एको ऽयं वेद विश्वात्मा' admits two readings (Shiva himself or Vishnu); both given.
+- kurmapuran 15:162 (high): Sectarian statement ('those who worship with a differentiating view are not dear to me'); presented as the Purana's plea for harmony, not as condemnation.
+- kurmapuran 15:163 (high): Hell for those who hate the source of the world (Vishnu); NARAK caveat added and the text says it licenses no condemnation of any person or sect.
+- kurmapuran 15:164 (high): Sanskrit has the typo 'तसमाद्' for तस्माद्.
+- kurmapuran 15:167 (high): Sanskrit 'तद्भुतमिवाभवत्' looks corrupt (probably तदद्भुतमिवाभवत्); noted in the text.
+- kurmapuran 15:168 (high): Andhaka's lust and attempt to abduct Parvati; handled briefly and non-graphically. Site Hindi adds 'पुनः', not in the Sanskrit.
+- kurmapuran 15:169 (high): Battle with the daityas begins; HINSA caveat added.
+- kurmapuran 15:170 (high): March to battle against Andhaka; HINSA caveat added.
+- kurmapuran 15:171 (high): March to battle with the trident; HINSA caveat added.
+- kurmapuran 15:172 (high): 'विवाहनः' read as 'bird-mounted' (वि = bird), matching the site Hindi.
+- kurmapuran 15:173 (high): Site Hindi says the gods showered flowers; the Sanskrit only says a flower-shower fell on the god. 'गगने सुघोषः' can be read as Hara roaring in the sky or as a sound in the sky; both noted.
+- kurmapuran 15:174 (high): Battle; HINSA caveat added. Sanskrit 'अमपप्रधानैः' probably corrupt for अमरप्रधानैः.
+- kurmapuran 15:175 (high): Andhaka defeats the gods in battle; HINSA caveat added. 'विहीनसत्त्वः' given two possible senses.
+- kurmapuran 15:176 (high): Sanskrit 'समयान्तं' looks corrupt for समायान्तं (approaching).
+- kurmapuran 15:177 (high): Vishnu asks Shiva to slay Andhaka; HINSA caveat added; text notes Andhaka's later redemption from the chapter.
+- kurmapuran 15:179 (high): Violence: Shiva (as Bhairava) resolves to slay Andhaka; HINSA caveat added.
+- kurmapuran 15:182 (high): Sanskrit reads 'यत्रज्ञः', evidently a corruption of 'यज्ञः'; the entry says so.
+- kurmapuran 15:184 (high): Violence: Andhaka impaled on the trident; HINSA caveat added and the entry reads it as purification.
+- kurmapuran 15:185 (high): Violence: Andhaka shown impaled on the trident; HINSA caveat added.
+- kurmapuran 15:187 (high): Andhaka still impaled on the trident while his sins burn away; HINSA caveat added.
+- kurmapuran 15:193 (high): Site Hindi has a typo 'वेदपों' for 'वेदपदों'; Sanskrit followed.
+- kurmapuran 15:196 (high): 'पञ्चपदान्तराय' and 'त्रिशक्त्यतीताय' are technical terms the verse does not define; the entry gives readings without choosing.
+- kurmapuran 15:197 (high): Sanskrit 'त्रिमूर्तये ऽनन्दपदात्ममूर्ते' looks corrupt (अनन्द/आनन्द, vocative among datives); the entry notes it and follows the site's reading.
+- kurmapuran 15:204 (high): Sentence runs over 15:204-206; Sanskrit 'महादेवम् अन्धकम्' suggests Andhaka was seen in Mahadeva's form, while the site Hindi reads it as 'in Mahadeva's presence'.
+- kurmapuran 15:209 (high): Sanskrit 'सशङ्करः' looks like 'स शङ्करः'; the Hindi adds 'अपने स्वरूप' as an interpretation.
+- kurmapuran 15:213 (high): Sanskrit has no verb for Pradhana and Purusha arising; 'from whom' (यतः) is read as source, as the Hindi does.
+- kurmapuran 15:215 (high): Sanskrit 'अशेषबेदवर्जिताम्' is a misprint for 'अशेषभेदवर्जिताम्'; the Hindi follows the corrected sense.
+- kurmapuran 15:217 (high): Sanskrit 'विमाहतः' is a misprint for 'विमोहतः'; the Hindi follows the corrected sense.
+- kurmapuran 15:223 (high): The Mothers threaten to devour the three worlds; mythic, no caveat added.
+- kurmapuran 15:224 (high): The Mothers devour the three worlds; mythic and symbolic, no caveat added.
+- kurmapuran 15:229 (high): Site Hindi lists 'जगत् की जननी' as a separate figure; in the Sanskrit 'जगत्सूतिम्' is an epithet of Narasimha.
+- kurmapuran 15:232 (high): Site Hindi adds 'रुद्र' for the tamasi form; implied by 'रुद्रात्मा' in 15:233, not in this verse.
+- kurmapuran 15:237 (high): Concluding verse of the Andhaka episode, which includes battle and impalement; HINSA caveat added.
+- kurmapuran 16:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 15; 'अन्दके' is a misprint for 'अन्धके'.
+- kurmapuran 16:13 (high): Battle between Bali and Indra; HINSA caveat added.
+- kurmapuran 16:14 (high): Aditi wishes for a son to slay the Daitya lords; HINSA caveat added; sentence continues into 16:15.
+- kurmapuran 16:16 (high): Sanskrit says kinjalka (filaments) where the site Hindi has karnika (pericarp); minor.
+- kurmapuran 16:19 (high): The compound ashesha-kalpa-amala can mean 'pure in all kalpas' (site Hindi) or 'free of all mental constructs'; both readings given.
+- kurmapuran 16:27 (high): Sanskrit bahutithe kale means after a long time; the site Hindi suggests only a short interval.
+- kurmapuran 16:32 (high): Prahlada says Vishnu was conceived 'for the destruction of the asuras'; the text notes the story resolves through Bali's gift, not killing, so no HINSA caveat was added.
+- kurmapuran 16:38 (high): Calls Shankara the tamasic form and Brahma the rajasic form of Vishnu; explained as guna-functions, not rank, citing the chapter's own Shambhu/Shiva hymn (16:23).
+- kurmapuran 16:51 (high): Sanskrit reads भासमन्वितः ('radiant'), possibly for भावसमन्वितः; the site Hindi renders it as devotion; both readings are noted in the text.
+- kurmapuran 16:55 (high): Sanskrit 'पितामहास्तोषयामास' looks garbled (read as पितामहस्तोषयामास, as the site Hindi does) and 'अनादिः' may qualify Brahma or Vishnu; noted in the text.
+- kurmapuran 16:61 (high): Site Hindi adds '(सुतल)' after Patala, which is not in the Sanskrit; noted in the text.
+- kurmapuran 16:66 (high): Site Hindi reads the instrumentals as 'with Prahlada and the asuras'; the Sanskrit (codita) more naturally means 'urged by Prahlada, the asura chiefs and Vishnu'; both noted.
+- kurmapuran 16:68 (high): Sanskrit has visible typos (sarasijolacana, upapayau); read as sarasijalocana, upayayau.
+- kurmapuran 17:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 16; site Hindi adds 'सूत जी ने कहा', which this Sanskrit does not contain.
+- kurmapuran 17:4 (high): Shiva burns Bana's city; HINSA caveat added. Sanskrit 'daivadaiḥ' looks like a typo for 'devaiḥ'.
+- kurmapuran 17:11 (high): The compound sugrīvāṅgṛdhrikāṃ is corrupt; read as Sugrivi and Gridhrika, as the site Hindi does.
+- kurmapuran 17:14 (high): Sanskrit 'śūnilaḥ' read as 'śūlinaḥ' (Shiva), as the site Hindi does.
+- kurmapuran 17:16 (high): Phala-shruti (hearing the genealogy destroys sin); PHAL caveat added. 'vaivasvate 'nte' read as 'vaivasvate 'ntare'.
+- kurmapuran 17:19 (high): Sanskrit has Kuśāśva; site Hindi writes Kṛśāśva.
+- kurmapuran 18:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 17; the verse proper follows 'सूत उवाच'.
+- kurmapuran 18:6 (high): Subject of the verse is unnamed; read from context as Devala of the previous verse.
+- kurmapuran 18:7 (high): Sanskrit has a digitisation split ('नैध्रु वारैभ्यास्' for 'नैध्रुवा रैभ्यास्'); the text notes it; विप्राः may be vocative (as the site Hindi takes it) or an attribute, both noted.
+- kurmapuran 18:18 (high): Site Hindi ('अत्रि की अनेक सगी बहनें पतिव्रता पत्नियाँ') can be misread as Atri's own sisters; Sanskrit सोदर्याः means the wives were sisters of one another.
+- kurmapuran 18:25 (high): Kurma identifies Shuka as a partial descent of Shankara; site Hindi adds 'लीला कर', not in the Sanskrit.
+- kurmapuran 18:26 (high): Kurma gives Shuka children, unlike traditions that remember him as a lifelong renunciate; the text notes the difference.
+- kurmapuran 19:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 18; 'चैवसीद्' is a typo for 'चैवासीद्'.
+- kurmapuran 19:8 (high): Ila-Sudyumna change of sex; handled briefly and respectfully, without elaboration.
+- kurmapuran 19:11 (high): The site's Hindi adds '(अनेना)' after Suyodhana, which is not in this verse's Sanskrit.
+- kurmapuran 19:15 (high): Theology: Brahma as Narayana's son and Nilalohita (Rudra) as grandson; presented as creation sequence, with the Purana's Shiva-Vishnu unity noted.
+- kurmapuran 19:18 (high): The verse places Shravasti in Gauda-desha; the entry reports this without comment.
+- kurmapuran 19:19 (high): Violence: Kuvalayashva slays the asura Dhundhu; HINSA caveat added.
+- kurmapuran 19:27 (high): Sanskrit has the typo 'बृहदशवो' for 'बृहदश्वो'; 'परः' (next/another) is read loosely.
+- kurmapuran 19:30 (high): Conquest and the Ashvamedha (a horse sacrifice) are mentioned; HINSA and BALI caveats added.
+- kurmapuran 19:43 (high): The site Hindi says 'no dharma greater than tapas'; the Sanskrit 'नान्तरेण तपः' means 'no dharma apart from tapas'; the text follows the Sanskrit.
+- kurmapuran 19:49 (high): Sanskrit has the typo 'सावित्ररिं' for 'सावित्रीं'; read as Savitri.
+- kurmapuran 19:60 (high): 'ब्रह्माणम्' names the figure in the sun-disc that the next verses reveal as Rudra (Hara); the text keeps both readings.
+- kurmapuran 19:69 (high): Promise of the supreme state for lifelong Rudra-japa; PHAL caveat added.
+- kurmapuran 19:73 (high): The phrase कालात् कालात्मकं परम् is compressed; the possible readings are given.
+- kurmapuran 19:75 (high): Phala-shruti for hearing the story of Vasumanas; PHAL caveat added.
+- kurmapuran 20:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 19 (printed एकोनविशो for एकोनविंशो); the verse proper is Tridhanva's rule and his son Trayyaruna.
+- kurmapuran 20:12 (high): Sanskrit prints धार्मिकाः (plural) where the sense needs धार्मिकः for Sudasa.
+- kurmapuran 20:13 (high): Niyoga: Vasishtha begets Ashmaka in Kalmashapada's wife, called his 'kshetra' (field); STRI caveat added and the metaphor is set aside.
+- kurmapuran 20:14 (high): Refers to Parashurama's slaughter of the kshatriyas; HINSA caveat added. Site Hindi adds the name मूलक in brackets; the Sanskrit has नकुल.
+- kurmapuran 20:15 (high): Site Hindi reads इलिबिलि (बिलिबिलि); the Sanskrit has बिलिबिलिः. The explanation of नारीकवच comes from other Puranas and is marked as such.
+- kurmapuran 20:17 (high): Sanskrit prints वोरो for वीरो.
+- kurmapuran 20:18 (high): Avatara for the destruction of Ravana; HINSA caveat added.
+- kurmapuran 20:20 (high): Kurma's own account (Parvati gives Sita to Janaka); loose syntax in राममेवाश्रिता noted.
+- kurmapuran 20:35 (high): Sanskrit has two small corruptions (न्म for नाम, वायुपुत्रौ for वायुपुत्रो); the text notes them.
+- kurmapuran 20:42 (high): Second pada (दृष्ट्वा रामस्य चान्तिकम्) is compressed: रामस्य अन्तिकम् goes with नयिष्ये त्वाम्; the text explains the construction.
+- kurmapuran 20:44 (high): War against the rakshasas; HINSA caveat added.
+- kurmapuran 20:45 (high): Slaying of Ravana; HINSA caveat added.
+- kurmapuran 20:46 (low): सपत्नीकं ससुतं सभ्रातृकम् seem to qualify Ravana (from 20:45), i.e. killed with wife, sons and brothers; the site Hindi omits सपत्नीकम्; HINSA added.
+- kurmapuran 20:49 (high): Phala-shruti (sin destroyed by darshan); PHAL added; the boon names dvijas, which the text notes neutrally; VARNA added.
+- kurmapuran 20:50 (high): Phala-shruti for bathing and darshan; PHAL added; लिङ्गसल्य is a corruption of लिङ्गस्य.
+- kurmapuran 20:52 (high): Phala-shruti (akshaya merit, sin destroyed by remembering the Rameshvara linga); PHAL caveat added; Sanskrit misprints अक्ष्यं for अक्षयं.
+- kurmapuran 20:55 (high): Mentions the Ashvamedha (a Vedic animal sacrifice); BALI caveat added. Sanskrit has misprints (विशेषाढ्, पूजयामसचेश्वरम्).
+- kurmapuran 20:61 (high): Phala-shruti for hearing the Ikshvaku genealogy; PHAL caveat added.
+- kurmapuran 21:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 20 (misprinted विशो for विंशो); the verse proper begins the lunar dynasty with Pururavas.
+- kurmapuran 21:2 (high): Name forms uncertain (मायु / धीमान्, अमावायु / अमावसु), as the site Hindi also notes.
+- kurmapuran 21:5 (high): Site Hindi adds alternative names (अयति, ध्रुव) not in this Sanskrit.
+- kurmapuran 21:6 (high): Sanskrit says 'of those five' though six sons were listed in 21:5; the text notes the discrepancy.
+- kurmapuran 21:10 (high): Sanskrit misprints नवं for वनं (Yayati goes to the forest); the text follows the evident reading.
+- kurmapuran 21:18 (high): Mentions Kartavirya's death at the hands of Parashurama; HINSA caveat added.
+- kurmapuran 21:19 (high): Sanskrit misprints नमस्विनः for मनस्विनः.
+- kurmapuran 21:27 (high): Jayadhvaja calls Hara tamasic; framed as one side of the debate, with the Purana's Shiva-Vishnu unity noted.
+- kurmapuran 21:35 (low): Speaker and the link between the two halves are unclear in the Sanskrit; the site Hindi adds '(जबकि अन्यों के लिए)', which is not in the text; both readings given, plus the conjecture that 'पुरारेः' may be a slip for 'मुरारेः' (which would regularise the sandhi 'धर्मो').
+- kurmapuran 21:36 (high): The site Hindi's '(शिवपूजन द्वारा)' is inferred from 21:23, not stated in this verse; the text says so.
+- kurmapuran 21:38 (high): The site Hindi renders सुसंरब्धाः as 'उत्सुक' (it means agitated or excited); the Sanskrit has the typo सप्तर्षोणां for सप्तर्षीणां.
+- kurmapuran 21:41 (high): Assigns deities by varna (kings, brahmins); VARNA caveat added.
+- kurmapuran 21:42 (high): Shiva named as deity of the danavas; framed as his grace open to all, not as belittling either deity.
+- kurmapuran 21:48 (high): Conquest of enemies in battle; HINSA caveat added.
+- kurmapuran 21:51 (high): The Sanskrit has the OCR slip जोवितं for जीवितं; people die of fright at the demon's roar (not self-willed death).
+- kurmapuran 21:52 (high): Battle with the demon Videha; HINSA caveat added.
+- kurmapuran 21:53 (high): Battle description; the simile compares the demon to Bhairava at the end of a kalpa. HINSA caveat added.
+- kurmapuran 21:54 (high): Battle with the demon Videha; HINSA caveat added.
+- kurmapuran 21:55 (high): Divine weapons in battle; Krishna here is a son of Kartavirya Arjuna, not Vasudeva Krishna. HINSA caveat added.
+- kurmapuran 21:56 (high): Battle with divine weapons; HINSA caveat added.
+- kurmapuran 21:57 (low): The phrase न ननाद च literally says Krishna did not roar, while the site Hindi says he roared; the text says the reading is uncertain (marked low). HINSA caveat added.
+- kurmapuran 21:58 (high): Battle description; the Sanskrit has the OCR slip गादास्योरो for गदास्योरो. HINSA caveat added.
+- kurmapuran 21:62 (high): Slaying of the demon begins; HINSA caveat added.
+- kurmapuran 21:63 (high): Slaying of the demon Videha by the chakra; HINSA caveat added.
+- kurmapuran 21:64 (high): Follows the slaying of the demon; the Sanskrit has the OCR slip शीराद्या for शूराद्या. HINSA caveat added.
+- kurmapuran 21:67 (high): The Sanskrit reads भगवान् where the sense requires the vocative भगवन्; the king is the unstated speaker. HINSA caveat added for the slaying.
+- kurmapuran 21:68 (high): The 'word' of Vishvamitra is not specified; the text suggests, as a possibility, the seven sages' earlier verdict.
+- kurmapuran 21:72 (high): Worship through one's own varna-ashrama duty; VARNA caveat added.
+- kurmapuran 21:78 (high): Phala-shruti for hearing the Jayadhvaja story; PHAL caveat added.
+- kurmapuran 22:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 21 (एकविशो for एकविंशो); the verse proper begins the Talajangha genealogy.
+- kurmapuran 22:4 (high): The Sanskrit reads 'ऽबूत्', an evident misprint for 'ऽभूत्'.
+- kurmapuran 22:5 (high): Pativrata ideal of the queen; STRI caveat added.
+- kurmapuran 22:7 (high): Erotic episode (king propositions Urvashi); kept brief and non-graphic.
+- kurmapuran 22:8 (high): Erotic episode; kept brief and non-graphic.
+- kurmapuran 22:10 (high): Erotic episode; kept brief and non-graphic.
+- kurmapuran 22:12 (high): The Sanskrit reads 'भवत्', evidently for 'भवता'.
+- kurmapuran 22:13 (high): The Sanskrit reads 'बीतो', an evident misprint for 'भीतो'.
+- kurmapuran 22:14 (high): The Sanskrit includes a conventional bodily epithet for the queen (पीनपयोधरा); mentioned only in general terms, and the site's Hindi omits it.
+- kurmapuran 22:22 (high): Battle with the Gandharva to seize his garland; HINSA caveat added.
+- kurmapuran 22:23 (high): Victory over the Gandharva is mentioned only in passing; no separate caveat.
+- kurmapuran 22:26 (high): Apsaras' desire for the king; kept brief and non-graphic.
+- kurmapuran 22:27 (high): Second half of the Sanskrit is printed without word breaks; read as 'न पश्यति स्म ताः सर्वा गिरिशृङ्गाणि जग्मिवान्'.
+- kurmapuran 22:30 (high): The site's Hindi omits the epithet 'अतिलालसाम्'; the text notes it.
+- kurmapuran 22:31 (high): Erotic episode; kept brief and non-graphic.
+- kurmapuran 22:32 (high): Opens with a non-graphic reference to love-play.
+- kurmapuran 22:34 (high): Part of the Durjaya-Urvashi liaison episode; handled briefly and without explicit detail.
+- kurmapuran 22:36 (high): Urvashi takes a frightening form to end the king's infatuation; text says this does not demean any appearance. The site Hindi omits 'sarvada'.
+- kurmapuran 22:38 (high): Extreme austerity (living on air for twelve years); text says it is not a model to imitate and that harmful fasting is not endorsed.
+- kurmapuran 22:40 (high): Sanskrit reads 'nirbojam', evidently a misprint for 'nirbijam'.
+- kurmapuran 22:42 (high): Promise of freedom from all sin through bathing, tarpana and darshan at Varanasi; PHAL caveat added.
+- kurmapuran 22:43 (high): Freedom from sin through darshan at Varanasi; PHAL caveat added.
+- kurmapuran 22:45 (high): The subject of 'upatasthire' is unstated; the site Hindi supplies 'all kings'.
+- kurmapuran 22:46 (low): Ambiguous: the seven children of Urvashi may be daughters taken as wives by gandharvas (natural reading of 'kanya ... sarva') or sons who married gandharva maidens (site Hindi); both given. 'jandharva' is a misprint for 'gandharva'.
+- kurmapuran 22:47 (high): Phala-shruti: the lineage is said to remove sins; PHAL caveat added. 'esha va' likely a misprint for 'esha vah'.
+- kurmapuran 23:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 22 ('dvavisho' misprint for 'dvavimsho'); the verse proper starts Kroshtu's line.
+- kurmapuran 23:5 (high): 'abut' in the Sanskrit is a misprint for 'abhut'. This Ushanas is a Yadava king, not Shukra.
+- kurmapuran 23:7 (high): The site Hindi adds a gloss '(कौशिक/सत्व)' after Samsta that is not in the Sanskrit.
+- kurmapuran 23:12 (high): The site Hindi gives the name as 'व्योम (आरोह)'; the Sanskrit has only 'Aroha'.
+- kurmapuran 23:14 (high): Sanskrit 'mahatavishto' appears corrupt; read as 'mahata-avishto bhayena' (seized by great fear).
+- kurmapuran 23:16 (high): Site Hindi reads 'सुरोपित', apparently a typo for 'सुगोपित'.
+- kurmapuran 23:22 (high): Violence: the rakshasa comes to kill the king; HINSA caveat added.
+- kurmapuran 23:23 (high): Violence: the rakshasa raises his trident to attack; HINSA caveat added.
+- kurmapuran 23:24 (high): Violence: a divine being slays the rakshasa; HINSA caveat added.
+- kurmapuran 23:25 (high): Violence: the slain rakshasa is mentioned; HINSA caveat added.
+- kurmapuran 23:27 (high): Sanskrit reads हेमैः (golden); the site Hindi 'हवनों' presupposes the reading होमैः; both noted in the text.
+- kurmapuran 23:29 (high): Mentions the Ashvamedha (horse sacrifice); BALI caveat added.
+- kurmapuran 23:32 (high): Associates the Satvata (Pancharatra) shastra with kunda/golaka, terms for people of irregular birth; can read as disparaging both; VARNA and NINDA caveats added.
+- kurmapuran 23:33 (high): Again names kunda etc. (people of irregular birth) as those the Satvata shastra benefits; VARNA caveat added.
+- kurmapuran 23:41 (high): Read सत्यवान् and सत्यसम्पन्नः as epithets of Satyaka; the site Hindi can be read as naming two persons.
+- kurmapuran 23:44 (high): Site Hindi adds the name 'गान्दिनी' in brackets; it is not in the Sanskrit.
+- kurmapuran 23:45 (low): Last pada 'तयोर्विश्वप्रमाथिनौ' is ambiguous (epithet of both sons, as the site Hindi takes it, or a further generation); the text says so.
+- kurmapuran 23:48 (high): The Hindi adds 'तित्तिरि' and treats विपुल as a son; in the Sanskrit विपुल may be an epithet of Kapotaroma or a name.
+- kurmapuran 23:49 (high): The Sanskrit can read Anu as Nala's other name or as his son (both noted); this Anakadundubhi is Ahuka's ancestor, not Vasudeva.
+- kurmapuran 23:50 (high): Referent of 'sa' (Anakadundubhi) is inferred from context and from 23:62.
+- kurmapuran 23:65 (high): The Sanskrit repeats सहदेवा (likely dittography) and has an extra pada; seven names are counted taking सुव्रता as an epithet.
+- kurmapuran 23:66 (high): The Sanskrit reads अग्रसेन (for उग्रसेन); likely a variant or digitisation slip.
+- kurmapuran 23:67 (high): The Sanskrit has the slip अबूत् for अभूत्.
+- kurmapuran 23:68 (high): Sanskrit chain can be read as straight descent or as Kritavarma and Devara both sons of Hridika; the Hindi adds देवमीढ, not in the Sanskrit.
+- kurmapuran 23:69 (high): The Sanskrit reads वसुदेवावन् (corrupt for वसुदेवात्).
+- kurmapuran 23:70 (high): The Sanskrit reads संकर्षं (for सङ्कर्षणम्).
+- kurmapuran 23:72 (high): The Sanskrit reads बभूत (for बभूव).
+- kurmapuran 23:74 (high): Violence: Kamsa's killing of Vasudeva's elder sons; HINSA caveat added.
+- kurmapuran 23:75 (high): Names the sons killed by Kamsa; HINSA caveat added.
+- kurmapuran 23:76 (high): Mentions Kamsa's killing of Vasudeva's elder sons; handled plainly in the text, HINSA not added since this is not a battle narrative.
+- kurmapuran 23:79 (high): Sixteen thousand wives of Krishna; presented as the Purana's statement of divine plenitude, not as a social model.
+- kurmapuran 23:81 (high): Sanskrit is garbled (रुक्मिण्य वासुदेवस्यां, संबभूवुरिम्); read as रुक्मिण्यां वासुदेवस्य … संबभूवुरिमे, as the text says.
+- kurmapuran 23:84 (high): Sanskrit reads जात्बवत्या, a scribal error for जाम्बवत्या.
+- kurmapuran 24:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 23; the verse proper is Krishna beginning fierce tapas for a son.
+- kurmapuran 24:2 (high): ऐश्वरं भावम् can mean Shiva's nature or Krishna's own divinity; both readings are given.
+- kurmapuran 24:3 (high): Site Hindi for 24:3 also carries the content of 24:4 (Garuda, conch-discus-mace, Shrivatsa); the Sanskrit only says he went to Upamanyu's ashram.
+- kurmapuran 24:4 (high): Sanskrit reads तपत्त्रिराज, evidently a transposition of पतत्त्रिराज; site Hindi opens with a bracketed editorial note.
+- kurmapuran 24:13 (high): Sanskrit अन्विष्य means 'having sought out'; site Hindi renders it 'देखकर'.
+- kurmapuran 24:16 (high): Sanskrit अगच्छति is read as आगच्छति.
+- kurmapuran 24:24 (low): Second half of the line (nishkramanti purahiram) looks corrupt; meaning given two ways (desires fulfilled or desires departed).
+- kurmapuran 24:28 (high): Sanskrit has 'janimah' (we know); the site Hindi renders it as 'knowing'; both readings noted.
+- kurmapuran 24:38 (high): Sanskrit misprints the name as व्यसः; read as व्यासः (Vyasa).
+- kurmapuran 24:40 (high): Sanskrit vocative 'shriman' (to Krishna) is omitted in the site Hindi.
+- kurmapuran 24:42 (high): Mentions transmission to dvija disciples; handled neutrally without a caveat constant.
+- kurmapuran 24:43 (high): Syntax of the line is loose (samhitam drishtva ... mahadevam); site Hindi reads 'having seen Mahadeva'; three-line verse.
+- kurmapuran 24:44 (high): Number 'dvyashta-sahasrika-uttara' (16,000 or more, or 'later') is ambiguous; noted in the text.
+- kurmapuran 24:51 (high): Site Hindi says 'some time' where the Sanskrit says 'after a long time' (bahutithe kale).
+- kurmapuran 24:53 (high): Epithet 'covered in Narasimha's skin' is sectarian-sensitive; explained as an emblem only, without any story, and framed by the Shiva-Vishnu unity theme.
+- kurmapuran 24:56 (high): Central Shiva-Vishnu unity verse (Krishna sees his own Vishnu form praising Shiva); presented without ranking either deity.
+- kurmapuran 24:58 (high): Sanskrit has सशाखम् (with Shakha) where the site Hindi says विशाख; 'अग्निपतिमं' looks like a misprint for अग्निप्रतिमम्.
+- kurmapuran 24:64 (high): Phala-shruti: release from worldly bondage and sin for offering one leaf or flower; PHAL caveat added.
+- kurmapuran 24:73 (high): Compound देवानुगतलिङ्गिने is ambiguous; two readings are given without choosing.
+- kurmapuran 24:74 (high): Source reads 'तमो' for 'नमो' (misprint); मृगव्याध linked to the well-known story of the sacrifice fleeing as a deer, stated as tradition.
+- kurmapuran 24:81 (high): Shiva calls Krishna his own supreme form named Narayana: central unity statement, presented without ranking either deity.
+- kurmapuran 24:91 (high): Verb is corrupt ('शिरसाहृङ्णाद्', probably अगृह्णात्); the Sanskrit says Maheshvara 'also spoke' (आह), which the site Hindi renders as approval.
+- kurmapuran 25:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 24 (spelled 'चतुर्विशो', 'कूर्मपूराणे'); the verse proper is Shiva and Krishna entering Kailasa.
+- kurmapuran 25:7 (high): Sentence runs on into 25:8, which carries the verbs.
+- kurmapuran 25:9 (high): Erotic lila episode (celestial women desiring Krishna); kept brief and non-graphic, framed by the chapter's own 'maya' wording; no caveat constant fits exactly.
+- kurmapuran 25:10 (high): Continues the erotic lila episode ('काममोहिताः'); handled briefly with the chapter's 'maya' framing.
+- kurmapuran 25:11 (high): Part of the erotic lila episode; kept non-graphic.
+- kurmapuran 25:12 (high): Part of the erotic lila episode; no explicit content in this verse.
+- kurmapuran 25:13 (high): Part of the erotic lila episode; scribal error 'बूषयामासुः' for भूषयामासुः.
+- kurmapuran 25:14 (high): Most explicit verse of the erotic lila episode (kissing); kept to a short non-graphic note with the chapter's 'maya' framing.
+- kurmapuran 25:15 (high): Erotic lila episode; the verse itself attributes the women's conduct to Krishna's maya.
+- kurmapuran 25:16 (high): Erotic lila episode (Krishna takes many forms to fulfil the women's desires); kept brief, with the chapter's 'maya/lila' framing.
+- kurmapuran 25:17 (high): Summary verse of the lila episode; the 'maya' framing is in the verse itself.
+- kurmapuran 25:20 (high): Word order in 'आजगामोपमन्युं तं' is scattered by the metre, but 'उपमन्युं तं' goes with 'प्रणम्य' (bowing to the sage Upamanyu), as the site Hindi has it.
+- kurmapuran 25:22 (high): Violence: Garuda slays the daityas and rakshasas attacking Dvaraka; HINSA caveat added.
+- kurmapuran 25:29 (high): 'हरेः प्रवृत्तिम्' can mean news concerning Hari or (genitive for dative) news told to Hari; the site Hindi takes the latter, which fits the context.
+- kurmapuran 25:34 (high): Follows the erotic Kailasa episode (25:9-17); kept to a brief, non-graphic devotional reading.
+- kurmapuran 25:41 (high): 'शङ्खाद्यैः' is ambiguous (personified weapons, attendants, or sons as the site Hindi suggests); the sentence runs on into 25:42.
+- kurmapuran 25:47 (high): Sanskrit repeats 'देवेशो' twice (digitisation duplication); ignored.
+- kurmapuran 25:49 (high): Sentence runs on into 25:50.
+- kurmapuran 25:50 (high): Site Hindi glosses aatmayoga as rest/meditation; the Sanskrit says only aatmayoga.
+- kurmapuran 25:58 (high): Superiority-of-merit claim for linga worship; PHAL caveat added.
+- kurmapuran 25:60 (high): Printed Sanskrit has the misprint 'dyite' for 'vidyate'.
+- kurmapuran 25:63 (high): No speaker label in the Sanskrit (site Hindi adds one); misprint 'mahesvaram' for 'maheshvaram'.
+- kurmapuran 25:67 (high): Sentence runs on into 25:68; printed Sanskrit has misprint 'aasot' for 'aasit'.
+- kurmapuran 25:69 (high): Sentence runs on into 25:70; printed Sanskrit 'duurataa pashyami' is a misprint for 'duuratah pashyaami'.
+- kurmapuran 25:70 (high): Sanskrit does not name Brahma here (site Hindi adds the name); misprints 'chaturvaraktram' and 'krishnaajiradharam'.
+- kurmapuran 25:72 (high): Printed Sanskrit 'vaha me' is a misprint for 'vada me'.
+- kurmapuran 25:74 (high): 'Parameshthin' is ambiguous (Brahma, as the site Hindi takes it, or the Supreme); both readings given.
+- kurmapuran 25:83 (high): Sanskrit reads 'स्वबाव', an evident misprint for 'स्वभाव'; explained accordingly.
+- kurmapuran 25:91 (high): Sanskrit 'पश्येतं' is probably a misprint for the dual imperative 'पश्यतं'; noted in the text.
+- kurmapuran 25:92 (high): Site Hindi renders the locatives 'दक्षिणे/वाम पार्श्वे' as 'from the side'; the text notes the difference.
+- kurmapuran 25:95 (high): Site Hindi adds 'परस्पर' (mutual), which is not in the Sanskrit; noted in the text.
+- kurmapuran 25:100 (high): Addressee of 'भवतः/तव' is grammatically ambiguous (Shiva was addressing Vishnu in 25:97-99); read as Brahma per Purva-vibhaga 10.17 and 10.22, as the site Hindi does; editor may confirm.
+- kurmapuran 25:108 (high): Promise of soon crossing the ocean of samsara through salutation and meditation on Hara; PHAL caveat added.
+- kurmapuran 25:109 (high): Site Hindi 'शरण में गए' expands the Sanskrit 'went with the mind' (meditated); noted in the text.
+- kurmapuran 25:111 (high): Phala-shruti for the Linga chapter; PHAL caveat added.
+- kurmapuran 25:112 (high): Phala-shruti (freedom from sin for hearing Krishna's tapas); PHAL caveat added.
+- kurmapuran 25:113 (high): Phala-shruti (honour in Brahmaloka for daily recitation); PHAL caveat added.
+- kurmapuran 26:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 25; the verse proper is the birth of Samba.
+- kurmapuran 26:3 (high): Violence: slaying of Kamsa, Naraka and other asuras; HINSA caveat added. The sentence continues into 26:4.
+- kurmapuran 26:10 (high): Promise that remembrance destroys sin; PHAL caveat added. Sanskrit 'nashyatu' is imperative (a blessing), the site Hindi renders it as a future statement.
+- kurmapuran 26:11 (high): Promise of the supreme abode for daily worship; PHAL caveat added.
+- kurmapuran 26:13 (high): Sectarian theme (those hostile to Maheshvara do not reach the goal), presented as the Purana's Shiva-Vishnu unity.
+- kurmapuran 26:15 (high): Ten thousand hells for reviling Ishana; NARAK caveat added.
+- kurmapuran 26:17 (high): Devotees told to shun those cursed by Dadhichi; NINDA caveat added and the text says it licenses no boycott today. Sanskrit 'दधीयेन' is a corruption of 'दधीचेन'.
+- kurmapuran 26:18 (high): Brahmins told not to converse with Shiva-haters cursed by Gautama; NINDA caveat added, text says it licenses no social exclusion today.
+- kurmapuran 26:20 (high): Krishna withdraws (destroys) his own clan, the well-known end of the Yadavas; HINSA caveat added.
+- kurmapuran 26:22 (high): Phala-shruti for hearing the genealogies; PHAL caveat added.
+- kurmapuran 27:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 26; the verse proper is the sages asking about the four yugas.
+- kurmapuran 27:7 (high): Sanskrit reads नदीतिरे, evidently नदीतीरे (river bank).
+- kurmapuran 27:9 (high): Loss of varnashrama listed as a mark of Kali; VARNA caveat added.
+- kurmapuran 27:10 (high): Phala-shruti: Varanasi as the sole expiation in Kali; PHAL caveat added.
+- kurmapuran 27:19 (high): Shaiva emphasis (Rudra worshipped in all four yugas); presented within the Purana's harmonising frame.
+- kurmapuran 27:20 (high): Site Hindi renders सत्तामात्रेण as नाममात्र; the explanation follows the Sanskrit (mere existence).
+- kurmapuran 27:21 (high): मिथुनोत्पत्ति (birth in pairs) kept to a plain, non-graphic note.
+- kurmapuran 27:24 (high): Sanskrit reads अनिकेतः, evidently अनिकेताः (plural with प्रजाः).
+- kurmapuran 27:27 (high): सकृदेव means 'once / by a single rain'; site Hindi renders it 'एक साथ'.
+- kurmapuran 27:29 (high): Sanskrit reads विपर्यतात्, evidently विपर्ययात्.
+- kurmapuran 27:31 (high): मैथुनोद्भव (born of sexual union) noted plainly, without detail.
+- kurmapuran 27:34 (high): Sanskrit reads प्रिजाः, evidently प्रजाः.
+- kurmapuran 27:41 (high): Sanskrit reads 'भूणेः', probably a misprint for 'भूमेः'; the explanation follows that reading.
+- kurmapuran 27:43 (high): Sanskrit 'अवश्यं भाविनार्ऽथे न' is garbled; read as 'अवश्यम्भाविना अर्थेन'.
+- kurmapuran 27:46 (high): Lists wives (दार) among things seized by force; STRI caveat added and the text says plainly that a woman is no one's property.
+- kurmapuran 27:47 (high): Origin of the kshatriya varna 'for the benefit of brahmins'; VARNA caveat added.
+- kurmapuran 27:48 (high): Establishment of varnashrama; VARNA caveat added. Note the verse explicitly says the Treta sacrifice was free of animal killing.
+- kurmapuran 27:53 (high): The verse has no verb; the site's Hindi supplies 'प्रकट होते हैं' from context, which the explanation notes.
+- kurmapuran 27:54 (high): Two misprints in the Sanskrit ('वायाध्युपद्रवाः', 'दुः सैः') read as 'व्याध्युपद्रवाः' and 'दुःखैः'.
+- kurmapuran 28:1 (high): Begins with the colophon of Purva-vibhaga adhyaya 27 (spelled 'इती'); mentions the killing of ascetics as a Kali-yuga vice, presented as a warning.
+- kurmapuran 28:3 (high): Sanskrit 'सुदुः प्रजाः' looks damaged; read as 'very wicked people'.
+- kurmapuran 28:4 (high): Blames faults in the conduct of brahmins (विप्र) for social fear; handled without a caveat as it assigns responsibility rather than rank.
+- kurmapuran 28:5 (high): Vedic study as the duty of the twice-born (dvija); VARNA caveat added.
+- kurmapuran 28:6 (high): Treats brahmin-shudra sharing of mantra, marriage, bed, seat and food as a sign of Kali decline; VARNA caveat added and the text rejects this plainly.
+- kurmapuran 28:7 (high): Shudra kings oppressing brahmins as a Kali sign, plus foeticide; VARNA caveat added and the text says rule is not decided by birth.
+- kurmapuran 28:10 (high): Sanskrit reads प्रिजायते, evidently a slip for प्रजायते; the text notes it.
+- kurmapuran 28:11 (high): Pashanda (heterodox sects) named as a Kali-yuga sign; NINDA caveat added.
+- kurmapuran 28:12 (low): Obscure compounds अट्टशूल/शिवशूल/केशशूलिनी; meaning given as the common 'shula = sale' reading with uncertainty; site Hindi ('शैववेश') differs; STRI caveat added.
+- kurmapuran 28:13 (high): Varna restriction on renunciation and ascetic garb (possibly other monastic orders); VARNA and NINDA caveats; site Hindi adds 'आडम्बर', not in the Sanskrit.
+- kurmapuran 28:16 (high): Lists Nirgranthas (Jains), Kapalikas and others as Kali-yuga signs; NINDA caveat added.
+- kurmapuran 28:17 (high): Shudras depicted as disrespecting and striking brahmins; VARNA caveat added.
+- kurmapuran 28:18 (high): Seating order by varna and the king's duty to punish; VARNA caveat added.
+- kurmapuran 28:19 (high): Inversion of varna hierarchy presented as decline; VARNA caveat added.
+- kurmapuran 28:20 (high): Varna inversion (brahmins waiting on shudras); VARNA caveat added; अर्चितान् qualifies the brahmins, so the text follows the Sanskrit over the ambiguous site Hindi.
+- kurmapuran 28:21 (high): Brahmins serving and praising shudras as a Kali-yuga sign; VARNA caveat added.
+- kurmapuran 28:22 (high): Condemns teaching the Veda to shudras; VARNA caveat added and the text says plainly Vedic learning is open to all.
+- kurmapuran 28:25 (high): Names (Vama-)Pashupata and Pancharatra followers as a Kali-yuga sign; compound ambiguous; NINDA caveat added.
+- kurmapuran 28:27 (high): Sanskrit reads कुर्वान्ति, a slip for कुर्वन्ति; refers to Dadhichi's curse at Daksha's sacrifice in plain terms.
+- kurmapuran 28:28 (high): Condemns revilers of Mahadeva as tamasic; NINDA caveat added.
+- kurmapuran 28:30 (high): Condemns revilers of Vishnu and non-Vedic observances; NINDA caveat added.
+- kurmapuran 28:31 (high): Condemns deceivers who lure with promised results; NINDA caveat; site Hindi renders वैडालवृत्तिक as बगुलाभक्त (heron), Sanskrit is cat-like.
+- kurmapuran 28:32 (low): The pada न देवता भवेन्नृणां admits two readings (people neglect Rudra, as the site Hindi takes it, or 'not only men's deity but the deity of gods', which fits ch 27's कलौ रुद्रो महेश्वरः); both are given.
+- kurmapuran 28:35 (high): Phala-shruti (supreme state for those who serve Shankara); PHAL caveat added.
+- kurmapuran 28:36 (high): Phala-shruti (great merit without effort in Kali); PHAL caveat; cites Bhagavata 12.3.51 as a parallel.
+- kurmapuran 28:38 (high): Phala-shruti (supreme state for bowing to Rudra); PHAL caveat added.
+- kurmapuran 28:39 (high): Comparative claim that bowing to other gods does not give the same fruit; framed as Purana praise-style within the book's Shiva-Vishnu unity; PHAL added.
+- kurmapuran 28:40 (high): Phala-shruti (purification of faults by bowing, meditation and giving); PHAL caveat added.
+- kurmapuran 28:41 (high): Calls other deities 'anishvara' and asks to abandon them; NINDA caveat added and the book's Shiva-Vishnu unity explained.
+- kurmapuran 28:42 (high): Says the gifts, austerities and life of non-worshippers of Rudra are futile; NINDA caveat added.
+- kurmapuran 28:44 (high): Sanskrit has 'shomaya', evidently a misprint for 'somaya'.
+- kurmapuran 28:46 (high): Sanskrit has 'kurum', evidently a misprint for 'gurum'.
+- kurmapuran 28:50 (high): Sanskrit has 'ahityam', evidently a misprint for 'adityam'.
+- kurmapuran 28:55 (high): Sanskrit has 'skshad', a misprint for 'sakshad'.
+- kurmapuran 28:56 (high): Sanskrit has 'patham', a misprint for 'partham'.
+- kurmapuran 28:58 (high): The Kirata episode is offered only as the probable reference; the verse itself does not name the occasion.
+- kurmapuran 28:67 (high): Last verse of Purva-vibhaga adhyaya 28 (its colophon opens ch-29); Sanskrit 'prenemuh' is a misprint for 'pranemuh'.
+- kurmapuran 29:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 28; the verse proper is the sages' question about Vyasa in Varanasi.
+- kurmapuran 29:3 (high): Source reads 'पुनिं', evidently a digitisation slip for 'मुनिं'; the text says so.
+- kurmapuran 29:9 (high): Source 'प्राहर्' read as 'प्राहुः'.
+- kurmapuran 29:15 (high): Rule withholding the teaching from the faithless and from those hostile to the Veda; framed as eligibility, not contempt. Source 'ज्ञाननानां' read as 'ज्ञानानाम्'.
+- kurmapuran 29:19 (high): Source 'विब्रान्त' read as 'विभ्रान्त'.
+- kurmapuran 29:22 (high): Promise that Varanasi carries all beings across samsara; PHAL caveat added.
+- kurmapuran 29:25 (low): Syntax unclear: singular 'स्थानान्तरं' with plural adjectives, and the sentence runs on into 29:26; the site Hindi takes 'other places'; the text gives both readings and notes a possible contrast with Shiva's abode in 29:26.
+- kurmapuran 29:28 (high): Promise that devotees reaching Avimukta enter into Shiva; PHAL caveat added, Advaita and theistic readings both given.
+- kurmapuran 29:29 (high): Phala-shruti: all acts done in Avimukta become inexhaustible; PHAL caveat added.
+- kurmapuran 29:30 (high): Phala-shruti: sins of a thousand births destroyed on entering Avimukta; PHAL caveat added with the chapter's own warning against sinning.
+- kurmapuran 29:31 (high): Lists women and mlecchas among 'papayoni' beings; VARNA and STRI caveats added, text stresses inclusion and rejects birth-based sinfulness.
+- kurmapuran 29:32 (high): Death in Avimukta as the condition of liberation; ATMA caveat added and 'kalena' explained as natural death. Source reads 'कोटाः', taken as 'कीटाः'.
+- kurmapuran 29:33 (high): Promise of Shiva-like form for those dying in Avimukta; PHAL and ATMA caveats added.
+- kurmapuran 29:34 (high): Promise that no sinner dying in Avimukta goes to hell; PHAL and ATMA caveats added.
+- kurmapuran 29:35 (high): Literal 'striking one's feet with a stone' explained as an idiom of unshakeable residence, not self-injury; ATMA caveat added.
+- kurmapuran 29:36 (high): Liberation tied to dying in Kashi rather than elsewhere; PHAL and ATMA caveats added.
+- kurmapuran 29:38 (high): Harsh image of rebirth and censure of those who do not resort to Avimukta; text reads it as a call against inner inertia, not contempt for others.
+- kurmapuran 29:39 (high): Promise of the supreme abode for those who stay in Kashi despite obstacles; PHAL caveat added.
+- kurmapuran 29:40 (high): Promise of the deathless Shiva-abode; PHAL caveat added. Source has the misprint 'पण्डताः' for 'पण्डिताः'.
+- kurmapuran 29:41 (high): Comparative praise ranking Kashi above gifts, austerity, sacrifice and learning; PHAL caveat added.
+- kurmapuran 29:42 (high): Calls Chandalas and others 'despised'; VARNA caveat added and the text rejects birth-based contempt explicitly. PHAL for the purifying promise.
+- kurmapuran 29:44 (high): Promise of supreme knowledge at death for those under lifelong vow in Kashi; PHAL caveat added.
+- kurmapuran 29:47 (high): Liberation for those dying in Varanasi ranked above other tirthas; PHAL and ATMA caveats added.
+- kurmapuran 29:48 (high): Promise that the Ganga at Varanasi destroys sins of hundreds of births; PHAL caveat added.
+- kurmapuran 29:49 (high): 'सुदुर्लभम्' is paradoxical literally; read as 'rare and precious opportunity', in line with the site Hindi. PHAL caveat added.
+- kurmapuran 29:50 (high): Residence in Varanasi linked with constant sacrifice and austerity (optatives allow an injunctive reading; site Hindi reads it as fruit); PHAL caveat added. Source misprint 'स्तितो' for 'स्थितो'.
+- kurmapuran 29:51 (high): Promise that even the sinful and deceitful are purified on reaching Varanasi; PHAL caveat added.
+- kurmapuran 29:52 (high): Promise that worshippers in Varanasi become Ganeshvaras; PHAL caveat added.
+- kurmapuran 29:53 (high): Comparative claim that yoga, knowledge and renunciation elsewhere take a thousand births; PHAL caveat added.
+- kurmapuran 29:54 (high): Promise of liberation in one birth for devotees residing in Varanasi; PHAL caveat added.
+- kurmapuran 29:55 (high): Promise of liberation in one birth at Avimukta; PHAL caveat added.
+- kurmapuran 29:56 (high): Etymology of Avimukta with promise of liberation by knowing it; PHAL caveat added.
+- kurmapuran 29:57 (high): Compound 'ज्ञानाज्ञानाभिनिष्ठानाम्' is ambiguous; two readings given. PHAL and ATMA caveats added for liberation by dying in Avimukta.
+- kurmapuran 29:59 (high): Shiva imparting the Taraka mantra to the dying in Kashi; PHAL and ATMA caveats added.
+- kurmapuran 29:60 (high): Promise of attaining the supreme reality in one birth in Varanasi; PHAL caveat added.
+- kurmapuran 29:62 (high): Sanskrit reads 'cāsyā' where the river Asi is expected; the Hindi takes it as Asi.
+- kurmapuran 29:64 (high): Shiva calls himself 'pitāmaha', a title usually of Brahma; explained as the Purana's unity theme.
+- kurmapuran 29:65 (high): Phala-shruti: even the gravest sinners reach the highest goal at Varanasi; PHAL caveat added and the text notes it is no licence to sin.
+- kurmapuran 29:66 (high): Promise of liberation for residing in Varanasi until death; PHAL caveat added and the text says it asks for a disciplined life, not hastening death.
+- kurmapuran 29:73 (high): Phala-shruti for remembering Varanasi; PHAL caveat added.
+- kurmapuran 29:74 (high): Promise that sins of Varanasi residents are destroyed by Shiva; PHAL caveat added and the text states it is no licence to sin.
+- kurmapuran 29:75 (high): Promise of no rebirth for those who die at Varanasi; PHAL and ATMA caveats added and the text rules out hastening death.
+- kurmapuran 29:76 (high): Exhortation that sinners and the virtuous alike should live in Varanasi; PHAL caveat added.
+- kurmapuran 29:77 (high): Verse says not even the Veda, parents or guru should turn one from going to Avimukta; editor should read; the site Hindi adds '(anyatra ke)', which is not in the Sanskrit.
+- kurmapuran 30:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 29; the verse proper is Vyasa going to the Omkara linga.
+- kurmapuran 30:3 (high): Phala-shruti: freedom from all sins by mere remembrance of the Omkara linga; PHAL caveat added.
+- kurmapuran 30:4 (high): Sanskrit 'pañcayatanam' looks like a misprint for 'pañcāyatanam' (as in vv. 5 and 8).
+- kurmapuran 30:9 (high): Promise that remembering the linga leads to the supreme light at death; PHAL caveat added.
+- kurmapuran 30:12 (high): Verse is a list of lingas whose sentence completes in verse 13; Sanskrit has 'liṅgaḥ' for 'liṅgam'.
+- kurmapuran 30:16 (high): Violence: an asura in elephant form comes to kill the worshippers; HINSA caveat added.
+- kurmapuran 30:18 (high): Violence: Shiva slays the elephant-asura and wears its hide; HINSA caveat added.
+- kurmapuran 30:20 (high): Sanskrit 'शिवाये च' looks corrupt (probably 'शिवा ये च'); explained with that reading.
+- kurmapuran 30:21 (high): Phala-shruti (those who do not leave Krittivasa are fulfilled); PHAL caveat added.
+- kurmapuran 30:22 (high): Phala-shruti (liberation in a single birth at Krittivasa); PHAL caveat added.
+- kurmapuran 30:26 (high): Phala-shruti (liberation in one birth for Varanasi residents who take refuge in Krittivasa); PHAL caveat added.
+- kurmapuran 30:27 (high): Calls birth in a brahmin family rare and desired by all; VARNA caveat added and the text rejects birth-based superiority.
+- kurmapuran 31:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 30; the verse proper is Vyasa going to the Kapardeshvara linga.
+- kurmapuran 31:7 (high): Death at the tirtha brings the deer a divine form (Kashi belief about dying there); ATMA caveat added. Site Hindi adds 'दिव्य विमान' in brackets, not in the Sanskrit.
+- kurmapuran 31:12 (high): Phala-shruti (remembering Kapardeshvara removes all sins); PHAL caveat added. Sanskrit misprint कपर्दोश्वरम् for कपर्देश्वरम्.
+- kurmapuran 31:13 (high): Phala-shruti (worship of Kapardeshvara destroys faults and obstacles); PHAL caveat added.
+- kurmapuran 31:15 (high): Phala-shruti: yoga-siddhi in six months at this shrine; PHAL caveat added.
+- kurmapuran 31:16 (high): Phala-shruti: brahmahatya and other sins destroyed by bathing and worship; PHAL caveat added.
+- kurmapuran 31:23 (high): Sanskrit स्पृष्टे appears to be a misprint for स्पृष्टो; read as 'touched'.
+- kurmapuran 31:24 (high): Sanskrit नन्मया appears corrupt (probably तन्मया); sense is clear from context.
+- kurmapuran 31:28 (high): Praise of the merit of a single darshan of Vishveshvara; PHAL caveat added.
+- kurmapuran 31:29 (high): Bathing in the kund frees the pishacha from that birth; PHAL caveat added.
+- kurmapuran 31:31 (high): Verse says the pishacha 'died' (ममार) on bathing at the tirtha; text explains it as release from ghost-form and ATMA caveat added.
+- kurmapuran 31:34 (high): Sanskrit भगवात्प्रसादात् is a misprint for भगवत्प्रसादात्; the text notes this.
+- kurmapuran 31:38 (high): Reading नमसः परस्तात् is doubtful (perhaps नभसः or तमसः); site Hindi takes 'beyond namaskara'. Also ब्रहामपारं is a misprint for ब्रह्मपारं.
+- kurmapuran 31:43 (low): Sanskrit partly unclear (सब्रह्मविज्ञानम् uncertain; सब्रह्मपारम् probably तं ब्रह्मपारम्) and वेदवादाभिरताः can be read approvingly or as a contrast with the yogis; both readings given.
+- kurmapuran 31:48 (high): Last pada reads तद्भुतमिवाभवत्, apparently a dropped syllable for तदद्भुतमिवाभवत्; the text notes this.
+- kurmapuran 31:50 (high): Phala-shruti for hearing the story; PHAL caveat added.
+- kurmapuran 31:51 (high): Phala-shruti for reciting the Brahmapara hymn; PHAL caveat added.
+- kurmapuran 32:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 31 (spelt एकत्रिशोध्यायः); the verse proper is Vyasa leaving Kapardishvara for Madhyameshvara.
+- kurmapuran 32:8 (high): Describes naked (avasas) ascetics; handled briefly as renunciation, non-graphic.
+- kurmapuran 32:13 (high): यः could refer to Shuka or Vyasa; the text follows the site Hindi (Vyasa), which fits verse 15.
+- kurmapuran 32:15 (high): Sanskrit has the misprint प्रिसादाद् for प्रसादाद्; the text notes it.
+- kurmapuran 32:27 (high): Phala-shruti: bathing and darshan destroy sins including brahmahatya; PHAL caveat added.
+- kurmapuran 32:28 (high): Dying at the tirtha (even sinners) promised the supreme state; ATMA and PHAL caveats added, text says it is no licence for sin or for ending life.
+- kurmapuran 32:30 (high): Phala-shruti: rites here purify seven generations; PHAL caveat added.
+- kurmapuran 32:31 (high): Phala-shruti: tenfold the merit of eclipse-bathing at Sannihati; PHAL caveat added.
+- kurmapuran 33:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 32; the verse proper is Vyasa setting out to the hidden tirthas of Kashi.
+- kurmapuran 33:3 (high): The name 'svarnola' looks like an OCR slip, probably for 'svarlina' as the site Hindi reads; the text flags it.
+- kurmapuran 33:12 (high): Site Hindi renders tasmat as 'phir bhi' (nevertheless); the explanation follows the Sanskrit 'therefore' and notes the difference.
+- kurmapuran 33:16 (high): The pada 'tirtham caiva vrishadhvajam' is repeated within the verse, probably a transmission error; noted in the text.
+- kurmapuran 33:18 (high): Kapalamochana is praised as destroying brahmahatya (phala-shruti); PHAL caveat added.
+- kurmapuran 33:19 (high): Sanskrit has the scribal slip द्विजात्तमाः for द्विजोत्तमाः; noted in the text.
+- kurmapuran 33:27 (high): The site Hindi adds (अन्नपूर्णा) in brackets; the Sanskrit names her only महादेवी शङ्करार्धशरीरिणी, which the text points out.
+- kurmapuran 33:32 (high): Sanskrit says only पार्श्वतः (beside/near); the site Hindi adds (पार), across the river, which the text marks as popular belief.
+- kurmapuran 33:34 (high): Phala-shruti for reciting the Avimukta (Kashi) mahatmya; PHAL caveat added.
+- kurmapuran 33:36 (high): Phala-shruti (supreme goal for reciting the mahatmya); PHAL caveat added. Last verse of Purva-vibhaga adhyaya 33.
+- kurmapuran 34:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 33 (printed त्रयस्त्रिशो); the verse proper is the sages asking about Prayaga.
+- kurmapuran 34:5 (high): Killing of the Kauravas in the war (frame of Yudhishthira's grief); HINSA caveat added; printed महाताविष्टा is a slip.
+- kurmapuran 34:13 (high): War killing of innocents confessed by Yudhishthira; HINSA caveat added.
+- kurmapuran 34:15 (high): Phala-shruti: Prayaga pilgrimage destroys sin; PHAL caveat added.
+- kurmapuran 34:16 (high): The final word दैवदैः looks corrupt (probably दैवतैः); read as 'with the gods'.
+- kurmapuran 34:17 (high): Question about the fate of those who die at Prayaga (the chapter later praises giving up life there); ATMA caveat added.
+- kurmapuran 34:20 (high): Phala-shruti for bathing and dying at Prayaga; PHAL and ATMA caveats added.
+- kurmapuran 34:21 (high): Phala-shruti: tirthas that remove all sins; PHAL caveat added.
+- kurmapuran 34:23 (high): षष्टिर्धनुःसहस्राणि is ambiguous (60,000 bowmen or a span of 60,000 dhanus); both readings given.
+- kurmapuran 34:26 (high): The site's Hindi adds 'महापाप', which the Sanskrit (स्वल्पं स्वल्पतरं पापं) does not say; PHAL caveat added.
+- kurmapuran 34:27 (high): Sanskrit has the misprint मुत्तिका for मृत्तिका; PHAL caveat added.
+- kurmapuran 34:28 (high): Phala-shruti: entering Prayaga destroys sin at once; PHAL caveat added.
+- kurmapuran 34:29 (high): Phala-shruti: remembering the Ganga from afar grants the highest state; PHAL caveat added.
+- kurmapuran 34:30 (high): Phala-shruti for kirtana, darshana and touching the water; PHAL caveat added.
+- kurmapuran 34:31 (high): Editor should read first: praises giving up life at the confluence even when sick, destitute or angry; ATMA and PHAL caveats added and the text says plainly it is no path to liberation.
+- kurmapuran 34:32 (high): Continues 34:31 (reward for giving up life at the confluence); PHAL and ATMA caveats added.
+- kurmapuran 34:33 (high): Heavenly reward described with women as adornments; continues the dying-at-confluence passage; PHAL and STRI caveats added.
+- kurmapuran 34:34 (high): यावन्न स्मरते जन्म is obscure; literal sense given with one possible reading; PHAL caveat added.
+- kurmapuran 34:35 (high): Phala-shruti: fall from heaven and birth in a wealthy family; PHAL caveat added.
+- kurmapuran 34:36 (high): Second half runs into 34:37.
+- kurmapuran 34:37 (high): Phala-shruti for giving up life while remembering Prayaga; the explanation reads it as natural death; PHAL and ATMA caveats added.
+- kurmapuran 34:38 (high): Phala-shruti: description of the world reached; PHAL caveat added.
+- kurmapuran 34:39 (high): Heavenly reward with thousands of women; PHAL and STRI caveats added.
+- kurmapuran 34:40 (high): Phala-shruti: worship in heaven, then lordship of Jambudvipa; PHAL caveat added.
+- kurmapuran 34:41 (high): Phala-shruti: virtue and wealth in the next birth; PHAL caveat added.
+- kurmapuran 34:42 (high): Sentence continues into 34:43 (the tirtha becomes fruitless for one who accepts gifts there).
+- kurmapuran 34:44 (high): Rule on accepting gifts addressed to the dvija (in practice the brahmin's livelihood); VARNA caveat added.
+- kurmapuran 34:46 (high): Phala-shruti (Rudraloka for thousands of years); last verse of Purva-vibhaga adhyaya 34; PHAL caveat added.
+- kurmapuran 35:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 34; the verse proper is Markandeya announcing the rules of pilgrimage.
+- kurmapuran 35:3 (high): Hell for riding a bull to Prayaga; the line 'tato nivartate ghoro' is syntactically ambiguous and the site Hindi takes one reading; NARAK caveat added.
+- kurmapuran 35:4 (high): The verse states no result; the site Hindi supplies '(उसे उत्तम फल मिलता है)' in brackets as an inference.
+- kurmapuran 35:6 (high): Kanyadana and the arsha form of marriage; STRI caveat added and the text stresses the bride's consent and equal dignity.
+- kurmapuran 35:7 (high): Phala-shruti for kanyadana at Prayaga (Uttarakuru, no hell); PHAL caveat added.
+- kurmapuran 35:8 (high): Dying at the Akshayavata praised; ATMA and PHAL caveats added and the text states plainly the verse is no licence for ending one's life. Editor should read.
+- kurmapuran 35:9 (high): Sentence continues into 35:10; 'tatra' may refer to Rudraloka or to Prayaga itself, both readings given.
+- kurmapuran 35:10 (high): Completes the list begun in 35:9; Hari present with Prajapati in the realm just called Rudraloka (Shiva-Vishnu unity).
+- kurmapuran 35:12 (high): Phala-shruti (bath at the confluence equals Rajasuya and Ashvamedha); PHAL caveat added.
+- kurmapuran 35:13 (high): Telling the listener not to be swayed even by the mother's word; text clarifies this is no licence for disrespect to parents.
+- kurmapuran 35:15 (high): Death at the confluence equated with the yogi's goal; ATMA caveat added and the text rejects any reading as licence for suicide. Editor should read.
+- kurmapuran 35:16 (high): Hyperbole (those who have not reached Prayaga do not truly live); text reads it as arthavada, not a judgement on those unable to travel.
+- kurmapuran 35:17 (high): Phala-shruti (freedom from all sins by seeing Prayaga); PHAL caveat added.
+- kurmapuran 35:18 (high): Phala-shruti for bathing at the Kambala-Ashvatara naga tirtha; PHAL caveat added.
+- kurmapuran 35:19 (high): Phala-shruti (saving ten past and ten future generations at Mahadeva's shrine); PHAL caveat added.
+- kurmapuran 35:20 (high): Phala-shruti; 'yavad-ahuta-samplavam' is probably a corruption of 'yavad-abhuta-samplavam', as the Hindi also takes it.
+- kurmapuran 35:21 (low): The words 'avacah sarvasamudrah' look corrupt; the Hindi's 'sarvasamudrakupa' is a plausible reading but not certain from the Sanskrit.
+- kurmapuran 35:22 (high): Phala-shruti (three nights' stay with celibacy and anger conquered); PHAL caveat added.
+- kurmapuran 35:23 (high): Sentence continues into 35:24 for the result; 'savyatah' (on the left) is direction-dependent, the Hindi takes it as the east bank.
+- kurmapuran 35:24 (high): Phala-shruti (Ashvamedha merit by mere remembrance of Hamsaprapatana); PHAL caveat added.
+- kurmapuran 35:25 (high): Dying at the Urvashi sandbank (result in 35:26); ATMA caveat added and the text rejects any reading as licence for suicide. Editor should read.
+- kurmapuran 35:26 (high): Result of dying at Urvashi-pulina (35:25); ATMA and PHAL caveats. Site Hindi words 'साठ सहस्र छह सौ' (60,600) contradict its own 66,000; the Sanskrit gives 66,000.
+- kurmapuran 35:27 (high): Phala-shruti (Brahmaloka for worship at Sandhyavata); PHAL caveat added.
+- kurmapuran 35:28 (high): Dying at Kotitirtha promised heaven; ATMA and PHAL caveats added, text says it is not a teaching to follow.
+- kurmapuran 35:31 (high): Phala-shruti tied to immersion of bones (asthi-visarjana); PHAL caveat added.
+- kurmapuran 35:32 (high): Promise of moksha even for great sinners; PHAL caveat added.
+- kurmapuran 35:34 (high): Ganga as the unequalled refuge for sinners; PHAL caveat added; 'sarveshame' looks like a corrupt 'sarveshameva'.
+- kurmapuran 35:35 (high): Ganga as remover of all sins; PHAL caveat added.
+- kurmapuran 35:37 (high): Ganga as the only remover of Kali-age sin; PHAL caveat added.
+- kurmapuran 35:38 (high): Dying in the Ganga promised heaven and freedom from hell; ATMA and PHAL caveats added. Chapter (Purva 35) ends here.
+- kurmapuran 36:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 35; the verse proper is about the tirthas gathering at Prayaga in Magha.
+- kurmapuran 36:2 (high): Phala-shruti comparing a three-day Magha bath to the gift of a lakh of cows; PHAL caveat added.
+- kurmapuran 36:3 (low): Describes what the context and the site Hindi read as self-immolation in a cow-dung fire at the confluence (sentence completes in 36:4); ATMA caveat; 'karshagni' read as 'karishagni'; Sanskrit does not state death explicitly.
+- kurmapuran 36:4 (high): Completes 36:3: heaven promised for the dung-fire rite; ATMA and PHAL caveats added, text says it is not to be followed.
+- kurmapuran 36:5 (high): Continues the fruit of the dung-fire rite (rebirth as lord of Jambudvipa); ATMA and PHAL caveats added.
+- kurmapuran 36:6 (high): Water-entry (jala-pravesha) at the confluence as release from sin; ATMA caveat added. Same text recurs as key 36:4-2.
+- kurmapuran 36:7 (high): Fruit of water-entry at the confluence (Somaloka); ATMA and PHAL caveats added.
+- kurmapuran 36:8 (high): Continues the fruit of water-entry (Indra's world, rebirth in a rich family); ATMA and PHAL caveats added.
+- kurmapuran 36:9 (low): Sanskrit 'tvayodharam' is unclear (perhaps 'tu yo dharam'); what is drunk head-down is uncertain and the site Hindi 'ayodara-tapa' is also unclear; severe austerity, ATMA and PHAL caveats added.
+- kurmapuran 36:10 (high): Fruit of the head-down austerity; PHAL and ATMA caveats; site Hindi adds 'brahmana', which is not in the Sanskrit.
+- kurmapuran 36:4-2 (high): Duplicate in the source of 36:6 (water-entry at the confluence), keyed '4-2'; explained from a different angle; ATMA caveat added.
+- kurmapuran 37:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 36 ('Markandaya' is a typo); the sentence continues into 37:2.
+- kurmapuran 37:2 (high): Yamuna destroys sin even when named from afar; PHAL caveat added; quotes the well-known bathing verse 'gange ca yamune caiva'.
+- kurmapuran 37:3 (high): Bathing in the Yamuna purifies seven generations; dying there gives the highest state; ATMA and PHAL caveats added.
+- kurmapuran 37:4 (high): Agnitirtha and Yama's Anaraka tirtha; heaven for bathing and no rebirth for dying there; ATMA and PHAL caveats added.
+- kurmapuran 37:5 (high): Tarpana to Yama on Krishna-chaturdashi frees from great sins; PHAL caveat added.
+- kurmapuran 37:10 (high): Recipients listed include dvijas; text reads the list as relationships of trust rather than exclusion.
+- kurmapuran 37:11 (high): Phala-shruti (svargya); PHAL caveat added.
+- kurmapuran 37:12 (high): Phala-shruti (freedom from sin); PHAL caveat added; typo mahar-shonam for maharshinam in the Sanskrit.
+- kurmapuran 37:13 (high): Phala-shruti (memory of past births, heaven); PHAL caveat added.
+- kurmapuran 37:15 (high): Typo tirtani for tirthani in the Sanskrit.
+- kurmapuran 37:17 (high): Phala-shruti (freedom from sin, Rudraloka); PHAL caveat added.
+- kurmapuran 38:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 37 and a 'Shri Kurma uvaca' heading although the verse is narration; the site Hindi garbles this heading.
+- kurmapuran 38:13 (high): Site Hindi reads prajapatih as an epithet of Savana; grammatically it is the subject (Priyavrata).
+- kurmapuran 38:14 (high): Sanskrit has dhatikih here, dhataki in the next verse; same name.
+- kurmapuran 38:20 (high): Three-line verse; continues the list begun in 38:19 (not in this batch).
+- kurmapuran 38:21 (high): Sanskrit prabhakarah vs site Hindi prabhakara; text notes it.
+- kurmapuran 38:22 (high): The phrase 'na yo matah' looks corrupt (probably 'nayo matah'); site Hindi follows that reading.
+- kurmapuran 38:23 (high): Sanskrit vaidyutau (dual) is probably a misprint for vaidyuto; text notes it.
+- kurmapuran 38:25 (high): Varnashrama svadharma as the means to liberation; VARNA caveat added.
+- kurmapuran 38:27 (high): Sanskrit reads 'केतुमाहलकः', apparently a corruption of 'केतुमालकः'; the text says so.
+- kurmapuran 38:36 (high): Hindi adds '(अवधूत)', not in the Sanskrit; the text notes it and adds that the austerity is not for imitation.
+- kurmapuran 38:37 (high): Sanskrit misprints 'इन्द्रिद्युम्नो' for 'इन्द्रद्युम्नो'; noted in the text.
+- kurmapuran 38:39 (high): Hindi adds '(नक्त)' as a variant of रक्त; the Sanskrit here reads रक्त.
+- kurmapuran 38:40 (high): Ambiguous: 'महावीर्यो' may be a king's name (son of Virat, father of Dhiman) or an epithet of Dhiman as the Hindi takes it; both readings given.
+- kurmapuran 38:42 (high): Hindi makes the hundred sons Raja's; the Sanskrit makes them Shatajit's. Text follows the Sanskrit.
+- kurmapuran 39:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 38; the verse proper is Suta announcing a brief account of the three worlds.
+- kurmapuran 39:5 (high): Sanskrit words run together in the printed text; meaning is clear.
+- kurmapuran 39:11 (high): Sanskrit has the typo 'प्रिकाशते' for प्रकाशते; 'ग्रहाणामथ मण्डलम्' read as the planetary sphere ending with Saturn (site Hindi: 'शनि का ग्रह-मण्डल').
+- kurmapuran 39:15 (high): Sanskrit has digitisation errors (अद्धृत्य for उद्धृत्य, वृहत् for बृहत्); 'तृतीयम्' read as third sphere after Sun and Moon, flagged as uncertain in the text.
+- kurmapuran 39:19 (high): 'द्वे चैव योजने' could also mean two yojanas; site Hindi reads 200 yojanas, the text mentions both.
+- kurmapuran 39:29 (high): Sanskrit has the typo 'संवत्सरमेय' for संवत्सरमये.
+- kurmapuran 39:30 (high): Sanskrit has the typo 'चत्कारिंशत्' for चत्वारिंशत्.
+- kurmapuran 39:31 (high): Technical description of the chariot's axles and yoke-halves; the text notes the passage is terse and hard to picture exactly.
+- kurmapuran 39:32 (high): Site Hindi says मानसोत्तर; the Sanskrit has only मानसाचल.
+- kurmapuran 39:33 (high): Sanskrit has 'अनष्टुप्' for अनुष्टुप्.
+- kurmapuran 39:34 (high): Sanskrit splits दक्षिणेन as 'दक्षिणे न'; sentence continues into 39:35.
+- kurmapuran 39:42 (high): Verse is the first half of a sentence completed in 39:43; explained together with that link.
+- kurmapuran 39:45 (high): Last verse of Purva adhyaya 39; corrupt 'किन्वन्नर' read as kinnara; द्विजेन्द्राः taken as subject of यजन्ति (site Hindi takes it as a vocative).
+- kurmapuran 40:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 39; 'वसुभिः' stands where the later list names munis (site Hindi glosses वसु as ऋषि).
+- kurmapuran 40:2 (high): Corrupt opening 'धातार्ऽयमाथ' read as धाता, अर्यमा, अथ.
+- kurmapuran 40:6 (high): Corrupt 'रथौज्श्च' read as रथौजाश्च.
+- kurmapuran 40:11 (high): Only eleven naga names appear across 40:10-11 where twelve are expected; text notes a name may be missing.
+- kurmapuran 40:15 (high): Only eleven apsaras are named across 40:14-15; the site Hindi adds 'ये बारह अप्सराएँ हैं', which the Sanskrit does not say.
+- kurmapuran 40:20 (high): Promise that the solar host, when praised, removes beings' inauspicious karma; PHAL caveat added and the alternative reading of कीर्तिताः noted.
+- kurmapuran 40:26 (high): Last verse of Purva adhyaya 40; the site Hindi adds 'परम' to स्थानम्, not in the Sanskrit.
+- kurmapuran 41:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 40 (spelt 'चत्वारिशो' without anusvara); the verse proper is Suta's opening of adhyaya 41.
+- kurmapuran 41:7 (high): Sanskrit reads 'सुराट्' for the seventh ray named 'स्वराट्' in 41:4; read as the same name.
+- kurmapuran 41:13 (high): The word 'रश्म्यो' in this verse looks corrupt (probably part of a lost ray-name); the text says its sense is uncertain.
+- kurmapuran 41:14 (high): Sanskrit gives no number for these heat rays; the site Hindi supplies 'तीन सौ' from the arithmetic of the thousand.
+- kurmapuran 41:15 (high): Final word 'त्रिभिस्त्ररिं' is corrupt; read as 'त्रिभिः त्रीन्' from context.
+- kurmapuran 41:20 (high): Sanskrit has a digitisation glitch 'देव्ॐशः' for 'देवोऽंशः'; read as Amsha.
+- kurmapuran 41:22 (high): Aryaman appears here in place of Savitar of 41:18 (Aryaman is in the ch 40 Aditya list); the text notes this as a probable variant.
+- kurmapuran 41:29 (high): Grammatically 'ध्रुवाधाराणि' qualifies the nakshatras; the site Hindi attaches Dhruva to the moon's waning and waxing. Text follows the Sanskrit.
+- kurmapuran 41:30 (high): 'परस्यान्तः' is obscure; the text gives two readings without choosing.
+- kurmapuran 41:40 (high): 'Bhaskarari' joined by 'ca' may denote Ketu rather than Rahu (nine chariots); the text notes the ambiguity, the site Hindi takes both as Rahu.
+- kurmapuran 42:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 41; the verse proper opens adhyaya 42 (Maharloka).
+- kurmapuran 42:3 (high): Source reads 'जलोकात्', evidently a corruption of 'जनलोकात्'; the text says so.
+- kurmapuran 42:7 (high): 'स विष्णुः स च शङ्करः' is ambiguous in reference (Brahma or the supreme state); both readings given.
+- kurmapuran 42:13 (high): Source has the misprint 'मदादेवपराः' for 'महादेवपराः'; the text notes it. 'Dvijah' (varna language) is addressed in the text.
+- kurmapuran 42:16 (high): Site Hindi reads 'महातलं च पातालम्' as two places; the text follows the reading 'Mahatala, (the first) patala' implied by 42:15 and 42:18.
+- kurmapuran 42:22 (high): Sanskrit reads प्रह्मादेन, an evident misprint for प्रह्लादेन; the text notes it.
+- kurmapuran 42:23 (high): Hayagriva here is read from context as the Danava of that name, not the avatara; the verse itself does not say.
+- kurmapuran 42:24 (high): Sanskrit names this realm तलम्; the site Hindi adds 'अतल' in brackets, which the text handles without correcting it.
+- kurmapuran 42:25 (high): Hells below the Patalas; NARAK caveat added. Site Hindi glosses माया as 'महामाया/रौरव', which is not in the Sanskrit.
+- kurmapuran 42:27 (high): Sanskrit reads पठ्येते, evidently for पठ्यते; the text notes it.
+- kurmapuran 43:1 (high): Sanskrit for this key begins with the colophon (spelled इती) of Purva-vibhaga adhyaya 42; the verse proper opens adhyaya 43.
+- kurmapuran 43:3 (high): Site Hindi says each dvipa is 'दुगुना' the previous; the Sanskrit says only महान् (larger).
+- kurmapuran 43:22 (high): Site Hindi adds 'Nandana' for the northern forest; the Sanskrit says only 'savitur vanam'.
+- kurmapuran 43:27 (high): The name Vasudhara occurs twice in this verse (possible scribal repetition); noted in the text.
+- kurmapuran 43:28 (low): Text looks corrupt: 'tamratah' and 'venurvatah' are not regular forms and pada 2 seems a syllable short; site Hindi silently reads Tamrabha and Venumat.
+- kurmapuran 43:37 (high): Site Hindi merges both halves, placing the western group north of Manasa; the Sanskrit closes the Asitoda list and then names Manasa's northern group without listing it.
+- kurmapuran 44:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 43 (with typos 'sahitayam', 'tricatvarisho'); the verse proper is Brahma's city on Meru.
+- kurmapuran 44:12 (high): Heavenly abode promised to Vedic ritualists; PHAL caveat added.
+- kurmapuran 44:14 (high): Abode promised to those who do japa and homa; PHAL caveat added.
+- kurmapuran 44:16 (high): Abode promised to truthful, virtuous people; PHAL caveat added.
+- kurmapuran 44:18 (high): Abode promised to tamasic people who keep dharma; PHAL caveat added.
+- kurmapuran 44:19 (high): Sanskrit reads 'सुद्धवती', apparently a digitisation slip for शुद्धवती (as in the Hindi).
+- kurmapuran 44:20 (high): Varuna's world promised to water-givers, pilgrims and reciters of Aghamarshana; text reads 'ऽधमर्षिणः', taken as अघमर्षिणः; PHAL caveat added.
+- kurmapuran 44:22 (high): Vayu's eternal abode promised to those devoted to pranayama; run-together words read as प्राणायामपरा मर्त्याः स्थानं तद्; PHAL caveat added.
+- kurmapuran 44:23 (high): Sanskrit says 'east of' Vayu's city; by the circuit this is the north, as the Hindi gloss says.
+- kurmapuran 44:24 (high): Pleasure-filled abode promised to those who enjoy yet keep svadharma; text reads 'पुर्यपासते' for पर्युपासते; PHAL caveat added.
+- kurmapuran 44:26 (high): Corrupt 'घमेश्वरस्य' read as धर्मेश्वरस्य; verse states the Shiva-Vishnu unity (रुद्रविष्णुतनु).
+- kurmapuran 44:27 (high): Abode promised to Shiva's devotees who desire enjoyments; PHAL caveat added.
+- kurmapuran 44:39 (high): Text calls Trishringa and Jarudhi वर्षपर्वतौ though 44:40 counts them among the eight boundary mountains; 'जारुधैः' looks corrupt.
+- kurmapuran 44:40 (high): Last verse of Purva-vibhaga adhyaya 44; the next adhyaya's colophon sits in key 45:1.
+- kurmapuran 45:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 44 (spelled इती); the verse proper describes the people of Ketumala.
+- kurmapuran 45:8 (high): चतुर्मूर्ति चतुर्मुख is read by the site's Hindi as Brahma; the text notes the epithet could also suggest a fourfold form of one deity.
+- kurmapuran 45:9 (high): Site Hindi renders महारजत as silver; lexicons also give it as a synonym of gold, so the text mentions both.
+- kurmapuran 45:15 (high): Verse 15 is an incomplete sentence completed by verse 16; the text says so.
+- kurmapuran 45:18 (high): Women described as youthful, adorned singers and dancers in Vishnu's palace; kept non-graphic, STRI caveat added.
+- kurmapuran 45:25 (high): Names Kiratas, Yavanas and the four varnas by region; VARNA caveat added and the text says no censure or ranking is implied.
+- kurmapuran 45:26 (high): Site Hindi adds 'तथा कृषि-सेवा' in brackets, which is not in the Sanskrit; the text notes this.
+- kurmapuran 45:29 (high): Site Hindi gives वृत्रघ्नी alongside the Sanskrit reading व्रतघ्नी; the text keeps the Sanskrit and notes the variant.
+- kurmapuran 45:30 (high): Site Hindi adds the readings शिप्रा and अवन्ती, which are not in the Sanskrit (शिग्रु, स्वशिल्पा); the text keeps the Sanskrit names.
+- kurmapuran 45:32 (high): Phala-shruti (rivers remove all sins); PHAL caveat added. Vipasha also appears in the Himalayan list at 45:27.
+- kurmapuran 45:34 (high): Sanskrit reads mahāgairī (likely for mahāgaurī, as the Hindi has it).
+- kurmapuran 45:35 (high): Sanskrit has digitisation errors (sodāvarī, tuṅgabhdrā); the Hindi adds variant names (veṇā, vañjulā) not in the Sanskrit.
+- kurmapuran 45:36 (high): Sanskrit tāmraparṇo is a misprint for tāmraparṇī; the Hindi adds kṛtamālā as an alternative name.
+- kurmapuran 45:37 (high): Phala-shruti (rivers remove all sins); PHAL caveat added. The Hindi gives variant names (kṛpā, vaṃśadhāriṇī) not in the Sanskrit.
+- kurmapuran 45:38 (high): Phala-shruti for bathing and giving at rivers; PHAL caveat added.
+- kurmapuran 45:40 (high): 'Śūdrāḥ' here is a people in a janapada list, not a varna ruling; the text says so. No caveat added.
+- kurmapuran 45:42 (high): The people-name 'rāmāḥ' is unclear and may be a corrupt reading.
+- kurmapuran 46:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 45; the verse proper describes Shiva's crystal vimana on Hemakuta.
+- kurmapuran 46:12 (high): Sanskrit saptarṣoṇām is a misprint for saptarṣīṇām.
+- kurmapuran 46:15 (high): The Hindi adds Sarasvati in brackets; the Sanskrit says only devyā saha.
+- kurmapuran 46:22 (high): Site Hindi takes विप्राः as a vocative ('हे विप्रो'); in the Sanskrit it reads as the subject (the sages in those ashrams).
+- kurmapuran 46:23 (high): Site Hindi glosses शिखान्त as सहस्रार; the entry keeps the Sanskrit sense and notes the gloss.
+- kurmapuran 46:25 (high): Sanskrit has मणितारणम्, evidently a misprint for मणितोरणम्.
+- kurmapuran 46:32 (high): Sentence runs on into 46:33 (main verb अध्यास्ते is there).
+- kurmapuran 46:36 (high): Sanskrit has द्विव्यं, a misprint for दिव्यं.
+- kurmapuran 46:41 (high): Sanskrit has सर्वशसक्तीभिः, a misprint for सर्वशक्तिभिः; Mahalakshmi here bears Shaiva marks (trident, three eyes).
+- kurmapuran 46:43 (high): Sanskrit has सन्धर्वाणां, a misprint for गन्धर्वाणां.
+- kurmapuran 46:44 (high): Mildly sensual description of celestial women in Gandharva cities; kept brief and non-graphic, framed as not a statement about women; no caveat added.
+- kurmapuran 46:45 (high): Brief mention of apsaras 'longing for love' (रतिलालसाः); kept non-graphic; no caveat added.
+- kurmapuran 46:49 (high): Second half is ambiguous: 'suyasha yati' may be a separate ascetic (as the site's Hindi takes it) or Nandishvara himself; both readings given.
+- kurmapuran 46:55 (high): Sanskrit is elliptical ('abode' of the Daityacharya is implied); the site's Hindi supplies the noun and names him Shukra, which matches tradition.
+- kurmapuran 46:58 (high): Sentence runs on into 46:59.
+- kurmapuran 46:60 (high): Last verse of Purva-vibhaga adhyaya 46; the colophon appears at the start of 47:1.
+- kurmapuran 47:54 (high): Printed 'divyagoya' looks corrupt for 'divyageya' (divine song); the site's Hindi reads it so.
+- kurmapuran 47:56 (high): Sensual description of apsaras ('kamuka'); kept brief and non-graphic. The site's Hindi omits 'kamukaih'.
+- kurmapuran 47:57 (high): Conventional kavya description of apsaras' physical beauty; kept brief and non-graphic.
+- kurmapuran 47:59 (high): Erotic description of apsaras; kept short and non-graphic. The site's Hindi softens 'stanabharavinamraih' to 'well-formed limbs'.
+- kurmapuran 47:60 (high): Printed 'agamyam' appears as 'aagamyam'; read as 'agamyam' (inaccessible), as the site's Hindi does.
+- kurmapuran 47:61 (high): Sentence runs on into 47:62.
+- kurmapuran 47:62 (high): Printed 'sthanam pad vaishnavam' looks corrupt ('pad' probably for 'padam' or 'param'; sense unaffected).
+- kurmapuran 47:63 (high): 'Having drunk the nectar of self-bliss' may refer to Hari (as the site's Hindi takes it) or to the yogis; both readings given.
+- kurmapuran 47:66 (high): Excludes 'those who take refuge in other gods' from Vaikuntha; NINDA caveat added and the text reads it as a call to undivided devotion, noting the chapter's own Shiva devotees in Shvetadvipa.
+- kurmapuran 48:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 47; the verse proper opens the account of Pushkaradvipa.
+- kurmapuran 48:3 (high): First line ('स एव द्वीपः पश्चार्धे मानसोत्तरसंज्ञितः') is elliptical (द्वीपः likely for द्वीप-); explained as the ring mountain in the island's outer half dividing it, as the Hindi reads.
+- kurmapuran 48:9 (high): Verse says Pushkara has no varnashrama dharma and no high or low; no caveat needed. 'No mountains' sits oddly beside Manasottara (48:2), noted gently.
+- kurmapuran 48:10 (high): Second pada 'स्थितो महान्' is four syllables short (a word is missing); the meaning is still clear, and the text says so.
+- kurmapuran 49:1 (high): Sanskrit begins with the colophon of Purva-vibhaga adhyaya 48; the verse proper is the sages' new question on manvantaras and Vyasas.
+- kurmapuran 49:2 (high): The verse does not say who 'देवदेव' (the arranger of Vedic branches) is; left open in the text.
+- kurmapuran 49:8 (high): Sanskrit says seven but names six unless ऊर्जस्तम्भः is split into ऊर्ज and स्तम्भ; the site Hindi keeps ऊर्जस्तम्भ and also adds '(और स्तम्भ)'.
+- kurmapuran 49:9 (high): Sanskrit reads द्वितीयमतदाख्यातम्, evidently a misprint for द्वितीयमेतदाख्यातम्; noted in the text.
+- kurmapuran 49:12 (high): Sanskrit names only six sages though it says seven; the site Hindi adds '(आदि वसिष्ठपुत्र)', which is not in this verse.
+- kurmapuran 49:13 (low): Pada 'सुरा वाहरयस्तथा' looks corrupt (सुराः is a generic word for gods, not a group name); the reading सुर/हरि follows the site Hindi and is flagged as uncertain in the text.
+- kurmapuran 49:16 (high): Site Hindi gives the Indra's name as 'विभु (वसु)'; the Sanskrit has only वसु.
+- kurmapuran 49:18 (high): Sanskrit names six sages plus महामुनिः; the site Hindi adds '(और वसिष्ठ)', which is not in this verse.
+- kurmapuran 49:26 (high): Theological verse: kings and gods as portions of Vishnu's sustaining power; the text adds that this does not place rulers beyond criticism.
+- kurmapuran 49:28 (high): Site Hindi adds 'अजित रूप में', a name not present in the Sanskrit of this verse.
+- kurmapuran 49:30 (high): Sanskrit names the mother हर्या; site Hindi writes 'हरया'.
+- kurmapuran 49:40 (high): Hindi adds the gloss Sankarshana in brackets; the Sanskrit names this form only Shesha.
+- kurmapuran 49:42 (low): Second half-line is grammatically corrupt (pradyumnah srishtikarika, and caturtho with murtih); text explains the uncertainty; the Hindi silently omits Pradyumna.
+- kurmapuran 49:43 (high): Sanskrit has the typo prijasargam for prajasargam; the verse is terse and its exact sense is interpretive.
+- kurmapuran 50:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 49; the verse proper names Svayambhuva Manu as the first Vyasa.
+- kurmapuran 50:12 (high): Sanskrit has the typo prijagraha for prajagraha; the speaker (mam, me) is Suta, as the Hindi says.
+- kurmapuran 50:21 (high): Brahmanah can mean 'from Brahma' (site Hindi) or 'from Brahman'; both noted.
+- kurmapuran 50:24 (high): First line's syntax (vedanishthah sadeshvarah) is unclear; followed the site Hindi's sense.
+- kurmapuran 50:25 (high): Opening reading 'ityedaksharam' is a corruption of 'ityetad aksharam'.
+- kurmapuran 51:1 (high): Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 50; the verse proper is Suta introducing Mahadeva's avatars in the Kali ages.
+- kurmapuran 51:5 (high): Site Hindi gives 'सुतार/सुभान'; the Sanskrit reads सुभान.
+- kurmapuran 51:6 (high): Site Hindi adds identifications (दधीचि, ऋषभ) not in the Sanskrit.
+- kurmapuran 51:9 (high): Name count: treating डिण्डी मुण्डी as one name (as the site Hindi does) gives 28.
+- kurmapuran 51:13 (high): Grouping of these names under the 2nd and 3rd avatars is inferred from the order.
+- kurmapuran 51:14 (low): मुकारः looks corrupt (सनः may be a genuine name); the site Hindi's reading as सनक and सनत्कुमार is plausible but not certain.
+- kurmapuran 51:15 (high): Grouping of names (and whether शङ्खपात्रज is one name) is unclear in the text.
+- markandeypuran 4:1 (high): Sanskrit for this key begins with the colophon of adhyaya 3 (Vindhyaprapti); the verse proper is Markandeya sending Jaimini to the wise birds.
+- markandeypuran 4:3 (high): Sanskrit has a digitisation slip (shushratha for shushrava).
+- markandeypuran 4:7 (high): Sanskrit has a digitisation slip (shilapattagaatan for shilapattagatan).
+- markandeypuran 4:11 (high): A Shabara is named as consoling ruined high-born men; explained as reversal of fortune with no ranking of communities, editor may weigh adding VARNA.
+- markandeypuran 4:21 (high): Verse has three half-lines.
+- markandeypuran 4:22 (high): Sentence runs on into 4:23; verse has three half-lines.
+- markandeypuran 4:24 (high): Sanskrit has a digitisation slip (vakshmanti for vakshyanti).
+- markandeypuran 4:25 (high): Sanskrit reads tadvakyayoditah, probably for tadvakyacoditah (impelled by his words).
+- markandeypuran 4:27 (high): Sentence runs on into 4:28; the printed Hindi places the vocative of 4:28 here.
+- markandeypuran 4:32 (high): Sanskrit has a digitisation slip ('सुमाहनत्र' for 'सुमहानत्र'); question about Draupadi's five husbands, handled respectfully.
+- markandeypuran 4:52 (high): Slaying of asuras by the protecting form; HINSA caveat added.
+- markandeypuran 4:55 (high): Narasimha slaying Hiranyakashipu and other danavas; HINSA caveat added.
+- markandeypuran 5:1 (high): Sanskrit begins with the colophon of the 'Chaturvyuhavatara' chapter (the colophon calls it the second adhyaya, although it is data chapter 4); the verse proper starts the birds' answer on Draupadi with Indra's loss of tejas.
+- markandeypuran 5:2 (high): Sanskrit has a digitisation slip ('तद्धमं' for 'तद्धर्मं').
+- markandeypuran 5:10 (high): Indra kills Vritra in breach of the truce; HINSA caveat added.
+- markandeypuran 5:12 (high): Indra's offence against Ahalya; kept brief and non-graphic, with the blame on Indra as the verse places it.
+- markandeypuran 5:24 (high): Half-verse only (one line); the second half is missing in the source.
+- markandeypuran 5:25 (high): Theological explanation of Draupadi's marriage to five husbands; presented as the text's own reading.
+- markandeypuran 6:1 (high): Sanskrit for this key begins with the colophon of adhyaya 5 (Indravikriya); the verse proper opens chapter 6 with Balarama's deliberation.
+- markandeypuran 6:3 (high): The verse calls Duryodhana Balarama's son-in-law (jamata), an unusual relation; kept as the text states it.
+- markandeypuran 6:6 (high): Balarama drinks before the pilgrimage; this sets up his killing of the suta in the following verses. Treated neutrally.
+- markandeypuran 6:7 (high): Balarama's drinking sets up the killing of the suta; Revati described as intoxicated, handled neutrally.
+- markandeypuran 6:12 (high): Printed Hindi reads भव्य as a tree name and आविल्वक as amla, though amla appears separately as आमलक in 6:14; bilva may be meant.
+- markandeypuran 6:18 (high): Sanskrit has a digitisation slip ('जोवजीवकैः' for 'जीवञ्जीवकैः').
+- markandeypuran 6:23 (high): Sanskrit has a digitisation slip ('वोक्षमाणो' for 'वीक्षमाणो').
+- markandeypuran 6:27 (high): Sanskrit has a digitisation slip ('सुरर्षोणाम्' for 'सुरर्षीणाम्').
+- markandeypuran 6:28 (high): The suta's birth-lineage is named; the explanation stresses the dignity of the speaker's seat, not ranking by birth.
+- markandeypuran 6:29 (high): Balarama kills the suta in anger while intoxicated; HINSA caveat added.
+- markandeypuran 6:30 (high): First word of the Sanskrit ('अध्यास्याति') looks corrupt; sense taken from context and the printed Hindi.
+- markandeypuran 6:33 (high): Brahmahatya: the suta was not a brahmin by birth; explanation follows the verse's 'इव' (like a brahmin-killer) because of the seat he held.
+- markandeypuran 6:35 (high): Sanskrit has small digitisation slips ('कुर्वंन्', 'प्रयश्चित्तम्').
+- markandeypuran 8:48 (high): Harishchandra agrees to sell his wife; framed as tragedy, not ideal.
+- markandeypuran 8:51 (high): Self-harm theme: the king reproaches himself for not giving up his life; framed as not commended.
+- markandeypuran 8:52 (high): Typo in Sanskrit: ब्रीवीतु for ब्रवीतु.
+- markandeypuran 8:53 (high): A Brahmin buyer appears; text avoids generalising about any community.
+- markandeypuran 8:54 (high): Domestic servitude; the queen bought as household labour.
+- markandeypuran 8:55 (high): Woman appraised for work, age, beauty and character as a slave; STRI caveat added.
+- markandeypuran 8:57 (high): Violence against the queen (dragged by the hair); described without approval.
+- markandeypuran 8:60 (high): Queen declares herself untouchable after enslavement; SPARSH caveat added. Sanskrit स्प्रार्क्षो is a slip for मा स्प्राक्षीः; sense certain.
+- markandeypuran 8:62 (high): A child is kicked by the buyer; violence described without approval. Typo क्रोधाद्वालम्.
+- markandeypuran 8:63 (high): Typo में for मे in the Sanskrit.
+- markandeypuran 8:65 (high): Three-line verse; human sale justified by appeal to dharmashastra, framed without approval.
+- markandeypuran 8:68 (high): Royal seclusion of the queen as hyperbole; STRI caveat added.
+- markandeypuran 8:70 (high): Self-harm theme: Harishchandra wishes he had died; framed as grief, not as encouragement. Typo नत्स for वत्स.
+- markandeypuran 8:74 (high): Vishvamitra insults Harishchandra as kshatrabandhu, a varna-based reproach; VARNA caveat added.
+- markandeypuran 8:76 (high): No speaker line in the Sanskrit; printed Hindi adds राजा बोले, which context supports.
+- markandeypuran 8:81 (high): Dharma appears disguised as a chandala with a repulsive description; framed as the story's test, VARNA caveat added.
+- markandeypuran 8:82 (high): Continues the repulsive description of Dharma disguised as a chandala; VARNA caveat added.
+- markandeypuran 8:83 (high): End of the repulsive description of Dharma disguised as a chandala; VARNA caveat added.
+- markandeypuran 8:85 (high): Printed Hindi renders the familiar 'kas tvam' respectfully as 'आप कौन हैं'.
+- markandeypuran 8:86 (high): Chandala's occupations (executioner, taker of shrouds) described; VARNA caveat added.
+- markandeypuran 8:87 (high): Harishchandra calls chandala service 'most reproached'; Sanskrit has the slip 'सापाग्निना' for शापाग्निना; VARNA caveat added.
+- markandeypuran 8:88 (high): Sanskrit has the slip 'नराधैपम्' for नराधिपम्.
+- markandeypuran 8:90 (high): Harishchandra refuses chandala service on grounds of solar lineage; Sanskrit has the slip 'वेद्मे'; VARNA caveat added.
+- markandeypuran 8:93 (high): Harishchandra calls contact with a chandala painful; VARNA and SPARSH caveats added.
+- markandeypuran 8:95 (high): Printed Hindi renders 'arbuda' as one arab (a billion) coins; the number of an arbuda varies in traditional lists.
+- markandeypuran 8:96 (high): Uses the term 'shvapaka' for the chandala; VARNA caveat added.
+- markandeypuran 8:101 (high): Harishchandra lists chandala status as the last of his sorrows; Sanskrit has the slip 'भर्या' for भार्या; VARNA caveat added.
+- markandeypuran 8:104 (high): Sanskrit has the slip 'अनुशिष्टश्व' for अनुशिष्टश्च.
+- markandeypuran 8:107 (high): The compound 'शवमौलि' (heads of the dead) is read by the printed Hindi as crowns/garlands; the explanation notes both.
+- markandeypuran 8:112 (high): Only half a shloka survives for this key.
+- markandeypuran 8:114 (high): Mentions the joy of the pukkasas (cremation-ground workers) at a death; framed as livelihood, without belittling.
+- markandeypuran 8:121 (high): Sanskrit 'ध्वजी' is unclear; the printed Hindi takes it as tattered flag-like clothing.
+- markandeypuran 8:123 (high): 'जीवन् योन्यन्तरं गतः' presents cremation-ground work as a lower birth; VARNA caveat added.
+- markandeypuran 8:125 (high): Describes the king living on food left for the dead; kept neutral, no impurity framing.
+- markandeypuran 8:128 (high): Sanskrit 'हमत्' is a digitisation slip for 'महत्'.
+- markandeypuran 8:129 (high): Sense runs over into 8:130 and is somewhat obscure; follows the printed Hindi's reading.
+- markandeypuran 8:130 (high): Dream of rebirth from a pukkasa woman's womb as part of the atonement; VARNA caveat added.
+- markandeypuran 8:132 (high): Dream birth as a pukkasa boy; the work is presented with dignity.
+- markandeypuran 8:135 (high): Being made a pukkasa is presented as a punishment; VARNA caveat added. Sanskrit 'कुरु' is imperative where the printed Hindi reads present tense.
+- markandeypuran 8:136 (high): Loss of merit for withholding a brahmin's wealth and a brahmin curse; VARNA caveat added.
+- markandeypuran 8:137 (high): Brahmins' curse sending the dream-boy to hell; NARAK caveat added.
+- markandeypuran 8:138 (high): Yama's messengers drag the king in his dream; NARAK caveat added.
+- markandeypuran 8:139 (high): Hell torment (vessel of oil) in the king's dream; NARAK caveat added.
+- markandeypuran 8:140 (high): Hell torments (saws, razors, blind darkness); NARAK caveat added.
+- markandeypuran 8:141 (high): Dream-birth as a pukkasa presented as the king's fall, then hell; NARAK and VARNA caveats added, community treated with respect.
+- markandeypuran 8:142 (high): List of hell torments; NARAK caveat added.
+- markandeypuran 8:143 (high): Sanskrit reads 'श्रीवितं', evidently a slip for 'जीवितं'; NARAK caveat added.
+- markandeypuran 8:144 (high): Rebirth as a dog after hell; NARAK caveat added.
+- markandeypuran 8:145 (high): Rebirths in animal bodies in the dream; NARAK caveat added.
+- markandeypuran 8:146 (high): Rebirths in animal and plant bodies in the dream; NARAK caveat added.
+- markandeypuran 8:147 (high): Daily rebirths in the dream; NARAK caveat added.
+- markandeypuran 8:154 (high): Dream image of the queen dragged away unclothed; kept brief and non-graphic, editor should check tone.
+- markandeypuran 8:161 (high): Yama foretells the son's death caused by Vishvamitra; editor may wish to check tone.
+- markandeypuran 8:165 (high): Verifier: 'केचित् ... अपरे' contrast means the answers were divided (some no, others 'एवमेव', so it is); entry now agrees with the printed Hindi.
+- markandeypuran 8:168 (high): Harishchandra's service at the cremation ground under a chandala master ('pukkasa' work); VARNA caveat added, editor to check the tone.
+- markandeypuran 8:181 (high): Rani's line echoes Harishchandra's own words on waking from the dream (8:164).
+- markandeypuran 8:184 (high): Verse is syntactically continued in 8:185.
+- markandeypuran 8:187 (high): Sanskrit reads 'tai samam', probably a slip for 'tau samam'.
+- markandeypuran 8:191 (high): The king's grief over having sold his son; framed as remorse, not endorsement.
+- markandeypuran 8:193 (high): Mentions in general terms the couple's later resolve (the pyre); editor to check it does not overstate.
+- markandeypuran 8:194 (high): Sanskrit has the slip 'ekamukttavā' for 'evamuktvā'.
+- markandeypuran 8:198 (high): The staff is called 'despised' (jugupsita) in the queen's eyes; handled as her shock, with the later reveal that the chandala was Dharma.
+- markandeypuran 8:199 (high): Staff called 'fit for a shvapaka'; VARNA caveat added.
+- markandeypuran 8:200 (high): Chandala state treated as the lowest fall; VARNA caveat added.
+- markandeypuran 8:201 (high): Sanskrit has the slip 'नो कुक्तः' for 'नो मुक्तः'; chandala state as degradation, VARNA caveat added.
+- markandeypuran 8:205 (high): Sanskrit has the corrupt word 'सूत्रान्तर्गूग्केशे'; sense taken from the printed Hindi.
+- markandeypuran 8:208 (high): Cremation ground called impure (amedhya); text stresses respect for those who do this work.
+- markandeypuran 8:213 (high): Mentions the king's service under a chandala; handled as service taken on to keep his word, with the Dharma reveal.
+- markandeypuran 8:215 (high): Self-harm theme begins (the king contemplates entering the pyre); text frames it as a father's despair that Dharma later stops.
+- markandeypuran 8:216 (high): Self-harm theme; rebirth as a chandala's slave as karmic punishment. VARNA and NARAK caveats added.
+- markandeypuran 8:217 (high): Hell imagery (Vaitarani, rebirth as a worm-eating insect) within the self-harm passage; NARAK caveat. Sanskrit slip 'कोटकः' for 'कीटकः'.
+- markandeypuran 8:218 (high): Hell names (Asipatravana, Raurava, Maharaurava) within the self-harm passage; NARAK caveat added.
+- markandeypuran 8:219 (high): Self-harm: the verse calls death the shore of the sea of sorrow; text frames it as grief, notes Dharma stops him, and points readers to help. Editor should read first.
+- markandeypuran 8:220 (high): Self-harm theme continues; text presents the king's bond of duty as what holds him back.
+- markandeypuran 8:221 (high): Self-harm passage; mentions animal birth and Asipatravana; NARAK caveat. Sanskrit slip 'दुः शं' for 'दुःखं'.
+- markandeypuran 8:222 (high): Self-harm: the king resolves to enter the pyre with his son's body; text notes the story prevents it. Sanskrit slip 'सुतशिरीरेण'.
+- markandeypuran 8:223 (high): Self-harm resolve stated; text notes Dharma and the gods prevent it. Sanskrit slip 'सुछिस्मिते'.
+- markandeypuran 8:226 (high): First half ('त्वया सह मम श्रेयो गमनं पुत्रमार्गणे') read literally, with the printed Hindi; contextual sense (reunion with the son beyond death) given as probable.
+- markandeypuran 8:227 (high): Three-line verse; the king tells the queen to serve the brahmin who bought her 'like master and deity'. Servitude framed as of its era.
+- markandeypuran 8:228 (high): Queen resolves to die on the pyre with her husband in grief; the entry states that the story does not commend self-harm and points to support.
+- markandeypuran 8:229 (high): Continues the pyre scene of 8:228 (sentence runs on into 8:230).
+- markandeypuran 8:233 (high): List of deities; kept short.
+- markandeypuran 8:236 (high): Dharma forbids the self-immolation as 'sahasa'; entry states that giving up one's life is not dharma.
+- markandeypuran 8:245 (high): Harishchandra's master is a shvapaca (chandala); entry presents the bond with full respect and belittles no community.
+- markandeypuran 8:246 (high): Dharma reveals he took the form of the shvapaka master; 'chapalam' rendered 'lila' in the printed Hindi. Entry treats the community with respect.
+- markandeypuran 8:250 (high): Lists the great sins (killing a brahmana, guru, cow, woman) as a comparison; no caveat needed, stated neutrally.
+- markandeypuran 8:260 (high): Sanskrit reads रोहिताश्चञ्च, a slip for रोहिताश्वं च.
+- markandeypuran 8:266 (high): Phala-shruti for hearing the Harishchandra story; PHAL caveat added.
+- markandeypuran 8:267 (high): Phala-shruti listing boons (heaven, son, wife, kingdom); PHAL caveat added.
+- markandeypuran 8:269 (high): Printed Hindi has singular मैंने; the Sanskrit is passive and the speakers are the birds together.
+- markandeypuran 8:270 (high): Printed Hindi turns the first half into a general rule; the Sanskrit only announces the remaining story.
+- markandeypuran 9:1 (high): Sanskrit for this key begins with the colophon of adhyaya 8 (Harishchandropakhyana); the verse proper opens adhyaya 9.
+- markandeypuran 9:2 (high): Sanskrit has विचेष्चितम्, a slip for विचेष्टितम्.
+- markandeypuran 9:3 (high): Service to a chandala listed as a humiliation; VARNA caveat added and the text notes the chandala was Dharma in disguise.
+- markandeypuran 9:4 (high): Sanskrit reads सुमाहभागः, a slip for सुमहाभागः.
+- markandeypuran 9:5 (high): Mentions Vishvamitra having Vasishtha's hundred sons killed; handled in the text without a caveat constant.
+- markandeypuran 9:6 (high): Sanskrit reads अवरीपितम्, a slip for अवरोपितम्.
+- markandeypuran 9:9 (high): Vasishtha's harsh epithets for Vishvamitra; the text frames them as words of anger, which Brahma later corrects.
+- markandeypuran 9:10 (high): Sanskrit भवस्तेवति is corrupt, read as भव इति.
+- markandeypuran 9:12 (high): Battle between the two sages in bird form; HINSA caveat added.
+- markandeypuran 9:14 (high): Battle between the two sages in bird form; HINSA caveat added.
+- markandeypuran 9:15 (high): Battle between the two sages in bird form; HINSA caveat added.
+- markandeypuran 9:18 (high): Deaths of creatures caused by the sages' fight; no caveat added since the verse itself frames the fight as destructive.
+- markandeypuran 9:25 (high): Sanskrit has a stray character (वशिष्ठ०-कौशिकर्षभौ).
+- markandeypuran 9:32 (high): Phala-shruti (first half; the fruit is stated in 9:33); PHAL caveat added.
+- markandeypuran 9:33 (high): Phala-shruti (removal of sins and obstacles for hearing the story); PHAL caveat added.
+- markandeypuran 10:1 (high): Sanskrit for this key begins with the colophon of adhyaya 9 (Adi-Baka-yuddha-varnana); the verse proper is Jaimini's question on birth and death.
+- markandeypuran 10:5 (high): Verse has three half-lines and a digitisation slip (जोर्यते for जीर्यते).
+- markandeypuran 10:14 (high): Sanskrit has an unusual form (प्रलोभि) that reads as a slip for a participle meaning 'coaxed'.
+- markandeypuran 10:19 (high): Garbhavasa vairagya imagery (womb described as filthy); text states this is not a slight on women or mothers. No caveat constant added; editor may prefer STRI.
+- markandeypuran 10:21 (high): Lists births in all four varnas and as animals; read as the soul's passage through every form, with no ranking, so no caveat constant added.
+- markandeypuran 10:24 (high): Mentions killing and being killed in past lives as part of samsara; text says it does not justify violence. No caveat constant (not a battle narrative). Follows the Sanskrit हतं मे घातितं (my own were slain; I had others killed) rather than the looser printed Hindi.
+- markandeypuran 10:27 (high): Son calls Vedic ritual 'viguna'; framed through Gita 2.45 as the limit of ritual for the knower, not a dismissal of the Vedas.
+- markandeypuran 10:28 (high): Son questions the need for the Vedas after awakening; framed as the knower's fulfilment, not contempt for the Vedas.
+- markandeypuran 10:30 (high): Second half of the Sanskrit has slips (स्वमृगग्राहिसंघ..., आकुलम् for आकुलाम्); the feminine accusatives agree with दुःखसन्ततिम् in 10:31, so the sense is clear. Printed Hindi 'रास' is an OCR slip for रस.
+- markandeypuran 10:31 (high): Son calls the Vedic ritual path 'adharmadhya' and 'like the fruit of sin'; presented as the renunciant's view in context, not a dismissal of the tradition.
+- markandeypuran 10:32 (high): Printed Hindi attaches हर्षविस्मयगद्गदम् to the son's words; the Sanskrit can also be read as the father's choked voice. Both readings mentioned.
+- markandeypuran 10:35 (high): Last pada has a slip (जन्मन्यस्मत्परन्तु यत्, read अस्मात् परं तु यत्); explanation follows that reading, as does the printed Hindi.
+- markandeypuran 10:39 (high): विपन्नः can mean 'fell' or 'died'; printed Hindi reads पतन. Both senses noted.
+- markandeypuran 10:42 (high): Phala statement (memory of past births as the fruit of giving knowledge) and contrast with trayi-dharma; PHAL added. Printed Hindi adds केवल, which the Sanskrit lacks.
+- markandeypuran 10:50 (high): Merit of giving water and food at the hour of death; PHAL caveat added.
+- markandeypuran 10:51 (high): Merit of giving food with faith; PHAL caveat added.
+- markandeypuran 10:53 (high): Happy death promised for worship of gods and brahmanas and for virtues; PHAL caveat added.
+- markandeypuran 10:55 (high): States suffering at death for those who did not give water or food; PHAL caveat added.
+- markandeypuran 10:56 (high): Merit of giving firewood and sandal; PHAL caveat added.
+- markandeypuran 10:57 (high): Torment at death for those who spread delusion; NARAK caveat added.
+- markandeypuran 10:58 (high): Deluded death for false witnesses and Veda-revilers; NARAK caveat added.
+- markandeypuran 10:59 (high): Yama's messengers at the death of sinners; NARAK caveat added.
+- markandeypuran 10:60 (high): Terror of the dying sinner before Yama's messengers; NARAK caveat added.
+- markandeypuran 10:61 (high): Fear and failing speech of the dying sinner; NARAK caveat added.
+- markandeypuran 10:63 (high): Body for torment after death (yatana-deha); NARAK caveat added. The verse has three half-lines, possibly an extra half-verse merged in.
+- markandeypuran 10:64 (high): Yama's messengers bind and drag the sinner south; NARAK caveat added.
+- markandeypuran 10:65 (high): Path to Yama's city; NARAK caveat added. Sanskrit has digitisation slips (वलमीक for वल्मीक, शृभ्र for श्वभ्र).
+- markandeypuran 10:66 (high): Sun-scorched path to Yama's city; NARAK caveat added.
+- markandeypuran 10:67 (high): Path of the sinner to Yama's abode; NARAK caveat added.
+- markandeypuran 10:68 (high): Merit of giving umbrella, footwear, clothes and food; PHAL caveat added.
+- markandeypuran 10:69 (high): Journey of the sinner to Yama's city in twelve days; NARAK caveat added.
+- markandeypuran 10:70 (high): Says the departed feels the burning and cutting of the corpse; presented as traditional belief; NARAK caveat added.
+- markandeypuran 10:71 (high): Suffering of the departed while the old body decays; NARAK caveat added.
+- markandeypuran 10:72 (high): Sesame-water and pinda offered by relatives reach the departed; presented as tradition's faith; PHAL caveat added.
+- markandeypuran 10:73 (high): Unusual claim that relatives' oil-massage and shared meals nourish the departed; Sanskrit and Hindi agree.
+- markandeypuran 10:74 (high): Mourning observances and gifts said to ease the departed; PHAL caveat added.
+- markandeypuran 10:76 (high): Yamapuri described as iron and terrible; NARAK caveat added.
+- markandeypuran 10:80 (high): Raurava hell for false witnesses and liars; NARAK caveat added.
+- markandeypuran 10:81 (high): Raurava hell dimensions; NARAK caveat added.
+- markandeypuran 10:82 (high): Raurava hell, pit of embers; NARAK caveat added.
+- markandeypuran 10:83 (high): Torment in Raurava; NARAK caveat added.
+- markandeypuran 10:84 (high): Torment in Raurava; NARAK caveat added. Sanskrit reads शीर्यते जीर्यते पुनः (crumbles and wastes again); printed Hindi renders it as the foot forming again.
+- markandeypuran 10:85 (high): Passage through successive hells; NARAK caveat added.
+- markandeypuran 10:86 (high): Rebirth as insects and beasts after hells; NARAK caveat added.
+- markandeypuran 10:87 (high): Rebirth as animals and trees after sin; NARAK caveat added.
+- markandeypuran 10:88 (high): Physical deformity and birth as chandala or pukkasa as results of sin; NARAK and VARNA caveats added; editor should read.
+- markandeypuran 10:89 (high): Ascent through varnas as a ladder of rebirth; VARNA caveat added.
+- markandeypuran 10:90 (high): Varna ladder up to brahmin and Indra, and the fall of sinners into hells; VARNA and NARAK caveats added.
+- markandeypuran 10:91 (high): Sanskrit reads निगतदः, probably a slip for निगदतः.
+- markandeypuran 10:92 (high): Sanskrit मादुर्य is a slip for माधुर्य.
+- markandeypuran 11:1 (high): Sanskrit for this key begins with the colophon of adhyaya 10 (Pitaputrasamvada) and the heading of adhyaya 11; conception described briefly.
+- markandeypuran 11:3 (high): Sanskrit अह्कुरः is a slip for अङ्कुरः.
+- markandeypuran 11:25 (high): Hell-dwellers watching heaven; NARAK caveat added.
+- markandeypuran 11:27 (high): Heaven-dwellers fearing hell; NARAK caveat added.
+- markandeypuran 11:30 (high): Yama's servants and hells; NARAK caveat added. Sanskrit kṛṣṇamāṇasya read as kṛṣyamāṇasya (typo).
+- markandeypuran 11:32 (high): Son's rejection of the Vedic ritual path ('trayi'); explained as desire-driven ritual, following the printed Hindi.
+- markandeypuran 12:1 (high): Sanskrit for this key begins with the colophon of adhyaya 11 (Pitaputrasamvada); second half-line (jnanapradana...) read literally as the great fruit of imparting knowledge.
+- markandeypuran 12:4 (high): Hell description (Maharaurava); NARAK caveat added. Fresh entry, not the example wording.
+- markandeypuran 12:5 (high): Hell description; NARAK caveat added. Sanskrit says rising moon (indu); printed Hindi offers rising sun or full moon.
+- markandeypuran 12:6 (high): Punishment by Yama's servants; NARAK caveat added.
+- markandeypuran 12:7 (high): Hell punishment by birds and beasts; NARAK caveat added.
+- markandeypuran 12:8 (high): Hell description (Maharaurava, the sinner's cries); NARAK caveat added.
+- markandeypuran 12:9 (high): Hell description (end of Maharaurava); Sanskrit slip नरैमर्मोक्षो for नरैर्मोक्षो; NARAK caveat added.
+- markandeypuran 12:10 (high): Hell description (Tama, the cold hell); NARAK caveat added.
+- markandeypuran 12:11 (high): Hell description (Tama, the cold hell); NARAK caveat added.
+- markandeypuran 12:12 (high): Hell description (Tama, the cold hell); NARAK caveat added.
+- markandeypuran 12:13 (high): Hell description (Tama); kept non-graphic; Sanskrit अश्नुवन्ति (eat) where printed Hindi says lick; NARAK caveat added.
+- markandeypuran 12:14 (high): Hell description (end of Tama); sentence runs on into the next verse; NARAK caveat added.
+- markandeypuran 12:15 (high): Hell description (end of Tama, start of Nikrintana); NARAK caveat added.
+- markandeypuran 12:16 (high): Hell description (Nikrintana); NARAK caveat added.
+- markandeypuran 12:17 (high): Hell description (Nikrintana); NARAK caveat added.
+- markandeypuran 12:18 (high): Hell description (Nikrintana); NARAK caveat added.
+- markandeypuran 12:19 (high): Hell description (end of Nikrintana, start of Apratishtha); NARAK caveat added.
+- markandeypuran 12:20 (high): Hell description (Apratishtha); NARAK caveat added.
+- markandeypuran 12:21 (high): Hell description (Apratishtha); NARAK caveat added.
+- markandeypuran 12:22 (high): Hell description (Apratishtha); NARAK caveat added.
+- markandeypuran 12:23 (high): Hell description (Apratishtha); Sanskrit slips उदिगरन्तः and अस्त्रैः (for उद्गिरन्तः, अस्रैः); kept non-graphic; NARAK caveat added.
+- markandeypuran 12:24 (high): Hell description (end of Apratishtha, start of Asipatravana); NARAK caveat added.
+- markandeypuran 12:25 (high): Hell description (Asipatravana); NARAK caveat added.
+- markandeypuran 12:26 (high): Hell description (Asipatravana); NARAK caveat added.
+- markandeypuran 12:27 (high): Hell description (Asipatravana); printed Hindi omits the sword-fruits (फलानि) and reads अयुतशोभिताः as ten thousand dogs; NARAK caveat added.
+- markandeypuran 12:28 (high): Hell description (Asipatravana); NARAK caveat added.
+- markandeypuran 12:29 (high): Hell description (Asipatravana); Sanskrit slip क्रान्दन्तो for क्रन्दन्तो; NARAK caveat added.
+- markandeypuran 12:30 (high): Hell description (Asipatravana); Sanskrit दह्यमानाङ्घ्रयुगला is a slip for -ङ्घ्रियुगलाः; NARAK caveat added.
+- markandeypuran 12:31 (high): Hell description (Asipatravana); Sanskrit slip पवक for पावक; NARAK caveat added.
+- markandeypuran 12:32 (high): Hell description (Asipatravana); kept non-graphic; NARAK caveat added.
+- markandeypuran 12:33 (high): Hell description (end of Asipatravana); NARAK caveat added.
+- markandeypuran 12:34 (high): Hell description (start of Taptakumbha); NARAK caveat added.
+- markandeypuran 12:35 (high): Hell description (Taptakumbha); NARAK caveat added.
+- markandeypuran 12:36 (high): Hell description (Taptakumbha); kept non-graphic; NARAK caveat added.
+- markandeypuran 12:37 (high): Hell description (Taptakumbha); kept non-graphic; NARAK caveat added.
+- markandeypuran 12:38 (high): Hell description (Taptakumbha); NARAK caveat added.
+- markandeypuran 12:39 (high): Hell description (end of Taptakumbha); NARAK caveat added.
+- markandeypuran 13:1 (high): Sanskrit for this key begins with the colophon of adhyaya 12 (Maharauravadi-narakakhyana); the verse proper is the son recalling his past birth.
+- markandeypuran 13:2 (high): Hell description; NARAK caveat added.
+- markandeypuran 13:3 (high): Hell description; NARAK caveat added.
+- markandeypuran 13:4 (high): Hell suffering; NARAK caveat added.
+- markandeypuran 13:8 (high): The last pada has a small corruption ('इति एहीति वगथ', probably for एह्येहीति वदन्नथ); the sense 'saying come here' is clear.
+- markandeypuran 13:16 (high): Merit-loss statement (seven and three births); PHAL caveat added.
+- markandeypuran 14:1 (high): Sanskrit for this key begins with the colophon of adhyaya 13 (Pita-putra-samvada); 'प्रसृतं' is probably a slip for 'प्रश्रितं'.
+- markandeypuran 14:3 (high): Marital duty (ritu-kala) of the king towards his wife Pivari; kept brief and non-graphic; STRI caveat added. 'वैदर्भो' is a slip for 'वैदर्भी'.
+- markandeypuran 14:4 (high): Neglect of a wife's ritu-kala through attachment to another wife; STRI and NARAK caveats added.
+- markandeypuran 14:5 (high): Simile of homa and procreation in married life; kept non-graphic; STRI caveat added.
+- markandeypuran 14:6 (high): General rule on ritu-kala and the debt to ancestors; STRI and NARAK caveats added.
+- markandeypuran 14:9 (high): Hell punishment (eyes torn by crows); NARAK caveat added.
+- markandeypuran 14:10 (high): Hell punishment (tongues torn); NARAK caveat added.
+- markandeypuran 14:11 (high): Hell punishments; NARAK caveat added. 'परपत्रेण' is probably a slip for 'करपत्रेण' (saw).
+- markandeypuran 14:12 (high): Hell imagery (iron-beaked birds); NARAK caveat added.
+- markandeypuran 14:13 (high): Hell imagery; NARAK caveat added.
+- markandeypuran 14:14 (high): Hell context (the king asks about the torments); NARAK caveat added.
+- markandeypuran 14:18 (high): Sentence runs on into 14:19; the printed Hindi carries 'daridra' from the next verse.
+- markandeypuran 14:19 (high): Mentions the poor as sinners; note added that poverty is not proof of sin.
+- markandeypuran 14:20 (high): Heaven promised to the faithful and generous; PHAL caveat added.
+- markandeypuran 14:23 (high): 'tadvat' points back to a simile in verse 22, which is absent from this data; the entry notes the gap.
+- markandeypuran 14:26 (high): Links illness to sin; note added against judging the sick.
+- markandeypuran 14:28 (high): Links long illness, fire and imprisonment to great sins; note added against judging victims.
+- markandeypuran 14:30 (high): Sentence runs across 14:29 to 14:31.
+- markandeypuran 14:31 (high): 'jati' here read as circumstance of birth, not caste rank; sentence runs on.
+- markandeypuran 14:35 (high): Hell torments as exhaustion of sin; NARAK caveat added.
+- markandeypuran 14:36 (high): Hell and heaven both as places where karma is spent; NARAK caveat added.
+- markandeypuran 14:39 (high): Sins of lustful gaze and greed, punished in the next verse; NARAK caveat added.
+- markandeypuran 14:40 (high): Hell punishment (eyes plucked); NARAK caveat added.
+- markandeypuran 14:41 (high): Duration of a hell punishment; Sanskrit 'netratti' read as 'netrarti'; NARAK caveat added.
+- markandeypuran 14:42 (high): False teaching, sentence runs into 14:43-44 where the punishment is given; NARAK caveat added.
+- markandeypuran 14:43 (high): Hell verse (sentence continues into 14:44); NARAK caveat added.
+- markandeypuran 14:44 (high): Hell verse (tongues torn out by birds); NARAK caveat added.
+- markandeypuran 14:45 (high): Hell verse; sentence completes in 14:46; NARAK caveat added.
+- markandeypuran 14:46 (high): Hell verse (sawing); Sanskrit slip 'त हमे' for 'त इमे'; NARAK caveat added.
+- markandeypuran 14:47 (high): Hell verse; sentence completes in 14:48; NARAK caveat added.
+- markandeypuran 14:48 (high): Hell verse (burning sand); NARAK caveat added.
+- markandeypuran 14:49 (high): Hell verse about breaking a shraddha invitation; NARAK caveat added.
+- markandeypuran 14:50 (high): Hell verse (pecking birds); NARAK caveat added.
+- markandeypuran 14:51 (high): Hell verse (tongue split for slander); NARAK caveat added.
+- markandeypuran 14:52 (high): Hell verse (disrespect of parents and teachers); NARAK caveat added.
+- markandeypuran 14:53 (high): Hell verse; sentence completes in 14:54; NARAK caveat added.
+- markandeypuran 14:54 (high): Hell verse (preta image); NARAK caveat added.
+- markandeypuran 14:55 (high): Hell verse; names varna but condemns unequal serving in one row; Sanskrit slip 'बोजयन्ति'; NARAK caveat added.
+- markandeypuran 14:56 (high): Hell verse; NARAK caveat added.
+- markandeypuran 14:57 (high): Purity rule (touching with unwashed hands) and hell punishment; SPARSH and NARAK caveats added.
+- markandeypuran 14:58 (high): Purity rule (looking at the luminaries while ucchishta) and hell punishment; SPARSH and NARAK caveats added.
+- markandeypuran 14:59 (high): Hell verse (sentence completes in 14:60); NARAK caveat added.
+- markandeypuran 14:60 (high): Hell verse (burning fetters); Sanskrit slip 'निगडैलौहैः'; NARAK caveat added.
+- markandeypuran 14:61 (high): Mentions goat (chaga) among foods to be offered before eating, and a hell punishment; MAMSA and NARAK caveats added.
+- markandeypuran 14:62 (high): Hell verse (eyes pulled out with tongs); NARAK caveat added.
+- markandeypuran 14:63 (high): Hell verse; second half terse, printed Hindi reads it slightly differently from the Sanskrit; NARAK caveat added.
+- markandeypuran 14:64 (high): Hell verse (nails in the ears); NARAK caveat added.
+- markandeypuran 14:65 (high): Hell verse (sentence completes in 14:66); NARAK caveat added.
+- markandeypuran 14:66 (high): Hell verse (flaying); NARAK caveat added.
+- markandeypuran 14:67 (high): Purity and conduct rule (urinating facing cow, brahmin, sun or on a road) and hell punishment; SPARSH and NARAK caveats added.
+- markandeypuran 14:68 (high): Betrothal of a daughter broken (language of 'giving' a daughter) and hell punishment; STRI and NARAK caveats added.
+- markandeypuran 14:69 (high): Hell verse; sentence completes in 14:70; NARAK caveat added.
+- markandeypuran 14:70 (high): Hell verse (eating one's own flesh); NARAK caveat added.
+- markandeypuran 14:71 (high): Hell verse (pressed in machines); NARAK caveat added.
+- markandeypuran 14:72 (high): Hell verse; printed Hindi renders प्रयच्छन्ति as 'sell' (selling merit) while the Sanskrit says 'give'; NARAK caveat added.
+- markandeypuran 14:73 (high): Hell punishment for stealing deposits; NARAK caveat added.
+- markandeypuran 14:74 (high): Sexual misconduct (adultery, intercourse by day), kept brief and non-graphic; sentence continues into 14:75; NARAK caveat added.
+- markandeypuran 14:75 (high): Hell punishment for adultery, continuing 14:74; Sanskrit slip 'deghaih' for 'dirghaih'; NARAK caveat added.
+- markandeypuran 14:76 (high): Hell punishment for violating or insulting others' wives; NARAK caveat added.
+- markandeypuran 14:77 (high): Punishment for disrespecting the teacher, sentence continues into 14:78; Sanskrit slip 'upadyaya'; NARAK caveat added.
+- markandeypuran 14:78 (high): Continuation of 14:77 (punishment for disrespecting the teacher); NARAK caveat added.
+- markandeypuran 14:79 (high): Hell for polluting water; NARAK caveat added.
+- markandeypuran 14:80 (high): Hell for neglecting hospitality (image of eating each other's flesh); NARAK caveat added.
+- markandeypuran 14:81 (high): Hell for abandoning the Vedas and sacred fires; NARAK caveat added.
+- markandeypuran 14:82 (high): Verse condemns husbands of remarried women (punarbhu); printed Hindi reads 'jirnah yavajjivanti' as living off her, explanation follows the Sanskrit (lifelong); STRI and NARAK caveats added; editor should read.
+- markandeypuran 14:83 (high): Avoidance of the patita (accepting gifts from, officiating for, serving him); clarified as conduct, not birth; SPARSH and NARAK caveats added.
+- markandeypuran 14:84 (high): Hell for eating sweets alone before servants, friends and guests; NARAK caveat added.
+- markandeypuran 14:85 (high): Hell for backbiting (the idiom 'eating the back-flesh' made literal); NARAK caveat added.
+- markandeypuran 14:86 (high): Punishment of the ungrateful (blind, deaf, mute); NARAK caveat added.
+- markandeypuran 14:87 (high): Punishment of one who betrays friends; Sanskrit slips 'kritaghrah' and 'tatpakumbhe'; NARAK caveat added.
+- markandeypuran 14:88 (high): List of hells for the ungrateful, continuing 14:87 into 14:89; NARAK caveat added.
+- markandeypuran 14:89 (high): End of the list of hells for the ungrateful; the Yama servant says he does not know how such a person will be released; NARAK caveat added.
+- markandeypuran 14:90 (high): 'shraddhasangatinah' read as those who make shraddha a means of mutual social ties (reciprocal invitations); verse targets conduct, not the brahmin community; NARAK caveat added.
+- markandeypuran 14:91 (high): The four mahapatakas and their hell, sentence continues into 14:92; Sanskrit slip 'vipraghrah'; NARAK caveat added.
+- markandeypuran 14:92 (high): Rebirth with leprosy and consumption as marks of grave sin; text adds that the sick must not be judged; NARAK caveat added; editor should read.
+- markandeypuran 14:93 (high): Cycle of hell and diseased rebirth until the end of the kalpa; NARAK caveat added.
+- markandeypuran 14:94 (high): Lesser sins (cow-killing, upapatakas) and their shorter hell; Sanskrit slip 'nyurataram'; NARAK caveat added.
+- markandeypuran 14:95 (high): Transition from hells to animal rebirths; NARAK caveat added.
+- markandeypuran 15:1 (high): Sanskrit begins with the colophon of adhyaya 14 (Yamakinkarasamvada); rebirth of one who takes wealth from or officiates for a patita; SPARSH and NARAK caveats added.
+- markandeypuran 15:2 (high): Rebirth as a dog for wronging the teacher, desiring his wife, taking his wealth; NARAK caveat added.
+- markandeypuran 15:3 (high): Rebirth as donkey and myna for disrespecting and reviling parents; NARAK caveat added.
+- markandeypuran 15:4 (high): Rebirth as pigeon and turtle for insulting or harming a brother's wife; NARAK caveat added.
+- markandeypuran 15:5 (high): Rebirth as a monkey for not serving the master whose food one eats; NARAK caveat added.
+- markandeypuran 15:6 (high): Rebirth as worm and rakshasa for stealing deposits and for envy (asuya); NARAK caveat added.
+- markandeypuran 15:7 (high): Rebirth as a fish for betraying trust; grain list begins a sentence that ends in 15:9; NARAK caveat added.
+- markandeypuran 15:8 (high): Rebirth for grain theft; the sentence completes in 15:9. NARAK caveat added.
+- markandeypuran 15:9 (high): Rebirths for grain theft and for violating another's wife; NARAK caveat added.
+- markandeypuran 15:10 (high): Rebirth sequence for adultery; begins the sentence on violating a brother's wife. NARAK caveat added.
+- markandeypuran 15:11 (high): Rebirths for violating a brother's, friend's, guru's or king's wife; NARAK caveat added.
+- markandeypuran 15:12 (high): Rebirths for lust-driven violation and for obstructing sacrifice, gifts and weddings; NARAK caveat added.
+- markandeypuran 15:13 (high): Rebirth for re-giving a betrothed daughter and for eating without offering; NARAK caveat added. The kanyadana framing is discussed neutrally.
+- markandeypuran 15:14 (high): Rebirths for eating without offering and for disrespecting an elder brother; NARAK caveat added.
+- markandeypuran 15:15 (high): Rebirth rule on a shudra and a brahmani (varna); Sanskrit has a slip (brahmanarim). VARNA and NARAK caveats added.
+- markandeypuran 15:16 (high): Two half-sentences: end of the brahmani rule and start of the ungrateful list (subject in 15:17); chandala listed among rebirths. VARNA and NARAK caveats added.
+- markandeypuran 15:17 (high): Rebirths for the ungrateful (akritajna) and the one who harms a benefactor (kritaghna); NARAK caveat added.
+- markandeypuran 15:18 (high): Rebirth list ends with pukkasa (community named as rebirth); killing an unarmed man. VARNA and NARAK caveats added.
+- markandeypuran 15:19 (high): Rebirths for killing women and children and for stealing food; NARAK caveat added.
+- markandeypuran 15:20 (high): Rebirth for stealing cooked food; Sanskrit slip (htva). NARAK caveat added.
+- markandeypuran 15:21 (high): Rebirths for stealing oil-cake food, ghee and goat meat; the Sanskrit is ambiguous about which theft yields the crow. NARAK caveat added.
+- markandeypuran 15:22 (high): Rebirths for stealing fish or deer meat, salt and curd; NARAK caveat added.
+- markandeypuran 15:23 (high): Rebirths for stealing milk and oil; NARAK caveat added.
+- markandeypuran 15:24 (high): Rebirths for stealing honey, cakes and beans; NARAK caveat added.
+- markandeypuran 15:25 (high): Rebirths for stealing asava and iron; NARAK caveat added.
+- markandeypuran 15:26 (high): Rebirths for stealing bronze, silver and gold vessels; NARAK caveat added.
+- markandeypuran 15:27 (high): Rebirths for stealing patrorna cloth and silk; NARAK caveat added.
+- markandeypuran 15:28 (low): Rebirths for stealing fine cloth; the Sanskrit omits the birth for wool and linen theft and the printed Hindi guesses it. NARAK caveat added.
+- markandeypuran 15:29 (high): Rebirths for stealing cotton, bark cloth and pigments; the closing words (shakapatram ca jayate) join the peacock clause and the printed Hindi omits them. NARAK caveat added.
+- markandeypuran 15:30 (high): Rebirths for stealing red cloth, perfumes and garments; NARAK caveat added.
+- markandeypuran 15:31 (high): Rebirth as impotent, poor or lame for theft; disability and poverty named as punishments, with a clear disclaimer in the text. NARAK caveat added.
+- markandeypuran 15:32 (high): Rebirths for stealing vegetables and water; begins the sequence for seizing land. NARAK caveat added.
+- markandeypuran 15:33 (high): Rebirth of the land-grabber as plants, then gradual rise; NARAK caveat added.
+- markandeypuran 15:34 (high): Rebirth sequence ends in births the verse calls despised (chandala, pukkasa); VARNA, SPARSH and NARAK caveats added. Editor should read first.
+- markandeypuran 15:35 (high): Disease and disability named as consequences of sin; a clear disclaimer is written into the text. NARAK caveat added. Editor should read first.
+- markandeypuran 15:36 (high): Epilepsy and shudra birth listed as stages of the rebirth sequence; VARNA and NARAK caveats added.
+- markandeypuran 15:37 (low): Stealing learning, withholding the guru's fee and handing another's wife to a man; the first half has no verb ('ugra' unclear; perhaps continues 15:36's 'same sequence'), the second completes in 15:38. NARAK caveat added.
+- markandeypuran 15:38 (high): Rebirth-after-hell list; 'shandhata' as karmic result is sensitive (gender/body condition); NARAK caveat and a disclaimer sentence added.
+- markandeypuran 15:39 (high): Disease as karmic result; NARAK caveat and a sentence against judging the sick added; small Sanskrit slip (अजिर्ण).
+- markandeypuran 15:40 (high): List of faults as marks of those released from hell; NARAK caveat added.
+- markandeypuran 15:41 (high): Marks of those released from hell; NARAK caveat added.
+- markandeypuran 15:42 (high): Transition from marks of those released from hell to marks of those come from heaven; NARAK caveat added.
+- markandeypuran 15:44 (high): Sanskrit has digitisation slips (सत्क्रियाभायसनं, सद्धर्मङ्क्रियाभूतानि); the sense is clear and agrees with the printed Hindi.
+- markandeypuran 15:46 (high): Verse has three padas, the last repeating the second; possibly a duplicated line in the text. NARAK caveat added.
+- markandeypuran 15:47 (high): Narrator shifts to the son; sufferers in hell; NARAK caveat added.
+- markandeypuran 15:48 (high): Sufferers in hell plead with the king; NARAK caveat added.
+- markandeypuran 15:49 (high): Sanskrit 'यदां कुर' is a slip for 'दयां कुरु'; NARAK caveat added.
+- markandeypuran 15:53 (high): Sinners in hell relieved of torment; NARAK caveat added.
+- markandeypuran 15:54 (high): Instruments of torture in hell; NARAK caveat added.
+- markandeypuran 15:55 (high): Torture in hell softened by the king's presence; NARAK caveat added.
+- markandeypuran 15:59 (high): Dwellers of hell; NARAK caveat added.
+- markandeypuran 15:62 (high): 'Rakshasa' used as a moral term; a sentence clarifies it names no community.
+- markandeypuran 15:63 (high): Torments of hell named; NARAK caveat added.
+- markandeypuran 15:64 (high): Torments of hell named; NARAK caveat added.
+- markandeypuran 15:65 (high): Sufferers in hell; NARAK caveat added.
+- markandeypuran 15:66 (high): Scene in hell; NARAK caveat added.
+- vamanpuran 32:32 (high): Two typing slips in the e-text read as tarakena and virocanena.
+- vamanpuran 32:37 (high): A daitya describes his attack on a sage's hermitage; the text says plainly that the verse does not approve it. Galava's tapas is taken from 33.5.
+- vamanpuran 32:38 (high): Typing slip sukarupena read as sukararupena; the archer's name Ritadhvaja is taken from 33.3, not from this verse.
+- vamanpuran 32:39 (high): Violence: Patalaketu describes his arrow wound and flight; caveat added.
+- vamanpuran 32:40 (high): This key holds three lines (six padas) in the e-text.
+- vamanpuran 32:41 (high): Typing slip pasyami read as pashyami; the 'men' are identified as Skanda's ganas from the context (32.27-30).
+- vamanpuran 32:42 (high): Violence: the ganas announce the slaying of Mahisha and Taraka; caveat added. Slip sutaijasah read as sutejasah.
+- vamanpuran 32:43 (high): The sentence runs on into 32.44 (the pit he falls into).
+- vamanpuran 32:44 (high): Sentence boundaries cross the verse: first half completes 32.43, second half continues into 32.45.
+- vamanpuran 32:45 (high): Second half is the narrator's lead-in to Andhaka's reply (32.46); slip tacchratva read as tacchrutva.
+- vamanpuran 32:47 (high): War context: Mahisha, Taraka and Bana set out for battle without telling Andhaka; caveat added.
+- vamanpuran 32:48 (high): War context; the reading दारुमाकारा is taken as a slip for दारुणाकारा; caveat added.
+- vamanpuran 32:49 (high): Battle: Skanda's ganas and the Matrikas charge the daityas; caveat added.
+- vamanpuran 32:50 (high): Battle: the gana Sthanu slays the daitya army, compared to Rudra; caveat added.
+- vamanpuran 32:51 (high): Battle: the gana Kalashodara slays asuras with an axe; caveat added.
+- vamanpuran 32:52 (high): Battle: the gana Jvalamukha swallows an asura with his chariot; caveat added.
+- vamanpuran 32:53 (high): Battle: the gana Dandaka hurls an asura into the ocean; महार्मवे read as महार्णवे; caveat added.
+- vamanpuran 32:54 (low): Battle: the gana Shankukarna crushes danavas; the minister simile at the end is obscure and its sense is guessed; caveat added.
+- vamanpuran 32:55 (high): Battle: the gana Pushpadanta cuts down daityas with sword and shield; caveat added.
+- vamanpuran 32:56 (high): Battle: heaps of slain danavas wherever the gana Pingala runs; caveat added.
+- vamanpuran 32:57 (high): Battle: the gana Sahasranayana slays asuras with a whirling trident; caveat added.
+- vamanpuran 32:58 (high): Battle: the gana Bhima crushes asuras with a rain of rocks, compared to Indra's vajra; caveat added.
+- vamanpuran 32:59 (high): Battle: the gana Panchashikha slays enemies with a mace; one or two gana names is ambiguous; caveat added.
+- vamanpuran 32:60 (high): Battle: the gana Giribhedi burns an elephant and a chariot with his palm; caveat added.
+- vamanpuran 32:61 (high): Battle: the gana Nadijangha kills asuras with kicks, fists, knee and elbow; caveat added.
+- vamanpuran 32:62 (high): Battle: the gana Kurmagriva kills daityas with neck, head and feet; text slips शिरमा and तता noted; caveat added.
+- vamanpuran 32:63 (high): Battle: the gana Pindaraka gores danavas; Narada addressed as कलिप्रिय; caveat added.
+- vamanpuran 32:64 (high): Battle: Mahisha and Taraka rush in as their army is cut down; गणाग्रणीः (nominative form in the print) is read as the object, the foremost ganas, as in 32:81; caveat added.
+- vamanpuran 32:65 (high): Battle: the Pramathas surround and fight Mahisha and Taraka; caveat added.
+- vamanpuran 32:66 (high): Battle: the ganas Hamsasya, Shodashaksha and Shatashirsha strike Mahishasura; caveat added.
+- vamanpuran 32:67 (high): Battle: the ganas Shrutayudha, Vishoka and Bandhudatta strike Mahisha's head; caveat added.
+- vamanpuran 32:68 (high): Battle: Mahisha stands unshaken like Mount Mainaka under many blows; caveat added.
+- vamanpuran 32:69 (high): Battle: the Matrikas Bhadrakali, Ulukhala and Ekachuda strike Taraka; caveat added.
+- vamanpuran 32:70 (high): Battle: Mahisha and Taraka remain unshaken and shake the ganas; caveat added.
+- vamanpuran 32:71 (high): Battle: Mahisha defeats the Pramathas with his mace and charges at Skanda; caveat added.
+- vamanpuran 32:72 (high): Battle: the gana Suchakraksha blocks Mahisha with his discus; caveat added.
+- vamanpuran 32:73 (high): Battle: Mahisha and Suchakraksha duel with mace and discus; caveat added.
+- vamanpuran 32:74 (high): Battle: Mahisha hurls his mace and Suchakraksha his discus; caveat added.
+- vamanpuran 32:75 (high): Battle: the discus cuts Mahisha's mace and the daityas cry out that he is slain; caveat added.
+- vamanpuran 32:76 (high): Violence: Bana attacks Suchakraksha's discus in the battle; caveat added.
+- vamanpuran 32:77 (high): Violence: Bana binds the gana Suchakraksha in battle; caveat added.
+- vamanpuran 32:78 (high): Battle: Makaraksha charges with his mace to free Suchakraksha; caveat added.
+- vamanpuran 32:79 (high): Violence: Makaraksha strikes Bana on the head; 'tena samyukto' is unclear in the text; caveat added.
+- vamanpuran 32:80 (high): Battle: Suchakraksha leaves the field and Bana, struck by Makaraksha, turns away; caveat added.
+- vamanpuran 32:81 (high): Violence: Taraka attacks the ganas with his sword; caveat added.
+- vamanpuran 32:82 (high): Violence: Taraka defeats the ganas and Matrikas; caveat added.
+- vamanpuran 32:83 (high): Violence: Skanda slays Taraka with his spear; caveat added.
+- vamanpuran 32:84 (high): Battle: Taraka is slain and Mahisha flees to the Himalaya; caveat added.
+- vamanpuran 32:85 (high): Violence: Bana's army is slain by the ganas; the last pada ('garnairbale vadhyati') is corrupt, sense taken from context; caveat added.
+- vamanpuran 32:86 (high): Violence: Skanda sets out to slay Mahisha after killing Taraka; caveat added.
+- vamanpuran 32:88 (high): 'jugopa yatnad' (guarded) takes the daitya inside the cave as its object; rendered as Skanda sparing him, that is, withholding his spear.
+- vamanpuran 32:89 (high): Violence: the gods urge Skanda to pierce Mahisha together with the mountain; caveat added.
+- vamanpuran 32:91 (high): Phala-shruti: following the ancient teaching takes even great sinners to heaven; caveat added.
+- vamanpuran 32:92 (high): Lists brahmanas among the inviolable and qualifies women as 'not wicked'; VARNA and STRI caveats added.
+- vamanpuran 32:93 (high): Violence: Skanda refuses to kill his cousin Krauncha but resolves to slay Mahisha when he emerges; caveat added.
+- vamanpuran 32:95 (high): Violence: Indra cites the maxim that one may be killed for the sake of many; caveat added.
+- vamanpuran 32:96 (high): Violence: Indra recalls killing Namuchi, called here his own younger brother; समयस्थेन is explained in both senses (abiding by the rule / bound by a pact); caveat added.
+- vamanpuran 32:97 (high): Violence: Indra urges Skanda to kill Mahisha together with Krauncha; caveat added.
+- vamanpuran 32:102 (high): 'mayuram prohya' is read as 'setting the peacock aside' (pra-uh); 'padachari' confirms Skanda went on foot.
+- vamanpuran 32:104 (high): 'Kautilya' (accusative, with तम्) read as a name of Skanda, son of Kutila (31:84; saluted in 32:2; used again in 32:109), not as 'crooked'.
+- vamanpuran 32:106 (high): The second half of this key repeats the text of 32:107 word for word; the entry says so.
+- vamanpuran 32:109 (high): Violence: Skanda in anger pierces the mountain Krauncha together with Mahisha; caveat added. Kautilya here is Skanda (son of Kutila).
+- vamanpuran 32:110 (high): 'भूमिधरपार्थिव' may be Himachala arriving with Sunabha (preferred, because of तथा and 32:112) or an epithet of Sunabha; the entry gives both readings.
+- vamanpuran 32:111 (high): Violence: Skanda raises his spear to kill his maternal uncle Sunabha and is restrained by Vishnu; caveat added.
+- vamanpuran 32:114 (high): Tirtha merit: Prithudaka called the axe for the tree of sin; caveat added.
+- vamanpuran 32:115 (high): Tirtha merit: Skanda becomes radiant after bathing at Prithudaka; caveat added.
+- vamanpuran 32:118 (high): Violence: Shiva grants that the gana's discus will cut off Bana's arms; caveat added.
+- vamanpuran 32:120 (high): Closing verse of chapter 32: slaying of Mahisha and death of Krauncha, with phala-shruti; HINSA and PHAL caveats added.
+- vamanpuran 33:1 (high): Sanskrit for this key begins with the colophon of chapter 32; the verse proper is Narada's question about who wounded Patalaketu.
+- vamanpuran 33:2 (high): Text has typing slips (gumagana for gunagana, sUro 'sainya for probably zUro 'risainya); sense is clear.
+- vamanpuran 33:3 (high): Violence: Ritadhvaja strikes the daitya Patalaketu with an arrow; caveat added.
+- vamanpuran 33:6 (high): The opening words chesyata 'sau look corrupt; the sense 'did not wish' is clear from context.
+- vamanpuran 33:8 (high): Violence: Ritadhvaja pierces the daitya with arrows; caveat added.
+- vamanpuran 33:9 (high): No speaker label before this verse; context shows Narada is asking.
+- vamanpuran 33:10 (high): Text spells the gandharva king's name Vishvavasu (short a) for Vishvaavasu; sutartham read as 'for his daughter', confirmed by 33:13.
+- vamanpuran 33:11 (high): The verse names a king Kuvalayashva beside the prince; whether they are the same person is unclear from the text, and the entry says so.
+- vamanpuran 33:13 (high): Abduction of Madalasa by the daitya Patalaketu; presented as adharma, non-graphic.
+- vamanpuran 33:14 (high): Violence: Ritadhvaja slays Patalaketu; caveat added. The prince 'obtaining' Madalasa is rendered as an honourable union after her rescue.
+- vamanpuran 33:16 (high): Mentions the slaying of Taraka and Mahisha as the trigger of Andhaka's anger; caveat added.
+- vamanpuran 33:19 (high): Sexual content: Andhaka's sudden desire for Parvati; kept brief and non-graphic.
+- vamanpuran 33:20 (high): Sexual content: Andhaka's lustful question about Parvati; kept non-graphic.
+- vamanpuran 33:21 (high): Sexual content: Andhaka wants Parvati in his palace; kept non-graphic. Slip वासिनि for वासिनी.
+- vamanpuran 33:22 (high): Sexual content: Andhaka's wish to embrace Parvati; paraphrased briefly and non-graphically. Slip पिरष्वङ्ग for परिष्वङ्ग.
+- vamanpuran 33:23 (high): Sexual content: Andhaka asks his followers to bring Parvati to him; kept non-graphic.
+- vamanpuran 33:28 (high): The text names king Gadhi as the singer of the verse about the Brahmin's cow; the well-known episode involves his son Vishvamitra; editor may check.
+- vamanpuran 33:29 (high): Uses the word क्लीब (impotent) in a 'better X than Y' maxim; explained as rhetorical, not an insult.
+- vamanpuran 33:30 (high): Sexual content: Andhaka, driven by desire and anger, rushes at Parvati; kept non-graphic.
+- vamanpuran 33:31 (high): Battle: Nandi checks the charging daityas with his thunderbolt; caveat added.
+- vamanpuran 33:32 (high): Battle: Nandi routs Maya, Tara and the daityas; caveat added. Slip कुलिशोना for कुलिशेन.
+- vamanpuran 33:33 (high): Battle: Andhaka fells Nandi with his club; caveat added.
+- vamanpuran 33:35 (high): Simile of a rutting elephant among she-elephants for Andhaka's lust; kept non-graphic. The text has 'परिभ्रमन्न भाति'; metre and simile favour 'परिभ्रमन् भाति' (appears like), and the entry gives both readings.
+- vamanpuran 33:36 (high): Andhaka fails to recognize Parvati among her forms; context of his lust, kept non-graphic. Slip पिरज्ञात for परिज्ञात.
+- vamanpuran 33:38 (high): Andhaka is defeated by the Goddess's hundred forms; caveat added. The word शतवर्या is unclear; read as 'by the hundred excellent forms'.
+- vamanpuran 33:39 (high): Andhaka falls beaten by the Goddess's weapons; caveat added. Sentence runs on into 33:40.
+- vamanpuran 33:40 (high): Sentence runs across 33:39 to 33:41.
+- vamanpuran 33:41 (high): Battle: the daitya leaders charge and Nandi stands firm; caveat added.
+- vamanpuran 33:42 (high): Single-line verse; the battle's outcome is not stated and some text may be missing. Battle caveat added.
+- vamanpuran 33:43 (high): Subject of ववन्दे taken as Nandi from the singular verb; the narrative jumps here. Slip सम्भ्येत्य for समभ्येत्य.
+- vamanpuran 33:44 (high): The Goddess's forms are told to dwell in groves and be worshipped; linked cautiously to folk worship of village and forest goddesses.
+- vamanpuran 33:45 (high): Half verse; the Goddess's forms are told to dwell in trees. Gloss of वनस्पति follows the traditional lexicon.
+- vamanpuran 33:46 (high): Andhaka's improper desire for Parvati is in the background; mentioned briefly and non-graphically.
+- vamanpuran 33:47 (high): Andhaka's lust for Parvati; kept brief and non-graphic, with the verse's own condemnation stated.
+- vamanpuran 34:1 (high): Sanskrit for this key begins with the colophon of chapter 33; the verse proper is Narada's question.
+- vamanpuran 34:2 (high): Refers to Shiva's thousand-year 'mahamoha' with Parvati told in ch. 28; kept non-graphic.
+- vamanpuran 34:5 (high): 'Mahamudra' as a neck ornament is uncertain; 'mahashankha' may be a great conch or, lexically, human bone; both are stated.
+- vamanpuran 34:8 (high): The meaning of 'vita' is uncertain in the lexicons; explained cautiously. Breath-retention not recommended to readers.
+- vamanpuran 34:11 (high): Tirtha-merit promised for Kedara; PHAL caveat added.
+- vamanpuran 34:12 (high): Half-verse whose sentence completes in 34:13; promise of merit, PHAL caveat added.
+- vamanpuran 34:13 (high): Promise of merit for a six-month observance at Kedara; PHAL caveat added.
+- vamanpuran 34:14 (high): Promise of inexhaustible shraddha at Kedara; PHAL caveat added.
+- vamanpuran 34:15 (high): Tirtha-merit and freedom from rebirth for dying at Kedara; PHAL caveat added.
+- vamanpuran 34:16 (high): Kedara said to purify people by Shiva's word; PHAL caveat added.
+- vamanpuran 34:26 (high): Text reads सुरारि here; read as a slip for मुरारि from context (34:25, 34:28).
+- vamanpuran 34:27 (low): Corrupt: Pulastya's answer is replaced by a near-verbatim repeat of Narada's question in 34:26; sense inferred only from 34:28.
+- vamanpuran 34:29 (high): Phala-shruti for hearing the story of Mura; PHAL caveat added.
+- vamanpuran 34:30 (high): Daityas slain in battle by the gods; HINSA caveat added.
+- vamanpuran 34:36 (high): Printed ऋद्धः is read as a likely slip for क्रुद्धः; the text says so.
+- vamanpuran 34:40 (high): Verse continues into 34:41 (Indra settles on the Yamuna); noted in the text.
+- vamanpuran 34:54 (high): Mura threatens to behead Yama; violence caveat added.
+- vamanpuran 34:55 (high): Stray character छ at the end of the printed Sanskrit is treated as a typing slip.
+- vamanpuran 34:61 (low): Second half of the verse (संयन्तुर्वा यथा स्याद्धि) cannot be construed with certainty; the rendering is a contextual guess and is flagged as such in the text.
+- vamanpuran 34:65 (high): The verse leaves the twelve petals unexplained; the note that ch. 35 links them to the twelve syllables, signs and months is from 35:54-65.
+- vamanpuran 34:77 (high): Etymology of putra (saving from the hell 'put'); note on childlessness added.
+- vamanpuran 35:1 (high): Colophon of chapter 34 merged into this key; sins listed as 'hells'; NARAK caveat added.
+- vamanpuran 35:2 (high): List of sins named as hells; NARAK caveat added.
+- vamanpuran 35:3 (high): List of sins named as hells; NARAK caveat added.
+- vamanpuran 35:4 (high): List of sins named as hells; one phrase (भवभूतिविनाशन) slightly unclear; NARAK caveat added.
+- vamanpuran 35:6 (low): Text partly corrupt or ambiguous (यन्त्रः does not construe; यमनं and योगनाशनम् are ambiguous); sense of the first half is a reasoned guess; NARAK caveat added.
+- vamanpuran 35:7 (high): List of sins named as hells (offences against the king and realm); NARAK caveat added.
+- vamanpuran 35:9 (low): First word विप्रोष्यं is corrupt and unexplained; verse privileges brahmins; NARAK and VARNA caveats added.
+- vamanpuran 35:10 (high): List of sins named as hells, including child-killing; NARAK caveat added.
+- vamanpuran 35:11 (low): षडङ्ग may mean the six Vedangas or the six limbs of the body, and षाड्गुण्य the six measures of policy or a set of six qualities; reading uncertain; NARAK caveat added.
+- vamanpuran 35:12 (high): List of sins named as hells; NARAK caveat added.
+- vamanpuran 35:13 (high): List of sins named as hells; NARAK caveat added.
+- vamanpuran 35:14 (high): List of sins named as hells; typo in the ordinal noted; NARAK caveat added.
+- vamanpuran 35:15 (high): List of sins named as hells; two typing slips read as असूयत्वम् and असत्यवचनानि; NARAK caveat added.
+- vamanpuran 35:16 (high): List of sins named as hells; slip आततायित्वलम् read as आततायित्वम्; NARAK caveat added.
+- vamanpuran 35:17 (low): Second half corrupt (ईर्षर्याभावश्च सत्येषु उद्धृत्तं); its sense is a reasoned guess (ईर्ष्या-भाव or ईर्ष्या + अभाव); NARAK caveat added.
+- vamanpuran 35:18 (high): Freedom from sin promised through progeny; note on childlessness added; PHAL caveat added.
+- vamanpuran 35:19 (high): Freedom from the 'put' hell promised through auspicious progeny; PHAL caveat added.
+- vamanpuran 35:20 (high): Close of the putra etymology; PHAL caveat added.
+- vamanpuran 35:21 (low): ऋमं read as ऋणं; the phrase सर्ववर्णेषु चैकता is unclear (possibly disregard of varna duties, or that the debts apply alike to all varnas); VARNA caveat added.
+- vamanpuran 35:22 (high): Lists fish-eating as a great sin; note added that this is the text's dietary view and not a judgment on any community.
+- vamanpuran 35:23 (high): Mentions caste-based restrictions (selling ghee, accepting from chandalas); VARNA caveat and explicit non-endorsement added.
+- vamanpuran 35:24 (low): टाकित्वं and तालवादित्वं are unclear and left unexplained; rest is a list of speech faults.
+- vamanpuran 35:25 (high): Sins said to lead to hell; NARAK caveat added.
+- vamanpuran 35:26 (low): Opening word ज्ञानाधिरमशेषेण is corrupt; the reading 'by knowledge' is a guess supported by context; PHAL caveat added.
+- vamanpuran 35:27 (high): Sins of parents and kin said to be dissolved (completed in 35:28); PHAL caveat added.
+- vamanpuran 35:28 (high): Promise that a son's and disciple's dharma dissolves family sins; PHAL caveat added; the last half-line is terse and read tentatively.
+- vamanpuran 35:34 (high): Classification of sons from dharmashastra-style inheritance law.
+- vamanpuran 35:35 (high): Inheritance rights and ancestral duties of the six heir-sons.
+- vamanpuran 35:36 (high): Sons ranked by mother's marital status and varna (parashava); STRI and VARNA caveats added.
+- vamanpuran 35:37 (high): Says the second group of sons are mere name-bearers without gotra or inheritance; STRI caveat and explicit note on dignity added.
+- vamanpuran 35:40 (high): Kshetraja son (niyoga); sensitive, kept non-graphic; STRI caveat added.
+- vamanpuran 35:42 (high): Gudhaja (son of unknown father) and apaviddha (foundling); STRI caveat added; text reads गूञकः, taken as गूढजः.
+- vamanpuran 35:43 (high): Kanina, sahodha and krita (purchased) sons; sensitive; STRI caveat added; text reads सहोकः, taken as सहोढकः.
+- vamanpuran 35:44 (high): Paunarbhava (son of a remarried woman); STRI caveat added; text reads तज्जालः for तज्जातः; only one of the two announced kinds is defined here.
+- vamanpuran 35:45 (high): Text reads इत्युस् for इत्युक्तः; the reason for non-heir status is an inference and is marked as such.
+- vamanpuran 35:46 (high): Parashava: son of a Brahmin by a Shudra woman; varna-based inheritance category; VARNA caveat added; text reads शूद्रयां.
+- vamanpuran 35:48 (high): ईशान here refers to Brahma by context, not Shiva.
+- vamanpuran 35:50 (high): Text reads व्रह्माणं for ब्रह्माणं.
+- vamanpuran 35:52 (high): Text reads जग्मतुर्सूर्ण येनैवाब्यागतौ; taken as जग्मतुस्तूर्णं येनैवाभ्यागतौ.
+- vamanpuran 35:53 (high): Text reads सद्धिनयान्वितम् for सद्विनयान्वितम्.
+- vamanpuran 35:54 (high): First petal of the twelve-petal yoga; the twelve syllables of the passage form the mantra ॐ नमो भगवते वासुदेवाय; text reads शिखासंश्थं.
+- vamanpuran 35:62 (high): Source reads 'पौषति'; taken as a slip for 'पौषेति'.
+- vamanpuran 35:64 (high): Source reads 'जनुयुग्मं' (for 'जानुयुग्मं') and an unclear 'तत्रादिसंस्थितः'; sense is not in doubt.
+- vamanpuran 35:66 (low): Compressed verse; 'षष्णाभि' read as 'षण्णाभि', and the referent of 'द्वियुतं' (two ayanas?) is a guess stated as uncertain in the text.
+- vamanpuran 35:67 (high): Phala statement (no further death for one who knows the twelve-petalled form); PHAL caveat added.
+- vamanpuran 35:69 (high): Source reads 'तमसो माम'; taken as a slip for 'तामसो नाम'.
+- vamanpuran 35:71 (high): Source reads 'अव्याक्तात् मभवन्त्येते'; read as 'अव्यक्तात् सम्भवन्त्येते'.
+- vamanpuran 35:72 (high): Verse closes the chaturmurti teaching and resumes the Muru story in its second half.
+- vamanpuran 35:74 (high): Vishnu's taunt to Muru; read with the boon in 34:33 and the word 'युक्त्या' in 35:77.
+- vamanpuran 35:75 (high): Violence: Muru's death-dealing hand falls on his own heart; HINSA caveat added.
+- vamanpuran 35:76 (high): Violence (Hari's chakra cuts Muru's heart); HINSA added. Source reads 'तद्धतकमलस्य'; read as 'तद्धृत्कमलस्य' (heart-lotus), a one-sign slip, as the hand on the heart in 35:75 confirms.
+- vamanpuran 35:77 (high): Closing verse of the Muru story (slaying of the daitya, origin of the name Murari); HINSA added. 'नृसिंह' taken as an epithet, 'lion among men'.
+- vamanpuran 36:2 (high): Source reads 'तव्त्स्यति'; taken as a slip for 'वेत्स्यति'.
+- vamanpuran 36:3 (high): Six-pada verse; sentence runs on into 36:4. 'तयोक्ता' read as 'तथोक्ताः'.
+- vamanpuran 36:4 (high): 'संप्रोक्ष्य' read as 'संप्रेक्ष्य'; sentence continues into 36:5.
+- vamanpuran 36:8 (high): Leans on 36:6-7 for context; the phrase 'गर्भहन्तारो मृडान्याः' there is paraphrased mildly as hindering the Goddess's progeny.
+- vamanpuran 36:9 (high): Ritual prescription (taptakricchra penance, 150 pots of milk); slips 'तप्तकृच्छ्रेम', 'सार्द्ध' noted.
+- vamanpuran 36:10 (high): Ritual quantities; 'चुतःषष्टि' read as 'चतुःषष्टि'.
+- vamanpuran 36:12 (high): Sentence continues into 36:13 (verb 'अर्चयेत्'); 'सुरचन्दन' glossed literally.
+- vamanpuran 36:13 (high): List of flowers and incense woods; identifications ('अतिमुक्त' as madhavi, 'कालेय' as a fragrant wood) follow the dictionaries.
+- vamanpuran 36:14 (high): 'ऋग्वेदोक्तैः पदक्रमैः' with the Shatarudriya (usually Yajurveda) is flagged in the text as puzzling; in-story promise of seeing Shiva, no PHAL added.
+- vamanpuran 36:17 (high): Fasting penance quantities (taptakricchra); text adds that such a vrata is traditionally done only under an acharya's guidance.
+- vamanpuran 36:18 (high): Tapta-kricchra is a severe fasting penance; the text presents it as the gods' rite, not as advice to readers.
+- vamanpuran 36:19 (high): Freedom from sin through a vow; phala caveat added.
+- vamanpuran 36:21 (high): 'विष्णुरेव ... योगाश्चायं' is slightly garbled in the e-text; read as 'Shankara is right here in my body, this union is established' ('योगश्चायं'; the alternative 'योगाच्चायं' gives the same sense and is mentioned in the text).
+- vamanpuran 36:30 (high): List verse: weapons and emblems of the Harihara form; 'कपर्द' taken as matted locks and 'टङ्कार' as the twang of the bow.
+- vamanpuran 36:31 (high): 'मतिं चैकतरां नियुज्य' is read in the light of 'एकचित्तान्' in the next verse.
+- vamanpuran 36:32 (high): 'स्वमाश्रमम्' is ambiguous (Hari's or Shiva's own hermitage); left open in the text.
+- vamanpuran 36:34 (high): Speaker 'सुरपति' is not named (Indra or Hari); 'प्रियातिथे' explained in both senses.
+- vamanpuran 36:36 (high): E-text slips: 'स्र्वदेभ्यः' read as 'सर्वदेवेभ्यः', 'सेन्द्रः' as 'सेन्द्रैः'.
+- vamanpuran 36:41 (high): 'सुरपति' here is Shiva (Ushanas answers him as 'त्रिलोचन' in the next verse).
+- vamanpuran 36:47 (high): E-text slip 'शङ्गरो' read as 'शङ्करो'.
+- vamanpuran 36:48 (high): The sentence runs on into 36:49; Mankana addresses Shiva as 'द्विजेन्द्र', the verse does not say in what guise Shiva came.
+- vamanpuran 36:52 (high): Tirtha-merit: Saptasarasvata declared equal in fruit to Prithudaka, and Brahmaloka promised; phala caveat added.
+- vamanpuran 36:53 (high): Tirtha-mahatmya (Sarasvata tirtha removes the stain of sin); phala caveat added.
+- vamanpuran 36:56 (high): Promise of Brahmaloka for installing an image at Kurukshetra; phala caveat added. The verse does not name the deity of the image.
+- vamanpuran 36:59 (high): E-text slip 'दृष्टमतिर्' read as 'दुष्टमतिर्'; subject Andhaka supplied from context, 'संयोधितो' taken as 'was fought by the Devi'; sense confirmed by Narada's question at 34:1.
+- vamanpuran 37:1 (high): Sanskrit for this key begins with the colophon of chapter 36; the verse proper is Narada's question about Andhaka and Shiva.
+- vamanpuran 37:2 (high): Sensitive: Andhaka's desire for Parvati; kept brief and non-graphic, with the text's own condemnation stated.
+- vamanpuran 37:3 (high): Sensitive: Andhaka asks the danavas to bring Parvati to him; presented as the speech of a character the text condemns. Three e-text slips emended.
+- vamanpuran 37:4 (high): Context is Andhaka's desire for Parvati (sensitive); the verse itself only introduces Prahlada's reply.
+- vamanpuran 37:5 (high): Sensitive context (Andhaka's desire for Parvati, who is declared his mother by dharma).
+- vamanpuran 37:6 (high): E-text slip 'अपुत्रेम' read as 'अपुत्रेण'; the father (Hiranyaksha) is named only at 37:8.
+- vamanpuran 37:7 (high): E-text slips in three places ('त्रिलोचननासीद्', 'पुत्रकामास्य', 'प्रोक्त्वेत्यं'); read as 'त्रिलोचनेनासीद्', 'पुत्रकामस्य', 'प्रोक्त्वेत्थं'. The meaning is certain; only whom the vocative 'विभो' addresses is unclear.
+- vamanpuran 37:8 (high): Shiva's words to Hiranyaksha quoted by Prahlada: Uma covering his eyes in jest; the birth of Andhaka follows in 37:9.
+- vamanpuran 37:9 (high): Text has 'तदितं' for 'तदिमं'; read as a typing slip.
+- vamanpuran 37:10 (high): Sensitive: Andhaka's desire for Parvati, called the mother of the three worlds; kept brief and framed as the text's own condemnation.
+- vamanpuran 37:11 (high): Text has 'प्रक्षिप्त चासुरान्'; read as 'प्रक्षिप्य' (having sent asuras). Mentions killing of a brahmin and Shiva's chastisement of Andhaka; HINSA caveat added.
+- vamanpuran 37:12 (high): Text has 'शंभुं' for 'शंभुः'; read as a typing slip.
+- vamanpuran 37:15 (high): Text has 'न त्वमर्हे'; read in the sense of 'नार्हसि'.
+- vamanpuran 37:18 (high): Text has 'नरेर्बलात्' for 'नरैर्बलात्'; read as a typing slip.
+- vamanpuran 37:19 (high): Theme of desire for another's woman (parastri); presented as the text's own warning. Text has 'महीपलिः' for 'महीपतिः'.
+- vamanpuran 37:21 (high): Text has 'शुक्रपावलितः' and 'सुक्रस्य'; read as 'शुक्रपालितः' and 'शुक्रस्य'.
+- vamanpuran 37:22 (high): Text has 'वृषुपर्वाणम्' and 'सत्त्मः'; read as 'वृषपर्वाणम्' and 'सत्तमः'.
+- vamanpuran 37:23 (high): Text has 'शुश्रुषन्ती' and 'ऽब्यागात्'; read as 'शुश्रूषन्ती' and 'अभ्यागात्'.
+- vamanpuran 37:24 (high): Text has 'शुक्रोति' for 'शुक्र इति'.
+- vamanpuran 37:27 (high): Sexual desire is the theme; kept non-graphic. The phrase 'driven by the force of death' is explained as not excusing the king. Text has 'तृष्ट्वा' for 'दृष्ट्वा'.
+- vamanpuran 37:30 (high): Sexual content: the king's proposition to Araja, kept short and non-graphic and framed as the text's own warning. 'कामाग्निवारिणा' construed as an adjective of the water of the embrace ('quenching the fire of desire'); the draft's claim that it is corrupt was removed.
+- vamanpuran 37:31 (high): Text has 'मा विनीनस' for 'मा विनीनशः'. Mentions Shukra's power to burn even the gods.
+- vamanpuran 37:33 (high): Sexual desire is the theme; kept non-graphic. Text has 'ऽब्रोवीत्' for 'अब्रवीत्'.
+- vamanpuran 37:34 (high): Reflects the custom of a father giving his daughter in marriage; explained as the custom of that time. Text has 'नृपातिं' for 'नृपतिं'.
+- vamanpuran 37:35 (high): Sexual pressure on Araja is the context; kept non-graphic and presented as the king's misuse of a maxim.
+- vamanpuran 37:36 (high): Statement that women are not independent; read in context as Araja's refusal, with the STRI caveat added. Text calls her 'विरजा' here.
+- vamanpuran 37:37 (high): Warning of Shukra's curse falling on the king with his servants and kin.
+- vamanpuran 37:38 (high): Danda begins a story to persuade Araja; noted that Araja later supplies the sequel (verses 50-53). Text has 'ऽऽब्रवीत्'.
+- vamanpuran 37:39 (high): Text has 'विश्वकर्णसुता'; read as 'विश्वकर्मसुता' as in verse 57 of this chapter. The simile 'पद्महीनेव पद्मिनी' can be read two ways; both given.
+- vamanpuran 37:40 (high): Text has 'नेमिषं' for 'नैमिषं'. Simple narrative verse; refers ahead to the friends' counsel in verses 43-45.
+- vamanpuran 37:41 (high): Three half-lines in one key. Desire at the sight of a bathing maiden; kept non-graphic.
+- vamanpuran 37:42 (high): 'sadarthyate' read as a slip for 'kadarthyate' (is tormented); the nested frame (Prahlada to Andhaka, Danda to Araja) is stated.
+- vamanpuran 37:43 (high): Friends tell a young woman she is not mature enough to give herself; STRI caveat added.
+- vamanpuran 37:44 (high): States that a daughter has no independence to give herself; presented as the order of its time, STRI caveat added.
+- vamanpuran 37:45 (high): Friends say it is improper for the girl to give herself on her own; STRI caveat added. 'satyavat' read as 'satyavan'.
+- vamanpuran 37:47 (high): Sexual content: the king asks for physical intimacy; second half rendered briefly and non-graphically. 'tvaddrishtirapatena' read as 'tvaddrishtisharapatena'.
+- vamanpuran 37:48 (high): The king presses his request with a warning that desire will burn him; the note names this as pressure, not as a model.
+- vamanpuran 37:49 (high): Danda presents the girl's giving herself as 'rescue' to pressure Araja; the note says the text does not endorse this. 'tainvya' read as 'tanvya'.
+- vamanpuran 37:50 (high): Danda presses Araja with the precedent; Araja's reply begins mid-verse.
+- vamanpuran 37:51 (high): 'pirajnatam' read as 'parijnatam'.
+- vamanpuran 37:52 (high): A father's curse blames his daughter's act on 'womanly nature'; 'mandacetase' is construed as a dative (to a dull-witted man, i.e. Suratha), not as an address to the daughter; presented as the angry father's words, STRI caveat added.
+- vamanpuran 37:53 (high): Father's curse denies his daughter marriage and a husband's happiness; STRI caveat added.
+- vamanpuran 37:54 (low): Text corrupt: the subject of 'apovaha' is missing (probably the river Sarasvati; 'trayodasha' has slipped in from the next line) and the last line is repeated in 37:55. End of the father's curse; STRI caveat added.
+- vamanpuran 37:55 (high): Second line duplicates the last line of 37:54; the verb for the first line (carried away) is supplied from 37:54. 'naparapatau' read as 'narapatau'.
+- vamanpuran 37:59 (high): 'napatim' read as 'narapatim'.
+- vamanpuran 37:60 (high): 'Kanchanakshi' taken as the name of the Sarasvati at Naimisha (traditional identification, not stated in the verse); 'nipapata' rendered neutrally as 'fell'.
+- vamanpuran 37:61 (high): 'tarankutile' read as 'tarangakutile'.
+- vamanpuran 37:62 (high): Araja concludes that this was the fate of a woman who acted independently; presented as the view of its time, STRI caveat added. Her speech ends here.
+- vamanpuran 37:63 (high): Lacuna before this verse: the sage's arrival is not narrated and no speaker is marked; the note says the continuation is probably Danda's (ch. 38 opens 'danda uvaca') and that later chapters name the sage Ritadhvaja.
+- vamanpuran 37:64 (high): 'shilpinam vapam' read as 'shilpinam varam' (best of craftsmen, i.e. Vishvakarma); 'shrutvarshih' taken as 'shrutva rishih'.
+- vamanpuran 37:65 (high): The sage curses Vishvakarma to become a monkey; the verse calls a daughter 'to be given to another' (paradeya), presented as the view of its time, STRI caveat added.
+- vamanpuran 37:66 (high): 'pashvimam' read as 'pashchimam'.
+- vamanpuran 37:67 (high): 'uvacagamyatam' is split as 'uvaca agamya tam' (he approached and spoke to her), not as the imperative 'agamyatam'.
+- vamanpuran 37:70 (high): 'suhyakasuta' read as 'guhyakasuta'; a three-line key.
+- vamanpuran 37:71 (high): 'mahadeva' read as locative 'mahadeve'; 'samyoga' taken as union with her husband, from the context of the father's curse.
+- vamanpuran 37:76 (high): Last verse of chapter 37; विशालनेत्राम् is taken with Chitrangada (object of संचिन्तयन्), not with the river. Narrator of 37:63-76 is not marked in this text (lacuna after 37:62); taken as Danda from 'danda uvaca' at 38:1.
+- vamanpuran 38:4 (high): E-text reads ऽस्त for ऽस्य; treated as a slip.
+- vamanpuran 38:6 (high): Sensitive: a girl is seized by force; the text says plainly that the story does not condone it. E-text बालत् read as बलात्.
+- vamanpuran 38:7 (high): E-text slips शुबे and ख्ड्ग read as शुभे and खड्ग. A raised sword but no killing; no caveat added.
+- vamanpuran 38:10 (high): E-text न्यमञ्जत read as न्यमज्जत.
