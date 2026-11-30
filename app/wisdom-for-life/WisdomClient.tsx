@@ -241,7 +241,7 @@ export function WisdomClient({ wisdomTopics, wisdomCategories }: { wisdomTopics:
                   setSelectedCategory(cat.key);
                   setActiveIntent(null);
                 }}
-                className={`focus-ring inline-flex min-h-[44px] items-center whitespace-nowrap px-4 py-2 rounded-2xl text-xs sm:text-sm font-medium border transition-all ${
+                className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 whitespace-nowrap px-4 py-2 rounded-2xl text-xs sm:text-sm font-medium border transition-all ${
                   isSelected
                     ? 'border-saffron-700 bg-saffron-700 text-white shadow-md'
                     : 'border-dharma-border bg-dharma-card text-dharma-text hover:border-saffron-300 hover:bg-dharma-card/80'
@@ -361,7 +361,7 @@ function WisdomTopicCard({
               <span className="editorial-meta-pill text-saffron-800 dark:text-saffron-300 bg-saffron-500/10 border-saffron-500/20 mb-1.5">
                 {topic.categoryLabelEn}
               </span>
-              <div className="flex items-center justify-end gap-1 font-mono text-[11px] text-dharma-muted">
+              <div className="flex items-center justify-end gap-1 text-[11px] tabular-nums text-dharma-muted">
                 <Clock className="w-3 h-3" />
                 <span>{topic.readingTimeMinutes} min</span>
               </div>
@@ -398,7 +398,7 @@ function WisdomTopicCard({
 
           {/* Scripture Citation Preview Badges */}
           <div className="mt-auto pt-3 border-t border-stone-200/70 dark:border-stone-800/70">
-            <p className="font-mono text-[10px] uppercase tracking-wider font-semibold text-dharma-muted mb-2 flex items-center gap-1.5">
+            <p className="text-[11px] uppercase tracking-[0.06em] font-semibold text-dharma-muted mb-2 flex items-center gap-1.5">
               <BookOpen className="w-3.5 h-3.5 text-saffron-600" />
               <span>Curated Verses ({topic.verses.length})</span>
             </p>

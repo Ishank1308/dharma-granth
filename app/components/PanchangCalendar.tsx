@@ -279,7 +279,7 @@ export function PanchangCalendar() {
 
           {/* Previous / Today / Next / Date Picker */}
           <div className="flex flex-wrap items-center gap-2">
-            <div className="inline-flex max-w-full flex-wrap rounded-full bg-dharma-text/[0.04] p-1">
+            <div className="inline-flex max-w-full rounded-full bg-dharma-text/[0.04] p-1">
               <button
                 type="button"
                 onClick={handlePrevDay}
@@ -287,7 +287,7 @@ export function PanchangCalendar() {
                 className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold text-dharma-text hover:bg-dharma-card transition"
               >
                 <ChevronLeft className="h-4 w-4" aria-hidden="true" />
-                <span>Previous Day</span>
+                <span>Previous<span className="max-sm:hidden"> Day</span></span>
               </button>
 
               <button
@@ -310,7 +310,7 @@ export function PanchangCalendar() {
                 aria-label="Next day"
                 className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold text-dharma-text hover:bg-dharma-card transition"
               >
-                <span>Next Day</span>
+                <span>Next<span className="max-sm:hidden"> Day</span></span>
                 <ChevronRight className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
@@ -338,7 +338,8 @@ export function PanchangCalendar() {
               className="focus-ring flex min-h-[44px] items-center gap-2 px-3.5"
             >
               <Calendar className="h-3.5 w-3.5 text-saffron-700 dark:text-saffron-300" aria-hidden="true" />
-              <span>Day View (दैनिक)</span>
+              <span>Day<span className="max-sm:hidden"> View</span></span>{' '}
+              <span lang="hi" className="max-sm:hidden">(दैनिक)</span>
             </button>
             <button
               type="button"
@@ -347,14 +348,16 @@ export function PanchangCalendar() {
               className="focus-ring flex min-h-[44px] items-center gap-2 px-3.5"
             >
               <CalendarDays className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-300" aria-hidden="true" />
-              <span>Week View (साप्ताहिक)</span>
+              <span>Week<span className="max-sm:hidden"> View</span></span>{' '}
+              <span lang="hi" className="max-sm:hidden">(साप्ताहिक)</span>
             </button>
             <Link
               href={panchang ? `/panchang/calendar/?year=${panchang.isoDate.split('-')[0]}&month=${Number(panchang.isoDate.split('-')[1])}&date=${panchang.isoDate}` : '/panchang/calendar/'}
               className="focus-ring flex min-h-[44px] items-center gap-2 rounded-control px-3.5 text-footnote font-medium text-dharma-text hover:text-saffron-800 dark:hover:text-saffron-300 transition-colors"
             >
               <Moon className="h-3.5 w-3.5 text-amber-600 dark:text-amber-300" aria-hidden="true" />
-              <span>Month Calendar (मासिक)</span>
+              <span>Month<span className="max-sm:hidden"> Calendar</span></span>{' '}
+              <span lang="hi" className="max-sm:hidden">(मासिक)</span>
             </Link>
           </div>
 
@@ -534,7 +537,7 @@ export function PanchangCalendar() {
 
       {/* ─── 5. PRIMARY DETAILS: THE 5 ANGAS + RITU (Every value with Devanagari, IAST, Explanation, Time) ─── */}
       <section aria-labelledby="primary-panchang-angas">
-        <div className="mb-3 flex items-center justify-between">
+        <div className="mb-3 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between sm:gap-4">
           <div>
             <h2 id="primary-panchang-angas" className="font-serif text-xl font-bold text-dharma-text">
               <span lang="hi" data-bi="hi">पञ्चाङ्ग मुख्य विवरण</span><span data-bi="sep"> · </span><span data-bi="en">Primary Limbs & Season</span>
@@ -543,8 +546,8 @@ export function PanchangCalendar() {
               Every anga with Sanskrit name, transliteration, educational explanation, and time range
             </p>
           </div>
-          <span className="text-xs text-dharma-muted">
-            स्थान: {location.name}
+          <span lang="hi" className="shrink-0 text-xs text-dharma-muted">
+            स्थान: <span lang="en">{location.name}</span>
           </span>
         </div>
 
@@ -769,13 +772,13 @@ export function PanchangCalendar() {
 
         {panchang.solarTimes.isReliable ? (
           <div>
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-              <div className="rounded-group bg-dharma-text/[0.04] p-4">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+              <div className="rounded-group bg-dharma-text/[0.04] p-3 sm:p-4">
                 <div className="flex items-center gap-1.5 text-xs text-amber-800 dark:text-amber-300 font-semibold">
                   <Sun className="h-4 w-4 text-amber-500" />
                   <span>सूर्योदय · Sunrise</span>
                 </div>
-                <p className="mt-2 tabular-nums text-xl sm:text-2xl font-bold text-dharma-text">
+                <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
                   {panchang.solarTimes.sunrise}
                 </p>
                 <p className="mt-1 text-[11px] text-dharma-muted">
@@ -783,12 +786,12 @@ export function PanchangCalendar() {
                 </p>
               </div>
 
-              <div className="rounded-group bg-dharma-text/[0.04] p-4">
+              <div className="rounded-group bg-dharma-text/[0.04] p-3 sm:p-4">
                 <div className="flex items-center gap-1.5 text-xs text-orange-700 dark:text-orange-300 font-semibold">
                   <Sunset className="h-4 w-4 text-orange-500" />
                   <span>सूर्यास्त · Sunset</span>
                 </div>
-                <p className="mt-2 tabular-nums text-xl sm:text-2xl font-bold text-dharma-text">
+                <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
                   {panchang.solarTimes.sunset}
                 </p>
                 <p className="mt-1 text-[11px] text-dharma-muted">
@@ -796,12 +799,12 @@ export function PanchangCalendar() {
                 </p>
               </div>
 
-              <div className="rounded-group bg-dharma-text/[0.04] p-4">
+              <div className="rounded-group bg-dharma-text/[0.04] p-3 sm:p-4">
                 <div className="flex items-center gap-1.5 text-xs text-indigo-700 dark:text-indigo-300 font-semibold">
                   <Clock className="h-4 w-4 text-indigo-500" />
                   <span>दिन मान · Day Length</span>
                 </div>
-                <p className="mt-2 tabular-nums text-xl sm:text-2xl font-bold text-dharma-text">
+                <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
                   {panchang.solarTimes.dayLength}
                 </p>
                 <p className="mt-1 text-[11px] text-dharma-muted">
@@ -809,12 +812,12 @@ export function PanchangCalendar() {
                 </p>
               </div>
 
-              <div className="rounded-group bg-dharma-text/[0.04] p-4">
+              <div className="rounded-group bg-dharma-text/[0.04] p-3 sm:p-4">
                 <div className="flex items-center gap-1.5 text-xs text-purple-700 dark:text-purple-300 font-semibold">
                   <Compass className="h-4 w-4 text-purple-500" />
                   <span>मध्याह्न · Solar Noon</span>
                 </div>
-                <p className="mt-2 tabular-nums text-xl sm:text-2xl font-bold text-dharma-text">
+                <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
                   {panchang.solarTimes.solarNoon}
                 </p>
                 <p className="mt-1 text-[11px] text-dharma-muted">

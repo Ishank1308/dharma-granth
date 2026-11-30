@@ -120,6 +120,9 @@ export function LibraryCard({
   // Compact view on a phone: one short row per text (name, kind, size) that opens on a tap, so
   // 67 texts are a few screens of scrolling. The fuller card returns from 640px, and in Detailed.
   const row = (classes: string) => (detailed ? '' : ` ${classes}`);
+  // A long one-word Sanskrit title (बृहदारण्यकोपनिषद्) is wider than a grid card at 34px and
+  // broke mid-word; such titles keep the smaller size on wide screens too.
+  const longSanskritWord = (item.titleSanskrit ?? '').split(/\s+/).some((w) => [...w].length >= 15);
   const headingId = `lib-${item.id}-title`;
   const level = readingLevelOf(item);
   const themes = themesOf(item).slice(0, 6);
@@ -194,7 +197,7 @@ export function LibraryCard({
 
       <h3 id={headingId} className={`mt-1${row('max-sm:mt-0 max-sm:pr-10')}`}>
         {item.titleSanskrit && (
-          <span lang="sa" className={`shloka-text block text-[28px] leading-tight text-[color:var(--book-ink)] sm:text-[34px]${row('max-sm:text-title-3 max-sm:tracking-normal')}`}>
+          <span lang="sa" className={`shloka-text block text-[28px] leading-tight text-[color:var(--book-ink)] ${longSanskritWord ? 'sm:text-[28px]' : 'sm:text-[34px]'}${row('max-sm:text-title-3 max-sm:tracking-normal')}`}>
             {item.titleSanskrit}
           </span>
         )}{' '}

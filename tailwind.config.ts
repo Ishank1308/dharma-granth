@@ -19,33 +19,35 @@ const config: Config = {
     extend: {
       colors: {
         // Semantic colours from app/styles/tokens.css, so text-label-secondary, bg-fill-tertiary,
-        // border-separator and text-tint follow the theme without a dark: variant.
+        // border-separator and text-tint follow the theme without a dark: variant. They go through
+        // themeVar too: a bare var() made Tailwind drop every opacity modifier on them
+        // (bg-surface-elevated/85, border-separator/80: about 180 uses), so those panels had no fill.
         label: {
-          primary: 'var(--label-primary)',
-          secondary: 'var(--label-secondary)',
-          tertiary: 'var(--label-tertiary)',
-          quaternary: 'var(--label-quaternary)',
+          primary: themeVar('--label-primary'),
+          secondary: themeVar('--label-secondary'),
+          tertiary: themeVar('--label-tertiary'),
+          quaternary: themeVar('--label-quaternary'),
         },
         fill: {
-          primary: 'var(--fill-primary)',
-          secondary: 'var(--fill-secondary)',
-          tertiary: 'var(--fill-tertiary)',
-          quaternary: 'var(--fill-quaternary)',
+          primary: themeVar('--fill-primary'),
+          secondary: themeVar('--fill-secondary'),
+          tertiary: themeVar('--fill-tertiary'),
+          quaternary: themeVar('--fill-quaternary'),
         },
         separator: {
-          DEFAULT: 'var(--separator)',
-          strong: 'var(--separator-strong)',
+          DEFAULT: themeVar('--separator'),
+          strong: themeVar('--separator-strong'),
         },
         surface: {
           DEFAULT: themeVar('--dharma-card'),
-          canvas: 'var(--surface-canvas)',
-          raised: 'var(--surface-raised)',
-          elevated: 'var(--surface-elevated)',
-          sunken: 'var(--surface-sunken)',
+          canvas: themeVar('--surface-canvas'),
+          raised: themeVar('--surface-raised'),
+          elevated: themeVar('--surface-elevated'),
+          sunken: themeVar('--surface-sunken'),
         },
         tint: {
-          DEFAULT: 'var(--tint)',
-          fill: 'var(--tint-fill)',
+          DEFAULT: themeVar('--tint'),
+          fill: themeVar('--tint-fill'),
         },
         accent: 'var(--tint)',
         'on-tint': 'var(--on-tint)',
