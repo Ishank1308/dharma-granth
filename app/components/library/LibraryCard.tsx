@@ -1,9 +1,10 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { Bookmark, BookOpen, ListChecks, FileClock } from 'lucide-react';
-import type { CSSProperties, ReactNode } from 'react';
+import type { CSSProperties, MouseEvent, ReactNode } from 'react';
 import {
   LANGUAGES,
   isBeginnerFriendly,
@@ -17,6 +18,28 @@ import {
   type ViewMode,
 } from '@/lib/library';
 import { getCoverEnglishTitle } from '@/lib/gita-press-titles';
+import { canTransition, navigateWithTransition } from '@/lib/view-transition';
+import './library-book.css';
+
+/** How long the card's cover takes to swing open before the page grows into the book. */
+const COVER_OPEN_MS = 300;
+
+/**
+ * The book page's cover usually waits 1.5s for the page to settle before it opens. When the
+ * reader arrives by opening a card, the book is already in hand, so mark the incoming book
+ * (book-cover.css `.sbook-from-card`) and it opens as soon as it lands. The class goes on as
+ * the new page is inserted, before its first frame, so the animations start with it.
+ */
+function openBookOnArrival() {
+  const observer = new MutationObserver(() => {
+    const book = document.querySelector('main .sbook-wrap');
+    if (!book) return;
+    book.classList.add('sbook-from-card');
+    observer.disconnect();
+  });
+  observer.observe(document.body, { childList: true, subtree: true });
+  window.setTimeout(() => observer.disconnect(), 4000);
+}
 
 const NOT_RECORDED = 'Not yet recorded';
 
@@ -141,6 +164,22 @@ export function LibraryCard({
     ? `${plural(item.totalChapters, 'chapter')} · ${formatNumber(item.totalVerses)}${ofAbout} ${item.totalVerses === 1 ? 'verse' : 'verses'}`
     : 'Catalogue entry';
 
+  const router = useRouter();
+  const bookRef = useRef<HTMLDivElement>(null);
+  const [opening, setOpening] = useState(false);
+  // Tapping the card opens it like a book: the card is the cover and swings open on its spine
+  // over the pages, then the open book grows into the scripture's page (lib/view-transition).
+  // Without View Transitions, under Reduce Motion or in the quiet modes, the link just navigates.
+  const openBook = (e: MouseEvent<HTMLAnchorElement>) => {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    if (!canTransition()) return;
+    e.preventDefault();
+    if (opening) return;
+    setOpening(true);
+    openBookOnArrival();
+    window.setTimeout(() => navigateWithTransition(router, readingHref, 'open', bookRef.current), COVER_OPEN_MS);
+  };
+
   const [visitedChapter, setVisitedChapter] = useState<number | null>(null);
   // Library entries are catalog data, but the saved chapter comes from localStorage.
   // Restrict generated routes to known-safe slug characters and positive integers.
@@ -174,106 +213,113 @@ export function LibraryCard({
   }, [item.id, item.totalChapters]);
 
   return (
-    <article
-      aria-labelledby={headingId}
-      data-tilt
-      data-vt-source
-      style={{ '--book': CATEGORY_COLOURS[item.category] ?? CATEGORY_COLOURS.other } as CSSProperties}
-      className={`home-book card-sacred sheen-sweep group relative flex h-full flex-col overflow-hidden rounded-card bg-dharma-card p-4 pl-6 shadow-raised sm:p-6 sm:pl-8${row('max-sm:py-3')}`}
-    >
-      <span aria-hidden="true" className="absolute inset-y-0 left-0 w-1.5 bg-[color:var(--book-ink)]" />
-      <header className={`flex items-start justify-between gap-3${row('max-sm:absolute max-sm:right-3 max-sm:top-3 max-sm:z-[2]')}`}>
-        <p className={`text-xs text-dharma-muted${row('max-sm:hidden')}`}>{categoryLabel}</p>
-        <button
-          type="button"
-          onClick={() => onToggleSave(item.id)}
-          aria-pressed={saved}
-          aria-label={saved ? `Remove ${item.title} from saved` : `Save ${item.title}`}
-          className={`apple-icon-button -mr-2 -mt-2 h-11 w-11 shrink-0 ${saved ? 'text-dharma-saffron' : 'text-dharma-muted'}`}
-        >
-          <Bookmark className="h-5 w-5" fill={saved ? 'currentColor' : 'none'} aria-hidden="true" />
-        </button>
-      </header>
-
-      <h3 id={headingId} className={`mt-1${row('max-sm:mt-0 max-sm:pr-10')}`}>
-        {item.titleSanskrit && (
-          <span lang="sa" className={`shloka-text block text-[28px] leading-tight text-[color:var(--book-ink)] ${longSanskritWord ? 'sm:text-[28px]' : 'sm:text-[34px]'}${row('max-sm:text-title-3 max-sm:tracking-normal')}`}>
-            {item.titleSanskrit}
-          </span>
-        )}{' '}
-        <span lang="en" className={`mt-2 block text-title-3 font-semibold text-dharma-text${row('max-sm:mt-0.5 max-sm:text-callout')}`}>
-          {englishTitle}
-        </span>
-        {detailed && item.titleIast && <span className="mt-0.5 block font-serif text-sm font-normal italic text-dharma-muted">{item.titleIast}</span>}
-      </h3>
-      <p className={`mt-1 text-footnote text-dharma-muted${row('max-sm:mt-0.5 max-sm:pr-6')}`}>
-        {!detailed && <span className="sm:hidden">{categoryLabel} · </span>}
-        {item.author ? <span className={row('max-sm:hidden')}>Attributed to {item.author} · </span> : null}
-        <span>{countLabel}</span>
-      </p>
-
-      <p className={`mt-3 text-sm leading-relaxed text-dharma-muted ${detailed ? '' : 'line-clamp-3 max-sm:hidden'}`}>
-        {detailed ? item.description : summaryOf(item.description)}
-      </p>
-      {detailed && item.explanation && (
-        <p lang="hi" className="mt-3 font-devanagari text-[0.95rem] leading-[1.75] text-dharma-text/90">
-          {item.explanation.overview.hi}
-        </p>
-      )}
-
-      <div className={`mt-3 flex flex-wrap items-center gap-x-4 gap-y-2${row('max-sm:hidden')}`}>
-        <LanguageChips item={item} />
-        <StatusBadge item={item} />
-      </div>
-      {!detailed && <p className="mt-2 text-sm text-dharma-muted max-sm:hidden">Reading level: {level.label}</p>}
-
-      {detailed && (
-        <dl className="mt-5 grid grid-cols-1 gap-x-6 gap-y-4 border-t border-dharma-border/70 pt-5 sm:grid-cols-2">
-          <Detail label="Author">{item.author ?? missing}</Detail>
-          <Detail label="Estimated reading level">
-            {level.label}
-            {isBeginnerFriendly(item) && <span className="ml-2 rounded bg-saffron-100 px-1.5 py-0.5 text-[11px] font-semibold text-saffron-900 dark:bg-saffron-900/40 dark:text-saffron-200">Beginner friendly</span>}
-          </Detail>
-          <Detail label="Major themes">
-            {themes.length > 0 ? themes.join(' · ') : missing}
-          </Detail>
-          <Detail label="Available commentary">{commentary.length > 0 ? commentary.join('; ') : missing}</Detail>
-          <Detail label="Last updated">{updated ?? missing}</Detail>
-        </dl>
-      )}
-
-      {lastReadHref && (
-        <div className={`mt-3 border-t border-dharma-border/60 pt-3${row('max-sm:mt-2 max-sm:flex max-sm:items-center max-sm:gap-3 max-sm:pt-1')}`}>
-          <p className="font-devanagari text-xs text-dharma-muted">
-            हाल में खोला · अध्याय {visitedChapter} / {item.totalChapters}
-          </p>
-          <Link
-            href={lastReadHref}
-            className={`focus-ring mt-1 inline-flex min-h-[44px] items-center text-xs font-semibold text-dharma-saffron hover:underline${row('max-sm:relative max-sm:z-[2] max-sm:mt-0')}`}
+    <div ref={bookRef} className="lib-book" data-opening={opening ? '' : undefined}>
+      {/* The pages under the cover, seen only while the card opens. */}
+      <span aria-hidden="true" className="lib-book-pages" />
+      <article
+        aria-labelledby={headingId}
+        data-tilt
+        data-vt-source
+        style={{ '--book': CATEGORY_COLOURS[item.category] ?? CATEGORY_COLOURS.other } as CSSProperties}
+        className={`home-book card-sacred sheen-sweep group relative flex h-full flex-col overflow-hidden rounded-card bg-dharma-card p-4 pl-6 shadow-raised sm:p-6 sm:pl-8${row('max-sm:py-3')}`}
+      >
+        <span aria-hidden="true" className="absolute inset-y-0 left-0 w-1.5 bg-[color:var(--book-ink)]" />
+        <header className={`flex items-start justify-between gap-3${row('max-sm:absolute max-sm:right-3 max-sm:top-3 max-sm:z-[2]')}`}>
+          <p className={`text-xs text-dharma-muted${row('max-sm:hidden')}`}>{categoryLabel}</p>
+          <button
+            type="button"
+            onClick={() => onToggleSave(item.id)}
+            aria-pressed={saved}
+            aria-label={saved ? `Remove ${item.title} from saved` : `Save ${item.title}`}
+            className={`apple-icon-button -mr-2 -mt-2 h-11 w-11 shrink-0 ${saved ? 'text-dharma-saffron' : 'text-dharma-muted'}`}
           >
-            इस अध्याय को खोलें
-          </Link>
-        </div>
-      )}
+            <Bookmark className="h-5 w-5" fill={saved ? 'currentColor' : 'none'} aria-hidden="true" />
+          </button>
+        </header>
 
-      <div className={`mt-auto flex flex-wrap items-center gap-2 pt-4${row('max-sm:pt-0')}`}>
-        {/* On a phone row the link covers the row, so the whole row opens the text. */}
-        <Link
-          href={readingHref}
-          data-vt="open"
-          aria-label={`Start reading ${item.title}`}
-          className={`inline-flex min-h-[44px] items-center text-body text-dharma-saffron hover:underline${row('max-sm:absolute max-sm:inset-0 max-sm:z-[1] max-sm:min-h-0 max-sm:rounded-card')}`}
-        >
-          <span className={row('max-sm:sr-only')}>
-            Start reading <span aria-hidden="true">&nbsp;›</span>
+        <h3 id={headingId} className={`mt-1${row('max-sm:mt-0 max-sm:pr-10')}`}>
+          {item.titleSanskrit && (
+            <span lang="sa" className={`shloka-text block text-[28px] leading-tight text-[color:var(--book-ink)] ${longSanskritWord ? 'sm:text-[28px]' : 'sm:text-[34px]'}${row('max-sm:text-title-3 max-sm:tracking-normal')}`}>
+              {item.titleSanskrit}
+            </span>
+          )}{' '}
+          <span lang="en" className={`mt-2 block text-title-3 font-semibold text-dharma-text${row('max-sm:mt-0.5 max-sm:text-callout')}`}>
+            {englishTitle}
           </span>
-        </Link>
-        {!detailed && (
-          <span aria-hidden="true" className="absolute bottom-3 right-5 text-title-3 leading-none text-dharma-saffron sm:hidden">
-            ›
-          </span>
+          {detailed && item.titleIast && <span className="mt-0.5 block font-serif text-sm font-normal italic text-dharma-muted">{item.titleIast}</span>}
+        </h3>
+        <p className={`mt-1 text-footnote text-dharma-muted${row('max-sm:mt-0.5 max-sm:pr-6')}`}>
+          {!detailed && <span className="sm:hidden">{categoryLabel} · </span>}
+          {item.author ? <span className={row('max-sm:hidden')}>Attributed to {item.author} · </span> : null}
+          <span>{countLabel}</span>
+        </p>
+
+        <p className={`mt-3 text-sm leading-relaxed text-dharma-muted ${detailed ? '' : 'line-clamp-3 max-sm:hidden'}`}>
+          {detailed ? item.description : summaryOf(item.description)}
+        </p>
+        {detailed && item.explanation && (
+          <p lang="hi" className="mt-3 font-devanagari text-[0.95rem] leading-[1.75] text-dharma-text/90">
+            {item.explanation.overview.hi}
+          </p>
         )}
-      </div>
-    </article>
+
+        <div className={`mt-3 flex flex-wrap items-center gap-x-4 gap-y-2${row('max-sm:hidden')}`}>
+          <LanguageChips item={item} />
+          <StatusBadge item={item} />
+        </div>
+        {!detailed && <p className="mt-2 text-sm text-dharma-muted max-sm:hidden">Reading level: {level.label}</p>}
+
+        {detailed && (
+          <dl className="mt-5 grid grid-cols-1 gap-x-6 gap-y-4 border-t border-dharma-border/70 pt-5 sm:grid-cols-2">
+            <Detail label="Author">{item.author ?? missing}</Detail>
+            <Detail label="Estimated reading level">
+              {level.label}
+              {isBeginnerFriendly(item) && <span className="ml-2 rounded bg-saffron-100 px-1.5 py-0.5 text-[11px] font-semibold text-saffron-900 dark:bg-saffron-900/40 dark:text-saffron-200">Beginner friendly</span>}
+            </Detail>
+            <Detail label="Major themes">
+              {themes.length > 0 ? themes.join(' · ') : missing}
+            </Detail>
+            <Detail label="Available commentary">{commentary.length > 0 ? commentary.join('; ') : missing}</Detail>
+            <Detail label="Last updated">{updated ?? missing}</Detail>
+          </dl>
+        )}
+
+        {lastReadHref && (
+          <div className={`mt-3 border-t border-dharma-border/60 pt-3${row('max-sm:mt-2 max-sm:flex max-sm:items-center max-sm:gap-3 max-sm:pt-1')}`}>
+            <p className="font-devanagari text-xs text-dharma-muted">
+              हाल में खोला · अध्याय {visitedChapter} / {item.totalChapters}
+            </p>
+            <Link
+              href={lastReadHref}
+              className={`focus-ring mt-1 inline-flex min-h-[44px] items-center text-xs font-semibold text-dharma-saffron hover:underline${row('max-sm:relative max-sm:z-[2] max-sm:mt-0')}`}
+            >
+              इस अध्याय को खोलें
+            </Link>
+          </div>
+        )}
+
+        <div className={`mt-auto flex flex-wrap items-center gap-2 pt-4${row('max-sm:pt-0')}`}>
+          {/* On a phone row the link covers the row, so the whole row opens the text. */}
+          {/* data-vt="none": openBook runs this link's transition itself (cover first, then the morph). */}
+          <Link
+            href={readingHref}
+            data-vt="none"
+            data-book-open
+            onClick={openBook}
+            aria-label={`Start reading ${item.title}`}
+            className={`inline-flex min-h-[44px] items-center text-body text-dharma-saffron hover:underline${row('max-sm:absolute max-sm:inset-0 max-sm:z-[1] max-sm:min-h-0 max-sm:rounded-card')}`}
+          >
+            <span className={row('max-sm:sr-only')}>
+              Start reading <span aria-hidden="true">&nbsp;›</span>
+            </span>
+          </Link>
+          {!detailed && (
+            <span aria-hidden="true" className="absolute bottom-3 right-5 text-title-3 leading-none text-dharma-saffron sm:hidden">
+              ›
+            </span>
+          )}
+        </div>
+      </article>
+    </div>
   );
 }

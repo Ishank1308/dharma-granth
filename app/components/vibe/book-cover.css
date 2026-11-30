@@ -442,6 +442,14 @@
 :root:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true']) .sbook {
     animation: none;
 }
+/* Arrived by opening a Library card (LibraryCard.tsx adds .sbook-from-card as the page is
+   inserted): the book is already in hand, so the cover opens as it lands, with no glint first. */
+.sbook-from-card .sbook-cover { animation-delay: 0.45s; }
+.sbook-from-card .sbook-leaf { animation-delay: 0.51s; }
+.sbook-from-card .sbook-leaf-2 { animation-delay: 0.59s; }
+.sbook-from-card .sbook-glint { animation: none; opacity: 0; }
+.sbook-from-card .sbook-stage::before { animation-delay: 0.8s; }
+
 /* Data Saver: no picture is fetched; the emblem shows in the window, and no credit is needed. */
 :root[data-data-saver='true'] :is(.sbook-frontis-art, .sbook-credit) {
     display: none;
