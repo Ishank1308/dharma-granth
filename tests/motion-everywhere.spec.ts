@@ -173,7 +173,7 @@ test('a tapped festival card grows into the festival page', async ({ page }) => 
   expect(await page.evaluate(() => scrollY)).toBe(0);
 });
 
-test('a tapped library card grows into its scripture book', async ({ page }) => {
+test('a tapped library card opens like a book and grows into its scripture book', async ({ page }) => {
   await page.goto('/scriptures/');
   await page.evaluate(() => {
     const seen: string[] = [];
@@ -186,18 +186,20 @@ test('a tapped library card grows into its scripture book', async ({ page }) => 
       });
     }).observe(document.documentElement, { attributes: true, subtree: true, attributeFilter: ['style', 'data-vt'] });
   });
-  const link = page.locator('article[data-vt-source] a[data-vt="open"][href="/scripture/bhagavadgita/"]').first();
+  const link = page.locator('article[data-vt-source] a[data-book-open][href="/scripture/bhagavadgita/"]').first();
   await link.evaluate((el) => new Promise<void>((resolve) => {
     const hydrated = () => Object.keys(el).some((key) => key.startsWith('__reactFiber'));
     const check = () => (hydrated() ? requestAnimationFrame(() => resolve()) : setTimeout(check, 50));
     check();
   }));
   await link.click();
+  // The card's cover swings open on its spine before the page changes.
+  await expect(page.locator('.lib-book[data-opening]')).toHaveCount(1);
   await expect(page).toHaveURL(/\/scripture\/bhagavadgita\/$/);
-  await expect(page.locator('.sbook-wrap[data-vt-hero]')).toBeVisible();
+  // The open card (its .lib-book wrapper) morphs into the big book, which opens as it lands.
+  await expect(page.locator('.sbook-wrap.sbook-from-card[data-vt-hero]')).toBeVisible();
   const seen = await page.evaluate(() => (window as unknown as { __vt: string[] }).__vt);
   expect(seen).toContain('kind:open');
-  expect(seen).toContain('ARTICLE:verse-hero');
   expect(seen).toContain('DIV:verse-hero');
   await expect(page.locator('html')).not.toHaveAttribute('data-vt', /./);
   await expect(page.locator('[style*="view-transition-name"]')).toHaveCount(0);
