@@ -146,7 +146,7 @@ export function InteractiveShravanaStudio() {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <span className="rounded-full border border-dharma-border bg-dharma-bg px-3 py-1 font-mono text-xs font-semibold tabular-nums text-dharma-saffron">
+            <span className="rounded-full border border-dharma-border bg-dharma-bg px-3 py-1 text-xs font-semibold tabular-nums text-dharma-saffron">
               {masteredIds.length} / {allCards.length}{' '}
               <span lang="hi" data-bi="hi" className="font-devanagari">स्पष्ट</span>
               <span data-bi="en-only">clear</span>
@@ -203,7 +203,7 @@ export function InteractiveShravanaStudio() {
             ))}
           </div>
 
-          <span className="font-mono text-xs tabular-nums text-dharma-muted">
+          <span className="text-xs tabular-nums text-dharma-muted">
             {cards.length > 0 ? `Card ${safeIdx + 1} / ${cards.length}` : '0 / 0'}
           </span>
         </div>
