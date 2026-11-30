@@ -1,0 +1,21 @@
+{
+  "$comment": "Recorded verse audio (docs/verse-audio.md). Changing a voice, model or setting changes every clip's hash, so the next run records the affected clips again and spends credits on them.",
+  "model": "eleven_v4",
+  "voice": {
+    "id": "ZjpoNq7arSoRlQKCzAEL",
+    "name": "Arun - Calm, Devotional, Expressive Narrator",
+    "search": "Arun Calm Devotional Expressive Narrator"
+  },
+  "languageCode": "hi",
+  "stability": { "sa": 0.75, "hi": 0.6 },
+  "tempo": 1.18,
+  "loudness": { "voice": -18, "bed": -36 },
+  "maxCharsPerRun": 9000,
+  "bed": {
+    "prompt": "Solo Indian bamboo flute, bansuri, playing very slow, long, soft sustained notes in a calm meditative raga, gentle and distant, quiet temple morning, no drums, no tanpura, no other instruments, no voice",
+    "seconds": 30
+  },
+  "books": {
+    "bhagavadgita": { "chapters": [12], "hindi": true }
+  }
+}

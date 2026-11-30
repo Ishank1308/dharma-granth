@@ -1,0 +1,23 @@
+{
+  "$comment": "Delivery for each verse: audio tags placed before the shloka (sa) and before the Hindi meaning (hi). A verse not listed here uses the defaults in scripts/verse-audio/build.mjs.",
+  "12:1": { "sa": "[curious] [slowly]", "hi": "[curious] [warmly]" },
+  "12:2": { "sa": "[warmly] [slowly]", "hi": "[warmly]" },
+  "12:3": { "sa": "[reverently] [slowly]", "hi": "[gently]" },
+  "12:4": { "sa": "[reverently] [slowly]", "hi": "[gently]" },
+  "12:5": { "sa": "[gently] [slowly]", "hi": "[gently] [with compassion]" },
+  "12:6": { "sa": "[tenderly] [slowly]", "hi": "[warmly]" },
+  "12:7": { "sa": "[tenderly] [slowly]", "hi": "[reassuring] [warmly]" },
+  "12:8": { "sa": "[tenderly] [slowly]", "hi": "[softly] [warmly]" },
+  "12:9": { "sa": "[gently] [slowly]", "hi": "[encouraging] [warmly]" },
+  "12:10": { "sa": "[gently] [slowly]", "hi": "[encouraging] [warmly]" },
+  "12:11": { "sa": "[gently] [slowly]", "hi": "[encouraging] [warmly]" },
+  "12:12": { "sa": "[reverently] [slowly]", "hi": "[serenely]" },
+  "12:13": { "sa": "[tenderly] [slowly]", "hi": "[lovingly]" },
+  "12:14": { "sa": "[tenderly] [slowly]", "hi": "[lovingly]" },
+  "12:15": { "sa": "[tenderly] [slowly]", "hi": "[lovingly]" },
+  "12:16": { "sa": "[tenderly] [slowly]", "hi": "[lovingly]" },
+  "12:17": { "sa": "[tenderly] [slowly]", "hi": "[lovingly]" },
+  "12:18": { "sa": "[tenderly] [slowly]", "hi": "[lovingly]" },
+  "12:19": { "sa": "[tenderly] [slowly]", "hi": "[lovingly]" },
+  "12:20": { "sa": "[tenderly] [slowly]", "hi": "[lovingly] [softly]" }
+}

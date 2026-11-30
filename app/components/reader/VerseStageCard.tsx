@@ -34,6 +34,9 @@ const ReaderShortcutsPanel = dynamic(
   { ssr: false },
 );
 
+/** A silent, empty WAV: played inside the Listen press so the elements may play the recording later. */
+const SILENT_AUDIO = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+
 export interface StageVerseLink {
   number: number | string;
   href: string;
@@ -154,28 +157,35 @@ export function VerseStageCard({
     return () => document.removeEventListener('fullscreenchange', onFsChange);
   }, []);
 
-  // Stop any active browser speech synthesis when navigating between verses or unmounting.
+  // Recorded audio (lib/verse-audio.ts, loaded on the first press): `stopRecording` stops it, and
+  // `listenToken` makes an answer that arrives after a stop or a verse change do nothing.
+  const stopRecording = useRef<(() => void) | null>(null);
+  const listenToken = useRef(0);
+
+  // Stop any recording or browser speech when navigating between verses or unmounting.
   useEffect(() => {
     setSpeaking(false);
+    const tokens = listenToken;
+    const recording = stopRecording;
     return () => {
+      tokens.current++;
+      recording.current?.();
+      recording.current = null;
       if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
         window.speechSynthesis.cancel();
       }
     };
   }, [scriptureId, chapterId, verse.number]);
 
-  const handleListen = useCallback(() => {
+  const speakWithBrowser = useCallback(() => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
-      onNotice('Voice recitation is not supported in this browser.');
-      return;
-    }
-    if (speaking) {
-      window.speechSynthesis.cancel();
       setSpeaking(false);
+      onNotice('Voice recitation is not supported in this browser.');
       return;
     }
     const text = cleanVerseField(verse.sanskrit) || cleanVerseField(verse.hindi) || cleanVerseField(verse.translation);
     if (!text) {
+      setSpeaking(false);
       onNotice('No verse text available to read aloud.');
       return;
     }
@@ -188,12 +198,51 @@ export function VerseStageCard({
       utterance.onerror = () => setSpeaking(false);
       setSpeaking(true);
       window.speechSynthesis.speak(utterance);
-      triggerTactileFeedback('selection', 'softTap');
     } catch {
       setSpeaking(false);
       onNotice('Could not start voice recitation.');
     }
-  }, [speaking, verse.sanskrit, verse.hindi, verse.translation, onNotice]);
+  }, [verse.sanskrit, verse.hindi, verse.translation, onNotice]);
+
+  const handleListen = useCallback(() => {
+    if (speaking) {
+      listenToken.current++;
+      stopRecording.current?.();
+      stopRecording.current = null;
+      if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel();
+      setSpeaking(false);
+      return;
+    }
+    const token = ++listenToken.current;
+    setSpeaking(true);
+    triggerTactileFeedback('selection', 'softTap');
+    // Started inside the press so that Safari lets them play once the recording is found.
+    const voiceEl = typeof Audio === 'undefined' ? undefined : new Audio(SILENT_AUDIO);
+    const bedEl = typeof Audio === 'undefined' ? undefined : new Audio(SILENT_AUDIO);
+    voiceEl?.play().catch(() => {});
+    bedEl?.play().catch(() => {});
+    import('@/lib/verse-audio')
+      .then(async ({ findRecording, playRecording }) => {
+        const rec = await findRecording(scriptureId, chapterId, verse.number);
+        if (token !== listenToken.current) return;
+        if (!rec) return speakWithBrowser();
+        stopRecording.current = playRecording(
+          rec,
+          {
+            onEnd: () => {
+              if (token === listenToken.current) setSpeaking(false);
+            },
+            onError: () => {
+              if (token === listenToken.current) speakWithBrowser();
+            },
+          },
+          { voice: voiceEl, bed: bedEl },
+        );
+      })
+      .catch(() => {
+        if (token === listenToken.current) speakWithBrowser();
+      });
+  }, [speaking, scriptureId, chapterId, verse.number, speakWithBrowser]);
 
   const renderStepLink = (target: StageVerseLink | undefined, dir: 'prev' | 'next') => {
     const Icon = dir === 'prev' ? ArrowLeft : ArrowRight;
