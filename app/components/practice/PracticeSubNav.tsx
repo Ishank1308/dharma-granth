@@ -46,7 +46,8 @@ export function PracticeSubNav({ className = '' }: { className?: string }) {
                   : 'border border-separator/70 bg-surface-raised text-label-secondary hover:border-saffron-500/50 hover:text-label-primary'
               }`}
             >
-              <Icon className="h-4 w-4 shrink-0" aria-hidden="true" />
+              {/* Wide screens drop the icons so all seven sections fit one row (the seventh used to wrap alone). */}
+              <Icon className="h-4 w-4 shrink-0 md:hidden" aria-hidden="true" />
               <span>
                 <span lang="hi" data-bi="hi" className="font-devanagari">{hi}</span>
                 <span data-bi="sep" aria-hidden="true"> · </span>
