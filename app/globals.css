@@ -1959,11 +1959,23 @@ body:has(main[data-chapter-reading]) [data-hide-during-chapter-reading] {
 }
 
 /* Tabular numeral metadata pills */
+/* A small tag. Callers give it a tint (bg-*, border-*, text-*); it used to be bare monospace text
+   with 0.15em tracking, so "INNER PEACE & EMOTIONS" broke over two lines beside the topic art and
+   the tints had no shape to fill. :where() keeps the border colour overridable by the utility. */
+:where(.editorial-meta-pill) {
+  border: 1px solid transparent;
+}
 .editorial-meta-pill {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 11px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  padding: 0.125rem 0.5rem;
+  font-family: inherit;
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.4;
   text-transform: uppercase;
-  letter-spacing: 0.15em;
+  letter-spacing: 0.06em;
   font-variant-numeric: tabular-nums;
 }
 

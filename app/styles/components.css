@@ -214,6 +214,13 @@ a.apple-row:active,
         background-color var(--duration-fast) var(--ease-standard),
         box-shadow var(--duration-fast) var(--ease-standard);
 }
+/* Narrow phones: tighter segments so a four-way control (All, Beginner, Intermediate, Advanced)
+   stays on one row at 360px instead of dropping its last segment to a second line. */
+@media (max-width: 400px) {
+    .apple-segmented > button {
+        padding: 0 0.625rem;
+    }
+}
 .apple-segmented > button:active {
     transform: scale(0.96);
 }
@@ -243,6 +250,11 @@ a.apple-row:active,
     transition:
         background-color var(--duration-fast) var(--ease-standard),
         box-shadow var(--duration-fast) var(--ease-standard);
+}
+/* A search icon placed before the field: the field's backdrop-filter makes it a stacking context
+   that paints over the earlier absolute icon, so the magnifier vanished (Learn, Festivals). */
+:where(.relative):has(> .apple-field) > svg {
+    z-index: 1;
 }
 .apple-field::placeholder {
     color: var(--label-tertiary);
