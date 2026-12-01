@@ -1,6 +1,6 @@
-# Linga Purana व्याख्या: review note (chapters 4 to 48, cumulative)
+# Linga Purana व्याख्या: review note (chapters 4 to 55, cumulative)
 
-**Status:** 2164 of 6,544 entries ready to publish (4:1 to 48:12), files lpv000 to lpv144. Confidence: 2135 high, 29 low, 0 medium. The rest of the book follows in later parts, one run of 360 verses at a time. All keys are plain `chapter:verse` from lp_miss.json; master has no Linga व्याख्या beyond 1:1, 1:17, 2:1, 3:5, 3:8, 3:23, so none overlap.
+**Status:** 2524 of 6,544 entries ready to publish (4:1 to 55:39), files lpv000 to lpv168. Confidence: 2492 high, 32 low, 0 medium. The rest of the book follows in later parts, one run of 360 verses at a time. All keys are plain `chapter:verse` from lp_miss.json; master has no Linga व्याख्या beyond 1:1, 1:17, 2:1, 3:5, 3:8, 3:23, so none overlap.
 
 **How checked:** every entry was drafted from the Sanskrit by one writer and then verified by a separate reader against the Sanskrit and the chapter context (speaker, meaning, quoted words, outside quotations, invented detail, caveats, warmth of the closing), who set high or low. Every file passed `chkv.sh` again at handover: keys match, 170 to 290 words, no nukta, no first person outside quotes (the only flags are the name केतुमान), register check `sentences to fix 0`. Verifier corrections are listed per file in reports.txt.
 
@@ -43,15 +43,18 @@
 - 40:10: First pada reads 'प्रतिष्ठानो' where the context of decline suggests 'अप्रतिष्ठानो'; rendered cautiously; its sense cannot be fixed with certainty, hence low. VARNA caveat added.
 - 40:26: Obscure term केशशूलिनी has no certain sense; rendered with caution, hence low. STRI caveat added.
 - 48:7: Compressed wording ('मूलतो गिरेः' twice): the first half's sense is uncertain; second half read as top width double the base width, consistent with 48:2-3.
+- 49:22: Dual 'पर्वतौ' with three names (Kailasa, Gandhamada, Hemavan): the text looks corrupt and which two mountains form the pair is uncertain; direction (south) inferred from 49:23.
+- 54:14: Text looks corrupt: paryapṛcchet probably stands for paryāgacchet; sense guessed from context.
+- 54:50: Compound 'सशब्ददुष्टाशाः' looks corrupt; the silent and thundering classes are a tentative reading.
 
 ## Caveats added
 
-- **HINSA** (42): 17:32, 21:57, 21:58, 21:59, 21:60, 21:65, 21:83, 30:19, 30:21, 30:22, 30:27, 35:9, 35:12, 35:29, 36:30, 36:46, 36:47, 36:50, 36:51, 36:52, 36:53, 36:54, 36:55, 36:56, 36:57, 36:66, 36:67, 36:73, 36:74, 36:80, 40:42, 40:50, 40:52, 40:53, 40:54, 40:55, 40:56, 40:59, 40:60, 40:62, 44:11, 44:12
+- **HINSA** (43): 17:32, 21:57, 21:58, 21:59, 21:60, 21:65, 21:83, 30:19, 30:21, 30:22, 30:27, 35:9, 35:12, 35:29, 36:30, 36:46, 36:47, 36:50, 36:51, 36:52, 36:53, 36:54, 36:55, 36:56, 36:57, 36:66, 36:67, 36:73, 36:74, 36:80, 40:42, 40:50, 40:52, 40:53, 40:54, 40:55, 40:56, 40:59, 40:60, 40:62, 44:11, 44:12, 54:24
 - **PHAL** (99): 6:26, 10:35, 10:36, 11:11, 12:15, 13:21, 14:13, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:13, 15:14, 15:15, 15:16, 15:17, 15:27, 15:28, 15:29, 15:30, 15:31, 15:32, 16:16, 16:17, 17:1, 17:2, 17:39, 18:40, 18:41, 18:42, 19:16, 19:17, 21:87, 21:89, 21:90, 21:91, 21:92, 23:7, 23:12, 23:18, 23:48, 23:50, 23:51, 24:81, 24:83, 24:84, 24:85, 24:138, 25:6, 25:7, 25:18, 26:19, 26:20, 26:41, 27:39, 27:40, 27:46, 29:44, 29:45, 30:28, 30:29, 30:34, 30:35, 31:13, 31:19, 31:21, 33:2, 33:8, 34:4, 34:10, 34:16, 34:17, 34:18, 34:19, 34:24, 34:25, 35:17, 35:26, 36:19, 36:20, 36:77, 36:79, 36:80, 40:22, 40:45, 40:47, 41:33, 41:34, 42:34, 42:35, 43:36, 43:48, 44:49, 46:10, 47:16
-- **VARNA** (48): 7:11, 10:6, 10:7, 15:3, 15:18, 15:28, 15:30, 15:32, 23:6, 23:12, 25:29, 26:18, 26:22, 26:31, 26:41, 28:33, 29:70, 35:4, 35:9, 36:28, 36:75, 39:19, 39:49, 39:50, 39:55, 40:5, 40:6, 40:7, 40:8, 40:10, 40:11, 40:12, 40:13, 40:14, 40:15, 40:16, 40:17, 40:18, 40:34, 40:41, 40:42, 40:54, 40:55, 40:60, 40:98, 40:99, 46:45, 46:46
+- **VARNA** (51): 7:11, 10:6, 10:7, 15:3, 15:18, 15:28, 15:30, 15:32, 23:6, 23:12, 25:29, 26:18, 26:22, 26:31, 26:41, 28:33, 29:70, 35:4, 35:9, 36:28, 36:75, 39:19, 39:49, 39:50, 39:55, 40:5, 40:6, 40:7, 40:8, 40:10, 40:11, 40:12, 40:13, 40:14, 40:15, 40:16, 40:17, 40:18, 40:34, 40:41, 40:42, 40:54, 40:55, 40:60, 40:98, 40:99, 46:45, 46:46, 52:29, 52:30, 52:31
 - **STRI** (16): 8:21, 8:22, 8:23, 29:12, 29:21, 29:48, 29:49, 29:52, 29:55, 29:56, 29:57, 29:59, 29:60, 29:61, 29:62, 40:26
-- **NARAK** (4): 6:26, 6:27, 6:28, 26:32
-- **SHAIVA** (63): 4:55, 6:28, 9:51, 10:34, 10:35, 10:36, 10:37, 11:11, 17:35, 17:44, 17:45, 17:47, 17:62, 19:2, 19:3, 20:67, 20:68, 20:73, 20:92, 20:96, 21:86, 24:136, 24:138, 24:147, 24:148, 29:25, 29:26, 29:27, 29:28, 29:29, 29:33, 29:34, 29:35, 30:35, 34:11, 34:29, 34:30, 35:1, 36:28, 36:29, 36:30, 36:47, 36:50, 36:55, 36:56, 36:57, 36:62, 36:63, 36:66, 36:67, 36:68, 36:70, 36:73, 38:2, 38:5, 40:27, 40:39, 40:40, 41:13, 41:62, 41:63, 44:11, 44:12
+- **NARAK** (7): 6:26, 6:27, 6:28, 26:32, 53:44, 53:45, 53:46
+- **SHAIVA** (64): 4:55, 6:28, 9:51, 10:34, 10:35, 10:36, 10:37, 11:11, 17:35, 17:44, 17:45, 17:47, 17:62, 19:2, 19:3, 20:67, 20:68, 20:73, 20:92, 20:96, 21:86, 24:136, 24:138, 24:147, 24:148, 29:25, 29:26, 29:27, 29:28, 29:29, 29:33, 29:34, 29:35, 30:35, 34:11, 34:29, 34:30, 35:1, 36:28, 36:29, 36:30, 36:47, 36:50, 36:55, 36:56, 36:57, 36:62, 36:63, 36:66, 36:67, 36:68, 36:70, 36:73, 38:2, 38:5, 40:27, 40:39, 40:40, 41:13, 41:62, 41:63, 44:11, 44:12, 48:23
 - **YOGA** (56): 8:2, 8:38, 8:42, 8:45, 8:46, 8:47, 8:48, 8:49, 8:50, 8:51, 8:52, 8:53, 8:54, 8:55, 8:56, 8:57, 8:75, 8:78, 8:86, 8:87, 8:88, 8:89, 8:91, 8:92, 8:93, 8:94, 8:95, 8:96, 8:97, 8:98, 8:99, 8:100, 8:101, 8:109, 8:110, 8:111, 8:113, 10:18, 11:10, 15:26, 26:2, 27:2, 28:1, 29:74, 29:78, 29:79, 29:80, 31:24, 31:25, 41:19, 41:20, 41:21, 41:22, 41:23, 42:4, 47:22
 
 ## Other entries with a review note
@@ -761,3 +764,70 @@
 - 48:4: Dhattura-flower simile read as shape (cf. 48:3) and as a flower dear to Shiva; editor may confirm.
 - 48:11: Sensuous description of celestial women (breasts, intoxicated eyes) rendered briefly and non-graphically.
 - 48:12: Continues the description of celestial women from 48:11; kept non-graphic.
+- 48:23: Vishnu's vimana is half the size of Shiva's; sectarian gradation, SHAIVA caveat added.
+- 48:30: Sunetra is not identified in the verse; Suyasha linked to Nandi's marriage in ch 44.
+- 48:35: Half-verse that closes chapter 48.
+- 49:1: Includes the colophon of chapter 48; chapter 49 begins.
+- 49:4: Three-line verse in this text.
+- 49:5: Placement of Malyavan west of Meru differs from 49:13-15; rendered as the text says.
+- 49:11: Meaning of 'दीर्घेतरे' uncertain; Bhadrashva and Ketumala named from the well-known scheme, not from the verse.
+- 49:19: Meru is called both round and four-cornered; rendered as the text says.
+- 49:21: East pair named Mandara and Devakuta here, Jathara and Devakuta in 49:4; rendered as the text says.
+- 49:23: 'yamyau' read as the southern pair, extending like the eastern pair; Nishadha and Pariyatra are the western pair.
+- 49:36: Nature of the -ishvara names (Mitreshvara etc.) is not stated in the verse; read as Shiva shrines tentatively.
+- 49:39: The kshetra bounded by Shakha, Vishakha, Naigameya and Kumara is obscure; read as Skanda's forms tentatively.
+- 49:64: 'Atigarvitah' (very proud) applied to Shesha; rendered as majesty/self-respect; 'asheshabhoginah' read as 'all serpents' with the epithet reading noted.
+- 49:67: Meaning of 'sarvakoti-samanvitah' unclear; sentence runs into 49:68 (Nandishvara).
+- 49:68: Location of Nandishvara construed from 49:67 (Manohara forest).
+- 49:69: Chapter 49 ends with this verse; its colophon is printed at the start of 50:1.
+- 50:1: Opens with the chapter 49 colophon; speaker taken as Suta.
+- 50:14: मुनीश्वराः may be nominative or vocative; both readings noted.
+- 50:15: Sentence boundary with 50:14 is ambiguous (मुनीश्वराः nominative or vocative); both readings noted.
+- 50:18: Shaiva-agama sense of Shrikantha as ruler of the cosmic egg; check.
+- 50:19: Shaiva-agama technical terms (Anantesha, Vidyeshvaras, Chakravartins); editor may wish to check.
+- 50:21: Chapter 50 ends here (colophon printed at the start of 51:1); Shaiva-agama term kalagni-to-Shiva.
+- 51:1: Opens with the chapter 50 colophon; start of a long descriptive sentence running to 51:8.
+- 51:4: Printed text has a sandhi marker (-ऐक) read as अनेक.
+- 51:17: Compound ललितावसितोद्गीत and वृत्त (as नृत्त) are uncertain readings.
+- 51:19: Vishnu (Upendra) worshipping Shiva; presented as harmony, no caveat added.
+- 51:21: 'सोमः' read as both 'moon' and 'स-उमः' (with Uma); editor may choose.
+- 52:1: Colophon of chapter 51 at the start of this verse.
+- 52:12: The pada गङ्गा यद्गाङ्गताम्बरात् is read as यद् गां गता अम्बरात् (regular sandhi), the traditional etymology of Ganga.
+- 52:19: मैथुनजाताः rendered as born in pairs (couples), per the Uttarakuru tradition.
+- 52:28: Names peoples (mleccha, Pulinda); rendered neutrally as inhabitants of Bharata.
+- 52:29: Varna list and peoples on the borders (Kirata, Yavana); VARNA caveat added.
+- 52:30: Occupations by varna; VARNA caveat added.
+- 52:31: Varna and ashrama duties; VARNA caveat added.
+- 52:46: The mountain of the thirty-three gods is not named; the reading follows the preceding locative Nishadha, tentatively.
+- 52:50: The adjective hiranmaya is ambiguous between Shveta and the next mountain.
+- 53:1: Contains the colophon of chapter 52.
+- 53:6: The word dvipah inside the Kushadvipa line is unclear; read as sub-divisions.
+- 53:22: Geometry of dvipasyardhe (half of the island or its middle ring) is ambiguous; both readings given.
+- 53:39: Niyuta taken as one lakh because the sun is placed one niyuta above the earth; editor may confirm.
+- 53:40: Corrected: 16,000 read as the sun's height above Meru's summit (84,000 + 16,000 = one niyuta), not the chariot's size; ch 55 gives the chariot as 9,000 yojanas.
+- 53:43: Prajapatya read as Tapoloka from context.
+- 53:44: Hells; koti read as class or crore; NARAK caveat added.
+- 53:45: Hells and punishment by karma; NARAK caveat added.
+- 53:46: Opens with hells; NARAK caveat added.
+- 53:53: Sankhya enumeration of seven and sixteen read from Sankhyakarika 3.
+- 53:55: The Purana retells the Kena Upanishad Yaksha story and identifies the Yaksha with Shiva.
+- 53:62: The word aja is read as Shiva at the ends and as Brahma in the middle; editor may confirm.
+- 54:1: Chapter 53 colophon and the opening of chapter 54 fall in this verse.
+- 54:6: Purantaga read as the sun standing over Amaravati at midday, from context.
+- 54:7: Nishantastha read as night-time at the western city, from the directional scheme; editor may check.
+- 54:23: Sense of 'करं त्यक्त्वा' (rays not reaching Brahma's hall) is uncertain; editor may check.
+- 54:24: Slaying of rakshasas at sandhya; HINSA caveat added.
+- 54:33: The phrase 'अभासयत्तेन भास्करः' is unclear; its sense is given tentatively.
+- 54:38: Text reads 'गोधूमभूताः'; explained as a probable slip for 'धूमभूताः'.
+- 54:41: Abhichara (harmful rites) and cremation smoke; presented as traditional belief with no endorsement.
+- 54:42: Abhichara smoke; framed as containment of harm, not as permission for such rites.
+- 54:43: Abhichara and its consequence; traditional belief, no endorsement of such rites.
+- 54:47: Text reads 'आज्यानाम्'; explained as a probable slip for 'आद्यानाम्' (parallel to 'द्वितीयानाम्').
+- 54:49: Second half repeats 54:55a; its sentence is left incomplete here.
+- 54:52: Sense of 'साध्यत्वात्' is unclear.
+- 54:54: The word 'शारदाः' is unclear in this context.
+- 54:55: Identity of 'निशीश्वर' (lord resting on the pralaya waters vs. the moon) is uncertain.
+- 54:57: Meaning of 'पौण्ड्र' and 'नाग' (elephants of the quarters) is a contextual reading.
+- 55:1: Includes the colophon of chapter 54; chapter 55 opens in the same line.
+- 55:12: The syntax of 55:12 is compressed; the reading (reins lengthen in dakshinayana, drawn in for the inner circles in 55:13) follows the chapter's logic.
+- 55:32: The epithet शुभश्रोणि is rendered discreetly as 'सुघड़ देह वाली'.
