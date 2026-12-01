@@ -1,6 +1,6 @@
-# Linga Purana व्याख्या: review note (chapters 4 to 55, cumulative)
+# Linga Purana व्याख्या: review note (chapters 4 to 63, cumulative)
 
-**Status:** 2524 of 6,544 entries ready to publish (4:1 to 55:39), files lpv000 to lpv168. Confidence: 2492 high, 32 low, 0 medium. The rest of the book follows in later parts, one run of 360 verses at a time. All keys are plain `chapter:verse` from lp_miss.json; master has no Linga व्याख्या beyond 1:1, 1:17, 2:1, 3:5, 3:8, 3:23, so none overlap.
+**Status:** 2884 of 6,544 entries ready to publish (4:1 to 63:68), files lpv000 to lpv192. Confidence: 2844 high, 40 low, 0 medium. The rest of the book follows in later parts, one run of 360 verses at a time. All keys are plain `chapter:verse` from lp_miss.json; master has no Linga व्याख्या beyond 1:1, 1:17, 2:1, 3:5, 3:8, 3:23, so none overlap.
 
 **How checked:** every entry was drafted from the Sanskrit by one writer and then verified by a separate reader against the Sanskrit and the chapter context (speaker, meaning, quoted words, outside quotations, invented detail, caveats, warmth of the closing), who set high or low. Every file passed `chkv.sh` again at handover: keys match, 170 to 290 words, no nukta, no first person outside quotes (the only flags are the name केतुमान), register check `sentences to fix 0`. Verifier corrections are listed per file in reports.txt.
 
@@ -10,7 +10,7 @@
 
 - **Verse units are often shifted by half a shloka,** so many verses begin or end mid-sentence; the व्याख्या construes across the boundary and says so.
 
-- **Printed line belongs to another verse** (155 entries): 4:8, 4:9, 4:10, 4:11, 4:12, 4:13, 4:14, 4:15, 4:16, 4:17, 4:18, 4:19, 4:20, 4:21, 4:22, 4:23, 4:24, 4:25, 4:26, 4:27, 4:28, 4:29, 4:30, 4:31, 4:32, 4:33, 4:34, 4:35, 4:37, 4:38, 4:40, 4:42, 4:43, 4:45, 4:46, 4:47, 4:48, 4:49, 4:50, 4:51, 4:52, 4:53, 4:54, 4:56, 4:57, 4:58, 4:60, 4:61, 4:62, 9:1, 9:2, 9:3, 9:4, 9:5, 9:6, 9:7, 9:8, 9:9, 9:10, 9:11, 9:12, 9:13, 9:14, 9:15, 9:16, 9:17, 9:18, 9:19, 9:20, 9:21, 9:22, 9:23, 9:24, 9:25, 9:26, 9:27, 9:28, 9:29, 9:30, 9:31, 9:32, 9:33, 9:34, 9:35, 9:36, 9:37, 9:38, 9:39, 9:40, 9:41, 9:42, 9:43, 9:44, 9:45, 9:46, 9:47, 9:48, 9:49, 9:50, 9:51, 9:52, 9:53, 9:54, 10:32, 23:1, 23:2, 23:3, 23:4, 23:5, 23:6, 23:7, 23:8, 23:9, 23:10, 23:11, 23:12, 23:13, 23:14, 23:15, 23:16, 23:17, 23:18, 23:19, 23:20, 23:21, 23:22, 23:23, 23:24, 23:25, 23:26, 23:27, 23:28, 23:29, 23:30, 23:31, 23:32, 23:33, 23:34, 23:35, 23:37, 23:38, 23:39, 23:40, 23:41, 23:42, 23:43, 23:44, 23:45, 23:46, 23:47, 23:48, 23:49, 23:50, 23:51, 43:17
+- **Printed line belongs to another verse** (196 entries): 4:8, 4:9, 4:10, 4:11, 4:12, 4:13, 4:14, 4:15, 4:16, 4:17, 4:18, 4:19, 4:20, 4:21, 4:22, 4:23, 4:24, 4:25, 4:26, 4:27, 4:28, 4:29, 4:30, 4:31, 4:32, 4:33, 4:34, 4:35, 4:37, 4:38, 4:40, 4:42, 4:43, 4:45, 4:46, 4:47, 4:48, 4:49, 4:50, 4:51, 4:52, 4:53, 4:54, 4:56, 4:57, 4:58, 4:60, 4:61, 4:62, 9:1, 9:2, 9:3, 9:4, 9:5, 9:6, 9:7, 9:8, 9:9, 9:10, 9:11, 9:12, 9:13, 9:14, 9:15, 9:16, 9:17, 9:18, 9:19, 9:20, 9:21, 9:22, 9:23, 9:24, 9:25, 9:26, 9:27, 9:28, 9:29, 9:30, 9:31, 9:32, 9:33, 9:34, 9:35, 9:36, 9:37, 9:38, 9:39, 9:40, 9:41, 9:42, 9:43, 9:44, 9:45, 9:46, 9:47, 9:48, 9:49, 9:50, 9:51, 9:52, 9:53, 9:54, 10:32, 23:1, 23:2, 23:3, 23:4, 23:5, 23:6, 23:7, 23:8, 23:9, 23:10, 23:11, 23:12, 23:13, 23:14, 23:15, 23:16, 23:17, 23:18, 23:19, 23:20, 23:21, 23:22, 23:23, 23:24, 23:25, 23:26, 23:27, 23:28, 23:29, 23:30, 23:31, 23:32, 23:33, 23:34, 23:35, 23:37, 23:38, 23:39, 23:40, 23:41, 23:42, 23:43, 23:44, 23:45, 23:46, 23:47, 23:48, 23:49, 23:50, 23:51, 43:17, 62:1, 62:2, 62:3, 62:4, 62:5, 62:6, 62:7, 62:8, 62:9, 62:10, 62:11, 62:12, 62:13, 62:14, 62:15, 62:16, 62:17, 62:18, 62:19, 62:20, 62:21, 62:22, 62:23, 62:24, 62:25, 62:26, 62:27, 62:28, 62:29, 62:30, 62:31, 62:32, 62:33, 62:34, 62:35, 62:36, 62:38, 62:39, 62:40, 62:41, 62:42
 
 ## Low confidence (Sanskrit corrupt or ambiguous)
 
@@ -46,15 +46,23 @@
 - 49:22: Dual 'पर्वतौ' with three names (Kailasa, Gandhamada, Hemavan): the text looks corrupt and which two mountains form the pair is uncertain; direction (south) inferred from 49:23.
 - 54:14: Text looks corrupt: paryapṛcchet probably stands for paryāgacchet; sense guessed from context.
 - 54:50: Compound 'सशब्ददुष्टाशाः' looks corrupt; the silent and thundering classes are a tentative reading.
+- 57:25: Construal uncertain: 'dadṛśe' can attach to either path, and a moon seen at amāvāsyā is unexplained; sense hedged in the text.
+- 57:35: Second half ('सर्वे समागच्छन्ति पञ्चधा') is ambiguous: who 'all' are and what the fivefold meeting is cannot be settled from the Sanskrit; the explanation leaves it open.
+- 58:10: Verse is only half a shloka (truncated): the category Plaksha rules is not stated and part of the text appears to be missing.
+- 60:21: Text 'दक्षिणां राशिम् ऐधयत्' is probably corrupt (the context and parallels point to the moon); the sense of the second half is uncertain.
+- 61:1: Colophon of chapter 60 opens this verse; the second half is syntactically unclear (probably corrupt), so its exact sense is uncertain.
+- 61:37: 'द्वे चैव योजने' (200 or 2 yojanas) and 'सर्वोपरि निकृष्टानि' are ambiguous; both readings given, sense not certain.
+- 63:38: Ambiguous construal: the Rudra-gana may be Krodhavasha's or Surabhi's offspring (tadvad links either way); explanation states both.
+- 63:55: Opening pada 'नव प्रकृतयो देवाः' is obscure and its referent cannot be fixed; the Manu is not named and the time reckoning across 63:55-57 is compressed.
 
 ## Caveats added
 
 - **HINSA** (43): 17:32, 21:57, 21:58, 21:59, 21:60, 21:65, 21:83, 30:19, 30:21, 30:22, 30:27, 35:9, 35:12, 35:29, 36:30, 36:46, 36:47, 36:50, 36:51, 36:52, 36:53, 36:54, 36:55, 36:56, 36:57, 36:66, 36:67, 36:73, 36:74, 36:80, 40:42, 40:50, 40:52, 40:53, 40:54, 40:55, 40:56, 40:59, 40:60, 40:62, 44:11, 44:12, 54:24
-- **PHAL** (99): 6:26, 10:35, 10:36, 11:11, 12:15, 13:21, 14:13, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:13, 15:14, 15:15, 15:16, 15:17, 15:27, 15:28, 15:29, 15:30, 15:31, 15:32, 16:16, 16:17, 17:1, 17:2, 17:39, 18:40, 18:41, 18:42, 19:16, 19:17, 21:87, 21:89, 21:90, 21:91, 21:92, 23:7, 23:12, 23:18, 23:48, 23:50, 23:51, 24:81, 24:83, 24:84, 24:85, 24:138, 25:6, 25:7, 25:18, 26:19, 26:20, 26:41, 27:39, 27:40, 27:46, 29:44, 29:45, 30:28, 30:29, 30:34, 30:35, 31:13, 31:19, 31:21, 33:2, 33:8, 34:4, 34:10, 34:16, 34:17, 34:18, 34:19, 34:24, 34:25, 35:17, 35:26, 36:19, 36:20, 36:77, 36:79, 36:80, 40:22, 40:45, 40:47, 41:33, 41:34, 42:34, 42:35, 43:36, 43:48, 44:49, 46:10, 47:16
+- **PHAL** (105): 6:26, 10:35, 10:36, 11:11, 12:15, 13:21, 14:13, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:13, 15:14, 15:15, 15:16, 15:17, 15:27, 15:28, 15:29, 15:30, 15:31, 15:32, 16:16, 16:17, 17:1, 17:2, 17:39, 18:40, 18:41, 18:42, 19:16, 19:17, 21:87, 21:89, 21:90, 21:91, 21:92, 23:7, 23:12, 23:18, 23:48, 23:50, 23:51, 24:81, 24:83, 24:84, 24:85, 24:138, 25:6, 25:7, 25:18, 26:19, 26:20, 26:41, 27:39, 27:40, 27:46, 29:44, 29:45, 30:28, 30:29, 30:34, 30:35, 31:13, 31:19, 31:21, 33:2, 33:8, 34:4, 34:10, 34:16, 34:17, 34:18, 34:19, 34:24, 34:25, 35:17, 35:26, 36:19, 36:20, 36:77, 36:79, 36:80, 40:22, 40:45, 40:47, 41:33, 41:34, 42:34, 42:35, 43:36, 43:48, 44:49, 46:10, 47:16, 57:32, 57:39, 61:2, 62:19, 62:38, 62:42
 - **VARNA** (51): 7:11, 10:6, 10:7, 15:3, 15:18, 15:28, 15:30, 15:32, 23:6, 23:12, 25:29, 26:18, 26:22, 26:31, 26:41, 28:33, 29:70, 35:4, 35:9, 36:28, 36:75, 39:19, 39:49, 39:50, 39:55, 40:5, 40:6, 40:7, 40:8, 40:10, 40:11, 40:12, 40:13, 40:14, 40:15, 40:16, 40:17, 40:18, 40:34, 40:41, 40:42, 40:54, 40:55, 40:60, 40:98, 40:99, 46:45, 46:46, 52:29, 52:30, 52:31
 - **STRI** (16): 8:21, 8:22, 8:23, 29:12, 29:21, 29:48, 29:49, 29:52, 29:55, 29:56, 29:57, 29:59, 29:60, 29:61, 29:62, 40:26
 - **NARAK** (7): 6:26, 6:27, 6:28, 26:32, 53:44, 53:45, 53:46
-- **SHAIVA** (64): 4:55, 6:28, 9:51, 10:34, 10:35, 10:36, 10:37, 11:11, 17:35, 17:44, 17:45, 17:47, 17:62, 19:2, 19:3, 20:67, 20:68, 20:73, 20:92, 20:96, 21:86, 24:136, 24:138, 24:147, 24:148, 29:25, 29:26, 29:27, 29:28, 29:29, 29:33, 29:34, 29:35, 30:35, 34:11, 34:29, 34:30, 35:1, 36:28, 36:29, 36:30, 36:47, 36:50, 36:55, 36:56, 36:57, 36:62, 36:63, 36:66, 36:67, 36:68, 36:70, 36:73, 38:2, 38:5, 40:27, 40:39, 40:40, 41:13, 41:62, 41:63, 44:11, 44:12, 48:23
+- **SHAIVA** (65): 4:55, 6:28, 9:51, 10:34, 10:35, 10:36, 10:37, 11:11, 17:35, 17:44, 17:45, 17:47, 17:62, 19:2, 19:3, 20:67, 20:68, 20:73, 20:92, 20:96, 21:86, 24:136, 24:138, 24:147, 24:148, 29:25, 29:26, 29:27, 29:28, 29:29, 29:33, 29:34, 29:35, 30:35, 34:11, 34:29, 34:30, 35:1, 36:28, 36:29, 36:30, 36:47, 36:50, 36:55, 36:56, 36:57, 36:62, 36:63, 36:66, 36:67, 36:68, 36:70, 36:73, 38:2, 38:5, 40:27, 40:39, 40:40, 41:13, 41:62, 41:63, 44:11, 44:12, 48:23, 62:18
 - **YOGA** (56): 8:2, 8:38, 8:42, 8:45, 8:46, 8:47, 8:48, 8:49, 8:50, 8:51, 8:52, 8:53, 8:54, 8:55, 8:56, 8:57, 8:75, 8:78, 8:86, 8:87, 8:88, 8:89, 8:91, 8:92, 8:93, 8:94, 8:95, 8:96, 8:97, 8:98, 8:99, 8:100, 8:101, 8:109, 8:110, 8:111, 8:113, 10:18, 11:10, 15:26, 26:2, 27:2, 28:1, 29:74, 29:78, 29:79, 29:80, 31:24, 31:25, 41:19, 41:20, 41:21, 41:22, 41:23, 42:4, 47:22
 
 ## Other entries with a review note
@@ -831,3 +839,67 @@
 - 55:1: Includes the colophon of chapter 54; chapter 55 opens in the same line.
 - 55:12: The syntax of 55:12 is compressed; the reading (reins lengthen in dakshinayana, drawn in for the inner circles in 55:13) follows the chapter's logic.
 - 55:32: The epithet शुभश्रोणि is rendered discreetly as 'सुघड़ देह वाली'.
+- 55:49: Only one naga (Takshaka) is named for this group in the Sanskrit.
+- 55:61: Here Divakara is the name of a yatudhana, not the sun.
+- 55:76: The ending dyāmanukṣayāt is unclear (possibly ā manukṣayāt, until the end of the manvantara); both readings are given.
+- 55:78: The count sapta-kās te caturdaśa is read as fourteen members at a time; it could also refer to the fourteen manvantaras.
+- 55:79: Devadeva read as the sun, whom the chapter calls Bhava and Shiva.
+- 55:80: Verse repeats 55:66 almost word for word.
+- 56:1: Includes the colophon of chapter 55; chapter 56 begins here.
+- 56:4: The phrase 'parasyāntaḥ' is obscure; rendered by general sense.
+- 57:1: Includes the colophon of chapter 56; chapter 57 begins here.
+- 57:6: The object of 'bhrāmayanti tam' is unclear (probably Dhruva); the uncertainty is stated.
+- 57:12: The verse links Svarbhanu (Rahu) with the earth's circular shadow.
+- 57:17: The phrase 'dve caiva yojane' is ambiguous (200 or 2 yojanas).
+- 57:22: The astronomical sense of 57:22-27 is compressed and obscure; rendered literally.
+- 57:32: Phala-shruti (freedom from sin by knowing Dhruva's station); the distance phrase is compressed and its exact figure is uncertain.
+- 57:39: Graha-shanti rite: presented as belief, not a substitute for medical or practical help; 'चोद्यं' looks corrupt (sense of fire-offering taken from context); chapter 57 colophon follows in 58:1.
+- 58:1: Contains the colophon of chapter 57; the question is spoken by the sages to Suta (speaker inferred).
+- 58:7: 'व्योमज' (sky-born) as an epithet of Vinayaka is unusual; rendered literally.
+- 58:12: The '।*' mark in the Sanskrit is a source-file artifact.
+- 58:13: Lakulisha (Pashupata teacher) named lord of shruti and smriti; editor may wish to check the framing.
+- 58:14: The four names are lords of the directions; which direction each guards is not stated in the verse.
+- 58:15: 'चतुर्मूर्तिषु' (among the four forms) is unclear; both readings left open.
+- 59:1: Contains the colophon of chapter 58.
+- 59:7: 'चतुर्भागावशिष्टे' (with a quarter remaining) is ambiguous; left open.
+- 59:10: 'पवन' here names the earthly fire (the purifier), not wind.
+- 59:14: The referent of 'मण्डली शुक्ली निरूष्मा' (round, white, heatless) is unclear; left open.
+- 59:17: Construal of 'अग्निः' in the second half is not fully clear; sense taken from 59:18-20.
+- 59:18: Subject of 'प्रविशति' (night) is supplied from the parallel 59:19.
+- 59:27: पीताभाः read with the चन्द्रभा (cold-ray) group by pada structure; the draft had assigned it to the heat-ray group.
+- 59:28: Sanskrit reads सोमो where the context (and 59:41) gives the sun; the explanation notes both readings.
+- 59:32: Phalguna's Aditya is named only as सूर्य; the explanation identifies him as Pusha by elimination.
+- 60:1: Contains the colophon of chapter 59; the new chapter's text begins in the same verse unit.
+- 60:22: Text 'न्यगूर्ध्वाधः' looks like a variant of 'तिर्यगूर्ध्वाधः'; rendered as movement in all directions.
+- 61:2: Meritorious souls dwelling in the stars; PHAL caveat added.
+- 61:15: Compound 'भाव्याभाव्यैः' is unclear; rendered as future gods.
+- 61:19: Text names Samjna (not Chhaya) as Saturn's mother; Mars line construed from a terse half-verse.
+- 61:23: Text reads 'शुक्लस्य'; taken as Shukra (Venus) from context.
+- 61:31: Text reads 'समं'; taken as 'सोमं' (to the moon) from the second half.
+- 61:46: Ketu described as death's son and destroyer of creatures; framed as traditional omen-belief.
+- 61:49: Astrological belief about afflicted birth-stars; presented as traditional belief, not prediction.
+- 61:50: Graha-devotion as a remedy for planetary affliction; presented as traditional belief.
+- 61:59: Pronoun sa is ambiguous (the arrangement or its maker); both readings noted.
+- 61:62: Meaning of jala (water) as a means is not explained in the text; tentative traditional readings given.
+- 61:63: Last half-verse of chapter 61; the colophon is printed with 62:1.
+- 62:1: Includes the colophon of chapter 61.
+- 62:11: Guide here is Vishvamitra (Narada in the Bhagavata version); difference noted.
+- 62:18: Vishnu said to arise from Shiva's right side (Shaiva view); SHAIVA caveat added.
+- 62:19: Phala-shruti of the mantra; PHAL caveat added.
+- 62:21: (names from a sahasranama). Verse completes Vishvamitra's instruction from 62:20.
+- 62:25: A demoness in the mother's form; framed so the mother's love is not demeaned.
+- 62:26: The quoted speech mixes tvam and bhavan as in the Sanskrit.
+- 62:37: Printed Hindi is OCR noise. Vishnu says he obtained his abode from Shankara (Shaiva framing, presented without lowering either deity).
+- 62:38: Phala-shruti; caveat added.
+- 62:41: Half-verse; singular 'te' suggests Markandeya's original narration, speaker not certain.
+- 62:42: Phala-shruti; caveat added. Chapter 62 ends here (colophon is in 63:1).
+- 63:1: Contains the colophon of chapter 62; chapter 63 opens with the sages' question to Suta.
+- 63:2: Mentions procreation by union after Daksha; rendered briefly and with dignity.
+- 63:4: Reading of 'sutyam' (wife's name or 'by birth') is uncertain.
+- 63:8: Reading of 'sutyam' uncertain, as in 63:4; 'viprah' may be vocative or epithet.
+- 63:15: Reading of the names as symbols is marked as interpretation, not the verse's claim.
+- 63:17: Arundhati's offspring are not named in this part of the list.
+- 63:21: Twelve names for the stated eleven Rudras; one is probably an epithet.
+- 63:30: 'कुरङ्ग' (usually an antelope) appears among bird offspring; rendered as given.
+- 63:43: Which 'प्रजापति' consecrates the chiefs is not explicit (Kashyapa or Brahma); left open.
+- 63:52: Corrected: Sumedhas is the son born of Chyavana's daughter (locative कन्यायां), who is Naidhruva's wife per 63:53.
