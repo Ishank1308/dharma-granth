@@ -1,6 +1,6 @@
-# Linga Purana व्याख्या: review note (chapters 4 to 40, cumulative)
+# Linga Purana व्याख्या: review note (chapters 4 to 48, cumulative)
 
-**Status:** 1804 of 6,544 entries ready to publish (4:1 to 40:53), files lpv000 to lpv120. Confidence: 1776 high, 28 low, 0 medium. The rest of the book follows in later parts, one run of 360 verses at a time. All keys are plain `chapter:verse` from lp_miss.json; master has no Linga व्याख्या beyond 1:1, 1:17, 2:1, 3:5, 3:8, 3:23, so none overlap.
+**Status:** 2164 of 6,544 entries ready to publish (4:1 to 48:12), files lpv000 to lpv144. Confidence: 2135 high, 29 low, 0 medium. The rest of the book follows in later parts, one run of 360 verses at a time. All keys are plain `chapter:verse` from lp_miss.json; master has no Linga व्याख्या beyond 1:1, 1:17, 2:1, 3:5, 3:8, 3:23, so none overlap.
 
 **How checked:** every entry was drafted from the Sanskrit by one writer and then verified by a separate reader against the Sanskrit and the chapter context (speaker, meaning, quoted words, outside quotations, invented detail, caveats, warmth of the closing), who set high or low. Every file passed `chkv.sh` again at handover: keys match, 170 to 290 words, no nukta, no first person outside quotes (the only flags are the name केतुमान), register check `sentences to fix 0`. Verifier corrections are listed per file in reports.txt.
 
@@ -10,7 +10,7 @@
 
 - **Verse units are often shifted by half a shloka,** so many verses begin or end mid-sentence; the व्याख्या construes across the boundary and says so.
 
-- **Printed line belongs to another verse** (154 entries): 4:8, 4:9, 4:10, 4:11, 4:12, 4:13, 4:14, 4:15, 4:16, 4:17, 4:18, 4:19, 4:20, 4:21, 4:22, 4:23, 4:24, 4:25, 4:26, 4:27, 4:28, 4:29, 4:30, 4:31, 4:32, 4:33, 4:34, 4:35, 4:37, 4:38, 4:40, 4:42, 4:43, 4:45, 4:46, 4:47, 4:48, 4:49, 4:50, 4:51, 4:52, 4:53, 4:54, 4:56, 4:57, 4:58, 4:60, 4:61, 4:62, 9:1, 9:2, 9:3, 9:4, 9:5, 9:6, 9:7, 9:8, 9:9, 9:10, 9:11, 9:12, 9:13, 9:14, 9:15, 9:16, 9:17, 9:18, 9:19, 9:20, 9:21, 9:22, 9:23, 9:24, 9:25, 9:26, 9:27, 9:28, 9:29, 9:30, 9:31, 9:32, 9:33, 9:34, 9:35, 9:36, 9:37, 9:38, 9:39, 9:40, 9:41, 9:42, 9:43, 9:44, 9:45, 9:46, 9:47, 9:48, 9:49, 9:50, 9:51, 9:52, 9:53, 9:54, 10:32, 23:1, 23:2, 23:3, 23:4, 23:5, 23:6, 23:7, 23:8, 23:9, 23:10, 23:11, 23:12, 23:13, 23:14, 23:15, 23:16, 23:17, 23:18, 23:19, 23:20, 23:21, 23:22, 23:23, 23:24, 23:25, 23:26, 23:27, 23:28, 23:29, 23:30, 23:31, 23:32, 23:33, 23:34, 23:35, 23:37, 23:38, 23:39, 23:40, 23:41, 23:42, 23:43, 23:44, 23:45, 23:46, 23:47, 23:48, 23:49, 23:50, 23:51
+- **Printed line belongs to another verse** (155 entries): 4:8, 4:9, 4:10, 4:11, 4:12, 4:13, 4:14, 4:15, 4:16, 4:17, 4:18, 4:19, 4:20, 4:21, 4:22, 4:23, 4:24, 4:25, 4:26, 4:27, 4:28, 4:29, 4:30, 4:31, 4:32, 4:33, 4:34, 4:35, 4:37, 4:38, 4:40, 4:42, 4:43, 4:45, 4:46, 4:47, 4:48, 4:49, 4:50, 4:51, 4:52, 4:53, 4:54, 4:56, 4:57, 4:58, 4:60, 4:61, 4:62, 9:1, 9:2, 9:3, 9:4, 9:5, 9:6, 9:7, 9:8, 9:9, 9:10, 9:11, 9:12, 9:13, 9:14, 9:15, 9:16, 9:17, 9:18, 9:19, 9:20, 9:21, 9:22, 9:23, 9:24, 9:25, 9:26, 9:27, 9:28, 9:29, 9:30, 9:31, 9:32, 9:33, 9:34, 9:35, 9:36, 9:37, 9:38, 9:39, 9:40, 9:41, 9:42, 9:43, 9:44, 9:45, 9:46, 9:47, 9:48, 9:49, 9:50, 9:51, 9:52, 9:53, 9:54, 10:32, 23:1, 23:2, 23:3, 23:4, 23:5, 23:6, 23:7, 23:8, 23:9, 23:10, 23:11, 23:12, 23:13, 23:14, 23:15, 23:16, 23:17, 23:18, 23:19, 23:20, 23:21, 23:22, 23:23, 23:24, 23:25, 23:26, 23:27, 23:28, 23:29, 23:30, 23:31, 23:32, 23:33, 23:34, 23:35, 23:37, 23:38, 23:39, 23:40, 23:41, 23:42, 23:43, 23:44, 23:45, 23:46, 23:47, 23:48, 23:49, 23:50, 23:51, 43:17
 
 ## Low confidence (Sanskrit corrupt or ambiguous)
 
@@ -42,16 +42,17 @@
 - 39:64: 'लैङ्गमेकादशविधं' (elevenfold division of the Linga Purana) cannot be construed with certainty; the verb of the smriti-author list is implied.
 - 40:10: First pada reads 'प्रतिष्ठानो' where the context of decline suggests 'अप्रतिष्ठानो'; rendered cautiously; its sense cannot be fixed with certainty, hence low. VARNA caveat added.
 - 40:26: Obscure term केशशूलिनी has no certain sense; rendered with caution, hence low. STRI caveat added.
+- 48:7: Compressed wording ('मूलतो गिरेः' twice): the first half's sense is uncertain; second half read as top width double the base width, consistent with 48:2-3.
 
 ## Caveats added
 
-- **HINSA** (34): 17:32, 21:57, 21:58, 21:59, 21:60, 21:65, 21:83, 30:19, 30:21, 30:22, 30:27, 35:9, 35:12, 35:29, 36:30, 36:46, 36:47, 36:50, 36:51, 36:52, 36:53, 36:54, 36:55, 36:56, 36:57, 36:66, 36:67, 36:73, 36:74, 36:80, 40:42, 40:50, 40:52, 40:53
-- **PHAL** (90): 6:26, 10:35, 10:36, 11:11, 12:15, 13:21, 14:13, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:13, 15:14, 15:15, 15:16, 15:17, 15:27, 15:28, 15:29, 15:30, 15:31, 15:32, 16:16, 16:17, 17:1, 17:2, 17:39, 18:40, 18:41, 18:42, 19:16, 19:17, 21:87, 21:89, 21:90, 21:91, 21:92, 23:7, 23:12, 23:18, 23:48, 23:50, 23:51, 24:81, 24:83, 24:84, 24:85, 24:138, 25:6, 25:7, 25:18, 26:19, 26:20, 26:41, 27:39, 27:40, 27:46, 29:44, 29:45, 30:28, 30:29, 30:34, 30:35, 31:13, 31:19, 31:21, 33:2, 33:8, 34:4, 34:10, 34:16, 34:17, 34:18, 34:19, 34:24, 34:25, 35:17, 35:26, 36:19, 36:20, 36:77, 36:79, 36:80, 40:22, 40:45, 40:47
-- **VARNA** (41): 7:11, 10:6, 10:7, 15:3, 15:18, 15:28, 15:30, 15:32, 23:6, 23:12, 25:29, 26:18, 26:22, 26:31, 26:41, 28:33, 29:70, 35:4, 35:9, 36:28, 36:75, 39:19, 39:49, 39:50, 39:55, 40:5, 40:6, 40:7, 40:8, 40:10, 40:11, 40:12, 40:13, 40:14, 40:15, 40:16, 40:17, 40:18, 40:34, 40:41, 40:42
+- **HINSA** (42): 17:32, 21:57, 21:58, 21:59, 21:60, 21:65, 21:83, 30:19, 30:21, 30:22, 30:27, 35:9, 35:12, 35:29, 36:30, 36:46, 36:47, 36:50, 36:51, 36:52, 36:53, 36:54, 36:55, 36:56, 36:57, 36:66, 36:67, 36:73, 36:74, 36:80, 40:42, 40:50, 40:52, 40:53, 40:54, 40:55, 40:56, 40:59, 40:60, 40:62, 44:11, 44:12
+- **PHAL** (99): 6:26, 10:35, 10:36, 11:11, 12:15, 13:21, 14:13, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:13, 15:14, 15:15, 15:16, 15:17, 15:27, 15:28, 15:29, 15:30, 15:31, 15:32, 16:16, 16:17, 17:1, 17:2, 17:39, 18:40, 18:41, 18:42, 19:16, 19:17, 21:87, 21:89, 21:90, 21:91, 21:92, 23:7, 23:12, 23:18, 23:48, 23:50, 23:51, 24:81, 24:83, 24:84, 24:85, 24:138, 25:6, 25:7, 25:18, 26:19, 26:20, 26:41, 27:39, 27:40, 27:46, 29:44, 29:45, 30:28, 30:29, 30:34, 30:35, 31:13, 31:19, 31:21, 33:2, 33:8, 34:4, 34:10, 34:16, 34:17, 34:18, 34:19, 34:24, 34:25, 35:17, 35:26, 36:19, 36:20, 36:77, 36:79, 36:80, 40:22, 40:45, 40:47, 41:33, 41:34, 42:34, 42:35, 43:36, 43:48, 44:49, 46:10, 47:16
+- **VARNA** (48): 7:11, 10:6, 10:7, 15:3, 15:18, 15:28, 15:30, 15:32, 23:6, 23:12, 25:29, 26:18, 26:22, 26:31, 26:41, 28:33, 29:70, 35:4, 35:9, 36:28, 36:75, 39:19, 39:49, 39:50, 39:55, 40:5, 40:6, 40:7, 40:8, 40:10, 40:11, 40:12, 40:13, 40:14, 40:15, 40:16, 40:17, 40:18, 40:34, 40:41, 40:42, 40:54, 40:55, 40:60, 40:98, 40:99, 46:45, 46:46
 - **STRI** (16): 8:21, 8:22, 8:23, 29:12, 29:21, 29:48, 29:49, 29:52, 29:55, 29:56, 29:57, 29:59, 29:60, 29:61, 29:62, 40:26
 - **NARAK** (4): 6:26, 6:27, 6:28, 26:32
-- **SHAIVA** (58): 4:55, 6:28, 9:51, 10:34, 10:35, 10:36, 10:37, 11:11, 17:35, 17:44, 17:45, 17:47, 17:62, 19:2, 19:3, 20:67, 20:68, 20:73, 20:92, 20:96, 21:86, 24:136, 24:138, 24:147, 24:148, 29:25, 29:26, 29:27, 29:28, 29:29, 29:33, 29:34, 29:35, 30:35, 34:11, 34:29, 34:30, 35:1, 36:28, 36:29, 36:30, 36:47, 36:50, 36:55, 36:56, 36:57, 36:62, 36:63, 36:66, 36:67, 36:68, 36:70, 36:73, 38:2, 38:5, 40:27, 40:39, 40:40
-- **YOGA** (49): 8:2, 8:38, 8:42, 8:45, 8:46, 8:47, 8:48, 8:49, 8:50, 8:51, 8:52, 8:53, 8:54, 8:55, 8:56, 8:57, 8:75, 8:78, 8:86, 8:87, 8:88, 8:89, 8:91, 8:92, 8:93, 8:94, 8:95, 8:96, 8:97, 8:98, 8:99, 8:100, 8:101, 8:109, 8:110, 8:111, 8:113, 10:18, 11:10, 15:26, 26:2, 27:2, 28:1, 29:74, 29:78, 29:79, 29:80, 31:24, 31:25
+- **SHAIVA** (63): 4:55, 6:28, 9:51, 10:34, 10:35, 10:36, 10:37, 11:11, 17:35, 17:44, 17:45, 17:47, 17:62, 19:2, 19:3, 20:67, 20:68, 20:73, 20:92, 20:96, 21:86, 24:136, 24:138, 24:147, 24:148, 29:25, 29:26, 29:27, 29:28, 29:29, 29:33, 29:34, 29:35, 30:35, 34:11, 34:29, 34:30, 35:1, 36:28, 36:29, 36:30, 36:47, 36:50, 36:55, 36:56, 36:57, 36:62, 36:63, 36:66, 36:67, 36:68, 36:70, 36:73, 38:2, 38:5, 40:27, 40:39, 40:40, 41:13, 41:62, 41:63, 44:11, 44:12
+- **YOGA** (56): 8:2, 8:38, 8:42, 8:45, 8:46, 8:47, 8:48, 8:49, 8:50, 8:51, 8:52, 8:53, 8:54, 8:55, 8:56, 8:57, 8:75, 8:78, 8:86, 8:87, 8:88, 8:89, 8:91, 8:92, 8:93, 8:94, 8:95, 8:96, 8:97, 8:98, 8:99, 8:100, 8:101, 8:109, 8:110, 8:111, 8:113, 10:18, 11:10, 15:26, 26:2, 27:2, 28:1, 29:74, 29:78, 29:79, 29:80, 31:24, 31:25, 41:19, 41:20, 41:21, 41:22, 41:23, 42:4, 47:22
 
 ## Other entries with a review note
 
@@ -662,3 +663,101 @@
 - 40:51: 'मानवस्य ... अंशेन' rendered literally (portion of Manu); 40:57 also links Pramiti to Vishnu, noted without emendation.
 - 40:52: Military campaign of Pramiti; HINSA caveat added.
 - 40:53: Slaying of mlecchas by an army with armed brahmins; HINSA caveat added; editor should read.
+- 40:54: Slaying of kings 'of shudra birth' and of heretics; HINSA and VARNA caveats added; editor should read.
+- 40:55: Killing of the lukewarm and of those 'born of mixed varnas'; HINSA and VARNA caveats added; editor should read.
+- 40:56: Pramiti as destroyer of mlecchas; HINSA caveat added.
+- 40:57: Pramiti's origin (portion of Manu; 'of Vishnu' in a former birth) rendered literally; the relation is unclear.
+- 40:59: Mass slaughter at the end of Kali; HINSA caveat added.
+- 40:60: Subjugation of 'vrishalas'; the agent of the anger is ambiguous; HINSA and VARNA caveats added.
+- 40:62: Uprooting of kings and mlecchas; HINSA caveat added.
+- 40:64: 'प्रणिपत्य' (bowing) is odd here; rendered as outward courtesy, with an alternative sense noted.
+- 40:67: 'निराक्रान्ता' is unclear; rendered tentatively.
+- 40:73: 'अरूपशमयुक्ताः' is unclear (perhaps 'उपशम'); rendered tentatively.
+- 40:83: Printed 'व्यवच्छेदाद्' read as 'अव्यवच्छेदात्' (without break) from context.
+- 40:85: 'प्रतिसिद्धिः' is unclear (perhaps 'प्रतिसन्धिः', the junction); rendered tentatively.
+- 40:91: The 25 'भेदाः' are not named; the link to the 25 Sankhya tattvas is offered only as a possibility.
+- 40:92: Half-verse; a one-line summary.
+- 40:97: 'अष्टविधा देवाः' not specified in the verse; the Sankhyakarika link is offered as a possibility.
+- 40:98: Mentions the division of varnas and ashramas in every yuga; VARNA caveat added.
+- 40:99: Mentions the division of varna and ashrama by the Lord; VARNA caveat added.
+- 41:1: Includes the colophon of chapter 40; chapter 41 begins here.
+- 41:10: Shiva burns creation and Brahma before re-creating them; read here as cosmic renewal.
+- 41:11: The verb बुभुजे (divine union) is rendered as yogic union, non-graphically.
+- 41:13: States that Brahma and Vishnu are born of Mahadevi's portion (Shaiva theology); SHAIVA caveat added.
+- 41:19: Describes withdrawal of breath in samadhi; YOGA caveat added.
+- 41:20: Describes the heart-lotus meditation; YOGA caveat added.
+- 41:21: Mentions puraka and kumbhaka (breath retention); YOGA caveat added.
+- 41:22: Describes meditation on Om in the heart-lotus; YOGA caveat added.
+- 41:23: Describes fixing the mind on the subtle Ishvara in the heart; YOGA caveat added.
+- 41:33: Phala-shruti for reciting the hymn; PHAL caveat added.
+- 41:34: Promises sayujya within a year for the hymn; PHAL caveat added.
+- 41:42: Brahma gives up his life in anger and self-reproach; handled carefully, noting his revival later in the chapter.
+- 41:45: Identification with the nine Agamic pitha-shaktis and reading कलां विकिरिणीं as कलविकरिणी are interpretive.
+- 41:47: Referent of सर्वात्मनः तस्य (Brahma) inferred from the next half-verse.
+- 41:62: Brahma and Vishnu declared unable to grant the boon; SHAIVA caveat added.
+- 41:63: Completes the claim that Indra, Vishnu and Brahma cannot grant the boon; SHAIVA caveat added.
+- 42:1: Key opens with the colophon of chapter 41; narrator shifts to Nandi addressing Sanatkumara.
+- 42:3: Extreme austerity described; text notes it is not for imitation.
+- 42:4: Extreme austerity to bones; YOGA caveat added and text says it is not an instruction.
+- 42:15: Reading of पूर्वमेव is ambiguous; both senses given.
+- 42:16: Metre identified as भुजङ्गप्रयात from the syllable pattern.
+- 42:22: Identification of यक्ष with Kubera is inferred from the list of directional guardians.
+- 42:23: Whether ज्येष्ठा is an epithet of Shachi or a separate goddess is uncertain.
+- 42:24: Meaning of धर्मात्मज (son of Dharma) is uncertain.
+- 42:27: First pada is elliptical; construal of 'पुत्रो ऽसि जगतां ... त्राता' may vary.
+- 42:30: Ancestors reaching Rudraloka is presented as the tradition's belief.
+- 42:34: Phala-shruti begins; PHAL caveat added.
+- 42:35: Phala-shruti; PHAL caveat added.
+- 42:38: Half-shloka closing chapter 42; the colophon falls at 43:1.
+- 43:1: Includes the colophon of chapter 42; chapter 43 opens here.
+- 43:13: Protective rites for a child are presented as the tradition's belief, not a substitute for medical care.
+- 43:14: Protective homa for a child's life is presented as the tradition's belief, not a substitute for medical care.
+- 43:18: Standing in a river for japa is described as an ancient austerity, not as an instruction.
+- 43:23: First half is elliptical (no verb); sense of 'योनिपरित्याग' construed from context.
+- 43:31: Object of 'समादाय हस्तेन' is implicit; construed as Shiva taking Nandi by the hand.
+- 43:36: Phala-shruti for bathing in the Jatodaka river; PHAL added.
+- 43:38: Devi bathes Nandi with streams of her milk; rendered as maternal vatsalya, editor may check tone.
+- 43:48: Phala-shruti: Shiva-sayujya promised for bathing at Panchanada and worship; PHAL added.
+- 44:1: Chapter 43 colophon at the start of this verse; chapter 44 begins here.
+- 44:11: Ganas offer to kill Yama, Death and Brahma; hyperbole, HINSA and SHAIVA added.
+- 44:12: Ganas offer to bind Indra and Vishnu; hyperbole, HINSA and SHAIVA added.
+- 44:29: Sutra possibly the sacred thread; the donor of these items is not named in the verse.
+- 44:37: Shaiva text shows Vishnu honouring Shiva's attendant; framed as mutual reverence.
+- 44:39: Parameshthin here may mean Brahma or Shiva; the verse does not say.
+- 44:41: 'Mahalakshmya' may name the goddess Mahalakshmi or mean 'with great splendour'; both readings given.
+- 44:42: Whose neck the necklace was on (Parvati or Suyasha) is ambiguous.
+- 44:45: Mixed speaker: Nandi narrates ('maya') while the address 'dvijah' is Suta's.
+- 44:48: Hyperbolic sin-equivalence (ten brahmahatyas) for uttering Shiva's name without namaskara; read as arthavada.
+- 44:49: Phala-shruti: attaining Shivahood through namaskara; PHAL added.
+- 45:1: Includes the colophon of chapter 44; chapter 45 begins with the sages' question to Suta.
+- 45:11: Muchukunda and Bali described only in widely known terms.
+- 45:14: Measurement reading (1,000-yojana gaps, 10,000-yojana talas) is an interpretation of compressed Sanskrit.
+- 45:15: Total 107,000 yojanas read as 7x10,000 + 7x1,000 + 30,000 base; interpretive.
+- 45:16: Suvarna may be a proper name (a naga chief) or 'gold'; ambiguous.
+- 45:18: Vainayakas (obstacle-beings) mentioned without detail.
+- 45:20: Sanskrit names वितल again (already in 45:19); by the chapter's own sequence this is probably अतल.
+- 45:22: No finite verb in the Sanskrit; 'resides' supplied from context.
+- 45:23: सप्तसप्तमाः is obscure; rendered loosely. Last verse of chapter 45.
+- 46:1: Includes the colophon of chapter 45 (पातालवर्णन).
+- 46:6: Shaiva framing of Vishnu's yoganidra (शिवज्ञानधिया); respectful, no caveat added.
+- 46:8: देवदेव परमेष्ठी is not named; read as Shiva from context, but it could be Brahma.
+- 46:10: Promise of becoming equal to Narayana and of prosperity; PHAL added.
+- 46:11: Sentence continues into 46:12.
+- 46:12: First half completes the sentence of 46:11.
+- 46:13: Second half opens a sentence completed in 46:14.
+- 46:18: Vapushman (46:20) is missing from the list of ten; possibly 'वसु' in 46:17 stands for him.
+- 46:26: 'अलद' is probably a variant or corruption of जलद.
+- 46:45: Varnashrama order of society; VARNA caveat added.
+- 46:46: Dharma by varna and ashrama in five dvipas; VARNA caveat added.
+- 46:49: Half-verse closing chapter 46; the colophon itself is printed with 47:1.
+- 47:1: Contains the colophon of chapter 46 before the first verse of chapter 47.
+- 47:6: Printed 'हेमाख्यं' read as the Hima-marked southern varsha (cf. 47:19, 47:23); editor may confirm.
+- 47:13: Verse closes Agnidhra's story and opens the description of the eight varshas.
+- 47:16: Promise of a blessed afterlife for all who die in a Rudra-kshetra; PHAL caveat added.
+- 47:20: Rishabha is also honoured as the first Tirthankara in Jain tradition; mentioned neutrally.
+- 47:22: Extreme renunciation (nakedness, fasting); YOGA caveat added. 'चीरी' with 'नग्नः' and 'ध्वान्तगतः' interpreted cautiously.
+- 47:23: Rishabha's final state is called Shaiva here; other traditions (Bhagavata, Jain) honour him differently. Mentioned neutrally.
+- 48:1: Contains the colophon of chapter 47 before the first verse of chapter 48.
+- 48:4: Dhattura-flower simile read as shape (cf. 48:3) and as a flower dear to Shiva; editor may confirm.
+- 48:11: Sensuous description of celestial women (breasts, intoxicated eyes) rendered briefly and non-graphically.
+- 48:12: Continues the description of celestial women from 48:11; kept non-graphic.
