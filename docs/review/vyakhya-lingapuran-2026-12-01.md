@@ -1,6 +1,6 @@
-# Linga Purana व्याख्या: review note (chapters 4 to 63, cumulative)
+# Linga Purana व्याख्या: review note (chapters 4 to 66, cumulative)
 
-**Status:** 2884 of 6,544 entries ready to publish (4:1 to 63:68), files lpv000 to lpv192. Confidence: 2844 high, 40 low, 0 medium. The rest of the book follows in later parts, one run of 360 verses at a time. All keys are plain `chapter:verse` from lp_miss.json; master has no Linga व्याख्या beyond 1:1, 1:17, 2:1, 3:5, 3:8, 3:23, so none overlap.
+**Status:** 3244 of 6,544 entries ready to publish (4:1 to 66:36), files lpv000 to lpv216. Confidence: 3202 high, 42 low, 0 medium. The rest of the book follows in later parts, one run of 360 verses at a time. All keys are plain `chapter:verse` from lp_miss.json; master has no Linga व्याख्या beyond 1:1, 1:17, 2:1, 3:5, 3:8, 3:23, so none overlap.
 
 **How checked:** every entry was drafted from the Sanskrit by one writer and then verified by a separate reader against the Sanskrit and the chapter context (speaker, meaning, quoted words, outside quotations, invented detail, caveats, warmth of the closing), who set high or low. Every file passed `chkv.sh` again at handover: keys match, 170 to 290 words, no nukta, no first person outside quotes (the only flags are the name केतुमान), register check `sentences to fix 0`. Verifier corrections are listed per file in reports.txt.
 
@@ -54,15 +54,17 @@
 - 61:37: 'द्वे चैव योजने' (200 or 2 yojanas) and 'सर्वोपरि निकृष्टानि' are ambiguous; both readings given, sense not certain.
 - 63:38: Ambiguous construal: the Rudra-gana may be Krodhavasha's or Surabhi's offspring (tadvad links either way); explanation states both.
 - 63:55: Opening pada 'नव प्रकृतयो देवाः' is obscure and its referent cannot be fixed; the Manu is not named and the time reckoning across 63:55-57 is compressed.
+- 63:78: Last word 'parvatānuddhatas' looks corrupt (possibly Arundhati stood here), so the end of the list is uncertain; explanation says so.
+- 63:85: 'upamanyuṃ ca pīvaryāṃ' reads as if Vyasa begot Upamanyu in Pivari, which fits neither the tradition nor the list of Shuka's sons; likely corrupt, explanation says so.
 
 ## Caveats added
 
-- **HINSA** (43): 17:32, 21:57, 21:58, 21:59, 21:60, 21:65, 21:83, 30:19, 30:21, 30:22, 30:27, 35:9, 35:12, 35:29, 36:30, 36:46, 36:47, 36:50, 36:51, 36:52, 36:53, 36:54, 36:55, 36:56, 36:57, 36:66, 36:67, 36:73, 36:74, 36:80, 40:42, 40:50, 40:52, 40:53, 40:54, 40:55, 40:56, 40:59, 40:60, 40:62, 44:11, 44:12, 54:24
-- **PHAL** (105): 6:26, 10:35, 10:36, 11:11, 12:15, 13:21, 14:13, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:13, 15:14, 15:15, 15:16, 15:17, 15:27, 15:28, 15:29, 15:30, 15:31, 15:32, 16:16, 16:17, 17:1, 17:2, 17:39, 18:40, 18:41, 18:42, 19:16, 19:17, 21:87, 21:89, 21:90, 21:91, 21:92, 23:7, 23:12, 23:18, 23:48, 23:50, 23:51, 24:81, 24:83, 24:84, 24:85, 24:138, 25:6, 25:7, 25:18, 26:19, 26:20, 26:41, 27:39, 27:40, 27:46, 29:44, 29:45, 30:28, 30:29, 30:34, 30:35, 31:13, 31:19, 31:21, 33:2, 33:8, 34:4, 34:10, 34:16, 34:17, 34:18, 34:19, 34:24, 34:25, 35:17, 35:26, 36:19, 36:20, 36:77, 36:79, 36:80, 40:22, 40:45, 40:47, 41:33, 41:34, 42:34, 42:35, 43:36, 43:48, 44:49, 46:10, 47:16, 57:32, 57:39, 61:2, 62:19, 62:38, 62:42
-- **VARNA** (51): 7:11, 10:6, 10:7, 15:3, 15:18, 15:28, 15:30, 15:32, 23:6, 23:12, 25:29, 26:18, 26:22, 26:31, 26:41, 28:33, 29:70, 35:4, 35:9, 36:28, 36:75, 39:19, 39:49, 39:50, 39:55, 40:5, 40:6, 40:7, 40:8, 40:10, 40:11, 40:12, 40:13, 40:14, 40:15, 40:16, 40:17, 40:18, 40:34, 40:41, 40:42, 40:54, 40:55, 40:60, 40:98, 40:99, 46:45, 46:46, 52:29, 52:30, 52:31
-- **STRI** (16): 8:21, 8:22, 8:23, 29:12, 29:21, 29:48, 29:49, 29:52, 29:55, 29:56, 29:57, 29:59, 29:60, 29:61, 29:62, 40:26
+- **HINSA** (58): 17:32, 21:57, 21:58, 21:59, 21:60, 21:65, 21:83, 30:19, 30:21, 30:22, 30:27, 35:9, 35:12, 35:29, 36:30, 36:46, 36:47, 36:50, 36:51, 36:52, 36:53, 36:54, 36:55, 36:56, 36:57, 36:66, 36:67, 36:73, 36:74, 36:80, 40:42, 40:50, 40:52, 40:53, 40:54, 40:55, 40:56, 40:59, 40:60, 40:62, 44:11, 44:12, 54:24, 64:52, 64:73, 64:74, 64:107, 64:108, 65:35, 65:44, 65:71, 65:76, 65:77, 65:86, 65:98, 66:3, 66:18, 66:36
+- **PHAL** (114): 6:26, 10:35, 10:36, 11:11, 12:15, 13:21, 14:13, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:13, 15:14, 15:15, 15:16, 15:17, 15:27, 15:28, 15:29, 15:30, 15:31, 15:32, 16:16, 16:17, 17:1, 17:2, 17:39, 18:40, 18:41, 18:42, 19:16, 19:17, 21:87, 21:89, 21:90, 21:91, 21:92, 23:7, 23:12, 23:18, 23:48, 23:50, 23:51, 24:81, 24:83, 24:84, 24:85, 24:138, 25:6, 25:7, 25:18, 26:19, 26:20, 26:41, 27:39, 27:40, 27:46, 29:44, 29:45, 30:28, 30:29, 30:34, 30:35, 31:13, 31:19, 31:21, 33:2, 33:8, 34:4, 34:10, 34:16, 34:17, 34:18, 34:19, 34:24, 34:25, 35:17, 35:26, 36:19, 36:20, 36:77, 36:79, 36:80, 40:22, 40:45, 40:47, 41:33, 41:34, 42:34, 42:35, 43:36, 43:48, 44:49, 46:10, 47:16, 57:32, 57:39, 61:2, 62:19, 62:38, 62:42, 65:46, 65:47, 65:50, 65:51, 65:54, 65:171, 65:172, 65:174, 65:175
+- **VARNA** (53): 7:11, 10:6, 10:7, 15:3, 15:18, 15:28, 15:30, 15:32, 23:6, 23:12, 25:29, 26:18, 26:22, 26:31, 26:41, 28:33, 29:70, 35:4, 35:9, 36:28, 36:75, 39:19, 39:49, 39:50, 39:55, 40:5, 40:6, 40:7, 40:8, 40:10, 40:11, 40:12, 40:13, 40:14, 40:15, 40:16, 40:17, 40:18, 40:34, 40:41, 40:42, 40:54, 40:55, 40:60, 40:98, 40:99, 46:45, 46:46, 52:29, 52:30, 52:31, 66:5, 66:6
+- **STRI** (22): 8:21, 8:22, 8:23, 29:12, 29:21, 29:48, 29:49, 29:52, 29:55, 29:56, 29:57, 29:59, 29:60, 29:61, 29:62, 40:26, 64:36, 64:38, 64:39, 64:63, 65:29, 66:27
 - **NARAK** (7): 6:26, 6:27, 6:28, 26:32, 53:44, 53:45, 53:46
-- **SHAIVA** (65): 4:55, 6:28, 9:51, 10:34, 10:35, 10:36, 10:37, 11:11, 17:35, 17:44, 17:45, 17:47, 17:62, 19:2, 19:3, 20:67, 20:68, 20:73, 20:92, 20:96, 21:86, 24:136, 24:138, 24:147, 24:148, 29:25, 29:26, 29:27, 29:28, 29:29, 29:33, 29:34, 29:35, 30:35, 34:11, 34:29, 34:30, 35:1, 36:28, 36:29, 36:30, 36:47, 36:50, 36:55, 36:56, 36:57, 36:62, 36:63, 36:66, 36:67, 36:68, 36:70, 36:73, 38:2, 38:5, 40:27, 40:39, 40:40, 41:13, 41:62, 41:63, 44:11, 44:12, 48:23, 62:18
+- **SHAIVA** (66): 4:55, 6:28, 9:51, 10:34, 10:35, 10:36, 10:37, 11:11, 17:35, 17:44, 17:45, 17:47, 17:62, 19:2, 19:3, 20:67, 20:68, 20:73, 20:92, 20:96, 21:86, 24:136, 24:138, 24:147, 24:148, 29:25, 29:26, 29:27, 29:28, 29:29, 29:33, 29:34, 29:35, 30:35, 34:11, 34:29, 34:30, 35:1, 36:28, 36:29, 36:30, 36:47, 36:50, 36:55, 36:56, 36:57, 36:62, 36:63, 36:66, 36:67, 36:68, 36:70, 36:73, 38:2, 38:5, 40:27, 40:39, 40:40, 41:13, 41:62, 41:63, 44:11, 44:12, 48:23, 62:18, 64:88
 - **YOGA** (56): 8:2, 8:38, 8:42, 8:45, 8:46, 8:47, 8:48, 8:49, 8:50, 8:51, 8:52, 8:53, 8:54, 8:55, 8:56, 8:57, 8:75, 8:78, 8:86, 8:87, 8:88, 8:89, 8:91, 8:92, 8:93, 8:94, 8:95, 8:96, 8:97, 8:98, 8:99, 8:100, 8:101, 8:109, 8:110, 8:111, 8:113, 10:18, 11:10, 15:26, 26:2, 27:2, 28:1, 29:74, 29:78, 29:79, 29:80, 31:24, 31:25, 41:19, 41:20, 41:21, 41:22, 41:23, 42:4, 47:22
 
 ## Other entries with a review note
@@ -903,3 +905,116 @@
 - 63:30: 'कुरङ्ग' (usually an antelope) appears among bird offspring; rendered as given.
 - 63:43: Which 'प्रजापति' consecrates the chiefs is not explicit (Kashyapa or Brahma); left open.
 - 63:52: Corrected: Sumedhas is the son born of Chyavana's daughter (locative कन्यायां), who is Naidhruva's wife per 63:53.
+- 63:69: Sanskrit has 'sūnavaḥ' but the list is of daughters; rendered as daughters.
+- 63:77: Whose two gotras ('tasya') is unclear; taken as Atri's line.
+- 63:80: 'ūrdhvaretā' rendered as lifelong brahmacharya per the brief.
+- 63:95: Half-verse; chapter 63 ends here, its colophon sits in key 64:1.
+- 64:1: Includes the colophon of chapter 63; chapter 64 opens with the sages' question.
+- 64:2: Death of Shakti and his brothers by a rakshasa; told plainly, no caveat constant fits.
+- 64:3: Reading 'ādiśya' may stand for 'āviśya' (the rakshasa possessing the king), as in the well-known story.
+- 64:6: Vasishtha resolves to die in grief; handled with care and a pointer to support. Editor should read.
+- 64:7: Quotes Vasishtha's resolve not to live; framed with care and a pointer to help. Editor should read.
+- 64:8: Describes Vasishtha's attempt to end his life; kept brief, non-graphic, notes it failed. Editor should read.
+- 64:9: 'sā' (who weeps) is ambiguous; taken as the Earth personified, could be Arundhati.
+- 64:15: Who embraces whom in the second half is unclear; explanation says so and takes Adrishyanti as the one who falls.
+- 64:27: Vasishtha speaks of dying after seeing his grandson; handled as grief, with a gentle pointer to support. Speaker taken from the masculine participle smaran in 64:26.
+- 64:28: Adrishyanti strikes her womb in grief (self-harm while pregnant); handled non-graphically with a pointer to support. First half (taadayantiiva, feminine) does not make clear which woman falls; the explanation says so.
+- 64:29: Continues the self-harm scene of 64:28; non-graphic.
+- 64:30: Half-verse; completes 64:29.
+- 64:31: Continues the self-harm scene; the elders' reproach is gentle.
+- 64:33: Syntax of muniM ca is loose (whether Arundhati also reproaches the sage); the verse itself names Arundhati as the next speaker.
+- 64:34: Speaker is not named in the verse; taken as Arundhati from 64:33.
+- 64:35: Change of speaker to Adrishyanti is not marked in the text; inferred from 64:36.
+- 64:36: Adrishyanti calls herself asati for surviving her husband; read as grief's self-reproach, not the text's verdict. STRI caveat.
+- 64:38: Widowhood and social humiliation of women; STRI caveat.
+- 64:39: Statement that a woman's only true kin is her husband; STRI caveat; the narrative itself qualifies it.
+- 64:42: The amrita creeper (guduchi) reading of amritaa is inferred from the wordplay; check.
+- 64:47: Text reads saa ditir; read as saa 'ditir (Aditi), mother of Vishnu.
+- 64:52: Rakshasas' alarm foreshadows Parashara's resolve to destroy them; HINSA caveat.
+- 64:61: Speaker (the child Parashara) is inferred from 64:62; widowhood customs described neutrally.
+- 64:63: Widowhood customs (removal of auspicious ornaments); STRI caveat.
+- 64:69: Elliptic Sanskrit: 'त्रैलोक्यं सचराचरम्' has no verb; read with Vasishtha's reply in 64:72-73.
+- 64:73: Destruction of the rakshasas proposed; HINSA caveat added.
+- 64:74: Resolve to destroy the rakshasas; HINSA caveat added.
+- 64:76: Identification of Tvarita-rudra and Shiva-sukta is general; please verify.
+- 64:77: Identifications of Nilarudra, Vamiya and Pavamana are traditional guesses; please verify.
+- 64:78: Identification of 'होतार' and the list of eight arghya items are traditional; please verify.
+- 64:88: Brahma, Indra and Vishnu shown as Shiva's retinue; SHAIVA caveat added.
+- 64:98: Epithet पतिदेवता explained as mutual fidelity; check tone.
+- 64:100: 'ममाज्ञया' construed with 'रक्ष' in 64:101; please verify.
+- 64:102: Traditional saying favouring sons; framed with a note that daughters equally carry family honour.
+- 64:107: Parashara burns the rakshasa clan by mantra; HINSA caveat added.
+- 64:108: Vasishtha restrains the destruction of the rakshasas; HINSA caveat added.
+- 64:109: Karma teaching that the rakshasas are not at fault; framed as release from vengeance, not denial of justice.
+- 64:110: Karma teaching in a context of revenge; editor may check the framing.
+- 64:114: Pulastya as ancestor of rakshasas is from wider tradition, marked as such.
+- 64:121: Shaiva text praising the Vishnu Purana; identification of six parts marked as tentative.
+- 65:1: Chapter 64 colophon is included in this key.
+- 65:6: Word order 'पूर्वो मनुर्न चक्षाम' literally says Manu did not bear it; read with the well-known version (Manu bore it, Yama did not), explained in text.
+- 65:8: Graphic curse description (festering foot); rendered briefly.
+- 65:9: Air-only austerity for ten crore years is narrative; framed as not a practice. Sense of 'फलकेन' (plank) unclear; marked tentative.
+- 65:16: Sudarshana given by Rudra's grace; cooperative framing, no caveat needed.
+- 65:19: Ila's change of sex begins here; treated respectfully.
+- 65:20: Well-known story of Manu's sacrifice is marked as background.
+- 65:21: Sharavana story from wider tradition, marked as such.
+- 65:22: Gender-changing narrative of Ila; handled respectfully, editor may review.
+- 65:24: Union of Budha and Ila rendered briefly and without detail.
+- 65:28: Belief about Gaya shraddha presented as tradition.
+- 65:29: Inheritance denied because of female status; STRI caveat added.
+- 65:31: Ila-Sudyumna described as bearing marks of both sexes; reference to Ardhanarishvara is interpretive.
+- 65:34: Location of Shabasti (Shravasti) in Gauda is as the Sanskrit states it.
+- 65:35: Slaying of the asura Dhundhu; HINSA added.
+- 65:41: Kshatriya-born lines counted among Angirasa brahmins; presented neutrally.
+- 65:44: Anaranya killed by Ravana; Ramayana curse cited as the well-known story; HINSA added.
+- 65:46: Fruit of a thousand Ashvamedhas promised; PHAL added.
+- 65:47: Attainment of lordship among Shiva's ganas; PHAL added.
+- 65:50: Ganapatya attained through the hymn; PHAL added.
+- 65:51: Speaker shift to the sages inferred from 65:52 (no utterance line in the text); PHAL added.
+- 65:53: Speaker taken as Suta from context; no utterance line in the text.
+- 65:54: Ganapatya promised for japa; PHAL added.
+- 65:61: Planets named as forms of Shiva; framed devotionally, not as astrology.
+- 65:63: The compound 'कृतीमन्त्रः' read as two names; 'महाबीज' rendered as the seed of creation.
+- 65:64: 'सुवर्णरेताः' rendered with the tradition's dignified reading (creative seed-power); editor may check.
+- 65:70: Names 'ऊर्ध्वरेता' and 'ऊर्ध्वलिङ्गी' rendered with the tradition's dignified reading (continence, the upward pillar of light); editor should check.
+- 65:71: Slaying of Gajasura and daityas; HINSA added.
+- 65:76: Destruction of Daksha's sacrifice, punishment of Daksha and burning of Kama named; HINSA added.
+- 65:77: Names recall Daksha's sacrifice destroyed and Kama burnt; HINSA caveat added.
+- 65:86: Name 'destroyer of enemies in battle'; HINSA caveat added.
+- 65:89: वसुरेताः (generative seed) rendered with the dignified reading.
+- 65:93: वृषणः given the dignified reading (showerer, bull-strong); क्षुण्णरूपः sense uncertain.
+- 65:94: षष्टिभागः sense uncertain; hedged.
+- 65:98: भगहारी recalls Bhaga's eyes taken at Daksha's sacrifice; HINSA caveat added.
+- 65:100: Names दम्भ and कलि explained as within Shiva's sovereignty, not as approval.
+- 65:101: शुक्त is probably a corrupt reading (शुक्रः or शक्तः); sense hedged.
+- 65:118: स्त्रीरूपसम्पन्नः read as Ardhanarishvara; कपोतस्थः sense uncertain.
+- 65:121: ऊर्ध्वरेताः rendered as restraint and brahmacharya, per brief.
+- 65:132: The name 'बन्धकी' is rendered as 'binder'; its ordinary lexical sense is different, editor may check.
+- 65:136: Opening word 'असुहृत्' read as 'taker of life-breath' (असु + हृत्); editor may confirm.
+- 65:139: Name 'सुरापः' (literally drinker of sura) given dignified readings (protector of gods, drinker of soma); plain sense stated; editor may check.
+- 65:144: Meanings of 'शिरोविमर्शनः' and 'रथगीतः' are uncertain; rendered tentatively and marked so in the text.
+- 65:146: Meaning of 'महार्णवनिपातवित्' is uncertain; rendered tentatively.
+- 65:149: 'शिपिविष्टः' given the traditional dignified reading (pervaded by rays); editor may check.
+- 65:169: The speaker of 'मया' in this closing formula is not named in the chapter; left unattributed.
+- 65:171: Merit of a thousand Ashvamedhas told as the king's reward; PHAL caveat added.
+- 65:172: Phala-shruti for reading, hearing or reciting; PHAL caveat added.
+- 65:173: List of grave sins that leads into the expiation promise of 174 to 175.
+- 65:174: Grave crimes including matricide and foeticide with expiation by a year of japa; PHAL caveat; please check tone.
+- 65:175: Phala-shruti promising release from all sins; chapter 65 ends here (its colophon is printed at 66:1).
+- 66:1: Includes the chapter 65 colophon; chapter 66 opens here.
+- 66:3: Abduction of a bride with a killing, narrated as adharma; HINSA added; 'अमितौजसम्' read as name or epithet.
+- 66:5: Exile among the shvapakas reflects caste hierarchy; VARNA caveat added.
+- 66:6: Continues the exile among the shvapakas; VARNA caveat added.
+- 66:8: The famine story is mentioned as well-known tradition, not as this verse's content.
+- 66:10: The 'Trishanku's heaven' story is mentioned as well-known tradition, not as this verse's content.
+- 66:11: Harishchandra's truthfulness story is mentioned as well-known tradition.
+- 66:14: The Sagara 'born with poison' etymology is mentioned as well-known tradition.
+- 66:18: Sixty thousand sons burnt; Kapila story given as well-known tradition; HINSA added.
+- 66:22: 'नाभागेनाम्बरीषेण' read either as two kings or as Ambarisha son of Nabhaga.
+- 66:24: The Nala-Rituparna skill exchange is given as well-known story, not this verse's content.
+- 66:25: 'सार्वभौम' read as either a name or a title.
+- 66:27: Niyoga by Vasishtha on Kalmashapada's queen (wife called 'kshetra'); kept brief and neutral; STRI added; curse story given as well-known tradition.
+- 66:28: 'उत्तरायाम्' read as the name of Ashmaka's wife.
+- 66:29: 'राम' read as Parashurama per tradition; Narikavacha story given as well-known tradition.
+- 66:31: 'पितृकन्या' rendered literally as a daughter of the Pitris.
+- 66:32: Khatvanga story given as well-known tradition, not this verse's content.
+- 66:36: Slaying of Ravana mentioned; HINSA added.
