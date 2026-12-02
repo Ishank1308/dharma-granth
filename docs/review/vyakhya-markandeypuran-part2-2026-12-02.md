@@ -1,8 +1,8 @@
-# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 20:49 UTC)
+# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 21:10 UTC)
 
 ## Status
 
-- **Main list (all.json): 3240 entries, 15:68 to 84:13**, contiguous in reading order. Confidence: 3220 high, 20 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 3486 entries, 15:68 to 90:17**, contiguous in reading order. Confidence: 3466 high, 20 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 117 entries, 7:1 to 8:49.** These verses carry an English placeholder `commentary: "Sense: ..."` (Pargiter text, often on the wrong verse) and had no व्याख्या. Confidence: 117 high, 0 low.
 - Only keys with no व्याख्या on current master are included. Master's own Markandeya entries (4:1 to 15:67, PR #490) are not in these files and are not touched.
 
@@ -21,6 +21,7 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - Batch 9 (3 Dec): main list 68:7 to 73:21 (240; 239 high, 1 low). Written and verified by Sonnet.
 - Batch 10 (3 Dec): main list 73:22 to 79:24 (240; 239 high, 1 low). Written and verified by Sonnet.
 - Batch 11 (3 Dec): main list 79:25 to 84:13 (240, all high). Written and verified by Sonnet.
+- Batch 12 (3 Dec, last): main list 84:14 to 90:17 (246, all high). Written and verified by Sonnet. The main list is now complete.
 
 
 ## How checked
@@ -43,13 +44,13 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 
 ## Standing caveats and where they are used
 
-- **HINSA**, 179 entries: 17:13, 17:14, 18:14, 18:16, 18:19, 18:21, 18:27, 18:34, 18:35, 18:36, 18:37, 18:38, 18:54, 18:55, 19:22, 19:23, 20:52, 21:6, 21:7, 21:33, 21:35, 21:36, 21:37, 21:49, 21:81, 21:82, 21:83, 21:84, 21:85, 21:86, 21:87, 21:89, 22:18, 22:41, 22:43, 22:45, 23:15, 26:35, 26:38, 26:40, 37:14, 37:15, 37:16, 43:62, 43:74, 63:28, 63:34, 64:11, 71:41, 71:53, 78:5, 78:50, 78:61, 78:67, 78:68, 78:71, 78:72, 78:74, 78:76, 78:77, 79:1, 79:7, 79:19, 79:20, 79:21, 79:22, 79:27, 79:35, 79:39, 79:40, 79:41, 79:42, 79:43, 79:44, 79:45, 79:46, 79:47, 79:48, 79:49, 79:50, 79:51, 79:52, 79:53, 79:54, 79:55, 79:56, 79:57, 79:58, 79:59, 79:60, 79:61, 79:62, 79:63, 79:64, 79:65, 79:66, 79:67, 79:68, 79:69, 79:70, 80:1, 80:2, 80:3, 80:4, 80:5, 80:6, 80:7, 80:8, 80:9, 80:10, 80:11, 80:12, 80:13, 80:14, 80:15, 80:16, 80:17, 80:18, 80:19, 80:20, 80:21, 80:22, 80:23, 80:24, 80:25, 80:26, 80:27, 80:28, 80:29, 80:30, 80:31, 80:32, 80:33, 80:34, 80:35, 80:36, 80:37, 80:38, 80:39, 80:40, 80:41, 80:43, 81:2, 81:6, 81:12, 81:13, 81:14, 81:18, 81:19, 81:20, 81:21, 81:22, 81:23, 81:27, 81:32, 81:37, 82:73, 83:3, 83:4, 83:7, 83:9, 83:10, 83:11, 83:12, 83:13, 83:14, 83:15, 83:16, 83:18, 83:19, 83:20, 84:1, 84:3, 84:8, 84:9, 84:10, 84:11, 84:12, 84:13
-- **PHAL**, 51 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25, 49:76, 49:77, 49:78, 49:79, 49:80, 52:32, 57:31, 58:72, 58:73, 61:62, 69:40, 69:41, 70:8, 71:61, 72:77, 73:58, 75:6, 76:13, 81:16, 81:34, 82:39
+- **HINSA**, 320 entries: 17:13, 17:14, 18:14, 18:16, 18:19, 18:21, 18:27, 18:34, 18:35, 18:36, 18:37, 18:38, 18:54, 18:55, 19:22, 19:23, 20:52, 21:6, 21:7, 21:33, 21:35, 21:36, 21:37, 21:49, 21:81, 21:82, 21:83, 21:84, 21:85, 21:86, 21:87, 21:89, 22:18, 22:41, 22:43, 22:45, 23:15, 26:35, 26:38, 26:40, 37:14, 37:15, 37:16, 43:62, 43:74, 63:28, 63:34, 64:11, 71:41, 71:53, 78:5, 78:50, 78:61, 78:67, 78:68, 78:71, 78:72, 78:74, 78:76, 78:77, 79:1, 79:7, 79:19, 79:20, 79:21, 79:22, 79:27, 79:35, 79:39, 79:40, 79:41, 79:42, 79:43, 79:44, 79:45, 79:46, 79:47, 79:48, 79:49, 79:50, 79:51, 79:52, 79:53, 79:54, 79:55, 79:56, 79:57, 79:58, 79:59, 79:60, 79:61, 79:62, 79:63, 79:64, 79:65, 79:66, 79:67, 79:68, 79:69, 79:70, 80:1, 80:2, 80:3, 80:4, 80:5, 80:6, 80:7, 80:8, 80:9, 80:10, 80:11, 80:12, 80:13, 80:14, 80:15, 80:16, 80:17, 80:18, 80:19, 80:20, 80:21, 80:22, 80:23, 80:24, 80:25, 80:26, 80:27, 80:28, 80:29, 80:30, 80:31, 80:32, 80:33, 80:34, 80:35, 80:36, 80:37, 80:38, 80:39, 80:40, 80:41, 80:43, 81:2, 81:6, 81:12, 81:13, 81:14, 81:18, 81:19, 81:20, 81:21, 81:22, 81:23, 81:27, 81:32, 81:37, 82:73, 83:3, 83:4, 83:7, 83:9, 83:10, 83:11, 83:12, 83:13, 83:14, 83:15, 83:16, 83:18, 83:19, 83:20, 84:1, 84:3, 84:8, 84:9, 84:10, 84:11, 84:12, 84:13, 84:14, 84:15, 84:16, 84:17, 84:18, 84:19, 84:20, 84:21, 84:22, 84:23, 84:24, 84:25, 84:26, 85:1, 85:2, 85:7, 85:8, 85:9, 85:10, 85:11, 85:12, 85:13, 85:14, 85:15, 85:16, 85:17, 85:21, 85:26, 85:29, 85:30, 85:31, 85:32, 85:33, 85:34, 85:35, 85:36, 85:37, 85:38, 85:39, 85:40, 85:41, 85:42, 85:43, 85:44, 85:45, 85:46, 85:47, 85:48, 85:49, 85:50, 85:51, 85:52, 85:53, 85:54, 85:55, 85:56, 85:57, 85:58, 85:59, 85:60, 85:61, 86:4, 86:5, 86:6, 86:7, 86:8, 86:9, 86:10, 86:11, 86:12, 86:13, 86:14, 86:15, 86:16, 86:17, 86:18, 86:19, 86:20, 86:21, 86:22, 86:23, 86:24, 86:25, 86:26, 86:27, 86:28, 86:29, 86:30, 86:31, 86:32, 86:33, 86:34, 86:35, 86:36, 86:37, 86:38, 86:39, 87:7, 87:8, 87:9, 87:10, 87:11, 87:12, 87:13, 87:14, 87:15, 87:16, 87:17, 87:18, 87:19, 87:20, 87:21, 87:22, 87:23, 87:24, 87:25, 87:26, 87:27, 88:1, 88:17, 88:18, 88:19, 88:20, 88:26, 88:27, 88:28, 88:30, 88:37, 88:39, 88:40, 88:41, 88:46, 88:47, 88:50, 88:51, 89:2, 89:23, 89:31, 89:32, 90:11, 90:13
+- **PHAL**, 76 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25, 49:76, 49:77, 49:78, 49:79, 49:80, 52:32, 57:31, 58:72, 58:73, 61:62, 69:40, 69:41, 70:8, 71:61, 72:77, 73:58, 75:6, 76:13, 81:16, 81:34, 82:39, 88:29, 89:1, 89:3, 89:4, 89:5, 89:6, 89:7, 89:8, 89:11, 89:12, 89:13, 89:14, 89:15, 89:16, 89:17, 89:18, 89:19, 89:21, 89:22, 89:23, 89:24, 89:28, 89:29, 89:38, 90:3
 - **VARNA**, 78 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13, 41:10, 43:73, 49:2, 49:3, 49:4, 49:5, 49:6, 49:7, 49:47, 49:76, 49:77, 49:78, 50:60, 50:74, 50:75, 50:76, 50:77, 50:96, 51:24, 51:109, 51:110, 51:111, 51:113, 53:31, 54:17, 57:8, 57:9, 57:15, 57:36, 57:38, 58:31, 59:2, 61:49, 61:50, 61:51, 61:70, 68:10, 72:59, 72:60, 73:20, 82:21
-- **STRI**, 142 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2, 49:9, 50:47, 50:50, 50:51, 50:66, 50:73, 50:78, 50:79, 50:83, 50:87, 51:42, 51:45, 51:63, 51:64, 51:74, 51:77, 51:78, 51:79, 51:80, 51:89, 51:91, 51:101, 51:102, 51:103, 51:104, 51:115, 51:117, 62:31, 63:53, 63:58, 64:17, 65:9, 65:13, 65:14, 65:15, 65:16, 65:17, 65:22, 65:23, 65:24, 66:59, 66:60, 67:15, 67:23, 67:30, 67:33, 68:9, 68:10, 68:11, 68:24, 68:25, 69:4, 69:6, 69:7, 69:9, 69:10, 69:12, 71:34, 71:35, 72:6, 72:42, 72:45, 72:46, 72:51, 74:18, 74:19, 74:20, 74:21, 81:15, 81:34, 82:47, 82:48, 82:56, 82:66, 82:67, 82:75, 82:76, 82:77, 83:3
+- **STRI**, 143 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2, 49:9, 50:47, 50:50, 50:51, 50:66, 50:73, 50:78, 50:79, 50:83, 50:87, 51:42, 51:45, 51:63, 51:64, 51:74, 51:77, 51:78, 51:79, 51:80, 51:89, 51:91, 51:101, 51:102, 51:103, 51:104, 51:115, 51:117, 62:31, 63:53, 63:58, 64:17, 65:9, 65:13, 65:14, 65:15, 65:16, 65:17, 65:22, 65:23, 65:24, 66:59, 66:60, 67:15, 67:23, 67:30, 67:33, 68:9, 68:10, 68:11, 68:24, 68:25, 69:4, 69:6, 69:7, 69:9, 69:10, 69:12, 71:34, 71:35, 72:6, 72:42, 72:45, 72:46, 72:51, 74:18, 74:19, 74:20, 74:21, 81:15, 81:34, 82:47, 82:48, 82:56, 82:66, 82:67, 82:75, 82:76, 82:77, 83:3, 88:5
 - **NARAK**, 24 entries: 15:68, 15:69, 15:70, 15:71, 15:72, 15:73, 15:74, 15:75, 15:76, 15:77, 15:79, 15:80, 15:81, 18:7, 28:9, 29:12, 29:31, 31:6, 55:23, 57:61, 71:22, 71:37, 72:11, 72:16
 - **SPARSH**, 45 entries: 17:25, 18:32, 31:26, 31:27, 32:21, 32:23, 32:24, 32:25, 34:23, 34:30, 34:79, 34:82, 34:83, 35:12, 35:13, 35:14, 35:20, 35:28, 35:33, 35:34, 35:35, 35:36, 35:37, 35:40, 35:41, 35:43, 35:44, 35:45, 35:46, 35:47, 35:48, 35:49, 35:50, 35:54, 50:44, 50:45, 50:47, 50:90, 50:95, 51:1, 51:97, 51:98, 51:116, 51:118, 66:58
-- **MAMSA**, 15 entries: 19:10, 29:46, 32:2, 32:3, 32:4, 32:5, 32:6, 32:7, 32:8, 32:33, 32:34, 34:56, 35:2, 35:3, 35:4
+- **MAMSA**, 16 entries: 19:10, 29:46, 32:2, 32:3, 32:4, 32:5, 32:6, 32:7, 32:8, 32:33, 32:34, 34:56, 35:2, 35:3, 35:4, 89:20
 
 ## Low confidence (read these first)
 
@@ -1410,6 +1411,193 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - 84:11: Violence; HINSA added with the inner-tendencies reading.
 - 84:12: Violence; HINSA added.
 - 84:13: Violence: Kali crushes the asura army; HINSA added.
+- 84:14: Violence: battle description; caveat added.
+- 84:15: Violence: battle; Sanskrit has OCR slip भोमाक्षीं for भीमाक्षीं.
+- 84:16: Violence: battle; caveat added.
+- 84:17: Violence: battle; caveat added.
+- 84:18: Violence: battle; caveat added.
+- 84:19: Violence: beheading of Chanda; caveat added.
+- 84:20: Violence: death of Chanda; caveat added.
+- 84:21: Violence: death of Munda; caveat added.
+- 84:22: Violence: aftermath of battle; caveat added.
+- 84:23: Violence: severed heads offered to Chandika; caveat added.
+- 84:24: Violence and sacrifice metaphor (maha-pashu, yuddha-yajna); caveat added.
+- 84:25: Violence: aftermath; caveat added. Sanskrit slip चणाड for चण्ड.
+- 84:26: Violence: aftermath; caveat added.
+- 85:1: Colophon of the preceding adhyaya (chandamundavadha, 87th by the text) merged into this key; sentence continues into the next verse; the Hindi marks 88 by OCR.
+- 85:2: Violence: Shumbha mobilises for war; caveat added.
+- 85:5: Clan names (Kalaka, Daurhrida, Maurya, Kalakeya) are only glossed briefly; Maurya here is an asura clan.
+- 85:7: Violence: approaching battle; caveat added.
+- 85:8: Violence: battle cries before the fight; caveat added.
+- 85:9: Violence: battle cries; caveat added.
+- 85:10: Violence: battle; mild support suggestion added; caveat added.
+- 85:11: Sentence continues into the next verse; caveat added.
+- 85:12: Violence: gods' Shaktis come to battle; caveat added.
+- 85:13: Violence: gods' Shaktis come to battle; caveat added.
+- 85:14: Violence: Shakti arrives for battle; caveat added.
+- 85:15: Violence: Shakti arrives for battle; Sanskrit has slips (त्रिशूलवरधीरिणी for धारिणी); caveat added.
+- 85:16: Violence: Shakti arrives for battle; caveat added.
+- 85:17: Violence: Shakti arrives for battle; Sanskrit has slips (वैष्णावी); caveat added.
+- 85:21: Violence: Shiva urges the slaying of the asuras; HINSA caveat added.
+- 85:26: Violence: threat of battle and slaying; HINSA caveat added. Printed text mentions flesh offered to jackals.
+- 85:29: Violence: opening assault on the Devi; HINSA caveat added.
+- 85:30: Violence: Devi cuts down the asuras' weapons; HINSA caveat added.
+- 85:31: Violence: Kali crushes the asura soldiers; HINSA caveat added.
+- 85:32: Violence: Brahmani subdues the asuras; HINSA caveat added.
+- 85:33: Violence: the Matrikas slay the Daityas; HINSA caveat added.
+- 85:34: Violence: Aindri's thunderbolt slays many; HINSA caveat added.
+- 85:35: Violence: Varahi slays asuras; HINSA caveat added.
+- 85:36: Violence: Narasimhi devours slain asuras (figurative battle language); HINSA caveat added.
+- 85:37: Violence: Shivaduti devours fallen asuras; HINSA caveat added.
+- 85:38: Violence: the asura army flees from the Matrikas; HINSA caveat added.
+- 85:39: Violence: Raktabija enters the battle; HINSA caveat added.
+- 85:40: Violence and the Raktabija boon; HINSA caveat added.
+- 85:41: Violence: Aindri strikes Raktabija; HINSA caveat added.
+- 85:42: Violence: Raktabija's blood produces more warriors; HINSA caveat added.
+- 85:43: Violence: Raktabija's blood drops multiply into warriors; HINSA caveat added.
+- 85:44: Violence: warriors born of the blood fight the Matrikas; HINSA caveat added.
+- 85:45: Violence: Raktabija multiplies again; HINSA caveat added.
+- 85:46: Violence: Vaishnavi and Aindri strike Raktabija; HINSA caveat added.
+- 85:47: Violence: world filled with Raktabija's copies; HINSA caveat added.
+- 85:48: Violence: battle with Raktabija; caveat added.
+- 85:49: Violence: battle; caveat added.
+- 85:50: Violence: battle; caveat added.
+- 85:51: Violence: battle; caveat added.
+- 85:52: Violence: battle; caveat added.
+- 85:53: Violence: battle; caveat added.
+- 85:54: Violence: battle; caveat added. Printed Hindi shifts into 'aapke' inside the quotation.
+- 85:55: Violence: battle; caveat added.
+- 85:56: Violence: battle; caveat added.
+- 85:57: Violence: battle; caveat added.
+- 85:58: Violence: battle; caveat added.
+- 85:59: Violence: Raktabija slain; caveat added.
+- 85:60: Violence: Raktabija falls; caveat added.
+- 85:61: Violence: battle ends; caveat added.
+- 86:1: Sanskrit begins with the colophon of the Raktabijavadha chapter (88th adhyaya), then the next chapter heading and the king's speech.
+- 86:4: Violence: battle; caveat added.
+- 86:5: Violence: army advances; caveat added.
+- 86:6: Sanskrit has a slightly corrupt reading 'कृताव' (probably 'कृत्वा'); sense taken from the printed Hindi. Violence: caveat added.
+- 86:7: Violence: battle; caveat added.
+- 86:8: Violence: battle; caveat added.
+- 86:9: The Sanskrit is identical to the next key (86:10), so one of the two is a repeated line in the source. Violence: battle; caveat added.
+- 86:10: Sanskrit identical to 86:9; the printed Hindi reads it as a repeated blow ('punah'). Violence: caveat added.
+- 86:11: Violence: battle; caveat added. Printed Hindi sentence order is tangled; Sanskrit followed.
+- 86:12: Violence: battle; caveat added.
+- 86:13: Violence: battle; caveat added.
+- 86:14: Violence: Nishumbha struck down; caveat added.
+- 86:15: Violence: battle; caveat added.
+- 86:16: Violence: Shumbha advances; caveat added.
+- 86:17: War scene: Shumbha approaches; Devi's conch and bowstring. HINSA caveat added.
+- 86:18: War scene; Devi's bell. HINSA caveat added.
+- 86:19: War scene; Devi's lion. HINSA caveat added.
+- 86:20: War scene; Kali's blow on the earth. HINSA caveat added.
+- 86:21: War scene; Shivaduti's laughter. HINSA caveat added.
+- 86:22: War scene; gods acclaim from the sky. HINSA caveat added.
+- 86:23: War scene: Shumbha's blazing missile countered. HINSA caveat added.
+- 86:24: War scene; Shumbha's roar overcome. HINSA caveat added.
+- 86:25: War scene: arrows cut by arrows. HINSA caveat added.
+- 86:26: War scene: Shumbha struck down unconscious. HINSA caveat added.
+- 86:27: War scene: Nishumbha revives. HINSA caveat added.
+- 86:28: War scene: Nishumbha's ten thousand arms. HINSA caveat added.
+- 86:29: War scene: Durga cuts the discuses. HINSA caveat added.
+- 86:30: War scene: Nishumbha charges with a mace. HINSA caveat added.
+- 86:31: War scene: mace cut, trident taken up. HINSA caveat added.
+- 86:32: War scene: Nishumbha pierced in the heart. HINSA caveat added.
+- 86:33: War scene: a second warrior emerges from Nishumbha's heart. HINSA caveat added.
+- 86:34: War scene: the second warrior is beheaded. HINSA caveat added.
+- 86:35: War scene: asuras devoured; the book's war language. HINSA caveat added.
+- 86:36: War scene: Kaumari's spear, Brahmani's mantra-purified water. HINSA caveat added.
+- 86:37: War scene: Maheshvari and Varahi. HINSA caveat added.
+- 86:38: War scene: Vaishnavi's discus and Aindri's thunderbolt. HINSA caveat added.
+- 86:39: War scene: end of Nishumbha's army. HINSA caveat added.
+- 87:1: Sanskrit begins with the colophon of adhyaya 89 (Nishumbhavadha); the verse proper is Shumbha's grief and anger. Next heading and speaker line merged in.
+- 87:2: Shumbha's accusation; irony of his own pride.
+- 87:3: Devi's statement of non-duality; quoted first person kept inside quotes.
+- 87:4: Matrikas merge into the Devi.
+- 87:5: Devi withdraws her forms and challenges Shumbha to fight steadily; OCR slip सत्संहृतम् for तत्संहृतम्.
+- 87:6: Start of the duel between the Devi and Shumbha.
+- 87:7: War scene: duel of Devi and Shumbha. HINSA caveat added.
+- 87:8: Violence: battle between the Devi and Shumbha; HINSA caveat added.
+- 87:9: Violence: battle verse; HINSA caveat added.
+- 87:10: Violence: battle verse; HINSA caveat added.
+- 87:11: Violence: battle verse; HINSA caveat added.
+- 87:12: Violence: battle verse; HINSA caveat added.
+- 87:13: Violence: battle verse; HINSA caveat added.
+- 87:14: Violence: battle verse; HINSA caveat added.
+- 87:15: Violence: battle verse; HINSA caveat added.
+- 87:16: Violence: battle verse; HINSA caveat added.
+- 87:17: Violence: battle verse; HINSA caveat added.
+- 87:18: Violence: battle verse; HINSA caveat added.
+- 87:19: Violence: battle verse; HINSA caveat added.
+- 87:20: Violence: battle verse; HINSA caveat added.
+- 87:21: Violence: battle verse; HINSA caveat added.
+- 87:22: Violence: battle verse; HINSA caveat added.
+- 87:23: Violence: death of Shumbha; HINSA caveat added.
+- 87:24: Violence: aftermath of Shumbha's death; HINSA caveat added.
+- 87:25: Violence: aftermath of Shumbha's death; HINSA caveat added.
+- 87:26: Violence: aftermath of Shumbha's death; Sanskrit has digitisation slip in harshanirbha; HINSA caveat added.
+- 87:27: Violence: aftermath of Shumbha's death; HINSA caveat added.
+- 88:1: Sanskrit begins with the colophon of the Shumbhavadha adhyaya (printed as the ninetieth); the verse proper is the calm after Shumbha's death and the start of the gods' hymn.
+- 88:4: Sanskrit has a digitisation slip (tevam for tvam); sense follows the printed Hindi.
+- 88:5: Statement on women as forms of the Devi; STRI caveat added.
+- 88:12: Sanskrit 'कौशाम्भः क्षरिके' looks slightly corrupt; printed Hindi followed.
+- 88:17: Violence: slaying of Daityas in Narasimha form; HINSA caveat added.
+- 88:18: Violence: Vritra's slaying; HINSA caveat added.
+- 88:19: Violence: Daitya host slain by Shivaduti; HINSA caveat added.
+- 88:20: Violence: slaying of Chanda and Munda; HINSA caveat added.
+- 88:26: Violence: destruction of asuras by the trident; HINSA caveat added.
+- 88:27: Violence: the bell destroys the Daityas' might; HINSA caveat added.
+- 88:28: Violence: bloodied sword of the Devi after battle; HINSA caveat added.
+- 88:29: Phala-shruti style promise (healing, freedom from calamity); PHAL added. Sanskrit 'विपन्नराणां' reads corrupt; sense taken from printed Hindi.
+- 88:30: Violence: slaughter of asuras; HINSA caveat added.
+- 88:37: Violence: request to destroy enemies; HINSA caveat added.
+- 88:38: Devi's prophecy of Shumbha and Nishumbha; chronology as given in the text.
+- 88:39: Violence: destruction of Shumbha and Nishumbha foretold; HINSA caveat added.
+- 88:40: Violence: foretold slaying of Vaiprachitta danavas; HINSA caveat added.
+- 88:41: Devi devouring danavas; HINSA caveat added.
+- 88:46: Slaying of the asura Durgama; HINSA caveat added.
+- 88:47: Devi devouring rakshasas; HINSA caveat added. The sentence continues in 88:48.
+- 88:49: The sentence continues in 88:50.
+- 88:50: Slaying of the asura Aruna; HINSA caveat added.
+- 88:51: General promise of the Devi to descend against danava-born affliction; HINSA caveat added.
+- 89:1: Sanskrit begins with the colophon of the 91st adhyaya (Devaih krita Narayani stuti) and the heading of the 92nd; PHAL caveat added.
+- 89:2: Recital of the three victories; sentence continues in 89:3-4; HINSA caveat added.
+- 89:3: Phalashruti: fixed tithis for recital; PHAL caveat added.
+- 89:4: Phalashruti: freedom from sin, calamity, poverty and separation; PHAL caveat added.
+- 89:5: Phalashruti: freedom from fear of enemies, robbers, kings, weapons, fire and flood; PHAL caveat added.
+- 89:6: Printed Sanskrit reads sahahitaih (likely samahitaih); PHAL caveat added.
+- 89:7: Phalashruti: calming of epidemics and omens; PHAL caveat and a note to seek medical care.
+- 89:8: Phalashruti: Devi's constant presence where the text is recited; PHAL caveat added.
+- 89:9: Mentions balipradana; the verse prescribes no killing, but editor should check how bali is framed.
+- 89:10: Mentions bali; the verse is about acceptance of sincere worship, not an instruction to kill.
+- 89:11: Phalashruti: hearing the Mahatmya at the autumn worship; sentence continues in 89:12; PHAL caveat added.
+- 89:12: Phalashruti: freedom from obstacles, wealth and grain by grace; PHAL caveat added.
+- 89:13: Phalashruti: fearlessness from hearing the Mahatmya; PHAL caveat added.
+- 89:14: Phalashruti: enemies destroyed, welfare and family joy; PHAL caveat added.
+- 89:15: Phalashruti: hearing the text at rites of pacification, bad dreams and planetary afflictions; PHAL caveat added.
+- 89:16: Phalashruti: calming of afflictions, bad dream becomes good; PHAL caveat added.
+- 89:17: Phalashruti: child-seizing spirits and creating friendship; PHAL caveat; advise medical care for children.
+- 89:18: Phalashruti: strength of the wicked reduced; rakshasas, ghosts and pishachas destroyed; PHAL caveat added.
+- 89:19: Closing summary of the phalashruti; PHAL caveat added.
+- 89:20: Animal offering (pashu) in worship list; MAMSA caveat added. Printed Hindi has 'होम' where Sanskrit 'हेमैः' means gold.
+- 89:21: Phala-shruti: merit of hearing the Mahatmya.
+- 89:22: Phala-shruti: removal of sins, health, protection.
+- 89:23: War/slaying of daityas; phala-shruti about freedom from fear of enemies.
+- 89:24: Phala-shruti: hymns granting auspicious destiny.
+- 89:28: Phala-shruti: liberation from every danger and pain by remembering the story.
+- 89:29: Phala-shruti: enemies and beasts flee.
+- 89:31: War/slaying of enemies of the gods; HINSA caveat added.
+- 89:32: War/slaying of Shumbha and Nishumbha; HINSA caveat added.
+- 89:35: Sanskrit reads 'mahakarisvarupaya', apparently a slip for 'mahamarisvarupaya'; meaning is not in doubt.
+- 89:37: Mentions poverty/want as Alakshmi; commentary stresses it is not a judgment on the poor.
+- 89:38: Phala-shruti: wealth, sons, dharma-mati, good destiny for worship.
+- 90:1: Sanskrit begins with colophon of the 92nd adhyaya (Devivakya) and the 93rd heading; merged with the verse.
+- 90:3: Phala-shruti: enjoyment, heaven and liberation from worship.
+- 90:8: Self-harm theme: blood offering described; commentary adds explicit caution and gentle suggestion to seek support.
+- 90:11: Mention of destroying enemy forces by force; HINSA caveat added.
+- 90:13: Devi's promise of slaying enemies; HINSA caveat added.
+- 90:14: Mentions Savarni as eighth Manu per tradition.
+- 90:15: Devi grants the merchant knowledge for perfection (samsiddhi); 'moksha' reading follows the printed Hindi.
 
 
 # Second list (all-sense.json)
@@ -1800,6 +1988,15 @@ None.
 - 82:61: Printed Hindi renders 'daityari' as 'deva-shatru'; followed the Sanskrit (enemies of the Daityas, i.e. the gods).
 - 83:12: Violence; HINSA added. Printed Hindi reads 'adharena' as the hind legs; Sanskrit literally 'lower part'.
 - 83:20: Violence: order to bind and bring the Devi; HINSA added. Printed Hindi renders hatayam as wounded; Sanskrit means slain.
+- 85:54: Violence: battle; caveat added. Printed Hindi shifts into 'aapke' inside the quotation.
+- 86:6: Sanskrit has a slightly corrupt reading 'कृताव' (probably 'कृत्वा'); sense taken from the printed Hindi. Violence: caveat added.
+- 86:10: Sanskrit identical to 86:9; the printed Hindi reads it as a repeated blow ('punah'). Violence: caveat added.
+- 86:11: Violence: battle; caveat added. Printed Hindi sentence order is tangled; Sanskrit followed.
+- 88:4: Sanskrit has a digitisation slip (tevam for tvam); sense follows the printed Hindi.
+- 88:12: Sanskrit 'कौशाम्भः क्षरिके' looks slightly corrupt; printed Hindi followed.
+- 88:29: Phala-shruti style promise (healing, freedom from calamity); PHAL added. Sanskrit 'विपन्नराणां' reads corrupt; sense taken from printed Hindi.
+- 89:20: Animal offering (pashu) in worship list; MAMSA caveat added. Printed Hindi has 'होम' where Sanskrit 'हेमैः' means gold.
+- 90:15: Devi grants the merchant knowledge for perfection (samsiddhi); 'moksha' reading follows the printed Hindi.
 - 7:3: Second half can be read two ways (no childbearing before maturity, as the printed Hindi; or no girl dying before youth); both are given, read as care for women's lives; no caveat constant.
 - 7:7: Sanskrit 'प्रागसिद्धा भवादीनां विद्याः' (run together in the source, साध्यति for साधयति) means vidyas not attained before even by Bhava (Shiva) and others; printed Hindi reads 'अणिमा आदि विद्याएँ'; the explanation follows the Sanskrit and mentions the printed reading.
 - 7:21: 'निर्वेष्टुकामः' follows the printed Hindi (wishing to marry), a recognised sense of nir-viś.
