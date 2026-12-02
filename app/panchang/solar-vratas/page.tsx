@@ -118,7 +118,7 @@ export default function SolarVratasPage() {
         <PanchangLimbSwitcher activeLimb="varas" />
       </div>
 
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-6 space-y-10 relative z-10">
+      <div className="max-w-content mx-auto px-4 sm:px-6 pt-6 space-y-10 relative z-10">
         {/* Sacred Header */}
         <header className="space-y-4 border-b border-dharma-border pb-8">
           <div className="flex flex-wrap items-center gap-2">

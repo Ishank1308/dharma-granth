@@ -260,8 +260,8 @@ export function VerseGraphNetwork({ scriptureId, chapterId, verseId, currentVers
                       strokeDasharray={node.type === 'concept_connection' ? '4,4' : undefined}
                       className={
                         isSelected
-                          ? 'transition-all duration-300'
-                          : 'text-dharma-border/80 transition-all duration-300'
+                          ? 'transition-all duration-standard'
+                          : 'text-dharma-border/80 transition-all duration-standard'
                       }
                       strokeOpacity={isSelected ? 0.9 : 0.4}
                     />
@@ -315,7 +315,7 @@ export function VerseGraphNetwork({ scriptureId, chapterId, verseId, currentVers
                     key={`node-${node.id}`}
                     onClick={() => setSelectedNodeId(node.id)}
                     style={{ transformBox: 'fill-box', transformOrigin: 'center' }}
-                    className="cursor-pointer transition-transform duration-200 hover:scale-105"
+                    className="cursor-pointer transition-transform duration-fast hover:scale-105"
                     tabIndex={0}
                     role="button"
                     aria-label={`Select connection: ${node.label}`}
@@ -347,7 +347,7 @@ export function VerseGraphNetwork({ scriptureId, chapterId, verseId, currentVers
                       cy={node.y}
                       r="25"
                       fill={meta.color}
-                      className="transition-all duration-200"
+                      className="transition-all duration-fast"
                       filter={`url(#${idPrefix}-shadow)`}
                     />
 
@@ -382,7 +382,7 @@ export function VerseGraphNetwork({ scriptureId, chapterId, verseId, currentVers
 
           {/* Selected Connection Detail Card */}
           {activeNode && (
-            <div className="rounded-3xl border border-dharma-border bg-dharma-card p-6 sm:p-7 space-y-4 shadow-sm animate-in fade-in duration-200">
+            <div className="rounded-3xl border border-dharma-border bg-dharma-card p-6 sm:p-7 space-y-4 shadow-sm animate-in fade-in duration-fast">
               <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between border-b border-dharma-border/60 pb-4">
                 <div className="space-y-1">
                   <div className="flex items-center gap-2">

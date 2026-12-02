@@ -97,6 +97,11 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      # Warns (does not fail) when a file adds hard-coded text sizes, radii, shadows,
+      # durations or hex colours beyond scripts/design-token-baseline.json.
+      - name: Design tokens
+        run: npm run check:tokens
+
       - name: Restore TypeScript buildinfo
         id: tsbuildinfo
         uses: actions/cache/restore@v5

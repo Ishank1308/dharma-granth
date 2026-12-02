@@ -428,9 +428,9 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
       >
         <div className="flex flex-wrap items-center justify-between gap-2">
           <label htmlFor="ask-dharma-q" className="text-subhead font-semibold">
-            <span lang="hi" data-bi="hi" className="font-devanagari">अपना प्रश्न लिखें</span>
-            <span data-bi="sep"> · </span>
             <span data-bi="en">Write your question</span>
+            <span data-bi="sep"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">अपना प्रश्न लिखें</span>
           </label>
           <span className="text-caption text-dharma-muted font-mono">
             <kbd className="rounded border border-dharma-border bg-dharma-bg px-1.5 py-0.5 text-[11px]">/</kbd>{' '}
@@ -510,9 +510,9 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
           >
             <div className="flex items-center justify-between px-2 text-[11px] font-semibold text-saffron-800 dark:text-saffron-300">
               <span>
-                <span lang="hi" data-bi="hi" className="font-devanagari">त्वरित निर्देश</span>
-                <span data-bi="sep" aria-hidden="true"> · </span>
                 <span data-bi="en" className="uppercase tracking-wider">Slash Commands</span>
+                <span data-bi="sep" aria-hidden="true"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">त्वरित निर्देश</span>
               </span>
               <span className="font-mono text-dharma-muted">↑↓ · Enter</span>
             </div>
@@ -627,9 +627,9 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
             className="focus-ring inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-full border border-dharma-saffron/45 bg-dharma-saffron/12 px-4 text-xs font-semibold text-dharma-text transition hover:bg-dharma-saffron/20"
           >
             <Sparkles className="h-3.5 w-3.5 text-dharma-saffron" aria-hidden="true" />
-            <span lang="hi" data-bi="hi" className="font-devanagari">मनन स्टूडियो</span>
-            <span data-bi="sep"> · </span>
             <span data-bi="en">3-Step Studio</span>
+            <span data-bi="sep"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">मनन स्टूडियो</span>
           </button>
         </div>
       </form>
@@ -645,14 +645,14 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
           <div className="flex flex-wrap items-start justify-between gap-3 border-b border-dharma-border pb-4">
             <div>
               <p className="text-[11px] font-bold text-saffron-800 dark:text-saffron-300">
-                <span lang="hi" data-bi="hi" className="font-devanagari">संपादकीय अभ्यास · मूल शास्त्र नहीं</span>
-                <span data-bi="sep"> · </span>
                 <span data-bi="en" className="uppercase tracking-wider">Editorial Application · Not Scripture</span>
+                <span data-bi="sep"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">संपादकीय अभ्यास · मूल शास्त्र नहीं</span>
               </p>
               <h2 id="ask-manana-heading" className="mt-1 text-title-3 font-semibold text-dharma-text">
-                <span lang="hi" data-bi="hi" className="font-devanagari">त्रि-सोपान धर्म मनन स्टूडियो</span>
-                <span data-bi="sep"> · </span>
                 <span data-bi="en">3-Step Dharma Reflection Studio</span>
+                <span data-bi="sep"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">त्रि-सोपान धर्म मनन स्टूडियो</span>
               </h2>
             </div>
             <button
@@ -690,9 +690,9 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                 >
                   <span className="font-mono text-[11px] font-bold tabular-nums text-saffron-800 dark:text-saffron-300">{s.num}</span>
                   <span>
-                    <span lang="hi" data-bi="hi" className="font-devanagari">{s.hi}</span>
-                    <span data-bi="sep"> · </span>
                     <span data-bi="en">{s.en}</span>
+                    <span data-bi="sep"> · </span>
+                    <span lang="hi" data-bi="hi" className="font-devanagari">{s.hi}</span>
                   </span>
                 </button>
               );
@@ -780,7 +780,7 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                       strokeDasharray={pauseRingC}
                       strokeDashoffset={pauseDashOffset}
                       strokeLinecap="round"
-                      className="text-dharma-saffron transition-[stroke-dashoffset] duration-300"
+                      className="text-dharma-saffron transition-[stroke-dashoffset] duration-standard"
                     />
                   </svg>
                   <span className="absolute font-mono text-lg font-bold tabular-nums text-dharma-text">
@@ -819,9 +819,9 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
               </div>
               <div className="sm:col-span-7 space-y-2">
                 <p className="text-xs font-semibold text-saffron-800 dark:text-saffron-300">
-                  <span lang="hi" data-bi="hi" className="font-devanagari">आत्म-विवेक प्रश्न</span>
-                  <span data-bi="sep" aria-hidden="true"> · </span>
                   <span data-bi="en" className="uppercase tracking-wider">Self-Inquiry</span>
+                  <span data-bi="sep" aria-hidden="true"> · </span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">आत्म-विवेक प्रश्न</span>
                 </p>
                 <p lang="hi" className="font-devanagari text-base leading-relaxed text-dharma-text">
                   {asked
@@ -900,24 +900,24 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
             className="apple-card grid gap-2 p-5 transition hover:-translate-y-0.5 sm:p-7"
           >
             <span id="granth-matches" className="text-footnote font-semibold text-dharma-saffron">
-              <span lang="hi" data-bi="hi" className="font-devanagari">आपका उत्तर</span>
-              <span data-bi="sep" aria-hidden="true"> · </span>
               <span data-bi="en">Your answer</span>
+              <span data-bi="sep" aria-hidden="true"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">आपका उत्तर</span>
             </span>
             <span lang="hi" className="font-devanagari text-2xl font-semibold">{matches[0].entry.questionHi}</span>
             <span className="text-dharma-text-secondary">{matches[0].entry.questionEn}</span>
             <span lang="hi" className="font-devanagari text-lg leading-relaxed">{matches[0].entry.sarHi}</span>
             <span className="mt-1 inline-flex items-center gap-1.5 text-dharma-saffron">
-              <span lang="hi" data-bi="hi" className="font-devanagari">पूरा उत्तर पढ़ें</span>
+              <span data-bi="en">Read the answer</span>
               <span data-bi="sep" aria-hidden="true"> · </span>
-              <span data-bi="en">Read the answer</span> <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <span lang="hi" data-bi="hi" className="font-devanagari">पूरा उत्तर पढ़ें</span> <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </span>
           </Link>
           {matches.length > 1 && (
             <p className="px-1 text-sm text-dharma-text-secondary">
-              <span lang="hi" data-bi="hi" className="font-devanagari">मिलते‑जुलते प्रश्न:</span>
+              <span data-bi="en">Close questions:</span>
               <span data-bi="sep" aria-hidden="true"> </span>
-              <span data-bi="en">Close questions:</span>{' '}
+              <span lang="hi" data-bi="hi" className="font-devanagari">मिलते‑जुलते प्रश्न:</span>{' '}
               {matches.slice(1, 3).map(({ entry }, i) => (
                 <span key={entry.slug}>
                   {i > 0 && ' · '}

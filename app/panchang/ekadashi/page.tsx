@@ -94,7 +94,7 @@ export default function EkadashiPage() {
         <div className="absolute right-[10%] top-20 w-[520px] h-[340px] rounded-full bg-radial from-emerald-500/18 via-teal-500/10 to-transparent blur-3xl" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-gutter pt-6">
+      <div className="mx-auto max-w-content px-gutter pt-6">
         <Breadcrumbs
           items={[
             { label: 'Home', href: '/' },
@@ -136,7 +136,7 @@ export default function EkadashiPage() {
           </div>
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">
             <span className="text-2xl mb-2 block" aria-hidden="true">📖</span>
-            <h3 className="font-serif font-bold text-base text-label-primary"><span lang="hi" data-bi="hi">शास्त्रीय स्वाध्याय</span><span data-bi="sep"> (</span><span data-bi="en">Scriptural Study</span><span data-bi="sep">)</span></h3>
+            <h3 className="font-serif font-bold text-base text-label-primary"><span data-bi="en">Scriptural Study</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">शास्त्रीय स्वाध्याय</span><span data-bi="sep">)</span></h3>
             <p className="mt-1.5 text-xs leading-relaxed text-label-secondary">
               श्रीमद्भगवद्गीता के 18 अध्यायों का पाठ, विष्णु सहस्रनाम और नारायण सूक्त का जप।
             </p>

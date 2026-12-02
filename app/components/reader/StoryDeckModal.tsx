@@ -232,7 +232,7 @@ export function StoryDeckModal({ isOpen, onClose, data, onOpenShare }: Props) {
                   type="button"
                   onClick={() => setCurrentCard(idx)}
                   aria-label={`कार्ड ${idx + 1} पर जाएँ`}
-                  className={`h-full rounded-full transition-all duration-300 ${idx === currentCard
+                  className={`h-full rounded-full transition-all duration-standard ${idx === currentCard
                     ? 'bg-saffron-500 shadow-sm'
                     : idx < currentCard
                       ? 'bg-amber-400/60'

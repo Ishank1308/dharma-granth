@@ -68,7 +68,7 @@ export function VerseNetworkClient() {
   }, [searchQuery]);
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 space-y-8">
+    <div className="mx-auto max-w-wide px-4 py-8 sm:px-6 space-y-8">
       <NetworkHero />
 
       {/* ─── SEED SELECTOR CAROUSEL ───────────────────────────────────────── */}

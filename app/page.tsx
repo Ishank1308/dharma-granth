@@ -3,8 +3,8 @@ import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { SplashScreen } from '@/app/components/SplashScreen';
 import { HomeDynamicBackground } from '@/app/components/home/HomeDynamicBackground';
 import { HomeHero } from '@/app/components/home/HomeHero';
-import { HomeTodayVerse } from '@/app/components/home/HomeTodayVerse';
 import { ContinueReading } from '@/app/components/ContinueReading';
+import { HomeTodayVerse } from '@/app/components/home/HomeTodayVerse';
 import { HomeLibrary } from '@/app/components/home/HomeLibrary';
 import { HomeSanctuaryGateway } from '@/app/components/home/HomeSanctuaryGateway';
 import { WisdomTicker } from '@/app/components/home/WisdomTicker';
@@ -54,8 +54,9 @@ export default function HomePage() {
         {/* 1. The promise, the way in, and search */}
         <HomeHero />
 
-        {/* 2. The reader's own place (nothing on a first visit), then today's verse */}
-        <div className="mx-auto flex max-w-content flex-col gap-4 px-5">
+        {/* 2. The reader's own place (nothing on a first visit), then today's verse with its
+            three contemplation steps */}
+        <div className="mx-auto flex max-w-content flex-col gap-4 px-gutter">
           <ContinueReading />
           <HomeTodayVerse />
         </div>

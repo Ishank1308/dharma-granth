@@ -223,9 +223,9 @@ export function VerseStageCard({
         <Icon className="h-4 w-4 shrink-0 text-amber-800 dark:text-amber-300" aria-hidden="true" />
         <span className="min-w-0 leading-tight">
           <span className="block text-[11px] font-medium text-dharma-muted">
-            <span lang="hi" data-bi="hi" className="font-devanagari">{hiLabel}</span>
-            <span data-bi="sep" aria-hidden="true"> · </span>
             <span data-bi="en">{enLabel}</span>
+            <span data-bi="sep" aria-hidden="true"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">{hiLabel}</span>
           </span>
           <span lang="hi" className="block truncate font-devanagari text-sm font-semibold tabular-nums text-dharma-text">
             {refText}
@@ -368,9 +368,9 @@ export function VerseStageCard({
         >
           <button type="button" onClick={onToggleFocus} className={actionBtn}>
             <Focus className="h-4 w-4" aria-hidden="true" />
-            <span lang="hi" data-bi="hi" className="font-devanagari">स्वाध्याय बंद करें</span>
-            <span data-bi="sep" aria-hidden="true">·</span>
             <span data-bi="en">Exit focus mode</span>
+            <span data-bi="sep" aria-hidden="true">·</span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">स्वाध्याय बंद करें</span>
           </button>
           <button
             type="button"
@@ -393,9 +393,9 @@ export function VerseStageCard({
             aria-label={isFullscreen ? 'Exit full screen · पूर्ण स्क्रीन बंद करें' : 'Full screen · पूर्ण स्क्रीन'}
             className={actionBtn}
           >
-            <span lang="hi" data-bi="hi" className="font-devanagari">{isFullscreen ? 'सामान्य दृश्य' : 'पूर्ण स्क्रीन'}</span>
-            <span data-bi="sep" aria-hidden="true">·</span>
             <span data-bi="en">{isFullscreen ? 'Exit full screen' : 'Full screen'}</span>
+            <span data-bi="sep" aria-hidden="true">·</span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">{isFullscreen ? 'सामान्य दृश्य' : 'पूर्ण स्क्रीन'}</span>
           </button>
           <span role="status" className="ml-auto px-2 text-dharma-muted tabular-nums">
             Verse {toAsciiDigits(index + 1)} of {toAsciiDigits(total)} · {toAsciiDigits(percent)}%

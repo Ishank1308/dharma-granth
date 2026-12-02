@@ -54,7 +54,7 @@ export function JourneysClient() {
   }, [progress, ready]);
 
   return (
-    <main id="main" className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-12 space-y-8">
+    <main id="main" className="mx-auto max-w-content px-4 py-8 sm:px-6 sm:py-12 space-y-8">
       {/* ─── SACRED HERO HEADER ────────────────────────────────────────────── */}
       <section className="space-y-4">
         <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">

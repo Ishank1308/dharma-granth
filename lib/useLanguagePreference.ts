@@ -13,7 +13,7 @@ export interface LanguageOption {
 }
 
 export const LANGUAGE_OPTIONS: LanguageOption[] = [
-  { id: 'bilingual', label: 'द्विभाषी (Bilingual)', shortLabel: 'द्विभाषी', sub: 'हिन्दी + English' },
+  { id: 'bilingual', label: 'द्विभाषी (Bilingual)', shortLabel: 'हिन्दी + EN', sub: 'हिन्दी + English' },
   { id: 'hindi', label: 'हिन्दी (Hindi)', shortLabel: 'हिन्दी', sub: 'प्राथमिक हिन्दी' },
   { id: 'english', label: 'English', shortLabel: 'English', sub: 'English focus' },
   { id: 'sanskrit', label: 'संस्कृत (Sanskrit)', shortLabel: 'संस्कृत', sub: 'मूल संहिता व पाठ' },

@@ -15,7 +15,7 @@ export function HomeHero() {
   return (
     <section
       aria-labelledby="hero-title"
-      className="hero-stage relative isolate overflow-x-clip px-5 pb-10 pt-8 text-left sm:px-6 sm:pb-16 sm:pt-20 lg:pt-24"
+      className="hero-stage relative isolate overflow-x-clip pb-10 pt-8 text-left sm:pb-16 sm:pt-20 lg:pt-24"
     >
       <HeroHalo />
       <div
@@ -23,7 +23,7 @@ export function HomeHero() {
         className="hero-daylight pointer-events-none absolute inset-x-0 top-0 h-[580px] bg-[radial-gradient(ellipse_at_78%_24%,rgba(221,146,68,0.11),transparent_48%)]"
       />
 
-      <div className="relative mx-auto grid w-full max-w-[1180px] items-center gap-10 lg:grid-cols-2 lg:gap-12 xl:gap-16">
+      <div className="relative mx-auto grid w-full max-w-content items-center px-gutter gap-10 lg:grid-cols-2 lg:gap-12 xl:gap-16">
         <div className="max-w-[660px]">
           {/* A greeting for the hour (सुप्रभात, शुभ सन्ध्या…). Its words are CSS content keyed on
               <html data-daypart>, set before first paint, so the HTML is the same at every hour. */}
@@ -173,7 +173,8 @@ export function HomeHero() {
         </aside>
       </div>
 
-      <div className="relative mx-auto mt-12 max-w-[1180px] border-t border-dharma-border/70 pt-6 sm:mt-20 sm:pt-10">
+      <div className="relative mx-auto mt-12 max-w-content px-gutter sm:mt-20">
+        <div className="border-t border-dharma-border/70 pt-6 sm:pt-10">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.15em] text-dharma-saffron">Begin with a question</p>
@@ -182,6 +183,7 @@ export function HomeHero() {
           <p lang="hi" className="font-devanagari text-sm text-dharma-muted">ज्ञान और साधना के सरल प्रवेश-द्वार</p>
         </div>
         <HomeInquiryChips />
+        </div>
       </div>
     </section>
   );

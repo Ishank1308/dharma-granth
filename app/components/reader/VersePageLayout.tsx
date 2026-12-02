@@ -153,7 +153,7 @@ export function VersePageLayout({
 
   return (
     <div
-      className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-3 sm:py-5 lg:py-8 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-start [[data-lite-mode=true]_&]:transition-none"
+      className="mx-auto max-w-wide px-4 sm:px-6 lg:px-8 py-3 sm:py-5 lg:py-8 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-start [[data-lite-mode=true]_&]:transition-none"
       {...swipeHandlers}
     >
       {!singleColumn && mobileTopBar && (

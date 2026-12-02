@@ -178,12 +178,14 @@
     --bg-glow-2: rgba(225, 29, 72, 0.05);
     --dharma-gold: #d97706;
     --dharma-gold-border: #f4c284;
-    --dharma-saffron: #c2410c;
+    /* One step deeper than the old #c2410c: small saffron labels over the warm aurora measured
+       about 4.1:1; this keeps them above 4.5:1 and white text on saffron fills gains too. */
+    --dharma-saffron: #a8360a;
     --dharma-maroon: #881337;
     --dharma-maroon-border: #be123c;
     --dharma-manuscript-surface: #fdf5ea;
     --dharma-manuscript-border: #eed5be;
-    --dharma-focus-ring: #c2410c;
+    --dharma-focus-ring: #a8360a;
     --dharma-success: #15803d;
     --dharma-success-bg: #f0fdf4;
     --dharma-success-border: #bbf7d0;
@@ -985,12 +987,6 @@
     .animate-spin-slow {
         animation: spin-slow 30s linear infinite;
     }
-    .animate-breathe {
-        animation: breathe 5s ease-in-out infinite;
-    }
-    .animate-float-slow {
-        animation: float 8s ease-in-out infinite;
-    }
     .mandala-ring-bg {
         background-image:
             radial-gradient(
@@ -1022,22 +1018,6 @@
             transparent 1px
         );
         background-size: 24px 24px;
-    }
-    .animate-fade-up {
-        animation: fadeUp 0.6s ease-out both;
-    }
-    .animate-float {
-        animation: float 6s ease-in-out infinite;
-    }
-    .animate-shimmer {
-        background: linear-gradient(
-            90deg,
-            #fff8f0 0%,
-            #ffefd6 50%,
-            #fff8f0 100%
-        );
-        background-size: 200% 100%;
-        animation: shimmer 3s ease-in-out infinite;
     }
 
     /* ── 3D Transform Utilities ───────────────────────────────────── */
@@ -1189,17 +1169,6 @@
         animation: shine-sweep-anim 0.9s ease-out;
     }
 
-    /* ── Floating animation (gentle) ──────────────────────────────── */
-    .animate-float-gentle {
-        animation: float-gentle 6s ease-in-out infinite;
-    }
-
-    /* ── Gradient shift animation ─────────────────────────────────── */
-    .animate-gradient-shift {
-        background-size: 200% 200%;
-        animation: gradient-shift 8s ease infinite;
-    }
-
     /* ── Realistic 3D Card Shadows & Specular Highlights ──────────── */
     .card-3d-depth {
         box-shadow:
@@ -1267,26 +1236,7 @@
     from { left: -100%; }
     to { left: 200%; }
 }
-@keyframes float-gentle {
-    0%, 100% { transform: translateY(0) rotate(0deg); }
-    50% { transform: translateY(-12px) rotate(1deg); }
-}
-@keyframes gradient-shift {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
-}
 
-@keyframes fadeUp {
-    from {
-        opacity: 0;
-        transform: translateY(12px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
 /* Entrance fade for <FadeUp>. Pure CSS so server-rendered text animates in
    on first paint instead of sitting at opacity 0 until JS hydrates. */
 @keyframes fade-up-in {
@@ -1763,10 +1713,7 @@
         display: none !important;
     }
 
-    .animate-spin-slow,
-    .animate-float,
-    .animate-breathe,
-    .animate-shimmer {
+    .animate-spin-slow {
         animation: none !important;
     }
 }
@@ -1971,7 +1918,7 @@ body:has(main[data-chapter-reading]) [data-hide-during-chapter-reading] {
   border-radius: 9999px;
   padding: 0.125rem 0.5rem;
   font-family: inherit;
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 600;
   line-height: 1.4;
   text-transform: uppercase;
@@ -2724,6 +2671,20 @@ svg.lucide {
         radial-gradient(90% 70% at 10% 90%, #1a1440 0%, transparent 65%),
         linear-gradient(180deg, #05060f 0%, #0a0b1e 55%, #0d0b22 100%);
 }
+/* The night hero's lower edge. Light theme: the sky warms to a dawn glow and then the page, so the
+   join reads as daybreak, not as a grey band where navy meets cream. Dark theme: straight to the page. */
+.cosmos-fade {
+    background: linear-gradient(
+        to top,
+        var(--dharma-bg) 0%,
+        color-mix(in oklab, var(--dharma-bg) 72%, #f0a868) 38%,
+        color-mix(in oklab, #3a2a4a 70%, #f0a868) 72%,
+        transparent 100%
+    );
+}
+:root[data-theme='night'] .cosmos-fade {
+    background: linear-gradient(to top, var(--dharma-bg) 0%, transparent 100%);
+}
 .cosmos-milkyway {
     background: linear-gradient(118deg, transparent 30%, rgba(167, 139, 250, 0.10) 44%, rgba(253, 230, 138, 0.07) 50%, rgba(99, 102, 241, 0.10) 56%, transparent 70%);
     filter: blur(18px);
@@ -3037,10 +2998,6 @@ svg.lucide {
 }
 [data-material] .vibe-card:hover {
     border-color: color-mix(in srgb, var(--v2) 45%, var(--dharma-border));
-}
-[data-material] .vibe-cta {
-    background-image: linear-gradient(135deg, var(--v2), var(--v1));
-    color: #fff;
 }
 
 @media (prefers-reduced-motion: reduce) {

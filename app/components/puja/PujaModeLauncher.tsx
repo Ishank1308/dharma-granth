@@ -29,14 +29,14 @@ export function PujaModeButton({ count, onClick, className = '' }: { count: numb
       </span>
       <span className="flex flex-col leading-tight">
         <span className="text-subhead font-semibold">
-          <span lang="hi" data-bi="hi" className="font-devanagari">पूजा मोड</span>
-          <span data-bi="sep"> · </span>
           <span data-bi="en">Puja mode</span>
+          <span data-bi="sep"> · </span>
+          <span lang="hi" data-bi="hi" className="font-devanagari">पूजा मोड</span>
         </span>
         <span className="text-caption-1 opacity-85">
-          <span lang="hi" data-bi="hi" className="font-devanagari">{count} चरण, एक-एक करके</span>
-          <span data-bi="sep"> · </span>
           <span data-bi="en">{count} steps, one at a time</span>
+          <span data-bi="sep"> · </span>
+          <span lang="hi" data-bi="hi" className="font-devanagari">{count} चरण, एक-एक करके</span>
         </span>
       </span>
     </button>

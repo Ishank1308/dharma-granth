@@ -63,7 +63,7 @@ export function IllustratedChapterHighlights({
           <p className="editorial-section-eyebrow">ग्रन्थ प्रवेश · Illustrated entry points</p>
           <h2 id="chapter-highlights-title" className="editorial-section-title mt-1">Explore a section</h2>
         </div>
-        <a href="/sources/#picture-credits" className="focus-ring inline-flex min-h-6 items-center rounded-pill px-1 text-caption-1 text-dharma-muted underline decoration-dharma-border underline-offset-2 hover:text-dharma-text">
+        <a href="/sources/#picture-credits" className="focus-ring inline-flex min-h-6 items-center gap-1 rounded-pill px-1 text-caption-1 text-dharma-muted underline decoration-dharma-border underline-offset-2 hover:text-dharma-text">
           <span data-bi="en">Picture credits</span> <span aria-hidden="true" data-bi="sep">·</span>{' '}
           <span lang="hi" data-bi="hi" className="font-devanagari">चित्र-श्रेय</span>
         </a>

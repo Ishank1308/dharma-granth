@@ -205,7 +205,7 @@ export default function KaranasPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
       />
 
-      <div className="mx-auto max-w-6xl px-gutter pt-8 pb-16 relative z-10">
+      <div className="mx-auto max-w-content px-gutter pt-8 pb-16 relative z-10">
         <Breadcrumbs
           items={[
             { label: 'Home', href: '/' },

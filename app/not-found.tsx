@@ -31,7 +31,7 @@ export default function NotFound() {
         <div className="flex flex-wrap justify-center gap-3">
           <a
             href="/"
-            className="inline-flex items-center gap-2 bg-saffron-600 text-white px-5 py-3 rounded-full font-semibold hover:bg-saffron-700 transition"
+            className="apple-pill focus-ring gap-2 px-5 font-semibold"
           >
             <Home className="w-4 h-4" />
             मुख्य पृष्ठ · Home

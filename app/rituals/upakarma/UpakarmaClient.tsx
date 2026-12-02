@@ -58,14 +58,14 @@ export function UpakarmaClient() {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <span className="text-xs uppercase tracking-wider font-semibold text-saffron-700 dark:text-saffron-300">
-              <span lang="hi" data-bi="hi" className="font-devanagari">क्रमबद्ध अनुष्ठान विधि</span>
-              <span data-bi="sep" aria-hidden="true"> · </span>
               <span data-bi="en">Sequential Liturgical Walkthrough</span>
+              <span data-bi="sep" aria-hidden="true"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">क्रमबद्ध अनुष्ठान विधि</span>
             </span>
             <h2 className="text-xl md:text-2xl font-serif font-bold text-dharma-text mt-0.5">
-              <span lang="hi" data-bi="hi" className="font-devanagari">उपाकर्म के 5 पवित्र सोपान</span>
-              <span data-bi="sep" aria-hidden="true"> (</span>
               <span data-bi="en">5 Sacred Steps</span>
+              <span data-bi="sep" aria-hidden="true"> (</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">उपाकर्म के 5 पवित्र सोपान</span>
               <span data-bi="sep" aria-hidden="true">)</span>
             </h2>
           </div>
@@ -145,9 +145,9 @@ export function UpakarmaClient() {
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 border-b border-dharma-border">
             <div>
               <span className="text-xs font-bold text-saffron-700 dark:text-saffron-300 uppercase tracking-wider block">
-                <span lang="hi" data-bi="hi" className="font-devanagari">सोपान {currentStep.stepNumber}</span>
+                <span data-bi="en">Step {currentStep.stepNumber} of 5</span>
                 <span data-bi="sep" aria-hidden="true"> · </span>
-                <span data-bi="en">Step {currentStep.stepNumber} of 5</span>{' '}
+                <span lang="hi" data-bi="hi" className="font-devanagari">सोपान {currentStep.stepNumber}</span>{' '}
                 <span>({currentStep.durationHi})</span>
               </span>
               <h3 className="text-xl md:text-2xl font-serif font-bold text-dharma-text mt-1">
@@ -170,9 +170,9 @@ export function UpakarmaClient() {
               <span>
                 {completedSteps[currentStep.stepNumber] ? (
                   <>
-                    <span lang="hi" data-bi="hi" className="font-devanagari">सम्पन्न</span>
-                    <span data-bi="sep" aria-hidden="true"> (</span>
                     <span data-bi="en">Marked Done</span>
+                    <span data-bi="sep" aria-hidden="true"> (</span>
+                    <span lang="hi" data-bi="hi" className="font-devanagari">सम्पन्न</span>
                     <span data-bi="sep" aria-hidden="true">)</span>
                   </>
                 ) : (
@@ -189,7 +189,7 @@ export function UpakarmaClient() {
           {/* Action Guidelines */}
           <div className="mb-6 space-y-3">
             <h4 className="text-xs uppercase tracking-wider font-semibold text-dharma-muted">
-              <span lang="hi" data-bi="hi">अनुष्ठान विधि एवं नियम</span><span data-bi="sep"> (</span><span data-bi="en">Ritual Actions</span><span data-bi="sep">)</span>:
+              <span data-bi="en">Ritual Actions</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">अनुष्ठान विधि एवं नियम</span><span data-bi="sep">)</span>:
             </h4>
             <div className="grid sm:grid-cols-2 gap-3">
               {currentStep.ritualsHi.map((rit, idx) => (
@@ -253,9 +253,9 @@ export function UpakarmaClient() {
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <div>
                       <h4 className="font-serif font-bold text-sm text-dharma-text">
-                        <span lang="hi" data-bi="hi" className="font-devanagari">108 कामोऽकार्षीत् जप गणक</span>
-                        <span data-bi="sep" aria-hidden="true"> (</span>
                         <span data-bi="en">Interactive Japa Counter</span>
+                        <span data-bi="sep" aria-hidden="true"> (</span>
+                        <span lang="hi" data-bi="hi" className="font-devanagari">108 कामोऽकार्षीत् जप गणक</span>
                         <span data-bi="sep" aria-hidden="true">)</span>
                       </h4>
                       <p lang="hi" className="text-xs text-dharma-muted mt-0.5">
@@ -301,7 +301,7 @@ export function UpakarmaClient() {
                     className="h-2 w-full bg-dharma-bg rounded-full overflow-hidden mt-3 border border-dharma-border"
                   >
                     <div
-                      className="h-full bg-gradient-to-r from-amber-500 to-saffron-600 transition-all duration-300"
+                      className="h-full bg-gradient-to-r from-amber-500 to-saffron-600 transition-all duration-standard"
                       style={{ width: `${(japaCount / 108) * 100}%` }}
                     />
                   </div>
@@ -316,9 +316,9 @@ export function UpakarmaClient() {
       <section className="rounded-3xl border border-dharma-border bg-dharma-card p-6 md:p-8 space-y-6 shadow-sm">
         <div>
           <span className="text-xs uppercase tracking-wider font-semibold text-saffron-700 dark:text-saffron-300">
-            <span lang="hi" data-bi="hi" className="font-devanagari">आध्यात्मिक स्वरूप एवं प्रतीकवाद</span>
-            <span data-bi="sep" aria-hidden="true"> · </span>
             <span data-bi="en">Divine Architecture</span>
+            <span data-bi="sep" aria-hidden="true"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">आध्यात्मिक स्वरूप एवं प्रतीकवाद</span>
           </span>
           <h2 lang="hi" className="text-xl md:text-2xl font-serif font-bold text-dharma-text mt-0.5">
             यज्ञोपवीत की संरचना एवं नौ तन्तुओं का रहस्य
@@ -332,7 +332,7 @@ export function UpakarmaClient() {
         <div className="grid sm:grid-cols-3 gap-4">
           <div className="p-4 rounded-2xl border border-dharma-border bg-dharma-bg/60 space-y-2">
             <div className="flex items-center justify-between">
-              <h3 className="font-serif font-bold text-sm text-dharma-text">1. <span lang="hi" data-bi="hi">देव-ऋण</span><span data-bi="sep"> (</span><span data-bi="en">Deva Rina</span><span data-bi="sep">)</span></h3>
+              <h3 className="font-serif font-bold text-sm text-dharma-text">1. <span data-bi="en">Deva Rina</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">देव-ऋण</span><span data-bi="sep">)</span></h3>
               <span className="text-[11px] px-2 py-0.5 rounded-md bg-amber-500/10 text-amber-800 dark:text-amber-300 font-semibold">
                 सत्त्व गुण
               </span>
@@ -344,7 +344,7 @@ export function UpakarmaClient() {
 
           <div className="p-4 rounded-2xl border border-dharma-border bg-dharma-bg/60 space-y-2">
             <div className="flex items-center justify-between">
-              <h3 className="font-serif font-bold text-sm text-dharma-text">2. <span lang="hi" data-bi="hi">ऋषि-ऋण</span><span data-bi="sep"> (</span><span data-bi="en">Rishi Rina</span><span data-bi="sep">)</span></h3>
+              <h3 className="font-serif font-bold text-sm text-dharma-text">2. <span data-bi="en">Rishi Rina</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">ऋषि-ऋण</span><span data-bi="sep">)</span></h3>
               <span className="text-[11px] px-2 py-0.5 rounded-md bg-blue-500/10 text-blue-800 dark:text-blue-300 font-semibold">
                 रजस् गुण
               </span>
@@ -356,7 +356,7 @@ export function UpakarmaClient() {
 
           <div className="p-4 rounded-2xl border border-dharma-border bg-dharma-bg/60 space-y-2">
             <div className="flex items-center justify-between">
-              <h3 className="font-serif font-bold text-sm text-dharma-text">3. <span lang="hi" data-bi="hi">पितृ-ऋण</span><span data-bi="sep"> (</span><span data-bi="en">Pitru Rina</span><span data-bi="sep">)</span></h3>
+              <h3 className="font-serif font-bold text-sm text-dharma-text">3. <span data-bi="en">Pitru Rina</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">पितृ-ऋण</span><span data-bi="sep">)</span></h3>
               <span className="text-[11px] px-2 py-0.5 rounded-md bg-emerald-500/10 text-emerald-800 dark:text-emerald-300 font-semibold">
                 तमस् गुण
               </span>
@@ -372,9 +372,9 @@ export function UpakarmaClient() {
           <h3 className="text-sm font-serif font-bold text-dharma-text flex items-center gap-2">
             <Layers className="w-4 h-4 text-saffron-700 dark:text-saffron-300" aria-hidden="true" />
             <span>
-              <span lang="hi" data-bi="hi" className="font-devanagari">प्रत्येक सूत्र के नौ तन्तु</span>
-              <span data-bi="sep" aria-hidden="true"> (</span>
               <span data-bi="en">9 Divine Threads</span>
+              <span data-bi="sep" aria-hidden="true"> (</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">प्रत्येक सूत्र के नौ तन्तु</span>
               <span data-bi="sep" aria-hidden="true">)</span>
             </span>
           </h3>
@@ -428,9 +428,9 @@ export function UpakarmaClient() {
             <Sun className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" aria-hidden="true" />
             <div>
               <strong>
-                <span lang="hi" data-bi="hi" className="font-devanagari">ब्रह्मग्रन्थि</span>
-                <span data-bi="sep" aria-hidden="true"> (</span>
                 <span data-bi="en">The Sacred Knot of Unity</span>
+                <span data-bi="sep" aria-hidden="true"> (</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">ब्रह्मग्रन्थि</span>
                 <span data-bi="sep" aria-hidden="true">)</span>
                 :
               </strong>{' '}
@@ -446,9 +446,9 @@ export function UpakarmaClient() {
       <section className="space-y-6">
         <div>
           <span className="text-xs uppercase tracking-wider font-semibold text-saffron-700 dark:text-saffron-300">
-            <span lang="hi" data-bi="hi" className="font-devanagari">भारत की विविधता में एकात्मता</span>
-            <span data-bi="sep" aria-hidden="true"> · </span>
             <span data-bi="en">Pan-Indian Observance</span>
+            <span data-bi="sep" aria-hidden="true"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">भारत की विविधता में एकात्मता</span>
           </span>
           <h2 lang="hi" className="text-xl md:text-2xl font-serif font-bold text-dharma-text mt-0.5">
             क्षेत्रीय परम्पराएँ एवं उपाकर्म रूप
@@ -480,9 +480,9 @@ export function UpakarmaClient() {
           <h3 className="text-lg font-serif font-bold text-dharma-text flex items-center gap-2">
             <Info className="w-5 h-5 text-saffron-700 dark:text-saffron-300" aria-hidden="true" />
             <span>
-              <span lang="hi" data-bi="hi" className="font-devanagari">उपाकर्म एवं यज्ञोपवीत प्रश्नोत्तरी</span>
-              <span data-bi="sep" aria-hidden="true"> (</span>
               <span data-bi="en">Frequently Asked Questions</span>
+              <span data-bi="sep" aria-hidden="true"> (</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">उपाकर्म एवं यज्ञोपवीत प्रश्नोत्तरी</span>
               <span data-bi="sep" aria-hidden="true">)</span>
             </span>
           </h3>

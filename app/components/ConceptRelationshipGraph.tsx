@@ -124,7 +124,7 @@ export function ConceptRelationshipGraph({
                   stroke={isHighlighted ? 'url(#' + idPrefix + '-glow)' : 'currentColor'}
                   className={
                     isHighlighted
-                      ? 'stroke-2 transition-all duration-300'
+                      ? 'stroke-2 transition-all duration-standard'
                       : 'text-amber-300/40 dark:text-stone-700/50 stroke-1'
                   }
                 />
@@ -183,7 +183,7 @@ export function ConceptRelationshipGraph({
                   {/* Node Circle */}
                   <circle
                     r={isSelected ? 26 : 22}
-                    className={`transition-all duration-300 ${
+                    className={`transition-all duration-standard ${
                       isSelected
                         ? 'fill-saffron-700 dark:fill-saffron-600 stroke-amber-200 shadow-md'
                         : isRelated

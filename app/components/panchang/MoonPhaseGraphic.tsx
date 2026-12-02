@@ -88,7 +88,7 @@ export function MoonPhaseGraphic({
         {illuminatedPath && (
           <path
             d={illuminatedPath}
-            className="fill-amber-100 dark:fill-amber-200 transition-all duration-300"
+            className="fill-amber-100 dark:fill-amber-200 transition-all duration-standard"
           />
         )}
 

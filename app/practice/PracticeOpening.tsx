@@ -171,9 +171,10 @@ export function PracticeOpening({ active }: { active: (id: TodayPracticeId) => b
               <span data-bi="en" className="block">{en}</span>{' '}
               <span lang="hi" data-bi="hi" data-bi-lead className="block font-devanagari text-footnote font-normal text-dharma-muted">{hi}</span>
               {sub && <>{' '}<span className="mt-1 block text-[14px] leading-snug text-dharma-muted">{sub}</span></>}
-              {href === '/practice/bookmarks/' && (
+              {/* Every tile keeps this line so their titles sit at the same height; only Saved verses fills it. */}
+              {href === '/practice/bookmarks/' ? (
                 <>{' '}<span className="mt-1 block min-h-[1.125rem] text-footnote tabular-nums text-dharma-muted" data-saved-count>{today && today.saved > 0 ? `${today.saved} saved` : ''}</span></>
-              )}
+              ) : !sub ? <span className="mt-1 block min-h-[1.125rem]" aria-hidden="true" /> : null}
             </span>
           </Link>
         </BentoCell>

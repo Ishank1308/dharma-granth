@@ -361,7 +361,7 @@ export function ConceptGraph({ articleIds }: { articleIds: string[] }) {
       <section aria-labelledby="mobile-concepts-heading" className="mb-5 lg:hidden">
         <div className="mb-3">
           <h2 id="mobile-concepts-heading" className="font-serif text-lg font-bold text-dharma-text">
-            <span lang="hi" data-bi="hi">अवधारणाएँ</span><span data-bi="sep"> · </span><span data-bi="en">Browse concepts</span>
+            <span data-bi="en">Browse concepts</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">अवधारणाएँ</span>
           </h2>
           <p className="mt-1 text-sm text-dharma-muted">
             Expand a concept to read its summary and see its connections.

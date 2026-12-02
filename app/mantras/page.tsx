@@ -118,7 +118,7 @@ export default function MantrasPage() {
 
       {/* Hero */}
       <section className="relative overflow-hidden bg-gradient-to-b from-amber-950/25 via-saffron-950/15 to-transparent pt-8 sm:pt-12 pb-14 border-b border-dharma-border">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+        <div className="mx-auto max-w-content px-gutter text-center">
           <PageCover photo="yajna" className="mx-auto max-w-3xl" />
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-saffron-500/10 text-saffron-700 dark:text-saffron-300 border border-saffron-500/20 mb-4">
             <Sparkles className="w-3.5 h-3.5" />
@@ -137,7 +137,7 @@ export default function MantrasPage() {
       </section>
 
       {/* Client Filter & Interactive Cards */}
-      <section className="max-w-5xl mx-auto px-4 sm:px-6 pt-10">
+      <section className="mx-auto max-w-content px-gutter pt-10">
         <MantrasFilterClient mantras={SACRED_MANTRAS} />
       </section>
     </main>

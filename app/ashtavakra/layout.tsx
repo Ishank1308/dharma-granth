@@ -21,7 +21,7 @@ export default function AshtavakraLayout({ children }: { children: ReactNode }) 
       {/* Applies a saved visual mode before first paint. */}
       <script dangerouslySetInnerHTML={{ __html: ASH_INIT_SCRIPT }} />
       <div className="border-b border-dharma-border/50 bg-dharma-bg/80">
-        <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 overflow-x-auto whitespace-nowrap px-4 py-1 sm:px-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        <div className="mx-auto flex max-w-content items-center justify-between gap-3 overflow-x-auto whitespace-nowrap px-4 py-1 sm:px-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           <Link
             href="/ashtavakra/"
             lang="hi"

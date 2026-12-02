@@ -212,9 +212,9 @@ export function MobileNavDrawer({
                 id="drawer-nav-heading"
                 className="text-[11px] font-bold text-dharma-muted"
               >
-                <span lang="hi" data-bi="hi" className="font-devanagari">मुख्य अनुभाग</span>
-                <span data-bi="sep"> · </span>
                 <span data-bi="en" className="uppercase tracking-wider">Navigation</span>
+                <span data-bi="sep"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">मुख्य अनुभाग</span>
               </h3>
               <span className="text-[10px] text-dharma-muted font-devanagari">
                 {drawerSections.length} पावन विभाग
@@ -258,11 +258,11 @@ export function MobileNavDrawer({
 
                       <div className="flex flex-col min-w-0">
                         <div className="flex items-center gap-1.5 min-w-0">
-                          <span lang="hi" data-bi="hi" className="truncate font-devanagari text-sm font-bold">{item.label}</span>
-                          <span data-bi="sep" aria-hidden="true" className="hidden min-[380px]:inline text-xs font-normal text-dharma-muted">·</span>
-                          <span data-bi="en" data-bi-lead className="hidden min-[380px]:inline truncate text-xs font-normal text-dharma-muted">
+                          <span data-bi="en" className="truncate text-sm font-bold">
                             {item.labelEn}
                           </span>
+                          <span data-bi="sep" aria-hidden="true" className="hidden min-[380px]:inline text-xs font-normal text-dharma-muted">·</span>
+                          <span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari hidden min-[380px]:inline truncate text-xs font-normal text-dharma-muted">{item.label}</span>
                         </div>
                         <span className="truncate text-[11px] font-normal text-dharma-muted">
                           {item.description}
@@ -310,14 +310,14 @@ export function MobileNavDrawer({
                 className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-dharma-muted"
               >
                 <Settings2 className="h-3.5 w-3.5 text-saffron-600" aria-hidden="true" />
-                <span><span lang="hi" data-bi="hi">भाषा व थीम सेटिंग्स</span><span data-bi="sep"> · </span><span data-bi="en">Preferences</span></span>
+                <span><span data-bi="en">Preferences</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">भाषा व थीम सेटिंग्स</span></span>
               </h3>
             </div>
 
             {/* Language Selector (≥ 44px touch targets) */}
             <div>
               <p className="mb-2 block text-xs font-semibold text-dharma-text">
-                <span lang="hi" data-bi="hi">पठन भाषा</span><span data-bi="sep"> · </span><span data-bi="en">Reading Language</span>
+                <span data-bi="en">Reading Language</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">पठन भाषा</span>
               </p>
               <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label="भाषा प्राथमिकता">
                 {LANGUAGE_OPTIONS.map((opt) => {
@@ -356,7 +356,7 @@ export function MobileNavDrawer({
             {/* Theme Selector (≥ 44px touch targets) */}
             <div>
               <p className="mb-2 block text-xs font-semibold text-dharma-text">
-                <span lang="hi" data-bi="hi">थीम मोड</span><span data-bi="sep"> · </span><span data-bi="en">Display Theme</span>
+                <span data-bi="en">Display Theme</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">थीम मोड</span>
               </p>
               <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label="थीम मोड">
                 {THEMES.map((opt) => {
@@ -409,7 +409,7 @@ export function MobileNavDrawer({
               id="drawer-discover-heading"
               className="mb-2 px-1 text-[11px] font-bold uppercase tracking-wider text-dharma-muted"
             >
-              <span><span lang="hi" data-bi="hi">अतिरिक्त संदर्भ व साधन</span><span data-bi="sep"> · </span><span data-bi="en">More Reference</span></span>
+              <span><span data-bi="en">More Reference</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">अतिरिक्त संदर्भ व साधन</span></span>
             </h3>
             <div className="space-y-3">
               {groupsWithUniqueItems.map((group) => {
@@ -418,8 +418,9 @@ export function MobileNavDrawer({
                   <div key={group.name} className="space-y-1.5">
                     <div className="flex items-center gap-1.5 px-1 text-[10.5px] font-semibold text-saffron-700 dark:text-saffron-300">
                       <GroupIcon className="h-3 w-3 shrink-0" aria-hidden="true" />
+                      <span data-bi="en" className="uppercase tracking-wider">{group.nameEn}</span>
+                      <span data-bi="sep" aria-hidden="true">·</span>
                       <span lang="hi" data-bi="hi" className="font-devanagari">{group.name}</span>
-                      <span data-bi="en-only" className="uppercase tracking-wider">{group.nameEn}</span>
                     </div>
                     <div className="flex flex-wrap gap-1.5">
                       {group.items.map((item) => (
@@ -427,13 +428,14 @@ export function MobileNavDrawer({
                           key={item.href}
                           href={item.href}
                           onClick={onClose}
-                          className={`inline-flex min-h-[44px] items-center rounded-xl border px-3 py-2 text-xs font-semibold transition active:scale-95 ${
+                          className={`inline-flex min-h-[44px] items-center gap-1 rounded-xl border px-3 py-2 text-xs font-semibold transition active:scale-95 ${
                             isActive(item.href)
                               ? 'border-saffron-400 bg-saffron-500/10 text-saffron-700 dark:text-saffron-300 font-bold'
                               : 'border-dharma-border/80 bg-dharma-bg text-dharma-muted hover:border-saffron-300 hover:text-dharma-text'
                           }`}
                         >
-                          {item.label}
+                          <span data-bi="en">{item.labelEn}</span>
+                          <span lang="hi" data-bi="hi" className="font-devanagari font-normal">{item.label}</span>
                         </Link>
                       ))}
                     </div>

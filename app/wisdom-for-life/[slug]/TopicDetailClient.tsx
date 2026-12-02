@@ -113,7 +113,7 @@ export function TopicDetailClient({
       {/* ── Breadcrumb & Top Navigation ─────────────────────────── */}
       <nav
         aria-label="Breadcrumb"
-        className="max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-4 flex items-center justify-between text-xs sm:text-sm text-dharma-muted"
+        className="max-w-content mx-auto px-4 sm:px-6 pt-6 pb-4 flex items-center justify-between text-xs sm:text-sm text-dharma-muted"
       >
         <div className="flex items-center gap-2 flex-wrap">
           <Link href="/" className="hover:text-saffron-600 transition">
@@ -143,7 +143,7 @@ export function TopicDetailClient({
           className={`pointer-events-none absolute top-0 right-0 w-96 h-96 rounded-full blur-3xl opacity-15 bg-gradient-to-br ${topic.colorGradient}`}
         />
 
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 relative z-10">
+        <div className="max-w-content mx-auto px-4 sm:px-6 relative z-10">
           <div className="fade-up-in flex flex-col md:flex-row items-center md:items-start gap-8 justify-between">
             <div className="flex-1 text-center md:text-left">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400 bg-dharma-bg px-3.5 py-1.5 rounded-full border border-dharma-border mb-4">
@@ -179,9 +179,9 @@ export function TopicDetailClient({
                 >
                   <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>
-                    <span lang="hi" data-bi="hi">संवादात्मक स्वाध्याय पथ</span>
-                    <span data-bi="sep"> · </span>
                     <span data-bi="en">Interactive 5-Step Inquiry</span>
+                    <span data-bi="sep"> · </span>
+                    <span lang="hi" data-bi="hi">संवादात्मक स्वाध्याय पथ</span>
                   </span>
                 </button>
                 <ShareChips
@@ -207,7 +207,7 @@ export function TopicDetailClient({
       </header>
 
       {/* ── Main Content Container ───────────────────────────────── */}
-      <main className="max-w-5xl mx-auto px-4 sm:px-6 pt-8 relative z-20 space-y-12">
+      <main className="max-w-content mx-auto px-4 sm:px-6 pt-8 relative z-20 space-y-12">
         {showWalkthrough && (
           <TopicInteractiveWalkthrough topic={topic} onClose={() => setShowWalkthrough(false)} />
         )}

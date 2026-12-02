@@ -256,9 +256,9 @@ export function GuidedSadhanaSessionWidget() {
         <div className="space-y-1">
           <p className="inline-flex flex-wrap items-center gap-1.5 text-caption font-semibold text-dharma-saffron">
             <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            <span lang="hi" data-bi="hi" className="font-devanagari">संपादकीय अभ्यास · मूल शास्त्र नहीं</span>
-            <span data-bi="sep"> · </span>
             <span data-bi="en">Editorial Application · Not Scripture</span>
+            <span data-bi="sep"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">संपादकीय अभ्यास · मूल शास्त्र नहीं</span>
           </p>
           <h2 className="text-title-3 font-semibold text-dharma-text">
             <span data-bi="en">5-Minute Guided Sadhana Flow</span>
@@ -292,9 +292,9 @@ export function GuidedSadhanaSessionWidget() {
       <div className="flex flex-wrap items-start justify-between gap-3 border-b border-dharma-border pb-4">
         <div>
           <p className="text-[11px] font-bold uppercase tracking-wider text-dharma-saffron">
-            <span lang="hi" data-bi="hi" className="font-devanagari normal-case">संपादकीय साधना अभ्यास · मूल शास्त्र नहीं · उपकरण पर निजी</span>
-            <span data-bi="sep"> · </span>
             <span data-bi="en">Editorial Application · Not Scripture · Private on Device</span>
+            <span data-bi="sep"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari normal-case">संपादकीय साधना अभ्यास · मूल शास्त्र नहीं · उपकरण पर निजी</span>
           </p>
           <h2 id="guided-sadhana-heading" className="mt-1 text-title-2 font-semibold text-dharma-text">
             <span data-bi="en">5-Minute Sadhana Studio</span>
@@ -345,9 +345,9 @@ export function GuidedSadhanaSessionWidget() {
             >
               <span className="font-mono text-[11px] font-bold tabular-nums text-dharma-saffron">{s.num}</span>
               <span>
-                <span lang="hi" data-bi="hi" className="font-devanagari">{s.hi}</span>
-                <span data-bi="sep"> · </span>
                 <span data-bi="en">{s.en}</span>
+                <span data-bi="sep"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">{s.hi}</span>
               </span>
             </button>
           );

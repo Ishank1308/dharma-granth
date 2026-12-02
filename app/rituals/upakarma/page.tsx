@@ -91,7 +91,7 @@ export default function UpakarmaPage() {
 
       {/* Hero Header */}
       <section className="relative overflow-hidden border-b border-dharma-border bg-gradient-to-b from-amber-500/15 via-saffron-500/5 to-transparent pt-10 pb-12">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        <div className="max-w-content mx-auto px-4 sm:px-6">
           {/* Breadcrumbs */}
           <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-xs text-dharma-muted mb-4">
             <Link href="/" className="focus-ring rounded px-1 py-0.5 hover:text-saffron-700 dark:hover:text-saffron-300 transition">
@@ -99,16 +99,16 @@ export default function UpakarmaPage() {
             </Link>
             <ChevronRight className="w-3.5 h-3.5" aria-hidden="true" />
             <Link href="/rituals/" className="focus-ring rounded px-1 py-0.5 hover:text-saffron-700 dark:hover:text-saffron-300 transition">
-              <span lang="hi" data-bi="hi" className="font-devanagari">अनुष्ठान</span>
-              <span data-bi="sep" aria-hidden="true"> (</span>
               <span data-bi="en">Rituals</span>
+              <span data-bi="sep" aria-hidden="true"> (</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">अनुष्ठान</span>
               <span data-bi="sep" aria-hidden="true">)</span>
             </Link>
             <ChevronRight className="w-3.5 h-3.5" aria-hidden="true" />
             <span aria-current="page" className="text-dharma-text font-medium">
-              <span lang="hi" data-bi="hi" className="font-devanagari">उपाकर्म विधान</span>
-              <span data-bi="sep" aria-hidden="true"> (</span>
               <span data-bi="en">Upakarma Guide</span>
+              <span data-bi="sep" aria-hidden="true"> (</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">उपाकर्म विधान</span>
               <span data-bi="sep" aria-hidden="true">)</span>
             </span>
           </nav>
@@ -117,9 +117,9 @@ export default function UpakarmaPage() {
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-saffron-500/10 border border-saffron-500/20 text-xs font-semibold text-saffron-700 dark:text-saffron-300 mb-3">
               <Sun className="w-3.5 h-3.5" aria-hidden="true" />
               <span>
-                <span lang="hi" data-bi="hi" className="font-devanagari">श्रावणी पूर्णिमा</span>
-                <span data-bi="sep" aria-hidden="true"> · </span>
                 <span data-bi="en">Shravani Upakarma &amp; Avani Avittam</span>
+                <span data-bi="sep" aria-hidden="true"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">श्रावणी पूर्णिमा</span>
               </span>
             </div>
 
@@ -153,7 +153,7 @@ export default function UpakarmaPage() {
       </section>
 
       {/* Main Interactive Guide */}
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-8">
+      <div className="max-w-content mx-auto px-4 sm:px-6 pt-8">
         <UpakarmaClient />
 
         {/* Cross Links */}

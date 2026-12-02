@@ -160,9 +160,11 @@ export function KalaChakra({ state }: { state: ChakraState | null }) {
       <motion.path
         d={star.map(([x, y], i) => `${i ? 'L' : 'M'}${x} ${y}`).join(' ')}
         className="cosmos-star"
-        initial={reduce ? false : { pathLength: 0, opacity: 0 }}
+        // Same starting pose in the server HTML for every reader (a different `initial` under Reduce
+        // Motion broke hydration); with Reduce Motion it draws at once.
+        initial={{ pathLength: 0, opacity: 0 }}
         animate={{ pathLength: 1, opacity: 1 }}
-        transition={{ duration: 2.4, ease: [0.16, 1, 0.3, 1], delay: 0.4 }}
+        transition={reduce ? { duration: 0 } : { duration: 2.4, ease: [0.16, 1, 0.3, 1], delay: 0.4 }}
       />
       {LIMBS.map((l, i) => {
         const [x, y] = polar(LIMB_R, i * 72);
