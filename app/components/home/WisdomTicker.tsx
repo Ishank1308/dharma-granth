@@ -59,11 +59,12 @@ export function WisdomTicker() {
         <span data-bi="en">Sayings of the Upaniṣads</span> <span lang="hi" data-bi="hi">उपनिषद् के महावाक्य</span>
       </h2>
       <div className="sayings mx-auto max-w-content px-gutter" data-testid="wisdom-ticker" style={{ '--hold': `${HOLD}s` } as React.CSSProperties}>
-        <input id="sayings-pause" type="checkbox" className="sayings-pause sr-only" />
+        <input id="sayings-pause" type="checkbox" className="sayings-pause sr-only" aria-label="Pause the sayings · महावाक्य रोकें" />
         <ul className="sayings-list">
           {SAYINGS.map((s, i) => (
             <li key={s.sa} className="saying" style={{ '--i': i } as React.CSSProperties}>
-              <Link href={readHref(s.scriptureId, s.chapter, s.verse)} className="group saying-link">
+              {/* No prefetch: a dotted verse number (1.4.10) makes the export's prefetch file name wrong (404). */}
+              <Link href={readHref(s.scriptureId, s.chapter, s.verse)} prefetch={false} className="group saying-link">
                 <span lang="sa" className="shloka-text saying-sa text-dharma-saffron">
                   {s.sa}
                 </span>{' '}

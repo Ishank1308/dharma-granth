@@ -258,7 +258,7 @@ export function LibraryCard({
         </p>
 
         {(beginner || time) && (
-          <p className={`mt-2 flex flex-wrap items-center gap-1.5${row('max-sm:mt-1 max-sm:pr-6')}`} data-testid="library-cues">
+          <p className={`mt-2 flex flex-wrap items-center gap-1.5${row('max-sm:hidden')}`} data-testid="library-cues">
             {beginner && (
               <span className="library-cue library-cue-start">
                 <span data-bi="en">Good first read</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">आरम्भ के लिए</span>
