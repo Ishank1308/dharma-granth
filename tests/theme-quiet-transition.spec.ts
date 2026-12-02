@@ -13,7 +13,7 @@ test('theme switching remains instant in Data Saver and Reading Lite', async ({ 
       localStorage.setItem('dharma.perf.dataSaver', String(dataSaver));
       localStorage.setItem('dharma.perf.readingLite', String(readingLite));
       localStorage.setItem('dharma.perf.lowPower', 'false');
-      if (dataSaver) localStorage.setItem('dharma-theme', 'night');
+      if (dataSaver) (localStorage.setItem('dharma-theme', 'night'), localStorage.setItem('dharma-theme-chosen', '1'));
     }, { dataSaver, readingLite });
     await page.reload();
     if (dataSaver) await expect(page.locator('html')).toHaveAttribute('data-data-saver', 'true');

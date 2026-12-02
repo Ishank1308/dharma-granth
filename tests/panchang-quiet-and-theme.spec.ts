@@ -23,7 +23,7 @@ test('Reading Lite stills Panchang ambient sky and Kāla-chakra without hiding t
 
 for (const theme of ['sunset', 'night'] as const) {
   test(`Practice inherits the ${theme} canvas while preserving a transparent page shell`, async ({ page }) => {
-    await page.addInitScript((value) => window.localStorage.setItem('dharma-theme', value), theme);
+    await page.addInitScript((value) => (window.localStorage.setItem('dharma-theme', value), window.localStorage.setItem('dharma-theme-chosen', '1')), theme);
     await page.goto('/practice/');
     await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
 

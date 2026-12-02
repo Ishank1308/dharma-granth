@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 test('compact Light/Dark theme menu opens focused and supports arrows, Enter, Escape and Tab', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.addInitScript(() => localStorage.setItem('dharma-theme', 'night'));
+  await page.addInitScript(() => (localStorage.setItem('dharma-theme', 'night'), localStorage.setItem('dharma-theme-chosen', '1')));
   await page.goto('/');
 
   const trigger = page.getByRole('button', { name: /थीम बदलें · Theme/ });
