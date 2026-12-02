@@ -1,8 +1,8 @@
-# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 18:51 UTC)
+# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 19:12 UTC)
 
 ## Status
 
-- **Main list (all.json): 1800 entries, 15:68 to 51:24**, contiguous in reading order. Confidence: 1786 high, 14 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 2040 entries, 15:68 to 56:12**, contiguous in reading order. Confidence: 2023 high, 17 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 117 entries, 7:1 to 8:49.** These verses carry an English placeholder `commentary: "Sense: ..."` (Pargiter text, often on the wrong verse) and had no व्याख्या. Confidence: 117 high, 0 low.
 - Only keys with no व्याख्या on current master are included. Master's own Markandeya entries (4:1 to 15:67, PR #490) are not in these files and are not touched.
 
@@ -15,6 +15,7 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - Batch 3 (2 Dec): main list 40:6 to 45:38 (240; 239 high, 1 low).
 - Batch 4 (2 Dec): main list 45:39 to 48:20 (135, all high). Written by Opus, verified by Sonnet.
 - Batch 5 (2 Dec): main list 48:21 to 51:24 (225; 221 high, 4 low). Written by Sonnet (except 48:36 to 49:5, written by Opus), verified by Sonnet. 49:47 was left at medium by its verifier; the coordinating thread checked it against the Sanskrit and set it high.
+- Batch 6 (2 Dec): main list 51:25 to 56:12 (240; 237 high, 3 low). Written and verified by Sonnet.
 
 
 ## How checked
@@ -38,11 +39,11 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 ## Standing caveats and where they are used
 
 - **HINSA**, 45 entries: 17:13, 17:14, 18:14, 18:16, 18:19, 18:21, 18:27, 18:34, 18:35, 18:36, 18:37, 18:38, 18:54, 18:55, 19:22, 19:23, 20:52, 21:6, 21:7, 21:33, 21:35, 21:36, 21:37, 21:49, 21:81, 21:82, 21:83, 21:84, 21:85, 21:86, 21:87, 21:89, 22:18, 22:41, 22:43, 22:45, 23:15, 26:35, 26:38, 26:40, 37:14, 37:15, 37:16, 43:62, 43:74
-- **PHAL**, 35 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25, 49:76, 49:77, 49:78, 49:79, 49:80
-- **VARNA**, 56 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13, 41:10, 43:73, 49:2, 49:3, 49:4, 49:5, 49:6, 49:7, 49:47, 49:76, 49:77, 49:78, 50:60, 50:74, 50:75, 50:76, 50:77, 50:96, 51:24
-- **STRI**, 73 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2, 49:9, 50:47, 50:50, 50:51, 50:66, 50:73, 50:78, 50:79, 50:83, 50:87
-- **NARAK**, 18 entries: 15:68, 15:69, 15:70, 15:71, 15:72, 15:73, 15:74, 15:75, 15:76, 15:77, 15:79, 15:80, 15:81, 18:7, 28:9, 29:12, 29:31, 31:6
-- **SPARSH**, 40 entries: 17:25, 18:32, 31:26, 31:27, 32:21, 32:23, 32:24, 32:25, 34:23, 34:30, 34:79, 34:82, 34:83, 35:12, 35:13, 35:14, 35:20, 35:28, 35:33, 35:34, 35:35, 35:36, 35:37, 35:40, 35:41, 35:43, 35:44, 35:45, 35:46, 35:47, 35:48, 35:49, 35:50, 35:54, 50:44, 50:45, 50:47, 50:90, 50:95, 51:1
+- **PHAL**, 36 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25, 49:76, 49:77, 49:78, 49:79, 49:80, 52:32
+- **VARNA**, 62 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13, 41:10, 43:73, 49:2, 49:3, 49:4, 49:5, 49:6, 49:7, 49:47, 49:76, 49:77, 49:78, 50:60, 50:74, 50:75, 50:76, 50:77, 50:96, 51:24, 51:109, 51:110, 51:111, 51:113, 53:31, 54:17
+- **STRI**, 90 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2, 49:9, 50:47, 50:50, 50:51, 50:66, 50:73, 50:78, 50:79, 50:83, 50:87, 51:42, 51:45, 51:63, 51:64, 51:74, 51:77, 51:78, 51:79, 51:80, 51:89, 51:91, 51:101, 51:102, 51:103, 51:104, 51:115, 51:117
+- **NARAK**, 19 entries: 15:68, 15:69, 15:70, 15:71, 15:72, 15:73, 15:74, 15:75, 15:76, 15:77, 15:79, 15:80, 15:81, 18:7, 28:9, 29:12, 29:31, 31:6, 55:23
+- **SPARSH**, 44 entries: 17:25, 18:32, 31:26, 31:27, 32:21, 32:23, 32:24, 32:25, 34:23, 34:30, 34:79, 34:82, 34:83, 35:12, 35:13, 35:14, 35:20, 35:28, 35:33, 35:34, 35:35, 35:36, 35:37, 35:40, 35:41, 35:43, 35:44, 35:45, 35:46, 35:47, 35:48, 35:49, 35:50, 35:54, 50:44, 50:45, 50:47, 50:90, 50:95, 51:1, 51:97, 51:98, 51:116, 51:118
 - **MAMSA**, 15 entries: 19:10, 29:46, 32:2, 32:3, 32:4, 32:5, 32:6, 32:7, 32:8, 32:33, 32:34, 34:56, 35:2, 35:3, 35:4
 
 ## Low confidence (read these first)
@@ -61,6 +62,9 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - 49:45: Sanskrit and printed Hindi on proportions are garbled; the last unit is uncertain.
 - 50:70: Sanskrit of the second half is unclear (marmabheda puMsaH); the sense is tentative; omen-lore about doors.
 - 50:93: Sense of 'आहवं विना' is uncertain; the printed Hindi reads it as 'without war'. The explanation says so plainly.
+- 53:12: Phrase repeated from the previous verse and the Treta-yuga reference is unclear; probable digitisation duplication.
+- 53:13: Sanskrit is unclear (Prajavati, 'virat', Kardama's daughter); sense of the relationships not certain.
+- 54:32: Last word of the verse (पाठकाः) is unclear in the source; sense of the final clause uncertain.
 
 ## All other reviewNotes
 
@@ -760,6 +764,136 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - 51:21: Sanskrit phrase 'अनज्ञया जन्मनश्च' is garbled, so the printed Hindi is followed for it. Sensitive theme (pregnancy loss) handled gently; sentence continues from 51:19-20.
 - 51:22: Protective rites around pregnancy; sentence continues in 51:23.
 - 51:24: Mentions bringing in a chandala as a protective rite; VARNA caveat added; sentence continues beyond this verse.
+- 51:25: Verse straddles the end of a remedy and the start of the Niyojika description; Sanskrit slightly corrupt.
+- 51:30: 'सावर्णिकैः' (same-varna kin) rendered neutrally; not a ranking.
+- 51:35: Mentions nursing mothers' milk and liquor only as items in a list of losses.
+- 51:37: Second line of the Sanskrit is corrupt (कुत्रिमां, वर्ज्याचो च्छिष्टता); sense follows the printed Hindi.
+- 51:42: Women's bodily cycle described as a spirit's act; STRI caveat; not medical guidance.
+- 51:45: Statement about women (STRI); verse is about memory loss, not medical advice.
+- 51:46: Fertility theme; verse does not blame any couple.
+- 51:49: List-introduction verse: 38 offspring of the eight sons and eight daughters; names follow.
+- 51:54: Opening of a long prayer that continues in later verses; first-person 'me' is inside quotation marks.
+- 51:57: Sanskrit has a digitisation slip (महापताक for महापातक).
+- 51:58: Printed Hindi breaks off mid-sentence; sense completes in the next verse.
+- 51:59: Sense of 'चतुर्दश' (fourteen kinds of obstacles) is taken from the printed Hindi; the Sanskrit does not name the noun.
+- 51:60: Printed Hindi of this key contains the first line of the next verse; Sanskrit followed.
+- 51:61: Printed Hindi omits the first half of the verse (the list of Soma, Varuna, ocean, Savita, wind, fire).
+- 51:63: Pregnancy lore; STRI caveat added. Meaning of 'परिवर्त' follows printed Hindi.
+- 51:64: Pregnancy caution; STRI caveat added.
+- 51:68: Omen-lore about birds; no violence or ranking of communities.
+- 51:69: Omen belief presented as tradition, not as fact.
+- 51:70: Omen belief presented as tradition.
+- 51:71: Omen belief presented as tradition; no encouragement to abandon a home from fear.
+- 51:72: Omen belief presented as tradition.
+- 51:74: Menstrual days named; kept respectful and non-graphic; STRI caveat added.
+- 51:75: Marital-restraint days; kept non-graphic. Hindi sentence runs into the next verse.
+- 51:76: Heading-less continuation of the preceding list; Garbhahanta lineage begins.
+- 51:77: Pregnancy loss lore; STRI caveat added. Sensitive theme (loss of a pregnancy) kept gentle.
+- 51:78: Pregnant woman's conduct and affliction; STRI caveat. 'षण्मासान्' read as six months per printed Hindi. Mentions meat-eating but only as part of a conduct list.
+- 51:79: Part of the pregnant woman's affliction list; STRI caveat added.
+- 51:80: Night grief theme; gentle note on seeking support; STRI caveat added.
+- 51:83: Sanskrit has 'मया' (Markandeya speaking); kept in quotation.
+- 51:84: Stray numeral/danda ('८३ ॥') at start of Sanskrit; mentions intoxication, gentle note on support.
+- 51:85: Printed Hindi reverses the kama/akama pair; explanation follows the Sanskrit.
+- 51:86: Printed Hindi reverses the moksha/amoksha pair and may misplace 'durvinita'; explanation follows the Sanskrit.
+- 51:89: Women: statement about new brides; STRI caveat added.
+- 51:91: Women: mentions women using tools as seats; STRI caveat added.
+- 51:96: Sanskrit gives the three sons' names in the next verse; printed Hindi attaches them here.
+- 51:97: Purity rule (acamana); SPARSH caveat added.
+- 51:98: Purity rule (washing feet before the kitchen); SPARSH caveat added.
+- 51:101: Mentions marital intimacy at twilight; kept brief and non-graphic; STRI caveat added.
+- 51:102: Women and childbirth; names of three demonic figures; kept non-graphic; STRI caveat added.
+- 51:103: Marriage-rite timing and a woman's body; kept non-graphic; STRI caveat added.
+- 51:104: Women and marriage rites; non-graphic; STRI caveat added.
+- 51:105: Childbirth room and folk protective items; neutral.
+- 51:106: Folk fear of infant-snatching; neutral reading.
+- 51:107: Folk fear of infant-snatching; neutral reading.
+- 51:108: Printed Hindi says 'impure people'; rendered as lacking restraint.
+- 51:109: 'Chandala-yoni' here names mythical beings in the story, not a community; VARNA caveat added.
+- 51:110: 'Chandala-yoni' beings of the myth; not a community; VARNA caveat added.
+- 51:111: 'Chandala-yoni' beings of the myth; not a community; VARNA caveat added.
+- 51:113: Printed Hindi omits 'सा च' (she herself also perishes); mythical beings, VARNA caveat added.
+- 51:114: Fertility theme; kept non-graphic.
+- 51:115: Personified disorders affecting men and women; STRI caveat added, not medical advice.
+- 51:116: Purity and diet claims (unbathed eating, flesh-eating); SPARSH caveat added; traditional belief, not fact.
+- 51:117: Hatred personified as a female figure; STRI caveat added.
+- 51:118: Purity (shaucha) claim about men and women; SPARSH caveat added; traditional belief.
+- 51:120: Printed Hindi reads 'doshas' where the Sanskrit says svagunan (own qualities); followed the Sanskrit.
+- 51:121: Sanskrit 'yakshmanah santatau' is unclear; printed Hindi reads yakshas; close of the Duhsaha lineage.
+- 52:1: Sanskrit begins with the colophon of adhyaya 51 (Duhsahotpatti-samapana); verse proper opens the Rudra creation.
+- 52:2: Sanskrit 'tanayah' read as 'tanavah' (forms), following the printed Hindi and 52:9.
+- 52:9: Sacrificial initiate listed among the eight forms; no ranking implied.
+- 52:12: Self-harm theme (Sati gives up her body); framed as narrative, with a pointer to support.
+- 52:17: Printed Hindi inserts 'I (Markandeya)'; Sanskrit has aham; fine.
+- 52:18: Sanskrit omits the name of Dyutiman's son; printed Hindi supplies 'Ajara (Rajavan)' in brackets; text slightly unclear, genealogy sense plain.
+- 52:23: Chapter 52 genealogy; no caveat needed.
+- 52:27: The Sanskrit reads abhimani (printed Hindi: abhimani Agni); explained as an identifier of Agni, not pride.
+- 52:32: Phala-shruti (offspring promised for remembering the lineage); PHAL caveat added.
+- 53:1: Sanskrit begins with the colophon of adhyaya 52 (Rudrasargabhidhana) and the heading of adhyaya 53; the verse proper is Kraushtuki's request.
+- 53:2: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:3: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:4: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:5: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:6: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:7: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:8: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:9: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:10: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:11: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:14: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:15: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:16: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:17: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:18: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:19: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:20: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:21: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:22: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:23: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:24: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:25: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:26: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:27: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:28: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:29: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:30: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:31: Varna and ashrama stated; caveat added. Printed Hindi misaligned, explained from the Sanskrit.
+- 53:32: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:33: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:34: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:35: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:36: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:37: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:38: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:39: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:40: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:41: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:42: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:43: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:44: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 54:1: Sanskrit begins with the colophon of the 53rd adhyaya (Manvantarakathana); the verse proper is Kraushtuki's question on the earth.
+- 54:7: Mentions the sura (liquor) sea in a symbolic cosmography; non-endorsement sentence added.
+- 54:10: Verse is a sentence fragment completed in the next verse; printed Hindi also ends mid-sentence.
+- 54:17: Colour/varna simile in a geography verse; VARNA caveat added.
+- 54:19: Sentence continues into the next verse (names split across 19-20); source Sanskrit vishkambha spelling corrupt.
+- 54:25: Source Sanskrit has यतैव for यथैव (OCR slip).
+- 54:28: Sentence continues into the next verse.
+- 55:1: Sanskrit begins with the colophon of adhyaya 54 (Bhuvanakosha, Jambudvipa-varnana); the verse proper opens the forests and lakes.
+- 55:4: List verse; printed Hindi reads शीतान्त where the Sanskrit has शीतार्त. Names only.
+- 55:6: List of mountain names; printed Hindi spelling differs slightly from the Sanskrit (Trikuta).
+- 55:7: List of mountain names; the last name looks corrupt in the digitised Sanskrit.
+- 55:9: List of mountain names; printed Hindi spelling of Vaidurya differs.
+- 55:13: List of mountain names; Sanskrit and printed Hindi spell Shatashringi differently.
+- 55:15: Birth of the virtuous in the valleys is the Purana's traditional belief.
+- 55:16: Reflects the Purana's karma-bhoga distinction.
+- 55:17: Printed Hindi 'vihar' for devanam api: the Sanskrit says even for gods only enjoyment of merit.
+- 55:20: 'Mayodita' is the speaker's own 'I described'; kept inside quotes.
+- 55:21: Printed Sanskrit has a digitisation slip (bhadrashva).
+- 55:22: Traditional view of Bharata as karmabhumi; not a ranking of peoples.
+- 55:23: Mentions hells and animal births (NARAK caveat added).
+- 56:1: Sanskrit begins with the colophon of the fifty-fifth adhyaya (Bhuvanakosha); the verse proper is Markandeya beginning the Ganga's descent. The word 'dharadharam' in the Sanskrit is unclear; the sense follows the printed Hindi.
+- 56:6: Sanskrit has 'Varunoda', printed Hindi 'Arunoda'; the earlier list gives Arunoda.
+- 56:11: Fasting is mentioned; health caution included.
 
 
 # Second list (all-sense.json)
@@ -993,6 +1127,73 @@ None.
 - 50:96: Printed Hindi reads 'जातिधर्म' where the Sanskrit has 'ज्ञातिधर्म' (kin duties); VARNA caveat kept.
 - 51:19: Technical term 'मूलोत्खात' left unexplained in the printed Hindi; sentence continues in 51:20.
 - 51:21: Sanskrit phrase 'अनज्ञया जन्मनश्च' is garbled, so the printed Hindi is followed for it. Sensitive theme (pregnancy loss) handled gently; sentence continues from 51:19-20.
+- 51:37: Second line of the Sanskrit is corrupt (कुत्रिमां, वर्ज्याचो च्छिष्टता); sense follows the printed Hindi.
+- 51:58: Printed Hindi breaks off mid-sentence; sense completes in the next verse.
+- 51:59: Sense of 'चतुर्दश' (fourteen kinds of obstacles) is taken from the printed Hindi; the Sanskrit does not name the noun.
+- 51:60: Printed Hindi of this key contains the first line of the next verse; Sanskrit followed.
+- 51:61: Printed Hindi omits the first half of the verse (the list of Soma, Varuna, ocean, Savita, wind, fire).
+- 51:63: Pregnancy lore; STRI caveat added. Meaning of 'परिवर्त' follows printed Hindi.
+- 51:78: Pregnant woman's conduct and affliction; STRI caveat. 'षण्मासान्' read as six months per printed Hindi. Mentions meat-eating but only as part of a conduct list.
+- 51:85: Printed Hindi reverses the kama/akama pair; explanation follows the Sanskrit.
+- 51:86: Printed Hindi reverses the moksha/amoksha pair and may misplace 'durvinita'; explanation follows the Sanskrit.
+- 51:96: Sanskrit gives the three sons' names in the next verse; printed Hindi attaches them here.
+- 51:108: Printed Hindi says 'impure people'; rendered as lacking restraint.
+- 51:113: Printed Hindi omits 'सा च' (she herself also perishes); mythical beings, VARNA caveat added.
+- 51:120: Printed Hindi reads 'doshas' where the Sanskrit says svagunan (own qualities); followed the Sanskrit.
+- 51:121: Sanskrit 'yakshmanah santatau' is unclear; printed Hindi reads yakshas; close of the Duhsaha lineage.
+- 52:2: Sanskrit 'tanayah' read as 'tanavah' (forms), following the printed Hindi and 52:9.
+- 52:17: Printed Hindi inserts 'I (Markandeya)'; Sanskrit has aham; fine.
+- 52:18: Sanskrit omits the name of Dyutiman's son; printed Hindi supplies 'Ajara (Rajavan)' in brackets; text slightly unclear, genealogy sense plain.
+- 52:27: The Sanskrit reads abhimani (printed Hindi: abhimani Agni); explained as an identifier of Agni, not pride.
+- 53:2: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:3: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:4: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:5: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:6: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:7: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:8: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:9: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:10: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:11: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:14: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:15: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:16: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:17: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:18: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:19: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:20: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:21: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:22: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:23: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:24: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:25: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:26: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:27: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:28: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:29: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:30: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:31: Varna and ashrama stated; caveat added. Printed Hindi misaligned, explained from the Sanskrit.
+- 53:32: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:33: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:34: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:35: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:36: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:37: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:38: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:39: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:40: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:41: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:42: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:43: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:44: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 54:10: Verse is a sentence fragment completed in the next verse; printed Hindi also ends mid-sentence.
+- 55:4: List verse; printed Hindi reads शीतान्त where the Sanskrit has शीतार्त. Names only.
+- 55:6: List of mountain names; printed Hindi spelling differs slightly from the Sanskrit (Trikuta).
+- 55:9: List of mountain names; printed Hindi spelling of Vaidurya differs.
+- 55:13: List of mountain names; Sanskrit and printed Hindi spell Shatashringi differently.
+- 55:17: Printed Hindi 'vihar' for devanam api: the Sanskrit says even for gods only enjoyment of merit.
+- 56:1: Sanskrit begins with the colophon of the fifty-fifth adhyaya (Bhuvanakosha); the verse proper is Markandeya beginning the Ganga's descent. The word 'dharadharam' in the Sanskrit is unclear; the sense follows the printed Hindi.
+- 56:6: Sanskrit has 'Varunoda', printed Hindi 'Arunoda'; the earlier list gives Arunoda.
 - 7:3: Second half can be read two ways (no childbearing before maturity, as the printed Hindi; or no girl dying before youth); both are given, read as care for women's lives; no caveat constant.
 - 7:7: Sanskrit 'प्रागसिद्धा भवादीनां विद्याः' (run together in the source, साध्यति for साधयति) means vidyas not attained before even by Bhava (Shiva) and others; printed Hindi reads 'अणिमा आदि विद्याएँ'; the explanation follows the Sanskrit and mentions the printed reading.
 - 7:21: 'निर्वेष्टुकामः' follows the printed Hindi (wishing to marry), a recognised sense of nir-viś.
