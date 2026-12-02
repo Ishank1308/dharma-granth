@@ -63,6 +63,11 @@ Page rhythm:
 | `max-w-text` | `--width-text` | 680px, a paragraph's measure |
 | `min-h-tap` | `--tap-target` | 44px, the smallest touch target |
 
+`npm run check:tokens` (also a CI step) warns when a file adds a hard-coded text size, radius,
+shadow, duration or hex colour (`text-[13px]`, `rounded-[18px]`, `bg-[#fdf6e3]`) beyond
+`scripts/design-token-baseline.json`. After replacing some with tokens, run it with `--update` to
+lock the lower count in.
+
 A page uses one of two widths, so titles line up as you move between tabs: `max-w-content px-gutter` (Home, the book pages, Panchang, Mantras, Learn, Practice, Ask, the footer) or `max-w-wide px-gutter` for a catalogue grid. Do not add a third (`max-w-5xl`, `max-w-6xl`, `max-w-[1180px]`).
 
 ## Corner radii

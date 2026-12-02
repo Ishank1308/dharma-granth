@@ -1,0 +1,440 @@
+{
+  "app/ashtavakra/AshtavakraReadingGuide.tsx": {
+    "text size": 2,
+    "radius": 1
+  },
+  "app/ashtavakra/AshtavakraVerseReader.tsx": {
+    "text size": 1
+  },
+  "app/ashtavakra/VerseView.tsx": {
+    "text size": 9
+  },
+  "app/ashtavakra/[chapter]/page.tsx": {
+    "text size": 1
+  },
+  "app/ashtavakra/page.tsx": {
+    "text size": 1
+  },
+  "app/ask/[slug]/page.tsx": {
+    "text size": 1
+  },
+  "app/characters/CharacterGroups.tsx": {
+    "text size": 1
+  },
+  "app/characters/[id]/page.tsx": {
+    "text size": 3
+  },
+  "app/collections/page.tsx": {
+    "text size": 5
+  },
+  "app/components/AddToCollectionModal.tsx": {
+    "text size": 2
+  },
+  "app/components/AskDharmaClient.tsx": {
+    "text size": 10
+  },
+  "app/components/CalmProgress.tsx": {
+    "text size": 3
+  },
+  "app/components/Certificate.tsx": {
+    "text size": 1
+  },
+  "app/components/ChapterCelebrationToast.tsx": {
+    "text size": 1,
+    "shadow": 1
+  },
+  "app/components/ChapterOrientation.tsx": {
+    "text size": 1
+  },
+  "app/components/ConceptGraph.tsx": {
+    "text size": 3
+  },
+  "app/components/ConceptRelationshipGraph.tsx": {
+    "text size": 4
+  },
+  "app/components/ContentLabels.tsx": {
+    "text size": 1
+  },
+  "app/components/ContributeMeaningModal.tsx": {
+    "text size": 2,
+    "hex colour": 1
+  },
+  "app/components/ErrorBoundary.tsx": {
+    "text size": 1
+  },
+  "app/components/ErrorRecoveryVerse.tsx": {
+    "text size": 1
+  },
+  "app/components/FullChapterVerses.tsx": {
+    "text size": 2,
+    "radius": 1
+  },
+  "app/components/GlobalSearchModal.tsx": {
+    "text size": 17,
+    "radius": 1
+  },
+  "app/components/GlossaryTooltip.tsx": {
+    "text size": 2
+  },
+  "app/components/InteractiveChapterMap.tsx": {
+    "text size": 5
+  },
+  "app/components/LanguageToggle.tsx": {
+    "text size": 2
+  },
+  "app/components/ManuscriptDivider.tsx": {
+    "text size": 2
+  },
+  "app/components/MobileFocusMode.tsx": {
+    "text size": 6,
+    "shadow": 3
+  },
+  "app/components/OfflineIndicator.tsx": {
+    "text size": 2
+  },
+  "app/components/PanchangCalendar.tsx": {
+    "text size": 31
+  },
+  "app/components/PwaInstallCard.tsx": {
+    "text size": 1
+  },
+  "app/components/SadhanaPortability.tsx": {
+    "text size": 2
+  },
+  "app/components/ScriptureContents.tsx": {
+    "text size": 1
+  },
+  "app/components/ScriptureLibraryClient.tsx": {
+    "text size": 2,
+    "radius": 5,
+    "shadow": 1
+  },
+  "app/components/SiteNav.tsx": {
+    "text size": 3,
+    "shadow": 2,
+    "hex colour": 1
+  },
+  "app/components/SourcesAndInterpretation.tsx": {
+    "text size": 7
+  },
+  "app/components/VerseCard.tsx": {
+    "text size": 34
+  },
+  "app/components/conversation/ConversationModeView.tsx": {
+    "text size": 3
+  },
+  "app/components/cosmos/PanchangCosmos.tsx": {
+    "text size": 8,
+    "hex colour": 25
+  },
+  "app/components/daily/DailyDharmaJourneySession.tsx": {
+    "text size": 25,
+    "hex colour": 21
+  },
+  "app/components/dashboard/WellbeingSnapshot.tsx": {
+    "text size": 1
+  },
+  "app/components/home/HeroSearchButton.tsx": {
+    "shadow": 1
+  },
+  "app/components/home/HomeHero.tsx": {
+    "text size": 7,
+    "radius": 4,
+    "shadow": 3,
+    "hex colour": 9
+  },
+  "app/components/home/HomeInquiryChips.tsx": {
+    "shadow": 3
+  },
+  "app/components/home/HomeLivePanchang.tsx": {
+    "shadow": 1
+  },
+  "app/components/home/HomeSadhanaPulse.tsx": {
+    "shadow": 1
+  },
+  "app/components/home/HomeScriptureTabs.tsx": {
+    "text size": 2,
+    "radius": 1,
+    "shadow": 1
+  },
+  "app/components/home/TodayVerseCard.tsx": {
+    "text size": 16,
+    "shadow": 2
+  },
+  "app/components/learn/InteractiveShravanaStudio.tsx": {
+    "text size": 1
+  },
+  "app/components/library/FilterPanel.tsx": {
+    "text size": 3
+  },
+  "app/components/library/LibraryCard.tsx": {
+    "text size": 7
+  },
+  "app/components/liquid/LiquidGlassDock.tsx": {
+    "text size": 1,
+    "radius": 1,
+    "duration": 1
+  },
+  "app/components/liquid/SpatialPanel.tsx": {
+    "text size": 2
+  },
+  "app/components/liquid/SpatialShloka.tsx": {
+    "duration": 1
+  },
+  "app/components/nav/DesktopExploreMenu.tsx": {
+    "text size": 4,
+    "shadow": 3
+  },
+  "app/components/nav/MobileBottomTabBar.tsx": {
+    "text size": 6
+  },
+  "app/components/nav/MobileNavDrawer.tsx": {
+    "text size": 11,
+    "hex colour": 1
+  },
+  "app/components/panchang/AccuracyNotice.tsx": {
+    "text size": 1
+  },
+  "app/components/panchang/InteractiveKalaStudio.tsx": {
+    "text size": 4,
+    "hex colour": 4
+  },
+  "app/components/panchang/LocationSettingsModal.tsx": {
+    "text size": 3
+  },
+  "app/components/practice/DiyaPullCord.tsx": {
+    "text size": 1
+  },
+  "app/components/practice/GuidedSadhanaSessionWidget.tsx": {
+    "text size": 3
+  },
+  "app/components/practice/JapaMala.tsx": {
+    "hex colour": 23
+  },
+  "app/components/practice/MeditationTimer.tsx": {
+    "text size": 3
+  },
+  "app/components/practice/PranayamaPacer.tsx": {
+    "text size": 1,
+    "shadow": 1
+  },
+  "app/components/reader/ChapterNavigatorRail.tsx": {
+    "text size": 3
+  },
+  "app/components/reader/InteractiveSvadhyayaWidget.tsx": {
+    "text size": 15
+  },
+  "app/components/reader/MananaSelectionBar.tsx": {
+    "text size": 2
+  },
+  "app/components/reader/MobileVerseCarousel.tsx": {
+    "text size": 4
+  },
+  "app/components/reader/PinnedShloka.tsx": {
+    "text size": 1
+  },
+  "app/components/reader/ReaderLayers.tsx": {
+    "text size": 22,
+    "radius": 2
+  },
+  "app/components/reader/ReaderSettingsPanel.tsx": {
+    "text size": 1
+  },
+  "app/components/reader/ReaderShortcutsPanel.tsx": {
+    "text size": 3
+  },
+  "app/components/reader/SacredReadingFlow.tsx": {
+    "text size": 1
+  },
+  "app/components/reader/SamvadaStrip.tsx": {
+    "text size": 1
+  },
+  "app/components/reader/StoryDeckModal.tsx": {
+    "text size": 3
+  },
+  "app/components/reader/StudyCompanionRail.tsx": {
+    "text size": 6
+  },
+  "app/components/reader/SvadhyayaSplitDrawer.tsx": {
+    "text size": 13
+  },
+  "app/components/reader/VerseReader.tsx": {
+    "text size": 1
+  },
+  "app/components/reader/VerseStageCard.tsx": {
+    "text size": 6
+  },
+  "app/components/reader/VerseTreeStructure.tsx": {
+    "text size": 1
+  },
+  "app/components/share/PatrikaShareStudioModal.tsx": {
+    "text size": 8,
+    "hex colour": 33
+  },
+  "app/components/study/VerseGraphNetwork.tsx": {
+    "text size": 2
+  },
+  "app/components/visuals/InteractiveVisualLayer.tsx": {
+    "text size": 5
+  },
+  "app/components/wisdom/TopicInteractiveWalkthrough.tsx": {
+    "text size": 8
+  },
+  "app/components/wos/WisdomOperatingSystem.tsx": {
+    "text size": 13
+  },
+  "app/concepts/GraphConceptPage.tsx": {
+    "shadow": 1
+  },
+  "app/concepts/[id]/page.tsx": {
+    "text size": 9,
+    "shadow": 1
+  },
+  "app/concepts/page.tsx": {
+    "text size": 1
+  },
+  "app/concepts/visuals/VisualExplorerClient.tsx": {
+    "text size": 1
+  },
+  "app/contribute/ContributeClient.tsx": {
+    "text size": 13
+  },
+  "app/dictionary/DictionaryClient.tsx": {
+    "text size": 3
+  },
+  "app/dictionary/[id]/page.tsx": {
+    "text size": 2
+  },
+  "app/embed/verse-of-the-day/EmbedCard.tsx": {
+    "text size": 2
+  },
+  "app/festivals/FestivalsOpening.tsx": {
+    "text size": 1
+  },
+  "app/festivals/[id]/page.tsx": {
+    "text size": 2
+  },
+  "app/festivals/page.tsx": {
+    "text size": 1
+  },
+  "app/knowledge/[slug]/page.tsx": {
+    "text size": 1
+  },
+  "app/learn/LearnOpening.tsx": {
+    "text size": 1
+  },
+  "app/learn/[courseId]/CoursePageClient.tsx": {
+    "text size": 12,
+    "radius": 1,
+    "hex colour": 1
+  },
+  "app/learn/faq/page.tsx": {
+    "text size": 2
+  },
+  "app/learn/journeys/gita/GitaJourneyClient.tsx": {
+    "text size": 5
+  },
+  "app/learn/page.tsx": {
+    "text size": 2
+  },
+  "app/learn/plans/GuidedReadings.tsx": {
+    "text size": 2
+  },
+  "app/learn/plans/page.tsx": {
+    "text size": 4
+  },
+  "app/learn/start/StartJourney.tsx": {
+    "text size": 2
+  },
+  "app/locations/page.tsx": {
+    "text size": 1
+  },
+  "app/mantras/MantrasFilterClient.tsx": {
+    "text size": 1
+  },
+  "app/mantras/NavagrahaMandalam.tsx": {
+    "text size": 11
+  },
+  "app/mantras/[slug]/page.tsx": {
+    "text size": 1
+  },
+  "app/network/VerseNetworkClient.tsx": {
+    "text size": 2
+  },
+  "app/panchang/calendar/CalendarClient.tsx": {
+    "text size": 1
+  },
+  "app/panchang/components/PanchangLimbSwitcher.tsx": {
+    "text size": 2
+  },
+  "app/panchang/components/TodayMarkers.tsx": {
+    "text size": 1
+  },
+  "app/panchang/karanas/page.tsx": {
+    "text size": 1
+  },
+  "app/panchang/muhurta/MuhurtaMatrixClient.tsx": {
+    "text size": 16
+  },
+  "app/panchang/muhurta/page.tsx": {
+    "text size": 5
+  },
+  "app/panchang/nakshatras/page.tsx": {
+    "text size": 1
+  },
+  "app/panchang/solar-vratas/SolarVratasClient.tsx": {
+    "text size": 7
+  },
+  "app/panchang/tithis/page.tsx": {
+    "text size": 3
+  },
+  "app/panchang/varas/page.tsx": {
+    "text size": 1
+  },
+  "app/panchang/yogas/page.tsx": {
+    "text size": 1
+  },
+  "app/practice/PracticeDashboard.tsx": {
+    "text size": 2
+  },
+  "app/practice/PracticeOpening.tsx": {
+    "text size": 1
+  },
+  "app/practice/bookmarks/page.tsx": {
+    "text size": 1,
+    "radius": 1
+  },
+  "app/practice/gita-sankalpa/GitaSankalpaClient.tsx": {
+    "text size": 5
+  },
+  "app/practice/journal/JournalClient.tsx": {
+    "text size": 5
+  },
+  "app/rituals/upakarma/UpakarmaClient.tsx": {
+    "text size": 6
+  },
+  "app/rituals/upakarma/page.tsx": {
+    "text size": 4
+  },
+  "app/scripture/[id]/chapter/[chapterId]/chapter-view.tsx": {
+    "text size": 2
+  },
+  "app/scripture/[id]/page.tsx": {
+    "text size": 1
+  },
+  "app/scriptures/page.tsx": {
+    "text size": 2
+  },
+  "app/sources/page.tsx": {
+    "text size": 2
+  },
+  "app/timelines/page.tsx": {
+    "text size": 1
+  },
+  "app/wisdom-for-life/WisdomClient.tsx": {
+    "text size": 3
+  },
+  "app/wisdom-for-life/[slug]/TopicDetailClient.tsx": {
+    "text size": 11
+  }
+}
