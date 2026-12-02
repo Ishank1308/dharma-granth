@@ -1,16 +1,19 @@
-# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 14:29 UTC)
+# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 18:22 UTC)
 
 ## Status
 
-- **Main list (all.json): 1440 entries, 15:68 to 45:38**, contiguous in reading order. Confidence: 1430 high, 10 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 1575 entries, 15:68 to 48:20**, contiguous in reading order. Confidence: 1565 high, 10 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 117 entries, 7:1 to 8:49.** These verses carry an English placeholder `commentary: "Sense: ..."` (Pargiter text, often on the wrong verse) and had no व्याख्या. Confidence: 117 high, 0 low.
 - Only keys with no व्याख्या on current master are included. Master's own Markandeya entries (4:1 to 15:67, PR #490) are not in these files and are not touched.
 
 ## Batches handed over
 
+From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"), the work continues on Sonnet: entries that Sonnet wrote carry `"model": "claude-sonnet"`, and each batch line below says which model wrote and which verified. Every entry still had a separate, independent verifier.
+
 - Batch 1 (2 Dec): main list 15:68 to 23:30 (465), second list 7:1 to 8:49 (117).
 - Batch 2 (2 Dec): main list 23:31 to 40:5 (735; 726 high, 9 low).
 - Batch 3 (2 Dec): main list 40:6 to 45:38 (240; 239 high, 1 low).
+- Batch 4 (2 Dec): main list 45:39 to 48:20 (135, all high). Written by Opus, verified by Sonnet.
 
 
 ## How checked
@@ -632,6 +635,36 @@
 - 45:33: Sanskrit reads 'गन्धरूपरसैर्हेनं', a digitisation slip for 'हीनं'.
 - 45:35: Verse is the first half of a sentence completed in 45:36.
 - 45:36: Verse completes the sentence begun in 45:35.
+- 45:39: GRETIL slip: यथाव्यरक्तेन read as यथाव्यक्तेन; sentence runs on into 45:40.
+- 45:52: Lists the function of the generative organ (ananda); handled briefly and non-graphically. Verse also opens a new topic (akasha entering sparsha).
+- 45:54: Sanskrit reads द्विगुणः for fire although three qualities are listed; followed the sense and the printed Hindi (three).
+- 45:56: Sanskrit verb आवृण्वन् (enveloped) is rendered 'रचा' (formed) in the printed Hindi; sense kept, noted in text.
+- 45:58: Sense of लोकालोकं घनावृतम् here is uncertain; explained cautiously following the printed Hindi.
+- 45:65: Printed Hindi makes Meru the ulba (amnion); this Sanskrit reads मेरुस्तस्यानुसम्भूतो (arose with him). Followed the Sanskrit and mentioned the difference.
+- 45:67: GRETIL slips: दीपाद्यद्रि for द्वीपाद्यद्रि and राज्योतिः for सज्योतिः; sentence runs on into 45:68.
+- 45:68: Sanskrit has a garbled word (एकेकैकत्वेन); the ten-fold shells are clear from दशगुणैः and the printed Hindi.
+- 45:70: Sentence runs on into 45:71; printed Hindi is cut off mid-sentence.
+- 45:71: Simile begins here and completes in 45:72; sense of the comparison is partly obscure.
+- 45:72: First half of the Sanskrit (स तथा प्रकृतिर्विभु) has a small digitisation slip; sense of the simile taken from the verb क्षिपति and the printed Hindi.
+- 46:1: Sanskrit for this key begins with the colophon of adhyaya 45 (Brahmotpatti) and the heading of the second part; the verse proper is Kraushtuki's opening words.
+- 46:10: Simile of youthful passion (नवस्त्रीणां मद) handled briefly and non-graphically.
+- 46:13: Sanskrit has the slip अत्पन्नः for उत्पन्नः; the printed Hindi omits the word.
+- 46:15: Rudra linked with tamas in the cosmological sense; framed so as not to rank the three forms.
+- 46:16: Sanskrit reads व्यापकः where the simile and the printed Hindi need 'sower' (probably वापकः).
+- 46:17: Sanskrit calls the Vishnu state उदासीन; the printed Hindi adds पालन.
+- 46:31: Sanskrit has digitisation slips (द्वाधशसाहस्त्री, सहस्रगुणितमो); sense taken from the printed Hindi.
+- 46:35: Calculation runs across 46:35-36; Sanskrit slip सत्पषष्टिः for सप्तषष्टिः.
+- 46:37: Figure is ambiguous as transmitted (अष्टौ वर्षसहस्राणि); 852,000 divine years follows from the arithmetic of 46:34-36.
+- 47:1: Sanskrit for this key begins with the colophon of adhyaya 46 (Brahmayupramana); the verse proper is Kraushtuki's question about creation.
+- 47:3: Sanskrit slip निशासुत्पोत्थितः for निशासुप्तोत्थितः.
+- 47:9: Sanskrit slip समुद्धृकत्य for समुद्धृत्य.
+- 47:10: Sanskrit slip नैरिव for नौरिव.
+- 47:11: Sentence runs on into 47:12.
+- 47:30: The word चोदनाः is unusual here; the printed Hindi reads it as 'उत्तेजक' and the sense is uncertain.
+- 47:32: Sanskrit 'बुद्धैपूर्वकः' is corrupt; printed Hindi reads it as अबुद्धिपूर्वक, which the explanation follows.
+- 48:1: Sanskrit for this key begins with the colophon of adhyaya 47 (Prakrita-vaikrita-sarga); the verse proper is Kraushtuki's request at the start of adhyaya 48.
+- 48:2: Sanskrit 'ख्याता तथा' looks slightly corrupt; the explanation follows the printed Hindi for the sense.
+- 48:14: Sanskrit has a gap mark (तथैवाह---) and the slip ज्योत्स्तना; sense follows the printed Hindi.
 
 
 # Second list (all-sense.json)
@@ -830,6 +863,21 @@ None.
 - 44:22: Second half (dharmo hi dharmabhave nirashrayah) is unclear, possibly a slip for dharmi (the bearer); the printed Hindi reads it as dharma and adharma; both senses are given.
 - 45:16: Sanskrit reads 'व्रतस्त्राताय', a digitisation slip for 'व्रतस्नाताय'; the printed Hindi has व्रतस्नात.
 - 45:19: The Sanskrit has no verb of speaking; the printed Hindi adds 'मार्कण्डेय जी बोले' from the next line.
+- 45:54: Sanskrit reads द्विगुणः for fire although three qualities are listed; followed the sense and the printed Hindi (three).
+- 45:56: Sanskrit verb आवृण्वन् (enveloped) is rendered 'रचा' (formed) in the printed Hindi; sense kept, noted in text.
+- 45:58: Sense of लोकालोकं घनावृतम् here is uncertain; explained cautiously following the printed Hindi.
+- 45:65: Printed Hindi makes Meru the ulba (amnion); this Sanskrit reads मेरुस्तस्यानुसम्भूतो (arose with him). Followed the Sanskrit and mentioned the difference.
+- 45:68: Sanskrit has a garbled word (एकेकैकत्वेन); the ten-fold shells are clear from दशगुणैः and the printed Hindi.
+- 45:70: Sentence runs on into 45:71; printed Hindi is cut off mid-sentence.
+- 45:72: First half of the Sanskrit (स तथा प्रकृतिर्विभु) has a small digitisation slip; sense of the simile taken from the verb क्षिपति and the printed Hindi.
+- 46:13: Sanskrit has the slip अत्पन्नः for उत्पन्नः; the printed Hindi omits the word.
+- 46:16: Sanskrit reads व्यापकः where the simile and the printed Hindi need 'sower' (probably वापकः).
+- 46:17: Sanskrit calls the Vishnu state उदासीन; the printed Hindi adds पालन.
+- 46:31: Sanskrit has digitisation slips (द्वाधशसाहस्त्री, सहस्रगुणितमो); sense taken from the printed Hindi.
+- 47:30: The word चोदनाः is unusual here; the printed Hindi reads it as 'उत्तेजक' and the sense is uncertain.
+- 47:32: Sanskrit 'बुद्धैपूर्वकः' is corrupt; printed Hindi reads it as अबुद्धिपूर्वक, which the explanation follows.
+- 48:2: Sanskrit 'ख्याता तथा' looks slightly corrupt; the explanation follows the printed Hindi for the sense.
+- 48:14: Sanskrit has a gap mark (तथैवाह---) and the slip ज्योत्स्तना; sense follows the printed Hindi.
 - 7:3: Second half can be read two ways (no childbearing before maturity, as the printed Hindi; or no girl dying before youth); both are given, read as care for women's lives; no caveat constant.
 - 7:7: Sanskrit 'प्रागसिद्धा भवादीनां विद्याः' (run together in the source, साध्यति for साधयति) means vidyas not attained before even by Bhava (Shiva) and others; printed Hindi reads 'अणिमा आदि विद्याएँ'; the explanation follows the Sanskrit and mentions the printed reading.
 - 7:21: 'निर्वेष्टुकामः' follows the printed Hindi (wishing to marry), a recognised sense of nir-viś.
