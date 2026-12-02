@@ -35,8 +35,10 @@ type ViewTransitionDoc = Document & {
   };
 };
 
-/** Longest we hold the old screen while the next route loads; then it just appears. */
-const COMMIT_TIMEOUT_MS = 2500;
+/** Longest we hold the old screen while the next route loads; then it just appears. The old
+ *  screen is frozen (no taps, no scrolling) while it is held, so a slow route must not hold it
+ *  long: past this the page simply changes without the animation. */
+const COMMIT_TIMEOUT_MS = 450;
 
 let resolvePending: (() => void) | null = null;
 let running = false;
