@@ -40,6 +40,8 @@ test("homepage library gives each book its own designed cover while retaining us
 });
 
 test('featured passage 3D depth is optional and still keyboard-accessible without motion', async ({ page }) => {
+  // The hero card shows the verse of the day; 10 January (IST) picks Gita 2.47.
+  await page.clock.install({ time: new Date('2026-01-10T06:00:00.000Z') });
   await page.setViewportSize({ width: 390, height: 844 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
@@ -62,6 +64,7 @@ test('featured passage 3D depth is optional and still keyboard-accessible withou
 });
 
 test('featured artwork stays decorative and the hero aura honors reduced-motion and quiet mode', async ({ page }) => {
+  await page.clock.install({ time: new Date('2026-01-10T06:00:00.000Z') });
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
