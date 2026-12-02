@@ -13,6 +13,7 @@
 :root:not([data-data-saver='true']) .page-cover {
     display: block;
     position: relative;
+    max-width: 40rem;
     margin-bottom: var(--space-5);
 }
 .page-cover-art {
@@ -20,10 +21,14 @@
     overflow: hidden;
     isolation: isolate;
     display: block;
-    /* About 80px on a phone, so the title stays on the first screen; 192px on a wide screen. */
-    height: clamp(5rem, 1rem + 16vw, 12rem);
+    /* The illustrations are drawn at 16:9 and shown whole, so nothing in them is cut off. A page
+       header puts the cover beside the title on wide screens (PageHeader); alone it stays a
+       moderate size. --photo-focus (scene-photos.generated.css) keeps the subject in frame if a
+       box is ever a different shape. */
+    width: 100%;
+    aspect-ratio: 16 / 9;
     border-radius: var(--radius-card);
-    background: var(--photo) var(--cover-focus, var(--photo-focus, 50% 50%)) / cover no-repeat;
+    background: var(--photo) var(--photo-focus, 50% 50%) / cover no-repeat;
     box-shadow:
         var(--raised-under),
         inset 0 0 0 1px color-mix(in srgb, var(--dharma-gold) 30%, transparent),
@@ -35,20 +40,6 @@
 :root[data-theme='paper'] .page-cover-art {
     filter: sepia(0.3) saturate(0.85);
 }
-
-/* A cover is wider than the chapter panels the photos were framed for, so some keep a
-   different part of the picture in frame. */
-.page-cover[data-photo='manuscript'] { --cover-focus: 62% 22%; }
-.page-cover[data-photo='temple'] { --cover-focus: 50% 72%; }
-.page-cover[data-photo='lamp'] { --cover-focus: 66% 64%; }
-.page-cover[data-photo='yajna'] { --cover-focus: 50% 42%; }
-.page-cover[data-photo='vrindavan'] { --cover-focus: 50% 64%; }
-.page-cover[data-photo='kailash'] { --cover-focus: 40% 34%; }
-.page-cover[data-photo='devi'] { --cover-focus: 44% 56%; }
-.page-cover[data-photo='yogi'] { --cover-focus: 50% 58%; }
-.page-cover[data-photo='palmleaf'] { --cover-focus: 50% 50%; }
-.page-cover[data-photo='stepwell'] { --cover-focus: 50% 54%; }
-.page-cover[data-photo='corridor'] { --cover-focus: 50% 54%; }
 
 /* The credit link: small, still 24px tall to tap (WCAG 2.2). */
 .page-photo-credit {

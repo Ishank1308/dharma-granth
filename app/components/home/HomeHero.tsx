@@ -95,9 +95,10 @@ export function HomeHero() {
               aria-hidden="true"
               data-decorative
               data-photo="gita-chariot"
-              className="pointer-events-none absolute inset-y-0 right-0 w-[72%] bg-cover bg-center opacity-[0.3]"
+              className="pointer-events-none absolute inset-y-0 right-0 w-[72%] bg-cover opacity-[0.3]"
               style={{
                 backgroundImage: 'var(--photo)',
+                backgroundPosition: 'var(--photo-focus, 50% 50%)',
                 maskImage: 'linear-gradient(to right, transparent, black 55%)',
               }}
             />
