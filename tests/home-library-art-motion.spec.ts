@@ -70,8 +70,7 @@ test('featured artwork stays decorative and the hero aura honors reduced-motion 
   const artwork = passage.locator('[data-decorative]');
   await expect(artwork).toHaveAttribute('aria-hidden', 'true');
   const image = await artwork.evaluate(el => getComputedStyle(el).backgroundImage);
-  // The Gita's designed picture: an inline SVG, so the home page makes no image request.
-  expect(image).toContain('data:image/svg+xml');
+  expect(image).toContain('/verse-bg/itihasa.webp');
   await expect(passage).toContainText('कर्मण्येवाधिकारस्ते');
 
   const aura = page.locator('.hero-halo-aura');
