@@ -1,6 +1,6 @@
 # Kurma Purana व्याख्या: review note (from 51:19, cumulative)
 
-**Status:** 1920 of the 2,648 verses still missing on master are ready to publish (51:19 to 85:49), files kpv187 to kpv314. Confidence: 1897 high, 23 low, 0 medium. More parts follow, one run at a time. Master already holds every earlier key (4:1 to 51:18, PR 490), so nothing here overlaps it. Keys are plain `chapter:verse` in kp_miss.json order (indexes 2791 onward).
+**Status:** 2280 of the 2,648 verses still missing on master are ready to publish (51:19 to 90:44), files kpv187 to kpv338. Confidence: 2257 high, 23 low, 0 medium. More parts follow, one run at a time. Master already holds every earlier key (4:1 to 51:18, PR 490), so nothing here overlaps it. Keys are plain `chapter:verse` in kp_miss.json order (indexes 2791 onward).
 
 **How checked:** every entry was drafted from the Sanskrit by one writer and verified by a separate reader against the Sanskrit and the chapter context (speaker, meaning, quoted words, outside quotations, invented detail, theology, caveats, warmth), who set high or low. Every file passed `chkv.sh` again at handover. Files 187 to 264 were written and verified by the earlier Kurma thread; this thread re-checked them, re-verified 259, 260, 265 and 266, and wrote the rest. Because the weekly limit on the larger model ran out on 2 Dec, files 291 onward were written and verified by Sonnet subagents (Ishank chose to continue on Sonnet); the same brief, checks and separate verifier apply.
 
@@ -32,13 +32,13 @@
 
 ## Caveats added
 
-- **HINSA** (18): 55:16, 74:69, 74:70, 82:30, 82:31, 82:83, 82:84, 82:86, 82:87, 82:88, 82:104, 84:45, 84:85, 84:127, 84:129, 84:138, 84:139, 85:34
-- **PHAL** (175): 51:29, 51:33, 57:33, 62:93, 62:100, 62:101, 62:102, 62:104, 62:143, 62:144, 62:145, 63:3, 63:19, 63:38, 63:39, 63:42, 65:45, 65:55, 65:56, 65:89, 66:22, 66:24, 66:42, 69:5, 69:6, 69:8, 69:29, 69:47, 69:70, 69:71, 69:72, 69:75, 69:110, 69:119, 69:121, 70:2, 70:10, 70:13, 70:30, 71:1, 71:7, 71:8, 71:9, 71:10, 71:11, 71:12, 71:13, 71:14, 71:15, 71:16, 71:17, 71:18, 71:19, 71:20, 71:21, 71:27, 71:28, 71:29, 71:31, 71:36, 71:44, 71:45, 72:19, 73:4, 73:62, 73:84, 76:7, 77:2, 77:6, 77:7, 77:9, 77:12, 77:13, 77:14, 77:16, 77:17, 77:18, 77:21, 77:22, 77:23, 77:24, 77:26, 77:28, 77:29, 77:31, 77:33, 77:35, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50, 77:51, 77:52, 77:53, 77:54, 77:55, 77:57, 77:67, 78:38, 80:37, 80:47, 81:16, 81:20, 81:21, 81:22, 81:23, 81:24, 81:26, 82:2, 82:37, 82:41, 82:44, 82:96, 82:102, 82:105, 82:106, 82:107, 82:110, 82:111, 84:93, 84:94, 84:95, 84:96, 84:97, 84:98, 84:100, 84:102, 84:103, 84:104, 84:105, 84:106, 84:107, 84:110, 84:142, 84:143, 84:144, 84:146, 84:150, 84:152, 85:3, 85:5, 85:6, 85:7, 85:8, 85:9, 85:11, 85:12, 85:13, 85:14, 85:15, 85:17, 85:18, 85:19, 85:20, 85:22, 85:23, 85:24, 85:25, 85:26, 85:28, 85:29, 85:30, 85:31, 85:32, 85:33, 85:36, 85:37, 85:39, 85:40, 85:42, 85:43, 85:44
-- **VARNA** (198): 55:10, 55:11, 62:68, 62:100, 62:103, 62:104, 62:117, 62:123, 62:144, 62:146, 63:1, 63:4, 63:6, 63:7, 63:12, 63:14, 63:15, 63:16, 63:21, 63:25, 63:26, 63:45, 63:46, 63:47, 63:48, 63:50, 63:51, 63:53, 63:55, 64:4, 64:13, 64:15, 65:20, 65:30, 65:35, 65:40, 65:43, 65:44, 65:67, 65:82, 65:84, 66:9, 66:10, 66:27, 67:3, 67:11, 67:19, 67:20, 67:22, 67:23, 67:26, 67:27, 67:28, 67:29, 67:30, 67:31, 67:32, 67:47, 67:51, 67:52, 67:61, 67:86, 67:88, 67:92, 68:1, 68:2, 68:3, 68:4, 68:5, 68:6, 68:7, 68:8, 68:10, 68:12, 68:13, 68:16, 68:17, 68:18, 68:26, 68:27, 69:27, 69:30, 69:46, 69:81, 69:82, 69:108, 70:26, 70:30, 70:31, 71:22, 71:23, 72:2, 72:7, 72:12, 72:30, 72:32, 72:33, 72:38, 72:46, 72:47, 73:34, 74:1, 74:38, 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:49, 74:50, 74:52, 74:54, 74:55, 74:56, 74:57, 74:65, 75:6, 75:9, 75:10, 76:2, 76:3, 76:4, 76:5, 76:6, 76:7, 76:8, 76:9, 77:11, 77:37, 77:38, 77:56, 77:59, 77:61, 77:70, 78:17, 78:34, 81:3, 81:8, 81:9, 81:10, 81:11, 81:12, 81:13, 81:17, 81:19, 83:45, 83:46, 83:47, 83:48, 83:49, 84:3, 84:25, 84:26, 84:27, 84:28, 84:32, 84:34, 84:37, 84:38, 84:39, 84:40, 84:44, 84:49, 84:51, 84:52, 84:53, 84:54, 84:55, 84:59, 84:60, 84:61, 84:63, 84:65, 84:66, 84:67, 84:68, 84:70, 84:78, 84:79, 84:80, 84:83, 84:84, 84:85, 84:96, 84:97, 84:102, 84:106, 84:149, 84:151, 84:152, 85:14, 85:17, 85:19, 85:28, 85:40, 85:42
-- **STRI** (59): 63:48, 64:4, 64:6, 64:15, 65:17, 65:20, 65:30, 65:32, 66:9, 67:11, 67:48, 67:49, 67:83, 67:86, 68:6, 68:7, 68:9, 68:12, 68:14, 68:27, 68:29, 69:109, 70:22, 72:32, 72:38, 72:39, 72:41, 73:35, 73:76, 73:90, 74:5, 74:6, 74:19, 74:20, 74:28, 74:29, 74:34, 74:64, 74:92, 77:47, 80:35, 82:77, 82:78, 83:48, 84:1, 84:40, 84:66, 84:75, 84:108, 84:109, 84:110, 84:111, 84:112, 84:129, 84:130, 84:132, 84:137, 84:142, 85:13
-- **NARAK** (31): 57:33, 62:116, 63:40, 66:14, 67:2, 67:39, 68:41, 68:45, 69:30, 69:118, 69:120, 70:31, 71:6, 72:27, 73:7, 73:8, 73:9, 73:10, 73:11, 73:33, 73:63, 73:64, 73:79, 73:81, 75:7, 75:8, 75:9, 76:19, 77:52, 77:62, 77:67
-- **ATMA** (24): 62:101, 62:102, 74:70, 74:73, 78:37, 81:17, 81:18, 81:19, 82:89, 82:90, 84:50, 84:62, 84:87, 84:88, 84:89, 84:107, 84:108, 84:109, 84:130, 84:142, 84:143, 85:36, 85:37, 85:39
-- **NINDA** (26): 55:16, 62:91, 62:113, 62:116, 65:82, 67:15, 67:16, 67:17, 67:18, 67:21, 67:23, 67:64, 68:8, 72:34, 72:35, 72:37, 72:44, 72:45, 73:35, 75:12, 77:68, 80:42, 84:57, 84:91, 84:92, 84:146
+- **HINSA** (24): 55:16, 74:69, 74:70, 82:30, 82:31, 82:83, 82:84, 82:86, 82:87, 82:88, 82:104, 84:45, 84:85, 84:127, 84:129, 84:138, 84:139, 85:34, 86:26, 86:27, 87:10, 88:35, 88:38, 88:54
+- **PHAL** (283): 51:29, 51:33, 57:33, 62:93, 62:100, 62:101, 62:102, 62:104, 62:143, 62:144, 62:145, 63:3, 63:19, 63:38, 63:39, 63:42, 65:45, 65:55, 65:56, 65:89, 66:22, 66:24, 66:42, 69:5, 69:6, 69:8, 69:29, 69:47, 69:70, 69:71, 69:72, 69:75, 69:110, 69:119, 69:121, 70:2, 70:10, 70:13, 70:30, 71:1, 71:7, 71:8, 71:9, 71:10, 71:11, 71:12, 71:13, 71:14, 71:15, 71:16, 71:17, 71:18, 71:19, 71:20, 71:21, 71:27, 71:28, 71:29, 71:31, 71:36, 71:44, 71:45, 72:19, 73:4, 73:62, 73:84, 76:7, 77:2, 77:6, 77:7, 77:9, 77:12, 77:13, 77:14, 77:16, 77:17, 77:18, 77:21, 77:22, 77:23, 77:24, 77:26, 77:28, 77:29, 77:31, 77:33, 77:35, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50, 77:51, 77:52, 77:53, 77:54, 77:55, 77:57, 77:67, 78:38, 80:37, 80:47, 81:16, 81:20, 81:21, 81:22, 81:23, 81:24, 81:26, 82:2, 82:37, 82:41, 82:44, 82:96, 82:102, 82:105, 82:106, 82:107, 82:110, 82:111, 84:93, 84:94, 84:95, 84:96, 84:97, 84:98, 84:100, 84:102, 84:103, 84:104, 84:105, 84:106, 84:107, 84:110, 84:142, 84:143, 84:144, 84:146, 84:150, 84:152, 85:3, 85:5, 85:6, 85:7, 85:8, 85:9, 85:11, 85:12, 85:13, 85:14, 85:15, 85:17, 85:18, 85:19, 85:20, 85:22, 85:23, 85:24, 85:25, 85:26, 85:28, 85:29, 85:30, 85:31, 85:32, 85:33, 85:36, 85:37, 85:39, 85:40, 85:42, 85:43, 85:44, 85:76, 86:8, 86:9, 86:10, 86:38, 87:4, 87:6, 87:7, 87:8, 87:9, 87:10, 87:11, 87:12, 87:13, 87:14, 87:15, 87:16, 87:19, 87:20, 87:21, 87:22, 87:23, 87:24, 87:25, 87:26, 87:27, 87:28, 87:29, 87:30, 87:31, 87:32, 87:33, 87:34, 87:36, 87:38, 87:40, 87:41, 87:42, 87:44, 87:45, 87:47, 87:48, 87:52, 87:53, 87:54, 87:55, 87:56, 88:91, 88:139, 88:144, 88:148, 88:149, 88:164, 89:2, 89:5, 89:8, 89:11, 89:16, 89:17, 89:18, 89:19, 89:20, 89:21, 89:22, 89:23, 89:26, 89:27, 89:29, 89:30, 89:31, 89:32, 89:33, 89:34, 89:35, 89:36, 89:39, 89:40, 90:1, 90:3, 90:4, 90:5, 90:6, 90:7, 90:8, 90:9, 90:10, 90:11, 90:12, 90:14, 90:15, 90:16, 90:18, 90:19, 90:20, 90:21, 90:22, 90:23, 90:24, 90:26, 90:27, 90:28, 90:30, 90:32, 90:33, 90:41, 90:42, 90:43, 90:44
+- **VARNA** (206): 55:10, 55:11, 62:68, 62:100, 62:103, 62:104, 62:117, 62:123, 62:144, 62:146, 63:1, 63:4, 63:6, 63:7, 63:12, 63:14, 63:15, 63:16, 63:21, 63:25, 63:26, 63:45, 63:46, 63:47, 63:48, 63:50, 63:51, 63:53, 63:55, 64:4, 64:13, 64:15, 65:20, 65:30, 65:35, 65:40, 65:43, 65:44, 65:67, 65:82, 65:84, 66:9, 66:10, 66:27, 67:3, 67:11, 67:19, 67:20, 67:22, 67:23, 67:26, 67:27, 67:28, 67:29, 67:30, 67:31, 67:32, 67:47, 67:51, 67:52, 67:61, 67:86, 67:88, 67:92, 68:1, 68:2, 68:3, 68:4, 68:5, 68:6, 68:7, 68:8, 68:10, 68:12, 68:13, 68:16, 68:17, 68:18, 68:26, 68:27, 69:27, 69:30, 69:46, 69:81, 69:82, 69:108, 70:26, 70:30, 70:31, 71:22, 71:23, 72:2, 72:7, 72:12, 72:30, 72:32, 72:33, 72:38, 72:46, 72:47, 73:34, 74:1, 74:38, 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:49, 74:50, 74:52, 74:54, 74:55, 74:56, 74:57, 74:65, 75:6, 75:9, 75:10, 76:2, 76:3, 76:4, 76:5, 76:6, 76:7, 76:8, 76:9, 77:11, 77:37, 77:38, 77:56, 77:59, 77:61, 77:70, 78:17, 78:34, 81:3, 81:8, 81:9, 81:10, 81:11, 81:12, 81:13, 81:17, 81:19, 83:45, 83:46, 83:47, 83:48, 83:49, 84:3, 84:25, 84:26, 84:27, 84:28, 84:32, 84:34, 84:37, 84:38, 84:39, 84:40, 84:44, 84:49, 84:51, 84:52, 84:53, 84:54, 84:55, 84:59, 84:60, 84:61, 84:63, 84:65, 84:66, 84:67, 84:68, 84:70, 84:78, 84:79, 84:80, 84:83, 84:84, 84:85, 84:96, 84:97, 84:102, 84:106, 84:149, 84:151, 84:152, 85:14, 85:17, 85:19, 85:28, 85:40, 85:42, 85:76, 87:17, 87:40, 87:44, 87:56, 88:164, 89:34, 90:41
+- **STRI** (70): 63:48, 64:4, 64:6, 64:15, 65:17, 65:20, 65:30, 65:32, 66:9, 67:11, 67:48, 67:49, 67:83, 67:86, 68:6, 68:7, 68:9, 68:12, 68:14, 68:27, 68:29, 69:109, 70:22, 72:32, 72:38, 72:39, 72:41, 73:35, 73:76, 73:90, 74:5, 74:6, 74:19, 74:20, 74:28, 74:29, 74:34, 74:64, 74:92, 77:47, 80:35, 82:77, 82:78, 83:48, 84:1, 84:40, 84:66, 84:75, 84:108, 84:109, 84:110, 84:111, 84:112, 84:129, 84:130, 84:132, 84:137, 84:142, 85:13, 88:13, 88:14, 88:26, 88:28, 88:29, 88:30, 88:31, 88:53, 89:16, 89:20, 90:44
+- **NARAK** (32): 57:33, 62:116, 63:40, 66:14, 67:2, 67:39, 68:41, 68:45, 69:30, 69:118, 69:120, 70:31, 71:6, 72:27, 73:7, 73:8, 73:9, 73:10, 73:11, 73:33, 73:63, 73:64, 73:79, 73:81, 75:7, 75:8, 75:9, 76:19, 77:52, 77:62, 77:67, 87:22
+- **ATMA** (35): 62:101, 62:102, 74:70, 74:73, 78:37, 81:17, 81:18, 81:19, 82:89, 82:90, 84:50, 84:62, 84:87, 84:88, 84:89, 84:107, 84:108, 84:109, 84:130, 84:142, 84:143, 85:36, 85:37, 85:39, 87:13, 87:21, 87:28, 87:29, 87:53, 89:15, 89:21, 89:29, 89:32, 90:9, 90:23
+- **NINDA** (29): 55:16, 62:91, 62:113, 62:116, 65:82, 67:15, 67:16, 67:17, 67:18, 67:21, 67:23, 67:64, 68:8, 72:34, 72:35, 72:37, 72:44, 72:45, 73:35, 75:12, 77:68, 80:42, 84:57, 84:91, 84:92, 84:146, 88:145, 88:146, 88:147
 - **BALI** (23): 62:15, 65:47, 68:22, 68:23, 68:36, 68:39, 68:40, 68:41, 71:2, 71:40, 71:41, 71:42, 71:43, 71:44, 71:45, 73:54, 73:67, 73:68, 75:2, 75:3, 75:4, 81:21, 85:44
 
 ## Other entries with a review note
@@ -968,3 +968,189 @@
 - 85:45: The Sanskrit has the slip panchakshara written without the long a; the sense is clear.
 - 85:47: Site Hindi adds a parenthetical (shaka-rasa) that is not in this verse's Sanskrit.
 - 85:49: Siva tears open his own body to show ashes; the site Hindi says 'tip of the thumb', which the Sanskrit does not; no self-harm is endorsed.
+- 85:61: Sanskrit text reads 'व्याजहारमं' (apparent misprint for 'व्याजहारैनं'); Hindi follows the sense.
+- 85:63: Theology: Shiva calls himself Purushottama; read within the Kurma Purana's teaching of Shiva-Vishnu unity.
+- 85:64: Sanskrit 'मुनिर्भिशक्तिः' is apparently a misprint for 'मुनिभिः शक्तिः'.
+- 85:65: Theology: Narayana named by Shiva; Kurma Purana presents Shiva and Vishnu as one Supreme.
+- 85:76: Phala-shruti (freedom from sin) and a promise stated for the learned Brahmin; PHAL and VARNA caveats added.
+- 86:1: Sanskrit for this key begins with the colophon of Uparivibhaga adhyaya 34; the verse proper introduces the tirtha Rudrakoti.
+- 86:8: PHAL: promise of reaching nearness to Rudra by visiting the tirtha.
+- 86:9: PHAL: heavenly reward (half of Indra's seat) promised for visiting Madhuvana.
+- 86:10: PHAL: promise that visiting Pushpanagari and honouring the ancestors uplifts a hundred families.
+- 86:16: Sanskrit has misprints 'उबाभ्यां' for 'उभाभ्यां' and 'स्पृट्वा' for 'स्पृष्ट्वा'.
+- 86:18: King asks Kala to spare him and take another; presented as a fearful plea, not an ideal.
+- 86:26: Violence: Shiva strikes down Death (Kala) with his foot; caveat added.
+- 86:27: Violence: death of Kala; caveat added.
+- 86:31: The phrase 'वराहशृङ्गधारिणे' (bearing a boar's horn or tusk) has no explanation in the verse; kept as an epithet.
+- 86:32: Second line repeats 'वृषध्वजाय ते' from the first; text as printed.
+- 86:38: Phala-shruti: promise of rank among Shiva's attendants for visiting Kalanjara; caveat added.
+- 87:1: Sanskrit begins with the colophon ending Uparivibhaga adhyaya 35 ('पञ्चत्रिंशो'); the first word 'इदनमन्यते' is corrupt, read as 'इदमन्यत्'.
+- 87:2: The word 'nastika' (unbelievers) appears; read neutrally, no condemnation intended.
+- 87:4: Phala-shruti: nearness to Rudra promised for bathing and darshan; caveat added.
+- 87:6: Phala-shruti: Ganapatya status promised for bathing, worship and drinking the water at Kedara; caveat added.
+- 87:7: Phala-shruti: imperishable fruit for shraddha and gifts at the tirtha; caveat added.
+- 87:8: Phala-shruti: destruction of sins and Vishnu-loka promised; caveat added.
+- 87:9: Phala-shruti: heaven promised; the tirtha is not named in the verse; caveat added.
+- 87:10: Violence: Rudra destroys Daksha's sacrifice; phala-shruti about great sins; caveats added.
+- 87:11: Phala-shruti: freedom from sins and Brahmaloka after death; caveat added.
+- 87:12: Phala-shruti: Shvetadvipa promised for worship at the Mahatirtha; caveat added.
+- 87:13: Dying at a tirtha is praised; ATMA and PHAL caveats added.
+- 87:14: Phala-shruti: imperishable merit of bathing and pinda offering; caveat added.
+- 87:15: Phala-shruti: fruit of a thousand cow-gifts promised; 'विसुद्ध' in the Sanskrit is a spelling slip for 'विशुद्ध'; caveat added.
+- 87:16: Phala-shruti: freedom from sins; mentions fasting for one or three nights; caveat added.
+- 87:17: Dvija reference and conduct qualifications for tirtha fruit; VARNA caveat added.
+- 87:19: Phala-shruti: joy with Skanda promised; caveat added.
+- 87:20: Phala-shruti: salvation of ancestors promised; caveat added.
+- 87:21: Dying at a tirtha is praised and heaven promised; Sanskrit 'भवेद् वस्तुम्' is garbled, sense of dwelling taken from site Hindi; ATMA and PHAL caveats added.
+- 87:22: Phala-shruti: escape from Yama's abode (a hell-related reference); caveats added.
+- 87:23: Phala-shruti: yoga-siddhi promised; caveat added.
+- 87:24: Phala-shruti compared to ten Ashvamedha sacrifices; caveat added.
+- 87:25: Phala-shruti: fruit of the Paundarika sacrifice promised; caveat added.
+- 87:26: Phala-shruti: Brahmaloka promised for worship at Brahmatirtha.
+- 87:27: Phala-shruti: purification from all sins promised at the listed tirthas.
+- 87:28: Phala-shruti, and an allusion to dying at the tirtha (mrto jatismaro bhavet). Site Hindi adds a gloss (Gandaki/Kali) not in the Sanskrit.
+- 87:29: Phala-shruti; mentions giving up life (pranams tatra parityajya) at the tirtha.
+- 87:30: Phala-shruti. Source text reads 'koshasra-phalam'; sense is go-sahasra (a thousand cows), as the site Hindi has it.
+- 87:31: Phala-shruti: purification of seven generations on both sides.
+- 87:32: Phala-shruti and shraddha at a tirtha.
+- 87:33: Phala-shruti: imperishable result of gift, shraddha, homa and japa.
+- 87:34: Phala-shruti for gifts at Kurujangala.
+- 87:35: Sentence continues in 87:36; the list of tirthas is incomplete here.
+- 87:36: Phala-shruti; completes the sentence begun in 87:35.
+- 87:37: Mentions nastikas as those to whom the footprint is shown as evidence; not a condemnation, so no caveat added.
+- 87:38: Phala-shruti: quick release from sin; snake-skin simile.
+- 87:40: Phala-shruti: bodily ascent to heaven and release from the three debts; the verse addresses dvijas (varna caveat added).
+- 87:41: Phala-shruti: Indra's half-seat and supreme siddhi.
+- 87:42: Phala-shruti; shraddha as ritual duty, to be read as tradition, not as a binding command.
+- 87:44: Phala-shruti: release even from brahmahatya, stated for a learned dvija (varna caveat added); read as the tradition's faith.
+- 87:45: Phala-shruti. 'dasa purvan dasaparan' read as ten earlier and ten later generations.
+- 87:47: Phala-shruti: release from Kali-kalmasha at Badarikashrama. Site Hindi reads kali-kalmasha as the sin of the Kali age.
+- 87:48: Phala-shruti; the tirtha is said to be dear to Mahadeva while Narayana abides there, reflecting the Purana's Shiva-Vishnu unity.
+- 87:49: Introduces the Devadaruvana episode of the following verses.
+- 87:50: Refers to Shiva having bewildered the sages (the Daruvana episode, told elsewhere). Non-graphic here, so no caveat added.
+- 87:51: Shiva's own words begin here; first-person kept within quotation marks.
+- 87:52: Phala-shruti in Shiva's words: the status of Ganapatya promised to worshippers.
+- 87:53: Phala-shruti and dying at the tirtha (pranan tyaktva); Shiva speaks of dwelling with Narayana.
+- 87:54: Phala-shruti in Shiva's words.
+- 87:55: Phala-shruti; closes Shiva's speech.
+- 87:56: Exhortation to visit Devadaruvana, addressed to dvijas in the verse (varna caveat added); not a binding rule today.
+- 88:1: Colophon of Uparivibhaga adhyaya 36 merged in (with stray 'iti' spelling); the verse proper is the sages' question about Shiva in Daruvana.
+- 88:2: Introduces the Daruvana episode.
+- 88:3: Pravritti vs nivritti framing; site Hindi adds a gloss 'sakama karmakanda'.
+- 88:4: Site Hindi adds 'kevala' (only) not in the Sanskrit; written around it.
+- 88:5: Shiva takes Vishnu along; Shiva-Vishnu unity stated neutrally.
+- 88:7: Describes Shiva as digambara (naked ascetic form); kept non-graphic.
+- 88:9: Daruvana episode: Vishnu in a female guise; presented as the Purana's lila.
+- 88:10: Daruvana episode; poetic description of the female form kept brief and non-graphic. Sentence continues in 88:11.
+- 88:11: Completes the sentence begun in 88:10; poetic description of Vishnu's female guise kept brief.
+- 88:12: Daruvana episode; Shiva and Vishnu go begging.
+- 88:13: Daruvana episode: the sages' wives are enthralled; STRI caveat added; text attributes the delusion to maya, not to women.
+- 88:14: Daruvana episode: sensitive sexual theme and statement about women; kept brief and non-graphic; STRI added.
+- 88:15: Daruvana episode; sexual theme, kept non-graphic.
+- 88:16: Daruvana episode; sexual theme and statement about women, brief and non-graphic; STRI added.
+- 88:17: Daruvana episode; sexual theme, kept non-graphic.
+- 88:18: Daruvana episode; sexual theme, kept non-graphic; Sanskrit last line slightly corrupt but sense clear.
+- 88:22: Daruvana episode; curses; no violence endorsed.
+- 88:25: Sanskrit word order of this verse is loose (OCR); sense is clear and follows the Sanskrit.
+- 88:26: Statement about abandoning a wife is the sages' remark in the story, not teaching; STRI added.
+- 88:28: Statement about abandoning a wife is part of the dialogue; STRI added.
+- 88:29: Sensitive: accusation of adultery and abandonment of a wife, voiced by the sages and shown as their error; STRI added.
+- 88:30: Statement about a wife's fidelity; STRI added.
+- 88:31: Sages abuse Shiva and accuse a wife; their words are the characters', not the teaching; STRI added.
+- 88:33: Sanskrit has minor corruption (भिक्षार्थो); sense clear.
+- 88:35: Aftermath of a beating by the brahmins; violence mentioned only as background; HINSA added.
+- 88:36: Site Hindi reads 'bhaaryaya' as the wife (Vishnu); the Sanskrit only says 'with the wife', and the doer of the verbs is not named.
+- 88:37: The word 'maṇḍala' is ambiguous (self-light or linga); both readings given.
+- 88:38: Beating of Shiva by brahmins; HINSA added.
+- 88:39: Sensitive: sexual/phallic subject (the linga) in the Daruvana episode; kept short and non-graphic.
+- 88:40: Sensitive: the linga theme, handled briefly.
+- 88:41: Epithet 'bhaganetraha' alludes to the Daksha story, mentioned only in passing; sensitive linga theme brief.
+- 88:52: Sages' biased account of the naked visitor; brief and non-graphic. Hindi follows Sanskrit.
+- 88:53: Sages' accusation concerning women and young men; sexual theme kept brief; STRI added.
+- 88:54: Sages describe beating Shiva; HINSA added; linga mentioned only briefly.
+- 88:56: Honorifics 'purushottama/achyuta' addressed to Brahma; Hindi follows the Sanskrit.
+- 88:63: The Sanskrit reads 'देवानैमैश्वर्यम्' (probably corrupt for देवानामैश्वर्यम्); sense follows the site Hindi.
+- 88:68: The verse assigns Vishnu's and Indra's marks to Shiva as the one Supreme; explained neutrally.
+- 88:78: Site Hindi adds 'adhishthata' (presiding over), which is not in the Sanskrit; the word order of the second line allows two readings, both noted in the text.
+- 88:87: Daruvana episode; the liṅga is mentioned briefly and non-graphically, and the remedy is stated as the sages' instruction only.
+- 88:88: 'brahmacharin' here is read as observing restraint during the worship while householders; the site Hindi says 'brahmacharyaparayana'; an editor may wish to confirm the reading.
+- 88:91: Promise of vision and destruction of ignorance as the result of worship; PHAL caveat added.
+- 88:95: Austerities described as traditional tapas; text adds that they are not instructions to the reader.
+- 88:96: Technical ascetic names: दन्तोलूखली, अश्मकुट्ट, सम्प्रक्षाल, मरीचिप; the site Hindi renders सम्प्रक्षाल as 'सद्यःप्रक्षालक'.
+- 88:98: The Sanskrit has a typo 'चका' for 'चक्रे'; sense is 'made up his mind'.
+- 88:100: Daruvana episode: Shiva's naked, ash-smeared form described; kept to a short non-graphic note and a traditional symbolic reading.
+- 88:101: Daruvana episode: a short non-graphic reading of the mythic scene; the word 'shringari' is explained as a rasa of dance.
+- 88:102: Daruvana episode: Shiva comes as a beggar in his own maya-form; neutral retelling.
+- 88:103: Verse 72 calls the companion wife Narayana, verse 103 calls her Gauri; the text notes both neutrally.
+- 88:119: Sanskrit reads भगवानेन (OCR slip for भगवानेव); meaning certain.
+- 88:122: Hindi attaches पूर्ववत् स्थित to Shiva; the Sanskrit स्थिताः agrees with विप्राः, so the explanation follows the Sanskrit.
+- 88:139: Promise of release from samsara through devotion; phala-shruti caveat added.
+- 88:140: Describes ascetic Pashupata vow including nudity; not a rule for householders.
+- 88:141: Pashupata vow called Vedic essence here, while 88:146 lists pashupata among unfit paths; read together.
+- 88:144: Claim that many reached the divine state through this yoga; phala-shruti caveat added.
+- 88:145: Condemnation of other doctrines as delusive; Hindi adds 'to delude the wicked' not in the Sanskrit.
+- 88:146: Lists vama, pashupata, soma, lakula, bhairava as unfit; conflicts with the praise of Pashupata earlier; Hindi reading doubtful.
+- 88:147: Says knowledge of Shiva is not reached by those who rely on other shastras; condemnation caveat added.
+- 88:148: Promise that divine knowledge will arise; phala-shruti caveat added.
+- 88:149: Promise of divine nearness on remembrance; phala-shruti caveat added.
+- 88:150: Sanskrit 'to ऽpi' is a scribal slip for 'te api'.
+- 88:151: Sandhi in 'vadannadhyatma' looks defective.
+- 88:156: Sanskrit reads असमाकम्, apparently a corruption of अस्माकम्; the sense is clear.
+- 88:164: Phala-shruti closing the Daruvana narrative; merit is the tradition's promise; dvija listeners named.
+- 89:1: Sanskrit begins with the colophon of Uparivibhaga adhyaya 37; the verse proper is Suta introducing the Narmada.
+- 89:2: Promise of sin-removal for hearing; faith language.
+- 89:5: Promise that the river saves all beings; tradition's faith.
+- 89:8: Comparative claim of purification speed among rivers; faith language, not comparison of worth.
+- 89:11: Merit promise for bathing and fasting; any fast should suit one's health.
+- 89:15: Death at a tirtha is praised; ATMA caveat added.
+- 89:16: Heaven-reward description; tradition's imagery of apsaras and celestial women, not a literal promise.
+- 89:17: Heaven-reward imagery; tradition's phala-shruti.
+- 89:18: Rebirth-as-king claim; tradition's belief.
+- 89:19: Rebirth-wealth imagery incl. servants; tradition's phala-shruti.
+- 89:20: Rebirth-reward imagery incl. being dear to all women; tradition's phala-shruti.
+- 89:21: Self-ending at a tirtha is praised; ATMA caveat added.
+- 89:22: Sin-destroying claim for a named pool; tradition's faith.
+- 89:23: Shraddha-type merit claim for ancestors; tradition's faith.
+- 89:26: Claim of liberation for fallen trees; tradition's faith.
+- 89:29: Fasting to death at a tirtha praised; ATMA caveat added.
+- 89:30: Ashvamedha-equivalence merit claim; tradition's faith.
+- 89:32: Dying on Amarakantaka praised; ATMA caveat added.
+- 89:33: Sanskrit says bow to the water; site Hindi says hold it on the head.
+- 89:34: Brahmahatya expiation claim; the gravest sin in dharmashastra, tradition's faith.
+- 89:35: Phala-shruti: all desires promised for visiting Jaleshvara.
+- 89:36: Phala-shruti: tenfold the merit of the Ashvamedha at an eclipse.
+- 89:39: Phala-shruti; the Sanskrit's final word 'मानः' is a scribal slip for 'मानवः'.
+- 89:40: Phala-shruti; the Sanskrit's 'कल्पष' is a scribal slip for 'कल्मष'.
+- 90:1: Colophon of Uttara-vibhaga adhyaya 38 merged in; Markandeya's speech begins.
+- 90:3: Phala-shruti: Narmada removes all sins.
+- 90:4: Phala-shruti; 'मोहते' in the Sanskrit is a scribal slip for 'मोदते'.
+- 90:5: Phala-shruti: merit of giving a thousand cows.
+- 90:6: Phala-shruti; restraint in food mentioned as pilgrimage discipline, not as a binding rule.
+- 90:7: Phala-shruti; Kedara tirtha with bathing and water-offering.
+- 90:8: Phala-shruti.
+- 90:9: Sensitive: death at a tirtha promised Rudraloka; PHAL and ATMA caveats added.
+- 90:10: Phala-shruti: half-seat of Indra.
+- 90:11: Phala-shruti: merit of a thousand cows.
+- 90:12: Phala-shruti: kingship promised; the Sanskrit has the misspelling 'सिहासन'.
+- 90:13: The sentence continues into 90:14; the Hindi on the site ends with a dash accordingly.
+- 90:14: Phala-shruti: Vishnuloka; completes the sentence begun in 90:13.
+- 90:15: Phala-shruti: Shivaloka.
+- 90:16: Phala-shruti: merit of a thousand cows.
+- 90:18: Phala-shruti: Brahmaloka; Hindi 'स्थापित' renders 'निर्मितम्' (made).
+- 90:19: Phala-shruti: release from debt and fulfilment of birth.
+- 90:20: Phala-shruti: cure of all diseases; not a substitute for medical care, as the text notes.
+- 90:21: Phala-shruti: a one-day fast equals three nights; fasting not advised for those unable.
+- 90:22: Phala-shruti: Kapila-cow gift, merit by number of hairs.
+- 90:23: Sensitive: death at the tirtha; PHAL and ATMA caveats added.
+- 90:24: Phala-shruti: heaven for those who live on the Narmada bank.
+- 90:26: Phala-shruti: Vyasa's pleasure and wishes fulfilled.
+- 90:27: Phala-shruti: Ganapatya status; the Sanskrit has the misspelling 'स्तनात्वा'.
+- 90:28: Phala-shruti: lifelong sin removed by bathing.
+- 90:30: Phala-shruti: merit of a thousand cows and Rudraloka.
+- 90:32: Phala-shruti: merit of the Ashvamedha.
+- 90:33: Phala-shruti: kingdom promised; the Sanskrit has the misspelling 'स्त्रात्वा'.
+- 90:40: The sentence continues into 90:41; the Hindi on the site ends with a dash accordingly.
+- 90:41: Phala-shruti and a dvija-specific gift rule; PHAL and VARNA caveats added. Completes the sentence begun in 90:40.
+- 90:42: Phala-shruti: Apsaras and heaven; Ahalya's story is only alluded to here.
+- 90:43: The sentence continues into 90:44; the Hindi on the site ends with a dash accordingly.
+- 90:44: Phala-shruti about beauty and popularity ('beloved of women'); PHAL and STRI caveats added. Completes the sentence begun in 90:43.
