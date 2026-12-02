@@ -1,6 +1,6 @@
 'use client';
 
-import { useId, useRef, useState, type KeyboardEvent } from 'react';
+import { useId, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react';
 import Link from 'next/link';
 import type { ShowcaseScripture, ShowcaseTabId } from './home-showcase';
 import { triggerTactileFeedback } from '@/lib/haptics';
@@ -104,18 +104,18 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
             className="library-showcase-book fluid-cq group relative flex flex-col overflow-hidden rounded-2xl border border-dharma-border/80 bg-dharma-card/75 p-5 shadow-raised backdrop-blur-xl transition-all hover:border-dharma-saffron/40 hover:shadow-hover sm:p-6"
             style={{ borderLeftWidth: '5px', borderLeftColor: book.colour }}
           >
-            {/* The book's own licensed painting (the frontispiece its scripture page opens on, credits on
-                /sources/), a CSS background so it costs no script. Data Saver shows the book's colour only. */}
+            {/* The book's designed cover (showcase-covers.ts, drawn in colour.css .library-cover): its
+                letter over a pattern of its subject, on a ground of its own colour. No image, no script. */}
             <div
-              className="library-book-art relative mb-4 h-36 shrink-0 overflow-hidden rounded-xl border border-dharma-border/50 sm:h-40"
-              style={{ backgroundColor: `color-mix(in srgb, ${book.colour} 22%, var(--dharma-card))` }}
+              className="library-book-art library-cover relative mb-4 h-36 shrink-0 overflow-hidden rounded-xl sm:h-40"
+              style={{ '--cover': book.colour } as CSSProperties}
+              data-motif={book.cover?.motif}
               aria-hidden="true"
               data-decorative
             >
-              <span className="library-book-art-image absolute inset-0" data-photo={book.photo} />
-              <span className="cinemagraph-beam" />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-amber-100/10" />
-              <div className="pointer-events-none absolute inset-2 rounded-[10px] border border-white/25 dark:border-amber-200/15" />
+              <span className="library-cover-motif" />
+              <span className="library-cover-title">{book.titleEn}</span>
+              <span lang="sa" className="library-cover-glyph">{book.cover?.glyph}</span>
             </div>
 
             {/* Top row: Tags & Tradition */}
