@@ -1,0 +1,195 @@
+# Matsya Purana व्याख्या: review note (cumulative)
+
+**Status:** 362 verses not yet on master are ready to publish (7:1 to 15:13), files mpv000 to mpv024, out of 3,431 missing in this part (chapters 7 to 99; chapters 100 to 176 and the Sense verses are in part-b/ from another thread). Confidence: 351 high, 11 low, 0 medium. More parts follow, one run at a time. Keys are plain `chapter:verse` (site chapter = adhyaya; chapters 1 to 6 have no verses). Keys already on master (checked at b4fbae7b) are left out: 0 in this rebuild.
+
+**How checked:** every entry was drafted from the Sanskrit by one writer and verified by a separate reader against the Sanskrit and the chapter (speaker, meaning, quoted words, outside quotations, invented detail, theology, caveats, warmth), who set high or low. Every file passed `chkv.sh` and ran cleanly at handover. Because the larger model had hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for Kurma. The e-text has almost no printed Hindi and few speaker labels, so every entry is translated from the Sanskrit. The two model entries (7:1, 7:2) were written by the lead and verified separately.
+
+## Low confidence (Sanskrit corrupt or ambiguous)
+
+- 7:34: Compound 'इन्द्रशत्रुनिषूदनम्' ambiguous; HINSA added.
+- 7:37: Reading 'संख्यायाम्' likely corrupt for 'सन्ध्यायाम्'; pregnancy-conduct rule, STRI added.
+- 10:8: Sanskrit has number and case mismatches, so the reading is tentative; colour and descent passage, VARNA caveat added.
+- 10:10: First quarter of the Sanskrit is unclear or corrupt; meaning given tentatively.
+- 11:24: Line 'निवारिता मया सा नु त्वया चैव' is unclear (who stopped her, and the role of 'नु'); the explanation says so. Editor should read first.
+- 12:18: Opening half of the verse is garbled.
+- 12:48: Meaning of 'कृते' (in Krita age?) and the name 'अजक' are uncertain in the source text.
+- 12:56: Identification of the two Nalas is uncertain from this single verse.
+- 13:4: Syntax of the first half is ambiguous; sentence continues into 13:5.
+- 13:43: The words paravaratate mata are ambiguous (name or just regarded as); one of four names uncertain.
+- 13:61: Text corrupt: vyajeyatam is unclear and which of Yayati or Bhargava gets which gain is uncertain; explanation says so. Phala-shruti examples.
+
+## Caveats added
+
+- **HINSA** (16): 7:2, 7:31, 7:32, 7:34, 7:35, 7:55, 7:56, 7:57, 8:11, 10:6, 10:12, 11:30, 12:31, 12:43, 12:50, 12:55
+- **PHAL** (23): 7:7, 7:27, 7:28, 7:30, 7:47, 7:59, 7:60, 12:10, 12:11, 13:54, 13:55, 13:56, 13:57, 13:58, 13:60, 13:61, 13:62, 13:63, 14:8, 14:19, 15:2, 15:3, 15:13
+- **VARNA** (3): 10:7, 10:8, 12:25
+- **STRI** (24): 7:37, 7:38, 7:39, 7:40, 7:41, 7:42, 7:43, 7:44, 7:45, 7:46, 7:47, 7:48, 11:25, 11:46, 11:48, 11:49, 11:50, 11:51, 11:53, 11:58, 11:60, 12:6, 12:12, 12:24
+- **NARAK** (1): 11:32
+- **ATMA** (4): 13:14, 13:16, 13:55, 13:58
+- **BALI** (1): 12:10
+
+## Other entries with a review note
+
+- 7:2: War of gods and asuras, Diti's sons slain; HINSA caveat added.
+- 7:7: Phala claim: the vrata ends Diti's grief; PHAL caveat added.
+- 7:22: Text reads 'धृतधेनु' (likely 'घृतधेनु'); sentence continues in 7:23.
+- 7:27: Phala-shruti: freedom from all sins and likeness to Hari; PHAL added.
+- 7:28: Phala claim (sons, saubhagya); Smara/Vishnu/Maheshvara identified; PHAL added.
+- 7:30: Phala claim: restoration of beauty and youth through the vrata; PHAL added.
+- 7:31: Diti asks for a son to slay Indra; HINSA added.
+- 7:32: Diti's wish for a destroyer of all gods; HINSA added; speaker boundary between the two lines is compressed.
+- 7:35: Mantra-wish for Indra's enemy; second half compressed and ambiguous; HINSA added.
+- 7:38: Pregnancy-conduct rule; STRI added.
+- 7:39: Pregnancy-conduct rule; STRI added.
+- 7:40: Pregnancy-conduct rule; STRI added.
+- 7:41: Pregnancy-conduct rule; STRI added.
+- 7:42: Pregnancy-conduct rule (direction of sleep); STRI added.
+- 7:43: Pregnancy-conduct rule; STRI added.
+- 7:44: Pregnancy-conduct rule; STRI added.
+- 7:45: Pregnancy-conduct rule; marital duty wording; STRI added.
+- 7:46: Pregnancy-conduct rule with tithi observances; STRI added.
+- 7:47: Warning of miscarriage; read with sensitivity; PHAL and STRI added.
+- 7:48: Kashyapa's instruction closes with parting blessing; STRI added since it concludes the conduct rules.
+- 7:55: Violence against an embryo told as myth; HINSA caveat added.
+- 7:56: Violence against an embryo told as myth; HINSA caveat added.
+- 7:57: Violence against an embryo told as myth; HINSA caveat added.
+- 7:59: Phala of madanadvadashi vrata; PHAL caveat added.
+- 7:60: Phala attributed to Krishna worship; PHAL caveat added.
+- 8:1: Chapter heading at the start of the verse ignored.
+- 8:3: Rukmagarbha read as Brahma the appointer (subject of the verb); the moon is the appointee carried over from 8:2.
+- 8:4: Parsed with lokadhipati as the subject (Brahma); the compact syntax is read this way.
+- 8:10: Names of the quarter-guardians in this list vary across texts; reading follows the Sanskrit as given.
+- 8:11: Border-guard imagery of burning enemies; HINSA caveat added.
+- 8:12: Last line is compressed; subject of the final clause (Prithu or Vaivasvata Manu) is not clear in the Sanskrit.
+- 9:1: Chapter heading at the start of the verse ignored.
+- 9:2: Speaker not named; read as the fish's reply to Manu (address rajendra, next verse addresses Manu).
+- 9:4: The seven rishis are not named in the verse; list is compressed.
+- 9:7: Compound of four son-names (Nabha, Nabhasya, Prasriti, Bhanu) is read tentatively.
+- 9:9: Tushita gods are clear; the role of the seven following names is not stated and name boundaries may be read differently.
+- 9:12: Month-name associations of the sons are tradition-based; Sanskrit lists the names only.
+- 9:16: Verse ends with the sadhya gana; the next verse begins a new name list.
+- 9:17: Verse is an incomplete list of names; relation of names to Manu is read from context.
+- 9:20: Only six sage names appear in 9:19-20 although the verse says seven.
+- 9:31: First half completes the sentence begun in 9:30 and repeats the line of 9:28 verbatim.
+- 9:38: Sentence is completed in the first half of 10:1; sections are split mid-sentence in the e-text.
+- 10:1: Colophon: end of adhyaya 9 merged with the opening question of adhyaya 10; the site's Hindi (a chapter-10 colophon and Yogavasistha note) does not match this Sanskrit.
+- 10:2: Site Hindi for this key belongs to the Surya-Samjna story (misplaced); Sanskrit followed.
+- 10:5: Sentence continues in the next verse; non-graphic mention of wrongdoing against others' wives.
+- 10:6: Killing of Vena by curse; HINSA caveat added; what permission Vena refused is not stated, and the verse's last quarter is elliptical (OCR slip mayardita for bhayardita).
+- 10:7: Mythic origin of mleccha groups from Vena's body; sensitive; VARNA caveat added.
+- 10:12: Prithu threatens to burn the earth with an arrow; HINSA caveat added.
+- 10:13: The speaker of 'किं करोमीति' is not named in the Sanskrit; the next verse suggests the Earth.
+- 10:25: Verse splits across the Gandharva milking and the start of the mountains' milking; the speaker is not named in the Sanskrit.
+- 10:26: Site Hindi for this key belongs to the Surya/Samjna story, not this verse; ignored.
+- 10:27: Site Hindi for this key belongs to the Surya/Samjna story, not this verse; ignored.
+- 10:28: Pada 'सर्ववृक्षो धनाधिपः' is hard to construe; site Hindi for this key belongs to a different story and was ignored.
+- 10:29: Site Hindi for this key belongs to the Surya story, not this verse; ignored.
+- 10:30: Site Hindi for this key belongs to the Surya story, not this verse; ignored.
+- 10:31: Site Hindi for this key belongs to the Surya story, not this verse; ignored.
+- 10:32: Idealised picture of Prithu's reign; site Hindi for this key is from the Surya story and was ignored.
+- 10:33: Site Hindi for this key belongs to a later (Ila/Sharavana) passage, not this verse; ignored.
+- 10:34: Site Hindi for this key belongs to a later passage, not this verse; ignored.
+- 10:35: Site Hindi for this key belongs to the Ila/Sharavana story, not this verse; ignored.
+- 11:1: First verse of the chapter; heading label ignored; sages' question to Suta.
+- 11:7: Subject of 'तथेत्युक्त्वा सा देवम् अगमत्' is Chhaya (she goes to Surya, cf. 11:8). Verse 11:6 is not in the list; context taken from it.
+- 11:8: Marital union described very briefly; nothing graphic. Substitution-of-identity motif.
+- 11:9: Word 'सवर्ण' here means 'similar in form', not caste.
+- 11:10: 'मनौ तथा' is ambiguous; read cautiously in light of the next verses.
+- 11:11: Anger and a threatened kick; verb 'चक्षाम' read as 'forbore'.
+- 11:12: A mother-figure's curse of a bodily affliction; disease shown as result of a curse, not of guilt.
+- 11:14: Yama's account of the offence; 'वार्यमाणापि' (feminine) taken to refer to Chhaya.
+- 11:15: Yama suspects Chhaya is not his true mother; Surya's reply begins here and continues in 11:16.
+- 11:16: 'भवस्य' may mean Shiva or 'of embodied existence'; both senses fit.
+- 11:17: Surya gives Yama a cock to ease the cursed foot; the curse itself is not removed.
+- 11:18: Hard austerity (fruit, leaves, air); presented as tradition's tapas, not a model to imitate.
+- 11:19: Figurative vast span of years (ayuta-ayuta); Shiva as boon-giver.
+- 11:20: Yama's boon: guardian of the pitr-world and judge of dharma and adharma.
+- 11:25: Father bars his daughter from his house; traditional view of a married woman's place reported, not endorsed (STRI caveat). 'अविज्ञाततया' read loosely.
+- 11:26: Samjna leaves in mare form after being refused; narrator treats her as blameless.
+- 11:30: 'दैत्यदानवसंहर्तुः' qualifies Indra's vajra (as the site Hindi for 10:28 also reads), not the Sun; HINSA caveat for the daitya-slaying mention. Feet left unfinished.
+- 11:31: Rule of iconography: no feet on images of the Sun.
+- 11:32: Threat of a condemned destiny and leprosy for making the Sun's feet; disease is not to be read as proof of guilt (NARAK caveat).
+- 11:34: Marital union of Sun and Samjna in mare form; kept short and non-graphic. Reading of 'मुख एव' follows 11:36.
+- 11:35: Sun in horse form approaches frightened Samjna; consent/fear motif, no graphic detail.
+- 11:36: Birth of the Ashvins from the nostrils; kept brief and non-graphic.
+- 11:43: Conquest narrative; no violence detail beyond subduing kings.
+- 11:46: Condition of the grove (male beings become female); presented neutrally as part of the story.
+- 11:48: Description of a woman's form is conventional and kept brief and non-graphic; the transformation is told neutrally.
+- 11:49: Conventional physical description of a woman; kept brief and non-graphic.
+- 11:50: Conventional physical description of a woman; kept brief and non-graphic.
+- 11:51: Conventional physical description of a woman; kept brief and non-graphic.
+- 11:54: Brief note: romantic desire stated in the story's terms.
+- 11:55: 'गणत्रिक' is unclear; left unidentified.
+- 11:56: 'ब्रह्मा निगदन्' ambiguous (reciting the Veda / like Brahma).
+- 11:57: Deception by disguise is described neutrally; the verse itself gives no moral verdict.
+- 11:58: Disguised Budha claims Ila as his wife; wife's household duties mentioned (STRI caveat).
+- 11:60: Household duties assigned to the wife in the story's setting (STRI caveat).
+- 11:66: Brief, non-graphic mention of marital enjoyment.
+- 12:6: The rule that males entering become female is told neutrally as part of the story.
+- 12:10: Promise of merit, and the ashvamedha (horse sacrifice) is mentioned only as a source of merit; PHAL and BALI caveats added.
+- 12:11: Reading 'चेलः' looks corrupt (probably 'इलः'); promise of merit (PHAL).
+- 12:12: 'तिष्ठन् निलो' looks like a spacing slip for 'तिष्ठन्न् इलः'; the alternating-months condition is told neutrally.
+- 12:15: 'पुंसोः' in the text is unclear; not relied on.
+- 12:17: Source text reads 'गहस्', likely corrupt for 'गयः'; list of eponymous countries.
+- 12:24: Describes Revati by her marriage to Balarama; STRI caveat added.
+- 12:25: Mentions a curse reducing Prishadhra to shudra status; VARNA caveat added.
+- 12:27: Referent of 'asya' for the extra 114 kings is not fully clear in the verse.
+- 12:31: Mentions slaying of the asura Dhundhu; HINSA caveat added.
+- 12:43: Mentions the burning of Sagara's sixty thousand sons by Vishnu; HINSA caveat added.
+- 12:50: Mentions Rama as slayer of Ravana; HINSA caveat added.
+- 12:55: Mentions a king killed in the Bharata war; HINSA caveat added.
+- 12:57: Closing verse of the Ikshvaku genealogy.
+- 13:1: First verse of ch.13; Sanskrit also carries a digitisation heading, ignored; speaker not named.
+- 13:6: Ritual rule about shraddha (gifts to yogis only); presented as tradition, not binding.
+- 13:7: Puranic geography (island ringed by ghee) is mythic, not literal.
+- 13:8: Name etymologies (Aparna, Ekaparna) are tradition, not stated in the verse.
+- 13:10: The question concerns Sati's self-immolation; context only.
+- 13:13: Daksha's verdict that Shiva is unfit for yajna; the Purana frames it as Daksha's error.
+- 13:14: Sati resolves to give up her body (ATMA); caveat added. Text 'amangalabhagayam' is slightly garbled but the sense is clear.
+- 13:15: Mythic curse; Prachetasa link is the traditional reading.
+- 13:16: Sati burns herself through yoga (ATMA); caveat added.
+- 13:26: Place names such as Manasa and Ambara not identified with certainty.
+- 13:28: Some places (Ekambhaka, Vishveshvara) not identified with certainty.
+- 13:32: Shalagrama and Shivalinga both listed as the Devi's seats; places partly unidentified.
+- 13:34: Text reads vimila; likely vimala.
+- 13:35: Sites Supārśva and Vikūṭa not identified with certainty.
+- 13:36: Name 'Ratipriya' read symbolically; Kotavi and Godashrama not identified with certainty.
+- 13:41: Some places (Ushna-tirtha, Mandavya, Maheshvara-pura) not identified with certainty.
+- 13:42: Names like Chandika/Prachanda are fierce forms; read as protection of dharma, not cruelty. Places partly unidentified.
+- 13:44: Kritashauca, Utpalavartaka not identified with certainty.
+- 13:45: Sites Siddhapura and Bharatashrama not identified with certainty.
+- 13:47: Some places (Shankhoddhara, Pindaraka) not identified; Kayavarohana tradition stated cautiously.
+- 13:48: 'Urvashi' here is a goddess-name at Badari, not necessarily the apsara.
+- 13:49: Mythic geography (Uttarakuru, Kushadvipa, Hemakuta) not mapped to modern places.
+- 13:54: Phala-shruti: freedom from all sins promised for remembering, hearing and bathing at these tirthas.
+- 13:55: Phala-shruti; 'matparamam kalam' may mean dying at these tirthas, so ATMA caveat added; reading is ambiguous.
+- 13:56: Phala-shruti; sentence continues from the previous verse and into the next.
+- 13:57: Phala-shruti (sons, attainment of Brahma) for recitation on tithis; sentence spans into the next verse.
+- 13:58: Verse ends with Sati burning herself (self-immolation); ATMA caveat added; first half is phala-shruti.
+- 13:60: Phala-shruti: worldly enjoyment and liberation promised.
+- 13:62: Phala-shruti; lists all four varnas and even daityas as attaining siddhi, with no ranking.
+- 13:63: Phala-shruti: no grief or misfortune where the written text is kept; closes the chapter.
+- 14:5: Sensitive: attraction and desire described briefly; kept short and non-graphic.
+- 14:6: Sensitive: desire and transgression of a vow described briefly; no graphic detail.
+- 14:7: Sensitive: sexual desire referred to briefly; non-graphic. Explains origin of the tithi name.
+- 14:8: Phala-shruti: imperishable merit for rites on Amavasya.
+- 14:9: 14:10 is absent from the list; the verse stands alone here.
+- 14:11: 14:10 is absent from the list; the verse begins the pitrs' reply and the sentence completes in 14:12. Karma doctrine stated.
+- 14:12: Karma teaching; the grammar of the second half is loose, but the sense is clear.
+- 14:13: 'Vasu' and Satyavati's birth are drawn from the well-known story; the verse itself says only 'matsyayonija' in the 28th Dvapara.
+- 14:14: Pitrs' words use 'tvam'; speaker framing follows 14:11.
+- 14:15: Sensitive: conception referred to briefly; non-graphic.
+- 14:16: Vyasa / Badarayana named; also an epithet of Vishnu ('Achyuta') explained neutrally.
+- 14:17: 'Samudramsha' is obscure; genealogical bridge to the Kuru line.
+- 14:18: Word 'kshetraja' fits poorly with the stated story; Hindi reading kept close to the Sanskrit.
+- 14:19: Phala-shruti: long life, health and all desires attributed to the Ashtaka rite.
+- 14:20: Possible textual corruption: 'punyatosha' for punyatoya.
+- 14:21: Closes the Acchoda story of chapter 14.
+- 15:2: 'Sankalpya' unclear; phala-shruti about pitrs granting fruits.
+- 15:3: Phala-shruti: joy promised to those who give shraddha; sentence continues in the next verse.
+- 15:7: Closing words 'vadatam varam' ambiguous; Hindi is a condensed request of the verse.
+- 15:8: Hari speaks (verse has 'uvaca devah'); Shuka's marriage differs from other traditions.
+- 15:9: 'Tvaya' in the Sanskrit fits Pivari; a daughter given in marriage (kanyadana) is mentioned neutrally.
+- 15:10: Words 'yogasiddha ca gauh smrta' are ambiguous (the word 'gauh' may be a name); the main sense (Kritvi, mother of Brahmadatta; four sons named) is clear.
+- 15:11: 'Savara' is uncertain in meaning; liberation promised (phala-shruti-like).
+- 15:13: Phala-shruti: joy in shining worlds promised for shraddha-givers; syntax of the verse is loose (who dwells vs who sports), so the explanation says so.

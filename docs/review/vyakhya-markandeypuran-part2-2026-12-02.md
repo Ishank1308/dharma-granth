@@ -1,0 +1,2007 @@
+# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 21:10 UTC)
+
+## Status
+
+- **Main list (all.json): 3486 entries, 15:68 to 90:17**, contiguous in reading order. Confidence: 3466 high, 20 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Second list (all-sense.json): 117 entries, 7:1 to 8:49.** These verses carry an English placeholder `commentary: "Sense: ..."` (Pargiter text, often on the wrong verse) and had no व्याख्या. Confidence: 117 high, 0 low.
+- Only keys with no व्याख्या on current master are included. Master's own Markandeya entries (4:1 to 15:67, PR #490) are not in these files and are not touched.
+
+## Batches handed over
+
+From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"), the work continues on Sonnet: entries that Sonnet wrote carry `"model": "claude-sonnet"`, and each batch line below says which model wrote and which verified. Every entry still had a separate, independent verifier.
+
+- Batch 1 (2 Dec): main list 15:68 to 23:30 (465), second list 7:1 to 8:49 (117).
+- Batch 2 (2 Dec): main list 23:31 to 40:5 (735; 726 high, 9 low).
+- Batch 3 (2 Dec): main list 40:6 to 45:38 (240; 239 high, 1 low).
+- Batch 4 (2 Dec): main list 45:39 to 48:20 (135, all high). Written by Opus, verified by Sonnet.
+- Batch 5 (2 Dec): main list 48:21 to 51:24 (225; 221 high, 4 low). Written by Sonnet (except 48:36 to 49:5, written by Opus), verified by Sonnet. 49:47 was left at medium by its verifier; the coordinating thread checked it against the Sanskrit and set it high.
+- Batch 6 (2 Dec): main list 51:25 to 56:12 (240; 237 high, 3 low). Written and verified by Sonnet.
+- Batch 7 (3 Dec): main list 56:13 to 61:37 (240, all high). Written and verified by Sonnet.
+- Batch 8 (3 Dec): main list 61:38 to 68:6 (240; 239 high, 1 low). Written and verified by Sonnet.
+- Batch 9 (3 Dec): main list 68:7 to 73:21 (240; 239 high, 1 low). Written and verified by Sonnet.
+- Batch 10 (3 Dec): main list 73:22 to 79:24 (240; 239 high, 1 low). Written and verified by Sonnet.
+- Batch 11 (3 Dec): main list 79:25 to 84:13 (240, all high). Written and verified by Sonnet.
+- Batch 12 (3 Dec, last): main list 84:14 to 90:17 (246, all high). Written and verified by Sonnet. The main list is now complete.
+
+
+## How checked
+
+- **Drafting.** Writers worked from one brief (voice of docs/vyakhya-guide.md, 170 to 290 words, three movements, the Warmth rule for the closing practice).
+- **Independent verification.** A second set of readers, who did not write the drafts, compared every entry with the Sanskrit on eight points: speaker; meaning (subject, names, numbers, negations); quoted key words really in the verse and correctly glossed; outside quotations kept only when certain, word for word; outside story details marked as the well-known story; no invented events, names or etymologies; warm, open closing; sensitive content carrying its caveat. They made many substantive corrections (wrong construals, invented details removed, OCR slips identified, repeated closings rewritten). Their reports are in reports.txt.
+- **Mechanical checks on every file after verification:** keys match the verse list exactly; 170 to 290 words without caveats; no nukta letters other than ड़ and ढ़; no first person or तुम outside quotations (remaining hits are false matches on तुम्बुरु and गेहूँ); no repeated openings or sentences inside a file; loan-word list; `scripts/check-hindi-register.mjs` reports `sentences to fix 0`.
+- **Not done:** review by a human Sanskrit reader. The lists below say where to look first.
+
+## Data problems found in the source (not fixed here)
+
+- Chapters 1 to 3 are empty in the published data.
+- Chapters 7 and 8 carry English "Sense:" placeholders in the `commentary` field, attached to the wrong verses. The new व्याख्या follows the Sanskrit.
+- Printed English (Pargiter) is often attached to the wrong verse; the व्याख्या ignores it.
+- Chapter 32: the printed Hindi of the whole chapter (shraddha) is misplaced OCR from the Uttama Manu story; the व्याख्या follows the Sanskrit.
+- Several keys begin with the previous chapter's colophon (each has a reviewNote); 39:27 has garbled characters for its first half.
+- Data chapter 66 holds only verses 53 to 65 of printed adhyaya 69 (printed adhyayas 66 to 68 are missing), so from data chapter 66 on the chapter number is the printed adhyaya minus 3 (data 78 to 90 = Devi Mahatmya, adhyayas 81 to 93).
+
+# Main list (all.json)
+
+## Standing caveats and where they are used
+
+- **HINSA**, 320 entries: 17:13, 17:14, 18:14, 18:16, 18:19, 18:21, 18:27, 18:34, 18:35, 18:36, 18:37, 18:38, 18:54, 18:55, 19:22, 19:23, 20:52, 21:6, 21:7, 21:33, 21:35, 21:36, 21:37, 21:49, 21:81, 21:82, 21:83, 21:84, 21:85, 21:86, 21:87, 21:89, 22:18, 22:41, 22:43, 22:45, 23:15, 26:35, 26:38, 26:40, 37:14, 37:15, 37:16, 43:62, 43:74, 63:28, 63:34, 64:11, 71:41, 71:53, 78:5, 78:50, 78:61, 78:67, 78:68, 78:71, 78:72, 78:74, 78:76, 78:77, 79:1, 79:7, 79:19, 79:20, 79:21, 79:22, 79:27, 79:35, 79:39, 79:40, 79:41, 79:42, 79:43, 79:44, 79:45, 79:46, 79:47, 79:48, 79:49, 79:50, 79:51, 79:52, 79:53, 79:54, 79:55, 79:56, 79:57, 79:58, 79:59, 79:60, 79:61, 79:62, 79:63, 79:64, 79:65, 79:66, 79:67, 79:68, 79:69, 79:70, 80:1, 80:2, 80:3, 80:4, 80:5, 80:6, 80:7, 80:8, 80:9, 80:10, 80:11, 80:12, 80:13, 80:14, 80:15, 80:16, 80:17, 80:18, 80:19, 80:20, 80:21, 80:22, 80:23, 80:24, 80:25, 80:26, 80:27, 80:28, 80:29, 80:30, 80:31, 80:32, 80:33, 80:34, 80:35, 80:36, 80:37, 80:38, 80:39, 80:40, 80:41, 80:43, 81:2, 81:6, 81:12, 81:13, 81:14, 81:18, 81:19, 81:20, 81:21, 81:22, 81:23, 81:27, 81:32, 81:37, 82:73, 83:3, 83:4, 83:7, 83:9, 83:10, 83:11, 83:12, 83:13, 83:14, 83:15, 83:16, 83:18, 83:19, 83:20, 84:1, 84:3, 84:8, 84:9, 84:10, 84:11, 84:12, 84:13, 84:14, 84:15, 84:16, 84:17, 84:18, 84:19, 84:20, 84:21, 84:22, 84:23, 84:24, 84:25, 84:26, 85:1, 85:2, 85:7, 85:8, 85:9, 85:10, 85:11, 85:12, 85:13, 85:14, 85:15, 85:16, 85:17, 85:21, 85:26, 85:29, 85:30, 85:31, 85:32, 85:33, 85:34, 85:35, 85:36, 85:37, 85:38, 85:39, 85:40, 85:41, 85:42, 85:43, 85:44, 85:45, 85:46, 85:47, 85:48, 85:49, 85:50, 85:51, 85:52, 85:53, 85:54, 85:55, 85:56, 85:57, 85:58, 85:59, 85:60, 85:61, 86:4, 86:5, 86:6, 86:7, 86:8, 86:9, 86:10, 86:11, 86:12, 86:13, 86:14, 86:15, 86:16, 86:17, 86:18, 86:19, 86:20, 86:21, 86:22, 86:23, 86:24, 86:25, 86:26, 86:27, 86:28, 86:29, 86:30, 86:31, 86:32, 86:33, 86:34, 86:35, 86:36, 86:37, 86:38, 86:39, 87:7, 87:8, 87:9, 87:10, 87:11, 87:12, 87:13, 87:14, 87:15, 87:16, 87:17, 87:18, 87:19, 87:20, 87:21, 87:22, 87:23, 87:24, 87:25, 87:26, 87:27, 88:1, 88:17, 88:18, 88:19, 88:20, 88:26, 88:27, 88:28, 88:30, 88:37, 88:39, 88:40, 88:41, 88:46, 88:47, 88:50, 88:51, 89:2, 89:23, 89:31, 89:32, 90:11, 90:13
+- **PHAL**, 76 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25, 49:76, 49:77, 49:78, 49:79, 49:80, 52:32, 57:31, 58:72, 58:73, 61:62, 69:40, 69:41, 70:8, 71:61, 72:77, 73:58, 75:6, 76:13, 81:16, 81:34, 82:39, 88:29, 89:1, 89:3, 89:4, 89:5, 89:6, 89:7, 89:8, 89:11, 89:12, 89:13, 89:14, 89:15, 89:16, 89:17, 89:18, 89:19, 89:21, 89:22, 89:23, 89:24, 89:28, 89:29, 89:38, 90:3
+- **VARNA**, 78 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13, 41:10, 43:73, 49:2, 49:3, 49:4, 49:5, 49:6, 49:7, 49:47, 49:76, 49:77, 49:78, 50:60, 50:74, 50:75, 50:76, 50:77, 50:96, 51:24, 51:109, 51:110, 51:111, 51:113, 53:31, 54:17, 57:8, 57:9, 57:15, 57:36, 57:38, 58:31, 59:2, 61:49, 61:50, 61:51, 61:70, 68:10, 72:59, 72:60, 73:20, 82:21
+- **STRI**, 143 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2, 49:9, 50:47, 50:50, 50:51, 50:66, 50:73, 50:78, 50:79, 50:83, 50:87, 51:42, 51:45, 51:63, 51:64, 51:74, 51:77, 51:78, 51:79, 51:80, 51:89, 51:91, 51:101, 51:102, 51:103, 51:104, 51:115, 51:117, 62:31, 63:53, 63:58, 64:17, 65:9, 65:13, 65:14, 65:15, 65:16, 65:17, 65:22, 65:23, 65:24, 66:59, 66:60, 67:15, 67:23, 67:30, 67:33, 68:9, 68:10, 68:11, 68:24, 68:25, 69:4, 69:6, 69:7, 69:9, 69:10, 69:12, 71:34, 71:35, 72:6, 72:42, 72:45, 72:46, 72:51, 74:18, 74:19, 74:20, 74:21, 81:15, 81:34, 82:47, 82:48, 82:56, 82:66, 82:67, 82:75, 82:76, 82:77, 83:3, 88:5
+- **NARAK**, 24 entries: 15:68, 15:69, 15:70, 15:71, 15:72, 15:73, 15:74, 15:75, 15:76, 15:77, 15:79, 15:80, 15:81, 18:7, 28:9, 29:12, 29:31, 31:6, 55:23, 57:61, 71:22, 71:37, 72:11, 72:16
+- **SPARSH**, 45 entries: 17:25, 18:32, 31:26, 31:27, 32:21, 32:23, 32:24, 32:25, 34:23, 34:30, 34:79, 34:82, 34:83, 35:12, 35:13, 35:14, 35:20, 35:28, 35:33, 35:34, 35:35, 35:36, 35:37, 35:40, 35:41, 35:43, 35:44, 35:45, 35:46, 35:47, 35:48, 35:49, 35:50, 35:54, 50:44, 50:45, 50:47, 50:90, 50:95, 51:1, 51:97, 51:98, 51:116, 51:118, 66:58
+- **MAMSA**, 16 entries: 19:10, 29:46, 32:2, 32:3, 32:4, 32:5, 32:6, 32:7, 32:8, 32:33, 32:34, 34:56, 35:2, 35:3, 35:4, 89:20
+
+## Low confidence (read these first)
+
+- 27:6: The simile (सुचक्रात् स्यन्दनात्, अष्टधा) is compressed and its exact sense is unclear; explanation follows the printed Hindi.
+- 27:20: Mentions women (bandhaki, pregnant woman, cowherd woman); STRI caveat added. Lessons are not stated in the verse; 'shulika' unclear.
+- 34:101: The half-line 'annavaśeṣam icchan' and the sense of the yakshma mantra are unclear; explanation is hedged, follows the printed Hindi and names one alternative reading.
+- 35:35: Meaning of सूतनिर्यातक is unclear (printed Hindi: सूतकी); continuation of the sight-impurity list; SPARSH caveat.
+- 35:44: Second line (स्पर्श एव सपिण्डानां मृताहनि तथोभयोः) is obscure; sense taken from the printed Hindi. SPARSH caveat.
+- 35:45: Self-harm theme: ashaucha rule for deaths by hanging, poison, fasting to death etc.; 'अन्वेकमृक्षम्' is obscure. SPARSH caveat.
+- 37:34: First pada is obscure (नित्यप्रभूतसद्भावे न्यूनाधिक्यान्नतोन्नते); sense taken from the printed Hindi.
+- 37:35: Sense of तृतीयांशे and of the first half is unclear; explanation follows the printed Hindi.
+- 39:27: Sanskrit begins with the colophon of adhyaya 38 (Prashnadhyaya); the next heading, speaker line and apparently the first half of the shloka are garbled characters in the source, so only the second half survives.
+- 44:22: Second half (dharmo hi dharmabhave nirashrayah) is unclear, possibly a slip for dharmi (the bearer); the printed Hindi reads it as dharma and adharma; both senses are given.
+- 49:44: Sanskrit terms look corrupt and the dimensions in the printed Hindi are uncertain.
+- 49:45: Sanskrit and printed Hindi on proportions are garbled; the last unit is uncertain.
+- 50:70: Sanskrit of the second half is unclear (marmabheda puMsaH); the sense is tentative; omen-lore about doors.
+- 50:93: Sense of 'आहवं विना' is uncertain; the printed Hindi reads it as 'without war'. The explanation says so plainly.
+- 53:12: Phrase repeated from the previous verse and the Treta-yuga reference is unclear; probable digitisation duplication.
+- 53:13: Sanskrit is unclear (Prajavati, 'virat', Kardama's daughter); sense of the relationships not certain.
+- 54:32: Last word of the verse (पाठकाः) is unclear in the source; sense of the final clause uncertain.
+- 66:53: Sanskrit begins with the colophon of the 65th adhyaya (Svarochisha manvantara) followed by corrupt characters; the sage's speech follows.
+- 73:14: Sanskrit of the second half is garbled and printed Hindi ('I give you up') disagrees with 'त्वया परित्यक्तास्मि'; sense uncertain.
+- 74:42: Sanskrit line 'संवत्सरभ्रमेस्तस्य ... करवेस्ततः' looks corrupt; the year-long turning is only inferred from the word संवत्सर and the printed Hindi (भ्रमियन्त्र).
+
+## All other reviewNotes
+
+- 15:68: Scene in hell; NARAK caveat added.
+- 15:69: Indra on hell as the fruit of karma; NARAK caveat added.
+- 15:70: Scene in hell; NARAK caveat added.
+- 15:71: Scene in hell; NARAK caveat added.
+- 15:72: Scene in hell; NARAK caveat added.
+- 15:73: Merit multiplied by compassion in hell; NARAK and PHAL caveats added.
+- 15:74: Hell as working off one's karma; NARAK caveat added.
+- 15:75: Scene in hell; NARAK caveat added.
+- 15:76: King gives away his merit to free sinners from hell; NARAK and PHAL caveats added.
+- 15:77: Sinners freed from hell by the king's merit; NARAK and PHAL caveats added.
+- 15:79: The son reveals he was among those freed from hell; rebirth by karma; NARAK caveat added.
+- 15:80: Summary of hells and rebirths by sin; NARAK caveat added.
+- 15:81: Close of the account of hells; NARAK caveat added.
+- 16:1: Sanskrit for this key begins with the colophon of adhyaya 15 (Pitaputrasamvada); the verse proper opens adhyaya 16 with the father's words.
+- 16:6: Sanskrit has the slip 'दुः शसंयोग' for 'दुःखसंयोग'; read accordingly.
+- 16:7: Sanskrit has the slip 'नेदृगः खम्' for 'नेदृग्दुःखम्'; read accordingly.
+- 16:8: Sanskrit syntax of this verse is compressed; the sense is clear and agrees with the printed Hindi.
+- 16:11: Sanskrit has the slip 'निगजड' for 'निगड' (fetter); read accordingly.
+- 16:14: Illness attributed to sins of past births; explanation adds that this does not license judging the sick.
+- 16:15: Wife's devoted service to a sick husband (pativrata ideal); STRI caveat added.
+- 16:16: Wife's intimate nursing of a sick husband; STRI caveat added.
+- 16:17: A husband's harshness toward his serving wife; text says the verse does not justify it; STRI caveat added.
+- 16:18: Praise of the wife's devotion to an abusive husband; text notes it is not a rule to endure harshness; STRI caveat added.
+- 16:19: Start of Kaushika's request to be taken to a courtesan; GRETIL slip शोलो for शीलो.
+- 16:20: Kaushika's desire for a courtesan; kept non-graphic and without judging her.
+- 16:21: Kaushika's obsession continues; Gita 2.62 quoted.
+- 16:22: Physical description of the courtesan and an emotional threat; kept short and non-graphic.
+- 16:23: Kaushika's admission of crooked desire.
+- 16:24: Introduces the pativrata wife; sentence continues into 16:25; text says it is not a rule to fulfil every wish; STRI caveat added.
+- 16:25: GRETIL slip गाग्ं (read as गाढं, sense certain); wife carries husband to the courtesan; STRI caveat added.
+- 16:26: Wife's night journey for her husband's wish; STRI caveat added.
+- 16:27: Mandavya impaled though innocent; GRETIL slip यौर for चौर; sentence continues into 16:28.
+- 16:28: Kaushika strikes Mandavya with his foot in the dark.
+- 16:29: Mandavya's angry words; sentence continues into 16:30.
+- 16:30: Mandavya's curse of death at sunrise.
+- 16:31: The pativrata's counter-vow stopping sunrise; STRI caveat added.
+- 16:33: Devas' speech begins (no speaker line in the Sanskrit).
+- 16:36: Devas name the pativrata's word as the cause; GRETIL slip स्त्रान for स्नान.
+- 16:38: Gita 3.11 quoted.
+- 16:39: Devas promise to fulfil the desires of worshippers; PHAL caveat added.
+- 16:41: Gita 3.12 quoted; sentence continues into 16:42.
+- 16:42: Devas pollute the elements to destroy wrongdoers; text says this does not license judging victims of disaster or illness.
+- 16:43: Calamities as punishment for wrongdoers; text explicitly rejects blaming the sick or afflicted.
+- 16:44: Promise of meritorious worlds; GRETIL slip योकान् for लोकान्; Gita 3.13 quoted; PHAL caveat added.
+- 16:45: OCR slip व्युष्टिसंस्थैतम् (read संस्थितम्); व्युष्टि may mean dawn or the fruit of rites, the explanation notes both and the verse's sense is clear.
+- 16:49: Sanskrit has the slip 'अनुभूयां' for 'अनसूयां'.
+- 16:50: Sanskrit 'प्रोहेष्टं' is a slip for 'प्राहेष्टं' (प्राह इष्टम्); sense certain.
+- 16:53: 'कुशलं पृष्टा' read literally (Anasuya, asked her welfare, then spoke); printed Hindi has her speak after the greeting.
+- 16:54: Wife's devotion to husband as above all gods; STRI caveat added.
+- 16:55: Service of husband as a wife's path to fulfilment; STRI caveat added.
+- 16:56: Earning wealth by one's varna-dharma; VARNA caveat added.
+- 16:59: Worlds attained according to one's jati; VARNA caveat added.
+- 16:60: Women share half of men's merit through service of husband; STRI caveat added.
+- 16:61: Says women need no separate sacrifice, shraddha or fast; STRI caveat added; printed Hindi softens 'नास्ति' to 'आवश्यक नहीं'.
+- 16:62: Husband as a wife's supreme refuge; STRI caveat added.
+- 16:63: Wife enjoys half the fruit of husband's worship through service; STRI caveat added.
+- 16:66: Husband as a woman's only refuge; STRI caveat added; note added that the husband's cruelty is not a model.
+- 16:67: 'For a woman the husband is god'; STRI caveat added; quotes Manusmriti 3.56 as balance.
+- 16:69: Sanskrit has the slip 'त्वद्वाख्या' for 'त्वद्वाक्या'.
+- 16:80: Power attributed to a wife's service of her husband; STRI caveat added. 'tapasah kim cirena te' read as in the printed Hindi.
+- 16:83: Husband described as a wife's highest deity; STRI caveat added.
+- 16:84: Wife's constant worship of husband as the ground of her power; STRI caveat added.
+- 17:1: Sanskrit for this key begins with the colophon of adhyaya 16 (Anasuyavaraprapti); the verse proper opens adhyaya 17.
+- 17:2: Conjugal desire and conception; kept brief and non-graphic.
+- 17:4: 'rajopetam' read as endowed with rajoguna, matching sattva and tamas for the other two sons, as in the printed Hindi.
+- 17:8: Durvasa's anger at the Haihaya king; framed descriptively, no endorsement of anger.
+- 17:9: Durvasa's wish to burn the Haihaya king; anger described, not commended.
+- 17:13: Slaying of daityas; HINSA caveat added.
+- 17:14: Durvasa burning those who slight him; HINSA caveat added.
+- 17:15: First half ambiguous: printed Hindi has Atri restoring Soma's status; the Sanskrit may mean Soma, Atri's son, resumed it himself.
+- 17:20: Physical description of the woman (later identified as Lakshmi) kept non-graphic.
+- 17:21: The verse links a woman's presence with a yogi's apparent fall; STRI caveat added.
+- 17:22: Dattatreya drinking wine; text states plainly that the episode does not commend drinking.
+- 17:23: Drinking and pleasures described as the disciples' perception; does not commend them.
+- 17:24: Yogi untouched by drinking; text cautions that this does not license imitation.
+- 17:25: Simile of wind in a chandala's house (purity notion); SPARSH caveat added; chapter's last verse has an extra line.
+- 18:1: Sanskrit begins with the colophon of adhyaya 17 (Dattatreyotpatti); the verse proper opens adhyaya 18.
+- 18:5: Printed Hindi adds 'without protecting'; explanation follows the Sanskrit (a share beyond the fixed one, or all the merchants' goods).
+- 18:7: King's hell for taking tax without protecting; NARAK caveat added.
+- 18:9: Sanskrit has an extra half-line; printed Hindi covers all three lines.
+- 18:14: Indra slaying the daityas; HINSA caveat added.
+- 18:16: Deva-asura war; HINSA caveat added.
+- 18:19: Gods seek to destroy the daitya army; HINSA caveat added.
+- 18:21: Boon for slaying the daityas; HINSA caveat added.
+- 18:23: Dattatreya is shown drinking (surapana); the story calls him untainted, no endorsement of intoxication. 'साध्यसाधनम्' read from the Sanskrit context (the obeisance as the means), not as the printed Hindi's 'stated aim and means'.
+- 18:27: The gods ask for the slaying of the danavas; HINSA caveat added.
+- 18:28: Dattatreya calls himself addicted to wine and impure; read, with the story, as a test of the gods' faith, not an endorsement.
+- 18:30: Dattatreya says association with 'this woman' made him impure; presented as a test the story itself refutes; STRI caveat added.
+- 18:31: Sexual theme (continuous indulgence as a fault), kept short and non-graphic; framed as part of the test; STRI caveat added.
+- 18:32: Simile names brahmana and chandala (sunlight touches both and stays pure); read as overcoming touch-impurity; SPARSH caveat added.
+- 18:34: Call to battle against the asuras; HINSA caveat added.
+- 18:35: Destruction of the asuras by Dattatreya's glance; HINSA caveat added.
+- 18:36: Battle between devas and daityas; HINSA caveat added.
+- 18:37: Gods struck down by the daityas in battle; HINSA caveat added.
+- 18:38: Daityas pursue the gods into the ashram; HINSA caveat added.
+- 18:40: Physical description of Lakshmi (piina-shroni-payodhara, 'all womanly virtues'); kept brief and non-graphic.
+- 18:41: Desire of the daityas on seeing Lakshmi; kept non-graphic. Sanskrit 'शेसु' is likely a slip for 'शेकुः'.
+- 18:42: Daityas resolve to abduct Lakshmi; the verse itself calls it a sin; non-graphic.
+- 18:43: Daityas call Lakshmi a 'jewel of women' to be possessed; presented critically as their error.
+- 18:44: Daityas plan the abduction; non-graphic.
+- 18:45: Abduction of Lakshmi by the daityas; the verse calls her 'sadhvi'; non-graphic.
+- 18:47: 'नवमन्यम्' can be read as 'ninth' (printed Hindi) or 'new, other'; Sanskrit also has the slip 'सथानान्य' for 'स्थानान्य'.
+- 18:49: Symbolic list of Lakshmi's stations in the body; the symbolic readings are flagged in the text as one possible reading.
+- 18:50: Lists a wife among the 'gifts' of Lakshmi to a man; guhya placement kept brief; STRI caveat added.
+- 18:54: Command to slay the daityas; HINSA caveat added.
+- 18:55: Slaying of the daityas; HINSA caveat added.
+- 18:58: Sanskrit has the slips 'रोजेन्द्र' for 'राजेन्द्र' and feminine 'ताम्' where Dattatreya ('तम्') is meant.
+- 19:1: Sanskrit for this key begins with the colophon of adhyaya 18 (Gargavakya); the verse proper is Kartavirya going to Dattatreya's ashram.
+- 19:2: 'मधु' rendered as wine (मद्य) in the printed Hindi, in keeping with the Dattatreya episode.
+- 19:3: Sanskrit 'मुनिर्भूतं' looks like a slip (probably 'भूपं', the king); the sense is clear.
+- 19:4: Dattatreya's self-censure about wine and the woman beside him (Lakshmi); framed as a test; STRI caveat added.
+- 19:6: Speaker label 'जड उवाच' (the son Sumati) inside the narration.
+- 19:10: Lists meat and wine among offerings in Dattatreya's worship; MAMSA caveat added (worship, not shraddha). Sentence runs over 19:10 to 19:12.
+- 19:12: Phala-shruti (sons, wife, wealth for worship); PHAL caveat. Second half admits two parsings with the same gist (protection of worshippers from those who despise them); both noted.
+- 19:13: Sanskrit has the slip 'यन्मसेप्सितम्' (for मनसेप्सितम्).
+- 19:15: 'परानुसरणे ज्ञानम्' is obscure; printed Hindi reads it as knowing others' minds.
+- 19:19: Sanskrit opening 'यत्र ते कीर्तिताः' looks corrupt; sense follows the printed Hindi.
+- 19:22: Royal decree of death for anyone else bearing arms; HINSA caveat added. Printed Hindi reads 'दस्यु' as one of two categories; Sanskrit treats the armed person as a dasyu.
+- 19:23: Sanskrit as transmitted lacks the negation ('no one bore arms'); sense follows the printed Hindi. HINSA caveat (follows the death decree).
+- 19:25: Sanskrit has OCR slips (द्स्यु, व्यालाग्रि for दस्यु, व्यालाग्नि); the sentence runs on into 19:26.
+- 19:34: Promise of happiness and crossing samsara through contemplation; PHAL caveat added.
+- 20:1: Sanskrit for this key begins with the colophon of adhyaya 19 (Dattatreyiya); the verse proper begins the story of king Shatrujit.
+- 20:11: Sanskrit has OCR slips (स्त्रान, वस्त्रगन्धानुसयुक्तां, भागभुजिक्रियाम्); the sense is clear and matches the printed Hindi.
+- 20:21: Sanskrit has the slip 'सम्बोग' for सम्भोग; read here as shared enjoyment and company, as the printed Hindi does.
+- 20:24: Sanskrit 'शास्त्रशीले समं मन्ये' can also be read as praising the one in whom learning and character are balanced; the explanation follows the printed Hindi.
+- 20:30: Niti maxim about harming enemies; framed as the duty of a ruler or protector, not personal revenge, with Gita 12.13 cited.
+- 20:35: Sanskrit has the slip 'पथापि' for तथापि.
+- 20:38: Sanskrit has the slip 'पितीलिकः' for पिपीलिकः.
+- 20:42: Sanskrit has the slip 'कश्चिदिद्वजोत्तमः' for कश्चिद् द्विजोत्तमः.
+- 20:46: Sanskrit slips: 'दग्धं' for दग्धुं and 'समर्थस्त्वं' ('you are able') against the printed Hindi ('I am able'); the second line fixes the sense, explained in the text.
+- 20:52: Announces the slaying of the danava; HINSA caveat added.
+- 21:1: Sanskrit for this key begins with the colophon of adhyaya 20 (Kuvalayashviya, in the Pita-putra-samvada); the verse proper is Ashvatara asking his sons.
+- 21:6: Prince shoots the danava in boar form; HINSA caveat added.
+- 21:7: Wounded danava flees; HINSA caveat added.
+- 21:11: Last syllables of the second line ('नापि नम्') are garbled; the main sense (boar unseen, a bright Patala seen) is clear and matches the printed Hindi.
+- 21:16: Description of Madalasa with an erotic simile (Rati, kamayukta); kept short and non-graphic.
+- 21:17: Physical description of Madalasa (includes bodily epithets); kept non-graphic. 'नन्वङ्गीं' is a slip for 'तन्वङ्गीं'.
+- 21:18: Physical description of Madalasa (nakha-shikha); kept non-graphic.
+- 21:19: Simile of Kama (Ananga) for Madalasa; kept non-graphic.
+- 21:20: Romantic attraction; kept non-graphic.
+- 21:26: 'सख्युः' (masculine form) is used for the female friend; sense is clear from the next verse.
+- 21:27: Three-line verse.
+- 21:28: Sanskrit 'नाम्नरा' is a digitisation slip for 'नाम्ना'.
+- 21:30: Sanskrit 'मयां' is a digitisation slip for 'मया'.
+- 21:31: Simile 'शूद्रो वेदश्रुतीमिव'; printed Hindi softens 'शूद्र' to 'अनधिकारी'; VARNA caveat added.
+- 21:32: Self-harm theme: Madalasa was about to end her life; story does not commend it, support suggested.
+- 21:33: Prophecy that whoever pierces the danava will be her husband; HINSA caveat added.
+- 21:34: Sanskrit 'नाम्नरा' is a digitisation slip for 'नाम्ना'.
+- 21:35: Mentions Kundala's husband slain by the danava Shumbha; HINSA caveat added.
+- 21:36: The danava pierced by an arrow; HINSA caveat added.
+- 21:37: Sanskrit 'ताडितः' means struck/wounded; printed Hindi says 'मारा गया', but Pataleketu is alive later in the chapter. HINSA caveat added.
+- 21:38: Sentence runs on into 21:39; printed Hindi joins the two verses.
+- 21:42: Sanskrit 'प्रभी' is a digitisation slip for 'प्रभो'.
+- 21:48: Sanskrit 'कोषऽपि' is a digitisation slip for 'को ऽपि'.
+- 21:49: Prince shoots the boar-danava; HINSA caveat added.
+- 21:50: Sanskrit reads सक्रीडो, probably a slip for स क्रोडः (the boar).
+- 21:53: The middle line (समस्ता पूज्यपक्षो वै) looks garbled; sense taken from the printed Hindi.
+- 21:55: Sanskrit (एनां, वचनानुगे) has Kundala speak to Madalasa; the printed Hindi has her address the prince.
+- 21:60: Prince defers to his father; the printed Hindi's 'उनके कुलगुरु' is ambiguous, Sanskrit तत्कुले गुरुम् read as guru of that (Madalasa's) family.
+- 21:65: Kundala's tirtha resolve (washing away sin) presented as her own faith.
+- 21:66: Kundala's self-deprecating remark that women cannot instruct; STRI caveat added.
+- 21:68: Husband's duty to support and protect the wife; wife as helper; STRI caveat added.
+- 21:71: States a wife cannot pursue dharma without a husband; STRI caveat added.
+- 21:73: Wealth lost 'without a wife or with a bad wife'; STRI caveat added.
+- 21:74: Mentions kama within marriage; kept brief and non-graphic.
+- 21:75: Sanskrit साध्वीं भार्यां नरो ऽवति (man protects the virtuous wife) differs from the printed Hindi (virtuous wife protects the man); STRI caveat added.
+- 21:76: States a woman has no continuity of the trivarga without a husband; STRI caveat added.
+- 21:81: Battle scene (danava army); HINSA caveat added.
+- 21:82: Battle scene; HINSA caveat added.
+- 21:83: Battle scene; HINSA caveat added.
+- 21:84: Battle scene; HINSA caveat added. Sanskrit has the slip असिखक्ति for असिशक्ति.
+- 21:85: Battle scene; HINSA caveat added. Sentence continues into 21:86.
+- 21:86: Slaying of the danavas by fire, with the Sagara simile; HINSA caveat added.
+- 21:87: Mentions the slaying of the asuras; HINSA caveat added.
+- 21:89: Mentions the slaying of the danavas; HINSA caveat added.
+- 21:96: Father praising protection of brahmins; read as protection of ascetics, no caveat.
+- 21:97: Second half has small slips (तद्धन्यो ऽस्म्य बाल त्वमहमेव गुणाधिकम्); sense clear from धन्यो ऽस्मि, गुणाधिकम् and 21:98.
+- 21:99: Strong nīti rhetoric (धिग्जन्म); explained as exhortation.
+- 21:101: Ranks a man known through his mother's side as lowest; STRI caveat added and the ranking set in context.
+- 21:102: Sanskrit slip घन्धर्व for गन्धर्व; foreshadowing of Talaketu's deceit mentioned in general terms.
+- 21:103: Marital life (रेमे); kept brief and non-graphic.
+- 21:104: Six-pada verse (three lines), not a corruption; describes the bride's daily obeisance to her in-laws, framed as respect owed by all.
+- 22:1: Sanskrit begins with the colophon of adhyaya 21 (Madalasaparinayana); the verse proper is the king sending his son to protect the brahmins.
+- 22:3: Danavas called पापयोनयः; clarified as mythic beings, not any human community.
+- 22:15: Sanskrit has 'एकमुक्तः' for 'एवमुक्तः' (digitisation slip).
+- 22:16: Sanskrit 'तत्परम्' (thereafter) may stand for 'तत्पुरम्', which the printed Hindi follows; sense clear either way.
+- 22:18: Violent (fabricated) death in battle; HINSA caveat added.
+- 22:19: Mentions shudra ascetics (handled neutrally, no ranking stated, no caveat); Self-harm theme: ending anticipates Madalasa's death.
+- 22:21: Printed Hindi softens 'नृशंसेन दुष्कृतकारिणा' to 'मुझ अभागे'; explanation notes the Sanskrit.
+- 22:23: Sanskrit 'दत्भूमौ' looks like a slip for 'तद्भूमौ'.
+- 22:25: Self-harm theme: Madalasa dies on hearing the false news; framed as the tragedy of deception, support suggested. Sanskrit 'निहन्त' for 'निहतं'.
+- 22:29: Sanskrit 'कृतकृत्यत्वाम्नम्ये' is a slip for 'कृतकृत्यत्वान्मन्ये'; verse leads into the king's praise of Madalasa's death (22:32-35).
+- 22:30: Opening 'मच्छ्रु श्रुपुर्' is a digitisation slip for 'मच्छुश्रूषुः'; sense certain.
+- 22:32: Statement about women ('no deity but the husband') praising Madalasa's death; STRI caveat; self-harm theme.
+- 22:33: Calls a widow's life pitiable; STRI caveat, explanation affirms the dignity of widowed persons.
+- 22:34: Praises a wife following her husband in death; STRI caveat, explanation rejects it as an ideal; self-harm theme.
+- 22:35: Says women who die with the husband are not to be mourned; STRI caveat, rejected as an ideal; self-harm theme, support suggested.
+- 22:36: King praises a wife's devotion in the context of Madalasa's death; STRI caveat and a line that self-sacrifice is not commended (self-harm theme).
+- 22:39: Mother's chastity invoked as proof of a son's valour; STRI caveat added.
+- 22:41: Mother rejoices at a (false) report of her son's death in battle; HINSA caveat and clarification added.
+- 22:42: Harsh statement that those who die of illness are 'fruitless offspring'; framed as heroic hyperbole and explicitly not endorsed.
+- 22:43: Glorification of death in battle; HINSA caveat added.
+- 22:45: Motherhood's fulfilment tied to a son's victory or death in battle; STRI and HINSA caveats added.
+- 23:1: Sanskrit for this key begins with the colophon of adhyaya 22 (Madalasaviyoga); the verse proper is the prince reaching his city.
+- 23:4: Printed Hindi renders 'hatās te paripanthinaḥ' as a wish ('may be destroyed'); Sanskrit reads as accomplished.
+- 23:8: Grief over Madalasa's death (self-harm theme in the background).
+- 23:9: Self-harm theme: prince's self-reproach after Madalasa's death; support suggested.
+- 23:10: Self-harm theme: survivor's guilt; clarified that the story does not commend ending one's life, support suggested.
+- 23:12: Self-harm theme; the verse calls dying after one's husband 'praiseworthy for women': STRI caveat and explicit non-endorsement added.
+- 23:13: Gender norm that men should not weep; contextualised and not endorsed.
+- 23:15: Self-harm theme resolved (prince chooses to live); mention of crushing enemies, HINSA caveat added.
+- 23:16: Sanskrit 'भागस्य' read as 'भोगस्य' with the printed Hindi; the sentence runs on into verse 17.
+- 23:17: Self-harm theme (Madalasa's death on hearing false news); 'मया नृशंस्यं' read as 'मयानृशंस्यं' (आनृशंस्य).
+- 23:26: Sanskrit has a small slip ('व्यवसथिता' for 'व्यवस्थिता').
+- 23:31: Sanskrit has the slip 'सय्' (for 'यत्'); 'असंयोगं योगवत्' is obscure and the reading is partly interpretive.
+- 23:36: 'त्रयो वर्णाः' in a list of triads: explained neutrally (letters of Om or social varnas) without a ranking; 'three shabdas' and 'three dharmagamas' left unidentified.
+- 23:38: First pada 'विभिन्नदर्शिनामाद्याः' is obscure; the sense follows the printed Hindi loosely.
+- 23:41: Second line (Indra, Vasus, Brahma...) syntactically runs into 23:42; the printed Hindi adds 'cannot measure you', which the Sanskrit does not state.
+- 23:43: Sanskrit has the slip 'समाश्रैतम्' (for 'समाश्रितम्').
+- 23:44: 'वर्गाख्य' is unclear; the reading as letter-groups (kavarga etc.) is offered as a possibility only.
+- 23:51: Sanskrit reads कीतकानि, a slip for गीतकानि (the printed Hindi has गीतक).
+- 23:54: Sanskrit reads यदित्रयं, a slip for यतित्रयं (three yatis), as the printed Hindi reads.
+- 23:59: Sanskrit reads स्प्तभिः, a slip for सप्तभिः.
+- 23:66: Sanskrit has slips सर्वेमेतद् and श्रुणु for सर्वमेतद् and शृणु.
+- 23:72: Sanskrit reads ध्यायः, a slip for ध्यायन्.
+- 23:73: Sanskrit reads कंस्यचित्, a slip for कस्यचित्.
+- 23:81: Sanskrit has a digitisation slip (तद्दोयतां for तद्दीयतां); the printed Hindi of 80-81 is ambiguous about who gives the wealth.
+- 23:96: Sanskrit has a small digitisation slip (ऽपस्यत् for ऽपश्यत्).
+- 23:99: Printed Hindi runs this verse into the next (शत्रुदमन = अरिन्दमः of 23:100).
+- 23:105: Sanskrit has a small digitisation slip (परीषस्वजे for परिषस्वजे).
+- 23:110: Three-line verse; the last pada (संश्रितानां विपद्गतैः) means 'resorted to by those in distress', as the printed Hindi takes it.
+- 23:114: Sanskrit first pada has an OCR slip (अनुमेन च तन्मौनो for अनुमेने च तन्मौनी); the sense is clear from context and the printed Hindi.
+- 24:1: Sanskrit for this key begins with the colophon of adhyaya 23 (Kuvalayashva-patala-gamana, spelt त्रयोविंसो); the verse proper opens adhyaya 24.
+- 24:7: Second line (तृणकोटिसमं वित्तं तारुण्याद्वित्तकोटिषु) is obscure; sense follows the printed Hindi.
+- 24:11: Sensitive for readers who lost a father in childhood; framed with compassion.
+- 24:20: Women listed among royal enjoyments (स्त्रियः); STRI caveat added.
+- 24:25: Sanskrit has the slip मुकावलोकनं for मुखावलोकनं.
+- 24:27: Grief-death of Madalasa after false news; Sanskrit and printed Hindi of 24:27-28 are split differently.
+- 24:28: Background: Talaketu's deceit; verse continues 24:27.
+- 24:29: Sanskrit has the slip कुतज्ञो for कृतज्ञो.
+- 24:35: Sanskrit has the slip ज्जल्प for जजल्प; sentence continues in 24:36.
+- 24:40: Speaker not named in the Sanskrit; printed Hindi attributes the thought to Madalasa.
+- 24:41: Speaker implied: Sanskrit (दर्शिता, feminine) reads naturally as Madalasa's thought continuing from 24:40; printed Hindi has the Naga making the truth clear. Sense is the same.
+- 24:43: Sanskrit has the slip अभ्युपतेम् for अभ्युपेतम्.
+- 25:1: Sanskrit for this key begins with the colophon of adhyaya 24 (Madalasapraapti; printed चतुर्विशो for चतुर्विंशो).
+- 25:4: Marital life described; kept brief and non-graphic.
+- 25:5: Printed Hindi adds the gloss (मुक्ति); Sanskrit slip कामोपबोगतः for कामोपभोगतः.
+- 25:12: Sanskrit has a slip (महीशशूनुम् for महीशसूनुम्); the verse is compressed and the printed Hindi interprets freely.
+- 25:14: Sanskrit has a slip (सञ्चुकस्ते for कञ्चुकस्ते).
+- 25:15: Sanskrit 'बहुमानयेथाः' is read as 'बहु मा नयेथाः' (do not make much of), as the printed Hindi does.
+- 25:16: Sanskrit has a slip (सुविमूढयेताः); printed Hindi renders the second line loosely.
+- 25:17: Vairagya verse describing a woman's body as an object of disgust; framed non-graphically, STRI caveat added. The pada अत्युज्ज्वलं तर्जनम् is unclear (तर्जन = menace); flagged in the text.
+- 26:1: Sanskrit for this key begins with the colophon of adhyaya 25 (Madalasopakhyana); the verse proper follows.
+- 26:12: Madalasa speaks of obeying her husband's command; read here as mutual courtesy within the dialogue, no caveat added.
+- 26:16: Sanskrit has a slip (व्यावहारिको for व्यावहारिकी).
+- 26:26: King addresses the queen harshly as 'मूढे'; explanation notes the narrative itself honours Madalasa.
+- 26:32: Duties by birth in a kshatriya family (क्षत्रयोनिभिः); VARNA caveat added.
+- 26:35: Mother's lullaby asks the son to destroy ill-wishers; HINSA caveat added.
+- 26:37: Honouring brahmins (धरामरान्) as a varna; VARNA caveat added.
+- 26:38: Plural wives (royal polygamy) and satisfying enemies through battle; STRI and HINSA caveats added.
+- 26:40: Mother wishes her son a warrior's death in battle; HINSA caveat added.
+- 27:1: Sanskrit for this key begins with the colophon of adhyaya 26 (Putranushasana); the verse proper is Alarka growing up.
+- 27:8: Printed Hindi adds 'अन्धा' (blind) to soften the Sanskrit's plain 'no trust'; noted in the text.
+- 27:11: Sanskrit 'jitamatyah' is read by the printed Hindi as 'ministers not under control'; sense follows the Hindi.
+- 27:14: Anuhrada's story is not elaborated in the verse; only the verse's statement is used.
+- 27:15: Exemplars Anayusha's son Bali and Puranjaya are obscure; not elaborated. Vena's killing mentioned in plain story terms.
+- 27:17: Verse lists nine creatures/objects without stating the lessons; the readings given are traditional niti associations, flagged as possible readings.
+- 27:19: Cryptic list; the verse does not state what the sparks, shalmali seed, moon and sun teach. Readings are interpretive.
+- 27:25: Sanskrit 'nirvattah' read as 'nirvritah' (content), following the printed Hindi.
+- 27:26: Statecraft verse on spies among citizens and kin; framed as the king's duty, not a licence to watch loved ones.
+- 27:29: Varna and ashrama order upheld by the king; VARNA caveat added.
+- 28:1: Sanskrit for this key begins with the colophon of adhyaya 27 (Atmaviveka, in the Pitaputra-samvada); the verse proper is Jada narrating Alarka's next question.
+- 28:3: Duties assigned by varna (brahmana); VARNA caveat added.
+- 28:4: Livelihood assigned by varna (brahmana); VARNA caveat added.
+- 28:5: Duties and livelihood assigned by varna (kshatriya); VARNA caveat added.
+- 28:6: Duties and livelihood assigned by varna (vaishya); VARNA caveat added.
+- 28:7: Duties assigned to shudras (service to dvijas, study not listed); VARNA caveat added. Printed Hindi carries the sentence over into the next verse.
+- 28:8: Livelihood assigned to shudras (service to dvijas); VARNA caveat added.
+- 28:9: Varna duty and hell for prohibited conduct; VARNA and NARAK caveats added.
+- 28:10: Upanayana of the dvija; VARNA caveat added.
+- 28:18: Marriage rules: same varna (per printed Hindi) and criteria of health and bodily wholeness for the bride; VARNA and STRI caveats added.
+- 28:21: Marital relations (ritu-kala) mentioned; kept brief and non-graphic.
+- 28:24: Sanskrit has a missing word (प्राज्ञो चानतिम्, probably देहस्य); the sense (stooping of the body in old age, आनति) is clear and matches the printed Hindi.
+- 28:33: Varnashrama svadharma; VARNA caveat added.
+- 28:34: King punishing those who leave varnashrama duty; VARNA caveat and a note that it licenses no one to enforce birth-based roles.
+- 28:35: Ruler's duty to restrain those who abandon svadharma; VARNA caveat added.
+- 28:36: King to keep all varnas in their duties and punish deviation; VARNA caveat added.
+- 29:1: Sanskrit for this key begins with the colophon of adhyaya 28 (Madalasavakya, Putranushasana); the verse proper is Alarka's question on householder duty.
+- 29:8: Varnas named as the cow's four feet; VARNA caveat added.
+- 29:10: Sanskrit 'devabhūtasuretarāḥ' can attach to the vashat teat (printed Hindi) or to the hanta teat with men (next verse); the explanation states both.
+- 29:12: Hells (darkness, Andhatamisra, Tamisra) for cutting off offerings; NARAK caveat added.
+- 29:13: Promise of heaven for timely offerings; PHAL caveat added.
+- 29:15: Sanskrit has digitisation slips (स्त्रातः for स्नातः, आदिभः for अद्भिः); sense follows the printed Hindi.
+- 29:19: Sanskrit 'gṛhebhyaś ca samantataḥ' (to the house-deities all around) is read by the printed Hindi as Aryaman all around; explanation notes both.
+- 29:22: Sanskrit has a slip (हृहपतिः for गृहपतिः).
+- 29:23: Names shvapachas (a community then marginalised) alongside dogs and birds as recipients of food on the ground; VARNA caveat added; editor should read.
+- 29:28: Defines the atithi as a brahmana; VARNA caveat added.
+- 29:29: Sanskrit derives 'atithi' from 'anitya-sthiti' (not staying permanently); the printed Hindi adds the popular 'a-tithi' (no fixed date) gloss.
+- 29:31: Rebirth eating excrement for eating without feeding the guest; NARAK caveat added.
+- 29:32: Transfer of merit and demerit by a disappointed guest; PHAL caveat added.
+- 29:42: Blessings promised to the dutiful householder; PHAL caveat added.
+- 29:45: Names shvapachas alongside dogs and birds as recipients of bali; VARNA caveat added. Printed Hindi renders jamayah as kulavadhu.
+- 29:46: Sanskrit lists mamsa among cooked foods (printed Hindi omits it); MAMSA caveat added. Three-line verse.
+- 30:1: Sanskrit for this key begins with the colophon of adhyaya 29 (Madalasopadesha); the verse proper opens Madalasa's teaching on three kinds of rites.
+- 30:4: Sanskrit has the slip क्रिमोदितम् for क्रमोदितम्.
+- 30:11: Sanskrit has the slip अभिरण्यताम् for अभिरम्यताम्.
+- 30:18: Women's sapindikarana depends on having a son; STRI caveat added.
+- 30:22: Women perform shraddha for husbands only without mantras; STRI caveat added.
+- 30:23: Rites to be done by men of the deceased's jati; VARNA caveat added.
+- 30:25: Six-pada verse; नित्यातां is a slip for नित्यतां.
+- 31:1: Sanskrit for this key begins with the colophon of adhyaya 30 (Naimittikadi-shraddhakalpa); the verse proper is Madalasa on the lepabhuj ancestors.
+- 31:2: Compound पुत्रलेपभुजान्नभुक् is obscure; the main sense (the ancestor beyond the three lepabhujas leaves the relation) is clear and matches the printed Hindi.
+- 31:4: Sanskrit slip तेपसम्बन्धिनः for लेपसम्बन्धिनः.
+- 31:5: Sanskrit slip मु नभिः for मुनिभिः.
+- 31:6: Ancestors in hell, animal and ghost births; NARAK caveat added.
+- 31:9: Sanskrit slip स्त्रान for स्नान.
+- 31:12: Death of young children; handled gently, editor may wish to check tone.
+- 31:16: Names chandala and pukkasa births as recipients of ill-gotten shraddha; VARNA caveat added.
+- 31:17: Sanskrit slip कुर्वदिभः for कुर्वद्भिः.
+- 31:18: Promise that none in the family suffers; PHAL caveat added.
+- 31:23: List of Brahmins fit to be invited to shraddha; VARNA caveat added.
+- 31:25: Shraddha invitees described as dvijottama; VARNA caveat added.
+- 31:26: Exclusion list includes illness, disability, remarried mother and birth outside marriage; VARNA and SPARSH caveats added, editor should read.
+- 31:27: Exclusion list mixes bodily traits (nails, teeth, kliba) with conduct; SPARSH caveat added. Printed Hindi renders abhishasta as 'pita se vimukh'.
+- 31:28: Exclusion list includes physicians, paid teachers and husbands of remarried women; STRI caveat added.
+- 31:29: Vrishalipati (husband of a shudra woman) listed as defiling; VARNA caveat added.
+- 31:31: Sexual restraint rule for shraddha; kept non-graphic.
+- 31:32: Stark sexual-impurity imagery about ancestors; kept short and non-graphic, editor should read.
+- 31:33: Stark impurity imagery about ancestors' food; kept non-graphic, editor should read.
+- 31:45: Mantra phrase 'agnau karishye' appears only in the printed Hindi; the Sanskrit has 'agnau karyam ... kurushva'.
+- 31:50: Sanskrit 'yadyadishtachatamam' is a typo for 'ishtatamam'.
+- 31:54: Sanskrit reads 'savyena' (left) while the printed Hindi says apasavya; explanation gives both, consistent with the reversed order of rites for the ancestors.
+- 31:57: Sanskrit misprint 'takshinam' read as 'dakshinam'.
+- 31:61: Very elliptical verse listing differing opinions; explanation gives the plain construal of 'prithak pakena neti anye'.
+- 31:63: 'Dauhitra' and 'kutapa' carry more than one traditional sense; explanation follows the plain sense and the printed Hindi.
+- 31:64: Vocative 'viprendra' sits oddly in Madalasa's address to her son; noted in the text without speculation.
+- 31:65: Three-line verse closing chapter 31; alludes to the milking of the earth.
+- 32:1: Sanskrit begins with the colophon of adhyaya 31 (Parvana-shraddha-kalpa); printed Hindi for this key belongs to another chapter (Uttama and Bahula story); explanation follows the Sanskrit.
+- 32:2: Meat offerings list begins (MAMSA caveat added). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:3: Meat offerings list (MAMSA caveat added). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:4: Meat offerings list (MAMSA caveat added). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:5: Meat offerings list; ruru and gavaya identifications approximate (MAMSA caveat added). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:6: Meat list ends here and turns to milk and payasa (MAMSA caveat added). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:7: Several obscure terms (vadhrinasa, lauha, dauhitramisha); meat offerings (MAMSA caveat added). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:8: 'Gaurisuta' unclear; continues the meat list and names Gaya shraddha as giving endless satisfaction (MAMSA caveat added). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:9: Grain list; prasatika and paushkala unidentified. Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:10: Grain list. Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:11: Forbidden grains; markataka and viprashika unidentified, rajamasha approximate. Printed Hindi for this key is from the manvantara account; explanation follows the Sanskrit.
+- 32:12: Forbidden foods; grinjana, pindamulaka and karambha identifications approximate. Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:13: Forbidden items; gandharika unidentified, sense of pratyakshalavana follows a common reading. Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:14: Ill-gotten wealth unfit for shraddha; mentions wealth obtained from a 'patita', described neutrally. Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:15: Condemns wealth from unjust bride-price; impure water list begins. Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:16: Impure water list; 'sarvapachotsrishtam' read as 'sarvaya cha utsrishtam' (small slip). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:17: Printed Hindi for 32:17-39 is misaligned (it belongs to the Auttama and Tamasa manvantara chapters); explanation follows the Sanskrit.
+- 32:18: Printed Hindi misaligned; follows the Sanskrit (anirdasha read as milk of a cow within ten days of calving).
+- 32:19: Printed Hindi misaligned; follows the Sanskrit (text has the slip 'सदिभस्' for 'सद्भिस्').
+- 32:20: Printed Hindi misaligned; follows the Sanskrit (sense of 'vyayujya' uncertain).
+- 32:21: Avoidance by sight of a eunuch, an outcast and others; SPARSH caveat and an explicit non-stigma sentence added. Printed Hindi misaligned.
+- 32:22: Printed Hindi misaligned; follows the Sanskrit.
+- 32:23: Ashaucha (birth and death impurity) and touch rules; SPARSH caveat added. Printed Hindi misaligned.
+- 32:24: Touch by the patita and the rule on seeing a menstruating woman; SPARSH and STRI caveats added. Printed Hindi misaligned.
+- 32:25: First half has two slips (samabhyaso for samabhyashah, yadarat for adarat); explanation states the corrected reading; referent of 'munda' left open. Food seen by dogs; SPARSH caveat. Printed Hindi misaligned.
+- 32:26: Printed Hindi misaligned; follows the Sanskrit (abhishava read as fermented or pressed drinks).
+- 32:27: Printed Hindi misaligned; follows the Sanskrit.
+- 32:28: Printed Hindi misaligned; follows the Sanskrit.
+- 32:29: Printed Hindi misaligned; Sanskrit has the slip 'पिररस्' for 'पितरस्'.
+- 32:30: Promise that a yogi fed first saves host and guests; PHAL caveat added. Printed Hindi misaligned.
+- 32:31: Printed Hindi misaligned; follows the Sanskrit.
+- 32:32: Pitri-gatha (ancestors' song); printed Hindi misaligned, follows the Sanskrit (text has the slip 'शोषान्नो' for 'शेषान्नो').
+- 32:33: Rhinoceros meat listed as a shraddha offering; MAMSA caveat added. Printed Hindi misaligned.
+- 32:34: 'Vaishvadevam ca saumyam ca' read as both rites (gods and ancestors); rhinoceros meat as the supreme offering, MAMSA caveat added. Printed Hindi misaligned.
+- 32:35: Printed Hindi misaligned; follows the Sanskrit.
+- 32:36: Promise of fulfilled desires and release from sin; PHAL caveat added. Printed Hindi misaligned.
+- 32:37: Printed Hindi misaligned; follows the Sanskrit.
+- 32:38: List of boons from satisfied ancestors; PHAL caveat added. Printed Hindi misaligned.
+- 32:39: Printed Hindi misaligned; follows the Sanskrit.
+- 33:1: Sanskrit begins with the colophon of adhyaya 32 (Shraddhakalpa); verse proper starts the tithi list for kamya shraddhas. PHAL caveat added.
+- 33:2: Tithi-wise fruits of shraddha; PHAL caveat added.
+- 33:3: Tithi fruits including 'women' as a gain on navami; PHAL and STRI caveats added.
+- 33:4: Tithi fruits (dvadashi, trayodashi); PHAL caveat added.
+- 33:5: Promise of long life and prosperity for trayodashi shraddha; PHAL caveat added.
+- 33:6: Mentions ancestors who died young or by weapons; sentence continues into 33:7.
+- 33:7: Chaturdashi shraddha for ancestors who died young or by weapons; the sentence continues from 33:6 and into 33:8.
+- 33:8: Phala-shruti for amavasya and Krittika shraddha; PHAL caveat added; Sanskrit has the typo 'कुत्तिकासु'.
+- 33:9: Phala-shruti for nakshatra shraddha (Rohini to Punarvasu); PHAL caveat added.
+- 33:10: Phala-shruti for nakshatra shraddha (Pushya to Purvaphalguni); PHAL caveat added.
+- 33:11: Phala-shruti for nakshatra shraddha (Uttaraphalguni, Hasta); PHAL caveat added.
+- 33:12: Phala-shruti for nakshatra shraddha (Chitra, Svati, Vishakha); PHAL caveat added.
+- 33:13: Phala-shruti for nakshatra shraddha (Anuradha, Jyeshtha, Mula); PHAL caveat added.
+- 33:14: Phala-shruti for nakshatra shraddha (Purvashadha to Dhanishtha); PHAL caveat added.
+- 33:15: Phala-shruti for nakshatra shraddha (Abhijit to Uttarabhadrapada); PHAL caveat added.
+- 33:16: Phala-shruti closing the nakshatra list; PHAL caveat added. Printed Hindi renders 'कुप्य' as धन-रत्न; the word usually means base metals.
+- 34:1: Sanskrit for this key begins with the colophon of adhyaya 33 (Kamyashraddhaphalakathana); the verse proper opens Madalasa's teaching on the householder's duties.
+- 34:7: Sanskrit reads 'पुरुषस्य च भूतये' without a negative; the sense and the printed Hindi require 'न भूतये'.
+- 34:14: Compressed Sanskrit on twofold dharma and kama; explanation follows the literal sense, which the printed Hindi shares.
+- 34:15: Half-verse; introduces the next verse.
+- 34:16: Very compressed Sanskrit on how dharma, artha and kama are each twofold; explanation follows the literal sense, which the printed Hindi shares.
+- 34:17: Sanskrit typo 'बाह्मे' for 'ब्राह्मे'.
+- 34:20: Sanskrit typos 'प्रापतस्' and 'कुर्वोत'.
+- 34:23: Gaze restraint and avoidance of a menstruating woman; STRI and SPARSH caveats added. Sanskrit slips सकृत् (for शकृत्) and उदक्या दर्शनां.
+- 34:24: Mentions sexual conduct in water briefly; kept non-graphic.
+- 34:28: Sanskrit first pada has slips (उपगातादृते for उपघातादृते, नान्यस्य possibly for नान्नस्य); printed Hindi reads it as not criticising food; both senses noted.
+- 34:30: Ucchishta (after-meal impurity) rule naming cow, brahmana and fire; SPARSH caveat added.
+- 34:33: Sanskrit has संजयेत् (unclear); printed Hindi takes it as 'should not act'.
+- 34:34: Rule against making brahmanas carry loads; VARNA caveat added.
+- 34:36: Printed Hindi reads the oil rule as 'not touching limbs with oily hand'; the Sanskrit may mean not anointing limbs with oil after a head-bath.
+- 34:37: Directions for relieving oneself, naming brahmana, cow, wind and sun as objects of reverence; no caveat, brahmana framed as representative of learning.
+- 34:41: Lists a 'पुंश्चली' (unchaste woman), enemy and outcaste among those to be given way; term handled neutrally; STRI caveat added.
+- 34:44: Sexual restraint on parva days mentioned briefly; kept non-graphic.
+- 34:47: Forbids mocking people with missing or extra limbs; allows the rod for son and disciple 'for teaching', framed as not endorsing corporal punishment.
+- 34:48: Meat listed among dishes not to cook for oneself alone; neutral note in text, no caveat constant since it is not a shraddha offering.
+- 34:52: Sanskrit 'चास्नातो' can be read as अस्नातः (printed Hindi) or स्नातः; both senses noted.
+- 34:56: Lists kinds of meat to avoid (vritha-mamsa etc.); MAMSA caveat added.
+- 34:58: Lists stale meat preparations among foods to avoid; noted neutrally, no caveat added.
+- 34:61: Sexual ethics (adultery) introduced; addressed to a man; kept brief.
+- 34:62: Sexual ethics (adultery); addressed to a man.
+- 34:63: Sexual ethics (adultery) completed here; Sanskrit has small slip 'कार्याण' for 'कार्याणि'.
+- 34:64: Sanskrit has a slip ('अद्भरच्छाभिः' for 'अद्भिरच्छाभिः').
+- 34:70: Mentions cow's back as a purifier (traditional belief); presented neutrally.
+- 34:72: Mentions striking one's own body; a gentle line about seeking support added (self-harm adjacent).
+- 34:73: Mentions marital relations at sandhya among things to avoid; kept brief.
+- 34:76: Bride-selection criteria rejecting girls with disability, illness or tawny complexion; STRI caveat and explicit disclaimer added.
+- 34:77: Bride-selection by physical marks; Sanskrit 'स्रवलक्षण' likely a slip for 'सर्वलक्षण'; STRI caveat added.
+- 34:78: Marriage rules (sapinda limits, guarding the wife, daytime relations); STRI caveat added.
+- 34:79: Non-harm, then avoidance of a menstruating wife for four nights; STRI and SPARSH caveats added.
+- 34:80: Explicit son preference ('to avoid the birth of a daughter'); printed Hindi softens this to 'desire for a son'; STRI caveat and disclaimer added. Editor should read.
+- 34:81: Belief that even nights yield sons and son preference; STRI caveat and disclaimer added.
+- 34:82: Sexual/conception content, including the claim that offspring become adharmic or 'shandaka'; kept non-graphic, third-gender dignity stated, SPARSH caveat for the bathing rule.
+- 34:83: Purity rule (clothed bath after the cremation ground); SPARSH caveat; the second line runs into the next verse.
+- 34:85: The 'apakrishta' (inferior) seat rule is read as respect for others' seats, not as ranking by birth.
+- 34:87: 'Unmatta' is clarified so it is not read as stigma toward mental illness.
+- 34:88: Lists 'bandhaki' (unchaste) women and their husbands as company to avoid; STRI caveat; 'nyuna' read as mean conduct, not birth.
+- 34:89: 'Nyuna' (low) is read as a lack of conduct or means, not birth.
+- 34:102: First portion of food offered to a brahmana; framed as honour for a life of learning, no caveat added.
+- 34:111: The sentence on toilet times runs into the next verse.
+- 35:1: Sanskrit for this key begins with the colophon of adhyaya 34 (Sadacharakathana, in the Alarkanushasana); the verse proper opens Madalasa's teaching on what to avoid and on purification.
+- 35:2: Lists animals counted as edible in that period; MAMSA caveat added because the sentence runs into the shraddha-meat clause of the next two verses.
+- 35:3: Domestic pig and fowl forbidden; offering-remnant meat in shraddha begins here and completes in the next verse; MAMSA caveat added.
+- 35:4: Meat exceptions (shraddha remnant, consecrated, medicinal); MAMSA caveat added; second half starts the purification list.
+- 35:12: Purity rules naming alms, an artisan's hand and a woman's mouth as pure; SPARSH caveat added.
+- 35:13: Purity exemptions including things brought by servants; SPARSH caveat added; the sense of वाक्प्रशस्त and अनेकान्तरित is partly interpretive.
+- 35:14: Purity exemptions for children, the elderly, the sick and nursing mothers; SPARSH caveat added.
+- 35:20: Chandala named; meat killed by a chandala or a carnivore declared pure; SPARSH caveat added; the printed Hindi applies 'pure by wind' to both clauses, the Sanskrit ties it to the roadside cloth.
+- 35:22: The Sanskrit न गोर्वत्सस्य चाननम् is terse; this follows the printed Hindi and the familiar dharmashastra rule (cow's mouth not pure, the suckling calf's mouth pure).
+- 35:26: Sanskrit 'आचम्यादिभः' has a small slip (probably आचम्य अद्भिः); read with the printed Hindi.
+- 35:27: Second half (penance for knowing consumption) is terse in the Sanskrit; printed Hindi expands it.
+- 35:28: Touch-impurity list (menstruating woman, woman after childbirth, antyavasayi, corpse-bearers); SPARSH and STRI caveats added.
+- 35:31: Bar on speaking with widowed or sonless women; STRI caveat added. Printed Hindi adds 'एकान्त', which is not in the Sanskrit, and reads जनद्विष्टा actively; the explanation follows the Sanskrit (a woman people dislike).
+- 35:33: Purification after touching or talking with revilers of gods and scripture; SPARSH caveat added.
+- 35:34: List of people whose mere sight was held impure (menstruating woman, antyaja, eunuch and others); SPARSH and STRI caveats. Printed Hindi merges विवस्त्र and अन्त्यावसायी into one.
+- 35:36: Touch-impurity list mixing animals with people (eunuch, chandala, corpse-bearers); 'अविद्ध' probably corrupt (अपविद्ध?); SPARSH caveat.
+- 35:37: Touch-impurity rule for menstruating women and men in birth-ashaucha; STRI and SPARSH caveats.
+- 35:38: Harsh label (नराधम) for one who neglects daily rites and is shunned by brahmins; VARNA caveat added.
+- 35:40: Death-ashaucha periods graded by varna; VARNA and SPARSH caveats added.
+- 35:41: Longest ashaucha period assigned to shudras; VARNA and SPARSH caveats added.
+- 35:43: Ashaucha rule on when mourners may be touched; SPARSH caveat added.
+- 35:46: Ashaucha for death of a child, one abroad or a renunciant; SPARSH caveat.
+- 35:47: Overlapping death-ashaucha among sapindas; SPARSH caveat.
+- 35:48: Birth-ashaucha (sutaka) rule; SPARSH caveat.
+- 35:49: Birth-ashaucha rule (father's bath on a son's birth); SPARSH caveat.
+- 35:50: Birth-ashaucha periods graded by varna; VARNA and SPARSH caveats.
+- 35:52: Sanskrit 'ययितं' looks corrupt (probably दयितं); read with the printed Hindi.
+- 35:53: Imperishable merit of gifts (PHAL) and end of ashaucha by touching emblems of each varna's work (VARNA); two sentences of different topics in one verse.
+- 35:54: Ashaucha rules and varna-wise livelihood (each varna touches its own emblem); VARNA and SPARSH caveats added.
+- 36:1: Sanskrit begins with the colophon of adhyaya 35 (Varjyavarjya, in the Alarkanushasana); the verse proper is Alarka's marriage.
+- 36:4: 'महारक्षो' in the second line looks corrupt and the printed Hindi skips that half-line; read as an epithet, the main sense is clear.
+- 37:1: Sanskrit begins with the heading of adhyaya 37 (no colophon for 36 in the source); the verse proper is Alarka's righteous rule.
+- 37:13: States that begging is not a kshatriya's dharma (varna duty); VARNA caveat added.
+- 37:14: Invasion of Alarka's kingdom; HINSA caveat added.
+- 37:15: Invasion of Alarka's kingdom; whose servants are meant (तेषामन्यतमैर्भृत्यैः) is not explicit in the Sanskrit; HINSA caveat added.
+- 37:16: Siege and subjugation of Alarka's vassals; HINSA caveat added.
+- 37:18: Sanskrit has an OCR slip (परचक्रावपीजितः for परचक्रावपीडितः).
+- 37:23: Sanskrit has an OCR slip (सदिभः for सद्भिः).
+- 37:33: Second pada is slightly corrupt (स्यान्म for स्यान्मे); explained following the printed Hindi.
+- 37:39: Sanskrit has an OCR slip (सुरुते for कुरुते); the last pada is read as both brothers being other than the body.
+- 37:40: Sanskrit has an OCR slip (खिराविभागः for सिराविभागः).
+- 37:42: Sanskrit has an OCR slip (मल्ये for मन्ये).
+- 38:1: Sanskrit for this key begins with the colophon of adhyaya 37 (Atmaviveka); the verse proper opens adhyaya 38.
+- 38:6: Sanskrit reads 'दुः कस्य', a digitisation slip for 'दुःखस्य'.
+- 38:10: Sanskrit reads 'कृत्यज्ञानमहातरुः'; printed Hindi takes it as 'अज्ञानमहातरु', which the context supports.
+- 39:30: Posture detail mentions the genitals; kept brief and non-graphic.
+- 39:34: Sanskrit reads 'वश्यत्यात्मानम्', apparently a slip for 'पश्यत्यात्मानम्'.
+- 39:36: 'द्वे धारणे स्मृते योगे' may mean 'two dharanas make one yoga'; printed Hindi reads 'two dharanas are described in yoga'.
+- 39:37: Health benefit claim of yoga; framed as the tradition's belief, not medical advice.
+- 39:40: Pranayama instruction; added a note to learn breath practices under an experienced teacher.
+- 39:46: Sanskrit has digitisation slip 'प्राप्रोति' for 'प्राप्नोति'.
+- 39:52: Lists disabilities as results of faulty yoga practice; text clarifies this is a caution to practitioners, not a judgement on disabled people. Sanskrit slip 'विघ्राय'.
+- 39:53: Yogic remedies for illness begin here; note added that they do not replace medical care.
+- 39:54: Traditional yogic-dietary remedy; note added against using it without medical supervision.
+- 39:55: Traditional remedy for abdominal disorders; note added that it does not replace medical care.
+- 39:56: Yogic remedy by meditation; brief note that medical care is still needed.
+- 39:58: Remedy of tapping a wooden peg on the head for memory loss; note added not to try it, consult a doctor.
+- 39:60: Belief in possession by non-human beings; framed as traditional belief, with a gentle pointer to trusted people and mental-health help.
+- 39:61: Continues possession belief (burning a non-human being by dharana); framed as traditional belief.
+- 39:64: Sanskrit slip 'बभ्यति' for 'बिभ्यति'.
+- 40:1: Sanskrit for this key begins with the colophon of adhyaya 39 (Yogadhyaya, in the Jadopakhyana); the verse proper opens Dattatreya's teaching on upasargas.
+- 40:2: Women listed among a (male) yogi's temptations; STRI caveat added and clarified in text.
+- 40:17: Sanskrit has a digitisation slip (चोर्व्ॐ for च उर्वीम्).
+- 40:32: Sanskrit has a digitisation slip (वखित्वाद् for वशित्वाद्).
+- 40:37: Simile continues into 40:38.
+- 40:39: Simile continues into 40:40.
+- 41:1: Sanskrit for this key begins with the colophon of adhyaya 40 (Yogasiddhi); the verse proper is Alarka's question on the yogi's conduct.
+- 41:3: Teaching that insult is nectar for the yogi; clarified that it does not ask anyone to endure abuse.
+- 41:5: Advises the renunciate yogi to avoid shraddha, sacrifices and festivals; clarified that it does not disparage these rites.
+- 41:6: Sanskrit says not always the same three houses ('त्रिष्वेव'); printed Hindi says one house.
+- 41:7: Yogi is to live so that people slight him; explained as avoiding honour, without wrongdoing.
+- 41:10: Ranks alms by varna ('विवर्णेषु'); VARNA caveat added; 'पुश्चापि' is a corrupt reading.
+- 41:11: List of foods.
+- 41:14: 'समानायते' read as 'समानायेति'.
+- 41:15: Sanskrit 'प्राणायामैः' does not fit the context of prana offerings; printed Hindi reads it as the offerings.
+- 42:1: Sanskrit for this key begins with the colophon of adhyaya 41 (Yogicharya); the verse proper is Dattatreya's opening line of the next chapter.
+- 42:7: Mundaka Upanishad 2.2.4 has the same image with pranava as the bow; this text and the printed Hindi read prana.
+- 42:15: The 'three bonds' are not named in the verse; the guna reading is offered only as a contextual suggestion.
+- 43:1: Sanskrit begins with the colophon of adhyaya 42 (Omkaradhyaya); opens the death-omen (arishta) chapter, so a note that these are traditional signs, not medical diagnosis, is added.
+- 43:2: Death omen (arishta); reassurance added that these are traditional signs, not a diagnosis.
+- 43:3: Death omen (arishta); reassurance added.
+- 43:4: Dream omen (arishta) involving bodily waste, kept non-graphic; reassurance added.
+- 43:5: Death omen (arishta); reassurance added.
+- 43:6: Death omen (arishta) about sudden weight change; advice to see a physician added.
+- 43:7: Death omen (arishta); reassurance added.
+- 43:8: Death omen (arishta) involving birds; note that the birds are not to be feared added.
+- 43:9: Death omen (arishta); reassurance added.
+- 43:10: Death omen (arishta); reassurance added.
+- 43:11: Death omen (arishta); reassurance added.
+- 43:12: Death omen with a bodily symptom; framed as yogic lore, readers pointed to a physician.
+- 43:13: Death omen with bodily symptoms; Sanskrit has a digitisation slip (स्त्रमात्रस्य for स्नातमात्रस्य).
+- 43:14: Death omen with bodily symptoms; framed as yogic lore, readers pointed to medical help.
+- 43:15: Dream omen of death; framed as symbolic yogic lore, reader reassured against fear.
+- 43:16: Dream omen featuring a woman in red or black; clarified as dream symbolism, not a statement about women.
+- 43:17: Kshapanaka (naked ascetic, often a Jain monk) as a dream omen; handled without disparaging any tradition.
+- 43:18: Dream omen of death; framed as symbolic yogic lore.
+- 43:19: Dream omen of death; framed as symbolic yogic lore.
+- 43:20: Dream of attack by dark figures; clarified that 'krishna' here is a symbol of dread, not skin colour.
+- 43:21: Omen of death from a jackal's cry; 'viparitam paritam va' is unclear, the entry follows the printed Hindi.
+- 43:22: Death omen with bodily symptoms; framed as yogic lore, readers pointed to a physician.
+- 43:23: Death omens including persistent fear; reader pointed to a trusted person or physician; printed Hindi adds 'extinguished' lamp.
+- 43:24: Celestial death omen; framed as yogic lore.
+- 43:25: Death omen with bodily symptoms; readers pointed to prompt medical care; स्त्रवति read as स्रवति.
+- 43:26: Death omen with bodily symptoms; readers pointed to a physician.
+- 43:27: Dream omen of death; framed as symbolic yogic lore.
+- 43:28: Death omen involving hearing and sight; readers pointed to an eye or ear doctor.
+- 43:29: Dream omen of being trapped; gentle pointer to trusted people or a support service.
+- 43:30: Signs of the dying; Gita 2.13 quoted for 'aparam shariram'.
+- 43:31: Dream omen of death; framed as symbolic yogic lore.
+- 43:32: Belief in harmful spirits; framed neutrally, with a pointer to family support and medical help.
+- 43:33: Death omen of perception; framed as yogic lore.
+- 43:34: Change of temperament as death omen; note that such changes may need compassion and medical care.
+- 43:35: Behavioural death omen; sentence runs on into the next verses.
+- 43:36: Behavioural omen listing honour due to gods, elders, gurus, brahmins and in-laws; brahmin mention framed as respect for learning.
+- 43:37: Behavioural omen; completes the sentence of 43:35-36.
+- 43:38: Purpose of the death omens for yogis; 'samvatsarante phaladani' read with the printed Hindi.
+- 43:39: Purpose of the death omens; framed as calm preparation.
+- 43:40: Purpose of the death omens: the yogi uses the time for yoga; ज्ञात्व read as ज्ञात्वा.
+- 43:41: Sentence continues into 43:42-43; Gita 2.22 quoted.
+- 43:42: Death omens: yoga at the approach of natural death; framed as calm preparation, not hastening death. Printed Hindi merges this verse with the next.
+- 43:43: Death omens and yoga at the time of death; no caveat needed.
+- 43:62: Alarka calls the slaying of his servants good fortune; read as his own downfall, not approval of deaths; HINSA caveat added. Sanskrit slip योतो for यातो.
+- 43:68: Alarka calls household life a forest of suffering; framed as his own choice, not a condemnation of grihastha dharma.
+- 43:73: Kshatriya-dharma argument (duty by varna); VARNA caveat added.
+- 43:74: Kashi king's call to fight the enemy; HINSA caveat added.
+- 44:1: Sanskrit for this key begins with the colophon of adhyaya 43 (Arishtakathana); the verse proper is Subahu taking leave of the Kashi king.
+- 44:2: Speaker line reads 'काखिराज' (digitisation slip for काशिराज).
+- 44:6: 'विमूढौ' read as a slip for विमूढो (Alarka deluded); 'अग्रजौ' = the two brothers elder to Alarka; consistent with 44:7-8 and the printed Hindi.
+- 44:8: Printed Hindi adds a bracketed gloss ('पिता की आज्ञा से') not in the Sanskrit; it reflects the earlier story.
+- 44:11: Subahu deliberately brings suffering on his brother; explanation states this does not license causing hardship to others.
+- 44:13: Sanskrit slip ('सत्सास्' for तस्यास्), sense certain; sentence runs on into 44:14. Comparison with 'sons of other women' framed as praise of Madalasa, not a slight on others.
+- 44:15: 'विकल' used as a metaphor for lack of compassion; printed Hindi 'विकलाङ्ग' handled so as not to disparage people with disabilities.
+- 44:35: Jada says sacrifice and japa are of no use to him; the entry frames this as the state of one who is krtakrtya, not a rejection of ritual.
+- 45:1: Sanskrit for this key begins with the colophon of adhyaya 44 (Jadopakhyana, in the Pitaputrasamvada); the verse proper is Jaimini thanking the birds.
+- 45:16: Sanskrit reads 'व्रतस्त्राताय', a digitisation slip for 'व्रतस्नाताय'; the printed Hindi has व्रतस्नात.
+- 45:19: The Sanskrit has no verb of speaking; the printed Hindi adds 'मार्कण्डेय जी बोले' from the next line.
+- 45:25: Purifying power of hearing the Purana (phala-shruti); PHAL caveat added.
+- 45:30: Five pramanas and six srotas are not enumerated in the verse; Sanskrit has small slips (सवैरुप्यं, स्त्रोतोभिः).
+- 45:33: Sanskrit reads 'गन्धरूपरसैर्हेनं', a digitisation slip for 'हीनं'.
+- 45:35: Verse is the first half of a sentence completed in 45:36.
+- 45:36: Verse completes the sentence begun in 45:35.
+- 45:39: GRETIL slip: यथाव्यरक्तेन read as यथाव्यक्तेन; sentence runs on into 45:40.
+- 45:52: Lists the function of the generative organ (ananda); handled briefly and non-graphically. Verse also opens a new topic (akasha entering sparsha).
+- 45:54: Sanskrit reads द्विगुणः for fire although three qualities are listed; followed the sense and the printed Hindi (three).
+- 45:56: Sanskrit verb आवृण्वन् (enveloped) is rendered 'रचा' (formed) in the printed Hindi; sense kept, noted in text.
+- 45:58: Sense of लोकालोकं घनावृतम् here is uncertain; explained cautiously following the printed Hindi.
+- 45:65: Printed Hindi makes Meru the ulba (amnion); this Sanskrit reads मेरुस्तस्यानुसम्भूतो (arose with him). Followed the Sanskrit and mentioned the difference.
+- 45:67: GRETIL slips: दीपाद्यद्रि for द्वीपाद्यद्रि and राज्योतिः for सज्योतिः; sentence runs on into 45:68.
+- 45:68: Sanskrit has a garbled word (एकेकैकत्वेन); the ten-fold shells are clear from दशगुणैः and the printed Hindi.
+- 45:70: Sentence runs on into 45:71; printed Hindi is cut off mid-sentence.
+- 45:71: Simile begins here and completes in 45:72; sense of the comparison is partly obscure.
+- 45:72: First half of the Sanskrit (स तथा प्रकृतिर्विभु) has a small digitisation slip; sense of the simile taken from the verb क्षिपति and the printed Hindi.
+- 46:1: Sanskrit for this key begins with the colophon of adhyaya 45 (Brahmotpatti) and the heading of the second part; the verse proper is Kraushtuki's opening words.
+- 46:10: Simile of youthful passion (नवस्त्रीणां मद) handled briefly and non-graphically.
+- 46:13: Sanskrit has the slip अत्पन्नः for उत्पन्नः; the printed Hindi omits the word.
+- 46:15: Rudra linked with tamas in the cosmological sense; framed so as not to rank the three forms.
+- 46:16: Sanskrit reads व्यापकः where the simile and the printed Hindi need 'sower' (probably वापकः).
+- 46:17: Sanskrit calls the Vishnu state उदासीन; the printed Hindi adds पालन.
+- 46:31: Sanskrit has digitisation slips (द्वाधशसाहस्त्री, सहस्रगुणितमो); sense taken from the printed Hindi.
+- 46:35: Calculation runs across 46:35-36; Sanskrit slip सत्पषष्टिः for सप्तषष्टिः.
+- 46:37: Figure is ambiguous as transmitted (अष्टौ वर्षसहस्राणि); 852,000 divine years follows from the arithmetic of 46:34-36.
+- 47:1: Sanskrit for this key begins with the colophon of adhyaya 46 (Brahmayupramana); the verse proper is Kraushtuki's question about creation.
+- 47:3: Sanskrit slip निशासुत्पोत्थितः for निशासुप्तोत्थितः.
+- 47:9: Sanskrit slip समुद्धृकत्य for समुद्धृत्य.
+- 47:10: Sanskrit slip नैरिव for नौरिव.
+- 47:11: Sentence runs on into 47:12.
+- 47:30: The word चोदनाः is unusual here; the printed Hindi reads it as 'उत्तेजक' and the sense is uncertain.
+- 47:32: Sanskrit 'बुद्धैपूर्वकः' is corrupt; printed Hindi reads it as अबुद्धिपूर्वक, which the explanation follows.
+- 48:1: Sanskrit for this key begins with the colophon of adhyaya 47 (Prakrita-vaikrita-sarga); the verse proper is Kraushtuki's request at the start of adhyaya 48.
+- 48:2: Sanskrit 'ख्याता तथा' looks slightly corrupt; the explanation follows the printed Hindi for the sense.
+- 48:14: Sanskrit has a gap mark (तथैवाह---) and the slip ज्योत्स्तना; sense follows the printed Hindi.
+- 48:21: Brahma's creation story; hair turning into serpents (symbolic, no sensitive content).
+- 48:28: Mentions yajna after creating animals; read as offering/gratitude, no killing described in this verse.
+- 48:29: List of domestic animals includes 'पुरुष' (man) in the Sanskrit; read as classification language, not a ranking.
+- 48:32: Sanskrit has typo 'धन्दः' for 'छन्दः'.
+- 48:33: Printed Hindi says 'सप्तदश (पञ्चदश)' while the Sanskrit repeats 'पञ्चदश'; explanation avoids relying on the stoma number.
+- 48:36: Sanskrit reads 'gatrebhyas talasya', probably a slip for 'tasya'; explained with the printed Hindi's sense.
+- 49:1: Sanskrit for this key begins with the colophon of adhyaya 48 (Srishtiprakarana); the verse proper is Kraushtuki's question.
+- 49:2: Question on the creation and duties of the varnas; VARNA caveat added.
+- 49:3: Begins the body-part creation sequence that parallels the Purusha Sukta and the varna question; VARNA caveat added.
+- 49:4: Part of the body-part creation sequence read with the varna question; VARNA caveat added.
+- 49:5: Part of the body-part creation sequence read with the varna question; VARNA caveat added.
+- 49:6: Varna/gunas: classification of born groups; VARNA caveat added.
+- 49:7: Harsh words (निःश्रीक, अल्पचेतस) about the group born from the feet; VARNA caveat added.
+- 49:8: Origin of paired creation; brief, non-graphic treatment of desire.
+- 49:9: Statement about women's physiology; STRI caveat added.
+- 49:16: Lists beings (incl. 'envious men') as arising from adharma; read as symbolic classification.
+- 49:17: Obscure word 'अवारकाः' (OCR/meaning unclear); explanation says so and relies only on the clear parts.
+- 49:19: Printed Hindi says 'अतृप्ति' where the Sanskrit reads 'वितृप्तता'; sense taken as hunger arising and being met by wish.
+- 49:20: Printed Hindi ends mid-sentence ('एक दूसरी सिद्धि'); continues in the next verse.
+- 49:25: Sentence runs on into the next verse.
+- 49:26: Sentence continues in the next verse.
+- 49:29: Gentle note on procreation only; the sentence runs on into the next verse.
+- 49:30: First half of the Sanskrit is obscure and the printed Hindi differs; the explanation relies on the clear second half. The sentence runs on from the previous verse.
+- 49:39: Printed Hindi has a garbled phrase ('ब्राह्मतीर्थ आदि माप से'); the Sanskrit term is unclear, but the units themselves are clear.
+- 49:42: List of settlement-type names; definitions follow in later verses.
+- 49:47: Verse names a varna (shudra) in describing a village; VARNA caveat added.
+- 49:49: Verse describes a settlement as 'mostly wicked people' (दुष्टप्रायः); read as a trait of the situation, not a community.
+- 49:71: Sanskrit numbering line is partly corrupt; printed Hindi gloss of the ordinal is unclear.
+- 49:76: Varna and ashrama duties and lokas; VARNA and PHAL caveats added.
+- 49:77: Varna-wise lokas and phala claim; VARNA and PHAL caveats added.
+- 49:78: Varna-wise lokas for vaishyas and shudras; VARNA and PHAL caveats added.
+- 49:79: Phala-style claim about ashrama lokas; PHAL caveat added.
+- 49:80: Ashrama lokas and a concluding phala-like statement; PHAL caveat added.
+- 50:1: Sanskrit for this key begins with the colophon of the 49th adhyaya (Srishtiprakarana); the verse proper is Markandeya resuming the account of creation.
+- 50:18: The meaning of the word 'yama' is not given in the verse; kept to the plain statement.
+- 50:19: Printed Sanskrit reads 'sabhasvarah'; likely a slip for 'subhasvarah'.
+- 50:27: The word 'vinaya' is repeated from the previous verse as printed; cause unknown.
+- 50:28: Sanskrit 'kamadatimudam' is garbled; sense (Kama via Rati to Harsha) taken from printed Hindi.
+- 50:29: Allegorical genealogy of vice (Himsa, Anrita, Naraka, Bhaya); no caveat constant, personified abstractions only.
+- 50:30: Death personified; gentle note added for readers who may be grieving.
+- 50:32: The word ऊर्ध्वरेतसः is read here as childless/ending the line, following the printed Hindi; the Sanskrit begins with a stray verse number.
+- 50:33: Sanskrit begins with a stray verse number (३२ ॥); content is the birth of Alakshmi's fourteen sons.
+- 50:37: Sanskrit line is slightly corrupt (महोसंश्रिताः); sense follows the printed Hindi.
+- 50:39: Verse continues into the next in the printed Hindi (the sentence is split across verses).
+- 50:44: Food-purity list continues into the next verses; SPARSH caveat added.
+- 50:45: Food-purity list; SPARSH caveat added.
+- 50:46: Food rules continue; they concern manner and setting of eating, not people.
+- 50:47: Menstruation purity rule; SPARSH and STRI caveats added.
+- 50:50: Mentions remarried women's sons in rites; STRI caveat added.
+- 50:51: Remarriage and bride-price; STRI caveat added.
+- 50:53: Pregnancy and conduct; kept short and non-explicit.
+- 50:58: Translation of त्वद्भाषणोपकर्तारः follows the printed Hindi loosely; the sense is uncertain.
+- 50:60: Varna duties; VARNA caveat. Verse ends mid-sentence, continues into 50:61.
+- 50:66: Women: traditional domestic ideal; STRI caveat added, read as the tradition's view.
+- 50:72: Printed number of the previous verse is fused into the Sanskrit start.
+- 50:73: Women: wife's duties; STRI caveat added.
+- 50:74: Varna duties; VARNA caveat added.
+- 50:75: Varna duties; VARNA caveat added.
+- 50:76: Varna duties; VARNA caveat added.
+- 50:77: Varna and service livelihood; VARNA caveat added.
+- 50:78: Sentence is incomplete and continues in the next verse; STRI caveat added.
+- 50:79: Wife's duty to husband; STRI caveat added.
+- 50:83: Omen list including punarbhu (remarried woman); STRI caveat added; read as the tradition's omen-lore only.
+- 50:84: Obscure numerical omen; the sense follows the printed Hindi and is tentative.
+- 50:85: Odd numerical list; sense follows the printed Hindi and the purpose of the list is uncertain.
+- 50:87: Women's acts; STRI caveat added; read as the tradition's household-order lore.
+- 50:90: Death and impurity; SPARSH caveat added; verse not read as blaming mourners.
+- 50:91: Ancestral rites; traditional duty, no merit promise.
+- 50:92: 'मोकाशिनी' is obscure and the Hindi lists it without explanation.
+- 50:95: Purity rules (SPARSH caveat); the Hindi gloss 'inauspicious touch' is the printed translator's reading.
+- 50:96: Printed Hindi reads 'जातिधर्म' where the Sanskrit has 'ज्ञातिधर्म' (kin duties); VARNA caveat kept.
+- 51:1: Colophon of adhyaya 50 (Yakshanushasana) merged in; a myth mentions a chandala, handled without blaming any community.
+- 51:3: Sanskrit has 'तन्ताकृष्टि' (a digitisation slip for 'दन्ताकृष्टि'); list verse.
+- 51:4: Names of two sons; 'गर्भहा' is handled briefly and without detail.
+- 51:5: Meaning of 'स्वयंहारकरी' is uncertain; list verse.
+- 51:8: Folk-belief remedy context; not medical advice.
+- 51:9: Ritual remedy using white mustard seeds; presented as an old rite, not medical advice.
+- 51:10: Remedies include animal-derived items; presented as old protective custom only.
+- 51:12: Sentence continues into the next verse (51:13).
+- 51:13: Sentence runs across 51:12-51:14; the verse ends mid-clause.
+- 51:14: Sentence continues from 51:13 and into 51:15.
+- 51:15: Omen belief (body twitches); presented as folk belief.
+- 51:16: Omen belief; presented as folk belief.
+- 51:17: Omen belief; the passage should not be read as a rule against urgent duties such as care of the sick.
+- 51:18: Astrological term 'gandanta'; omen belief.
+- 51:19: Technical term 'मूलोत्खात' left unexplained in the printed Hindi; sentence continues in 51:20.
+- 51:20: Folk-ritual remedies (cow urine bath, planet worship); sentence continues from 51:19.
+- 51:21: Sanskrit phrase 'अनज्ञया जन्मनश्च' is garbled, so the printed Hindi is followed for it. Sensitive theme (pregnancy loss) handled gently; sentence continues from 51:19-20.
+- 51:22: Protective rites around pregnancy; sentence continues in 51:23.
+- 51:24: Mentions bringing in a chandala as a protective rite; VARNA caveat added; sentence continues beyond this verse.
+- 51:25: Verse straddles the end of a remedy and the start of the Niyojika description; Sanskrit slightly corrupt.
+- 51:30: 'सावर्णिकैः' (same-varna kin) rendered neutrally; not a ranking.
+- 51:35: Mentions nursing mothers' milk and liquor only as items in a list of losses.
+- 51:37: Second line of the Sanskrit is corrupt (कुत्रिमां, वर्ज्याचो च्छिष्टता); sense follows the printed Hindi.
+- 51:42: Women's bodily cycle described as a spirit's act; STRI caveat; not medical guidance.
+- 51:45: Statement about women (STRI); verse is about memory loss, not medical advice.
+- 51:46: Fertility theme; verse does not blame any couple.
+- 51:49: List-introduction verse: 38 offspring of the eight sons and eight daughters; names follow.
+- 51:54: Opening of a long prayer that continues in later verses; first-person 'me' is inside quotation marks.
+- 51:57: Sanskrit has a digitisation slip (महापताक for महापातक).
+- 51:58: Printed Hindi breaks off mid-sentence; sense completes in the next verse.
+- 51:59: Sense of 'चतुर्दश' (fourteen kinds of obstacles) is taken from the printed Hindi; the Sanskrit does not name the noun.
+- 51:60: Printed Hindi of this key contains the first line of the next verse; Sanskrit followed.
+- 51:61: Printed Hindi omits the first half of the verse (the list of Soma, Varuna, ocean, Savita, wind, fire).
+- 51:63: Pregnancy lore; STRI caveat added. Meaning of 'परिवर्त' follows printed Hindi.
+- 51:64: Pregnancy caution; STRI caveat added.
+- 51:68: Omen-lore about birds; no violence or ranking of communities.
+- 51:69: Omen belief presented as tradition, not as fact.
+- 51:70: Omen belief presented as tradition.
+- 51:71: Omen belief presented as tradition; no encouragement to abandon a home from fear.
+- 51:72: Omen belief presented as tradition.
+- 51:74: Menstrual days named; kept respectful and non-graphic; STRI caveat added.
+- 51:75: Marital-restraint days; kept non-graphic. Hindi sentence runs into the next verse.
+- 51:76: Heading-less continuation of the preceding list; Garbhahanta lineage begins.
+- 51:77: Pregnancy loss lore; STRI caveat added. Sensitive theme (loss of a pregnancy) kept gentle.
+- 51:78: Pregnant woman's conduct and affliction; STRI caveat. 'षण्मासान्' read as six months per printed Hindi. Mentions meat-eating but only as part of a conduct list.
+- 51:79: Part of the pregnant woman's affliction list; STRI caveat added.
+- 51:80: Night grief theme; gentle note on seeking support; STRI caveat added.
+- 51:83: Sanskrit has 'मया' (Markandeya speaking); kept in quotation.
+- 51:84: Stray numeral/danda ('८३ ॥') at start of Sanskrit; mentions intoxication, gentle note on support.
+- 51:85: Printed Hindi reverses the kama/akama pair; explanation follows the Sanskrit.
+- 51:86: Printed Hindi reverses the moksha/amoksha pair and may misplace 'durvinita'; explanation follows the Sanskrit.
+- 51:89: Women: statement about new brides; STRI caveat added.
+- 51:91: Women: mentions women using tools as seats; STRI caveat added.
+- 51:96: Sanskrit gives the three sons' names in the next verse; printed Hindi attaches them here.
+- 51:97: Purity rule (acamana); SPARSH caveat added.
+- 51:98: Purity rule (washing feet before the kitchen); SPARSH caveat added.
+- 51:101: Mentions marital intimacy at twilight; kept brief and non-graphic; STRI caveat added.
+- 51:102: Women and childbirth; names of three demonic figures; kept non-graphic; STRI caveat added.
+- 51:103: Marriage-rite timing and a woman's body; kept non-graphic; STRI caveat added.
+- 51:104: Women and marriage rites; non-graphic; STRI caveat added.
+- 51:105: Childbirth room and folk protective items; neutral.
+- 51:106: Folk fear of infant-snatching; neutral reading.
+- 51:107: Folk fear of infant-snatching; neutral reading.
+- 51:108: Printed Hindi says 'impure people'; rendered as lacking restraint.
+- 51:109: 'Chandala-yoni' here names mythical beings in the story, not a community; VARNA caveat added.
+- 51:110: 'Chandala-yoni' beings of the myth; not a community; VARNA caveat added.
+- 51:111: 'Chandala-yoni' beings of the myth; not a community; VARNA caveat added.
+- 51:113: Printed Hindi omits 'सा च' (she herself also perishes); mythical beings, VARNA caveat added.
+- 51:114: Fertility theme; kept non-graphic.
+- 51:115: Personified disorders affecting men and women; STRI caveat added, not medical advice.
+- 51:116: Purity and diet claims (unbathed eating, flesh-eating); SPARSH caveat added; traditional belief, not fact.
+- 51:117: Hatred personified as a female figure; STRI caveat added.
+- 51:118: Purity (shaucha) claim about men and women; SPARSH caveat added; traditional belief.
+- 51:120: Printed Hindi reads 'doshas' where the Sanskrit says svagunan (own qualities); followed the Sanskrit.
+- 51:121: Sanskrit 'yakshmanah santatau' is unclear; printed Hindi reads yakshas; close of the Duhsaha lineage.
+- 52:1: Sanskrit begins with the colophon of adhyaya 51 (Duhsahotpatti-samapana); verse proper opens the Rudra creation.
+- 52:2: Sanskrit 'tanayah' read as 'tanavah' (forms), following the printed Hindi and 52:9.
+- 52:9: Sacrificial initiate listed among the eight forms; no ranking implied.
+- 52:12: Self-harm theme (Sati gives up her body); framed as narrative, with a pointer to support.
+- 52:17: Printed Hindi inserts 'I (Markandeya)'; Sanskrit has aham; fine.
+- 52:18: Sanskrit omits the name of Dyutiman's son; printed Hindi supplies 'Ajara (Rajavan)' in brackets; text slightly unclear, genealogy sense plain.
+- 52:23: Chapter 52 genealogy; no caveat needed.
+- 52:27: The Sanskrit reads abhimani (printed Hindi: abhimani Agni); explained as an identifier of Agni, not pride.
+- 52:32: Phala-shruti (offspring promised for remembering the lineage); PHAL caveat added.
+- 53:1: Sanskrit begins with the colophon of adhyaya 52 (Rudrasargabhidhana) and the heading of adhyaya 53; the verse proper is Kraushtuki's request.
+- 53:2: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:3: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:4: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:5: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:6: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:7: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:8: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:9: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:10: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:11: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:14: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:15: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:16: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:17: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:18: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:19: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:20: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:21: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:22: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:23: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:24: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:25: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:26: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:27: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:28: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:29: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:30: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:31: Varna and ashrama stated; caveat added. Printed Hindi misaligned, explained from the Sanskrit.
+- 53:32: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:33: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:34: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:35: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:36: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:37: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:38: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:39: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:40: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:41: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:42: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:43: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:44: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 54:1: Sanskrit begins with the colophon of the 53rd adhyaya (Manvantarakathana); the verse proper is Kraushtuki's question on the earth.
+- 54:7: Mentions the sura (liquor) sea in a symbolic cosmography; non-endorsement sentence added.
+- 54:10: Verse is a sentence fragment completed in the next verse; printed Hindi also ends mid-sentence.
+- 54:17: Colour/varna simile in a geography verse; VARNA caveat added.
+- 54:19: Sentence continues into the next verse (names split across 19-20); source Sanskrit vishkambha spelling corrupt.
+- 54:25: Source Sanskrit has यतैव for यथैव (OCR slip).
+- 54:28: Sentence continues into the next verse.
+- 55:1: Sanskrit begins with the colophon of adhyaya 54 (Bhuvanakosha, Jambudvipa-varnana); the verse proper opens the forests and lakes.
+- 55:4: List verse; printed Hindi reads शीतान्त where the Sanskrit has शीतार्त. Names only.
+- 55:6: List of mountain names; printed Hindi spelling differs slightly from the Sanskrit (Trikuta).
+- 55:7: List of mountain names; the last name looks corrupt in the digitised Sanskrit.
+- 55:9: List of mountain names; printed Hindi spelling of Vaidurya differs.
+- 55:13: List of mountain names; Sanskrit and printed Hindi spell Shatashringi differently.
+- 55:15: Birth of the virtuous in the valleys is the Purana's traditional belief.
+- 55:16: Reflects the Purana's karma-bhoga distinction.
+- 55:17: Printed Hindi 'vihar' for devanam api: the Sanskrit says even for gods only enjoyment of merit.
+- 55:20: 'Mayodita' is the speaker's own 'I described'; kept inside quotes.
+- 55:21: Printed Sanskrit has a digitisation slip (bhadrashva).
+- 55:22: Traditional view of Bharata as karmabhumi; not a ranking of peoples.
+- 55:23: Mentions hells and animal births (NARAK caveat added).
+- 56:1: Sanskrit begins with the colophon of the fifty-fifth adhyaya (Bhuvanakosha); the verse proper is Markandeya beginning the Ganga's descent. The word 'dharadharam' in the Sanskrit is unclear; the sense follows the printed Hindi.
+- 56:6: Sanskrit has 'Varunoda', printed Hindi 'Arunoda'; the earlier list gives Arunoda.
+- 56:11: Fasting is mentioned; health caution included.
+- 56:16: Sanskrit text has a stray parenthesis and the printed Hindi differs slightly in wording; sense follows both.
+- 56:23: Sanskrit has digitisation slips (वार्क्षो, सिद्धर्वर्षेष्वेतेषु); list follows the printed Hindi.
+- 56:25: The printed text and the previous verse name the sixth siddhi karmaja, this verse dharmaja; Sanskrit followed.
+- 57:1: Sanskrit begins with the colophon of the Gangavatara adhyaya (56) and the heading of 57; printed Hindi sentence breaks off and continues in the next verse.
+- 57:2: Sentence continues from 57:1; the printed Hindi splits it across two verses.
+- 57:6: Sanskrit kashērumān vs printed kaseruman; list of eight names.
+- 57:7: Sanskrit has a typo (हसस्त्रं for सहस्रम्); sense follows the printed Hindi.
+- 57:8: Varna/people list; VARNA caveat added.
+- 57:9: Continues the varna description; VARNA caveat added.
+- 57:14: Sanskrit line for this verse has a corrupt word (रैवतोर्ऽबुद); names follow the printed Hindi.
+- 57:15: Mixed peoples (arya/mleccha) mentioned; VARNA caveat added.
+- 57:17: Sanskrit prints 'सदृशद्वती' where 'च दृषद्वती' is meant (small slip).
+- 57:21: The Sanskrit does not name the origin here; 'सुरथाद्रिजा' is unclear; the sense is a plain list.
+- 57:22: Several river names in the Sanskrit look corrupt; sense is of a plain list.
+- 57:23: Bracketed variant notes in the Sanskrit: the mountain is Riksha or Vindhya; the list itself is clear.
+- 57:25: Bracketed variant readings (Riksha / Vindhya) in the Sanskrit; the mountain is uncertain, the list is clear.
+- 57:27: Two groups share this verse (Sahya group closes, Malaya group begins); bracketed variant notes in the Sanskrit.
+- 57:28: 'Rishikulya' appears again in the next verse; possible repetition in the text.
+- 57:31: Phala-shruti language about rivers removing sins; PHAL caveat added.
+- 57:32: Stray verse number marker in the Sanskrit; list of peoples begins.
+- 57:35: Translator's parenthesis names Parashurama for Bhargava; not stated in the Sanskrit.
+- 57:36: 'Shudras' here is a people-name in a list; VARNA caveat added.
+- 57:38: Mentions varna groups as settlements; VARNA caveat added.
+- 57:40: List of peoples including Kiratas; named neutrally, no ranking implied.
+- 57:43: Many names are obscure; no confident identification possible.
+- 57:45: Translator reads 'kevala' as Kerala, which the Sanskrit does not state; list of Dakshinapatha begins.
+- 57:47: List verse; printed Hindi gives bare names.
+- 57:48: List verse; some place names uncertain.
+- 57:49: Transition verse: end of Dakshinapatha, start of Aparanta list.
+- 57:50: List of western peoples; several names obscure and the Sanskrit may carry digitisation errors.
+- 57:51: List verse; printed Hindi reads Bhirukaccha as Bhrigukaccha.
+- 57:52: List verse; closes the Aparanta list.
+- 57:53: List verse; some groupings do not match modern geography.
+- 57:54: List verse with well-known place names.
+- 57:55: List verse; closes the Vindhya list.
+- 57:56: List verse; start of the mountain-dwelling peoples.
+- 57:57: List verse; Kirata and other peoples named neutrally.
+- 57:58: Yuga order and the four 'sansthanas' are given as the Purana's own view.
+- 57:59: Boundaries of Bharata; the printed Hindi reads 'guna' as bowstring.
+- 57:60: Bharata as the seed of all attainments; given as the Purana's faith.
+- 57:61: Rebirth in animal and other forms by karma, stated neutrally; NARAK caveat added.
+- 57:62: Sentence continues into the next verse; printed Hindi ends with a dash.
+- 57:63: Printed Hindi adds a parenthetical gloss (moksha-sadhana) not in the Sanskrit.
+- 57:64: Printed Hindi omits the phrase svakarmakhyapanotsuka; the verse describes the gods in karmic bondage.
+- 58:1: Colophon of the 57th adhyaya merged into this key; Sanskrit title has digitisation slips.
+- 58:3: Mentions nakshatra/region omens as tradition; not offered as prediction.
+- 58:4: Start of the Kurma-samsthana teaching.
+- 58:5: Astronomical-geographical scheme given as the Purana's framework.
+- 58:6: List verse; the 'madhyadesha' reading comes from the printed Hindi's parenthesis.
+- 58:7: List verse with well-known place names.
+- 58:8: List verse; 'pashanda' read as a sect-name, not as abuse.
+- 58:9: Sanskrit 'jalamadhya' versus printed Hindi 'madhyabhaga (udara)'; sense of central region is clear from context.
+- 58:10: Astrological claim (nakshatra effects) presented as tradition's belief; 'saumya' read as Mrigashira per printed Hindi.
+- 58:11: List verse; printed Hindi splits 'jambu' and 'manavachala' into two names.
+- 58:12: List verse; descriptive names are treated respectfully.
+- 58:13: List of eastern peoples; 'पुरुषादक' is a harsh-sounding ethnonym, treated neutrally.
+- 58:18: List includes ethnonyms such as 'नग्न' and 'निषाद'; treated neutrally, no ranking stated.
+- 58:25: Ethnonyms such as 'गणबाह्य'; treated neutrally with a note.
+- 58:30: 'वनितामुख' is an ethnonym only; no caveat needed.
+- 58:31: Contains 'शूद्र' as a people-name in a list; VARNA caveat added, no ranking stated.
+- 58:37: Ethnonyms with physical descriptors; treated neutrally.
+- 58:39: 'स्त्रीबाह्य' is only an ethnonym in a list; no statement about women, so no caveat added.
+- 58:43: Peoples list on the tortoise; names are the tradition's placenames, not identified.
+- 58:44: Peoples list; the placename Adhamakirata is read neutrally.
+- 58:45: Peoples list; the Hunas are named among other peoples, read neutrally.
+- 58:46: Peoples list; Sanskrit text partly garbled (yashomatyah, kharasagararashayah).
+- 58:47: Peoples list closes the left flank; Hindi gloss reads left as north.
+- 58:48: Astrological mapping (nakshatras to regions) in tradition's terms; Sanskrit has a corrupt 'pushupalam' for pashupala.
+- 58:49: Peoples list; two names (davada, anganah) differ from the printed Hindi reading, noted in prose.
+- 58:50: Peoples list; no sensitive content.
+- 58:51: Peoples list; includes khasha and ekapada among names, read neutrally.
+- 58:52: Peoples list; Yavana, Hinga, ChiraprAvarana named, read neutrally.
+- 58:53: Astrological mapping (nakshatras to a limb of the tortoise) in tradition's terms.
+- 58:54: Astrological timing language (phalapaka) in tradition's terms.
+- 58:55: Astrological claims about countries and planets; read as tradition's belief.
+- 58:56: Astrological claims; read as tradition's belief.
+- 58:57: Astrological claims about shared fortune; read as tradition's belief.
+- 58:58: Astrological claims about personal stars and planets; read as tradition's belief.
+- 58:59: Printed Hindi omits the second half (deshajnaih chatmano budhaih); astrological claim read as tradition's belief.
+- 58:60: Astrological claim; household list includes wife as one item, no gender-role statement.
+- 58:61: Astrological/moral claim about fear and sin; read as tradition's teaching.
+- 58:62: Astrological/karmic framework; read as tradition's teaching.
+- 58:63: Astrological claim; read as tradition's belief.
+- 58:64: Astrological summary; read as tradition's belief. Speaker's first person appears only in the verse.
+- 58:65: Astrological remedies (shanti rites); read as tradition's practice.
+- 58:66: Terms dauhrida and lokavada are obscure; Hindi gloss followed, prose notes the literal sense.
+- 58:67: Obscure term lokavada; Hindi gloss (shastra-sanctioned custom) followed.
+- 58:68: Astrological claim about harm from portents; read as tradition's belief.
+- 58:69: Astrological remedies; read as tradition's practice.
+- 58:70: Remedy list (fasting, rites, giving); read as tradition's practice.
+- 58:71: Remedies of friendliness and speech; no sensitive content.
+- 58:72: Printed Hindi sentence breaks off at the end of this verse and continues in the next; promise of pacifying all troubles is phalashruti-like, read as faith. Phala caveat added.
+- 58:73: Phala-shruti style claim: planetary afflictions pacified for the disciplined; caveat added.
+- 58:75: List verse: zodiac signs mapped onto the tortoise body; printed Hindi follows the Sanskrit.
+- 58:76: Sanskrit has a slip ('राशैत्रयं') and names सिंह twice (as does the printed Hindi); read as given.
+- 58:77: List verse: Libra, Scorpio and Sagittarius on the tortoise.
+- 58:78: List verse; printed Hindi reads the third sign as मकर (ग्राह).
+- 58:80: Astrological claim presented as the tradition's belief.
+- 59:1: Colophon of the previous chapter merged in; the fourth yuga is misprinted 'तथाथिष्यं' (for Tishya, i.e. Kali), meaning certain.
+- 59:2: Mentions chaturvarnya as a feature of Bharata; varna caveat added. The sentence continues in the next verse.
+- 59:4: List verse: Bhadrashva varsha begins.
+- 59:5: List verse of mountains.
+- 59:6: List verse of janapadas.
+- 59:7: List verse of rivers; 'Sita' here is a river name.
+- 59:9: Equality ideal; printed Hindi says 'एक सहस्र वर्ष' for दशवर्षशत.
+- 59:10: Sanskrit 'अष्टाभैः' is an unusual form; sense (eight qualities) is clear. Hayagriva link is traditional.
+- 59:11: Sanskrit 'चाक्षित्रयान्वितः' is garbled (read as three nakshatras by parallel with 59:16-17); printed Hindi says नाभि where Sanskrit has मेढ्र. Kept non-graphic.
+- 59:12: List verse: Ketumala varsha begins.
+- 59:13: List verse of mountains.
+- 59:14: List of peoples; names unverified, read as given.
+- 59:15: List verse of rivers.
+- 59:18: Utopian description of Uttara Kuru; read as an ideal.
+- 59:19: Utopian description; wish-fulfilling trees read as ideal.
+- 59:20: Heaven-fallen beings born in Uttara Kuru; Gita 9.21 cited.
+- 59:21: Mithuna born together; kept short and non-graphic.
+- 59:26: Printed Hindi for this verse also carries the first half of the next verse (division into nine parts).
+- 59:27: Printed Hindi of the previous verse already carries part of this one.
+- 60:1: Sanskrit for this key begins with the colophon of adhyaya 59 (Uttarakurukathana); the verse proper is the opening of the Kimpurusha description.
+- 60:6: Printed Hindi inserts the span of ten thousand years in brackets; the Sanskrit only says 'that much time'.
+- 60:10: Printed Hindi of this verse also carries the first half of the next verse.
+- 61:1: Sanskrit for this key begins with the colophon of adhyaya 60 (Kimpurushadivarshavarnana); the verse proper is Kraushtuki's opening speech in the next adhyaya.
+- 61:30: Printed Sanskrit reads shaktadrishti, likely a slip for saktadrishti (as the printed Hindi reads it).
+- 61:36: Desire/apsara theme kept brief and non-graphic.
+- 61:49: Duties of a dvija stated; VARNA caveat added.
+- 61:50: Traveller's duties and a Brahmin's staying at home; VARNA caveat added.
+- 61:51: Brahmin's household rites; VARNA caveat added.
+- 61:60: Sexual-advance episode kept brief and non-graphic; consent theme.
+- 61:61: Sexual-advance episode kept brief and non-graphic; clear refusal.
+- 61:62: Phala-shruti style claim about offerings; PHAL caveat added.
+- 61:66: Printed Sanskrit labels this verse as spoken by the Brahmin, but sense and printed Hindi give it to Varuthini; followed the sense.
+- 61:67: Self-harm theme: a threat to end her life is voiced; story does not commend it; gentle support note added.
+- 61:69: Sexual/temptation theme kept non-graphic; speakers inferred from chapter context (Markandeya narrating to Kraushtuki).
+- 61:70: Duty stated for brahmins specifically; VARNA caveat added. Speaker is the Brahmin in Markandeya's narration.
+- 61:71: Self-harm theme (Varuthini speaks of dying); the story does not commend it. Sexual-temptation theme kept non-graphic.
+- 61:72: Self-harm theme (threat of death used as pressure); the story does not commend it.
+- 61:73: Conduct rule about another's wife, stated for the Brahmin; the harsh phrase is explained as firmness, not contempt.
+- 61:79: Mentions another's wife/wealth as objects of desire in a conduct vow; sensitive-theme note only.
+- 62:1: Sanskrit begins with the colophon of the chapter titled Brahmanavakyam (61st adhyaya) and the heading of the 62nd; colophon merged in.
+- 62:3: Desire theme (apsara's attachment) kept brief and non-graphic.
+- 62:5: Sanskrit for the first half corresponds to the printed Hindi; desire theme kept non-graphic.
+- 62:7: Desire theme kept brief and non-graphic.
+- 62:8: Grief of the apsara depicted; mild self-reproach, no self-harm.
+- 62:9: Mild mention of low mood; gentle suggestion to seek support added.
+- 62:12: Metaphor of burning by desire; no self-harm intended, noted for the editor. Desire theme non-graphic.
+- 62:14: Desire theme; the printed Hindi says she wandered about, Sanskrit says only she went.
+- 62:15: Kali here is a gandharva named Kali, not Kali yuga; desire/rejection theme non-graphic.
+- 62:20: Sensitive: Kali plans to deceive Varuthini (impersonation, sexual theme); kept non-graphic and the plan is not endorsed.
+- 62:21: Sensitive: planned impersonation to win a woman; narrated, not endorsed.
+- 62:22: Sensitive: impersonation of a brahmin to deceive; narrated, not endorsed.
+- 62:23: Sensitive: Varuthini is deceived; she is not blamed.
+- 62:24: Self-harm theme: Varuthini threatens to give up her life; no endorsement, support note added. Also sensitive: she is being deceived.
+- 62:25: Sensitive: desire framed as dharma while Varuthini is deceived.
+- 62:26: Sensitive: Varuthini is being deceived.
+- 62:27: Sensitive: Kali, in a brahmin's form, speaks deceptively.
+- 62:28: Sensitive: conditional pressure toward intimacy; narrated, not endorsed.
+- 62:29: Sensitive: Varuthini promises obedience to a deceiver.
+- 62:30: Sensitive: sexual theme kept non-graphic; deceit depends on the woman not seeing. Not endorsed.
+- 62:31: Sensitive: Varuthini submits to a deceiver, not blamed; woman's submission, STRI caveat added.
+- 63:1: Colophon of adhyaya 62 merged into the Sanskrit; sensitive theme (deception) narrated, not endorsed.
+- 63:3: Sensitive: sexual theme narrated non-graphically; deception not endorsed.
+- 63:4: Birth by deception; sexual theme kept non-graphic; belief that the mother's thought shapes the child is presented as tradition.
+- 63:5: Sensitive: the deception continues; narrated, not endorsed.
+- 63:16: Shapa episode: the sage curses a girl who mocked him; narrated without endorsement.
+- 63:17: Harsh words of the sage are given as in the verse; not endorsed.
+- 63:18: Curse (shapa) narrated; not endorsed.
+- 63:21: Curse of disease in the story; it must not be read as illness being a punishment.
+- 63:23: Sanskrit text is partly corrupt after the word hrid (OCR); sense fixed by the following verses and the printed Hindi.
+- 63:28: Violence: request to slay a rakshasa; HINSA caveat added.
+- 63:34: Violence: weapon turned upon a rakshasa; HINSA caveat added.
+- 63:43: The verse narrates theft of knowledge; neutral retelling of a story element.
+- 63:47: Curse turning a Vidyadhara into a rakshasa; reading about conduct not birth.
+- 63:50: Printed Hindi sentence is cut off mid-verse; sense taken from the Sanskrit and the next verse.
+- 63:53: Kanyadana offer; STRI caveat added.
+- 63:58: Statement about women's nature; STRI caveat added.
+- 63:61: Last word of the Sanskrit is garbled (probably 'चारुलोचनाम्'); sense is clear from the Hindi.
+- 64:1: Sanskrit begins with the colophon of the previous adhyaya (Svarochisha manvantara, sixty-third); the verse proper is the first girl beginning to speak.
+- 64:3: Last word of the Sanskrit is garbled (probably 'प्रसादपरगो'); sense follows the printed Hindi.
+- 64:7: Sensitive theme (a sage's lapse and the birth that followed), kept short and non-graphic.
+- 64:8: Child abandonment described plainly; no judgment on the mother.
+- 64:9: Printed Hindi adds 'until the end of the bright fortnight' which the Sanskrit does not clearly say.
+- 64:10: First word of the Sanskrit is garbled (probably 'गृहीतायाः'); sense follows the printed Hindi.
+- 64:11: Killing of the foster father by the asura Ali; HINSA caveat added.
+- 64:12: Self-harm theme: the girl is stopped from ending her life; handled with care.
+- 64:17: Gratitude expressed as offering of herself; STRI caveat added.
+- 65:1: Sanskrit begins with the colophon of the 64th adhyaya (Svarochisha manvantara, text garbled); the verse proper is Svarochi's life on the mountain.
+- 65:9: STRI caveat: the verse judges couples by looks; verse is a bird's remark.
+- 65:13: STRI caveat: bird's critique of a man with several wives.
+- 65:14: STRI caveat: statements on a man's several wives, spoken by a bird.
+- 65:15: STRI caveat: comment on co-wives; spoken by a bird.
+- 65:16: Self-harm theme (rhetorical, not endorsed); STRI caveat.
+- 65:17: STRI caveat: comment on the marriage as exchange.
+- 65:22: STRI caveat: a deer's blunt words to the does.
+- 65:23: STRI caveat: deer's critique of promiscuity, addressed to Svarochi.
+- 65:24: STRI caveat: statement about women and men on matters of conduct; same standard for both.
+- 66:55: The word 'uttamam' may be the king's name or an adjective; the printed Hindi reads it as an adjective.
+- 66:58: Purity rule: neglect of daily rites makes one 'asparsha'; SPARSH caveat added. The word vinmutrair is unclear and left unglossed.
+- 66:59: Wife's and husband's duties; STRI caveat added.
+- 66:60: Wife described as hostile in temperament; STRI caveat added.
+- 67:1: Sanskrit begins with the colophon of adhyaya 69 (Auttama manvantara) and the heading of adhyaya 70; the verse proper is the king setting out for the Utpalavataka forest.
+- 67:6: A curse wish against the rakshasa, voiced in grief; no caveat added.
+- 67:15: Possible motives for the abduction are discussed in terms of marriage or food, non-graphically; STRI caveat added.
+- 67:19: Mentions desire (rati); kept short and non-graphic.
+- 67:23: Ritual eligibility tied to wife's presence; STRI caveat added.
+- 67:30: Woman's ill-conduct to be removed by the rakshasa; STRI caveat added.
+- 67:32: Rakshasa enters the woman by maya; kept short and non-graphic.
+- 67:33: Sanskrit 'tena' is ambiguous (ill-conduct left her, or husband abandoned her for it); explanation states both readings. STRI caveat added.
+- 67:34: Karma reading in a woman's own words; not to be read as blaming victims.
+- 67:35: Karma-based self-reproach in the woman's own words; not endorsing blaming victims. Printed 'sukritam' is probably 'svakritam'; the printed Hindi reads 'one's own deed'.
+- 67:36: Past-birth karma explanation in the woman's own words; not to be read as blaming the sufferer. Referent of 'asya mahatmanah' is ambiguous.
+- 67:39: Printed Sanskrit has OCR slips (नथेति for तथेति, दौःशोल्य for दौःशील्य).
+- 68:1: Sanskrit for this key begins with the colophon of adhyaya 70 (Auttama manvantara); the verse proper is the king sighing and thinking.
+- 68:9: Statement about a wife's role in the householder's dharma; STRI caveat added.
+- 68:10: VARNA and STRI: rule about a man without a wife listed for all four varnas.
+- 68:11: STRI: mutual fidelity of husband and wife stated; caveat added.
+- 68:21: Printed Hindi and Sanskrit agree: Nanda gave no reply ('नृपोत्तरम्' read as 'नृप! उत्तरम्'); what was asked is not stated. Father's curse.
+- 68:24: STRI: king complains of his wife's lack of affection; this is his side only.
+- 68:25: STRI: husband calls his wife 'duhshila'; the king's view only, not the narrator's.
+- 68:26: Astrological explanation (planetary aspects at the wedding); presented as tradition's view.
+- 68:27: Astrological explanation; the speaker does not blame either spouse.
+- 69:1: Sanskrit begins with the colophon of the adhyaya 'Auttama-manvantara' (71st) and the next heading; verse proper is the king seeing the brahmin with his wife.
+- 69:4: STRI: brahmin suggests the king marry another; the king declines in the next verse.
+- 69:6: STRI: the word 'vyabhicharini' appears only as a negated possibility.
+- 69:7: STRI: king asks that his wife be made 'vashagamini'; read as a plea for harmony, not control.
+- 69:9: Marriage ritual to produce affection; STRI caveat added.
+- 69:10: Wife brought for a reconciliation rite; STRI caveat added.
+- 69:12: Rite to restore a wife's affection; STRI caveat added.
+- 69:34: Brief, non-explicit marital mention.
+- 69:40: Phala-shruti: freedom from enmity promised for hearing the account.
+- 69:41: Phala-shruti: no separation from loved ones promised.
+- 70:1: Sanskrit begins with the colophon of adhyaya 72 (Auttama-manvantara) and the heading of 73; the verse proper opens the third manvantara.
+- 70:8: Gatha said to remove calamities; PHAL added.
+- 70:10: Sanskrit reads Parashuchi; printed Hindi says Parashu; name left as the Sanskrit gives it.
+- 70:13: Sanskrit says varishthasya; printed Hindi reads Vasishtha; kept as tradition names Vasishtha's sons.
+- 70:15: Sanskrit viyonijanmanah (born in another womb) differs from printed Hindi ayonija; Sanskrit followed.
+- 71:1: Sanskrit begins with the colophon of adhyaya 73 (Auttama-manvantara) and the heading of 74; the verse proper introduces king Svarashtra.
+- 71:4: Grief theme; support note added.
+- 71:15: Mild sexual theme (king drawn to the doe); kept short and non-graphic.
+- 71:17: Mild sexual theme; the doe's gentle rebuke is the focus.
+- 71:18: Mild sexual theme; the doe explains an obstacle (Lola in her womb).
+- 71:22: Rebirth as an animal after a past act (karma explanation); Rebirth as an animal after a past act; NARAK caveat added.
+- 71:23: Mild theme of animal mating; kept non-graphic.
+- 71:24: Animal is struck; no HINSA caveat used, because this is a small incident, not war or killing.
+- 71:28: Curse theme; the verse presents the sage-son's anger, not an endorsement.
+- 71:30: Coercion theme: the sage demands her consent under threat of a curse; the doe-queen refuses. Sexual content kept implicit.
+- 71:31: Printed Hindi reads 'मृगरूपधरा' as said of the sage; the Sanskrit form is feminine (of the speaker). Sense of the refusal is unchanged.
+- 71:32: Curse theme: the sage-son turns her words into a curse; presented as the cause of the story, not as justified.
+- 71:34: STRI caveat: a girl says daughters choose husbands only when the father is absent; the old rule is reported, not endorsed.
+- 71:35: STRI caveat: her father's authority over marriage; the verse presents the old rule, the explanation does not endorse it.
+- 71:37: Curse leading to rebirth as an animal; NARAK caveat added, presented as a story device.
+- 71:41: Violence: Lola slaying his father's enemies; HINSA caveat added.
+- 71:42: Pregnancy theme kept brief and non-graphic; the doe was a woman cursed into doe form.
+- 71:43: Sensitive marital theme handled briefly; the printed Hindi is a loose rendering of the doe's courteous reply.
+- 71:48: Printed Hindi quotes the sages' naming statement; the Sanskrit gives the reason for the name Tamasa (born of tamas).
+- 71:52: Divine weapons; Sanskrit has OCR slips (भारस्करम्, अवाच for अवाप); no violence yet in this verse.
+- 71:53: Violence: conquest of enemies, followed by their release; HINSA caveat added.
+- 71:56: List-style verse; the printed Hindi renders the sentence as a question list.
+- 71:57: List-style verse (groups of gods in the Tamasa manvantara).
+- 71:58: Printed Hindi gives the Indra as Shikhi (Shibi); the Sanskrit reads Shikhi.
+- 71:59: List-style verse (the seven sages of the manvantara).
+- 71:60: List-style verse (sons of Manu Tamasa).
+- 71:61: Phala-shruti (PHAL); the last pada of the Sanskrit has a digitisation slip.
+- 72:1: Colophon of the previous chapter (Tamasa manvantara) merged in the Sanskrit; the verse proper introduces the fifth Manu, Raivata.
+- 72:2: Childlessness theme; handled neutrally.
+- 72:4: Illness theme; sequence of events told without blaming any person.
+- 72:5: Illness theme (leprosy named in the verse); not meant to demean the ill.
+- 72:6: Abduction of a woman; STRI caveat added; the verse condemns the act.
+- 72:7: Father's anguished remark; not a judgement on childless people or children.
+- 72:8: Traditional belief that a bad son's conduct harms ancestors; stated as tradition, not as fact.
+- 72:11: NARAK caveat: hell mentioned in a father's lament.
+- 72:16: NARAK caveat: the 'Put' hell is the stated reason for wanting a son.
+- 72:18: Jyotisha belief (gandanta of Revati) presented as the story's own explanation.
+- 72:20: A curse on a star; no caveat constant fits. Presented as the story's event, not as a model of conduct.
+- 72:31: Hunting is mentioned only as the occasion of the king's arrival.
+- 72:34: Sanskrit 'प्रणेतुम्' looks like a slip for 'प्रणन्तुम्'; the printed Hindi reads it as 'to bow'.
+- 72:38: Printed Sanskrit has a small digitisation slip in 'योग्योऽर्घस्य'; sense is clear.
+- 72:42: Mentions the king's several wives; STRI caveat added.
+- 72:45: Lists the king's wives by name; STRI caveat added.
+- 72:46: Lists the king's wives by name; STRI caveat added.
+- 72:51: Father gives the maiden in marriage; STRI caveat added.
+- 72:58: Minor Sanskrit slip 'भर्येति' (for भार्येति); printed Hindi reads it as 'as wife'; sense certain.
+- 72:59: 'Brahmabandhu' (brahmin in name only); VARNA caveat added.
+- 72:60: 'Brahmabandhu' again; VARNA caveat added.
+- 72:68: Verse is cut mid-sentence (continues in next verse); Raivata Manu's birth.
+- 72:71: Printed Hindi reads the second group as 'भूपति (भूतरय)'; Sanskrit has 'भूपतयः'.
+- 72:75: Printed Hindi renders 'सुयष्टव्य' as 'सुसम्भाव्य (सुयष्टव्य)'.
+- 72:77: Phala-shruti, opens with a stray bracket in the source; Sanskrit may be an interpolation.
+- 73:1: Sanskrit begins with the colophon of the adhyaya on Raivata's manvantara (75th) and the next heading; verse proper is Markandeya announcing the Chakshusha manvantara.
+- 73:4: Printed Hindi softens 'संक्रुद्धा' to 'क्रोधित अथवा आशङ्कित'; the next verse shows fear.
+- 73:6: Child-snatching demoness; non-graphic. Sanskrit begins with speaker line 'पुत्र उवाच'.
+- 73:15: Mother leaves the newborn; story theme only, not endorsed. Print Hindi's 'त्यागती हूँ' in 73:14 is related.
+- 73:16: Child-snatching demoness; non-graphic.
+- 73:17: Child exchange by a demoness; non-graphic.
+- 73:18: Child-eating demoness in the story; non-graphic. Printed Hindi adds 'ब्राह्मण के' which is not in Sanskrit.
+- 73:19: Child-eating demoness; non-graphic.
+- 73:20: Kshatriya samskaras mentioned; VARNA caveat added.
+- 73:24: Printed Hindi calls Haimini 'rathaputri'; Sanskrit has 'ruthatmaja'. Verse sets up the swap story.
+- 73:25: Last word of the Sanskrit ('vacham') is a digitisation slip; sense clear. Printed Hindi is loose.
+- 73:27: Child-stealing demoness (jatahArini); kept brief.
+- 73:28: Printed Hindi sentence runs on into the next verse.
+- 73:29: Child devoured by jatahArini, mentioned briefly and non-graphically; sanskara theme.
+- 73:30: Printed Hindi has 'hum' (we) in quotation; verse has 'vayam'.
+- 73:33: Printed Hindi speaks of previous-birth kin; Sanskrit says 'other kin' turned back by death.
+- 73:40: Printed Hindi 'mukti ke virodhi karmon' kept; 'balak' age theme.
+- 73:46: Verse itself does not explain 'Chakshusha'; the earlier verse 73:2 gives the eye-born origin. Printed Hindi calls it the previous-birth name.
+- 73:48: List preface; no colophon.
+- 73:49: List of god-groups; printed Hindi says 'first group', Sanskrit says 'one group of eight'.
+- 73:50: List of god-groups.
+- 73:51: Printed Hindi says 'Prithuka (Yuthaga)' for the fourth group; Sanskrit has Yuthaga. List verse.
+- 73:58: Phala-shruti: sons, health, wealth for reciting or hearing the Chakshusha manvantara; PHAL caveat added.
+- 74:1: Sanskrit for this key begins with the colophon of the chapter ending the sixth manvantara and the opening of the next chapter; the sentence runs on into 74:2.
+- 74:11: Story of a substitute body made of shadow; the verse does not commend deceit.
+- 74:12: Quoted speech with first person is inside quotes; deception theme continues.
+- 74:13: Concealment and false identity theme; the verse is narration, not a model of conduct.
+- 74:14: Printed Hindi paraphrases the Sanskrit loosely (the text is compressed and may be corrupt).
+- 74:18: Wife's place and daughter's stay at the parental home; STRI caveat added.
+- 74:19: Statement about women's long stay with kinsmen and living in the husband's house; STRI caveat added.
+- 74:20: Father's argument based on being the Sun's wife; STRI caveat added.
+- 74:21: Father sends daughter to her husband's house; STRI caveat added.
+- 74:22: Samjna says 'so be it' to her father yet goes elsewhere; narrative detail, no caveat constant.
+- 74:23: Mentions the later birth of the Ashvins from the wider story, not stated in this verse.
+- 75:1: Sanskrit begins with the colophon of the seventy-seventh adhyaya and the heading of the seventy-eighth; the word ईड्यम् appears as ओड्य (typo).
+- 75:5: Printed Hindi reads देयं as दक्षिणा; Sanskrit only says 'what is due'.
+- 75:6: PHAL: the verse says the hearing bears fruit only with faith; the second half begins a salutation that continues in the next verse.
+- 75:10: The sentence started here continues into the next verse (until the world is joined with the sun's rays).
+- 75:11: The sentence continues from the previous verse and into the next.
+- 75:16: Sanskrit syntax is compressed; explanation follows the printed Hindi for which Veda-radiance sustains which world.
+- 75:21: Marital reunion of Surya and Sanjna in animal forms; kept brief and non-graphic.
+- 75:23: Birth of the Ashvins; sexual theme kept to a brief non-graphic note.
+- 75:28: Refers to a curse on Yama's foot from the earlier story; wording kept to what the verse and printed Hindi state.
+- 75:32: The word 'varna' here means likeness, not social class; no VARNA caveat used. Sanskrit has a minor digitisation slip.
+- 76:1: Sanskrit begins with the colophon of the chapter titled Vaivasvatotpatti (78th adhyaya, printed) and the heading of the next; verse proper is Markandeya listing the eight deva-ganas.
+- 76:3: 'Marica' read as Kashyapa (Marichi's son), matching the printed Hindi.
+- 76:10: Sanskrit has a digitisation slip ('नथान्तरे' for 'मन्वन्तरे').
+- 76:11: Printed Hindi takes 'विख्यात' as an epithet of Narishyanta; the nine-sons count completes in the next verse.
+- 76:13: Phala-shruti closing the Vaivasvata account.
+- 77:1: Sanskrit begins with the colophon of 'Vaivasvatakirtana' (adhyaya 79); verse proper is Kraushtuki's question.
+- 77:4: Sanskrit says only 'द्रोणः'; printed Hindi glosses Drona's son Ashvatthama. Editor to confirm.
+- 77:6: List of names; no phala or caveat.
+- 77:8: Sanskrit says 'सुराणाममिताभानां तृतीयमपि' where the third gana should be 'Mukhya' (next verse); text appears corrupt.
+- 77:10: Printed Hindi reads 'भविष्य के देवता'; the Bali reference is explained with the next verse.
+- 78:1: Sanskrit begins with the colophon of the printed 80th adhyaya (no title given) and the heading of the 81st; verse proper begins the Savarni-origin introduction.
+- 78:2: Sentence continues the previous verse's promise to tell Savarni's origin; sense follows into the story.
+- 78:5: Violence: war and defeat; caveat added.
+- 78:27: Speaker line Markandeya; Hindi names Medha, Sanskrit says only 'that sage'.
+- 78:37: Sanskrit line is slightly corrupt ('मृगृपक्षिणाम्'); printed Hindi adds a bracketed gloss not in the Sanskrit.
+- 78:50: Violence: Madhu and Kaitabha move to kill Brahma; HINSA caveat added.
+- 78:56: Last pada read as त्वम् + अत्सि + अन्ते (you consume at the end); printed Hindi says संहार.
+- 78:61: Violence: weapons of the Devi in the stuti; HINSA caveat added.
+- 78:65: Sanskrit line reads slightly garbled ('शरीरग्रहणमहामीशान'); sense follows the printed Hindi.
+- 78:67: Violence: prayer that Vishnu be roused to slay Madhu and Kaitabha; HINSA caveat added.
+- 78:68: Violence: Madhu and Kaitabha to be slain; HINSA caveat added.
+- 78:71: Violence: Madhu and Kaitabha described as enraged and intent on devouring Brahma; HINSA caveat added.
+- 78:72: Violence: Hari's battle with Madhu and Kaitabha; HINSA caveat added.
+- 78:74: Sanskrit भवनेताम् is a digitisation slip for भवेताम्. Violence: killing of Madhu and Kaitabha; HINSA added.
+- 78:76: Sanskrit यत्रोर्वो looks corrupt for यत्रोर्वी; sense is clear. Violence: killing of Madhu and Kaitabha; HINSA added.
+- 78:77: Violence: beheading of Madhu and Kaitabha; HINSA added. The thigh as the dry ground is the traditional reading.
+- 79:1: Colophon of the eighty-first adhyaya (Madhukaitabhavadha) is merged into this key; the verse proper opens the war with Mahisha. HINSA added for the war narrative.
+- 79:7: Request for Mahisha's slaying; HINSA added.
+- 79:13: Printed Sanskrit has बहवः where बाहवः (arms) is meant; the printed Hindi reads arms.
+- 79:14: Non-graphic mention of the Devi's body parts as in the text; kept brief and reverent.
+- 79:15: Sanskrit has a stray avagraha (तदङ्गुल्योर्ऽकतेजसा); sense is clear.
+- 79:19: War narrative: the gods arm the Devi for the battle with Mahisha; HINSA added.
+- 79:20: War narrative: the gods arm the Devi; HINSA added.
+- 79:21: War narrative: the gods arm the Devi; HINSA added.
+- 79:22: War narrative: the gods arm the Devi (Indra's vajra and bell); HINSA added.
+- 79:23: Sanskrit माशं is a slip for पाशं (noose), as the printed Hindi reads.
+- 79:24: Sanskrit कालख्च is a slip for कालश्च; the verse describes gifts only, no killing.
+- 79:27: Violence: weapons given for the coming battle; caveat added.
+- 79:35: Violence: asuras arm for battle; caveat added.
+- 79:39: Violence: battle begins; caveat added.
+- 79:40: Violence: battle list begins; caveat added.
+- 79:41: Violence: battle list; caveat added.
+- 79:42: Violence: battle list; printed Hindi numbers do not match the Sanskrit, so prose avoids figures; caveat added.
+- 79:43: Violence: battle list; caveat added.
+- 79:44: Violence: battle list; printed Hindi figure unclear against the Sanskrit; caveat added.
+- 79:45: Violence: battle list; printed Hindi figure differs from the Sanskrit; caveat added.
+- 79:46: Violence: battle list; caveat added.
+- 79:47: Violence: Mahishasura appears with his army; caveat added.
+- 79:48: Violence: weapons of the asura army; caveat added.
+- 79:49: Violence: asuras attempt to kill the Devi; caveat added.
+- 79:50: Violence: Devi cuts the asura weapons; caveat added.
+- 79:51: Violence: the Devi attacks the asura bodies; caveat added.
+- 79:52: Violence: the lion mount; caveat added.
+- 79:53: Violence: the Devi's breaths become her hosts; caveat added.
+- 79:54: Violence: Devi's hosts battle the asuras; caveat added.
+- 79:55: Violence: the Devi's battle with Mahishasura's army; caveat added.
+- 79:56: Violence: Devi slays asuras; caveat added. Sanskrit has a digitisation slip 'शड्गादिभिः' for 'खड्गादिभिः'.
+- 79:57: Violence: Devi binds and drags asuras; caveat added.
+- 79:58: Violence: asuras cut down; caveat added.
+- 79:59: Violence: Devi's weapons strike asuras; caveat added.
+- 79:60: Violence: caveat added. Sanskrit says 'शैलानुकारिणः' (mountain-like) while the printed Hindi says porcupine; both explained as arrows covering the body.
+- 79:61: Violence: dismemberment listed briefly; caveat added.
+- 79:62: Violence: mutilation described briefly; caveat added.
+- 79:63: Violence: headless trunks keep fighting; caveat added.
+- 79:64: Violence: caveat added. Sanskrit 'छिन्नखिरसः' looks like a digitisation slip for 'छिन्नशिरसः'.
+- 79:65: Violence: caveat added.
+- 79:66: Violence: aftermath of the battle; caveat added.
+- 79:67: Violence: rivers of blood image; caveat added.
+- 79:68: Violence: the army destroyed; caveat added.
+- 79:69: Violence: caveat added.
+- 79:70: Violence: end of the battle of the army; caveat added.
+- 80:1: Colophon of the 82nd adhyaya (Mahishasura-sainya-vadha) merged into this key; Sanskrit has a slip 'अवलाक्य' for 'अवलोक्य'; violence: caveat added.
+- 80:2: Violence: caveat added.
+- 80:3: Violence: caveat added.
+- 80:4: Violence: caveat added.
+- 80:5: Violence: caveat added.
+- 80:6: Violence: caveat added.
+- 80:7: Violence: caveat added.
+- 80:8: Violence: caveat added.
+- 80:9: Violence: the commander Chikshura is slain; caveat added.
+- 80:10: Violence: caveat added.
+- 80:11: Violence: caveat added.
+- 80:12: Violence: caveat added.
+- 80:13: Violence: caveat added.
+- 80:14: Violence: caveat added.
+- 80:15: Violence: Chamara slain by the lion; caveat added.
+- 80:16: Violence: Udagra and Karala slain; caveat added.
+- 80:17: Violence: Uddhata, Vashkala, Tamra, Andhaka slain; caveat added.
+- 80:18: Violence: three asuras slain with the trident; caveat added.
+- 80:19: Violence: several asuras slain, Kalaratri named; caveat added.
+- 80:20: Violence: Ugradarshana and Asiloma slain; Sanskrit reads अग्रदर्शन (OCR slip), read as उग्रदर्शन per the Hindi; caveat added.
+- 80:21: Violence: Mahisha takes buffalo form; caveat added.
+- 80:22: Violence: Mahisha attacks Devi's host in buffalo form; caveat added.
+- 80:23: Violence: Mahisha's assault on the ganas continues; caveat added.
+- 80:24: Violence: Ambika's anger arises; caveat added.
+- 80:25: Violence: Mahisha's rage described; caveat added.
+- 80:26: Violence: Mahisha's rampage shakes earth and ocean; caveat added.
+- 80:27: Violence: Mahisha's rampage; caveat added.
+- 80:28: Violence: Chandika's anger against Mahisha; caveat added.
+- 80:29: Violence: Mahisha bound by the noose; caveat added.
+- 80:30: Violence: Mahisha shape-shifts; caveat added.
+- 80:31: Violence: Mahisha becomes an elephant; caveat added.
+- 80:32: Violence: Mahisha as elephant loses his trunk; caveat added.
+- 80:33: Violence: Mahisha returns to buffalo form; caveat added.
+- 80:34: Devi drinks 'madhu' and laughs; do not read as endorsing intoxication; caveat added.
+- 80:35: Violence: Mahisha hurls mountains; caveat added.
+- 80:36: Violence: Devi shatters the mountains; Hindi renders आकुलाक्षरम् as strong voice; caveat added.
+- 80:37: Violence: Devi's challenge to Mahisha; caveat added.
+- 80:38: Violence: Devi presses Mahisha's throat and strikes with the trident; speaker line Rishi appears mid-verse; caveat added.
+- 80:39: Violence: Mahisha half-emerged from the buffalo form; caveat added.
+- 80:40: Violence: Mahisha beheaded by the Goddess; caveat added.
+- 80:41: Violence: Mahisha and his host destroyed; caveat added.
+- 80:43: Violence: the Daitya host perishes; caveat added.
+- 81:1: Sanskrit begins with the colophon of the previous adhyaya (Mahishasuravadha) merged with the next heading; the verse proper begins the gods' hymn.
+- 81:2: Violence: the slaying of Mahishasura; HINSA caveat added.
+- 81:6: Violence: asura-slaying mentioned; HINSA caveat added.
+- 81:12: Violence: Mahishasura's attack on the Devi; HINSA caveat added.
+- 81:13: Violence: Mahishasura's death; HINSA added. Sanskrit has OCR/spelling slips (महीषः, कैर्जोव्यते).
+- 81:14: Violence: destruction of Mahishasura's army; HINSA added.
+- 81:15: Wife listed among blessings; STRI caveat added.
+- 81:16: Heaven promised for good deeds; PHAL caveat added.
+- 81:17: Sanskrit has OCR slips (दारिद्रयदुः खभय, सदार्ऽऽद्र).
+- 81:18: Violence and the idea of heaven after death in battle; HINSA added.
+- 81:19: Violence; theology of purification by the Devi's weapons; HINSA added.
+- 81:20: Violence; the printed Hindi and Sanskrit agree, but the sense of the last pada is somewhat interpretive; HINSA added.
+- 81:21: Violence; compassion toward enemies; HINSA added.
+- 81:22: Violence; HINSA added.
+- 81:23: Violence; HINSA added.
+- 81:27: Weapons imagery; HINSA added.
+- 81:28: Sanskrit has 'ऋषीरुवाच' as printed; the Hindi attributes the verse to the sage.
+- 81:32: Violence: killing of Mahishasura mentioned; caveat added.
+- 81:34: Phala-shruti (prosperity for those who recite the hymn); wife listed among possessions, so STRI caveat added.
+- 81:37: Violence: slaying of Shumbha and Nishumbha announced; caveat added. Sentence runs on into the next verse.
+- 82:1: Sanskrit begins with the colophon of the 84th adhyaya (text slightly corrupt: ऽद्यायः); verse proper is the rishi starting the Shumbha-Nishumbha account.
+- 82:9: Sanskrit has small corruptions (द्योत्स्त्रायै, प्रणतां); sense of the names is clear.
+- 82:10: List of names; some forms (नैरृत्यै, भूभृतां लक्ष्म्यै) are read in the printed Hindi as given.
+- 82:11: Sanskrit has the slip 'मनो' for 'नमो'; sense follows the printed Hindi.
+- 82:15: Sanskrit last pada has the slip 'मनो नमः' for 'नमो नमः'.
+- 82:21: The word 'jati' is explained as kind or species; VARNA caveat added to guard against a caste reading.
+- 82:27: Sanskrit shows 'तमस्तस्यै' for 'नमस्तस्यै' (digitisation slip); sense unaffected.
+- 82:31: Sanskrit has 'रूपेणं' (digitisation slip for 'रूपेण').
+- 82:38: Sanskrit has a stray space in 'स्तु ता' and 'तथासुरेन्द्रेण' (read as Indra, following the printed Hindi).
+- 82:39: Phala-shruti style promise of instant relief (PHAL added). Sanskrit has 'विनम्कमूर्तिभिः' (corrupt spelling); sense follows the printed Hindi.
+- 82:47: Chanda-Munda speak of the Devi as something to be seized; STRI caveat added.
+- 82:48: The Chanda-Munda speech calls the Devi a stri-ratna; STRI caveat added.
+- 82:56: Woman called a 'jewel' to be taken (speech of Chanda and Munda); STRI caveat added.
+- 82:61: Printed Hindi renders 'daityari' as 'deva-shatru'; followed the Sanskrit (enemies of the Daityas, i.e. the gods).
+- 82:66: Woman called a jewel and an object to be enjoyed (speech of the messenger); STRI caveat added.
+- 82:67: Woman called a jewel to be chosen (speech of the messenger); STRI caveat added.
+- 82:70: Sanskrit has a small slip (sumbha for shumbha, run-together words); sense is clear.
+- 82:73: Challenge to battle by the Goddess; HINSA caveat added.
+- 82:75: Messenger belittles the Goddess as a lone woman; STRI caveat added.
+- 82:76: Messenger belittles the Goddess as a woman; STRI caveat added.
+- 82:77: Threat of dragging the Goddess by the hair; STRI caveat added.
+- 83:1: Sanskrit for this key begins with the colophon of adhyaya 85 of the Devi Mahatmya (digit misprinted) and the next heading; verse proper is the messenger returning to Shumbha.
+- 83:3: Order to seize the Goddess by force and by the hair; HINSA and STRI caveats added.
+- 83:4: Violence: Shumbha's order to kill any protector; HINSA added.
+- 83:7: Violence: threat to drag the Devi by the hair; HINSA added. The Sanskrit begins with a stray verse number.
+- 83:9: Violence: Dhumralochana reduced to ashes; HINSA added.
+- 83:10: Violence: the Devi showers weapons on the asura army; HINSA added.
+- 83:11: Violence: the lion mount attacks the army; HINSA added.
+- 83:12: Violence; HINSA added. Printed Hindi reads 'adharena' as the hind legs; Sanskrit literally 'lower part'.
+- 83:13: Violence; HINSA added.
+- 83:14: Violence, with blood-drinking imagery; HINSA added with the inner-tendencies reading.
+- 83:15: Violence: the whole asura army destroyed; HINSA added.
+- 83:16: The sentence is incomplete in this verse (continues in 83:17). Killing reported; HINSA added.
+- 83:18: Violence: Shumbha's order to seize the Devi; HINSA added.
+- 83:19: Violence: threat to drag the Devi by the hair and order to kill her; HINSA added.
+- 83:20: Violence: order to bind and bring the Devi; HINSA added. Printed Hindi renders hatayam as wounded; Sanskrit means slain.
+- 84:1: Sanskrit begins with the colophon of the 86th adhyaya (Dhumralochanavadha) and the next heading; the verse proper is the march of Chanda and Munda.
+- 84:3: Violence: asuras attempt to seize the Devi; HINSA added.
+- 84:6: Depiction of Kali with skull garland and tiger skin; symbolic reading given.
+- 84:8: Violence: Kali devours the asura army; HINSA added with the inner-tendencies reading.
+- 84:9: Violence: Kali devours elephants and warriors; HINSA added.
+- 84:10: Violence: Kali chews warriors and chariots; HINSA added.
+- 84:11: Violence; HINSA added with the inner-tendencies reading.
+- 84:12: Violence; HINSA added.
+- 84:13: Violence: Kali crushes the asura army; HINSA added.
+- 84:14: Violence: battle description; caveat added.
+- 84:15: Violence: battle; Sanskrit has OCR slip भोमाक्षीं for भीमाक्षीं.
+- 84:16: Violence: battle; caveat added.
+- 84:17: Violence: battle; caveat added.
+- 84:18: Violence: battle; caveat added.
+- 84:19: Violence: beheading of Chanda; caveat added.
+- 84:20: Violence: death of Chanda; caveat added.
+- 84:21: Violence: death of Munda; caveat added.
+- 84:22: Violence: aftermath of battle; caveat added.
+- 84:23: Violence: severed heads offered to Chandika; caveat added.
+- 84:24: Violence and sacrifice metaphor (maha-pashu, yuddha-yajna); caveat added.
+- 84:25: Violence: aftermath; caveat added. Sanskrit slip चणाड for चण्ड.
+- 84:26: Violence: aftermath; caveat added.
+- 85:1: Colophon of the preceding adhyaya (chandamundavadha, 87th by the text) merged into this key; sentence continues into the next verse; the Hindi marks 88 by OCR.
+- 85:2: Violence: Shumbha mobilises for war; caveat added.
+- 85:5: Clan names (Kalaka, Daurhrida, Maurya, Kalakeya) are only glossed briefly; Maurya here is an asura clan.
+- 85:7: Violence: approaching battle; caveat added.
+- 85:8: Violence: battle cries before the fight; caveat added.
+- 85:9: Violence: battle cries; caveat added.
+- 85:10: Violence: battle; mild support suggestion added; caveat added.
+- 85:11: Sentence continues into the next verse; caveat added.
+- 85:12: Violence: gods' Shaktis come to battle; caveat added.
+- 85:13: Violence: gods' Shaktis come to battle; caveat added.
+- 85:14: Violence: Shakti arrives for battle; caveat added.
+- 85:15: Violence: Shakti arrives for battle; Sanskrit has slips (त्रिशूलवरधीरिणी for धारिणी); caveat added.
+- 85:16: Violence: Shakti arrives for battle; caveat added.
+- 85:17: Violence: Shakti arrives for battle; Sanskrit has slips (वैष्णावी); caveat added.
+- 85:21: Violence: Shiva urges the slaying of the asuras; HINSA caveat added.
+- 85:26: Violence: threat of battle and slaying; HINSA caveat added. Printed text mentions flesh offered to jackals.
+- 85:29: Violence: opening assault on the Devi; HINSA caveat added.
+- 85:30: Violence: Devi cuts down the asuras' weapons; HINSA caveat added.
+- 85:31: Violence: Kali crushes the asura soldiers; HINSA caveat added.
+- 85:32: Violence: Brahmani subdues the asuras; HINSA caveat added.
+- 85:33: Violence: the Matrikas slay the Daityas; HINSA caveat added.
+- 85:34: Violence: Aindri's thunderbolt slays many; HINSA caveat added.
+- 85:35: Violence: Varahi slays asuras; HINSA caveat added.
+- 85:36: Violence: Narasimhi devours slain asuras (figurative battle language); HINSA caveat added.
+- 85:37: Violence: Shivaduti devours fallen asuras; HINSA caveat added.
+- 85:38: Violence: the asura army flees from the Matrikas; HINSA caveat added.
+- 85:39: Violence: Raktabija enters the battle; HINSA caveat added.
+- 85:40: Violence and the Raktabija boon; HINSA caveat added.
+- 85:41: Violence: Aindri strikes Raktabija; HINSA caveat added.
+- 85:42: Violence: Raktabija's blood produces more warriors; HINSA caveat added.
+- 85:43: Violence: Raktabija's blood drops multiply into warriors; HINSA caveat added.
+- 85:44: Violence: warriors born of the blood fight the Matrikas; HINSA caveat added.
+- 85:45: Violence: Raktabija multiplies again; HINSA caveat added.
+- 85:46: Violence: Vaishnavi and Aindri strike Raktabija; HINSA caveat added.
+- 85:47: Violence: world filled with Raktabija's copies; HINSA caveat added.
+- 85:48: Violence: battle with Raktabija; caveat added.
+- 85:49: Violence: battle; caveat added.
+- 85:50: Violence: battle; caveat added.
+- 85:51: Violence: battle; caveat added.
+- 85:52: Violence: battle; caveat added.
+- 85:53: Violence: battle; caveat added.
+- 85:54: Violence: battle; caveat added. Printed Hindi shifts into 'aapke' inside the quotation.
+- 85:55: Violence: battle; caveat added.
+- 85:56: Violence: battle; caveat added.
+- 85:57: Violence: battle; caveat added.
+- 85:58: Violence: battle; caveat added.
+- 85:59: Violence: Raktabija slain; caveat added.
+- 85:60: Violence: Raktabija falls; caveat added.
+- 85:61: Violence: battle ends; caveat added.
+- 86:1: Sanskrit begins with the colophon of the Raktabijavadha chapter (88th adhyaya), then the next chapter heading and the king's speech.
+- 86:4: Violence: battle; caveat added.
+- 86:5: Violence: army advances; caveat added.
+- 86:6: Sanskrit has a slightly corrupt reading 'कृताव' (probably 'कृत्वा'); sense taken from the printed Hindi. Violence: caveat added.
+- 86:7: Violence: battle; caveat added.
+- 86:8: Violence: battle; caveat added.
+- 86:9: The Sanskrit is identical to the next key (86:10), so one of the two is a repeated line in the source. Violence: battle; caveat added.
+- 86:10: Sanskrit identical to 86:9; the printed Hindi reads it as a repeated blow ('punah'). Violence: caveat added.
+- 86:11: Violence: battle; caveat added. Printed Hindi sentence order is tangled; Sanskrit followed.
+- 86:12: Violence: battle; caveat added.
+- 86:13: Violence: battle; caveat added.
+- 86:14: Violence: Nishumbha struck down; caveat added.
+- 86:15: Violence: battle; caveat added.
+- 86:16: Violence: Shumbha advances; caveat added.
+- 86:17: War scene: Shumbha approaches; Devi's conch and bowstring. HINSA caveat added.
+- 86:18: War scene; Devi's bell. HINSA caveat added.
+- 86:19: War scene; Devi's lion. HINSA caveat added.
+- 86:20: War scene; Kali's blow on the earth. HINSA caveat added.
+- 86:21: War scene; Shivaduti's laughter. HINSA caveat added.
+- 86:22: War scene; gods acclaim from the sky. HINSA caveat added.
+- 86:23: War scene: Shumbha's blazing missile countered. HINSA caveat added.
+- 86:24: War scene; Shumbha's roar overcome. HINSA caveat added.
+- 86:25: War scene: arrows cut by arrows. HINSA caveat added.
+- 86:26: War scene: Shumbha struck down unconscious. HINSA caveat added.
+- 86:27: War scene: Nishumbha revives. HINSA caveat added.
+- 86:28: War scene: Nishumbha's ten thousand arms. HINSA caveat added.
+- 86:29: War scene: Durga cuts the discuses. HINSA caveat added.
+- 86:30: War scene: Nishumbha charges with a mace. HINSA caveat added.
+- 86:31: War scene: mace cut, trident taken up. HINSA caveat added.
+- 86:32: War scene: Nishumbha pierced in the heart. HINSA caveat added.
+- 86:33: War scene: a second warrior emerges from Nishumbha's heart. HINSA caveat added.
+- 86:34: War scene: the second warrior is beheaded. HINSA caveat added.
+- 86:35: War scene: asuras devoured; the book's war language. HINSA caveat added.
+- 86:36: War scene: Kaumari's spear, Brahmani's mantra-purified water. HINSA caveat added.
+- 86:37: War scene: Maheshvari and Varahi. HINSA caveat added.
+- 86:38: War scene: Vaishnavi's discus and Aindri's thunderbolt. HINSA caveat added.
+- 86:39: War scene: end of Nishumbha's army. HINSA caveat added.
+- 87:1: Sanskrit begins with the colophon of adhyaya 89 (Nishumbhavadha); the verse proper is Shumbha's grief and anger. Next heading and speaker line merged in.
+- 87:2: Shumbha's accusation; irony of his own pride.
+- 87:3: Devi's statement of non-duality; quoted first person kept inside quotes.
+- 87:4: Matrikas merge into the Devi.
+- 87:5: Devi withdraws her forms and challenges Shumbha to fight steadily; OCR slip सत्संहृतम् for तत्संहृतम्.
+- 87:6: Start of the duel between the Devi and Shumbha.
+- 87:7: War scene: duel of Devi and Shumbha. HINSA caveat added.
+- 87:8: Violence: battle between the Devi and Shumbha; HINSA caveat added.
+- 87:9: Violence: battle verse; HINSA caveat added.
+- 87:10: Violence: battle verse; HINSA caveat added.
+- 87:11: Violence: battle verse; HINSA caveat added.
+- 87:12: Violence: battle verse; HINSA caveat added.
+- 87:13: Violence: battle verse; HINSA caveat added.
+- 87:14: Violence: battle verse; HINSA caveat added.
+- 87:15: Violence: battle verse; HINSA caveat added.
+- 87:16: Violence: battle verse; HINSA caveat added.
+- 87:17: Violence: battle verse; HINSA caveat added.
+- 87:18: Violence: battle verse; HINSA caveat added.
+- 87:19: Violence: battle verse; HINSA caveat added.
+- 87:20: Violence: battle verse; HINSA caveat added.
+- 87:21: Violence: battle verse; HINSA caveat added.
+- 87:22: Violence: battle verse; HINSA caveat added.
+- 87:23: Violence: death of Shumbha; HINSA caveat added.
+- 87:24: Violence: aftermath of Shumbha's death; HINSA caveat added.
+- 87:25: Violence: aftermath of Shumbha's death; HINSA caveat added.
+- 87:26: Violence: aftermath of Shumbha's death; Sanskrit has digitisation slip in harshanirbha; HINSA caveat added.
+- 87:27: Violence: aftermath of Shumbha's death; HINSA caveat added.
+- 88:1: Sanskrit begins with the colophon of the Shumbhavadha adhyaya (printed as the ninetieth); the verse proper is the calm after Shumbha's death and the start of the gods' hymn.
+- 88:4: Sanskrit has a digitisation slip (tevam for tvam); sense follows the printed Hindi.
+- 88:5: Statement on women as forms of the Devi; STRI caveat added.
+- 88:12: Sanskrit 'कौशाम्भः क्षरिके' looks slightly corrupt; printed Hindi followed.
+- 88:17: Violence: slaying of Daityas in Narasimha form; HINSA caveat added.
+- 88:18: Violence: Vritra's slaying; HINSA caveat added.
+- 88:19: Violence: Daitya host slain by Shivaduti; HINSA caveat added.
+- 88:20: Violence: slaying of Chanda and Munda; HINSA caveat added.
+- 88:26: Violence: destruction of asuras by the trident; HINSA caveat added.
+- 88:27: Violence: the bell destroys the Daityas' might; HINSA caveat added.
+- 88:28: Violence: bloodied sword of the Devi after battle; HINSA caveat added.
+- 88:29: Phala-shruti style promise (healing, freedom from calamity); PHAL added. Sanskrit 'विपन्नराणां' reads corrupt; sense taken from printed Hindi.
+- 88:30: Violence: slaughter of asuras; HINSA caveat added.
+- 88:37: Violence: request to destroy enemies; HINSA caveat added.
+- 88:38: Devi's prophecy of Shumbha and Nishumbha; chronology as given in the text.
+- 88:39: Violence: destruction of Shumbha and Nishumbha foretold; HINSA caveat added.
+- 88:40: Violence: foretold slaying of Vaiprachitta danavas; HINSA caveat added.
+- 88:41: Devi devouring danavas; HINSA caveat added.
+- 88:46: Slaying of the asura Durgama; HINSA caveat added.
+- 88:47: Devi devouring rakshasas; HINSA caveat added. The sentence continues in 88:48.
+- 88:49: The sentence continues in 88:50.
+- 88:50: Slaying of the asura Aruna; HINSA caveat added.
+- 88:51: General promise of the Devi to descend against danava-born affliction; HINSA caveat added.
+- 89:1: Sanskrit begins with the colophon of the 91st adhyaya (Devaih krita Narayani stuti) and the heading of the 92nd; PHAL caveat added.
+- 89:2: Recital of the three victories; sentence continues in 89:3-4; HINSA caveat added.
+- 89:3: Phalashruti: fixed tithis for recital; PHAL caveat added.
+- 89:4: Phalashruti: freedom from sin, calamity, poverty and separation; PHAL caveat added.
+- 89:5: Phalashruti: freedom from fear of enemies, robbers, kings, weapons, fire and flood; PHAL caveat added.
+- 89:6: Printed Sanskrit reads sahahitaih (likely samahitaih); PHAL caveat added.
+- 89:7: Phalashruti: calming of epidemics and omens; PHAL caveat and a note to seek medical care.
+- 89:8: Phalashruti: Devi's constant presence where the text is recited; PHAL caveat added.
+- 89:9: Mentions balipradana; the verse prescribes no killing, but editor should check how bali is framed.
+- 89:10: Mentions bali; the verse is about acceptance of sincere worship, not an instruction to kill.
+- 89:11: Phalashruti: hearing the Mahatmya at the autumn worship; sentence continues in 89:12; PHAL caveat added.
+- 89:12: Phalashruti: freedom from obstacles, wealth and grain by grace; PHAL caveat added.
+- 89:13: Phalashruti: fearlessness from hearing the Mahatmya; PHAL caveat added.
+- 89:14: Phalashruti: enemies destroyed, welfare and family joy; PHAL caveat added.
+- 89:15: Phalashruti: hearing the text at rites of pacification, bad dreams and planetary afflictions; PHAL caveat added.
+- 89:16: Phalashruti: calming of afflictions, bad dream becomes good; PHAL caveat added.
+- 89:17: Phalashruti: child-seizing spirits and creating friendship; PHAL caveat; advise medical care for children.
+- 89:18: Phalashruti: strength of the wicked reduced; rakshasas, ghosts and pishachas destroyed; PHAL caveat added.
+- 89:19: Closing summary of the phalashruti; PHAL caveat added.
+- 89:20: Animal offering (pashu) in worship list; MAMSA caveat added. Printed Hindi has 'होम' where Sanskrit 'हेमैः' means gold.
+- 89:21: Phala-shruti: merit of hearing the Mahatmya.
+- 89:22: Phala-shruti: removal of sins, health, protection.
+- 89:23: War/slaying of daityas; phala-shruti about freedom from fear of enemies.
+- 89:24: Phala-shruti: hymns granting auspicious destiny.
+- 89:28: Phala-shruti: liberation from every danger and pain by remembering the story.
+- 89:29: Phala-shruti: enemies and beasts flee.
+- 89:31: War/slaying of enemies of the gods; HINSA caveat added.
+- 89:32: War/slaying of Shumbha and Nishumbha; HINSA caveat added.
+- 89:35: Sanskrit reads 'mahakarisvarupaya', apparently a slip for 'mahamarisvarupaya'; meaning is not in doubt.
+- 89:37: Mentions poverty/want as Alakshmi; commentary stresses it is not a judgment on the poor.
+- 89:38: Phala-shruti: wealth, sons, dharma-mati, good destiny for worship.
+- 90:1: Sanskrit begins with colophon of the 92nd adhyaya (Devivakya) and the 93rd heading; merged with the verse.
+- 90:3: Phala-shruti: enjoyment, heaven and liberation from worship.
+- 90:8: Self-harm theme: blood offering described; commentary adds explicit caution and gentle suggestion to seek support.
+- 90:11: Mention of destroying enemy forces by force; HINSA caveat added.
+- 90:13: Devi's promise of slaying enemies; HINSA caveat added.
+- 90:14: Mentions Savarni as eighth Manu per tradition.
+- 90:15: Devi grants the merchant knowledge for perfection (samsiddhi); 'moksha' reading follows the printed Hindi.
+
+
+# Second list (all-sense.json)
+
+## Standing caveats and where they are used
+
+- **VARNA**, 1 entries: 8:13
+- **STRI**, 3 entries: 7:24, 8:22, 8:24
+- **NARAK**, 1 entries: 8:15
+
+## Low confidence (read these first)
+
+None.
+
+## All other reviewNotes
+
+- 7:1: Sanskrit for this key begins with the colophon of adhyaya 6 (Baladeva-brahmahatya); the verse proper introduces King Harishchandra.
+- 7:3: Second half can be read two ways (no childbearing before maturity, as the printed Hindi; or no girl dying before youth); both are given, read as care for women's lives; no caveat constant.
+- 7:7: Sanskrit 'प्रागसिद्धा भवादीनां विद्याः' (run together in the source, साध्यति for साधयति) means vidyas not attained before even by Bhava (Shiva) and others; printed Hindi reads 'अणिमा आदि विद्याएँ'; the explanation follows the Sanskrit and mentions the printed reading.
+- 7:13: Threat of killing spoken by the possessed king; framed in prose as anger, not as a model; no caveat constant.
+- 7:20: Gift to brahmanas explained as support for those devoted to learning, alongside all in need; no caveat constant.
+- 7:21: 'निर्वेष्टुकामः' follows the printed Hindi (wishing to marry), a recognised sense of nir-viś.
+- 7:24: Wife and son listed among things the king offers to give; STRI caveat added.
+- 7:28: Mentions in passing the later sale of the king, queen and son; stated briefly.
+- 7:39: GRETIL reads 'तभवेत्', evidently for 'न भवेत्'; the explanation follows the printed Hindi.
+- 7:43: Sanskrit speaker line reads 'हरिचन्द्र' (typo for हरिश्चन्द्र).
+- 7:48: Sentence runs on into 7:49; the printed Hindi also breaks mid-sentence.
+- 7:49: Continues the sentence of 7:48 and begins one completed in 7:50.
+- 7:50: GRETIL reads 'यान्तयग्रे कुञ्जचरस्थिताः', evidently for 'यान्त्यग्रे कुञ्जरस्थिताः'; sentence runs on into 7:51.
+- 7:58: Sanskrit reads 'प्राक्रष्टुम्', evidently for 'प्रकर्ष्टुम्'.
+- 7:60: Violence against the queen (Vishvamitra strikes Shaivya); framed as condemned; in 7:62-63 the Vishvedevas call Vishvamitra sinful for deposing the king.
+- 7:61: Follows the striking of the queen; explanation states the silence is not acceptance of abuse.
+- 7:62: The gods call the sage Vishvamitra 'very sinful' after he strikes the queen; presented as their reaction, not a verdict.
+- 7:63: Six-pada verse; 'येनायां' read as 'येनायं'.
+- 8:1: Sanskrit for this key begins with the colophon of adhyaya 7 (Draupadeyotpatti) and the heading of adhyaya 8; the verse proper is Jaimini asking about Harishchandra.
+- 8:3: 'बलापुत्रया' read as 'बालपुत्रया' (digitisation slip).
+- 8:4: Sentence runs on into the next verse (8:5).
+- 8:7: The king offers his wife and son to the sage; a sentence notes this does not treat people as property.
+- 8:8: Half-verse completing the king's offer in 8:7.
+- 8:10: 'दनार्धं' read as 'दिनार्धं' (digitisation slip).
+- 8:13: The rule that a kshatriya may not accept gifts is a varna duty; VARNA caveat added.
+- 8:14: Self-harm theme: the king considers giving up his life; the entry says the story does not commend it and suggests speaking to someone.
+- 8:15: Rebirth as a worm for withholding a brahmin's due (NARAK caveat); self-harm theme continues from 8:14, resolved here by the king's choice to live.
+- 8:22: The queen's 'I have borne a child' (completed in 8:24) implies a wife's purpose is fulfilled by a son; STRI caveat added.
+- 8:24: Queen offers herself for sale and says women's fruit is a son; STRI caveat added and the sale framed as the story's extreme trial.
+- 8:30: Printed Hindi renders 'अपध्यानम्' (someone's ill-will) as 'किस पाप का कुप्रभाव'; explanation notes both.
+- 8:32: Sanskrit vocative 'देव' is read by the printed Hindi as 'दैव' (fate).
+- 8:38: Second half of the verse begins the next sentence (the king revived with ice-cold water); 'वर्धन्ते' is a small grammatical slip for 'वर्धते'.
+- 8:43: Sanskrit 'अनार्त्ये' looks like a slip for 'अनार्ये'; Vishvamitra's harsh accusations, described as part of the test.
+- 8:44: Printed Hindi renders 'सद्भावः श्रूयतामयम्' freely ('राजा में सद्भाव कहाँ?'); both readings noted.
+- 8:47: Queen urges her own sale to save the king from the curse; framed as the story's extreme trial, not a model.
+- 8:49: Six-pada verse continuing the king's words from 8:48; concerns the sale of the queen, framed as the story's extreme trial.
+
+
+## Printed Hindi differs from the Sanskrit, or is followed for an obscure word (both lists)
+
+- 16:8: Sanskrit syntax of this verse is compressed; the sense is clear and agrees with the printed Hindi.
+- 16:53: 'कुशलं पृष्टा' read literally (Anasuya, asked her welfare, then spoke); printed Hindi has her speak after the greeting.
+- 16:61: Says women need no separate sacrifice, shraddha or fast; STRI caveat added; printed Hindi softens 'नास्ति' to 'आवश्यक नहीं'.
+- 16:80: Power attributed to a wife's service of her husband; STRI caveat added. 'tapasah kim cirena te' read as in the printed Hindi.
+- 17:4: 'rajopetam' read as endowed with rajoguna, matching sattva and tamas for the other two sons, as in the printed Hindi.
+- 17:15: First half ambiguous: printed Hindi has Atri restoring Soma's status; the Sanskrit may mean Soma, Atri's son, resumed it himself.
+- 18:5: Printed Hindi adds 'without protecting'; explanation follows the Sanskrit (a share beyond the fixed one, or all the merchants' goods).
+- 18:9: Sanskrit has an extra half-line; printed Hindi covers all three lines.
+- 18:23: Dattatreya is shown drinking (surapana); the story calls him untainted, no endorsement of intoxication. 'साध्यसाधनम्' read from the Sanskrit context (the obeisance as the means), not as the printed Hindi's 'stated aim and means'.
+- 18:47: 'नवमन्यम्' can be read as 'ninth' (printed Hindi) or 'new, other'; Sanskrit also has the slip 'सथानान्य' for 'स्थानान्य'.
+- 19:2: 'मधु' rendered as wine (मद्य) in the printed Hindi, in keeping with the Dattatreya episode.
+- 19:15: 'परानुसरणे ज्ञानम्' is obscure; printed Hindi reads it as knowing others' minds.
+- 19:19: Sanskrit opening 'यत्र ते कीर्तिताः' looks corrupt; sense follows the printed Hindi.
+- 19:22: Royal decree of death for anyone else bearing arms; HINSA caveat added. Printed Hindi reads 'दस्यु' as one of two categories; Sanskrit treats the armed person as a dasyu.
+- 19:23: Sanskrit as transmitted lacks the negation ('no one bore arms'); sense follows the printed Hindi. HINSA caveat (follows the death decree).
+- 20:11: Sanskrit has OCR slips (स्त्रान, वस्त्रगन्धानुसयुक्तां, भागभुजिक्रियाम्); the sense is clear and matches the printed Hindi.
+- 20:21: Sanskrit has the slip 'सम्बोग' for सम्भोग; read here as shared enjoyment and company, as the printed Hindi does.
+- 20:24: Sanskrit 'शास्त्रशीले समं मन्ये' can also be read as praising the one in whom learning and character are balanced; the explanation follows the printed Hindi.
+- 20:46: Sanskrit slips: 'दग्धं' for दग्धुं and 'समर्थस्त्वं' ('you are able') against the printed Hindi ('I am able'); the second line fixes the sense, explained in the text.
+- 21:11: Last syllables of the second line ('नापि नम्') are garbled; the main sense (boar unseen, a bright Patala seen) is clear and matches the printed Hindi.
+- 21:31: Simile 'शूद्रो वेदश्रुतीमिव'; printed Hindi softens 'शूद्र' to 'अनधिकारी'; VARNA caveat added.
+- 21:37: Sanskrit 'ताडितः' means struck/wounded; printed Hindi says 'मारा गया', but Pataleketu is alive later in the chapter. HINSA caveat added.
+- 21:38: Sentence runs on into 21:39; printed Hindi joins the two verses.
+- 21:53: The middle line (समस्ता पूज्यपक्षो वै) looks garbled; sense taken from the printed Hindi.
+- 21:55: Sanskrit (एनां, वचनानुगे) has Kundala speak to Madalasa; the printed Hindi has her address the prince.
+- 21:60: Prince defers to his father; the printed Hindi's 'उनके कुलगुरु' is ambiguous, Sanskrit तत्कुले गुरुम् read as guru of that (Madalasa's) family.
+- 21:75: Sanskrit साध्वीं भार्यां नरो ऽवति (man protects the virtuous wife) differs from the printed Hindi (virtuous wife protects the man); STRI caveat added.
+- 22:16: Sanskrit 'तत्परम्' (thereafter) may stand for 'तत्पुरम्', which the printed Hindi follows; sense clear either way.
+- 22:21: Printed Hindi softens 'नृशंसेन दुष्कृतकारिणा' to 'मुझ अभागे'; explanation notes the Sanskrit.
+- 23:4: Printed Hindi renders 'hatās te paripanthinaḥ' as a wish ('may be destroyed'); Sanskrit reads as accomplished.
+- 23:16: Sanskrit 'भागस्य' read as 'भोगस्य' with the printed Hindi; the sentence runs on into verse 17.
+- 23:38: First pada 'विभिन्नदर्शिनामाद्याः' is obscure; the sense follows the printed Hindi loosely.
+- 23:41: Second line (Indra, Vasus, Brahma...) syntactically runs into 23:42; the printed Hindi adds 'cannot measure you', which the Sanskrit does not state.
+- 23:51: Sanskrit reads कीतकानि, a slip for गीतकानि (the printed Hindi has गीतक).
+- 23:54: Sanskrit reads यदित्रयं, a slip for यतित्रयं (three yatis), as the printed Hindi reads.
+- 23:81: Sanskrit has a digitisation slip (तद्दोयतां for तद्दीयतां); the printed Hindi of 80-81 is ambiguous about who gives the wealth.
+- 23:99: Printed Hindi runs this verse into the next (शत्रुदमन = अरिन्दमः of 23:100).
+- 23:110: Three-line verse; the last pada (संश्रितानां विपद्गतैः) means 'resorted to by those in distress', as the printed Hindi takes it.
+- 23:114: Sanskrit first pada has an OCR slip (अनुमेन च तन्मौनो for अनुमेने च तन्मौनी); the sense is clear from context and the printed Hindi.
+- 24:7: Second line (तृणकोटिसमं वित्तं तारुण्याद्वित्तकोटिषु) is obscure; sense follows the printed Hindi.
+- 24:27: Grief-death of Madalasa after false news; Sanskrit and printed Hindi of 24:27-28 are split differently.
+- 24:40: Speaker not named in the Sanskrit; printed Hindi attributes the thought to Madalasa.
+- 24:41: Speaker implied: Sanskrit (दर्शिता, feminine) reads naturally as Madalasa's thought continuing from 24:40; printed Hindi has the Naga making the truth clear. Sense is the same.
+- 25:5: Printed Hindi adds the gloss (मुक्ति); Sanskrit slip कामोपबोगतः for कामोपभोगतः.
+- 25:12: Sanskrit has a slip (महीशशूनुम् for महीशसूनुम्); the verse is compressed and the printed Hindi interprets freely.
+- 25:15: Sanskrit 'बहुमानयेथाः' is read as 'बहु मा नयेथाः' (do not make much of), as the printed Hindi does.
+- 25:16: Sanskrit has a slip (सुविमूढयेताः); printed Hindi renders the second line loosely.
+- 27:6: The simile (सुचक्रात् स्यन्दनात्, अष्टधा) is compressed and its exact sense is unclear; explanation follows the printed Hindi.
+- 27:8: Printed Hindi adds 'अन्धा' (blind) to soften the Sanskrit's plain 'no trust'; noted in the text.
+- 27:11: Sanskrit 'jitamatyah' is read by the printed Hindi as 'ministers not under control'; sense follows the Hindi.
+- 27:25: Sanskrit 'nirvattah' read as 'nirvritah' (content), following the printed Hindi.
+- 28:7: Duties assigned to shudras (service to dvijas, study not listed); VARNA caveat added. Printed Hindi carries the sentence over into the next verse.
+- 28:18: Marriage rules: same varna (per printed Hindi) and criteria of health and bodily wholeness for the bride; VARNA and STRI caveats added.
+- 28:24: Sanskrit has a missing word (प्राज्ञो चानतिम्, probably देहस्य); the sense (stooping of the body in old age, आनति) is clear and matches the printed Hindi.
+- 29:10: Sanskrit 'devabhūtasuretarāḥ' can attach to the vashat teat (printed Hindi) or to the hanta teat with men (next verse); the explanation states both.
+- 29:15: Sanskrit has digitisation slips (स्त्रातः for स्नातः, आदिभः for अद्भिः); sense follows the printed Hindi.
+- 29:19: Sanskrit 'gṛhebhyaś ca samantataḥ' (to the house-deities all around) is read by the printed Hindi as Aryaman all around; explanation notes both.
+- 29:29: Sanskrit derives 'atithi' from 'anitya-sthiti' (not staying permanently); the printed Hindi adds the popular 'a-tithi' (no fixed date) gloss.
+- 29:45: Names shvapachas alongside dogs and birds as recipients of bali; VARNA caveat added. Printed Hindi renders jamayah as kulavadhu.
+- 29:46: Sanskrit lists mamsa among cooked foods (printed Hindi omits it); MAMSA caveat added. Three-line verse.
+- 31:2: Compound पुत्रलेपभुजान्नभुक् is obscure; the main sense (the ancestor beyond the three lepabhujas leaves the relation) is clear and matches the printed Hindi.
+- 31:27: Exclusion list mixes bodily traits (nails, teeth, kliba) with conduct; SPARSH caveat added. Printed Hindi renders abhishasta as 'pita se vimukh'.
+- 31:45: Mantra phrase 'agnau karishye' appears only in the printed Hindi; the Sanskrit has 'agnau karyam ... kurushva'.
+- 31:54: Sanskrit reads 'savyena' (left) while the printed Hindi says apasavya; explanation gives both, consistent with the reversed order of rites for the ancestors.
+- 31:63: 'Dauhitra' and 'kutapa' carry more than one traditional sense; explanation follows the plain sense and the printed Hindi.
+- 32:1: Sanskrit begins with the colophon of adhyaya 31 (Parvana-shraddha-kalpa); printed Hindi for this key belongs to another chapter (Uttama and Bahula story); explanation follows the Sanskrit.
+- 32:2: Meat offerings list begins (MAMSA caveat added). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:3: Meat offerings list (MAMSA caveat added). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:4: Meat offerings list (MAMSA caveat added). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:5: Meat offerings list; ruru and gavaya identifications approximate (MAMSA caveat added). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:6: Meat list ends here and turns to milk and payasa (MAMSA caveat added). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:7: Several obscure terms (vadhrinasa, lauha, dauhitramisha); meat offerings (MAMSA caveat added). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:8: 'Gaurisuta' unclear; continues the meat list and names Gaya shraddha as giving endless satisfaction (MAMSA caveat added). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:9: Grain list; prasatika and paushkala unidentified. Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:10: Grain list. Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:11: Forbidden grains; markataka and viprashika unidentified, rajamasha approximate. Printed Hindi for this key is from the manvantara account; explanation follows the Sanskrit.
+- 32:12: Forbidden foods; grinjana, pindamulaka and karambha identifications approximate. Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:13: Forbidden items; gandharika unidentified, sense of pratyakshalavana follows a common reading. Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:14: Ill-gotten wealth unfit for shraddha; mentions wealth obtained from a 'patita', described neutrally. Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:15: Condemns wealth from unjust bride-price; impure water list begins. Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:16: Impure water list; 'sarvapachotsrishtam' read as 'sarvaya cha utsrishtam' (small slip). Printed Hindi for this key belongs to another chapter (Uttama and Bahula story and the third manvantara); explanation follows the Sanskrit.
+- 32:17: Printed Hindi for 32:17-39 is misaligned (it belongs to the Auttama and Tamasa manvantara chapters); explanation follows the Sanskrit.
+- 32:18: Printed Hindi misaligned; follows the Sanskrit (anirdasha read as milk of a cow within ten days of calving).
+- 32:19: Printed Hindi misaligned; follows the Sanskrit (text has the slip 'सदिभस्' for 'सद्भिस्').
+- 32:20: Printed Hindi misaligned; follows the Sanskrit (sense of 'vyayujya' uncertain).
+- 32:21: Avoidance by sight of a eunuch, an outcast and others; SPARSH caveat and an explicit non-stigma sentence added. Printed Hindi misaligned.
+- 32:22: Printed Hindi misaligned; follows the Sanskrit.
+- 32:23: Ashaucha (birth and death impurity) and touch rules; SPARSH caveat added. Printed Hindi misaligned.
+- 32:24: Touch by the patita and the rule on seeing a menstruating woman; SPARSH and STRI caveats added. Printed Hindi misaligned.
+- 32:25: First half has two slips (samabhyaso for samabhyashah, yadarat for adarat); explanation states the corrected reading; referent of 'munda' left open. Food seen by dogs; SPARSH caveat. Printed Hindi misaligned.
+- 32:26: Printed Hindi misaligned; follows the Sanskrit (abhishava read as fermented or pressed drinks).
+- 32:27: Printed Hindi misaligned; follows the Sanskrit.
+- 32:28: Printed Hindi misaligned; follows the Sanskrit.
+- 32:29: Printed Hindi misaligned; Sanskrit has the slip 'पिररस्' for 'पितरस्'.
+- 32:30: Promise that a yogi fed first saves host and guests; PHAL caveat added. Printed Hindi misaligned.
+- 32:31: Printed Hindi misaligned; follows the Sanskrit.
+- 32:32: Pitri-gatha (ancestors' song); printed Hindi misaligned, follows the Sanskrit (text has the slip 'शोषान्नो' for 'शेषान्नो').
+- 32:33: Rhinoceros meat listed as a shraddha offering; MAMSA caveat added. Printed Hindi misaligned.
+- 32:34: 'Vaishvadevam ca saumyam ca' read as both rites (gods and ancestors); rhinoceros meat as the supreme offering, MAMSA caveat added. Printed Hindi misaligned.
+- 32:35: Printed Hindi misaligned; follows the Sanskrit.
+- 32:36: Promise of fulfilled desires and release from sin; PHAL caveat added. Printed Hindi misaligned.
+- 32:37: Printed Hindi misaligned; follows the Sanskrit.
+- 32:38: List of boons from satisfied ancestors; PHAL caveat added. Printed Hindi misaligned.
+- 32:39: Printed Hindi misaligned; follows the Sanskrit.
+- 33:16: Phala-shruti closing the nakshatra list; PHAL caveat added. Printed Hindi renders 'कुप्य' as धन-रत्न; the word usually means base metals.
+- 34:7: Sanskrit reads 'पुरुषस्य च भूतये' without a negative; the sense and the printed Hindi require 'न भूतये'.
+- 34:14: Compressed Sanskrit on twofold dharma and kama; explanation follows the literal sense, which the printed Hindi shares.
+- 34:16: Very compressed Sanskrit on how dharma, artha and kama are each twofold; explanation follows the literal sense, which the printed Hindi shares.
+- 34:28: Sanskrit first pada has slips (उपगातादृते for उपघातादृते, नान्यस्य possibly for नान्नस्य); printed Hindi reads it as not criticising food; both senses noted.
+- 34:33: Sanskrit has संजयेत् (unclear); printed Hindi takes it as 'should not act'.
+- 34:36: Printed Hindi reads the oil rule as 'not touching limbs with oily hand'; the Sanskrit may mean not anointing limbs with oil after a head-bath.
+- 34:52: Sanskrit 'चास्नातो' can be read as अस्नातः (printed Hindi) or स्नातः; both senses noted.
+- 34:80: Explicit son preference ('to avoid the birth of a daughter'); printed Hindi softens this to 'desire for a son'; STRI caveat and disclaimer added. Editor should read.
+- 34:101: The half-line 'annavaśeṣam icchan' and the sense of the yakshma mantra are unclear; explanation is hedged, follows the printed Hindi and names one alternative reading.
+- 35:20: Chandala named; meat killed by a chandala or a carnivore declared pure; SPARSH caveat added; the printed Hindi applies 'pure by wind' to both clauses, the Sanskrit ties it to the roadside cloth.
+- 35:22: The Sanskrit न गोर्वत्सस्य चाननम् is terse; this follows the printed Hindi and the familiar dharmashastra rule (cow's mouth not pure, the suckling calf's mouth pure).
+- 35:26: Sanskrit 'आचम्यादिभः' has a small slip (probably आचम्य अद्भिः); read with the printed Hindi.
+- 35:27: Second half (penance for knowing consumption) is terse in the Sanskrit; printed Hindi expands it.
+- 35:31: Bar on speaking with widowed or sonless women; STRI caveat added. Printed Hindi adds 'एकान्त', which is not in the Sanskrit, and reads जनद्विष्टा actively; the explanation follows the Sanskrit (a woman people dislike).
+- 35:34: List of people whose mere sight was held impure (menstruating woman, antyaja, eunuch and others); SPARSH and STRI caveats. Printed Hindi merges विवस्त्र and अन्त्यावसायी into one.
+- 35:35: Meaning of सूतनिर्यातक is unclear (printed Hindi: सूतकी); continuation of the sight-impurity list; SPARSH caveat.
+- 35:44: Second line (स्पर्श एव सपिण्डानां मृताहनि तथोभयोः) is obscure; sense taken from the printed Hindi. SPARSH caveat.
+- 35:52: Sanskrit 'ययितं' looks corrupt (probably दयितं); read with the printed Hindi.
+- 36:4: 'महारक्षो' in the second line looks corrupt and the printed Hindi skips that half-line; read as an epithet, the main sense is clear.
+- 37:33: Second pada is slightly corrupt (स्यान्म for स्यान्मे); explained following the printed Hindi.
+- 37:34: First pada is obscure (नित्यप्रभूतसद्भावे न्यूनाधिक्यान्नतोन्नते); sense taken from the printed Hindi.
+- 37:35: Sense of तृतीयांशे and of the first half is unclear; explanation follows the printed Hindi.
+- 38:10: Sanskrit reads 'कृत्यज्ञानमहातरुः'; printed Hindi takes it as 'अज्ञानमहातरु', which the context supports.
+- 39:36: 'द्वे धारणे स्मृते योगे' may mean 'two dharanas make one yoga'; printed Hindi reads 'two dharanas are described in yoga'.
+- 41:6: Sanskrit says not always the same three houses ('त्रिष्वेव'); printed Hindi says one house.
+- 41:15: Sanskrit 'प्राणायामैः' does not fit the context of prana offerings; printed Hindi reads it as the offerings.
+- 42:7: Mundaka Upanishad 2.2.4 has the same image with pranava as the bow; this text and the printed Hindi read prana.
+- 43:21: Omen of death from a jackal's cry; 'viparitam paritam va' is unclear, the entry follows the printed Hindi.
+- 43:23: Death omens including persistent fear; reader pointed to a trusted person or physician; printed Hindi adds 'extinguished' lamp.
+- 43:38: Purpose of the death omens for yogis; 'samvatsarante phaladani' read with the printed Hindi.
+- 43:42: Death omens: yoga at the approach of natural death; framed as calm preparation, not hastening death. Printed Hindi merges this verse with the next.
+- 44:6: 'विमूढौ' read as a slip for विमूढो (Alarka deluded); 'अग्रजौ' = the two brothers elder to Alarka; consistent with 44:7-8 and the printed Hindi.
+- 44:8: Printed Hindi adds a bracketed gloss ('पिता की आज्ञा से') not in the Sanskrit; it reflects the earlier story.
+- 44:15: 'विकल' used as a metaphor for lack of compassion; printed Hindi 'विकलाङ्ग' handled so as not to disparage people with disabilities.
+- 44:22: Second half (dharmo hi dharmabhave nirashrayah) is unclear, possibly a slip for dharmi (the bearer); the printed Hindi reads it as dharma and adharma; both senses are given.
+- 45:16: Sanskrit reads 'व्रतस्त्राताय', a digitisation slip for 'व्रतस्नाताय'; the printed Hindi has व्रतस्नात.
+- 45:19: The Sanskrit has no verb of speaking; the printed Hindi adds 'मार्कण्डेय जी बोले' from the next line.
+- 45:54: Sanskrit reads द्विगुणः for fire although three qualities are listed; followed the sense and the printed Hindi (three).
+- 45:56: Sanskrit verb आवृण्वन् (enveloped) is rendered 'रचा' (formed) in the printed Hindi; sense kept, noted in text.
+- 45:58: Sense of लोकालोकं घनावृतम् here is uncertain; explained cautiously following the printed Hindi.
+- 45:65: Printed Hindi makes Meru the ulba (amnion); this Sanskrit reads मेरुस्तस्यानुसम्भूतो (arose with him). Followed the Sanskrit and mentioned the difference.
+- 45:68: Sanskrit has a garbled word (एकेकैकत्वेन); the ten-fold shells are clear from दशगुणैः and the printed Hindi.
+- 45:70: Sentence runs on into 45:71; printed Hindi is cut off mid-sentence.
+- 45:72: First half of the Sanskrit (स तथा प्रकृतिर्विभु) has a small digitisation slip; sense of the simile taken from the verb क्षिपति and the printed Hindi.
+- 46:13: Sanskrit has the slip अत्पन्नः for उत्पन्नः; the printed Hindi omits the word.
+- 46:16: Sanskrit reads व्यापकः where the simile and the printed Hindi need 'sower' (probably वापकः).
+- 46:17: Sanskrit calls the Vishnu state उदासीन; the printed Hindi adds पालन.
+- 46:31: Sanskrit has digitisation slips (द्वाधशसाहस्त्री, सहस्रगुणितमो); sense taken from the printed Hindi.
+- 47:30: The word चोदनाः is unusual here; the printed Hindi reads it as 'उत्तेजक' and the sense is uncertain.
+- 47:32: Sanskrit 'बुद्धैपूर्वकः' is corrupt; printed Hindi reads it as अबुद्धिपूर्वक, which the explanation follows.
+- 48:2: Sanskrit 'ख्याता तथा' looks slightly corrupt; the explanation follows the printed Hindi for the sense.
+- 48:14: Sanskrit has a gap mark (तथैवाह---) and the slip ज्योत्स्तना; sense follows the printed Hindi.
+- 48:33: Printed Hindi says 'सप्तदश (पञ्चदश)' while the Sanskrit repeats 'पञ्चदश'; explanation avoids relying on the stoma number.
+- 48:36: Sanskrit reads 'gatrebhyas talasya', probably a slip for 'tasya'; explained with the printed Hindi's sense.
+- 49:19: Printed Hindi says 'अतृप्ति' where the Sanskrit reads 'वितृप्तता'; sense taken as hunger arising and being met by wish.
+- 49:20: Printed Hindi ends mid-sentence ('एक दूसरी सिद्धि'); continues in the next verse.
+- 49:30: First half of the Sanskrit is obscure and the printed Hindi differs; the explanation relies on the clear second half. The sentence runs on from the previous verse.
+- 49:39: Printed Hindi has a garbled phrase ('ब्राह्मतीर्थ आदि माप से'); the Sanskrit term is unclear, but the units themselves are clear.
+- 49:44: Sanskrit terms look corrupt and the dimensions in the printed Hindi are uncertain.
+- 49:45: Sanskrit and printed Hindi on proportions are garbled; the last unit is uncertain.
+- 49:71: Sanskrit numbering line is partly corrupt; printed Hindi gloss of the ordinal is unclear.
+- 50:28: Sanskrit 'kamadatimudam' is garbled; sense (Kama via Rati to Harsha) taken from printed Hindi.
+- 50:32: The word ऊर्ध्वरेतसः is read here as childless/ending the line, following the printed Hindi; the Sanskrit begins with a stray verse number.
+- 50:37: Sanskrit line is slightly corrupt (महोसंश्रिताः); sense follows the printed Hindi.
+- 50:39: Verse continues into the next in the printed Hindi (the sentence is split across verses).
+- 50:58: Translation of त्वद्भाषणोपकर्तारः follows the printed Hindi loosely; the sense is uncertain.
+- 50:84: Obscure numerical omen; the sense follows the printed Hindi and is tentative.
+- 50:85: Odd numerical list; sense follows the printed Hindi and the purpose of the list is uncertain.
+- 50:93: Sense of 'आहवं विना' is uncertain; the printed Hindi reads it as 'without war'. The explanation says so plainly.
+- 50:96: Printed Hindi reads 'जातिधर्म' where the Sanskrit has 'ज्ञातिधर्म' (kin duties); VARNA caveat kept.
+- 51:19: Technical term 'मूलोत्खात' left unexplained in the printed Hindi; sentence continues in 51:20.
+- 51:21: Sanskrit phrase 'अनज्ञया जन्मनश्च' is garbled, so the printed Hindi is followed for it. Sensitive theme (pregnancy loss) handled gently; sentence continues from 51:19-20.
+- 51:37: Second line of the Sanskrit is corrupt (कुत्रिमां, वर्ज्याचो च्छिष्टता); sense follows the printed Hindi.
+- 51:58: Printed Hindi breaks off mid-sentence; sense completes in the next verse.
+- 51:59: Sense of 'चतुर्दश' (fourteen kinds of obstacles) is taken from the printed Hindi; the Sanskrit does not name the noun.
+- 51:60: Printed Hindi of this key contains the first line of the next verse; Sanskrit followed.
+- 51:61: Printed Hindi omits the first half of the verse (the list of Soma, Varuna, ocean, Savita, wind, fire).
+- 51:63: Pregnancy lore; STRI caveat added. Meaning of 'परिवर्त' follows printed Hindi.
+- 51:78: Pregnant woman's conduct and affliction; STRI caveat. 'षण्मासान्' read as six months per printed Hindi. Mentions meat-eating but only as part of a conduct list.
+- 51:85: Printed Hindi reverses the kama/akama pair; explanation follows the Sanskrit.
+- 51:86: Printed Hindi reverses the moksha/amoksha pair and may misplace 'durvinita'; explanation follows the Sanskrit.
+- 51:96: Sanskrit gives the three sons' names in the next verse; printed Hindi attaches them here.
+- 51:108: Printed Hindi says 'impure people'; rendered as lacking restraint.
+- 51:113: Printed Hindi omits 'सा च' (she herself also perishes); mythical beings, VARNA caveat added.
+- 51:120: Printed Hindi reads 'doshas' where the Sanskrit says svagunan (own qualities); followed the Sanskrit.
+- 51:121: Sanskrit 'yakshmanah santatau' is unclear; printed Hindi reads yakshas; close of the Duhsaha lineage.
+- 52:2: Sanskrit 'tanayah' read as 'tanavah' (forms), following the printed Hindi and 52:9.
+- 52:17: Printed Hindi inserts 'I (Markandeya)'; Sanskrit has aham; fine.
+- 52:18: Sanskrit omits the name of Dyutiman's son; printed Hindi supplies 'Ajara (Rajavan)' in brackets; text slightly unclear, genealogy sense plain.
+- 52:27: The Sanskrit reads abhimani (printed Hindi: abhimani Agni); explained as an identifier of Agni, not pride.
+- 53:2: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:3: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:4: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:5: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:6: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:7: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:8: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:9: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:10: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:11: Printed Hindi belongs to other verses (Savarni manvantaras); explanation follows the Sanskrit.
+- 53:14: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:15: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:16: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:17: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:18: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:19: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:20: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:21: Printed Hindi belongs to other verses (the Ruchi story); explanation follows the Sanskrit.
+- 53:22: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:23: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:24: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:25: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:26: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:27: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:28: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:29: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:30: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:31: Varna and ashrama stated; caveat added. Printed Hindi misaligned, explained from the Sanskrit.
+- 53:32: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:33: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:34: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:35: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:36: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:37: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:38: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:39: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:40: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:41: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:42: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:43: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 53:44: Printed Hindi here belongs to the Ruchi and pitri episode, not to this verse (misaligned); explained from the Sanskrit.
+- 54:10: Verse is a sentence fragment completed in the next verse; printed Hindi also ends mid-sentence.
+- 55:4: List verse; printed Hindi reads शीतान्त where the Sanskrit has शीतार्त. Names only.
+- 55:6: List of mountain names; printed Hindi spelling differs slightly from the Sanskrit (Trikuta).
+- 55:9: List of mountain names; printed Hindi spelling of Vaidurya differs.
+- 55:13: List of mountain names; Sanskrit and printed Hindi spell Shatashringi differently.
+- 55:17: Printed Hindi 'vihar' for devanam api: the Sanskrit says even for gods only enjoyment of merit.
+- 56:1: Sanskrit begins with the colophon of the fifty-fifth adhyaya (Bhuvanakosha); the verse proper is Markandeya beginning the Ganga's descent. The word 'dharadharam' in the Sanskrit is unclear; the sense follows the printed Hindi.
+- 56:6: Sanskrit has 'Varunoda', printed Hindi 'Arunoda'; the earlier list gives Arunoda.
+- 56:16: Sanskrit text has a stray parenthesis and the printed Hindi differs slightly in wording; sense follows both.
+- 56:23: Sanskrit has digitisation slips (वार्क्षो, सिद्धर्वर्षेष्वेतेषु); list follows the printed Hindi.
+- 57:1: Sanskrit begins with the colophon of the Gangavatara adhyaya (56) and the heading of 57; printed Hindi sentence breaks off and continues in the next verse.
+- 57:2: Sentence continues from 57:1; the printed Hindi splits it across two verses.
+- 57:7: Sanskrit has a typo (हसस्त्रं for सहस्रम्); sense follows the printed Hindi.
+- 57:14: Sanskrit line for this verse has a corrupt word (रैवतोर्ऽबुद); names follow the printed Hindi.
+- 57:47: List verse; printed Hindi gives bare names.
+- 57:51: List verse; printed Hindi reads Bhirukaccha as Bhrigukaccha.
+- 57:59: Boundaries of Bharata; the printed Hindi reads 'guna' as bowstring.
+- 57:62: Sentence continues into the next verse; printed Hindi ends with a dash.
+- 57:63: Printed Hindi adds a parenthetical gloss (moksha-sadhana) not in the Sanskrit.
+- 57:64: Printed Hindi omits the phrase svakarmakhyapanotsuka; the verse describes the gods in karmic bondage.
+- 58:6: List verse; the 'madhyadesha' reading comes from the printed Hindi's parenthesis.
+- 58:9: Sanskrit 'jalamadhya' versus printed Hindi 'madhyabhaga (udara)'; sense of central region is clear from context.
+- 58:10: Astrological claim (nakshatra effects) presented as tradition's belief; 'saumya' read as Mrigashira per printed Hindi.
+- 58:11: List verse; printed Hindi splits 'jambu' and 'manavachala' into two names.
+- 58:49: Peoples list; two names (davada, anganah) differ from the printed Hindi reading, noted in prose.
+- 58:59: Printed Hindi omits the second half (deshajnaih chatmano budhaih); astrological claim read as tradition's belief.
+- 58:72: Printed Hindi sentence breaks off at the end of this verse and continues in the next; promise of pacifying all troubles is phalashruti-like, read as faith. Phala caveat added.
+- 58:75: List verse: zodiac signs mapped onto the tortoise body; printed Hindi follows the Sanskrit.
+- 58:76: Sanskrit has a slip ('राशैत्रयं') and names सिंह twice (as does the printed Hindi); read as given.
+- 58:78: List verse; printed Hindi reads the third sign as मकर (ग्राह).
+- 59:9: Equality ideal; printed Hindi says 'एक सहस्र वर्ष' for दशवर्षशत.
+- 59:11: Sanskrit 'चाक्षित्रयान्वितः' is garbled (read as three nakshatras by parallel with 59:16-17); printed Hindi says नाभि where Sanskrit has मेढ्र. Kept non-graphic.
+- 59:26: Printed Hindi for this verse also carries the first half of the next verse (division into nine parts).
+- 59:27: Printed Hindi of the previous verse already carries part of this one.
+- 60:6: Printed Hindi inserts the span of ten thousand years in brackets; the Sanskrit only says 'that much time'.
+- 60:10: Printed Hindi of this verse also carries the first half of the next verse.
+- 61:30: Printed Sanskrit reads shaktadrishti, likely a slip for saktadrishti (as the printed Hindi reads it).
+- 61:66: Printed Sanskrit labels this verse as spoken by the Brahmin, but sense and printed Hindi give it to Varuthini; followed the sense.
+- 62:5: Sanskrit for the first half corresponds to the printed Hindi; desire theme kept non-graphic.
+- 62:14: Desire theme; the printed Hindi says she wandered about, Sanskrit says only she went.
+- 63:23: Sanskrit text is partly corrupt after the word hrid (OCR); sense fixed by the following verses and the printed Hindi.
+- 63:50: Printed Hindi sentence is cut off mid-verse; sense taken from the Sanskrit and the next verse.
+- 64:3: Last word of the Sanskrit is garbled (probably 'प्रसादपरगो'); sense follows the printed Hindi.
+- 64:9: Printed Hindi adds 'until the end of the bright fortnight' which the Sanskrit does not clearly say.
+- 64:10: First word of the Sanskrit is garbled (probably 'गृहीतायाः'); sense follows the printed Hindi.
+- 66:55: The word 'uttamam' may be the king's name or an adjective; the printed Hindi reads it as an adjective.
+- 67:35: Karma-based self-reproach in the woman's own words; not endorsing blaming victims. Printed 'sukritam' is probably 'svakritam'; the printed Hindi reads 'one's own deed'.
+- 68:21: Printed Hindi and Sanskrit agree: Nanda gave no reply ('नृपोत्तरम्' read as 'नृप! उत्तरम्'); what was asked is not stated. Father's curse.
+- 70:10: Sanskrit reads Parashuchi; printed Hindi says Parashu; name left as the Sanskrit gives it.
+- 70:13: Sanskrit says varishthasya; printed Hindi reads Vasishtha; kept as tradition names Vasishtha's sons.
+- 70:15: Sanskrit viyonijanmanah (born in another womb) differs from printed Hindi ayonija; Sanskrit followed.
+- 71:31: Printed Hindi reads 'मृगरूपधरा' as said of the sage; the Sanskrit form is feminine (of the speaker). Sense of the refusal is unchanged.
+- 71:43: Sensitive marital theme handled briefly; the printed Hindi is a loose rendering of the doe's courteous reply.
+- 71:48: Printed Hindi quotes the sages' naming statement; the Sanskrit gives the reason for the name Tamasa (born of tamas).
+- 71:56: List-style verse; the printed Hindi renders the sentence as a question list.
+- 71:58: Printed Hindi gives the Indra as Shikhi (Shibi); the Sanskrit reads Shikhi.
+- 72:34: Sanskrit 'प्रणेतुम्' looks like a slip for 'प्रणन्तुम्'; the printed Hindi reads it as 'to bow'.
+- 72:58: Minor Sanskrit slip 'भर्येति' (for भार्येति); printed Hindi reads it as 'as wife'; sense certain.
+- 72:71: Printed Hindi reads the second group as 'भूपति (भूतरय)'; Sanskrit has 'भूपतयः'.
+- 72:75: Printed Hindi renders 'सुयष्टव्य' as 'सुसम्भाव्य (सुयष्टव्य)'.
+- 73:4: Printed Hindi softens 'संक्रुद्धा' to 'क्रोधित अथवा आशङ्कित'; the next verse shows fear.
+- 73:14: Sanskrit of the second half is garbled and printed Hindi ('I give you up') disagrees with 'त्वया परित्यक्तास्मि'; sense uncertain.
+- 73:18: Child-eating demoness in the story; non-graphic. Printed Hindi adds 'ब्राह्मण के' which is not in Sanskrit.
+- 73:24: Printed Hindi calls Haimini 'rathaputri'; Sanskrit has 'ruthatmaja'. Verse sets up the swap story.
+- 73:25: Last word of the Sanskrit ('vacham') is a digitisation slip; sense clear. Printed Hindi is loose.
+- 73:28: Printed Hindi sentence runs on into the next verse.
+- 73:30: Printed Hindi has 'hum' (we) in quotation; verse has 'vayam'.
+- 73:33: Printed Hindi speaks of previous-birth kin; Sanskrit says 'other kin' turned back by death.
+- 73:40: Printed Hindi 'mukti ke virodhi karmon' kept; 'balak' age theme.
+- 73:46: Verse itself does not explain 'Chakshusha'; the earlier verse 73:2 gives the eye-born origin. Printed Hindi calls it the previous-birth name.
+- 73:49: List of god-groups; printed Hindi says 'first group', Sanskrit says 'one group of eight'.
+- 73:51: Printed Hindi says 'Prithuka (Yuthaga)' for the fourth group; Sanskrit has Yuthaga. List verse.
+- 74:14: Printed Hindi paraphrases the Sanskrit loosely (the text is compressed and may be corrupt).
+- 74:42: Sanskrit line 'संवत्सरभ्रमेस्तस्य ... करवेस्ततः' looks corrupt; the year-long turning is only inferred from the word संवत्सर and the printed Hindi (भ्रमियन्त्र).
+- 75:5: Printed Hindi reads देयं as दक्षिणा; Sanskrit only says 'what is due'.
+- 75:16: Sanskrit syntax is compressed; explanation follows the printed Hindi for which Veda-radiance sustains which world.
+- 75:28: Refers to a curse on Yama's foot from the earlier story; wording kept to what the verse and printed Hindi state.
+- 76:3: 'Marica' read as Kashyapa (Marichi's son), matching the printed Hindi.
+- 76:11: Printed Hindi takes 'विख्यात' as an epithet of Narishyanta; the nine-sons count completes in the next verse.
+- 77:4: Sanskrit says only 'द्रोणः'; printed Hindi glosses Drona's son Ashvatthama. Editor to confirm.
+- 77:10: Printed Hindi reads 'भविष्य के देवता'; the Bali reference is explained with the next verse.
+- 78:37: Sanskrit line is slightly corrupt ('मृगृपक्षिणाम्'); printed Hindi adds a bracketed gloss not in the Sanskrit.
+- 78:56: Last pada read as त्वम् + अत्सि + अन्ते (you consume at the end); printed Hindi says संहार.
+- 78:65: Sanskrit line reads slightly garbled ('शरीरग्रहणमहामीशान'); sense follows the printed Hindi.
+- 79:13: Printed Sanskrit has बहवः where बाहवः (arms) is meant; the printed Hindi reads arms.
+- 79:23: Sanskrit माशं is a slip for पाशं (noose), as the printed Hindi reads.
+- 79:42: Violence: battle list; printed Hindi numbers do not match the Sanskrit, so prose avoids figures; caveat added.
+- 79:44: Violence: battle list; printed Hindi figure unclear against the Sanskrit; caveat added.
+- 79:45: Violence: battle list; printed Hindi figure differs from the Sanskrit; caveat added.
+- 79:60: Violence: caveat added. Sanskrit says 'शैलानुकारिणः' (mountain-like) while the printed Hindi says porcupine; both explained as arrows covering the body.
+- 81:20: Violence; the printed Hindi and Sanskrit agree, but the sense of the last pada is somewhat interpretive; HINSA added.
+- 82:10: List of names; some forms (नैरृत्यै, भूभृतां लक्ष्म्यै) are read in the printed Hindi as given.
+- 82:11: Sanskrit has the slip 'मनो' for 'नमो'; sense follows the printed Hindi.
+- 82:38: Sanskrit has a stray space in 'स्तु ता' and 'तथासुरेन्द्रेण' (read as Indra, following the printed Hindi).
+- 82:39: Phala-shruti style promise of instant relief (PHAL added). Sanskrit has 'विनम्कमूर्तिभिः' (corrupt spelling); sense follows the printed Hindi.
+- 82:61: Printed Hindi renders 'daityari' as 'deva-shatru'; followed the Sanskrit (enemies of the Daityas, i.e. the gods).
+- 83:12: Violence; HINSA added. Printed Hindi reads 'adharena' as the hind legs; Sanskrit literally 'lower part'.
+- 83:20: Violence: order to bind and bring the Devi; HINSA added. Printed Hindi renders hatayam as wounded; Sanskrit means slain.
+- 85:54: Violence: battle; caveat added. Printed Hindi shifts into 'aapke' inside the quotation.
+- 86:6: Sanskrit has a slightly corrupt reading 'कृताव' (probably 'कृत्वा'); sense taken from the printed Hindi. Violence: caveat added.
+- 86:10: Sanskrit identical to 86:9; the printed Hindi reads it as a repeated blow ('punah'). Violence: caveat added.
+- 86:11: Violence: battle; caveat added. Printed Hindi sentence order is tangled; Sanskrit followed.
+- 88:4: Sanskrit has a digitisation slip (tevam for tvam); sense follows the printed Hindi.
+- 88:12: Sanskrit 'कौशाम्भः क्षरिके' looks slightly corrupt; printed Hindi followed.
+- 88:29: Phala-shruti style promise (healing, freedom from calamity); PHAL added. Sanskrit 'विपन्नराणां' reads corrupt; sense taken from printed Hindi.
+- 89:20: Animal offering (pashu) in worship list; MAMSA caveat added. Printed Hindi has 'होम' where Sanskrit 'हेमैः' means gold.
+- 90:15: Devi grants the merchant knowledge for perfection (samsiddhi); 'moksha' reading follows the printed Hindi.
+- 7:3: Second half can be read two ways (no childbearing before maturity, as the printed Hindi; or no girl dying before youth); both are given, read as care for women's lives; no caveat constant.
+- 7:7: Sanskrit 'प्रागसिद्धा भवादीनां विद्याः' (run together in the source, साध्यति for साधयति) means vidyas not attained before even by Bhava (Shiva) and others; printed Hindi reads 'अणिमा आदि विद्याएँ'; the explanation follows the Sanskrit and mentions the printed reading.
+- 7:21: 'निर्वेष्टुकामः' follows the printed Hindi (wishing to marry), a recognised sense of nir-viś.
+- 7:39: GRETIL reads 'तभवेत्', evidently for 'न भवेत्'; the explanation follows the printed Hindi.
+- 7:48: Sentence runs on into 7:49; the printed Hindi also breaks mid-sentence.
+- 8:30: Printed Hindi renders 'अपध्यानम्' (someone's ill-will) as 'किस पाप का कुप्रभाव'; explanation notes both.
+- 8:32: Sanskrit vocative 'देव' is read by the printed Hindi as 'दैव' (fate).
+- 8:44: Printed Hindi renders 'सद्भावः श्रूयतामयम्' freely ('राजा में सद्भाव कहाँ?'); both readings noted.
