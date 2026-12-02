@@ -15,8 +15,6 @@ import {
   ArrowRight,
   CheckCircle2,
   X,
-  Volume2,
-  VolumeX,
   Maximize2,
   RotateCcw,
   PenTool,

@@ -624,7 +624,6 @@ export function VerseReader(props: VerseReaderProps) {
             onDownloadImage={onDownloadImage}
             onDownload={onDownload}
             onOpenEmbed={() => setDialog('embed')}
-            onNotice={say}
             pinnedShlokaBar={pinnedShloka('bar')}
           >
             {children}
