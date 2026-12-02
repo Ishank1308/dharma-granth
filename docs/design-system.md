@@ -202,7 +202,10 @@ React pieces:
   mirrored on `<html data-ui-lang>`) shows one of them. `PageHeader`, `SectionTitle`, `Eyebrow`
   and the footer mark theirs already; a Sanskrit phrase beside an English title is not its
   translation and stays unmarked. Both halves stay in the HTML. The rules are under
-  "Two-language labels" in `components.css`.
+  "Two-language labels" in `components.css`. One order everywhere: English, then " · ", then
+  Hindi (`Library · ग्रंथालय`), never Hindi first and never Hindi in brackets. Call a place by one
+  name in every spot that links to it (the header, phone tab bar, footer, breadcrumbs and
+  structured data all say Library for `/scriptures/`).
 - `Bento`, `BentoCell` and `Bi` (`app/components/bento/Bento.tsx`): the opening of a hub page, one
   large tile for the reader's next step beside two or three smaller ones, then the full list
   (Learn, Sadhana, Festivals, Characters). The grid is 2 columns on a phone and 4 from 768px; a

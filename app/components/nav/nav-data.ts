@@ -49,7 +49,7 @@ export const THEME_ICONS: Record<Theme, typeof Sun> = {
 
 export const desktopPrimaryItems = [
   { label: 'Home', labelHi: 'मुख', href: '/' },
-  { label: 'Scriptures', labelHi: 'ग्रंथालय', href: '/scriptures/' },
+  { label: 'Library', labelHi: 'ग्रंथालय', href: '/scriptures/' },
   { label: 'Bhagavad Gita', labelHi: 'गीता', href: '/scripture/bhagavadgita/' },
   { label: 'Learn', labelHi: 'अध्ययन', href: '/learn/' },
   { label: 'Sadhana', labelHi: 'साधना', href: '/practice/' },
@@ -62,7 +62,7 @@ export interface DiscoveryGroup {
   icon: typeof Compass;
   items: Array<{
     label: string;
-    description: string;
+    labelEn: string;
     href: string;
     icon: typeof BookOpen;
   }>;
@@ -74,12 +74,12 @@ export const discoveryGroups: DiscoveryGroup[] = [
     nameEn: 'Study & Guidance',
     icon: Compass,
     items: [
-      { label: 'अष्टावक्र गीता', description: 'अध्याय, मूल श्लोक, अर्थ और दार्शनिक व्याख्या', href: '/ashtavakra/', icon: Flame },
-      { label: 'शास्त्रीय जीवन-मार्गदर्शन', description: 'उद्वेग, भय व क्रोध का शास्त्रीय समाधान', href: '/wisdom-for-life/', icon: Compass },
-      { label: 'ज्ञान मार्ग', description: 'भाव, प्रश्न व संत से शास्त्र तक', href: '/wisdom-pathways/', icon: Sparkles },
-      { label: 'धर्म सहायक', description: 'पुस्तकालय के श्लोकों से जीवन के प्रश्न', href: '/ask/', icon: HelpCircle },
-      { label: 'दैनिक श्लोक', description: 'आज का श्लोक WhatsApp पर साझा करें', href: '/daily-verse/', icon: Sun },
-      { label: 'गीता संकल्प साधना', description: '18-दिवसीय व 365-दिवसीय गीता पारायण', href: '/practice/gita-sankalpa/', icon: Clock },
+      { label: 'अष्टावक्र गीता', labelEn: 'Ashtavakra Gita', href: '/ashtavakra/', icon: Flame },
+      { label: 'शास्त्रीय जीवन-मार्गदर्शन', labelEn: 'Life questions', href: '/wisdom-for-life/', icon: Compass },
+      { label: 'ज्ञान मार्ग', labelEn: 'Wisdom paths', href: '/wisdom-pathways/', icon: Sparkles },
+      { label: 'धर्म सहायक', labelEn: 'Ask the scriptures', href: '/ask/', icon: HelpCircle },
+      { label: 'दैनिक श्लोक', labelEn: 'Verse of the day', href: '/daily-verse/', icon: Sun },
+      { label: 'गीता संकल्प साधना', labelEn: 'Gita reading vow', href: '/practice/gita-sankalpa/', icon: Clock },
     ],
   },
   {
@@ -87,13 +87,13 @@ export const discoveryGroups: DiscoveryGroup[] = [
     nameEn: 'Vedic Reference',
     icon: Layers,
     items: [
-      { label: 'वैदिक मन्त्र व शान्ति पाठ', description: 'Sacred Mantras — पदच्छेद, शब्दार्थ व भावार्थ', href: '/mantras/', icon: Sparkles },
-      { label: 'श्लोक संबंध जाल', description: 'गीता, उपनिषद् व वेद की कड़ियाँ', href: '/network/', icon: Share2 },
-      { label: 'अवधारणाएँ', description: 'मुख्य दार्शनिक विचार व तत्व ज्ञान', href: '/concepts/', icon: FileText },
-      { label: 'पात्र', description: 'कथाओं के प्रमुख चरित्र', href: '/characters/', icon: Users },
-      { label: 'स्थान व तीर्थ', description: 'पवित्र और ऐतिहासिक तीर्थ स्थल', href: '/locations/', icon: MapPin },
-      { label: 'कालखंड', description: 'समयरेखा और वैदिक परंपरा', href: '/timelines/', icon: History },
-      { label: 'स्रोत पारदर्शिता', description: 'मूल पांडुलिपियाँ व संदर्भ ग्रंथ सूची', href: '/sources/', icon: BookOpen },
+      { label: 'वैदिक मन्त्र व शान्ति पाठ', labelEn: 'Mantras', href: '/mantras/', icon: Sparkles },
+      { label: 'श्लोक संबंध जाल', labelEn: 'Verse links', href: '/network/', icon: Share2 },
+      { label: 'अवधारणाएँ', labelEn: 'Concepts', href: '/concepts/', icon: FileText },
+      { label: 'पात्र', labelEn: 'Characters', href: '/characters/', icon: Users },
+      { label: 'स्थान व तीर्थ', labelEn: 'Sacred places', href: '/locations/', icon: MapPin },
+      { label: 'कालखंड', labelEn: 'Timelines', href: '/timelines/', icon: History },
+      { label: 'स्रोत पारदर्शिता', labelEn: 'Sources', href: '/sources/', icon: BookOpen },
     ],
   },
   {
@@ -101,10 +101,10 @@ export const discoveryGroups: DiscoveryGroup[] = [
     nameEn: 'Panchang & Festivals',
     icon: Calendar,
     items: [
-      { label: 'वैदिक मुहूर्त निर्णय', description: 'पंचांग शुद्धि, ताराबल व चन्द्रबल', href: '/panchang/muhurta/', icon: Clock },
-      { label: 'उत्सव ज्ञान केंद्र', description: 'प्रमुख पर्व और उनका शास्त्रीय अर्थ', href: '/festivals/', icon: Star },
-      { label: 'अनुष्ठान व विधियाँ', description: 'वैदिक विधियाँ और नित्य परंपराएँ', href: '/rituals/', icon: Flame },
-      { label: 'सहयोग व सेवा', description: 'प्रत्यक्ष UPI व QR द्वारा धर्म ग्रंथ का संवर्धन', href: '/contribute/', icon: Heart },
+      { label: 'वैदिक मुहूर्त निर्णय', labelEn: 'Muhurta', href: '/panchang/muhurta/', icon: Clock },
+      { label: 'उत्सव ज्ञान केंद्र', labelEn: 'Festivals', href: '/festivals/', icon: Star },
+      { label: 'अनुष्ठान व विधियाँ', labelEn: 'Rituals', href: '/rituals/', icon: Flame },
+      { label: 'सहयोग व सेवा', labelEn: 'Support us', href: '/contribute/', icon: Heart },
     ],
   },
 ];
@@ -161,8 +161,8 @@ export function buildDrawerSections({
     },
     {
       id: 'library',
-      label: 'सम्पूर्ण ग्रंथालय',
-      labelEn: 'Scripture Library',
+      label: 'ग्रंथालय',
+      labelEn: 'Library',
       description: `पुस्तकालय में ${formatCount(libraryVerses)} श्लोक`,
       href: '/scriptures/',
       icon: BookOpen,

@@ -126,7 +126,7 @@ export default async function ChapterPage(props: { params: Promise<{ chapter: st
             <ol className="flex flex-wrap items-center gap-2">
               <li><Link href="/" className="focus-ring hover:text-saffron-700">Home</Link></li>
               <li aria-hidden="true">/</li>
-              <li><Link href="/scriptures/" className="focus-ring hover:text-saffron-700">Scriptures</Link></li>
+              <li><Link href="/scriptures/" className="focus-ring hover:text-saffron-700">Library</Link></li>
               <li aria-hidden="true">/</li>
               <li><Link href="/ashtavakra/" className="focus-ring hover:text-saffron-700">अष्टावक्र गीता</Link></li>
               <li aria-hidden="true">/</li>

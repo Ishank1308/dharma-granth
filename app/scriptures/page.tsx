@@ -84,10 +84,10 @@ export default function ScripturesPage() {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
             <div>
               <span className="text-[11px] font-bold uppercase tracking-widest text-saffron-700 dark:text-saffron-400">
-                <span lang="hi">विशेष संग्रह</span> · Curated Holdings
+                <span data-bi="en">Curated</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">विशेष संग्रह</span>
               </span>
               <h2 className="text-lg sm:text-xl font-serif font-bold text-dharma-text mt-0.5">
-                <span lang="hi" data-bi="hi">दुर्लभ एवं व्यावहारिक दर्शन ग्रंथ</span><span data-bi="sep"> (</span><span data-bi="en">Practical Philosophy &amp; Rare Texts</span><span data-bi="sep">)</span>
+                <span data-bi="en">Practical philosophy and rare texts</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">दुर्लभ एवं व्यावहारिक दर्शन ग्रंथ</span>
               </h2>
             </div>
             <span className="text-xs text-dharma-muted">
@@ -182,8 +182,8 @@ export default function ScripturesPage() {
     <main className="min-h-screen bg-dharma-bg">
       <PageHeader
         width="wide"
-        eyebrow="Library"
-        title="Scriptures"
+        eyebrow="Vedas to Puranas"
+        title="Library"
         cover={<PageCover photo="manuscript" />}
         titleHi="ग्रंथालय"
         lead={

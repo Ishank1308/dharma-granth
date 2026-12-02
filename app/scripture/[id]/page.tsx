@@ -176,7 +176,7 @@ export default async function ScripturePage(props: PageProps) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
-      { '@type': 'ListItem', position: 2, name: 'Scriptures', item: `${siteUrl}/scriptures` },
+      { '@type': 'ListItem', position: 2, name: 'Library', item: `${siteUrl}/scriptures/` },
       { '@type': 'ListItem', position: 3, name: meta.title, item: `${siteUrl}/scripture/${meta.id}` },
     ],
   };
@@ -212,7 +212,7 @@ export default async function ScripturePage(props: PageProps) {
                 <li aria-hidden="true"><ChevronRight className="h-4 w-4" /></li>
                 <li>
                   <Link href="/scriptures/" className="rounded-md px-1 py-1 transition hover:text-saffron-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500">
-                    Scriptures
+                    Library
                   </Link>
                 </li>
                 <li aria-hidden="true"><ChevronRight className="h-4 w-4" /></li>

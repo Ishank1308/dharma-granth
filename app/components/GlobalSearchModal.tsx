@@ -546,10 +546,10 @@ function groupIcon(group: SearchResultGroup) {
 }
 
 function reasonClass(reason: string) {
-  if (reason.startsWith('Exact reference')) return 'border-emerald-600/30 bg-emerald-500/10 text-emerald-900 dark:text-emerald-200';
-  if (reason.includes('typo') || reason.startsWith('Showing results')) return 'border-sky-600/30 bg-sky-500/10 text-sky-900 dark:text-sky-200';
-  if (reason.startsWith('Cited in') || reason.startsWith('Matches “')) return 'border-rose-600/30 bg-rose-500/10 text-rose-900 dark:text-rose-200';
-  return 'border-separator bg-fill-quaternary text-label-secondary';
+  if (reason.startsWith('Exact reference')) return 'text-emerald-800 dark:text-emerald-300';
+  if (reason.includes('typo') || reason.startsWith('Showing results')) return 'text-sky-800 dark:text-sky-300';
+  if (reason.startsWith('Cited in') || reason.startsWith('Matches “')) return 'text-rose-800 dark:text-rose-300';
+  return 'text-label-secondary';
 }
 
 /** Highlights the matching words. Whole words only, so Devanagari conjuncts and vowel signs are never split. */
@@ -1836,7 +1836,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                     if (items.length === 0) return null;
                     const headingId = `${listboxId}-${group.id}`;
                     return (
-                      <div key={group.id} role="group" aria-label={`${group.hindiLabel}. ${group.label}`} className="space-y-2">
+                      <div key={group.id} role="group" aria-label={`${group.hindiLabel}. ${group.label}`} className="space-y-1.5">
                         <div aria-hidden="true" className="flex items-center justify-between border-b border-separator px-1 pb-1.5">
                           <h3 id={headingId} className="flex items-center gap-2 text-footnote font-semibold text-label-secondary">
                             {groupIcon(group.id)}
@@ -1870,7 +1870,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                               onMouseMove={() => {
                                 if (!selected) setSelectedIndex(index);
                               }}
-                              className={`search-result-in group relative isolate block rounded-card border p-3.5 transition-colors sm:p-4 ${
+                              className={`search-result-in group relative isolate block rounded-card border px-3.5 py-2.5 transition-colors sm:px-4 sm:py-3 ${
                                 selected
                                   ? 'border-tint/60 bg-tint-fill ring-1 ring-tint/30'
                                   : 'border-separator bg-surface-raised hover:border-tint/40 hover:bg-fill-quaternary'
@@ -1886,30 +1886,23 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                                   transition={reduce ? { duration: 0 } : SPRINGS.settle}
                                 />
                               )}
-                              <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+                              {/* The reference and the matched text lead; why it matched, its language and its
+                                  review state follow as one quiet line, so a phone shows several results at once. */}
+                              <div className="mb-1 flex items-center justify-between gap-2">
                                 <span className="font-mono text-caption font-bold text-tint">
                                   {item.reference ?? item.groupLabel}
                                 </span>
-                                <span className="flex flex-wrap items-center gap-1.5">
-                                  <span className={`rounded-pill border px-2 py-0.5 text-caption font-semibold ${reasonClass(item.matchReason)}`}>{item.matchReason}</span>
-                                  <span className="rounded-pill border border-separator bg-surface-canvas/60 px-2 py-0.5 text-caption font-medium text-label-secondary">{item.languageLabel}</span>
-                                  {/* Kept on every result, but "Not yet reviewed" (most of the library) is plain text, not a pill. */}
-                                  {reviewStatus.startsWith('Reviewed') ? (
-                                    <span className="rounded-pill border border-emerald-600/30 bg-emerald-500/10 px-2 py-0.5 text-caption font-medium text-emerald-900 dark:text-emerald-200">{reviewStatus}</span>
-                                  ) : (
-                                    <span className="px-1 text-caption text-label-tertiary">{reviewStatus}</span>
-                                  )}
-                                </span>
+                                <ArrowRight className="h-3.5 w-3.5 shrink-0 text-tint opacity-0 transition group-hover:translate-x-0.5 group-hover:opacity-100 group-aria-selected:opacity-100" aria-hidden="true" />
                               </div>
 
-                              <p lang={style.lang} className={`line-clamp-4 whitespace-pre-line ${style.className}`}>
+                              <p lang={style.lang} className={`line-clamp-2 whitespace-pre-line ${style.className}`}>
                                 <Highlighted text={matched} query={effectiveTrimmed} />
                               </p>
                               {showSubtitle && <p className="mt-0.5 text-caption text-label-secondary">{item.subtitle}</p>}
 
                               {item.translationExcerpt && item.translationExcerpt !== matched && (
-                                <p className="mt-2.5 rounded-card border border-separator/60 bg-fill-quaternary/40 p-2.5 text-footnote leading-relaxed text-label-primary">
-                                  <span className="mr-1.5 font-semibold text-label-secondary">Translation:</span>
+                                <p className="mt-1 line-clamp-2 text-footnote leading-relaxed text-label-secondary">
+                                  <span className="sr-only">Translation: </span>
                                   <span lang={isDevanagariText(item.translationExcerpt) ? 'hi' : 'en'} className={isDevanagariText(item.translationExcerpt) ? 'font-devanagari leading-[1.8]' : ''}>
                                     <Highlighted text={item.translationExcerpt} query={effectiveTrimmed} />
                                   </span>
@@ -1920,8 +1913,8 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                               )}
 
                               {item.group === 'verse' && item.commentaryExcerpt && item.matchedField === 'explanation' && (
-                                <p className="mt-2 rounded-card border border-separator/60 bg-fill-quaternary/40 p-2.5 text-footnote leading-relaxed text-label-primary">
-                                  <span className="mr-1.5 font-semibold text-label-secondary">Explanation:</span>
+                                <p className="mt-1 line-clamp-2 text-footnote leading-relaxed text-label-secondary">
+                                  <span className="mr-1 font-semibold">Explanation:</span>
                                   <Highlighted text={item.commentaryExcerpt} query={effectiveTrimmed} />
                                   {item.aiDrafted && (
                                     <span className="ml-2 rounded-pill border border-violet-500/30 bg-violet-500/10 px-1.5 py-px text-[10px] font-semibold text-violet-900 dark:text-violet-200" title={EDITORIAL_DRAFT_LABEL.detail}>{EDITORIAL_DRAFT_LABEL.en}</span>
@@ -1929,12 +1922,13 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                                 </p>
                               )}
 
-                              <div className="mt-2.5 flex items-center justify-end border-t border-separator/50 pt-2 text-footnote">
-                                <span className="inline-flex items-center gap-1 font-semibold text-tint transition-transform group-hover:translate-x-0.5">
-                                  {(item.actionLabel ?? 'Open').replace(/\s*[→➜]\s*$/, '')}
-                                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                                </span>
-                              </div>
+                              <p className="mt-1.5 flex flex-wrap items-center gap-x-1.5 text-caption text-label-tertiary">
+                                <span className={`font-medium ${reasonClass(item.matchReason)}`}>{item.matchReason}</span>
+                                <span aria-hidden="true">·</span>
+                                <span>{item.languageLabel}</span>
+                                <span aria-hidden="true">·</span>
+                                <span className={reviewStatus.startsWith('Reviewed') ? 'font-medium text-emerald-800 dark:text-emerald-300' : undefined}>{reviewStatus}</span>
+                              </p>
                             </Link>
                           );
                         })}

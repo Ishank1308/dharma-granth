@@ -18,7 +18,7 @@ const COLUMNS: Array<{ en: string; hi: string; links: FooterLink[] }> = [
     en: 'Read',
     hi: 'पठन',
     links: [
-      { href: '/scriptures/', en: 'Library', hi: 'ग्रन्थालय' },
+      { href: '/scriptures/', en: 'Library', hi: 'ग्रंथालय' },
       { href: '/scripture/bhagavadgita/', en: 'Bhagavad Gita', hi: 'भगवद्गीता' },
       { href: '/ashtavakra/', en: 'Ashtavakra Gita', hi: 'अष्टावक्र गीता' },
       { href: '/daily-verse/', en: 'Daily verse', hi: 'दैनिक श्लोक' },
