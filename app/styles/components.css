@@ -51,26 +51,48 @@
     background-color: var(--glass-surface);
     -webkit-backdrop-filter: var(--glass-blur-card);
     backdrop-filter: var(--glass-blur-card);
-    box-shadow: var(--shadow-raised);
+    box-shadow: var(--card-edge), var(--shadow-raised);
 }
-/* A card that can be pressed: it rises under the pointer and gives under a tap. */
+/* The light on a card (tokens.css --card-light). :where() keeps it at zero specificity, so a card
+   that sets its own gradient (bg-gradient-to-br and the like) keeps it. */
+:where(.apple-card, .apple-group, .scripture-card) {
+    background-image: var(--card-light);
+}
+/* A card that can be pressed (.apple-card-link, or an .apple-card that is itself a link): it rises
+   under the pointer, its edge catches the light, and it sinks a little under a tap. Transform and
+   scale run on the compositor, so a hover or tap never repaints the page. */
 .apple-card-link {
     display: block;
+}
+:is(.apple-card-link, a.apple-card) {
+    -webkit-tap-highlight-color: transparent;
     transition:
         transform var(--duration-base) var(--motion-spring),
-        box-shadow var(--duration-standard) var(--ease-out);
+        translate var(--duration-base) var(--motion-spring),
+        scale 0.18s var(--ease-out),
+        box-shadow var(--duration-standard) var(--ease-out),
+        border-color var(--duration-standard) var(--ease-out),
+        background-color var(--duration-standard) var(--ease-out);
 }
 @media (hover: hover) {
     .apple-card-link:hover {
-        transform: translate3d(0, -2px, 0);
-        box-shadow: var(--shadow-lifted);
+        transform: translate3d(0, -3px, 0);
+    }
+    :is(.apple-card-link, a.apple-card):hover {
+        box-shadow: var(--card-edge-lit), var(--shadow-lifted);
     }
 }
-.apple-card-link:active {
-    scale: 0.985;
+:is(.apple-card-link, a.apple-card):active {
+    scale: 0.975;
+    transition-duration: var(--duration-base), var(--duration-base), 0.08s, var(--duration-standard), var(--duration-standard), var(--duration-standard);
 }
-.apple-card-link:focus-visible {
-    box-shadow: var(--focus-ring), var(--shadow-raised);
+:is(.apple-card-link, a.apple-card):focus-visible {
+    box-shadow: var(--focus-ring), var(--card-edge), var(--shadow-raised);
+}
+@media (prefers-reduced-motion: reduce) {
+    :is(.apple-card-link, a.apple-card):active {
+        scale: 1;
+    }
 }
 
 /* Intrinsic Fluid Grid Layouts & Container-Responsive Cells ───────────────
