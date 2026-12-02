@@ -1,8 +1,8 @@
-# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 19:12 UTC)
+# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 19:30 UTC)
 
 ## Status
 
-- **Main list (all.json): 2040 entries, 15:68 to 56:12**, contiguous in reading order. Confidence: 2023 high, 17 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 2280 entries, 15:68 to 61:37**, contiguous in reading order. Confidence: 2263 high, 17 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 117 entries, 7:1 to 8:49.** These verses carry an English placeholder `commentary: "Sense: ..."` (Pargiter text, often on the wrong verse) and had no व्याख्या. Confidence: 117 high, 0 low.
 - Only keys with no व्याख्या on current master are included. Master's own Markandeya entries (4:1 to 15:67, PR #490) are not in these files and are not touched.
 
@@ -16,6 +16,7 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - Batch 4 (2 Dec): main list 45:39 to 48:20 (135, all high). Written by Opus, verified by Sonnet.
 - Batch 5 (2 Dec): main list 48:21 to 51:24 (225; 221 high, 4 low). Written by Sonnet (except 48:36 to 49:5, written by Opus), verified by Sonnet. 49:47 was left at medium by its verifier; the coordinating thread checked it against the Sanskrit and set it high.
 - Batch 6 (2 Dec): main list 51:25 to 56:12 (240; 237 high, 3 low). Written and verified by Sonnet.
+- Batch 7 (3 Dec): main list 56:13 to 61:37 (240, all high). Written and verified by Sonnet.
 
 
 ## How checked
@@ -39,10 +40,10 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 ## Standing caveats and where they are used
 
 - **HINSA**, 45 entries: 17:13, 17:14, 18:14, 18:16, 18:19, 18:21, 18:27, 18:34, 18:35, 18:36, 18:37, 18:38, 18:54, 18:55, 19:22, 19:23, 20:52, 21:6, 21:7, 21:33, 21:35, 21:36, 21:37, 21:49, 21:81, 21:82, 21:83, 21:84, 21:85, 21:86, 21:87, 21:89, 22:18, 22:41, 22:43, 22:45, 23:15, 26:35, 26:38, 26:40, 37:14, 37:15, 37:16, 43:62, 43:74
-- **PHAL**, 36 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25, 49:76, 49:77, 49:78, 49:79, 49:80, 52:32
-- **VARNA**, 62 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13, 41:10, 43:73, 49:2, 49:3, 49:4, 49:5, 49:6, 49:7, 49:47, 49:76, 49:77, 49:78, 50:60, 50:74, 50:75, 50:76, 50:77, 50:96, 51:24, 51:109, 51:110, 51:111, 51:113, 53:31, 54:17
+- **PHAL**, 39 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25, 49:76, 49:77, 49:78, 49:79, 49:80, 52:32, 57:31, 58:72, 58:73
+- **VARNA**, 69 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13, 41:10, 43:73, 49:2, 49:3, 49:4, 49:5, 49:6, 49:7, 49:47, 49:76, 49:77, 49:78, 50:60, 50:74, 50:75, 50:76, 50:77, 50:96, 51:24, 51:109, 51:110, 51:111, 51:113, 53:31, 54:17, 57:8, 57:9, 57:15, 57:36, 57:38, 58:31, 59:2
 - **STRI**, 90 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2, 49:9, 50:47, 50:50, 50:51, 50:66, 50:73, 50:78, 50:79, 50:83, 50:87, 51:42, 51:45, 51:63, 51:64, 51:74, 51:77, 51:78, 51:79, 51:80, 51:89, 51:91, 51:101, 51:102, 51:103, 51:104, 51:115, 51:117
-- **NARAK**, 19 entries: 15:68, 15:69, 15:70, 15:71, 15:72, 15:73, 15:74, 15:75, 15:76, 15:77, 15:79, 15:80, 15:81, 18:7, 28:9, 29:12, 29:31, 31:6, 55:23
+- **NARAK**, 20 entries: 15:68, 15:69, 15:70, 15:71, 15:72, 15:73, 15:74, 15:75, 15:76, 15:77, 15:79, 15:80, 15:81, 18:7, 28:9, 29:12, 29:31, 31:6, 55:23, 57:61
 - **SPARSH**, 44 entries: 17:25, 18:32, 31:26, 31:27, 32:21, 32:23, 32:24, 32:25, 34:23, 34:30, 34:79, 34:82, 34:83, 35:12, 35:13, 35:14, 35:20, 35:28, 35:33, 35:34, 35:35, 35:36, 35:37, 35:40, 35:41, 35:43, 35:44, 35:45, 35:46, 35:47, 35:48, 35:49, 35:50, 35:54, 50:44, 50:45, 50:47, 50:90, 50:95, 51:1, 51:97, 51:98, 51:116, 51:118
 - **MAMSA**, 15 entries: 19:10, 29:46, 32:2, 32:3, 32:4, 32:5, 32:6, 32:7, 32:8, 32:33, 32:34, 34:56, 35:2, 35:3, 35:4
 
@@ -894,6 +895,129 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - 56:1: Sanskrit begins with the colophon of the fifty-fifth adhyaya (Bhuvanakosha); the verse proper is Markandeya beginning the Ganga's descent. The word 'dharadharam' in the Sanskrit is unclear; the sense follows the printed Hindi.
 - 56:6: Sanskrit has 'Varunoda', printed Hindi 'Arunoda'; the earlier list gives Arunoda.
 - 56:11: Fasting is mentioned; health caution included.
+- 56:16: Sanskrit text has a stray parenthesis and the printed Hindi differs slightly in wording; sense follows both.
+- 56:23: Sanskrit has digitisation slips (वार्क्षो, सिद्धर्वर्षेष्वेतेषु); list follows the printed Hindi.
+- 56:25: The printed text and the previous verse name the sixth siddhi karmaja, this verse dharmaja; Sanskrit followed.
+- 57:1: Sanskrit begins with the colophon of the Gangavatara adhyaya (56) and the heading of 57; printed Hindi sentence breaks off and continues in the next verse.
+- 57:2: Sentence continues from 57:1; the printed Hindi splits it across two verses.
+- 57:6: Sanskrit kashērumān vs printed kaseruman; list of eight names.
+- 57:7: Sanskrit has a typo (हसस्त्रं for सहस्रम्); sense follows the printed Hindi.
+- 57:8: Varna/people list; VARNA caveat added.
+- 57:9: Continues the varna description; VARNA caveat added.
+- 57:14: Sanskrit line for this verse has a corrupt word (रैवतोर्ऽबुद); names follow the printed Hindi.
+- 57:15: Mixed peoples (arya/mleccha) mentioned; VARNA caveat added.
+- 57:17: Sanskrit prints 'सदृशद्वती' where 'च दृषद्वती' is meant (small slip).
+- 57:21: The Sanskrit does not name the origin here; 'सुरथाद्रिजा' is unclear; the sense is a plain list.
+- 57:22: Several river names in the Sanskrit look corrupt; sense is of a plain list.
+- 57:23: Bracketed variant notes in the Sanskrit: the mountain is Riksha or Vindhya; the list itself is clear.
+- 57:25: Bracketed variant readings (Riksha / Vindhya) in the Sanskrit; the mountain is uncertain, the list is clear.
+- 57:27: Two groups share this verse (Sahya group closes, Malaya group begins); bracketed variant notes in the Sanskrit.
+- 57:28: 'Rishikulya' appears again in the next verse; possible repetition in the text.
+- 57:31: Phala-shruti language about rivers removing sins; PHAL caveat added.
+- 57:32: Stray verse number marker in the Sanskrit; list of peoples begins.
+- 57:35: Translator's parenthesis names Parashurama for Bhargava; not stated in the Sanskrit.
+- 57:36: 'Shudras' here is a people-name in a list; VARNA caveat added.
+- 57:38: Mentions varna groups as settlements; VARNA caveat added.
+- 57:40: List of peoples including Kiratas; named neutrally, no ranking implied.
+- 57:43: Many names are obscure; no confident identification possible.
+- 57:45: Translator reads 'kevala' as Kerala, which the Sanskrit does not state; list of Dakshinapatha begins.
+- 57:47: List verse; printed Hindi gives bare names.
+- 57:48: List verse; some place names uncertain.
+- 57:49: Transition verse: end of Dakshinapatha, start of Aparanta list.
+- 57:50: List of western peoples; several names obscure and the Sanskrit may carry digitisation errors.
+- 57:51: List verse; printed Hindi reads Bhirukaccha as Bhrigukaccha.
+- 57:52: List verse; closes the Aparanta list.
+- 57:53: List verse; some groupings do not match modern geography.
+- 57:54: List verse with well-known place names.
+- 57:55: List verse; closes the Vindhya list.
+- 57:56: List verse; start of the mountain-dwelling peoples.
+- 57:57: List verse; Kirata and other peoples named neutrally.
+- 57:58: Yuga order and the four 'sansthanas' are given as the Purana's own view.
+- 57:59: Boundaries of Bharata; the printed Hindi reads 'guna' as bowstring.
+- 57:60: Bharata as the seed of all attainments; given as the Purana's faith.
+- 57:61: Rebirth in animal and other forms by karma, stated neutrally; NARAK caveat added.
+- 57:62: Sentence continues into the next verse; printed Hindi ends with a dash.
+- 57:63: Printed Hindi adds a parenthetical gloss (moksha-sadhana) not in the Sanskrit.
+- 57:64: Printed Hindi omits the phrase svakarmakhyapanotsuka; the verse describes the gods in karmic bondage.
+- 58:1: Colophon of the 57th adhyaya merged into this key; Sanskrit title has digitisation slips.
+- 58:3: Mentions nakshatra/region omens as tradition; not offered as prediction.
+- 58:4: Start of the Kurma-samsthana teaching.
+- 58:5: Astronomical-geographical scheme given as the Purana's framework.
+- 58:6: List verse; the 'madhyadesha' reading comes from the printed Hindi's parenthesis.
+- 58:7: List verse with well-known place names.
+- 58:8: List verse; 'pashanda' read as a sect-name, not as abuse.
+- 58:9: Sanskrit 'jalamadhya' versus printed Hindi 'madhyabhaga (udara)'; sense of central region is clear from context.
+- 58:10: Astrological claim (nakshatra effects) presented as tradition's belief; 'saumya' read as Mrigashira per printed Hindi.
+- 58:11: List verse; printed Hindi splits 'jambu' and 'manavachala' into two names.
+- 58:12: List verse; descriptive names are treated respectfully.
+- 58:13: List of eastern peoples; 'पुरुषादक' is a harsh-sounding ethnonym, treated neutrally.
+- 58:18: List includes ethnonyms such as 'नग्न' and 'निषाद'; treated neutrally, no ranking stated.
+- 58:25: Ethnonyms such as 'गणबाह्य'; treated neutrally with a note.
+- 58:30: 'वनितामुख' is an ethnonym only; no caveat needed.
+- 58:31: Contains 'शूद्र' as a people-name in a list; VARNA caveat added, no ranking stated.
+- 58:37: Ethnonyms with physical descriptors; treated neutrally.
+- 58:39: 'स्त्रीबाह्य' is only an ethnonym in a list; no statement about women, so no caveat added.
+- 58:43: Peoples list on the tortoise; names are the tradition's placenames, not identified.
+- 58:44: Peoples list; the placename Adhamakirata is read neutrally.
+- 58:45: Peoples list; the Hunas are named among other peoples, read neutrally.
+- 58:46: Peoples list; Sanskrit text partly garbled (yashomatyah, kharasagararashayah).
+- 58:47: Peoples list closes the left flank; Hindi gloss reads left as north.
+- 58:48: Astrological mapping (nakshatras to regions) in tradition's terms; Sanskrit has a corrupt 'pushupalam' for pashupala.
+- 58:49: Peoples list; two names (davada, anganah) differ from the printed Hindi reading, noted in prose.
+- 58:50: Peoples list; no sensitive content.
+- 58:51: Peoples list; includes khasha and ekapada among names, read neutrally.
+- 58:52: Peoples list; Yavana, Hinga, ChiraprAvarana named, read neutrally.
+- 58:53: Astrological mapping (nakshatras to a limb of the tortoise) in tradition's terms.
+- 58:54: Astrological timing language (phalapaka) in tradition's terms.
+- 58:55: Astrological claims about countries and planets; read as tradition's belief.
+- 58:56: Astrological claims; read as tradition's belief.
+- 58:57: Astrological claims about shared fortune; read as tradition's belief.
+- 58:58: Astrological claims about personal stars and planets; read as tradition's belief.
+- 58:59: Printed Hindi omits the second half (deshajnaih chatmano budhaih); astrological claim read as tradition's belief.
+- 58:60: Astrological claim; household list includes wife as one item, no gender-role statement.
+- 58:61: Astrological/moral claim about fear and sin; read as tradition's teaching.
+- 58:62: Astrological/karmic framework; read as tradition's teaching.
+- 58:63: Astrological claim; read as tradition's belief.
+- 58:64: Astrological summary; read as tradition's belief. Speaker's first person appears only in the verse.
+- 58:65: Astrological remedies (shanti rites); read as tradition's practice.
+- 58:66: Terms dauhrida and lokavada are obscure; Hindi gloss followed, prose notes the literal sense.
+- 58:67: Obscure term lokavada; Hindi gloss (shastra-sanctioned custom) followed.
+- 58:68: Astrological claim about harm from portents; read as tradition's belief.
+- 58:69: Astrological remedies; read as tradition's practice.
+- 58:70: Remedy list (fasting, rites, giving); read as tradition's practice.
+- 58:71: Remedies of friendliness and speech; no sensitive content.
+- 58:72: Printed Hindi sentence breaks off at the end of this verse and continues in the next; promise of pacifying all troubles is phalashruti-like, read as faith. Phala caveat added.
+- 58:73: Phala-shruti style claim: planetary afflictions pacified for the disciplined; caveat added.
+- 58:75: List verse: zodiac signs mapped onto the tortoise body; printed Hindi follows the Sanskrit.
+- 58:76: Sanskrit has a slip ('राशैत्रयं') and names सिंह twice (as does the printed Hindi); read as given.
+- 58:77: List verse: Libra, Scorpio and Sagittarius on the tortoise.
+- 58:78: List verse; printed Hindi reads the third sign as मकर (ग्राह).
+- 58:80: Astrological claim presented as the tradition's belief.
+- 59:1: Colophon of the previous chapter merged in; the fourth yuga is misprinted 'तथाथिष्यं' (for Tishya, i.e. Kali), meaning certain.
+- 59:2: Mentions chaturvarnya as a feature of Bharata; varna caveat added. The sentence continues in the next verse.
+- 59:4: List verse: Bhadrashva varsha begins.
+- 59:5: List verse of mountains.
+- 59:6: List verse of janapadas.
+- 59:7: List verse of rivers; 'Sita' here is a river name.
+- 59:9: Equality ideal; printed Hindi says 'एक सहस्र वर्ष' for दशवर्षशत.
+- 59:10: Sanskrit 'अष्टाभैः' is an unusual form; sense (eight qualities) is clear. Hayagriva link is traditional.
+- 59:11: Sanskrit 'चाक्षित्रयान्वितः' is garbled (read as three nakshatras by parallel with 59:16-17); printed Hindi says नाभि where Sanskrit has मेढ्र. Kept non-graphic.
+- 59:12: List verse: Ketumala varsha begins.
+- 59:13: List verse of mountains.
+- 59:14: List of peoples; names unverified, read as given.
+- 59:15: List verse of rivers.
+- 59:18: Utopian description of Uttara Kuru; read as an ideal.
+- 59:19: Utopian description; wish-fulfilling trees read as ideal.
+- 59:20: Heaven-fallen beings born in Uttara Kuru; Gita 9.21 cited.
+- 59:21: Mithuna born together; kept short and non-graphic.
+- 59:26: Printed Hindi for this verse also carries the first half of the next verse (division into nine parts).
+- 59:27: Printed Hindi of the previous verse already carries part of this one.
+- 60:1: Sanskrit for this key begins with the colophon of adhyaya 59 (Uttarakurukathana); the verse proper is the opening of the Kimpurusha description.
+- 60:6: Printed Hindi inserts the span of ten thousand years in brackets; the Sanskrit only says 'that much time'.
+- 60:10: Printed Hindi of this verse also carries the first half of the next verse.
+- 61:1: Sanskrit for this key begins with the colophon of adhyaya 60 (Kimpurushadivarshavarnana); the verse proper is Kraushtuki's opening speech in the next adhyaya.
+- 61:30: Printed Sanskrit reads shaktadrishti, likely a slip for saktadrishti (as the printed Hindi reads it).
+- 61:36: Desire/apsara theme kept brief and non-graphic.
 
 
 # Second list (all-sense.json)
@@ -1194,6 +1318,35 @@ None.
 - 55:17: Printed Hindi 'vihar' for devanam api: the Sanskrit says even for gods only enjoyment of merit.
 - 56:1: Sanskrit begins with the colophon of the fifty-fifth adhyaya (Bhuvanakosha); the verse proper is Markandeya beginning the Ganga's descent. The word 'dharadharam' in the Sanskrit is unclear; the sense follows the printed Hindi.
 - 56:6: Sanskrit has 'Varunoda', printed Hindi 'Arunoda'; the earlier list gives Arunoda.
+- 56:16: Sanskrit text has a stray parenthesis and the printed Hindi differs slightly in wording; sense follows both.
+- 56:23: Sanskrit has digitisation slips (वार्क्षो, सिद्धर्वर्षेष्वेतेषु); list follows the printed Hindi.
+- 57:1: Sanskrit begins with the colophon of the Gangavatara adhyaya (56) and the heading of 57; printed Hindi sentence breaks off and continues in the next verse.
+- 57:2: Sentence continues from 57:1; the printed Hindi splits it across two verses.
+- 57:7: Sanskrit has a typo (हसस्त्रं for सहस्रम्); sense follows the printed Hindi.
+- 57:14: Sanskrit line for this verse has a corrupt word (रैवतोर्ऽबुद); names follow the printed Hindi.
+- 57:47: List verse; printed Hindi gives bare names.
+- 57:51: List verse; printed Hindi reads Bhirukaccha as Bhrigukaccha.
+- 57:59: Boundaries of Bharata; the printed Hindi reads 'guna' as bowstring.
+- 57:62: Sentence continues into the next verse; printed Hindi ends with a dash.
+- 57:63: Printed Hindi adds a parenthetical gloss (moksha-sadhana) not in the Sanskrit.
+- 57:64: Printed Hindi omits the phrase svakarmakhyapanotsuka; the verse describes the gods in karmic bondage.
+- 58:6: List verse; the 'madhyadesha' reading comes from the printed Hindi's parenthesis.
+- 58:9: Sanskrit 'jalamadhya' versus printed Hindi 'madhyabhaga (udara)'; sense of central region is clear from context.
+- 58:10: Astrological claim (nakshatra effects) presented as tradition's belief; 'saumya' read as Mrigashira per printed Hindi.
+- 58:11: List verse; printed Hindi splits 'jambu' and 'manavachala' into two names.
+- 58:49: Peoples list; two names (davada, anganah) differ from the printed Hindi reading, noted in prose.
+- 58:59: Printed Hindi omits the second half (deshajnaih chatmano budhaih); astrological claim read as tradition's belief.
+- 58:72: Printed Hindi sentence breaks off at the end of this verse and continues in the next; promise of pacifying all troubles is phalashruti-like, read as faith. Phala caveat added.
+- 58:75: List verse: zodiac signs mapped onto the tortoise body; printed Hindi follows the Sanskrit.
+- 58:76: Sanskrit has a slip ('राशैत्रयं') and names सिंह twice (as does the printed Hindi); read as given.
+- 58:78: List verse; printed Hindi reads the third sign as मकर (ग्राह).
+- 59:9: Equality ideal; printed Hindi says 'एक सहस्र वर्ष' for दशवर्षशत.
+- 59:11: Sanskrit 'चाक्षित्रयान्वितः' is garbled (read as three nakshatras by parallel with 59:16-17); printed Hindi says नाभि where Sanskrit has मेढ्र. Kept non-graphic.
+- 59:26: Printed Hindi for this verse also carries the first half of the next verse (division into nine parts).
+- 59:27: Printed Hindi of the previous verse already carries part of this one.
+- 60:6: Printed Hindi inserts the span of ten thousand years in brackets; the Sanskrit only says 'that much time'.
+- 60:10: Printed Hindi of this verse also carries the first half of the next verse.
+- 61:30: Printed Sanskrit reads shaktadrishti, likely a slip for saktadrishti (as the printed Hindi reads it).
 - 7:3: Second half can be read two ways (no childbearing before maturity, as the printed Hindi; or no girl dying before youth); both are given, read as care for women's lives; no caveat constant.
 - 7:7: Sanskrit 'प्रागसिद्धा भवादीनां विद्याः' (run together in the source, साध्यति for साधयति) means vidyas not attained before even by Bhava (Shiva) and others; printed Hindi reads 'अणिमा आदि विद्याएँ'; the explanation follows the Sanskrit and mentions the printed reading.
 - 7:21: 'निर्वेष्टुकामः' follows the printed Hindi (wishing to marry), a recognised sense of nir-viś.
