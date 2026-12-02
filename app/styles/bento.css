@@ -201,6 +201,7 @@
 
 /* A tile that is not itself a link but carries .bento-link lifts like a link card. */
 .bento-tile:has(.bento-link) {
+    -webkit-tap-highlight-color: transparent;
     transition:
         transform var(--duration-base) var(--motion-spring),
         box-shadow var(--duration-standard) var(--ease-out);
@@ -208,15 +209,15 @@
 @media (hover: hover) {
     .bento-tile:has(.bento-link:hover) {
         transform: translate3d(0, -4px, 0);
-        box-shadow: var(--shadow-lifted);
+        box-shadow: var(--card-edge-lit), var(--shadow-lifted);
     }
 }
 .bento-tile:has(.bento-link:active) {
-    transform: translate3d(0, -1px, 0) scale(0.99);
+    transform: translate3d(0, -1px, 0) scale(0.975);
     transition-duration: var(--duration-instant);
 }
 .bento-tile:has(.bento-link:focus-visible) {
-    box-shadow: var(--focus-ring), var(--shadow-raised);
+    box-shadow: var(--focus-ring), var(--card-edge), var(--shadow-raised);
 }
 .bento-link:focus-visible {
     outline: none;
