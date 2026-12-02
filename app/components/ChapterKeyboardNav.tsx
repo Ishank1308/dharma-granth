@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react';
 import { useRouter } from 'next/navigation';
-import { THEMES, useTheme } from './ThemeProvider';
+import { useReaderSettings } from '@/lib/useReaderSettings';
 
 interface Props {
   prevHref?: string;
@@ -24,20 +24,20 @@ function shouldIgnore(e: KeyboardEvent): boolean {
 }
 
 /**
- * Reader keys on a chapter page: ← / → move between chapters, T switches Light and Dark, and
+ * Reader keys on a chapter page: ← / → move between chapters, T turns Roman transliteration (IAST) on or off, and
  * B saves the verse being read (FullChapterVerses listens for dharma:bookmark-active).
  * Renders nothing; the chapter page loads it after hydration, so it is never on home.
  */
 export function ChapterKeyboardNav({ prevHref, nextHref }: Props) {
   const router = useRouter();
-  const { theme, setTheme } = useTheme();
+  const { settings, update } = useReaderSettings();
 
   useEffect(() => {
     function onKeyDown(e: KeyboardEvent) {
       if (shouldIgnore(e)) return;
       if (e.key === 't' || e.key === 'T') {
         e.preventDefault();
-        setTheme(THEMES[(THEMES.indexOf(theme) + 1) % THEMES.length]);
+        update('showTransliteration', !settings.showTransliteration);
         return;
       }
       if (e.key === 'b' || e.key === 'B') {
@@ -52,7 +52,7 @@ export function ChapterKeyboardNav({ prevHref, nextHref }: Props) {
     }
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [prevHref, nextHref, router, theme, setTheme]);
+  }, [prevHref, nextHref, router, settings.showTransliteration, update]);
 
   return null;
 }
