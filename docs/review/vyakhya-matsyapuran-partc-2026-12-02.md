@@ -1,0 +1,342 @@
+# Matsya Purana व्याख्या, part C (chapters 150 to 176): review note
+
+## Status
+
+- 360 of 2035 entries so far, keys 150:1 to 153:55 in list order. The list is every chapter 150-176 verse with no व्याख्या on master (built from origin/master 82e74a5); the "Sense" verses (garbled OCR English in `commentary`) are excluded and left to the part-B thread. Keys are plain chapter:verse.
+- Confidence after independent verification: 359 high, 1 low, none medium. Low only where the Sanskrit is corrupt or truly ambiguous; each says what is uncertain.
+- 306 entries carry a reviewNote.
+- Model: Opus writers, each group checked by a separate Opus verifier (Sonnet parts, if any, are listed below).
+
+## How checked
+
+- **Drafting:** writers worked from the part-B Matsya brief (docs/vyakhya-guide.md voice, 200 to 280 words, three movements) from the Sanskrit.
+- **Independent verification:** for every group of three files a separate reader who had not written them checked each entry against the Sanskrit and its chapter (speaker, meaning, quoted words, outside quotations, invented detail, caveats, warmth), fixed faults and set high or low. Reports are in reports.txt.
+- **Mechanical checks on every file after verification:** keys match the list; 170 to 290 words without caveats; no nukta letters except ड़/ढ़; no first person or तुम outside quotations; no repeated openings or sentences in a file; loan-word list; `scripts/check-hindi-register.mjs` gives `sentences to fix 0`.
+- **Not done:** review by a human Sanskrit reader.
+
+## Standing caveats and where they are used
+
+- **HINSA** (war and killing), 299 entries: 150:1, 150:2, 150:3, 150:4, 150:5, 150:6, 150:7, 150:8, 150:9, 150:10, 150:11, 150:12, 150:14, 150:15, 150:16, 150:17, 150:18, 150:19, 150:20, 150:21, 150:22, 150:23, 150:24, 150:25, 150:26, 150:27, 150:28, 150:29, 150:30, 150:31, 150:32, 150:33, 150:34, 150:35, 150:36, 150:37, 150:38, 150:40, 150:41, 150:42, 150:43, 150:44, 150:45, 150:46, 150:47, 150:48, 150:49, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 150:61, 150:62, 150:63, 150:64, 150:65, 150:66, 150:67, 150:68, 150:69, 150:71, 150:72, 150:73, 150:74, 150:75, 150:76, 150:77, 150:78, 150:79, 150:80, 150:81, 150:82, 150:83, 150:84, 150:85, 150:86, 150:87, 150:88, 150:89, 150:90, 150:91, 150:92, 150:93, 150:96, 150:103, 150:106, 150:107, 150:111, 150:112, 150:116, 150:117, 150:119, 150:120, 150:121, 150:124, 150:126, 150:127, 150:128, 150:129, 150:130, 150:136, 150:138, 150:145, 150:152, 150:157, 150:158, 150:159, 150:160, 150:161, 150:162, 150:163, 150:168, 150:169, 150:170, 150:171, 150:172, 150:173, 150:174, 150:175, 150:180, 150:181, 150:182, 150:183, 150:184, 150:185, 150:186, 150:187, 150:188, 150:189, 150:190, 150:191, 150:192, 150:193, 150:194, 150:195, 150:196, 150:197, 150:198, 150:199, 150:200, 150:201, 150:202, 150:203, 150:204, 150:205, 150:206, 150:207, 150:208, 150:209, 150:210, 150:211, 150:212, 150:213, 150:214, 150:215, 150:216, 150:217, 150:218, 150:219, 150:220, 150:221, 150:222, 150:223, 150:224, 150:225, 150:226, 150:227, 150:228, 150:229, 150:230, 150:231, 150:232, 150:233, 150:234, 150:235, 150:236, 150:237, 150:238, 150:239, 150:240, 150:241, 150:242, 151:1, 151:2, 151:3, 151:5, 151:6, 151:7, 151:8, 151:9, 151:10, 151:11, 151:12, 151:13, 151:14, 151:15, 151:16, 151:17, 151:18, 151:19, 151:20, 151:21, 151:22, 151:23, 151:24, 151:25, 151:26, 151:27, 151:28, 151:29, 151:30, 151:31, 151:32, 151:33, 151:34, 151:35, 151:36, 152:1, 152:2, 152:3, 152:4, 152:5, 152:6, 152:7, 152:8, 152:9, 152:10, 152:11, 152:12, 152:13, 152:14, 152:15, 152:16, 152:17, 152:18, 152:19, 152:20, 152:21, 152:22, 152:23, 152:24, 152:25, 152:26, 152:27, 152:28, 152:29, 152:30, 152:31, 152:32, 152:33, 152:34, 152:35, 152:36, 153:1, 153:3, 153:6, 153:7, 153:8, 153:11, 153:13, 153:14, 153:15, 153:20, 153:27, 153:28, 153:29, 153:30, 153:31, 153:32, 153:33, 153:34, 153:35, 153:36, 153:37, 153:38, 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:50, 153:51, 153:52, 153:53, 153:54, 153:55
+
+## Low confidence (read these first)
+
+- 150:117: First half unclear ('भुजंगास्त्रं विनोदितम्': serpent-weapon launched or dispelled?); both readings stated. Violence caveat added.
+
+## Sensitive entries an editor should read
+
+- **150:85**: Kubera falls on his chariot floor although his chariot was cut to pieces at 150:68 (flagged in the reviewNote).
+- **150:103**: the yaksha warriors' vow to die guarding the crown, treated as martial honour (HINSA) rather than self-harm (PRANA); please confirm.
+- **150:42**: quotes Gita 4.40 'संशयात्मा विनश्यति' (checked).
+- **150:211 and 150:212**: descriptions of Vishnu carry HINSA as part of the battle context; an editor may drop it there.
+- **152:36**: brings in Krishna's popular name 'रणछोड़' from outside the verse; the editor may prefer to drop it.
+- **152:24 and 152:32**: mention the well-known story that the Devi slays Mahisha and Shumbha.
+- Uncertain words flagged in the text: 150:44, 150:160, 150:182, 150:187, 150:213, 150:215, 151:16, 151:23, 151:32, 152:35, 153:54.
+
+## All reviewNotes
+
+- 150:1: Chapter heading 'मत्स्य-पुराण १५०' is merged into the verse text. Violence: battle of Yama and Grasana; caveat added.
+- 150:2: Violence: Grasana's counter-attack; caveat added.
+- 150:3: Violence: exchange of arrows; caveat added.
+- 150:4: Violence: Yama's arrow-shower; caveat added.
+- 150:5: Text has 'चिछेद' for 'चिच्छेद'. Violence: arrows cut down in battle; caveat added.
+- 150:6: Violence: Yama hurls a mace; caveat added.
+- 150:7: Violence: battle action; caveat added.
+- 150:8: Violence: Yama's mount struck down; caveat added.
+- 150:9: Violence: Yama strikes Grasana; caveat added.
+- 150:10: Violence: Grasana falls in battle; caveat added.
+- 150:11: Violence: Yama wounded; caveat added.
+- 150:12: Violence: Kubera enters the battle; caveat added.
+- 150:13: Jambha's actual words are not given in this verse; the explanation does not supply them.
+- 150:14: Violence: Grasana hurls a mace; caveat added.
+- 150:15: Violence: Yama counters with his danda; caveat added.
+- 150:16: Violence: clash of weapons; caveat added.
+- 150:17: Violence: collision of weapons; caveat added.
+- 150:18: Violence: aftermath of the clash; caveat added.
+- 150:19: Violence: Yama's danda strikes Grasana; caveat added.
+- 150:20: Violence: Grasana struck on the head; caveat added.
+- 150:21: Violence: Grasana falls unconscious; caveat added.
+- 150:22: Violence: aftermath of the blow; caveat added.
+- 150:23: Grasana's reflection; syntax of the half-verse is compressed. Violence context; caveat added.
+- 150:24: Violence context: Grasana's resolve; caveat added.
+- 150:25: Violence context: Grasana rises to fight again; caveat added.
+- 150:26: Violence: Grasana takes up his mace; caveat added.
+- 150:27: Text splits 'गच्छन्नाससाद' as 'गच्छन् नाससाद'; read as आससाद. Violence; caveat added.
+- 150:28: Violence: mace hurled at Yama; caveat added.
+- 150:29: Violence: Yama's servants struck; caveat added.
+- 150:30: Violence: a thousand of Yama's servants crushed; caveat added.
+- 150:31: Subject of the first half is not named; read as Yama from context. Violence; caveat added.
+- 150:32: Violence: Grasana attacks the kinkara host; caveat added.
+- 150:33: Violence: Grasana slays Yama's servants; caveat added.
+- 150:34: Violence: list of weapons used on Yama's servants; caveat added.
+- 150:35: Violence: Yama's servants attack Grasana; caveat added.
+- 150:36: Violence: close combat; caveat added.
+- 150:37: Violence: Grasana crushes Yama's servants; caveat added.
+- 150:38: Violence: Grasana fights Yama's servants; caveat added.
+- 150:40: Verse 39 (not in this batch) gives the setting. Violence; caveat added.
+- 150:41: Violence: Yama strikes the tigers of Grasana's chariot; caveat added.
+- 150:42: Violence: chariot destroyed; caveat added. Gita 4.40 quoted.
+- 150:43: Violence: wrestling combat; caveat added.
+- 150:44: The word 'प्रचित्तम्' in the simile is unusual; the explanation says so and reads it as an unsettled mind from context. Violence; caveat added.
+- 150:45: Violence: wrestling combat; caveat added.
+- 150:46: Violence: fist fight; Yama tires; caveat added.
+- 150:47: Violence: Yama and the daitya Grasana in hand-to-hand combat; caveat added.
+- 150:48: Violence: Grasana crushes Yama, blood flows; caveat added.
+- 150:49: Violence: Yama struck down and Grasana's victory roar; caveat added.
+- 150:50: Violence: Grasana returns to his army; Jambha attacks Kubera's army; caveat added.
+- 150:51: Violence: Jambha's arrows hem in Kubera's army; caveat added.
+- 150:52: Violence: Kubera's arrows strike Jambha, his charioteer and flag; caveat added.
+- 150:53: Violence: Kubera's arrows strike Jambha's hands and bow; caveat added.
+- 150:54: Violence: Kubera pierces Jambha and his lion mount; caveat added.
+- 150:55: Violence: Jambha steadies himself and takes up arrows; caveat added.
+- 150:56: Violence: Jambha's arrows strike Kubera's chest; caveat added.
+- 150:57: Violence: Jambha strikes Kubera's charioteer and cuts his bowstring; caveat added.
+- 150:58: Violence: Jambha pierces Kubera's chest with ten arrows; caveat added.
+- 150:59: Violence: Kubera swoons from his wounds and recovers; caveat added.
+- 150:60: Violence: Kubera's shower of arrows; caveat added.
+- 150:61: Violence: Kubera's arrows cover the sun; Jambha cuts them; caveat added.
+- 150:62: Violence: Jambha cuts down Kubera's arrows; caveat added.
+- 150:63: Violence: Kubera destroys Jambha's troops; caveat added.
+- 150:64: Violence: Jambha crushes thousands of yakshas with a mace; caveat added.
+- 150:65: Violence: wounded yakshas gather round Kubera's chariot; caveat added.
+- 150:66: Violence: Kubera slays thousands of daityas with a trident; caveat added.
+- 150:67: Violence: Jambha takes up an axe in rage; caveat added.
+- 150:68: Violence: Jambha hacks Kubera's chariot to pieces; caveat added.
+- 150:69: Violence: Kubera, now on foot, takes up his mace; caveat added.
+- 150:71: Violence: Kubera hurls his mace at Jambha's head; verse 70 (mace description) sits between this and 69.
+- 150:72: Violence: Jambha tries to stop Kubera's mace with a hail of weapons; caveat added.
+- 150:73: Violence: list of weapons hurled by Jambha; kunapa uncertain; caveat added.
+- 150:74: Violence: Kubera's mace strikes Jambha's chest; caveat added.
+- 150:75: Violence: Jambha falls unconscious, bleeding; caveat added.
+- 150:76: Violence: Kujambha, enraged, turns on Kubera; caveat added.
+- 150:77: Violence: Kujambha's net of arrows cut by Kubera; caveat added.
+- 150:78: Violence: arrow duel of Kubera and Kujambha; caveat added.
+- 150:79: Violence: Kubera takes up a belled spear (shakti); caveat added.
+- 150:80: Violence: Kubera hurls the spear at Kujambha; caveat added.
+- 150:81: Violence: Kubera's spear tears Kujambha's heart (simile of greed); caveat added.
+- 150:82: Violence: the spear passes through Kujambha, who recovers; caveat added.
+- 150:83: Violence: Kujambha strikes Kubera's chest with a pattisha; caveat added.
+- 150:84: Violence: Kujambha's blow likened to a wicked man's cutting words; caveat added.
+- 150:85: Violence: Kubera falls senseless. Text has him fall on the chariot floor though his chariot was cut in v68; explained as is.
+- 150:86: Violence: Nirriti and his rakshasa army advance; caveat added.
+- 150:87: Violence: Nirriti charges Kujambha; rakshasas fight on the gods' side; caveat added.
+- 150:88: Violence: Kujambha sends his troops against Nirriti; caveat added.
+- 150:89: Violence: Nirriti leaps down with his sword; caveat added.
+- 150:90: Violence: Nirriti cuts down the daityas on all sides; caveat added.
+- 150:91: Violence: Nirriti's fury as he slays the danavas; caveat added.
+- 150:92: Violence: Kujambha leaves Kubera to attack Nirriti; caveat added.
+- 150:93: Violence: Jambha takes Kubera's followers captive in battle; caveat added.
+- 150:96: Violence: Kubera looses the Garuda weapon on the asura army; caveat added.
+- 150:99: Second half: 'तेजस्ते' read as तेजः ते ('they praise'); the verse does not name who praises.
+- 150:103: Warriors resolve to die in battle guarding the crown; read as martial honour (HINSA), not self-harm, so PRANA not added; editor may confirm.
+- 150:106: Violence: the crown's guardians are crushed; caveat added. Verse calls Kubera's yakshas 'निशाचर'.
+- 150:107: Violence: the asura crushes the guards and seizes Kubera's crown; caveat added.
+- 150:111: Violence: Nirriti's rain of weapons on the blinded asura army; caveat added.
+- 150:112: Violence: the asura army is struck down in the darkness; caveat added.
+- 150:116: Violence: the asuras resume battle with cruel intent; caveat added.
+- 150:117: First half unclear ('भुजंगास्त्रं विनोदितम्': serpent-weapon launched or dispelled?); both readings stated. Violence caveat added.
+- 150:119: Violence: Nirriti pierces Kujambha with arrows; caveat added.
+- 150:120: Violence: Nirriti cuts down Kujambha's arrows and banner; caveat added.
+- 150:121: Violence: Kujambha's charioteer is shot down; caveat added.
+- 150:123: Text slip: 'चोदयखण्डेन्दुदशकेन' read as 'च उदयखण्डेन्दुदशकेन' (shield with ten crescent moons).
+- 150:124: Violence: Nirriti strikes Kujambha with a mace; caveat added.
+- 150:126: Violence: Kujambha seizes Nirriti by the hair and pins him down; caveat added.
+- 150:127: Violence: Kujambha tries to behead Nirriti; caveat added.
+- 150:128: Violence: Varuna binds Kujambha with his noose; caveat added.
+- 150:129: Violence: Varuna strikes the bound asura 'abandoning mercy', blood described; caveat added.
+- 150:130: Violence: the wounded asura streaming blood; caveat added.
+- 150:136: Violence: the asura army is struck down by cold weapons; caveat added.
+- 150:138: Violence: asura limbs burned by frost; caveat added.
+- 150:141: Reads शराः as शूराः (script slip).
+- 150:145: Violence: threat that Taraka will kill deserters; caveat added.
+- 150:152: Violence: Surya foresees a destructive clash; caveat added.
+- 150:157: Violence: Kalanemi kills his own troops under illusion; caveat added.
+- 150:158: Violence: Kalanemi slaughters with many weapons; caveat added.
+- 150:159: Violence: graphic slaughter by Kalanemi, kept brief; caveat added.
+- 150:160: Violence: slain asuras revert to their own form; caveat added. The compound सुरधर्षिताः is unclear; the explanation flags it, the overall sense is certain.
+- 150:161: Violence: context of slaughter; caveat added.
+- 150:162: Violence: Nemi reports the slain; caveat added.
+- 150:163: Violence: ten lakh daityas slain; caveat added.
+- 150:168: Violence: Surya scorches the danava army; caveat added.
+- 150:169: Violence: danava lords blinded; caveat added.
+- 150:170: Violence: suffering of animals and warriors in battle; caveat added.
+- 150:171: Violence: suffering of the danava army; caveat added.
+- 150:172: Violence: danavas trapped by forest fire; caveat added.
+- 150:173: Violence: danavas collapse senseless; caveat added.
+- 150:174: Violence: aftermath of battle; caveat added.
+- 150:175: Violence: dying danavas described with blood; kept brief; caveat added.
+- 150:180: Violence: weapon-rain on the gods; caveat added.
+- 150:181: Violence: gods oppressed by weapon-rain; caveat added.
+- 150:182: Violence: gods in terror during battle; caveat added. The phrase स्वेषु बाधे is unclear; flagged, overall sense certain.
+- 150:183: Violence: gods hiding in fear; caveat added.
+- 150:184: Violence: gods routed in battle; caveat added.
+- 150:185: Violence: wounded and dismembered warriors, kept brief; caveat added.
+- 150:186: Violence: battlefield wreckage; caveat added.
+- 150:187: Violence: earth covered in blood; caveat added. विकृताविकृता is uncertain (possibly corrupt); both readings give the same sense, flagged in the text.
+- 150:188: Violence: mass slaughter numbers; caveat added.
+- 150:189: Violence: mass slaughter numbers in the battle; caveat added.
+- 150:190: Violence: countless slain by Kalanemi; caveat added.
+- 150:191: Violence: the Ashvins enter the battle; caveat added.
+- 150:192: Violence: the Ashvins attack Kalanemi; caveat added.
+- 150:193: Violence: Kalanemi wounded in the vitals; caveat added.
+- 150:194: Violence: Kalanemi's discus breaks the Ashvins' chariot; caveat added.
+- 150:195: Violence: arrow-rain on the Ashvins; caveat added. Sanskrit 'भिषजो' read as 'भिषजोः'.
+- 150:196: Violence: the Ashvins counter Kalanemi's arrows; caveat added.
+- 150:197: Violence: Kalanemi takes up an iron mace; caveat added.
+- 150:198: Violence: Kalanemi hurls the mace; caveat added.
+- 150:199: Violence: the Ashvins' chariots crushed; caveat added.
+- 150:200: Violence: the mace splits the earth; caveat added.
+- 150:201: Violence: the Ashvins loose the vajra weapon; caveat added.
+- 150:202: Violence: vajra strikes on Kalanemi; caveat added.
+- 150:203: Violence: Kalanemi's chariot and armour shattered; caveat added.
+- 150:204: Violence: Kalanemi uses the Narayana weapon; caveat added.
+- 150:205: Violence: Kalanemi tries to capture the Ashvins alive; caveat added.
+- 150:206: Violence: the Ashvins flee to Indra; caveat added.
+- 150:207: Violence: Kalanemi pursues the Ashvins to Indra; caveat added.
+- 150:208: Violence: all beings terrified by Kalanemi; caveat added.
+- 150:209: Violence: portents at Indra's peril; caveat added.
+- 150:210: Violence: cosmic portents of the war; caveat added.
+- 150:211: Violence: context of the gods-asura war; Vishnu awakens; caveat added.
+- 150:212: Violence: context of the war; dhyana description of Vishnu; caveat added.
+- 150:213: Violence: context of the war; caveat added. Compound 'नागावस्थितवर्ष्मणि' uncertain.
+- 150:214: Violence: Vishnu enters the battle; caveat added.
+- 150:215: Violence: danavas besiege Indra; caveat added. Compound 'वंशशालिभिः' in the simile is uncertain.
+- 150:216: Violence: context of the war; simile of good karma protecting; caveat added.
+- 150:217: Violence: context of the war; caveat added.
+- 150:218: Violence: context of the war; caveat added.
+- 150:219: Violence: the asuras resolve to attack Vishnu; caveat added.
+- 150:220: Violence: the asuras' words before the attack; caveat added.
+- 150:221: Violence: the danavas surround Vishnu; caveat added.
+- 150:222: Violence: ten asura maharathas attack Vishnu; caveat added.
+- 150:223: Violence: list of asura attackers; caveat added.
+- 150:224: Violence: asuras shoot at Vishnu and Garuda; caveat added.
+- 150:225: Violence: Vishnu strikes back at the asuras; caveat added.
+- 150:226: Violence: Kalanemi pierces Vishnu's chest; caveat added.
+- 150:227: Violence: arrows in Vishnu's chest described poetically; caveat added.
+- 150:228: Violence: Vishnu hurls a mace at Kalanemi; caveat added.
+- 150:229: Violence: Kalanemi cuts down Vishnu's mace; caveat added.
+- 150:230: Violence: Vishnu strikes Kalanemi with a spear; caveat added.
+- 150:231: Violence: Kalanemi recovers and takes up a spear; caveat added.
+- 150:232: Violence: Kalanemi wounds Vishnu's arm; caveat added.
+- 150:233: Violence: Vishnu wounded, takes up a bow; caveat added.
+- 150:234: Violence: Vishnu's arrows pierce Kalanemi; caveat added.
+- 150:235: Violence: Kalanemi's charioteer, banner and bow struck; caveat added.
+- 150:236: Violence: Kalanemi wounded and bleeding; caveat added.
+- 150:237: Violence: wounded Kalanemi, Vishnu takes up the mace; caveat added.
+- 150:238: Violence: mace strikes Kalanemi's head; caveat added.
+- 150:239: Violence: Kalanemi's head crushed, kept brief; caveat added.
+- 150:240: Violence: Kalanemi falls unconscious; caveat added.
+- 150:241: Violence: Vishnu spares the fallen Kalanemi; caveat added.
+- 150:242: Violence: Vishnu foretells Kalanemi's death; six-pada verse; caveat added.
+- 151:1: Chapter opens; leading 'मत्स्य-पुराण १५१' is a digital heading, not part of the verse. Violence context; caveat added.
+- 151:2: Compound 'सुधाविरचिताङ्कुरे' is unclear; tentative sense given. Battle context; caveat added.
+- 151:3: Battle: Nimi advances on an elephant; caveat added.
+- 151:5: Battle: danava leaders and mounts listed; caveat added.
+- 151:6: Violence: danavas attack Vishnu; caveat added.
+- 151:7: Violence: danava weapons against Vishnu; caveat added.
+- 151:8: Violence: all danavas strike Narayana together; caveat added.
+- 151:9: Violence: weapons absorbed by Hari; caveat added.
+- 151:10: Violence: Vishnu takes up bow and arrows; caveat added.
+- 151:11: Violence: Vishnu charges the danava army; caveat added.
+- 151:12: Violence: Vishnu's arrows strike Nimi, Mathana and Shumbha; caveat added.
+- 151:13: Violence: Vishnu's arrows strike Mahisha, Jambha and the rest; caveat added.
+- 151:14: Violence: danavas fight on in anger; caveat added.
+- 151:15: Violence: Vishnu's bow is cut; caveat added.
+- 151:16: Violence: Garuda and Vishnu struck; caveat added.
+- 151:17: Violence: Vishnu hurls the mace at Mathana; caveat added.
+- 151:18: Violence: Nimi shatters Vishnu's mace; caveat added.
+- 151:19: Violence: Vishnu hurls a mudgara at Nimi; caveat added.
+- 151:20: Violence: three daityas block Vishnu's mudgara; caveat added.
+- 151:21: Violence: Mahisha blocks the mudgara; simile about the wicked kept neutral; caveat added.
+- 151:22: Violence: Vishnu hurls a belled shakti at Jambha; caveat added.
+- 151:23: 'गजो दानवनन्दनः' is ambiguous (a danava named Gaja, or Nimi's elephant); both readings given. Battle context; caveat added.
+- 151:24: Violence: Vishnu fits the Raudra astra; caveat added.
+- 151:25: Violence: Raudra astra fills the world; caveat added.
+- 151:26: Text reads 'सेननीः', taken as 'सेनानीः' (general). Violence context; caveat added.
+- 151:27: Violence: Brahmastra counters the Raudra astra; caveat added.
+- 151:28: Violence: Vishnu invokes the Kaladanda astra; caveat added.
+- 151:29: Violence: omens as the Kaladanda astra is fitted; caveat added.
+- 151:30: Violence: danavas deploy divine astras; caveat added.
+- 151:31: Violence: danava astras against the Kaladanda; metre changes to upajati; caveat added.
+- 151:32: Violence: mass killing by the Kaladanda astra, kept brief; 'संध्या' read as 'संधां'; caveat added.
+- 151:33: Violence: Kaladanda pacified, Vishnu's wrath rises; caveat added.
+- 151:34: Violence: Vishnu hurls the discus at Grasana; caveat added.
+- 151:35: Violence: daityas cannot stop the discus; simile on fate and futile effort explained; caveat added.
+- 151:36: Violence: Grasana slain by the discus, kept brief; caveat added.
+- 152:1: Chapter heading merged into the verse text; violence: battle with the asuras, caveat added.
+- 152:2: Weapon list in battle with the asuras; 'kunapa' read as a weapon name; caveat added.
+- 152:3: Violence: battle with the asuras; caveat added. Minor grammatical slip 'tanastran' noted.
+- 152:4: Violence: battle with the asuras; caveat added.
+- 152:5: Violence: battle with the asuras; caveat added.
+- 152:6: Violence: battle with the asuras; Vishnu's weariness presented as lila; caveat added.
+- 152:7: Violence: battle with the asuras; caveat added.
+- 152:8: Violence: battle with the asuras; caveat added.
+- 152:9: Violence: battle with the asuras; caveat added.
+- 152:10: Violence: battle with the asuras; caveat added.
+- 152:11: Violence: battle with the asuras; caveat added.
+- 152:12: Violence: battle with the asuras; caveat added.
+- 152:13: Violence: battle with the asuras; Vishnu staggering presented as lila; caveat added.
+- 152:14: Violence: Vishnu crushes the asura Mathana; divine anger read as protection of dharma; caveat added.
+- 152:15: Violence: death of the asura Mathana; caveat added.
+- 152:16: Violence: battle with the asuras; caveat added.
+- 152:17: Violence: battle with the asuras; caveat added.
+- 152:18: Violence: battle with the asuras; caveat added.
+- 152:19: Violence: battle with the asuras; caveat added.
+- 152:20: Violence: battle with the asuras; caveat added.
+- 152:21: Violence: battle with the asuras; caveat added.
+- 152:22: Violence: battle with the asuras; caveat added.
+- 152:23: Violence: battle with the asuras; caveat added.
+- 152:24: Refers to Brahma's boon that Mahisha is to be slain by a woman (the Devi); violence caveat added.
+- 152:25: Violence: battle with the asuras; caveat added.
+- 152:26: Violence: battle with the asuras; caveat added.
+- 152:27: Violence: battle with the asuras; implied verb supplied from the next verse; caveat added.
+- 152:28: Violence: battle with the asuras; caveat added.
+- 152:29: Violence: battle with the asuras; typo 'bhubhau' for 'bhumau' noted; caveat added.
+- 152:30: Violence: battle with the asuras; caveat added.
+- 152:31: Violence: battle with the asuras; caveat added.
+- 152:32: Refers to the tradition that Shumbha is slain by the Devi as a maiden; 'svalpatarair ahobhih' attachment is ambiguous; violence caveat added.
+- 152:33: Violence: battle with the asuras; caveat added.
+- 152:34: Violence: battle with the asuras; the fall of Vishnu presented as lila; caveat added.
+- 152:35: Violence: battle with the asuras; 'surabhighataih' unclear, possibly 'sharabhighataih'; caveat added.
+- 152:36: Violence: battle with the asuras; Vishnu's retreat presented as lila; caveat added.
+- 153:1: Chapter heading merged into the verse text; violence caveat added.
+- 153:3: Violence: battle with the asuras; caveat added.
+- 153:4: 'Nicha' read as a base adversary in conduct, not by birth.
+- 153:6: Violence: recalls the slaying of Hiranyaksha and Hiranyakashipu; caveat added.
+- 153:7: Violence: recalls the end of Hiranyakashipu; Gita 2.63 cited for 'smritivibhrama'; caveat added.
+- 153:8: Violence: destruction of the daityas; Gita 4.8 cited; caveat added.
+- 153:11: Violence: the boons that fix how each asura can be slain; caveat added.
+- 153:13: Violence: Vishnu urges Indra to slay Jambha; caveat added. 'jagadvaram' read as 'most mighty in the world'.
+- 153:14: Violence: call to uproot Jambha in battle; caveat added.
+- 153:15: War: Indra orders the battle array; caveat added.
+- 153:16: 'Harih' read as Indra (who ordered the array in verse 15); Vishnu is possible, and the text says so.
+- 153:19: List of the eleven Rudras; names differ across Puranas.
+- 153:20: Violence: the Rudras tear apart the danavas; caveat added.
+- 153:27: Violence: the gods march delighted at the prospect of slaying the daityas; caveat added. 'vishramayantah' read as 'vishravayantah'.
+- 153:28: Violence: the army as a cause of grief to the daityas; caveat added.
+- 153:29: Violence: Gajasura advances on the gods; caveat added.
+- 153:30: Violence: Gajasura crushes and hurls the gods; caveat added.
+- 153:31: Violence: Gajasura strikes the gods with his axe; caveat added.
+- 153:32: Violence: list of weapons hurled at Gajasura; caveat added.
+- 153:33: Violence: Gajasura swallows the gods' weapons; caveat added.
+- 153:34: Violence: Gajasura fells the gods; caveat added.
+- 153:35: Violence: panic in the gods' ranks under Gajasura's attack; caveat added.
+- 153:36: Violence: the Rudras rouse themselves to fight; 'ahamkara' read as a warrior's self-respect; caveat added.
+- 153:37: Violence: the Rudras' battle cry; caveat added.
+- 153:38: Violence: Kapali readies his trident; caveat added.
+- 153:39: Violence: Kapali charges Gajasura; caveat added.
+- 153:40: Violence: Kapali and the Rudras strike Gajasura; caveat added.
+- 153:41: Violence: the Rudras wound Gajasura; caveat added.
+- 153:42: Violence: wounds of Gajasura described through a lotus-lake simile; kept non-graphic; caveat added.
+- 153:43: Violence: Gajasura, wounded, turns to strike back; caveat added.
+- 153:44: Violence: Gajasura gores the Rudra Shambhu; caveat added.
+- 153:45: Violence: the nine Rudras attack Gajasura; caveat added.
+- 153:46: Violence: harsh simile of jackals on a dead buffalo; caveat added.
+- 153:47: Violence: Gajasura tramples the nine Rudras; caveat added.
+- 153:48: Violence: Kapali seizes Gajasura's trunk; caveat added.
+- 153:49: Violence: Gajasura whirled by Kapali, near death; caveat added.
+- 153:50: Violence: Kapali flays the fallen Gajasura; kept brief; caveat added.
+- 153:51: Violence: Kapali wears the bloody elephant hide (Gajasura-samhara motif); kept brief; caveat added.
+- 153:52: Violence: the danavas flee after Gajasura's death; caveat added.
+- 153:53: Violence: the daityas see the fierce Rudra everywhere; Gita 6.30 quoted; caveat added.
+- 153:54: Violence: a new asura charges on an elephant; 'hatadundubhina' is unclear in the text; caveat added.
+- 153:55: Violence: Nimi charges the gods' army; half-verse; caveat added.
