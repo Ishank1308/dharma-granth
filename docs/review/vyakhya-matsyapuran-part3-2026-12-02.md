@@ -1,0 +1,174 @@
+# Matsya Purana व्याख्या: review note (cumulative)
+
+**Status:** 360 verses not yet on master are ready to publish (22:89 to 32:9), files mpv000 to mpv072, out of 3,431 missing in this part (chapters 7 to 99; chapters 100 to 176 and the Sense verses are in part-b/ from another thread). Confidence: 354 high, 6 low, 0 medium. More parts follow, one run at a time. Keys are plain `chapter:verse` (site chapter = adhyaya; chapters 1 to 6 have no verses). Keys already on master (checked at f2401e8f) are left out: 722 in this rebuild.
+
+**How checked:** every entry was drafted from the Sanskrit by one writer and verified by a separate reader against the Sanskrit and the chapter (speaker, meaning, quoted words, outside quotations, invented detail, theology, caveats, warmth), who set high or low. Every file passed `chkv.sh` and ran cleanly at handover. Because the larger model had hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for Kurma. The e-text has almost no printed Hindi and few speaker labels, so every entry is translated from the Sanskrit. The two model entries (7:1, 7:2) were written by the lead and verified separately.
+
+## Low confidence (Sanskrit corrupt or ambiguous)
+
+- 23:5: Syntax of tam drishtva chashtamamshena is unclear; the Soma etymology (sa-Uma) is a conjectured Puranic reading.
+- 23:46: Last two padas are obscure in the e-text; the woman is spoken of as property (STRI caveat); read with care.
+- 25:48: The compound 'अब्राह्मणं कर्तुमिच्छन्ति' is ambiguous in the Sanskrit; the sense given is the likeliest reading.
+- 25:51: Second half of the verse is syntactically ambiguous (ब्राह्मीं/आसुरी माया, त्वयि स्थिते); the text says so plainly. Mentions the killing and the surā briefly.
+- 27:32: Sanskrit is terse and ambiguous (गायना, who 'I' is, subject of सा प्राह); marked low. Read verses 32 to 35 together.
+- 31:17: Second half of the verse is uncertain in sense; low confidence, editor should check the Sanskrit text.
+
+## Caveats added
+
+- **HINSA** (26): 23:37, 23:38, 23:39, 23:40, 23:41, 23:42, 23:43, 23:44, 23:45, 24:12, 24:23, 24:24, 24:25, 24:37, 24:38, 24:41, 24:49, 25:10, 25:11, 25:12, 25:31, 25:32, 25:39, 27:2, 29:4, 29:5
+- **PHAL** (9): 22:91, 22:92, 22:93, 22:94, 24:20, 24:26, 24:36, 25:2, 25:3
+- **VARNA** (16): 25:55, 25:62, 25:63, 27:10, 27:33, 27:34, 27:35, 29:24, 30:18, 30:19, 30:20, 30:23, 30:25, 30:26, 30:33, 32:5
+- **STRI** (24): 23:23, 23:24, 23:25, 23:26, 23:27, 23:29, 23:30, 23:31, 23:46, 24:6, 24:29, 24:59, 26:20, 30:35, 30:36, 31:5, 31:6, 31:9, 31:12, 31:13, 31:19, 31:21, 31:22, 31:23
+- **NARAK** (1): 25:59
+- **ATMA** (6): 25:35, 25:41, 25:46, 25:53, 29:9, 29:10
+- **NINDA** (2): 24:47, 24:48
+- **BALI** (1): 28:6
+
+## Other entries with a review note
+
+- 22:91: Second half of the verse (puraa malaye na kathitam) is unclear; reading is uncertain. Merit promise: PHAL.
+- 22:92: Half-verse only; merit promise: PHAL.
+- 22:93: Merit promise: PHAL.
+- 22:94: Closes the shraddha section of adhyaya 22; merit promise: PHAL.
+- 23:13: The sense of dvijesha is not fixed by the verse; read as epithet of the moon.
+- 23:15: The identification of the 27 daughters with the 27 nakshatras is tradition, not in this verse.
+- 23:16: The unit padma-sahasra-sahasrani dasha is not clear (years or offerings); text says so.
+- 23:21: Subject of brahmatvam (read as Hari) depends on compressed Sanskrit; slight ambiguity.
+- 23:23: Mildly erotic framing (goddesses drawn to Soma); STRI caveat added; kept non-graphic.
+- 23:24: List of goddesses leaving husbands for Soma; STRI caveat; allegorical reading is tradition, not stated in the verse.
+- 23:25: Continuation of list of goddesses leaving husbands; STRI caveat; allegorical reading of names is tradition, not stated.
+- 23:26: Dhriti and Nandi: reading of 'pitam nandim' is uncertain; STRI caveat.
+- 23:27: Powerful wrongdoer unchecked; STRI caveat.
+- 23:29: Descriptive passage about a woman's body in kavya style; kept brief and non-graphic; STRI caveat.
+- 23:30: Abduction of Tara (violence against a woman, wife of a guru); STRI caveat; kept non-graphic.
+- 23:31: Tara's consent portrayed ambiguously after the abduction; STRI caveat.
+- 23:37: Preparation for battle (Shiva vs Soma); HINSA caveat.
+- 23:38: Army of Shiva's ganas; numbers uncertain; vetala etc. read as continuing in 23:39; HINSA caveat.
+- 23:39: Sentence runs on from 23:38 (chariot-borne host read as Shiva's side, only Soma in last pada); numbers uncertain; HINSA caveat.
+- 23:40: Battle description; HINSA caveat added. Subject (Soma's host) inferred from the previous verse.
+- 23:41: Shiva advances against Soma; HINSA caveat added.
+- 23:42: War imagery; HINSA caveat added.
+- 23:43: Brahmashira and Somastra released; HINSA caveat added.
+- 23:44: Fear of the cosmos at the clash of the two weapons.
+- 23:45: Brahma intervenes and questions Soma; HINSA caveat added.
+- 24:1: First verse of chapter 24 (the heading was ignored); birth of Budha.
+- 24:3: Naming explanation; the Gajavaidyaka text is named in the verse.
+- 24:6: Tara's silence at being questioned; STRI caveat added.
+- 24:8: The word 'गृहसाम्य' is unclear (possibly 'ग्रह'); read with care.
+- 24:9: Genealogical verse.
+- 24:12: Slaying of daityas by Pururavas; HINSA caveat added.
+- 24:18: A curse by Artha; read as a narrative device.
+- 24:19: A curse by Kama; mentions separation from Urvashi.
+- 24:20: Dharma's boon of long life and lineage; PHAL caveat added.
+- 24:23: Abduction of Urvashi and Chitralekha by Keshi; HINSA caveat added for the battle that follows.
+- 24:24: Pururavas defeats Keshi with the Vayavya weapon; HINSA caveat added.
+- 24:25: Relative clause 'येन' read as referring to Keshi ('तम्' of the previous verse); HINSA for war reference.
+- 24:26: Boons given by Indra; PHAL caveat added.
+- 24:29: Erotic sentiment kept to a short note; STRI caveat added.
+- 24:30: A curse by Bharata on Urvashi; read as a narrative device.
+- 24:31: A curse by Bharata; 'पिशाचत्व' used for the state of separation.
+- 24:33: Genealogical list (first six names of eight).
+- 24:34: Genealogical list.
+- 24:35: Genealogy; Raji's hundred sons known as Rajeya.
+- 24:36: Raji worships Vishnu and receives boons; PHAL caveat added.
+- 24:37: Raji's boon and the long war of gods and asuras; HINSA caveat added.
+- 24:38: Prahlada and Indra war; HINSA caveat added.
+- 24:41: War and slaying of asuras; HINSA caveat added.
+- 24:47: Mentions jina-dharma as veda-bahya in a ruse; NINDA caveat added.
+- 24:48: Veda-bahya and hetuvada described as fallen; NINDA caveat added.
+- 24:49: Indra slays the sons of Raji; HINSA caveat added.
+- 24:59: Sensual desire of the king (young women as objects of enjoyment), kept to a short non-graphic note; STRI caveat added.
+- 24:60: Second half of the line is terse; reading of 'yauvanena kim' follows the Sanskrit and is somewhat ambiguous.
+- 24:61: Father asks sons to exchange old age for their youth; the story is not a rule of filial duty.
+- 24:64: Yayati curses the four sons; a story element, not an endorsement.
+- 24:65: Sanskrit reads 'jarAM mA dehi'; sense (accept old age) is clear from the next verse.
+- 25:2: Phala-shruti: merit and longevity claimed for the story.
+- 25:3: Phala-shruti epithets (punya, pavitra, ayushya) on the Yayati story.
+- 25:10: War and slaying of danavas; HINSA caveat added.
+- 25:11: Revival of slain asuras by Shukra's vidya; HINSA caveat added.
+- 25:12: Slaying of gods in battle; HINSA caveat added.
+- 25:31: Violence: the Danavas kill Kacha; HINSA caveat added.
+- 25:32: Violence: dismemberment of Kacha; kept brief. HINSA caveat added.
+- 25:35: Statement 'without him I do not live' (ATMA caveat added); it is an expression of grief, not instruction.
+- 25:39: Violence: killing, burning and powdering of Kacha, and the surā; kept brief. HINSA caveat added.
+- 25:41: Repeated statement 'without him I do not live' (ATMA caveat added); it is expression of grief, not instruction.
+- 25:46: Devayani speaks of not eating / following Kacha's path (ATMA caveat added); an expression of grief, not instruction.
+- 25:53: Devayani says she cannot live if her father is harmed (ATMA caveat added); an expression of grief, not instruction.
+- 25:55: 'Except one Brahmin' (VARNA caveat added); the verse names the single exception (Kacha) and gives no general rule.
+- 25:56: The verse asks Kacha to split Shukra's belly; the narrative frame is a well-known story.
+- 25:59: Text of the adjective phrase about the guru's radiant forehead is obscure; the warning about those who disregard the guru is stated in the verse's own terms; NARAK caveat added for the 'sinful worlds'.
+- 25:60: Recalls the well-known story of Kacha's ashes mixed in wine; the sentence is elliptical and its construction depends on the next verse.
+- 25:62: Rule against brahmins drinking liquor, brahmahatya comparison; VARNA caveat added.
+- 25:63: Declaration of a rule for vipras; VARNA caveat added.
+- 25:66: Ends adhyaya 25; the 'thousand years' is the text's idiom for a long period.
+- 26:1: Adhyaya 26 begins; the label 'मत्स्य-पुराण २६' ignored as digitisation heading.
+- 26:6: The printed Sanskrit seems to swap मम/तव in the first half; the sense (Shukra worshipful to Kacha, Devayani even more so) is clear from context.
+- 26:9: The relationship phrase (guruputrasya putro me ... na tu tvam asi me pituh) is terse and its construction uncertain; only the conclusion (mutual respect) is stated.
+- 26:13: Refers to the well-known story of Kacha inside Shukra's belly.
+- 26:15: Verse as printed seems to carry a full line plus a half; read as a single speech of Kacha.
+- 26:20: Mutual curses of Kacha and Devayani; present as tradition without endorsing; STRI caveat added.
+- 26:21: Speaker and construction of the verse are ambiguous in the text; read as Kacha accepting the curse while affirming the lineage of the vidya.
+- 26:24: Gods' promise of a share in sacrificial portions, a form of praise.
+- 27:1: Adhyaya 27 begins; the heading 'मत्स्य-पुराण २७' ignored as digitisation label.
+- 27:2: Gods urge Indra to slay the asuras; HINSA caveat added.
+- 27:4: Indra's trick of mixing the girls' clothes; no explicit content.
+- 27:8: Devayani's harsh words; spoken in anger, not endorsed.
+- 27:10: Devayani's comparison of her father and Sharmishtha's father; spoken in anger, not an endorsement of any ranking; VARNA caveat added.
+- 27:12: Sharmishtha pushes Devayani into a well, a violent act in the story; condemned by tradition as the result of anger.
+- 27:13: Sharmishtha leaves Devayani in the well believing her dead; violence presented as a moral cautionary tale.
+- 27:27: The verb हता can mean killed; context shows Devayani lives, so rendered as struck.
+- 27:30: Shukra's remark could be read as blaming the victim; stated as his opinion, and Devayani answers it next.
+- 27:33: Quarrel over ranking of givers and receivers; VARNA caveat added.
+- 27:34: Quarrel over ranking of givers and receivers; VARNA caveat added.
+- 27:35: Speakers change mid-verse (Devayani, then an unnamed reply); verse 36 is absent in the data; VARNA caveat added for the ranking of givers and receivers.
+- 27:37: Verse 36 is absent in the data; 'नाहुष' read as king of Nahusha's line (Yayati).
+- 28:3: The locative अक्रोधने can be read two ways; both given.
+- 28:6: Ashvamedha (a rite with animal sacrifice) is only a comparison; BALI caveat added.
+- 28:11: The reading ये नैनम् seems to stand for ये त्वेनम्; sense taken from the preceding verse.
+- 29:1: First verse of ch. 29; the heading label is ignored.
+- 29:3: Last clause on the trivarga is hard to parse; rendered cautiously. Inherited consequence is the tradition's belief.
+- 29:4: Mentions Kacha's killing (well-known story); HINSA caveat added.
+- 29:5: Refers to the killing of Kacha and the blow to Devayani; HINSA caveat added.
+- 29:7: Speaker and exact sense of this verse are inferred from context; sentence order is loose.
+- 29:9: Threat of entering the ocean (self-destruction); ATMA caveat added.
+- 29:10: Shukra's outburst tells the asuras to enter the ocean; not an instruction to anyone; ATMA caveat added.
+- 29:17: Devayani demands Sharmishtha as her maid; servitude theme.
+- 29:20: Servitude (daasitva) imposed on Sharmishtha; no listed caveat fits, editor may check tone.
+- 29:24: Speaker not stated in the verse, read as Devayani from context; a brahmin and kshatriya father comparison, VARNA caveat added.
+- 29:26: Narrative bridge; the verse only introduces Devayani's reply.
+- 29:28: Closing verse of adhyaya 29, narrative only.
+- 30:1: First verse of ch.30; heading 'मत्स्य-पुराण ३०' ignored.
+- 30:3: 'मधु' drink: exact nature unclear (sweet drink / spring nectar); kept neutral.
+- 30:9: 'शुको' read as शुक्र (OCR/typo).
+- 30:10: Sharmishtha introduced as friend and maid; servitude theme.
+- 30:17: Devayani proposes marriage; no caveat listed fits.
+- 30:18: Inter-varna marriage rule (brahmin daughter / kshatriya king); VARNA caveat.
+- 30:19: Brahma-kshatra unity argument; VARNA caveat.
+- 30:20: Four varnas, brahmin ranked highest; VARNA caveat added. Editor should read.
+- 30:21: Refers to the well-known well episode; kept brief.
+- 30:23: Brahmin's wrath compared to snake and fire; VARNA caveat.
+- 30:25: Brahmin's anger destroying kingdoms; VARNA caveat.
+- 30:26: Refusal pending father's consent; VARNA caveat for brahmin-power framing.
+- 30:29: Terse grammar of 'darsayamasa'; sense kept general.
+- 30:33: Varna-mixing (varnasankara) concern; VARNA caveat added.
+- 30:35: Marriage duties in older social setting; STRI caveat added.
+- 30:36: Instruction about a second woman; STRI caveat added.
+- 31:5: Mentions ritukala; STRI caveat added.
+- 31:6: Reproductive-age references; STRI caveat.
+- 31:9: Sharmishtha's desire for a child by the king; STRI caveat; kept non-graphic.
+- 31:12: Her appeal to the king's authority over women of his household; STRI caveat.
+- 31:13: Request of a union, kept non-graphic; STRI caveat.
+- 31:16: Sharmishtha's list of permitted untruths; reviewer should note it is her argument, which Yayati answers next.
+- 31:19: Sharmishtha's argument that a friend's husband is her husband; not a general rule; STRI caveat.
+- 31:21: Plea for a child tied to dharma; older view of motherhood; STRI caveat.
+- 31:22: Wife, slave and son called propertyless; older social view; STRI caveat.
+- 31:23: Sharmishtha's status as Devayani's maid used as argument; STRI caveat.
+- 31:24: Yayati accepts her argument though it conflicts with Shukra's restriction.
+- 31:25: Union described in minimal, non-graphic terms.
+- 31:27: Ends adhyaya 31; no colophon text in this verse.
+- 32:1: Colophon heading 'matsya-purana 32' ignored; verse follows 31.
+- 32:3: Sharmishtha's account of an unnamed sage contradicts the preceding verses (the father was the king); editor to read.
+- 32:4: Her claim 'I speak the truth' while withholding the father's identity.
+- 32:5: Verse ranks the father as an elder and better twice-born; VARNA caveat added.
+- 32:7: Her description of an unnamed radiant sage; no support elsewhere in the story.
+- 32:8: Devayani accepts the story; text does not say how she later learns the truth.
