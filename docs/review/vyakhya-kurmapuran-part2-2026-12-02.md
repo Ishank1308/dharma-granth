@@ -1,24 +1,13 @@
 # Kurma Purana व्याख्या: review note (from 51:19, cumulative)
 
-> **Publisher's note (2 Dec, 20:05 UTC):** after this note was written, master gained 883 Kurma व्याख्या for 51:19 to 68:40 from Ishank's other tool (PR #504). As agreed, master's version stays, so this PR's drafts for those keys were dropped. What this PR adds for the main list is **1,397 verses, 68:41 to 90:44** (1,384 high, 13 low: 70:29, 71:38, 74:3, 74:36, 74:69, 78:9, 81:19, 82:38, 82:42, 82:76, 82:90, 84:35, 84:45). Notes below on entries before 68:41 now describe drafts that are not published.
+**Publisher's note (2 Dec):** master moved. PR 504 from Ishank's other tool (8efef247, "Wave 24 Kurma Purana Part 1") added 883 Kurma व्याख्या for 51:19 to 68:40. Under the rule that master's version stays, those drafts were dropped, and this file now leaves out every key that master (checked at 6cd9386) already has: 883 keys dropped in this rebuild. The other tool may keep going through Kurma, so the publisher checks every key against master again before publishing.
 
-
-**Status:** 2280 of the 2,648 verses still missing on master are ready to publish (51:19 to 90:44), files kpv187 to kpv338. Confidence: 2257 high, 23 low, 0 medium. More parts follow, one run at a time. Master already holds every earlier key (4:1 to 51:18, PR 490), so nothing here overlaps it. Keys are plain `chapter:verse` in kp_miss.json order (indexes 2791 onward).
+**Status:** 1765 verses not yet on master are ready to publish (68:41 to 95:148), files kpv187 to kpv363. Confidence: 1749 high, 16 low, 0 medium. The main list is complete. Master holds every earlier key (4:1 to 51:18 from PR 490, plus the other tool's keys), so nothing here overlaps it. Keys are plain `chapter:verse` in kp_miss.json order (indexes 2791 onward).
 
 **How checked:** every entry was drafted from the Sanskrit by one writer and verified by a separate reader against the Sanskrit and the chapter context (speaker, meaning, quoted words, outside quotations, invented detail, theology, caveats, warmth), who set high or low. Every file passed `chkv.sh` again at handover. Files 187 to 264 were written and verified by the earlier Kurma thread; this thread re-checked them, re-verified 259, 260, 265 and 266, and wrote the rest. Because the weekly limit on the larger model ran out on 2 Dec, files 291 onward were written and verified by Sonnet subagents (Ishank chose to continue on Sonnet); the same brief, checks and separate verifier apply.
 
 ## Low confidence (Sanskrit corrupt or ambiguous)
 
-- 55:31: Syntax is ambiguous: 'परमेष्ठी'/'ब्रह्मा' may be the Supreme Lord (continuing the name-explanations of 55:30) or Brahma as Mahat (cf. 55:15 and 4:17); both readings given.
-- 59:14: The last quarter ('बन्धः प्रोक्तो विनियोगो ऽपि तेन') is terse and can be construed two ways; the technical sense of विनियोग is not certain, and the text says so.
-- 62:130: The compound सतीदेहभवाङ्गजः is obscure and possibly corrupt; the text leaves its sense open and notes the site Hindi's reading.
-- 65:7: Last pada स्थितो नासीत सन्निधौ is terse and its construction uncertain (probably 'should not stay seated nearby while the teacher stands'); नान्तिके स्त्रियाः is read as 'not when the teacher is near a woman (for example his wife)', the usual traditional sense. Site Hindi differs slightly on the last pada.
-- 65:65: The last pada is uncertain: this text reads 'शेषरात्रौ यथा दिवा', while the parallel smriti verse (Manu 4.106) reads 'शेषे रात्रौ यथा दिवा' with a different sense (if rain also falls, day and night). Explained as printed; the text says the sense is not certain and gives the Manu reading as the alternative.
-- 67:19: Truly ambiguous: five bare instrumentals (cows, deities, brahmins, farming, royal service) with no stated relation. Site Hindi supplies 'opposition to' for the first three; a livelihood reading (cf. the Manu parallel) is also possible. Both given; VARNA caveat added.
-- 67:48: 'नामुक्तबन्धनाङ्गां वा' is ambiguous: 'मुक्तबन्धनां गाम्' (a cow loosed from its tether), 'अमुक्तबन्धनां गाम्' (a cow not loosed), or one compound (a woman with loosened clothing, as the site Hindi takes it); the text states the uncertainty. Also mentions not looking at one's wife while she eats; STRI caveat added.
-- 67:56: Terse and ambiguous: 'गां च संवेशयेन्न हि' (lit. not make a cow lie down; site Hindi says 'not tire') and 'न नदीषु नदीं ब्रूयात्…' (sense of comparison is inferred); the text states the uncertainty.
-- 67:73: Last pada 'धारयेन्नानिमित्ततः' states no object; the site's Hindi supplies 'bodily urges'. Marked low for that quarter; the text says the sense is uncertain.
-- 68:37: Last pada 'मीनहंसपराजिताः' is obscure and probably corrupt; kapota and hamsa contradict 68:31-32; the site's Hindi for the last pada is a guess.
 - 70:29: 'अनुवंशम्' is obscure; explained tentatively as on a bamboo bed or lying along the ridge-beam (the text says neither is certain), and the reason given for palasha is marked as probable. Site Hindi is from a different passage.
 - 71:38: Low: 'पाने रतान्' is unclear (site Hindi takes it as a drink; possibly a corrupted fruit name, conjecturally 'पारेवतान्', which an editor should check against a printed edition), 'भरण्डाः' is unidentified, and 'प्रादपयेत्' stands for 'प्रदापयेत्'.
 - 74:3: 'भूम्यान्' (and the use of 'भावयेत्') look corrupt; the sense, that others tend the household and shrauta fires during impurity, follows the site's Hindi.
@@ -32,381 +21,23 @@
 - 82:90: The second half of the Sanskrit ('न विद्यते ऽनाभ्युदिता तव') is corrupt; the explanation says so. Self-injury offering: ATMA caveat added.
 - 84:35: Last pada (pitasesham ca ragavan) is elliptical and ambiguous; the site Hindi reads it as the dog's leftover water. Marked low; editor to read.
 - 84:45: Compound brahmanadihatanam is ambiguous (killed by brahmanas, or brahmanas who were killed); the site Hindi adds 'sinners' and 'punishment'. Marked low; editor to read.
+- 90:86: Sanskrit 'svanyasthini' and the subject of 'rupavan jayate' are ambiguous; site Hindi takes it as the deceased's bones; explanation says so. Merit promise about rebirth.
+- 95:2: Sanskrit visibly corrupt ('निकिलं मतिम्', 'लोकप्रकालनः'); the site's Hindi here is Sanskrit of a later verse, not a translation of this one.
+- 95:19: Sanskrit syntax is corrupt or ambiguous (accusative avyaktam with nominative yonih); both readings are stated plainly.
 
 ## Caveats added
 
-- **HINSA** (24): 55:16, 74:69, 74:70, 82:30, 82:31, 82:83, 82:84, 82:86, 82:87, 82:88, 82:104, 84:45, 84:85, 84:127, 84:129, 84:138, 84:139, 85:34, 86:26, 86:27, 87:10, 88:35, 88:38, 88:54
-- **PHAL** (283): 51:29, 51:33, 57:33, 62:93, 62:100, 62:101, 62:102, 62:104, 62:143, 62:144, 62:145, 63:3, 63:19, 63:38, 63:39, 63:42, 65:45, 65:55, 65:56, 65:89, 66:22, 66:24, 66:42, 69:5, 69:6, 69:8, 69:29, 69:47, 69:70, 69:71, 69:72, 69:75, 69:110, 69:119, 69:121, 70:2, 70:10, 70:13, 70:30, 71:1, 71:7, 71:8, 71:9, 71:10, 71:11, 71:12, 71:13, 71:14, 71:15, 71:16, 71:17, 71:18, 71:19, 71:20, 71:21, 71:27, 71:28, 71:29, 71:31, 71:36, 71:44, 71:45, 72:19, 73:4, 73:62, 73:84, 76:7, 77:2, 77:6, 77:7, 77:9, 77:12, 77:13, 77:14, 77:16, 77:17, 77:18, 77:21, 77:22, 77:23, 77:24, 77:26, 77:28, 77:29, 77:31, 77:33, 77:35, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50, 77:51, 77:52, 77:53, 77:54, 77:55, 77:57, 77:67, 78:38, 80:37, 80:47, 81:16, 81:20, 81:21, 81:22, 81:23, 81:24, 81:26, 82:2, 82:37, 82:41, 82:44, 82:96, 82:102, 82:105, 82:106, 82:107, 82:110, 82:111, 84:93, 84:94, 84:95, 84:96, 84:97, 84:98, 84:100, 84:102, 84:103, 84:104, 84:105, 84:106, 84:107, 84:110, 84:142, 84:143, 84:144, 84:146, 84:150, 84:152, 85:3, 85:5, 85:6, 85:7, 85:8, 85:9, 85:11, 85:12, 85:13, 85:14, 85:15, 85:17, 85:18, 85:19, 85:20, 85:22, 85:23, 85:24, 85:25, 85:26, 85:28, 85:29, 85:30, 85:31, 85:32, 85:33, 85:36, 85:37, 85:39, 85:40, 85:42, 85:43, 85:44, 85:76, 86:8, 86:9, 86:10, 86:38, 87:4, 87:6, 87:7, 87:8, 87:9, 87:10, 87:11, 87:12, 87:13, 87:14, 87:15, 87:16, 87:19, 87:20, 87:21, 87:22, 87:23, 87:24, 87:25, 87:26, 87:27, 87:28, 87:29, 87:30, 87:31, 87:32, 87:33, 87:34, 87:36, 87:38, 87:40, 87:41, 87:42, 87:44, 87:45, 87:47, 87:48, 87:52, 87:53, 87:54, 87:55, 87:56, 88:91, 88:139, 88:144, 88:148, 88:149, 88:164, 89:2, 89:5, 89:8, 89:11, 89:16, 89:17, 89:18, 89:19, 89:20, 89:21, 89:22, 89:23, 89:26, 89:27, 89:29, 89:30, 89:31, 89:32, 89:33, 89:34, 89:35, 89:36, 89:39, 89:40, 90:1, 90:3, 90:4, 90:5, 90:6, 90:7, 90:8, 90:9, 90:10, 90:11, 90:12, 90:14, 90:15, 90:16, 90:18, 90:19, 90:20, 90:21, 90:22, 90:23, 90:24, 90:26, 90:27, 90:28, 90:30, 90:32, 90:33, 90:41, 90:42, 90:43, 90:44
-- **VARNA** (206): 55:10, 55:11, 62:68, 62:100, 62:103, 62:104, 62:117, 62:123, 62:144, 62:146, 63:1, 63:4, 63:6, 63:7, 63:12, 63:14, 63:15, 63:16, 63:21, 63:25, 63:26, 63:45, 63:46, 63:47, 63:48, 63:50, 63:51, 63:53, 63:55, 64:4, 64:13, 64:15, 65:20, 65:30, 65:35, 65:40, 65:43, 65:44, 65:67, 65:82, 65:84, 66:9, 66:10, 66:27, 67:3, 67:11, 67:19, 67:20, 67:22, 67:23, 67:26, 67:27, 67:28, 67:29, 67:30, 67:31, 67:32, 67:47, 67:51, 67:52, 67:61, 67:86, 67:88, 67:92, 68:1, 68:2, 68:3, 68:4, 68:5, 68:6, 68:7, 68:8, 68:10, 68:12, 68:13, 68:16, 68:17, 68:18, 68:26, 68:27, 69:27, 69:30, 69:46, 69:81, 69:82, 69:108, 70:26, 70:30, 70:31, 71:22, 71:23, 72:2, 72:7, 72:12, 72:30, 72:32, 72:33, 72:38, 72:46, 72:47, 73:34, 74:1, 74:38, 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:49, 74:50, 74:52, 74:54, 74:55, 74:56, 74:57, 74:65, 75:6, 75:9, 75:10, 76:2, 76:3, 76:4, 76:5, 76:6, 76:7, 76:8, 76:9, 77:11, 77:37, 77:38, 77:56, 77:59, 77:61, 77:70, 78:17, 78:34, 81:3, 81:8, 81:9, 81:10, 81:11, 81:12, 81:13, 81:17, 81:19, 83:45, 83:46, 83:47, 83:48, 83:49, 84:3, 84:25, 84:26, 84:27, 84:28, 84:32, 84:34, 84:37, 84:38, 84:39, 84:40, 84:44, 84:49, 84:51, 84:52, 84:53, 84:54, 84:55, 84:59, 84:60, 84:61, 84:63, 84:65, 84:66, 84:67, 84:68, 84:70, 84:78, 84:79, 84:80, 84:83, 84:84, 84:85, 84:96, 84:97, 84:102, 84:106, 84:149, 84:151, 84:152, 85:14, 85:17, 85:19, 85:28, 85:40, 85:42, 85:76, 87:17, 87:40, 87:44, 87:56, 88:164, 89:34, 90:41
-- **STRI** (70): 63:48, 64:4, 64:6, 64:15, 65:17, 65:20, 65:30, 65:32, 66:9, 67:11, 67:48, 67:49, 67:83, 67:86, 68:6, 68:7, 68:9, 68:12, 68:14, 68:27, 68:29, 69:109, 70:22, 72:32, 72:38, 72:39, 72:41, 73:35, 73:76, 73:90, 74:5, 74:6, 74:19, 74:20, 74:28, 74:29, 74:34, 74:64, 74:92, 77:47, 80:35, 82:77, 82:78, 83:48, 84:1, 84:40, 84:66, 84:75, 84:108, 84:109, 84:110, 84:111, 84:112, 84:129, 84:130, 84:132, 84:137, 84:142, 85:13, 88:13, 88:14, 88:26, 88:28, 88:29, 88:30, 88:31, 88:53, 89:16, 89:20, 90:44
-- **NARAK** (32): 57:33, 62:116, 63:40, 66:14, 67:2, 67:39, 68:41, 68:45, 69:30, 69:118, 69:120, 70:31, 71:6, 72:27, 73:7, 73:8, 73:9, 73:10, 73:11, 73:33, 73:63, 73:64, 73:79, 73:81, 75:7, 75:8, 75:9, 76:19, 77:52, 77:62, 77:67, 87:22
-- **ATMA** (35): 62:101, 62:102, 74:70, 74:73, 78:37, 81:17, 81:18, 81:19, 82:89, 82:90, 84:50, 84:62, 84:87, 84:88, 84:89, 84:107, 84:108, 84:109, 84:130, 84:142, 84:143, 85:36, 85:37, 85:39, 87:13, 87:21, 87:28, 87:29, 87:53, 89:15, 89:21, 89:29, 89:32, 90:9, 90:23
-- **NINDA** (29): 55:16, 62:91, 62:113, 62:116, 65:82, 67:15, 67:16, 67:17, 67:18, 67:21, 67:23, 67:64, 68:8, 72:34, 72:35, 72:37, 72:44, 72:45, 73:35, 75:12, 77:68, 80:42, 84:57, 84:91, 84:92, 84:146, 88:145, 88:146, 88:147
-- **BALI** (23): 62:15, 65:47, 68:22, 68:23, 68:36, 68:39, 68:40, 68:41, 71:2, 71:40, 71:41, 71:42, 71:43, 71:44, 71:45, 73:54, 73:67, 73:68, 75:2, 75:3, 75:4, 81:21, 85:44
+- **HINSA** (29): 74:69, 74:70, 82:30, 82:31, 82:83, 82:84, 82:86, 82:87, 82:88, 82:104, 84:45, 84:85, 84:127, 84:129, 84:138, 84:139, 85:34, 86:26, 86:27, 87:10, 88:35, 88:38, 88:54, 90:52, 95:81, 95:89, 95:92, 95:93, 95:94
+- **PHAL** (378): 69:5, 69:6, 69:8, 69:29, 69:47, 69:70, 69:71, 69:72, 69:75, 69:110, 69:119, 69:121, 70:2, 70:10, 70:13, 70:30, 71:1, 71:7, 71:8, 71:9, 71:10, 71:11, 71:12, 71:13, 71:14, 71:15, 71:16, 71:17, 71:18, 71:19, 71:20, 71:21, 71:27, 71:28, 71:29, 71:31, 71:36, 71:44, 71:45, 72:19, 73:4, 73:62, 73:84, 76:7, 77:2, 77:6, 77:7, 77:9, 77:12, 77:13, 77:14, 77:16, 77:17, 77:18, 77:21, 77:22, 77:23, 77:24, 77:26, 77:28, 77:29, 77:31, 77:33, 77:35, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50, 77:51, 77:52, 77:53, 77:54, 77:55, 77:57, 77:67, 78:38, 80:37, 80:47, 81:16, 81:20, 81:21, 81:22, 81:23, 81:24, 81:26, 82:2, 82:37, 82:41, 82:44, 82:96, 82:102, 82:105, 82:106, 82:107, 82:110, 82:111, 84:93, 84:94, 84:95, 84:96, 84:97, 84:98, 84:100, 84:102, 84:103, 84:104, 84:105, 84:106, 84:107, 84:110, 84:142, 84:143, 84:144, 84:146, 84:150, 84:152, 85:3, 85:5, 85:6, 85:7, 85:8, 85:9, 85:11, 85:12, 85:13, 85:14, 85:15, 85:17, 85:18, 85:19, 85:20, 85:22, 85:23, 85:24, 85:25, 85:26, 85:28, 85:29, 85:30, 85:31, 85:32, 85:33, 85:36, 85:37, 85:39, 85:40, 85:42, 85:43, 85:44, 85:76, 86:8, 86:9, 86:10, 86:38, 87:4, 87:6, 87:7, 87:8, 87:9, 87:10, 87:11, 87:12, 87:13, 87:14, 87:15, 87:16, 87:19, 87:20, 87:21, 87:22, 87:23, 87:24, 87:25, 87:26, 87:27, 87:28, 87:29, 87:30, 87:31, 87:32, 87:33, 87:34, 87:36, 87:38, 87:40, 87:41, 87:42, 87:44, 87:45, 87:47, 87:48, 87:52, 87:53, 87:54, 87:55, 87:56, 88:91, 88:139, 88:144, 88:148, 88:149, 88:164, 89:2, 89:5, 89:8, 89:11, 89:16, 89:17, 89:18, 89:19, 89:20, 89:21, 89:22, 89:23, 89:26, 89:27, 89:29, 89:30, 89:31, 89:32, 89:33, 89:34, 89:35, 89:36, 89:39, 89:40, 90:1, 90:3, 90:4, 90:5, 90:6, 90:7, 90:8, 90:9, 90:10, 90:11, 90:12, 90:14, 90:15, 90:16, 90:18, 90:19, 90:20, 90:21, 90:22, 90:23, 90:24, 90:26, 90:27, 90:28, 90:30, 90:32, 90:33, 90:41, 90:42, 90:43, 90:44, 90:45, 90:46, 90:47, 90:48, 90:49, 90:50, 90:52, 90:54, 90:57, 90:58, 90:59, 90:61, 90:62, 90:63, 90:64, 90:65, 90:67, 90:70, 90:71, 90:72, 90:73, 90:74, 90:76, 90:78, 90:79, 90:80, 90:81, 90:83, 90:84, 90:85, 90:86, 90:87, 90:90, 90:91, 90:92, 90:93, 90:95, 90:96, 90:98, 90:99, 90:100, 91:2, 91:3, 91:4, 91:7, 91:8, 91:9, 91:10, 91:11, 91:12, 91:13, 91:14, 91:15, 91:16, 91:17, 91:18, 91:19, 91:20, 91:21, 91:22, 91:23, 91:24, 91:25, 91:26, 91:27, 91:28, 91:29, 91:30, 91:31, 91:32, 91:33, 91:34, 91:35, 91:38, 91:40, 92:1, 92:12, 92:15, 92:41, 93:1, 93:2, 93:3, 93:4, 93:6, 93:8, 93:9, 93:10, 93:11, 93:14, 93:15, 93:16, 93:17, 93:18, 93:19, 93:20, 93:22, 93:24, 94:51, 94:59, 95:28, 95:33, 95:38, 95:39, 95:44, 95:45, 95:68, 95:108, 95:119, 95:123, 95:124, 95:125, 95:126, 95:127, 95:128, 95:132, 95:135, 95:137, 95:143
+- **VARNA** (137): 69:27, 69:30, 69:46, 69:81, 69:82, 69:108, 70:26, 70:30, 70:31, 71:22, 71:23, 72:2, 72:7, 72:12, 72:30, 72:32, 72:33, 72:38, 72:46, 72:47, 73:34, 74:1, 74:38, 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:49, 74:50, 74:52, 74:54, 74:55, 74:56, 74:57, 74:65, 75:6, 75:9, 75:10, 76:2, 76:3, 76:4, 76:5, 76:6, 76:7, 76:8, 76:9, 77:11, 77:37, 77:38, 77:56, 77:59, 77:61, 77:70, 78:17, 78:34, 81:3, 81:8, 81:9, 81:10, 81:11, 81:12, 81:13, 81:17, 81:19, 83:45, 83:46, 83:47, 83:48, 83:49, 84:3, 84:25, 84:26, 84:27, 84:28, 84:32, 84:34, 84:37, 84:38, 84:39, 84:40, 84:44, 84:49, 84:51, 84:52, 84:53, 84:54, 84:55, 84:59, 84:60, 84:61, 84:63, 84:65, 84:66, 84:67, 84:68, 84:70, 84:78, 84:79, 84:80, 84:83, 84:84, 84:85, 84:96, 84:97, 84:102, 84:106, 84:149, 84:151, 84:152, 85:14, 85:17, 85:19, 85:28, 85:40, 85:42, 85:76, 87:17, 87:40, 87:44, 87:56, 88:164, 89:34, 90:41, 93:20, 95:44, 95:70, 95:72, 95:114, 95:124, 95:126, 95:128, 95:134, 95:135, 95:137
+- **STRI** (51): 69:109, 70:22, 72:32, 72:38, 72:39, 72:41, 73:35, 73:76, 73:90, 74:5, 74:6, 74:19, 74:20, 74:28, 74:29, 74:34, 74:64, 74:92, 77:47, 80:35, 82:77, 82:78, 83:48, 84:1, 84:40, 84:66, 84:75, 84:108, 84:109, 84:110, 84:111, 84:112, 84:129, 84:130, 84:132, 84:137, 84:142, 85:13, 88:13, 88:14, 88:26, 88:28, 88:29, 88:30, 88:31, 88:53, 89:16, 89:20, 90:44, 93:23, 95:115
+- **NARAK** (30): 68:41, 68:45, 69:30, 69:118, 69:120, 70:31, 71:6, 72:27, 73:7, 73:8, 73:9, 73:10, 73:11, 73:33, 73:63, 73:64, 73:79, 73:81, 75:7, 75:8, 75:9, 76:19, 77:52, 77:62, 77:67, 87:22, 90:85, 91:39, 95:134, 95:138
+- **ATMA** (48): 74:70, 74:73, 78:37, 81:17, 81:18, 81:19, 82:89, 82:90, 84:50, 84:62, 84:87, 84:88, 84:89, 84:107, 84:108, 84:109, 84:130, 84:142, 84:143, 85:36, 85:37, 85:39, 87:13, 87:21, 87:28, 87:29, 87:53, 89:15, 89:21, 89:29, 89:32, 90:9, 90:23, 90:49, 91:3, 91:10, 91:11, 91:19, 91:24, 91:27, 91:28, 92:15, 92:41, 93:6, 93:8, 93:9, 93:11, 93:14
+- **NINDA** (19): 72:34, 72:35, 72:37, 72:44, 72:45, 73:35, 75:12, 77:68, 80:42, 84:57, 84:91, 84:92, 84:146, 88:145, 88:146, 88:147, 91:39, 95:130, 95:131
+- **BALI** (16): 68:41, 71:2, 71:40, 71:41, 71:42, 71:43, 71:44, 71:45, 73:54, 73:67, 73:68, 75:2, 75:3, 75:4, 81:21, 85:44
 
 ## Other entries with a review note
 
-- 51:19: List of Shiva's disciples; the avatar each group belongs to is inferred by counting fours, not stated in the verse.
-- 51:20: List of Shiva's disciples; avatar grouping inferred by counting; reading of the 'ku-' names is etymological.
-- 51:21: List of Shiva's disciples; Hindi gives an alternative reading 'Suchika' beside the Sanskrit 'Supika'.
-- 51:22: List of Shiva's disciples; several names overlap with Vedic shakha teachers; avatar grouping inferred by counting.
-- 51:23: List of Shiva's disciples; 'Taponidhi' may be an epithet of Shvetaketu or a separate name; Hindi gives variant 'Bhallavi'.
-- 51:24: List of Shiva's disciples; possible identifications (Shalihotra, Agnivesha, Yuvanashva) are flagged as uncertain in the text.
-- 51:25: List of Shiva's disciples; avatar grouping inferred by counting.
-- 51:26: Final disciples list; 'Rishya' likely corrupt for Kaurushya (Hindi gives this); identifications with Nyaya/Vaisheshika founders flagged as uncertain.
-- 51:27: Text reads 'sarvovarteshu', probably for 'sarvavarteshu'.
-- 51:29: Phala-shruti (brahmavidya for those who honour these teachers); PHAL added; verse addresses brahmanas, text reads it in context without a VARNA caveat.
-- 51:31: Hindi adds '(Devasavarni)' and '(Indrasavarni)', which are not in the Sanskrit; text notes this.
-- 51:33: Phala-shruti for reading or hearing the Purva-vibhaga; PHAL added.
-- 52:1: Sanskrit for this key begins with the colophon of Purva-vibhaga adhyaya 51 and the heading 'Uparivibhaga'; verse proper is the sages' summary.
-- 52:4: Sanskrit 'tattvam' is the sandhi of 'tat tvam' (therefore, you), not the word tattva; explained in the text.
-- 52:9: Grammar of 'prishtah' allows a second reading (the sages were asked); text follows the context and the site's Hindi.
-- 52:16: The identity of 'rudra-sahita' with Angiras is unclear; the text says so rather than guessing.
-- 52:49: Stray letter in the Sanskrit: 'ईश्वरमा' read as 'ईश्वरम्'.
-- 52:53: Speaker is Vyasa (the frame narrator), not Ishvara; this is the last verse of Upari-vibhaga adhyaya 1.
-- 53:1: Sanskrit for this key begins with the colophon of Upari-vibhaga adhyaya 1 (Ishvara Gita); the verse proper is Ishvara's opening statement.
-- 53:6: Sanskrit says 'मायया बद्धः' plainly; the site Hindi softens it to 'बँधा हुआ-सा'. Both readings explained.
-- 53:8: Sanskrit reads 'न प्राणे', probably for 'न प्राणः'; noted in the text.
-- 53:9: Last pada has a dropped syllable ('प्राश्चैतन्यं' for 'प्राणश्चैतन्यं'); the text follows the restored Sanskrit (not Maya, not Prana; in truth, consciousness), while the site Hindi takes 'न प्राण-चैतन्य'.
-- 53:16: Site Hindi 'अज्ञान से विपरीत ज्ञान होता है' is ambiguous; the text clarifies it means misapprehension (अन्यथा-ज्ञान).
-- 53:20: Sanskrit has the typo 'रगद्वेषादयः' for 'रागद्वेषादयः'; 'तथेतरम्' given two readings.
-- 53:26: Sanskrit has the typo 'ज्ञानस्वूपम्' for 'ज्ञानस्वरूपम्'; explained as ज्ञानस्वरूपम्.
-- 53:30: The verb has no explicit object; the site Hindi supplies 'ब्रह्मरूप', which the text notes.
-- 53:31: Sanskrit has the typo 'बूतानि' for 'भूतानि'.
-- 53:49: Compressed syntax: 'हेतुम्' may be read with 'ऐश्वर्यम् उत्तमम्' as one object; the site Hindi reads two objects; both readings are noted.
-- 53:55: Restriction on who may receive the teaching; explained as adhikara (readiness), no caveat constant seemed to apply.
-- 54:1: Sanskrit begins with the colophon of Uparivibhaga adhyaya 2 (Ishvara Gita); the verse proper opens adhyaya 3.
-- 54:5: Sanskrit has a digitisation split in 'ध्रु वम्' (read ध्रुवम्).
-- 54:9: Site Hindi supplies 'जगत्' as the subject of तदात्मकं तदन्यत्, which is not in the Sanskrit; the subject is unstated and the text says so, giving the natural construal (the triad) beside the site's.
-- 55:1: Sanskrit begins with the colophon of Uparivibhaga adhyaya 3 (Ishvara Gita); the verse proper opens adhyaya 4.
-- 55:4: Sanskrit reads 'सो ऽहन्धाता', a run-together form of 'सोऽहं धाता'; the text notes the reading.
-- 55:9: Sanskrit has 'विद्वांशो', evidently a misprint for 'विद्वांसो'; noted in the text.
-- 55:10: Names three varnas as worshippers who reach the supreme abode; VARNA caveat added and the text stresses 'धार्मिकाः' over birth.
-- 55:11: Calls shudras 'low births' (नीचजातयः); VARNA caveat added and the text rejects birth-based ranking while keeping the verse's point that bhakti frees all.
-- 55:15: Sanskrit prints 'आत्मनिः सृतान्' split; read as 'आत्मनिःसृतान्'.
-- 55:16: Calls the Lord slayer of Veda-haters; HINSA and NINDA caveats added and the text says it licenses no human violence.
-- 55:18: Sanskrit prints 'मामीका'; read as 'मामिका' (my own), noted in the text.
-- 55:34: The recipient qualification (ahitagni, one who keeps the sacred fires) is a period criterion; the text reads it as inner readiness, no caveat added.
-- 56:1: Sanskrit for this key begins with the colophon of Upari-vibhaga adhyaya 4 (Ishvara Gita); the verse proper opens adhyaya 5 with Vyasa's narration.
-- 56:3: Source reads आकशे, a digitisation slip for आकाशे; meaning unaffected.
-- 56:11: The site's Hindi reads बाह्यमभ्यन्तरं परम् as 'beyond outer and inner'; the text gives both readings.
-- 56:19: The name रुद्र appears in this list of sages; the text does not identify it.
-- 56:32: The site Hindi turns the second half into a third-person 'वह … आत्मा'; in the Sanskrit 'अधिशेते' agrees with 'भवान्', so the verse still addresses Shiva.
-- 56:47: Sanskrit reads 'प्राहः', evidently a misprint for 'प्राह'; the text says so.
-- 57:1: Sanskrit for this key begins with the colophon of Upari-vibhaga (Ishvara Gita) adhyaya 5; the verse proper opens adhyaya 6.
-- 57:14: Key Shiva-Vishnu unity verse (Narayana as Ishvara's supreme form); text keeps it non-sectarian.
-- 57:21: Svayambhu here read as the Self-existent Lord (Ishvara), not Brahma, from context.
-- 57:28: Vinayaka is called vighnakaraka (maker of obstacles); the text marks the dharma-serving reading as an interpretation.
-- 57:29: Text reads svayambhur vidhicoditah; both readings are given (svayambhuh as an epithet of Skanda, or impelled by the Self-existent's ordinance as the Hindi takes it); the sense is the same.
-- 57:33: Savitri rescuing men from terrible hell: NARAK and PHAL caveats added; samsmrita has two readings, both given.
-- 57:39: Rksha can mean bears or stars; the Hindi gives both and the text leaves it open.
-- 58:1: Sanskrit for this key begins with the colophon of Uttara-vibhaga (Ishvara Gita) adhyaya 6; the verse proper opens adhyaya 7.
-- 58:22: The site Hindi adds 'अन्य सोलह विकार'; the Sanskrit gives no number ('विकाराश्च तथापरे'), and by this chapter's own count the remaining vikaras are fifteen.
-- 58:28: The printed reading 'निबन्धाय विमुक्तये' is taken from context as 'न बन्धाय, विमुक्तये'; the site Hindi construes it slightly differently (ordinary karmas bind, offered ones free) with the same conclusion. An editor may wish to confirm the reading.
-- 60:1: Sanskrit begins with the colophon of Upari-vibhaga (Ishvara Gita) adhyaya 8, with the digitisation typo 'कूर्मपाराणे'; the verse proper is the sages' question opening adhyaya 9.
-- 60:8: Site Hindi adds the gloss '(विद्या)' for the unnamed power 'एकया'; the text notes the Sanskrit gives no name.
-- 60:9: 'भूति' is rendered by the site as ऐश्वर्य; the text gives both possible senses.
-- 60:13: Quotes Shvetashvatara Upanishad 3.8 with a different second half; citation worth a check.
-- 60:14: First line also occurs in Shvetashvatara Upanishad 3.9; citation worth a check.
-- 60:16: Alludes to Mundaka Upanishad 2.2.9 ('हिरण्मये परे कोशे'); allusion worth a check.
-- 60:18: Combines Shvetashvatara Upanishad 6.11 and a Katha Upanishad line; citations worth a check.
-- 60:19: Adapts Shvetashvatara Upanishad 3.11 with a different last quarter; citation worth a check.
-- 61:1: Sanskrit begins with the colophon of Uttara-vibhaga (Ishvara Gita) adhyaya 9; source misspells 'कूर्मपाराणे'.
-- 61:6: Sanskrit 'तदेवेमिति' looks corrupt (probably तदेवेदम्); the text flags the uncertainty.
-- 62:1: Sanskrit for this key begins with the colophon of Uttara-vibhaga adhyaya 10 (Ishvara Gita); the verse proper opens adhyaya 11.
-- 62:7: The final epithet 'परमेश्वरः' is nominative and so goes with महायोगः (the supreme yoga); the site's Hindi takes it as what the self is seen as. Both readings are stated; the main sense of the verse is not affected.
-- 62:10: The verse says yogis who exclude Ishvara cannot see Him; presented as the text's own theistic position, without disrespect to other paths.
-- 62:15: Second half says injunction-sanctioned violence (Vedic animal sacrifice) counts as non-violence; BALI caveat added and the text says it is not endorsed.
-- 62:21: Tapas defined as emaciating the body through fasts (parāka, kṛcchra, cāndrāyaṇa); text adds a health caution and does not encourage self-harm.
-- 62:26: The site's Hindi says 'पद और अक्षरों की संगति से रहित', but 'पदाक्षरसङ्गत्या' (instrumental) means 'with the sequence of words and syllables'; the entry follows the Sanskrit.
-- 62:40: The site's Hindi adds the image 'तैलधारावत्', which is not in the Sanskrit of this verse.
-- 62:62: Sanskrit prints 'ओङ्करबोधितं' (read ओङ्कार-); the Narayana Sukta parallel is mentioned as a well-known text, not from the verse.
-- 62:63: Syntax can be construed two ways (two successive levels, or epithets of one Paramatman); the text says so.
-- 62:64: The site's Hindi runs both halves together as one sentence; in the Sanskrit the first half closes the second meditation and 'अथवा पुनः' opens a third alternative continued in 62:65-66.
-- 62:66: Three-line verse. 'उद्धृत्य' in the Sanskrit is probably for 'उद्धूल्य' (smearing), as the site's Hindi takes it; the mantra 'अग्निरिति भस्म' is supplied from tradition, the verse gives only 'अग्निरित्यादि'.
-- 62:68: Restricts the teaching to dvijas; VARNA caveat added and the text says this cannot be used to exclude anyone by birth.
-- 62:87: The second pada ('मायेयं कर्मसान्वगम्') is grammatically unclear in the source; read as 'this maya together with karma', as the site's Hindi does.
-- 62:89: Calls the fruit of desire-motivated worship of other deities finite; the text says this does not belittle any deity or devotee.
-- 62:91: Tells the seeker to leave all other gods as 'anishvara'; NINDA caveat added and the text reads it with the chapter's own Shiva-Narayana unity.
-- 62:92: Asks the renunciate to give up attachment to sons and others; the text says this is for the virakta and does not license neglect of family.
-- 62:93: Promise of the supreme state in one birth for linga worship; PHAL caveat added.
-- 62:95: The Sanskrit is a relative clause that continues into 62:96-97; the site's Hindi supplies a main clause ('वे भी मुझे प्राप्त करते हैं') that is not in this verse.
-- 62:98: The verse calls those who worship in wood and the like 'मूर्ख'; the text reads this as a gradation of supports and says image worship is not to be looked down on.
-- 62:100: Japa of the Shatarudriya prescribed for the 'dvija' with the supreme state as fruit; VARNA and PHAL caveats added.
-- 62:101: Lifelong residence in Varanasi until death; the text says the verse speaks of living there, not of seeking death; PHAL and ATMA caveats added.
-- 62:102: Liberating knowledge given at the moment of death in Varanasi; PHAL and ATMA caveats added; the reference to the 'taraka' teaching is marked as the well-known tradition, not the verse's own word.
-- 62:103: Performance of the whole varnashrama rule as a path to knowledge; VARNA caveat added. The verse stands between Varanasi verses and may refer to one living there; the text notes both readings.
-- 62:104: Uses the terms 'नीचाः' and 'पापयोनयः' for dwellers in Varanasi who are nonetheless liberated; VARNA and PHAL caveats added and the text says birth makes no one low.
-- 62:113: Says those who see Shiva and Narayana as different are reborn again and again; the text says this targets a divisive outlook, not any community of worshippers; NINDA caveat added.
-- 62:115: Sanskrit मामेव means 'as Me alone' (identity); the site Hindi softens it to 'like me'.
-- 62:116: Hell promised to those who hold Vishnu to be a different deity from Shiva; NARAK and NINDA caveats added and the text says what the verse does not license.
-- 62:117: Uses the caste term श्वपाक (site Hindi: चाण्डाल) to say grace ignores rank; VARNA caveat added and the term is called unacceptable today.
-- 62:120: No verb of speaking in the verse: योगिनः सर्वान् is accusative and the speech starts in 62:121; the site Hindi supplies 'कहा'.
-- 62:123: Eligibility for the teaching: 'especially to a brahmana' and the fire-keeping householder; VARNA caveat added.
-- 62:128: The identification of Kapila and Panchashikha with Sankhya and Jaigishavya with yoga is from the wider tradition, not from this verse.
-- 62:129: तस्मात् is taken as 'from Parashara'; grammatically it could also point back to Sanaka.
-- 62:131: The verse names no text; the link to the Bhagavad Gita is the well-known tradition and is marked as such.
-- 62:133: Source prints गिरशं, evidently for गिरिशं.
-- 62:135: कर्मयोगेन can construe with वर्तध्वम् (as the site Hindi does) or with पूजयध्वम्; the text notes both.
-- 62:136: No च between महेश्वरम् and व्यासम्: read as bowing to both (as the site Hindi does), though the epithets could also be taken with Vyasa.
-- 62:137: Sanskrit says साक्षादेव हृषीकेशम् (Hrishikesha himself); the site Hindi softens it with 'तुल्य'.
-- 62:140: तद्वदाखिल is तद् वद अखिल (long ā), 'tell that'; the site Hindi reads तद्वत् ('likewise'). The sentence runs on into 62:141.
-- 62:141: Completes the sentence begun in 62:140.
-- 62:142: कर्मयोगं सनातनम् is taken as the object of प्रोवाच; the site Hindi makes it the topic of the sages' words.
-- 62:143: Phala-shruti of the Ishvara Gita (freedom from all sins by daily recitation); PHAL caveat added.
-- 62:144: Phala-shruti, with the audience named as pure, celibate dvijas; PHAL and VARNA caveats added.
-- 62:145: Phala-shruti of the Ishvara Gita (freedom from sin, Brahmaloka); PHAL caveat added.
-- 62:146: Last verse of the Ishvara Gita; 'especially by brahmanas' explained as a duty of that era, VARNA caveat added.
-- 63:1: Sanskrit begins with the colophon of Upari-vibhaga adhyaya 11 (end of the Ishvara Gita); the verse proper opens Vyasa's teaching. 'Karma-yoga of brahmanas': VARNA caveat added.
-- 63:2: Printed 'ब्रिह्मणानुप्रदर्शितम्' is a typo for 'ब्रह्मणानुप्रदर्शितम्'; noted in the text.
-- 63:3: 'Removes all sins' is praise of the dharma about to be taught; PHAL caveat added.
-- 63:4: Upanayana and Vedic study as a dvija rite of that era; VARNA caveat added.
-- 63:5: Printed 'गुरुर्मुखम्' read as 'गुरोर्मुखम्' (the guru's face); noted in the text.
-- 63:6: Printed 'त्रिवित्' read as 'त्रिवृत्'. Sacred thread prescribed for brahmanas; VARNA caveat added.
-- 63:7: Rule for dvijas (thread and tied shikha); VARNA caveat added. Site Hindi renders 'अयथाकृतम्' as 'fruitless like undone'; the word means 'not done as prescribed'.
-- 63:9: Animal skins as the student's upper garment; the text says this is a rule of forest gurukula life, not an instruction for today.
-- 63:12: Sentence is incomplete here; its verb ('उपवीती भवेत्') comes in 63:13. 'In the presence of brahmanas' and the dvija thread rule: VARNA caveat added.
-- 63:13: Completes the list begun in 63:12.
-- 63:14: Printed 'श्लक्षणा' read as 'श्लक्ष्णा' (smooth). Girdle prescribed for a vipra; VARNA caveat added.
-- 63:15: Staff prescribed for a dvija; VARNA caveat added. Site Hindi renders 'सौम्यम्' as 'straight'; the word means pleasing in appearance.
-- 63:16: 'पतित' (fallen) for a dvija who drops sandhya: text says it licenses no exclusion; VARNA caveat added. Printed 'त्यक्तेन' is grammatically odd (perhaps for 'त्यक्त्वैनां'); sense is clear.
-- 63:18: Quotes Gita 9.26 (first half) as a parallel.
-- 63:19: Long life and health named as the purpose of respectful greeting; PHAL caveat added. Site Hindi renders 'भो' as 'हे भगवन्'.
-- 63:20: Printed 'आयुष्णान्' is a typo for 'आयुष्मान्'. The second line is rendered literally ('a' at the end of the name, the preceding syllable pluta); details of the pronunciation are debated in the tradition. Site Hindi inserts 'or' between 'अकार' and 'पूर्वाक्षर', which the Sanskrit does not have.
-- 63:21: Simile 'like a shudra': the text says plainly that the comparison is not acceptable today; VARNA caveat added.
-- 63:24: The Sanskrit is elliptical (no verb of greeting); the sense 'no salutation while carrying these things or during rites' is supplied from context, as the site Hindi also does.
-- 63:25: Different words of enquiry for each varna; VARNA caveat added and the text says the division is not a model for today.
-- 63:26: 'वर्णज्येष्ठ' (senior by varna) counted among gurus; the text says this part is not acceptable in that form today, VARNA caveat added.
-- 63:27: Printed 'गुर्वो' read as 'गुर्वी' (the guru's wife), as the site Hindi also takes it.
-- 63:29: Site Hindi adds 'on one seat'; the Sanskrit only says not to sit together with them.
-- 63:30: Site Hindi adds 'harsh'; the Sanskrit forbids speech arising from hatred (dveshat).
-- 63:32: 'bhavayati' covers begetting and nurturing (site Hindi gives only nurturing); 'bharta' read as supporter/master in light of 63:41.
-- 63:33: 'Even by giving up life' is explained as emphatic idiom, not a licence for self-harm; ATMA constant not appended because its wording (tirtha/expiation) does not fit; editor may decide.
-- 63:34: 'nirvikarinau' is ambiguous (alive and unchanged, or not fallen from dharma); both readings given.
-- 63:35: Sanskrit says he attains 'the whole dharma'; site Hindi says 'the fruit of the whole dharma'.
-- 63:37: 'No other dharma without their leave' is explained as optional observances, limited by the exceptions in 63:38.
-- 63:38: Read with 63:37: the three items are exceptions to the permission rule; site Hindi construes them slightly differently. PHAL added for 'endless fruit after death'.
-- 63:39: PHAL added for the promise of heaven after death.
-- 63:40: Hell as the consequence of slighting an elder brother; NARAK added.
-- 63:41: 'bharta' here is the supporter or master honoured by a man (pumsa), not a husband.
-- 63:42: Dying in a master's service rewarded with imperishable worlds: PHAL added and the text says it licenses no self-endangerment (ATMA wording did not fit). Source has 'येनरा' for 'ये नरा'.
-- 63:43: Site Hindi takes 'yaviyasah' as the subject (the young should say); the form is accusative plural, so the verse is about relatives who are younger than oneself. Editor should check.
-- 63:45: Salutation ranked by varna; VARNA added and the text says birth is no ground for honour today.
-- 63:46: Editor should read first: forbids a brahmana to salute other varnas even when they are virtuous and learned; VARNA added and the text states plainly that this is not acceptable today.
-- 63:47: Salutation rule by varna; VARNA added.
-- 63:48: Brahmana as guru of the varnas and the husband as a woman's only guru; VARNA and STRI added.
-- 63:50: Honour reckoned among three varnas, a Shudra only in extreme old age; VARNA added and the distinction is called unacceptable today.
-- 63:51: Source has 'भारबुग्नाय' for 'भारभुग्नाय'. Brahmana and king head the list, so VARNA added, though the verse is mainly courtesy to the vulnerable.
-- 63:53: Begging formula differs by varna; VARNA added. The three full formulas are the traditional ones; the verse itself gives only the position of 'bhavat'.
-- 63:55: Alms by jati/varna and exclusion of the 'fallen'; VARNA added.
-- 63:56: Source reads 'ब्रह्मचर्याहरेद्', taken as 'ब्रह्मचारी आहरेत्' (the brahmachari should bring).
-- 63:57: 'purvam purvam vivarjayet' read as: avoid the earlier-named longest (kin first, the guru's house last); site Hindi is vague here.
-- 64:1: Sanskrit begins with the colophon of Upari-vibhaga adhyaya 12; the printed 'ओष्ठावलमोकौ' looks like a slip for 'ओष्ठावलोमकौ' and is read so (the site's Hindi has 'corners of the lips').
-- 64:2: Lists bodily emissions (semen, urine, faeces) as occasions for achamana; kept brief and non-graphic.
-- 64:4: Speaking with a chandala, mleccha, woman or shudra listed as needing achamana; VARNA and STRI caveats added and the text says plainly this is not accepted today. The compound स्त्रीशूद्रोच्छिष्टभाषणे is ambiguous; both readings given.
-- 64:5: The site's Hindi attaches 'once each' to the listed occasions; the Sanskrit 'सकृत्सकृदथान्यतः' more naturally says once each on other occasions, and the explanation follows that.
-- 64:6: Word division: the printed 'स्पृष्ट्वा प्रयतम्' is read as स्पृष्ट्वा + अप्रयतम् (an impure person), which the context of purification requires; the site's Hindi has 'a pure person'. Touching women listed as needing purification: STRI caveat added.
-- 64:10: The sense of 'नोद्धृतोदकैः' is uncertain (the site's Hindi adds 'stale'); the explanation gives the literal meaning and says so.
-- 64:13: Water poured by a shudra's hand is forbidden for achamana; VARNA caveat added and the text says plainly this is not accepted today.
-- 64:14: The meaning of 'बहिष्कक्ष' is uncertain (armpit or garment-end); both senses are given.
-- 64:15: Purification graded by varna, with women and shudras placed last; VARNA and STRI caveats added and the text rejects any ranking of persons.
-- 64:18: 'मूले वा दैवमार्षं स्यात्' can be construed two ways (daiva-arsha at the finger roots, or only arsha there; the site's Hindi takes the latter); both are given.
-- 64:19: Second half-verse is a syllable short and lacks the negation ('दैवेन तु पित्र्येण' for 'दैवेन न तु पित्र्येण'); explained as a prohibition of the pitrya tirtha, as the site's Hindi also does, and the text says so.
-- 64:20: The site's Hindi adds 'twice' and 'the limbs', which are not in this Sanskrit (it says: wipe with the thumb-root and touch the mouth).
-- 64:22: The site's Hindi reads the final 'द्वयम्' as 'both shoulders'; the Sanskrit only says 'the pair', which the explanation takes as heart and head while noting the shoulder practice.
-- 64:25: Text prints दस्त्रौ for दस्रौ; the gods being pleased by each touch is presented as the tradition's faith.
-- 64:27: First pada: printed ऽङ्गं नयन्ति is read as अङ्गं न यन्ति 'do not reach the limb' (the grammatical division, and the form of the rule in the smritis, cf. Manu 5.141); the site Hindi reads it joined, 'reach the limb', and the text says so. Site Hindi also adds 'swallowing or taking out', not in the Sanskrit.
-- 64:29: Text prints मदुपर्के for मधुपर्के (and वे for वै); noted in the explanation.
-- 64:30: The verse does not itself say 'becomes ucchishta'; the site Hindi supplies it from the next verse (64:31). Explained as implied.
-- 64:32: Last pada (तत्संस्पृष्ट्वाचमेदिह) is terse; rendered literally. The reason for 'without putting it down' is given only as a possibility.
-- 64:33: Site Hindi says the article is not defiled; the Sanskrit says the person holding it (द्रव्यहस्तः) incurs no fault. Noted in the text.
-- 64:39: Text prints विले for बिले.
-- 64:40: पराशुचौ can mean 'on another's excrement' or 'a very impure place'; both given. Site Hindi renders नान्तरिक्षके as 'looking at the sky'; the Sanskrit means 'in mid-air / from a height'.
-- 64:41: Women and brahmins are named among those one must not face; explained as modesty and reverence, no caveat constant added. Editor may wish to check.
-- 64:42: Run-together text निरीक्षन्वानसंध्याभिमुखो split as निरीक्षन् वा न संध्याभिमुखः; the site Hindi adds 'वायु' (wind), which is not in the Sanskrit.
-- 64:45: Last verse of Uttara adhyaya 13 (the colophon is attached to 65:1).
-- 65:1: Sanskrit for this key begins with the colophon of Uttara-vibhaga adhyaya 13; the verse proper opens adhyaya 14 (the student's conduct towards the teacher).
-- 65:2: उद्यतपाणिः is literally 'with hand raised/ready'; the site Hindi has 'with folded hands'. Explained from the Sanskrit.
-- 65:5: Text prints अनुकुर्वोत for अनुकुर्वीत.
-- 65:6: Text prints कर्णैं for कर्णौ. The parivada/ninda distinction (true vs false censure) is the usual gloss in the smriti tradition, stated without naming a commentator; the verse itself does not define the words.
-- 65:8: अङ्गानाम् is taken literally as the teacher's limbs (washing and anointing); the examples given are illustrative.
-- 65:11: Printed 'अवस्फोचनम्' read as 'अवस्फोटनम्' (cracking the joints), as the site Hindi also takes it.
-- 65:13: The Sanskrit does not name the guru in the first half; 'the guru's seat, bed and vehicle' (or sharing one seat with the guru) is supplied from context, as in the site Hindi.
-- 65:14: 'प्रस्तर' can mean a bed of grass or a rock (site Hindi takes rock); the first compound can mean carts drawn by ox, horse and camel, or the animals and a vehicle separately. Both stated.
-- 65:16: Printed 'चाञ्चनो' read as 'चाञ्जनो' (collyrium), as the site Hindi also takes it.
-- 65:17: 'स्त्रीप्रेक्षालम्भन' (gazing at and touching women) listed among things a celibate student avoids; explained as the student's own vow, STRI caveat added.
-- 65:19: 'सर्वम्' construed two ways (all manufactured salt / manufactured and all salt); printed 'अनृत्यदर्शो' read as 'अनृत्यदर्शी'; Gita 17.10 cited for 'पर्युषित'.
-- 65:20: Bars the student from conversing with 'impure women, shudras and antyas'; text says plainly this is not acceptable today; VARNA and STRI caveats added. The last half has no verb (supplied from 'वर्ज्यम्'); 'एकान्तम्' taken separately or with the conversation, both stated.
-- 65:21: 'कलापकर्षणस्नानम्' as printed gives no clear sense; read as 'मलापकर्षण' (a dirt-scrubbing bath, an established term for a kind of bath; one letter differs) following the site Hindi; the text says so. Editor: please confirm the reading.
-- 65:24: Permits leaving an arrogant, errant guru on Manu's authority; read together with 65:22-23 so it is not taken as licence to leave a teacher lightly.
-- 65:25: Second half as printed ('न चातिसृष्टो … अबिवादयेत्') gives the opposite sense; read as 'न चानिसृष्टो' (without the guru's leave; a ति/नि slip), the reading of the Manu parallel (2.205) and the sense the site Hindi follows; the text says so.
-- 65:28: 'शिष्यो वा यज्ञकर्मणि' can mean the guru's son is himself still a learner of the ritual, or a pupil of this very student in ritual; both given.
-- 65:30: Ranks the guru's wives by varna (savarna / asavarna); text says plainly the ranking is not accepted today; VARNA and STRI caveats added.
-- 65:31: Rule of propriety between a male student and the guru's wife; explained as restraint asked of the student, no caveat added.
-- 65:32: A young guru-wife is saluted from the ground, not by touching the feet; explained as restraint asked of the student; STRI caveat added. Printed 'कुर्वोत' read as 'कुर्वीत'.
-- 65:33: Printed 'कुर्वोत' read as 'कुर्वीत'.
-- 65:35: 'सवर्णा' makes the daily salutation depend on the wife's varna; said plainly not to be accepted today; VARNA caveat added. Sanskrit says only 'brother's wife'; the site Hindi adds 'elder'.
-- 65:36: Printed 'मात्' read as 'माता'.
-- 65:38: 'हरते दुष्कृतम्' explained as the guru taking the student's sin upon himself (a warning to the teacher); the site Hindi's 'पाप को हर लेता है' could be misread as a favour.
-- 65:39: Second half is garbled in print ('ऽन्नदोर्ऽथो स्वःसाधुर्'); read as अन्नद, अर्थी (seeker; the print often has ो for ी, and the metre fits), स्व, साधु, giving the ten the verse counts. The site Hindi has 'अर्थद' (giver of wealth), the reading of the Manu parallel (2.109); both stated. Editor: please confirm the eighth item.
-- 65:40: The last pada 'अन्यत्र तु यथोदितान्' is elliptical; the site's Hindi supplies 'after testing', which is not in the Sanskrit. Both senses are mentioned. Teaching of the Veda is addressed to dvijatis: VARNA caveat added.
-- 65:41: The verse does not name who says 'अधीष्व भो' and 'विरामोऽस्तु'; taken as the guru's words, as the smriti tradition and the site's Hindi do.
-- 65:43: The verse has only 'अन्ते च'; read as 'at the beginning and the end', as the site's Hindi does. 'ब्राह्मणः' may be a variant of 'ब्रह्मणः' (of the Veda). Rule addressed to the brahmana dvija: VARNA caveat added.
-- 65:44: Loss of brahmana status for not studying the Veda; VARNA caveat added and the text says it gives no ground for ranking persons.
-- 65:45: Daily study of the Riks is equated with a milk oblation and the gods are said to grant desires; PHAL caveat added.
-- 65:46: Study of Yajus and Saman equated with curd and ghee oblations; the milk-curd-ghee progression is offered as a reading, and the text says the verse itself does not state it.
-- 65:47: Study of dharma texts, Vedangas and Puranas is equated with satisfying the gods with meat; explained as a figure for study-as-oblation, not a rite. BALI caveat added.
-- 65:48: The site's Hindi inserts 'or' between the waterside and the forest; the Sanskrit states both together, and the explanation follows that.
-- 65:50: The verse says only 'प्रभुः' and does not state the result of the weighing; the site's Hindi names Brahma. The explanation says so and infers the sense from the following verses.
-- 65:52: 'Destroyers of all that is inauspicious' is explained in the text as praise idiom rather than a guarantee.
-- 65:53: Three triads matched in order to the three vyahritis (tamas with Maheshvara); the text says tamas here is not a ranking of the deities.
-- 65:55: Promise of the highest state for daily Gayatri recitation with understanding; PHAL caveat added.
-- 65:56: 'No japa higher than Gayatri' explained as praise idiom that does not belittle other mantras; liberation promised for knowing this, PHAL caveat added.
-- 65:58: The print has 'विप्रोर्ऽद्धपञ्चमान्' (for विप्रोऽर्धपञ्चमान्), read as four and a half months, as the site's Hindi does.
-- 65:61: The print has 'अदीयानो', read as 'अधीयानो' (one who studies). 'नित्यम्' is taken with 'विवर्जयेत्' (always avoid); the site's Hindi takes it with the anadhyayas.
-- 65:62: As printed, all the listed occasions (wind, dust-storm, lightning-thunder-rain, meteors) fall under 'आकालिक'; 'आकालिक' is glossed in the traditional sense (until the same time next day).
-- 65:64: 'निर्घात' glossed as a portentous crash in the sky (the site's Hindi has 'thunderbolt'); 'ज्योतिषां उपसर्जने' taken as eclipses and the like.
-- 65:67: 'वृषलस्य सन्निधौ': no Veda recitation near a vrishala (shudra, or one fallen from dharma; the site's Hindi takes the latter). VARNA caveat added and the text rejects the exclusion plainly.
-- 65:68: The print has 'श्राद्धबुक्', read as 'श्राद्धभुक्' (one who has eaten a shraddha meal). Bodily functions mentioned briefly and non-graphically.
-- 65:69: 'राज्ञः सूतके' is taken as the sutaka in the king's household and 'राहोः सूतके' as an eclipse, following the traditional reading; the print spells 'एकोदिष्टस्य'.
-- 65:70: Text prints 'एको ऽनुदिष्टस्य'; read as ekoddishta (shraddha for a single deceased), following the previous verse and the site Hindi.
-- 65:71: Mentions meat and sutaka food as bars to Vedic study; two traditional senses of प्रौढपाद given.
-- 65:72: 'बाणशब्द' read as the sound of arrows, with the alternative sense of a stringed instrument called bana; no commentator is named.
-- 65:74: The verse only names the three months and the dark fortnight; the link of Ashtaka with ancestor rites is given as the well-known grihya tradition.
-- 65:75: The verse gives no reason for avoiding these five trees; the text says so and does not supply one.
-- 65:77: Rakshasas harming the reciter: both the literal and a figurative reading are given, without attribution.
-- 65:78: Upakarma appears both here (no anadhyaya) and in 65:73 (three nights' pause); the text reconciles them tentatively.
-- 65:82: Calls the twice-born who neglects the Veda 'vedabahya' and not to be spoken to; VARNA and NINDA caveats added and the text says it licenses no shunning today.
-- 65:84: 'Shudra-kalpa' used as a term of censure; VARNA caveat added and the text says plainly the comparison is not acceptable today.
-- 65:85: The term naishthika brahmachari is not in the verse; it is given as the traditional name for this lifelong vow.
-- 65:87: Text prints 'युक्ते'; read as युक्तः (the practitioner), as the site Hindi does. Shaiva observance of bhasma-snana described neutrally.
-- 65:89: Chapter-closing promise of immortality and the supreme state for following the rule; PHAL caveat added. Advaita and devotional readings of 'पद' both given.
-- 66:1: Sanskrit for this key begins with the colophon of Uparivibhaga adhyaya 14; the verse proper opens adhyaya 15 (the snataka's bath after study).
-- 66:4: 'वेदम्' may mean the Veda or, in ritual usage, a bundle of kusha (the sense usually taken in the parallel smriti rule); both are given without naming a commentator.
-- 66:5: 'बहिर्माल्यम्' is terse; read as a garland worn outside (over the garment or over the hair). The verse gives no reason for avoiding red and the text says so.
-- 66:7: 'अन्यधृतम्' is taken with the garment and with the pot, shoes, garland and sandals that follow, as in the site Hindi.
-- 66:8: The four accusatives of the first line are taken with 'परीदध्यात्' (as the site Hindi does); they could also continue the previous verse's ban on things worn by another, and the text says so.
-- 66:9: Bride chosen by likeness (traditionally same varna), looks, bodily marks and birth; VARNA and STRI caveats added and the text says a woman's worth is not measured so.
-- 66:10: Gotra and pravara exogamy rule stated for a brahmana's marriage; VARNA caveat added.
-- 66:11: Marital conduct and son-preference; kept brief and non-graphic, text says son and daughter are equal and consent matters; no caveat constant added.
-- 66:12: 'janma-traya-ahani' is terse; the text follows the site Hindi (three birth-star days) and says the exact sense is not certain from the verse alone.
-- 66:14: Threat of dreadful hells for neglecting duty; NARAK caveat added.
-- 66:15: Source prints 'abyaset' for 'abhyaset' (misprint); the five mahayajnas are named from the general tradition, not from this verse.
-- 66:16: Source reads 'samadhaikaih', taken as 'samadhikaih' (equals and betters); 'ishvara' may mean a ruler/patron (the dharmashastra sense) or the Lord (as the site Hindi takes it); the text gives both readings without choosing.
-- 66:17: Source has two misprints ('kurvota' for 'kurvita', 'sarvabhutanikampakah' for 'sarvabhutanukampakah'); read as corrected.
-- 66:22: Promise of growth after death; PHAL caveat added. Source prints 'brahmayajnuparayanah' (misprint).
-- 66:24: Honour in Brahmaloka promised; PHAL caveat added. 'Cows and brahmanas' explained in the terms of its time.
-- 66:27: Defines 'brahmana' by qualities; VARNA caveat added because the verse is about varna identity. The text notes that birth is not named in this verse.
-- 66:29: The site Hindi renders 'vidhuya' as washing; the Sanskrit verb means shaking off. Which yoga is meant is inferred from context.
-- 66:30: Forbearance of abuse, injury, binding and killing: the text says plainly that this does not ask anyone to endure violence in silence or forgo protection and justice.
-- 66:32: Source prints 'yatarthatah' for 'yatharthatah' (misprint); the list of the fourteen vidyas is the traditional one, not given in this verse.
-- 66:34: Source prints 'yathabhutapravad' with a broken ending; read as 'yathabhutapravadam'.
-- 66:35: Source prints 'prajnaprisadajah' (misprint for 'prajnaprasadajah'); the site Hindi adds 'senses' to the definition of dama, the Sanskrit names only the body.
-- 66:36: Names Mahadeva as the Supreme; presented with the Purana's own teaching of the unity of Shiva and Vishnu, with Advaita and theistic readings side by side.
-- 66:37: The site Hindi supplies 'pada' (state) for 'tad anuttamam'; the text notes that the Sanskrit leaves the noun open.
-- 66:41: Tells the householder not to live with revilers of the Veda and the gods; text says this is about choosing company, not contempt. No caveat constant added.
-- 66:42: Phala-shruti of Uttara adhyaya 15 (Brahmaloka for reciting the chapter); PHAL caveat added.
-- 67:1: Sanskrit for this key begins with the colophon of Upari-vibhaga adhyaya 15; the verse proper opens adhyaya 16. Words run together in the source (सर्वभूतानिनानृतं वावदेत्).
-- 67:2: Hell promised for stealing even grass or water; NARAK caveat added.
-- 67:3: Forbids accepting gifts from a king, a shudra or a fallen person; VARNA caveat added. Second half-verse is elliptical.
-- 67:4: Site Hindi adds 'who has refused once'; the Sanskrit only says not to beg from the same person again.
-- 67:7: Site Hindi splits अदत्तादानम् as adatta+adāna (not taking these ungiven is asteya); the Sanskrit (locatives, adatta+ādāna, and verses 8-10) says taking these ungiven is not theft, and the text follows that and says so. शाक्रोदके is a misprint for शाकोदके.
-- 67:11: Names women and shudras as those deceived by a sham vow; VARNA and STRI caveats added and the reason offered for the wording is marked as probable.
-- 67:14: बैडाल is literally the cat's vow (site Hindi uses the idiom बगुलाभगत); the Sanskrit says they fall 'into sins' (पापेषु), not 'into sinful births' as the site Hindi has it.
-- 67:15: Editor should read first: the verse lists Pancharatras and Pashupatas with heretics and Vamacharas as not to be honoured; NINDA caveat added. Site Hindi adds 'वेदबाह्य', which is not in the Sanskrit.
-- 67:16: Shunning, even in thought, of those who revile the Veda, the gods and the twice-born; NINDA caveat added.
-- 67:17: Says one falls by officiating for, marrying among, living with or speaking to the revilers of the previous verse; NINDA caveat added and the text says it licenses no social boycott.
-- 67:18: Ranks nastikya and disparagement of knowledge as graver than offence against gods and guru; NINDA caveat added.
-- 67:20: 'Bad marriages' and 'transgressing brahmins' as causes of a family's fall; VARNA caveat added.
-- 67:21: Lists practising non-Vedic (अश्रौत) dharma among causes of a family's ruin; NINDA caveat added.
-- 67:22: Giving to non-shrotriyas and vrishalas said to ruin a family; VARNA caveat added. The 'vrisha = dharma' gloss of vrishala is the traditional smriti etymology.
-- 67:23: Forbids living in a shudra's kingdom or among 'pashandas'; VARNA and NINDA caveats added.
-- 67:24: Restricts a dvija's residence to the land between Himalaya, Vindhya and the two seas; text says it does not rank other lands or peoples. Site Hindi adds the name Aryavarta, which is not in the Sanskrit.
-- 67:26: First half is compressed: read, on the pattern of मुक्त्वा … नान्यत्र in 67:24, as 'live nowhere but within half a krosha of a holy river bank'; the other construal ('keep half a krosha back from the bank') is mentioned and set aside. Second half forbids living near an antyaja village; VARNA caveat added and the text rejects it.
-- 67:27: Editor should read first: forbids living with chandalas, pukkasas, antyas and antyavasayins (untouchability); VARNA caveat added and the text rejects it plainly.
-- 67:28: First half of the list of eleven 'sankarya' faults (sharing bed, seat, row, vessels, food, marriage); VARNA caveat added and the caste aspect is rejected in the text.
-- 67:29: Completes the eleven 'sankarya' faults (co-study, co-officiating); VARNA caveat added and the social rule is rejected in the text.
-- 67:30: Sin said to pass by mere proximity; concludes the list of 'sankarya' with outcastes. VARNA caveat added.
-- 67:31: Row-purity rule (ash line prevents 'sankara'); VARNA caveat added.
-- 67:32: Six things that divide a dining row; ritual-purity rule, VARNA caveat added.
-- 67:33: Site Hindi renders 'धयन्तीम्' (lit. drinking/suckling) as grazing and 'न संवदेत् सूतके' as 'no dispute'; the Sanskrit says 'should not converse'.
-- 67:38: Says no expiation exists for a dvija who reviles gods, sages, brahmins or the Vedas; the text states this is no licence for hostility to people of other views.
-- 67:39: Raurava hell for a hundred crore kalpas for reviling guru, deity or Veda; NARAK caveat added.
-- 67:40: 'Do not look at them' refers to the revilers of the previous verses; text notes this is a teaching of non-retaliation, not a licence to shun people of other views.
-- 67:42: Digitisation slips in the Sanskrit ('द्विजात्तमाः', 'सतेनतुल्यदोषः', 'द्विर्देषवान्'); read as 'द्विजोत्तमाः', 'स तेन/सत्येन तुल्यदोषः', 'द्विर्दोषवान्'. Sense is clear.
-- 67:43: Curse-like warning (tears of the falsely accused destroy the accuser's sons and cattle); text reads it as admonitory rhetoric. 'घ्निन्ति' is a slip for 'घ्नन्ति'.
-- 67:44: Lists the great sins (brahmin-slaying, liquor, theft, guru's wife) as having expiation while false accusation has none; 'ब्रिह्महत्या' is a slip for 'ब्रह्महत्या'.
-- 67:45: Site Hindi says 'धार्मिक निमित्त'; the Sanskrit has only 'अनिमित्ततः' (without cause). 'मघ्यगम्' is a slip for 'मध्यगम्'.
-- 67:46: Mentions nudity and intercourse; kept brief and non-graphic.
-- 67:47: Forbids looking at the fallen, the disabled and chandalas; text rejects this plainly (birth and disability are no impurity); VARNA caveat added.
-- 67:49: Rule against eating with one's wife or watching her eat, sneeze, yawn or sit at ease; STRI caveat added. Site Hindi adds 'एक पात्र में', which is not in the Sanskrit.
-- 67:50: First half has no verb of its own; 'न पश्येत्' is carried over from 67:48.
-- 67:51: Forbids giving counsel and sacrificial foods to a shudra; text says plainly this exclusion is unacceptable today; VARNA caveat added. Editor should read first.
-- 67:52: First half continues 67:51 (no vow or dharma teaching for a shudra); text rejects the exclusion; VARNA caveat added.
-- 67:54: Permits striking a son or pupil; text says this is no licence for corporal punishment today. Site Hindi adds 'केवल शिक्षा के लिए', not in the Sanskrit. No caveat constant fits.
-- 67:55: Quotes Gita 6.5 ('उद्धरेदात्मनात्मानं नात्मानमवसादयेत्') as a parallel; touches on self-reproach, kept gentle.
-- 67:57: 'हसयायिनम्' is a transposition slip for 'सहयायिनम्' (fellow traveller).
-- 67:61: Prohibition on learning 'mleccha' speech: the text says plainly it licenses no contempt for any language or people; VARNA caveat added as the nearest fit.
-- 67:63: Ban on dance, song and instruments is explained as a snataka's discipline, not a condemnation of the arts.
-- 67:64: Rejects 'laukika' and non-Vedic ('बाह्यज') hymns; NINDA caveat added and the text says this does not demean other traditions' prayers.
-- 67:65: Hindi adds 'व्यर्थ' to 'न धावेत'; the Sanskrit has no qualifier.
-- 67:66: Hindi supplies 'जूठे मुँह' (carried over from 67:65, plausible) and 'अचानक' (not in the Sanskrit).
-- 67:69: The verse names both 'ब्राह्मणान्' and 'विप्रान्' (a doublet in the text).
-- 67:70: The compound 'स्नानवाहनम्' is odd (bathing forbidden while impure; 'वाहन' repeats 'यान'); the text flags the reading. Source prints 'कुर्वोत' for 'कुर्वीत'.
-- 67:71: Bathing and eating at midday are otherwise prescribed; the text reads the ban as applying to the junction moment kept for worship and says this is the traditional understanding.
-- 67:72: Hindi adds 'अपवित्र होकर' for the image; the Sanskrit only has 'न देवप्रतिमां स्पृशेत्' (sense supplied from context).
-- 67:74: Mentions emission of semen in water; kept to one neutral sentence. 'नोत्तरेत्' may mean leaving the water or crossing it; both given.
-- 67:75: First line may construe with 67:74's 'नाप्सु समुत्सृजेत्' rather than with 'व्यतिक्रमेत्' (both given); Hindi adds 'अपमानपूर्वक'. Intercourse in water mentioned in one neutral clause.
-- 67:77: 'मुखेन न धमेत्' here conflicts with 67:85 ('मुखेनैव धमेदग्निम्'); the text mentions the traditional reconciliation (blowing through a tube) without naming a commentator.
-- 67:78: 'नावेक्षेत अशुचिः' has no stated object; read as the well from context, as the site's Hindi does.
-- 67:80: Sanskrit 'नाशुचिर्बुधः' reads most naturally as 'the wise man, when impure, should not kindle fire with his breath'; the site's Hindi makes 'अशुद्ध न रहे' a separate rule.
-- 67:81: 'अवबोधयेत्' literally 'rouse'; with 'परस्परम्' taken as inciting animals against one another, as the Hindi does (the reading may stand for a form of 'योधयेत्').
-- 67:82: 'जलवातातपादिभिः' may mean blocking a neighbour's water, breeze and sun (so the Hindi) or directing them harmfully at him; both given.
-- 67:83: Forbids eating with one's wife; STRI caveat added and the text says this gives no ground today for treating a wife as lower.
-- 67:85: Contradicts 67:77 ('मुखेन न धमेत्'); the traditional reconciliation (blowing through a tube) is mentioned. Source prints 'मुखे नैव', read as 'मुखेनैव'. Purusha-sukta allusion is the well-known 'मुखादिन्द्रश्चाग्निश्च'.
-- 67:86: 'Do not converse with another's wife' (Hindi adds 'एकान्त में') and the 'अयाज्य' category; STRI and VARNA caveats added.
-- 67:88: Forbids travelling with the sick, with Shudras or with a 'patita'; VARNA caveat added and the text says plainly that these terms are not to be followed today.
-- 67:89: Sanskrit 'नारिणा सार्धम्' = न + अरिणा ('not with an enemy'); the site's Hindi reads 'रात्रि में स्त्री के साथ'. The Sanskrit is followed and the text says so.
-- 67:92: Shadow rule naming patitas and the sick; text says plainly that shunning the sick is not licensed; VARNA caveat added.
-- 67:93: The compound 'स्नानवस्त्रघचोदकम्' is misprinted in the source (probably ...घटोदकम्); the text says the reading is unclear and gives both senses.
-- 68:1: Sanskrit begins with the colophon of Upari-vibhaga adhyaya 16; the verse forbids a brahmin to eat a shudra's food; VARNA caveat added and the text says this licenses no refusal of anyone's food today.
-- 68:2: Harsh caste statement (a dvija becomes a shudra, reborn as a dog); VARNA caveat added and the text rejects the literal claim. Editor should read.
-- 68:3: Rebirth according to whose food is in the belly at death, by varna; VARNA caveat added. Gita 8.6 is paraphrased, not quoted.
-- 68:4: Food forbidden by occupation and status (carpenter, leatherworker, courtesan, eunuch); VARNA caveat added and the text affirms equal dignity.
-- 68:5: Food forbidden by occupation (oil-presser, washerman, blacksmith, singer) alongside thieves; VARNA caveat added.
-- 68:6: Food of potter, painter, usurer, son of a remarried woman, the accused; VARNA and STRI caveats added. Meaning of 'छत्रिक' is uncertain.
-- 68:7: Food of goldsmith, actor, hunter, prisoner, the sick, physician, 'unchaste woman'; VARNA and STRI caveats added. Site Hindi glosses दण्डिक with a modern word (police).
-- 68:8: Food of thief, nastika, reviler of gods, and 'especially' the shvapaka; VARNA and NINDA caveats added; text rejects untouchability plainly. Editor should read.
-- 68:9: Food of a man 'ruled by his wife' or whose wife has a lover; STRI caveat added.
-- 68:10: Mentions those excluded from the dining row, eunuchs and the insane; VARNA caveat added. Site Hindi adds 'मिथ्या' (false) before sannyasin, which is not in the Sanskrit.
-- 68:11: Site Hindi joins 'श्राद्धान्नं' with 'सूतकस्य' (shraddha food of one in birth-impurity); the Sanskrit reads more naturally as two separate items. Gita 3.13 is paraphrased.
-- 68:12: Food of childless women, hired servants and artisans; VARNA and STRI caveats added.
-- 68:13: Two terms are uncertain: 'घाटिक' and 'विद्धप्रजनन' (literally 'one whose generative organ is pierced'; the site Hindi renders it as an illegitimate child, which does not match the word). VARNA caveat added.
-- 68:14: Food of a remarried woman and her husband is forbidden; STRI caveat added and the text affirms remarriage.
-- 68:15: Source prints 'तस्याश्नानि', evidently a misprint for 'तस्याश्नाति'; the text notes it.
-- 68:16: Exceptions among shudras whose food may be eaten; VARNA caveat added.
-- 68:17: Shudras whose food may be taken on payment; VARNA caveat added. Note the potter is forbidden in 68:6 and allowed here on payment.
-- 68:18: Items a dvija may accept from a shudra; VARNA caveat added.
-- 68:20: 'विलय' and 'सुमुख' are of uncertain meaning; the text says so.
-- 68:21: 'ककुभाण्ड' is of uncertain meaning; the verse says a dvija 'falls' by eating these, and the text says this applies to no one today.
-- 68:22: Mentions unconsecrated meat (implying meat consecrated in rites); BALI caveat added. The verb is supplied from the next verse.
-- 68:23: Mentions unconsecrated fish (implying consecrated fish in rites); BALI caveat added.
-- 68:24: 'उद्धृतस्नेहं' may be a separate item or an adjective of 'पिण्याकं'; 'देवधान्य' is uncertain. Oil-cake is allowed from a shudra in 68:18 and avoided here; the text notes the tension without resolving it.
-- 68:25: Site Hindi adds 'नष्ट कर' (by destroying) to the clause on seeds; the Sanskrit says only not to live off seeds.
-- 68:26: Food 'looked at by a chandala' is forbidden; VARNA caveat added and the text rejects untouchability plainly. Editor should read.
-- 68:27: Food touched by a menstruating woman or by patitas; STRI and VARNA caveats added. Source misprints 'पर्युषितं' as 'पुर्युं षितं'; 'पर्यायान्न' is a rare term. The verb comes from 68:29.
-- 68:28: Food touched by a leper listed as impure; the text says plainly that illness makes no one untouchable. No caveat constant fits exactly.
-- 68:29: Menstruating and 'unchaste' women as sources of impure food; STRI caveat added and the text rejects both ideas plainly.
-- 68:30: 'सन्धिनी' has more than one traditional gloss; both are given.
-- 68:31: List of forbidden birds; the verb comes in 68:33. Identification of 'दात्यूह' is uncertain.
-- 68:32: Three-line verse; list of forbidden birds continues, verb in 68:33.
-- 68:33: List of forbidden animals; the reasons suggested for the grouping are marked as inference.
-- 68:34: General prohibition on eating animals; exceptions follow in 68:35 onward.
-- 68:35: Permitted five-nailed animals (meat-eating); text says it is no recommendation. Printed 'प्रिजापतिः' is a misprint for 'प्रजापतिः'.
-- 68:36: Fish and deer meat permitted only after offering to gods and brahmins; BALI caveat added.
-- 68:38: Fish named as edible; text says it is no recommendation of meat-eating.
-- 68:39: Conditions under which consecrated meat may be eaten; BALI caveat added. 'नियुक्तम्' is explained as agreeing with 'मांसम्', as printed.
-- 68:40: General ban on meat with ritual and medical exceptions; BALI caveat added. The site's Hindi adds 'वृथा', which is not in the Sanskrit.
 - 68:41: Hell threatened for refusing ritual meat at a shraddha; BALI and NARAK caveats added, and the text says the verse obliges no one to eat meat. Editor should read this one.
 - 68:42: Liquor forbidden to dvijas; rule is addressed by varna but ranks no one, so no caveat constant was added.
 - 68:43: Drinker called 'not to be spoken with'; the text says this does not license shunning people with addiction.
@@ -1157,3 +788,241 @@
 - 90:42: Phala-shruti: Apsaras and heaven; Ahalya's story is only alluded to here.
 - 90:43: The sentence continues into 90:44; the Hindi on the site ends with a dash accordingly.
 - 90:44: Phala-shruti about beauty and popularity ('beloved of women'); PHAL and STRI caveats added. Completes the sentence begun in 90:43.
+- 90:45: Merit promise; the Narmada tirtha named Ayodhya is distinct from the city of that name.
+- 90:46: Merit promise (freedom from sins by bathing).
+- 90:47: Merit promise; tirtha tied to lunar eclipse.
+- 90:48: Merit promise for chandrayana vow; fasting rule is tradition, not an instruction.
+- 90:49: Self-immolation/drowning/fasting-to-death at a tirtha plus rebirth promise; ATMA and PHAL caveats added.
+- 90:50: Merit promise.
+- 90:52: War with asuras, expiation of brahmicide by one day's fast; HINSA and PHAL added.
+- 90:54: Merit promise; fasting is tradition, not an instruction.
+- 90:57: Merit promise (ancestors satisfied for as long as earth lasts); shraddha rite is tradition.
+- 90:58: Merit promise.
+- 90:59: Merit promise; Vishnu worshipped in linga form (Hari-Hara unity).
+- 90:61: Merit promise; brahmin-feeding and pinda rites described as tradition.
+- 90:62: Merit promise; shraddha with charu and pinda is tradition.
+- 90:63: Merit promise.
+- 90:64: Superlative claim for Shukla tirtha; merit promise.
+- 90:65: Merit promise.
+- 90:67: Merit promise (expiation of brahmicide by sight of the tree-top).
+- 90:70: Merit promise; washerman simile (occupational term used neutrally).
+- 90:71: Superlative claim; merit promise (expiation of sins by a day-and-night fast).
+- 90:72: Merit promise covering twenty-one generations.
+- 90:73: Comparative superlative; merit promise.
+- 90:74: Merit promise (no rebirth).
+- 90:75: Sentence continues into 90:76; fasting tradition, not an instruction.
+- 90:76: Merit promise (gift becomes inexhaustible).
+- 90:77: Text reads udvadayati (likely udvahayati); wording ('brahmin') reflects the text's social context; note added that compassion is not limited to one varna.
+- 90:78: Merit promise counted in hairs and thousands of years.
+- 90:79: Merit promise (freedom from rebirth); night-eating vow described as tradition.
+- 90:80: Merit promise (one brahmin fed = a crore); brahmin-feeding is tradition.
+- 90:81: Merit promise (freedom from all sins). Sanskrit turanjitah looks garbled; Hindi anurakta followed.
+- 90:82: Which day is the 'pious day' is not stated in the verse.
+- 90:83: Merit promise.
+- 90:84: Merit promise.
+- 90:85: Merit promise (never sees hell); NARAK and PHAL added.
+- 90:87: Merit promise.
+- 90:89: Ritual gift of a cow and ghee offering described as tradition.
+- 90:90: Phala-shruti of the Kapila tirtha rites; no caveat beyond merit promise.
+- 90:91: Rite of feeding Brahmins on a particular tithi; traditional rule, not binding today.
+- 90:92: Phala-shruti: heaven promised for rites at the tirtha.
+- 90:93: Phala-shruti promising beauty and fortune; heaven is described as temporary.
+- 90:95: Phala-shruti; the three debts and tarpana are traditional notions.
+- 90:96: Phala-shruti: freedom from sins by bathing; tradition's faith, not fact.
+- 90:98: Traditional fasting rite; presented as tradition, not instruction.
+- 90:99: Phala-shruti: Rudrapura promised; faith, not fact.
+- 90:100: Phala-shruti equating bathing and tarpana with the Ashvamedha.
+- 91:1: Colophon of Uttara-vibhaga adhyaya 39 merged into this key; verse proper introduces Bhrigu tirtha. Hindi calls Bhrigu 'maharshi'; Sanskrit says 'deva Bhrigu'.
+- 91:2: Phala-shruti: instant freedom from sin by darshan.
+- 91:3: Death at the tirtha (apunarbhava) and merit of gifts; ATMA and PHAL caveats added.
+- 91:4: Phala-shruti: tapas at the tirtha is called imperishable.
+- 91:6: Sanskrit does not name the siddhi gained by Gautama.
+- 91:7: Phala-shruti: Brahmaloka promised.
+- 91:8: Hindi merely says the foolish do not know the tirtha; Sanskrit attributes their ignorance to Vishnu's maya. Not a condemnation of any path.
+- 91:9: Phala-shruti about Brahmahatya; Hindi adds 'dharmarupi' to Vrisha.
+- 91:10: Death at a tirtha promised divine form; ATMA caveat added.
+- 91:11: Hindi adds Shivaloka which the Sanskrit does not name; death at tirtha with long stay; ATMA caveat.
+- 91:13: Vishnu tirtha within a Shiva-centred list; theology of Shiva-Vishnu unity noted.
+- 91:15: Name Kanyatirtha unexplained in the verse.
+- 91:16: Printed Sanskrit reads 'nama-kritam' (probably 'namaskritam').
+- 91:17: Phala-shruti: gifts multiplied crore-fold.
+- 91:18: Shraddha rite; no animal offering mentioned in this verse.
+- 91:19: Death at Savitri tirtha; ATMA caveat added.
+- 91:23: Heavenly apsaras mentioned; kept brief and non-graphic.
+- 91:24: Death at tirtha (Ganapatya); name Bharabhuti unexplained; ATMA caveat.
+- 91:26: Gift of a bull; presented as ancient practice.
+- 91:27: Death at tirtha; ATMA caveat added.
+- 91:28: Jala-pravesha (ritual drowning) is mentioned; ATMA caveat added.
+- 91:30: Phala-shruti: freedom from Brahmahatya.
+- 91:33: Origin of the name Pingaleshvara not stated in the verse.
+- 91:35: Phala-shruti: freedom from brahmahatya by fasting at Alika tirtha.
+- 91:38: Phala-shruti: merit of one hundred Chandrayana vows for merely remembering the Narmada.
+- 91:39: Warning of hell for the faithless and for harsh denial (nastikya); handled with caveats.
+- 91:40: Phala-shruti: expiation of brahmahatya; end of the Narmada chapter.
+- 92:1: Colophon of Uparivibhaga adhyaya 40 merged in; phala-shruti on destroying great sins.
+- 92:12: Phala-shruti: purification of sins of seven births.
+- 92:15: Dying at a tirtha for liberation; strong ATMA caveat and phala-shruti added.
+- 92:22: Sanskrit text has a corrupt syllable (उर्व्ॐ for उर्वीम्); meaning clear from context.
+- 92:35: Hindi on the site ends the speech with an unclosed quote; the verse itself says 'न जप्तव्यं त्वया पुनः'.
+- 92:36: Shiva's speech runs from 92:35 through 92:38; wording adjusted for third-person narration.
+- 92:41: Dying-at-a-tirtha merit claim; PHAL and ATMA caveats added.
+- 93:1: Colophon of Uparibhaga adhyaya 41 merged into this key; verse proper begins the Panchanada tirtha; phala claim.
+- 93:2: Fasting and merit promise.
+- 93:3: Tirtha list entry with merit claim.
+- 93:4: River identified with Parvati; merit claim.
+- 93:5: Shaiva-Vaishnava unity theme; tirtha list entry.
+- 93:6: Pinda-dana and dying-at-tirtha merit claim; caveats added.
+- 93:7: Tirtha list entry; name etymology only lightly glossed.
+- 93:8: Merit and dying-at-tirtha claim; handled with caveats.
+- 93:9: Dying-at-tirtha merit claim; caveats added.
+- 93:10: Merit claim of bathing equal to thousand cow gifts.
+- 93:11: Dying-at-tirtha merit claim; caveats added.
+- 93:12: Tirtha list entry; Nakulishvara name not elaborated.
+- 93:14: Bathing merit and dying-at-tirtha claim; 'that knowledge' left unspecified in the verse.
+- 93:15: Tirtha list entry with merit claim.
+- 93:16: Brahmahatya-expiation merit claim; caveat added.
+- 93:17: Varanasi praise with hyperbolic merit claim.
+- 93:18: Exclusive-liberation claim for Kashi; shown as tradition's faith.
+- 93:19: Merit claim of washing sins of hundreds of births.
+- 93:20: Warning that pilgrimage does not replace one's duties; svadharma glossed, VARNA caveat added.
+- 93:21: Hindi adds 'विशेष रूप से' not in the Sanskrit.
+- 93:23: Wife entrusted to sons; caveat added.
+- 93:24: Concluding phala-shruti of the tirtha chapters.
+- 94:1: Colophon of Uparibhaga adhyaya 42 merged into this key; verse proper begins the sages' question.
+- 94:3: Site Hindi adds 'प्रतिज्ञा', not in the Sanskrit.
+- 94:8: Samkhya cosmology terms; mahat to vishesha.
+- 94:9: Advaita and theistic readings of liberation both noted.
+- 94:11: Cosmic time-unit terms; traditional account of dissolution.
+- 94:16: Lokas not enumerated in this verse; no interpretation added.
+- 94:20: Cosmic dissolution narrated by Kurma; Hindi follows the Sanskrit.
+- 94:28: Hari and Hara unity theme; no favouring either.
+- 94:32: Gita line quoted is Bhagavad Gita 11.32.
+- 94:37: Some colour/insect names (manahshila, indragopa, haritala) rendered from the printed Hindi gloss.
+- 94:49: Hari/Hara/Prajapati dominance by kalpa; text keeps the Purana's equal-Supreme reading and favours none.
+- 94:50: Speaker is Kurma/Narayana in first person; Hindi gloss adds '(नारायण का)'.
+- 94:51: Promise of the highest state for yogis; PHAL caveat added. Shiva and Vishnu named together.
+- 94:52: First-person divine speech; Advaita and devotional senses of maya both noted.
+- 94:54: Alludes to the Purusha Sukta (RV 10.90.1) opening line.
+- 94:55: Sanskrit reads 'ब्राह्मिणा' (likely corrupt for ब्राह्मणाः); Hindi gives 'ब्राह्मण'. Gita 4.24 line quoted.
+- 94:58: Mahadeva named among forms of Kurma (Vishnu); text presents the Purana's non-dual Hari-Hara view neutrally.
+- 94:59: Promise of immortality for yogins; PHAL caveat added.
+- 95:1: Starts with colophon of Uparivibhaga adhyaya 43; the site's Hindi for this key is a translation of later verses of the chapter, not of this verse.
+- 95:3: The site's Hindi here is Sanskrit of a later verse, not a translation of this one.
+- 95:4: The site's Hindi here is Sanskrit of a later verse, not a translation of this one.
+- 95:5: The site's Hindi here is Sanskrit of a later verse, not a translation of this one.
+- 95:7: The site Hindi here is misplaced (it belongs to later verses on Pradhana and Purusha); explanation follows the Sanskrit.
+- 95:8: Dense Kapalika imagery; the clause about sun and moon filling the sky is read cautiously.
+- 95:13: The sentence is syntactically incomplete in the Sanskrit; it continues in the next verse.
+- 95:21: The site Hindi here is shifted from a later verse; the explanation follows the Sanskrit.
+- 95:26: The verse equates Narayana with the sustaining power of Rudra; presented neutrally as the Purana's non-sectarian unity.
+- 95:27: Hiranyagarbha is read as the twenty-fifth principle (Purusha), as in the site Hindi.
+- 95:28: PHAL: the verse says these three powers grant enjoyment and liberation. The three powers are Brahma, Vishnu and Isha themselves.
+- 95:31: The Sanskrit has a plural adjective ('nirguṇāḥ') with a singular 'śakti'; read as describing the one Shakti.
+- 95:33: PHAL: Rudra is said to grant all desires.
+- 95:36: The site Hindi is displaced from nearby verses and does not match this Sanskrit; explanation follows the Sanskrit.
+- 95:37: The verse lists Brahma and Vishnu as distinctions of Rudra; presented as the Purana's own statement of unity without favouring any tradition.
+- 95:38: PHAL: the verse says Shiva grants the fruit sought in whichever form is worshipped.
+- 95:39: PHAL: the verse promises the supreme state for worship of Mahadeva through any one form.
+- 95:43: The site Hindi is displaced from later verses; the explanation follows the Sanskrit. Note: the verse tells the practitioner to leave other gods and worship Virupaksha, read as one-pointed focus.
+- 95:44: PHAL: nearness to Shiva is the traditional promise. VARNA: 'svadharma' may carry caste-duty sense in the tradition.
+- 95:45: PHAL: promise of the Aishvara state for correct practice of the yoga.
+- 95:47: The two 'pure bhavanas' referred to are not named in this verse; the site Hindi is misplaced.
+- 95:48: The verse text appears to merge two lines (an earlier verse's closing words and this verse's content); explanation follows the Sanskrit as given.
+- 95:49: The Pancharatra explanation of 'four forms' is traditional context, not stated in the verse itself.
+- 95:50: The closing phrase 'brahme bhavane cantike' is ambiguous and is flagged as such in the text; the rest of the verse is clear.
+- 95:51: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:52: Site Hindi belongs to other verses; text follows the Sanskrit. Advaita and theistic readings given side by side.
+- 95:53: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:54: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:55: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:56: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:57: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:58: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:59: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:60: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:61: Epithet 'buddha' here means ever-awake; not the historical Buddha. Site Hindi belongs to other verses.
+- 95:62: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:63: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:64: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:65: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:66: Sanskrit has a scribal slip 'ब्रह्माण्यस्य' for 'ब्रह्माण्डस्य'. Site Hindi belongs to other verses.
+- 95:67: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:68: Promise that the Purana gives yoga and liberation; PHAL caveat added. Site Hindi belongs to other verses.
+- 95:69: Meaning of 'योजनम्' (Lakshmi's union with Vasudeva for the delusion of beings) is compressed; given cautiously. Site Hindi belongs to other verses.
+- 95:70: Varna-dharma appears only as a list item; VARNA caveat added. Site Hindi belongs to other verses.
+- 95:71: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:72: Varnashrama only listed as a topic; VARNA caveat added. Site Hindi belongs to other verses.
+- 95:73: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:74: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:75: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:76: Syntax of 'तापसः' is ambiguous; one reading given. Site Hindi belongs to other verses.
+- 95:77: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:78: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:79: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:80: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:81: War/slaying (Madhu and Kaitabha); HINSA caveat added. Site Hindi belongs to other verses.
+- 95:82: Referent of 'देवस्य' vs 'हरेः' is slightly ambiguous; ordinary reading used. Site Hindi belongs to other verses.
+- 95:83: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:84: Narrative context of 'प्रतिषेधन' is only hinted; editor may wish to check against the earlier chapters. Site Hindi belongs to other verses.
+- 95:85: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:86: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:87: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:88: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:89: Destruction of Daksha's sacrifice; HINSA caveat added. Site Hindi belongs to other verses.
+- 95:90: Details of the Dadhichi-Daksha dispute are not in this verse; only named. Site Hindi belongs to other verses.
+- 95:91: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:92: Slaying of Hiranyakashipu and Hiranyaksha; HINSA caveat added. Site Hindi belongs to other verses.
+- 95:93: Daruvana episode only named; Andhaka subdued; HINSA caveat added. Site Hindi belongs to other verses.
+- 95:94: Binding/subduing of Bali and Bana named; HINSA caveat added. Site Hindi belongs to other verses.
+- 95:95: Site Hindi belongs to other verses; text follows the Sanskrit.
+- 95:96: Site Hindi shown for this key is the Sanskrit of another verse (misplaced); followed the Sanskrit. Verse is part of the Purana's table of contents.
+- 95:97: Site Hindi is misplaced (belongs to later verses); followed the Sanskrit. Table-of-contents verse; the Sanskrit spells the city name 'द्वारिवती'.
+- 95:98: Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse (the Sanskrit spells 'नारादागमनम्').
+- 95:99: Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse.
+- 95:100: Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse.
+- 95:101: Site Hindi is misplaced (it describes later verses); followed the Sanskrit. Sanskrit reads 'यथात्म्य', understood as 'याथात्म्य', true nature.
+- 95:102: Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse; the Sanskrit's 'परमेष्ठिनः' is read as the Supreme Lord (Shiva) in the line's context.
+- 95:103: Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse.
+- 95:104: Site Hindi is misplaced; followed the Sanskrit. The Sanskrit spells 'अनुवशासितं' (read 'अनुशासितम्'). Table-of-contents verse.
+- 95:105: Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse.
+- 95:106: Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse.
+- 95:107: Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse. The Sanskrit spells 'वारणस्याश्च' for Varanasi.
+- 95:108: Phala (merit) statement about tirthas; Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse.
+- 95:109: Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse (cosmology and geography chapters).
+- 95:110: Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse.
+- 95:111: Site Hindi is misplaced (it contains the Sanskrit of verses 119-120 and 121); followed the Sanskrit. Table-of-contents verse.
+- 95:112: The phrase 'अवेदस्य' (non-Vedic doctrines, per the printed translation) is only named, not judged; Site Hindi is misplaced; followed the Sanskrit.
+- 95:113: Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse (Ishvara Gita section).
+- 95:114: Mentions varna-ashrama conduct (VARNA caveat), Rudra as Kapalin; Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse.
+- 95:115: Mentions the pativrata story (STRI caveat); Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse.
+- 95:116: The Daruvana episode is only named here as a heading; Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse.
+- 95:117: The word 'षट्कुलीयानाम्' is read as sages of six families, following the printed translation; Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse.
+- 95:118: Site Hindi is misplaced; followed the Sanskrit. Table-of-contents verse (dissolution and savija yoga).
+- 95:119: Phala-shruti promising release from sin and honour in Brahmaloka (PHAL caveat); Site Hindi is misplaced; followed the Sanskrit.
+- 95:120: Narration by Suta (the speaker changes from Kurma to the narrator); Site Hindi is misplaced; followed the Sanskrit.
+- 95:121: Narration by Suta; Site Hindi is misplaced; followed the Sanskrit. Mention of the churning story is the well-known frame story.
+- 95:122: Narration by Suta; Site Hindi is misplaced; followed the Sanskrit. The Sanskrit spells 'देवादिदेनेन' (read 'देवादिदेवेन').
+- 95:123: Phala-shruti (PHAL caveat); Site Hindi is misplaced; followed the Sanskrit.
+- 95:124: Phala-shruti about gifting the Purana to a Veda-knowing brahmin in Vaishakha (PHAL and VARNA caveats; no hierarchy is endorsed); Site Hindi is misplaced; followed the Sanskrit.
+- 95:125: Phala-shruti listing heavenly enjoyments (PHAL caveat); Site Hindi is misplaced; followed the Sanskrit.
+- 95:126: Phala-shruti; mentions birth in brahmin families (PHAL and VARNA caveats); Site Hindi is misplaced; followed the Sanskrit.
+- 95:127: Phala-shruti (PHAL caveat); Site Hindi is misplaced; followed the Sanskrit.
+- 95:128: Phala-shruti, with a rule addressed to 'vipras' (PHAL and VARNA caveats); Site Hindi is misplaced; followed the Sanskrit.
+- 95:129: The Purana praises itself above other Puranas and Itihasa (traditional self-praise; no condemnation intended); Site Hindi is misplaced; followed the Sanskrit.
+- 95:130: Self-praise of the Purana as the only supreme means (NINDA caveat added); Site Hindi is misplaced; followed the Sanskrit.
+- 95:131: Comparative claim that this Purana describes Vishnu better than others (NINDA caveat; Kurma teaches Shiva-Vishnu unity); Site Hindi is misplaced; followed the Sanskrit.
+- 95:132: Site Hindi is misplaced; followed the Sanskrit. Contains the phrase 'sin-destroying' (traditional praise; PHAL caveat).
+- 95:133: Site Hindi is misplaced; followed the Sanskrit. The subject (this Samhita) is carried over from the previous verse.
+- 95:134: Sensitive: prohibition of reciting the text before a 'vrishala' and a threat of hells (VARNA and NARAK caveats); the meaning of 'vrishala' here is uncertain. Editor should read; Site Hindi is misplaced; followed the Sanskrit.
+- 95:135: Phala-shruti with a rule for shraddha and rites addressed to the twice-born (PHAL and VARNA caveats); Site Hindi is misplaced; followed the Sanskrit.
+- 95:136: Site Hindi is misplaced; followed the Sanskrit.
+- 95:137: Phala-shruti naming 'excellent vipras' as hearers (PHAL and VARNA caveats); Site Hindi is misplaced; followed the Sanskrit.
+- 95:138: Sensitive: threat of hells and dog's birth for giving the text to the faithless (NARAK caveat); Site Hindi is misplaced; followed the Sanskrit.
+- 95:139: Site Hindi is misplaced; followed the Sanskrit.
+- 95:140: Site Hindi is misplaced; followed the Sanskrit.
+- 95:141: Site Hindi under this key is misplaced (it renders the salutations of 95:147-148); explanation follows the Sanskrit.
+- 95:143: Site Hindi is misplaced (a phala-shruti passage not in this verse); explanation follows the Sanskrit. PHAL added for the sin-destroying claim.
+- 95:144: Site Hindi under this key belongs to 95:141-142 (shifted); explanation follows the Sanskrit.
+- 95:145: Site Hindi merges material of 95:144-145 and a fragment of 95:143; explanation follows the Sanskrit.
+- 95:147: Site Hindi covers 95:147 and the first words of 95:148 together; explanation follows the Sanskrit.
+- 95:148: Site Hindi is the colophon of adhyaya 44 (Uttara-vibhaga), not this verse's meaning; explanation follows the Sanskrit. Final verse of the book.
