@@ -40,7 +40,7 @@ function contrastAgainstWhite(color: RGB): number {
 
 for (const theme of THEMES) {
   test(`tokens resolve in the ${theme} theme`, async ({ page }) => {
-    await page.addInitScript((t) => localStorage.setItem('dharma-theme', t), theme);
+    await page.addInitScript((t) => (localStorage.setItem('dharma-theme', t), localStorage.setItem('dharma-theme-chosen', '1')), theme);
     await page.goto('/');
     await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
     const tokens = await page.evaluate(() => {

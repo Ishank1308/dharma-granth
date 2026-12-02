@@ -56,17 +56,17 @@ export function DesktopExploreMenu({
         ref={discoverButtonRef}
         type="button"
         onClick={() => setDiscoverOpen((open) => !open)}
-        className={`flex items-center gap-1 rounded-full px-2.5 2xl:px-3.5 py-1.5 text-footnote transition-all ${
+        className={`flex items-center gap-1 rounded-lg px-2.5 py-2 text-footnote transition-colors 2xl:px-3 ${
           discoveryIsActive || discoverOpen
-            ? 'bg-dharma-saffron/15 font-semibold text-dharma-saffron shadow-[inset_0_1px_0_var(--glass-specular-top)] ring-1 ring-dharma-saffron/30'
-            : 'text-dharma-text/85 hover:bg-white/50 hover:text-dharma-text dark:hover:bg-white/10'
+            ? 'font-semibold text-dharma-text'
+            : 'text-dharma-text/65 hover:text-dharma-text'
         }`}
         aria-expanded={discoverOpen}
         aria-controls="desktop-discovery-menu"
         aria-haspopup="true"
       >
         <span data-bi="en">Explore</span>{' '}
-        <span lang="hi" data-bi="hi" data-bi-lead className="hidden font-devanagari text-[12.5px] text-dharma-muted xl:inline">
+        <span lang="hi" data-bi="hi" data-bi-lead className="hidden font-devanagari text-[12.5px] text-dharma-muted 2xl:inline">
           अन्वेषण
         </span>
         <ChevronDown

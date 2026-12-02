@@ -707,6 +707,14 @@ p.verse-folio[lang='sa'] > span {
     -webkit-backdrop-filter: var(--glass-blur-card);
     backdrop-filter: var(--glass-blur-card);
 }
+/* Verse of the day reads as crisply as the hero beside it: a near-solid card, so its meanings and
+   steps sit on a clear ground rather than the tinted page showing through. */
+.verse-card.today-verse {
+    --glass-surface: color-mix(in srgb, var(--dharma-card) 95%, #fff);
+}
+:root:is([data-theme='night'], [data-theme='dark']) .verse-card.today-verse {
+    --glass-surface: color-mix(in srgb, var(--dharma-card) 94%, rgba(255, 255, 255, 0.08));
+}
 :root[data-theme='night'] :is(.verse-card.book-verse, .verse-card.vt, .verse-card.today-verse, .verse-card.single-verse),
 :root[data-theme='dark'] :is(.verse-card.book-verse, .verse-card.vt, .verse-card.today-verse, .verse-card.single-verse) {
     --vc-main: color-mix(in srgb, var(--v2, var(--dharma-saffron)) 55%, var(--color-absolute-white));
@@ -974,6 +982,29 @@ html:is([data-ui-lang='hindi'], [data-ui-lang='sanskrit']) h1 > [data-bi='hi'][d
     font-size: var(--text-title-1);
     line-height: 1.3;
 }
+/* In the default द्विभाषी mode a control (a link, button, tab or menu item) that has an English
+   half shows that half only, so nav items and buttons stay on one line and read at a glance. A
+   Hindi-only label (its English is data-bi="en-only") stays, and headings, including a heading
+   inside a card that is a link, keep both languages. The Hindi half is tucked away rather
+   than removed, so it stays in the page for crawlers and in the control's name for screen readers
+   and voice control. Choosing हिन्दी in the header shows the Hindi half instead (rules above). */
+html:not([data-ui-lang]) :is(a, button, [role='tab'], [role='menuitem'], [role='menuitemradio'], [role='option']):has([data-bi='en']) :is([data-bi='hi'], [data-bi='sep']):not(:is(h1, h2, h3, h4, h5, h6) *),
+html[data-ui-lang='bilingual'] :is(a, button, [role='tab'], [role='menuitem'], [role='menuitemradio'], [role='option']):has([data-bi='en']) :is([data-bi='hi'], [data-bi='sep']):not(:is(h1, h2, h3, h4, h5, h6) *) {
+    /* Pinned to the corner of its containing block: left at its own spot, a tucked half inside a
+       side-scrolling chip row would escape the row's clip and widen the page on phones. */
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 1px !important;
+    height: 1px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    clip-path: inset(50%) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+}
+
 /* data-bi="en-only": the English for a label that is Hindi alone by default (a tight bar with
    no room for both). It shows only when English is chosen. */
 [data-bi='en-only'] {

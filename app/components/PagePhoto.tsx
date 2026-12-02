@@ -1,35 +1,24 @@
 import type { CoverPhoto } from '@/lib/page-photos';
 
 /**
- * A picture at the top of a page outside the reader (lib/page-photos.ts). Plain markup with no
- * state, so it renders the same on the server and works inside client pages. The picture is a CSS
- * background (app/styles/page-photos.css) with an isolated compositor cinemagraph layer
- * (.cinemagraph-fx) so the still frame stays anchored while only one localized element (a diya
- * flame, water glint, valley mist, or sunbeam) breathes smoothly. Data Saver loads none, and
- * Reduce Motion, low-power, print and forced colours keep it completely still.
+ * A designed picture at the top of a page outside the reader (lib/page-photos.ts): a deep ground in
+ * the subject's colour with a quiet pattern, and one large Devanagari letter over it. All of it is
+ * CSS (scene-photos.generated.css, page-photos.css), so it renders the same on the server, needs
+ * no image file and no credit, and holds still. Data Saver shows none.
  */
-function Credit({ photo, className }: { photo: CoverPhoto; className: string }) {
-  return (
-    <a href={`/sources/#picture-${photo}`} className={`page-photo-credit focus-ring text-caption-1 ${className}`}>
-      {/* One wrapper, so the link's flex box keeps the spaces between the two languages. */}
-      <span>
-        <span data-bi="en">Picture credit</span> <span aria-hidden="true" data-bi="sep">·</span>{' '}
-        <span lang="hi" data-bi="hi" className="font-devanagari">
-          चित्र-श्रेय
-        </span>
-      </span>
-    </a>
-  );
+
+/** The subject's letter, drawn from --art-glyph on the nearest [data-photo]. */
+export function ArtGlyph() {
+  return <span className="art-glyph" aria-hidden="true" />;
 }
 
-/** A wide picture with rounded corners above a page's title, with an isolated cinemagraph layer. */
+/** A wide picture with rounded corners above a page's title. */
 export function PageCover({ photo, className = '' }: { photo: CoverPhoto; className?: string }) {
   return (
     <div className={`page-cover ${className}`} data-photo={photo}>
       <span className="page-cover-art" aria-hidden="true">
-        <span className="cinemagraph-fx" />
+        <ArtGlyph />
       </span>
-      <Credit photo={photo} className="page-cover-credit" />
     </div>
   );
 }
@@ -41,11 +30,8 @@ export function PageCover({ photo, className = '' }: { photo: CoverPhoto; classN
  */
 export function HeroPhoto({ photo }: { photo: CoverPhoto }) {
   return (
-    <>
-      <span className="hero-photo" data-photo={photo} aria-hidden="true">
-        <span className="cinemagraph-fx" />
-      </span>
-      <Credit photo={photo} className="hero-photo-credit" />
-    </>
+    <span className="hero-photo" data-photo={photo} aria-hidden="true">
+      <ArtGlyph />
+    </span>
   );
 }

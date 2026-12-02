@@ -1,13 +1,27 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
 
 /** Keyboard-only use of the search modal and the skip link. */
+
+/**
+ * Press a search shortcut once React has taken over the header. On a cold first page,
+ * "networkidle" can arrive while React is still hydrating, and a key pressed then reaches no
+ * listener yet. The header's own button carries React's handle once its listeners are attached.
+ */
+async function openSearchWith(page: Page, key: string) {
+  await page.locator('[data-site-header="true"] button').first().evaluate((el) => new Promise<void>((resolve) => {
+    const hydrated = () => Object.keys(el).some((k) => k.startsWith('__reactFiber'));
+    const check = () => (hydrated() ? requestAnimationFrame(() => resolve()) : setTimeout(check, 50));
+    check();
+  }));
+  await page.keyboard.press(key);
+  return page.getByRole('dialog', { name: 'Global Search' });
+}
 
 test('search modal: open with Ctrl+K, arrow to a result, Enter navigates', async ({ page }) => {
   await page.goto('/scriptures/');
   await page.waitForLoadState('networkidle');
   await page.locator('body').click({ position: { x: 5, y: 5 } });
-  await page.keyboard.press('Control+k');
-  const dialog = page.getByRole('dialog', { name: 'Global Search' });
+  const dialog = await openSearchWith(page, 'Control+k');
   const input = dialog.getByRole('combobox');
   await expect(input).toBeFocused();
   await input.fill('gita 2.47');
@@ -22,8 +36,7 @@ test('search modal: "/" opens it, Escape closes it and returns focus to the page
   await page.goto('/scriptures/');
   await page.waitForLoadState('networkidle');
   await page.locator('body').click({ position: { x: 5, y: 5 } });
-  await page.keyboard.press('/');
-  const dialog = page.getByRole('dialog', { name: 'Global Search' });
+  const dialog = await openSearchWith(page, '/');
   await expect(dialog).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(dialog).toBeHidden();
@@ -37,8 +50,7 @@ test('search modal keeps Tab focus inside the dialog', async ({ page }) => {
   await page.goto('/scriptures/');
   await page.waitForLoadState('networkidle');
   await page.locator('body').click({ position: { x: 5, y: 5 } });
-  await page.keyboard.press('/');
-  const dialog = page.getByRole('dialog', { name: 'Global Search' });
+  const dialog = await openSearchWith(page, '/');
   await expect(dialog).toBeVisible();
   for (let i = 0; i < 12; i++) {
     await page.keyboard.press('Tab');

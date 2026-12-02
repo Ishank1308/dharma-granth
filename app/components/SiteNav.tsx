@@ -262,23 +262,24 @@ export function SiteNav({
               </div>
             </Link>{' '}
 
-            {/* Desktop Primary Navigation: Floating Frosted Glass Pill Track */}
+            {/* Desktop primary navigation: plain words on the bar. The current page is marked by its
+                weight and a short dawn bar beneath (colour.css), nothing else. */}
             <div className="hidden min-w-0 flex-1 items-center justify-center lg:flex">
-              <div className="inline-flex items-center gap-0.5 rounded-full border border-white/60 bg-white/40 px-1.5 py-1 shadow-[inset_0_1px_0_var(--glass-specular-top),0_4px_18px_-6px_rgba(0,0,0,0.08)] backdrop-blur-xl dark:border-white/12 dark:bg-white/[0.06]">
+              <div className="inline-flex items-center gap-0.5 xl:gap-1">
                 {desktopPrimaryItems.map((item) => (
                   <Link
                     key={item.href}
                     href={item.href}
                     aria-current={isActive(item.href) ? 'page' : undefined}
-                    className={`relative whitespace-nowrap rounded-full px-2.5 2xl:px-3.5 py-1.5 text-footnote transition-all duration-fast ${
+                    className={`relative whitespace-nowrap rounded-lg px-2.5 py-2 text-footnote transition-colors duration-fast 2xl:px-3 ${
                       isActive(item.href)
-                        ? 'bg-dharma-saffron/15 font-semibold text-dharma-saffron shadow-[inset_0_1px_0_var(--glass-specular-top)] ring-1 ring-dharma-saffron/30'
-                        : 'text-dharma-text/85 hover:bg-white/50 hover:text-dharma-text dark:hover:bg-white/10'
+                        ? 'font-semibold text-dharma-text'
+                        : 'text-dharma-text/65 hover:text-dharma-text'
                     }`}
                   >
                     <span className="inline-flex items-baseline gap-1">
                       <span data-bi="en">{item.label}</span>{' '}
-                      <span lang="hi" data-bi="hi" data-bi-lead className="hidden text-[12.5px] font-devanagari text-dharma-muted xl:inline">
+                      <span lang="hi" data-bi="hi" data-bi-lead className="hidden text-[12.5px] font-devanagari text-dharma-muted 2xl:inline">
                         {item.labelHi}
                       </span>{' '}
                     </span>
@@ -291,15 +292,6 @@ export function SiteNav({
 
             {/* Header Right Cluster */}
             <div className="flex shrink-0 items-center gap-1 sm:gap-2">
-              {/* Desktop Live Status Indicator */}
-              <div
-                className="hidden items-center gap-2 pr-1 text-xs text-dharma-muted min-[2200px]:flex"
-                aria-hidden="true"
-              >
-                <span className="size-1.5 rounded-full bg-saffron-600 animate-status-pulse" />
-                <span className="tracking-tight">{formatCount(libraryVerses)} श्लोक पुस्तकालय में</span>
-              </div>
-
               {/* Desktop Search Button */}
               <button
                 type="button"
@@ -319,41 +311,20 @@ export function SiteNav({
               {/* Desktop Language Toggle */}
               <LanguageToggle className="hidden lg:inline-flex" preference={preference} setPreference={setPreference} />
 
-              {/* Desktop Segmented Theme Toggle: only where the bar has room for it */}
+              {/* Wide screens show both themes side by side; narrower ones use the icon menu below. */}
               <div className="hidden min-[1800px]:inline-block">
                 <ThemeToggle />
               </div>
 
-              {/* Desktop CTA */}{' '}
-              <Link
-                href="/scripture/bhagavadgita/"
-                className="hidden min-[1800px]:inline-flex items-center rounded-full bg-dharma-saffron px-3.5 py-1.5 text-footnote font-semibold text-white transition hover:opacity-90 dark:text-black"
-              >
-                पठन आरम्भ करें
-              </Link>
-
-              {/* ── Mobile Compact Controls (≥ 44px Touch Targets) ─────── */}
-              {/* 1. Search Button */}
-              <button
-                type="button"
-                onClick={handleOpenSearchModal}
-                onPointerEnter={() => void loadSearchModal()}
-                onFocus={() => void loadSearchModal()}
-                className="apple-icon-button lg:hidden h-11 w-11 min-h-[44px] min-w-[44px]"
-                aria-label="खोजें (Search)"
-                title="खोजें (Search)"
-              >
-                <Search className="h-5 w-5" aria-hidden="true" />
-              </button>
-
-              {/* 2. Theme Button */}
+              {/* ── Phone controls (44px targets): theme and menu. Search lives in the tab bar below. ── */}
+              {/* 1. Theme Button */}
               <HeaderThemeMenu
                 theme={theme}
                 themeTouched={themeTouched}
                 onSelectTheme={handleSelectTheme}
               />
 
-              {/* 3. Menu Button */}
+              {/* 2. Menu Button */}
               <button
                 ref={menuButtonRef}
                 type="button"

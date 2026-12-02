@@ -479,17 +479,22 @@
     100% { transform: none; }
 }
 @keyframes tab-dot {
-    from { transform: translateX(-50%) scale(0); opacity: 0; }
+    from { transform: translateX(-50%) scaleX(0.5); opacity: 0; }
+}
+/* The current tab sits on a soft saffron pill behind its icon. */
+nav[aria-label='Mobile quick navigation'] :is(a, button) {
+    isolation: isolate;
 }
 nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
     content: '';
     position: absolute;
+    z-index: -1;
     left: 50%;
-    bottom: 3px;
-    width: 4px;
-    height: 4px;
+    top: 5px;
+    width: 52px;
+    height: 28px;
     border-radius: 9999px;
-    background: currentColor;
+    background: color-mix(in srgb, var(--dharma-saffron) 15%, transparent);
     transform: translateX(-50%);
 }
 @media (prefers-reduced-motion: no-preference) {

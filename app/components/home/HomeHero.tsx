@@ -89,17 +89,17 @@ export function HomeHero() {
             className="focus-ring group relative flex min-h-[355px] flex-col justify-between overflow-hidden rounded-[30px] border border-amber-200/25 bg-[#321c27] p-6 text-[#fff7e9] shadow-[0_28px_68px_-36px_rgba(58,29,15,0.6)] motion-safe:hover:shadow-[0_34px_74px_-30px_rgba(58,29,15,0.65)] sm:min-h-[400px] sm:p-9"
           >
             <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_85%_25%,rgba(245,189,100,0.21),transparent_42%),linear-gradient(140deg,rgba(181,88,53,0.13),transparent_65%)]" aria-hidden="true" />
-            {/* Existing local Itihāsa artwork: still frame with an isolated cinemagraph dawn-beam. */}
+            {/* The Gita's designed picture (scene-photos.generated.css): its rays, faint, behind the passage. */}
             <div
               aria-hidden="true"
               data-decorative
-              className="pointer-events-none absolute inset-y-0 right-0 w-[72%] bg-cover bg-center opacity-[0.18]"
+              data-photo="gita-chariot"
+              className="pointer-events-none absolute inset-y-0 right-0 w-[72%] bg-cover bg-center opacity-[0.22]"
               style={{
-                backgroundImage: "url('/verse-bg/itihasa.webp')",
+                backgroundImage: 'var(--photo)',
                 maskImage: 'linear-gradient(to right, transparent, black 55%)',
               }}
             />
-            <span aria-hidden="true" className="cinemagraph-beam" />
             <div data-depth="4" className="pointer-events-none absolute -right-24 top-12 size-[310px] rounded-full border border-amber-200/15 sm:size-[370px]" aria-hidden="true" />
             <div data-depth="8" className="pointer-events-none absolute -right-12 top-24 size-[235px] rounded-full border border-amber-200/20 sm:size-[275px]" aria-hidden="true" />
             <div data-depth="4" className="pointer-events-none absolute -right-4 top-32 size-[165px] rounded-full border border-amber-200/15 sm:size-[200px]" aria-hidden="true" />
@@ -140,7 +140,9 @@ export function HomeHero() {
             </div>
           </Link>
 
-          <div className="mt-3 grid grid-cols-2 gap-3 sm:mt-4 sm:gap-4">
+          {/* On a phone these two wait further down the page (the Upanishads tab and Verse of the day),
+              so the first screens stay short. */}
+          <div className="mt-3 hidden grid-cols-2 gap-3 sm:mt-4 sm:grid sm:gap-4">
             <Link
               href="/scripture/ishavasya/"
               data-vt="open"

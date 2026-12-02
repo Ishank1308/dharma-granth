@@ -34,8 +34,9 @@ test('the bhāva colour is blended into the picture, and the verse stays readabl
     const s = getComputedStyle(el, '::before');
     return { blend: s.backgroundBlendMode, layers: s.backgroundImage.split('gradient(').length - 1, image: s.backgroundImage };
   });
-  // Veil, two bhāva layers, then the photo itself.
+  // Veil, two bhāva layers, then the designed picture itself (an inline SVG).
   expect(before.blend).toContain('soft-light');
   expect(before.layers).toBeGreaterThanOrEqual(3);
-  expect(before.image).toContain('yajna');
+  await expect(reading).toHaveAttribute('data-photo', 'yajna');
+  expect(before.image).toContain('data:image/svg+xml');
 });

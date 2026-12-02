@@ -40,13 +40,13 @@ export function HomeSanctuaryGateway() {
             </Link>
             <Link
               href="/panchang/calendar/"
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border/80 bg-dharma-bg/65 px-3.5 py-2 text-xs font-medium text-dharma-text backdrop-blur-sm transition-colors hover:border-dharma-saffron/50 hover:text-dharma-saffron"
+              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg px-1.5 text-xs font-medium text-dharma-text/75 underline decoration-dharma-border underline-offset-4 transition-colors hover:text-dharma-saffron hover:decoration-dharma-saffron/50"
             >
               <span lang="hi" className="font-devanagari">मासिक कैलेंडर</span>
             </Link>
             <Link
               href="/panchang/muhurta/"
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border/80 bg-dharma-bg/65 px-3.5 py-2 text-xs font-medium text-dharma-text backdrop-blur-sm transition-colors hover:border-dharma-saffron/50 hover:text-dharma-saffron"
+              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg px-1.5 text-xs font-medium text-dharma-text/75 underline decoration-dharma-border underline-offset-4 transition-colors hover:text-dharma-saffron hover:decoration-dharma-saffron/50"
             >
               <span lang="hi" className="font-devanagari">मुहूर्त तालिका</span>
             </Link>
@@ -92,13 +92,13 @@ export function HomeSanctuaryGateway() {
             </Link>
             <Link
               href="/wisdom-for-life/"
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border/80 bg-dharma-bg/65 px-3.5 py-2 text-xs font-medium text-dharma-text backdrop-blur-sm transition-colors hover:border-dharma-saffron/50 hover:text-dharma-saffron"
+              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg px-1.5 text-xs font-medium text-dharma-text/75 underline decoration-dharma-border underline-offset-4 transition-colors hover:text-dharma-saffron hover:decoration-dharma-saffron/50"
             >
               <span lang="hi" className="font-devanagari">जीवन-समस्या समाधान</span>
             </Link>
             <Link
               href="/ask/"
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border/80 bg-dharma-bg/65 px-3.5 py-2 text-xs font-medium text-dharma-text backdrop-blur-sm transition-colors hover:border-dharma-saffron/50 hover:text-dharma-saffron"
+              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg px-1.5 text-xs font-medium text-dharma-text/75 underline decoration-dharma-border underline-offset-4 transition-colors hover:text-dharma-saffron hover:decoration-dharma-saffron/50"
             >
               <span lang="hi" className="font-devanagari">धर्म जिज्ञासा</span>
             </Link>
@@ -144,7 +144,7 @@ export function HomeSanctuaryGateway() {
             </Link>
             <Link
               href="/locations/"
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border/80 bg-dharma-bg/65 px-3.5 py-2 text-xs font-medium text-dharma-text backdrop-blur-sm transition-colors hover:border-dharma-saffron/50 hover:text-dharma-saffron"
+              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg px-1.5 text-xs font-medium text-dharma-text/75 underline decoration-dharma-border underline-offset-4 transition-colors hover:text-dharma-saffron hover:decoration-dharma-saffron/50"
             >
               <span lang="hi" className="font-devanagari">पवित्र स्थान</span>
             </Link>
@@ -191,13 +191,13 @@ export function HomeSanctuaryGateway() {
             </Link>
             <Link
               href="/practice/gita-sankalpa/"
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border/80 bg-dharma-bg/65 px-3.5 py-2 text-xs font-medium text-dharma-text backdrop-blur-sm transition-colors hover:border-dharma-saffron/50 hover:text-dharma-saffron"
+              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg px-1.5 text-xs font-medium text-dharma-text/75 underline decoration-dharma-border underline-offset-4 transition-colors hover:text-dharma-saffron hover:decoration-dharma-saffron/50"
             >
               <span lang="hi" className="font-devanagari">गीता संकल्प (365 दिन)</span>
             </Link>
             <Link
               href="/rituals/"
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border/80 bg-dharma-bg/65 px-3.5 py-2 text-xs font-medium text-dharma-text backdrop-blur-sm transition-colors hover:border-dharma-saffron/50 hover:text-dharma-saffron"
+              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg px-1.5 text-xs font-medium text-dharma-text/75 underline decoration-dharma-border underline-offset-4 transition-colors hover:text-dharma-saffron hover:decoration-dharma-saffron/50"
             >
               <span lang="hi" className="font-devanagari">पूजा व संस्कार</span>
             </Link>

@@ -1,24 +1,28 @@
 import { expect, test } from '@playwright/test';
 
-test("homepage library shows each book's own painting while retaining usable scripture links", async ({ page }) => {
+test("homepage library gives each book its own designed cover while retaining usable scripture links", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
 
-  // Query the unique dynamic library panel directly; imagery is decorative.
+  // Query the unique dynamic library panel directly; the cover is decorative.
   const gallery = page.locator('[data-library-category="featured"]');
   await expect(gallery).toBeVisible();
   const cards = gallery.locator('article.library-showcase-book');
   await expect(cards).toHaveCount(6);
 
-  const paintings = new Set<string>();
+  const motifs = new Set<string>();
+  const glyphs = new Set<string>();
   for (const card of await cards.all()) {
-    // The book's licensed painting (lib/book-covers.ts), a decorative CSS background.
-    await expect(card.locator('.library-book-art')).toHaveAttribute('aria-hidden', 'true');
-    const art = card.locator('.library-book-art-image');
-    const photo = await art.getAttribute('data-photo');
-    expect(photo, 'every featured book has a painting').toBeTruthy();
-    paintings.add(photo!);
-    await expect.poll(() => art.evaluate((el) => getComputedStyle(el).backgroundImage)).toContain('/_next/static/media/');
+    // The designed cover (showcase-covers.ts): a letter over a pattern, drawn in CSS with no image.
+    const art = card.locator('.library-book-art');
+    await expect(art).toHaveAttribute('aria-hidden', 'true');
+    const motif = await art.getAttribute('data-motif');
+    expect(motif, 'every featured book has a cover pattern').toBeTruthy();
+    motifs.add(motif!);
+    const glyph = (await art.locator('.library-cover-glyph').textContent())?.trim();
+    expect(glyph, 'every featured book has its letter').toBeTruthy();
+    glyphs.add(glyph!);
+    expect(await art.locator('.library-cover-motif').evaluate((el) => getComputedStyle(el).backgroundImage)).toContain('gradient');
     const bounds = await card.boundingBox();
     expect(bounds).not.toBeNull();
     expect(bounds!.x).toBeGreaterThanOrEqual(-1);
@@ -26,12 +30,13 @@ test("homepage library shows each book's own painting while retaining usable scr
     await expect(card.getByRole('link', { name: /अध्ययन आरम्भ करें/ })).toBeVisible();
   }
 
-  expect(paintings.size, 'no painting repeats within a tab').toBe(6);
+  expect(motifs.size, 'no pattern repeats within a tab').toBe(6);
+  expect(glyphs.size, 'no letter repeats within a tab').toBe(6);
 
   await page.getByRole('tab', { name: /Four Vedas/ }).click();
   const vedas = page.locator('[data-library-category="veda"]');
   await expect(vedas.locator('article.library-showcase-book')).toHaveCount(4);
-  await expect(vedas.locator('.library-book-art-image[data-photo]')).toHaveCount(4);
+  await expect(vedas.locator('.library-book-art[data-motif]')).toHaveCount(4);
 });
 
 test('featured passage 3D depth is optional and still keyboard-accessible without motion', async ({ page }) => {
@@ -65,7 +70,8 @@ test('featured artwork stays decorative and the hero aura honors reduced-motion 
   const artwork = passage.locator('[data-decorative]');
   await expect(artwork).toHaveAttribute('aria-hidden', 'true');
   const image = await artwork.evaluate(el => getComputedStyle(el).backgroundImage);
-  expect(image).toContain('/verse-bg/itihasa.webp');
+  // The Gita's designed picture: an inline SVG, so the home page makes no image request.
+  expect(image).toContain('data:image/svg+xml');
   await expect(passage).toContainText('कर्मण्येवाधिकारस्ते');
 
   const aura = page.locator('.hero-halo-aura');

@@ -18,11 +18,13 @@ test('the header language choice shows labels in one language and survives a rel
   await page.goto('/scriptures/');
   await page.waitForLoadState('networkidle');
 
-  // First desktop nav link: "Home" beside "मुख".
+  // First desktop nav link: "Home" beside "मुख". With both languages on, links and buttons show
+  // one line (English) and keep the Hindi half in the page for crawlers and screen readers.
   const english = page.locator(`${header} a [data-bi="en"]`).first();
   const hindi = page.locator(`${header} a [data-bi="hi"]`).first();
   await expect(english).toBeVisible();
-  await expect(hindi).toBeVisible();
+  await expect(hindi).toBeHidden();
+  await expect(hindi).toHaveCount(1);
 
   await chooseInHeader(page, /हिन्दी \(Hindi\)/);
   await expect(page.locator('html')).toHaveAttribute('data-ui-lang', 'hindi');
@@ -47,7 +49,18 @@ test('the header language choice shows labels in one language and survives a rel
   await chooseInHeader(page, /द्विभाषी/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'hi');
   await expect(english).toBeVisible();
-  await expect(hindi).toBeVisible();
+  await expect(hindi).toBeHidden();
+  // Headings still carry both languages.
+  await expect(page.locator('h1 [data-bi="hi"], h2 [data-bi="hi"]').first()).toBeVisible();
+});
+
+test('with both languages on, a Hindi-only control label still shows', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto('/');
+  // The Sadhana chips are Hindi by default; their English (data-bi="en-only") shows only when chosen.
+  const chip = page.locator('section[aria-labelledby="home-sanctuary-heading"] button[aria-pressed] [data-bi="hi"]').first();
+  await expect(chip).toBeVisible();
+  expect((await chip.boundingBox())!.width).toBeGreaterThan(8);
 });
 
 test('the phone drawer shows the same choice as the header menu', async ({ page }) => {

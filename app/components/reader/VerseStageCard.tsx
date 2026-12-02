@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import dynamic from 'next/dynamic';
 import { VerseRouteLink } from './VerseRouteLink';
 import {
@@ -13,10 +13,8 @@ import {
   MessageCircle,
   MoreHorizontal,
   Share2,
-  Square,
-  Volume2,
 } from 'lucide-react';
-import { cleanVerseField, formatVerseRef, toAsciiDigits } from '@/lib/verse-format';
+import { formatVerseRef, toAsciiDigits } from '@/lib/verse-format';
 import { triggerTactileFeedbackLazy as triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { useEverTrue } from '@/lib/use-ever-true';
 import type { ReaderProvenance, ReaderVerseText } from '@/lib/reader-actions';
@@ -72,7 +70,6 @@ export interface VerseStageCardProps {
   onDownloadImage: () => void;
   onDownload: () => void;
   onOpenEmbed: () => void;
-  onNotice: (message: string) => void;
   pinnedShlokaBar?: ReactNode;
   children?: ReactNode;
 }
@@ -95,7 +92,7 @@ function otherChapter(href: string | undefined, currentChapterId: number): numbe
 
 /**
  * Center primary verse stage (`lg:col-span-6`, `max-w-2xl mx-auto w-full`).
- * Renders the tradition & meter header, Listen (`सुनें`) synthesis trigger, Focus (`स्वाध्याय`) toggle,
+ * Renders the tradition & meter header, Focus (`स्वाध्याय`) toggle,
  * Sanskrit shloka with interactive *padachheda* pills, bilingual translations, deeper layers, and prev/next footer.
  */
 export function VerseStageCard({
@@ -131,13 +128,11 @@ export function VerseStageCard({
   onDownloadImage,
   onDownload,
   onOpenEmbed,
-  onNotice,
   pinnedShlokaBar,
   children,
 }: VerseStageCardProps) {
   const [moreActions, setMoreActions] = useState(false);
   const moreActionsLoaded = useEverTrue(moreActions);
-  const [speaking, setSpeaking] = useState(false);
   const [showShortcuts, setShowShortcuts] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const shortcutsBtnRef = useRef<HTMLButtonElement | null>(null);
@@ -153,47 +148,6 @@ export function VerseStageCard({
     document.addEventListener('fullscreenchange', onFsChange);
     return () => document.removeEventListener('fullscreenchange', onFsChange);
   }, []);
-
-  // Stop any active browser speech synthesis when navigating between verses or unmounting.
-  useEffect(() => {
-    setSpeaking(false);
-    return () => {
-      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-        window.speechSynthesis.cancel();
-      }
-    };
-  }, [scriptureId, chapterId, verse.number]);
-
-  const handleListen = useCallback(() => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
-      onNotice('Voice recitation is not supported in this browser.');
-      return;
-    }
-    if (speaking) {
-      window.speechSynthesis.cancel();
-      setSpeaking(false);
-      return;
-    }
-    const text = cleanVerseField(verse.sanskrit) || cleanVerseField(verse.hindi) || cleanVerseField(verse.translation);
-    if (!text) {
-      onNotice('No verse text available to read aloud.');
-      return;
-    }
-    try {
-      window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(text);
-      utterance.lang = 'hi-IN';
-      utterance.rate = 0.88;
-      utterance.onend = () => setSpeaking(false);
-      utterance.onerror = () => setSpeaking(false);
-      setSpeaking(true);
-      window.speechSynthesis.speak(utterance);
-      triggerTactileFeedback('selection', 'softTap');
-    } catch {
-      setSpeaking(false);
-      onNotice('Could not start voice recitation.');
-    }
-  }, [speaking, verse.sanskrit, verse.hindi, verse.translation, onNotice]);
 
   const renderStepLink = (target: StageVerseLink | undefined, dir: 'prev' | 'next') => {
     const Icon = dir === 'prev' ? ArrowLeft : ArrowRight;
@@ -247,7 +201,7 @@ export function VerseStageCard({
     <div className={`${STAGE_WIDTH[settings.readingWidth]} mx-auto w-full min-w-0`}>
       {pinnedShlokaBar}
 
-      {/* Stage Header Card: Tradition badge, Chandas meter, Verse H1, Listen (सुनें), and Focus (स्वाध्याय) */}
+      {/* Stage Header Card: Tradition badge, Chandas meter, Verse H1, and Focus (स्वाध्याय) */}
       <header className={`mb-3 sm:mb-4 ${RAIL_CARD} !p-3 sm:!px-5 sm:!py-4`}>
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-1.5">
@@ -273,25 +227,6 @@ export function VerseStageCard({
           </div>
 
           <div className="flex items-center gap-1.5">
-            <button
-              type="button"
-              onClick={handleListen}
-              aria-pressed={speaking}
-              aria-label={speaking ? 'Stop recitation · पाठ रोकें' : 'Listen · सुनें'}
-              className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border px-3 text-xs font-semibold transition ${LITE_COMPAT} ${
-                speaking
-                  ? 'border-amber-700 bg-amber-800 text-amber-50 dark:border-amber-300 dark:bg-amber-300 dark:text-stone-950'
-                  : 'border-stone-300/75 dark:border-stone-700 bg-stone-100/80 dark:bg-stone-800/70 text-dharma-text hover:border-amber-600/50'
-              }`}
-            >
-              {speaking ? (
-                <Square className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              ) : (
-                <Volume2 className="h-3.5 w-3.5 shrink-0 text-amber-800 dark:text-amber-300" aria-hidden="true" />
-              )}
-              <span lang="hi" className="font-devanagari">{speaking ? 'रोकें' : 'सुनें'}</span>
-              <span className="hidden sm:inline">{speaking ? '· Stop' : '· Listen'}</span>
-            </button>
 
             <button
               type="button"
