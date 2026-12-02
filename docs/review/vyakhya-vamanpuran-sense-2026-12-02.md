@@ -2,9 +2,9 @@
 
 ## Status
 
-- 720 of 1739 entries so far, keys 4:1 to 47:45 in list order. These are verses whose only note on the site is a garbled OCR English line ("Sense: ...", the `commentary` field, often shifted onto the wrong verse) and which have no व्याख्या. None of these keys is on master (checked against master f685f0f); the 3,845 main-list keys are already on master from Ishank's other tool and are not touched.
-- Confidence after independent verification: 698 high, 22 low, none medium. Low only where the Sanskrit is corrupt or truly ambiguous; each says what is uncertain.
-- 366 entries carry a reviewNote.
+- 1080 of 1739 entries so far, keys 4:1 to 65:40 in list order. These are verses whose only note on the site is a garbled OCR English line ("Sense: ...", the `commentary` field, often shifted onto the wrong verse) and which have no व्याख्या. None of these keys is on master (checked against master f685f0f); the 3,845 main-list keys are already on master from Ishank's other tool and are not touched.
+- Confidence after independent verification: 1051 high, 29 low, none medium. Low only where the Sanskrit is corrupt or truly ambiguous; each says what is uncertain.
+- 471 entries carry a reviewNote.
 
 ## How checked
 
@@ -20,15 +20,15 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA** (war and killing), 182 entries: 4:23, 4:24, 4:25, 4:26, 4:27, 4:28, 4:29, 4:31, 4:32, 4:33, 4:34, 4:35, 4:36, 4:37, 4:38, 4:42, 4:43, 4:44, 4:45, 4:46, 4:47, 4:48, 4:49, 4:50, 4:51, 5:10, 5:12, 5:15, 7:52, 7:53, 7:54, 7:55, 7:56, 7:57, 7:58, 7:59, 7:60, 7:61, 7:62, 7:63, 7:65, 8:6, 8:20, 8:22, 8:52, 9:7, 9:30, 9:31, 9:32, 9:33, 9:34, 9:35, 9:36, 9:37, 9:38, 9:39, 9:40, 9:41, 9:42, 9:43, 9:44, 9:45, 9:46, 9:47, 9:48, 9:49, 9:50, 9:51, 9:52, 10:1, 10:2, 10:3, 10:4, 10:5, 10:6, 10:7, 10:8, 10:9, 10:11, 10:12, 10:13, 10:14, 10:15, 10:16, 10:17, 10:18, 10:19, 10:20, 10:21, 10:22, 10:23, 10:24, 10:25, 10:26, 10:27, 10:28, 10:29, 10:30, 10:31, 10:32, 10:33, 10:34, 10:35, 10:36, 10:37, 10:38, 10:39, 10:40, 10:41, 10:42, 10:43, 10:44, 10:45, 10:46, 10:47, 10:48, 10:49, 10:50, 10:51, 10:52, 10:53, 10:54, 10:55, 16:36, 16:44, 20:36, 21:4, 21:6, 21:8, 21:10, 21:11, 21:12, 21:14, 21:16, 21:17, 21:18, 21:23, 21:24, 21:25, 21:26, 21:37, 21:38, 21:42, 21:45, 21:46, 21:47, 21:48, 21:50, 22:4, 29:57, 30:24, 30:26, 30:42, 32:28, 42:20, 42:28, 42:33, 42:38, 43:1, 45:12, 45:13, 45:30, 45:34, 47:6, 47:8, 47:10, 47:11, 47:13, 47:14, 47:16, 47:18, 47:25, 47:27, 47:28, 47:29, 47:32, 47:34, 47:35, 47:39, 47:42, 47:44, 47:45
+- **HINSA** (war and killing), 192 entries: 4:23, 4:24, 4:25, 4:26, 4:27, 4:28, 4:29, 4:31, 4:32, 4:33, 4:34, 4:35, 4:36, 4:37, 4:38, 4:42, 4:43, 4:44, 4:45, 4:46, 4:47, 4:48, 4:49, 4:50, 4:51, 5:10, 5:12, 5:15, 7:52, 7:53, 7:54, 7:55, 7:56, 7:57, 7:58, 7:59, 7:60, 7:61, 7:62, 7:63, 7:65, 8:6, 8:20, 8:22, 8:52, 9:7, 9:30, 9:31, 9:32, 9:33, 9:34, 9:35, 9:36, 9:37, 9:38, 9:39, 9:40, 9:41, 9:42, 9:43, 9:44, 9:45, 9:46, 9:47, 9:48, 9:49, 9:50, 9:51, 9:52, 10:1, 10:2, 10:3, 10:4, 10:5, 10:6, 10:7, 10:8, 10:9, 10:11, 10:12, 10:13, 10:14, 10:15, 10:16, 10:17, 10:18, 10:19, 10:20, 10:21, 10:22, 10:23, 10:24, 10:25, 10:26, 10:27, 10:28, 10:29, 10:30, 10:31, 10:32, 10:33, 10:34, 10:35, 10:36, 10:37, 10:38, 10:39, 10:40, 10:41, 10:42, 10:43, 10:44, 10:45, 10:46, 10:47, 10:48, 10:49, 10:50, 10:51, 10:52, 10:53, 10:54, 10:55, 16:36, 16:44, 20:36, 21:4, 21:6, 21:8, 21:10, 21:11, 21:12, 21:14, 21:16, 21:17, 21:18, 21:23, 21:24, 21:25, 21:26, 21:37, 21:38, 21:42, 21:45, 21:46, 21:47, 21:48, 21:50, 22:4, 29:57, 30:24, 30:26, 30:42, 32:28, 42:20, 42:28, 42:33, 42:38, 43:1, 45:12, 45:13, 45:30, 45:34, 47:6, 47:8, 47:10, 47:11, 47:13, 47:14, 47:16, 47:18, 47:25, 47:27, 47:28, 47:29, 47:32, 47:34, 47:35, 47:39, 47:42, 47:44, 47:45, 47:46, 47:47, 47:48, 47:49, 50:6, 52:85, 55:28, 55:29, 56:39, 56:43
 
-- **STRI** (statements about women), 10 entries: 6:62, 6:63, 12:35, 14:40, 14:46, 20:29, 46:7, 46:9, 46:12, 46:53
+- **STRI** (statements about women), 11 entries: 6:62, 6:63, 12:35, 14:40, 14:46, 20:29, 46:7, 46:9, 46:12, 46:53, 56:4
 
-- **VARNA** (varna duties), 11 entries: 7:24, 7:25, 12:39, 13:12, 14:3, 14:36, 14:37, 15:10, 15:36, 15:62, 15:63
+- **VARNA** (varna duties), 15 entries: 7:24, 7:25, 12:39, 13:12, 14:3, 14:36, 14:37, 15:10, 15:36, 15:62, 15:63, 48:49, 49:25, 54:29, 60:25
 
-- **PHAL** (promises of merit), 10 entries: 7:33, 14:22, 17:29, 17:31, 17:63, 21:3, 22:20, 24:1, 36:55, 44:91
+- **PHAL** (promises of merit), 41 entries: 7:33, 14:22, 17:29, 17:31, 17:63, 21:3, 22:20, 24:1, 36:55, 44:91, 53:9, 53:72, 53:76, 53:82, 54:10, 54:30, 54:31, 54:32, 54:33, 54:34, 54:36, 54:37, 54:38, 55:30, 57:71, 57:74, 58:2, 58:3, 58:70, 58:71, 58:80, 58:81, 58:84, 61:1, 62:59, 63:1, 63:2, 63:22, 63:27, 63:45, 65:40
 
-- **NARAK** (hells and punishments), 22 entries: 11:48, 11:49, 11:50, 11:51, 11:52, 11:53, 11:54, 11:55, 11:56, 11:57, 11:58, 12:2, 12:11, 12:17, 12:21, 12:33, 12:35, 12:39, 12:41, 12:55, 35:5, 35:8
+- **NARAK** (hells and punishments), 24 entries: 11:48, 11:49, 11:50, 11:51, 11:52, 11:53, 11:54, 11:55, 11:56, 11:57, 11:58, 12:2, 12:11, 12:17, 12:21, 12:33, 12:35, 12:39, 12:41, 12:55, 35:5, 35:8, 64:66, 64:106
 
 ## Low confidence (read these first)
 
@@ -54,6 +54,13 @@
 - 34:72: Syntax of this verse is unclear (who would not give knowledge to whom); a probable reading is given and flagged in the text.
 - 36:11: Ritual quantities; the doubling of water pots is ambiguous in the text.
 - 42:33: Battle; who or what 'स' is (split in two like wood) cannot be settled from the text; both readings are given and flagged. HINSA caveat added.
+- 51:8: Second half of the verse nearly repeats the second half of 51:9 ('देवमातुः ... मृगपक्षिगणैर्वृतम्'); possible scribal duplication, sense of that half uncertain.
+- 55:21: Second half of the verse is compressed (निरीप्सितार्थो, स्वगुणोपहर्त्ता); the reading of the curse and water/fire boons is inferred from context.
+- 60:6: The epithet kritavartada is uncertain in reading and sense; the explanation marks it as a guess.
+- 60:13: Readings archishena and kalpanamukha are uncertain; the explanation gives only possible senses.
+- 60:25: Varnas named as parts of the cosmic tree (VARNA caveat added); 'क्षत्रियोर्दिशः' looks corrupt and the second line repeats 60:27.
+- 62:19: Obscure verse linking the four ashramas of dharma, artha, kama and moksha to the yugas; 'श्रमी' likely 'आश्रमी'; sense tentative.
+- 64:110: Corrupt key: the first half breaks off mid-sentence and the second half repeats verse 64:111; sense reconstructed from context.
 
 ## Sensitive entries an editor should read
 
@@ -78,6 +85,13 @@
 - **36:7**: the gods' interruption called "killing Mridani's embryo", brief and non-graphic.
 - **37:25, 37:29, 38:1, 40:1**: the Danda and Araja assault episode, non-graphic.
 - **46:7, 46:9, 46:53, 46:55, 46:65**: pyre and self-harm entries.
+- **50:6**: Kashyapa accuses Indra of killing Diti's unborn child (HINSA); **51:34**: Prahlada curses Bali.
+- **48:49, 49:25, 49:38, 54:29, 60:25**: varna (VARNA; 60:25 also has a corrupt line).
+- **54:20**: partridge-meat offering, with a note that the व्याख्या endorses no harm to animals.
+- **52:63 and 52:79**: the disability-inheritance rule and the gift of male and female servants, framed neutrally.
+- **55:33**: tone of Shiva being cut by the discus; **58:15**: nastikas; **58:64**: Huhu's death told as release from a curse.
+- **64:26 and 64:52**: a newborn left at the door, a son sealed in a well.
+- **64:74, 64:78, 64:88**: sexual content, kept brief; **64:102**: the chandala mention.
 
 ## All reviewNotes
 
@@ -447,3 +461,108 @@
 - 47:42: War: Vishnu takes up the discus against Kalanemi; caveat added.
 - 47:44: War: Kalanemi's boast against Vishnu; caveat added.
 - 47:45: War: Kalanemi hurls his mace at Garuda; caveat added.
+- 47:46: Violence: Vishnu cuts Kalanemi's mace in battle; caveat added.
+- 47:47: Violence: Vishnu cuts off Kalanemi's arms; caveat added.
+- 47:48: Violence: Vishnu beheads Kalanemi; caveat added.
+- 47:49: Violence: Kalanemi's headless trunk stands before Garuda fells it; caveat added.
+- 48:49: Varna: Prahlada tells Bali to keep the varnas in their own duties; caveat added.
+- 49:18: Sanskrit 'चास्रो' read as चतस्रः (four).
+- 49:24: Sanskrit 'मनेव' read as मनवे (to Manu).
+- 49:25: Varna: the forms of Shri are distributed among groups including vaishyas (and shudras in the next verse); caveat added.
+- 49:49: Sanskrit 'श्रमा' read as क्षमा.
+- 50:6: Sensitive: Kashyapa charges Indra with killing Diti's embryo (bhrunahatya); stated as sin, caveat added.
+- 51:1: Sanskrit for this key begins with the colophon of chapter 50; the verse proper is the asuras losing their lustre once Vamana is in Aditi's womb.
+- 51:8: Second half of the verse nearly repeats the second half of 51:9 ('देवमातुः ... मृगपक्षिगणैर्वृतम्'); possible scribal duplication, sense of that half uncertain.
+- 51:11: Sanskrit 'सर्वभीतवरेण्य' probably for सर्वभूतवरेण्य; both readings noted.
+- 51:34: Prahlada curses Bali with loss of his kingdom for reviling Hari.
+- 52:63: Vamana's tale: the elder brother denies him a share; the next verse cites a rule excluding disabled people from inheritance, noted neutrally.
+- 52:79: Mentions gifts of male and female servants (dasi-dasa); framed as the ancient social setting.
+- 52:85: Violence: Trivikrama falls on Dhundhu and buries him; caveat added.
+- 53:9: Phala: Bhrigu cured of leprosy and granted progeny through worship; caveat added.
+- 53:56: The phrase 'dattva pretannam eva' is compressed; read with the next verse as 'because of that gift I have food even as a preta'.
+- 53:72: Phala: pindas at Gaya free the pretas, who go to Brahmaloka; caveat added.
+- 53:76: Phala: long heavenly enjoyments and rebirths as fruit of the Shravana Dvadashi vow; caveat added.
+- 53:82: Phala: beauty and marital happiness from the Nakshatra-purusha vow; the wife's earlier disdain for his looks is mentioned without comment.
+- 54:1: Sanskrit for this key begins with the colophon of chapter 53; the verse proper is Narada's question about the Nakshatra-purusha vow.
+- 54:10: Phala: Hari grants all wished-for desires when worshipped by this vow; caveat added.
+- 54:16: The meaning of 'salehakam' (with a lickable confection) is uncertain; flagged in the text.
+- 54:17: Anuradha is placed on the chest in 54:5 but its puja here is on the belly; the variance is noted in the text.
+- 54:20: Prescribes partridge meat (tittira-amisha) as an offering; stated neutrally with a note that it does not endorse harm to animals.
+- 54:29: Prescribes honouring dvijas at each nakshatra; VARNA caveat added.
+- 54:30: Phala: the vow destroys all sins; caveat added.
+- 54:31: Phala: worship of the deity's limbs makes one's own limbs beautiful; caveat added.
+- 54:32: Phala: removal of sins of seven births and inherited sins; caveat added.
+- 54:33: Phala: health, joy and beauty promised to the worshipper; caveat added.
+- 54:34: Phala: sweetness of speech, radiance and all desires granted; caveat added.
+- 54:36: Phala: the Sun obtains his son Revanta through the vow; caveat added.
+- 54:37: Phala: Rambha, Menaka, the Moon and Pururavas gain gifts from the vow; caveat added.
+- 54:38: Phala: all who worship by this rule attain their good desires; caveat added.
+- 55:4: The dual 'kritashaucau' appears to be a slip for the singular; noted in the text.
+- 55:21: Second half of the verse is compressed (निरीप्सितार्थो, स्वगुणोपहर्त्ता); the reading of the curse and water/fire boons is inferred from context.
+- 55:28: Violence: Vishnu and Shiva rush at the asura Jalodbhava with exchanged weapons; caveat added.
+- 55:29: Violence: Jalodbhava is struck down by discus and trident; caveat added.
+- 55:30: Tirtha merit: the Vitasta is called sin-destroying; second half compressed; PHAL caveat added.
+- 55:33: Shiva is cut into three by the discus he gave; resolved in ch. 56 (only the material form is cut); editor may wish to check tone.
+- 56:4: Statement about women: wife praised as पतिव्रता/पतिप्राणा; read as mutual fidelity; STRI caveat added.
+- 56:24: द्वियुग is unclear; explained as a guess.
+- 56:39: Shiva sends Vishnu to slay the asura Shridama; caveat added.
+- 56:43: Follows the slaying of the asura Shridama; caveat added.
+- 57:1: Sanskrit for this key begins with the colophon of chapter 56; the verse proper is Prahlada worshipping Suvarnaksha and leaving for Naimisha.
+- 57:27: Arthapati read as Kubera; ch. 6 of this Purana names Panchalika as Kubera's son, blessed by Shiva.
+- 57:33: The name 'Ayogandhi' is unexplained (ch. 63 lists it at Pushkara, ch. 61 reads Payogandhi); the entry says so.
+- 57:56: Mentions Daruvana; the earlier Darukavana episode is referred to only in passing, without detail.
+- 57:57: Deity name printed 'प्रामतृप्तिद' read as a probable slip for 'घ्राणतृप्तिद' (ch. 63 lists 'घ्राणतर्पण' at Kundina); the entry marks it as uncertain.
+- 57:63: The name 'Meghanka' is unclear; Dhanadhipa read as Kubera.
+- 57:71: Phala-shruti: the two stavas are called destroyers of sin; caveat added.
+- 57:74: Chapter-end phala-shruti; caveat added.
+- 58:1: Sanskrit for this key begins with the colophon of chapter 57; the verse proper is Narada's question about the four japas. 'भगवद्भ भक्त्या' read as a typing slip.
+- 58:2: Phala-shruti: the japas are said to destroy bad dreams; caveat added.
+- 58:3: Calls the two stavas sin-quelling; PHAL caveat added.
+- 58:15: Lists 'nastikas' among those who cannot see Brahma's peak; framed as inner qualification, not condemnation.
+- 58:64: Huhu the gandharva, cursed as the crocodile, is killed by Vishnu's discus and goes to heaven; framed as release from a curse, so no violence caveat added.
+- 58:70: Phala-shruti: Vishnu promises freedom from bad dreams to those who recite and hear this; caveat added.
+- 58:71: List of forms to remember at dawn; the merit is promised in the next verse, so the phala caveat is added; the referent of srishti-pralaya-karakam is unclear.
+- 58:80: Phala-shruti spoken by Brahma: supreme siddhi and end of bad dreams for daily hearing at dawn; caveat added.
+- 58:81: Phala-shruti: freedom from all sin for telling, remembering or hearing the story; caveat added; addressee of the vocative is unclear.
+- 58:84: Phala-shruti closing the Gajendra-moksha chapter: removal of sin for reciting, hearing and reflecting; caveat added.
+- 59:17: Part of the Vishnu-panjara protective prayer; the sentence completes in 59:18 (malevolent beings asked to perish), so no caveat constant added.
+- 60:6: The epithet kritavartada is uncertain in reading and sense; the explanation marks it as a guess.
+- 60:13: Readings archishena and kalpanamukha are uncertain; the explanation gives only possible senses.
+- 60:25: Varnas named as parts of the cosmic tree (VARNA caveat added); 'क्षत्रियोर्दिशः' looks corrupt and the second line repeats 60:27.
+- 60:43: The word 'निरयनः' is uncertain; the explanation flags it.
+- 61:1: Sanskrit begins with the colophon of chapter 60; phala-shruti (sin destroyed by study), PHAL caveat added.
+- 61:10: Avimukta and Lola are Varanasi forms per ch 63:15; Jyeshtheya and Madhyama remain tentative in the text.
+- 61:16: 'प्रामतर्पण' looks corrupt; ch 63:24 has 'घ्राणतर्पण', given in the text as the likely reading.
+- 62:19: Obscure verse linking the four ashramas of dharma, artha, kama and moksha to the yugas; 'श्रमी' likely 'आश्रमी'; sense tentative.
+- 62:31: Bali's queen Vindhyavali consecrated with him; the line about a thousand women is described neutrally.
+- 62:32: Release of the ashvamedha horse; the verse describes only the release, noted neutrally.
+- 62:59: Phala: sin destroyed by seeing or naming the Lord's abodes; caveat added.
+- 63:1: Sanskrit for this key begins with the colophon of chapter 62; the verse proper is the Matsya form at Manasa lake. Phala caveat added.
+- 63:2: Phala: the Kurma presence at Kaushiki called destroyer of sin; caveat added. The place Krishnamsha is not identified.
+- 63:14: The name Ayogandhi at Pushkara is unclear and may be a corrupt reading.
+- 63:22: Phala: Padmanabha described as giver of all happiness; caveat added.
+- 63:27: Phala: Hamsayukta called destroyer of all sins; caveat added.
+- 63:37: Epithet Musalakrishtadanava alludes to overcoming danavas; mild, no caveat added.
+- 63:45: Phala: the abodes said to give dharma and destroy sin when recited; caveat added.
+- 64:1: Sanskrit for this key begins with the colophon of chapter 63, then stray non-text characters and a half-verse printed twice; the verse proper is the earth trembling as Vasudeva approaches.
+- 64:11: Second half has e-text slips (prayudhanje, priyabhomama, vadashubhadantat) whose intended words are clear; reading explained in the entry.
+- 64:26: Sensitive: the preceding verses describe a mother leaving a disabled newborn at the door; the entry says the story does not commend this.
+- 64:52: Sensitive: an angry father throws his slow son into a dry well and seals it; the entry states the story does not commend this.
+- 64:66: Adultery, theft and death by hanging leading to the Raurava hell; NARAK caveat added; the verse does not say whether the hanging was punishment or suicide.
+- 64:74: Sexual content: the queen responds to the caged tiger's advances; kept brief and non-graphic.
+- 64:78: Sexual context: the queen frees the caged tiger who desires her; kept non-graphic.
+- 64:88: Leads into the donkey's assault on the woman bathing (64:89-90); the commentary only alludes to it.
+- 64:96: The sense of 'doshaghna' (remover of faults) is not certain from the verse.
+- 64:102: Mentions a Chandala settlement; the vyakhya stresses that the text does not demean the owner (the next verse calls him mahateja).
+- 64:106: A thousand years in hell before rebirth as a jatismara; NARAK caveat added.
+- 64:110: Corrupt key: the first half breaks off mid-sentence and the second half repeats verse 64:111; sense reconstructed from context.
+- 65:1: Sanskrit for this key begins with the colophon of chapter 64; the verse proper is Vamana arriving at Bali's sacrifice (typos जज्ञवाटमुपागम्).
+- 65:5: Reads वधानतः as a slip for विधानतः.
+- 65:11: Text slip (प्रयो for प्रायो) and a terse last pada; sense is clear from context.
+- 65:20: Names the genitals of the cosmic form (Manmatha, Prajapati); handled briefly and symbolically.
+- 65:30: The last pada has a slip (नक्षश्चाक्रमतो for नभश्चाक्रमतो); read as sun and moon at the navel while he strides the sky.
+- 65:31: The phrase क्रान्तार्धार्धेन वैराजं is hard to construe; sense given broadly.
+- 65:33: Text repeats कुटिला; the river is identified as Ganga from the next verse.
+- 65:35: Reads ऋमाद् as a slip for ऋणाद्.
+- 65:38: Reads the misprinted first word (printed with sa for ma) as मही (earth).
+- 65:40: Bana cites the merit of a gift made at the right place, time and recipient; PHAL caveat added.
