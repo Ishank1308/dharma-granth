@@ -57,6 +57,8 @@ export function TodayVerseCard({
   const [showTranslit, setShowTranslit] = useState(false);
   const [activeWordIdx, setActiveWordIdx] = useState<number | null>(0);
   const [activeStep, setActiveStep] = useState<StepTab>('apply');
+  // On a phone the three steps wait behind one tap, so the verse and its meaning come first.
+  const [stepsOpen, setStepsOpen] = useState(false);
   const stepsId = useId();
   const goToStep = (id: StepTab) => {
     triggerTactileFeedback('selection', 'softTap');
@@ -271,7 +273,7 @@ export function TodayVerseCard({
 
           {/* Interactive Word-by-Word (पदच्छेद) Explorer Strip */}
           {words.length > 0 && (
-            <div className="rounded-2xl border border-dharma-border/75 bg-dharma-bg/65 p-4 backdrop-blur-md">
+            <div className="rounded-2xl border border-dharma-border/75 bg-dharma-card p-4">
               <div className="mb-2.5 flex items-center justify-between gap-2">
                 <p className="inline-flex items-center gap-1.5 text-xs font-bold text-dharma-text">
                   <ScrollText className="h-3.5 w-3.5 text-dharma-saffron" aria-hidden="true" />
@@ -324,7 +326,7 @@ export function TodayVerseCard({
           {/* Side-by-Side Bilingual Translations (Hindi & English) */}
           <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
             {item.hindi && (
-              <div className="rounded-2xl border border-dharma-border/75 bg-dharma-bg/70 p-4 shadow-2xs">
+              <div className="rounded-2xl border border-dharma-border/75 bg-dharma-card p-4 shadow-2xs">
                 <p className="mb-1.5 text-[11px] font-bold text-dharma-saffron">
                   <span data-bi="en" className="uppercase tracking-wider">Hindi Meaning</span>
                   <span data-bi="sep" aria-hidden="true"> · </span>
@@ -336,11 +338,11 @@ export function TodayVerseCard({
               </div>
             )}
             {item.translation && (
-              <div className="rounded-2xl border border-dharma-border/75 bg-dharma-bg/70 p-4 shadow-2xs">
-                <p className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-dharma-muted">
+              <div className="rounded-2xl border border-dharma-border/75 bg-dharma-card p-4 shadow-2xs">
+                <p className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-dharma-saffron">
                   English Translation
                 </p>
-                <p className="font-serif text-sm sm:text-[15.5px] leading-relaxed text-dharma-text/90">
+                <p className="font-serif text-sm sm:text-[15.5px] leading-relaxed text-dharma-text">
                   {item.translation}
                 </p>
               </div>
@@ -349,8 +351,26 @@ export function TodayVerseCard({
         </div>
 
         {/* RIGHT COLUMN (5 cols): Step-by-Step Living Wisdom & Real-Life Sadhana Bento Stack */}
-        <div className="flex flex-col justify-between gap-4 rounded-2xl border border-dharma-border/80 bg-dharma-bg/60 p-4 sm:p-5 backdrop-blur-xl lg:col-span-5">
-          <div>
+        <div className="flex flex-col justify-between gap-4 rounded-2xl border border-dharma-border/80 bg-dharma-card p-4 sm:p-5 lg:col-span-5">
+          {!stepsOpen && (
+            <button
+              type="button"
+              onClick={() => {
+                triggerTactileFeedback('selection', 'softTap');
+                setStepsOpen(true);
+              }}
+              aria-expanded={false}
+              className="focus-ring flex min-h-[52px] w-full items-center justify-between gap-3 rounded-xl border border-dharma-saffron/30 bg-dharma-saffron/[0.08] px-4 py-3 text-left text-sm font-semibold text-dharma-text lg:hidden"
+            >
+              <span>
+                <span data-bi="en">Contemplate this verse in 3 steps</span>
+                <span data-bi="sep" aria-hidden="true"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">त्रि-चरणीय स्वाध्याय</span>
+              </span>
+              <ChevronRight className="h-4 w-4 shrink-0 text-dharma-saffron" aria-hidden="true" />
+            </button>
+          )}
+          <div className={stepsOpen ? undefined : 'max-lg:hidden'}>
             {/* Three steps: apply, reflect, practise. One panel shows at a time, but all three sit in
                 one grid cell, so the card keeps the height of the longest and nothing below it jumps
                 when a step changes. The tabs are the summary; each step ends with a way on to the next. */}
@@ -368,7 +388,7 @@ export function TodayVerseCard({
             <div
               role="tablist"
               aria-label="Contemplation steps"
-              className="mt-3 grid grid-cols-3 gap-1.5 rounded-xl border border-dharma-border/70 bg-dharma-card/80 p-1"
+              className="mt-3 grid grid-cols-3 gap-1.5 rounded-xl border border-dharma-border/70 bg-dharma-bg/60 p-1"
             >
               {STEPS.map(({ id, hi, en, Icon }, i) => {
                 const active = activeStep === id;
@@ -391,7 +411,7 @@ export function TodayVerseCard({
                       document.getElementById(`${stepsId}-tab-${next.id}`)?.focus();
                     }}
                     className={`focus-ring flex min-h-[48px] flex-col items-center justify-center rounded-lg px-1.5 py-1.5 text-center leading-tight transition-colors ${
-                      active ? 'bg-dharma-text text-dharma-bg shadow-xs' : 'text-dharma-muted hover:text-dharma-text'
+                      active ? 'bg-dharma-text text-dharma-bg shadow-xs' : 'text-dharma-text/80 hover:bg-dharma-card hover:text-dharma-text'
                     }`}
                   >
                     <span className="flex items-center gap-1 whitespace-nowrap text-xs font-semibold">
@@ -435,7 +455,7 @@ export function TodayVerseCard({
                       {toAsciiDigits(textHi)}
                     </p>
                     {textEn && (
-                      <p className={`border-t border-dharma-border/60 pt-2 text-xs leading-relaxed text-dharma-muted${id === 'reflect' ? ' font-serif italic' : ''}`}>
+                      <p className={`border-t border-dharma-border/60 pt-2 text-xs leading-relaxed text-dharma-text/80${id === 'reflect' ? ' font-serif italic' : ''}`}>
                         {id === 'reflect' ? <>&ldquo;{toAsciiDigits(textEn)}&rdquo;</> : toAsciiDigits(textEn)}
                       </p>
                     )}

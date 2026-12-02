@@ -101,8 +101,7 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
           <article
             key={`${activeTab}-${book.id}`}
             data-vt-source
-            className="library-showcase-book fluid-cq group relative flex flex-col overflow-hidden rounded-2xl border border-dharma-border/80 bg-dharma-card/75 p-5 shadow-raised backdrop-blur-xl transition-all hover:border-dharma-saffron/40 hover:shadow-hover sm:p-6"
-            style={{ borderLeftWidth: '5px', borderLeftColor: book.colour }}
+            className="library-showcase-book fluid-cq group relative flex flex-col overflow-hidden rounded-2xl border border-dharma-border/80 bg-dharma-card/75 p-5 shadow-raised transition-all hover:border-dharma-saffron/40 hover:shadow-hover sm:p-6"
           >
             {/* The book's designed cover (showcase-covers.ts, drawn in colour.css .library-cover): its
                 letter over a pattern of its subject, on a ground of its own colour. No image, no script. */}
@@ -150,12 +149,13 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
               </div>
             </div>
 
-            {/* Bottom: Read Action */}
-            <div className="mt-auto border-t border-dharma-border/50 pt-3">
+            {/* The whole card opens the book: the link's ::after covers the card (a stretched link),
+                so the card needs no heavy button, only this quiet line. */}
+            <div className="mt-auto flex justify-end">
               <Link
                 href={book.href}
                 data-vt="open"
-                className="library-showcase-link chevron-nudge flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-xl border border-dharma-border bg-dharma-bg/80 py-2.5 text-xs font-semibold text-dharma-text transition-all group-hover:border-dharma-saffron/50 group-hover:bg-dharma-saffron/10 group-hover:text-dharma-saffron focus-ring"
+                className="library-showcase-link chevron-nudge inline-flex min-h-[44px] items-center gap-1 rounded-lg text-sm font-semibold text-dharma-saffron after:absolute after:inset-0 after:rounded-2xl after:content-[''] focus-ring"
               >
                 <span data-bi="en">Read</span>
                 <span data-bi="sep" aria-hidden="true"> · </span>
