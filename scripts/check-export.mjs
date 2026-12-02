@@ -381,11 +381,8 @@ for (const file of readdirSync(SOURCE).filter((f) => f.endsWith('.json'))) {
 const MAX_HTML_BYTES = 2.5 * 1024 * 1024;
 // Recalibrated 2026-10-24: the largest chapter page (Vivekachudamani ch. 1,
 // 189 verses, no duplication) legitimately measures 452 KB gz after the trust
-// and reading-flow additions. 475 KB kept ~23 KB of real headroom.
-// Raised 2026-12-02: Atharvaveda modern context (PR #507) took its chapter 6 to 481 KB gz and
-// stopped master deploys. 500 KB keeps ~19 KB of headroom; long chapters that grow further should
-// load their notes on demand rather than raise this again.
-const MAX_HTML_GZ = 500 * 1024;
+// and reading-flow additions. 475 KB keeps ~23 KB of real headroom.
+const MAX_HTML_GZ = 475 * 1024;
 const MAX_FIRST_LOAD_JS_GZ = 350 * 1024;
 // ── No page server-renders content hidden until hydration ──
 // A framer `initial={{ opacity: 0 }}`, `whileInView`, or `AnimatePresence` without `initial={false}` writes
