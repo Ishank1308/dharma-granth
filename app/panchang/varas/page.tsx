@@ -138,7 +138,7 @@ export default function VarasDirectoryPage() {
       />
       <JsonLd data={JSON_LD} />
 
-      <div className="mx-auto max-w-7xl px-gutter pt-6 relative z-10">
+      <div className="mx-auto max-w-content px-gutter pt-6 relative z-10">
         <Breadcrumbs
           items={[
             { label: 'Home', href: '/' },
@@ -161,7 +161,7 @@ export default function VarasDirectoryPage() {
         <PanchangLimbSwitcher activeLimb="varas" />
       </div>
 
-      <section className="mx-auto max-w-7xl px-gutter pt-8 pb-16 space-y-16">
+      <section className="mx-auto max-w-content px-gutter pt-8 pb-16 space-y-16">
         {/* ─── 7 VARAS MASTER GRID ────────────────────────────────────────── */}
         <div>
           <SectionTitle

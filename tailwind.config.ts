@@ -110,6 +110,7 @@ const config: Config = {
       },
       maxWidth: {
         content: 'var(--width-content)',
+        wide: 'var(--width-wide)',
         reading: 'var(--width-reading)',
         text: 'var(--width-text)',
       },

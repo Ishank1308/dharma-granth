@@ -73,7 +73,10 @@ export function HeaderThemeMenu({
         >
           <ThemeIcon className="h-5 w-5 lg:h-4 lg:w-4" aria-hidden="true" />
         </span>{' '}
-        <span lang="hi" className="hidden xl:inline font-devanagari text-xs font-medium text-dharma-text-secondary">
+        <span data-bi="en" className="hidden 2xl:inline text-xs font-medium text-dharma-text-secondary">
+          {THEME_NAMES[theme].name}
+        </span>{' '}
+        <span lang="hi" data-bi="hi" className="hidden 2xl:inline font-devanagari text-xs font-medium text-dharma-text-secondary">
           {THEME_NAMES[theme].hi}
         </span>
       </button>
@@ -100,7 +103,7 @@ export function HeaderThemeMenu({
             event.preventDefault();
             items[next]?.focus();
           }}
-          className="material-thick liquid-glass absolute right-0 top-full z-50 mt-2 w-56 rounded-xl border border-dharma-border/80 bg-dharma-card/85 p-1 shadow-xl backdrop-blur-2xl"
+          className="absolute right-0 top-full z-50 mt-2 w-56 rounded-xl border border-dharma-border/80 bg-surface-elevated p-1 shadow-xl"
         >
           {THEME_IDS.map((id) => {
             const Icon = THEME_ICONS[id] || Sun;

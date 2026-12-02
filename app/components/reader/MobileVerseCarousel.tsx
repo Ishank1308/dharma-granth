@@ -264,9 +264,9 @@ export function MobileVerseCarousel({
             <p className="mb-2 flex items-center gap-1.5 text-[11px] text-dharma-muted">
               <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-dharma-saffron" />
               <span>
-                <span lang="hi" data-bi="hi" className="font-devanagari">सहेजे गए श्लोक</span>
-                <span data-bi="sep"> · </span>
                 <span data-bi="en">Saved verses</span>
+                <span data-bi="sep"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">सहेजे गए श्लोक</span>
               </span>
             </p>
           )}

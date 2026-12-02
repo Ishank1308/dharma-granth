@@ -141,7 +141,7 @@ export default function TithisHubPage() {
 
       {/* Hero Header */}
       <section className="relative overflow-hidden bg-gradient-to-b from-amber-950/20 via-saffron-950/10 to-transparent pt-10 pb-12 border-b border-dharma-border">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+        <div className="max-w-content mx-auto px-4 sm:px-6 text-center">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-saffron-500/10 text-saffron-700 dark:text-saffron-300 border border-saffron-500/20 mb-4">
             <Moon className="w-3.5 h-3.5" />
             <span>वैदिक तिथि दर्शन · 16 Lunar Day Archetypes</span>
@@ -159,7 +159,7 @@ export default function TithisHubPage() {
       </section>
 
       {/* The 5 Cyclic Groups Overview */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-10">
+      <section className="max-w-content mx-auto px-4 sm:px-6 pt-10">
         <div className="rounded-3xl border border-dharma-border bg-dharma-card p-6 sm:p-8">
           <div className="flex items-center gap-2 mb-4">
             <Layers className="w-5 h-5 text-saffron-600" />
@@ -189,7 +189,7 @@ export default function TithisHubPage() {
       </section>
 
       {/* Grid of the 16 Unique Tithis */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-12">
+      <section className="max-w-content mx-auto px-4 sm:px-6 pt-12">
         <div className="flex items-center justify-between gap-4 mb-8">
           <div>
             <h2 className="font-serif text-2xl font-bold text-dharma-text">

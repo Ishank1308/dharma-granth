@@ -32,7 +32,7 @@ export default function WisdomForLifeIndexPage() {
         <div className="pointer-events-none absolute inset-0 mandala-bg opacity-15" />
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20" />
 
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+        <div className="max-w-content mx-auto px-4 sm:px-6 relative z-10">
           <FadeUp>
             <div className="flex flex-wrap items-center gap-2 mb-6">
               <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-amber-200 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/15">
@@ -82,16 +82,16 @@ export default function WisdomForLifeIndexPage() {
         </div>
       </section>
 
-      <section aria-labelledby="search-phrases" className="mx-auto max-w-6xl px-4 sm:px-6 py-8">
+      <section aria-labelledby="search-phrases" className="mx-auto max-w-content px-4 sm:px-6 py-8">
         <h2 id="search-phrases" className="font-serif text-2xl font-bold text-dharma-text">
-          <span lang="hi" data-bi="hi" className="font-devanagari">खोज के वाक्य</span>
-          <span data-bi="sep" aria-hidden="true"> · </span>
           <span data-bi="en">Common Life Questions</span>
+          <span data-bi="sep" aria-hidden="true"> · </span>
+          <span lang="hi" data-bi="hi" className="font-devanagari">खोज के वाक्य</span>
         </h2>
         <p className="mt-2 text-sm text-dharma-muted">
-          <span lang="hi" data-bi="hi" className="font-devanagari">हर वाक्य उसी जीवन-विषय को खोलता है। नया पृष्ठ नहीं बनाया गया।</span>
-          <span data-bi="sep" aria-hidden="true"> · </span>
           <span data-bi="en">Each question opens the matching life-wisdom topic directly.</span>
+          <span data-bi="sep" aria-hidden="true"> · </span>
+          <span lang="hi" data-bi="hi" className="font-devanagari">हर वाक्य उसी जीवन-विषय को खोलता है। नया पृष्ठ नहीं बनाया गया।</span>
         </p>
         <ul className="mt-3 flex flex-wrap gap-2">
           {SEARCH_INTENTS.map((item) => (

@@ -84,7 +84,7 @@ export function CharacterGroups() {
 
   return (
     <>
-      <nav aria-label="Character groups" className="relative z-10 mx-auto max-w-7xl px-gutter pt-6">
+      <nav aria-label="Character groups" className="relative z-10 mx-auto max-w-wide px-gutter pt-6">
         <ul className="flex flex-wrap gap-2">
           {groups.map((group) => (
             <li key={group.id}>
@@ -110,7 +110,7 @@ export function CharacterGroups() {
             key={group.id}
             id={`characters-${group.id}`}
             aria-labelledby={`characters-${group.id}-heading`}
-            className="relative z-10 mx-auto max-w-7xl scroll-mt-24 px-gutter pt-12"
+            className="relative z-10 mx-auto max-w-wide scroll-mt-24 px-gutter pt-12"
             style={{ '--chip': group.chip } as CSSProperties}
           >
             <SectionTitle

@@ -1,0 +1,24 @@
+import { BookOpen, Feather, Flame, Flower2, Moon, MoonStar, Palette, Sparkles, Sun, type LucideIcon } from 'lucide-react';
+
+/**
+ * A drawn icon for each festival, in place of the emoji in data/festivals.ts. Emoji are drawn by
+ * the reader's phone or computer, so the same festival looked different on Windows, Android and
+ * iPhone and never matched the line icons on every other page. The emoji stay in the data for
+ * share text, where they belong.
+ */
+const ICONS: Record<string, LucideIcon> = {
+  diwali: Flame, // the diya
+  holi: Palette, // colours
+  navaratri: Flower2, // flowers offered to the Devī
+  janmashtami: Feather, // the peacock feather
+  shivaratri: MoonStar, // the crescent on Śiva's head
+  'ganesh-chaturthi': Sparkles,
+  ramnavami: Sun, // born at noon, of the solar line
+  'gita-jayanti': BookOpen,
+  'guru-purnima': Moon, // the full moon of Āṣāḍha
+};
+
+export function FestivalIcon({ id, className }: { id: string; className?: string }) {
+  const Icon = ICONS[id] ?? Sparkles;
+  return <Icon className={className} aria-hidden="true" strokeWidth={1.75} />;
+}

@@ -54,14 +54,14 @@ export default function TimelinesPage() {
     <main className="long-read long-read-hi min-h-screen bg-dharma-bg">
       {/* ── Hero ─────────────────────────────────────────────────── */}
       <section className="relative overflow-hidden border-b border-dharma-border bg-gradient-to-b from-amber-50/70 via-dharma-card to-dharma-bg py-12 text-dharma-text dark:from-amber-950/20 sm:py-16">
-        <div className="relative mx-auto max-w-6xl px-6">
+        <div className="relative mx-auto max-w-wide px-6">
           <PageCover photo="stepwell" />
           <FadeUp>
             <p className="mb-4 inline-flex flex-wrap items-center gap-1 rounded-full border border-saffron-500/25 bg-saffron-500/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-saffron-800 dark:text-saffron-300">
-              <span lang="hi" data-bi="hi">कालरेखा — शास्त्रीय कालखंड</span><span data-bi="sep"> (</span><span data-bi="en">Scriptural Timelines</span><span data-bi="sep">)</span>
+              <span data-bi="en">Scriptural Timelines</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">कालरेखा — शास्त्रीय कालखंड</span><span data-bi="sep">)</span>
             </p>
             <h1 className="mb-4 font-serif text-4xl font-bold text-dharma-text sm:text-5xl">
-              <span lang="hi" data-bi="hi">कालखंड एवं परंपरा</span><span data-bi="sep"> (</span><span data-bi="en">Timelines &amp; Traditions</span><span data-bi="sep">)</span>
+              <span data-bi="en">Timelines &amp; Traditions</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">कालखंड एवं परंपरा</span><span data-bi="sep">)</span>
             </h1>
             <p className="max-w-2xl text-lg text-dharma-muted sm:text-xl">
               कथा-क्रम, पारंपरिक कालगणना, ऐतिहासिक-शैक्षणिक दिनांक, टीका-परंपरा का विकास, प्रमुख आचार्यों और संतों का काल, और पांडुलिपियों का इतिहास — सभी अलग-अलग कालखंडों में। पारंपरिक पवित्र कालगणना और ऐतिहासिक-शैक्षणिक दिनांक अलग-अलग प्रस्तुत किए गए हैं, एकाकृत नहीं।
@@ -71,7 +71,7 @@ export default function TimelinesPage() {
       </section>
 
       {/* ── Content ──────────────────────────────────────────────── */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-8 pb-20">
+      <section className="max-w-wide mx-auto px-4 sm:px-6 py-8 pb-20">
         {/* ── Important Notice ────────────────────────────────────── */}
         <FadeUp>
           <div className="rounded-2xl border border-amber-300 bg-amber-50 p-5 mb-6 dark:border-amber-500/35 dark:bg-amber-950/30">
@@ -172,9 +172,9 @@ export default function TimelinesPage() {
                     id="chronology-explorer-heading"
                     className="font-serif text-lg sm:text-xl font-bold text-dharma-text"
                   >
-                    <span lang="hi" data-bi="hi" className="font-devanagari">संवादात्मक कालक्रम अन्वेषक</span>
-                    <span data-bi="sep" aria-hidden="true"> · </span>
                     <span data-bi="en">Interactive Chronology Explorer</span>
+                    <span data-bi="sep" aria-hidden="true"> · </span>
+                    <span lang="hi" data-bi="hi" className="font-devanagari">संवादात्मक कालक्रम अन्वेषक</span>
                   </h2>
                   <p lang="hi" className="mt-1 text-xs sm:text-sm text-dharma-muted font-devanagari">
                     कालखंड चुनें और नीचे स्लाइडर या बटनों से प्रत्येक पड़ाव का क्रमशः अवलोकन करें।
@@ -221,9 +221,9 @@ export default function TimelinesPage() {
                     htmlFor="timeline-event-scrubber"
                     className="text-xs sm:text-sm font-semibold text-dharma-text"
                   >
-                    <span lang="hi" data-bi="hi" className="font-devanagari">घटना क्रम स्लाइडर</span>
-                    <span data-bi="sep" aria-hidden="true"> · </span>
                     <span data-bi="en">Event Scrubber</span>
+                    <span data-bi="sep" aria-hidden="true"> · </span>
+                    <span lang="hi" data-bi="hi" className="font-devanagari">घटना क्रम स्लाइडर</span>
                   </label>
 
                   <div className="flex items-center gap-2">

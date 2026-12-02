@@ -67,6 +67,77 @@
     }
 }
 
+/* One column (phones): every card in a revealing list starts with its own entry instead of
+   waiting on a row index meant for side-by-side cards, so the fourth and fifth items in a
+   scanned list are not still faint when they reach the middle of the screen. */
+@media (prefers-reduced-motion: no-preference) and (max-width: 639.98px) {
+    @supports (animation-timeline: view()) {
+        .reveal-grid > * {
+            animation-range: entry 0px entry 140px;
+        }
+    }
+}
+
+/* Stacked panels that swap in place (contemplation steps): the incoming one fades in and
+   the outgoing one fades out, instead of a hard cut. visibility waits for the fade. */
+.step-panel {
+    transition:
+        opacity var(--duration-base) var(--ease-out),
+        visibility 0s linear 0s;
+}
+.step-panel.invisible {
+    opacity: 0;
+    transition:
+        opacity var(--duration-fast) var(--ease-out),
+        visibility 0s linear var(--duration-fast);
+}
+@media (prefers-reduced-motion: reduce) {
+    .step-panel,
+    .step-panel.invisible {
+        transition: none;
+    }
+}
+
+/* Panchang Previous / Next: the new date slides in from the side the reader moved toward. */
+@keyframes date-in-next {
+    from {
+        opacity: 0.2;
+        transform: translate3d(18px, 0, 0);
+    }
+}
+@keyframes date-in-prev {
+    from {
+        opacity: 0.2;
+        transform: translate3d(-18px, 0, 0);
+    }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .date-shift[data-dir='next'] {
+        animation: date-in-next var(--duration-base) var(--ease-out) both;
+    }
+    .date-shift[data-dir='prev'] {
+        animation: date-in-prev var(--duration-base) var(--ease-out) both;
+    }
+}
+
+/* A fold that opens with its height easing instead of jumping (Chromium 131+; elsewhere it opens
+   at once as before). */
+@media (prefers-reduced-motion: no-preference) {
+    details.fold-ease {
+        interpolate-size: allow-keywords;
+    }
+    details.fold-ease::details-content {
+        block-size: 0;
+        overflow-y: clip;
+        transition:
+            block-size var(--duration-base) var(--ease-out),
+            content-visibility var(--duration-base) allow-discrete;
+    }
+    details.fold-ease[open]::details-content {
+        block-size: auto;
+    }
+}
+
 /* Cascade index along a fluid row (0..5, then again, so 2-, 3-, 4-, and 5-column grids wave smoothly). */
 .reveal-grid > :nth-child(6n + 2) { --reveal-i: 1; }
 .reveal-grid > :nth-child(6n + 3) { --reveal-i: 2; }

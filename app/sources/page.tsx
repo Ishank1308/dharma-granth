@@ -44,7 +44,7 @@ export default function SourcesPage() {
     <main className="long-read min-h-screen bg-dharma-bg text-dharma-text pb-20">
       {/* Header Banner */}
       <section className="border-b border-dharma-border bg-gradient-to-b from-amber-50/70 via-dharma-card to-dharma-bg dark:from-amber-950/20 py-14 px-5 sm:px-8">
-        <div className="mx-auto max-w-5xl">
+        <div className="mx-auto max-w-content">
           <div className="flex items-center gap-2">
             <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-saffron-500/15 text-saffron-800 dark:text-saffron-300">
               <ScrollText className="h-4.5 w-4.5" />
@@ -105,7 +105,7 @@ export default function SourcesPage() {
       </section>
 
       {/* Directory of Editions */}
-      <section className="mx-auto max-w-5xl px-5 sm:px-8 mt-10">
+      <section className="mx-auto max-w-content px-5 sm:px-8 mt-10">
         <OnThisPage
           className="mb-8"
           items={[
@@ -222,7 +222,7 @@ export default function SourcesPage() {
       </section>
       {/* Pictures behind the verses: Wikimedia Commons photographs and paintings */}
       {Object.keys(PHOTO_CREDITS).length > 0 && (
-        <section className="mx-auto max-w-5xl px-5 sm:px-8 mt-14" aria-labelledby="picture-credits">
+        <section className="mx-auto max-w-content px-5 sm:px-8 mt-14" aria-labelledby="picture-credits">
           <h2 id="picture-credits" className="font-serif text-xl sm:text-2xl font-bold text-dharma-text border-b border-dharma-border pb-4">
             <span data-bi="en">Pictures behind the verses</span>{' '}
             <span data-bi="sep" className="font-devanagari font-normal text-lg text-dharma-muted">· </span>

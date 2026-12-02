@@ -1024,7 +1024,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
       <section>
         {/* Sticky running head: chapter and verse progress, ‹/› steppers, verse jump, the Aa sheet
             (every reading choice: depth, type, layers, recitation) and search within the chapter. */}
-        <div className="sticky top-[52px] z-30 -mx-2 mb-4 border-b border-dharma-border/60 bg-dharma-bg/95 px-2 py-1.5 backdrop-blur-md sm:mb-6 sm:pb-2.5 sm:pt-2">
+        <div className="material-regular sticky top-[52px] z-30 -mx-2 mb-4 rounded-b-group border-b border-dharma-border/60 px-2 py-1.5 sm:mb-6 sm:pb-2.5 sm:pt-2">
           {/* One row on phones (360px up): the chapter number shows from sm. */}
           <div className="flex flex-wrap items-center justify-between gap-1.5 sm:gap-2">
             <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
@@ -1182,7 +1182,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
         </div>
 
         {/* Gives each verse's h3 a parent heading (h1 chapter → h2 verses → h3 verse). */}
-        <h2 className="sr-only"><span lang="hi" data-bi="hi">श्लोक</span><span data-bi="sep"> · </span><span data-bi="en">Verses</span></h2>
+        <h2 className="sr-only"><span data-bi="en">Verses</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">श्लोक</span></h2>
         {isConversationMode && scriptureId === 'bhagavadgita' ? (
           <ConversationModeView
             scriptureId={scriptureId}
@@ -1221,7 +1221,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
                     <div
                       key={`${String(v.number)}-${index}`}
                       data-plain-verse={String(v.number)}
-                      className={`transition-opacity duration-300 ${!isSpotlighted ? 'opacity-35 hover:opacity-90 focus-within:opacity-100' : 'opacity-100'}`}
+                      className={`transition-opacity duration-standard ${!isSpotlighted ? 'opacity-35 hover:opacity-90 focus-within:opacity-100' : 'opacity-100'}`}
                     >
                       <SpatialShloka
                         focused={focusedVerse === String(v.number)}
@@ -1257,7 +1257,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
                 return (
                   <div
                     key={`${String(v.number)}-${index}`}
-                    className={`transition-opacity duration-300 ${!isSpotlighted ? 'opacity-35 hover:opacity-90 focus-within:opacity-100' : 'opacity-100'}`}
+                    className={`transition-opacity duration-standard ${!isSpotlighted ? 'opacity-35 hover:opacity-90 focus-within:opacity-100' : 'opacity-100'}`}
                   >
                     <SpatialShloka
                       focused={focusedVerse === String(v.number)}

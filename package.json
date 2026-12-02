@@ -16,6 +16,7 @@
     "build:app-data": "node scripts/build-app-data.mjs",
     "check:export": "node scripts/check-export.mjs",
     "check:rules": "node scripts/check-site-rules.mjs",
+    "check:tokens": "node scripts/check-design-tokens.mjs",
     "serve:dist": "node scripts/serve-dist.mjs",
     "generate:api-catalog": "tsx scripts/generate-api-catalog.ts",
     "verify:rsc-canary": "node scripts/verify-rsc-canary.mjs",

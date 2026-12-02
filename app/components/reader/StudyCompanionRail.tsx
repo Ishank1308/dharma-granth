@@ -47,6 +47,18 @@ const railCard = RAIL_CARD;
  * Provides Active Word Breakdown, 3-Step Contemplation (`त्रि-चरणीय स्वाध्याय`),
  * Private Local Notes (`dharmagranth:note:{scriptureId}:{chapter}:{verse}`), and Parallel Wisdom links.
  */
+/** Practical-application notes arrive as "- " lines; show them as a list, not a paragraph with hyphens. */
+function TextOrList({ text, lang, className }: { text: string; lang: string; className: string }) {
+  const lines = text.split(/\n+/).map((line) => line.trim()).filter(Boolean);
+  const bulleted = lines.length > 1 && lines.every((line) => /^[-•–]\s/.test(line));
+  if (!bulleted) return <p lang={lang} className={`whitespace-pre-line ${className}`}>{text}</p>;
+  return (
+    <ul lang={lang} className={`list-disc space-y-1.5 pl-4 marker:text-amber-700 dark:marker:text-amber-400 ${className}`}>
+      {lines.map((line, i) => <li key={i}>{line.replace(/^[-•–]\s+/, '')}</li>)}
+    </ul>
+  );
+}
+
 export function StudyCompanionRail({
   scriptureId,
   chapterId,
@@ -266,9 +278,7 @@ export function StudyCompanionRail({
           {step === 'apply' && (
             <div className="space-y-1.5">
               {contemplation.applyHi && (
-                <p lang="hi" className="font-devanagari text-sm leading-relaxed text-dharma-text">
-                  {contemplation.applyHi}
-                </p>
+                <TextOrList lang="hi" text={contemplation.applyHi} className="font-devanagari text-sm leading-relaxed text-dharma-text" />
               )}
               {contemplation.applyEn && (
                 <p lang="en" className="text-xs leading-relaxed text-dharma-muted">

@@ -234,7 +234,7 @@ export function JournalClient() {
     <div className="min-h-screen bg-stone-50/50 dark:bg-stone-950/50 pb-24">
       {/* Editorial Header */}
       <section className="relative overflow-hidden border-b border-stone-200/80 bg-white/80 py-10 sm:py-16 backdrop-blur-md dark:border-stone-800/80 dark:bg-stone-900/80 manuscript-surface">
-        <div className="mx-auto max-w-5xl px-4 sm:px-6">
+        <div className="mx-auto max-w-content px-4 sm:px-6">
           <PracticeSubNav className="mb-6" />
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div className="space-y-2">
@@ -298,7 +298,7 @@ export function JournalClient() {
       </section>
 
       {/* Main Content Area */}
-      <main className="mx-auto max-w-5xl px-4 sm:px-6 mt-8">
+      <main className="mx-auto max-w-content px-4 sm:px-6 mt-8">
         {/* Search & Mood Filter Bar */}
         <div className="space-y-4 mb-8">
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">

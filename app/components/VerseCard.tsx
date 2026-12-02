@@ -263,7 +263,7 @@ function PendingMeaning({ lang, children }: { lang: 'hi' | 'en'; children: React
 }
 
 const iconButton =
-  'inline-flex h-[44px] w-[44px] shrink-0 items-center justify-center rounded-full border border-transparent text-dharma-muted/80 transition-colors duration-200 hover:bg-dharma-card-soft hover:text-dharma-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500';
+  'inline-flex h-[44px] w-[44px] shrink-0 items-center justify-center rounded-full border border-transparent text-dharma-muted/80 transition-colors duration-fast hover:bg-dharma-card-soft hover:text-dharma-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500';
 
 /** Same shape as lib/literary-commentary's empty layer, kept here so the card does not import the map. */
 const UNCURATED_LITERARY: LiteraryVerseMeta = {
@@ -417,7 +417,7 @@ export function VerseCard({
   return (
     <article
       id={`verse-${v.number}`}
-      className={`verse-card book-verse ${REVEAL_SEQUENCE} group relative scroll-mt-24 transition-all duration-300 ${
+      className={`verse-card book-verse ${REVEAL_SEQUENCE} group relative scroll-mt-24 transition-all duration-standard ${
         highlight ? `book-verse-ringed ${HIGHLIGHTS[highlight].ring}` : ''
       }`}
       style={{
@@ -449,7 +449,7 @@ export function VerseCard({
 
           {/* Streamlined, calm toolbar: 3 essential icons + ActionMenu overflow. Never wraps awkwardly on mobile. */}
           <div
-            className="ml-auto flex shrink-0 items-center gap-0.5 transition-opacity duration-200 [@media(hover:hover)]:opacity-75 [@media(hover:hover)]:group-hover:opacity-100 [@media(hover:hover)]:group-focus-within:opacity-100"
+            className="ml-auto flex shrink-0 items-center gap-0.5 transition-opacity duration-fast [@media(hover:hover)]:opacity-75 [@media(hover:hover)]:group-hover:opacity-100 [@media(hover:hover)]:group-focus-within:opacity-100"
             role="group"
             aria-label="श्लोक विकल्प (Verse actions)"
           >
@@ -642,7 +642,7 @@ export function VerseCard({
             )}
               <p data-reveal="1" lang="sa" className={`font-devanagari ${sanskritFontSizeClass} text-dharma-text`}>
                 {lines.map((line, i) => (
-                  <span key={i} className="block rounded-xl px-3 py-1.5 -mx-3 transition-all duration-300">
+                  <span key={i} className="block rounded-xl px-3 py-1.5 -mx-3 transition-all duration-standard">
                     <GlossaryText text={line} />
                   </span>
                 ))}
@@ -736,7 +736,7 @@ export function VerseCard({
                 ) : (
                 <>
                 {showHindi && (
-                  <div className="rounded-2xl border border-dharma-border/50 bg-dharma-card/55 p-3.5 sm:p-4 transition-colors duration-200">
+                  <div className="rounded-2xl border border-dharma-border/50 bg-dharma-card/55 p-3.5 sm:p-4 transition-colors duration-fast">
                     {showEnglish && state.hi === 'text' && !v.hindiRange && (
                       <p className="mb-1 text-[11px] font-semibold tracking-wide text-saffron-800/80 dark:text-saffron-300/80 font-devanagari">
                         भावार्थ · Hindi
@@ -788,7 +788,7 @@ export function VerseCard({
                 )}
 
                 {showEnglish && (
-                  <div className="rounded-2xl border border-dharma-border/50 bg-dharma-card/55 p-3.5 sm:p-4 transition-colors duration-200">
+                  <div className="rounded-2xl border border-dharma-border/50 bg-dharma-card/55 p-3.5 sm:p-4 transition-colors duration-fast">
                     {showHindi && state.en === 'text' && !v.translationRange && (
                       <p className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-saffron-800/80 dark:text-saffron-300/80 font-serif">
                         Translation · English

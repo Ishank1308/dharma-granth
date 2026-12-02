@@ -159,7 +159,7 @@ export function ContributeClient() {
   };
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-14">
+    <div className="mx-auto max-w-content px-4 py-8 sm:px-6 sm:py-14">
       {/* ── Sacred Header Banner ────────────────────────────────────────── */}
       <div className="relative overflow-hidden rounded-3xl border border-saffron-500/30 bg-gradient-to-b from-saffron-50/70 via-dharma-card to-dharma-card-soft p-6 sm:p-12 text-center shadow-sm dark:from-saffron-950/25 dark:via-dharma-card dark:to-dharma-card">
         {/* Decorative corner flourishes */}
@@ -233,7 +233,7 @@ export function ContributeClient() {
             <div className="flex items-center justify-between border-b border-dharma-border/60 pb-4">
               <div>
                 <h2 className="text-base font-bold text-dharma-text sm:text-lg">
-                  <span lang="hi" data-bi="hi">सहयोग राशि चुनें</span><span data-bi="sep"> · </span><span data-bi="en">Select Amount</span>
+                  <span data-bi="en">Select Amount</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">सहयोग राशि चुनें</span>
                 </h2>
                 <p className="text-xs text-dharma-muted">
                   भारतीय राष्ट्रीय भुगतान निगम (NPCI UPI) द्वारा प्रत्यक्ष
@@ -437,7 +437,7 @@ export function ContributeClient() {
             </div>
 
             <h3 className="mt-3 text-base font-bold text-dharma-text">
-              <span lang="hi" data-bi="hi">मोबाइल से स्कैन करें</span><span data-bi="sep"> · </span><span data-bi="en">Scan to Pay</span>
+              <span data-bi="en">Scan to Pay</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">मोबाइल से स्कैन करें</span>
             </h3>
             <p className="mt-1 text-xs text-dharma-muted">
               Google Pay · PhonePe · Paytm · BHIM · Navi · Any Bank App
@@ -542,7 +542,7 @@ export function ContributeClient() {
           <HelpCircle className="h-5 w-5 text-saffron-600" aria-hidden="true" />
           <div>
             <h2 className="text-base sm:text-lg font-bold text-dharma-text">
-              <span lang="hi" data-bi="hi">जिज्ञासा व स्पष्टीकरण</span><span data-bi="sep"> · </span><span data-bi="en">Transparency & Questions</span>
+              <span data-bi="en">Transparency & Questions</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">जिज्ञासा व स्पष्टीकरण</span>
             </h2>
             <p className="text-xs text-dharma-muted">
               Frequently asked questions about voluntary contributions

@@ -113,7 +113,8 @@ function findVerse(scriptureId: string, chapterId: number, verseId: string) {
 
 function plain(text: string | undefined, max: number): string {
   if (!text) return '';
-  const flat = text.replace(/\s+/g, ' ').trim();
+  // Some printed translations open with a list dash ("- O Partha…"); a preview drops it.
+  const flat = text.replace(/\s+/g, ' ').trim().replace(/^[-–—•]\s+/, '');
   return flat.length > max ? `${flat.slice(0, max - 1).trimEnd()}…` : flat;
 }
 

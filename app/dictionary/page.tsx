@@ -36,7 +36,7 @@ export default function DictionaryPage() {
       />
 
       {/* ── Interactive Terms Grid ───────────────────────────────── */}
-      <section className="max-w-6xl mx-auto px-6 pt-6 relative z-10 pb-20">
+      <section className="max-w-wide mx-auto px-6 pt-6 relative z-10 pb-20">
         <DictionaryClient />
       </section>
     </main>

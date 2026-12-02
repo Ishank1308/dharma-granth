@@ -340,7 +340,7 @@ export function MeditationTimer() {
 
             <div>
               <h4 className="font-serif text-base font-bold text-dharma-text">
-                <span lang="hi" data-bi="hi">सत्र पूर्ण</span><span data-bi="sep"> · </span><span data-bi="en">Session Complete</span>
+                <span data-bi="en">Session Complete</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">सत्र पूर्ण</span>
               </h4>
               <p className="text-xs text-dharma-muted mt-0.5">
                 आपने {minutes} मिनट का ध्यान पूर्ण किया।
@@ -407,7 +407,7 @@ export function MeditationTimer() {
         {!done && (
           <div className="w-full h-1.5 rounded-full bg-dharma-border overflow-hidden" aria-hidden>
             <div
-              className="h-full rounded-full bg-gradient-to-r from-indigo-500 via-indigo-600 to-blue-500 transition-[width] duration-1000"
+              className="h-full rounded-full bg-gradient-to-r from-indigo-500 via-indigo-600 to-blue-500 transition-[width] duration-slow"
               style={{ width: `${pct}%` }}
             />
           </div>
@@ -419,7 +419,7 @@ export function MeditationTimer() {
             <button
               type="button"
               onClick={running ? handlePause : handleStart}
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 px-6 py-2.5 rounded-full text-sm font-bold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow hover:shadow-md transition active:scale-95"
+              className="apple-pill focus-ring gap-1.5 px-6 text-sm font-bold"
             >
               {running ? (
                 <>

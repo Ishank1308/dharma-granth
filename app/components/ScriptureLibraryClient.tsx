@@ -303,7 +303,7 @@ export function ScriptureLibraryClient({
         <div className="mx-auto max-w-3xl px-gutter py-12">
           <LoadFailure onRetry={() => window.location.reload()} />
         </div>
-        {featured && <div className="mx-auto max-w-7xl px-gutter pb-12">{featured}</div>}
+        {featured && <div className="mx-auto max-w-wide px-gutter pb-12">{featured}</div>}
       </>
     );
   }
@@ -328,7 +328,7 @@ export function ScriptureLibraryClient({
   );
 
   return (
-    <div className="mx-auto max-w-7xl px-gutter pb-20">
+    <div className="mx-auto max-w-wide px-gutter pb-20">
       {online === false && (
         <div className="pt-5">
           <OfflineBanner />
@@ -337,7 +337,7 @@ export function ScriptureLibraryClient({
 
       {/* Sticky search: always in reach while scrolling a long list. */}
       <div className="apple-bar sticky top-[52px] z-30 -mx-5 border-b px-5 py-3 sm:-mx-6 sm:px-6">
-        <div className="mx-auto flex max-w-7xl items-center gap-3">
+        <div className="mx-auto flex max-w-wide items-center gap-3">
           <label className="relative block min-w-0 flex-1">
             <span className="sr-only">Search scriptures</span>
             <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-dharma-muted" aria-hidden="true" />
@@ -347,7 +347,8 @@ export function ScriptureLibraryClient({
               autoComplete="off"
               value={filters.q}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search title, topic, or verse (e.g. Gita 2.47, Yoga Sutra 1.2)…"
+              placeholder="Search the library…"
+              title="Search a title, topic or verse, for example Gita 2.47 or Yoga Sutra 1.2"
               className="min-h-[44px] w-full rounded-field border-0 bg-dharma-text/[0.06] py-2.5 pl-11 pr-4 text-body text-dharma-text outline-none transition placeholder:text-dharma-muted focus:ring-2 focus:ring-dharma-saffron/40"
             />
           </label>
@@ -367,15 +368,16 @@ export function ScriptureLibraryClient({
           </button>
         </div>
 
-        {/* Quick Category & Tradition Pills */}
-        <div className="mx-auto mt-2.5 flex max-w-7xl items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+        {/* Quick category pills: a shortcut beside the Filters sheet on phones and tablets. On a wide
+            screen the sidebar holds the same choices, so the pills step aside there. */}
+        <div className="mx-auto mt-2.5 flex max-w-wide items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 lg:hidden">
           {[
-            { id: 'all', label: `सभी ${items.length}` },
-            { id: 'vedanta', label: 'वेदान्त', matchCat: ['vedanta'] },
-            { id: 'upanishad', label: 'उपनिषद्', matchCat: ['upanishad'] },
-            { id: 'veda', label: 'वेद', matchCat: ['veda'] },
-            { id: 'itihasa', label: 'इतिहास', matchCat: ['itihasa'] },
-            { id: 'purana', label: 'पुराण', matchCat: ['purana'] },
+            { id: 'all', en: `All ${items.length}`, label: 'सभी' },
+            { id: 'vedanta', en: 'Vedanta', label: 'वेदान्त', matchCat: ['vedanta'] },
+            { id: 'upanishad', en: 'Upanishads', label: 'उपनिषद्', matchCat: ['upanishad'] },
+            { id: 'veda', en: 'Vedas', label: 'वेद', matchCat: ['veda'] },
+            { id: 'itihasa', en: 'Itihasa', label: 'इतिहास', matchCat: ['itihasa'] },
+            { id: 'purana', en: 'Puranas', label: 'पुराण', matchCat: ['purana'] },
           ].map((pill) => {
             const isAll = pill.id === 'all';
             const isActive = isAll
@@ -406,7 +408,9 @@ export function ScriptureLibraryClient({
                     : 'bg-dharma-text/[0.06] text-dharma-muted hover:bg-dharma-text/[0.1] hover:text-dharma-text'
                 }`}
               >
-                {pill.label}
+                <span data-bi="en">{pill.en}</span>
+                <span data-bi="sep" aria-hidden="true">&nbsp;·&nbsp;</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari font-medium">{pill.label}</span>
               </button>
             );
           })}
@@ -418,7 +422,7 @@ export function ScriptureLibraryClient({
 
       <div className="pt-6 lg:grid lg:grid-cols-[17.5rem_minmax(0,1fr)] lg:gap-10">
         <aside aria-label="Filters" className="hidden lg:block">
-          <div className="sticky top-[168px] max-h-[calc(100dvh-188px)] overflow-y-auto rounded-[18px] bg-dharma-card p-3">
+          <div className="sticky top-[136px] max-h-[calc(100dvh-156px)] overflow-y-auto rounded-[18px] bg-dharma-card p-3">
             <div className="flex items-center justify-between px-2 pb-2">
               <h2 className="text-body font-semibold text-dharma-text">
                 <span data-bi="en">Filters</span> <span lang="hi" data-bi="hi" data-bi-lead className="ml-1 font-devanagari text-sm font-normal text-dharma-muted">फ़िल्टर</span>
@@ -534,7 +538,7 @@ export function ScriptureLibraryClient({
               भाषा प्रतिशत केवल यहाँ उपलब्ध श्लोकों में भाषा-पाठ की उपलब्धता दिखाते हैं; ये सम्पूर्ण ग्रंथ के प्रकाशन या विद्वत्-सत्यापन का प्रमाण नहीं हैं।
             </p>
             {/* Parent heading for the cards' h3s (the visible Filters h2 is desktop-only). */}
-            <h2 className="sr-only"><span lang="hi" data-bi="hi">ग्रंथ</span><span data-bi="sep"> · </span><span data-bi="en">Texts</span></h2>
+            <h2 className="sr-only"><span data-bi="en">Texts</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">ग्रंथ</span></h2>
             {results.length === 0 ? (
               activeCount > 0 ? (
                 <FilteredEmpty

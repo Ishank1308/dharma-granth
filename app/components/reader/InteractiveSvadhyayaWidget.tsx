@@ -471,7 +471,7 @@ export function InteractiveSvadhyayaWidget({
             >
               <div
                 style={{ width: `${((stage + 1) / 4) * 100}%` }}
-                className="h-full rounded-full bg-saffron-600 dark:bg-saffron-400 motion-safe:transition-[width] motion-safe:duration-300"
+                className="h-full rounded-full bg-saffron-600 dark:bg-saffron-400 motion-safe:transition-[width] motion-safe:duration-standard"
               />
             </div>
           </div>
@@ -1108,7 +1108,7 @@ export function InteractiveSvadhyayaWidget({
                         strokeDasharray={checkRingC}
                         strokeDashoffset={checkOffset}
                         transform="rotate(-90 24 24)"
-                        className="text-saffron-600 dark:text-saffron-400 motion-safe:transition-[stroke-dashoffset] motion-safe:duration-300 motion-reduce:transition-none"
+                        className="text-saffron-600 dark:text-saffron-400 motion-safe:transition-[stroke-dashoffset] motion-safe:duration-standard motion-reduce:transition-none"
                       />
                     </svg>
                     <span className="absolute font-mono text-[11px] font-bold tabular-nums text-dharma-text">
@@ -1242,7 +1242,7 @@ export function InteractiveSvadhyayaWidget({
                           strokeDasharray={pauseRingC}
                           strokeDashoffset={pauseOffset}
                           transform="rotate(-90 40 40)"
-                          className="text-saffron-600 dark:text-saffron-400 motion-safe:transition-[stroke-dashoffset] motion-safe:duration-700 motion-reduce:transition-none"
+                          className="text-saffron-600 dark:text-saffron-400 motion-safe:transition-[stroke-dashoffset] motion-safe:duration-deliberate motion-reduce:transition-none"
                         />
                       </svg>
                       <span className="absolute font-mono text-sm font-bold tabular-nums text-dharma-text">

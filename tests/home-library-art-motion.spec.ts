@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-test('homepage library reveals local artwork while retaining usable scripture links', async ({ page }) => {
+test("homepage library shows each book's own painting while retaining usable scripture links", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
 
@@ -10,12 +10,15 @@ test('homepage library reveals local artwork while retaining usable scripture li
   const cards = gallery.locator('article.library-showcase-book');
   await expect(cards).toHaveCount(6);
 
+  const paintings = new Set<string>();
   for (const card of await cards.all()) {
-    const art = card.locator('.library-book-art img');
-    await expect(art).toHaveCount(1);
-    await expect(art).toHaveAttribute('alt', '');
-    const src = await art.getAttribute('src');
-    expect(src).toContain('verse-bg');
+    // The book's licensed painting (lib/book-covers.ts), a decorative CSS background.
+    await expect(card.locator('.library-book-art')).toHaveAttribute('aria-hidden', 'true');
+    const art = card.locator('.library-book-art-image');
+    const photo = await art.getAttribute('data-photo');
+    expect(photo, 'every featured book has a painting').toBeTruthy();
+    paintings.add(photo!);
+    await expect.poll(() => art.evaluate((el) => getComputedStyle(el).backgroundImage)).toContain('/_next/static/media/');
     const bounds = await card.boundingBox();
     expect(bounds).not.toBeNull();
     expect(bounds!.x).toBeGreaterThanOrEqual(-1);
@@ -23,13 +26,12 @@ test('homepage library reveals local artwork while retaining usable scripture li
     await expect(card.getByRole('link', { name: /अध्ययन आरम्भ करें/ })).toBeVisible();
   }
 
+  expect(paintings.size, 'no painting repeats within a tab').toBe(6);
+
   await page.getByRole('tab', { name: /Four Vedas/ }).click();
   const vedas = page.locator('[data-library-category="veda"]');
   await expect(vedas.locator('article.library-showcase-book')).toHaveCount(4);
-  await expect(vedas.locator('.library-book-art img')).toHaveCount(4);
-  for (const image of await vedas.locator('.library-book-art img').all()) {
-    await expect(image).toHaveAttribute('src', /verse-bg.*veda/);
-  }
+  await expect(vedas.locator('.library-book-art-image[data-photo]')).toHaveCount(4);
 });
 
 test('featured passage 3D depth is optional and still keyboard-accessible without motion', async ({ page }) => {

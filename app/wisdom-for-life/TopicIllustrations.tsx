@@ -7,8 +7,8 @@ interface IllustrationProps {
 
 function svgClassName(className?: string) {
   return className
-    ? `motion-safe:transition-transform motion-safe:duration-500 ${className}`
-    : 'motion-safe:transition-transform motion-safe:duration-500';
+    ? `motion-safe:transition-transform motion-safe:duration-base ${className}`
+    : 'motion-safe:transition-transform motion-safe:duration-base';
 }
 
 export function StressIllustration({ className = '', size = 160 }: IllustrationProps) {

@@ -107,7 +107,7 @@ export default function LearnPage() {
             {totalCompletedLessons > 0 ? ` · ${totalCompletedLessons} read` : ''}
           </span>
           <span aria-hidden="true"> · </span>
-          <Link href="/learn/academy/" className="focus-ring inline-flex min-h-[44px] items-center rounded text-dharma-saffron hover:underline">
+          <Link href="/learn/academy/" className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded text-dharma-saffron hover:underline">
             <span data-bi="en">Course levels</span>
             <span data-bi="sep" aria-hidden="true"> · </span>
             <span lang="hi" data-bi="hi" className="font-devanagari">धर्म अकादमी</span>{' '}

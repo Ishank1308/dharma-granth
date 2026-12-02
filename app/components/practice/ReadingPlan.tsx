@@ -107,7 +107,7 @@ export function ReadingPlan() {
 
           <div className="w-full h-1.5 rounded-full bg-dharma-border overflow-hidden" aria-hidden>
             <div
-              className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-green-500 transition-[width] duration-300"
+              className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-green-500 transition-[width] duration-standard"
               style={{ width: `${Math.round((done.length / plan.days) * 100)}%` }}
             />
           </div>
