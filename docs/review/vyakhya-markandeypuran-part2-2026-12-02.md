@@ -1,8 +1,8 @@
-# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 20:11 UTC)
+# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 20:27 UTC)
 
 ## Status
 
-- **Main list (all.json): 2760 entries, 15:68 to 73:21**, contiguous in reading order. Confidence: 2741 high, 19 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 3000 entries, 15:68 to 79:24**, contiguous in reading order. Confidence: 2980 high, 20 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 117 entries, 7:1 to 8:49.** These verses carry an English placeholder `commentary: "Sense: ..."` (Pargiter text, often on the wrong verse) and had no व्याख्या. Confidence: 117 high, 0 low.
 - Only keys with no व्याख्या on current master are included. Master's own Markandeya entries (4:1 to 15:67, PR #490) are not in these files and are not touched.
 
@@ -19,6 +19,7 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - Batch 7 (3 Dec): main list 56:13 to 61:37 (240, all high). Written and verified by Sonnet.
 - Batch 8 (3 Dec): main list 61:38 to 68:6 (240; 239 high, 1 low). Written and verified by Sonnet.
 - Batch 9 (3 Dec): main list 68:7 to 73:21 (240; 239 high, 1 low). Written and verified by Sonnet.
+- Batch 10 (3 Dec): main list 73:22 to 79:24 (240; 239 high, 1 low). Written and verified by Sonnet.
 
 
 ## How checked
@@ -41,10 +42,10 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 
 ## Standing caveats and where they are used
 
-- **HINSA**, 50 entries: 17:13, 17:14, 18:14, 18:16, 18:19, 18:21, 18:27, 18:34, 18:35, 18:36, 18:37, 18:38, 18:54, 18:55, 19:22, 19:23, 20:52, 21:6, 21:7, 21:33, 21:35, 21:36, 21:37, 21:49, 21:81, 21:82, 21:83, 21:84, 21:85, 21:86, 21:87, 21:89, 22:18, 22:41, 22:43, 22:45, 23:15, 26:35, 26:38, 26:40, 37:14, 37:15, 37:16, 43:62, 43:74, 63:28, 63:34, 64:11, 71:41, 71:53
-- **PHAL**, 45 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25, 49:76, 49:77, 49:78, 49:79, 49:80, 52:32, 57:31, 58:72, 58:73, 61:62, 69:40, 69:41, 70:8, 71:61, 72:77
+- **HINSA**, 66 entries: 17:13, 17:14, 18:14, 18:16, 18:19, 18:21, 18:27, 18:34, 18:35, 18:36, 18:37, 18:38, 18:54, 18:55, 19:22, 19:23, 20:52, 21:6, 21:7, 21:33, 21:35, 21:36, 21:37, 21:49, 21:81, 21:82, 21:83, 21:84, 21:85, 21:86, 21:87, 21:89, 22:18, 22:41, 22:43, 22:45, 23:15, 26:35, 26:38, 26:40, 37:14, 37:15, 37:16, 43:62, 43:74, 63:28, 63:34, 64:11, 71:41, 71:53, 78:5, 78:50, 78:61, 78:67, 78:68, 78:71, 78:72, 78:74, 78:76, 78:77, 79:1, 79:7, 79:19, 79:20, 79:21, 79:22
+- **PHAL**, 48 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25, 49:76, 49:77, 49:78, 49:79, 49:80, 52:32, 57:31, 58:72, 58:73, 61:62, 69:40, 69:41, 70:8, 71:61, 72:77, 73:58, 75:6, 76:13
 - **VARNA**, 77 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13, 41:10, 43:73, 49:2, 49:3, 49:4, 49:5, 49:6, 49:7, 49:47, 49:76, 49:77, 49:78, 50:60, 50:74, 50:75, 50:76, 50:77, 50:96, 51:24, 51:109, 51:110, 51:111, 51:113, 53:31, 54:17, 57:8, 57:9, 57:15, 57:36, 57:38, 58:31, 59:2, 61:49, 61:50, 61:51, 61:70, 68:10, 72:59, 72:60, 73:20
-- **STRI**, 127 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2, 49:9, 50:47, 50:50, 50:51, 50:66, 50:73, 50:78, 50:79, 50:83, 50:87, 51:42, 51:45, 51:63, 51:64, 51:74, 51:77, 51:78, 51:79, 51:80, 51:89, 51:91, 51:101, 51:102, 51:103, 51:104, 51:115, 51:117, 62:31, 63:53, 63:58, 64:17, 65:9, 65:13, 65:14, 65:15, 65:16, 65:17, 65:22, 65:23, 65:24, 66:59, 66:60, 67:15, 67:23, 67:30, 67:33, 68:9, 68:10, 68:11, 68:24, 68:25, 69:4, 69:6, 69:7, 69:9, 69:10, 69:12, 71:34, 71:35, 72:6, 72:42, 72:45, 72:46, 72:51
+- **STRI**, 131 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2, 49:9, 50:47, 50:50, 50:51, 50:66, 50:73, 50:78, 50:79, 50:83, 50:87, 51:42, 51:45, 51:63, 51:64, 51:74, 51:77, 51:78, 51:79, 51:80, 51:89, 51:91, 51:101, 51:102, 51:103, 51:104, 51:115, 51:117, 62:31, 63:53, 63:58, 64:17, 65:9, 65:13, 65:14, 65:15, 65:16, 65:17, 65:22, 65:23, 65:24, 66:59, 66:60, 67:15, 67:23, 67:30, 67:33, 68:9, 68:10, 68:11, 68:24, 68:25, 69:4, 69:6, 69:7, 69:9, 69:10, 69:12, 71:34, 71:35, 72:6, 72:42, 72:45, 72:46, 72:51, 74:18, 74:19, 74:20, 74:21
 - **NARAK**, 24 entries: 15:68, 15:69, 15:70, 15:71, 15:72, 15:73, 15:74, 15:75, 15:76, 15:77, 15:79, 15:80, 15:81, 18:7, 28:9, 29:12, 29:31, 31:6, 55:23, 57:61, 71:22, 71:37, 72:11, 72:16
 - **SPARSH**, 45 entries: 17:25, 18:32, 31:26, 31:27, 32:21, 32:23, 32:24, 32:25, 34:23, 34:30, 34:79, 34:82, 34:83, 35:12, 35:13, 35:14, 35:20, 35:28, 35:33, 35:34, 35:35, 35:36, 35:37, 35:40, 35:41, 35:43, 35:44, 35:45, 35:46, 35:47, 35:48, 35:49, 35:50, 35:54, 50:44, 50:45, 50:47, 50:90, 50:95, 51:1, 51:97, 51:98, 51:116, 51:118, 66:58
 - **MAMSA**, 15 entries: 19:10, 29:46, 32:2, 32:3, 32:4, 32:5, 32:6, 32:7, 32:8, 32:33, 32:34, 34:56, 35:2, 35:3, 35:4
@@ -70,6 +71,7 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - 54:32: Last word of the verse (पाठकाः) is unclear in the source; sense of the final clause uncertain.
 - 66:53: Sanskrit begins with the colophon of the 65th adhyaya (Svarochisha manvantara) followed by corrupt characters; the sage's speech follows.
 - 73:14: Sanskrit of the second half is garbled and printed Hindi ('I give you up') disagrees with 'त्वया परित्यक्तास्मि'; sense uncertain.
+- 74:42: Sanskrit line 'संवत्सरभ्रमेस्तस्य ... करवेस्ततः' looks corrupt; the year-long turning is only inferred from the word संवत्सर and the printed Hindi (भ्रमियन्त्र).
 
 ## All other reviewNotes
 
@@ -1194,6 +1196,78 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - 73:18: Child-eating demoness in the story; non-graphic. Printed Hindi adds 'ब्राह्मण के' which is not in Sanskrit.
 - 73:19: Child-eating demoness; non-graphic.
 - 73:20: Kshatriya samskaras mentioned; VARNA caveat added.
+- 73:24: Printed Hindi calls Haimini 'rathaputri'; Sanskrit has 'ruthatmaja'. Verse sets up the swap story.
+- 73:25: Last word of the Sanskrit ('vacham') is a digitisation slip; sense clear. Printed Hindi is loose.
+- 73:27: Child-stealing demoness (jatahArini); kept brief.
+- 73:28: Printed Hindi sentence runs on into the next verse.
+- 73:29: Child devoured by jatahArini, mentioned briefly and non-graphically; sanskara theme.
+- 73:30: Printed Hindi has 'hum' (we) in quotation; verse has 'vayam'.
+- 73:33: Printed Hindi speaks of previous-birth kin; Sanskrit says 'other kin' turned back by death.
+- 73:40: Printed Hindi 'mukti ke virodhi karmon' kept; 'balak' age theme.
+- 73:46: Verse itself does not explain 'Chakshusha'; the earlier verse 73:2 gives the eye-born origin. Printed Hindi calls it the previous-birth name.
+- 73:48: List preface; no colophon.
+- 73:49: List of god-groups; printed Hindi says 'first group', Sanskrit says 'one group of eight'.
+- 73:50: List of god-groups.
+- 73:51: Printed Hindi says 'Prithuka (Yuthaga)' for the fourth group; Sanskrit has Yuthaga. List verse.
+- 73:58: Phala-shruti: sons, health, wealth for reciting or hearing the Chakshusha manvantara; PHAL caveat added.
+- 74:1: Sanskrit for this key begins with the colophon of the chapter ending the sixth manvantara and the opening of the next chapter; the sentence runs on into 74:2.
+- 74:11: Story of a substitute body made of shadow; the verse does not commend deceit.
+- 74:12: Quoted speech with first person is inside quotes; deception theme continues.
+- 74:13: Concealment and false identity theme; the verse is narration, not a model of conduct.
+- 74:14: Printed Hindi paraphrases the Sanskrit loosely (the text is compressed and may be corrupt).
+- 74:18: Wife's place and daughter's stay at the parental home; STRI caveat added.
+- 74:19: Statement about women's long stay with kinsmen and living in the husband's house; STRI caveat added.
+- 74:20: Father's argument based on being the Sun's wife; STRI caveat added.
+- 74:21: Father sends daughter to her husband's house; STRI caveat added.
+- 74:22: Samjna says 'so be it' to her father yet goes elsewhere; narrative detail, no caveat constant.
+- 74:23: Mentions the later birth of the Ashvins from the wider story, not stated in this verse.
+- 75:1: Sanskrit begins with the colophon of the seventy-seventh adhyaya and the heading of the seventy-eighth; the word ईड्यम् appears as ओड्य (typo).
+- 75:5: Printed Hindi reads देयं as दक्षिणा; Sanskrit only says 'what is due'.
+- 75:6: PHAL: the verse says the hearing bears fruit only with faith; the second half begins a salutation that continues in the next verse.
+- 75:10: The sentence started here continues into the next verse (until the world is joined with the sun's rays).
+- 75:11: The sentence continues from the previous verse and into the next.
+- 75:16: Sanskrit syntax is compressed; explanation follows the printed Hindi for which Veda-radiance sustains which world.
+- 75:21: Marital reunion of Surya and Sanjna in animal forms; kept brief and non-graphic.
+- 75:23: Birth of the Ashvins; sexual theme kept to a brief non-graphic note.
+- 75:28: Refers to a curse on Yama's foot from the earlier story; wording kept to what the verse and printed Hindi state.
+- 75:32: The word 'varna' here means likeness, not social class; no VARNA caveat used. Sanskrit has a minor digitisation slip.
+- 76:1: Sanskrit begins with the colophon of the chapter titled Vaivasvatotpatti (78th adhyaya, printed) and the heading of the next; verse proper is Markandeya listing the eight deva-ganas.
+- 76:3: 'Marica' read as Kashyapa (Marichi's son), matching the printed Hindi.
+- 76:10: Sanskrit has a digitisation slip ('नथान्तरे' for 'मन्वन्तरे').
+- 76:11: Printed Hindi takes 'विख्यात' as an epithet of Narishyanta; the nine-sons count completes in the next verse.
+- 76:13: Phala-shruti closing the Vaivasvata account.
+- 77:1: Sanskrit begins with the colophon of 'Vaivasvatakirtana' (adhyaya 79); verse proper is Kraushtuki's question.
+- 77:4: Sanskrit says only 'द्रोणः'; printed Hindi glosses Drona's son Ashvatthama. Editor to confirm.
+- 77:6: List of names; no phala or caveat.
+- 77:8: Sanskrit says 'सुराणाममिताभानां तृतीयमपि' where the third gana should be 'Mukhya' (next verse); text appears corrupt.
+- 77:10: Printed Hindi reads 'भविष्य के देवता'; the Bali reference is explained with the next verse.
+- 78:1: Sanskrit begins with the colophon of the printed 80th adhyaya (no title given) and the heading of the 81st; verse proper begins the Savarni-origin introduction.
+- 78:2: Sentence continues the previous verse's promise to tell Savarni's origin; sense follows into the story.
+- 78:5: Violence: war and defeat; caveat added.
+- 78:27: Speaker line Markandeya; Hindi names Medha, Sanskrit says only 'that sage'.
+- 78:37: Sanskrit line is slightly corrupt ('मृगृपक्षिणाम्'); printed Hindi adds a bracketed gloss not in the Sanskrit.
+- 78:50: Violence: Madhu and Kaitabha move to kill Brahma; HINSA caveat added.
+- 78:56: Last pada read as त्वम् + अत्सि + अन्ते (you consume at the end); printed Hindi says संहार.
+- 78:61: Violence: weapons of the Devi in the stuti; HINSA caveat added.
+- 78:65: Sanskrit line reads slightly garbled ('शरीरग्रहणमहामीशान'); sense follows the printed Hindi.
+- 78:67: Violence: prayer that Vishnu be roused to slay Madhu and Kaitabha; HINSA caveat added.
+- 78:68: Violence: Madhu and Kaitabha to be slain; HINSA caveat added.
+- 78:71: Violence: Madhu and Kaitabha described as enraged and intent on devouring Brahma; HINSA caveat added.
+- 78:72: Violence: Hari's battle with Madhu and Kaitabha; HINSA caveat added.
+- 78:74: Sanskrit भवनेताम् is a digitisation slip for भवेताम्. Violence: killing of Madhu and Kaitabha; HINSA added.
+- 78:76: Sanskrit यत्रोर्वो looks corrupt for यत्रोर्वी; sense is clear. Violence: killing of Madhu and Kaitabha; HINSA added.
+- 78:77: Violence: beheading of Madhu and Kaitabha; HINSA added. The thigh as the dry ground is the traditional reading.
+- 79:1: Colophon of the eighty-first adhyaya (Madhukaitabhavadha) is merged into this key; the verse proper opens the war with Mahisha. HINSA added for the war narrative.
+- 79:7: Request for Mahisha's slaying; HINSA added.
+- 79:13: Printed Sanskrit has बहवः where बाहवः (arms) is meant; the printed Hindi reads arms.
+- 79:14: Non-graphic mention of the Devi's body parts as in the text; kept brief and reverent.
+- 79:15: Sanskrit has a stray avagraha (तदङ्गुल्योर्ऽकतेजसा); sense is clear.
+- 79:19: War narrative: the gods arm the Devi for the battle with Mahisha; HINSA added.
+- 79:20: War narrative: the gods arm the Devi; HINSA added.
+- 79:21: War narrative: the gods arm the Devi; HINSA added.
+- 79:22: War narrative: the gods arm the Devi (Indra's vajra and bell); HINSA added.
+- 79:23: Sanskrit माशं is a slip for पाशं (noose), as the printed Hindi reads.
+- 79:24: Sanskrit कालख्च is a slip for कालश्च; the verse describes gifts only, no killing.
 
 
 # Second list (all-sense.json)
@@ -1549,6 +1623,29 @@ None.
 - 73:4: Printed Hindi softens 'संक्रुद्धा' to 'क्रोधित अथवा आशङ्कित'; the next verse shows fear.
 - 73:14: Sanskrit of the second half is garbled and printed Hindi ('I give you up') disagrees with 'त्वया परित्यक्तास्मि'; sense uncertain.
 - 73:18: Child-eating demoness in the story; non-graphic. Printed Hindi adds 'ब्राह्मण के' which is not in Sanskrit.
+- 73:24: Printed Hindi calls Haimini 'rathaputri'; Sanskrit has 'ruthatmaja'. Verse sets up the swap story.
+- 73:25: Last word of the Sanskrit ('vacham') is a digitisation slip; sense clear. Printed Hindi is loose.
+- 73:28: Printed Hindi sentence runs on into the next verse.
+- 73:30: Printed Hindi has 'hum' (we) in quotation; verse has 'vayam'.
+- 73:33: Printed Hindi speaks of previous-birth kin; Sanskrit says 'other kin' turned back by death.
+- 73:40: Printed Hindi 'mukti ke virodhi karmon' kept; 'balak' age theme.
+- 73:46: Verse itself does not explain 'Chakshusha'; the earlier verse 73:2 gives the eye-born origin. Printed Hindi calls it the previous-birth name.
+- 73:49: List of god-groups; printed Hindi says 'first group', Sanskrit says 'one group of eight'.
+- 73:51: Printed Hindi says 'Prithuka (Yuthaga)' for the fourth group; Sanskrit has Yuthaga. List verse.
+- 74:14: Printed Hindi paraphrases the Sanskrit loosely (the text is compressed and may be corrupt).
+- 74:42: Sanskrit line 'संवत्सरभ्रमेस्तस्य ... करवेस्ततः' looks corrupt; the year-long turning is only inferred from the word संवत्सर and the printed Hindi (भ्रमियन्त्र).
+- 75:5: Printed Hindi reads देयं as दक्षिणा; Sanskrit only says 'what is due'.
+- 75:16: Sanskrit syntax is compressed; explanation follows the printed Hindi for which Veda-radiance sustains which world.
+- 75:28: Refers to a curse on Yama's foot from the earlier story; wording kept to what the verse and printed Hindi state.
+- 76:3: 'Marica' read as Kashyapa (Marichi's son), matching the printed Hindi.
+- 76:11: Printed Hindi takes 'विख्यात' as an epithet of Narishyanta; the nine-sons count completes in the next verse.
+- 77:4: Sanskrit says only 'द्रोणः'; printed Hindi glosses Drona's son Ashvatthama. Editor to confirm.
+- 77:10: Printed Hindi reads 'भविष्य के देवता'; the Bali reference is explained with the next verse.
+- 78:37: Sanskrit line is slightly corrupt ('मृगृपक्षिणाम्'); printed Hindi adds a bracketed gloss not in the Sanskrit.
+- 78:56: Last pada read as त्वम् + अत्सि + अन्ते (you consume at the end); printed Hindi says संहार.
+- 78:65: Sanskrit line reads slightly garbled ('शरीरग्रहणमहामीशान'); sense follows the printed Hindi.
+- 79:13: Printed Sanskrit has बहवः where बाहवः (arms) is meant; the printed Hindi reads arms.
+- 79:23: Sanskrit माशं is a slip for पाशं (noose), as the printed Hindi reads.
 - 7:3: Second half can be read two ways (no childbearing before maturity, as the printed Hindi; or no girl dying before youth); both are given, read as care for women's lives; no caveat constant.
 - 7:7: Sanskrit 'प्रागसिद्धा भवादीनां विद्याः' (run together in the source, साध्यति for साधयति) means vidyas not attained before even by Bhava (Shiva) and others; printed Hindi reads 'अणिमा आदि विद्याएँ'; the explanation follows the Sanskrit and mentions the printed reading.
 - 7:21: 'निर्वेष्टुकामः' follows the printed Hindi (wishing to marry), a recognised sense of nir-viś.
