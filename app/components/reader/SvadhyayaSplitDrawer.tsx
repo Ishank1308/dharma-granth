@@ -218,7 +218,7 @@ export function SvadhyayaSplitDrawer({
         role="dialog"
         aria-modal="true"
         aria-label="स्वाध्याय एवं संदर्भ पट्टिका (Svadhyaya Study Workbench)"
-        className="fixed z-50 transition-all duration-300
+        className="fixed z-50 transition-all duration-standard
           inset-x-0 bottom-0 max-h-[85vh] rounded-t-3xl border-t border-dharma-border bg-dharma-card shadow-2xl flex flex-col
           lg:inset-y-0 lg:right-0 lg:left-auto lg:h-screen lg:max-h-none lg:w-[380px] xl:w-[420px] lg:rounded-none lg:border-l lg:border-t-0"
       >
@@ -368,7 +368,7 @@ export function SvadhyayaSplitDrawer({
                   <div>
                     <h4 className="text-xs font-bold uppercase tracking-wider text-dharma-muted mb-2 flex items-center gap-1.5">
                       <Sparkles className="h-3.5 w-3.5 text-saffron-500" />
-                      <span><span lang="hi" data-bi="hi">प्रामाणिक संदर्भ श्लोक</span><span data-bi="sep"> (</span><span data-bi="en">Canonical Verses</span><span data-bi="sep">)</span></span>
+                      <span><span data-bi="en">Canonical Verses</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">प्रामाणिक संदर्भ श्लोक</span><span data-bi="sep">)</span></span>
                     </h4>
                     <div className="space-y-3">
                       {activeConceptData.canonicalVerses.map((cv, idx) => (

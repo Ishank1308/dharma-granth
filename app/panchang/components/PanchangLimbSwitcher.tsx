@@ -31,7 +31,7 @@ export function PanchangLimbSwitcher({ activeLimb }: { activeLimb?: PanchangLimb
       aria-label="पंचांग के पांच अंग व मुहूर्त"
       className="apple-bar sticky top-[52px] z-20 border-b border-dharma-border/70 bg-dharma-bg/55 backdrop-blur-2xl transition-colors"
     >
-      <div className="mx-auto max-w-7xl px-3 sm:px-6">
+      <div className="mx-auto max-w-content px-3 sm:px-6">
         <div className="flex items-center gap-1.5 overflow-x-auto py-2.5 no-scrollbar">
           <span className="hidden sm:inline-flex items-center text-[11px] font-bold uppercase tracking-wider text-dharma-muted mr-1.5 shrink-0">
             पंचांग अंग:

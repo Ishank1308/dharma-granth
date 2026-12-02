@@ -1027,9 +1027,15 @@ nav a[data-limb][aria-current='page'] {
    while only the decorative crop responds gently to desktop pointer/focus.
    No scroll parallax or extra JS in the reader or on touch devices. */
 .library-book-art-image {
-    object-position: center 45%;
-    filter: saturate(0.88) contrast(1.04);
+    background: var(--photo, none) var(--photo-focus, 50% 45%) / cover no-repeat;
+    filter: saturate(0.92) contrast(1.04);
     transform: translateZ(0) scale(1);
+}
+:root[data-data-saver='true'] .library-book-art-image {
+    background-image: none;
+}
+:root:is([data-theme='night'], [data-theme='dark']) .library-book-art-image {
+    filter: saturate(1) brightness(0.9);
 }
 
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {

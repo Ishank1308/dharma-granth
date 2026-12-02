@@ -15,7 +15,7 @@ export function Breadcrumbs({ items, className = '' }: { items: Crumb[]; classNa
   return (
     <nav aria-label="Breadcrumb" className={`border-b border-dharma-border/60 ${className}`}>
       {/* One line on phones: the trail scrolls sideways instead of wrapping into a second bar. */}
-      <ol className="mx-auto flex max-w-5xl flex-nowrap items-center gap-x-1 gap-y-0 overflow-x-auto px-4 py-0.5 text-xs text-dharma-muted [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:px-6 sm:py-1 sm:text-sm">
+      <ol className="mx-auto flex max-w-content flex-nowrap items-center gap-x-1 gap-y-0 overflow-x-auto px-gutter py-0.5 text-xs text-dharma-muted [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:py-1 sm:text-sm">
         {items.map((item, i) => {
           const last = i === items.length - 1;
           return (

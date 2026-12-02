@@ -93,7 +93,7 @@ export function WisdomClient({ wisdomTopics, wisdomCategories }: { wisdomTopics:
   return (
     <div className="relative">
       {/* ── Search & Emotional Compass Bar ────────────────────────── */}
-      <section className="relative mt-2 z-20 max-w-6xl mx-auto px-4 sm:px-6">
+      <section className="relative mt-2 z-20 max-w-content mx-auto px-4 sm:px-6">
         <div className="rounded-3xl border border-dharma-border bg-dharma-card/95 backdrop-blur-xl p-5 sm:p-7 shadow-2xl transition-all">
           <div className="flex flex-col md:flex-row items-stretch md:items-center gap-4">
             {/* Live Search Input */}
@@ -208,7 +208,7 @@ export function WisdomClient({ wisdomTopics, wisdomCategories }: { wisdomTopics:
       </section>
 
       {/* ── Category Filters ─────────────────────────────────────── */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-6">
+      <section className="max-w-content mx-auto px-4 sm:px-6 pt-10 pb-6">
         <div className="flex items-center justify-between flex-wrap gap-4 mb-6">
           <div className="flex items-center gap-2">
             <Filter className="w-4 h-4 text-saffron-600" />
@@ -259,7 +259,7 @@ export function WisdomClient({ wisdomTopics, wisdomCategories }: { wisdomTopics:
       </section>
 
       {/* ── Topic Cards Grid ──────────────────────────────────────── */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 pb-20">
+      <section className="max-w-content mx-auto px-4 sm:px-6 pb-20">
         {filteredTopics.length === 0 ? (
           <div className="rounded-3xl border border-dashed border-dharma-border bg-dharma-card/60 p-12 text-center max-w-xl mx-auto my-8">
             <Sparkles className="w-10 h-10 text-saffron-500 mx-auto mb-3 opacity-60" aria-hidden="true" />
@@ -303,9 +303,9 @@ export function WisdomClient({ wisdomTopics, wisdomCategories }: { wisdomTopics:
             </div>
             <div className="space-y-2">
               <h3 className="text-base sm:text-lg font-serif font-bold text-dharma-text flex flex-wrap items-center gap-2">
-                <span lang="hi" data-bi="hi" className="font-devanagari">शास्त्रीय मार्गदर्शन एवं संदर्भ सूचना</span>
-                <span data-bi="sep" aria-hidden="true">·</span>
                 <span data-bi="en">Editorial Guide &amp; Contextual Note</span>
+                <span data-bi="sep" aria-hidden="true">·</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">शास्त्रीय मार्गदर्शन एवं संदर्भ सूचना</span>
                 <span className="editorial-meta-pill text-amber-800 dark:text-amber-300 bg-amber-500/10 border-amber-500/20">
                   Editorial Application · Not Scripture
                 </span>
@@ -344,7 +344,7 @@ function WisdomTopicCard({
   return (
     <article
       id={`topic-card-${topic.slug}`}
-      className={`group relative flex flex-col rounded-3xl hairline-warm-border bg-dharma-card manuscript-surface hover:border-saffron-400/60 dark:hover:border-saffron-500/50 hover:shadow-2xl transition-all duration-300 overflow-hidden ${className}`}
+      className={`group relative flex flex-col rounded-3xl hairline-warm-border bg-dharma-card manuscript-surface hover:border-saffron-400/60 dark:hover:border-saffron-500/50 hover:shadow-2xl transition-all duration-standard overflow-hidden ${className}`}
     >
       {/* Top accent gradient bar */}
       <div className={`h-1.5 w-full bg-gradient-to-r ${topic.colorGradient}`} />
@@ -403,7 +403,8 @@ function WisdomTopicCard({
               <span>Curated Verses ({topic.verses.length})</span>
             </p>
             <div className="flex flex-wrap gap-1.5">
-              {topic.verses.map((verse) => (
+              {/* Three references show the range of sources; the rest open on the topic page. */}
+              {topic.verses.slice(0, 3).map((verse) => (
                 <span
                   key={verse.id}
                   className="editorial-meta-pill bg-stone-100/90 dark:bg-stone-900/90 border-stone-300/70 dark:border-stone-800 text-stone-700 dark:text-stone-300"
@@ -411,6 +412,9 @@ function WisdomTopicCard({
                   {verse.referenceDisplay}
                 </span>
               ))}
+              {topic.verses.length > 3 && (
+                <span className="editorial-meta-pill text-dharma-muted">+{topic.verses.length - 3} more</span>
+              )}
             </div>
           </div>
         </div>
@@ -424,7 +428,7 @@ function WisdomTopicCard({
         <Link
           href={`/wisdom-for-life/${topic.slug}/`}
           data-vt="open"
-          className="focus-ring tap-target inline-flex min-h-[44px] items-center gap-1.5 text-xs font-bold text-saffron-700 dark:text-saffron-400 hover:text-saffron-800 dark:hover:text-saffron-300 transition-colors group-hover:translate-x-1 duration-200"
+          className="focus-ring tap-target inline-flex min-h-[44px] items-center gap-1.5 text-xs font-bold text-saffron-700 dark:text-saffron-400 hover:text-saffron-800 dark:hover:text-saffron-300 transition-colors group-hover:translate-x-1 duration-fast"
           aria-label={`Explore scriptural guidance for ${topic.titleEn}`}
         >
           <span>Explore Teachings</span>

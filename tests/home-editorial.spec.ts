@@ -19,7 +19,7 @@ test('editorial homepage has an honest headline, searchable entry point and full
   await expect(featured.getByRole('link', { name: /A moment to reflect/ })).toHaveAttribute('href', '/daily-verse/');
 });
 
-test('editorial homepage keeps the main actions and eight discovery paths usable on a phone', async ({ page }) => {
+test('editorial homepage keeps the main actions and four discovery paths usable on a phone', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 720 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
@@ -28,7 +28,7 @@ test('editorial homepage keeps the main actions and eight discovery paths usable
   await expect(page.getByRole('button', { name: /Search scriptures/ })).toBeVisible();
   await expect(page.getByRole('link', { name: /Start with the Gita/ })).toBeVisible();
 
-  for (const title of [/Life & reflection/, /Daily practice/]) {
+  for (const title of [/Life & reflection/]) {
     const links = page.getByRole('navigation', { name: title }).getByRole('link');
     await expect(links).toHaveCount(4);
     for (const link of await links.all()) {

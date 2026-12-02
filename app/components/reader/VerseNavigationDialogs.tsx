@@ -14,7 +14,7 @@ import type { ReaderChapter, ReaderVerseLink } from './VerseReader';
 
 const SITE_LINKS = [
   { href: '/', en: 'Home', hi: 'मुख' },
-  { href: '/scriptures/', en: 'Scripture Library', hi: 'ग्रंथालय' },
+  { href: '/scriptures/', en: 'Library', hi: 'ग्रंथालय' },
   { href: '/scripture/bhagavadgita/', en: 'Bhagavad Gita', hi: 'गीता' },
   { href: '/learn/', en: 'Learn', hi: 'अध्ययन' },
   { href: '/practice/', en: 'Practice', hi: 'साधना' },

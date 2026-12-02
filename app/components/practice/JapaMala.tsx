@@ -514,7 +514,7 @@ export function JapaMala() {
             <RudrakshaDefs id={MALA_DEFS} />
             {/* Pivot of the scroll sway (.mala-sway): the thumb rest, as if the strand hung from the thumb. */}
             <div
-              className="mala-sway absolute left-[30%] top-[62%] transition-opacity duration-300"
+              className="mala-sway absolute left-[30%] top-[62%] transition-opacity duration-standard"
               style={{ opacity: turning ? 0.35 : 1 }}
             >
               {/* A twisted red cotton thread: a dark core, a lighter spiral ply and a thin catch of light. */}

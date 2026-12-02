@@ -133,7 +133,7 @@ export default function NakshatrasHubPage() {
 
       {/* Hero Header */}
       <section className="relative overflow-hidden bg-gradient-to-b from-indigo-950/20 via-saffron-950/10 to-transparent pt-10 pb-12 border-b border-dharma-border">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+        <div className="max-w-content mx-auto px-4 sm:px-6 text-center">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20 mb-4">
             <Star className="w-3.5 h-3.5" />
             <span>वैदिक नक्षत्र कोश · 27 Lunar Asterisms</span>
@@ -151,7 +151,7 @@ export default function NakshatrasHubPage() {
       </section>
 
       {/* Grid of 27 Nakshatras */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-12">
+      <section className="max-w-content mx-auto px-4 sm:px-6 pt-12">
         <div className="flex items-center justify-between gap-4 mb-8">
           <div>
             <h2 className="font-serif text-2xl font-bold text-dharma-text">

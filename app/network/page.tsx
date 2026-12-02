@@ -31,7 +31,7 @@ export default function VerseNetworkPage() {
     <main id="main" className="min-h-screen pb-16 pt-4">
       <Suspense
         fallback={
-          <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 space-y-8">
+          <div className="mx-auto max-w-wide px-4 py-8 sm:px-6 space-y-8">
             <NetworkHero />
             <section aria-label="Featured scriptural connections" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {FEATURED_SEEDS.map((seed) => (

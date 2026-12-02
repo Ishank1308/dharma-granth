@@ -12,6 +12,7 @@
 /* ── The cover: a wide picture above a page's title ─────────────────────────────── */
 :root:not([data-data-saver='true']) .page-cover {
     display: block;
+    position: relative;
     margin-bottom: var(--space-5);
 }
 .page-cover-art {
@@ -19,7 +20,8 @@
     overflow: hidden;
     isolation: isolate;
     display: block;
-    height: clamp(6.5rem, 3rem + 16vw, 12rem);
+    /* About 80px on a phone, so the title stays on the first screen; 192px on a wide screen. */
+    height: clamp(5rem, 1rem + 16vw, 12rem);
     border-radius: var(--radius-card);
     background: var(--photo) var(--cover-focus, var(--photo-focus, 50% 50%)) / cover no-repeat;
     box-shadow:
@@ -48,7 +50,7 @@
 .page-cover[data-photo='stepwell'] { --cover-focus: 50% 54%; }
 .page-cover[data-photo='corridor'] { --cover-focus: 50% 54%; }
 
-/* The credit link: small, under the picture's right edge, still 24px tall to tap (WCAG 2.2). */
+/* The credit link: small, still 24px tall to tap (WCAG 2.2). */
 .page-photo-credit {
     align-items: center;
     min-height: 1.5rem;
@@ -57,15 +59,21 @@
     text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
     text-underline-offset: 2px;
 }
+/* On the cover it sits inside the picture's lower right corner on a dark chip, so it adds no
+   line between the picture and the title. */
 .page-cover-credit {
     display: flex;
-    width: fit-content;
-    margin: var(--space-1) 0 0 auto;
-    padding: 0.125rem 0.25rem;
-    color: var(--dharma-muted);
+    position: absolute;
+    right: var(--space-2);
+    bottom: var(--space-2);
+    padding: 0.125rem 0.5rem;
+    color: #fff;
+    background: rgb(0 0 0 / 0.55);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
 }
 .page-cover-credit:hover {
-    color: var(--dharma-text);
+    background: rgb(0 0 0 / 0.72);
 }
 
 /* ── The hero picture: under the coloured band of a festival or character page ───── */

@@ -39,7 +39,7 @@ export function CourseCertificate({
   if (!when) return null;
 
   return (
-    <section aria-labelledby="cert-h" className="mx-auto max-w-6xl px-6 py-8">
+    <section aria-labelledby="cert-h" className="mx-auto max-w-content px-6 py-8">
       <h2 id="cert-h" className="font-serif text-2xl font-bold text-dharma-text">
         <span lang="hi" className="font-devanagari">पूरा होने का पत्र</span>
       </h2>

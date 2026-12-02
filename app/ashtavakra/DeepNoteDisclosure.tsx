@@ -21,9 +21,9 @@ export function DeepNoteDisclosure({ id, children }: { id: string; children: Rea
         className="focus-ring flex min-h-[48px] w-full cursor-pointer items-center justify-between gap-3 rounded-2xl px-4 py-2.5 text-left text-sm font-semibold text-dharma-text transition hover:bg-dharma-bg/60"
       >
         <span>
-          <span lang="hi" data-bi="hi" className="font-devanagari">गहरी दार्शनिक व्याख्या व भ्रम-निवारण</span>
-          <span data-bi="sep"> · </span>
           <span data-bi="en">Deep philosophical note</span>
+          <span data-bi="sep"> · </span>
+          <span lang="hi" data-bi="hi" className="font-devanagari">गहरी दार्शनिक व्याख्या व भ्रम-निवारण</span>
         </span>
         <ChevronDown
           className={`h-4 w-4 shrink-0 text-dharma-muted transition-transform ${open ? 'rotate-180' : ''}`}

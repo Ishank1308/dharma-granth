@@ -160,7 +160,7 @@ export function ScriptureContents({ scriptureId, chapters, totalChapters }: Scri
             <h2 id="contents-heading" className="editorial-section-title mt-2 scroll-mt-24">Adhyay / Sections</h2>
           </div>
           {firstChapter && (
-            <Link href={chapterHref(scriptureId, firstChapter.id)} className="vibe-cta cta-primary inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-saffron-700 px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-saffron-800 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500 focus-visible:ring-offset-2">
+            <Link href={chapterHref(scriptureId, firstChapter.id)} className="apple-pill focus-ring gap-2 px-5 text-sm font-bold">
               <BookOpen className="h-4 w-4" aria-hidden="true" />
               Start reading
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -267,7 +267,7 @@ export function ScriptureContents({ scriptureId, chapters, totalChapters }: Scri
             </button>
           </div>
         ) : (
-          <ol className="reveal-grid fluid-grid-fill-md mt-4">
+          <ol className="reveal-grid fluid-grid-fill-md mt-4 max-sm:gap-2">
             {visibleChapters.map((chapter) => {
               const isLastRead = visit?.chapterId === chapter.id;
               const isVisited = visitedIds.has(chapter.id);
@@ -278,22 +278,26 @@ export function ScriptureContents({ scriptureId, chapters, totalChapters }: Scri
                     ref={isLastRead ? lastReadLinkRef : undefined}
                     data-vt="open"
                     data-tilt
-                    className={`vibe-card group relative flex min-h-[104px] items-center gap-4 rounded-2xl border bg-dharma-card p-4 hover:border-saffron-300 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500 focus-visible:ring-offset-2 ${isLastRead ? 'border-saffron-400/70' : 'border-dharma-border'
+                    className={`vibe-card group relative flex h-full min-h-[64px] items-center gap-3 rounded-2xl border bg-dharma-card px-3 py-2.5 sm:min-h-[104px] sm:gap-4 sm:p-4 hover:border-saffron-300 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500 focus-visible:ring-offset-2 ${isLastRead ? 'border-saffron-400/70' : 'border-dharma-border'
                       }`}
                   >
-                    <span className="vibe-num flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-saffron-500/10 font-serif text-lg font-bold text-saffron-700 dark:text-saffron-300">
+                    <span className="vibe-num flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-saffron-500/10 font-serif text-base font-bold sm:h-11 sm:w-11 sm:text-lg text-saffron-700 dark:text-saffron-300">
                       {chapter.id}
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="block break-words font-serif text-lg font-bold text-dharma-text group-hover:text-saffron-700 dark:group-hover:text-saffron-300">
+                      <span className="block break-words font-serif text-base font-bold text-dharma-text sm:text-lg group-hover:text-saffron-700 dark:group-hover:text-saffron-300">
                         {chapter.title}
                       </span>
                       {chapter.titleSanskrit && (
-                        <span lang="sa" className="mt-0.5 block line-clamp-2 break-words font-devanagari text-sm text-dharma-muted">
+                        <span lang="sa" className="mt-0.5 block line-clamp-2 break-words font-devanagari text-sm text-dharma-muted max-sm:hidden">
                           {chapter.titleSanskrit}
                         </span>
                       )}
-                      <span className="mt-2 flex flex-wrap items-center gap-2 text-xs font-semibold text-dharma-muted">
+                      <span className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-semibold text-dharma-muted sm:mt-2">
+                        {/* On a phone the Sanskrit title shares the verse-count line, so a row stays two lines tall. */}
+                        {chapter.titleSanskrit && (
+                          <span lang="sa" className="max-w-[60%] truncate font-devanagari font-normal sm:hidden">{chapter.titleSanskrit}</span>
+                        )}
                         <span>{chapter.verseCount > 0 ? `${chapter.verseCount} verses` : 'Coming soon'}</span>
                         {isLastRead ? (
                           <span className="rounded-full bg-saffron-500/15 px-2 py-0.5 text-[10px] font-bold text-saffron-800 dark:text-saffron-300">

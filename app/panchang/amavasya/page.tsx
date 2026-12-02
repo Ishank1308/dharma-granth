@@ -125,7 +125,7 @@ export default function AmavasyaPage() {
         <div className="absolute right-[12%] top-24 w-[520px] h-[340px] rounded-full bg-radial from-indigo-500/20 via-purple-600/12 to-transparent blur-3xl" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-gutter pt-6">
+      <div className="mx-auto max-w-content px-gutter pt-6">
         <Breadcrumbs
           items={[
             { label: 'Home', href: '/' },

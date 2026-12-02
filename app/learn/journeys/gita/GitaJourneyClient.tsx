@@ -129,7 +129,7 @@ export function GitaJourneyClient() {
         {/* Progress line */}
         <div className="mt-4 h-2.5 w-full overflow-hidden rounded-full bg-dharma-bg border border-dharma-border/60">
           <div
-            className="h-full bg-gradient-to-r from-amber-500 via-saffron-500 to-emerald-500 transition-all duration-500 ease-out"
+            className="h-full bg-gradient-to-r from-amber-500 via-saffron-500 to-emerald-500 transition-all duration-base ease-out"
             style={{ width: `${isClient ? completionPercent : 0}%` }}
           />
         </div>

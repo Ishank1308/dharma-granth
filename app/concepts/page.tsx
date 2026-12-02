@@ -79,7 +79,7 @@ export default function ConceptsPage() {
         }
       />
 
-      <div className="max-w-6xl mx-auto px-6 pt-6">
+      <div className="max-w-wide mx-auto px-6 pt-6">
         <OnThisPage
           items={[
             { id: 'concepts-core', hi: 'पच्चीस मूल अवधारणाएँ', en: 'Core concepts' },
@@ -90,7 +90,7 @@ export default function ConceptsPage() {
         />
       </div>
 
-      <nav aria-label="पच्चीस मूल अवधारणाएँ" className="max-w-6xl mx-auto px-6 pt-8">
+      <nav aria-label="पच्चीस मूल अवधारणाएँ" className="max-w-wide mx-auto px-6 pt-8">
         <h2 id="concepts-core" className="font-serif text-xl font-bold text-dharma-text">
           <span lang="hi" className="font-devanagari">पच्चीस मूल अवधारणाएँ</span>
         </h2>
@@ -114,19 +114,19 @@ export default function ConceptsPage() {
       </nav>
 
       {/* ── Graph ────────────────────────────────────────────────── */}
-      <section id="concepts-graph" data-anchor className="max-w-6xl mx-auto px-6 pt-6 relative z-10 pb-12">
+      <section id="concepts-graph" data-anchor className="max-w-wide mx-auto px-6 pt-6 relative z-10 pb-12">
         <div className="rounded-card border border-dharma-border bg-dharma-card shadow-raised p-4 sm:p-6 md:p-8">
           <ConceptGraph articleIds={articleIds} />
         </div>
       </section>
 
       {/* ── Visual Learning Layer Feature Banner ─────────────────── */}
-      <section className="max-w-6xl mx-auto px-6 pb-12">
+      <section className="max-w-wide mx-auto px-6 pb-12">
         <div className="apple-card flex flex-col items-center justify-between gap-6 p-6 sm:p-8 md:flex-row">
           <div className="space-y-2 max-w-2xl">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-saffron-500/10 text-saffron-700 dark:text-saffron-300 font-bold text-xs border border-saffron-500/20">
               <Sparkles className="w-3.5 h-3.5" />
-              <span lang="hi" data-bi="hi" className="font-devanagari">दृश्य अन्वेषक</span> <span data-bi="sep" aria-hidden="true">·</span> <span data-bi="en">Visual explorer</span>
+              <span data-bi="en">Visual explorer</span> <span data-bi="sep" aria-hidden="true">·</span> <span lang="hi" data-bi="hi" className="font-devanagari">दृश्य अन्वेषक</span>
             </span>
             <h2 id="concepts-visual" className="font-serif text-2xl sm:text-3xl font-bold text-dharma-text">
               दृश्य ज्ञान दर्शन — 10 मूल तत्त्वों के पवित्र आरेख
@@ -142,9 +142,9 @@ export default function ConceptsPage() {
           >
             <Compass className="w-4 h-4" />
             <span>
-              <span lang="hi" data-bi="hi">दृश्य अन्वेषक खोलें</span>
-              <span data-bi="sep"> (</span>
               <span data-bi="en">Open Visual Explorer</span>
+              <span data-bi="sep"> (</span>
+              <span lang="hi" data-bi="hi">दृश्य अन्वेषक खोलें</span>
               <span data-bi="sep">)</span>
             </span>
           </Link>
@@ -152,10 +152,10 @@ export default function ConceptsPage() {
       </section>
 
       {/* ── 12 Core Concepts Encyclopedia Directory ──────────────── */}
-      <section className="max-w-6xl mx-auto px-6 pb-24 border-t border-dharma-border pt-16">
+      <section className="max-w-wide mx-auto px-6 pb-24 border-t border-dharma-border pt-16">
         <div className="text-center max-w-3xl mx-auto mb-12">
           <p className="text-xs font-bold uppercase tracking-widest text-saffron-700 dark:text-saffron-400 mb-2">
-            <span lang="hi" data-bi="hi">शास्त्रीय तत्त्वकोश</span><span data-bi="sep"> · </span><span data-bi="en">Philosophical Encyclopedia</span>
+            <span data-bi="en">Philosophical Encyclopedia</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">शास्त्रीय तत्त्वकोश</span>
           </p>
           <h2 id="concepts-directory" className="text-3xl sm:text-4xl font-serif font-bold text-dharma-text mb-4">
             अवधारणा सूची
