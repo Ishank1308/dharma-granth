@@ -39,7 +39,7 @@ const STEPS = [
   { id: 'apply', en: 'Apply', hi: 'प्रयोग', Icon: Compass, title: { en: 'Real-life application', hi: 'जीवन में प्रयोग' }, tone: 'border-dharma-saffron/30 bg-dharma-saffron/[0.07] text-dharma-saffron' },
   { id: 'reflect', en: 'Reflect', hi: 'मनन', Icon: Target, title: { en: 'Inner inquiry', hi: 'आत्म-चिन्तन प्रश्न' }, tone: 'border-amber-500/30 bg-amber-500/[0.07] text-amber-800 dark:text-amber-300' },
   { id: 'sadhana', en: 'Practise', hi: 'संकल्प', Icon: CheckCircle2, title: { en: "Today's practice", hi: 'आज का अभ्यास संकल्प' }, tone: 'border-emerald-500/30 bg-emerald-500/[0.07] text-emerald-800 dark:text-emerald-300' },
-] as const satisfies ReadonlyArray<{ id: StepTab }>;
+] as const satisfies ReadonlyArray<{ id: StepTab } & Record<string, unknown>>;
 
 export function TodayVerseCard({
   vibes = {},
