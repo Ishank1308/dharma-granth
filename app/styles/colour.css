@@ -84,18 +84,9 @@ body:has(main[data-chapter-reading], .verse-card.single-verse)::after {
     50% { transform: translate3d(-3.5vmax, 2.5vmax, 0) scale(1.09); }
     100% { transform: translate3d(3vmax, -2vmax, 0) scale(0.95); }
 }
-@media (prefers-reduced-motion: no-preference) {
-    :root:not([data-low-power='true']):not([data-data-saver='true']):not([data-lite-mode='true']):not([data-reading-lite='true'])
-        body:not(:has(main[data-chapter-reading], .verse-card.single-verse))::before {
-        animation: aurora-drift 42s var(--ease-in-out) infinite;
-        will-change: transform;
-    }
-    :root:not([data-low-power='true']):not([data-data-saver='true']):not([data-lite-mode='true']):not([data-reading-lite='true'])
-        body:not(:has(main[data-chapter-reading], .verse-card.single-verse))::after {
-        animation: fluid-orb-drift 28s var(--ease-in-out) infinite alternate;
-        will-change: transform;
-    }
-}
+/* The aurora holds still (2 Dec 2026): two full-screen layers drifting forever kept the GPU
+   busy on every page, scrolling or not, and made the frosted chrome above them re-blur every
+   frame. aurora-drift and fluid-orb-drift stay defined for a deliberate, short use. */
 
 /* PageHeader's own glow joins the spectrum: saffron at the heart, lotus and peacock at
    its edges, turning slowly on pages that are not for reading. */

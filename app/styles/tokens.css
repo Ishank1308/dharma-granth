@@ -166,7 +166,7 @@
     --material-filter: saturate(200%) blur(26px);
 
     /* Translucent Frosted Glass & Fluid UI materials (Dribbble / Behance Liquid Glass 2.0) */
-    --glass-surface: color-mix(in srgb, var(--dharma-card) 58%, rgba(255, 255, 255, 0.16));
+    --glass-surface: color-mix(in srgb, var(--dharma-card) 76%, rgba(255, 255, 255, 0.2));
     --glass-surface-elevated: color-mix(in srgb, var(--dharma-card) 74%, rgba(255, 255, 255, 0.22));
     --glass-surface-recessed: color-mix(in srgb, var(--dharma-text) 5%, rgba(255, 255, 255, 0.45));
     --glass-sheen: linear-gradient(
@@ -177,7 +177,9 @@
     );
     --glass-specular-top: rgba(255, 255, 255, 0.94);
     --glass-specular-rim: rgba(255, 255, 255, 0.68);
-    --glass-blur-card: saturate(195%) blur(22px);
+    /* Cards are not frosted: a blur under every card re-renders on each scroll frame (66 cards on
+       Library) and the aurora under them is already soft. Frosting stays on the chrome only. */
+    --glass-blur-card: none;
     --glass-blur-chrome: saturate(210%) blur(30px);
 
     /* Shadow colour: neutral on Usha, warm on the paper themes (below). */
@@ -193,7 +195,7 @@
 
 :root[data-theme='sunset'] {
     --shadow-ink: 92, 46, 14;
-    --glass-surface: color-mix(in srgb, var(--dharma-card) 58%, rgba(255, 255, 255, 0.18));
+    --glass-surface: color-mix(in srgb, var(--dharma-card) 76%, rgba(255, 255, 255, 0.22));
     --glass-surface-elevated: color-mix(in srgb, var(--dharma-card) 76%, rgba(255, 255, 255, 0.24));
     --glass-sheen: linear-gradient(
         135deg,
@@ -207,7 +209,7 @@
 
 :root[data-theme='paper'] {
     --shadow-ink: 74, 52, 28;
-    --glass-surface: color-mix(in srgb, var(--dharma-card) 64%, rgba(255, 255, 255, 0.16));
+    --glass-surface: color-mix(in srgb, var(--dharma-card) 80%, rgba(255, 255, 255, 0.2));
     --glass-surface-elevated: color-mix(in srgb, var(--dharma-card) 80%, rgba(255, 255, 255, 0.22));
     --glass-specular-top: rgba(255, 252, 244, 0.88);
     --glass-specular-rim: rgba(255, 248, 232, 0.62);
@@ -218,7 +220,7 @@
     --surface-elevated: var(--dharma-card-soft);
     --material-regular: color-mix(in srgb, var(--dharma-card) 62%, rgba(255, 255, 255, 0.04));
     --material-thick: color-mix(in srgb, var(--dharma-card-soft) 76%, rgba(255, 255, 255, 0.06));
-    --glass-surface: color-mix(in srgb, var(--dharma-card) 54%, rgba(255, 255, 255, 0.04));
+    --glass-surface: color-mix(in srgb, var(--dharma-card) 74%, rgba(255, 255, 255, 0.05));
     --glass-surface-elevated: color-mix(in srgb, var(--dharma-card-soft) 72%, rgba(255, 255, 255, 0.06));
     --glass-surface-recessed: color-mix(in srgb, var(--dharma-text) 8%, rgba(0, 0, 0, 0.42));
     --glass-sheen: linear-gradient(
