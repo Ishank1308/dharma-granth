@@ -1,8 +1,8 @@
-# Matsya Purana व्याख्या, part B: review note (cumulative, 02 Dec 2026 22:46 UTC)
+# Matsya Purana व्याख्या, part B: review note (cumulative, 02 Dec 2026 23:07 UTC)
 
 ## Status
 
-- **Main list (all.json): 480 entries, 114:40 to 123:34**, in reading order, covering chapters 100 to 149 (chapters 7 to 99 and 150 to 176 are written in other threads). Confidence: 471 high, 9 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 720 entries, 114:40 to 126:42**, in reading order, covering chapters 100 to 149 (chapters 7 to 99 and 150 to 176 are written in other threads). Confidence: 708 high, 12 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 0 entries.** These verses (chapters 7 to 176) carry only an English OCR placeholder `commentary: "Sense: ..."` and no व्याख्या. Confidence: 0 high, 0 low.
 - Only keys with no व्याख्या on current master are included; master's own entries are never overwritten.
 - **Model.** Written by Sonnet writers and checked by a separate Sonnet verifier for every verse (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"). Every entry carries `"model": "claude-sonnet"`. Published without a later recheck, as chosen.
@@ -13,6 +13,7 @@
 - **Batch 2** (main list, files mbv016-031): 240 entries, 106:51 to 114:39 (end of Prayaga mahatmya, start of bhuvanakosha). Written by Sonnet, verified by a separate Sonnet verifier; 236 high, 4 low (corrupt or verbless Sanskrit). Handed over 02 Dec 22:12 UTC.
 - **Batch 3** (main list, files mbv032-047): 240 entries, 114:40 to 120:17 (bhuvanakosha, Pururava's tapas on the Himalaya). Written by Sonnet, verified by a separate Sonnet verifier; 238 high, 2 low. Also in this handover: English loanwords (फोन, मोबाइल) replaced by दूरभाष in batch 2 entries of mbv019 (108:25-109:7). Handed over 02 Dec 22:29 UTC.
 - **Batch 4** (main list, files mbv048-063): 240 entries, 120:18 to 123:34 (Pururava's boon, Kailasa and the Ganga's descent, the dvipas). Written by Sonnet, verified by a separate Sonnet verifier; 233 high, 7 low. Printed Hindi in chapters 122-123 belongs to another passage and was not followed. Handed over 02 Dec 22:46 UTC.
+- **Batch 5** (main list, files mbv064-079): 240 entries, 123:35 to 126:42 (dvipas, tattvas, the sun's course and chariot). Written by Sonnet, verified by a separate Sonnet verifier; 237 high, 3 low. Also: Urdu words यानी and नक्शा replaced with अर्थात् and मानचित्र in 52 entries of batches 2-5 (fixed_keys_urdu.txt). Handed over 02 Dec 23:07 UTC.
 
 
 ## How checked
@@ -33,7 +34,7 @@
 ## Standing caveats and where they are used
 
 - **HINSA**, 1 entries: 122:16
-- **PHAL**, 10 entries: 115:1, 115:13, 115:14, 116:7, 116:9, 116:21, 116:23, 117:16, 118:70, 120:48
+- **PHAL**, 12 entries: 115:1, 115:13, 115:14, 116:7, 116:9, 116:21, 116:23, 117:16, 118:70, 120:48, 126:30, 126:31
 - **VARNA**, 7 entries: 121:43, 121:51, 122:28, 122:38, 122:42, 122:99, 123:23
 
 ## Low confidence (read these first)
@@ -47,6 +48,9 @@
 - 122:63: Sanskrit is corrupt or displaced: the first half does not complete in sense; only the doubled interval is clear. Printed Hindi belongs to a different passage.
 - 122:99: Varna/ashrama mentioned; first half of the Sanskrit is defective (negation apparently dropped; sense taken from context, 'graha' unclear). Printed Hindi in source is misaligned and was ignored.
 - 123:29: Sanskrit is visibly corrupt (ऋषद्वसन्त्यो, ऋषिरत्येव रमणे); only 'four kinds of people in the regions' and a varsha etymology are readable.
+- 124:53: Second half of the verse is broken in the source; only Nagavithi north, Ajavithi south, and three beginning with Ajavithi are clear.
+- 124:54: First half of the verse (Abhijit, Svati, 'nagavithyuttaras trayah') is unclear in the source; the Nagavithi list in the second half is clear.
+- 124:111: First half (bhrunahatya-ashvamedha comparison, word order) is compressed and truly ambiguous; the second half (they too decay at dissolution) is clear.
 
 ## All other reviewNotes
 
@@ -272,6 +276,62 @@
 - 123:3: Geography list verse; printed Hindi absent.
 - 123:15: Numbers are given as printed (27 thousand, 24 yojanas); editor may compare with other editions.
 - 123:23: Varna/ashrama mention (absence of the varnashrama order in the ideal islands); VARNA caveat added.
+- 123:57: Source reads ह्यालोक (read as अलोक) in the pot-simile; check.
+- 123:58: Source has अन्योन्यहीनानि, read as अन्योन्याधीनानि from context.
+- 124:2: Read as: extent of the earth with seven continents and oceans, half of it said to lie outside; figures none.
+- 124:3: Minor slip in Sanskrit (पर्यास for पर्याप्त) read through.
+- 124:7: Figures kept exactly as the verse gives them.
+- 124:10: Reading of the abhimani lines confirmed against the next verse; sense is that earlier and present presiding deities are alike.
+- 124:12: Figure kept as given: fifty crore yojanas.
+- 124:13: Figure kept as given: one crore yojanas in each direction from Meru.
+- 124:14: Dense figures kept exactly as the verse gives them; editor may verify.
+- 124:15: Sanskrit slip कृत्यं read as कृत्स्नं; figure kept: three crore yojanas in four directions.
+- 124:16: Figure kept as given: seventy-nine lakh; editor may verify.
+- 124:17: Figure kept as given: eleven crore yojanas, continued in the next verse.
+- 124:18: Figure kept as given: eleven crore and thirty-seven lakh yojanas.
+- 124:20: Slip पर्यास for पर्याप्त read through; Manasottara in Pushkara is the well-known Puranic setting, not stated in this verse.
+- 124:21: Vastvekasara is read as the name of Indra's city.
+- 124:28: Sunrise in Samyamana, midnight in Susha, sunset in Vibhavari; read from the verse as given.
+- 124:44: Compressed word order in the source; read as the sun going a month toward the southern limit, through the middle of Pushkara.
+- 124:55: Verse names the rohini-ardra-mrigashira group Nagavithi, repeating the previous verse name; nakshatras are clear.
+- 124:95: List of names; the verse does not assign directions to the names.
+- 124:101: Rebirth cycle among families (tradition's belief).
+- 124:103: Rebirth/cremation-ground imagery as the cycle of return, not literal.
+- 124:104: Mentions conjugal union only briefly (non-graphic).
+- 124:106: Praise of aversion to progeny reflects the ascetic path; the word प्रजौषणि is kept as printed.
+- 124:108: Ascetic path (renunciation of conjugal life) described briefly; the path is not prescribed for everyone.
+- 125:1: Chapter heading ('मत्स्य-पुराण १२५') is merged into the Sanskrit; the verse itself is the sages' request to Suta.
+- 125:9: Verse contains both the end of the previous list and the start of the cloud topic.
+- 125:10: Measure words (yojanamatra, adhyardha) kept exactly as the Sanskrit gives them.
+- 125:12: Mythic account of Indra clipping the mountains' wings; no violence against persons.
+- 125:14: Describes cosmic dissolution (kalpanta) rain; no human harm.
+- 125:15: First half closes the list of dissolution clouds; second half begins the egg-shell account that the next verse completes.
+- 125:23: Sanskrit has run-together words (udagdhimavatah, shailasyottare); read as separate words, sense is clear.
+- 125:26: The word 'varshadvaya' (two varsha: rains or regions) is left as the text gives it; 'ibhasya' (elephant-mouth) is not identified further.
+- 125:35: Etymology of megha (from the root mih) is given as the text states it.
+- 125:36: Minor slip in 'grahannivrittya' (doubled n); read as graha-nivritti.
+- 125:38: Dense chariot-measure verse; the numerals are kept exactly as the Sanskrit gives them and are not reconciled with other accounts.
+- 125:39: Measures (yojana) are traditional and given as the text states.
+- 126:1: Stray text 'मत्स्य-पुराण १२६' (page/chapter heading) is merged at the start of the Sanskrit.
+- 126:5: Names of yatudhanas (rakshasas) appear as attendants of the sun; no caveat needed.
+- 126:8: Names of rakshasas (Purushada, Vadha) appear only as a list; no killing is described.
+- 126:12: Name list of the sun's attendants; 'vasantashcha' read as 'vasanti cha'.
+- 126:15: Name list; 'senani' and 'gramani' are offices, not personal names.
+- 126:18: Name list of nagas and gandharvas.
+- 126:19: Name list; 'Tarkshya' and 'Aristanemi' are the senani and gramani of this group.
+- 126:20: 'Saha' and 'Sahasya' gloss as the two winter months is traditional; the verse only names them.
+- 126:22: Name list; 'Kambala' and 'Ashvatara' are nagas, 'Dhritarashtra' here is a gandharva, not the Kuru king.
+- 126:23: Name list of apsaras and attendants.
+- 126:24: Name list; Brahmopeta and Yajnopeta are rakshasas by the text's own terms.
+- 126:30: Merit/sin-removal claim; PHAL caveat added.
+- 126:31: Merit/sin-removal claim; PHAL caveat added.
+- 126:34: Numbers (fourteen groups of seven; fourteen manvantaras) kept exactly as the Sanskrit gives them and not reconciled with the twelve of the earlier verse.
+- 126:35: 'Dharma' in the printed text read as 'gharma' (heat); the verb comes in the next verse.
+- 126:36: Long verse with compressed construction; the pitri/deva satisfaction is the Puranic frame.
+- 126:37: Terms 'saumya' and 'kavya' (classes named among the drinkers) as printed.
+- 126:40: 'akramaih' probably stands for 'aklamaih' (unwearied); the sense is unaffected.
+- 126:41: Wordplay on 'hari' (sun, horse, ray); the last word 'muhyamanah' is slightly irregular, the sense is secure.
+- 126:42: Cosmography numbers (seven continents, seven oceans, 'saptabhih saptabhih') kept exactly as printed; the verb continues in the next verse.
 
 
 # Second list (all-sense.json)
