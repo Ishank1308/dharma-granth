@@ -788,7 +788,7 @@ export default function LocationsPage() {
                   type="button"
                   aria-pressed={isSelected}
                   onClick={() => setSelectedLocation(loc)}
-                  className={`focus-ring group text-left rounded-2xl border p-5 backdrop-blur-xl transition-all duration-300 ${
+                  className={`focus-ring group text-left rounded-2xl border p-5 backdrop-blur-xl transition-all duration-standard ${
                     isSelected
                       ? 'border-teal-500/70 bg-dharma-card shadow-raised ring-1 ring-teal-500/30'
                       : inCircuit

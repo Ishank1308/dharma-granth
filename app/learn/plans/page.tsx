@@ -288,7 +288,7 @@ export default function ReadingPlansPage() {
               className="mt-2 h-2.5 w-full overflow-hidden rounded-full bg-dharma-border/70"
             >
               <div
-                className="h-full rounded-full bg-saffron-600 transition-all duration-300"
+                className="h-full rounded-full bg-saffron-600 transition-all duration-standard"
                 style={{ width: `${completionPercent}%` }}
               />
             </div>

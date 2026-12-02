@@ -208,7 +208,7 @@ export function CoursePageClient({ course }: CoursePageClientProps) {
                 >
                   <div
                     aria-hidden="true"
-                    className="h-full rounded-full bg-gradient-to-r from-amber-400 via-saffron-400 to-orange-300 motion-safe:transition-[width] motion-safe:duration-500"
+                    className="h-full rounded-full bg-gradient-to-r from-amber-400 via-saffron-400 to-orange-300 motion-safe:transition-[width] motion-safe:duration-base"
                     style={{ width: `${course.lessons.length ? (completedCount / course.lessons.length) * 100 : 0}%` }}
                   />
                 </div>
@@ -503,7 +503,7 @@ export function CoursePageClient({ course }: CoursePageClientProps) {
                   return (
                     <div
                       key={lesson.id}
-                      className={`rounded-2xl border transition-all duration-200 ${
+                      className={`rounded-2xl border transition-all duration-fast ${
                         done
                           ? 'border-emerald-300/60 bg-emerald-50/20 dark:border-emerald-900/40 dark:bg-emerald-950/10'
                           : isSelected

@@ -301,7 +301,7 @@ export function InteractiveKalaStudio() {
                     strokeDasharray={ringC}
                     strokeDashoffset={limbDashOffset}
                     strokeLinecap="round"
-                    className="text-dharma-saffron transition-[stroke-dashoffset] duration-300 motion-reduce:transition-none"
+                    className="text-dharma-saffron transition-[stroke-dashoffset] duration-standard motion-reduce:transition-none"
                   />
                 </svg>
                 <span lang="hi" className="absolute font-devanagari text-lg font-bold text-dharma-text">
@@ -397,8 +397,8 @@ export function InteractiveKalaStudio() {
                   strokeWidth="1.5"
                   className="text-dharma-muted"
                 />
-                <circle cx={sunX} cy={sunY} r="15" className="fill-[#c2410c]/20 dark:fill-[#fbbf24]/25 transition-all duration-300 motion-reduce:transition-none" />
-                <circle cx={sunX} cy={sunY} r="9" className="fill-[#c2410c] dark:fill-[#fbbf24] transition-all duration-300 motion-reduce:transition-none" />
+                <circle cx={sunX} cy={sunY} r="15" className="fill-[#c2410c]/20 dark:fill-[#fbbf24]/25 transition-all duration-standard motion-reduce:transition-none" />
+                <circle cx={sunX} cy={sunY} r="9" className="fill-[#c2410c] dark:fill-[#fbbf24] transition-all duration-standard motion-reduce:transition-none" />
               </svg>
               <span className="font-mono text-xs font-semibold tabular-nums text-dharma-muted">{activeWin.timeLabel}</span>
             </div>

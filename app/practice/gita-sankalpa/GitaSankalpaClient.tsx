@@ -553,7 +553,7 @@ export function GitaSankalpaClient() {
 
             {/* Celebration banner */}
             {celebrate && (
-              <div className="mt-4 rounded-2xl border border-emerald-500/40 bg-emerald-500/15 p-4 text-center text-sm font-bold text-emerald-900 dark:text-emerald-200 animate-in fade-in duration-300">
+              <div className="mt-4 rounded-2xl border border-emerald-500/40 bg-emerald-500/15 p-4 text-center text-sm font-bold text-emerald-900 dark:text-emerald-200 animate-in fade-in duration-standard">
                 🎉 साधु! आज का गीता स्वाध्याय सम्पन्न हुआ। भगवान् श्रीकृष्ण की कृपा आप पर बनी रहे।
               </div>
             )}
@@ -633,7 +633,7 @@ export function GitaSankalpaClient() {
                 </span>
                 <div className="w-36 h-2 rounded-full bg-dharma-border mt-1 overflow-hidden">
                   <div
-                    className="h-full bg-gradient-to-r from-saffron-500 to-amber-500 transition-all duration-500"
+                    className="h-full bg-gradient-to-r from-saffron-500 to-amber-500 transition-all duration-base"
                     style={{ width: `${cycleProgressPercent}%` }}
                   />
                 </div>

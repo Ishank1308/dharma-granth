@@ -780,7 +780,7 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                       strokeDasharray={pauseRingC}
                       strokeDashoffset={pauseDashOffset}
                       strokeLinecap="round"
-                      className="text-dharma-saffron transition-[stroke-dashoffset] duration-300"
+                      className="text-dharma-saffron transition-[stroke-dashoffset] duration-standard"
                     />
                   </svg>
                   <span className="absolute font-mono text-lg font-bold tabular-nums text-dharma-text">

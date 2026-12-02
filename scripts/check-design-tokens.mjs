@@ -7,6 +7,7 @@
  *   radius        rounded-[18px], rounded-t-[9px]  → rounded-card, rounded-control, …
  *   shadow        shadow-[0_1px_3px_…]             → shadow-raised, shadow-lifted, …
  *   duration      duration-[240ms]                 → duration-standard, duration-base, …
+ *                 duration-300 (Tailwind's numbers) → duration-fast, standard, base, deliberate, slow
  *   hex colour    bg-[#fdf6e3], text-[#ece8f5]     → a colour token (text-dharma-text, bg-surface-raised, …)
  *
  * Existing code is the baseline (scripts/design-token-baseline.json, per file). A file that
@@ -32,6 +33,8 @@ const KINDS = {
   radius: /\brounded(?:-[a-z]{1,2})?-\[[^\]]+\]/g,
   shadow: /\bshadow-\[[^\]]+\]/g,
   duration: /\bduration-\[[^\]]+\]/g,
+  // Tailwind's numeric durations bypass the motion tokens, so Reduce Motion cannot shorten them.
+  'raw duration': /(?<![\w[-])duration-\d+\b/g,
   'hex colour': /\b(?:bg|text|border(?:-[trblxy])?|from|via|to|fill|stroke|ring|outline|decoration|divide|placeholder|caret|accent|shadow)-\[#[0-9a-fA-F]{3,8}\]/g,
 };
 

@@ -407,7 +407,7 @@ export function MeditationTimer() {
         {!done && (
           <div className="w-full h-1.5 rounded-full bg-dharma-border overflow-hidden" aria-hidden>
             <div
-              className="h-full rounded-full bg-gradient-to-r from-indigo-500 via-indigo-600 to-blue-500 transition-[width] duration-1000"
+              className="h-full rounded-full bg-gradient-to-r from-indigo-500 via-indigo-600 to-blue-500 transition-[width] duration-slow"
               style={{ width: `${pct}%` }}
             />
           </div>

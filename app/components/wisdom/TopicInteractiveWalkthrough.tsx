@@ -1039,7 +1039,7 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
               className="h-2 w-full rounded-full bg-dharma-bg overflow-hidden border border-dharma-border"
             >
               <div
-                className="h-full bg-emerald-700 motion-safe:transition-[width] motion-safe:duration-300 motion-reduce:transition-none"
+                className="h-full bg-emerald-700 motion-safe:transition-[width] motion-safe:duration-standard motion-reduce:transition-none"
                 style={{ width: `${progressPct}%` }}
               />
             </div>

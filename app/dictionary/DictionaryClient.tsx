@@ -164,7 +164,7 @@ export function DictionaryClient() {
                 >
                   <Link
                     href={`/dictionary/${term.id}/`}
-                    className="focus-ring group relative flex flex-col justify-between h-full overflow-hidden rounded-2xl border border-dharma-border bg-dharma-card p-4 sm:p-6 hover:shadow-xl hover:border-saffron-300 transition-all duration-300"
+                    className="focus-ring group relative flex flex-col justify-between h-full overflow-hidden rounded-2xl border border-dharma-border bg-dharma-card p-4 sm:p-6 hover:shadow-xl hover:border-saffron-300 transition-all duration-standard"
                   >
                     <div className={`absolute top-0 left-0 right-0 h-1 bg-gradient-to-r ${catMeta?.gradient || 'from-saffron-500 to-amber-600'}`} />
 

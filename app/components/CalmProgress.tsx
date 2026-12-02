@@ -60,7 +60,7 @@ export function CalmProgress({
               cx={radius + strokeWidth}
               cy={radius + strokeWidth}
               r={radius}
-              className="stroke-saffron-600 dark:stroke-saffron-400 transition-all duration-700 ease-out"
+              className="stroke-saffron-600 dark:stroke-saffron-400 transition-all duration-deliberate ease-out"
               strokeWidth={strokeWidth}
               strokeDasharray={circumference}
               strokeDashoffset={strokeDashoffset}
@@ -118,7 +118,7 @@ export function CalmProgress({
       {/* Gentle parchment / sand bar */}
       <div className="relative w-full h-2.5 bg-amber-100/60 dark:bg-stone-800/80 rounded-full overflow-hidden border border-amber-200/40 dark:border-stone-700/60">
         <div
-          className="h-full rounded-full bg-gradient-to-r from-amber-600 via-saffron-600 to-terracotta-600 dark:from-amber-500 dark:to-saffron-400 transition-all duration-700 ease-out shadow-xs"
+          className="h-full rounded-full bg-gradient-to-r from-amber-600 via-saffron-600 to-terracotta-600 dark:from-amber-500 dark:to-saffron-400 transition-all duration-deliberate ease-out shadow-xs"
           style={{ width: `${percentage}%` }}
         />
       </div>

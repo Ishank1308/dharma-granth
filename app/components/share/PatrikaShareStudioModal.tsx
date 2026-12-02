@@ -359,7 +359,7 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
                 width: previewDimensions.width,
                 minHeight: previewDimensions.height,
               }}
-              className={`relative flex flex-col justify-between p-6 sm:p-8 rounded-2xl border ${templateConfig.border} ${templateConfig.bg} shadow-2xl transition-all duration-300 overflow-hidden select-none`}
+              className={`relative flex flex-col justify-between p-6 sm:p-8 rounded-2xl border ${templateConfig.border} ${templateConfig.bg} shadow-2xl transition-all duration-standard overflow-hidden select-none`}
             >
               {/* Paper texture overlay */}
               <div

@@ -987,12 +987,6 @@
     .animate-spin-slow {
         animation: spin-slow 30s linear infinite;
     }
-    .animate-breathe {
-        animation: breathe 5s ease-in-out infinite;
-    }
-    .animate-float-slow {
-        animation: float 8s ease-in-out infinite;
-    }
     .mandala-ring-bg {
         background-image:
             radial-gradient(
@@ -1024,22 +1018,6 @@
             transparent 1px
         );
         background-size: 24px 24px;
-    }
-    .animate-fade-up {
-        animation: fadeUp 0.6s ease-out both;
-    }
-    .animate-float {
-        animation: float 6s ease-in-out infinite;
-    }
-    .animate-shimmer {
-        background: linear-gradient(
-            90deg,
-            #fff8f0 0%,
-            #ffefd6 50%,
-            #fff8f0 100%
-        );
-        background-size: 200% 100%;
-        animation: shimmer 3s ease-in-out infinite;
     }
 
     /* ── 3D Transform Utilities ───────────────────────────────────── */
@@ -1191,17 +1169,6 @@
         animation: shine-sweep-anim 0.9s ease-out;
     }
 
-    /* ── Floating animation (gentle) ──────────────────────────────── */
-    .animate-float-gentle {
-        animation: float-gentle 6s ease-in-out infinite;
-    }
-
-    /* ── Gradient shift animation ─────────────────────────────────── */
-    .animate-gradient-shift {
-        background-size: 200% 200%;
-        animation: gradient-shift 8s ease infinite;
-    }
-
     /* ── Realistic 3D Card Shadows & Specular Highlights ──────────── */
     .card-3d-depth {
         box-shadow:
@@ -1269,26 +1236,7 @@
     from { left: -100%; }
     to { left: 200%; }
 }
-@keyframes float-gentle {
-    0%, 100% { transform: translateY(0) rotate(0deg); }
-    50% { transform: translateY(-12px) rotate(1deg); }
-}
-@keyframes gradient-shift {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
-}
 
-@keyframes fadeUp {
-    from {
-        opacity: 0;
-        transform: translateY(12px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
 /* Entrance fade for <FadeUp>. Pure CSS so server-rendered text animates in
    on first paint instead of sitting at opacity 0 until JS hydrates. */
 @keyframes fade-up-in {
@@ -1765,10 +1713,7 @@
         display: none !important;
     }
 
-    .animate-spin-slow,
-    .animate-float,
-    .animate-breathe,
-    .animate-shimmer {
+    .animate-spin-slow {
         animation: none !important;
     }
 }

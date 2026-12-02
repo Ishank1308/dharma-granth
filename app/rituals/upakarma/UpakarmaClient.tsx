@@ -301,7 +301,7 @@ export function UpakarmaClient() {
                     className="h-2 w-full bg-dharma-bg rounded-full overflow-hidden mt-3 border border-dharma-border"
                   >
                     <div
-                      className="h-full bg-gradient-to-r from-amber-500 to-saffron-600 transition-all duration-300"
+                      className="h-full bg-gradient-to-r from-amber-500 to-saffron-600 transition-all duration-standard"
                       style={{ width: `${(japaCount / 108) * 100}%` }}
                     />
                   </div>

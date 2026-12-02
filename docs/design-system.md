@@ -64,7 +64,8 @@ Page rhythm:
 | `min-h-tap` | `--tap-target` | 44px, the smallest touch target |
 
 `npm run check:tokens` (also a CI step) warns when a file adds a hard-coded text size, radius,
-shadow, duration or hex colour (`text-[13px]`, `rounded-[18px]`, `bg-[#fdf6e3]`) beyond
+shadow, duration or hex colour (`text-[13px]`, `rounded-[18px]`, `bg-[#fdf6e3]`, and Tailwind's
+numeric `duration-300`, which Reduce Motion cannot shorten) beyond
 `scripts/design-token-baseline.json`. After replacing some with tokens, run it with `--update` to
 lock the lower count in.
 
@@ -248,6 +249,10 @@ React pieces:
 | `ease-in-soft` | `--ease-in` | | Things leaving |
 | `ease-in-out-soft` | `--ease-in-out` | | Things moving across |
 | `ease-spring` | `--motion-spring` | | A real spring (CSS `linear()`), for settles and presses |
+
+Use the duration tokens, not Tailwind's numbers: `duration-fast` for 150 to 200ms, `duration-standard` for 300,
+`duration-base` for 500, `duration-deliberate` for 700, `duration-slow` for 1000. Under Reduce Motion the tokens
+fall to 1ms, so every transition stills with no extra rule.
 
 Classes in `motion.css`:
 

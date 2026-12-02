@@ -1221,7 +1221,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
                     <div
                       key={`${String(v.number)}-${index}`}
                       data-plain-verse={String(v.number)}
-                      className={`transition-opacity duration-300 ${!isSpotlighted ? 'opacity-35 hover:opacity-90 focus-within:opacity-100' : 'opacity-100'}`}
+                      className={`transition-opacity duration-standard ${!isSpotlighted ? 'opacity-35 hover:opacity-90 focus-within:opacity-100' : 'opacity-100'}`}
                     >
                       <SpatialShloka
                         focused={focusedVerse === String(v.number)}
@@ -1257,7 +1257,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
                 return (
                   <div
                     key={`${String(v.number)}-${index}`}
-                    className={`transition-opacity duration-300 ${!isSpotlighted ? 'opacity-35 hover:opacity-90 focus-within:opacity-100' : 'opacity-100'}`}
+                    className={`transition-opacity duration-standard ${!isSpotlighted ? 'opacity-35 hover:opacity-90 focus-within:opacity-100' : 'opacity-100'}`}
                   >
                     <SpatialShloka
                       focused={focusedVerse === String(v.number)}

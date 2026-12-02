@@ -514,7 +514,7 @@ export function PanchangCalendar() {
             </div>
             <div className="h-2 w-full overflow-hidden rounded-full bg-dharma-bg border border-dharma-border">
               <div
-                className="h-full rounded-full bg-gradient-to-r from-saffron-600 to-amber-500 transition-all duration-500"
+                className="h-full rounded-full bg-gradient-to-r from-saffron-600 to-amber-500 transition-all duration-base"
                 style={{ width: `${panchang.tithi.progressPercent}%` }}
               />
             </div>

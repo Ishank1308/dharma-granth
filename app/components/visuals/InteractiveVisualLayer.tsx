@@ -224,7 +224,7 @@ export function InteractiveVisualLayer({
               >
                 {/* Background Cosmic Radiance */}
                 <div
-                  className="absolute inset-4 rounded-full opacity-35 blur-2xl transition-all duration-700"
+                  className="absolute inset-4 rounded-full opacity-35 blur-2xl transition-all duration-deliberate"
                   style={{ backgroundColor: activeLayer?.glowColor ?? data.theme.primary }}
                 />
 
@@ -291,7 +291,7 @@ export function InteractiveVisualLayer({
                           stroke={layer.glowColor}
                           strokeWidth={isSelected ? '3.5' : '1.5'}
                           opacity={isSelected ? 1 : 0.55}
-                          className="transition-all duration-300"
+                          className="transition-all duration-standard"
                         />
                         {/* Layer Orbiting Bead */}
                         <circle

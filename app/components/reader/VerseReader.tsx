@@ -541,7 +541,7 @@ export function VerseReader(props: VerseReaderProps) {
           aria-valuenow={percent}
           aria-label="अध्याय पठन प्रगति · Chapter reading progress"
         >
-          <div className="h-full bg-dharma-saffron transition-[width] duration-300" style={{ width: `${percent}%` }} />
+          <div className="h-full bg-dharma-saffron transition-[width] duration-standard" style={{ width: `${percent}%` }} />
         </div>
       </header>
 

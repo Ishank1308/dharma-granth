@@ -186,7 +186,7 @@ export function WisdomOperatingSystem() {
   };
 
   return (
-    <div className="w-full text-stone-900 dark:text-stone-100 transition-colors duration-200">
+    <div className="w-full text-stone-900 dark:text-stone-100 transition-colors duration-fast">
       {/* ── Top WOS Navigation Pills ────────────────────────────────────────── */}
       {/* The pills keep their width and the row scrolls sideways on a phone; from 1024px they fit on one line. */}
       <nav aria-label="Wisdom Operating System surfaces" className="flex items-center justify-start lg:justify-center overflow-x-auto gap-2 py-4 px-gutter border-b border-stone-200 dark:border-stone-800 scrollbar-none">

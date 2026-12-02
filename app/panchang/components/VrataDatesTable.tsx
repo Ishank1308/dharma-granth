@@ -194,7 +194,7 @@ export function VrataDatesTable({ dates, title, subtitle, vrataType }: VrataDate
             return (
               <div
                 key={item.dateEn}
-                className={`p-4 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition duration-150 hover:bg-fill-tertiary/40 ${
+                className={`p-4 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition duration-fast hover:bg-fill-tertiary/40 ${
                   isNextUpcoming
                     ? 'border-l-4 border-l-saffron-500 bg-saffron-500/[0.08] dark:bg-saffron-500/[0.14]'
                     : item.highlight
