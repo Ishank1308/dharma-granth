@@ -89,13 +89,15 @@ export function HomeHero() {
             className="focus-ring group relative flex min-h-[355px] flex-col justify-between overflow-hidden rounded-[30px] border border-amber-200/25 bg-[#321c27] p-6 text-[#fff7e9] shadow-[0_28px_68px_-36px_rgba(58,29,15,0.6)] motion-safe:hover:shadow-[0_34px_74px_-30px_rgba(58,29,15,0.65)] sm:min-h-[400px] sm:p-9"
           >
             <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_85%_25%,rgba(245,189,100,0.21),transparent_42%),linear-gradient(140deg,rgba(181,88,53,0.13),transparent_65%)]" aria-hidden="true" />
-            {/* Existing local Itihāsa artwork: still frame with an isolated cinemagraph dawn-beam. */}
+            {/* The Gita's picture (Krishna teaching Arjuna, scene-photos.generated.css), faint behind the
+                passage, with an isolated cinemagraph dawn-beam. */}
             <div
               aria-hidden="true"
               data-decorative
-              className="pointer-events-none absolute inset-y-0 right-0 w-[72%] bg-cover bg-center opacity-[0.18]"
+              data-photo="gita-chariot"
+              className="pointer-events-none absolute inset-y-0 right-0 w-[72%] bg-cover bg-center opacity-[0.3]"
               style={{
-                backgroundImage: "url('/verse-bg/itihasa.webp')",
+                backgroundImage: 'var(--photo)',
                 maskImage: 'linear-gradient(to right, transparent, black 55%)',
               }}
             />

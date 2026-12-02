@@ -6,7 +6,7 @@ import { chapterPhoto } from '@/lib/scene-photos';
 
 /**
  * Small, curated entry points for well-grounded chapter scenes.
- * Each card shows the photograph or classical painting the chapter itself opens with
+ * Each card shows the picture the chapter itself opens with
  * (lib/scene-photos.ts); a chapter without one, and Data Saver, keep the drawn painting, still.
  * Only chapters with published verses are linked; the full contents list stays primary.
  */

@@ -5,12 +5,11 @@ import type { ScriptureCategory } from '@/data/types';
 import { BHAVAS, bhavaPhoto, scriptureBhava, type BhavaId } from './scripture-bhava';
 
 /**
- * A real photograph or classical painting behind a chapter's verses, in place of the
- * drawn scene or painting. Every scene and painting maps to one photo subject here;
- * data/scene-photos/manifest.json names the public-domain or freely licensed image for
- * each, and scripts/build-scene-photos.mjs fetches, checks and compresses it. A chapter
- * whose photo has not been fetched yet keeps its drawing, so nothing ever points at a
- * missing file. app/styles/scene-photos.css draws it, with slow drift and a little light
+ * A picture behind a chapter's verses, in place of the drawn scene or painting. Every
+ * scene and painting maps to one picture subject here; each is an illustration made for
+ * this site with Adobe Firefly (data/scene-pictures/pictures.json), compressed by
+ * scripts/build-scene-pictures.mjs. A chapter whose picture is missing keeps its drawing,
+ * so nothing ever points at a missing file. app/styles/scene-photos.css draws it, with slow drift and a little light
  * moving over it (mist, embers, glints on water).
  *
  * Which picture a chapter ends up with also depends on the scripture's bhāva

@@ -254,8 +254,7 @@
     background-image: var(--photo);
     background-size: cover;
     background-position: var(--photo-focus, 50% 50%);
-    /* An old print on paper: a touch warm and soft at the edges. */
-    filter: sepia(0.12) saturate(1.05);
+    /* Soft at the edges, like a print set into the page. */
     box-shadow: inset 0 0 18px rgba(60, 30, 10, 0.35);
 }
 .sbook-frontis-rule {
