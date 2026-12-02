@@ -166,7 +166,7 @@
     --material-filter: saturate(200%) blur(26px);
 
     /* Translucent Frosted Glass & Fluid UI materials (Dribbble / Behance Liquid Glass 2.0) */
-    --glass-surface: color-mix(in srgb, var(--dharma-card) 58%, rgba(255, 255, 255, 0.16));
+    --glass-surface: color-mix(in srgb, var(--dharma-card) 76%, rgba(255, 255, 255, 0.2));
     --glass-surface-elevated: color-mix(in srgb, var(--dharma-card) 74%, rgba(255, 255, 255, 0.22));
     --glass-surface-recessed: color-mix(in srgb, var(--dharma-text) 5%, rgba(255, 255, 255, 0.45));
     --glass-sheen: linear-gradient(
@@ -177,8 +177,18 @@
     );
     --glass-specular-top: rgba(255, 255, 255, 0.94);
     --glass-specular-rim: rgba(255, 255, 255, 0.68);
-    --glass-blur-card: saturate(195%) blur(22px);
+    /* Cards are not frosted: a blur under every card re-renders on each scroll frame (66 cards on
+       Library) and the aurora under them is already soft. Frosting stays on the chrome only. */
+    --glass-blur-card: none;
     --glass-blur-chrome: saturate(210%) blur(30px);
+    /* Cards are lit, not frosted: a soft light from above, a warm glow in the far corner, and a
+       crisp edge. All of it is painted once, so it costs nothing while scrolling. */
+    --card-light:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.46) 0%, rgba(255, 255, 255, 0) 40%),
+        radial-gradient(130% 90% at 100% 0%, color-mix(in srgb, var(--dharma-saffron) 9%, transparent), transparent 62%);
+    --card-edge: inset 0 1px 0 var(--glass-specular-top), inset 0 0 0 1px var(--glass-specular-rim), 0 0 0 1px rgba(var(--shadow-ink), 0.05);
+    /* Under the pointer the edge warms toward saffron. */
+    --card-edge-lit: inset 0 1px 0 var(--glass-specular-top), inset 0 0 0 1px var(--glass-specular-rim), 0 0 0 1px color-mix(in srgb, var(--dharma-saffron) 34%, transparent);
 
     /* Shadow colour: neutral on Usha, warm on the paper themes (below). */
     --shadow-ink: 0, 0, 0;
@@ -193,7 +203,7 @@
 
 :root[data-theme='sunset'] {
     --shadow-ink: 92, 46, 14;
-    --glass-surface: color-mix(in srgb, var(--dharma-card) 58%, rgba(255, 255, 255, 0.18));
+    --glass-surface: color-mix(in srgb, var(--dharma-card) 76%, rgba(255, 255, 255, 0.22));
     --glass-surface-elevated: color-mix(in srgb, var(--dharma-card) 76%, rgba(255, 255, 255, 0.24));
     --glass-sheen: linear-gradient(
         135deg,
@@ -207,7 +217,7 @@
 
 :root[data-theme='paper'] {
     --shadow-ink: 74, 52, 28;
-    --glass-surface: color-mix(in srgb, var(--dharma-card) 64%, rgba(255, 255, 255, 0.16));
+    --glass-surface: color-mix(in srgb, var(--dharma-card) 80%, rgba(255, 255, 255, 0.2));
     --glass-surface-elevated: color-mix(in srgb, var(--dharma-card) 80%, rgba(255, 255, 255, 0.22));
     --glass-specular-top: rgba(255, 252, 244, 0.88);
     --glass-specular-rim: rgba(255, 248, 232, 0.62);
@@ -218,7 +228,7 @@
     --surface-elevated: var(--dharma-card-soft);
     --material-regular: color-mix(in srgb, var(--dharma-card) 62%, rgba(255, 255, 255, 0.04));
     --material-thick: color-mix(in srgb, var(--dharma-card-soft) 76%, rgba(255, 255, 255, 0.06));
-    --glass-surface: color-mix(in srgb, var(--dharma-card) 54%, rgba(255, 255, 255, 0.04));
+    --glass-surface: color-mix(in srgb, var(--dharma-card) 74%, rgba(255, 255, 255, 0.05));
     --glass-surface-elevated: color-mix(in srgb, var(--dharma-card-soft) 72%, rgba(255, 255, 255, 0.06));
     --glass-surface-recessed: color-mix(in srgb, var(--dharma-text) 8%, rgba(0, 0, 0, 0.42));
     --glass-sheen: linear-gradient(
@@ -229,6 +239,11 @@
     );
     --glass-specular-top: rgba(255, 255, 255, 0.26);
     --glass-specular-rim: rgba(255, 255, 255, 0.13);
+    --card-light:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.07) 0%, rgba(255, 255, 255, 0) 42%),
+        radial-gradient(130% 90% at 100% 0%, color-mix(in srgb, var(--dharma-saffron) 12%, transparent), transparent 62%);
+    --card-edge: inset 0 1px 0 var(--glass-specular-top), inset 0 0 0 1px var(--glass-specular-rim);
+    --card-edge-lit: inset 0 1px 0 var(--glass-specular-top), inset 0 0 0 1px color-mix(in srgb, var(--dharma-saffron) 40%, transparent);
     --fill-primary: color-mix(in srgb, var(--dharma-text) 18%, transparent);
     --fill-secondary: color-mix(in srgb, var(--dharma-text) 14%, transparent);
     --fill-tertiary: color-mix(in srgb, var(--dharma-text) 10%, transparent);

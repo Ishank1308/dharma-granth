@@ -54,16 +54,16 @@
 
     /* 1. Sequential page-turn: verse ↔ verse, chapter ↔ chapter */
     :root[data-vt='next']::view-transition-old(reading-pane) {
-        animation: vt-leave-left 0.3s var(--ease-in) both;
+        animation: vt-leave-left 0.2s var(--ease-in) both;
     }
     :root[data-vt='next']::view-transition-new(reading-pane) {
-        animation: vt-arrive-right 0.58s var(--motion-spring) both;
+        animation: vt-arrive-right 0.34s var(--motion-spring) both;
     }
     :root[data-vt='prev']::view-transition-old(reading-pane) {
-        animation: vt-leave-right 0.3s var(--ease-in) both;
+        animation: vt-leave-right 0.2s var(--ease-in) both;
     }
     :root[data-vt='prev']::view-transition-new(reading-pane) {
-        animation: vt-arrive-left 0.58s var(--motion-spring) both;
+        animation: vt-arrive-left 0.34s var(--motion-spring) both;
     }
 
     /* 2. Primary navigation rail: subtle lateral spatial continuity */
@@ -71,13 +71,13 @@
         animation: vt-rail-leave-left 0.22s var(--ease-in) both;
     }
     :root[data-vt='nav-next']::view-transition-new(reading-pane) {
-        animation: vt-rail-arrive-right 0.46s var(--motion-spring) both;
+        animation: vt-rail-arrive-right 0.3s var(--motion-spring) both;
     }
     :root[data-vt='nav-prev']::view-transition-old(reading-pane) {
         animation: vt-rail-leave-right 0.22s var(--ease-in) both;
     }
     :root[data-vt='nav-prev']::view-transition-new(reading-pane) {
-        animation: vt-rail-arrive-left 0.46s var(--motion-spring) both;
+        animation: vt-rail-arrive-left 0.3s var(--motion-spring) both;
     }
 
     /* 3. Hierarchical drill-in (open): background recedes, deeper screen rises, shared hero morphs */
@@ -85,7 +85,7 @@
         animation: vt-recede-out 0.22s var(--ease-in) both;
     }
     :root[data-vt='open']::view-transition-new(reading-pane) {
-        animation: vt-rise 0.48s var(--motion-spring) 0.04s both;
+        animation: vt-rise 0.32s var(--motion-spring) 0.04s both;
     }
     :root[data-vt]::view-transition-group(verse-hero) {
         animation-duration: 0.52s;
@@ -102,7 +102,7 @@
         animation: vt-fade-out 0.22s var(--ease-standard) both;
     }
     :root[data-vt]::view-transition-new(verse-hero) {
-        animation: vt-fade-in 0.3s var(--ease-standard) both;
+        animation: vt-fade-in 0.24s var(--ease-standard) both;
     }
 
     /* 4. Hierarchical step-out (back): child contracts softly, parent container settles forward */
@@ -111,7 +111,7 @@
         z-index: 2;
     }
     :root[data-vt='back']::view-transition-new(reading-pane) {
-        animation: vt-parent-restore 0.44s var(--motion-spring) both;
+        animation: vt-parent-restore 0.3s var(--motion-spring) both;
         z-index: 1;
     }
 
@@ -120,7 +120,7 @@
         animation: vt-fade-out 0.18s var(--ease-in) both;
     }
     :root[data-vt='navigate']::view-transition-new(reading-pane) {
-        animation: vt-peer-in 0.4s var(--motion-spring) 0.02s both;
+        animation: vt-peer-in 0.28s var(--motion-spring) 0.02s both;
     }
 }
 

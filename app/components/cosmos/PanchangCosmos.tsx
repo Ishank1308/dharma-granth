@@ -13,13 +13,42 @@ import {
 import { useLocalStorage } from '@/lib/useLocalStorage';
 import { SPRING } from '@/app/components/liquid/motion';
 import { KalaChakra, type ChakraState } from './KalaChakra';
-import { makeStars } from './starfield';
+import { makeStars, type Star } from './starfield';
 
 const FAR = makeStars(140, 7);
 // Server HTML cannot know the reader's motion setting, so the starting pose is the same for every
 // reader (a different `initial` broke hydration under Reduce Motion); with Reduce Motion it settles at once.
 const NO_MOTION = { duration: 0 } as const;
 const NEAR = makeStars(46, 29);
+
+const TWINKLE_PHASES = [0, 1.5, 3] as const;
+
+/** One drifting sheet of stars: the still stars in one SVG, the twinkling ones in three SVGs that pulse
+ *  out of step, so the sky shimmers without repainting. */
+function StarLayer({ stars, scale, fill, dim, drift }: { stars: Star[]; scale: number; fill: string; dim: number; drift: string }) {
+  const still = stars.filter((s) => s.twinkle === undefined);
+  const twinkling = stars.filter((s) => s.twinkle !== undefined);
+  const dots = (list: Star[]) =>
+    list.map((s, i) => <circle key={i} cx={s.x} cy={s.y} r={s.r * scale} fill={fill} opacity={s.o * dim} />);
+  return (
+    <div className={`absolute inset-[-10%] h-[120%] w-[120%] ${drift}`}>
+      <svg className="absolute inset-0 h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+        {dots(still)}
+      </svg>
+      {TWINKLE_PHASES.map((delay, k) => (
+        <svg
+          key={delay}
+          className="cosmos-twinkle absolute inset-0 h-full w-full"
+          style={{ animationDelay: `${delay}s` }}
+          viewBox="0 0 100 100"
+          preserveAspectRatio="xMidYMid slice"
+        >
+          {dots(twinkling.filter((_, i) => i % TWINKLE_PHASES.length === k))}
+        </svg>
+      ))}
+    </div>
+  );
+}
 
 function limbsOf(p: PanchangDayData | null) {
   return [
@@ -78,16 +107,10 @@ export function PanchangCosmos() {
       <div aria-hidden="true" className="absolute inset-0 -z-10">
         <div className="cosmos-sky absolute inset-0" />
         <div className="cosmos-milkyway absolute inset-0" />
-        <svg className="absolute inset-[-10%] h-[120%] w-[120%] cosmos-drift-far" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
-          {FAR.map((s, i) => (
-            <circle key={i} cx={s.x} cy={s.y} r={s.r * 0.09} fill="#fff" opacity={s.o * 0.7} className={s.twinkle !== undefined ? 'cosmos-twinkle' : undefined} style={s.twinkle !== undefined ? { animationDelay: `${s.twinkle}s` } : undefined} />
-          ))}
-        </svg>
-        <svg className="absolute inset-[-10%] h-[120%] w-[120%] cosmos-drift-near" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
-          {NEAR.map((s, i) => (
-            <circle key={i} cx={s.x} cy={s.y} r={s.r * 0.14} fill="#fdf6e3" opacity={s.o} className={s.twinkle !== undefined ? 'cosmos-twinkle' : undefined} style={s.twinkle !== undefined ? { animationDelay: `${s.twinkle}s` } : undefined} />
-          ))}
-        </svg>
+        {/* Each layer drifts and twinkles as a whole (transform and opacity on its own layer), never star by
+            star: an animated circle inside an SVG repaints the whole sky on every frame. */}
+        <StarLayer stars={FAR} scale={0.09} fill="#fff" dim={0.7} drift="cosmos-drift-far" />
+        <StarLayer stars={NEAR} scale={0.14} fill="#fdf6e3" dim={1} drift="cosmos-drift-near" />
         <span className="cosmos-meteor" />
         {/* Into the page: in Light it passes through a dawn glow rather than a grey dusk (globals.css). */}
         <div className="cosmos-fade absolute inset-x-0 bottom-0 h-56" />
