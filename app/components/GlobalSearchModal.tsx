@@ -597,6 +597,13 @@ const TOPIC_TINTS = [
 
 /* ── Component ───────────────────────────────────────────────────────── */
 
+/** The search field's hint in each site language: a verse, a concept and a life question. */
+const PLACEHOLDERS = {
+  english: 'Try Gita 2.47, karma, or how to handle anger',
+  hindi: 'जैसे गीता 2.47, कर्म, या क्रोध कैसे संभालें',
+  bilingual: 'Gita 2.47 · कर्म · how to handle anger',
+} as const;
+
 export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }: Props) {
   const router = useRouter();
   const { cycleTheme } = useTheme();
@@ -619,6 +626,13 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
   const recent = Array.isArray(recentRaw) ? recentRaw.filter((r) => typeof r === 'string') : NO_RECENT;
 
   const inputRef = useRef<HTMLInputElement>(null);
+  // The hint in the field speaks the reader's language (html[data-ui-lang], set before first paint).
+  const [placeholder, setPlaceholder] = useState<string>(PLACEHOLDERS.bilingual);
+  useEffect(() => {
+    if (!isOpen) return;
+    const lang = document.documentElement.getAttribute('data-ui-lang');
+    setPlaceholder(lang === 'english' ? PLACEHOLDERS.english : lang === 'hindi' || lang === 'sanskrit' ? PLACEHOLDERS.hindi : PLACEHOLDERS.bilingual);
+  }, [isOpen]);
   const windowRef = useRef<HTMLDivElement>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
 
@@ -1145,7 +1159,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   onKeyDown={onInputKeyDown}
-                  placeholder="Gita 2.47 · कर्म · /panchang · @gita भय"
+                  placeholder={placeholder}
                   aria-label="Search scriptures, verses, topics and practices"
                   aria-describedby={statusId}
                   className="relative z-1 min-h-[44px] w-full bg-transparent text-base font-normal text-label-primary outline-none placeholder:text-label-tertiary sm:text-title-2"

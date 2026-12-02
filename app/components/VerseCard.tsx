@@ -49,6 +49,7 @@ import { useEverTrue } from '@/lib/use-ever-true';
 // Loaded the first time it opens, so the dialog stays out of the page's first-load JS.
 const StoryDeckModal = dynamic(() => import('@/app/components/reader/StoryDeckModal').then((m) => m.StoryDeckModal), { ssr: false });
 const CitationModal = dynamic(() => import('@/components/study/CitationModal').then((m) => m.CitationModal), { ssr: false });
+const WordChipDetail = dynamic(() => import('@/app/components/reader/WordChipDetail'), { ssr: false });
 import { saveAnnotation, deleteAnnotation } from '@/lib/study/storage';
 import type { Connection } from '@/data/study-content';
 
@@ -86,6 +87,8 @@ export interface VerseMeaning {
   explanationIsHi: boolean;
   /** Hindi व्याख्या and English commentary are kept separate when both exist. */
   vyakhya?: string;
+  /** Where the व्याख्या comes from, for the source tag under it: this site's commentary file (AI-drafted and approved, or hand-written) or the verse's own data from its edition. */
+  vyakhyaSource?: 'ai' | 'written' | 'edition';
   commentary?: string;
   science?: string;
   scienceIsHi: boolean;
@@ -117,6 +120,25 @@ const VIJNANA_CATEGORIES: Record<string, string> = {
 };
 
 /** Honest status for AI-assisted editorial drafts: shown wherever the draft text appears. */
+const SOURCE_TAGS = {
+  ai: { en: 'Dharma Granth, drafted with AI and checked', hi: 'धर्म ग्रन्थ, AI से लिखी व जाँची गई', href: '/methodology/' },
+  written: { en: 'Dharma Granth editors', hi: 'धर्म ग्रन्थ सम्पादक', href: '/methodology/' },
+  edition: { en: 'Came with the text’s edition', hi: 'ग्रन्थ के संस्करण के साथ', href: '/sources/' },
+} as const;
+
+/** Names where a व्याख्या comes from, and links to how that source works. */
+function CommentarySourceTag({ source }: { source: keyof typeof SOURCE_TAGS }) {
+  const tag = SOURCE_TAGS[source];
+  return (
+    <p className="mt-3 border-t border-amber-200/60 pt-2 text-footnote text-dharma-muted dark:border-amber-900/40" data-testid="commentary-source" data-source={source}>
+      <Link href={tag.href} className="focus-ring inline-flex min-h-[32px] items-center gap-1 rounded-md hover:text-dharma-text hover:underline">
+        <span className="font-semibold"><span data-bi="en">Source</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">स्रोत</span>:</span>{' '}
+        <span data-bi="en">{tag.en}</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">{tag.hi}</span>
+      </Link>
+    </p>
+  );
+}
+
 function DraftBadge({ lang }: { lang: 'hi' | 'en' }) {
   return (
     <span
@@ -926,30 +948,11 @@ export function VerseCard({
                                 })}
                               </div>
                               {activeWordIndex !== null && parsedGloss[activeWordIndex] && (
-                                <div
-                                  role="status"
-                                  aria-live="polite"
-                                  className="mt-2.5 flex items-start justify-between gap-3 rounded-xl border border-amber-400/50 bg-amber-100/75 px-3 py-2 text-xs text-amber-950 dark:border-amber-500/40 dark:bg-amber-950/50 dark:text-amber-100"
-                                >
-                                  <div className="min-w-0">
-                                    <span lang="sa" className="font-devanagari text-sm font-bold">
-                                      {parsedGloss[activeWordIndex].pada}
-                                    </span>
-                                    {parsedGloss[activeWordIndex].meaning && (
-                                      <span className="ml-2 text-dharma-text dark:text-amber-100/90">
-                                        — {parsedGloss[activeWordIndex].meaning}
-                                      </span>
-                                    )}
-                                  </div>
-                                  <button
-                                    type="button"
-                                    onClick={() => setActiveWordIndex(null)}
-                                    aria-label="शब्दार्थ बंद करें"
-                                    className="tap-halo inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-amber-800 hover:bg-amber-200/60 dark:text-amber-200 dark:hover:bg-amber-900/60"
-                                  >
-                                    <X className="h-3.5 w-3.5" aria-hidden="true" />
-                                  </button>
-                                </div>
+                                <WordChipDetail
+                                  pada={parsedGloss[activeWordIndex].pada}
+                                  meaning={parsedGloss[activeWordIndex].meaning}
+                                  onClose={() => setActiveWordIndex(null)}
+                                />
                               )}
                             </>
                           ) : (
@@ -998,6 +1001,7 @@ export function VerseCard({
                                   );
                                 })}
                               </div>
+                              {meaning.vyakhyaSource && <CommentarySourceTag source={meaning.vyakhyaSource} />}
                             </div>
                           )}
 

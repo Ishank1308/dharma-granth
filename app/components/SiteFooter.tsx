@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { PerformanceToggle } from './PerformanceToggle';
 
 /**
  * The site footer: the site's name and the Shanti mantra on one side, four short link columns on
@@ -128,13 +127,6 @@ export function SiteFooter() {
               How it works
             </Link>
           </div>
-        </div>
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-          <span>
-            <span>Performance</span> <span aria-hidden="true">·</span>{' '}
-            <span lang="hi" className="font-devanagari">कम डेटा या धीमे फ़ोन के लिए</span>
-          </span>
-          <PerformanceToggle />
         </div>
       </div>
     </footer>

@@ -67,3 +67,22 @@
         opacity: 0;
     }
 }
+
+/* Library cues: a good first read, and about how long a sitting takes. */
+.library-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border-radius: 999px;
+  border: 1px solid var(--separator);
+  padding: 0.125rem 0.5rem;
+  font-size: 0.75rem;
+  line-height: 1.35;
+  color: var(--dharma-muted);
+}
+.library-cue-start {
+  border-color: color-mix(in srgb, var(--book, #c2410c) 45%, transparent);
+  background: color-mix(in srgb, var(--book, #c2410c) 12%, transparent);
+  color: var(--book-ink, inherit);
+  font-weight: 600;
+}

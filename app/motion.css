@@ -582,75 +582,150 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
     }
 }
 
-/* 10. Wisdom band ──────────────────────────────────────────────────────
-   WisdomTicker.tsx renders the list twice; the track slides by exactly one copy and
-   loops. The edges fade into the canvas. It pauses under the pointer or keyboard
-   focus, and with reduced motion or a quiet mode it is a still, wrapped list. */
-.ticker {
-    overflow: hidden;
-    -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
-    mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+/* 10. Upaniṣad sayings ────────────────────────────────────────────────
+   WisdomTicker.tsx stacks the sayings in one grid cell; each fades in on its own delay
+   (--i × --hold) and holds for 7 s, so one shows at a time and the cycle is 9 × 7 s = 63 s.
+   The keyframes are timed for 9 sayings: change both together. Pause is a checkbox in a
+   label (no script); the band also pauses under the pointer, and a focused saying comes
+   forward. With reduced motion or a quiet mode it is a still, wrapped list. */
+.sayings {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--space-4);
+    padding-block: var(--space-6);
 }
-.ticker-track {
-    display: flex;
-    width: max-content;
+.sayings-list {
+    display: grid;
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
-.ticker-group {
-    display: flex;
+.saying {
+    grid-area: 1 / 1;
+    text-align: center;
+}
+.saying-link {
+    display: inline-flex;
+    flex-wrap: wrap;
     align-items: baseline;
-    gap: var(--space-12);
-    padding: var(--space-4) var(--space-6);
-    white-space: nowrap;
+    justify-content: center;
+    column-gap: var(--space-3);
+    row-gap: var(--space-1);
+    font-size: var(--text-subhead);
 }
-@keyframes ticker-scroll {
-    to {
-        transform: translate3d(-50%, 0, 0);
+.saying-sa {
+    font-size: var(--text-title-3);
+}
+.saying-cite {
+    font-size: var(--text-footnote);
+}
+.sayings-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-3);
+}
+@media (max-width: 639px) {
+    .sayings {
+        grid-template-columns: 1fr;
+        gap: var(--space-2);
     }
+}
+.sayings-dots {
+    display: none;
+    gap: 6px;
+}
+.sayings-dots > span {
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--dharma-saffron) 25%, transparent);
+}
+.sayings-toggle {
+    display: none;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+    border-radius: 999px;
+    border: 1px solid var(--dharma-border);
+    color: var(--dharma-text-secondary);
+    cursor: pointer;
+}
+.sayings-toggle:hover {
+    color: var(--dharma-saffron);
+    border-color: color-mix(in srgb, var(--dharma-saffron) 45%, transparent);
+}
+.sayings-pause:focus-visible ~ .sayings-bar .sayings-toggle {
+    outline: 2px solid var(--dharma-saffron);
+    outline-offset: 2px;
+}
+.sayings-icon-play,
+.sayings-pause:checked ~ .sayings-bar .sayings-icon-pause {
+    display: none;
+}
+.sayings-pause:checked ~ .sayings-bar .sayings-icon-play {
+    display: block;
+}
+@keyframes saying-cycle {
+    0% { opacity: 0; transform: translate3d(0, 6px, 0); visibility: visible; }
+    1.6% { opacity: 1; transform: none; }
+    9.6% { opacity: 1; transform: none; }
+    11.1% { opacity: 0; transform: translate3d(0, -4px, 0); visibility: visible; }
+    11.2%, 100% { opacity: 0; visibility: hidden; }
+}
+@keyframes saying-dot {
+    0%, 11.1% { background: var(--dharma-saffron); transform: scale(1.3); }
+    11.2%, 100% { background: color-mix(in srgb, var(--dharma-saffron) 25%, transparent); transform: none; }
 }
 @media (prefers-reduced-motion: no-preference) {
-    .ticker-track {
-        animation: ticker-scroll 120s linear infinite;
+    :root:not(:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true'])) .saying {
+        animation: saying-cycle calc(var(--hold) * 9) linear calc(var(--i) * var(--hold)) infinite backwards;
     }
-    .ticker:hover .ticker-track,
-    .ticker:focus-within .ticker-track {
+    :root:not(:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true'])) .sayings-dots {
+        display: flex;
+    }
+    :root:not(:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true'])) .sayings-dots > span {
+        animation: saying-dot calc(var(--hold) * 9) linear calc(var(--i) * var(--hold)) infinite;
+    }
+    :root:not(:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true'])) .sayings-toggle {
+        display: grid;
+    }
+    .sayings:hover :is(.saying, .sayings-dots > span),
+    .sayings:focus-within :is(.saying, .sayings-dots > span),
+    .sayings-pause:checked ~ * :is(.saying, .sayings-dots > span),
+    .sayings-pause:checked ~ .sayings-bar .sayings-dots > span {
         animation-play-state: paused;
     }
-}
-@media (prefers-reduced-motion: reduce) {
-    .ticker {
-        -webkit-mask-image: none;
-        mask-image: none;
-    }
-    .ticker-track {
+    /* With keyboard focus in the band, every saying can take focus in turn (Tab steps
+       through them) and only the focused one shows. */
+    .sayings-list:focus-within .saying {
         animation: none;
-        width: auto;
+        opacity: 0;
+        visibility: visible;
     }
-    .ticker-group {
-        flex-wrap: wrap;
-        justify-content: center;
-        row-gap: var(--space-3);
-        white-space: normal;
-    }
-    .ticker-group + .ticker-group {
-        display: none;
+    .sayings-list:focus-within .saying:focus-within {
+        opacity: 1;
+        z-index: 1;
     }
 }
-:root:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true']) .ticker {
-    -webkit-mask-image: none;
-    mask-image: none;
+/* Still: every saying, wrapped. */
+@media (prefers-reduced-motion: reduce) {
+    .sayings { grid-template-columns: 1fr; }
+    .sayings-list { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-3) var(--space-12); }
+    .saying { grid-area: auto; }
 }
-:root:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true']) .ticker-track {
-    animation: none;
-    width: auto;
+:root:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true']) .sayings {
+    grid-template-columns: 1fr;
 }
-:root:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true']) .ticker-group {
+:root:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true']) .sayings-list {
+    display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    row-gap: var(--space-3);
-    white-space: normal;
+    gap: var(--space-3) var(--space-12);
 }
-:root:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true']) .ticker-group + .ticker-group {
-    display: none;
+:root:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true']) .saying {
+    grid-area: auto;
 }
 
 /* 11. Link nudge ───────────────────────────────────────────────────────
@@ -881,7 +956,7 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
 }
 @media print {
     .hero-halo,
-    .ticker,
+    .sayings-bar,
     .prana-fluid-stage {
         display: none !important;
     }

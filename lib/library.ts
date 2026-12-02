@@ -149,6 +149,21 @@ export function readingLevelOf(item: ScriptureMeta): { id: 'introductory' | 'int
   return { id: 'intermediate', label: 'Intermediate' };
 }
 
+/** Seconds to read one verse with its translation, at an unhurried pace. A rule of thumb. */
+const SECONDS_PER_VERSE = 25;
+
+/**
+ * How long a sitting takes, as a rounded estimate the Library shows as a cue: the whole text
+ * when it fits in an hour, else one chapter on average. Null for an entry with no verses yet.
+ */
+export function readingTimeOf(item: ScriptureMeta): { minutes: number; scope: 'whole' | 'chapter' } | null {
+  if (!item.totalVerses) return null;
+  const round = (m: number) => (m < 10 ? Math.max(1, Math.round(m)) : Math.round(m / 5) * 5);
+  const whole = (item.totalVerses * SECONDS_PER_VERSE) / 60;
+  if (whole <= 60 || item.totalChapters <= 1) return { minutes: round(whole), scope: 'whole' };
+  return { minutes: round(whole / item.totalChapters), scope: 'chapter' };
+}
+
 export const LANGUAGES: Array<{ id: 'sa' | 'hi' | 'en'; label: string; native: string }> = [
   { id: 'sa', label: 'Sanskrit', native: 'संस्कृत' },
   { id: 'hi', label: 'Hindi', native: 'हिन्दी' },

@@ -34,7 +34,7 @@ import {
 import { parseWordMeanings } from '@/lib/word-gloss';
 import { parseModernContext } from '@/app/components/ModernContextBlock';
 import type { VerseInsight } from '@/lib/verse-insights';
-import type { SacredShareData } from '@/app/components/share/SacredShareModal';
+import type { SacredShareData, ShareFormat } from '@/app/components/share/SacredShareModal';
 import { VersePageLayout } from './VersePageLayout';
 import { ChapterNavigatorRail, MobileChapterNavigatorBar } from './ChapterNavigatorRail';
 import { VerseStageCard } from './VerseStageCard';
@@ -52,6 +52,8 @@ import { useSwipeGesture } from '@/lib/useSwipeGesture';
 const MobileSwipeIndicator = dynamic(() => import('./MobileSwipeIndicator').then((m) => m.MobileSwipeIndicator), { ssr: false });
 const MobileVerseCarousel = dynamic(() => import('./MobileVerseCarousel').then((m) => m.MobileVerseCarousel), { ssr: false });
 const PinnedShloka = dynamic(() => import('./PinnedShloka').then((m) => m.PinnedShloka), { ssr: false });
+// The quick type controls show from wide screens only, after hydration, so they add nothing to the page's first scripts.
+const QuickTypeBar = dynamic(() => import('./QuickTypeBar').then((m) => m.QuickTypeBar), { ssr: false });
 import { useScrolledPast } from '@/lib/useScrolledPast';
 import { useEverTrue } from '@/lib/use-ever-true';
 
@@ -265,6 +267,7 @@ export function VerseReader(props: VerseReaderProps) {
 
   /* ── Sacred Share Card Modal ── */
   const [showShareModal, setShowShareModal] = useState(false);
+  const [shareFormat, setShareFormat] = useState<ShareFormat>('story');
   const shareLoaded = useEverTrue(showShareModal);
   const shareData: SacredShareData = useMemo(
     () => ({
@@ -321,25 +324,19 @@ export function VerseReader(props: VerseReaderProps) {
       say('Could not copy. Select the text and copy it manually.');
     }
   };
-  const onShare = () => setShowShareModal(true);
+  const onShare = () => {
+    setShareFormat('story');
+    setShowShareModal(true);
+  };
   const whatsappHref = whatsappShareUrl({
     heading: `${label} · Dharma Granth`,
     body: [(verse.sanskrit ?? '').trim(), (verse.hindi ?? verse.translation ?? '').trim()],
     url: pageUrl,
   });
-  const onDownloadImage = async () => {
-    try {
-      const { downloadVerseCardPng } = await import('@/lib/verse-card-png');
-      await downloadVerseCardPng({
-        reference: `${label}`,
-        sanskrit: verse.sanskrit,
-        translation: verse.hindi || verse.translation,
-        fileName: `dharmagranth-${scriptureId}-${chapterId}-${verse.number}.png`,
-      });
-      say('Image downloaded');
-    } catch {
-      say('Could not draw the image');
-    }
+  // Download image opens the card preview on the 4:5 portrait; square and story are one tap away.
+  const onDownloadImage = () => {
+    setShareFormat('portrait');
+    setShowShareModal(true);
   };
   const onDownload = async () => {
     const { buildDownloadMarkdown } = await import('@/lib/reader-markdown');
@@ -480,6 +477,7 @@ export function VerseReader(props: VerseReaderProps) {
           >
             {saved ? <BookmarkCheck className="h-4 w-4" aria-hidden="true" /> : <Bookmark className="h-4 w-4" aria-hidden="true" />}
           </button>
+          <QuickTypeBar settings={settings} update={update} className="hidden xl:inline-flex" />
           <button
             type="button"
             onClick={() => update('liteMode', !settings.liteMode)}
@@ -724,6 +722,7 @@ export function VerseReader(props: VerseReaderProps) {
           isOpen={showShareModal}
           onClose={() => setShowShareModal(false)}
           data={shareData}
+          initialFormat={shareFormat}
         />
       )}
 

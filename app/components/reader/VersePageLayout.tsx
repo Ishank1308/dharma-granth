@@ -110,7 +110,8 @@ export function VersePageLayout({
         window.dispatchEvent(new CustomEvent('dharma:toggle-padas'));
         return;
       }
-      if (event.key === 'i' || event.key === 'I') {
+      // T and I both turn Roman transliteration (IAST) on or off.
+      if (event.key === 'i' || event.key === 'I' || event.key === 't' || event.key === 'T') {
         event.preventDefault();
         window.dispatchEvent(new CustomEvent('dharma:toggle-iast'));
         return;

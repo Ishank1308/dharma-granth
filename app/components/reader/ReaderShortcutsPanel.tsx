@@ -7,7 +7,7 @@ const KEYS = [
   ['[ / ]', 'Pada Jump'],
   ['S', '4-Step Studio'],
   ['W', 'Word Lens'],
-  ['I', 'IAST Toggle'],
+  ['T / I', 'IAST Toggle'],
   ['N', 'Study Note'],
   ['B', 'Save Verse'],
   ['F', 'Focus Mode'],
