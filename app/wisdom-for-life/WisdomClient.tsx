@@ -403,7 +403,8 @@ function WisdomTopicCard({
               <span>Curated Verses ({topic.verses.length})</span>
             </p>
             <div className="flex flex-wrap gap-1.5">
-              {topic.verses.map((verse) => (
+              {/* Three references show the range of sources; the rest open on the topic page. */}
+              {topic.verses.slice(0, 3).map((verse) => (
                 <span
                   key={verse.id}
                   className="editorial-meta-pill bg-stone-100/90 dark:bg-stone-900/90 border-stone-300/70 dark:border-stone-800 text-stone-700 dark:text-stone-300"
@@ -411,6 +412,9 @@ function WisdomTopicCard({
                   {verse.referenceDisplay}
                 </span>
               ))}
+              {topic.verses.length > 3 && (
+                <span className="editorial-meta-pill text-dharma-muted">+{topic.verses.length - 3} more</span>
+              )}
             </div>
           </div>
         </div>

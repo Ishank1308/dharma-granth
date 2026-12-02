@@ -418,8 +418,9 @@ export function MobileNavDrawer({
                   <div key={group.name} className="space-y-1.5">
                     <div className="flex items-center gap-1.5 px-1 text-[10.5px] font-semibold text-saffron-700 dark:text-saffron-300">
                       <GroupIcon className="h-3 w-3 shrink-0" aria-hidden="true" />
+                      <span data-bi="en" className="uppercase tracking-wider">{group.nameEn}</span>
+                      <span data-bi="sep" aria-hidden="true">·</span>
                       <span lang="hi" data-bi="hi" className="font-devanagari">{group.name}</span>
-                      <span data-bi="en-only" className="uppercase tracking-wider">{group.nameEn}</span>
                     </div>
                     <div className="flex flex-wrap gap-1.5">
                       {group.items.map((item) => (
@@ -427,13 +428,14 @@ export function MobileNavDrawer({
                           key={item.href}
                           href={item.href}
                           onClick={onClose}
-                          className={`inline-flex min-h-[44px] items-center rounded-xl border px-3 py-2 text-xs font-semibold transition active:scale-95 ${
+                          className={`inline-flex min-h-[44px] items-center gap-1 rounded-xl border px-3 py-2 text-xs font-semibold transition active:scale-95 ${
                             isActive(item.href)
                               ? 'border-saffron-400 bg-saffron-500/10 text-saffron-700 dark:text-saffron-300 font-bold'
                               : 'border-dharma-border/80 bg-dharma-bg text-dharma-muted hover:border-saffron-300 hover:text-dharma-text'
                           }`}
                         >
-                          {item.label}
+                          <span data-bi="en">{item.labelEn}</span>
+                          <span lang="hi" data-bi="hi" className="font-devanagari font-normal">{item.label}</span>
                         </Link>
                       ))}
                     </div>

@@ -112,12 +112,11 @@ export const discoveryGroups: DiscoveryGroup[] = [
 export const desktopDiscoveryItems = discoveryGroups.flatMap((group) => group.items);
 
 export const desktopPersonalItems = [
-  { label: 'दैनिक साधना', href: '/practice/' },
-  { label: 'सुरक्षित श्लोक', href: '/practice/bookmarks/' },
-  { label: 'स्वाध्याय डायरी', href: '/practice/journal/' },
-  { label: 'कथा-दर्शन', href: '/story/' },
-  { label: 'संग्रह', href: '/collections/' },
-  { label: 'ऐच्छिक सहयोग', href: '/contribute/' },
+  { label: 'दैनिक साधना', labelEn: 'Daily practice', href: '/practice/' },
+  { label: 'सुरक्षित श्लोक', labelEn: 'Saved verses', href: '/practice/bookmarks/' },
+  { label: 'स्वाध्याय डायरी', labelEn: 'Journal', href: '/practice/journal/' },
+  { label: 'कथा-दर्शन', labelEn: 'Stories', href: '/story/' },
+  { label: 'संग्रह', labelEn: 'Collections', href: '/collections/' },
 ];
 
 export interface DrawerItem {

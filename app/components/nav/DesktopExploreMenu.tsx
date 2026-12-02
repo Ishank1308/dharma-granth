@@ -86,10 +86,12 @@ export function DesktopExploreMenu({
               const GroupIcon = group.icon;
               return (
                 <div key={group.name} className="space-y-1.5">
-                  <div className="flex items-center gap-1.5 px-2 pb-1 text-[11px] font-bold text-saffron-700 dark:text-saffron-300">
-                    <GroupIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                    <span lang="hi" data-bi="hi" className="font-devanagari">{group.name}</span>
-                    <span data-bi="en-only" className="uppercase tracking-wider">{group.nameEn}</span>
+                  <div className="flex items-start gap-1.5 px-2 pb-1 text-[11px] font-bold text-saffron-700 dark:text-saffron-300">
+                    <GroupIcon className="mt-px h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                    <span className="min-w-0">
+                      <span data-bi="en" className="block uppercase tracking-wider">{group.nameEn}</span>
+                      <span lang="hi" data-bi="hi" className="block font-devanagari font-semibold">{group.name}</span>
+                    </span>
                   </div>
                   <div className="space-y-0.5">
                     {group.items.map((item) => {
@@ -108,11 +110,11 @@ export function DesktopExploreMenu({
                             <ItemIcon className="h-3.5 w-3.5" aria-hidden="true" />
                           </span>
                           <div className="min-w-0 flex-1">
-                            <span lang="hi" className="block font-devanagari text-xs font-bold text-dharma-text">
-                              {item.label}
-                            </span>
-                            <span className="mt-0.5 block text-[11px] text-dharma-muted line-clamp-1">
+                            <span className="block text-xs font-bold text-dharma-text">
                               {item.labelEn}
+                            </span>
+                            <span lang="hi" className="mt-0.5 block font-devanagari text-[11px] text-dharma-muted line-clamp-1">
+                              {item.label}
                             </span>
                           </div>
                         </Link>
@@ -129,9 +131,10 @@ export function DesktopExploreMenu({
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="inline-flex min-h-[32px] items-center rounded-lg px-2.5 py-1 text-xs font-semibold text-dharma-muted transition hover:bg-dharma-bg hover:text-saffron-700 dark:hover:text-saffron-300"
+                  className="inline-flex min-h-[32px] items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold text-dharma-muted transition hover:bg-dharma-bg hover:text-saffron-700 dark:hover:text-saffron-300"
                 >
-                  {item.label}
+                  <span data-bi="en">{item.labelEn}</span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari font-normal">{item.label}</span>
                 </Link>
               ))}
             </div>
@@ -139,7 +142,7 @@ export function DesktopExploreMenu({
               href="/about/funding/"
               className="text-[11px] font-medium text-dharma-muted hover:text-dharma-text underline-offset-2 hover:underline"
             >
-              वित्तीय पारदर्शिता
+              Funding · <span lang="hi" className="font-devanagari">वित्तीय पारदर्शिता</span>
             </Link>
           </div>
         </div>
