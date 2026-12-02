@@ -1,0 +1,236 @@
+# Matsya Purana व्याख्या: review note (cumulative)
+
+**Status:** 360 verses not yet on master are ready to publish (15:14 to 22:88), files mpv000 to mpv048, out of 3,431 missing in this part (chapters 7 to 99; chapters 100 to 176 and the Sense verses are in part-b/ from another thread). Confidence: 355 high, 5 low, 0 medium. More parts follow, one run at a time. Keys are plain `chapter:verse` (site chapter = adhyaya; chapters 1 to 6 have no verses). Keys already on master (checked at 86a694a6) are left out: 362 in this rebuild.
+
+**How checked:** every entry was drafted from the Sanskrit by one writer and verified by a separate reader against the Sanskrit and the chapter (speaker, meaning, quoted words, outside quotations, invented detail, theology, caveats, warmth), who set high or low. Every file passed `chkv.sh` and ran cleanly at handover. Because the larger model had hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for Kurma. The e-text has almost no printed Hindi and few speaker labels, so every entry is translated from the Sanskrit. The two model entries (7:1, 7:2) were written by the lead and verified separately.
+
+## Low confidence (Sanskrit corrupt or ambiguous)
+
+- 18:9: Text unclear whether avahana and agnaukarana are included or omitted (no negation printed); explanation says so.
+- 21:36: Second half-line is syntactically unclear (speaker and sense of 'bhrashta'); the explanation says so plainly.
+- 22:50: Names are mostly unidentifiable and possibly corrupt; meanings are conjectural.
+- 22:51: Kripuchandra looks corrupt; several places not identifiable.
+- 22:76: Names such as Kardamala and Dindipunyakara are possibly corrupt and not identifiable.
+
+## Caveats added
+
+- **HINSA** (1): 22:60
+- **PHAL** (85): 15:14, 15:17, 15:19, 15:31, 15:39, 15:40, 15:43, 16:54, 17:1, 17:5, 17:8, 17:10, 17:21, 17:22, 17:30, 17:31, 17:32, 17:33, 17:34, 17:35, 17:36, 17:63, 17:71, 18:26, 19:11, 19:12, 21:8, 21:39, 21:40, 21:41, 22:2, 22:4, 22:6, 22:7, 22:8, 22:9, 22:10, 22:11, 22:12, 22:13, 22:14, 22:15, 22:16, 22:17, 22:18, 22:19, 22:20, 22:21, 22:22, 22:24, 22:25, 22:26, 22:27, 22:28, 22:29, 22:30, 22:31, 22:32, 22:33, 22:34, 22:35, 22:36, 22:37, 22:38, 22:39, 22:40, 22:41, 22:42, 22:43, 22:44, 22:47, 22:53, 22:54, 22:55, 22:58, 22:60, 22:64, 22:66, 22:70, 22:71, 22:74, 22:77, 22:80, 22:84, 22:86
+- **VARNA** (28): 15:14, 15:17, 15:21, 16:2, 16:7, 16:8, 16:12, 16:13, 16:14, 16:15, 16:16, 16:29, 16:30, 16:43, 16:46, 17:12, 17:13, 17:41, 17:46, 17:51, 17:64, 17:70, 17:71, 18:2, 18:3, 18:8, 20:13, 20:23
+- **STRI** (10): 16:41, 16:53, 16:54, 17:44, 19:10, 20:27, 20:30, 20:31, 20:32, 22:6
+- **NARAK** (1): 18:24
+- **ATMA** (3): 20:14, 20:16, 21:23
+- **NINDA** (2): 16:16, 16:17
+- **BALI** (19): 15:34, 17:31, 17:32, 17:33, 17:34, 17:35, 19:8, 20:5, 20:6, 20:7, 20:8, 20:9, 20:10, 20:11, 20:12, 20:13, 20:26, 20:27, 22:6
+
+## Other entries with a review note
+
+- 15:14: Pada-ja (shudra) mention; VARNA and PHAL caveats added.
+- 15:17: PHAL caveat; kshatriya-grouping of pitrs is a varna-linked classification, so VARNA added.
+- 15:19: PHAL caveat (kama-bhoga fruit).
+- 15:21: Varna-linked grouping of pitr classes; VARNA caveat.
+- 15:24: Ekashtaka identification is as the verse states; no Hindi on site.
+- 15:31: Ritual procedure with fruit claim; PHAL caveat.
+- 15:32: Text 'प्राणाव्' appears corrupt (likely 'पाणौ'); explanation follows the standard rule, editor should check.
+- 15:34: Meat and fish named as offerings (BALI caveat); 'पाठीन' identification uncertain. Verse 15:35 is not in this batch.
+- 15:37: Several plant names (निष्पाव, राजमाष, पारिभद्र, अटरूषक) cannot be identified with certainty.
+- 15:38: Item 'उदार' not identifiable with certainty.
+- 15:39: PHAL caveat (reciprocal blessing claim).
+- 15:40: PHAL caveat; pitr-karya ranked above deva-karya as the verse states.
+- 15:43: PHAL caveat (phala-shruti closing the chapter); the addressed 'वः' means the listeners, not the reader.
+- 16:1: First verse of chapter 16; chapter heading ignored.
+- 16:2: Question about which dvijas to feed or avoid; VARNA caveat.
+- 16:7: Eligibility list for Brahmin guests; VARNA caveat.
+- 16:8: Continued eligibility list for Brahmin guests (VARNA); 'मन्त्री' sense uncertain.
+- 16:11: Word 'विट्पीतम्' unclear in the text; sense uncertain.
+- 16:12: Brahmin eligibility list continues; VARNA caveat.
+- 16:13: Summary of eligible Brahmin guests; VARNA caveat added.
+- 16:14: Exclusion list naming bodily conditions and birth status; VARNA caveat. Meanings of 'कुण्ड', 'गोल' per tradition; editor should read first.
+- 16:15: Exclusion list; includes birth-order and occupation-based exclusions (VARNA); 'नियुक्तात्मा' sense uncertain.
+- 16:16: Exclusion by region/community and doctrine; VARNA and NINDA caveats. Names like Trishanku/Barbara/Drava/Vita are as printed; editor should read first.
+- 16:17: Exclusion of people with outward marks (liṅgin); NINDA caveat added.
+- 16:20: Celibacy and purity rules for guests and host; traditional ritual rule, not advice.
+- 16:24: Procedural verse; 'te' and 'tasya' referents unclear in the e-text.
+- 16:26: List of ritual items; some items cannot be fixed with certainty.
+- 16:29: Treats brahmin guests as the honoured recipients; VARNA caveat added.
+- 16:30: Numbers of brahmins for deva and pitri portions; VARNA caveat added.
+- 16:32: Procedural verse; details left to the performer's own grihya-sutra.
+- 16:33: Ritual procedure; the text of the last pada is terse.
+- 16:35: Count and allocation of six piṇḍas not given in this verse.
+- 16:38: Meaning of 'lepabhāgin' given as in the tradition.
+- 16:41: Offering for wives of ancestors; STRI caveat added.
+- 16:43: Etymology of 'anvāhāryaka'; VARNA caveat for the dvija reference.
+- 16:46: 'Sārvavarṇika' vikira offering; VARNA caveat added.
+- 16:48: Warning that shraddha is destroyed if deva portions not first and last; ritual rule.
+- 16:52: Piṇḍas given to cow, goat or brahmins; no sacrifice stated.
+- 16:53: Wife eats the middle piṇḍa (continues in next verse); STRI caveat added.
+- 16:54: Wife's mantra for progeny; STRI and PHAL caveats added.
+- 16:56: Restraints for the shraddha day, including a brief mention of sexual restraint; kept non-graphic.
+- 16:57: Terse text; 'nirudvāsya' read as 'after dismissing the guests'.
+- 16:58: Likely end of ch. 16 merged with last verse; astronomical/rashi timing; Hindi absent.
+- 17:1: Chapter 17 begins; heading ignored; the Sanskrit names Viṣṇu as source of the teaching.
+- 17:2: List of astronomical and lunar occasions; some terms (yugma, sāmānya) are technical and uncertain.
+- 17:4: List of tithis; reason for their importance is given in the next verse.
+- 17:5: 'Akṣaya' merit of yugādi days; PHAL caveat added.
+- 17:8: Tithi list closing with akshaya-fruit claim; PHAL caveat added.
+- 17:10: Thousand-year merit promise for water and sesame; PHAL caveat added.
+- 17:12: Invitation of brahmins as per shraddha practice; VARNA caveat added.
+- 17:13: Qualities and number of brahmins invited; VARNA caveat added.
+- 17:18: Word 'खपवित्राणि' looks slightly corrupt; sense of the verse is still clear; reason for three vessels is not stated in the verse.
+- 17:21: Merit of silver; PHAL caveat added.
+- 17:22: Claim of akshaya fruit for water offered with faith; PHAL caveat added. Verse 23 is not in the key list.
+- 17:30: Months of satisfaction promised for offerings; PHAL caveat added.
+- 17:31: Meat offerings and months of satisfaction; BALI and PHAL caveats added.
+- 17:32: Species names (parshata, enaja) uncertain; BALI and PHAL caveats added.
+- 17:33: Meat offerings, months of satisfaction; BALI and PHAL caveats added.
+- 17:34: Dairy and meat offerings, month counts; BALI and PHAL caveats added. Ruru identification traditional.
+- 17:35: Identity of 'vardhrinasa' and 'kalashaka' uncertain; BALI and PHAL caveats added.
+- 17:36: Closing of the duration list; PHAL caveat added.
+- 17:39: Identity of mandala-brahmana unclear.
+- 17:41: Food of all varnas; VARNA caveat added.
+- 17:44: Mentions abandoned women of the family and those without last rites; STRI caveat added.
+- 17:46: Pinda-offering with food of all varnas; VARNA caveat added.
+- 17:48: Ritual posture terms are compressed; exact construction uncertain, gist clear.
+- 17:51: Gifts to brahmins as in traditional shraddha; VARNA caveat added.
+- 17:57: Ucchishta (leftover) rule mentions servant class; read neutrally.
+- 17:63: Phala-shruti (all desires); mentions those without upanayana.
+- 17:64: Varna rule: shudra performs the rite without mantras; read neutrally.
+- 17:70: Varna-based ritual rule for shudra; caveat added.
+- 17:71: Varna ranking plus phala-shruti; the last verse of chapter 17.
+- 18:1: Chapter 18 begins here; the first verse carries a digitisation heading that is ignored.
+- 18:2: Varna-wise impurity periods (the text lists these durations); caveat added.
+- 18:3: Impurity periods by varna and age; the exact scope of 'paratah' is uncertain in the Sanskrit; caveat added.
+- 18:7: Ritual of hanging a water/milk vessel for the departed; tradition-specific.
+- 18:8: Varna-ordered feeding of brahmins; caveat added.
+- 18:14: Mentions vrishotsarga (release of a bull) and gifts of cow; no sacrifice.
+- 18:16: The sense of 'grihastha' in this verse is unclear; editor to check.
+- 18:18: English field on the site is stray OCR of a colophon; the Sanskrit has none.
+- 18:24: Strong condemnation of omitting ekoddishta; NARAK caveat used for the downward fall; editor to read.
+- 18:26: Phala-shruti comparing a year of gifts to the ashvamedha.
+- 18:28: Terse text on sapindikarana; read here as release from the preta state, the traditional sense.
+- 18:29: Genealogical counting rule (sapindya through seven persons); ritual terms such as lepa explained in the traditional sense.
+- 19:7: Traditional teaching on rebirth forms and the food reaching each; presented as the text's belief.
+- 19:8: Mentions meat (amisha) only as the food of the rakshasa state; BALI caveat added.
+- 19:9: Traditional teaching on rebirth forms; the food of the preta state is described as blood and water in the text.
+- 19:10: Women (kanta) appear in a list of enjoyments; STRI caveat added.
+- 19:11: Phalashruti: worldly and spiritual rewards promised for shraddha; PHAL caveat added.
+- 19:12: Phalashruti plus a teaser of the Kaushika story told in the next chapter; PHAL caveat added.
+- 20:1: Site Hindi text attached to this key is from a different passage (Pururava story) and does not match the Sanskrit; explanation follows the Sanskrit.
+- 20:3: Names rendered as in the e-text (श्वसृपः); the verse is a name-list.
+- 20:5: Brothers resolve to eat the cow they were guarding; BALI caveat added, the story does not endorse cow-eating.
+- 20:6: Brothers rationalise killing the cow as a shraddha offering; BALI caveat added.
+- 20:7: Brothers agree to the shraddha-cow plan; BALI caveat added.
+- 20:8: Ritual arrangement of the shraddha around the slain cow; BALI caveat added.
+- 20:9: Shraddha performed with devotion to the pitris; BALI caveat added.
+- 20:10: Brothers lie to their teacher about the cow; BALI caveat added.
+- 20:11: The text itself calls the act cruel; BALI caveat added.
+- 20:12: Rebirth as hunters, with memory of past life; BALI caveat added.
+- 20:13: Karmic explanation of the hunter rebirth; the term vyadha is descriptive here and no community is disparaged; VARNA and BALI caveats added.
+- 20:14: Mentions fasting (anashana) as renunciation; ATMA caveat added.
+- 20:16: Fasting unto death at a tirtha is narrated; ATMA caveat added.
+- 20:18: Name-list; the interpretation of individual names is conjectural and kept light.
+- 20:19: Verse describes ascetics tempted by a king amid women; kept non-graphic.
+- 20:23: Nishkama yogis become dvijottama; birth-rank language, VARNA caveat added.
+- 20:25: Ability to understand animal speech is the text's claim, presented as tradition.
+- 20:26: Reveals the queen as the cow of the earlier episode; BALI caveat added.
+- 20:27: Queen described as brahmavadini; BALI and STRI caveats added.
+- 20:28: Mild romantic vignette of insects; kept brief.
+- 20:30: Brief non-graphic compliment on a woman's form spoken by an insect; STRI caveat added.
+- 20:31: Compliment on a woman's beauty and sweetness; non-graphic, STRI caveat added.
+- 20:32: Wife's dependence described by a quarrelling male ant; STRI caveat added.
+- 20:34: Second half-line syntax is somewhat obscure; sense given in general terms.
+- 20:37: Brief, non-graphic note on a mild erotic allusion; syntax of 'mohanaya' unclear.
+- 20:38: Site Hindi for 20:32-20:38 belongs to the Yayati story and is misplaced; followed the Sanskrit.
+- 21:1: First verse of the chapter: heading stripped; the half-verse is printed twice in the e-text.
+- 21:7: Speaker change inside the verse: father asks, sons answer.
+- 21:8: Promise of wealth and villages for a morning recitation (PHAL).
+- 21:9: The verse names seven chakravakas while the story speaks of four; kept as printed.
+- 21:18: First half-line syntax is unclear; sense given with caution.
+- 21:23: A threat 'I will not live' in anger; ATMA caveat added.
+- 21:25: The sentence continues into 21:26.
+- 21:28: The verse repeats 21:9 word for word.
+- 21:29: The Sanskrit 'ताभ्याम्' (by the two) is unclear as to who spoke; sense of the king's fall and recall is clear.
+- 21:30: Name Babhravya/Subalaka merged in one half-line; kept as printed.
+- 21:33: Verse speaks of the greatness of shraddha; subject (the king) inferred from the next verse.
+- 21:37: Half-line division and speakers are unclear in the printed text.
+- 21:39: Phala-shruti closing the Brahmadatta story; PHAL added.
+- 21:40: Phala-shruti about pitrs granting sons and kingdom; the sentence continues into the next verse.
+- 21:41: Phala-shruti (merit for hearing, reciting); PHAL added. Closes adhyaya 21.
+- 22:1: Heading label 'मत्स्य-पुराण २२' ignored; speaker (sages to Suta) inferred.
+- 22:2: Technical muhurta names (abhijit, rauhina) are not fully explained by the verse; PHAL added.
+- 22:4: Tirtha merit claim; PHAL added. Pitamaha read as Brahma, noted as unnamed.
+- 22:6: Aswamedha (animal sacrifice) and preference for sons mentioned; PHAL, BALI and STRI added.
+- 22:7: Tirtha merit; PHAL added.
+- 22:8: Identity of Vimaleshvara uncertain; PHAL added.
+- 22:9: Location of Vateshvara not identified in the verse; PHAL added.
+- 22:10: List of tirtha names; several identifications uncertain; PHAL added.
+- 22:11: Identities of Mitrapada and Kedara uncertain; PHAL added.
+- 22:12: Nimisha identified with the Purana's own narrative setting; PHAL added.
+- 22:13: Identification of Gangodbheda and the co-presence of Yajnavaraha and Shiva follow the verse; PHAL added.
+- 22:14: Etymology of Naimisha from the wider tradition, only hinted in the verse; PHAL added.
+- 22:15: Praise of Naimisha; PHAL added.
+- 22:16: Promise of reaching Narayana's abode; PHAL added. Location of Kritashaucha not given.
+- 22:17: Location of Ikshumati not given; PHAL added.
+- 22:18: Tirtha merit; PHAL added.
+- 22:19: Identification of Iravati uncertain; PHAL added.
+- 22:20: List of river names; several identifications uncertain; PHAL added.
+- 22:21: Jambumarga location not given; PHAL added (crore-fold merit).
+- 22:22: Nilakunda location not given; PHAL added.
+- 22:24: List of tirthas; several identifications uncertain; PHAL added.
+- 22:25: Equates tirthas with Gaya pinda-dana; PHAL added.
+- 22:26: Completes the sentence begun in the previous verse; Omkara and Kapilodaka locations uncertain; PHAL added.
+- 22:27: Compares merit with Kurukshetra; Chandavega identification uncertain; PHAL added.
+- 22:28: Claims removal of all diseases; not a substitute for medical care; PHAL added.
+- 22:29: Tirtha merit; location of Kayavarohana not given; PHAL added.
+- 22:30: List of tirtha names; some identifications uncertain; PHAL added.
+- 22:31: Identification of tirthas other than Tapati uncertain; PHAL added.
+- 22:32: List of tirtha names; identifications uncertain; PHAL added.
+- 22:33: List of tirtha names; identifications uncertain; PHAL added.
+- 22:34: List of names; Shatarudra, Shatahva and Gharghara identification uncertain; PHAL added.
+- 22:35: Closing of a tirtha list; PHAL added.
+- 22:36: Endless-merit claim for shraddha; PHAL added.
+- 22:37: List of tirtha names; modern identifications are traditional, not stated in the verse; PHAL added.
+- 22:38: List of tirtha names; identifications uncertain; PHAL added.
+- 22:39: Closing of the second list; Meghakara not located; PHAL added.
+- 22:40: Completes the Meghakara description; identifications uncertain; PHAL added.
+- 22:41: List of names; Samalanatha, Chakravaka, Charmakota not identified; PHAL added.
+- 22:42: List of names; modern identifications are traditional; PHAL added.
+- 22:43: Closes the pitri-tirtha list; Shrirangam identification traditional; PHAL added.
+- 22:44: Phala-shruti (sins removed by sight of tirthas); PHAL caveat added.
+- 22:45: Kudmala is not clearly identifiable.
+- 22:47: Phala-shruti with hyperbolic multiples; PHAL caveat added.
+- 22:48: Several names (Shriparni, Jaya, Shivadhara) cannot be identified with certainty.
+- 22:49: Names like Elapura and Bhadratirtha not identifiable.
+- 22:52: Several names unidentifiable; meanings given only from the words.
+- 22:53: Presents divine presence as reason for greater merit; PHAL caveat added.
+- 22:54: Gift-merit promised; PHAL caveat added.
+- 22:55: Merit multiples promised; PHAL caveat added.
+- 22:56: Final phrase sarvantarajalavaha is obscure; translation tentative.
+- 22:57: Pratika and the reason for the river's splitting are not explained; text kept descriptive.
+- 22:58: Merit multiples promised; PHAL caveat added.
+- 22:60: Killing of the asura Namuchi and merit promise; HINSA and PHAL caveats added.
+- 22:61: Vaishvanaralaya not identifiable.
+- 22:62: Swamitirtha, Malandara and Chandrika not identifiable.
+- 22:63: Meaning of 'uttara' and the reading 'vaatha' are uncertain.
+- 22:64: Unending merit promised; PHAL caveat added.
+- 22:65: Vindhyayoga and Kubjabhra not identifiable.
+- 22:66: Merit promised; PHAL caveat added.
+- 22:67: Attahasa not identifiable; sage-names only noted.
+- 22:68: Meaning of Shankhoddhara and Hayatirtha uncertain.
+- 22:69: Several names unidentifiable; 'nilaparvata' and 'ramatirtha' ambiguous.
+- 22:70: Merit promised; PHAL caveat added; Ashvatirtha not identifiable.
+- 22:71: Promise of the highest state; PHAL caveat added.
+- 22:73: Several names unidentifiable; interpretation of 'bhadrakala' is a reading of the word only.
+- 22:74: Highest goal promised; PHAL caveat added. Places not identified.
+- 22:75: Karaviras/Kolhapur identification is traditional only; names unidentifiable.
+- 22:77: Promise of unending fruit; PHAL caveat added.
+- 22:78: The speaker's 'I' is quoted from the verse.
+- 22:80: Ritual injunction and crore-fold merit; PHAL caveat added.
+- 22:81: Ritual timing rules; not an instruction for the reader.
+- 22:82: Ritual timing prohibition; 'rakshasi vela' is a time name, not about any community.
+- 22:83: Ritual timing rules.
+- 22:84: Ritual timing and promise of endless fruit; PHAL caveat added.
+- 22:85: Dauhitra is the daughter's son; 'khadgapatra' is obscure.
+- 22:86: Etymology of 'kutapa' given in the verse; merit-language, PHAL caveat added.
+- 22:87: Ritual timing rules; counting of the five muhurtas is as read from the verse.
+- 22:88: Kusha and sesame as protectors of shraddha, born of Vishnu's body in the verse's story.
