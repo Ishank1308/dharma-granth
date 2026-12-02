@@ -151,7 +151,7 @@ test('a wide table scrolls inside its own box, and a keyboard can reach it', asy
 
 for (const theme of ['sunset', 'night'] as const) {
   test(`axe [${theme}]: the open contents list and the table box`, async ({ page }) => {
-    await page.addInitScript((t) => localStorage.setItem('dharma-theme', t), theme);
+    await page.addInitScript((t) => (localStorage.setItem('dharma-theme', t), localStorage.setItem('dharma-theme-chosen', '1')), theme);
     await open(page, '/festivals/diwali/');
     await page.locator('.on-this-page summary').click();
     await page.waitForTimeout(400);

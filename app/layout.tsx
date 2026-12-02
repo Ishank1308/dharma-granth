@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { SiteNav } from "@/app/components/SiteNav";
 import { SiteFooter } from "@/app/components/SiteFooter";
 import { getSiteShellData } from "@/lib/site-shell-data";
-import { DEFAULT_THEME, THEME_IDS } from "@/lib/site-theme";
+import { DEFAULT_THEME, THEME_CHOSEN_KEY, THEME_IDS } from "@/lib/site-theme";
 import { ThemeProvider } from "@/app/components/ThemeProvider";
 import { PageTransition } from "@/app/components/motion/PageTransition";
 import { RouteTransitions } from "@/app/components/motion/RouteTransitions";
@@ -47,16 +47,23 @@ const THEME_INIT_SCRIPT = `
     var saved = localStorage.getItem('dharma-theme');
     // Light is the existing sunset palette; Dark is the existing night palette.
     // Migrate old preferences before first paint so neither page nor toolbar flashes.
+    // A saved 'night' counts only if the reader chose it (lib/site-theme.ts THEME_CHOSEN_KEY):
+    // Dark used to be saved for every visitor as the default.
+    var chosen = localStorage.getItem(${JSON.stringify(THEME_CHOSEN_KEY)}) === '1';
     var lightLegacy = saved === 'sunset' || saved === 'day' || saved === 'paper' || saved === 'light';
-    var darkLegacy = saved === 'night' || saved === 'dark';
     var normalized = lightLegacy ? 'sunset'
-      : darkLegacy ? 'night'
+      : saved === 'night' ? (chosen ? 'night' : ${JSON.stringify(DEFAULT_THEME)})
+      : saved === 'dark' ? 'night'
       : saved === 'auto'
         ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'sunset')
         : ${JSON.stringify(DEFAULT_THEME)};
     document.documentElement.setAttribute('data-theme', normalized);
-    if (saved !== normalized) {
-      try { localStorage.setItem('dharma-theme', normalized); } catch (e) {}
+    // Only a stored preference is rewritten; a first visit saves nothing until the reader picks.
+    if (saved !== null && saved !== normalized) {
+      try {
+        localStorage.setItem('dharma-theme', normalized);
+        if (normalized === 'night') localStorage.setItem(${JSON.stringify(THEME_CHOSEN_KEY)}, '1');
+      } catch (e) {}
     }
   } catch (e) {}
   // Data Saver (lib/performance-mode.ts decides it the same way at hydration), so no chapter or

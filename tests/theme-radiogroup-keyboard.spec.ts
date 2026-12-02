@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 test('two-theme radiogroup supports arrow keys and one tab stop', async ({ page }) => {
   await page.setViewportSize({ width: 1900, height: 950 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.addInitScript(() => localStorage.setItem('dharma-theme', 'night'));
+  await page.addInitScript(() => (localStorage.setItem('dharma-theme', 'night'), localStorage.setItem('dharma-theme-chosen', '1')));
   await page.goto('/');
 
   const themes = page.getByRole('radiogroup', { name: 'Color theme' });

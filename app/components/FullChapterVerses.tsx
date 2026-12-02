@@ -291,7 +291,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
   const focusLoaded = useEverTrue(focusModeOpen);
   const readerSettingsLoaded = useEverTrue(readerSettingsOpen);
 
-  // The Aa sheet holds reading depth, the recitation view and what read-aloud speaks, and its code
+  // The Aa sheet holds reading depth, and the recitation view, and its code
   // is fetched when it first opens. Fetch it once the chapter is at rest as well, so the service
   // worker has it saved and a reader who then goes offline can still open it. Skipped when the
   // reader or the browser asks to save data; the sheet then loads on first open, as before.

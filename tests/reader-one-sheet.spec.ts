@@ -163,7 +163,7 @@ for (const theme of ['sunset', 'night'] as const) {
   test(`the chapter's Aa sheet passes the accessibility audit in the ${theme} theme`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.emulateMedia({ reducedMotion: 'reduce' });
-    await page.addInitScript((t) => localStorage.setItem('dharma-theme', t), theme);
+    await page.addInitScript((t) => (localStorage.setItem('dharma-theme', t), localStorage.setItem('dharma-theme-chosen', '1')), theme);
     await page.goto(gitaChapter);
     await expect(page.locator('article.verse-card:not(.vt)').first()).toBeVisible();
     await openAaSheet(page);

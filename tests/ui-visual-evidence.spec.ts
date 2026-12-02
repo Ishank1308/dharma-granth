@@ -32,7 +32,7 @@ const OUT = 'ui-audit-screenshots';
 async function prepare(page: Page, url: string, theme: typeof THEMES[number], width: number) {
   await page.setViewportSize({ width, height: width >= 768 ? 900 : 844 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.addInitScript((name) => localStorage.setItem('dharma-theme', name), theme);
+  await page.addInitScript((name) => (localStorage.setItem('dharma-theme', name), localStorage.setItem('dharma-theme-chosen', '1')), theme);
   await page.goto(url);
   await page.waitForLoadState('networkidle');
   await expect(page.locator('h1').first()).toBeVisible();

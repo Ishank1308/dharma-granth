@@ -13,7 +13,6 @@ import {
   Info,
   Maximize2,
   Minimize2,
-  Volume2,
 } from 'lucide-react';
 import { VISUAL_CONCEPTS, type VisualConceptData, type VisualLayerRing, type FlowNode } from '@/data/visual-concepts';
 import { triggerTactileFeedback, playSoundEffect } from '@/lib/haptics';

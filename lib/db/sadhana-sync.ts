@@ -31,6 +31,7 @@ const DHARMA_LOCALSTORAGE_KEYS = [
   'dharma-bookmarks-v1',
   'dharma-history-v1',
   'dharma-theme',
+  'dharma-theme-chosen',
   'dharma_study_notes',
   'dharma_study_highlights',
   'dharma_study_progress',

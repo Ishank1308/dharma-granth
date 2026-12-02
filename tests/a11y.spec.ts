@@ -38,7 +38,7 @@ for (const theme of THEMES) {
         test.slow();
       }
       await page.emulateMedia({ reducedMotion: 'reduce' });
-      await page.addInitScript((t) => localStorage.setItem('dharma-theme', t), theme);
+      await page.addInitScript((t) => (localStorage.setItem('dharma-theme', t), localStorage.setItem('dharma-theme-chosen', '1')), theme);
       await page.goto(path);
       await page.waitForLoadState('networkidle');
       // Scroll through so scroll-triggered sections appear, then let fades finish.
@@ -82,7 +82,7 @@ async function audit(page: import('@playwright/test').Page, label: string) {
 for (const theme of THEMES) {
   test(`a11y [${theme}]: search modal with results`, async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
-    await page.addInitScript((t) => localStorage.setItem('dharma-theme', t), theme);
+    await page.addInitScript((t) => (localStorage.setItem('dharma-theme', t), localStorage.setItem('dharma-theme-chosen', '1')), theme);
     await page.goto('/scriptures/');
     await page.waitForLoadState('networkidle');
     await page.getByRole('button', { name: /खोजें|Search/ }).first().click();
@@ -95,7 +95,7 @@ for (const theme of THEMES) {
   test(`a11y [${theme}]: mobile navigation menu`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.emulateMedia({ reducedMotion: 'reduce' });
-    await page.addInitScript((t) => localStorage.setItem('dharma-theme', t), theme);
+    await page.addInitScript((t) => (localStorage.setItem('dharma-theme', t), localStorage.setItem('dharma-theme-chosen', '1')), theme);
     await page.goto('/scriptures/');
     await page.waitForLoadState('networkidle');
     await page.getByRole('button', { name: /नेविगेशन मेनू खोलें|Open navigation menu/ }).click();

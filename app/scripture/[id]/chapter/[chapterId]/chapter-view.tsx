@@ -33,6 +33,7 @@ import { ChapterPartRedirect } from '@/app/components/ChapterPartRedirect';
 import { scriptureVibe, vibeAttrs } from '@/lib/scripture-vibes';
 import { sceneAttrs } from '@/lib/chapter-scenes';
 import { photoAttrs } from '@/lib/scene-photos';
+import { toDevanagari } from '@/lib/verse-format';
 import { FolioMotion } from '@/app/components/motion/FolioMotion';
 import { chapterPainting } from '@/lib/chapter-paintings';
 import { jsonLdGraph } from '@/lib/jsonld-graph';
@@ -417,7 +418,11 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
       {/* A book's chapter opening, as an Apple large title: the chapter, its Sanskrit name and two quiet actions,
           nothing else between the reader and the first verse. The summary lives in "About this chapter" below. */}
       <header data-vt-hero className="mx-auto max-w-3xl px-4 pb-3 pt-4 sm:px-6 sm:pb-6 sm:pt-8">
-        {painting && <div className="chapter-painting" aria-hidden="true" />}
+        {painting && (
+          <div className="chapter-painting" aria-hidden="true">
+            <span className="art-glyph" data-glyph={toDevanagari(chapter.id)} />
+          </div>
+        )}
         <div className="flex flex-wrap items-center gap-2">
           {/* Phones only: from sm up the breadcrumb above already leads back to the book. */}
           <Link
