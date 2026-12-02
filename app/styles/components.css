@@ -982,13 +982,14 @@ html:is([data-ui-lang='hindi'], [data-ui-lang='sanskrit']) h1 > [data-bi='hi'][d
     font-size: var(--text-title-1);
     line-height: 1.3;
 }
-/* In the default द्विभाषी mode a control (a link, button, tab or menu item) shows its English half
-   only, so nav items and buttons stay on one line and read at a glance; headings, including a
-   heading inside a card that is a link, keep both languages. The Hindi half is tucked away rather
+/* In the default द्विभाषी mode a control (a link, button, tab or menu item) that has an English
+   half shows that half only, so nav items and buttons stay on one line and read at a glance. A
+   Hindi-only label (its English is data-bi="en-only") stays, and headings, including a heading
+   inside a card that is a link, keep both languages. The Hindi half is tucked away rather
    than removed, so it stays in the page for crawlers and in the control's name for screen readers
    and voice control. Choosing हिन्दी in the header shows the Hindi half instead (rules above). */
-html:not([data-ui-lang]) :is(a, button, [role='tab'], [role='menuitem'], [role='menuitemradio'], [role='option']) :is([data-bi='hi'], [data-bi='sep']):not(:is(h1, h2, h3, h4, h5, h6) *),
-html[data-ui-lang='bilingual'] :is(a, button, [role='tab'], [role='menuitem'], [role='menuitemradio'], [role='option']) :is([data-bi='hi'], [data-bi='sep']):not(:is(h1, h2, h3, h4, h5, h6) *) {
+html:not([data-ui-lang]) :is(a, button, [role='tab'], [role='menuitem'], [role='menuitemradio'], [role='option']):has([data-bi='en']) :is([data-bi='hi'], [data-bi='sep']):not(:is(h1, h2, h3, h4, h5, h6) *),
+html[data-ui-lang='bilingual'] :is(a, button, [role='tab'], [role='menuitem'], [role='menuitemradio'], [role='option']):has([data-bi='en']) :is([data-bi='hi'], [data-bi='sep']):not(:is(h1, h2, h3, h4, h5, h6) *) {
     /* Pinned to the corner of its containing block: left at its own spot, a tucked half inside a
        side-scrolling chip row would escape the row's clip and widen the page on phones. */
     position: absolute !important;
