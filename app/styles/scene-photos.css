@@ -1,13 +1,15 @@
-/* Designed pictures behind the verses (lib/scene-photos.ts, scripts/build-designed-art.mjs).
-   A chapter with a picture subject carries data-photo on its wrapper; the picture then replaces
-   the drawn scene (scenes.css) or painting (colour.css, "Chapter paintings") behind each verse's
-   Sanskrit panel and the chapter's opening picture. scene-photos.generated.css sets, per subject:
-     --photo        the picture (an inline SVG: the subject's colour and pattern)
+/* Real photographs and classical paintings behind the verses (lib/scene-photos.ts).
+   A chapter whose photo has been fetched (scripts/build-scene-photos.mjs) carries
+   data-photo on its wrapper; the photo then replaces the drawn scene (scenes.css) or
+   painting (colour.css, "Chapter paintings") behind each verse's Sanskrit panel and the
+   chapter's opening picture. scene-photos.generated.css sets, per photo:
+     --photo        the image (AVIF, WebP fallback)
      --photo-focus  the part of it kept in frame
-     --photo-fx     the light over it; the designed pictures use none, so the layers below stay idle
+     --photo-fx     the light moving over it: one of the --fx-* layers below
 
-   The picture holds still; a sunbeam crosses the panel now and then. A veil of the card's own
-   surface keeps the verse readable in every theme, so the picture reads as a faint wash.
+   Motion: the photo drifts and pushes in (20 seconds each way), and its light layer
+   moves on its own: embers rise, mist crosses, glints shimmer on water, dust drifts, stars
+   twinkle. A veil of the card's own surface keeps the verse readable in every theme.
    Under Reduce Motion and the quiet modes it holds still; Data Saver keeps the drawings
    and loads no photo; print and forced colours show no picture.
 
@@ -113,6 +115,14 @@
     filter: sepia(0.3) saturate(0.85);
 }
 
+@keyframes photo-drift {
+    from {
+        transform: scale(1.06) translate3d(-2.4%, 1.2%, 0);
+    }
+    to {
+        transform: scale(1.2) translate3d(2.4%, -1.6%, 0);
+    }
+}
 /* The light layer moves on its own clock, by transform, inside the overhang set below. */
 @keyframes photo-rise {
     to {
@@ -204,6 +214,17 @@
     animation: none !important;
 }
 @media (prefers-reduced-motion: no-preference) {
+    :root:not([data-low-power='true']):not([data-data-saver='true']):not([data-lite-mode='true']):not([data-reading-lite='true'])
+        [data-photo]
+        :is(.verse-card.book-verse, .verse-card.today-verse, .verse-card.single-verse)
+        .verse-folio[data-live]::before,
+    :root:not([data-low-power='true']):not([data-data-saver='true']):not([data-lite-mode='true']):not([data-reading-lite='true'])
+        [data-photo]
+        .verse-card.vt
+        .vt-leaf[data-live]::before {
+        animation: photo-drift 20s ease-in-out infinite alternate;
+        will-change: transform;
+    }
     :root:not([data-low-power='true']):not([data-data-saver='true']):not([data-lite-mode='true']):not([data-reading-lite='true'])
         [data-photo]
         :is(.verse-folio, .vt-leaf)[data-live]
