@@ -30,13 +30,13 @@ test.describe('reader', () => {
     expect(stored.showTransliteration ?? true).toBe(true);
   });
 
-  test('T switches the theme and B saves the verse being read', async ({ page }) => {
+  test('T turns IAST on and B saves the verse being read', async ({ page }) => {
     await page.goto(CHAPTER);
     await expect(page.getByTestId('quick-type-bar')).toBeVisible();
-    const before = await page.locator('html').getAttribute('data-theme');
+    await expect(page.getByTestId('quick-iast')).toHaveAttribute('aria-pressed', 'false');
     await page.locator('body').click({ position: { x: 5, y: 400 } });
     await page.keyboard.press('t');
-    await expect(page.locator('html')).not.toHaveAttribute('data-theme', before ?? '');
+    await expect(page.getByTestId('quick-iast')).toHaveAttribute('aria-pressed', 'true');
     await page.keyboard.press('b');
     await expect
       .poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('dharma.bookmarkedVerses') ?? '[]').length))
@@ -113,4 +113,26 @@ test('Panchang city pills set the place in one tap', async ({ page }) => {
   await pills.getByRole('button', { name: /Delhi/ }).click();
   await expect(pills.getByRole('button', { name: /Delhi/ })).toHaveAttribute('aria-pressed', 'true');
   await expect(page.getByRole('button', { name: /स्थान:/ })).toContainText('Delhi');
+});
+
+test('the home Panchang card has a city picker beside its title', async ({ page }) => {
+  await page.goto('/');
+  const picker = page.getByTestId('home-panchang-city').locator('select');
+  await picker.scrollIntoViewIfNeeded();
+  await expect(picker).toHaveValue('varanasi');
+  await picker.selectOption('delhi');
+  await expect(picker).toHaveValue('delhi');
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('dharma.panchang.location') ?? '{}').id)).toBe('delhi');
+});
+
+test('T turns IAST on and off on a verse page', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto('/scripture/bhagavadgita/chapter/2/verse/47/');
+  // The reader writes its settings once it has hydrated; the keys work from then on.
+  await page.waitForFunction(() => localStorage.getItem('dharma.readerSettings') !== null);
+  const before = await page.evaluate(() => JSON.parse(localStorage.getItem('dharma.readerSettings') ?? '{}').showTransliteration ?? false);
+  await page.keyboard.press('t');
+  await expect
+    .poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('dharma.readerSettings') ?? '{}').showTransliteration ?? false))
+    .toBe(!before);
 });

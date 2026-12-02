@@ -4,7 +4,6 @@ import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
 import { useRouter } from 'next/navigation';
 import { navigateWithTransition } from '@/lib/view-transition';
 import { LITE_COMPAT } from './verse-rail-styles';
-import { THEMES, useTheme } from '@/app/components/ThemeProvider';
 
 export interface VerseLayoutRenderState {
   focusMode: boolean;
@@ -59,7 +58,6 @@ export function VersePageLayout({
 }: VersePageLayoutProps) {
   const router = useRouter();
   const [selectedWordIndex, setSelectedWordIndex] = useState(0);
-  const { theme, setTheme } = useTheme();
   const singleColumn = focusMode || liteMode;
 
   useEffect(() => {
@@ -112,14 +110,10 @@ export function VersePageLayout({
         window.dispatchEvent(new CustomEvent('dharma:toggle-padas'));
         return;
       }
-      if (event.key === 'i' || event.key === 'I') {
+      // T and I both turn Roman transliteration (IAST) on or off.
+      if (event.key === 'i' || event.key === 'I' || event.key === 't' || event.key === 'T') {
         event.preventDefault();
         window.dispatchEvent(new CustomEvent('dharma:toggle-iast'));
-        return;
-      }
-      if (event.key === 't' || event.key === 'T') {
-        event.preventDefault();
-        setTheme(THEMES[(THEMES.indexOf(theme) + 1) % THEMES.length]);
         return;
       }
       if (event.key === 'b' || event.key === 'B') {
@@ -156,7 +150,7 @@ export function VersePageLayout({
 
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [dialogOpen, prevHref, nextHref, padaCount, liteMode, singleColumn, onToggleFocus, router, theme, setTheme]);
+  }, [dialogOpen, prevHref, nextHref, padaCount, liteMode, singleColumn, onToggleFocus, router]);
 
   return (
     <div

@@ -51,7 +51,8 @@ interface LayerOptions {
 }
 
 export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
-  const [aspectRatio, setAspectRatio] = useState<AspectRatio>('story');
+  // Opens on the 4:5 portrait, which suits WhatsApp and Instagram posts; story and square are a tap away.
+  const [aspectRatio, setAspectRatio] = useState<AspectRatio>('portrait');
   const [template, setTemplate] = useState<PatrikaTemplate>('kashi');
   const [busy, setBusy] = useState(false);
   const [exportError, setExportError] = useState('');
