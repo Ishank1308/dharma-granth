@@ -220,7 +220,7 @@ export default function SourcesPage() {
           ))}
         </div>
       </section>
-      {/* Pictures behind the verses: Wikimedia Commons photographs and paintings */}
+      {/* Pictures behind the verses: illustrations made with Adobe Firefly (data/scene-pictures) */}
       {Object.keys(PHOTO_CREDITS).length > 0 && (
         <section className="mx-auto max-w-content px-5 sm:px-8 mt-14" aria-labelledby="picture-credits">
           <h2 id="picture-credits" className="font-serif text-xl sm:text-2xl font-bold text-dharma-text border-b border-dharma-border pb-4">
@@ -229,7 +229,7 @@ export default function SourcesPage() {
             <span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari font-normal text-lg text-dharma-muted">श्लोकों के पीछे के चित्र</span>
           </h2>
           <p className="mt-4 text-sm text-dharma-muted leading-relaxed">
-            The photographs and classical paintings behind each chapter&apos;s verses, and at the top of the festival, character, mantra and main section pages, come from Wikimedia Commons. Each is in the public domain or under a Creative Commons licence, and is listed here with its author and licence.
+            The pictures behind each chapter&apos;s verses, and at the top of the festival, character, mantra and main section pages, are illustrations made for this site with Adobe Firefly. Each is listed here with what it shows.
           </p>
           <ul className="mt-6 grid gap-3 text-xs sm:grid-cols-2">
             {Object.entries(PHOTO_CREDITS).map(([id, c]) => (

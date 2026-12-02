@@ -290,26 +290,26 @@ export function DesignSystemPreview() {
           </div>
         </section>
 
-        {/* Designed picture specimen */}
+        {/* Isolated Cinemagraph Specimen */}
         <section aria-labelledby="cinemagraph-heading" className="mt-14">
           <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
             <div>
               <p className="inline-flex items-center gap-1.5 text-footnote font-semibold text-dharma-saffron">
                 <Flame className="h-4 w-4" aria-hidden="true" />
-                <span>Designed pictures</span>
+                <span>Isolated Cinemagraphs</span>
               </p>
               <h2 id="cinemagraph-heading" className="mt-1 text-title-2 font-semibold text-dharma-text">
-                <span>One letter, one pattern</span>{' '}
-                <span lang="hi" className="font-devanagari text-title-3 font-normal text-dharma-muted">· एक अक्षर, एक आकृति</span>
+                <span>Still Frame, Living Element</span>{' '}
+                <span lang="hi" className="font-devanagari text-title-3 font-normal text-dharma-muted">· स्थिर चित्र में सूक्ष्म प्राण</span>
               </h2>
             </div>
-            <div className="flex flex-wrap gap-1.5" role="group" aria-label="Picture subject">
+            <div className="flex flex-wrap gap-1.5" role="group" aria-label="Cinemagraph scene">
               {(
                 [
-                  ['lamp', 'Lamp · दीप'],
-                  ['ganga', 'Ganga · गंगा'],
-                  ['ashram', 'Ashram · आश्रम'],
-                  ['manuscript', 'Manuscript · ग्रन्थ'],
+                  ['lamp', 'Diya Flame · दीपशिखा'],
+                  ['ganga', 'Water Glint · जल-तरंग'],
+                  ['ashram', 'Valley Mist · आश्रम कुहासा'],
+                  ['manuscript', 'Sunbeam · पाण्डुलिपि रश्मि'],
                 ] as const
               ).map(([id, label]) => (
                 <button

@@ -2,11 +2,14 @@ import type { PhotoId } from './scene-photos';
 
 /**
  * Pictures for pages outside the reader: festival, character and mantra pages, and the main
- * section pages (Library, Learn, Practice and the rest). They use the same designed pictures as
- * the chapters (scripts/build-designed-art.mjs): each subject is a colour, a pattern and one
- * Devanagari letter, drawn in CSS, so a page's picture costs no image file and needs no credit.
+ * section pages (Library, Learn, Practice and the rest). They reuse the pictures already
+ * behind the chapters (app/styles/photos/, illustrations made with Adobe Firefly, listed in
+ * data/scene-pictures/pictures.json and on /sources/#picture-credits). Next emits a picture a stylesheet names once, as one
+ * hashed file, so showing it on more pages adds no file to the export.
+ *
+ * Every PhotoId in pictures.json has a file on disk in app/styles/photos/.
  * tests/page-photos.spec.ts checks that a festival, a character, a mantra and a section page
- * each show theirs.
+ * each load their picture.
  */
 export type CoverPhoto = PhotoId;
 
