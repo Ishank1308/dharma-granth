@@ -998,16 +998,9 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
     }
 }
 
+/* The three blurred home blobs hold still: an 80-95px blur on a layer that moves is re-blurred
+   on every frame, which is what made the home page stutter while scrolling. */
 @media (prefers-reduced-motion: no-preference) {
-    .prana-blob-1 {
-        animation: fluid-morph-1 26s ease-in-out infinite;
-    }
-    .prana-blob-2 {
-        animation: fluid-morph-2 32s ease-in-out infinite;
-    }
-    .prana-blob-3 {
-        animation: fluid-morph-3 22s ease-in-out infinite;
-    }
     .prana-wave-stream {
         animation: fluid-wave-drift 20s ease-in-out infinite;
     }

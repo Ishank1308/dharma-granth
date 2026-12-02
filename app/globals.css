@@ -319,7 +319,8 @@
         background-image:
             radial-gradient(at 15% 15%, var(--bg-glow-1) 0, transparent 50%),
             radial-gradient(at 85% 85%, var(--bg-glow-2) 0, transparent 50%);
-        background-attachment: fixed;
+        /* Not background-attachment: fixed, which repaints the whole page on every scroll frame;
+           the fixed aurora (body::before/::after) already gives the still backdrop. */
         transition:
             background-color 0.45s ease,
             color 0.45s ease;
@@ -2720,7 +2721,9 @@ svg.lucide {
 .cosmos-halo {
     background: radial-gradient(closest-side, rgba(167, 139, 250, 0.16), rgba(99, 102, 241, 0.06) 60%, transparent);
 }
-.cosmos-turn { animation: cosmos-turn 720s linear infinite; transform-origin: 260px 260px; }
+/* The wheel sits inside an SVG, so each change of angle repaints it (with its glows). It turns half a degree a
+   second, so it moves in quarter-second ticks too small to see rather than repainting sixty times a second. */
+.cosmos-turn { animation: cosmos-turn 720s steps(2880) infinite; transform-origin: 260px 260px; }
 @keyframes cosmos-turn { to { transform: rotate(360deg); } }
 /* Reading Lite is a site-wide distraction-free preference. Keep the five-limb
    calendar legible, but still its ambient sky and rotating wheel as we do for
