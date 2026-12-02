@@ -609,10 +609,12 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
   // B on a chapter page (ChapterKeyboardNav) saves the verse being read.
   useEffect(() => {
     const onBookmarkActive = () => {
+      if (state.kind !== 'ready') return;
+      const { verses } = state;
       const index = currentViewportVerse !== null
-        ? state.verses.findIndex((v) => String(v.number) === String(currentViewportVerse))
+        ? verses.findIndex((v) => String(v.number) === String(currentViewportVerse))
         : -1;
-      const verse = state.verses[index >= 0 ? index : 0];
+      const verse = verses[index >= 0 ? index : 0];
       if (verse) toggleBookmark(verse);
     };
     window.addEventListener('dharma:bookmark-active', onBookmarkActive);
