@@ -1,8 +1,8 @@
-# Matsya Purana व्याख्या, part B: review note (cumulative, 02 Dec 2026 22:12 UTC)
+# Matsya Purana व्याख्या, part B: review note (cumulative, 02 Dec 2026 22:29 UTC)
 
 ## Status
 
-- **Main list (all.json): 480 entries, 100:2 to 114:39**, in reading order, from chapter 100 onward (chapters 7 to 99 are written in another thread). Confidence: 476 high, 4 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 480 entries, 106:51 to 120:17**, in reading order, covering chapters 100 to 149 (chapters 7 to 99 and 150 to 176 are written in other threads). Confidence: 474 high, 6 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 0 entries.** These verses (chapters 7 to 176) carry only an English OCR placeholder `commentary: "Sense: ..."` and no व्याख्या. Confidence: 0 high, 0 low.
 - Only keys with no व्याख्या on current master are included; master's own entries are never overwritten.
 - **Model.** Written by Sonnet writers and checked by a separate Sonnet verifier for every verse (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"). Every entry carries `"model": "claude-sonnet"`. Published without a later recheck, as chosen.
@@ -11,6 +11,7 @@
 
 - **Batch 1** (main list, files mbv000-015): 240 entries, 100:2 to 106:50 (vrata chapters 100-102, Prayaga mahatmya 103-106). Written by Sonnet, verified by a separate Sonnet verifier; 240 high. Handed over 02 Dec 21:50 UTC.
 - **Batch 2** (main list, files mbv016-031): 240 entries, 106:51 to 114:39 (end of Prayaga mahatmya, start of bhuvanakosha). Written by Sonnet, verified by a separate Sonnet verifier; 236 high, 4 low (corrupt or verbless Sanskrit). Handed over 02 Dec 22:12 UTC.
+- **Batch 3** (main list, files mbv032-047): 240 entries, 114:40 to 120:17 (bhuvanakosha, Pururava's tapas on the Himalaya). Written by Sonnet, verified by a separate Sonnet verifier; 238 high, 2 low. Also in this handover: English loanwords (फोन, मोबाइल) replaced by दूरभाष in batch 2 entries of mbv019 (108:25-109:7). Handed over 02 Dec 22:29 UTC.
 
 
 ## How checked
@@ -30,12 +31,11 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA**, 4 entries: 103:5, 103:6, 103:21, 103:22
-- **PHAL**, 193 entries: 100:30, 100:33, 100:37, 101:1, 101:3, 101:4, 101:5, 101:6, 101:7, 101:8, 101:9, 101:11, 101:12, 101:13, 101:14, 101:15, 101:16, 101:17, 101:18, 101:20, 101:21, 101:22, 101:23, 101:26, 101:27, 101:28, 101:30, 101:31, 101:32, 101:33, 101:34, 101:35, 101:36, 101:37, 101:38, 101:39, 101:40, 101:41, 101:42, 101:43, 101:44, 101:45, 101:46, 101:47, 101:48, 101:49, 101:50, 101:51, 101:52, 101:53, 101:54, 101:55, 101:56, 101:57, 101:58, 101:59, 101:60, 101:62, 101:63, 101:64, 101:65, 101:66, 101:67, 101:68, 101:69, 101:70, 101:71, 101:72, 101:73, 101:74, 101:75, 101:76, 101:77, 101:78, 101:79, 101:80, 101:81, 101:82, 101:83, 101:84, 102:8, 103:9, 103:25, 104:6, 104:7, 104:11, 104:13, 104:14, 104:15, 104:17, 104:18, 104:20, 105:1, 105:3, 105:4, 105:5, 105:6, 105:7, 105:9, 105:10, 105:11, 105:12, 105:13, 105:14, 105:16, 105:17, 105:18, 105:19, 105:20, 105:21, 105:22, 106:1, 106:9, 106:10, 106:19, 106:21, 106:23, 106:25, 106:26, 106:28, 106:31, 106:33, 106:35, 106:37, 106:38, 106:39, 106:40, 106:41, 106:42, 106:43, 106:45, 106:47, 106:48, 106:49, 106:52, 106:53, 106:54, 106:55, 106:58, 107:2, 107:3, 107:4, 107:5, 107:6, 107:8, 107:9, 107:10, 107:11, 107:12, 107:13, 107:14, 107:15, 107:16, 107:17, 107:18, 107:19, 107:21, 108:3, 108:5, 108:6, 108:9, 108:11, 108:14, 108:17, 108:20, 108:21, 108:24, 108:25, 108:28, 108:31, 108:32, 108:33, 108:34, 109:2, 109:12, 109:19, 110:3, 110:11, 110:15, 110:16, 110:18, 110:20, 111:5, 111:11, 112:6, 112:9, 112:10, 112:11, 112:14, 112:15, 112:19, 112:20, 114:33
-- **VARNA**, 10 entries: 105:15, 105:22, 110:15, 113:14, 113:15, 113:16, 113:37, 114:11, 114:12, 114:13
-- **STRI**, 8 entries: 105:21, 106:8, 106:9, 106:37, 106:38, 106:39, 106:41, 109:20
-- **NARAK**, 4 entries: 106:5, 108:17, 109:22, 109:24
-- **PRANA**, 21 entries: 104:6, 105:3, 105:4, 105:8, 106:24, 106:34, 106:35, 106:54, 107:4, 107:5, 107:9, 107:12, 107:13, 107:15, 107:17, 107:18, 108:2, 108:3, 108:28, 108:31, 109:12
+- **PHAL**, 68 entries: 106:52, 106:53, 106:54, 106:55, 106:58, 107:2, 107:3, 107:4, 107:5, 107:6, 107:8, 107:9, 107:10, 107:11, 107:12, 107:13, 107:14, 107:15, 107:16, 107:17, 107:18, 107:19, 107:21, 108:3, 108:5, 108:6, 108:9, 108:11, 108:14, 108:17, 108:20, 108:21, 108:24, 108:25, 108:28, 108:31, 108:32, 108:33, 108:34, 109:2, 109:12, 109:19, 110:3, 110:11, 110:15, 110:16, 110:18, 110:20, 111:5, 111:11, 112:6, 112:9, 112:10, 112:11, 112:14, 112:15, 112:19, 112:20, 114:33, 115:1, 115:13, 115:14, 116:7, 116:9, 116:21, 116:23, 117:16, 118:70
+- **VARNA**, 8 entries: 110:15, 113:14, 113:15, 113:16, 113:37, 114:11, 114:12, 114:13
+- **STRI**, 1 entries: 109:20
+- **NARAK**, 3 entries: 108:17, 109:22, 109:24
+- **PRANA**, 14 entries: 106:54, 107:4, 107:5, 107:9, 107:12, 107:13, 107:15, 107:17, 107:18, 108:2, 108:3, 108:28, 108:31, 109:12
 
 ## Low confidence (read these first)
 
@@ -43,180 +43,11 @@
 - 109:20: Sanskrit is incomplete (a list of eight objects with no verb); STRI added because women appear in the list.
 - 113:23: Meaning of 'rishabha' is unclear in this verse; the four mountain names are clear but the sentence cannot be read with certainty.
 - 113:56: Sanskrit visibly corrupt (speaker and sense uncertain); only the plain reading is given. Printed Hindi belongs to the Diti story and does not match.
+- 114:69: Last pada 'न च जानन्ति मानवाः' has no object and the text is probably corrupt.
+- 120:11: Celestial water-play scene; kept brief. Grammar of the Sanskrit is uncertain (plural subject with singular verb), so who sees whom is left open.
 
 ## All other reviewNotes
 
-- 100:7: Sanskrit run-on: the end of this verse and the start of the next are merged in the text.
-- 100:11: Birth in a hunter family is described as terrible; the explanation keeps the blame on deeds, not on any community.
-- 100:12: Last pada partly garbled ('tvadrik svasa', 'abhishasta'); the sense of utter loneliness is certain, the exact wording about sister and mother is not.
-- 100:18: Anangavati is called a courtesan; explanation avoids judging her. Describes a vrata with a salt-mountain gift.
-- 100:23: The reason for refusal ('bahusattvavalambanat') is not explained in the Sanskrit; the explanation gives only the literal sense.
-- 100:24: Mentions fasting; the practice is made conditional on health.
-- 100:29: Final word 'na pujanat' looks like a slip in the text; the sense (worship of Keshava as the cause) is clear from context.
-- 100:30: Merit promise (phala-shruti); presented as the tradition's faith.
-- 100:32: Mentions Kama's wives Rati and Priti; kept brief and non-graphic. Anangavati called a courtesan; handled without judgement.
-- 100:33: Promise of nirvana for a vrata (phala-shruti); presented as the tradition's faith.
-- 100:36: Dakshina to brahmins is part of the vrata rule; explanation reads it as generosity, not ranking.
-- 100:37: Closing phala-shruti of the chapter; PHAL added.
-- 101:1: Sanskrit begins with a page heading 'मत्स्य-पुराण १०१' merged into the verse; speaker not stated in the data; PHAL added for the sins-destroying claim.
-- 101:2: Gift of a golden wheel, trident, cow and clothes for a year of nakta.
-- 101:3: Sanskrit has a likely slip ('ऽस्माभिः'); PHAL added for the promised fruit.
-- 101:4: Rudravrata: sesame cow and golden bull; PHAL added.
-- 101:5: Lilavrata; PHAL added.
-- 101:6: Pritivrata: abstain from oil massage in the four rainy months; PHAL added.
-- 101:7: Verse is an incomplete sentence completed by the next; PHAL added for the promised gifts.
-- 101:8: Gaurivrata: worship of a brahmin couple; PHAL added.
-- 101:9: Incomplete verse; begins the Kamavrata completed in the next verse; PHAL added.
-- 101:11: Incomplete verse, begins Shivavrata; PHAL added.
-- 101:12: Conclusion of the Shivavrata; PHAL added.
-- 101:13: Incomplete verse, begins Saumyavrata; PHAL added.
-- 101:14: Completes Saumyavrata; Shiva and Keshava invoked together; PHAL added.
-- 101:15: Incomplete verse, begins Saubhagyavrata (salt abstention and gift of bed and house); PHAL added.
-- 101:16: Completes Saubhagyavrata; PHAL added.
-- 101:17: Incomplete verse, begins Sarasvatavrata (evening silence); PHAL added.
-- 101:18: Completes Sarasvatavrata; PHAL added.
-- 101:20: Fruit of Sampadvrata; PHAL added.
-- 101:21: First half of Ayurvrata; PHAL added in anticipation of the fruit in the next verse.
-- 101:22: Completes Ayurvrata; PHAL added.
-- 101:23: Incomplete verse, begins the Kirtivrata (completed in the next verses); PHAL added for the promised fruit.
-- 101:26: Concluding verse of Samavrata (the same verse also names the vrata); PHAL added.
-- 101:27: Vow involving feeding and gifts to girls; PHAL added; kept respectful, no statement about women's duties.
-- 101:28: Completes Viravrata; PHAL added for the promised fruit.
-- 101:30: Fruit of Pitrivrata (ancestors saved); PHAL added.
-- 101:31: First half of Anandavrata (gift of water); PHAL added.
-- 101:32: Completes Anandavrata; PHAL added.
-- 101:33: First half of Dhritivrata; PHAL added.
-- 101:34: Completes Dhritivrata; PHAL added.
-- 101:35: Phala-shruti (ashvamedha merit, kingship); gift of a golden deer.
-- 101:36: Phala-shruti (sun-world for a kalpa).
-- 101:37: Phala-shruti (Vishnu's abode); chaturmasya observance.
-- 101:38: Sentence continues in the next verse; gift of garlands and a ghee-cow.
-- 101:39: Completes the previous verse; phala-shruti (Shiva's abode, health).
-- 101:40: Sentence continues in the next verse; phala-shruti follows there.
-- 101:41: Completes the previous verse; phala-shruti (Rudra's world).
-- 101:42: Ritual detail: barley cooked in cow's urine (traditional purificatory rite); phala-shruti continues in next verse.
-- 101:43: Completes the previous verse; phala-shruti (Gauri's world, kingship).
-- 101:44: Phala-shruti (Varuna's world).
-- 101:45: Phala-shruti (Vishnu's abode, kingship, beauty and fame).
-- 101:46: Sentence continues in the next two verses; fire oblation.
-- 101:47: Middle of a three-verse sentence; phala-shruti follows.
-- 101:48: Completes the three-verse sentence; phala-shruti of liberation.
-- 101:49: Gift of a cow with gold; phala-shruti (supreme state, no return).
-- 101:50: Phala-shruti (Brahma's world); gift of a golden wish-tree.
-- 101:51: Month-long fast: editor may add a health note; text has the slip 'यति' for 'याति'.
-- 101:52: Phala-shruti (Rudra's world; seven hundred kalpas); gift of a golden earth.
-- 101:53: Phala-shruti (Gauri's world); gift of a cow made of jaggery.
-- 101:54: Phala-shruti (Brahma's world, 'rajaraja'); fortnight fast and gift of two tawny cows.
-- 101:55: Phala-shruti (Shiva's world); gift of a water-pot with food.
-- 101:56: Phala-shruti (Indra's city).
-- 101:57: Phala-shruti (destruction of all sins).
-- 101:58: Phala-shruti (Vishnu's abode, kingship); gift of a golden discus.
-- 101:59: Phala-shruti (Lakshmi's world); gift of a pair of cows.
-- 101:60: Phala-shruti (sun-world); gift of a milch cow.
-- 101:62: Phala-shruti (Vishnu's world); gift of golden fruits and two cows.
-- 101:63: Phala-shruti (sun-world); gift of a golden lotus and cows.
-- 101:64: Phala-shruti (supreme state).
-- 101:65: Phala-shruti (Shiva's abode); release of a bull (vrishotsarga).
-- 101:66: Phala-shruti: promise of Shiva's world; cow-gift.
-- 101:67: Phala-shruti: Shiva's world; fasting by day, eating at night.
-- 101:68: Phala-shruti: Brahmaloka; seven-night fast.
-- 101:69: Phala-shruti: Indra's world; sleeping outdoors is an ancient discipline, not advice.
-- 101:70: Phala-shruti: Shiva, non-return; uncooked-food vow.
-- 101:71: Phala-shruti: hundred kalpas in heaven; gift of a golden chariot.
-- 101:72: Phala-shruti: Satyaloka; gift of a golden chariot with elephants.
-- 101:73: Phala-shruti: lordship of Yakshas; cow-gift at the close of a fast.
-- 101:74: Phala-shruti: Varuna's world; night in water is a literal ancient austerity and is not recommended.
-- 101:75: Phala-shruti: moon's world; chandrayana is a demanding fast, not advice.
-- 101:76: Phala-shruti: heaven; panchatapa is a severe fire austerity, not advice.
-- 101:77: Phala-shruti: good destination after gift of a cow.
-- 101:78: Phala-shruti: a kalpa in heaven, then kingship; wet clothes in Magha is a literal austerity, not advice.
-- 101:79: Phala-shruti: sun's world; gift of a house.
-- 101:80: Phala-shruti: food, cows and moksha; worship of a married couple.
-- 101:81: Phala-shruti: Shiva's temple; gift of a salt vessel.
-- 101:82: Phala-shruti: Vaishvanara's state; once-a-day meal.
-- 101:83: Phala-shruti: lordship of the universe, destruction of great sins; ten cows and gold.
-- 101:84: Phala-shruti for reciting and hearing the list of sixty vratas.
-- 101:85: Closing of the sixty-vrata teaching, addressed to Narada; the speaker is not named in the data.
-- 102:1: Sanskrit begins with the new chapter heading 'मत्स्य-पुराण १०२'; verse proper says bathing brings purity of body and mind.
-- 102:5: Names a speaker 'Vayu' as quoted in the verse; the number is three and a half crore.
-- 102:8: Ritual promise: Ganga becomes present when the names are recited.
-- 102:16: Janeu/upavita posture instruction paraphrased; verse has first-person 'mayā', quoted.
-- 102:20: Ritual posture paraphrased (apasavya, left knee); pitri classes only named.
-- 102:21: Names of pitri classes only listed; no specific claims beyond the verse.
-- 102:22: Names of Yama; tradition's view of death, not a hell passage.
-- 102:23: Yama's epithets; Chitragupta's role stated as tradition's view.
-- 102:26: Transition from tarpana to sun worship.
-- 102:31: Ritual closing; touching a dvija, cow and gold is described as auspicious contact only.
-- 103:1: Verse text begins with the page-heading marker 'matsya-purana 103' (a chapter start, not a colophon); first-person narrator quoted.
-- 103:4: Mentions war casualties as the king's reflection.
-- 103:5: War and killing described as the king's grief; HINSA caveat added.
-- 103:6: Despair in grief after the war ('what use is life'); no resolve to die. HINSA caveat for the war context; an editor may wish to check tone.
-- 103:9: Phala-shruti style promise (Vishnuloka); sin and release as Yudhishthira's own thought.
-- 103:13: The verse does not say how Markandeya learned of the king's state; commentary stays within the text.
-- 103:20: Yudhishthira alludes to the war and kinsmen's death; mild Himsa context, no caveat needed.
-- 103:21: Violence: Markandeya consoles Yudhishthira about war-guilt; HINSA caveat added.
-- 103:22: Violence: kshatriya duty consoling war-guilt; HINSA caveat added.
-- 103:25: Phala-shruti begins: Prayaga as remover of sins; PHAL caveat added.
-- 104:6: Self-harm theme: praise of dying at Prayaga; PHAL and PRANA added.
-- 104:7: Other tirthas said to remove all sin; PHAL added.
-- 104:11: Phala-shruti about sins destroyed by remembering Prayaga; PHAL added.
-- 104:13: Phala-shruti: sin said to vanish on entering Prayaga; PHAL added. The five kundas are not named in the verse.
-- 104:14: Phala-shruti: supreme state by merely remembering the Ganga; PHAL added.
-- 104:15: Phala-shruti: purification of seven generations; PHAL added.
-- 104:17: Phala-shruti: freedom from sin and fulfilled wishes at the confluence; PHAL added.
-- 104:18: Phala-shruti: month-long stay at Prayaga with tarpana; PHAL added.
-- 104:20: Phala-shruti: heaven for all beings who touch the Prayaga waters; PHAL added.
-- 105:1: Printed page header 'मत्स्य-पुराण १०५' is merged into the Sanskrit; phala-shruti, PHAL added.
-- 105:2: Last pada says Prayaga is never to be told; the verse does not give the reason.
-- 105:3: Self-harm theme: praise of giving up life between Ganga and Yamuna; PHAL and PRANA added. Sentence completes in the next verse.
-- 105:4: Self-harm theme: heavenly reward for dying at the confluence; PHAL and PRANA added.
-- 105:5: Heaven description includes women (kept brief and non-graphic); phala-shruti.
-- 105:6: Phala-shruti about heaven.
-- 105:7: Phala-shruti about rebirth after heaven.
-- 105:8: Self-harm theme: commends leaving life while remembering Prayaga; PRANA caveat added.
-- 105:9: Phala-shruti about heaven.
-- 105:10: Heaven description mentions women; kept non-graphic. Phala-shruti.
-- 105:11: Phala-shruti: heaven, fall, kingship.
-- 105:12: Phala-shruti: rebirth in a virtuous, wealthy state.
-- 105:13: Gift of a cow (phala-shruti); verse is syntactically incomplete without the next ones.
-- 105:14: Gift of gold and jewels, fruit of the tirtha (phala-shruti); read with the verses before and after.
-- 105:15: Verse addresses the dvija; VARNA caveat added.
-- 105:16: Gift of a cow; verse continues into the next two.
-- 105:17: Gift of a cow; verse continues from 105:16 and into 105:18.
-- 105:18: Gift of a cow; phala-shruti. Verse completes the sentence begun in 105:16.
-- 105:19: Phala-shruti about a cow-gift.
-- 105:20: Phala-shruti: cow-gift, avoiding hell, Uttarakuru.
-- 105:21: Phala-shruti: cow-gift carries dependents (sons, wife, servants); STRI caveat added because the wife is listed among dependents.
-- 105:22: Phala-shruti: cow-gift as protection; recipient is the best of the twice-born, so VARNA caveat added.
-- 106:1: Sanskrit begins with a page-header artifact (Matsya Purana 106); listener's claim of freedom from sins is phala-shruti.
-- 106:3: The Sanskrit uses 'ते'; the speaker is not named in the data.
-- 106:5: Hell and ancestors; NARAK caveat added. The phrase 'gavam krosta' is obscure and may be corrupt.
-- 106:8: Marriage of a daughter; STRI caveat added. The verse does not mention the bride's own consent.
-- 106:9: Phala-shruti; mentions wives and sons as fruits, kept neutral; STRI caveat added.
-- 106:10: Phala-shruti about heaven until dissolution.
-- 106:15: Stray 'यत्' after 'संस्तुवंश्च' is a digitisation slip; sense certain.
-- 106:19: Verse merges two statements; praise of Prayaga as most meritorious (phala-shruti).
-- 106:21: Phala-shruti equating bathing with Rajasuya and Ashvamedha.
-- 106:23: Phala-shruti; large numbers are traditional glorification.
-- 106:24: Self-harm theme: verse praises giving up life at the confluence; caveat added.
-- 106:25: Hyperbolic devotional claim about those who have not reached Prayaga; not a condemnation of anyone.
-- 106:26: Phala-shruti: freedom from all sins by seeing Prayaga.
-- 106:28: Phala-shruti about ferrying ten ancestors and ten descendants.
-- 106:31: Phala-shruti: Ashvamedha fruit for three nights' stay.
-- 106:33: Phala-shruti: Ashvamedha fruit and heaven for as long as sun and moon last.
-- 106:34: Self-harm theme: introduces fruit of giving up life at Urvashi-ramana; caveat added.
-- 106:35: Self-harm theme and phala-shruti: years in heaven for giving up life at the tirtha; caveats added.
-- 106:37: Phala-shruti and statement about women as a reward; caveats added.
-- 106:38: Phala-shruti with royal pleasure imagery and women; caveats added.
-- 106:39: Phala-shruti with luxurious household imagery; kept non-graphic; caveats added.
-- 106:40: Phala-shruti: kingship for a month of one meal a day.
-- 106:41: Phala-shruti with women and gold imagery; caveats added.
-- 106:42: Phala-shruti: wealth and return to the tirtha.
-- 106:43: Phala-shruti: Brahmaloka for sandhya at Sandhyavata.
-- 106:45: Phala-shruti: rebirth in a wealthy family.
-- 106:47: Phala-shruti: Ashvamedha fruit and prosperity.
-- 106:48: Phala-shruti equating going to the tirtha with Vedic study, truthfulness and ahimsa.
-- 106:49: Phala-shruti; Ganga at Vindhya region compared with Kurukshetra.
 - 106:52: Phala-shruti (merit of bones kept in the Ganga).
 - 106:53: Two sentences appear merged in the Sanskrit; phala-shruti.
 - 106:54: Phala-shruti; mentions dying at the three tirthas, not commended (self-harm caveat).
@@ -392,6 +223,102 @@
 - 114:35: List of janapada names; some names are unclear.
 - 114:36: List of janapada names; Andhaka vs Andhra not certain.
 - 114:38: The Rama referred to is unclear in the text.
+- 114:40: List of peoples; 'शूद्राः' here is a people's name in the list, not a varna statement.
+- 114:43: Some names in this verse are garbled by digitisation; sense of the list is clear.
+- 114:44: Several compound names are unclear in the digitised text; sense of the list is certain.
+- 114:47: Some names are unclear in the digitised text.
+- 114:49: 'तापस' may be a people or ascetics; both readings noted.
+- 114:55: Names in this list may also read as descriptive epithets; no pejorative sense intended.
+- 114:56: Many names in the list are uncertain in form.
+- 114:63: Descriptions of lifespans and golden complexion are traditional puranic idealisation.
+- 114:65: Idealised description of a mythical region; not a literal account.
+- 114:70: Idealised mythic description.
+- 115:1: Heading artifact merged into verse text; speaker not named in data. Phala-shruti caveat added.
+- 115:5: Brief note on Urvashi's attachment kept non-graphic.
+- 115:9: Speaker/addressee unclear in data; nested dialogue.
+- 115:11: Verse continues into the next; vrata detail follows.
+- 115:13: Karma-fruit claim about fasting and oil bath; presented as tradition's belief.
+- 115:14: Vrata rule; presented as tradition's custom; claim that oil bath destroys beauty carries the phala caveat.
+- 115:19: Verse is a short half-line; Airavati is named here.
+- 116:1: Stray page header 'मत्स्य-पुराण ११६' merged into the verse text.
+- 116:7: Phala-shruti: sin-destroying and heaven-ladder claims for the river, presented as faith.
+- 116:9: Phala-shruti: heaven-path claim presented as faith.
+- 116:10: Poetic personification of the river as a woman (non-graphic).
+- 116:11: Poetic personification of the river as a woman; Sanskrit has a run-on of several verse-halves.
+- 116:12: Poetic personification of the river as a woman, non-graphic; Sanskrit 'पयोधर' imagery kept brief.
+- 116:14: Textual slip in Sanskrit ('ताम् अप्सरो-विनिर्मुक्तं' should agree with 'कुङ्कुमम्'); read through; non-graphic.
+- 116:16: Mentions sandal paste of celestial women; non-graphic, noted for editor.
+- 116:18: Mention of desire (kama) among deer, brief and non-graphic.
+- 116:19: Verb 'लभन्ते' takes its object from the previous verse; sense read as a continuation.
+- 116:20: Lists forest dwellers (Pulindas), kings and tigers as visitors; no ranking implied.
+- 116:21: Wish-fulfilment claim for the good, a phala-shruti statement.
+- 116:23: Phala-shruti: sin-destroying claim for devotees, presented as faith.
+- 116:25: Closing verse of the long river description; Sanskrit is awkward but sense is clear.
+- 117:10: Gandharva flower-beds; kept non-graphic, only a scenic reading.
+- 117:16: Phala-shruti (darshan destroys sins); PHAL caveat added.
+- 118:7: Several tree names (prachinamalaka, dhanaka, samarataka) are unfamiliar; read as names only, no identification given.
+- 118:10: List of trees; some names are plant names whose modern identification is uncertain.
+- 118:11: List of trees; some names are of uncertain identification.
+- 118:12: List of plants; 'सुकलिङ्ग' and 'निकोटक' are little-known names, kept as names without identification.
+- 118:14: List of flowering plants; some names have uncertain identification.
+- 118:15: List of plants; several names are of uncertain identification.
+- 118:16: List of trees; some names have uncertain identification.
+- 118:17: List of plants; some names have uncertain identification.
+- 118:18: List of plants; 'पालीवन' and other names have uncertain identification.
+- 118:19: List of plants; 'हिमवर' and other names have uncertain identification.
+- 118:20: List of plants; 'बिम्ब', 'प्रतिबिम्ब' and some other names are of uncertain identification.
+- 118:21: List of plants; 'तृणशून्य' and a few other names have uncertain identification.
+- 118:22: List of plants; some names have uncertain identification.
+- 118:23: List of plants; some names have uncertain identification.
+- 118:25: List of plants; 'कंकोल' and some other names have uncertain identification.
+- 118:26: List of plants; some names have uncertain identification.
+- 118:27: List of vines; 'नर्तिका' and some names have uncertain identification.
+- 118:28: List of vegetable vines; some names have uncertain identification.
+- 118:29: Very long list of vegetables, herbs and grains; many names have uncertain identification.
+- 118:31: Health and ageing claims are traditional praise of herbs, not medical advice.
+- 118:32: List of grasses and canes; some names have uncertain identification.
+- 118:33: List of grasses and cotton; some names have uncertain identification.
+- 118:34: List of plants; description of lawns and banana groves.
+- 118:35: List of fragrant plants; 'इरापुष्प' and some names have uncertain identification.
+- 118:36: List of plants; 'शुक' and some names have uncertain identification.
+- 118:39: List of colours and plants; some names have uncertain identification.
+- 118:41: List of aquatic plants; 'करट' and some names have uncertain identification.
+- 118:49: Text is a list of bird names, some uncertain to identify.
+- 118:55: Text partly garbled (e.g. 'द्रुममनोहरान्'); list of animal names, some identifications uncertain.
+- 118:56: List of animal names, partly uncertain.
+- 118:57: List of animal names, some unidentifiable; sense of the whole is certain.
+- 118:62: Last word 'कण्टकम्' unclear; subject of 'क्षरन्ति' taken from the following verse.
+- 118:66: Second half of the verse is elliptical; sense taken from context.
+- 118:69: Last compounds are terse; sense taken from context.
+- 118:70: Phala-shruti style claim (destruction of all sins); PHAL caveat added.
+- 119:1: Text begins with the running chapter heading 'मत्स्य-पुराण ११९'; not a colophon.
+- 119:2: Sanskrit has a few digitisation slips (run-together words); sense is clear.
+- 119:8: Sanskrit syntax is run together in the edition; rendered by sense.
+- 119:10: Second half of the Sanskrit read as 'not [merely] filled with diamonds', completed by the next verse; sense follows.
+- 119:13: List of gem names; some names (karkotaka) are obscure but the text is not corrupt.
+- 119:14: Obscure mineral names and an unclear 'sheshasya'; list sense is certain, individual identifications are not.
+- 119:15: List of gem names; some obscure ('jyotirasa', 'varnantima') but the text is not corrupt.
+- 119:16: Run-together first word makes some gem names uncertain; the rest of the list is readable.
+- 119:17: List of gem names.
+- 119:18: Single-line verse; star-pearl imagery. The svati-pearl tradition is mentioned only as tradition.
+- 119:20: Dhanu is an old measure (about four hands); the size is stated as in the text.
+- 119:21: Loose syntax (no verb) and an unclear 'biladvarasama'; the sense (golden region of the lovely island) is readable.
+- 119:30: Sanskrit has a likely slip ('lakshayut' for Lakshmi); rendered by sense.
+- 119:43: Austerity of fasting described; not endorsed as practice; mentioned briefly.
+- 119:44: Fasting austerity (water only); described as one ascetic's feat, no endorsement added.
+- 120:1: Opens a long scene of celestial couples at play; kept brief and non-graphic.
+- 120:4: Celestial love-play scene; kept to a brief, non-graphic note.
+- 120:5: Celestial love-play scene; kept brief.
+- 120:6: Celestial love-play scene; kept brief.
+- 120:7: Celestial love-play scene; kept brief.
+- 120:8: Celestial love-play scene; kept brief and non-graphic.
+- 120:9: Celestial love-play scene; romantic content kept to a short, non-graphic note.
+- 120:10: Celestial love-play scene; kept brief.
+- 120:12: Celestial water-play scene; kept brief.
+- 120:13: Celestial water-play scene; kept brief and non-graphic.
+- 120:14: Celestial water-play scene; kept brief.
+- 120:16: Celestial water-play scene; romantic content kept to a short, non-graphic note.
+- 120:17: Celestial water-play scene; sensual detail kept to a brief, non-graphic note.
 
 
 # Second list (all-sense.json)
