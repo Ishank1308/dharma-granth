@@ -254,7 +254,8 @@
     background-image: var(--photo);
     background-size: cover;
     background-position: var(--photo-focus, 50% 50%);
-    box-shadow: inset 0 0 18px rgba(20, 10, 4, 0.35);
+    /* Soft at the edges, like a print set into the page. */
+    box-shadow: inset 0 0 18px rgba(60, 30, 10, 0.35);
 }
 .sbook-frontis-rule {
     width: 46%;
@@ -415,6 +416,26 @@
 .sbook-velvet .sbook-cover-front { background-image: radial-gradient(140% 100% at 50% 0%, rgba(255, 255, 255, 0.1), transparent 60%), radial-gradient(120% 80% at 70% 15%, var(--cover-3), transparent 55%), linear-gradient(160deg, var(--cover-2), var(--cover-1)); }
 .sbook-bark .sbook-cover-front { background-image: repeating-linear-gradient(95deg, rgba(0, 0, 0, 0.08) 0 1px, transparent 1px 6px), radial-gradient(120% 80% at 70% 15%, var(--cover-3), transparent 55%), linear-gradient(160deg, var(--cover-2), var(--cover-1)); }
 .sbook-cloth .sbook-cover-front { background-image: repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 4px), repeating-linear-gradient(-45deg, rgba(0, 0, 0, 0.06) 0 1px, transparent 1px 4px), radial-gradient(120% 80% at 70% 15%, var(--cover-3), transparent 55%), linear-gradient(160deg, var(--cover-2), var(--cover-1)); }
+
+/* The credit for the picture, under the book. */
+.sbook-credit {
+    margin: 0.25rem 0 0;
+    text-align: right;
+    font-size: 11px;
+    line-height: 1.4;
+}
+.sbook-credit a {
+    display: inline-block;
+    min-height: 24px;
+    padding: 5px 2px;
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+    text-underline-offset: 2px;
+}
+.sbook-credit a:hover {
+    opacity: 1;
+    text-decoration-color: currentColor;
+}
 
 /* Quiet modes: the book opens, but does not float afterwards. */
 :root:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true']) .sbook {

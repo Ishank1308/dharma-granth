@@ -1,8 +1,7 @@
 import { expect, test } from '@playwright/test';
 
-// Each card shows the designed picture its chapter opens with (lib/scene-photos.ts: a subject
-// pattern and the chapter number in Devanagari), held still; with Data Saver on it falls back to
-// the SVG still drawing.
+// Each card shows the picture its chapter opens with (lib/scene-photos.ts), held
+// still; when Data Saver is on it falls back to the SVG still drawing.
 test('Gita chapter highlights use real linked chapters and static local artwork', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 720 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
@@ -24,8 +23,8 @@ test('Gita chapter highlights use real linked chapters and static local artwork'
       const computed = getComputedStyle(el);
       return { backgroundImage: computed.backgroundImage, animationName: computed.animationName, transform: computed.transform };
     });
-    await expect(scene).toHaveAttribute('data-photo', photo[i]);
-    expect(style.backgroundImage).toContain('data:image/svg+xml');
+    if (photo[i]) expect(style.backgroundImage).toContain(`/_next/static/media/${photo[i]}.`);
+    else expect(style.backgroundImage).toContain('#still');
     expect(style.animationName).toBe('none');
     expect(style.transform).toBe('none');
   }
@@ -51,7 +50,7 @@ test('Ramayana artwork follows known kanda scenes, while uncurated books remain 
   await expect(page.getByRole('heading', { name: 'Adhyay / Sections' })).toBeVisible();
 });
 
-test('illustrated chapter entry points show a designed picture or a local drawing', async ({ page, request }) => {
+test('illustrated chapter entry points resolve actual local image assets', async ({ page, request }) => {
   await page.goto('/scripture/bhagavadgita/');
   const artworks = page.locator('.chapter-highlight-art');
   await expect(artworks).toHaveCount(3);
@@ -62,11 +61,6 @@ test('illustrated chapter entry points show a designed picture or a local drawin
   for (const background of backgrounds) {
     const resource = background.match(/url\(["']?([^"')]+)/)?.[1];
     expect(resource, `Missing chapter painting: ${background}`).toBeTruthy();
-    // The designed pictures are inline SVG and need no request.
-    if (resource!.startsWith('data:')) {
-      expect(resource).toMatch(/^data:image\/svg\+xml/);
-      continue;
-    }
     const imageUrl = new URL(resource!, page.url());
     imageUrl.hash = ''; // #still disables animation; it is not part of the HTTP path.
     const response = await request.get(imageUrl.toString());
