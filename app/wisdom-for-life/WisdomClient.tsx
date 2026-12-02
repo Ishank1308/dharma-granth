@@ -93,7 +93,7 @@ export function WisdomClient({ wisdomTopics, wisdomCategories }: { wisdomTopics:
   return (
     <div className="relative">
       {/* ── Search & Emotional Compass Bar ────────────────────────── */}
-      <section className="relative mt-2 z-20 max-w-6xl mx-auto px-4 sm:px-6">
+      <section className="relative mt-2 z-20 max-w-content mx-auto px-4 sm:px-6">
         <div className="rounded-3xl border border-dharma-border bg-dharma-card/95 backdrop-blur-xl p-5 sm:p-7 shadow-2xl transition-all">
           <div className="flex flex-col md:flex-row items-stretch md:items-center gap-4">
             {/* Live Search Input */}
@@ -208,7 +208,7 @@ export function WisdomClient({ wisdomTopics, wisdomCategories }: { wisdomTopics:
       </section>
 
       {/* ── Category Filters ─────────────────────────────────────── */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-6">
+      <section className="max-w-content mx-auto px-4 sm:px-6 pt-10 pb-6">
         <div className="flex items-center justify-between flex-wrap gap-4 mb-6">
           <div className="flex items-center gap-2">
             <Filter className="w-4 h-4 text-saffron-600" />
@@ -259,7 +259,7 @@ export function WisdomClient({ wisdomTopics, wisdomCategories }: { wisdomTopics:
       </section>
 
       {/* ── Topic Cards Grid ──────────────────────────────────────── */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 pb-20">
+      <section className="max-w-content mx-auto px-4 sm:px-6 pb-20">
         {filteredTopics.length === 0 ? (
           <div className="rounded-3xl border border-dashed border-dharma-border bg-dharma-card/60 p-12 text-center max-w-xl mx-auto my-8">
             <Sparkles className="w-10 h-10 text-saffron-500 mx-auto mb-3 opacity-60" aria-hidden="true" />

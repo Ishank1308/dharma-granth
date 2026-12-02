@@ -243,13 +243,13 @@ export default async function ScripturePage(props: PageProps) {
                   href={`/scripture/${meta.id}/chapter/${firstReadableChapter.id}/`}
                   className="apple-pill focus-ring gap-2 px-5 text-sm font-bold"
                 >
-                  <span lang="hi" data-bi="hi">पढ़ना शुरू करें</span><span data-bi="sep"> · </span><span data-bi="en">Start reading</span> <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                  <span data-bi="en">Start reading</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">पढ़ना शुरू करें</span> <ChevronRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
                 <a
                   href="#contents-heading"
-                  className="focus-ring inline-flex min-h-11 items-center justify-center rounded-full border border-dharma-border bg-dharma-card px-4 py-2.5 text-sm font-semibold text-dharma-text transition hover:border-dharma-saffron"
+                  className="focus-ring inline-flex min-h-11 items-center justify-center gap-1 rounded-full border border-dharma-border bg-dharma-card px-4 py-2.5 text-sm font-semibold text-dharma-text transition hover:border-dharma-saffron"
                 >
-                  <span lang="hi" data-bi="hi">अध्याय सूची</span><span data-bi="sep"> · </span><span data-bi="en">Browse chapters</span>
+                  <span data-bi="en">Browse chapters</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">अध्याय सूची</span>
                 </a>
               </div>
             )}

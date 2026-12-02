@@ -212,9 +212,9 @@ export function MobileNavDrawer({
                 id="drawer-nav-heading"
                 className="text-[11px] font-bold text-dharma-muted"
               >
-                <span lang="hi" data-bi="hi" className="font-devanagari">मुख्य अनुभाग</span>
-                <span data-bi="sep"> · </span>
                 <span data-bi="en" className="uppercase tracking-wider">Navigation</span>
+                <span data-bi="sep"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">मुख्य अनुभाग</span>
               </h3>
               <span className="text-[10px] text-dharma-muted font-devanagari">
                 {drawerSections.length} पावन विभाग
@@ -310,14 +310,14 @@ export function MobileNavDrawer({
                 className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-dharma-muted"
               >
                 <Settings2 className="h-3.5 w-3.5 text-saffron-600" aria-hidden="true" />
-                <span><span lang="hi" data-bi="hi">भाषा व थीम सेटिंग्स</span><span data-bi="sep"> · </span><span data-bi="en">Preferences</span></span>
+                <span><span data-bi="en">Preferences</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">भाषा व थीम सेटिंग्स</span></span>
               </h3>
             </div>
 
             {/* Language Selector (≥ 44px touch targets) */}
             <div>
               <p className="mb-2 block text-xs font-semibold text-dharma-text">
-                <span lang="hi" data-bi="hi">पठन भाषा</span><span data-bi="sep"> · </span><span data-bi="en">Reading Language</span>
+                <span data-bi="en">Reading Language</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">पठन भाषा</span>
               </p>
               <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label="भाषा प्राथमिकता">
                 {LANGUAGE_OPTIONS.map((opt) => {
@@ -356,7 +356,7 @@ export function MobileNavDrawer({
             {/* Theme Selector (≥ 44px touch targets) */}
             <div>
               <p className="mb-2 block text-xs font-semibold text-dharma-text">
-                <span lang="hi" data-bi="hi">थीम मोड</span><span data-bi="sep"> · </span><span data-bi="en">Display Theme</span>
+                <span data-bi="en">Display Theme</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">थीम मोड</span>
               </p>
               <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label="थीम मोड">
                 {THEMES.map((opt) => {
@@ -409,7 +409,7 @@ export function MobileNavDrawer({
               id="drawer-discover-heading"
               className="mb-2 px-1 text-[11px] font-bold uppercase tracking-wider text-dharma-muted"
             >
-              <span><span lang="hi" data-bi="hi">अतिरिक्त संदर्भ व साधन</span><span data-bi="sep"> · </span><span data-bi="en">More Reference</span></span>
+              <span><span data-bi="en">More Reference</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">अतिरिक्त संदर्भ व साधन</span></span>
             </h3>
             <div className="space-y-3">
               {groupsWithUniqueItems.map((group) => {
