@@ -158,7 +158,7 @@
     "shadow": 1
   },
   "app/components/home/TodayVerseCard.tsx": {
-    "text size": 16,
+    "text size": 13,
     "shadow": 2
   },
   "app/components/learn/InteractiveShravanaStudio.tsx": {

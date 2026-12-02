@@ -15,7 +15,7 @@ import {
   ScrollText,
 } from 'lucide-react';
 import { PadaLine } from '@/app/components/PadaLine';
-import { useEffect, useState, useCallback, type CSSProperties } from 'react';
+import { useEffect, useId, useState, useCallback, type CSSProperties } from 'react';
 import { DAILY_WISDOM_REGISTRY, getTodayWisdom, type DailyWisdomItem } from '@/data/daily-wisdom-engine';
 import { SITE_URL } from '@/lib/jsonld';
 import { readHref } from '@/lib/verse-paths';
@@ -29,11 +29,17 @@ const PatrikaShareStudioModal = dynamic(
   { ssr: false }
 );
 
-/** Cover colours for each scripture the daily pool can pick, worked out on the server by the
- * caller, so the browser never loads the whole scripture catalogue to colour one card. */
+/** Cover colours for each scripture the daily pool can pick, worked out on the server (see HomeTodayVerse)
+ * so the browser never loads the whole scripture catalogue to colour one card. */
 export type TodayVerseVibes = Record<string, ReturnType<typeof vibeAttrs>>;
 
 type StepTab = 'apply' | 'reflect' | 'sadhana';
+
+const STEPS = [
+  { id: 'apply', en: 'Apply', hi: 'प्रयोग', Icon: Compass, title: { en: 'Real-life application', hi: 'जीवन में प्रयोग' }, tone: 'border-dharma-saffron/30 bg-dharma-saffron/[0.07] text-dharma-saffron' },
+  { id: 'reflect', en: 'Reflect', hi: 'मनन', Icon: Target, title: { en: 'Inner inquiry', hi: 'आत्म-चिन्तन प्रश्न' }, tone: 'border-amber-500/30 bg-amber-500/[0.07] text-amber-800 dark:text-amber-300' },
+  { id: 'sadhana', en: 'Practise', hi: 'संकल्प', Icon: CheckCircle2, title: { en: "Today's practice", hi: 'आज का अभ्यास संकल्प' }, tone: 'border-emerald-500/30 bg-emerald-500/[0.07] text-emerald-800 dark:text-emerald-300' },
+] as const satisfies ReadonlyArray<{ id: StepTab }>;
 
 export function TodayVerseCard({
   vibes = {},
@@ -51,6 +57,11 @@ export function TodayVerseCard({
   const [showTranslit, setShowTranslit] = useState(false);
   const [activeWordIdx, setActiveWordIdx] = useState<number | null>(0);
   const [activeStep, setActiveStep] = useState<StepTab>('apply');
+  const stepsId = useId();
+  const goToStep = (id: StepTab) => {
+    triggerTactileFeedback('selection', 'softTap');
+    setActiveStep(id);
+  };
   const [sadhanaDone, setSadhanaDone] = useState(false);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
 
@@ -340,12 +351,18 @@ export function TodayVerseCard({
         {/* RIGHT COLUMN (5 cols): Step-by-Step Living Wisdom & Real-Life Sadhana Bento Stack */}
         <div className="flex flex-col justify-between gap-4 rounded-2xl border border-dharma-border/80 bg-dharma-bg/60 p-4 sm:p-5 backdrop-blur-xl lg:col-span-5">
           <div>
-            {/* Progressive 3-Step Navigation Tabs */}
-            <div className="flex items-center justify-between gap-2 pb-3 border-b border-dharma-border/60">
+            {/* Three steps: apply, reflect, practise. One panel shows at a time, but all three sit in
+                one grid cell, so the card keeps the height of the longest and nothing below it jumps
+                when a step changes. The tabs are the summary; each step ends with a way on to the next. */}
+            <div className="flex items-center justify-between gap-3 border-b border-dharma-border/60 pb-3">
               <span className="text-xs font-bold uppercase tracking-wider text-dharma-saffron">
-                <span lang="hi" className="font-devanagari normal-case">त्रि-चरणीय स्वाध्याय</span> · 3-Step Contemplation
+                <span data-bi="en">3-step contemplation</span>
+                <span data-bi="sep" aria-hidden="true"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari normal-case">त्रि-चरणीय स्वाध्याय</span>
               </span>
-              <span className="text-[11px] font-medium text-dharma-muted">Step {activeStep === 'apply' ? '1' : activeStep === 'reflect' ? '2' : '3'} of 3</span>
+              <span className="shrink-0 whitespace-nowrap text-[11px] font-medium tabular-nums text-dharma-muted">
+                {STEPS.findIndex((st) => st.id === activeStep) + 1} / 3
+              </span>
             </div>
 
             <div
@@ -353,171 +370,114 @@ export function TodayVerseCard({
               aria-label="Contemplation steps"
               className="mt-3 grid grid-cols-3 gap-1.5 rounded-xl border border-dharma-border/70 bg-dharma-card/80 p-1"
             >
-              {[
-                { id: 'apply' as const, num: '1', hi: 'प्रयोग', en: 'Apply', Icon: Compass },
-                { id: 'reflect' as const, num: '2', hi: 'मनन', en: 'Reflect', Icon: Target },
-                { id: 'sadhana' as const, num: '3', hi: 'संकल्प', en: 'Practice', Icon: CheckCircle2 },
-              ].map(({ id, num, hi, en, Icon }) => {
+              {STEPS.map(({ id, hi, en, Icon }, i) => {
                 const active = activeStep === id;
                 return (
                   <button
                     key={id}
+                    id={`${stepsId}-tab-${id}`}
                     type="button"
                     role="tab"
                     aria-selected={active}
-                    onClick={() => {
-                      triggerTactileFeedback('selection', 'softTap');
-                      setActiveStep(id);
+                    aria-controls={`${stepsId}-panel-${id}`}
+                    tabIndex={active ? 0 : -1}
+                    onClick={() => goToStep(id)}
+                    onKeyDown={(event) => {
+                      const move = event.key === 'ArrowRight' ? 1 : event.key === 'ArrowLeft' ? -1 : 0;
+                      if (!move) return;
+                      event.preventDefault();
+                      const next = STEPS[(i + move + STEPS.length) % STEPS.length];
+                      goToStep(next.id);
+                      document.getElementById(`${stepsId}-tab-${next.id}`)?.focus();
                     }}
-                    className={`focus-ring flex min-h-[46px] items-center justify-center gap-1.5 rounded-lg px-2 py-2 text-xs font-semibold transition-all ${
-                      active
-                        ? 'bg-dharma-text text-dharma-bg shadow-xs'
-                        : 'text-dharma-muted hover:text-dharma-text'
+                    className={`focus-ring flex min-h-[48px] flex-col items-center justify-center rounded-lg px-1.5 py-1.5 text-center leading-tight transition-colors ${
+                      active ? 'bg-dharma-text text-dharma-bg shadow-xs' : 'text-dharma-muted hover:text-dharma-text'
                     }`}
                   >
-                    <Icon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                    <span lang="hi" className="font-devanagari">{num}. {hi}</span>
-                    <span className="hidden xl:inline text-[11px] opacity-80">({en})</span>
+                    <span className="flex items-center gap-1 whitespace-nowrap text-xs font-semibold">
+                      <Icon className="h-3.5 w-3.5 shrink-0 max-sm:hidden" aria-hidden="true" />
+                      <span>{i + 1}. {en}</span>
+                    </span>
+                    <span lang="hi" className="font-devanagari text-[11px] opacity-80">{hi}</span>
                   </button>
                 );
               })}
             </div>
 
-            {/* Active Step Focus Panel */}
-            <div className="mt-4 space-y-3">
-              {activeStep === 'apply' && (
-                <div className="rounded-2xl border border-dharma-saffron/30 bg-dharma-saffron/[0.07] p-4 space-y-2.5">
-                  <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-dharma-saffron">
-                    <Compass className="h-4 w-4 shrink-0" aria-hidden="true" />
-                    <span lang="hi" className="font-devanagari normal-case">1. जीवन में प्रयोग</span>
-                    <span aria-hidden="true">·</span>
-                    <span>Real-Life Application</span>
-                  </div>
-                  <p lang="hi" className="font-devanagari text-sm leading-relaxed text-dharma-text">
-                    {toAsciiDigits(item.practicalTeachingHi)}
-                  </p>
-                  {item.practicalTeaching && (
-                    <p className="border-t border-dharma-saffron/20 pt-2 text-xs leading-relaxed text-dharma-muted">
-                      {toAsciiDigits(item.practicalTeaching)}
+            <div className="mt-4 grid">
+              {STEPS.map(({ id, hi, en, Icon, title, tone }, i) => {
+                const active = activeStep === id;
+                const textHi = id === 'apply' ? item.practicalTeachingHi : id === 'reflect' ? item.reflectionPromptHi : item.dailyChallengeHi;
+                const textEn = id === 'apply' ? item.practicalTeaching : id === 'reflect' ? item.reflectionPrompt : item.dailyChallenge;
+                const next = STEPS[i + 1];
+                return (
+                  <div
+                    key={id}
+                    id={`${stepsId}-panel-${id}`}
+                    role="tabpanel"
+                    aria-labelledby={`${stepsId}-tab-${id}`}
+                    aria-hidden={!active || undefined}
+                    inert={!active || undefined}
+                    className={`col-start-1 row-start-1 flex flex-col gap-2.5 rounded-2xl border p-4 ${tone}${active ? '' : ' invisible'}`}
+                  >
+                    <p className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-bold uppercase tracking-wider">
+                      <Icon className="h-4 w-4 shrink-0" aria-hidden="true" />
+                      <span>{title.en}</span>
+                      <span aria-hidden="true">·</span>
+                      <span lang="hi" className="font-devanagari normal-case">{title.hi}</span>
+                      {id === 'sadhana' && sadhanaDone && (
+                        <span className="ml-auto rounded-full bg-emerald-600/20 px-2.5 py-0.5 text-[11px] font-bold normal-case tracking-normal text-emerald-800 dark:text-emerald-200">
+                          ✓ पूर्ण
+                        </span>
+                      )}
                     </p>
-                  )}
-                </div>
-              )}
-
-              {activeStep === 'reflect' && (
-                <div className="rounded-2xl border border-amber-500/30 bg-amber-500/[0.07] p-4 space-y-2.5">
-                  <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300">
-                    <Target className="h-4 w-4 shrink-0" aria-hidden="true" />
-                    <span lang="hi" className="font-devanagari normal-case">2. आत्म-चिन्तन प्रश्न</span>
-                    <span aria-hidden="true">·</span>
-                    <span>Inner Inquiry</span>
-                  </div>
-                  <p lang="hi" className="font-devanagari text-sm font-medium leading-relaxed text-dharma-text">
-                    {toAsciiDigits(item.reflectionPromptHi)}
-                  </p>
-                  {item.reflectionPrompt && (
-                    <p className="border-t border-amber-500/20 pt-2 font-serif text-xs italic leading-relaxed text-dharma-muted">
-                      &ldquo;{toAsciiDigits(item.reflectionPrompt)}&rdquo;
+                    <p lang="hi" className="font-devanagari text-sm leading-relaxed text-dharma-text">
+                      {toAsciiDigits(textHi)}
                     </p>
-                  )}
-                </div>
-              )}
-
-              {activeStep === 'sadhana' && (
-                <div className="rounded-2xl border border-emerald-500/30 bg-emerald-500/[0.07] p-4 space-y-3">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
-                      <CheckCircle2 className="h-4 w-4 shrink-0" aria-hidden="true" />
-                      <span lang="hi" className="font-devanagari normal-case">3. आज का अभ्यास संकल्प</span>
-                    </span>
-                    {sadhanaDone && (
-                      <span className="rounded-full bg-emerald-600/20 px-2.5 py-0.5 text-[11px] font-bold text-emerald-800 dark:text-emerald-200">
-                        ✓ पूर्ण
-                      </span>
+                    {textEn && (
+                      <p className={`border-t border-dharma-border/60 pt-2 text-xs leading-relaxed text-dharma-muted${id === 'reflect' ? ' font-serif italic' : ''}`}>
+                        {id === 'reflect' ? <>&ldquo;{toAsciiDigits(textEn)}&rdquo;</> : toAsciiDigits(textEn)}
+                      </p>
                     )}
+                    <div className="mt-auto pt-1">
+                      {next ? (
+                        <button
+                          type="button"
+                          onClick={() => goToStep(next.id)}
+                          className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-dharma-border/70 bg-dharma-card/75 px-3.5 py-2 text-xs font-semibold text-dharma-text transition hover:border-dharma-saffron/45"
+                        >
+                          <span data-bi="en">Next: {next.en}</span>
+                          <span data-bi="sep" aria-hidden="true">·</span>
+                          <span lang="hi" data-bi="hi" className="font-devanagari">{next.hi}</span>
+                          <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
+                        </button>
+                      ) : (
+                        <button
+                          type="button"
+                          onClick={handleCompleteSadhana}
+                          aria-pressed={sadhanaDone}
+                          className={`focus-ring inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl px-4 py-2 text-xs font-bold transition-colors ${
+                            sadhanaDone
+                              ? 'border border-emerald-500/40 bg-emerald-600/15 text-emerald-900 dark:text-emerald-200'
+                              : 'bg-dharma-saffron text-white shadow-xs hover:opacity-95 dark:text-black'
+                          }`}
+                        >
+                          <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
+                          {sadhanaDone ? (
+                            <span lang="hi" className="font-devanagari">आज का संकल्प पूर्ण हुआ</span>
+                          ) : (
+                            <>
+                              <span data-bi="en">Mark complete</span>
+                              <span data-bi="sep" aria-hidden="true">·</span>
+                              <span lang="hi" data-bi="hi" className="font-devanagari">संकल्प पूर्ण करें</span>
+                            </>
+                          )}
+                        </button>
+                      )}
+                    </div>
                   </div>
-                  <p lang="hi" className="font-devanagari text-sm leading-relaxed text-dharma-text">
-                    {toAsciiDigits(item.dailyChallengeHi)}
-                  </p>
-                  {item.dailyChallenge && (
-                    <p className="text-xs leading-relaxed text-dharma-muted">
-                      {toAsciiDigits(item.dailyChallenge)}
-                    </p>
-                  )}
-                  <button
-                    type="button"
-                    onClick={handleCompleteSadhana}
-                    aria-pressed={sadhanaDone}
-                    className={`focus-ring inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl px-4 py-2 text-xs font-bold transition-all ${
-                      sadhanaDone
-                        ? 'border border-emerald-500/40 bg-emerald-600/15 text-emerald-900 dark:text-emerald-200'
-                        : 'bg-dharma-saffron text-white shadow-xs hover:opacity-95 dark:text-black'
-                    }`}
-                  >
-                    <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
-                    <span lang="hi" className="font-devanagari">
-                      {sadhanaDone ? 'आज का संकल्प पूर्ण हुआ' : 'संकल्प पूर्ण करें · Mark Complete'}
-                    </span>
-                  </button>
-                </div>
-              )}
-
-              {/* Compact Secondary Summary Tiles so all 3 dimensions remain glanceable on desktop */}
-              <div className="grid grid-cols-1 gap-2 pt-1">
-                {activeStep !== 'reflect' && item.reflectionPromptHi && (
-                  <button
-                    type="button"
-                    onClick={() => setActiveStep('reflect')}
-                    className="focus-ring flex items-start gap-2.5 rounded-xl border border-dharma-border/60 bg-dharma-card/75 p-3 text-left transition hover:border-dharma-saffron/45"
-                  >
-                    <Target className="mt-0.5 h-3.5 w-3.5 shrink-0 text-dharma-saffron" aria-hidden="true" />
-                    <div className="min-w-0">
-                      <p className="text-[11px] font-bold text-dharma-muted">
-                        <span lang="hi" className="font-devanagari">आज का मनन</span> · Reflection Prompt
-                      </p>
-                      <p lang="hi" className="mt-0.5 line-clamp-2 font-devanagari text-xs text-dharma-text/90">
-                        {toAsciiDigits(item.reflectionPromptHi)}
-                      </p>
-                    </div>
-                  </button>
-                )}
-
-                {activeStep !== 'sadhana' && item.dailyChallengeHi && (
-                  <button
-                    type="button"
-                    onClick={() => setActiveStep('sadhana')}
-                    className="focus-ring flex items-start gap-2.5 rounded-xl border border-dharma-border/60 bg-dharma-card/75 p-3 text-left transition hover:border-dharma-saffron/45"
-                  >
-                    <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />
-                    <div className="min-w-0">
-                      <p className="text-[11px] font-bold text-dharma-muted">
-                        <span lang="hi" className="font-devanagari">आज का संकल्प</span> · Daily Micro-Practice
-                      </p>
-                      <p lang="hi" className="mt-0.5 line-clamp-2 font-devanagari text-xs text-dharma-text/90">
-                        {toAsciiDigits(item.dailyChallengeHi)}
-                      </p>
-                    </div>
-                  </button>
-                )}
-
-                {activeStep !== 'apply' && item.practicalTeachingHi && (
-                  <button
-                    type="button"
-                    onClick={() => setActiveStep('apply')}
-                    className="focus-ring flex items-start gap-2.5 rounded-xl border border-dharma-border/60 bg-dharma-card/75 p-3 text-left transition hover:border-dharma-saffron/45"
-                  >
-                    <Compass className="mt-0.5 h-3.5 w-3.5 shrink-0 text-dharma-saffron" aria-hidden="true" />
-                    <div className="min-w-0">
-                      <p className="text-[11px] font-bold text-dharma-muted">
-                        <span lang="hi" className="font-devanagari">जीवन में प्रयोग</span> · Practical Shift
-                      </p>
-                      <p lang="hi" className="mt-0.5 line-clamp-2 font-devanagari text-xs text-dharma-text/90">
-                        {toAsciiDigits(item.practicalTeachingHi)}
-                      </p>
-                    </div>
-                  </button>
-                )}
-              </div>
+                );
+              })}
             </div>
           </div>
 
@@ -553,9 +513,9 @@ export function TodayVerseCard({
                 aria-label="Previous daily verse"
               >
                 <ChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
-                <span lang="hi" className="font-devanagari">पिछला श्लोक</span>
+                <span lang="hi" className="whitespace-nowrap font-devanagari">पिछला श्लोक</span>
               </button>
-              <span className="tabular-nums text-[11px]">
+              <span className="whitespace-nowrap tabular-nums text-[11px]">
                 श्लोक {itemIndex + 1} / {DAILY_WISDOM_REGISTRY.length}
               </span>
               <button
@@ -564,7 +524,7 @@ export function TodayVerseCard({
                 className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-dharma-border/70 bg-dharma-card/70 px-3.5 py-2 font-medium text-dharma-text hover:border-dharma-saffron/45"
                 aria-label="Next daily verse"
               >
-                <span lang="hi" className="font-devanagari">अगला श्लोक</span>
+                <span lang="hi" className="whitespace-nowrap font-devanagari">अगला श्लोक</span>
                 <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
             </div>
