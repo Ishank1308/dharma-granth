@@ -39,10 +39,8 @@ export function PageHeader({
   width?: 'content' | 'wide';
 }) {
   const bi = Boolean(titleHi) && titleLang === 'hi';
-  return (
-    <header className={`relative mx-auto min-w-0 ${width === 'wide' ? 'max-w-wide' : 'max-w-content'} px-gutter pb-2 ${cover ? 'pt-6 sm:pt-10' : 'pt-10 sm:pt-16'}`}>
-      <div className="aura-header pointer-events-none absolute -top-10 left-1/2 -z-10 h-64 w-[90%] -translate-x-1/2 rounded-full opacity-60 blur-3xl transition-opacity duration-deliberate" aria-hidden="true" />
-      {cover}
+  const text = (
+    <>
       <Eyebrow text={eyebrow} hi={eyebrowHi} lang={eyebrowLang} className="eyebrow-capsule" />
       <h1 id={id} className="title-kinetic mt-3 min-w-0 text-large-title leading-tight font-semibold text-dharma-text [overflow-wrap:anywhere]">
         <span className="ink-dawn" data-bi={bi ? 'en' : undefined}>{title}</span>
@@ -61,6 +59,21 @@ export function PageHeader({
         )}
       </h1>
       {lead && <div className="mt-4 max-w-2xl text-body leading-relaxed text-dharma-muted">{lead}</div>}
+    </>
+  );
+  return (
+    <header className={`relative mx-auto min-w-0 ${width === 'wide' ? 'max-w-wide' : 'max-w-content'} px-gutter pb-2 ${cover ? 'pt-6 sm:pt-10' : 'pt-10 sm:pt-16'}`}>
+      <div className="aura-header pointer-events-none absolute -top-10 left-1/2 -z-10 h-64 w-[90%] -translate-x-1/2 rounded-full opacity-60 blur-3xl transition-opacity duration-deliberate" aria-hidden="true" />
+      {cover ? (
+        // With a picture: the picture first on a phone, beside the title from 1024px, so it shows
+        // whole (16:9) without pushing the title down on a wide screen.
+        <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] lg:items-center lg:gap-10 xl:grid-cols-[minmax(0,1fr)_minmax(0,30rem)]">
+          <div className="lg:col-start-2 lg:row-start-1 lg:[&>.page-cover]:mb-0">{cover}</div>
+          <div className="min-w-0 lg:col-start-1 lg:row-start-1">{text}</div>
+        </div>
+      ) : (
+        text
+      )}
       {children}
     </header>
   );

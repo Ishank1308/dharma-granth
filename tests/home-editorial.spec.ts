@@ -1,6 +1,10 @@
 import { expect, test } from '@playwright/test';
 
-test('editorial homepage has an honest headline, searchable entry point and full featured verse', async ({ page }) => {
+// 10 January (IST) is day 10 of the year, which picks the first daily verse, Gita 2.47.
+const GITA_247_DAY = new Date('2026-01-10T06:00:00.000Z');
+
+test('editorial homepage has an honest headline, searchable entry point and today\'s verse in full', async ({ page }) => {
+  await page.clock.install({ time: GITA_247_DAY });
   await page.goto('/');
 
   const heading = page.getByRole('heading', { level: 1 });
@@ -11,12 +15,30 @@ test('editorial homepage has an honest headline, searchable entry point and full
   await expect(page.getByRole('link', { name: /Explore the library/ })).toHaveAttribute('href', '/scriptures/');
 
   const featured = page.getByRole('complementary', { name: 'Featured paths into the library' });
-  const verseLink = featured.getByRole('link', { name: /Read the verse/ });
+  const verseLink = featured.getByTestId('hero-today-verse');
+  await expect(verseLink).toContainText(/Verse of the day/);
+  await expect(verseLink).toContainText(/Read the verse/);
   await expect(verseLink).toHaveAttribute('href', '/scripture/bhagavadgita/chapter/2/verse/47/');
   await expect(verseLink).toContainText('कर्मण्येवाधिकारस्ते मा फलेषु कदाचन');
   await expect(verseLink).toContainText('मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि');
   await expect(featured.getByRole('link', { name: /Discover the Upanishads/ })).toHaveAttribute('href', '/scripture/ishavasya/');
-  await expect(featured.getByRole('link', { name: /A moment to reflect/ })).toHaveAttribute('href', '/daily-verse/');
+  await expect(featured.getByRole('link', { name: /Contemplate today's verse/ })).toHaveAttribute('href', '#today-verse');
+});
+
+test('the hero verse and its study card below show one verse and move together', async ({ page }) => {
+  await page.clock.install({ time: GITA_247_DAY });
+  await page.goto('/');
+  const verseLink = page.getByTestId('hero-today-verse');
+  const study = page.locator('#today-verse');
+  await expect(study).toContainText(/Contemplate today's verse/);
+  // The study card leaves the shloka to the hero card: the verse appears once on the page.
+  await expect(page.getByText('कर्मण्येवाधिकारस्ते', { exact: false })).toHaveCount(1);
+  await expect(study.locator('.verse-ref')).toHaveAttribute('href', '/scripture/bhagavadgita/chapter/2/verse/47/');
+
+  await study.getByRole('button', { name: 'Next daily verse' }).click();
+  await expect(verseLink).not.toHaveAttribute('href', '/scripture/bhagavadgita/chapter/2/verse/47/');
+  const next = await study.locator('.verse-ref').getAttribute('href');
+  await expect(verseLink).toHaveAttribute('href', next!);
 });
 
 test('editorial homepage keeps the main actions and four discovery paths usable on a phone', async ({ page }) => {

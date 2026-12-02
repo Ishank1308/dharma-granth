@@ -54,6 +54,14 @@ function toIsoDate(d: Date): string {
   return `${y}-${m}-${day}`;
 }
 
+/** The cities offered as one-tap pills, in this order; every other place is under Other city. */
+const QUICK_CITY_IDS = ['varanasi', 'delhi', 'mumbai', 'kolkata', 'bengaluru', 'ujjain'];
+const QUICK_CITIES = QUICK_CITY_IDS
+  .map((id) => PRESET_LOCATIONS.find((loc) => loc.id === id))
+  .filter((loc): loc is LocationConfig => Boolean(loc));
+/** "Varanasi (Kashi)" → "Varanasi": the pill keeps the first name. */
+const shortCity = (name: string) => name.replace(/\s*\(.*\)\s*$/, '');
+
 export function PanchangCalendar() {
   // Null until the browser applies today's civil date at the chosen place.
   // A build-time Date would freeze the UTC runner's day into the static HTML.
@@ -257,6 +265,37 @@ export function PanchangCalendar() {
               <span>डेटा स्रोत (Data Sources)</span>
             </button>
           </div>
+        </div>
+
+        {/* City pills: one tap sets the place the times are worked out for; Other opens the full list. */}
+        <div role="group" aria-label="City for these times · समय किस शहर के लिए" className="scroll-fade-x -mx-1 flex gap-1.5 overflow-x-auto px-1 pb-1" data-testid="panchang-city-pills">
+          {[...(QUICK_CITY_IDS.includes(location.id) ? [] : [location]), ...QUICK_CITIES].map((city) => {
+            const active = city.id === location.id;
+            return (
+              <button
+                key={city.id}
+                type="button"
+                aria-pressed={active}
+                onClick={() => setLocation(city)}
+                className={`focus-ring inline-flex min-h-[40px] shrink-0 items-center gap-1 rounded-pill border px-3 text-footnote font-semibold transition-colors duration-fast ${
+                  active
+                    ? 'border-saffron-600 bg-saffron-600 text-white dark:border-saffron-400 dark:bg-saffron-400 dark:text-stone-950'
+                    : 'border-dharma-border bg-dharma-card text-dharma-text-secondary hover:border-saffron-400 hover:text-dharma-text'
+                }`}
+              >
+                {active && <MapPin className="h-3.5 w-3.5" aria-hidden="true" />}
+                <span data-bi="en">{shortCity(city.name)}</span>
+                {city.nameHi && <><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari font-normal">{shortCity(city.nameHi)}</span></>}
+              </button>
+            );
+          })}
+          <button
+            type="button"
+            onClick={() => setIsLocationModalOpen(true)}
+            className="focus-ring inline-flex min-h-[40px] shrink-0 items-center rounded-pill border border-dashed border-dharma-border px-3 text-footnote font-semibold text-saffron-800 hover:border-saffron-400 dark:text-saffron-300"
+          >
+            <span data-bi="en">Other city</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari font-normal">अन्य शहर</span>
+          </button>
         </div>
 
         {/* Date Display and Day Navigation. The opening day card links here ("Another day"). */}

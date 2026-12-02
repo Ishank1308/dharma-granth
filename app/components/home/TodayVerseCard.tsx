@@ -16,7 +16,8 @@ import {
 } from 'lucide-react';
 import { PadaLine } from '@/app/components/PadaLine';
 import { useEffect, useId, useState, useCallback, type CSSProperties } from 'react';
-import { DAILY_WISDOM_REGISTRY, getTodayWisdom, type DailyWisdomItem } from '@/data/daily-wisdom-engine';
+import { DAILY_WISDOM_REGISTRY, type DailyWisdomItem } from '@/data/daily-wisdom-engine';
+import { setDailyVerseIndex, useDailyVerseIndex } from './daily-verse-choice';
 import { SITE_URL } from '@/lib/jsonld';
 import { readHref } from '@/lib/verse-paths';
 import type { vibeAttrs } from '@/lib/scripture-vibes';
@@ -41,18 +42,20 @@ const STEPS = [
   { id: 'sadhana', en: 'Practise', hi: 'संकल्प', Icon: CheckCircle2, title: { en: "Today's practice", hi: 'आज का अभ्यास संकल्प' }, tone: 'border-emerald-500/30 bg-emerald-500/[0.07] text-emerald-800 dark:text-emerald-300' },
 ] as const satisfies ReadonlyArray<{ id: StepTab } & Record<string, unknown>>;
 
+/**
+ * `study`: the home page, where the hero card above already shows the verse (HeroTodayVerse). The
+ * card then leaves the shloka out and carries the meanings, word chips and steps.
+ */
 export function TodayVerseCard({
   vibes = {},
   initialItem,
+  study = false,
 }: {
   vibes?: TodayVerseVibes;
   initialItem?: DailyWisdomItem;
+  study?: boolean;
 }) {
-  const [itemIndex, setItemIndex] = useState<number>(() => {
-    const seed = initialItem ?? DAILY_WISDOM_REGISTRY[0];
-    const idx = DAILY_WISDOM_REGISTRY.findIndex((x) => x.id === seed.id);
-    return idx >= 0 ? idx : 0;
-  });
+  const itemIndex = useDailyVerseIndex(initialItem);
   const [shareOpen, setShareOpen] = useState(false);
   const [showTranslit, setShowTranslit] = useState(false);
   const [activeWordIdx, setActiveWordIdx] = useState<number | null>(0);
@@ -68,12 +71,6 @@ export function TodayVerseCard({
   const [toastMsg, setToastMsg] = useState<string | null>(null);
 
   const item = DAILY_WISDOM_REGISTRY[itemIndex] ?? initialItem ?? DAILY_WISDOM_REGISTRY[0];
-
-  useEffect(() => {
-    const today = getTodayWisdom();
-    const idx = DAILY_WISDOM_REGISTRY.findIndex((x) => x.id === today.id);
-    if (idx >= 0) setItemIndex(idx);
-  }, []);
 
   useEffect(() => {
     setActiveWordIdx(item.wordMeaning?.length ? 0 : null);
@@ -120,7 +117,7 @@ export function TodayVerseCard({
 
   const cycleItem = (delta: number) => {
     triggerTactileFeedback('selection', 'softTap');
-    setItemIndex((prev) => (prev + delta + DAILY_WISDOM_REGISTRY.length) % DAILY_WISDOM_REGISTRY.length);
+    setDailyVerseIndex(itemIndex + delta);
   };
 
   const handleShareClick = () => {
@@ -131,10 +128,13 @@ export function TodayVerseCard({
   const attrs = vibes[item.scriptureId];
   const lines = verseLines(cleanVerseField(item.sanskrit));
   const verseHref = readHref(item.scriptureId, item.chapterId, item.verseId);
+  // A dotted verse number (Chandogya 6.8.7) makes the export's prefetch file name wrong (404).
+  const dottedVerse = String(item.verseId).includes('.');
   const words = item.wordMeaning ?? [];
 
   return (
     <section
+      id={study ? 'today-verse' : undefined}
       aria-labelledby="today-verse-heading"
       className="reveal verse-card today-verse relative overflow-hidden rounded-panel border border-amber-500/30 bg-dharma-card/85 p-5 text-left shadow-raised backdrop-blur-2xl sm:p-8 lg:p-9"
       data-scripture-id={item.scriptureId}
@@ -186,9 +186,19 @@ export function TodayVerseCard({
             <span className="flex h-7 w-7 items-center justify-center rounded-full bg-dharma-saffron/15 text-dharma-saffron shadow-[inset_0_1px_0_var(--glass-specular-top)]">
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
             </span>
-            <span data-bi="en">Verse of the day</span>
-            <span data-bi="sep" aria-hidden="true">·</span>
-            <span lang="hi" data-bi="hi" className="font-devanagari">आज का श्लोक</span>
+            {study ? (
+              <>
+                <span data-bi="en">Contemplate today&apos;s verse</span>
+                <span data-bi="sep" aria-hidden="true">·</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">आज के श्लोक पर मनन</span>
+              </>
+            ) : (
+              <>
+                <span data-bi="en">Verse of the day</span>
+                <span data-bi="sep" aria-hidden="true">·</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">आज का श्लोक</span>
+              </>
+            )}
           </h2>
 
           {item.theme && (
@@ -206,7 +216,7 @@ export function TodayVerseCard({
 
         {/* Transliteration & Coordinate Controls */}
         <div className="flex flex-wrap items-center gap-2">
-          {item.transliteration && (
+          {item.transliteration && !study && (
             <button
               type="button"
               onClick={() => {
@@ -227,6 +237,7 @@ export function TodayVerseCard({
 
           <Link
             href={verseHref}
+                prefetch={dottedVerse ? false : undefined}
             className="verse-ref focus-ring tap-halo inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-saffron/30 bg-dharma-saffron/12 px-3.5 py-2 text-xs font-semibold tabular-nums text-dharma-text hover:border-dharma-saffron"
             aria-label={`${item.scriptureTitle} ${item.chapterId}.${item.verseId}`}
           >
@@ -239,8 +250,9 @@ export function TodayVerseCard({
       {/* ── Asymmetric 12-Column Bento Layout (Zero Left/Right Wasted Space) ── */}
       <div className="relative z-10 mt-6 grid grid-cols-1 items-stretch gap-6 lg:grid-cols-12">
         {/* LEFT COLUMN (7 cols): Sacred Sanskrit Folio, Interactive Padaccheda & Bilingual Meanings */}
-        <div className="flex flex-col justify-between gap-5 lg:col-span-7">
-          {/* Sacred Sanskrit Manuscript Sanctuary */}
+        <div className={`flex flex-col gap-5 lg:col-span-7 ${study ? 'justify-start' : 'justify-between'}`}>
+          {/* Sacred Sanskrit Manuscript Sanctuary (on the home page the hero card shows the verse) */}
+          {!study && (
           <div className="verse-folio relative overflow-hidden rounded-2xl border border-amber-500/25 bg-gradient-to-br from-amber-500/[0.07] via-dharma-bg/75 to-dharma-card/90 px-5 py-6 text-center shadow-[inset_0_1px_0_var(--glass-specular-top)] sm:px-7 sm:py-8">
             <div className="mb-2 flex items-center justify-between text-[11px] font-semibold text-dharma-muted">
               <span lang="sa" className="font-devanagari text-dharma-saffron/90">
@@ -270,6 +282,7 @@ export function TodayVerseCard({
               </p>
             )}
           </div>
+          )}
 
           {/* Interactive Word-by-Word (पदच्छेद) Explorer Strip */}
           {words.length > 0 && (
@@ -323,8 +336,22 @@ export function TodayVerseCard({
             </div>
           )}
 
-          {/* Side-by-Side Bilingual Translations (Hindi & English) */}
-          <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
+          {/* On the home page the verse itself is in the hero card; its Roman reading sits here. */}
+          {study && item.transliteration && (
+            <div className="rounded-2xl border border-dharma-border/75 bg-dharma-card p-4">
+              <p className="mb-1.5 text-[11px] font-bold text-dharma-saffron">
+                <span data-bi="en" className="uppercase tracking-wider">Transliteration (IAST)</span>
+                <span data-bi="sep" aria-hidden="true"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">रोमन लिप्यंतरण</span>
+              </p>
+              <p lang="sa-Latn" className="whitespace-pre-line font-serif text-sm italic leading-relaxed text-dharma-text/85">
+                {item.transliteration}
+              </p>
+            </div>
+          )}
+
+          {/* Side-by-Side Bilingual Translations (Hindi & English); on the home page they come first. */}
+          <div className={`grid grid-cols-1 gap-3.5 sm:grid-cols-2${study ? ' order-first' : ''}`}>
             {item.hindi && (
               <div className="rounded-2xl border border-dharma-border/75 bg-dharma-card p-4 shadow-2xs">
                 <p className="mb-1.5 text-[11px] font-bold text-dharma-saffron">
@@ -506,6 +533,7 @@ export function TodayVerseCard({
             <div className="flex flex-wrap items-center gap-2.5">
               <Link
                 href={verseHref}
+                prefetch={dottedVerse ? false : undefined}
                 className="chevron-nudge focus-ring inline-flex min-h-[46px] flex-1 items-center justify-center gap-1.5 rounded-xl bg-dharma-saffron px-4 py-2.5 text-xs sm:text-sm font-bold text-white shadow-xs transition hover:opacity-95 dark:text-black"
               >
                 <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />
