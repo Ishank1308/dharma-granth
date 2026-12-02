@@ -17,6 +17,25 @@ import { commentaryLookupKey, type CommentaryAmbiguities } from './commentary-lo
  */
 export const INLINE_COMMENTARY_MAX_BYTES = 1024 * 1024;
 
+/**
+ * Verse data and commentary together that a page carries in its HTML. A chapter with a lot of verse
+ * data gets a smaller commentary allowance, so the page stays under the gzip budget in
+ * scripts/check-export.mjs. Atharvaveda kanda 6 (445 KB of verses plus 1 MB of commentary) measured
+ * 481 KB gz against the 475 KB budget on 2026-12-02. Pages with less than about 276 KB of verse data
+ * are unaffected.
+ */
+export const INLINE_PAGE_CONTENT_MAX_BYTES = 1300 * 1024;
+/** However large the verse data, a page still carries at least this much commentary. */
+const MIN_INLINE_COMMENTARY_BYTES = 256 * 1024;
+
+/** The commentary allowance for a page that carries `verseBytes` of verse data in its HTML. */
+export function inlineCommentaryBudget(verseBytes: number): number {
+  return Math.min(
+    INLINE_COMMENTARY_MAX_BYTES,
+    Math.max(MIN_INLINE_COMMENTARY_BYTES, INLINE_PAGE_CONTENT_MAX_BYTES - verseBytes),
+  );
+}
+
 export interface BudgetedCommentary<T> {
   /** Commentary rendered into the page, keyed as published. */
   inline: Record<string, T> | undefined;

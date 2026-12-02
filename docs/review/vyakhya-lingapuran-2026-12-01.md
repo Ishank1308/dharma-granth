@@ -1,6 +1,6 @@
-# Linga Purana व्याख्या: review note (chapters 4 to 66, cumulative)
+# Linga Purana व्याख्या: review note (chapters 4 to 108, cumulative)
 
-**Status:** 3244 of 6,544 entries ready to publish (4:1 to 66:36), files lpv000 to lpv216. Confidence: 3202 high, 42 low, 0 medium. The rest of the book follows in later parts, one run of 360 verses at a time. All keys are plain `chapter:verse` from lp_miss.json; master has no Linga व्याख्या beyond 1:1, 1:17, 2:1, 3:5, 3:8, 3:23, so none overlap.
+**Status:** 6544 of 6,544 entries ready to publish (4:1 to 108:19), files lpv000 to lpv436. Confidence: 6440 high, 104 low, 0 medium. The main list is complete. All keys are plain `chapter:verse` from lp_miss.json; master has no Linga व्याख्या beyond 1:1, 1:17, 2:1, 3:5, 3:8, 3:23, so none overlap.
 
 **How checked:** every entry was drafted from the Sanskrit by one writer and then verified by a separate reader against the Sanskrit and the chapter context (speaker, meaning, quoted words, outside quotations, invented detail, caveats, warmth of the closing), who set high or low. Every file passed `chkv.sh` again at handover: keys match, 170 to 290 words, no nukta, no first person outside quotes (the only flags are the name केतुमान), register check `sentences to fix 0`. Verifier corrections are listed per file in reports.txt.
 
@@ -10,7 +10,7 @@
 
 - **Verse units are often shifted by half a shloka,** so many verses begin or end mid-sentence; the व्याख्या construes across the boundary and says so.
 
-- **Printed line belongs to another verse** (196 entries): 4:8, 4:9, 4:10, 4:11, 4:12, 4:13, 4:14, 4:15, 4:16, 4:17, 4:18, 4:19, 4:20, 4:21, 4:22, 4:23, 4:24, 4:25, 4:26, 4:27, 4:28, 4:29, 4:30, 4:31, 4:32, 4:33, 4:34, 4:35, 4:37, 4:38, 4:40, 4:42, 4:43, 4:45, 4:46, 4:47, 4:48, 4:49, 4:50, 4:51, 4:52, 4:53, 4:54, 4:56, 4:57, 4:58, 4:60, 4:61, 4:62, 9:1, 9:2, 9:3, 9:4, 9:5, 9:6, 9:7, 9:8, 9:9, 9:10, 9:11, 9:12, 9:13, 9:14, 9:15, 9:16, 9:17, 9:18, 9:19, 9:20, 9:21, 9:22, 9:23, 9:24, 9:25, 9:26, 9:27, 9:28, 9:29, 9:30, 9:31, 9:32, 9:33, 9:34, 9:35, 9:36, 9:37, 9:38, 9:39, 9:40, 9:41, 9:42, 9:43, 9:44, 9:45, 9:46, 9:47, 9:48, 9:49, 9:50, 9:51, 9:52, 9:53, 9:54, 10:32, 23:1, 23:2, 23:3, 23:4, 23:5, 23:6, 23:7, 23:8, 23:9, 23:10, 23:11, 23:12, 23:13, 23:14, 23:15, 23:16, 23:17, 23:18, 23:19, 23:20, 23:21, 23:22, 23:23, 23:24, 23:25, 23:26, 23:27, 23:28, 23:29, 23:30, 23:31, 23:32, 23:33, 23:34, 23:35, 23:37, 23:38, 23:39, 23:40, 23:41, 23:42, 23:43, 23:44, 23:45, 23:46, 23:47, 23:48, 23:49, 23:50, 23:51, 43:17, 62:1, 62:2, 62:3, 62:4, 62:5, 62:6, 62:7, 62:8, 62:9, 62:10, 62:11, 62:12, 62:13, 62:14, 62:15, 62:16, 62:17, 62:18, 62:19, 62:20, 62:21, 62:22, 62:23, 62:24, 62:25, 62:26, 62:27, 62:28, 62:29, 62:30, 62:31, 62:32, 62:33, 62:34, 62:35, 62:36, 62:38, 62:39, 62:40, 62:41, 62:42
+- **Printed line belongs to another verse** (201 entries): 4:8, 4:9, 4:10, 4:11, 4:12, 4:13, 4:14, 4:15, 4:16, 4:17, 4:18, 4:19, 4:20, 4:21, 4:22, 4:23, 4:24, 4:25, 4:26, 4:27, 4:28, 4:29, 4:30, 4:31, 4:32, 4:33, 4:34, 4:35, 4:37, 4:38, 4:40, 4:42, 4:43, 4:45, 4:46, 4:47, 4:48, 4:49, 4:50, 4:51, 4:52, 4:53, 4:54, 4:56, 4:57, 4:58, 4:60, 4:61, 4:62, 9:1, 9:2, 9:3, 9:4, 9:5, 9:6, 9:7, 9:8, 9:9, 9:10, 9:11, 9:12, 9:13, 9:14, 9:15, 9:16, 9:17, 9:18, 9:19, 9:20, 9:21, 9:22, 9:23, 9:24, 9:25, 9:26, 9:27, 9:28, 9:29, 9:30, 9:31, 9:32, 9:33, 9:34, 9:35, 9:36, 9:37, 9:38, 9:39, 9:40, 9:41, 9:42, 9:43, 9:44, 9:45, 9:46, 9:47, 9:48, 9:49, 9:50, 9:51, 9:52, 9:53, 9:54, 10:32, 23:1, 23:2, 23:3, 23:4, 23:5, 23:6, 23:7, 23:8, 23:9, 23:10, 23:11, 23:12, 23:13, 23:14, 23:15, 23:16, 23:17, 23:18, 23:19, 23:20, 23:21, 23:22, 23:23, 23:24, 23:25, 23:26, 23:27, 23:28, 23:29, 23:30, 23:31, 23:32, 23:33, 23:34, 23:35, 23:37, 23:38, 23:39, 23:40, 23:41, 23:42, 23:43, 23:44, 23:45, 23:46, 23:47, 23:48, 23:49, 23:50, 23:51, 43:17, 62:1, 62:2, 62:3, 62:4, 62:5, 62:6, 62:7, 62:8, 62:9, 62:10, 62:11, 62:12, 62:13, 62:14, 62:15, 62:16, 62:17, 62:18, 62:19, 62:20, 62:21, 62:22, 62:23, 62:24, 62:25, 62:26, 62:27, 62:28, 62:29, 62:30, 62:31, 62:32, 62:33, 62:34, 62:35, 62:36, 62:38, 62:39, 62:40, 62:41, 62:42, 69:87, 70:344, 71:143, 72:172, 85:222
 
 ## Low confidence (Sanskrit corrupt or ambiguous)
 
@@ -56,16 +56,78 @@
 - 63:55: Opening pada 'नव प्रकृतयो देवाः' is obscure and its referent cannot be fixed; the Manu is not named and the time reckoning across 63:55-57 is compressed.
 - 63:78: Last word 'parvatānuddhatas' looks corrupt (possibly Arundhati stood here), so the end of the list is uncertain; explanation says so.
 - 63:85: 'upamanyuṃ ca pīvaryāṃ' reads as if Vyasa begot Upamanyu in Pivari, which fits neither the tradition nor the list of Shuka's sons; likely corrupt, explanation says so.
+- 66:46: Four names but 'three sons'; whose sons they are is uncertain, Dhrishta tentatively read as the father.
+- 70:83: Different metre and visibly corrupt text (चोद्यमने; second line unclear); only the first line rendered with confidence.
+- 70:160: First half is ambiguous (which sarga is prakrita/vaikrita and ninth); the bhutadika sarga is sixth here but seventh in 70:161, and seventh is the human sarga in 70:166; both readings are given.
+- 70:161: Sense of निवृत्तं वर्तमानं च तेषां जानन्ति is unclear and the sarga count conflicts with 70:160; meaning guessed.
+- 70:296: Reading uncertain: तद्वत् प्रमादः (heedlessness) vs तद्वदप्रमादः (heedfulness); explanation states both.
+- 70:303: Sense of परिग्रहाः is uncertain (clinging afflictions, family or retinue); explanation says so and gives धर्मनियामकः as one reading.
+- 71:88: Syntax of 71:87-88 (एका vs plural साध्व्यः) is unclear; sense guessed as faithful wives to heaven, one who left her husband to hell; STRI caveat added.
+- 71:151: Sanskrit 'भवश् चान्द्रयातु' is corrupt; reading 'भवश्चाद्रिजया तु' (Bhava with Parvati) is a conjecture.
+- 72:22: First half (तलाः कपोताः कापोताः) is obscure and its sense cannot be fixed; reading is tentative.
+- 72:55: Corrupt text: lacuna, and the last pada repeats 72:56; referent of 'tam' (Vishnu or Shiva) uncertain.
+- 72:59: Lacuna in the second pada and the closing simile of the second line is unclear; epithet 'Ahalyopapati' (Ahalya episode) handled briefly.
+- 72:162: Elliptical Sanskrit with no finite verb; whether 'आदिदेवस्य च यज्ञमूर्तेः' are Brahma's titles or a second head (Yajna at Daksha's sacrifice) is unclear; explanation says so.
+- 72:165: Sanskrit is obscure ('दैवकीशान', the dream clause); sense reconstructed from context.
+- 75:6: Second half (samhritya svecchayaiva) is syntactically open: who withdraws or gathers the imagined form, and in what sense, is uncertain; stated as uncertain in the text.
+- 76:9: Brahma and Vishnu shown emanating from Shiva's sides; the phrase 'ashtavimshati-rudranam kotih' does not construe with the rest (nominative in an accusative chain), so its sense is uncertain; SHAIVA caveat added.
+- 76:41: Syntax of the first line is ambiguous (यत्स्थानम् as goal or as the form; पूर्वदेवामराणाम् may link to तेषाम् in 76:42); explanation states this.
+- 77:35: The repeated 'svayambhuve' is unclear: 77:44-45 list svayambhuva and svayambhuta separately and daivika is missing here; two readings given, halving sequence certain.
+- 78:22: Printed 'तेन वध्याः' could mean 'to be killed'; explanation reads 'ते न वध्याः' (not to be killed) from 'तथापि' and the ahimsa context; also untouchability of 'पाषण्डी'; SHAIVA caveat; editor must confirm the reading.
+- 83:41: First line has no verb: it is unclear whether the votary eats the remains of the homa or feeds them to the brahmins; both readings given. Daytime austerity at a tree root; caveat added.
+- 85:48: The term 'nishadha' for the middle syllable's svara is unclear (possibly the note nishada); the explanation says so, rest of the verse is clear.
+- 85:79: First half ('गले मध्ये') seems corrupt; sense guessed, possibly 'तले मध्ये' (palm).
+- 85:132: Second line may be lacunose (four epithets, followed by a half-verse); 'shuddhibhuyishtha' admits two readings, both given.
+- 85:181: First line (कुर्वन् पतत्यधः) appears corrupt or lacunose; sense of 'acting against the guru' is guessed; NARAK caveat.
+- 86:11: Truly ambiguous syntax ('सर्गो ज्ञानेन', possibly 'सर्गो ऽज्ञानेन'); the explanation states the uncertainty.
+- 86:17: First half ('कला संशोषमायाति कर्मणान्यस्वभावतः') is obscure and its sense uncertain; the explanation says so and gives the Shaiva sense of कला only as a possible reading.
+- 88:12: The line that should define the second level (निरवद्य) seems to be missing from this text, so it is unclear whether this half-verse belongs to सावद्य or निरवद्य; both readings are given.
+- 88:38: First half of the verse is garbled in the GRETIL text (seems to echo Shvetashvatara 3.3); only the second half is explained with confidence.
+- 88:54: Obscure phrase 'भागतो ऽर्धफलं कृत्वा' leaves the computation uncertain; numbers kept as stated; generative terms kept dignified.
+- 88:77: Second half 'विवृत्या ह्येष संभेदाद्' looks corrupt (cf. Chandogya 8.4.1 विधृतिः ... असंभेदाय); sense guessed.
+- 89:20: The verb 'दाययते' looks corrupt; the bhaya-kshaya etymology is inferred from context.
+- 89:26: Sanskrit looks corrupt (बीजयोनिगुणा वस्तुबन्धः); sense of bondage by karma inferred from context.
+- 89:81: Elliptical rules on asauca; meaning of 'amutra' and the link to verse 82 are guessed.
+- 89:82: First half depends on the elliptical verse 81, so the condition for bath-only purification cannot be fixed; second half (one day before three seasons) is clear.
+- 89:90: 'sodarāṇām' and 'nīrāṣṭravāsinām' are unclear in this context; part of the verse cannot be construed with certainty.
+- 89:96: Grammar leaves open whether these regions share or lack Bharata's dharma (no negative in the verse); read with verse 95.
+- 89:102: Purification after menses; 'ardhamāsāt saṃśuddhā' and the link to the second half cannot be construed with certainty; STRI caveat added.
+- 89:103: Which case the five-night rule covers (prolonged flow or recurrence after day 16) is not clear from the Sanskrit; STRI caveat; practice points to a physician.
+- 90:3: Sanskrit first half is unclear (possibly a lost negation, cf. Gita 3.5); both readings are given and the sense of the whole verse is uncertain.
+- 91:71: Second half (dashavistarakam brahma ... brahmavistaraih) is obscure and possibly corrupt; sense guessed.
+- 92:160: Speaker, addressee and subject of तिष्ठद् are unclear, पुरस्तात् is ambiguous, and the line recurs at 92:165, suggesting dislocation.
+- 92:165: Second half repeats the line of 92:160 with मया for त्वया; its sense here is unclear and may be a scribal repetition.
+- 94:16: Second half is syntactically unclear (वाग्देवता has no clear construction; वारिजसंभवाय read with प्रदत्तस्तु वरः); sense of that half stated as uncertain.
+- 95:56: First pada 'शुक्रं तु वृत्तं' looks corrupt; its sense is guessed from context.
+- 95:57: First half-line 'उन्मीलयेत् त्वयि ब्रह्मन्' is ungrammatical, likely corrupt; sense guessed. SHAIVA caveat added.
+- 95:62: Subject of 'सिंहात् ततो नरो भूत्वा' is ambiguous (Narasimha or Sharabha); both readings given.
+- 96:45: First half (svapunarbhūta) is ambiguous or corrupt (object-compound or vocative); sense uncertain, second half clear. SHAIVA caveat added.
+- 96:50: Middle words look corrupt; sense guessed. Dadhichi's defeat of Vishnu (Kshupa story); SHAIVA and HINSA added.
+- 96:51: Head-scratching phrase obscure; allusion to Vishnu receiving the discus from Shiva. SHAIVA caveat added.
+- 96:54: First half obscure; second half alludes to the lingodbhava. SHAIVA caveat added.
+- 96:55: Inverts Rig Veda 1.22.20 ('sthulah' for 'surayah'); text likely corrupt; sense guessed. SHAIVA caveat added.
+- 96:58: Epithets partly garbled; 'mrigapakshi' anticipates the Sharabha form. SHAIVA caveat added.
+- 96:97: Second half is ambiguous: speaker and sense of 'जीवितान्तं' uncertain; Narasimha called defeated; SHAIVA and HINSA added.
+- 96:98: Sanskrit visibly corrupt in the middle; sense taken from 96:15 and 96:115. HINSA and SHAIVA added.
+- 96:102: Sanskrit visibly corrupt; sense guessed from context.
+- 96:105: Sanskrit visibly corrupt; sense guessed from context.
+- 96:109: Sanskrit looks corrupt (first half unclear, 'उपचेतसम्' uncertain); sense guessed. Vishnu subdued by Shiva; SHAIVA caveat added.
+- 97:22: Sanskrit is unclear (the youth clause has no verb; 'भगवान्' probably Brahma); sense guessed as Jalandhara's boast of winning boons through tapas.
+- 97:23: Ambiguous: 'तपसा किं त्वया ... निर्जितो भगवानपि' may ask whether Shiva too won the Lord by tapas, or scorn Shiva's tapas citing a defeated Lord (Vishnu?); both readings given.
+- 97:33: Middle of this long-metre verse is corrupt (नागाद् वैशसम्); sense construed from context. HINSA added.
+- 102:26: Half-line 'sandhyā pūrṇendumaṇḍalam' is ambiguous (Sandhya as an attendant holding a moon-like disc, or the parasol likened to the evening full moon); both readings given in the text.
+- 103:55: Half-verse 'brahmākhyāṃ ca dadau tu saḥ' is ambiguous: giver, recipient and meaning of brahmākhyā unclear; explanation says so.
+- 104:18: Compounds 'kṣadantakrodhine' and 'lavarephahalāṅgāya' are obscure or possibly corrupt; their exact sense is uncertain and the explanation says so.
 
 ## Caveats added
 
-- **HINSA** (58): 17:32, 21:57, 21:58, 21:59, 21:60, 21:65, 21:83, 30:19, 30:21, 30:22, 30:27, 35:9, 35:12, 35:29, 36:30, 36:46, 36:47, 36:50, 36:51, 36:52, 36:53, 36:54, 36:55, 36:56, 36:57, 36:66, 36:67, 36:73, 36:74, 36:80, 40:42, 40:50, 40:52, 40:53, 40:54, 40:55, 40:56, 40:59, 40:60, 40:62, 44:11, 44:12, 54:24, 64:52, 64:73, 64:74, 64:107, 64:108, 65:35, 65:44, 65:71, 65:76, 65:77, 65:86, 65:98, 66:3, 66:18, 66:36
-- **PHAL** (114): 6:26, 10:35, 10:36, 11:11, 12:15, 13:21, 14:13, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:13, 15:14, 15:15, 15:16, 15:17, 15:27, 15:28, 15:29, 15:30, 15:31, 15:32, 16:16, 16:17, 17:1, 17:2, 17:39, 18:40, 18:41, 18:42, 19:16, 19:17, 21:87, 21:89, 21:90, 21:91, 21:92, 23:7, 23:12, 23:18, 23:48, 23:50, 23:51, 24:81, 24:83, 24:84, 24:85, 24:138, 25:6, 25:7, 25:18, 26:19, 26:20, 26:41, 27:39, 27:40, 27:46, 29:44, 29:45, 30:28, 30:29, 30:34, 30:35, 31:13, 31:19, 31:21, 33:2, 33:8, 34:4, 34:10, 34:16, 34:17, 34:18, 34:19, 34:24, 34:25, 35:17, 35:26, 36:19, 36:20, 36:77, 36:79, 36:80, 40:22, 40:45, 40:47, 41:33, 41:34, 42:34, 42:35, 43:36, 43:48, 44:49, 46:10, 47:16, 57:32, 57:39, 61:2, 62:19, 62:38, 62:42, 65:46, 65:47, 65:50, 65:51, 65:54, 65:171, 65:172, 65:174, 65:175
-- **VARNA** (53): 7:11, 10:6, 10:7, 15:3, 15:18, 15:28, 15:30, 15:32, 23:6, 23:12, 25:29, 26:18, 26:22, 26:31, 26:41, 28:33, 29:70, 35:4, 35:9, 36:28, 36:75, 39:19, 39:49, 39:50, 39:55, 40:5, 40:6, 40:7, 40:8, 40:10, 40:11, 40:12, 40:13, 40:14, 40:15, 40:16, 40:17, 40:18, 40:34, 40:41, 40:42, 40:54, 40:55, 40:60, 40:98, 40:99, 46:45, 46:46, 52:29, 52:30, 52:31, 66:5, 66:6
-- **STRI** (22): 8:21, 8:22, 8:23, 29:12, 29:21, 29:48, 29:49, 29:52, 29:55, 29:56, 29:57, 29:59, 29:60, 29:61, 29:62, 40:26, 64:36, 64:38, 64:39, 64:63, 65:29, 66:27
-- **NARAK** (7): 6:26, 6:27, 6:28, 26:32, 53:44, 53:45, 53:46
-- **SHAIVA** (66): 4:55, 6:28, 9:51, 10:34, 10:35, 10:36, 10:37, 11:11, 17:35, 17:44, 17:45, 17:47, 17:62, 19:2, 19:3, 20:67, 20:68, 20:73, 20:92, 20:96, 21:86, 24:136, 24:138, 24:147, 24:148, 29:25, 29:26, 29:27, 29:28, 29:29, 29:33, 29:34, 29:35, 30:35, 34:11, 34:29, 34:30, 35:1, 36:28, 36:29, 36:30, 36:47, 36:50, 36:55, 36:56, 36:57, 36:62, 36:63, 36:66, 36:67, 36:68, 36:70, 36:73, 38:2, 38:5, 40:27, 40:39, 40:40, 41:13, 41:62, 41:63, 44:11, 44:12, 48:23, 62:18, 64:88
-- **YOGA** (56): 8:2, 8:38, 8:42, 8:45, 8:46, 8:47, 8:48, 8:49, 8:50, 8:51, 8:52, 8:53, 8:54, 8:55, 8:56, 8:57, 8:75, 8:78, 8:86, 8:87, 8:88, 8:89, 8:91, 8:92, 8:93, 8:94, 8:95, 8:96, 8:97, 8:98, 8:99, 8:100, 8:101, 8:109, 8:110, 8:111, 8:113, 10:18, 11:10, 15:26, 26:2, 27:2, 28:1, 29:74, 29:78, 29:79, 29:80, 31:24, 31:25, 41:19, 41:20, 41:21, 41:22, 41:23, 42:4, 47:22
+- **HINSA** (263): 17:32, 21:57, 21:58, 21:59, 21:60, 21:65, 21:83, 30:19, 30:21, 30:22, 30:27, 35:9, 35:12, 35:29, 36:30, 36:46, 36:47, 36:50, 36:51, 36:52, 36:53, 36:54, 36:55, 36:56, 36:57, 36:66, 36:67, 36:73, 36:74, 36:80, 40:42, 40:50, 40:52, 40:53, 40:54, 40:55, 40:56, 40:59, 40:60, 40:62, 44:11, 44:12, 54:24, 64:52, 64:73, 64:74, 64:107, 64:108, 65:35, 65:44, 65:71, 65:76, 65:77, 65:86, 65:98, 66:3, 66:18, 66:36, 66:42, 66:79, 69:58, 69:60, 69:61, 69:63, 69:79, 69:80, 69:81, 69:83, 70:339, 70:347, 71:3, 71:4, 71:5, 71:8, 71:44, 71:47, 71:48, 71:49, 71:54, 71:56, 71:60, 71:61, 71:62, 71:77, 71:78, 71:113, 71:119, 71:162, 72:25, 72:34, 72:35, 72:50, 72:52, 72:54, 72:57, 72:62, 72:66, 72:67, 72:70, 72:71, 72:75, 72:84, 72:101, 72:105, 72:109, 72:110, 72:111, 72:113, 72:114, 72:115, 72:116, 72:152, 72:154, 72:177, 72:183, 73:4, 73:26, 73:27, 76:29, 76:46, 76:47, 76:52, 78:15, 80:48, 82:33, 82:37, 82:101, 82:102, 82:103, 82:108, 92:80, 92:82, 92:96, 93:6, 93:8, 93:11, 93:12, 94:5, 94:6, 94:8, 94:9, 94:14, 95:12, 95:13, 95:15, 95:16, 95:17, 95:25, 95:53, 95:59, 95:61, 96:15, 96:20, 96:23, 96:39, 96:43, 96:48, 96:49, 96:50, 96:60, 96:61, 96:71, 96:72, 96:73, 96:74, 96:83, 96:97, 96:98, 97:1, 97:3, 97:4, 97:5, 97:6, 97:8, 97:9, 97:10, 97:11, 97:14, 97:16, 97:17, 97:19, 97:20, 97:21, 97:23, 97:32, 97:33, 97:37, 97:38, 97:39, 97:40, 97:41, 98:2, 98:3, 98:10, 98:15, 98:19, 98:39, 98:125, 98:126, 98:172, 98:173, 98:174, 98:175, 98:176, 99:17, 99:18, 99:19, 99:20, 100:2, 100:5, 100:8, 100:11, 100:12, 100:13, 100:14, 100:15, 100:16, 100:17, 100:18, 100:19, 100:20, 100:21, 100:22, 100:23, 100:24, 100:25, 100:26, 100:27, 100:28, 100:29, 100:30, 100:31, 100:32, 100:33, 100:34, 100:35, 100:36, 100:37, 100:38, 100:39, 101:11, 101:12, 101:13, 101:18, 101:21, 101:30, 101:41, 104:28, 105:15, 105:17, 105:18, 106:2, 106:3, 106:4, 106:7, 106:9, 106:15, 106:19, 106:20, 107:41, 107:43, 107:45, 107:46
+- **PHAL** (514): 6:26, 10:35, 10:36, 11:11, 12:15, 13:21, 14:13, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:13, 15:14, 15:15, 15:16, 15:17, 15:27, 15:28, 15:29, 15:30, 15:31, 15:32, 16:16, 16:17, 17:1, 17:2, 17:39, 18:40, 18:41, 18:42, 19:16, 19:17, 21:87, 21:89, 21:90, 21:91, 21:92, 23:7, 23:12, 23:18, 23:48, 23:50, 23:51, 24:81, 24:83, 24:84, 24:85, 24:138, 25:6, 25:7, 25:18, 26:19, 26:20, 26:41, 27:39, 27:40, 27:46, 29:44, 29:45, 30:28, 30:29, 30:34, 30:35, 31:13, 31:19, 31:21, 33:2, 33:8, 34:4, 34:10, 34:16, 34:17, 34:18, 34:19, 34:24, 34:25, 35:17, 35:26, 36:19, 36:20, 36:77, 36:79, 36:80, 40:22, 40:45, 40:47, 41:33, 41:34, 42:34, 42:35, 43:36, 43:48, 44:49, 46:10, 47:16, 57:32, 57:39, 61:2, 62:19, 62:38, 62:42, 65:46, 65:47, 65:50, 65:51, 65:54, 65:171, 65:172, 65:174, 65:175, 67:27, 67:28, 68:51, 69:94, 70:341, 70:342, 70:343, 70:344, 70:348, 71:32, 71:47, 71:69, 71:70, 71:115, 72:38, 72:39, 72:40, 72:41, 72:44, 72:167, 72:180, 72:181, 72:182, 72:183, 72:184, 73:20, 73:24, 73:25, 73:26, 73:27, 74:17, 74:18, 74:22, 74:23, 74:24, 74:25, 74:28, 74:29, 76:1, 76:2, 76:3, 76:4, 76:5, 76:6, 76:7, 76:8, 76:14, 76:15, 76:16, 76:17, 76:18, 76:20, 76:21, 76:25, 76:26, 76:27, 76:28, 76:34, 76:35, 76:37, 76:38, 76:39, 76:40, 76:44, 76:45, 76:46, 76:47, 76:49, 76:51, 76:53, 76:54, 76:55, 76:59, 76:63, 76:64, 77:4, 77:5, 77:6, 77:7, 77:8, 77:10, 77:11, 77:12, 77:13, 77:14, 77:15, 77:16, 77:17, 77:18, 77:19, 77:20, 77:21, 77:22, 77:24, 77:25, 77:26, 77:27, 77:28, 77:29, 77:30, 77:31, 77:32, 77:33, 77:34, 77:38, 77:39, 77:40, 77:41, 77:42, 77:43, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50, 77:51, 77:52, 77:53, 77:54, 77:55, 77:56, 77:57, 77:58, 77:59, 77:60, 77:61, 77:62, 77:63, 77:64, 77:65, 77:66, 77:67, 77:73, 77:74, 77:80, 77:81, 77:98, 77:100, 77:102, 77:103, 77:104, 78:10, 78:11, 78:12, 78:23, 78:25, 78:26, 79:4, 79:6, 79:7, 79:8, 79:9, 79:23, 79:24, 79:25, 79:26, 79:27, 79:28, 79:29, 79:30, 79:31, 79:32, 79:36, 80:49, 80:60, 81:5, 81:6, 81:7, 81:8, 81:31, 81:32, 81:33, 81:34, 81:45, 81:49, 81:50, 81:51, 81:52, 81:53, 81:54, 81:55, 82:1, 82:24, 82:112, 82:113, 82:114, 82:115, 82:116, 82:117, 82:118, 82:119, 82:120, 83:4, 83:5, 83:6, 83:7, 83:9, 83:19, 83:23, 83:26, 83:29, 83:30, 83:34, 83:37, 83:40, 83:43, 83:45, 83:48, 83:51, 83:55, 84:6, 84:8, 84:10, 84:13, 84:14, 84:17, 84:18, 84:21, 84:25, 84:26, 84:28, 84:30, 84:31, 84:34, 84:38, 84:44, 84:45, 84:46, 84:48, 84:50, 84:51, 84:65, 84:70, 84:72, 85:29, 85:30, 85:31, 85:37, 85:38, 85:54, 85:63, 85:80, 85:81, 85:98, 85:101, 85:105, 85:106, 85:107, 85:109, 85:110, 85:111, 85:124, 85:125, 85:178, 85:179, 85:185, 85:186, 85:188, 85:189, 85:190, 85:191, 85:192, 85:193, 85:194, 85:195, 85:196, 85:197, 85:198, 85:200, 85:201, 85:202, 85:203, 85:204, 85:205, 85:206, 85:207, 85:208, 85:214, 85:215, 85:217, 85:218, 85:220, 85:221, 85:222, 85:223, 85:224, 85:225, 85:226, 85:227, 85:228, 85:229, 85:230, 85:231, 86:151, 86:157, 88:31, 88:92, 88:93, 89:10, 89:31, 89:41, 89:42, 89:43, 89:45, 89:46, 89:121, 89:122, 91:61, 91:62, 91:69, 91:70, 91:72, 91:73, 91:74, 91:75, 92:28, 92:38, 92:43, 92:47, 92:48, 92:50, 92:51, 92:52, 92:54, 92:55, 92:63, 92:66, 92:68, 92:78, 92:79, 92:81, 92:84, 92:86, 92:89, 92:92, 92:94, 92:97, 92:98, 92:100, 92:101, 92:105, 92:108, 92:118, 92:121, 92:122, 92:133, 92:140, 92:141, 92:168, 92:169, 92:170, 92:172, 92:173, 92:177, 92:182, 92:183, 92:189, 92:190, 93:17, 93:18, 94:25, 94:26, 95:30, 95:31, 95:63, 96:117, 96:118, 96:119, 96:120, 96:121, 96:122, 96:125, 96:126, 96:127, 96:128, 97:42, 97:43, 98:84, 98:190, 98:191, 98:192, 98:193, 98:195, 103:67, 103:68, 103:75, 103:76, 103:77, 103:78, 104:29, 105:19, 105:26, 105:30, 107:15, 108:2, 108:15, 108:16, 108:19
+- **VARNA** (87): 7:11, 10:6, 10:7, 15:3, 15:18, 15:28, 15:30, 15:32, 23:6, 23:12, 25:29, 26:18, 26:22, 26:31, 26:41, 28:33, 29:70, 35:4, 35:9, 36:28, 36:75, 39:19, 39:49, 39:50, 39:55, 40:5, 40:6, 40:7, 40:8, 40:10, 40:11, 40:12, 40:13, 40:14, 40:15, 40:16, 40:17, 40:18, 40:34, 40:41, 40:42, 40:54, 40:55, 40:60, 40:98, 40:99, 46:45, 46:46, 52:29, 52:30, 52:31, 66:5, 66:6, 66:52, 71:76, 75:9, 75:10, 78:15, 81:47, 84:42, 84:43, 85:86, 85:133, 85:134, 85:135, 85:136, 85:139, 85:144, 85:154, 85:155, 85:158, 85:161, 85:216, 86:41, 86:150, 89:16, 89:70, 89:75, 89:83, 89:92, 89:95, 89:100, 92:168, 92:190, 98:55, 103:69, 105:18
+- **STRI** (62): 8:21, 8:22, 8:23, 29:12, 29:21, 29:48, 29:49, 29:52, 29:55, 29:56, 29:57, 29:59, 29:60, 29:61, 29:62, 40:26, 64:36, 64:38, 64:39, 64:63, 65:29, 66:27, 67:17, 69:82, 69:88, 69:89, 69:90, 71:83, 71:84, 71:85, 71:86, 71:87, 71:88, 71:89, 71:95, 73:24, 78:17, 78:18, 78:19, 78:20, 84:16, 84:43, 86:23, 89:75, 89:76, 89:97, 89:99, 89:100, 89:101, 89:102, 89:103, 89:104, 89:105, 89:106, 89:107, 89:108, 89:110, 89:112, 89:114, 89:115, 89:116, 89:117
+- **NARAK** (21): 6:26, 6:27, 6:28, 26:32, 53:44, 53:45, 53:46, 71:87, 71:89, 85:176, 85:177, 85:181, 86:40, 86:41, 88:58, 88:59, 88:60, 88:61, 88:64, 97:41, 103:76
+- **SHAIVA** (173): 4:55, 6:28, 9:51, 10:34, 10:35, 10:36, 10:37, 11:11, 17:35, 17:44, 17:45, 17:47, 17:62, 19:2, 19:3, 20:67, 20:68, 20:73, 20:92, 20:96, 21:86, 24:136, 24:138, 24:147, 24:148, 29:25, 29:26, 29:27, 29:28, 29:29, 29:33, 29:34, 29:35, 30:35, 34:11, 34:29, 34:30, 35:1, 36:28, 36:29, 36:30, 36:47, 36:50, 36:55, 36:56, 36:57, 36:62, 36:63, 36:66, 36:67, 36:68, 36:70, 36:73, 38:2, 38:5, 40:27, 40:39, 40:40, 41:13, 41:62, 41:63, 44:11, 44:12, 48:23, 62:18, 64:88, 71:50, 71:53, 71:74, 71:76, 71:94, 72:31, 72:34, 72:35, 72:42, 72:174, 75:39, 76:9, 76:42, 76:43, 78:21, 78:22, 78:24, 82:46, 85:10, 85:19, 91:70, 93:19, 94:28, 94:30, 94:31, 94:32, 95:32, 95:33, 95:54, 95:57, 95:58, 95:59, 95:61, 96:3, 96:6, 96:13, 96:14, 96:15, 96:31, 96:32, 96:35, 96:37, 96:38, 96:39, 96:40, 96:42, 96:43, 96:44, 96:45, 96:46, 96:47, 96:48, 96:49, 96:50, 96:51, 96:52, 96:53, 96:54, 96:55, 96:56, 96:57, 96:58, 96:59, 96:60, 96:61, 96:70, 96:71, 96:72, 96:73, 96:74, 96:75, 96:76, 96:81, 96:83, 96:96, 96:97, 96:98, 96:108, 96:109, 96:112, 96:115, 98:14, 98:35, 98:121, 98:125, 98:183, 99:19, 100:1, 100:2, 100:23, 100:26, 100:27, 100:28, 100:30, 100:31, 100:32, 102:6, 102:31, 102:36, 102:37, 102:43, 102:48, 104:8, 107:13, 107:14, 107:16, 107:41
+- **YOGA** (124): 8:2, 8:38, 8:42, 8:45, 8:46, 8:47, 8:48, 8:49, 8:50, 8:51, 8:52, 8:53, 8:54, 8:55, 8:56, 8:57, 8:75, 8:78, 8:86, 8:87, 8:88, 8:89, 8:91, 8:92, 8:93, 8:94, 8:95, 8:96, 8:97, 8:98, 8:99, 8:100, 8:101, 8:109, 8:110, 8:111, 8:113, 10:18, 11:10, 15:26, 26:2, 27:2, 28:1, 29:74, 29:78, 29:79, 29:80, 31:24, 31:25, 41:19, 41:20, 41:21, 41:22, 41:23, 42:4, 47:22, 67:25, 69:68, 69:76, 72:40, 73:11, 73:12, 73:13, 73:14, 73:15, 73:16, 73:17, 77:97, 80:50, 81:46, 82:34, 83:4, 83:10, 83:13, 83:15, 83:16, 83:21, 83:24, 83:28, 83:32, 83:41, 83:52, 83:53, 84:2, 84:7, 84:10, 84:15, 84:21, 84:70, 85:92, 85:98, 85:99, 85:103, 85:104, 85:105, 85:198, 85:199, 86:48, 86:119, 86:120, 86:122, 86:123, 86:125, 86:128, 86:135, 86:136, 86:137, 88:2, 88:3, 88:4, 88:5, 88:6, 89:22, 89:23, 90:8, 90:10, 90:14, 90:15, 90:17, 90:18, 90:19, 90:22, 91:59, 107:20
 
 ## Other entries with a review note
 
@@ -1018,3 +1080,1306 @@
 - 66:31: 'पितृकन्या' rendered literally as a daughter of the Pitris.
 - 66:32: Khatvanga story given as well-known tradition, not this verse's content.
 - 66:36: Slaying of Ravana mentioned; HINSA added.
+- 66:42: Brihadbala slain by Abhimanyu in the Bharata war; HINSA caveat added.
+- 66:51: Terse genealogy; Sudharma may be Krita's son or his epithet, both readings noted.
+- 66:52: Fall into shudra-hood presented as a curse; differs from the Bhagavata telling (Vasishtha), kept as the text says; VARNA caveat added.
+- 66:58: Seven sons announced, six names given.
+- 66:72: Killing of a child (brahmahatya) introduced; the verse treats it as grave sin.
+- 66:73: Killing of a child and brahmahatya; verse presents it as grave sin. No HINSA caveat since it is not a war scene; editor may wish to add one.
+- 66:79: Slaying of Jarasandha by Bhima; HINSA caveat added.
+- 66:83: Last verse of chapter 66; the colophon is printed with 67:1.
+- 67:1: Key includes the colophon of chapter 66; chapter 67 opens with Yayati's reply.
+- 67:13: Sanskrit reads त्रिधा (three-fold) although five sons receive regions; possible variant reading, number kept as printed.
+- 67:17: The list of possessions includes women; STRI caveat added.
+- 67:25: Yayati ends his life by a fast (anashana); YOGA caveat and a not-for-imitation sentence added.
+- 67:27: Phala-shruti for hearing the Yayati story; PHAL caveat added.
+- 67:28: Phala-shruti promising Shiva's world; last verse of chapter 67, colophon printed with 68:1.
+- 68:38: The phrase राजा पुत्रसुतायां is unclear (mother of Kratha and Kaishika); explanation says so and offers the well-known story only as a possibility.
+- 68:50: Second half opens a phala-shruti that is completed in 68:51.
+- 68:51: Opening word प्रजीवत्येति read as प्रजीवति एति (a reading प्रजावानेति is also possible); phala-shruti, PHAL added.
+- 69:1: Contains the chapter 68 colophon; text says four sons but appears to name more (Bhajana and Bhrajamana may be one line).
+- 69:7: The number पञ्च षष्टिस्तु षट् सहस्राणि चाष्ट च is ambiguous; given literally without a total.
+- 69:11: First son's name seems lost in this reading (तं पुत्रं); taken as Yudhajit from verse 18.
+- 69:25: Name शैवस्य read as a king named Shaivya/Shaiva; identity uncertain.
+- 69:26: Upamanyu here is Akrura's son, distinguished from the Shaiva sage.
+- 69:33: The word शूर may be a separate name or an epithet; reading left open.
+- 69:34: Name चन्दनानकदुन्दुभि is unclear in this reading; given as printed.
+- 69:40: Seven sisters married to Vasudeva; plural marriage described neutrally as royal custom of the age.
+- 69:46: 'अतिदक्षिणे' is unclear; read tentatively as an epithet of the six slain infants.
+- 69:49: Unclear whether देवदेव here means Shiva or Vishnu; left open.
+- 69:58: Kamsa's attempt to kill the infant; HINSA caveat added.
+- 69:60: Compressed syntax; nominative मायावी read with जातः (the one born), not as a vocative to Kamsa.
+- 69:61: Compressed syntax in the first half; read as Kamsa slaying Devaki's children for fear of the eighth.
+- 69:63: Slaying of Kamsa; HINSA caveat added.
+- 69:66: Krishna's 16100 wives; the rescued-captives reading is the tradition's, noted as such.
+- 69:68: Describes subsisting on air as austerity; YOGA caveat added.
+- 69:69: Samba appears here among Rukmini's sons though later called Jambavati's son; editor may wish to note.
+- 69:73: Link to Upamanyu rests on LP ch. 108 and the tradition that Upamanyu is Vyaghrapada's son; flagged as such.
+- 69:76: Describes extreme austerities (standing on toes, living on air); YOGA caveat added.
+- 69:79: Cutting of Bana's arms; HINSA caveat added.
+- 69:80: Slaying of daityas and wicked kings; HINSA caveat added.
+- 69:81: Slaying of Narakasura; the brahmin Urdhvachakra and the scope of his boon are unexplained in the text.
+- 69:82: Sensitive: 'स्वोपभोग्यानि' (taking 16100 maidens); rendered with the rescued-captives reading and STRI caveat.
+- 69:83: Destruction of the Yadava clan; HINSA caveat added.
+- 69:87: (69:92 onward). Sensitive: abduction of Krishna's wives.
+- 69:88: The next half (69:89) describes the queens entering fire (sati); a disclaimer and STRI caveat are added.
+- 69:89: Krishna's queens and Revati enter the funeral fire; non-endorsement of self-immolation stated, STRI caveat added.
+- 69:90: Revati follows her husband into the fire; non-endorsement stated, STRI caveat added.
+- 69:94: Phala-shruti promising Vishnu's world; PHAL caveat added.
+- 70:1: Contains the colophon of chapter 69 before the sages' question opening chapter 70.
+- 70:13: Second half is compressed; rendered as distinguishing by subtlety.
+- 70:21: Here 'ईश्वर' names the mahat-tattva, not Maheshvara; distinction stated.
+- 70:29: Second half ('भूतादिर्बाह्यतस्तु सः') is compressed; construed with 70:30.
+- 70:37: Literal wording of the second half reads 'because they are calm, terrible and deluded'; explained per Samkhya usage as lacking that distinction, and the explanation says so (an अ- may be elided).
+- 70:42: Names the organs of excretion and generation; rendered briefly and with dignity.
+- 70:50: First line's syntax is compressed; rendered as a restatement of the rule.
+- 70:60: Reading 'prasargakāle' is unusual; construed as the period of creation before mutual dissolution.
+- 70:63: Shaiva cosmology: Vishnu born from the first Purusha (Shiva); presented without lowering Vishnu.
+- 70:75: Text reads अर्हमुखे (typo for अहर्मुखे); 'प्रकृतिसंभवः' construed tentatively.
+- 70:81: Ranks Ishvara as supreme over Vishnu and Brahma; read as functions, without belittling either.
+- 70:82: Verse is a half-shloka in the source text.
+- 70:89: The last half-line (सापेक्षत्वात्स्वभावतः) is terse; the reading given is cautious.
+- 70:108: Time-reckoning verse; parardha explained per standard Puranic usage.
+- 70:109: Three-line verse; numbers given as in the Sanskrit.
+- 70:112: Plural महेश्वरैः read as the great rulers (Manus), not Shiva.
+- 70:115: The compound शान्ततारैकनीरे is rendered by its general sense.
+- 70:119: Quoted verse inside the text; Manusmriti 1.10 parallel cited.
+- 70:143: The reading दुःखानि looks corrupt, probably for मुखानि (which would explain the name मुख्य); the explanation says so, and the main sense is unaffected.
+- 70:148: संवृताः sits oddly beside प्रकाशाः; parallel passages read नावृताः.
+- 70:156: Link of तारक to the eight Sankhya siddhis is offered as probable, not certain.
+- 70:165: बुद्धिपूर्वकः here contradicts अबुद्धिपूर्वकाः in 70:168; flagged as a possible textual slip.
+- 70:171: ऊर्ध्वरेतस् rendered in the dignified sense of lifelong celibacy.
+- 70:174: Renunciation of धर्म is read as rising above pravritti-dharma, not as adharma.
+- 70:180: 'लताः' sits among units of time and may be a corruption of 'लवाः'; the explanation says so cautiously.
+- 70:185: The creator is called 'देवो महेश्वरः' in a passage about Brahma; both readings are offered.
+- 70:192: 'ऊर्ध्वरेतसौ' rendered with the traditional reading of lifelong celibacy; verses 192 to 196 repeat 171 to 175 almost verbatim.
+- 70:200: Asuras born from Brahma's 'जघन'; rendered soberly as the lower body.
+- 70:212: Printed 'देवा सुराः' read as 'देवासुराः'.
+- 70:217: Jyotsna's body is rajasic in 213 but jyotsna is counted as sattvic here; the explanation notes the tension.
+- 70:236: The count of eight devayonis is not spelled out in the verse; explanation treats it as the classes just described.
+- 70:239: The word 'आवयान्' is unclear, possibly a variant reading.
+- 70:240: Verse mentions animals being employed in sacrifice; explained as the Vedic view without endorsing animal killing.
+- 70:241: Man is listed among domestic animals in the Vedic sevenfold list; explained in its Vedic and Shaiva sense.
+- 70:257: Second line is terse and its exact construal uncertain; the explanation says so, the main sense is clear.
+- 70:259: The verse names the creator 'महेश्वर' within Brahma's creation; explanation keeps both readings, editor may check.
+- 70:265: The half-line 'रजः सत्त्वं तमावृणोत्' is terse; sense construed.
+- 70:267: गतासुः ('as if lifeless') is read as stillness after the pair Adharma and Himsa arose; check the sense.
+- 70:273: Marital union of Manu and Shatarupa; rendered briefly and with dignity.
+- 70:282: Construal of the second half (the Yamas becoming heaven-dwellers) is plain but the line is terse; check.
+- 70:292: Tradition about Anasuya as mother of Dattatreya is mentioned as well-known story, not this verse.
+- 70:297: Text reads वसोः where the list of Dharma's wives has वपु; treated as Vapu, check.
+- 70:298: Priti appears here as Kama's consort (other Puranas name Rati), distinct from the Priti given to Pulastya.
+- 70:302: Vyadhi and Jara listed as marks of Adharma; clarified that the sick or aged are not thereby sinful.
+- 70:309: Rudras described as flesh-eating (पिशिताश); explained as a poetic image of all-pervasion, not a dietary rule.
+- 70:310: ऊर्ध्वरेतस् rendered with the traditional reading (restraint, brahmacharya); बर्हिण has two possible readings.
+- 70:311: Sense of पञ्चभूतान् (here 'related to the five elements') is uncertain; check.
+- 70:324: 'ऊर्ध्वरेताः' rendered with the traditional dignified reading.
+- 70:327: 'एकादशार्धेन' is terse; reading it as the eleven Rudras from the male half follows the wider Puranic tradition and should be checked.
+- 70:334: The half-line 'एकरूपम् अथ एतस्याः पृथग्देहविभावनात्' is terse; both readings are noted.
+- 70:339: Names refer to the slaying of Mahisha and Shumbha; HINSA caveat added.
+- 70:341: Phala-shruti of the Devi's names; PHAL caveat added.
+- 70:342: Protective use of the Devi's names; presented as tradition's faith with PHAL caveat.
+- 70:343: Protection from danger by reciting names; PHAL caveat added.
+- 70:344: Protective rite for children afflicted by grahas; stated as belief, not a substitute for medical care; please review.
+- 70:347: Mentions the burning of Tripura; HINSA caveat added.
+- 70:348: Phala-shruti at the end of chapter 70; PHAL caveat added.
+- 71:1: Includes the chapter 70 colophon; chapter 71 opens with the sages' question.
+- 71:3: Burning of Tripura mentioned; HINSA caveat added.
+- 71:4: Destruction of Tripura and Daksha's sacrifice referred to; HINSA caveat added.
+- 71:5: Refers to the failed assault on Tripura; HINSA caveat added.
+- 71:7: The half-line on the 'curse of the three worlds' is terse; the reading linking it to Taraka's death is a construal and should be checked.
+- 71:8: Slaying of Taraka by Skanda; HINSA caveat added. 'तारपुत्र' epithet kept as in the text.
+- 71:19: Mentions the traditional symbolic reading of Tripura (three malas or bodies) as a tradition, not as this verse's content.
+- 71:25: Reads 'प्रसाद' in the Sanskrit as प्रासाद (palaces).
+- 71:32: Says worship of Shankara makes even great sinners sinless; context, no license for wrongdoing, and PHAL caveat added.
+- 71:34: Describes exclusive worship of Mahadeva ('abandoning other gods'); framed as single-pointed devotion, not disrespect.
+- 71:36: Six-pada verse; the extra line (guarded and trained by Maya) is explained with the rest.
+- 71:44: Destruction of Tripura; HINSA caveat added.
+- 71:47: Says one who kills or acts unjustly becomes sinless by worshipping Mahadeva; framed as arthavada with an explicit non-license statement; PHAL caveat added. Editor should read.
+- 71:48: States that sinners should be killed; context of the deva-asura war and non-license stated.
+- 71:49: Continues the argument on killing the asuras; HINSA caveat added.
+- 71:50: Vishnu declares everyone, himself included, nothing without Shiva's grace; SHAIVA caveat added.
+- 71:51: The sense of 'सप्तविंशक' (twenty-seventh principle) is uncertain; interpretation hedged.
+- 71:53: Vishnu says he attained Vishnu-hood by worshipping a portion of Shiva; SHAIVA caveat added.
+- 71:54: Slaying of the Tripura daityas discussed; HINSA caveat added.
+- 71:55: The Vedic link of the upasad rite with the three cities of the asuras (Taittiriya Samhita) is mentioned without citation; editor may verify.
+- 71:56: Destruction of Tripura; HINSA caveat added.
+- 71:60: Command to burn and break the three cities; HINSA caveat added.
+- 71:61: Bhuta hosts perish in Tripura; HINSA caveat added.
+- 71:62: Bhuta hosts perish; HINSA caveat added.
+- 71:69: Says Rudra worship frees even great sinners; framed as not a licence to sin; PHAL caveat added.
+- 71:70: Phala-shruti of Rudra worship (freedom from sin, wealth); PHAL caveat added.
+- 71:71: Vishnu resolves to obstruct the devout daityas' dharma by maya; sensitive theological episode.
+- 71:72: Vishnu resolves to obstruct the daityas' dharma; sensitive.
+- 71:73: Vishnu creates a deluding being; sensitive episode.
+- 71:74: Vishnu composes a deluding doctrine; must not be read as any historical tradition; SHAIVA caveat added.
+- 71:76: Describes the deluding doctrine as opposed to Veda and varnashrama; not to be identified with any tradition; SHAIVA and VARNA caveats added.
+- 71:77: Mission to destroy Tripura through delusion; HINSA caveat added.
+- 71:78: Vishnu orders the destruction of dharma in Tripura; sensitive; HINSA caveat added.
+- 71:81: Narada enlisted as an agent of delusion; sensitive for devotees.
+- 71:82: Narada initiated into the deluding doctrine at Vishnu's command; sensitive for devotees.
+- 71:83: Narada's deluding 'stri-dharma' for the women of Tripura; framed as maya, not a statement on women; STRI caveat added.
+- 71:84: Women of Tripura and of the Kali age described as unfaithful; framed as a period lament and as maya; STRI caveat added.
+- 71:85: Harsh language ('वृथाधमाः') about women; framed as the narrator's period judgment, not applied to any woman; STRI caveat added.
+- 71:86: Husband as everything for a wife; 'आसहमायया' is odd (read as 'आस ह मायया', 'it happened through maya'); STRI caveat added.
+- 71:87: Heaven and hell tied to a wife's devotion to her husband; the following illustration's syntax is uncertain; STRI and NARAK caveats added.
+- 71:89: Husband as a wife's supreme goal; hell for the unfaithful; framed as period social view and as maya; STRI and NARAK caveats added.
+- 71:90: Completes the women's episode (Vishnu's maya); Alakshmi enters Tripura.
+- 71:92: Identity of 'देवः' (the maya-being or Vishnu) is uncertain.
+- 71:94: 'पाषण्ड' spread by Vishnu; not to be read as any historical tradition; SHAIVA caveat added.
+- 71:95: Mentions the destruction of 'stri-dharma' in Tripura; STRI caveat added.
+- 71:103: Sense of योगविभ्रमैः is uncertain; rendered as the various modes of yoga.
+- 71:111: Half-verse (two padas) only.
+- 71:113: Prayer for the slaying of asuras; HINSA caveat added.
+- 71:114: The phrase जलाश्रयादेव जडीकृताः is interpreted; editor may check.
+- 71:115: Phala-shruti for reciting or hearing the hymn; PHAL caveat added.
+- 71:116: Reading of सोमः सोमाम् (Shiva with Uma) is interpretive.
+- 71:118: Refers to the deluding doctrine and Narada's role in Tripura told earlier in the chapter; described neutrally.
+- 71:119: Shiva's vow to destroy Tripura; HINSA caveat added.
+- 71:123: The ornament छन्नवार is uncertain; read as a chest ornament.
+- 71:138: A gana strikes the gods with his staff; presented as door-keeping discipline.
+- 71:142: हाली read as plough-bearer.
+- 71:150: Tushti and Pushti may be personified here; reading kept open.
+- 71:161: Shiva-atmaja (Nandi as Shiva's son) read through the well-known Shilada birth story.
+- 71:162: Destruction of Tripura anticipated; HINSA caveat added.
+- 71:163: Half-verse closing chapter 71; the colophon sits in key 72:1.
+- 72:1: Colophon of chapter 71 opens this key; chapter 72 begins here.
+- 72:6: Meaning of the chariot terms पुष्कर, नीड, कूबर is approximate.
+- 72:8: Meaning of the chariot terms बन्धुर, शम्या, घोणा is approximate.
+- 72:11: Meaning of the chariot term नड्वल is uncertain.
+- 72:15: Mentions varna and ashrama symbolically as the horses' feet; neutral line added, no caveat.
+- 72:16: Referent of पुष्कराद्याः (dvipas or clouds) is uncertain.
+- 72:21: Meaning of नासा and identity of मानसाद्रि are approximate.
+- 72:23: Instrumental phrase with Kalaratri and Indradhanus is incomplete; its link to the bow is unclear.
+- 72:24: Vishnu as Shiva's arrow; read as cooperation, not subordination. No caveat added.
+- 72:25: Weapon for Tripura's destruction; HINSA caveat added.
+- 72:30: Dharanidhara is identified with Vishnu from the well-known story, not named in the verse.
+- 72:31: Bull-form Dharanidhara (Vishnu in the well-known story) sinks under Shiva's weight; SHAIVA caveat added.
+- 72:34: Shiva asks lordship over the gods as pashus before slaying the asuras; 'dattam' read as a demand; HINSA and SHAIVA caveats added.
+- 72:35: Gods must accept pashu-status before the asuras can be slain; HINSA and SHAIVA caveats added.
+- 72:38: Release from pashutva promised for the Pashupata vow; PHAL caveat added.
+- 72:39: Shiva's vow that all who keep the Pashupata vrata are freed; PHAL caveat added.
+- 72:40: Durations of the Pashupata vow and promised release; YOGA and PHAL caveats added.
+- 72:41: 'karayet' (causative) read as undertaking service; release from pashutva promised; PHAL caveat added.
+- 72:42: All gods, asuras and men declared pashus of Shiva; SHAIVA caveat added.
+- 72:44: Freedom from sin promised for the vow; PHAL caveat added.
+- 72:50: Shiva sets out to burn Tripura; HINSA caveat added.
+- 72:52: The simile 'jagama mrityum bhagavan iva ishah' is compressed; two readings given; HINSA caveat added.
+- 72:54: Third pada is metrically short (lacuna marked in source); HINSA caveat added.
+- 72:57: Indra sets out to destroy the city; HINSA caveat added.
+- 72:62: Virabhadra serves Shiva to destroy the city; HINSA caveat added.
+- 72:63: Source verse is only a half-shloka.
+- 72:64: 'varanena' (elephant) is unusual for Skanda, whose mount is the peacock; verb is implied.
+- 72:65: 'ishanapadam' read as the north-east station of the chariot; uncertain.
+- 72:66: Kali drunk on asura blood; read symbolically; HINSA caveat added.
+- 72:67: Repeated 'matta' (intoxicated) imagery for Kali, read as divine fervour; HINSA caveat added.
+- 72:70: Durga sets out to strike the Daityas; HINSA caveat added.
+- 72:71: March to destroy Tripura; HINSA caveat added.
+- 72:74: Last pada (prāṇadat) is unclear; read as pra-√nad, 'resounded'.
+- 72:75: March to destroy Tripura; HINSA caveat added.
+- 72:77: Gana names; meanings of some (Suryapeshanaka) are literal readings.
+- 72:81: Gana names; some meanings (Akshapada, Aja) admit more than one reading.
+- 72:82: Pada 'ardhvavaktrakah' looks corrupt (urdhva- or ardha-); both readings noted.
+- 72:83: 'Urdhvaretas' (celibate Rudras) rendered with the traditional reading of restraint; 'somam' read as sa-umam.
+- 72:84: Burning of the three cities; HINSA caveat added.
+- 72:85: Echo of Brihadaranyaka 3.9.1 cited; count read as 33, 303 and 3003.
+- 72:89: 'Shubhavati' with the chamara may be Devi herself or a separate attendant goddess.
+- 72:93: Garland 'falling like the best of rivers' read as an allusion to Ganga's descent.
+- 72:97: Brahmasutra 2.1.33 quoted as a parallel for lila.
+- 72:98: Syntax of this verse is loose (Nandi, Shiva and the chariot); construed by sense.
+- 72:100: Pada 'trividhair munindrah' construed as threefold beings, with munindrah as vocative.
+- 72:101: Shiva aims the Pashupata weapon at Tripura; HINSA caveat added.
+- 72:105: Epithet recalls Bhaga's eyes at Daksha's sacrifice; mentioned briefly; HINSA caveat added.
+- 72:106: Asuras called 'purvadevas', equal in Shiva's eyes.
+- 72:107: Asuras called sinful; note added that asura is a mythic category, not a human community.
+- 72:108: Brahma lists himself and Vishnu as unnecessary instruments; read as humility, not as lowering them.
+- 72:109: Brahma urges burning the cities at Pushya; HINSA caveat added.
+- 72:110: Brahma asks Shiva to burn the cities; HINSA caveat added.
+- 72:111: Tripura burned by Shiva's glance; HINSA caveat added.
+- 72:113: Prelude to releasing the arrow on Tripura; HINSA caveat added.
+- 72:114: Arrow released and Tripura burned; HINSA caveat added.
+- 72:115: Burnt Tripura with crores of daityas; HINSA caveat added.
+- 72:116: Tripura burned like the worlds at kalpa end; Shiva-worshipping daityas attain ganahood; HINSA caveat added.
+- 72:119: Half-verse unit; Shiva's question to the frightened gods.
+- 72:120: Grammatically 'indubhushanam' qualifies Nandi; editor may confirm the reading.
+- 72:123: Atma/vidya/shiva-tattva read from Shaiva agama usage; editor may confirm.
+- 72:124: Aghorashtaka and dvadashatma not spelled out in the verse; reading kept tentative.
+- 72:125: 'ashtakasham' is an obscure word; sense given tentatively.
+- 72:126: Three colours read as the three gunas per Shvetashvatara 4.5; editor may confirm.
+- 72:129: The repeated 'fourfold' divisions are not named in the verse; left unspecified.
+- 72:135: Numerical tattva names not identified in the verse; left unspecified.
+- 72:137: Inner body stations (mula, navel, heart) described as Shiva's abodes; no technique given.
+- 72:138: Inner stations named as Shiva's abodes; no technique, so no YOGA caveat.
+- 72:139: Thirty-six shaktis linked tentatively to the 36 tattvas of Shaiva agama.
+- 72:140: 'Sleeping serpent' read as Shesha or kundalini; both offered, verse names neither.
+- 72:142: Directions and five functions of the faces given as Shaiva tradition, not from the verse.
+- 72:143: Names matched to the Shaiva five kalas and eight Vidyeshvaras; editor may confirm.
+- 72:144: Eight Vidyeshvaras named per Shaiva agama; Nilakantha story marked as the well-known story.
+- 72:152: Burning of Tripura praised as deliverance; HINSA caveat added.
+- 72:154: Tripura burned by a glance; HINSA caveat added.
+- 72:156: Rudra, Hari, Indra and Brahma all identified with Shiva; framed as non-dual devotion, not belittling.
+- 72:160: Final pada continues into 72:161 ('adyantashunya').
+- 72:167: Phala-shruti; PHAL caveat added.
+- 72:172: (72:180-183).
+- 72:174: Vishnu asks to be Shiva's vehicle; SHAIVA caveat added.
+- 72:177: Burning of the daityas; HINSA caveat added.
+- 72:180: Phala-shruti; PHAL caveat added.
+- 72:181: Phala-shruti; PHAL caveat added.
+- 72:182: Phala-shruti; PHAL caveat added.
+- 72:183: Phala-shruti with victory over enemies; PHAL and HINSA caveats added.
+- 72:184: Phala-shruti promising freedom from disease; PHAL caveat added and noted it is no substitute for medical care.
+- 73:1: Key includes the chapter 72 colophon.
+- 73:2: 'तारपौत्र' is unclear; rendered as an epithet of Taraka's son.
+- 73:4: Asuras turned from Shiva by Vishnu's maya and destroyed; HINSA caveat added.
+- 73:11: Begins bhutashuddhi and pranayama instructions; YOGA caveat added.
+- 73:12: Pranayama counts; the element correspondence is an interpretation; YOGA caveat added.
+- 73:13: Pranayama and nyasa instructions; 'द्विधा न्यस्य' is unclear; YOGA caveat added.
+- 73:14: Prana-apana restraint; YOGA caveat added.
+- 73:15: 'चतुर्धाख्यम् अहङ्कारम्' is unclear; YOGA caveat added.
+- 73:16: 'पुरुषं युगलम्' is unclear; bhasma rite; YOGA caveat added.
+- 73:17: Bhasma rite at three sandhyas; 'त्र्यायुष' read as the Vedic mantra; YOGA caveat added.
+- 73:20: Promise of release within a year; PHAL caveat added.
+- 73:24: Lists women among the fruits of worship; reframed as household happiness, PHAL and STRI caveats added.
+- 73:25: Phala-shruti of enjoyments and heavenly kingship; PHAL caveat added.
+- 73:26: Hyperbolic claim that a worshipper of Shiva is untouched by sin even after killing; framed as arthavada, not license; HINSA and PHAL added.
+- 73:27: Completes the hyperbole of 73:26 (no sin for the worshipper); HINSA and PHAL added; Brahma names his own linga as stone.
+- 74:1: Key opens with the colophon of chapter 73; speaker taken as Suta from the vocatives in chapter 74.
+- 74:2: Vishnu worshipping the linga: framed as mutual reverence of Hari and Hara.
+- 74:3: Meaning of कान्तिक uncertain; given as the traditional gloss with a hedge.
+- 74:5: Pada 4 (rakshasas) can join the iron linga or the trailohika of 74:6; both readings stated.
+- 74:6: Rakshasas of 74:5 possibly included with the guhyakas; hedged.
+- 74:11: prasadad brahmanah padam read as Brahma's grace; the alternative (state of Brahman) is stated.
+- 74:17: Phala-shruti by linga material; PHAL caveat added.
+- 74:18: Phala-shruti and ranking of linga materials; PHAL caveat added.
+- 74:22: Phala-shruti for installing a linga begins here and runs to 74:25; PHAL caveat added.
+- 74:23: Continues the phala-shruti for installing a linga (74:22 to 74:25); PHAL caveat added.
+- 74:24: Continues the phala-shruti for installing a linga; PHAL caveat added.
+- 74:25: End of the phala-shruti sentence (74:22 to 74:25); the sword is read as a symbol; PHAL caveat added.
+- 74:26: Literal sense clear (besides the six linga types, install an embodied image); whether त्यक्त्वा implies preference or mere alternative is interpretive; read as an alternative.
+- 74:27: Speaker taken as Suta; identification with the Somaskanda image offered as a tradition, not as the verse's claim.
+- 74:28: Says the installer is Rudra in human form; framed as phala-shruti, not self-deification; PHAL caveat added.
+- 74:29: Phala-shruti for installing an image; PHAL caveat added.
+- 74:30: Last verse of chapter 74 (colophon follows in 75:1).
+- 75:1: Key opens with the colophon of chapter 74; questioners are the sages, the answerer is not named in this verse.
+- 75:2: Speaker not named in the text; written as the narrator answering the sages.
+- 75:4: गुरुप्रकाशक is ambiguous; both readings given.
+- 75:9: Varna origin from the cosmic body (Purusha-sukta echo); Purusha as 'linga' explained as sign; VARNA caveat added.
+- 75:10: Varna origin from limbs of Shiva's cosmic body; read as interdependence; VARNA caveat added.
+- 75:12: Elliptic Sanskrit; construed as summing up the cosmic-body passage.
+- 75:16: Describes knowers as beyond purity and expiation rules; framed as not licensing neglect of conduct.
+- 75:17: Says dharma, japa and homa do not exist 'on reflection' for meditators; two levels of truth explained.
+- 75:20: Ranks gross linga worship below inner worship; 'asatam' rendered neutrally as those not yet settled in truth.
+- 75:21: Calls one who cannot perceive the inner linga 'mudha'; rendered as a stage, not an insult.
+- 75:34: 27 varieties are not listed in the text; none invented.
+- 75:39: Chapter-final verse; claims other yogis do not attain him this way; SHAIVA caveat added.
+- 76:1: Contains colophon of chapter 75 and opening of chapter 76; promises fruit of image installation.
+- 76:2: Phala-shruti for installing the Somaskanda image.
+- 76:3: Phala-shruti for worship of the Somaskanda form.
+- 76:4: Heavenly reward imagery (phala-shruti); sentence continues into 76:5.
+- 76:5: Heavenly enjoyment until dissolution; phala-shruti.
+- 76:6: List of worlds reached as reward; phala-shruti.
+- 76:7: Reward of Indra-hood for 10,000 years; phala-shruti.
+- 76:8: First half closes the reward passage; second half begins the Ekapada image description running to 76:14.
+- 76:12: 'Guhyadesha' rendered as the lower abdominal region, without graphic language.
+- 76:14: Phala-shruti for image consecration; caveat added.
+- 76:15: Rigveda 4.58.3 parallel cited with a common traditional reading; phala caveat added.
+- 76:16: Phala-shruti; caveat added.
+- 76:17: Phala-shruti; caveat added.
+- 76:18: Phala-shruti; caveat added.
+- 76:20: Phala-shruti; caveat added.
+- 76:21: Phala-shruti; caveat added.
+- 76:25: Phala-shruti; caveat added.
+- 76:26: Phala-shruti; caveat added.
+- 76:27: Digambara (naked) form of Shiva, rendered with the traditional reading; phala caveat added.
+- 76:28: Digambara form; identification with Bhikshatana-murti is tentative; phala caveat added.
+- 76:29: Gajasura-slaying form (reading of इभेन्द्रदारक is tentative); violence caveat added.
+- 76:30: Meaning of नागटङ्क uncertain.
+- 76:32: Readings of पुण्डरीकाजिन (elephant hide) and कृष्णसागर are uncertain.
+- 76:34: Phala-shruti; caveat added.
+- 76:35: Phala-shruti; caveat added.
+- 76:37: Phala-shruti mentioning siddhis; caveat added.
+- 76:38: Phala-shruti; caveat added.
+- 76:39: Phala-shruti; caveat added.
+- 76:40: Phala-shruti; caveat added.
+- 76:42: Skull-garland and Brahma's hair as sacred thread lower other gods; Shaiva caveat added.
+- 76:43: Shiva bearing Brahma's skull and Vishnu's body; Shaiva caveat added; editor should read.
+- 76:44: Phala-shruti; caveat added.
+- 76:45: Phala-shruti (freedom from sin by one recitation); caveat added.
+- 76:46: Jalandhara-slaying form; violence and phala caveats added.
+- 76:47: Jalandhara split in two; violence and phala caveats added.
+- 76:48: Identification of the worshipping god as Vishnu comes from the well-known story, not named in the verse.
+- 76:49: Identity of Nikumbha unclear; phala caveat added.
+- 76:51: Andhaka-anugraha form; phala caveat added.
+- 76:52: Tripura-destroyer form; violence caveat added.
+- 76:53: Phala-shruti (sarupya); caveat added.
+- 76:54: Phala-shruti; caveat added.
+- 76:55: Half-verse only in this edition; phala caveat added.
+- 76:56: Half-verse only in this edition.
+- 76:57: ज्येष्ठम् ambiguous (epithet of Vinayaka or Skanda, or goddess Jyeshtha).
+- 76:59: Phala-shruti; completes the list begun at 76:56.
+- 76:61: Lingodbhava iconography; Brahma and Vishnu failing to find the end, read as the infinity of the divine.
+- 76:62: The Sanskrit names Brahma again on the right; rendered as it stands.
+- 76:63: Phala-shruti; sentence boundary mid-verse.
+- 76:64: Half-verse that closes chapter 76; phala-shruti.
+- 77:1: Contains the colophon of chapter 76; speakers are the sages addressing Suta.
+- 77:3: Speaker shift to Suta inferred from the chapter frame (no uvaca line in the text); construal of 'na ca' across the line is interpretive.
+- 77:4: Phala-shruti; metre changes to an 11-syllable (trishtubh-class) metre.
+- 77:5: Phala-shruti; a stray '।*' marker in the Sanskrit does not affect the sense.
+- 77:6: Phala-shruti.
+- 77:7: Phala-shruti; 'Kesara' may be a variant for the style usually called Vesara.
+- 77:8: Phala-shruti.
+- 77:10: Phala-shruti; sentence continues into 77:11.
+- 77:11: Phala-shruti.
+- 77:12: Phala-shruti; temple-building ranked above Vedic sacrifices.
+- 77:13: Phala-shruti.
+- 77:14: Phala-shruti.
+- 77:15: Phala-shruti; sentence continues into 77:16.
+- 77:16: Phala-shruti; sentence boundary mid-verse.
+- 77:17: Phala-shruti.
+- 77:18: Phala-shruti; singular 'tava' in a chapter otherwise addressed to the sages in the plural.
+- 77:19: Phala-shruti; sentence boundary mid-verse.
+- 77:20: Phala-shruti.
+- 77:21: Phala-shruti.
+- 77:22: Phala-shruti; sentence boundary mid-verse.
+- 77:24: Phala-shruti; sentence boundary mid-verse.
+- 77:25: Phala-shruti; sentence spans 77:24 to 77:26.
+- 77:26: Phala-shruti; sentence boundary mid-verse.
+- 77:27: Phala-shruti; sentence boundary mid-verse.
+- 77:28: Phala-shruti; sentence boundary mid-verse.
+- 77:29: Phala-shruti; sentence boundary mid-verse.
+- 77:30: Phala-shruti; sentence boundary mid-verse.
+- 77:31: Phala-shruti; sentence boundary mid-verse.
+- 77:32: Phala-shruti; sentence boundary mid-verse.
+- 77:33: Phala-shruti; opens the passage on dying within a Shiva-kshetra (77:34 onward).
+- 77:34: Merit for dying in a Shiva-kshetra; framed as faith about natural death, explicitly not a licence for ending one's life, with a support line.
+- 77:36: Sacred precinct extended to ascetics' dwellings and the lineages of Shiva's incarnations; 'adyam' read as the first (half-krosha) measure, disciples' measures not stated.
+- 77:37: Meaning of 'naravatara' uncertain; passage on dying at holy places continues.
+- 77:38: Liberation through death in Varanasi and Shriparvata; framed as faith about natural death, not self-harm.
+- 77:39: Liberation through death at Kedara, Prayaga and Kurukshetra; framed as faith about natural death, not self-harm.
+- 77:40: Merit for dying at named tirthas; read as natural death, explicitly not self-harm. 'vanishailakula' unidentified.
+- 77:41: Liberation through death in Varanasi; read as natural death. 'vimukta' may be Avimukta or a separate site.
+- 77:42: List of tirthas continuing a sentence about dying at holy places; several sites unidentified.
+- 77:43: Describes emaciating the body by austerities and dying in a Shiva-kshetra; framed as historical renunciate belief, explicitly not to be imitated.
+- 77:44: Completes the sentence on dying after austerities; categories of linga; no endorsement of self-harm.
+- 77:45: Second half begins a sentence about offering one's body into fire (77:46); explanation flags it as not endorsed.
+- 77:46: Self-immolation and fasting to death presented as merit; framed as historical belief, explicitly not to be imitated, with a support line. Editor should read first.
+- 77:47: Fasting to death and 'cutting off both feet' to dwell in a kshetra; feet read figuratively as a vow never to leave, self-injury explicitly not endorsed.
+- 77:48: Closes the 'cut off feet' sentence; begins graded merit of darshan and entry.
+- 77:51: Second half begins a sentence on fasting to death by a river (77:52).
+- 77:52: Fasting to death by a river presented as merit; framed as historical belief, not to be imitated, with a support line.
+- 77:64: 'ardhamasena' unclear; reading left open.
+- 77:65: 'savyapasavya' read as the Shaiva somasutra circumambulation, marked as probable.
+- 77:71: Nine shaktis and groups of five, six, eight are not named in the verse; Agamic identifications marked as probable.
+- 77:72: Enclosure deities not named in the verse; dikpala identification marked as probable.
+- 77:76: 'apyarthyam' in the second half looks corrupt; sense of the hexagonal Prakrita mandala is clear from 77:77-81.
+- 77:77: Sankhya terms (prakriti, gunas) explained.
+- 77:78: Sankhya tattvas explained.
+- 77:80: Sankhya tattvas explained; atman/antaratman distinction not stated in the verse.
+- 77:97: Mentions the Chandrayana fast; YOGA caveat added.
+- 77:98: Phala-shruti equating the mandala's sight with the yogi's attainment; PHAL caveat added.
+- 77:100: Phala-shruti (freedom from all sins for a simple floor-mandala); PHAL caveat added.
+- 77:102: Phala-shruti (Shivaloka for anointing the sanctum); PHAL caveat added.
+- 77:103: Phala-shruti with very large numbers; PHAL caveat added.
+- 77:104: Phala-shruti (Gandharva world, rebirth as a king); PHAL caveat added.
+- 77:105: Six-pada verse; 'शर्वव्यापी' read with the sense of सर्वव्यापी.
+- 77:106: Half-shloka closing chapter 77; the colophon is printed with 78:1.
+- 78:1: Includes the colophon of chapter 77 before the first verse of chapter 78.
+- 78:10: Phala-shruti (non-violence worth a crore times the gift of the three worlds); PHAL caveat added.
+- 78:11: Phala-shruti (Rudraloka for the compassionate); PHAL caveat added.
+- 78:12: Phala-shruti (Rudraloka for protecting beings like one's own children); PHAL caveat added.
+- 78:14: Hyperbolic sin-equation for killing in a Shiva temple; plucking flowers called 'पुष्पहिंसा'.
+- 78:15: Lists animal sacrifice and punishment by kshatriyas as exceptions to non-violence; HINSA and VARNA caveats added.
+- 78:16: Says renunciants are not to be killed even if they partake of forbidden things; editor may check the framing.
+- 78:17: Declares all women pure and protects renunciants even if sinful; STRI caveat added.
+- 78:18: Killing a woman of Atri's line likened to brahmahatya; protection extended to all women; STRI caveat added.
+- 78:19: Absolute prohibition on taking women for sacrifice; STRI caveat added.
+- 78:20: Women of every appearance to be regarded like Shiva and never harmed; STRI caveat added.
+- 78:21: Prohibits speaking with those outside Vedic practice ('पाषण्डी'); SHAIVA caveat added; editor should read.
+- 78:23: Phala-shruti (Rudraloka from even one chance worship in the company of the good); PHAL caveat added.
+- 78:24: Says the pitiless and those without devotion to Shiva are miserable; SHAIVA caveat added.
+- 78:25: Promise of enjoyment and liberation for devotees; PHAL caveat added.
+- 78:26: Last verse of chapter 78 (colophon follows in 79:1); promise of Shiva's world; PHAL caveat added.
+- 79:1: Contains the colophon of chapter 78; 'kalpayushaih' read as 'alpayushaih' from context; 'prajapatih' taken with the next verse's subject; questioners inferred as the Naimisha sages.
+- 79:2: Questioners inferred as the Naimisha sages; subject 'prajapatih' carried over from 79:1.
+- 79:4: Fruit of worship according to inner disposition; PHAL caveat added.
+- 79:5: Lower realms as the fruit of impure or angry worship; harsh term 'dvijadhama' rendered by conduct.
+- 79:6: Realms attained according to conduct and temperament; PHAL caveat added.
+- 79:7: Realms by temperament; harsh term 'naradhama' for a man attached to women rendered by conduct; PHAL caveat added.
+- 79:8: Realms by mantra used in worship; PHAL caveat added.
+- 79:9: Rudraloka promised for one act of faithful worship; PHAL caveat added.
+- 79:10: Start of a multi-verse ritual sentence (79:10 to 79:13).
+- 79:11: Continues the multi-verse ritual sentence.
+- 79:12: Continues the multi-verse ritual sentence (seat of dharma, jnana, vairagya, aishvarya).
+- 79:13: Continues the ritual sentence (padya, achamana, arghya, abhisheka).
+- 79:14: Continues the ritual sentence.
+- 79:15: Continues the ritual sentence; list of offerings.
+- 79:16: List verse of flowers; part of the ritual sentence.
+- 79:17: List verse of flowers; part of the ritual sentence.
+- 79:18: Continues the ritual sentence (incense and food offerings).
+- 79:19: Continues the ritual sentence (food offerings).
+- 79:20: Continues the ritual sentence; adhaka is a traditional grain measure.
+- 79:21: Continues the ritual sentence; the five Brahma mantras.
+- 79:22: Ends the multi-verse ritual sentence begun at 79:10.
+- 79:23: Trees and cows used in Shiva worship said to attain the supreme state; PHAL caveat added.
+- 79:24: Shiva-sayujya promised for one act of worship; PHAL caveat added.
+- 79:25: Freedom from sins promised for merely seeing worship; PHAL caveat added.
+- 79:26: Brahmaloka promised for seeing worship; PHAL caveat added.
+- 79:27: Supreme state promised for approving worship; verse opens the lamp-offering passage; PHAL caveat added.
+- 79:28: Lamp offering said to give a state hard to reach by ashrama duties; PHAL caveat added.
+- 79:29: Honour in Shivaloka with a hundred generations promised for a lamp-stand; PHAL caveat added.
+- 79:30: Journey to Shiva's city promised for a lamp offering; PHAL caveat added.
+- 79:31: Kartika lamp offering; fruit given in 79:32; PHAL caveat added.
+- 79:32: Brahmaloka promised for Kartika lamp; then mantra order of worship; PHAL caveat added.
+- 79:33: Mantra order of linga worship; Rudra-gayatri text supplied from tradition, not from this verse.
+- 79:36: Shiva-sayujya promised; chapter's ritual summary closes; PHAL caveat added.
+- 79:37: Half-verse closing chapter 79 (colophon follows in 80:1).
+- 80:1: Contains the colophon of chapter 79; questioners inferred as the Naimisha sages.
+- 80:2: Speaker inferred as Suta from the frame.
+- 80:3: Speaker inferred as Suta from the frame.
+- 80:4: Speaker inferred as Suta from the frame.
+- 80:5: Three-line verse; the mountain is called Meru here though 80:2 names Kailasa (80:11 places the city on a part of Meru); speaker inferred as Suta.
+- 80:11: Adideva taken as Vishnu from context; editor may confirm.
+- 80:19: Sensual description of the city's women; kept brief and non-graphic.
+- 80:20: Conventional sensual epithets for women; rendered briefly and with dignity.
+- 80:21: First half carries conventional sensual imagery; kept brief and non-graphic.
+- 80:27: Sense of grāmyaiḥ is uncertain; rendered tentatively.
+- 80:31: Conventional sensual epithets for the Rudra-maidens; rendered briefly and non-graphically.
+- 80:33: Mentions Rudra's women at water-play; kept non-graphic.
+- 80:34: Brief conventional erotic epithet (ratotsava); rendered with restraint.
+- 80:38: Conventional sensual epithet for celestial women; kept brief.
+- 80:42: Closing epithets of celestial women; kept brief.
+- 80:48: Alludes to the Tripura burning; HINSA caveat added.
+- 80:49: Promise that the vrata removes bondage; PHAL caveat added.
+- 80:50: Vrata durations with implied release from bonds; speaker uncertain (devas or Nandi); YOGA caveat added.
+- 80:60: Phala-shruti for hearing and reciting; PHAL caveat added.
+- 81:1: Includes the colophon of chapter 80; chapter 81 opens with the sages' request to Suta.
+- 81:3: Speaker Nandi to Sanatkumara, relayed by Suta.
+- 81:5: Phala-shruti listing the fruits of the vrata; PHAL caveat added.
+- 81:6: Phala-shruti comparing the vrata to ten thousand ashvamedhas; PHAL caveat added.
+- 81:7: Promises destruction of enemies and liberation; read as inner enemies, PHAL caveat added.
+- 81:8: Promise of curing diseases and fevers; note added that it is not a substitute for medical care.
+- 81:15: Manahshila is an arsenic mineral; editor may wish to add a safety note.
+- 81:16: Haritala is an arsenic mineral; editor may wish to add a safety note.
+- 81:31: 'Sarva-vashya-kara' (bringing all under control) given a non-coercive reading; PHAL caveat added.
+- 81:32: Phala-shruti promising removal of all sins; PHAL caveat added.
+- 81:33: Promise of curing diseases through incense and lamps; not-medical note added, PHAL caveat added.
+- 81:34: Promise of nirvana through incense; PHAL caveat added.
+- 81:41: Construes 41b-42a as amrita obtained from the milk (ocean) by Vishnu, an allusion to the churning; the verb is implied; hedged in the text.
+- 81:43: 'व्यञ्जने पवनः' read as possibly व्यजन (fan); editor may confirm.
+- 81:45: Promise of fulfilment of all desires; PHAL caveat added.
+- 81:46: Fasting on full and new moon prescribed; YOGA caveat added.
+- 81:47: Feeding of learned brahmanas at the year's close; VARNA caveat added.
+- 81:49: Phala-shruti begins; PHAL caveat added.
+- 81:50: Promise of Shiva's city and no return; PHAL caveat added.
+- 81:51: Promise of Shivaloka for a one-month vow; PHAL caveat added.
+- 81:52: Boons for the desire-driven devotee; PHAL caveat added.
+- 81:53: Promise of divine statuses; PHAL caveat added.
+- 81:54: Promises of knowledge, wealth and long life; PHAL caveat added.
+- 81:55: Promise of fulfilled desires and Rudra-hood; PHAL caveat added.
+- 81:56: विश्वसृजा may refer to Brahma or to Shiva; both readings are stated in the text.
+- 82:1: Colophon of chapter 81 and opening of chapter 82; PHAL caveat for सर्वसिद्धिप्रद.
+- 82:6: Identification of Ananta and the following names with the agamic Vidyeshvaras is from tradition, not stated in the verse.
+- 82:9: Ekaksha linked to the agamic Ekanetra by tradition; not stated in the verse.
+- 82:10: Trimurti read as the agamic Vidyeshvara of that name, not the Brahma-Vishnu-Shiva triad.
+- 82:12: 82:13 repeats this verse's text and is not in this batch.
+- 82:14: Three daughters of Himavat (Aparna, Ekaparna, Ekapatala) drawn from wider Puranic tradition.
+- 82:15: सुरहरा is unclear (possibly a variant reading); rendered tentatively.
+- 82:16: Naigameya's link with Skanda is from wider tradition.
+- 82:17: Genitive names (Amba, Vitashoka, Nandin) completed by 'सखी' in 82:18; identities unclear.
+- 82:20: Sentence runs into 82:21; 82:18-19 lie between and are not in this batch.
+- 82:24: Devi grants bhukti and mukti effortlessly; PHAL caveat added.
+- 82:25: Chandeshvara as recipient of nirmalya is from Shaiva ritual tradition, not stated in the verse.
+- 82:30: The verse names no one; whether 'Mahakaya' is a separate gana or continued praise of Nandi is uncertain.
+- 82:33: Felling of asuras (as trees); HINSA caveat added.
+- 82:34: Meditation image of binding the deity in the heart; gentle meditation practice, YOGA caveat added.
+- 82:36: The phrase 'भसिताशस्तु देहयुक्' looks corrupt; read as an ash-covered body.
+- 82:37: Skanda as destroyer of all asuras; HINSA caveat added.
+- 82:46: Vishnu and Brahma described as intent on meditating on Shiva; SHAIVA caveat added.
+- 82:49: The name 'पृष्ट' may be a corruption of 'पुष्ट'.
+- 82:55: Prayer for protection from poison; medical-care caveat stated in the text.
+- 82:59: The name 'वामदेवी' in an asura list looks corrupt.
+- 82:61: 'Kartavirya' listed among asuras; possibly a different figure or a textual variant.
+- 82:71: Apsaras with names tied to desire (कामुकी, कामवर्धनी); rendered briefly and non-graphically.
+- 82:74: Planetary affliction (graha-pida) presented as traditional belief, not as fact.
+- 82:81: Fever personified as Shiva's attendant; note that belief does not replace medical care.
+- 82:84: 'kumbha' among the bull's ornaments is unclear (possibly a variant of kambu, conch); rendered literally.
+- 82:85: Epithets vadavanala-shatru and vadavamukha-bhedana are obscure; the story is not explained in the text.
+- 82:88: Whether Ganga and Nanda are one figure or two is ambiguous; read as one because the verb is singular.
+- 82:92: Deity of 82:92-95 is unnamed; identification with Shasta/Arya is traditional and tentative.
+- 82:93: Harihara-putra (Shasta) reading of 'mahavishnu-tanu' is traditional and tentative.
+- 82:101: Daksha-yajna mutilations of gods; symbolic reading given; HINSA caveat added.
+- 82:102: Daksha-yajna violence; the paradoxical 'protector of the gods' (angarakshaka) is rendered literally; HINSA caveat added.
+- 82:103: Mutilation of goddess Sarasvati in the Daksha-yajna list; handled symbolically with an explicit disclaimer; editor should read first.
+- 82:104: 'Jyeshtha' read as an epithet of Mahalakshmi, not as the separate goddess Jyeshtha.
+- 82:107: 'parvatyas tanaya' read through the Kaushiki tradition; tentative.
+- 82:108: Mahishasura-mardini epithet (slaying of an asura); HINSA caveat added.
+- 82:112: Phala-shruti; PHAL caveat added.
+- 82:113: Phala-shruti for bride, victory, wealth and sons; PHAL caveat added.
+- 82:114: Phala-shruti; PHAL caveat added.
+- 82:115: Phala-shruti; PHAL caveat added.
+- 82:116: Promised protection from disease, untimely death and snakebite; note that faith does not replace medical care; PHAL caveat added.
+- 82:117: Phala-shruti of the Vyapohana stava; caveat added.
+- 82:118: Grave sinners (killers of cows and brahmins) promised purification by recitation; caveat added.
+- 82:119: List of grave sinners inside the phala-shruti sentence; caveat added.
+- 82:120: Last half-verse of chapter 82 (its colophon is printed in 83:1); merit promise, caveat added.
+- 83:1: Chapter 82 colophon opens this key; the sages' question begins chapter 83.
+- 83:4: Merit promise and a year-long night-meal fasting rule; caveats added.
+- 83:5: Merit promise; caveat added.
+- 83:6: The ksheeradhara-vrata is not described in the verse; both possible readings given.
+- 83:7: Merit promise; caveat added.
+- 83:9: Merit promise; caveat added.
+- 83:10: Ranking of fasting modes; fasting caveat added.
+- 83:13: Sleeping on the ground as an austerity; caveat added.
+- 83:15: Fasting on the eighth days; caveat added.
+- 83:16: Sleeping on the ground as an austerity; caveat added.
+- 83:19: Merit promise; the singular address suggests Nandi's words to Sanatkumara, so the speaker framing is uncertain.
+- 83:21: The ghrita-kambala rite is not described in the verse; the traditional reading is given with a hedge. Fasting caveat added.
+- 83:23: Merit promise; Yama's world appears here as a reward, not a hell.
+- 83:24: Fasting on the eighth and fourteenth; caveat added.
+- 83:26: Merit promise; caveat added.
+- 83:28: Sleeping on the ground in a cowshed as an austerity; caveat added.
+- 83:29: Merit promise; caveat added.
+- 83:30: Merit promise; panchagavya named in plain, dignified terms.
+- 83:32: Vira-asana until midnight as an austerity; the form madhva is unusual but the sense is clear. Caveat added.
+- 83:34: Merit promise; caveat added.
+- 83:37: Merit promise; caveat added.
+- 83:39: Meaning of paundra is uncertain; both readings given. The first line repeats 83:36.
+- 83:40: Merit promise; caveat added.
+- 83:43: Phala-shruti for the Bhadrapada vow; PHAL caveat added.
+- 83:45: Phala-shruti for the Ashvin vow; PHAL caveat added.
+- 83:48: Phala-shruti for the Kartika vow; PHAL caveat added.
+- 83:51: Phala-shruti for the Margashirsha vow; PHAL caveat added.
+- 83:52: General vow rules include austerities (thrice-daily bathing, sleeping on the ground); YOGA caveat added.
+- 83:53: Half-verse in the source; prescribes fasting on the 8th and 14th; YOGA caveat added.
+- 83:54: Half-verse in the source.
+- 83:55: Phala-shruti closing the monthly vow; PHAL caveat added.
+- 84:1: Key includes the colophon of chapter 83 before the opening of chapter 84.
+- 84:2: Year-long night-only fasting on four tithis; YOGA caveat added.
+- 84:6: Vocative प्रभो sits oddly in the line; sense construed as a woman attaining union with the Devi. PHAL caveat added.
+- 84:7: Women's vow with a year of fasting on the 8th and 14th; maidens and widows both included; YOGA caveat added.
+- 84:8: Phala-shruti for the women's vow; PHAL caveat added.
+- 84:10: Phala-shruti and a year of new-moon fasting; PHAL and YOGA caveats added.
+- 84:13: Claims a trident gift destroys even bhrunahatya and other grave sins; framed as phala-shruti with a note that it does not license wrongdoing.
+- 84:14: Phala-shruti; PHAL caveat added.
+- 84:15: Year of fasting on full and new moon; YOGA caveat added.
+- 84:16: States women need their husbands' permission for vows, japa, dana and tapas because they are not independent; STRI caveat and a plain disclaimer added.
+- 84:17: Phala-shruti; PHAL caveat added.
+- 84:18: Phala-shruti; कार्तिक्याम् normally means the Kartika full moon, read here as the Kartika month because of the 8th/14th fasts that follow. PHAL caveat added.
+- 84:21: Phala-shruti and fasting on the 8th and 14th; PHAL and YOGA caveats added.
+- 84:23: Quotes Bhagavad Gita 10.35.
+- 84:25: Phala-shruti; PHAL caveat added.
+- 84:26: Phala-shruti; PHAL caveat added.
+- 84:27: Quotes Katha Upanishad 1.3.3.
+- 84:28: Phala-shruti; PHAL caveat added.
+- 84:30: Phala-shruti; PHAL caveat added.
+- 84:31: Phala-shruti; PHAL caveat added.
+- 84:34: Promised reward of the Kailasa vrata; PHAL added.
+- 84:38: Promised union with the Devi; PHAL added.
+- 84:40: Lists male and female servants (dasi-dasa) among the gifts; framed as the social order of its time.
+- 84:42: Feeding of brahmins and gift to a Veda-learned brahmin; VARNA added.
+- 84:43: Gift of a maiden in marriage to a brahmachari brahmin as part of the vrata; STRI and VARNA added; editor should read.
+- 84:44: 'सायनैः' read as सा यानैः (she, by divine vehicles); second half begins the promised reward; PHAL added.
+- 84:45: Promised Goloka and likeness to Bhavani; PHAL added.
+- 84:46: Promised union with Bhavani; PHAL added.
+- 84:48: Repeats the promised reward ('all as said before'); PHAL added.
+- 84:50: Promised radiance and joy with Bhavani; PHAL added.
+- 84:51: Repeats the promised reward; PHAL added.
+- 84:61: 'रुद्रम्' after नागाख्यं read as रौद्र (fierce); reading tentative.
+- 84:65: Promised Mahameru and union with Mahadevi; PHAL added.
+- 84:68: Reading of 'दातारम्' (Narayana as kanyadata at the divine wedding) is inferred, not stated in the verse.
+- 84:70: Promised attainment of Bhavani's form; names the eka-bhakta (one meal a day) fast; PHAL and YOGA added.
+- 84:72: Promised union with Shiva (men) or the Devi (women); end of chapter 84 (colophon falls in 85:1); PHAL added.
+- 85:1: Key opens with the colophon of chapter 84; chapter 85 begins here.
+- 85:3: Speaker is the sages (rishis) asking Suta.
+- 85:5: Outer narrator of chapter 85 is not named in the chapter; Devi's question per verse 4.
+- 85:8: Devi as Prakriti merging in pralaya: 'tvaya' read as 'along with you'.
+- 85:10: Shaiva reading of Narayana as Shiva's prakriti aspect; caveat added.
+- 85:19: Shiva declared beyond the trimurti; caveat added.
+- 85:26: Mentions varnas and their divisions as part of creation; no ranking stated, so no caveat added.
+- 85:29: Promise of liberation from the mantra; caveat added.
+- 85:30: Siddhis promised from the mantra; caveat added.
+- 85:31: Promise that the mantra accomplishes all aims; caveat added.
+- 85:32: Second half begins a new sentence about Shiva that continues into 85:33.
+- 85:36: Rhetorical 'what need of many mantras' read as praise of one-pointedness, not dismissal of other texts.
+- 85:37: Phala-shruti: mantra in the heart equals all study; caveat added.
+- 85:38: Phala-shruti for correct japa; caveat added.
+- 85:45: Reading U-M-A as the name Uma is an observation, flagged as not stated in the verse.
+- 85:54: Phala-shruti (removes all sins); PHAL added.
+- 85:63: Promise of prosperity for householders; PHAL added.
+- 85:70: Mentions the guhya (private region) as a nyasa station; rendered with dignity.
+- 85:71: Mentions the guhya (private region) as a nyasa station; rendered with dignity.
+- 85:72: Mentions the guhya (private region); the sequence is read as sthiti-nyasa by inference.
+- 85:77: Identification of Kshetrajna as a local guardian deity is tentative.
+- 85:78: Sense of 'सुमुखं' (possibly a mudra) is uncertain.
+- 85:80: Phala-shruti (removes sins, grants siddhis); PHAL added.
+- 85:81: Promise that sins of past births vanish; PHAL added.
+- 85:84: Says mantra without dakshina is fruitless; framed with the later 'according to capacity' clauses.
+- 85:86: Guru described as 'vipra' (brahmana); VARNA added.
+- 85:88: Lavish gifts to the guru; noted as gratitude within means, not a licence to demand.
+- 85:90: Self-surrender with possessions to the guru; noted it does not license exploitation.
+- 85:92: Disciple 'emaciated by fasting'; YOGA caveat added.
+- 85:98: Lifelong daily japa without eating and promise of the supreme goal; PHAL and YOGA caveats added.
+- 85:99: Night-only eating during purashcharana; YOGA caveat added.
+- 85:101: Praise of the one who combines purashcharana and daily japa; PHAL caveat added.
+- 85:103: Breath restraint before and after japa; YOGA caveat added.
+- 85:104: Prescribes holding the breath for forty mental repetitions; YOGA caveat added.
+- 85:105: Destruction of sins through pranayama; PHAL and YOGA caveats added.
+- 85:106: Merit multiplied by place of japa; PHAL caveat added.
+- 85:107: Crore-fold merit of japa at holy places; PHAL caveat added.
+- 85:109: Merit multiplied by the means of counting; PHAL caveat added.
+- 85:110: Merit multiplied by rosary material; PHAL caveat added.
+- 85:111: Merit multiplied by rosary material; PHAL caveat added.
+- 85:112: Mentions abhichara (harmful rites) as a japa purpose; explained as tradition's classification, not endorsed.
+- 85:113: Lists vashya and abhichara (control and harmful rites) by direction; explained neutrally, not endorsed.
+- 85:114: Index finger called enemy-destroying; harmful-rite reading not endorsed, inner-enemy reading offered.
+- 85:117: Says sacrificial rites involve himsa; read as comparison with japa, not condemnation of Vedic ritual.
+- 85:118: Rhetorical claim that sacrifices, gifts and austerities are not worth a sixteenth of japa.
+- 85:124: Protection from yakshas, pishachas and grahas; tradition's belief, medical-care note added; PHAL caveat.
+- 85:125: Phala-shruti for japa (sins of many births destroyed, death conquered); PHAL caveat added.
+- 85:126: Half-verse; sentence completed in 85:127.
+- 85:131: Rebirth in lower wombs for breaking conduct; framed as karma doctrine, not a basis for looking down on anyone.
+- 85:133: Varnashrama duties; VARNA caveat added; half-verse.
+- 85:134: Prescribed duties and sandhya as dvija rite; VARNA caveat added.
+- 85:135: Sandhya as duty of the dvija; VARNA caveat added.
+- 85:136: Brahmin falls from status by skipping sandhya; VARNA caveat added.
+- 85:139: Prohibits food of a shudra and of others; caste rule explicitly not endorsed; VARNA caveat added. Editor should read.
+- 85:141: Rule addressed to brahmins about gifts from kings; read in its historical setting.
+- 85:144: Prohibition on eating a shudra's leftovers; VARNA caveat added.
+- 85:153: Animal compound (अजाश्वानखुरोष्ट्र) is unclear; probably अज-श्वान-खर-उष्ट्र (goat, dog, donkey, camel); text says so, sense certain.
+- 85:154: Harsh comparison of cat-owners to antyaja and chandala; VARNA caveat and note against contempt added.
+- 85:155: First half closes the cat verse with a chandala comparison; VARNA caveat added.
+- 85:158: Lists seeing a 'नीच' person among japa obstacles; read as conduct, VARNA caveat added.
+- 85:160: Kukkutasana here taken as an unsteady squatting posture; editor may confirm.
+- 85:161: Bars japa near a shudra; VARNA caveat added.
+- 85:162: Tiger-skin seat mentioned; note against using wild-animal skins added.
+- 85:164: Guru equated with Shiva; framed as reverence for a genuine teacher, not uncritical submission.
+- 85:166: Unconditional obedience to the guru; note added that tradition limits it to commands consistent with dharma.
+- 85:176: Speaking against the guru leads to Raurava hell (next verse); NARAK caveat added.
+- 85:177: Raurava hell for speaking against the guru; NARAK caveat; plural address सुव्रताः amid Shiva's speech to Devi.
+- 85:178: Merit and demerit for proclaiming the guru's virtues or faults; PHAL caveat added.
+- 85:179: Fruit of all virtues for praising the guru; PHAL caveat added.
+- 85:180: This line is clear as printed, but next verse's first line (कुर्वन् पतत्यधः) seems corrupt and may imply a lost negative line here; noted in text.
+- 85:182: Construal of तद्विमुखः is unclear and said so in the text; the core sense (speak to the guru only after permission, even when near) is certain.
+- 85:185: Phala-shruti (longevity, health) for applying the mantra; PHAL caveat added.
+- 85:186: Phala-shruti list (kingdom, heaven, nirvana); PHAL caveat added.
+- 85:187: 'Ekadashena' read as eleven repetitions; meaning uncertain.
+- 85:188: Longevity rite; 'vani' and 'ghutika' unidentified; health caveat in text.
+- 85:189: Longevity rite with homa and japa; PHAL caveat added.
+- 85:190: Longevity through Saturday Ashvattha rite; PHAL caveat added.
+- 85:191: Text reads 'somamrtyuharo', apparently a slip for 'so 'pamrtyuharo'; the sense (removes untimely death) is clear from context.
+- 85:192: Healing rite; medical-care caveat in text; PHAL added.
+- 85:193: Healing rite (water drunk before the sun); medical caveat in text; 'arka' read as the sun.
+- 85:194: Healing rite (abdominal disease); medical caveat in text.
+- 85:195: 'Poison becomes nectar': text explicitly says not to be taken literally; PHAL added.
+- 85:196: Healing rite (sun worship); medical caveat in text.
+- 85:197: Healing rite (mantra-charged water as medicine); medical caveat in text.
+- 85:198: Healing rite and eclipse fasting; PHAL and YOGA caveats added.
+- 85:199: Eclipse rite of fasting and japa in a river; YOGA caveat added.
+- 85:200: Vocative 'dvijah' inside Shiva's speech to Parvati; herbal-use caveat in text.
+- 85:201: Phala-shruti (superhuman speech, planetary relief); PHAL added.
+- 85:202: Rites for planetary affliction and bad dreams; traditional belief framing in text.
+- 85:203: Rite for bad dreams and eclipse linga worship; PHAL added.
+- 85:204: Wish-fulfilling japa near the linga; PHAL added.
+- 85:205: Wish-fulfilment phala; opens the rite for sick animals; PHAL added.
+- 85:206: Rite for sick animals; veterinary-care caveat in text.
+- 85:207: Pacificatory rite for portents and enemies; PHAL added.
+- 85:208: Protection against sorcery (abhichara); text warns against suspicion and urges proper care.
+- 85:209: Abhichara (counter-sorcery) and a vidveshana rite meant to cause enmity; text states no endorsement.
+- 85:210: Harmful vidveshana rite with blood and poison; text states no endorsement; construal of 'ardrena' and 'rudhirabhyaktah' is unclear and flagged; editor should read.
+- 85:214: Purificatory bath rite; PHAL added.
+- 85:215: Phala-shruti (fruit of all tirthas); PHAL added.
+- 85:216: Untouchability rule naming chandalas; VARNA caveat and explicit rejection in text; editor should read.
+- 85:217: 'Lakshayuta' count ambiguous; expiation by japa for brahmahatya; accountability caveat in text.
+- 85:218: Graded expiation by japa; PHAL added.
+- 85:219: Start of the graded japa stages; 'shivah syat' construed as a parenthetic 'he becomes Shiva-like'; first-half adjectives qualify 'mantram'.
+- 85:220: Japa stage: mastery of the five pranas; PHAL added.
+- 85:221: Japa stage: mastery of the five senses; PHAL added.
+- 85:222: Japa stage: mastery of the five sense-objects; PHAL added.
+- 85:223: Japa stage: mastery of the five elements; PHAL added.
+- 85:224: Japa stage: mastery of the inner instruments; PHAL added.
+- 85:225: Completion of japa stages; midnight japa with health caveat in text.
+- 85:226: Phala-shruti (Brahma-siddhi) for midnight japa; PHAL added.
+- 85:227: Phala-shruti (vision of Shiva and Shakti); PHAL added.
+- 85:228: Inner light and prosperity japa; PHAL added.
+- 85:229: Phala-shruti (sayujya with Shiva); PHAL added.
+- 85:230: Phala-shruti for reading or hearing the Panchakshara method; PHAL added.
+- 85:231: Phala-shruti for reciting to pure dvijas at divine or ancestral rites; PHAL added.
+- 86:1: Chapter 85 ends at the start of this verse (colophon); speakers are the Naimisha sages, implied.
+- 86:4: 'विश्वकर्मणा' is unclear (epithet of Shiva or Vishvakarma); both readings given, main sense unaffected.
+- 86:14: Elliptic verse; the reading of 'शास्त्र' as the ritual portion and 'मूर्धा' as the Upanishadic summit is a contextual construal.
+- 86:22: Continues into the first word of 86:23; birth passage mentioned in a non-graphic way.
+- 86:23: Statement on 'स्त्रीसंसर्ग' in an ascetic teaching addressed to male renunciates; STRI added.
+- 86:24: Famous verse also found in the Mahabharata (Yayati) and Manusmriti; attribution to Yayati given as well known.
+- 86:26: List of lokas continuing into 86:27.
+- 86:28: Numbers 8 and 16 begin a series continued in 86:29-30; link to the eight lokas is offered as a probable reading.
+- 86:29: Middle of a numerical series (86:28-30); likely refers to graded aishvarya of the eight lokas.
+- 86:31: Sentence continues into 86:32 ('व्यौम[ं]' has an editorial bracket in the source).
+- 86:36: Sentence continues into 86:37.
+- 86:39: Second half is compressed and continues into 86:40; construal of 'दुःखाभिलाषनिष्ठानां' as qualifying the falling gods is tentative.
+- 86:40: Fall from heaven and the suffering of hell; NARAK added.
+- 86:41: Half-verse completing 86:40; hell for neglect of prescribed duties of varna-holders; NARAK and VARNA added.
+- 86:42: Verse in a longer metre; 'not getting sleep' read as spiritual wakefulness, not literal sleeplessness.
+- 86:48: Prescribes the Pashupata vow and sleeping on ash; YOGA caveat added.
+- 86:49: Panchartha explained with the five Pashupata categories; construal of the second half with the next verse is interpretive.
+- 86:58: The sense of 'अनपावृत' is rendered tentatively.
+- 86:67: Maps Brahma and Vishnu (and in the next verse Ishvara and Maheshvara) onto the states of consciousness; presented neutrally.
+- 86:77: Excretory and generative functions in the list are rendered briefly and with dignity.
+- 86:81: The division of 'नाडी राशिशुका' into two names is unclear; the text may be corrupt here.
+- 86:89: Irregular verb form उपास्यति; read as 'He Himself worships no one for happiness'.
+- 86:94: Vijnanamaya identified with Soma as kalatma; the reason offered is tentative.
+- 86:96: अजोद्भवः read tentatively as an address to the Brahma-born sages.
+- 86:106: Says the knower has no duty; the Gita's caution against abandoning action is added.
+- 86:108: Verse calls pride in varna-ashrama identity ignorance; explained as identification with a social role, no caveat added.
+- 86:109: Verse calls the man proud of varna-ashrama 'मूढः'; rendered descriptively.
+- 86:115: चतुर्व्यूह is not defined in the verse; read tentatively as the fourfold of samsara, its cause, moksha and its means (verses 109-110; cf. the Yoga-bhashya on YS 2.15).
+- 86:116: अस्थिवागुद्भव read as sins of body and speech; uncertain.
+- 86:118: Says the knower is not stained by sin even while at play; clarified that this is no licence for wrongdoing.
+- 86:119: Meditation instruction; YOGA caveat added.
+- 86:120: The numbers (4, 6, 10, 12, 16, then 2) are not explained in the text; read tentatively as the petal counts of the six chakras, and the explanation says so. YOGA caveat added.
+- 86:122: Fixing the mind in the brahmarandhra; YOGA caveat added.
+- 86:123: Meditation beyond colours and the yamas; YOGA caveat added.
+- 86:125: Deep meditation with withdrawal from outer perception; YOGA caveat added.
+- 86:127: Brahma and Hari named as presiding deities of earth and water in a meditation sequence; presented neutrally.
+- 86:128: Contemplation of deities in the five elements, with Brahma and Vishnu at the grosser levels; read as a gross-to-subtle sequence. YOGA caveat added.
+- 86:135: Bodily placement of elements in meditation; YOGA caveat added.
+- 86:136: Bodily placement of elements in meditation; YOGA caveat added.
+- 86:137: Meditation on hamsa beyond the elements; YOGA caveat added.
+- 86:150: Birth as dvija named as a step to knowledge; VARNA caveat added. 'jarAyukto' read literally as 'into old age'; the alternative 'womb-born' is noted in the text.
+- 86:151: Heaven as reward for service; PHAL caveat added.
+- 86:154: Speaker shifts in the second half; likely Suta closing, but uncertain.
+- 86:156: Restriction on who may receive the teaching; framed as readiness, not exclusion.
+- 86:157: Phala-shruti promising union with Brahman; PHAL caveat added.
+- 87:1: Colophon of chapter 86 at the start of this verse.
+- 87:2: Munis' question about Shiva's life with the Devi; handled as divine lila, non-erotic.
+- 87:4: 'akartajJaH' is unclear; construed as akartA jJaH and flagged in the text.
+- 87:15: The phrase 'bhUtavivRddhaH' is unclear; rendered only the clear sense.
+- 87:19: Speaker of the closing hymn (siddhas, per v.24) uncertain where it begins.
+- 87:22: Echo of the Vedic line 'sarvo vai rudraH' (Mahanarayana Upanishad) cited; source checked.
+- 87:25: Half-verse that ends chapter 87; the colophon is printed with the next key (88:1).
+- 88:1: Begins with the colophon of chapter 87 (मुनिमोहशमन); chapter 88 opens here.
+- 88:2: Meditation instruction of the Pashupata yoga; YOGA caveat added. 'पञ्चधा' is not explained in the text; the five faces are offered only as a possibility.
+- 88:3: Visualisation instruction; YOGA caveat added. The 26 shaktis and the eightfold division are not explained in the text.
+- 88:4: Visualisation instruction; YOGA caveat added. The link of 16 and 12 to the kalas of moon and sun is offered only as a guess.
+- 88:5: Part of the meditation instruction; YOGA caveat added.
+- 88:6: Close of the meditation instruction; YOGA caveat added.
+- 88:15: Speaker is Suta; 'भगवान् प्रभुः' is not named further in the verse.
+- 88:19: The name प्राप्ति is inferred from the order of the list; the verse does not name it.
+- 88:31: Promise of heaven, liberation and Shiva-sayujya for the yoga; PHAL caveat added.
+- 88:34: Compares sacrifice unfavourably with knowledge of Brahman; presented as a statement about the limits of ritual fruit.
+- 88:47: Conception described; kept non-graphic and dignified.
+- 88:48: Conception described; kept non-graphic.
+- 88:53: Generative term शुक्र rendered with the dignified reading.
+- 88:58: Hell; NARAK caveat added.
+- 88:59: List of hell torments; NARAK caveat added.
+- 88:60: Hell torments; NARAK caveat added.
+- 88:61: Hell; NARAK caveat added.
+- 88:64: Different metre; hell torments; NARAK caveat added.
+- 88:67: Rebirth in animal forms; framed as rarity of human birth, not contempt for animals.
+- 88:72: Death-moment imagery; mild.
+- 88:81: Pranagnihotra rite described.
+- 88:85: Meaning of 'विशान्तक' is unclear; left unglossed, rest of the verse is clear.
+- 88:92: Phala-shruti for reciting the Pashupata teaching; PHAL added.
+- 88:93: Half-verse closing the chapter's phala-shruti; PHAL added.
+- 89:1: Includes the colophon of chapter 88; chapter 89 opens here.
+- 89:7: Parallel noted with Manusmriti's sannyasa section (6.46); editor may verify.
+- 89:8: Compares the sin to a fisherman's; framed as ascetic hyperbole, not a judgement of the occupation.
+- 89:10: Promise of purification through worship; PHAL added.
+- 89:11: Ascetic prohibition tied to ahimsa; the historical animal offerings are mentioned briefly.
+- 89:13: Text reads atha where yatha (correlative with tatha) is expected; primary reading follows yatha, the literal reading is noted.
+- 89:16: Ranks alms-sources and mentions the varnas; VARNA added.
+- 89:22: Pashupata austerities (sleeping on ash, living on alms); YOGA added.
+- 89:23: Chandrayana fasting vow; method described from the dharmashastras, YOGA added.
+- 89:31: Promise of Brahmaloka for the virtuous; PHAL added.
+- 89:35: Obedience to elders; the explanation keeps it within dharma, as the chapter does.
+- 89:36: Some compound members (शून्य, बिल, क्षेत्र) are uncertain; spells and graha remedies appear only as rejected livelihoods.
+- 89:41: Expiation by pranava japa; PHAL caveat added.
+- 89:42: Expiation for mahapatakas by japa; PHAL caveat added.
+- 89:43: Graded expiation by japa; PHAL caveat added.
+- 89:44: Meaning of 'triravritti' (three repetitions of what) is inferred from context.
+- 89:45: Expiation by japa; PHAL caveat added.
+- 89:46: Expiation for killing birds; text read as affirming ahimsa, not licensing harm; PHAL caveat added.
+- 89:47: 'Brahmanottama' is read with 'brahmavid' as a knower of Brahman, not as birth.
+- 89:68: Mentions marital intimacy; rendered briefly and non-graphically.
+- 89:70: Mentions varnashrama division and hunting; construction of the first half is uncertain; VARNA caveat added.
+- 89:74: Contact with a patita, certain animals and intercourse listed as requiring a bath; handled neutrally.
+- 89:75: Untouchability of chandala/antyaja and of menstruating and postpartum women; VARNA and STRI caveats; editor should read.
+- 89:76: Elliptical verse on asauca and touching menstruating women; construction uncertain; STRI caveat.
+- 89:78: Mentions patitas being outside asauca; handled neutrally.
+- 89:79: Construction across 79 to 81 is uncertain.
+- 89:80: Last word's construction with the next verse is uncertain.
+- 89:83: Asauca periods stated by varna; VARNA caveat added.
+- 89:84: Birth asauca for mother; construction of 'pituh sada' uncertain.
+- 89:85: Reading 'striṣu' as applying these periods to the death of girls is probable, not certain.
+- 89:87: First half is elliptical; 'one present nearby keeps the earlier rule' is the probable reading and is hedged in the text.
+- 89:92: Asauca periods ranked by varna; VARNA caveat added.
+- 89:95: Origin and geographic limits of varna-ashrama; VARNA caveat added.
+- 89:97: Decline myth links menstruation with loss of natural sustenance; STRI caveat added.
+- 89:99: Blames menstruation (with men's passion) for loss of plants; STRI caveat added.
+- 89:100: Menstruation rule with comparison to a chandala woman; STRI and VARNA caveats added.
+- 89:101: Menstruating woman compared to a brahmin-slayer; STRI caveat added.
+- 89:104: List of restrictions on menstruating women; STRI caveat added.
+- 89:105: Restrictions including worship and marital relations, kept non-graphic; STRI caveat added.
+- 89:106: Restrictions on menstruating women; STRI caveat added.
+- 89:107: Meaning of 'saṃtyāgaṃ vastrāṇām' uncertain; STRI caveat added.
+- 89:108: Post-menstrual purification rite; STRI caveat added.
+- 89:109: Conception-timing rules (sexual matter), presented as traditional belief and kept non-graphic.
+- 89:110: Conception-timing rules with son preference; STRI caveat added.
+- 89:111: Traditional embryology of the child's sex; framed as belief, not medical guidance.
+- 89:112: Conception timing with son preference; STRI caveat added.
+- 89:113: Traditional etymology of putra (son as rescuer from the hell named 'pum' in this text); son-centred.
+- 89:114: Conception timing with son preference; STRI caveat added.
+- 89:115: Conception timing; STRI caveat added.
+- 89:116: Calls a daughter born on the 13th night dull and disorderly; STRI caveat added.
+- 89:117: Forbids the 13th night because a daughter would be born; STRI caveat added.
+- 89:118: Conception timing and breath-side belief (sexual matter), kept non-graphic.
+- 89:119: Breath-side and astrological conditions for conception (sexual matter); framed as belief.
+- 89:120: Marital conduct (sexual matter), kept non-graphic.
+- 89:121: Phala-shruti begins; PHAL caveat added. Quotes 89:7 of this chapter.
+- 89:122: Phala-shruti promising Brahmaloka; PHAL caveat added.
+- 90:1: Colophon of chapter 89 opens this key; chapter 90 begins.
+- 90:7: Expiation for an ascetic's sexual lapse; kept non-graphic.
+- 90:8: Fasting and pranayama expiations; YOGA caveat added.
+- 90:9: Ascetic's sexual lapse mentioned from the previous verse; kept brief.
+- 90:10: Fasting and a hundred pranayamas as penance; YOGA caveat added.
+- 90:14: Chandrayana fast as penance for theft; YOGA caveat added.
+- 90:15: Year-long Chandrayana penance; YOGA caveat added.
+- 90:17: Ascetic's involuntary seminal lapse; kept non-graphic, fault placed on the ascetic's senses, not the woman; YOGA caveat.
+- 90:18: Pranayama penance for seminal lapse; non-graphic; YOGA caveat.
+- 90:19: Three-night fast and pranayama penance; non-graphic; YOGA caveat.
+- 90:22: Prajapatya krichchhra fast as penance; YOGA caveat.
+- 90:24: Chapter 90 ends here (colophon is printed at 91:1).
+- 91:59: Instruction on sustaining the syllables of Om; YOGA caveat added.
+- 91:61: Phala-shruti comparing Om to a hundred years of monthly ashvamedhas; PHAL caveat.
+- 91:62: Phala-shruti ranking Om above austerity and sacrifice; PHAL caveat.
+- 91:67: Mentions the brahmana as knower of the Vedas through yoga; explained as the contemplative, not birth-based.
+- 91:69: Promise that bowing to Rudra destroys sin; PHAL caveat.
+- 91:70: Claims bowing to other gods does not yield the same fruit; SHAIVA and PHAL caveats.
+- 91:72: Yogi leaving the body in meditation at death; reading as licence for self-ending explicitly disclaimed; PHAL caveat.
+- 91:73: Pilgrimage to Varanasi at the approach of death; PHAL caveat.
+- 91:74: Editor read first: 'leave the body by any means' could be read as endorsing religious suicide; framed as natural death, self-harm explicitly disclaimed, support line added; PHAL.
+- 91:75: Promise of liberation at Varanasi and Shriparvata; PHAL caveat.
+- 91:76: Chapter 91 ends here (colophon printed at 92:1).
+- 92:1: Colophon of chapter 91 at the start of this line; new chapter begins.
+- 92:7: This verse interrupts the Shiva-Parvati narrative; Mahalaya and Tungeshvara left unidentified.
+- 92:8: Compressed sentence across 92:7-8; construed as one day of ascetic life there equalling proper Pashupata yoga.
+- 92:18: Compound 'गन्धकदम्बकैः' is ambiguous (fragrant herds or fragrant kadamba trees); both readings given.
+- 92:20: Sanskrit carries a stray '।*' marker mid-verse; 'दन्तक्षत' rendered as grazing marks on creepers, not in the erotic kavya sense.
+- 92:23: The compound 'दोलाप्रान्तान्तनीलश्रुतिसुखजनकैः' is obscure; rendered tentatively.
+- 92:27: Sanskrit carries a stray '।*' marker mid-verse.
+- 92:28: Garden called giver of liberation to embodied beings; PHAL added.
+- 92:37: Shiva tenderly smelling Parvati's face; rendered as a dignified gesture of affection.
+- 92:38: Phala-shruti: Varanasi as cause of liberation; PHAL added.
+- 92:43: Liberation by dying in Kashi; PHAL added, and the text notes it does not encourage seeking death.
+- 92:46: Comparison with other tirthas begins here and concludes in 92:47.
+- 92:47: Kashi declared superior to other tirthas for liberation; read as arthavada; PHAL added.
+- 92:48: Kashi praised above Prayaga; comparative praise; PHAL added.
+- 92:50: Liberation for anyone dying in Kashi regardless of conduct; PHAL added, noted as no licence for adharma.
+- 92:51: Hyperbole preferring sin-laden pishacha life in Kashi over Indra-hood elsewhere; clarified as no encouragement to sin; editor should read.
+- 92:52: Exhortation to resort to Avimukta for liberation; PHAL added.
+- 92:54: Kaivalya promised through meditation at the cave; PHAL added.
+- 92:55: Liberation in Kashi rare elsewhere; PHAL added.
+- 92:63: Phala-shruti: liberation promised even to the sense-attached who die here; caveat added.
+- 92:66: Phala-shruti: liberation here surpassing yoga of a thousand births; caveat added.
+- 92:68: Phala-shruti for seeing Shiva at Goprekshaka; caveat added.
+- 92:72: Verse spans two episodes; 'brought by Brahma, installed by Parameshthin' is construed with 92:73, where Vishnu installs the linga.
+- 92:75: Vishnu as devotee of Rudra; framed as mutual devotion, no caveat needed.
+- 92:78: Phala-shruti: no rebirth for one who dies at Svarlineshvara; meaning of the name not given in the verse.
+- 92:79: First half completes the death-here promise of 92:78; second half opens the Vyaghreshvara story.
+- 92:80: Slaying of a demon; whether the tiger form is the demon's or Shiva's is grammatically open, read with the Kashi tradition.
+- 92:81: Phala-shruti for Vyaghreshvara; second half opens the Utpala-Vidala story completed in 92:82.
+- 92:82: Devi slays two demons; last pada ('tasyedam deham asthitam') is unclear, read as the ball (Kandukeshvara) per Kashi tradition.
+- 92:83: 'prasthitah' read as 'established' from context.
+- 92:84: Phala-shruti: becoming Shiva's gana by seeing these lingas; caveat added.
+- 92:86: Phala-shruti for seeing Shaileshvara; caveat added.
+- 92:89: Phala-shruti for bathing at the Varuna-Ganga confluence and worshipping Sangameshvara.
+- 92:90: 'svayam bhutvagram asthitah' is obscure; rendered loosely as 'present in foremost form'.
+- 92:92: Phala-shruti for seeing Madhyameshvara; caveat added.
+- 92:94: Phala-shruti for seeing Shukreshvara; last pada slightly awkward, construed as freedom from rebirth.
+- 92:95: Exact sense of 'bandhashankitah' (jackal fearing capture) is uncertain; said so in the text.
+- 92:96: Slaying of the jackal-demon; caveat added.
+- 92:97: Phala-shruti (all desires) for seeing Jambukesha; lingas installed by the planets.
+- 92:98: Phala-shruti (all desires) for the lingas; caveat added.
+- 92:100: Phala-shruti: the kshetra grants immortality at death; caveat added.
+- 92:101: Phala-shruti comparing Kedara (ganahood) with Avimukta (liberation); caveat added.
+- 92:105: Phala-shruti: instant release from sin by seeing the linga; PHAL added.
+- 92:108: Phala-shruti: no rebirth for one who sees these lingas; PHAL added.
+- 92:115: Construal of 'प्रकृतिस्थितम्' (the form abiding at the level of Prakriti) is interpretive.
+- 92:118: Mantra called remover of all sins; PHAL added.
+- 92:121: Promise of liberation in one birth through the kshetra; PHAL added.
+- 92:122: Continues the promise of grace in one birth; PHAL added.
+- 92:131: 'त्रिविष्टप' read from context as a Kashi shrine, not heaven; subject of 131b-132 taken as the tirthas (neuter plural).
+- 92:132: Subject of 'धूतपापानि' taken as the tirthas (neuter plural) from 131.
+- 92:133: Avimukta called destroyer of great sins; PHAL added.
+- 92:134: Half-verse; sentence continues to 92:139.
+- 92:135: Identification of the 'two Gokarnas' left open.
+- 92:136: Some names (एकाग्र, द्रुमचण्डेश्वर) cannot be located from the text.
+- 92:140: Liberation for any creature dying in Kashi; PHAL added and a line that the verse does not encourage seeking death.
+- 92:141: Bathing and darshan equal to countless sacrifices; PHAL added.
+- 92:150: Second half belongs with the name Madhyameshvara in 92:151.
+- 92:156: The sense of रजसा सुप्रतिष्ठितम् and of the name वैशाख is unclear; readings given as tentative.
+- 92:158: शैलजम् read as 'stone-made' or as a name; the text does not settle it.
+- 92:164: तत्कायोपरि is unclear; taken tentatively as 'on its summit'.
+- 92:166: चण्डिकेशा तवात्मजा is grammatically unclear; rendered tentatively, the rest of the list is clear.
+- 92:168: Death at Shrishaila and brahmana-specific liberation; PHAL and VARNA caveats added, explicit note that it does not license ending one's life.
+- 92:169: Liberation promised as at Kashi; PHAL caveat added.
+- 92:170: Sayujya promised for the rite; PHAL caveat added.
+- 92:172: Merit numbers for cleaning and bathing; PHAL caveat added.
+- 92:173: Merit numbers for worship and music; PHAL caveat added.
+- 92:177: Concession named for a poor brahmana; PHAL caveat added.
+- 92:178: तिमिरा is an unidentified instrument name.
+- 92:181: Mantra names रुद्र, त्वरित, शान्ति given with their usual identification.
+- 92:182: Phala-shruti for japa; PHAL caveat added.
+- 92:183: Sayujya promised as at Varanasi; PHAL caveat added.
+- 92:184: Says those who do not perform the rite are not devotees; framed as self-examination, not a judgment of others.
+- 92:187: Subject of कल्पयामास not named; taken as Shiva, Devi also possible, stated in the text.
+- 92:189: Phala-shruti for reading and hearing; PHAL caveat added.
+- 92:190: Merit for reciting to dvija listeners; PHAL and VARNA caveats added.
+- 93:1: Includes the chapter-92 colophon; chapter 93 opens with the sages' question.
+- 93:3: Speaker change to Suta inferred; the chapter has no उवाच line here.
+- 93:6: Gods beaten and bound by the asura; HINSA caveat added.
+- 93:8: Gods wounded by weapons; HINSA caveat added.
+- 93:11: Asura army burnt and Andhaka pierced; HINSA caveat added.
+- 93:12: Andhaka impaled on the trident, read as purification; HINSA caveat added.
+- 93:17: Promise of Shiva-sayujya for remembrance at death; PHAL caveat added.
+- 93:18: Promise of sayujya for remembering Rudra; PHAL caveat added.
+- 93:19: Brahma and Vishnu said to take refuge in Shiva, with exclusive refuge; SHAIVA caveat added.
+- 93:26: Chapter 93 ends here; its colophon line is carried in the next key (94:1).
+- 94:1: Includes the colophon of chapter 93; chapter 94 opens with the sages' question.
+- 94:5: Gods harassed, beaten and bound by Hiranyaksha; HINSA caveat added.
+- 94:6: Continues the gods' oppression by Hiranyaksha; HINSA caveat added.
+- 94:8: Slaying of Hiranyaksha begins; refers to the Lingodbhava episode; HINSA caveat added.
+- 94:9: Hiranyaksha slain with the tusk; HINSA caveat added.
+- 94:13: The compound अनन्तवेदितः is ambiguous and the pada is hypermetric (perhaps अनन्तवेद्यः); readings given, rest of the verse clear.
+- 94:14: Daityas slain with sons and servants; a short clarification and HINSA caveat added.
+- 94:24: Sentence runs from the second half of this verse into 94:25.
+- 94:25: Phala-shruti for wearing the clay; caveat added.
+- 94:26: Phala-shruti continues; the second half begins the next sentence; caveat added.
+- 94:28: Shiva takes Vishnu's Varaha tusk as his ornament; Shaiva framing, caveat added.
+- 94:30: Begins the claim that the bodies of Vishnu and Brahma adorn Shiva at pralaya; caveat added.
+- 94:31: Bodies of Vishnu and Brahma as Shiva's ornaments at pralaya; sectarian, caveat added.
+- 94:32: Half-verse closing chapter 94; liberation tied to Shiva; caveat added.
+- 95:1: Includes the colophon of chapter 94; the sages' question opens chapter 95.
+- 95:12: Father orders his son killed; caveat added.
+- 95:13: Attack on Prahlada; caveat added.
+- 95:14: Sanskrit 'tada surair' read as 'tada asurair' (sandhi); verse is in a different metre.
+- 95:15: Narasimha appears to slay Hiranyakashipu; caveat added.
+- 95:16: Slaying of Hiranyakashipu; caveat added.
+- 95:17: Text says the daitya is slain and then 'the daitya-lord' tormented; sense construed loosely; caveat added.
+- 95:19: 'Hari' among those who fled is taken as Indra; check.
+- 95:25: Slaying of Hiranyakashipu recalled; caveat added.
+- 95:30: Narasimha is not pacified, setting up the Shaiva sequel; phala-shruti begins; caveat added.
+- 95:31: Phala-shruti; second half turns to the gods approaching Shiva.
+- 95:32: Gods go to Shiva about Narasimha, leading to the Shaiva sequel; caveat added.
+- 95:33: Gods seek refuge with Shiva from Vishnu's Narasimha form; Shaiva framing, caveat added.
+- 95:50: Source has a stray '।*' marker mid-verse; sense is clear.
+- 95:53: Slaying of Hiranyakashipu; HINSA caveat added.
+- 95:54: Sharabha episode: Narasimha described as afflicting the world; SHAIVA caveat added.
+- 95:58: Gods ask Shiva to withdraw Narasimha's energy; SHAIVA caveat added.
+- 95:59: Shiva promises to strike Narasimha; HINSA and SHAIVA caveats added.
+- 95:61: Sharabha takes the prana of Narasimha; sectarian episode, editor should read; HINSA and SHAIVA caveats.
+- 95:63: Phala-shruti; PHAL caveat added.
+- 96:1: Chapter 95 colophon is inside this verse; the questioner is not named in the text.
+- 96:3: Shiva summons Virabhadra to withdraw Narasimha's energy; SHAIVA caveat added.
+- 96:6: Shiva's ganas toss Brahma and others like balls; SHAIVA caveat added.
+- 96:10: The word 'वादखण्डम्' is obscure, probably corrupt; overall sense clear.
+- 96:13: Shiva orders Narasimha's fire pacified; SHAIVA caveat added.
+- 96:14: Shiva orders his Bhairava form shown to Narasimha; SHAIVA caveat added.
+- 96:15: Command to bring Narasimha's face and hide; HINSA and SHAIVA caveats added; editor should read.
+- 96:17: Shaiva framing of Virabhadra addressing Vishnu as a son.
+- 96:18: Shaiva framing: Vishnu appointed for preservation by Shiva.
+- 96:20: Slaying of Hiranyakashipu mentioned; HINSA added.
+- 96:23: Slaying of Hiranyakashipu referred to; HINSA added.
+- 96:25: Shaiva framing of Narasimha's anger as pride.
+- 96:26: Narasimha threatens to destroy the world; Shaiva framing.
+- 96:27: Narasimha's boast within the Shaiva-Vaishnava dispute of this chapter.
+- 96:28: Narasimha's claim of supremacy; part of the sectarian dispute.
+- 96:29: Echo of Gita 10.41 placed in Narasimha's mouth.
+- 96:30: Narasimha claims the gods are his portions; sectarian dispute.
+- 96:31: Ranking of deities by origin (Narasimha's claim, answered later); SHAIVA caveat added.
+- 96:32: Ranking of Brahma, Rudra and Vishnu by the gunas (Narasimha's claim); SHAIVA caveat added.
+- 96:33: Narasimha's claim of supremacy within the sectarian dispute.
+- 96:34: Gita phrases placed in Narasimha's mouth; sectarian dispute.
+- 96:35: Gita 11.32 echoed by Narasimha claiming to be death of death; SHAIVA caveat added.
+- 96:36: Virabhadra's contemptuous laughter; framed as divine authority, not a model for contempt.
+- 96:37: Virabhadra rebukes Vishnu-Narasimha; SHAIVA caveat added.
+- 96:38: Second half obscure; sense construed. Virabhadra's taunt about Vishnu's avataras; SHAIVA caveat added.
+- 96:39: Threat of destruction to Narasimha; SHAIVA and HINSA caveats added.
+- 96:40: Vishnu as Prakriti and Rudra as Purusha, with 'virya' rendered as creative potency; SHAIVA caveat added.
+- 96:41: Shaiva reading of Rudra's appearance from Brahma's forehead.
+- 96:42: Shiva's appearance from Brahma declared no inferiority; SHAIVA caveat added.
+- 96:43: Narasimha's power called a fraction of Shiva's shakti; slaying of Hiranyakashipu; SHAIVA and HINSA added.
+- 96:44: Proverb on helping the wicked applied to Narasimha; framed as discernment; SHAIVA caveat added.
+- 96:46: Shaiva legend of Kurma's shell in Shiva's garland; SHAIVA caveat added.
+- 96:47: Shaiva legends of Kurma's shell and Varaha's tusk, only alluded to; SHAIVA caveat added.
+- 96:48: Alludes to Shaiva legends (Varaha's tusk by Tarakari, Vishnu as Vishvaksena burnt on the trident) not narrated here; SHAIVA and HINSA added.
+- 96:49: Destruction of Daksha's sacrifice, beheading of Yajna and Brahma's fifth head; SHAIVA and HINSA added.
+- 96:52: Taunt on the origin of the discus and Vishnu's cosmic sleep; Vaishnava yoganidra reading noted. SHAIVA caveat added.
+- 96:53: Vishnu's sleep used to question his sattva; SHAIVA caveat added.
+- 96:56: Shiva as Kala of Kala answering Narasimha's 'I am Time'; SHAIVA caveat added.
+- 96:57: Vedic Rudra epithets (sthiradhanva, kshayadvira) slightly garbled; sense clear from context. SHAIVA caveat added.
+- 96:59: Ultimatum to Narasimha to withdraw his form; SHAIVA caveat added.
+- 96:60: Threat of death to Narasimha; SHAIVA and HINSA caveats added.
+- 96:61: Narasimha attacks Virabhadra and the Sharabha form begins to appear; HINSA and SHAIVA added.
+- 96:64: The last half-line is obscure; construed loosely.
+- 96:70: Narasimha loses his strength before Shiva's form; SHAIVA added. 'और्म्यम्' unclear.
+- 96:71: Shiva as Sharabha binds and strikes Narasimha; HINSA and SHAIVA added. 'अभ्युदारयन्' unclear.
+- 96:72: Shiva seizes Narasimha; HINSA and SHAIVA added.
+- 96:73: Narasimha lifted and thrown down repeatedly; HINSA and SHAIVA added.
+- 96:74: Narasimha stunned by wing blows and carried off; HINSA and SHAIVA added.
+- 96:75: Narasimha helpless and with folded hands; SHAIVA added.
+- 96:76: Hymn of Narasimha to Shiva begins; SHAIVA added.
+- 96:81: 'विष्णुकलत्र' (Vishnu as Shiva's consort/shakti) is a Shaiva theological claim; SHAIVA added.
+- 96:83: Shiva named destroyer of Narasimha and ender of Vishnu's maya; SHAIVA and HINSA added.
+- 96:90: 'पञ्चार्थ' given two readings (Pashupata five categories / five acts).
+- 96:96: Narasimha confesses ego and seeks Shiva's correction; SHAIVA added.
+- 96:104: Last pada partly obscure; read as statement or prayer, same sense either way.
+- 96:108: Brahma and Vishnu said to be born from Shiva; framed as the Shaiva Purana's view, SHAIVA caveat added.
+- 96:112: Vishnu said to be merged in Shiva; read as Hari-Hara unity, SHAIVA caveat added.
+- 96:115: Shiva wearing Narasimha's skin and head is a sectarian image; read symbolically, SHAIVA caveat added.
+- 96:117: Phala-shruti; PHAL caveat added.
+- 96:118: Phala-shruti with health and disease-cure claims; text says it is not a substitute for medical care. PHAL added.
+- 96:119: Phala-shruti; PHAL caveat added.
+- 96:120: Claims against poison, spirits and graha affliction; framed as belief, not a substitute for medical care. PHAL added.
+- 96:121: 'शेषलोकस्य' unclear (possibly a variant of शिवलोक). Phala-shruti; PHAL added.
+- 96:122: Phala-shruti; 'विष्णुमाया' explained as cosmic maya, not disparagement. PHAL added.
+- 96:125: Recitation against thieves, wild animals and death; text notes it does not replace practical safety. PHAL added.
+- 96:126: Recitation during natural calamities; framed alongside practical help. PHAL added.
+- 96:127: Phala-shruti continues into the next half-verse; PHAL added.
+- 96:128: Half-verse closing chapter 96 (colophon printed with 97:1). Phala-shruti; PHAL added.
+- 97:1: Colophon of chapter 96 inside this key; chapter 97 (Jalandhara) opens. HINSA added.
+- 97:3: Asura's conquests; HINSA added.
+- 97:4: Brahma defeated by the asura; HINSA added.
+- 97:5: Battle between Jalandhara and Vishnu; HINSA added.
+- 97:6: Vishnu defeated by the asura; framed as narrative setting, not lowering. HINSA added.
+- 97:7: 'न्यायधीः' unclear; rendered tentatively.
+- 97:8: Asura plans to conquer Shiva; HINSA added.
+- 97:12: Brahma's boon to Jalandhara is inferred from 'ब्रह्मणो वचनं'; not stated in detail here.
+- 97:17: Lists Shiva's destructive feats (Daksha, Andhaka, Antaka, Tripura); HINSA added. Metre changes to vasantatilaka.
+- 97:27: नारीणां मम भृत्यैः read as 'by the servants of my women'.
+- 97:30: Boast of imprisoning apsaras; presented as adharma that leads to his fall.
+- 97:32: Battle with Jalandhara; HINSA added.
+- 97:34: Subject of समर्थः (Jalandhara or Shiva) is ambiguous; both readings noted.
+- 97:35: हरिवदन is uncertain (lion-faced attendant or Hari); construe of the challenge is tentative.
+- 97:36: Compound महादेवारिनन्दन construed tentatively.
+- 97:37: Slaying of Jalandhara; HINSA added.
+- 97:38: Slaying of Jalandhara; HINSA added.
+- 97:39: Slaying of Jalandhara; HINSA added.
+- 97:40: Gory aftermath of the slaying; HINSA added.
+- 97:41: Blood of Jalandhara sent to Maharaurava hell; HINSA and NARAK added.
+- 97:42: Phala-shruti begins; PHAL added.
+- 97:43: Phala-shruti and end of chapter 97; PHAL added.
+- 98:1: Key includes the colophon of chapter 97.
+- 98:2: Deva-asura war; speaker (Suta) inferred, no उवाच line; HINSA added.
+- 98:3: Battle; HINSA added.
+- 98:10: Prayer to slay the danavas; HINSA added.
+- 98:11: Sentence runs 98:11 to 98:13.
+- 98:14: Vishnu's discus blunted on Shaiva devotee Dadhichi; SHAIVA added.
+- 98:15: Request to slay the daityas; HINSA added.
+- 98:19: Number अष्टषष्टिशत may be 6800 or 168, and may qualify the daityas or the gods; both noted. HINSA added.
+- 98:22: त्वरिताख्येन रुद्रेण read as the Tvarita Rudra mantra; editor may confirm.
+- 98:26: Homa ritual detail; 'प्रत्येकमयुतं' rendered as ten thousand oblations each.
+- 98:35: Name 'ब्रह्माङ्गहृत्' alludes to the severing of Brahma's fifth head; read as removal of ego; caveat added.
+- 98:38: 'मृगव्याध' alludes to Daksha's sacrifice; mentioned briefly without violence.
+- 98:39: Split of 'धर्मकर्माक्षमः' uncertain; 'भगनेत्रभित्' alludes to Daksha's sacrifice; caveat added.
+- 98:46: Meaning of 'गोशाख' uncertain.
+- 98:48: Names 'कामी' and 'कामदेव' rendered in the traditional sense of divine will.
+- 98:51: Meaning of 'लोकसारङ्ग' uncertain; bee reading offered with सम्भवतः.
+- 98:52: 'हिरण्यरेता' (generative power) rendered with the traditional dignified reading.
+- 98:55: Name 'वर्णाश्रमगुरु' refers to varna-ashrama duties; caveat added.
+- 98:61: 'मृगबाणार्पण' alludes to Daksha's sacrifice; mentioned briefly.
+- 98:62: Split of 'सर्वकर्माचल' offered with सम्भवतः.
+- 98:64: 'महारेता' (generative power) rendered with the traditional dignified reading.
+- 98:65: 'महारेता' (generative power) rendered as mastery of restraint and creative power.
+- 98:82: Name 'पराजय' read cautiously; meaning uncertain.
+- 98:83: Name 'निवारित' read cautiously; meaning uncertain.
+- 98:84: Name promises merit for hearing and chanting; PHAL caveat added.
+- 98:91: Compound 'षड्विंशत्सप्तलोकधृक्' interpreted tentatively.
+- 98:95: Name 'षडाश्रय' left open; meaning unclear from the text.
+- 98:104: Name 'आशुशब्दपति' read tentatively.
+- 98:105: Name 'जर्य' read tentatively.
+- 98:111: Name 'लोकशल्यकृत्' read tentatively.
+- 98:120: The compound शिखिश्रीपर्वतप्रिय is read as Shrishaila with peacocks or fire; editor may confirm.
+- 98:121: Name 'Narasimhanipatana' refers to the Sharabha story of ch 96 (Shaiva claim); reading of विशिष्टम्भ uncertain; SHAIVA caveat added.
+- 98:122: Names नग्न and नग्नव्रतधर rendered as the digambara vow of non-possession; editor may check tone.
+- 98:124: Paradoxical names दम्भ/महादम्भ read as Shiva being the power behind maya; editor may check.
+- 98:125: Names refer to Andhaka's slaying and the destruction of Daksha's sacrifice including Vishnu struck down; HINSA and SHAIVA caveats added.
+- 98:126: Daksha's sacrifice and Pushan's teeth (ch 100, verse 17); HINSA caveat added.
+- 98:129: वसुरेता rendered with the dignified reading as Shiva's creative power; editor may check.
+- 98:134: Meaning of रथाक्षज is unclear; rendered literally with a hedge.
+- 98:135: Reading of वरतुल and मय uncertain; hedged.
+- 98:138: ब्राह्मणप्रिय explained by learning and conduct, not birth; editor may check.
+- 98:142: The final compound सत्यकीर्तिस्तम्भकृतागम is split tentatively; editor may confirm.
+- 98:146: Compound श्रीवल्लभशिवारम्भ is unclear; rendered tentatively.
+- 98:149: Meaning of मध्यनाशक is unclear; left hedged.
+- 98:157: Reading of अविक्रम is tentative.
+- 98:162: Vishnu plucks out his own eye; added a line that the episode does not license self-harm.
+- 98:172: Battle context; HINSA caveat added.
+- 98:173: Battle ethics; HINSA caveat added.
+- 98:174: First half is elliptical (dṛṣṭam understood from 98:171); construal explained in the text; HINSA caveat added.
+- 98:175: The list can be read as occasions for not fighting or for forbearance; both readings point to restraint, as the text says. HINSA caveat added.
+- 98:176: Reads 'vārisūdana' as 'vā arisūdana'; HINSA caveat added.
+- 98:183: Vishnu's worship-worthiness attributed to Shiva's grace; SHAIVA caveat added.
+- 98:184: Foretells Sati's censure of her parents; well-known story marked as such.
+- 98:189: Text names both Mahadeva and Brahma as addressees though Rudra has just vanished; vocative padmayone points to Brahma.
+- 98:190: Phala-shruti; PHAL caveat added.
+- 98:191: Phala-shruti; PHAL caveat added.
+- 98:192: 'labdhvāsureśvaraiḥ' can split as sureśvaraiḥ or asureśvaraiḥ; both noted in the text; PHAL caveat added.
+- 98:193: Text reads padmayoneḥ (genitive); taken as Brahma speaking 'tathāstu'; PHAL caveat added.
+- 98:195: Half-verse closing chapter 98; colophon printed with 99:1; PHAL caveat added.
+- 99:1: Key opens with the colophon of chapter 98 before chapter 99 begins.
+- 99:4: Identity of 'daṇḍin' unclear from the text; left unidentified.
+- 99:5: 'yuṣmābhiḥ' does not fit the transmission chain; possible textual corruption.
+- 99:6: Linga and bhaga terms rendered in their traditional, non-anatomical sense (pitha/vedi, sixfold excellence); editor should read.
+- 99:7: Linga as Shiva and the dual source of creation; rendered in traditional symbolic sense.
+- 99:8: Union of linga and vedi rendered as the symbolic union of Shiva and Shakti; editor should read.
+- 99:15: Narada's curse on Daksha is only mentioned in the verse; not elaborated.
+- 99:16: Sati's yogic self-immolation; the entry states plainly that it does not endorse self-harm.
+- 99:17: Shiva burns Daksha's sacrifice; HINSA added.
+- 99:18: Burning of Daksha's sacrifice continued; HINSA added.
+- 99:19: Dadhicha defeats and curses Vishnu by Shiva's grace; SHAIVA and HINSA added.
+- 99:20: Dadhicha's curse foretelling the gods' destruction; HINSA added. Chapter 99's colophon falls in the next key.
+- 100:1: Includes the colophon of chapter 99; speaker not marked (taken as the sages' question); 'कथं भेजे' construed loosely; SHAIVA added for the defeat of Vishnu.
+- 100:2: Rudra burns the gods led by Vishnu; HINSA and SHAIVA added.
+- 100:3: Parameshthin here taken as Shiva (he sends Bhadra).
+- 100:5: Aja taken as Brahma (charioteer), identity not stated in the verse; armed march, HINSA added.
+- 100:6: 'अथो सुराः' is unclear in construction; rendered tentatively.
+- 100:8: Virabhadra sent to burn the sacrifice; HINSA added.
+- 100:11: Virabhadra enters the sacrifice like the fire of dissolution; HINSA added.
+- 100:12: Threat to burn Daksha, sages and gods for mere association; HINSA added.
+- 100:13: Virabhadra burns the sacrificial hall; HINSA added.
+- 100:14: Ganas burn the officiating priests; HINSA added.
+- 100:15: Ganas throw the participants into the Ganga and restrain Indra; HINSA added.
+- 100:16: Bhaga's eyes torn out; HINSA added.
+- 100:17: Pushan's teeth and the moon struck; HINSA added.
+- 100:18: Indra beheaded (restored later in the chapter); HINSA added.
+- 100:19: Agni's hands and tongue cut; HINSA added.
+- 100:20: Yama's staff cut and Ishana struck; HINSA added.
+- 100:21: Mass slaying of the gods (restored at chapter end); HINSA added.
+- 100:22: 'त्रयं सुरेन्द्राणाम्' unclear (which three chief gods); HINSA added.
+- 100:23: 'मूर्छितः' read as 'swelling with fury', not 'fainting'; Vishnu against Virabhadra; HINSA and SHAIVA added.
+- 100:24: Battle of Vishnu and Virabhadra; HINSA added.
+- 100:25: Half-verse only; construed with 100:26. HINSA added.
+- 100:26: Virabhadra destroys Vishnu's yogic forms; HINSA and SHAIVA added.
+- 100:27: Virabhadra strikes Vishnu on head and chest; HINSA and SHAIVA added.
+- 100:28: Vishnu falls unconscious; HINSA and SHAIVA added.
+- 100:29: Vishnu raises the discus in anger; HINSA added.
+- 100:30: Virabhadra paralyses Vishnu and his discus; SHAIVA and HINSA added.
+- 100:31: Vishnu's head severed (restored later in the chapter); agent of the act and 'त्रिभिः' not explicit in the text; HINSA and SHAIVA added; editor should read.
+- 100:32: Vishnu's severed head; 'पिनाकिना' may mean Shiva or Virabhadra; HINSA and SHAIVA added.
+- 100:33: Destruction of the sacrificial ground; HINSA added.
+- 100:34: Yajna flees as a deer and is pursued; HINSA added.
+- 100:35: Yajna beheaded; sages Dharma and Kashyapa struck (continues into 100:36); HINSA added.
+- 100:36: Violence against sages at Daksha's sacrifice; HINSA added. Text reads कृष्णाश्व where the tradition has कृशाश्व.
+- 100:37: Daksha beheaded and his head burnt; HINSA added.
+- 100:38: Mutilation of the goddesses Sarasvati and Aditi; read symbolically, HINSA added.
+- 100:39: Aftermath of the destroyed sacrifice; HINSA added.
+- 100:46: Mentions the well-known goat-head story as outside this verse.
+- 100:50: अजोद्भव is an accusative epithet of Shiva; its sense (born of Aja/Brahma, or the unborn who manifests) is noted as open.
+- 101:1: Includes the colophon of chapter 100; the questioners (presumably the sages) are not named in the text.
+- 101:6: Name meanings follow the traditional reading (leaf-fasting), which the verse itself does not state.
+- 101:11: Vishnu defeated by the asura Tara; framed as respect for Brahma's boon. HINSA added.
+- 101:12: Battle between Tara and Vishnu; HINSA added.
+- 101:13: Vishnu routed by Tara; handled respectfully, HINSA added.
+- 101:15: The instrumental तैः is unclear; the epithet देवेश्वरेश्वर is read as applying to the asura.
+- 101:18: Indra describes the gods crushed in battle; HINSA added.
+- 101:21: Indra gives 20000 years of war with Vishnu, unlike the divine thousand years of v.12; both numbers kept as printed. HINSA added.
+- 101:23: कुशध्वज taken as Brahma from context (the पितामह answers in the next verse).
+- 101:26: Quotes Kumarasambhava canto 1 (verse 26) for the name उमा, marked as Kalidasa's, not this verse's.
+- 101:30: Prophecy of Taraka's slaying; HINSA caveat added.
+- 101:32: 'devadevasya' (whose remembrance) is ambiguous; construed as Indra's resolve.
+- 101:36: Marital union of Shiva and Parvati; kept dignified and non-graphic.
+- 101:39: Mentions Kalidasa's Kumarasambhava as the well-known story, marked as not this verse's content.
+- 101:41: Burning of Kama; HINSA caveat added.
+- 101:44: Bhrigu's curse on Vishnu mentioned only as a puranic tradition, not elaborated.
+- 101:45: Pradyumna named from the well-known story, not from this verse.
+- 101:46: Half-verse closing chapter 101; the colophon is printed with the next key (102:1).
+- 102:1: Contains the colophon of chapter 101 before chapter 102 opens.
+- 102:6: Brahma calls the gods Shiva's servants; SHAIVA caveat added.
+- 102:9: Mentions the Kumarasambhava test episode as the well-known story, contrasted with this text.
+- 102:28: Infant-Shiva episode; next verses describe the gods' weapons being stilled.
+- 102:31: Gods paralysed by the child Shiva; SHAIVA caveat added.
+- 102:36: Vishnu raises his discus against the child Shiva; SHAIVA caveat added.
+- 102:37: Vishnu paralysed by the child Shiva; SHAIVA caveat added.
+- 102:38: Refers to Pushan's teeth broken at Daksha's sacrifice as the well-known wider story.
+- 102:43: Brahma and Vishnu said to arise from Shiva's right and left hands; SHAIVA caveat added.
+- 102:48: Brahma calls the gods, Vishnu included, deluded for not recognising Shiva; SHAIVA caveat added.
+- 102:56: Printed 'च चलस्य' read as 'चाचलस्य' (च + अचलस्य); the sense is confirmed by 102:57.
+- 102:61: Subject of 'साधु साध्विति सम्प्रोच्य' is not stated; construed as the assembly's acclaim.
+- 103:46: First half has no verb and is construed with 103:45's 'बाढम्'; 'ताम्' taken as the Devi.
+- 103:53: Tender description of Shiva gazing at the bashful bride; kept non-graphic.
+- 103:66: Ritual 'placing the fire into oneself' (samāropaṇa) interpreted; union kept non-erotic.
+- 103:67: Phala-shruti; PHAL caveat added.
+- 103:68: Phala-shruti; PHAL caveat added.
+- 103:69: Names Brahmin and Kshatriya weddings as the occasion; VARNA caveat added.
+- 103:75: Liberation and removal of sin at Kashi; PHAL caveat added.
+- 103:76: Hell and pishacha-state for sin at Kashi, hyperbolic praise; NARAK and PHAL caveats added.
+- 103:77: Hyperbolic praise of Kashi over heaven; Trivishtapa taken as a Kashi deity name; PHAL caveat added.
+- 103:78: No-rebirth promise for dying at Kashi; PHAL caveat added.
+- 103:81: Chapter 103 ends after this verse; colophon is on 104:1.
+- 104:1: Chapter 103 colophon at the start of this key.
+- 104:2: Gods seek to obstruct the daityas' rites; framed as the Purana's view.
+- 104:4: Speaker inside is the assembly of gods; 'viprāḥ' is Suta's address to the sages.
+- 104:5: 'asmākaṃ sadā vijayasaṃbhavaḥ' reads oddly; sense taken from context as the daityas always winning over the gods.
+- 104:8: 'harer kāyāpahāriṇe' possibly alludes to the Sharabha/Narasimha episode; SHAIVA caveat added.
+- 104:9: Yogic 'amṛta-maṇḍala' explained only as an image, not as a technique.
+- 104:10: 'dharmādyaṣṭapada' read as the eight-legged seat of Shaiva worship; editor may check.
+- 104:11: 'vāhana' as an epithet is uncertain; read as 'bearer of all'.
+- 104:12: 'hiraṇyaretas' rendered with dignified reading (creative seed-power).
+- 104:14: 'pañcama' read as Ishana, the fifth face; editor may check.
+- 104:15: 'pañcakaivalyadevaiḥ' is obscure; read as the five cause-deities.
+- 104:16: Mātṛkā (alphabet-body) imagery; technical, editor may check.
+- 104:17: 'pādimeṇḍhra' rendered with dignified reading (seed-power); mātṛkā mapping of dhātus follows the usual scheme.
+- 104:23: 'Sthanapanchaka' and 'Kumara' are not explained in the text; readings are hedged.
+- 104:28: Mentions the destruction of Daksha's sacrifice and of Kama; HINSA added. Construal of the compound list is hedged.
+- 104:29: Phala-shruti; PHAL added.
+- 105:1: Contains the colophon of chapter 104; sentence continues into 105:2.
+- 105:4: First half is compressed ('vīkṣyate'); read as the opening of Brihaspati's words because of the vocative 'īśa'.
+- 105:6: Gods ask for obstacles to the asuras' harmful works; presented neutrally.
+- 105:9: Last word 'tadambika' has no verb in the received text; the sense is left open.
+- 105:15: Shiva states the avatara is for the destruction of daityas; HINSA added.
+- 105:17: Shiva orders taking the lives of those who teach or study unjustly; HINSA added, stated plainly as no licence for harm.
+- 105:18: Orders death for women and men fallen from varna and svadharma; VARNA and HINSA added.
+- 105:19: Promise of likeness to Vinayaka for worshippers; PHAL added.
+- 105:24: Names all four varnas as equally entitled to worship; no caveat added.
+- 105:26: Promise that Vinayaka's worshippers become worthy of the gods' worship; PHAL added.
+- 105:30: Phala-shruti; PHAL added.
+- 106:1: Contains the colophon of chapter 105.
+- 106:2: Daruka slaughters gods and brahmins; HINSA added.
+- 106:3: Gods beaten and afflicted by Daruka; HINSA added.
+- 106:4: Gods take female forms to fight an asura killable only by a woman; handled neutrally, HINSA added.
+- 106:7: Slaying of the asura Daruka requested; HINSA added. 'भगवान्दारुः' read as 'भगवन् दारुः'.
+- 106:9: Shiva asks the goddess to slay Daruka; HINSA added.
+- 106:15: Victory over the asuras proclaimed; HINSA added.
+- 106:19: Kali slays Daruka; HINSA added.
+- 106:20: Aftermath of the battle with Daruka; HINSA added.
+- 106:22: Kali nursing the child-form of Shiva; rendered as maternal tenderness, please review.
+- 106:24: Second half ('कृता सा क्रोधमूर्छिता') is terse; read as Kali's anger being stilled by the child.
+- 107:1: Includes the colophon of chapter 106 and the opening question of chapter 107.
+- 107:2: Reference of 'कालीम् उपालभ्य' in the first half is unclear in this chapter; treated as a transitional line.
+- 107:4: 'ईर्ष्यया' may describe the cousin or Upamanyu; both readings noted.
+- 107:13: Mother says those without devotion to Shiva gain nothing; SHAIVA added.
+- 107:14: States that all comes from Shiva alone and devotees of other gods suffer; SHAIVA added, please review.
+- 107:15: Karma and fruit of gifts in a past birth stated as the mother's belief; PHAL added.
+- 107:16: 'विष्णुमुद्यम्य वा प्रभुम्' read, with 107:14, as excluding gifts aimed at Vishnu (inclusive reading noted); SHAIVA added.
+- 107:20: Austerity of living on air described; YOGA added.
+- 107:26: Syntax of the verse is compressed and marked with an asterisk in the source; who holds the chowrie and parasol is construed from context.
+- 107:36: The disguised Shiva tells Upamanyu to abandon Rudra; framed as a test, not a real rejection of any deity.
+- 107:38: Upamanyu calls the disguised figure 'vilest of daityas'; character's speech in the story.
+- 107:41: Verse praises killing a blasphemer and giving up one's body; stated plainly as not licensed; HINSA and SHAIVA added.
+- 107:43: Upamanyu vows to kill the disguised Indra and give up his body; story context, caveat added.
+- 107:45: Upamanyu resolves to kill the disguised Indra; caveat added.
+- 107:46: Upamanyu releases a weapon at the disguised Indra; caveat added.
+- 107:47: Upamanyu tries to burn his body by yogic concentration; framed as not to be imitated, with a gentle pointer to seek support.
+- 107:49: 'चन्द्रकेण' is unclear (possibly a gana's name); sense of who withdrew the weapon is construed.
+- 107:54: Source marks a textual issue (asterisk) in this verse; sense is clear.
+- 108:1: Includes the colophon of chapter 107; speaker taken as the rishis, since the next verse addresses Suta.
+- 108:2: Phala-shruti (sin-destroying story); caveat added.
+- 108:3: Speaker taken as Suta answering the rishis; no 'uvaca' line in the source.
+- 108:7: Mantra sequence beyond the two words in the verse is supplied from tradition.
+- 108:9: Samba identification draws on the well-known Mahabharata story; the verse itself only says 'sāmbam'.
+- 108:11: Meaning of 'ādhāra' in the gift list is uncertain.
+- 108:13: Instrumental 'bhasmoddhūlitavigrahaiḥ' read as the givers; it could refer loosely to the recipients.
+- 108:15: Phala-shruti for giving to Pashupata yogis; PHAL added.
+- 108:16: Phala-shruti promising liberation to the householder; PHAL added.
+- 108:17: Lists giving away a son among gifts for moksha; explained as inner non-attachment, with a disclaimer.
+- 108:19: Closing verse of the Purvabhaga; phala-shruti names Vishnuloka in a Shaiva text; PHAL added.
