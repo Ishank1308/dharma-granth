@@ -1,8 +1,8 @@
-# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 19:54 UTC)
+# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 20:11 UTC)
 
 ## Status
 
-- **Main list (all.json): 2520 entries, 15:68 to 68:6**, contiguous in reading order. Confidence: 2502 high, 18 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 2760 entries, 15:68 to 73:21**, contiguous in reading order. Confidence: 2741 high, 19 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 117 entries, 7:1 to 8:49.** These verses carry an English placeholder `commentary: "Sense: ..."` (Pargiter text, often on the wrong verse) and had no व्याख्या. Confidence: 117 high, 0 low.
 - Only keys with no व्याख्या on current master are included. Master's own Markandeya entries (4:1 to 15:67, PR #490) are not in these files and are not touched.
 
@@ -18,6 +18,7 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - Batch 6 (2 Dec): main list 51:25 to 56:12 (240; 237 high, 3 low). Written and verified by Sonnet.
 - Batch 7 (3 Dec): main list 56:13 to 61:37 (240, all high). Written and verified by Sonnet.
 - Batch 8 (3 Dec): main list 61:38 to 68:6 (240; 239 high, 1 low). Written and verified by Sonnet.
+- Batch 9 (3 Dec): main list 68:7 to 73:21 (240; 239 high, 1 low). Written and verified by Sonnet.
 
 
 ## How checked
@@ -40,11 +41,11 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 
 ## Standing caveats and where they are used
 
-- **HINSA**, 48 entries: 17:13, 17:14, 18:14, 18:16, 18:19, 18:21, 18:27, 18:34, 18:35, 18:36, 18:37, 18:38, 18:54, 18:55, 19:22, 19:23, 20:52, 21:6, 21:7, 21:33, 21:35, 21:36, 21:37, 21:49, 21:81, 21:82, 21:83, 21:84, 21:85, 21:86, 21:87, 21:89, 22:18, 22:41, 22:43, 22:45, 23:15, 26:35, 26:38, 26:40, 37:14, 37:15, 37:16, 43:62, 43:74, 63:28, 63:34, 64:11
-- **PHAL**, 40 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25, 49:76, 49:77, 49:78, 49:79, 49:80, 52:32, 57:31, 58:72, 58:73, 61:62
-- **VARNA**, 73 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13, 41:10, 43:73, 49:2, 49:3, 49:4, 49:5, 49:6, 49:7, 49:47, 49:76, 49:77, 49:78, 50:60, 50:74, 50:75, 50:76, 50:77, 50:96, 51:24, 51:109, 51:110, 51:111, 51:113, 53:31, 54:17, 57:8, 57:9, 57:15, 57:36, 57:38, 58:31, 59:2, 61:49, 61:50, 61:51, 61:70
-- **STRI**, 109 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2, 49:9, 50:47, 50:50, 50:51, 50:66, 50:73, 50:78, 50:79, 50:83, 50:87, 51:42, 51:45, 51:63, 51:64, 51:74, 51:77, 51:78, 51:79, 51:80, 51:89, 51:91, 51:101, 51:102, 51:103, 51:104, 51:115, 51:117, 62:31, 63:53, 63:58, 64:17, 65:9, 65:13, 65:14, 65:15, 65:16, 65:17, 65:22, 65:23, 65:24, 66:59, 66:60, 67:15, 67:23, 67:30, 67:33
-- **NARAK**, 20 entries: 15:68, 15:69, 15:70, 15:71, 15:72, 15:73, 15:74, 15:75, 15:76, 15:77, 15:79, 15:80, 15:81, 18:7, 28:9, 29:12, 29:31, 31:6, 55:23, 57:61
+- **HINSA**, 50 entries: 17:13, 17:14, 18:14, 18:16, 18:19, 18:21, 18:27, 18:34, 18:35, 18:36, 18:37, 18:38, 18:54, 18:55, 19:22, 19:23, 20:52, 21:6, 21:7, 21:33, 21:35, 21:36, 21:37, 21:49, 21:81, 21:82, 21:83, 21:84, 21:85, 21:86, 21:87, 21:89, 22:18, 22:41, 22:43, 22:45, 23:15, 26:35, 26:38, 26:40, 37:14, 37:15, 37:16, 43:62, 43:74, 63:28, 63:34, 64:11, 71:41, 71:53
+- **PHAL**, 45 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25, 49:76, 49:77, 49:78, 49:79, 49:80, 52:32, 57:31, 58:72, 58:73, 61:62, 69:40, 69:41, 70:8, 71:61, 72:77
+- **VARNA**, 77 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13, 41:10, 43:73, 49:2, 49:3, 49:4, 49:5, 49:6, 49:7, 49:47, 49:76, 49:77, 49:78, 50:60, 50:74, 50:75, 50:76, 50:77, 50:96, 51:24, 51:109, 51:110, 51:111, 51:113, 53:31, 54:17, 57:8, 57:9, 57:15, 57:36, 57:38, 58:31, 59:2, 61:49, 61:50, 61:51, 61:70, 68:10, 72:59, 72:60, 73:20
+- **STRI**, 127 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2, 49:9, 50:47, 50:50, 50:51, 50:66, 50:73, 50:78, 50:79, 50:83, 50:87, 51:42, 51:45, 51:63, 51:64, 51:74, 51:77, 51:78, 51:79, 51:80, 51:89, 51:91, 51:101, 51:102, 51:103, 51:104, 51:115, 51:117, 62:31, 63:53, 63:58, 64:17, 65:9, 65:13, 65:14, 65:15, 65:16, 65:17, 65:22, 65:23, 65:24, 66:59, 66:60, 67:15, 67:23, 67:30, 67:33, 68:9, 68:10, 68:11, 68:24, 68:25, 69:4, 69:6, 69:7, 69:9, 69:10, 69:12, 71:34, 71:35, 72:6, 72:42, 72:45, 72:46, 72:51
+- **NARAK**, 24 entries: 15:68, 15:69, 15:70, 15:71, 15:72, 15:73, 15:74, 15:75, 15:76, 15:77, 15:79, 15:80, 15:81, 18:7, 28:9, 29:12, 29:31, 31:6, 55:23, 57:61, 71:22, 71:37, 72:11, 72:16
 - **SPARSH**, 45 entries: 17:25, 18:32, 31:26, 31:27, 32:21, 32:23, 32:24, 32:25, 34:23, 34:30, 34:79, 34:82, 34:83, 35:12, 35:13, 35:14, 35:20, 35:28, 35:33, 35:34, 35:35, 35:36, 35:37, 35:40, 35:41, 35:43, 35:44, 35:45, 35:46, 35:47, 35:48, 35:49, 35:50, 35:54, 50:44, 50:45, 50:47, 50:90, 50:95, 51:1, 51:97, 51:98, 51:116, 51:118, 66:58
 - **MAMSA**, 15 entries: 19:10, 29:46, 32:2, 32:3, 32:4, 32:5, 32:6, 32:7, 32:8, 32:33, 32:34, 34:56, 35:2, 35:3, 35:4
 
@@ -68,6 +69,7 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - 53:13: Sanskrit is unclear (Prajavati, 'virat', Kardama's daughter); sense of the relationships not certain.
 - 54:32: Last word of the verse (पाठकाः) is unclear in the source; sense of the final clause uncertain.
 - 66:53: Sanskrit begins with the colophon of the 65th adhyaya (Svarochisha manvantara) followed by corrupt characters; the sage's speech follows.
+- 73:14: Sanskrit of the second half is garbled and printed Hindi ('I give you up') disagrees with 'त्वया परित्यक्तास्मि'; sense uncertain.
 
 ## All other reviewNotes
 
@@ -1108,6 +1110,90 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - 67:36: Past-birth karma explanation in the woman's own words; not to be read as blaming the sufferer. Referent of 'asya mahatmanah' is ambiguous.
 - 67:39: Printed Sanskrit has OCR slips (नथेति for तथेति, दौःशोल्य for दौःशील्य).
 - 68:1: Sanskrit for this key begins with the colophon of adhyaya 70 (Auttama manvantara); the verse proper is the king sighing and thinking.
+- 68:9: Statement about a wife's role in the householder's dharma; STRI caveat added.
+- 68:10: VARNA and STRI: rule about a man without a wife listed for all four varnas.
+- 68:11: STRI: mutual fidelity of husband and wife stated; caveat added.
+- 68:21: Printed Hindi and Sanskrit agree: Nanda gave no reply ('नृपोत्तरम्' read as 'नृप! उत्तरम्'); what was asked is not stated. Father's curse.
+- 68:24: STRI: king complains of his wife's lack of affection; this is his side only.
+- 68:25: STRI: husband calls his wife 'duhshila'; the king's view only, not the narrator's.
+- 68:26: Astrological explanation (planetary aspects at the wedding); presented as tradition's view.
+- 68:27: Astrological explanation; the speaker does not blame either spouse.
+- 69:1: Sanskrit begins with the colophon of the adhyaya 'Auttama-manvantara' (71st) and the next heading; verse proper is the king seeing the brahmin with his wife.
+- 69:4: STRI: brahmin suggests the king marry another; the king declines in the next verse.
+- 69:6: STRI: the word 'vyabhicharini' appears only as a negated possibility.
+- 69:7: STRI: king asks that his wife be made 'vashagamini'; read as a plea for harmony, not control.
+- 69:9: Marriage ritual to produce affection; STRI caveat added.
+- 69:10: Wife brought for a reconciliation rite; STRI caveat added.
+- 69:12: Rite to restore a wife's affection; STRI caveat added.
+- 69:34: Brief, non-explicit marital mention.
+- 69:40: Phala-shruti: freedom from enmity promised for hearing the account.
+- 69:41: Phala-shruti: no separation from loved ones promised.
+- 70:1: Sanskrit begins with the colophon of adhyaya 72 (Auttama-manvantara) and the heading of 73; the verse proper opens the third manvantara.
+- 70:8: Gatha said to remove calamities; PHAL added.
+- 70:10: Sanskrit reads Parashuchi; printed Hindi says Parashu; name left as the Sanskrit gives it.
+- 70:13: Sanskrit says varishthasya; printed Hindi reads Vasishtha; kept as tradition names Vasishtha's sons.
+- 70:15: Sanskrit viyonijanmanah (born in another womb) differs from printed Hindi ayonija; Sanskrit followed.
+- 71:1: Sanskrit begins with the colophon of adhyaya 73 (Auttama-manvantara) and the heading of 74; the verse proper introduces king Svarashtra.
+- 71:4: Grief theme; support note added.
+- 71:15: Mild sexual theme (king drawn to the doe); kept short and non-graphic.
+- 71:17: Mild sexual theme; the doe's gentle rebuke is the focus.
+- 71:18: Mild sexual theme; the doe explains an obstacle (Lola in her womb).
+- 71:22: Rebirth as an animal after a past act (karma explanation); Rebirth as an animal after a past act; NARAK caveat added.
+- 71:23: Mild theme of animal mating; kept non-graphic.
+- 71:24: Animal is struck; no HINSA caveat used, because this is a small incident, not war or killing.
+- 71:28: Curse theme; the verse presents the sage-son's anger, not an endorsement.
+- 71:30: Coercion theme: the sage demands her consent under threat of a curse; the doe-queen refuses. Sexual content kept implicit.
+- 71:31: Printed Hindi reads 'मृगरूपधरा' as said of the sage; the Sanskrit form is feminine (of the speaker). Sense of the refusal is unchanged.
+- 71:32: Curse theme: the sage-son turns her words into a curse; presented as the cause of the story, not as justified.
+- 71:34: STRI caveat: a girl says daughters choose husbands only when the father is absent; the old rule is reported, not endorsed.
+- 71:35: STRI caveat: her father's authority over marriage; the verse presents the old rule, the explanation does not endorse it.
+- 71:37: Curse leading to rebirth as an animal; NARAK caveat added, presented as a story device.
+- 71:41: Violence: Lola slaying his father's enemies; HINSA caveat added.
+- 71:42: Pregnancy theme kept brief and non-graphic; the doe was a woman cursed into doe form.
+- 71:43: Sensitive marital theme handled briefly; the printed Hindi is a loose rendering of the doe's courteous reply.
+- 71:48: Printed Hindi quotes the sages' naming statement; the Sanskrit gives the reason for the name Tamasa (born of tamas).
+- 71:52: Divine weapons; Sanskrit has OCR slips (भारस्करम्, अवाच for अवाप); no violence yet in this verse.
+- 71:53: Violence: conquest of enemies, followed by their release; HINSA caveat added.
+- 71:56: List-style verse; the printed Hindi renders the sentence as a question list.
+- 71:57: List-style verse (groups of gods in the Tamasa manvantara).
+- 71:58: Printed Hindi gives the Indra as Shikhi (Shibi); the Sanskrit reads Shikhi.
+- 71:59: List-style verse (the seven sages of the manvantara).
+- 71:60: List-style verse (sons of Manu Tamasa).
+- 71:61: Phala-shruti (PHAL); the last pada of the Sanskrit has a digitisation slip.
+- 72:1: Colophon of the previous chapter (Tamasa manvantara) merged in the Sanskrit; the verse proper introduces the fifth Manu, Raivata.
+- 72:2: Childlessness theme; handled neutrally.
+- 72:4: Illness theme; sequence of events told without blaming any person.
+- 72:5: Illness theme (leprosy named in the verse); not meant to demean the ill.
+- 72:6: Abduction of a woman; STRI caveat added; the verse condemns the act.
+- 72:7: Father's anguished remark; not a judgement on childless people or children.
+- 72:8: Traditional belief that a bad son's conduct harms ancestors; stated as tradition, not as fact.
+- 72:11: NARAK caveat: hell mentioned in a father's lament.
+- 72:16: NARAK caveat: the 'Put' hell is the stated reason for wanting a son.
+- 72:18: Jyotisha belief (gandanta of Revati) presented as the story's own explanation.
+- 72:20: A curse on a star; no caveat constant fits. Presented as the story's event, not as a model of conduct.
+- 72:31: Hunting is mentioned only as the occasion of the king's arrival.
+- 72:34: Sanskrit 'प्रणेतुम्' looks like a slip for 'प्रणन्तुम्'; the printed Hindi reads it as 'to bow'.
+- 72:38: Printed Sanskrit has a small digitisation slip in 'योग्योऽर्घस्य'; sense is clear.
+- 72:42: Mentions the king's several wives; STRI caveat added.
+- 72:45: Lists the king's wives by name; STRI caveat added.
+- 72:46: Lists the king's wives by name; STRI caveat added.
+- 72:51: Father gives the maiden in marriage; STRI caveat added.
+- 72:58: Minor Sanskrit slip 'भर्येति' (for भार्येति); printed Hindi reads it as 'as wife'; sense certain.
+- 72:59: 'Brahmabandhu' (brahmin in name only); VARNA caveat added.
+- 72:60: 'Brahmabandhu' again; VARNA caveat added.
+- 72:68: Verse is cut mid-sentence (continues in next verse); Raivata Manu's birth.
+- 72:71: Printed Hindi reads the second group as 'भूपति (भूतरय)'; Sanskrit has 'भूपतयः'.
+- 72:75: Printed Hindi renders 'सुयष्टव्य' as 'सुसम्भाव्य (सुयष्टव्य)'.
+- 72:77: Phala-shruti, opens with a stray bracket in the source; Sanskrit may be an interpolation.
+- 73:1: Sanskrit begins with the colophon of the adhyaya on Raivata's manvantara (75th) and the next heading; verse proper is Markandeya announcing the Chakshusha manvantara.
+- 73:4: Printed Hindi softens 'संक्रुद्धा' to 'क्रोधित अथवा आशङ्कित'; the next verse shows fear.
+- 73:6: Child-snatching demoness; non-graphic. Sanskrit begins with speaker line 'पुत्र उवाच'.
+- 73:15: Mother leaves the newborn; story theme only, not endorsed. Print Hindi's 'त्यागती हूँ' in 73:14 is related.
+- 73:16: Child-snatching demoness; non-graphic.
+- 73:17: Child exchange by a demoness; non-graphic.
+- 73:18: Child-eating demoness in the story; non-graphic. Printed Hindi adds 'ब्राह्मण के' which is not in Sanskrit.
+- 73:19: Child-eating demoness; non-graphic.
+- 73:20: Kshatriya samskaras mentioned; VARNA caveat added.
 
 
 # Second list (all-sense.json)
@@ -1447,6 +1533,22 @@ None.
 - 64:10: First word of the Sanskrit is garbled (probably 'गृहीतायाः'); sense follows the printed Hindi.
 - 66:55: The word 'uttamam' may be the king's name or an adjective; the printed Hindi reads it as an adjective.
 - 67:35: Karma-based self-reproach in the woman's own words; not endorsing blaming victims. Printed 'sukritam' is probably 'svakritam'; the printed Hindi reads 'one's own deed'.
+- 68:21: Printed Hindi and Sanskrit agree: Nanda gave no reply ('नृपोत्तरम्' read as 'नृप! उत्तरम्'); what was asked is not stated. Father's curse.
+- 70:10: Sanskrit reads Parashuchi; printed Hindi says Parashu; name left as the Sanskrit gives it.
+- 70:13: Sanskrit says varishthasya; printed Hindi reads Vasishtha; kept as tradition names Vasishtha's sons.
+- 70:15: Sanskrit viyonijanmanah (born in another womb) differs from printed Hindi ayonija; Sanskrit followed.
+- 71:31: Printed Hindi reads 'मृगरूपधरा' as said of the sage; the Sanskrit form is feminine (of the speaker). Sense of the refusal is unchanged.
+- 71:43: Sensitive marital theme handled briefly; the printed Hindi is a loose rendering of the doe's courteous reply.
+- 71:48: Printed Hindi quotes the sages' naming statement; the Sanskrit gives the reason for the name Tamasa (born of tamas).
+- 71:56: List-style verse; the printed Hindi renders the sentence as a question list.
+- 71:58: Printed Hindi gives the Indra as Shikhi (Shibi); the Sanskrit reads Shikhi.
+- 72:34: Sanskrit 'प्रणेतुम्' looks like a slip for 'प्रणन्तुम्'; the printed Hindi reads it as 'to bow'.
+- 72:58: Minor Sanskrit slip 'भर्येति' (for भार्येति); printed Hindi reads it as 'as wife'; sense certain.
+- 72:71: Printed Hindi reads the second group as 'भूपति (भूतरय)'; Sanskrit has 'भूपतयः'.
+- 72:75: Printed Hindi renders 'सुयष्टव्य' as 'सुसम्भाव्य (सुयष्टव्य)'.
+- 73:4: Printed Hindi softens 'संक्रुद्धा' to 'क्रोधित अथवा आशङ्कित'; the next verse shows fear.
+- 73:14: Sanskrit of the second half is garbled and printed Hindi ('I give you up') disagrees with 'त्वया परित्यक्तास्मि'; sense uncertain.
+- 73:18: Child-eating demoness in the story; non-graphic. Printed Hindi adds 'ब्राह्मण के' which is not in Sanskrit.
 - 7:3: Second half can be read two ways (no childbearing before maturity, as the printed Hindi; or no girl dying before youth); both are given, read as care for women's lives; no caveat constant.
 - 7:7: Sanskrit 'प्रागसिद्धा भवादीनां विद्याः' (run together in the source, साध्यति for साधयति) means vidyas not attained before even by Bhava (Shiva) and others; printed Hindi reads 'अणिमा आदि विद्याएँ'; the explanation follows the Sanskrit and mentions the printed reading.
 - 7:21: 'निर्वेष्टुकामः' follows the printed Hindi (wishing to marry), a recognised sense of nir-viś.
