@@ -93,6 +93,12 @@
 .fluid-grid-md {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
 }
+/* A set of exactly four (the Four Vedas) sits on one row on a wide screen instead of three plus one. */
+@media (min-width: 1024px) {
+    .fluid-grid-md.fluid-grid-four {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
 .fluid-grid-lg {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 23.5rem), 1fr));
 }

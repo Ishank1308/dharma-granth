@@ -347,7 +347,8 @@ export function ScriptureLibraryClient({
               autoComplete="off"
               value={filters.q}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search title, topic, or verse (e.g. Gita 2.47, Yoga Sutra 1.2)…"
+              placeholder="Search the library…"
+              title="Search a title, topic or verse, for example Gita 2.47 or Yoga Sutra 1.2"
               className="min-h-[44px] w-full rounded-field border-0 bg-dharma-text/[0.06] py-2.5 pl-11 pr-4 text-body text-dharma-text outline-none transition placeholder:text-dharma-muted focus:ring-2 focus:ring-dharma-saffron/40"
             />
           </label>
@@ -371,12 +372,12 @@ export function ScriptureLibraryClient({
             screen the sidebar holds the same choices, so the pills step aside there. */}
         <div className="mx-auto mt-2.5 flex max-w-7xl items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 lg:hidden">
           {[
-            { id: 'all', label: `सभी ${items.length}` },
-            { id: 'vedanta', label: 'वेदान्त', matchCat: ['vedanta'] },
-            { id: 'upanishad', label: 'उपनिषद्', matchCat: ['upanishad'] },
-            { id: 'veda', label: 'वेद', matchCat: ['veda'] },
-            { id: 'itihasa', label: 'इतिहास', matchCat: ['itihasa'] },
-            { id: 'purana', label: 'पुराण', matchCat: ['purana'] },
+            { id: 'all', en: `All ${items.length}`, label: 'सभी' },
+            { id: 'vedanta', en: 'Vedanta', label: 'वेदान्त', matchCat: ['vedanta'] },
+            { id: 'upanishad', en: 'Upanishads', label: 'उपनिषद्', matchCat: ['upanishad'] },
+            { id: 'veda', en: 'Vedas', label: 'वेद', matchCat: ['veda'] },
+            { id: 'itihasa', en: 'Itihasa', label: 'इतिहास', matchCat: ['itihasa'] },
+            { id: 'purana', en: 'Puranas', label: 'पुराण', matchCat: ['purana'] },
           ].map((pill) => {
             const isAll = pill.id === 'all';
             const isActive = isAll
@@ -407,7 +408,9 @@ export function ScriptureLibraryClient({
                     : 'bg-dharma-text/[0.06] text-dharma-muted hover:bg-dharma-text/[0.1] hover:text-dharma-text'
                 }`}
               >
-                {pill.label}
+                <span data-bi="en">{pill.en}</span>
+                <span data-bi="sep" aria-hidden="true">&nbsp;·&nbsp;</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari font-medium opacity-80">{pill.label}</span>
               </button>
             );
           })}

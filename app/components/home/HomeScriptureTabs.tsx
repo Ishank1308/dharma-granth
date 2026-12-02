@@ -45,7 +45,7 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
       <div
         role="tablist"
         aria-label="ग्रन्थ श्रेणियां · Scripture Categories"
-        className="flex items-center gap-2 overflow-x-auto pb-4 pt-1 scrollbar-none sm:mx-auto sm:w-fit sm:flex-wrap sm:justify-center sm:rounded-full sm:border sm:border-dharma-border/70 sm:bg-dharma-card/55 sm:p-1.5 sm:shadow-[inset_0_1px_0_var(--glass-specular-top)] sm:backdrop-blur-xl"
+        className="flex items-center gap-2 overflow-x-auto pb-4 pt-1 scrollbar-none sm:mx-auto sm:w-fit sm:max-w-full sm:gap-1 sm:rounded-full sm:border sm:border-dharma-border/70 sm:bg-dharma-card/55 sm:p-1.5 sm:shadow-[inset_0_1px_0_var(--glass-specular-top)] sm:backdrop-blur-xl"
       >
         {CATEGORY_TABS.map((tab, index) => {
           const isSelected = activeTab === tab.id;
@@ -65,7 +65,7 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
                 triggerTactileFeedback('selection', 'softTap');
                 setActiveTab(tab.id);
               }}
-              className={`library-category-tab focus-ring relative isolate inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-full border px-4 py-2 text-xs font-semibold transition-colors ${
+              className={`library-category-tab focus-ring relative isolate inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-full border px-4 py-2 text-xs font-semibold transition-colors sm:px-3 ${
                 isSelected
                   ? 'border-dharma-saffron text-dharma-text'
                   : 'border-dharma-border/75 bg-dharma-card/65 text-dharma-muted backdrop-blur-md hover:border-dharma-saffron/40 hover:text-dharma-text'
@@ -95,13 +95,13 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
         role="tabpanel"
         aria-labelledby={`${tabsId}-${activeTab}`}
         data-library-category={activeTab}
-        className="fluid-grid-md fluid-panel-swap mt-6"
+        className={`fluid-grid-md fluid-panel-swap mt-6 ${currentItems.length === 4 ? 'fluid-grid-four' : ''}`}
       >
         {currentItems.map((book) => (
           <article
             key={`${activeTab}-${book.id}`}
             data-vt-source
-            className="library-showcase-book fluid-cq group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-dharma-border/80 bg-dharma-card/75 p-5 shadow-raised backdrop-blur-xl transition-all hover:border-dharma-saffron/40 hover:shadow-hover sm:p-6"
+            className="library-showcase-book fluid-cq group relative flex flex-col overflow-hidden rounded-2xl border border-dharma-border/80 bg-dharma-card/75 p-5 shadow-raised backdrop-blur-xl transition-all hover:border-dharma-saffron/40 hover:shadow-hover sm:p-6"
             style={{ borderLeftWidth: '5px', borderLeftColor: book.colour }}
           >
             {/* The book's own licensed painting (the frontispiece its scripture page opens on, credits on
@@ -119,7 +119,7 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
             </div>
 
             {/* Top row: Tags & Tradition */}
-            <div>
+            <div className="pb-5">
               <div className="flex items-center justify-between gap-2">
                 <span className="inline-flex items-center rounded-md bg-dharma-bg px-2 py-0.5 text-xs font-medium text-dharma-muted border border-dharma-border/60">
                   {book.categoryTag}
@@ -151,7 +151,7 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
             </div>
 
             {/* Bottom: Read Action */}
-            <div className="mt-5 pt-3 border-t border-dharma-border/50">
+            <div className="mt-auto border-t border-dharma-border/50 pt-3">
               <Link
                 href={book.href}
                 data-vt="open"
