@@ -5,8 +5,9 @@ import { Bookmark, BookOpen, Home, Search, Sparkles } from 'lucide-react';
 import { triggerTactileFeedback } from '@/lib/haptics';
 
 /**
- * Mobile Bottom Navigation Bar (Thumb Usability)
- * Strictly limited to the 5 primary destinations: Home, Search, Library, Sadhana, Saved.
+ * The phone tab bar: a floating glass bar a thumb's reach from the bottom, with the five primary
+ * destinations (Home, Search, Library, Sadhana, Saved). The current one sits on a soft saffron
+ * pill (motion.css), so the bar carries no other decoration.
  */
 export function MobileBottomTabBar({
   isActive,
@@ -20,12 +21,12 @@ export function MobileBottomTabBar({
   return (
     <nav
       aria-label="Mobile quick navigation"
-      className="apple-bar fixed bottom-0 inset-x-0 z-30 lg:hidden border-t"
+      className="apple-bar mobile-tab-bar fixed inset-x-3 z-30 rounded-[22px] border lg:hidden"
       style={{
-        paddingBottom: 'env(safe-area-inset-bottom, 0px)',
+        bottom: 'calc(env(safe-area-inset-bottom, 0px) + 8px)',
       }}
     >
-      <div className="grid grid-cols-5 h-14">
+      <div className="grid h-14 grid-cols-5 px-1">
         {/* 1. Home */}
         <Link
           href="/"
@@ -33,7 +34,7 @@ export function MobileBottomTabBar({
           aria-current={isActive('/') ? 'page' : undefined}
           className={`group relative flex min-h-[44px] flex-col items-center justify-center gap-0.5 transition active:scale-95 ${
             isActive('/')
-              ? 'text-dharma-saffron'
+              ? 'font-semibold text-dharma-saffron'
               : 'text-dharma-muted hover:text-dharma-text'
           }`}
         >
@@ -59,7 +60,7 @@ export function MobileBottomTabBar({
           aria-current={isActive('/scriptures/') ? 'page' : undefined}
           className={`group relative flex min-h-[44px] flex-col items-center justify-center gap-0.5 transition active:scale-95 ${
             isActive('/scriptures/')
-              ? 'text-dharma-saffron'
+              ? 'font-semibold text-dharma-saffron'
               : 'text-dharma-muted hover:text-dharma-text'
           }`}
         >
@@ -74,7 +75,7 @@ export function MobileBottomTabBar({
           aria-current={isActive('/practice/') && !isActive('/practice/bookmarks/') ? 'page' : undefined}
           className={`group relative flex min-h-[44px] flex-col items-center justify-center gap-0.5 transition active:scale-95 ${
             isActive('/practice/') && !isActive('/practice/bookmarks/')
-              ? 'text-dharma-saffron'
+              ? 'font-semibold text-dharma-saffron'
               : 'text-dharma-muted hover:text-dharma-text'
           }`}
         >
@@ -89,7 +90,7 @@ export function MobileBottomTabBar({
           aria-current={isActive('/practice/bookmarks/') ? 'page' : undefined}
           className={`group relative flex min-h-[44px] flex-col items-center justify-center gap-0.5 transition active:scale-95 ${
             isActive('/practice/bookmarks/')
-              ? 'text-dharma-saffron'
+              ? 'font-semibold text-dharma-saffron'
               : 'text-dharma-muted hover:text-dharma-text'
           }`}
         >

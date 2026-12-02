@@ -1,9 +1,10 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { PerformanceToggle } from './PerformanceToggle';
 
 /**
- * The site footer in the Apple idiom: small type on the page background, a hairline above,
- * one quiet line of the Shanti mantra, four short link columns and a bottom row.
+ * The site footer: the site's name and the Shanti mantra on one side, four short link columns on
+ * the other, then one quiet row for the small print and the performance switches.
  * English and Hindi labels are separate elements so crawlers never read them run together.
  */
 
@@ -62,58 +63,68 @@ export function SiteFooter() {
       <h2 id="footer-heading" className="sr-only">
         Footer
       </h2>
-      <div className="mx-auto max-w-content px-gutter pb-24 pt-8 text-xs leading-relaxed lg:pb-10">
-        <p className="border-b border-dharma-text/10 pb-5">
-          <span lang="sa" className="text-subhead text-dharma-text">
-            सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः ।
-          </span>{' '}
-          <span className="block sm:inline">May all be happy; may all be free from illness.</span>
-        </p>
+      <div className="mx-auto max-w-content px-gutter pb-28 pt-10 text-xs leading-relaxed lg:pb-10 lg:pt-14">
+        <div className="grid gap-y-8 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,3fr)] lg:gap-x-12">
+          {/* The site in one breath: its name, the Shanti mantra, and what it promises. */}
+          <div className="max-w-xs">
+            <Link href="/" className="inline-flex items-center gap-2.5 rounded-lg focus-ring" aria-label="Dharma Granth Home">
+              <Image src="/logo-mark.webp" alt="" width={32} height={32} className="h-8 w-8 rounded-full ring-1 ring-dharma-border" />
+              <span className="text-body font-semibold tracking-[-0.022em] text-dharma-text">Dharma Granth</span>{' '}
+              <span lang="hi" className="font-devanagari text-footnote text-dharma-muted">धर्म ग्रंथ</span>
+            </Link>
+            <p className="mt-4">
+              <span lang="sa" className="block font-devanagari text-subhead leading-snug text-dharma-text">
+                सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः ।
+              </span>{' '}
+              <span className="mt-1 block">May all be happy; may all be free from illness.</span>
+            </p>
+          </div>
 
-        <nav aria-label="Footer" className="grid grid-cols-2 gap-x-6 gap-y-6 py-6 sm:grid-cols-4">
-          {COLUMNS.map((col) => (
-            <div key={col.en}>
-              <h3 className="text-xs font-semibold text-dharma-text">
-                <span data-bi="en">{col.en}</span>{' '}
-                <span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari font-normal text-dharma-muted">
-                  {col.hi}
-                </span>
-              </h3>
-              <ul className="mt-1 sm:mt-2">
-                {col.links.map((link) => (
-                  <li key={link.href}>
-                    <Link
-                      href={link.href}
-                      className="link-lift inline-block py-3 hover:text-dharma-text hover:underline sm:py-1"
-                    >
-                      <span data-bi="en">{link.en}</span>{' '}
-                      <span lang="hi" data-bi="hi" className="inline-block font-devanagari">
-                        {link.hi}
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </nav>
+          <nav aria-label="Footer" className="grid grid-cols-2 gap-x-6 gap-y-6 sm:grid-cols-4">
+            {COLUMNS.map((col) => (
+              <div key={col.en}>
+                <h3 className="text-[11px] font-semibold uppercase tracking-[0.08em] text-dharma-text">
+                  <span data-bi="en">{col.en}</span>{' '}
+                  <span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari font-normal normal-case tracking-normal text-dharma-muted">
+                    {col.hi}
+                  </span>
+                </h3>
+                <ul className="mt-1 sm:mt-2.5 sm:space-y-0.5">
+                  {col.links.map((link) => (
+                    <li key={link.href}>
+                      <Link
+                        href={link.href}
+                        className="link-lift inline-block py-3 text-dharma-text/75 transition-colors hover:text-dharma-text sm:py-1"
+                      >
+                        <span data-bi="en">{link.en}</span>{' '}
+                        <span lang="hi" data-bi="hi" className="inline-block font-devanagari text-dharma-muted">
+                          {link.hi}
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </nav>
+        </div>
 
-        <div className="flex flex-col gap-4 border-t border-dharma-text/10 pt-5 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-10 flex flex-col gap-4 border-t border-dharma-text/10 pt-5 lg:flex-row lg:items-center lg:justify-between">
           <p>
             <span>© {new Date().getFullYear()} Dharma Granth.</span>{' '}
             <span>Free, without ads or accounts. Your notes stay on your device.</span>
           </p>
           <div className="flex flex-wrap items-center gap-x-5 [&>a]:inline-flex [&>a]:min-h-11 [&>a]:items-center sm:[&>a]:min-h-0">
-            <Link href="/privacy/" className="hover:text-dharma-text hover:underline">
+            <Link href="/privacy/" className="hover:text-dharma-text">
               Privacy
             </Link>
-            <Link href="/terms/" className="hover:text-dharma-text hover:underline">
+            <Link href="/terms/" className="hover:text-dharma-text">
               Terms
             </Link>
-            <Link href="/contact/" className="hover:text-dharma-text hover:underline">
+            <Link href="/contact/" className="hover:text-dharma-text">
               Contact
             </Link>
-            <Link href="/how-dharma-granth-works/" className="hover:text-dharma-text hover:underline">
+            <Link href="/how-dharma-granth-works/" className="hover:text-dharma-text">
               How it works
             </Link>
           </div>
