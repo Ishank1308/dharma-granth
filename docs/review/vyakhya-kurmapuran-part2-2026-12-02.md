@@ -1,8 +1,8 @@
 # Kurma Purana व्याख्या: review note (from 51:19, cumulative)
 
-**Status:** 1560 of the 2,648 verses still missing on master are ready to publish (51:19 to 80:42), files kpv187 to kpv290. Confidence: 1544 high, 16 low, 0 medium. More parts follow, one run at a time. Master already holds every earlier key (4:1 to 51:18, PR 490), so nothing here overlaps it. Keys are plain `chapter:verse` in kp_miss.json order (indexes 2791 onward).
+**Status:** 1920 of the 2,648 verses still missing on master are ready to publish (51:19 to 85:49), files kpv187 to kpv314. Confidence: 1897 high, 23 low, 0 medium. More parts follow, one run at a time. Master already holds every earlier key (4:1 to 51:18, PR 490), so nothing here overlaps it. Keys are plain `chapter:verse` in kp_miss.json order (indexes 2791 onward).
 
-**How checked:** every entry was drafted from the Sanskrit by one writer and verified by a separate reader against the Sanskrit and the chapter context (speaker, meaning, quoted words, outside quotations, invented detail, theology, caveats, warmth), who set high or low. Every file passed `chkv.sh` again at handover. Files 187 to 264 were written and verified by the earlier Kurma thread; this thread re-checked them, re-verified 259, 260, 265 and 266, and wrote the rest.
+**How checked:** every entry was drafted from the Sanskrit by one writer and verified by a separate reader against the Sanskrit and the chapter context (speaker, meaning, quoted words, outside quotations, invented detail, theology, caveats, warmth), who set high or low. Every file passed `chkv.sh` again at handover. Files 187 to 264 were written and verified by the earlier Kurma thread; this thread re-checked them, re-verified 259, 260, 265 and 266, and wrote the rest. Because the weekly limit on the larger model ran out on 2 Dec, files 291 onward were written and verified by Sonnet subagents (Ishank chose to continue on Sonnet); the same brief, checks and separate verifier apply.
 
 ## Low confidence (Sanskrit corrupt or ambiguous)
 
@@ -22,17 +22,24 @@
 - 74:36: Second half ('ekāhaṃ cāsvavarye…') looks corrupt; the reading 'asvavarya' is uncertain and the site's Hindi guesses 'asavarṇa or dependent'.
 - 74:69: Literal 'dvijaih' (by dvijas) is unclear; site Hindi reads 'for the sake of brahmins'; violent deaths, HINSA caveat added.
 - 78:9: Last line uncertain: 'उत्तरायणं' and 'दक्षस्यायनम्' may name particular sacrifices rather than the solstices (site Hindi takes them as solstices); three-line verse suggests disorder in the text.
+- 81:19: Giving up life for a brahmin or cow as expiation (ATMA, VARNA); the half-line 'अन्तरा वा मृतस्य तु' is obscure and the site Hindi's 'killed amid weapons in battle' is not in the Sanskrit.
+- 82:38: Syntax of नाचारनिरतान् is ambiguous (न आचारनिरतान् vs अनाचारनिरतान्); both readings given, editor should check.
+- 82:42: हिरण्यगर्भपुत्रः is ambiguous (Hiranyagarbha's son vs whose son is Hiranyagarbha); site Hindi takes the second, both readings given.
+- 82:76: The Sanskrit is garbled ('कदमृतं', 'लीलाविलासूबहुलो') and the referent of 'परमेष्ठिनः' is uncertain; the explanation says so plainly.
+- 82:90: The second half of the Sanskrit ('न विद्यते ऽनाभ्युदिता तव') is corrupt; the explanation says so. Self-injury offering: ATMA caveat added.
+- 84:35: Last pada (pitasesham ca ragavan) is elliptical and ambiguous; the site Hindi reads it as the dog's leftover water. Marked low; editor to read.
+- 84:45: Compound brahmanadihatanam is ambiguous (killed by brahmanas, or brahmanas who were killed); the site Hindi adds 'sinners' and 'punishment'. Marked low; editor to read.
 
 ## Caveats added
 
-- **HINSA** (3): 55:16, 74:69, 74:70
-- **PHAL** (103): 51:29, 51:33, 57:33, 62:93, 62:100, 62:101, 62:102, 62:104, 62:143, 62:144, 62:145, 63:3, 63:19, 63:38, 63:39, 63:42, 65:45, 65:55, 65:56, 65:89, 66:22, 66:24, 66:42, 69:5, 69:6, 69:8, 69:29, 69:47, 69:70, 69:71, 69:72, 69:75, 69:110, 69:119, 69:121, 70:2, 70:10, 70:13, 70:30, 71:1, 71:7, 71:8, 71:9, 71:10, 71:11, 71:12, 71:13, 71:14, 71:15, 71:16, 71:17, 71:18, 71:19, 71:20, 71:21, 71:27, 71:28, 71:29, 71:31, 71:36, 71:44, 71:45, 72:19, 73:4, 73:62, 73:84, 76:7, 77:2, 77:6, 77:7, 77:9, 77:12, 77:13, 77:14, 77:16, 77:17, 77:18, 77:21, 77:22, 77:23, 77:24, 77:26, 77:28, 77:29, 77:31, 77:33, 77:35, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50, 77:51, 77:52, 77:53, 77:54, 77:55, 77:57, 77:67, 78:38, 80:37
-- **VARNA** (138): 55:10, 55:11, 62:68, 62:100, 62:103, 62:104, 62:117, 62:123, 62:144, 62:146, 63:1, 63:4, 63:6, 63:7, 63:12, 63:14, 63:15, 63:16, 63:21, 63:25, 63:26, 63:45, 63:46, 63:47, 63:48, 63:50, 63:51, 63:53, 63:55, 64:4, 64:13, 64:15, 65:20, 65:30, 65:35, 65:40, 65:43, 65:44, 65:67, 65:82, 65:84, 66:9, 66:10, 66:27, 67:3, 67:11, 67:19, 67:20, 67:22, 67:23, 67:26, 67:27, 67:28, 67:29, 67:30, 67:31, 67:32, 67:47, 67:51, 67:52, 67:61, 67:86, 67:88, 67:92, 68:1, 68:2, 68:3, 68:4, 68:5, 68:6, 68:7, 68:8, 68:10, 68:12, 68:13, 68:16, 68:17, 68:18, 68:26, 68:27, 69:27, 69:30, 69:46, 69:81, 69:82, 69:108, 70:26, 70:30, 70:31, 71:22, 71:23, 72:2, 72:7, 72:12, 72:30, 72:32, 72:33, 72:38, 72:46, 72:47, 73:34, 74:1, 74:38, 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:49, 74:50, 74:52, 74:54, 74:55, 74:56, 74:57, 74:65, 75:6, 75:9, 75:10, 76:2, 76:3, 76:4, 76:5, 76:6, 76:7, 76:8, 76:9, 77:11, 77:37, 77:38, 77:56, 77:59, 77:61, 77:70, 78:17, 78:34
-- **STRI** (41): 63:48, 64:4, 64:6, 64:15, 65:17, 65:20, 65:30, 65:32, 66:9, 67:11, 67:48, 67:49, 67:83, 67:86, 68:6, 68:7, 68:9, 68:12, 68:14, 68:27, 68:29, 69:109, 70:22, 72:32, 72:38, 72:39, 72:41, 73:35, 73:76, 73:90, 74:5, 74:6, 74:19, 74:20, 74:28, 74:29, 74:34, 74:64, 74:92, 77:47, 80:35
+- **HINSA** (18): 55:16, 74:69, 74:70, 82:30, 82:31, 82:83, 82:84, 82:86, 82:87, 82:88, 82:104, 84:45, 84:85, 84:127, 84:129, 84:138, 84:139, 85:34
+- **PHAL** (175): 51:29, 51:33, 57:33, 62:93, 62:100, 62:101, 62:102, 62:104, 62:143, 62:144, 62:145, 63:3, 63:19, 63:38, 63:39, 63:42, 65:45, 65:55, 65:56, 65:89, 66:22, 66:24, 66:42, 69:5, 69:6, 69:8, 69:29, 69:47, 69:70, 69:71, 69:72, 69:75, 69:110, 69:119, 69:121, 70:2, 70:10, 70:13, 70:30, 71:1, 71:7, 71:8, 71:9, 71:10, 71:11, 71:12, 71:13, 71:14, 71:15, 71:16, 71:17, 71:18, 71:19, 71:20, 71:21, 71:27, 71:28, 71:29, 71:31, 71:36, 71:44, 71:45, 72:19, 73:4, 73:62, 73:84, 76:7, 77:2, 77:6, 77:7, 77:9, 77:12, 77:13, 77:14, 77:16, 77:17, 77:18, 77:21, 77:22, 77:23, 77:24, 77:26, 77:28, 77:29, 77:31, 77:33, 77:35, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50, 77:51, 77:52, 77:53, 77:54, 77:55, 77:57, 77:67, 78:38, 80:37, 80:47, 81:16, 81:20, 81:21, 81:22, 81:23, 81:24, 81:26, 82:2, 82:37, 82:41, 82:44, 82:96, 82:102, 82:105, 82:106, 82:107, 82:110, 82:111, 84:93, 84:94, 84:95, 84:96, 84:97, 84:98, 84:100, 84:102, 84:103, 84:104, 84:105, 84:106, 84:107, 84:110, 84:142, 84:143, 84:144, 84:146, 84:150, 84:152, 85:3, 85:5, 85:6, 85:7, 85:8, 85:9, 85:11, 85:12, 85:13, 85:14, 85:15, 85:17, 85:18, 85:19, 85:20, 85:22, 85:23, 85:24, 85:25, 85:26, 85:28, 85:29, 85:30, 85:31, 85:32, 85:33, 85:36, 85:37, 85:39, 85:40, 85:42, 85:43, 85:44
+- **VARNA** (198): 55:10, 55:11, 62:68, 62:100, 62:103, 62:104, 62:117, 62:123, 62:144, 62:146, 63:1, 63:4, 63:6, 63:7, 63:12, 63:14, 63:15, 63:16, 63:21, 63:25, 63:26, 63:45, 63:46, 63:47, 63:48, 63:50, 63:51, 63:53, 63:55, 64:4, 64:13, 64:15, 65:20, 65:30, 65:35, 65:40, 65:43, 65:44, 65:67, 65:82, 65:84, 66:9, 66:10, 66:27, 67:3, 67:11, 67:19, 67:20, 67:22, 67:23, 67:26, 67:27, 67:28, 67:29, 67:30, 67:31, 67:32, 67:47, 67:51, 67:52, 67:61, 67:86, 67:88, 67:92, 68:1, 68:2, 68:3, 68:4, 68:5, 68:6, 68:7, 68:8, 68:10, 68:12, 68:13, 68:16, 68:17, 68:18, 68:26, 68:27, 69:27, 69:30, 69:46, 69:81, 69:82, 69:108, 70:26, 70:30, 70:31, 71:22, 71:23, 72:2, 72:7, 72:12, 72:30, 72:32, 72:33, 72:38, 72:46, 72:47, 73:34, 74:1, 74:38, 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:49, 74:50, 74:52, 74:54, 74:55, 74:56, 74:57, 74:65, 75:6, 75:9, 75:10, 76:2, 76:3, 76:4, 76:5, 76:6, 76:7, 76:8, 76:9, 77:11, 77:37, 77:38, 77:56, 77:59, 77:61, 77:70, 78:17, 78:34, 81:3, 81:8, 81:9, 81:10, 81:11, 81:12, 81:13, 81:17, 81:19, 83:45, 83:46, 83:47, 83:48, 83:49, 84:3, 84:25, 84:26, 84:27, 84:28, 84:32, 84:34, 84:37, 84:38, 84:39, 84:40, 84:44, 84:49, 84:51, 84:52, 84:53, 84:54, 84:55, 84:59, 84:60, 84:61, 84:63, 84:65, 84:66, 84:67, 84:68, 84:70, 84:78, 84:79, 84:80, 84:83, 84:84, 84:85, 84:96, 84:97, 84:102, 84:106, 84:149, 84:151, 84:152, 85:14, 85:17, 85:19, 85:28, 85:40, 85:42
+- **STRI** (59): 63:48, 64:4, 64:6, 64:15, 65:17, 65:20, 65:30, 65:32, 66:9, 67:11, 67:48, 67:49, 67:83, 67:86, 68:6, 68:7, 68:9, 68:12, 68:14, 68:27, 68:29, 69:109, 70:22, 72:32, 72:38, 72:39, 72:41, 73:35, 73:76, 73:90, 74:5, 74:6, 74:19, 74:20, 74:28, 74:29, 74:34, 74:64, 74:92, 77:47, 80:35, 82:77, 82:78, 83:48, 84:1, 84:40, 84:66, 84:75, 84:108, 84:109, 84:110, 84:111, 84:112, 84:129, 84:130, 84:132, 84:137, 84:142, 85:13
 - **NARAK** (31): 57:33, 62:116, 63:40, 66:14, 67:2, 67:39, 68:41, 68:45, 69:30, 69:118, 69:120, 70:31, 71:6, 72:27, 73:7, 73:8, 73:9, 73:10, 73:11, 73:33, 73:63, 73:64, 73:79, 73:81, 75:7, 75:8, 75:9, 76:19, 77:52, 77:62, 77:67
-- **ATMA** (5): 62:101, 62:102, 74:70, 74:73, 78:37
-- **NINDA** (22): 55:16, 62:91, 62:113, 62:116, 65:82, 67:15, 67:16, 67:17, 67:18, 67:21, 67:23, 67:64, 68:8, 72:34, 72:35, 72:37, 72:44, 72:45, 73:35, 75:12, 77:68, 80:42
-- **BALI** (21): 62:15, 65:47, 68:22, 68:23, 68:36, 68:39, 68:40, 68:41, 71:2, 71:40, 71:41, 71:42, 71:43, 71:44, 71:45, 73:54, 73:67, 73:68, 75:2, 75:3, 75:4
+- **ATMA** (24): 62:101, 62:102, 74:70, 74:73, 78:37, 81:17, 81:18, 81:19, 82:89, 82:90, 84:50, 84:62, 84:87, 84:88, 84:89, 84:107, 84:108, 84:109, 84:130, 84:142, 84:143, 85:36, 85:37, 85:39
+- **NINDA** (26): 55:16, 62:91, 62:113, 62:116, 65:82, 67:15, 67:16, 67:17, 67:18, 67:21, 67:23, 67:64, 68:8, 72:34, 72:35, 72:37, 72:44, 72:45, 73:35, 75:12, 77:68, 80:42, 84:57, 84:91, 84:92, 84:146
+- **BALI** (23): 62:15, 65:47, 68:22, 68:23, 68:36, 68:39, 68:40, 68:41, 71:2, 71:40, 71:41, 71:42, 71:43, 71:44, 71:45, 73:54, 73:67, 73:68, 75:2, 75:3, 75:4, 81:21, 85:44
 
 ## Other entries with a review note
 
@@ -756,3 +763,208 @@
 - 80:36: Pratyaksha-lavana is unclear; read tentatively as salt taken separately. Ascetic food rules, not presented as binding.
 - 80:37: Promise that meditation destroys all sins; PHAL caveat added.
 - 80:42: Declares the labour of those who see the self as separate from Parameshvara vain; both Advaita and theistic readings given; NINDA caveat added.
+- 80:47: Phala-shruti (no rebirth for those who practise these rules); PHAL caveat added.
+- 81:1: Sanskrit begins with the colophon of Uparivibhaga adhyaya 29; 'प्रवलक्ष्यामि' in the source is a typo for 'प्रवक्ष्यामि'.
+- 81:3: Rule addressed to brahmins and authority of brahmin assessors; VARNA caveat added.
+- 81:8: List of mahapatakas with killing a brahmin ranked gravest and social exclusion of associates; VARNA caveat added.
+- 81:9: Social exclusion of those who associate with the fallen (patita); VARNA caveat added.
+- 81:10: Exclusion rules (no sacrifice, marriage, teaching or dining with the fallen); VARNA caveat added.
+- 81:11: Exclusion rule (teaching or studying with the fallen); VARNA caveat added.
+- 81:12: Penance for killing a brahmin (twelve years' exile with a skull emblem); VARNA caveat added.
+- 81:13: Penitent barred from brahmin houses and temples; VARNA caveat added.
+- 81:15: Source reads 'धैर्यमाक्षितः', probably a misprint for 'धैर्यमाश्रितः'; the text says so.
+- 81:16: Completion of the twelve-year penance promised to remove the sin; PHAL caveat added.
+- 81:17: Death prescribed as the only purification for intentional killing of a brahmin; ATMA and VARNA caveats added.
+- 81:18: Lists fasting to death, leaping from a cliff, entering fire or water as expiation; ATMA caveat added and the text rejects these plainly.
+- 81:20: Freedom from the sin promised for curing and feeding a brahmin; PHAL caveat added.
+- 81:21: Purification promised through the Ashvamedha's final bath or gifts to a brahmin; PHAL and BALI caveats added (Ashvamedha involved animal sacrifice).
+- 81:22: Tirtha bathing promised to purify; PHAL caveat added.
+- 81:23: Pilgrimage to Rameshvara promised to free from sin; PHAL caveat added.
+- 81:24: Bathing at Kapalamochana promised to remove the sin of brahmin-killing; PHAL caveat added.
+- 81:25: Source reads 'भरवेण', a misprint for 'भैरवेण'.
+- 81:26: Release from brahmin-killing promised at Kapalamochana; PHAL caveat added. Source reads 'तर्पपित्वा' for 'तर्पयित्वा'.
+- 82:1: Sanskrit begins with the colophon of Uparivibhaga adhyaya 30 ('त्रिशो' for 'त्रिंशो').
+- 82:2: Phala-shruti: the story is called sin-destroying; PHAL caveat added.
+- 82:7: Site Hindi adds 'यज्ञपुरुष'; the verse says only 'नारायणांशजः' (the identification comes from verse 9). Sectarian-sensitive story; text keeps the Purana's Shiva-Vishnu unity.
+- 82:9: Sectarian-sensitive: Narayana's claim of supremacy is called delusion in the story; text keeps the Purana's Shiva-Vishnu unity.
+- 82:12: 'परमेष्ठिनः' can also denote Brahma elsewhere; here it is read as the Supreme (Shiva), as the site Hindi and verses 13-16 show.
+- 82:25: Source reads मण्जलं, a misprint for मण्डलं; the site Hindi adds 'fifth face' from the next verse.
+- 82:30: Violence: Kalabhairava severs Brahma's fifth head; HINSA caveat added. Site Hindi adds 'with his nail', not in the Sanskrit.
+- 82:31: Brahma dies and is revived; HINSA caveat added. Site Hindi softens ममार to मृतप्राय and adds 'knowledge', not in this verse.
+- 82:37: Promise of release from delusion through a single bow; PHAL caveat added.
+- 82:41: Verbatim repeat of 82:37 in the source; PHAL caveat added.
+- 82:44: Promise of crossing samsara by offering a leaf, flower or water; PHAL caveat added.
+- 82:47: Site Hindi applies 'sung as supreme liberation' to Shiva; the Sanskrit more naturally applies it to the yoga itself.
+- 82:53: Note the irregular dative ईश्वरायै (for ईश्वर्यै) in the source.
+- 82:60: The Sanskrit reads 'प्रतो ऽस्मि', evidently a corruption of 'प्रीतोऽस्मि'; the site Hindi follows that sense.
+- 82:61: Site Hindi identifies the 'Nilalohita Ishvara' standing in front as Kalabhairava; the Sanskrit only says Nilalohita Ishvara.
+- 82:64: Site Hindi names the proud Bhagavan Yajna as Narayana; the Sanskrit says 'yajno bhagavan'. Both Shiva and Vishnu are presented even-handedly.
+- 82:65: Brahmahatya expiation (kapalika vrata) and mention of 'dvijas'; read as story language, no caveat constant needed beyond note.
+- 82:67: The Sanskrit prints 'कपर्दे' (likely a slip for 'कपर्दी'); meaning is clear.
+- 82:69: Personification of brahmahatya (killing a brahmin) as a fierce maiden; read as symbolic story language.
+- 82:74: The Sanskrit calls the attire 'vikrita'; site Hindi glosses it as the Kapalika garb.
+- 82:77: Women following the handsome Bhairava; brief non-graphic note, STRI caveat added.
+- 82:78: Brief, non-graphic description of the women's song and dance around Bhairava; STRI caveat added.
+- 82:83: Battle between two divine attendants (Kalavega and Vishvaksena); HINSA caveat added.
+- 82:84: Combat: the Sudarshana chakra is hurled at Rudra; HINSA caveat added.
+- 82:85: Site Hindi adds that the discus became calm; the Sanskrit only says Mahadeva looked at it with disdain.
+- 82:86: Bhairava slays Vishvaksena with his trident; HINSA caveat added.
+- 82:87: Death of Vishvaksena by the trident; HINSA caveat added.
+- 82:88: Bhairava carries the corpse into the inner apartments; site Hindi adds 'on the trident'. HINSA caveat added.
+- 82:89: Vishnu cuts his own forehead to give blood as alms; read as devotional story language, ATMA caveat added against self-injury.
+- 82:96: Promise that Varanasi removes the faults of the world is a tirtha-mahatmya claim (PHAL); Sanskrit last pada is slightly corrupt.
+- 82:100: The Sanskrit reads 'नोविन्दं', an evident corruption of 'गोविन्दं'.
+- 82:102: Brahmahatya leaves at Varanasi: tirtha-mahatmya claim (PHAL).
+- 82:104: Resurrection of Vishvaksena's body by Shiva; HINSA caveat added because the preceding battle context is part of the same episode.
+- 82:105: Phala-shruti: promise of destroying sin by remembering the Kapala form of Shiva.
+- 82:106: Phala-shruti: freedom from brahma-hatya by bathing and tarpana at this tirtha.
+- 82:107: Phala-shruti about living in Kashi and liberation at the end of life; not to be read as encouraging death at a tirtha.
+- 82:109: The Sanskrit has a scribal error (gr̥hītvāṃ); sense taken as 'having assumed his supreme form'.
+- 82:110: Closing statement of the tirtha's merit; phala-shruti.
+- 82:111: Phala-shruti for reciting the chapter.
+- 83:44: Ritual expiation rule; not binding today.
+- 83:45: Varna-graded penances; the Hindi gives 'sava sau' for gosahasram sapadam (1250); follow Sanskrit.
+- 83:46: Varna-graded penance; the count of cows (gosahasrardhapada) differs from the site Hindi.
+- 83:47: Varna-graded penances for deliberate killing.
+- 83:48: Varna-graded penances for killing women; sensitive.
+- 83:49: Penance for killing antyajas is lighter; sensitive varna content.
+- 83:50: Ritual expiation for killing small animals; no caveat constant fits.
+- 83:51: Ritual expiation for killing animals; not binding today.
+- 83:52: Expiation by gifts for killing snake and a shanda (eunuch/impotent person); sensitive, no listed caveat fits.
+- 83:55: The Hindi says 'ahimsak pashu' for akravyada; the Sanskrit means non-carnivorous.
+- 83:59: States there is no expiation for deliberate cow-killing; may be misused; read as historical rule.
+- 84:1: Colophon of Uparibhaga adhyaya 32 merged into the key; verse speaks of abduction of people including women, grouped with property.
+- 84:3: Jati-graded penance for theft; sensitive.
+- 84:8: Dietary expiation rules (cannibalism and forbidden meats) for the twice-born; not binding today.
+- 84:9: Dietary expiation; ritual alternative by homa with kushmanda mantras.
+- 84:10: Dietary expiation; includes re-performing samskaras.
+- 84:13: Meaning of 'katahara' is uncertain; the site's Hindi (corpse's food) may not match.
+- 84:17: Names of several plants are uncertain; dietary rule belongs to certain traditions.
+- 84:18: Dietary rule on onion and garlic belongs to certain traditions; not universal.
+- 84:19: Plant names uncertain in identification.
+- 84:23: Dietary expiation; continues the previous verse's cow-urine barley vow. 'Sandhini' is left unexplained because the verse does not define it.
+- 84:24: Dietary expiation; products of forbidden milk. Cow-urine vow is a traditional rite, not advice.
+- 84:25: Varna-specific expiation for eating in houses of birth or death impurity.
+- 84:26: Varna-specific expiation; the verse speaks of a dvija and a household neglecting daily offering.
+- 84:27: Sensitive: food rules by caste; the term antyavasayin is a social category of the period. Caveat added.
+- 84:28: Sensitive: chandala food and repeat upanayana; caveat added. Contrast of unknowing vs deliberate act is the verse's own.
+- 84:30: Sensitive wording (excreta, semen) kept brief and non-graphic; ritual expiation only. 'This vow' (etat) is taken as chandrayana per the site Hindi.
+- 84:31: Ritual expiation for eating animal excrement; wording kept non-graphic. The site Hindi attaches 'faeces-eating' to all animals; in the Sanskrit it belongs to vidvaraha only.
+- 84:32: Varna-based re-initiation rule; caveat added.
+- 84:33: Ritual expiation; excreta of birds, wording kept brief. The last clause of the Sanskrit (bhasa, mandooka, kurara, vishkira) is a second rule, explained as the Hindi gives it; mandooka is a frog, not a bird.
+- 84:34: Sensitive: expiation graded by varna of the person whose leftovers are eaten; caveat added.
+- 84:37: Sensitive: caste-based restriction on water sources; caveat added.
+- 84:38: Sensitive: caste touch-impurity rule; caveat added.
+- 84:39: Sensitive: touch-impurity from mahapatakin; caveat added.
+- 84:40: Sensitive: grouping of a menstruating woman with outcastes; caveats added, read as period social rule.
+- 84:44: Mentions vratya and abhichara; caveat added. The site Hindi adds 'asamskrita' for the strangers whose last rites are done; not in the Sanskrit.
+- 84:46: Brief non-graphic mention of marital intimacy as a ritual restriction.
+- 84:49: Concerns taking gifts from an outcast (patita); caveat added. The speaker 'bhagavan prabhu' is unnamed in the verse.
+- 84:50: Mentions fasting-to-death vow (anashaka) abandoned and abandoned renunciation; ATMA caveat added.
+- 84:51: Re-performance of birth sacraments for returning twice-born; caveat added. Sanskrit has a scribal slip (samkaraih for samskaraih).
+- 84:52: Brief varna-linked rule (dvija sandhya discipline); caveat added. The word 'tadaharyapako' is obscure; read as 'for that day' per the Hindi.
+- 84:53: Dvija fire-ritual rule; 8000 Gayatri japa as expiation; caveat added.
+- 84:54: Dvija householder rule; caveat added. The site Hindi glosses samyama as pranayama/japa; the Sanskrit has only samyama.
+- 84:55: Dvija daily-rites rule; caveat added.
+- 84:57: Mentions atheism (nastikya) as a fault; NINDA caveat added.
+- 84:58: Water-entry here means a bath, not self-harm; riding camel or donkey vehicles listed as a minor fault.
+- 84:59: Sensitive: exclusion from the dining row; caveat added.
+- 84:60: Dress rule for Brahmins; caveat added.
+- 84:61: Sensitive: bar on teaching scripture to a chandala; caveat added; editor should read first.
+- 84:62: Touch-impurity from a person who died by hanging or similar; ATMA caveat added with support note. The verse does not say whether the death was suicide or otherwise.
+- 84:63: Caste touch rule; caveat added.
+- 84:64: The Sanskrit reads 'drupadanam satam'; the site Hindi takes it as the well-known 'drupadadiva' mantra. Editor to confirm.
+- 84:65: Sensitive: deliberate touching of outcaste or fallen person; caveat added.
+- 84:66: Sensitive: grouping of a menstruating woman, corpse and outcastes; caveats added. Last word 'patitim' is a scribal form.
+- 84:67: Sensitive: indirect touch-impurity chain; caveat added. The site Hindi adds a bath that the Sanskrit does not have.
+- 84:68: Touch-purity rules in the caste framework; VARNA caveat added.
+- 84:69: Rule about involuntary excretion during a meal; traditional ritual remedy, not medical advice.
+- 84:70: Untouchability purity rules; VARNA caveat added. Site Hindi puts the oil on the untouchable; Sanskrit abhyakta is the toucher.
+- 84:71: Dietary-purity rule (alcohol, onion, garlic) for the twice-born; site Hindi says touching onion/garlic, Sanskrit prashya means eating.
+- 84:72: Dog-bite expiation; reader reminded that real bites need medical help.
+- 84:73: Hindi says Gayatri; Sanskrit says Savitri (same mantra). Scale of expiation by bite site.
+- 84:75: Marital duty in ritual terms; STRI caveat added; not a present-day obligation.
+- 84:77: Hindi gloss on 'abhyudita' (sleeping past sunrise) is traditional interpretation, not literal in the verse; sunrise implied.
+- 84:78: Shudra funeral-attendance purity rule; VARNA caveat added. Site Hindi adds bathing not in the Sanskrit.
+- 84:79: False-oath expiation; Brahmin-specific framing, VARNA caveat added.
+- 84:80: Mixed verse: equal serving in a dining row vs shadow-touch untouchability. VARNA caveat added; Hindi says chandala for shvapaka.
+- 84:81: Site Hindi misreads the verse (says seeing sun, fire or moon is the fault); Sanskrit: after seeing fire or moon unclean, look at the sun.
+- 84:83: Speech-etiquette expiation framed around Brahmins and elders; VARNA caveat added.
+- 84:84: Insult and assault of a Brahmin; VARNA caveat added.
+- 84:85: Escalating penance for assaulting a Brahmin; VARNA and HINSA caveats added.
+- 84:87: Text prescribes burning the tongue and a gold gift; ATMA caveat added; word 'devarshonam' looks misspelled.
+- 84:88: Verse offers bodily mutilation as an alternative to chandrayana; ATMA caveat added, commentary rejects self-harm.
+- 84:89: Same pattern as 84:88; Sanskrit atha (then) vs Hindi athava (or); ATMA caveat added.
+- 84:90: Hindi adds 'vipras'; the Sanskrit repeats 'devanam'. Followed the Sanskrit.
+- 84:91: Sanskrit has a misprint (smvatva for smritva); meaning certain. NINDA caveat added.
+- 84:92: Condemnation of those who revile Shiva; next verse offers the way out. NINDA caveat added.
+- 84:93: Verse is the remedy for the offender of 84:92; Hindi 'kintu' links them.
+- 84:94: Misprint cha-vidhina for cha vidhina.
+- 84:96: Merit promise for Amavasya Shiva worship with feeding Brahmins; PHAL and VARNA caveats added.
+- 84:97: Merit promise for Krishna-paksha Shiva worship through a Brahmin; PHAL and VARNA caveats added.
+- 84:99: Verse is syntactically incomplete; completed by 84:100. Hindi pulls clauses from 84:100.
+- 84:102: Merit promise for worshipping three Brahmins on Amavasya in Brahma's name; PHAL and VARNA caveats added.
+- 84:106: Merit promise at eclipses; mentions worship of Brahmins; PHAL and VARNA caveats added.
+- 84:107: Merit promise for dying at tirthas; ATMA and PHAL caveats added.
+- 84:108: Sati (widow immolation) as expiation for the husband; STRI and ATMA caveats added; 'sati' in Hindi is a parenthetical gloss not in the Sanskrit. Editor should read first.
+- 84:109: Continues the sati passage; commentary explicitly rejects it. STRI and ATMA caveats added. Editor should read first.
+- 84:116: Sanskrit has 'shakshat' (sic); read as 'sakshat'.
+- 84:127: Maya-Sita tradition; killing of Ravana mentioned; caveat added. Sanskrit has OCR slip 'स्वष्ट्वा' for 'सृष्ट्वा'.
+- 84:129: Word 'masadaya' looks corrupt, read as 'asadya'; war and a test of a wife's purity; caveats added.
+- 84:130: Fire-ordeal of Sita (here a maya-Sita); 'mayamiya' read as 'mayamayi'; fire-entry caveat and women caveat added.
+- 84:132: Wife bows to husband's feet; women caveat added.
+- 84:134: Hindi adds 'Bhagavan Shri Rama' as speaker; Sanskrit has 'uvaca vahneh bhagavan'; sense kept.
+- 84:136: Sita's origin here follows this Purana's own account.
+- 84:137: Statement on the wife's devotion; caveat added.
+- 84:138: Maya-Sita and the killing of Ravana; caveat added.
+- 84:139: Killing of Ravana; caveat added.
+- 84:140: Advaita and theistic readings both noted; Hindi adds 'he' as a quotation closer.
+- 84:142: Statement about women and expiation (the preceding verses speak of a wife entering the husband's pyre); promise of sin-removal; caveats added.
+- 84:143: Dying at a tirtha for release from sin; caveats added.
+- 84:144: Promise of release from sins by tirtha bathing; caveat added.
+- 84:146: Exclusive-sounding claim of Mahadeva's darshan; promise of fruit; caveats added.
+- 84:149: Giving, 'especially to Brahmins'; Hindi adds 'this knowledge'; caveat added.
+- 84:150: Promise of freedom from sins for daily recitation; caveat added.
+- 84:151: Recitation in shraddha and before Brahmins; 'dvijatis should hear'; caveat added.
+- 84:152: Promise for reciting before pure Brahmins; caveats added.
+- 85:1: Sanskrit begins with the colophon of Uparivibhaga adhyaya 33 (spelled 'iti'); the verse proper is the sages' question about tirthas.
+- 85:3: Promise that tirtha rites purify seven generations; caveat added.
+- 85:5: Phala-shruti (purification of all sins); the site Hindi names Kurukshetra, the Sanskrit says only 'of the Kurus'.
+- 85:6: Phala-shruti: family purified by a gift made after tirtha bath.
+- 85:7: Phala-shruti: no rebirth after pinda-dana at Gaya.
+- 85:8: Phala-shruti: ancestors ferried across by a single pinda offering at Gaya.
+- 85:9: Gaya footprint of Rudra on the rock; PHAL for the shraddha context.
+- 85:10: Guilt-toned warning about ancestors grieving; the text limits it to those who are able (shakta).
+- 85:11: Ancestors' gatha promising rescue by a descendant who goes to Gaya; the Sanskrit has a fused word gayaamyaasyati.
+- 85:12: Phala-shruti: even a sinful descendant who goes to Gaya redeems the ancestors.
+- 85:13: Verse speaks only of sons (putra) in the idiom of its time; STRI and PHAL caveats added.
+- 85:14: Verse singles out Brahmins (varna idiom); VARNA and PHAL caveats added.
+- 85:15: Phala-shruti: seven generations on both sides uplifted.
+- 85:17: Phala-shruti: Brahma's imperishable world; Brahmin worship (VARNA caveat added).
+- 85:18: Phala-shruti: Jyotishtoma fruit by worship at Traiyambaka.
+- 85:19: Brahmin worship (VARNA caveat added); phala-shruti: attainment of the post of leader of Shiva's ganas.
+- 85:20: Phala-shruti: cure of all diseases; the explanation adds that it is no substitute for medical care.
+- 85:22: Phala-shruti: supreme state after six months' residence with discipline.
+- 85:23: Phala-shruti: Ganapatya fruit; the site Hindi adds the gloss Bhubaneswar.
+- 85:24: Phala-shruti: kingship or liberation for a gift of land at Ekamra.
+- 85:25: Phala-shruti: freedom from sins by bathing in the Mahanadi at eclipse time.
+- 85:26: Phala-shruti: honour in Brahmaloka; site Hindi glosses Viraja as Vaitarani, which the Sanskrit does not say.
+- 85:27: Site Hindi adds the gloss Jagannath Puri.
+- 85:28: Phala-shruti: Vishnuloka for a dvija who bathes and worships at Purushottama; Brahmin worship (VARNA caveat added).
+- 85:29: Phala-shruti: all sins removed; the ear-of-a-cow image is the writer's aid, not the verse's.
+- 85:30: Phala-shruti: fulfilment of desires and becoming dear to Rudra.
+- 85:31: Phala-shruti: Shiva-sayujya; Advaita and theistic readings both noted.
+- 85:32: Phala-shruti: instant freedom from all sins.
+- 85:33: Phala-shruti: honour in Shvetadvipa.
+- 85:34: Allusion to the destruction of Daksha's sacrifice; HINSA caveat added; the sentence continues into the next verse.
+- 85:36: Death at a tirtha is promised sarupya; PHAL and ATMA caveats added.
+- 85:37: Death at Shalagrama promised a vision of Hrishikesha; PHAL and ATMA caveats added; the Sanskrit has the slip hRSIkeSham written with sha-dot.
+- 85:38: Site Hindi glosses Hayashira as Hayagriva; the Hayagriva-as-guardian-of-the-Vedas note is the well-known tradition, not in the verse.
+- 85:39: Death at Pushkara promised Brahmaloka; PHAL and ATMA caveats added.
+- 85:40: Phala-shruti: purification and joy with Indra by merely remembering Pushkara; verse addresses a dvijottama (VARNA caveat added).
+- 85:42: Phala-shruti: vision of Brahma; worship of dvijas (VARNA caveat added); the Sanskrit text has typos (stratva, saMprapashyati).
+- 85:43: Phala-shruti: beauty and fulfilment of desires; site Hindi turns 'devesham puruhutam' into 'Indra's abode'.
+- 85:44: Phala-shruti: Ashvamedha fruit (BALI caveat added); the verse names the sacrifice only as a measure of merit, with no animal act described.
+- 85:45: The Sanskrit has the slip panchakshara written without the long a; the sense is clear.
+- 85:47: Site Hindi adds a parenthetical (shaka-rasa) that is not in this verse's Sanskrit.
+- 85:49: Siva tears open his own body to show ashes; the site Hindi says 'tip of the thumb', which the Sanskrit does not; no self-harm is endorsed.
