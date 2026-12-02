@@ -10,6 +10,7 @@ const KEYS = [
   ['I', 'IAST Toggle'],
   ['N', 'Study Note'],
   ['B', 'Save Verse'],
+  ['T', 'Light / Dark'],
   ['F', 'Focus Mode'],
   ['? / Esc', 'Toggle / Close'],
 ] as const;

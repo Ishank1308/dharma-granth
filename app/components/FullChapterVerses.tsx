@@ -45,6 +45,8 @@ import { saveChapterVersesToDB, getCachedChapterVersesFromDB } from '@/lib/db/gr
 import type { LiteraryVerseMeta } from '@/lib/literary-commentary';
 import type { SvadhyayaTab } from '@/app/components/reader/SvadhyayaSplitDrawer';
 const SvadhyayaSplitDrawer = dynamic(() => import('@/app/components/reader/SvadhyayaSplitDrawer').then((m) => m.SvadhyayaSplitDrawer), { ssr: false });
+// The quick type controls show from wide screens only, after hydration, so they add nothing to the page's first scripts.
+const QuickTypeBar = dynamic(() => import('@/app/components/reader/QuickTypeBar').then((m) => m.QuickTypeBar), { ssr: false });
 import { SpatialShloka, type BhashyaSource, type ReaderMode } from './liquid/SpatialShloka';
 import { LiquidGlassDock } from './liquid/LiquidGlassDock';
 import {
@@ -604,6 +606,19 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
     }
   };
 
+  // B on a chapter page (ChapterKeyboardNav) saves the verse being read.
+  useEffect(() => {
+    const onBookmarkActive = () => {
+      const index = currentViewportVerse !== null
+        ? state.verses.findIndex((v) => String(v.number) === String(currentViewportVerse))
+        : -1;
+      const verse = state.verses[index >= 0 ? index : 0];
+      if (verse) toggleBookmark(verse);
+    };
+    window.addEventListener('dharma:bookmark-active', onBookmarkActive);
+    return () => window.removeEventListener('dharma:bookmark-active', onBookmarkActive);
+  });
+
   const scrollToVerse = (
     verseNum: string | number,
     behavior: ScrollBehavior = 'smooth',
@@ -1112,6 +1127,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
                   </select>
                 </label>
               )}
+              <QuickTypeBar settings={readerSettings} update={updateReaderSetting} className="hidden md:inline-flex" />
               <button
                 type="button"
                 onClick={() => setReaderSettingsOpen(true)}
@@ -1276,6 +1292,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
                         literaryMeta={literaryByVerse[String(v.number)]}
                         meaning={{
                           isAi: Boolean(comment?.ai || comment?.explanationAi),
+                          vyakhyaSource: vyakhya ? (vyakhya === explanationHi ? (comment?.ai || comment?.explanationAi ? 'ai' : 'written') : 'edition') : undefined,
                           editorial: comment?.editorial,
                           explanation,
                           explanationIsHi,
