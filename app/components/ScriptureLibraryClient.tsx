@@ -410,7 +410,7 @@ export function ScriptureLibraryClient({
               >
                 <span data-bi="en">{pill.en}</span>
                 <span data-bi="sep" aria-hidden="true">&nbsp;·&nbsp;</span>
-                <span lang="hi" data-bi="hi" className="font-devanagari font-medium opacity-80">{pill.label}</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari font-medium">{pill.label}</span>
               </button>
             );
           })}

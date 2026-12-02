@@ -418,7 +418,7 @@ export function TodayVerseCard({
                     aria-labelledby={`${stepsId}-tab-${id}`}
                     aria-hidden={!active || undefined}
                     inert={!active || undefined}
-                    className={`col-start-1 row-start-1 flex flex-col gap-2.5 rounded-2xl border p-4 ${tone}${active ? '' : ' invisible'}`}
+                    className={`step-panel col-start-1 row-start-1 flex flex-col gap-2.5 rounded-2xl border p-4 ${tone}${active ? '' : ' invisible'}`}
                   >
                     <p className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-bold uppercase tracking-wider">
                       <Icon className="h-4 w-4 shrink-0" aria-hidden="true" />

@@ -60,6 +60,8 @@ export function PanchangCalendar() {
   const [selectedDate, setSelectedDate] = useState<Date | null>(null);
   const [dateWasPicked, setDateWasPicked] = useState(false);
   const [activeView, setActiveView] = useState<'day' | 'week'>('day');
+  /** Which way the reader last moved through the days, so the date can slide in from that side. */
+  const [dayDir, setDayDir] = useState<'next' | 'prev' | null>(null);
   const [isLocationModalOpen, setIsLocationModalOpen] = useState(false);
   const [isDataSourceModalOpen, setIsDataSourceModalOpen] = useState(false);
 
@@ -136,10 +138,12 @@ export function PanchangCalendar() {
   }, [selectedDate, dateWasPicked, urlDateChecked]);
 
   const handlePrevDay = () => {
+    setDayDir('prev');
     setDateWasPicked(true);
     setSelectedDate((d) => (d ? addDays(d, -1) : d));
   };
   const handleNextDay = () => {
+    setDayDir('next');
     setDateWasPicked(true);
     setSelectedDate((d) => (d ? addDays(d, 1) : d));
   };
@@ -257,7 +261,8 @@ export function PanchangCalendar() {
 
         {/* Date Display and Day Navigation. The opening day card links here ("Another day"). */}
         <div id="panchang-day" className="flex scroll-mt-24 flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
-          <div>
+          {/* Re-keyed on each Previous / Next, so the new day slides in from the side the reader moved to. */}
+          <div key={dayDir && selectedDate ? toIsoDate(selectedDate) : 'day'} className="date-shift" data-dir={dayDir ?? undefined}>
             <div className="flex flex-wrap items-center gap-2 text-xs font-bold text-saffron-800 dark:text-saffron-300">
               <span>
                 <span className="uppercase tracking-wider">{panchang.dayOfWeek}</span>
@@ -540,7 +545,7 @@ export function PanchangCalendar() {
       {/* The page's opening already shows today's five limbs, so their full detail is folded here and
           opens by itself once the reader picks another day. */}
       <section aria-labelledby="primary-panchang-angas">
-        <details className="group" open={dateWasPicked}>
+        <details className="fold-ease group" open={dateWasPicked}>
         <summary className="focus-ring mb-3 flex cursor-pointer list-none flex-col gap-1 rounded-card py-1 sm:flex-row sm:items-end sm:justify-between sm:gap-4 [&::-webkit-details-marker]:hidden">
           <div>
             <h2 id="primary-panchang-angas" className="flex items-center gap-2 font-serif text-xl font-bold text-dharma-text">

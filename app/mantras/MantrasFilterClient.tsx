@@ -547,7 +547,7 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                         {/* Compact mobile padaccheda: short rows, optional IAST/English on demand. */}
                         <div className="grid gap-1.5 sm:hidden">
                           {m.wordMeanings.map((w, idx) => (
-                            <details key={idx} className="group rounded-xl border border-dharma-border/80 bg-dharma-bg/60 px-3 py-2">
+                            <details key={idx} className="fold-ease group rounded-xl border border-dharma-border/80 bg-dharma-bg/60 px-3 py-2">
                               <summary className="focus-ring flex min-h-[44px] cursor-pointer list-none items-center gap-2 rounded-md [&::-webkit-details-marker]:hidden">
                                 <span lang="sa" className="min-w-0 flex-[0_1_42%] font-devanagari text-sm font-semibold leading-snug text-saffron-900 dark:text-saffron-200">
                                   {w.sanskrit}
@@ -652,7 +652,7 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                           {m.faqs.map((f, idx) => (
                             <details
                               key={idx}
-                              className="group rounded-2xl border border-dharma-border bg-dharma-bg/50 p-4 transition-all"
+                              className="fold-ease group rounded-2xl border border-dharma-border bg-dharma-bg/50 p-4 transition-all"
                             >
                               <summary className="focus-ring rounded-lg font-serif text-sm sm:text-base font-bold text-dharma-text cursor-pointer list-none flex items-center justify-between gap-3">
                                 <span>{f.question}</span>

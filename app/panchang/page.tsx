@@ -371,7 +371,7 @@ export default function PanchangPage() {
           <SectionTitle id="panchang-faq" title="Questions" titleHi="जिज्ञासा" />
           <div className="apple-group">
             {FAQ.map((f) => (
-              <details key={f.q} className="apple-row group block !py-0 [&_summary::-webkit-details-marker]:hidden">
+              <details key={f.q} className="fold-ease apple-row group block !py-0 [&_summary::-webkit-details-marker]:hidden">
                 <summary className="flex min-h-[52px] cursor-pointer items-center justify-between gap-3 text-callout text-dharma-text">
                   <span>{f.q}</span>
                   <span aria-hidden="true" className="apple-chevron transition group-open:rotate-90">›</span>
