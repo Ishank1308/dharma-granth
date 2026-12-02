@@ -1,8 +1,8 @@
-# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 14:12 UTC)
+# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 14:29 UTC)
 
 ## Status
 
-- **Main list (all.json): 1200 entries, 15:68 to 40:5**, contiguous in reading order. Confidence: 1191 high, 9 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 1440 entries, 15:68 to 45:38**, contiguous in reading order. Confidence: 1430 high, 10 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 117 entries, 7:1 to 8:49.** These verses carry an English placeholder `commentary: "Sense: ..."` (Pargiter text, often on the wrong verse) and had no व्याख्या. Confidence: 117 high, 0 low.
 - Only keys with no व्याख्या on current master are included. Master's own Markandeya entries (4:1 to 15:67, PR #490) are not in these files and are not touched.
 
@@ -10,6 +10,7 @@
 
 - Batch 1 (2 Dec): main list 15:68 to 23:30 (465), second list 7:1 to 8:49 (117).
 - Batch 2 (2 Dec): main list 23:31 to 40:5 (735; 726 high, 9 low).
+- Batch 3 (2 Dec): main list 40:6 to 45:38 (240; 239 high, 1 low).
 
 
 ## How checked
@@ -32,9 +33,9 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA**, 43 entries: 17:13, 17:14, 18:14, 18:16, 18:19, 18:21, 18:27, 18:34, 18:35, 18:36, 18:37, 18:38, 18:54, 18:55, 19:22, 19:23, 20:52, 21:6, 21:7, 21:33, 21:35, 21:36, 21:37, 21:49, 21:81, 21:82, 21:83, 21:84, 21:85, 21:86, 21:87, 21:89, 22:18, 22:41, 22:43, 22:45, 23:15, 26:35, 26:38, 26:40, 37:14, 37:15, 37:16
-- **PHAL**, 29 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53
-- **VARNA**, 37 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13
+- **HINSA**, 45 entries: 17:13, 17:14, 18:14, 18:16, 18:19, 18:21, 18:27, 18:34, 18:35, 18:36, 18:37, 18:38, 18:54, 18:55, 19:22, 19:23, 20:52, 21:6, 21:7, 21:33, 21:35, 21:36, 21:37, 21:49, 21:81, 21:82, 21:83, 21:84, 21:85, 21:86, 21:87, 21:89, 22:18, 22:41, 22:43, 22:45, 23:15, 26:35, 26:38, 26:40, 37:14, 37:15, 37:16, 43:62, 43:74
+- **PHAL**, 30 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25
+- **VARNA**, 39 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13, 41:10, 43:73
 - **STRI**, 63 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2
 - **NARAK**, 18 entries: 15:68, 15:69, 15:70, 15:71, 15:72, 15:73, 15:74, 15:75, 15:76, 15:77, 15:79, 15:80, 15:81, 18:7, 28:9, 29:12, 29:31, 31:6
 - **SPARSH**, 34 entries: 17:25, 18:32, 31:26, 31:27, 32:21, 32:23, 32:24, 32:25, 34:23, 34:30, 34:79, 34:82, 34:83, 35:12, 35:13, 35:14, 35:20, 35:28, 35:33, 35:34, 35:35, 35:36, 35:37, 35:40, 35:41, 35:43, 35:44, 35:45, 35:46, 35:47, 35:48, 35:49, 35:50, 35:54
@@ -51,6 +52,7 @@
 - 37:34: First pada is obscure (नित्यप्रभूतसद्भावे न्यूनाधिक्यान्नतोन्नते); sense taken from the printed Hindi.
 - 37:35: Sense of तृतीयांशे and of the first half is unclear; explanation follows the printed Hindi.
 - 39:27: Sanskrit begins with the colophon of adhyaya 38 (Prashnadhyaya); the next heading, speaker line and apparently the first half of the shloka are garbled characters in the source, so only the second half survives.
+- 44:22: Second half (dharmo hi dharmabhave nirashrayah) is unclear, possibly a slip for dharmi (the bearer); the printed Hindi reads it as dharma and adharma; both senses are given.
 
 ## All other reviewNotes
 
@@ -551,6 +553,85 @@
 - 39:64: Sanskrit slip 'बभ्यति' for 'बिभ्यति'.
 - 40:1: Sanskrit for this key begins with the colophon of adhyaya 39 (Yogadhyaya, in the Jadopakhyana); the verse proper opens Dattatreya's teaching on upasargas.
 - 40:2: Women listed among a (male) yogi's temptations; STRI caveat added and clarified in text.
+- 40:17: Sanskrit has a digitisation slip (चोर्व्ॐ for च उर्वीम्).
+- 40:32: Sanskrit has a digitisation slip (वखित्वाद् for वशित्वाद्).
+- 40:37: Simile continues into 40:38.
+- 40:39: Simile continues into 40:40.
+- 41:1: Sanskrit for this key begins with the colophon of adhyaya 40 (Yogasiddhi); the verse proper is Alarka's question on the yogi's conduct.
+- 41:3: Teaching that insult is nectar for the yogi; clarified that it does not ask anyone to endure abuse.
+- 41:5: Advises the renunciate yogi to avoid shraddha, sacrifices and festivals; clarified that it does not disparage these rites.
+- 41:6: Sanskrit says not always the same three houses ('त्रिष्वेव'); printed Hindi says one house.
+- 41:7: Yogi is to live so that people slight him; explained as avoiding honour, without wrongdoing.
+- 41:10: Ranks alms by varna ('विवर्णेषु'); VARNA caveat added; 'पुश्चापि' is a corrupt reading.
+- 41:11: List of foods.
+- 41:14: 'समानायते' read as 'समानायेति'.
+- 41:15: Sanskrit 'प्राणायामैः' does not fit the context of prana offerings; printed Hindi reads it as the offerings.
+- 42:1: Sanskrit for this key begins with the colophon of adhyaya 41 (Yogicharya); the verse proper is Dattatreya's opening line of the next chapter.
+- 42:7: Mundaka Upanishad 2.2.4 has the same image with pranava as the bow; this text and the printed Hindi read prana.
+- 42:15: The 'three bonds' are not named in the verse; the guna reading is offered only as a contextual suggestion.
+- 43:1: Sanskrit begins with the colophon of adhyaya 42 (Omkaradhyaya); opens the death-omen (arishta) chapter, so a note that these are traditional signs, not medical diagnosis, is added.
+- 43:2: Death omen (arishta); reassurance added that these are traditional signs, not a diagnosis.
+- 43:3: Death omen (arishta); reassurance added.
+- 43:4: Dream omen (arishta) involving bodily waste, kept non-graphic; reassurance added.
+- 43:5: Death omen (arishta); reassurance added.
+- 43:6: Death omen (arishta) about sudden weight change; advice to see a physician added.
+- 43:7: Death omen (arishta); reassurance added.
+- 43:8: Death omen (arishta) involving birds; note that the birds are not to be feared added.
+- 43:9: Death omen (arishta); reassurance added.
+- 43:10: Death omen (arishta); reassurance added.
+- 43:11: Death omen (arishta); reassurance added.
+- 43:12: Death omen with a bodily symptom; framed as yogic lore, readers pointed to a physician.
+- 43:13: Death omen with bodily symptoms; Sanskrit has a digitisation slip (स्त्रमात्रस्य for स्नातमात्रस्य).
+- 43:14: Death omen with bodily symptoms; framed as yogic lore, readers pointed to medical help.
+- 43:15: Dream omen of death; framed as symbolic yogic lore, reader reassured against fear.
+- 43:16: Dream omen featuring a woman in red or black; clarified as dream symbolism, not a statement about women.
+- 43:17: Kshapanaka (naked ascetic, often a Jain monk) as a dream omen; handled without disparaging any tradition.
+- 43:18: Dream omen of death; framed as symbolic yogic lore.
+- 43:19: Dream omen of death; framed as symbolic yogic lore.
+- 43:20: Dream of attack by dark figures; clarified that 'krishna' here is a symbol of dread, not skin colour.
+- 43:21: Omen of death from a jackal's cry; 'viparitam paritam va' is unclear, the entry follows the printed Hindi.
+- 43:22: Death omen with bodily symptoms; framed as yogic lore, readers pointed to a physician.
+- 43:23: Death omens including persistent fear; reader pointed to a trusted person or physician; printed Hindi adds 'extinguished' lamp.
+- 43:24: Celestial death omen; framed as yogic lore.
+- 43:25: Death omen with bodily symptoms; readers pointed to prompt medical care; स्त्रवति read as स्रवति.
+- 43:26: Death omen with bodily symptoms; readers pointed to a physician.
+- 43:27: Dream omen of death; framed as symbolic yogic lore.
+- 43:28: Death omen involving hearing and sight; readers pointed to an eye or ear doctor.
+- 43:29: Dream omen of being trapped; gentle pointer to trusted people or a support service.
+- 43:30: Signs of the dying; Gita 2.13 quoted for 'aparam shariram'.
+- 43:31: Dream omen of death; framed as symbolic yogic lore.
+- 43:32: Belief in harmful spirits; framed neutrally, with a pointer to family support and medical help.
+- 43:33: Death omen of perception; framed as yogic lore.
+- 43:34: Change of temperament as death omen; note that such changes may need compassion and medical care.
+- 43:35: Behavioural death omen; sentence runs on into the next verses.
+- 43:36: Behavioural omen listing honour due to gods, elders, gurus, brahmins and in-laws; brahmin mention framed as respect for learning.
+- 43:37: Behavioural omen; completes the sentence of 43:35-36.
+- 43:38: Purpose of the death omens for yogis; 'samvatsarante phaladani' read with the printed Hindi.
+- 43:39: Purpose of the death omens; framed as calm preparation.
+- 43:40: Purpose of the death omens: the yogi uses the time for yoga; ज्ञात्व read as ज्ञात्वा.
+- 43:41: Sentence continues into 43:42-43; Gita 2.22 quoted.
+- 43:42: Death omens: yoga at the approach of natural death; framed as calm preparation, not hastening death. Printed Hindi merges this verse with the next.
+- 43:43: Death omens and yoga at the time of death; no caveat needed.
+- 43:62: Alarka calls the slaying of his servants good fortune; read as his own downfall, not approval of deaths; HINSA caveat added. Sanskrit slip योतो for यातो.
+- 43:68: Alarka calls household life a forest of suffering; framed as his own choice, not a condemnation of grihastha dharma.
+- 43:73: Kshatriya-dharma argument (duty by varna); VARNA caveat added.
+- 43:74: Kashi king's call to fight the enemy; HINSA caveat added.
+- 44:1: Sanskrit for this key begins with the colophon of adhyaya 43 (Arishtakathana); the verse proper is Subahu taking leave of the Kashi king.
+- 44:2: Speaker line reads 'काखिराज' (digitisation slip for काशिराज).
+- 44:6: 'विमूढौ' read as a slip for विमूढो (Alarka deluded); 'अग्रजौ' = the two brothers elder to Alarka; consistent with 44:7-8 and the printed Hindi.
+- 44:8: Printed Hindi adds a bracketed gloss ('पिता की आज्ञा से') not in the Sanskrit; it reflects the earlier story.
+- 44:11: Subahu deliberately brings suffering on his brother; explanation states this does not license causing hardship to others.
+- 44:13: Sanskrit slip ('सत्सास्' for तस्यास्), sense certain; sentence runs on into 44:14. Comparison with 'sons of other women' framed as praise of Madalasa, not a slight on others.
+- 44:15: 'विकल' used as a metaphor for lack of compassion; printed Hindi 'विकलाङ्ग' handled so as not to disparage people with disabilities.
+- 44:35: Jada says sacrifice and japa are of no use to him; the entry frames this as the state of one who is krtakrtya, not a rejection of ritual.
+- 45:1: Sanskrit for this key begins with the colophon of adhyaya 44 (Jadopakhyana, in the Pitaputrasamvada); the verse proper is Jaimini thanking the birds.
+- 45:16: Sanskrit reads 'व्रतस्त्राताय', a digitisation slip for 'व्रतस्नाताय'; the printed Hindi has व्रतस्नात.
+- 45:19: The Sanskrit has no verb of speaking; the printed Hindi adds 'मार्कण्डेय जी बोले' from the next line.
+- 45:25: Purifying power of hearing the Purana (phala-shruti); PHAL caveat added.
+- 45:30: Five pramanas and six srotas are not enumerated in the verse; Sanskrit has small slips (सवैरुप्यं, स्त्रोतोभिः).
+- 45:33: Sanskrit reads 'गन्धरूपरसैर्हेनं', a digitisation slip for 'हीनं'.
+- 45:35: Verse is the first half of a sentence completed in 45:36.
+- 45:36: Verse completes the sentence begun in 45:35.
 
 
 # Second list (all-sense.json)
@@ -736,6 +817,19 @@ None.
 - 37:35: Sense of तृतीयांशे and of the first half is unclear; explanation follows the printed Hindi.
 - 38:10: Sanskrit reads 'कृत्यज्ञानमहातरुः'; printed Hindi takes it as 'अज्ञानमहातरु', which the context supports.
 - 39:36: 'द्वे धारणे स्मृते योगे' may mean 'two dharanas make one yoga'; printed Hindi reads 'two dharanas are described in yoga'.
+- 41:6: Sanskrit says not always the same three houses ('त्रिष्वेव'); printed Hindi says one house.
+- 41:15: Sanskrit 'प्राणायामैः' does not fit the context of prana offerings; printed Hindi reads it as the offerings.
+- 42:7: Mundaka Upanishad 2.2.4 has the same image with pranava as the bow; this text and the printed Hindi read prana.
+- 43:21: Omen of death from a jackal's cry; 'viparitam paritam va' is unclear, the entry follows the printed Hindi.
+- 43:23: Death omens including persistent fear; reader pointed to a trusted person or physician; printed Hindi adds 'extinguished' lamp.
+- 43:38: Purpose of the death omens for yogis; 'samvatsarante phaladani' read with the printed Hindi.
+- 43:42: Death omens: yoga at the approach of natural death; framed as calm preparation, not hastening death. Printed Hindi merges this verse with the next.
+- 44:6: 'विमूढौ' read as a slip for विमूढो (Alarka deluded); 'अग्रजौ' = the two brothers elder to Alarka; consistent with 44:7-8 and the printed Hindi.
+- 44:8: Printed Hindi adds a bracketed gloss ('पिता की आज्ञा से') not in the Sanskrit; it reflects the earlier story.
+- 44:15: 'विकल' used as a metaphor for lack of compassion; printed Hindi 'विकलाङ्ग' handled so as not to disparage people with disabilities.
+- 44:22: Second half (dharmo hi dharmabhave nirashrayah) is unclear, possibly a slip for dharmi (the bearer); the printed Hindi reads it as dharma and adharma; both senses are given.
+- 45:16: Sanskrit reads 'व्रतस्त्राताय', a digitisation slip for 'व्रतस्नाताय'; the printed Hindi has व्रतस्नात.
+- 45:19: The Sanskrit has no verb of speaking; the printed Hindi adds 'मार्कण्डेय जी बोले' from the next line.
 - 7:3: Second half can be read two ways (no childbearing before maturity, as the printed Hindi; or no girl dying before youth); both are given, read as care for women's lives; no caveat constant.
 - 7:7: Sanskrit 'प्रागसिद्धा भवादीनां विद्याः' (run together in the source, साध्यति for साधयति) means vidyas not attained before even by Bhava (Shiva) and others; printed Hindi reads 'अणिमा आदि विद्याएँ'; the explanation follows the Sanskrit and mentions the printed reading.
 - 7:21: 'निर्वेष्टुकामः' follows the printed Hindi (wishing to marry), a recognised sense of nir-viś.
