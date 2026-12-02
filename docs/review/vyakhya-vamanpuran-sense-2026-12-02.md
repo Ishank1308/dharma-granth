@@ -2,9 +2,9 @@
 
 ## Status
 
-- 1440 of 1739 entries so far, keys 4:1 to 83:31 in list order. These are verses whose only note on the site is a garbled OCR English line ("Sense: ...", the `commentary` field, often shifted onto the wrong verse) and which have no व्याख्या. None of these keys is on master (checked against master f685f0f); the 3,845 main-list keys are already on master from Ishank's other tool and are not touched.
-- Confidence after independent verification: 1403 high, 37 low, none medium. Low only where the Sanskrit is corrupt or truly ambiguous; each says what is uncertain.
-- 617 entries carry a reviewNote.
+- All 1739 entries (the list is complete), keys 4:1 to 95:23 in list order. These are verses whose only note on the site is a garbled OCR English line ("Sense: ...", the `commentary` field, often shifted onto the wrong verse) and which have no व्याख्या. Parts 1-4 (4:1 to 83:31, 1,440 keys) are already published on master 10e3f3a (PR #508), identical to these drafts; part 5 (83:32 to 95:23, 299 keys) is new; the 3,845 main-list keys are already on master from Ishank's other tool and are not touched.
+- Confidence after independent verification: 1698 high, 41 low, none medium. Low only where the Sanskrit is corrupt or truly ambiguous; each says what is uncertain.
+- 757 entries carry a reviewNote.
 
 ## How checked
 
@@ -20,15 +20,15 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA** (war and killing), 207 entries: 4:23, 4:24, 4:25, 4:26, 4:27, 4:28, 4:29, 4:31, 4:32, 4:33, 4:34, 4:35, 4:36, 4:37, 4:38, 4:42, 4:43, 4:44, 4:45, 4:46, 4:47, 4:48, 4:49, 4:50, 4:51, 5:10, 5:12, 5:15, 7:52, 7:53, 7:54, 7:55, 7:56, 7:57, 7:58, 7:59, 7:60, 7:61, 7:62, 7:63, 7:65, 8:6, 8:20, 8:22, 8:52, 9:7, 9:30, 9:31, 9:32, 9:33, 9:34, 9:35, 9:36, 9:37, 9:38, 9:39, 9:40, 9:41, 9:42, 9:43, 9:44, 9:45, 9:46, 9:47, 9:48, 9:49, 9:50, 9:51, 9:52, 10:1, 10:2, 10:3, 10:4, 10:5, 10:6, 10:7, 10:8, 10:9, 10:11, 10:12, 10:13, 10:14, 10:15, 10:16, 10:17, 10:18, 10:19, 10:20, 10:21, 10:22, 10:23, 10:24, 10:25, 10:26, 10:27, 10:28, 10:29, 10:30, 10:31, 10:32, 10:33, 10:34, 10:35, 10:36, 10:37, 10:38, 10:39, 10:40, 10:41, 10:42, 10:43, 10:44, 10:45, 10:46, 10:47, 10:48, 10:49, 10:50, 10:51, 10:52, 10:53, 10:54, 10:55, 16:36, 16:44, 20:36, 21:4, 21:6, 21:8, 21:10, 21:11, 21:12, 21:14, 21:16, 21:17, 21:18, 21:23, 21:24, 21:25, 21:26, 21:37, 21:38, 21:42, 21:45, 21:46, 21:47, 21:48, 21:50, 22:4, 29:57, 30:24, 30:26, 30:42, 32:28, 42:20, 42:28, 42:33, 42:38, 43:1, 45:12, 45:13, 45:30, 45:34, 47:6, 47:8, 47:10, 47:11, 47:13, 47:14, 47:16, 47:18, 47:25, 47:27, 47:28, 47:29, 47:32, 47:34, 47:35, 47:39, 47:42, 47:44, 47:45, 47:46, 47:47, 47:48, 47:49, 50:6, 52:85, 55:28, 55:29, 56:39, 56:43, 72:4, 72:5, 74:7, 74:9, 74:33, 77:25, 78:60, 78:65, 82:2, 82:3, 82:7, 82:8, 82:10, 83:29, 83:31
+- **HINSA** (war and killing), 214 entries: 4:23, 4:24, 4:25, 4:26, 4:27, 4:28, 4:29, 4:31, 4:32, 4:33, 4:34, 4:35, 4:36, 4:37, 4:38, 4:42, 4:43, 4:44, 4:45, 4:46, 4:47, 4:48, 4:49, 4:50, 4:51, 5:10, 5:12, 5:15, 7:52, 7:53, 7:54, 7:55, 7:56, 7:57, 7:58, 7:59, 7:60, 7:61, 7:62, 7:63, 7:65, 8:6, 8:20, 8:22, 8:52, 9:7, 9:30, 9:31, 9:32, 9:33, 9:34, 9:35, 9:36, 9:37, 9:38, 9:39, 9:40, 9:41, 9:42, 9:43, 9:44, 9:45, 9:46, 9:47, 9:48, 9:49, 9:50, 9:51, 9:52, 10:1, 10:2, 10:3, 10:4, 10:5, 10:6, 10:7, 10:8, 10:9, 10:11, 10:12, 10:13, 10:14, 10:15, 10:16, 10:17, 10:18, 10:19, 10:20, 10:21, 10:22, 10:23, 10:24, 10:25, 10:26, 10:27, 10:28, 10:29, 10:30, 10:31, 10:32, 10:33, 10:34, 10:35, 10:36, 10:37, 10:38, 10:39, 10:40, 10:41, 10:42, 10:43, 10:44, 10:45, 10:46, 10:47, 10:48, 10:49, 10:50, 10:51, 10:52, 10:53, 10:54, 10:55, 16:36, 16:44, 20:36, 21:4, 21:6, 21:8, 21:10, 21:11, 21:12, 21:14, 21:16, 21:17, 21:18, 21:23, 21:24, 21:25, 21:26, 21:37, 21:38, 21:42, 21:45, 21:46, 21:47, 21:48, 21:50, 22:4, 29:57, 30:24, 30:26, 30:42, 32:28, 42:20, 42:28, 42:33, 42:38, 43:1, 45:12, 45:13, 45:30, 45:34, 47:6, 47:8, 47:10, 47:11, 47:13, 47:14, 47:16, 47:18, 47:25, 47:27, 47:28, 47:29, 47:32, 47:34, 47:35, 47:39, 47:42, 47:44, 47:45, 47:46, 47:47, 47:48, 47:49, 50:6, 52:85, 55:28, 55:29, 56:39, 56:43, 72:4, 72:5, 74:7, 74:9, 74:33, 77:25, 78:60, 78:65, 82:2, 82:3, 82:7, 82:8, 82:10, 83:29, 83:31, 84:11, 86:5, 87:7, 87:18, 90:67, 90:69, 94:17
 
-- **STRI** (statements about women), 13 entries: 6:62, 6:63, 12:35, 14:40, 14:46, 20:29, 46:7, 46:9, 46:12, 46:53, 56:4, 78:41, 81:43
+- **STRI** (statements about women), 17 entries: 6:62, 6:63, 12:35, 14:40, 14:46, 20:29, 46:7, 46:9, 46:12, 46:53, 56:4, 78:41, 81:43, 90:57, 90:61, 90:65, 95:13
 
-- **VARNA** (varna duties), 18 entries: 7:24, 7:25, 12:39, 13:12, 14:3, 14:36, 14:37, 15:10, 15:36, 15:62, 15:63, 48:49, 49:25, 54:29, 60:25, 66:12, 68:8, 68:53
+- **VARNA** (varna duties), 24 entries: 7:24, 7:25, 12:39, 13:12, 14:3, 14:36, 14:37, 15:10, 15:36, 15:62, 15:63, 48:49, 49:25, 54:29, 60:25, 66:12, 68:8, 68:53, 86:23, 86:24, 86:34, 90:39, 92:3, 94:20
 
-- **PHAL** (promises of merit), 118 entries: 7:33, 14:22, 17:29, 17:31, 17:63, 21:3, 22:20, 24:1, 36:55, 44:91, 53:9, 53:72, 53:76, 53:82, 54:10, 54:30, 54:31, 54:32, 54:33, 54:34, 54:36, 54:37, 54:38, 55:30, 57:71, 57:74, 58:2, 58:3, 58:70, 58:71, 58:80, 58:81, 58:84, 61:1, 62:59, 63:1, 63:2, 63:22, 63:27, 63:45, 65:40, 65:51, 67:31, 67:61, 67:65, 67:72, 68:51, 69:1, 69:2, 69:6, 69:14, 69:15, 69:16, 70:10, 74:14, 75:4, 75:5, 77:44, 78:84, 78:87, 78:89, 79:3, 80:5, 80:6, 80:7, 80:8, 80:10, 80:12, 80:13, 80:14, 80:16, 80:18, 81:5, 81:7, 81:9, 81:13, 81:18, 81:21, 81:23, 81:28, 81:30, 81:31, 81:32, 81:36, 81:38, 81:39, 81:40, 81:42, 81:43, 81:50, 82:17, 82:20, 82:23, 82:24, 82:26, 82:27, 82:28, 82:33, 82:36, 82:43, 82:46, 82:48, 82:49, 82:50, 82:55, 82:56, 83:3, 83:5, 83:6, 83:8, 83:11, 83:13, 83:16, 83:17, 83:20, 83:21, 83:25, 83:26
+- **PHAL** (promises of merit), 209 entries: 7:33, 14:22, 17:29, 17:31, 17:63, 21:3, 22:20, 24:1, 36:55, 44:91, 53:9, 53:72, 53:76, 53:82, 54:10, 54:30, 54:31, 54:32, 54:33, 54:34, 54:36, 54:37, 54:38, 55:30, 57:71, 57:74, 58:2, 58:3, 58:70, 58:71, 58:80, 58:81, 58:84, 61:1, 62:59, 63:1, 63:2, 63:22, 63:27, 63:45, 65:40, 65:51, 67:31, 67:61, 67:65, 67:72, 68:51, 69:1, 69:2, 69:6, 69:14, 69:15, 69:16, 70:10, 74:14, 75:4, 75:5, 77:44, 78:84, 78:87, 78:89, 79:3, 80:5, 80:6, 80:7, 80:8, 80:10, 80:12, 80:13, 80:14, 80:16, 80:18, 81:5, 81:7, 81:9, 81:13, 81:18, 81:21, 81:23, 81:28, 81:30, 81:31, 81:32, 81:36, 81:38, 81:39, 81:40, 81:42, 81:43, 81:50, 82:17, 82:20, 82:23, 82:24, 82:26, 82:27, 82:28, 82:33, 82:36, 82:43, 82:46, 82:48, 82:49, 82:50, 82:55, 82:56, 83:3, 83:5, 83:6, 83:8, 83:11, 83:13, 83:16, 83:17, 83:20, 83:21, 83:25, 83:26, 83:38, 83:39, 83:40, 83:41, 83:43, 83:47, 83:48, 83:50, 83:51, 83:53, 83:56, 83:59, 83:63, 83:66, 83:70, 83:73, 83:74, 83:76, 83:78, 84:1, 84:4, 84:34, 85:22, 86:20, 86:38, 86:40, 87:30, 88:1, 88:6, 88:7, 88:8, 88:9, 88:10, 88:13, 88:16, 88:20, 88:22, 89:2, 89:7, 89:9, 89:14, 89:16, 89:18, 89:21, 89:23, 89:24, 89:29, 89:30, 90:3, 90:6, 90:8, 91:11, 91:12, 91:14, 91:16, 92:2, 92:3, 92:4, 92:5, 92:13, 92:14, 92:22, 92:24, 92:25, 92:27, 92:28, 92:30, 92:31, 93:3, 93:4, 93:6, 93:11, 93:12, 93:13, 93:15, 93:16, 93:17, 93:21, 93:24, 93:26, 93:27, 93:28, 93:30, 93:35, 93:44, 93:45, 93:51, 94:62, 95:11, 95:13, 95:23
 
-- **NARAK** (hells and punishments), 24 entries: 11:48, 11:49, 11:50, 11:51, 11:52, 11:53, 11:54, 11:55, 11:56, 11:57, 11:58, 12:2, 12:11, 12:17, 12:21, 12:33, 12:35, 12:39, 12:41, 12:55, 35:5, 35:8, 64:66, 64:106
+- **NARAK** (hells and punishments), 25 entries: 11:48, 11:49, 11:50, 11:51, 11:52, 11:53, 11:54, 11:55, 11:56, 11:57, 11:58, 12:2, 12:11, 12:17, 12:21, 12:33, 12:35, 12:39, 12:41, 12:55, 35:5, 35:8, 64:66, 64:106, 94:55
 
 ## Low confidence (read these first)
 
@@ -69,6 +69,10 @@
 - 78:54: The word मैत्रं (organ linked to 'the door of heaven') is unclear; left as uncertain in the text.
 - 79:18: एकभाववेदसमाश्रितम् is unclear; read as 'resting on the knowledge of oneness'.
 - 80:15: Only half a verse in the source; the second half is missing, so its full statement is uncertain.
+- 86:30: Two verses merged (29 and 30); 'pashv-anrita' is obscure and the flesh is not specified, so the sense is read with the well-known Mahabharata account; editor should check.
+- 93:27: The name 'वापीत' is unclear and may be corrupt (possibly 'वापी तस्य', a step-well); PHAL caveat added.
+- 94:60: Subject of 'touched' (and who is frightened in 94:59) is ambiguous, the order of the dog's plunge is unclear, and the last line ('पततः पूर्वतीर्थेषु विप्रुषैः परिषिञ्चतः') is syntactically unclear; editor should check.
+- 94:94: Two epithets (samasama, garbhamamsashrigala) are obscure; the text says so and offers no invented gloss.
 
 ## Sensitive entries an editor should read
 
@@ -106,6 +110,12 @@
 - **78:41**: women listed among Bali's gifts (STRI); **79:11**: 'त्रयो वर्णाः'.
 - **81:43 and 81:46**: kanyadana (STRI, PHAL); a woman called 'पापदेशजा'.
 - **82:36**: giving up life at will, with a note that it does not license self-harm; **83:29 and 83:31**: the Sharabha episode (Shiva fights Vishnu in lion form).
+- **83:59**: Vyasa's resolve to give up his body out of grief (framed as recovery with support); **85:4**: Mankana's episode with the apsaras, short and non-graphic.
+- **85:6 and 86:38, 86:40**: merged or doubled verses; **84:34**: the name मनोहरा does not match the list in 84:18.
+- **86:23, 86:24, 86:34**: varna (86:34: a slighted brahmin destroys three generations); **86:20**: immortality promised for dying at a tirtha, with a note against ending one's life.
+- **88:20 and 89:18**: cleansing from the gravest crimes, with a note that this licenses nothing; **89:11 and 89:14**: the gods' sport with their wives, non-graphic.
+- **90:57, 90:61, 90:65, 90:69**: the Darukavana episode; **91:11 to 91:16**: phala-shruti.
+- **94:19 and 94:20**: the origin of the Nishadas (VARNA on 94:20); **94:86**: the meat epithet; **95:13**: STRI and PHAL.
 
 ## All reviewNotes
 
@@ -726,3 +736,143 @@
 - 83:26: Tirtha merit: freedom from durgati and fulfilment of wishes promised; PHAL added.
 - 83:29: Sectarian episode: Vishnu, after slaying the danava as Narasimha, lingers among lions; Shiva later restores him (Sharabha story). Framed as lila; HINSA added.
 - 83:31: Sectarian episode: Shiva as Sharabha battles Vishnu (lingering in lion form) to restore him; framed by the chapter's own outcome, both praised together. HINSA added.
+- 83:38: Phala: bowing to the ashvattha frees one from fear of Yama; speaker inferred as Narada from context; caveat added.
+- 83:39: Phala: bathing at Paundarika gives the fruit of the Pundarika sacrifice; caveat added.
+- 83:40: Phala: bath, japa and shraddha on Chaitra shukla dashami give the path to liberation; caveat added.
+- 83:41: Phala: the Vaitarani at Trivishtapa releases from sin; caveat added.
+- 83:43: Phala: bathing at Rasavarta with devotion grants siddhi; caveat added.
+- 83:47: Phala: shraddha at Phalakivana on amavasya and Mondays; caveat added.
+- 83:48: Phala: shraddha at Phalakivana compared to Gaya; caveat added.
+- 83:50: Phala: bathing gives the fruit of gifting a thousand cows; caveat added.
+- 83:51: Phala: Panikhata bestows Rajasuya fruit and Sankhya-Yoga; caveat added.
+- 83:53: Phala: bathing at Mishraka equals bathing in all tirthas; caveat added.
+- 83:56: Phala: siddhi at the Devi's tirtha Madhuvati; caveat added.
+- 83:59: Grief: Vyasa resolves to give up his body from grief for his son and is raised by the gods; framed as recovery with support, PHAL added; please check tone.
+- 83:63: Phala: Ashvamedha fruit and Kotitirtha; caveat added.
+- 83:66: Phala: bathing at Vishnupada in Vamanaka leads to Vishnuloka; caveat added.
+- 83:70: Phala: gifts to the brahmins Vishnu established at Jyeshthashrama are imperishable; caveat added.
+- 83:73: Phala: bathing at Surya's tirtha gives honour in Suryaloka; caveat added.
+- 83:74: Phala: Kulottarana tirtha destroys sin; caveat added.
+- 83:76: Phala: bathers of all four ashramas liberate twenty-one generations; caveat added.
+- 83:78: Phala: remembering Kurukshetra from afar grants liberation; caveat added.
+- 84:1: Sanskrit for this key begins with the colophon of Saromahatmya chapter 15; the verse proper is Pavana's lake. Phala caveat added.
+- 84:4: Phala: bathing at Amrita gives immortality; Kulottarana liberates ancestors; caveat added.
+- 84:11: Violence: Rama slays Ravana (Vedavati-Sita story at this tirtha); caveat added.
+- 84:34: Phala: Manohara destroys all sins; the name differs from 'Manasahrada' in the list at 84:18; caveat added.
+- 85:4: Sexual content: Mankana's seed falls into the water on seeing apsaras bathing; kept short and non-graphic.
+- 85:6: Key merges two verses (stray '१७।५' marker; chapter has no verse 5); 'स्पत' read as 'सप्त'; meaning of 'वायुहा' uncertain.
+- 85:22: Phala-shruti: Shiva promises that nothing is unattainable for one who bathes at Saptasarasvata and worships him; caveat added.
+- 86:1: Sanskrit for this key begins with the colophon of the previous chapter (Saromahatmya 17); the verse proper introduces the Aushanasa tirtha.
+- 86:4: No speaker heading is printed before this verse; it is read as the sages' question from context (Lomaharshana answers in the next verse).
+- 86:5: Violence: Rama slays the rakshasas in Dandaka forest; caveat added.
+- 86:20: Tirtha-merit: immortality promised to one who dies at Prithudaka devoted to japa; text clarifies this does not encourage ending one's life; caveat added.
+- 86:23: Varna: the four varnas born from Brahma's mouth, arms, thighs and feet (Purusha-sukta motif); caveat added.
+- 86:24: Varna: Brahma sees the four varnas settled in their ashramas; caveat added.
+- 86:26: Baka Dalbhya ritually 'offers' Dhritarashtra and his realm into the fire (a curse rite); the next verses clarify it is the kingdom that is offered.
+- 86:30: Two verses merged (29 and 30); 'pashv-anrita' is obscure and the flesh is not specified, so the sense is read with the well-known Mahabharata account; editor should check.
+- 86:34: Varna: Baka Dalbhya warns that a slighted brahmin can destroy three generations of a family; caveat added.
+- 86:38: Two verses merged (Yayata and Madhusrava tirthas); phala-shruti of freedom from sin and Ashvamedha merit; caveat added.
+- 86:40: Phala-shruti: Vasishtha's world promised for bathing; this verse duplicates verse 39 in the source.
+- 87:4: Unusual image of Sarasvati established in linga form by Shiva; rendered literally.
+- 87:7: Vishvamitra declares his intent to kill Vasishtha; caveat added.
+- 87:10: Final pada 'vishvamitraya mam vacah' appears corrupt (probably 'vaha', carry me); 'tapahkriya-vishirnam' is uncertain.
+- 87:18: Vishvamitra seeks a weapon to kill Vasishtha; caveat added.
+- 87:19: Sarasvati deceives Vishvamitra out of fear of brahmahatya to save Vasishtha; deception presented as the text frames it.
+- 87:21: Vishvamitra curses Sarasvati to flow with blood, joined by rakshasa chiefs.
+- 87:30: Aruna is called the destroyer of all sins; light phala-shruti caveat added.
+- 88:1: Colophon of Saromahatmya chapter 19 merged into this key; 'दर्विणा' read as the name Darvi; merit promise, PHAL added.
+- 88:6: Tirtha merit (freedom from the three debts) promised; PHAL added.
+- 88:7: Tirtha merit (fame, Kumarapura) promised for bathing and shraddha; PHAL added.
+- 88:8: Shraddha merit compared to Gaya promised; PHAL added.
+- 88:9: Shraddha merit compared to Sannihiti at solar eclipse; PHAL added.
+- 88:10: Inexhaustible shraddha merit promised, attributed to Vayu; PHAL added.
+- 88:13: Tirtha merit (status of a gana-lord) promised; PHAL added; text slip स्नात्वार्ऽचयित्वा व read as स्नात्वा अर्चयित्वा च.
+- 88:16: Indra promises heavenly worlds for sacrifice at Kurukshetra; PHAL added.
+- 88:20: Promises release from the five great sins by bathing; states it does not license sin; PHAL added.
+- 88:22: Tirtha merit (freedom from sin, supreme state) promised; PHAL added.
+- 89:1: Colophon of Saromahatmya chapter 20 merged into this key; the verse proper is the sages' question about the Kunja tirtha.
+- 89:2: Merit promised for hearing; PHAL added; speaker name misspelt लोहमर्षण in the text.
+- 89:4: Name यज्ञोपवीतिक is not explained in the verse; the व्याख्या says so.
+- 89:7: Merit of Ganga-bathing promised for the eastern stream; PHAL added.
+- 89:9: Merit of bathing in all tirthas promised; PHAL added.
+- 89:11: Context is Shiva and Uma's private sport; kept non-graphic.
+- 89:14: Gods sport with their wives in imitation of Shiva and Uma, kept non-graphic; wealth promised for bathing, PHAL added.
+- 89:16: Freedom from durgati promised for shraddha at Durga tirtha; PHAL added; text slip अवाप्ःऋयात् read as अवाप्नुयात्.
+- 89:18: Grave crimes (matricide, patricide, brahmin-killing, violating the guru's bed) said to be cleansed at Prachi Sarasvati; states it does not license them; PHAL added.
+- 89:21: Freedom from sin promised for a three-night vow at Prachi Sarasvati; PHAL added.
+- 89:23: Promise that nothing is unobtainable for shraddha at Prachi; PHAL added.
+- 89:24: Prosperity promised for worship on Panchami; PHAL added.
+- 89:29: Release from rebirth promised for fasting at Brahmatirtha; PHAL added; relation of the two tithis is unclear in the Sanskrit.
+- 89:30: Freedom from sin promised for seeing the Sthanu banyan; PHAL added.
+- 90:1: Colophon of Saromahatmya chapter 21 merged into this key; the verse proper is the sages' question about Sthanutirtha.
+- 90:3: Liberation promised for hearing the Purana; PHAL added.
+- 90:6: Promise that the lake destroys all sins; PHAL added.
+- 90:8: Liberation promised by mere sight of the lingas; PHAL added.
+- 90:39: Varna: Shudras said to arise from the cosmic banyan for the service of the twice-born; caveat added.
+- 90:57: Darukavana episode: the sages' wives are enchanted by the naked Shiva; kept brief and non-graphic; STRI caveat added.
+- 90:59: Darukavana episode (Shiva as a naked mendicant among the sages' wives); this verse itself is the giving of alms.
+- 90:61: Darukavana episode: the sages' wives openly express desire for the naked Shiva; paraphrased briefly, non-graphic; STRI caveat added.
+- 90:62: Darukavana episode: Shiva's ambiguous reply to the sages' wives; kept non-graphic.
+- 90:65: Darukavana episode: the sages' wives cling to Shiva in desire; kept brief and non-graphic; STRI caveat added.
+- 90:67: Violence: the enraged sages take up sticks and stones to kill the mendicant Shiva; caveat added.
+- 90:69: Key merges verses 68 and 69 (marker 22.68 inside); Darukavana: the sages make Shiva's linga fall; non-graphic; violence caveat added.
+- 91:11: Phala-shruti: nothing will be unattainable for those who worship Shiva's linga; caveat added.
+- 91:12: Phala-shruti: all sins, even knowingly committed, cleansed by linga worship; framed as faith, not licence; caveat added.
+- 91:14: Phala-shruti: worshippers of the Sthanu linga will obtain their wishes; caveat added.
+- 91:16: Phala-shruti: freedom from sin and progress to moksha by remembering and seeing the Sthanu linga; caveat added.
+- 91:21: Refers to the linga felled in the Darukavana episode; kept non-graphic.
+- 91:33: Darukavana context (the linga felled by the sages); kept non-graphic.
+- 92:1: Sanskrit for this key begins with the colophon of the 23rd chapter of the Saromahatmya; the verse proper is Shiva beginning the tirtha-mahatmya.
+- 92:2: Tirtha-mahatmya: liberation promised by the lake; PHAL caveat added.
+- 92:3: Names three varnas as beneficiaries of darshana; noted neutrally with PHAL and VARNA caveats.
+- 92:4: Tirtha-mahatmya: all tirthas said to gather at Sthanu at noon; PHAL caveat added.
+- 92:5: Phala-shruti for the hymn; PHAL caveat added.
+- 92:13: Tirtha-mahatmya: bathing equals bathing in all tirthas; PHAL caveat added.
+- 92:14: Merit promised for shraddha at the spot; PHAL caveat added.
+- 92:15: Sanskrit has a slip ('त चचो'), read from context as 'तत्सरो'.
+- 92:18: The verse does not state why Brahma covers the original linga; context suggests the gods' concern.
+- 92:22: Sanskrit slip 'मिक्तिकामाः' for 'मुक्तिकामाः'; liberation promised; PHAL caveat added.
+- 92:24: Freedom from all sin promised by the tirtha; PHAL caveat added.
+- 92:25: Liberation and desired fruit promised; PHAL caveat added.
+- 92:27: Merit promised for tarpana; PHAL caveat added.
+- 92:28: Merit for ancestors promised; slip 'तापत्' for 'तावत्'; PHAL caveat added.
+- 92:30: Supreme state promised for bathing on a tithi; PHAL caveat added.
+- 92:31: Wish-fulfilment promised for a night vigil; verb is implied in the Sanskrit; PHAL caveat added.
+- 93:1: Sanskrit for this key begins with the colophon of the 24th chapter of the Saromahatmya; 'सुक्रतीर्थ' may be a slip for शुक्रतीर्थ.
+- 93:3: Supreme state promised by darshana of Sthanu; PHAL caveat added.
+- 93:4: Merit promised for circumambulation; slip 'शंशयः' for 'संशयः'; PHAL caveat added.
+- 93:6: Freedom from sin promised to all beings entering the tirtha; PHAL caveat added.
+- 93:11: Intelligence promised for bowing to Sarasvati; PHAL caveat added.
+- 93:12: Supreme state promised by darshana of Vateshvara; PHAL caveat added.
+- 93:13: Merit promised for circumambulation; PHAL caveat added.
+- 93:15: Ravana called mahatma as a Shiva devotee; bathing equated with all tirthas; PHAL caveat added.
+- 93:16: Ravana installs the Gokarna linga; merit announced for worship on a tithi; PHAL caveat added.
+- 93:17: Freedom from sin promised for worship of Gokarna; PHAL caveat added.
+- 93:21: Immortality promised for worship with fasting; PHAL caveat added.
+- 93:23: Rakshasas of the Ramayana (Dushana, Trishiras) worship Shiva and receive boons; narrative only.
+- 93:24: Wish-fulfilment promised; 'the two boon-giving gods' read from context as the lingas worshipped by Dushana and Trishiras; PHAL caveat added.
+- 93:26: Siddhi promised for bowing to Harita's linga; slip 'प्रणण्य' for 'प्रणम्य'; PHAL caveat added.
+- 93:27: The name 'वापीत' is unclear and may be corrupt (possibly 'वापी तस्य', a step-well); PHAL caveat added.
+- 93:28: Shiva in Kankala (skeletal) form; kept brief and non-graphic; PHAL caveat added.
+- 93:30: Siddhi promised; PHAL caveat added.
+- 93:35: Tirtha-merit: beauty, fortune and good birth promised for darshan of two lingas; PHAL caveat added.
+- 93:44: Tirtha-merit: lingas said to grant all desires; PHAL caveat added.
+- 93:45: Tirtha-merit: lingas said to remove all sins; PHAL caveat added.
+- 93:51: Tirtha-merit: fulfilment of whatever is wished promised for taking refuge in the Sthanu linga; PHAL caveat added.
+- 94:1: Sanskrit for this key begins with the colophon of the previous Saromahatmya chapter (25th); the verse proper is Markandeya's question about Sthanu-tirtha.
+- 94:17: Violence: the sages slay King Vena with mantra-charged kusha; caveat added.
+- 94:19: Origin story of the Nishadas begins here (name derived from 'nishida'); handled neutrally, see next key.
+- 94:20: Sensitive: the verse calls the Nishadas born of Vena's sin; text states this gives no ground for contempt of any community; VARNA caveat added.
+- 94:36: The word 'नौमि' is unclear (possibly a scribal slip); the term mleccha is handled neutrally.
+- 94:40: Two verses (39 and 40) are merged in this key, marked by '२६।३९'.
+- 94:55: Two verses (54 and 55) are merged in this key; Yama sentences the steward who misused temple funds to rebirth as a dog; NARAK caveat added.
+- 94:60: Subject of 'touched' (and who is frightened in 94:59) is ambiguous, the order of the dog's plunge is unclear, and the last line ('पततः पूर्वतीर्थेषु विप्रुषैः परिषिञ्चतः') is syntactically unclear; editor should check.
+- 94:61: 'विरक्तदृष्टिः' can be read as aversion or as dispassion, and 'क्षेप' as the dog shaking itself or being pushed away; both readings given.
+- 94:62: Tirtha-merit: Vena released by the power of Sthanu-tirtha and his son's effort; PHAL caveat added.
+- 94:68: Verse echoes Rigveda 1.10.1 (to Indra) with textual variants; the gloss of 'udvamsham' follows the Vedic sense.
+- 94:78: The epithet parnadharaputa is obscure; the gloss is marked as tentative in the text.
+- 94:86: Epithet about fondness for cooked and raw meat; treated neutrally as a description of Shiva's forest form, with no dietary prescription.
+- 94:94: Two epithets (samasama, garbhamamsashrigala) are obscure; the text says so and offers no invented gloss.
+- 95:11: Phala-shruti: freedom from fear and status among Shiva's ganas promised for hearing the hymn; caveat added.
+- 95:13: Phala-shruti for the household, and a line making a woman's hearing of the hymn subject to her husband's permission; both caveats added.
+- 95:23: Phala-shruti: freedom from sin promised for hearing the glory of Kurukshetra, the lake and the linga; caveat added.
