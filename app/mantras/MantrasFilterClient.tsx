@@ -24,11 +24,90 @@ function preferredScrollBehavior(): ScrollBehavior {
 }
 
 
+/** A text's verses: lines gathered up to each closing double danda (॥, or || in IAST). */
+function splitVerses(text: string, end: RegExp): string[] {
+  const verses: string[] = [];
+  let current: string[] = [];
+  for (const line of text.split('\n')) {
+    current.push(line);
+    if (end.test(line.trim())) {
+      verses.push(current.join('\n'));
+      current = [];
+    }
+  }
+  if (current.some((line) => line.trim())) verses.push(current.join('\n'));
+  // A verse number on its own line ("1 ॥") belongs to the verse above it; a heading such as
+  // "॥ अथ सूर्य ध्यानम् ॥" belongs to the verse below it.
+  const merged: string[] = [];
+  let heading = '';
+  for (const verse of verses) {
+    const lines = verse.split('\n').filter((l) => l.trim());
+    if (merged.length && lines.length === 1 && /^[\d०-९.\s|॥]+$/.test(lines[0].trim())) {
+      merged[merged.length - 1] += `\n${verse}`;
+    } else if (lines.length === 1 && /^(॥|\|\|)/.test(lines[0].trim())) {
+      heading += `${verse}\n`;
+    } else {
+      merged.push(heading + verse);
+      heading = '';
+    }
+  }
+  if (heading) merged.push(heading.trimEnd());
+  return merged;
+}
+
+/**
+ * How many whole verses a closed card shows: at least four lines, always ending on a verse
+ * boundary, so a shloka is never cut midway. Short texts (eight lines or fewer) show in full.
+ */
+function versesShownClosed(verses: string[]): number {
+  const lineCount = (v: string) => v.split('\n').filter((l) => l.trim()).length;
+  const total = verses.reduce((sum, v) => sum + lineCount(v), 0);
+  if (total <= 8) return verses.length;
+  let lines = 0;
+  for (let i = 0; i < verses.length; i++) {
+    lines += lineCount(verses[i]);
+    if (lines >= 4) return verses.length - (i + 1) >= 2 ? i + 1 : verses.length;
+  }
+  return verses.length;
+}
+
+const LONG_MEANING = 280;
+const IAST_KEY = 'dharma.mantras.iast';
+
 export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
   const [activeCategory, setActiveCategory] = useState<CategoryKey>('all');
   const [query, setQuery] = useState('');
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [expandedSlugs, setExpandedSlugs] = useState<Set<string>>(() => new Set());
+  /** Cards opened to their whole text (every verse, both meanings in full). */
+  const [fullSlugs, setFullSlugs] = useState<Set<string>>(() => new Set());
+  /** IAST under each mantra: off by default, the reader's choice kept on this device. */
+  const [showIast, setShowIast] = useState(false);
+  useEffect(() => {
+    try {
+      if (localStorage.getItem(IAST_KEY) === '1') setShowIast(true);
+    } catch {
+      // ignore
+    }
+  }, []);
+  const toggleIast = () => {
+    setShowIast((on) => {
+      try {
+        if (on) localStorage.removeItem(IAST_KEY);
+        else localStorage.setItem(IAST_KEY, '1');
+      } catch {
+        // ignore
+      }
+      return !on;
+    });
+  };
+  const toggleFull = (slug: string) =>
+    setFullSlugs((prev) => {
+      const next = new Set(prev);
+      if (next.has(slug)) next.delete(slug);
+      else next.add(slug);
+      return next;
+    });
 
   const cardRefs = useRef<Record<string, HTMLElement | null>>({});
   const toggleBtnRefs = useRef<Record<string, HTMLButtonElement | null>>({});
@@ -50,6 +129,7 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
             next.add(matched.slug);
             return next;
           });
+          setFullSlugs((prev) => new Set(prev).add(matched.slug));
           requestAnimationFrame(() => {
             cardRefs.current[matched.slug]?.scrollIntoView({ behavior: preferredScrollBehavior(), block: 'start' });
           });
@@ -171,8 +251,12 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
           )}
         </div>
 
+      </div>
+
+        {/* Categories and the IAST switch stay in reach while a long list scrolls. */}
+        <div className="apple-bar sticky top-[52px] z-20 -mx-gutter mb-6 flex items-center gap-2 overflow-x-auto px-gutter py-2 no-scrollbar sm:flex-wrap sm:justify-center">
         <div
-          className="flex flex-wrap items-center justify-center gap-2"
+          className="flex shrink-0 items-center gap-2 sm:flex-wrap sm:justify-center"
           role="group"
           aria-label="मन्त्र श्रेणियाँ (Mantra categories)"
         >
@@ -200,7 +284,21 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
             );
           })}
         </div>
-      </div>
+          <button
+            type="button"
+            aria-pressed={showIast}
+            onClick={toggleIast}
+            className={`focus-ring inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-semibold transition-colors sm:text-sm ${
+              showIast
+                ? 'border-saffron-600 bg-saffron-500/10 text-saffron-800 dark:text-saffron-300'
+                : 'border-dharma-border bg-dharma-card text-dharma-muted hover:text-dharma-text'
+            }`}
+          >
+            <span data-bi="en">IAST</span>
+            <span data-bi="sep" aria-hidden="true"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">लिप्यन्तरण</span>
+          </button>
+        </div>
 
       <p className="sr-only" role="status" aria-live="polite" aria-atomic="true">
         {filtered.length} मन्त्र मिले।
@@ -242,6 +340,22 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
             const isExpanded = expandedSlugs.has(m.slug);
             const detailId = `mantra-detail-${m.slug}`;
             const headingId = `mantra-heading-${m.slug}`;
+            const isFull = fullSlugs.has(m.slug);
+            const verses = splitVerses(m.sanskrit, /॥\s*[\d०-९.]*\s*॥?$/);
+            const iastVerses = splitVerses(m.transliteration, /\|\|\s*[\d.]*\s*(\|\|)?$/);
+            const shownClosed = versesShownClosed(verses);
+            const hiddenVerses = verses.length - shownClosed;
+            const meaningsLong = m.hindiMeaning.length > LONG_MEANING || m.englishMeaning.length > LONG_MEANING;
+            const canOpenFull = hiddenVerses > 0 || meaningsLong;
+            const showAll = isFull || !canOpenFull;
+            const sanskritShown = showAll ? m.sanskrit : verses.slice(0, shownClosed).join('\n');
+            // IAST follows the same verses when both texts split alike; otherwise it waits for the full view.
+            const iastShown = showAll
+              ? m.transliteration
+              : iastVerses.length === verses.length
+                ? iastVerses.slice(0, shownClosed).join('\n')
+                : '';
+            const fullId = `mantra-full-${m.slug}`;
 
             return (
               <article
@@ -250,10 +364,10 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                 ref={(el) => {
                   cardRefs.current[m.slug] = el;
                 }}
-                className="scroll-mt-24 rounded-3xl border border-dharma-border bg-dharma-card p-6 sm:p-8 shadow-sm transition-all hover:border-saffron-500/40 hover:shadow-md"
+                className="scroll-mt-32 rounded-3xl border border-dharma-border bg-dharma-card p-5 sm:p-8 shadow-sm transition-all hover:border-saffron-500/40 hover:shadow-md"
               >
                 {/* Top row */}
-                <div className="flex flex-wrap items-start justify-between gap-3 border-b border-dharma-border/60 pb-4 mb-5">
+                <div className="flex flex-wrap items-start justify-between gap-3 border-b border-dharma-border/60 pb-3 mb-4">
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
                       <span className="inline-flex items-center gap-1 rounded-full border border-saffron-500/30 bg-saffron-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-saffron-800 dark:text-saffron-300">
@@ -283,40 +397,29 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                     </h2>
                   </div>
 
-                  <div className="flex flex-wrap items-center gap-2">
-                    <button
-                      type="button"
-                      onClick={() => onCopy(m)}
-                      aria-label={`Copy ${m.title}`}
-                      className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-dharma-border bg-dharma-bg px-3.5 py-2 text-xs font-semibold text-dharma-text hover:border-saffron-500 transition"
-                    >
-                      {isCopied ? <Check className="h-3.5 w-3.5 text-emerald-600" aria-hidden="true" /> : <Copy className="h-3.5 w-3.5" aria-hidden="true" />}
-                      <span>{isCopied ? 'Copied' : 'Copy'}</span>
-                    </button>
-                    <a
-                      href={whatsappHref}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`Share ${m.title} on WhatsApp`}
-                      className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-dharma-border bg-dharma-bg px-3.5 py-2 text-xs font-semibold text-emerald-800 dark:text-emerald-300 hover:border-emerald-500 transition"
-                    >
-                      <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>WhatsApp</span>
-                    </a>
-                  </div>
                 </div>
 
                 {/* Sanskrit Shloka */}
-                <div className="verse-leaf my-5 rounded-2xl border border-dharma-border bg-dharma-bg/70 p-5 sm:p-6 text-center">
+                <div id={fullId} className="verse-leaf my-4 rounded-2xl border border-dharma-border bg-dharma-bg/70 p-4 sm:p-6 text-center">
+                  {/* Whole verses only: a closed card stops at a verse boundary, never inside a shloka. */}
                   <p
                     lang="sa"
-                    className="shloka-text font-sanskrit text-xl sm:text-2xl font-normal leading-[2] text-dharma-text whitespace-pre-line"
+                    className="shloka-text font-sanskrit text-lg sm:text-2xl font-normal leading-[1.9] text-dharma-text whitespace-pre-line"
                   >
-                    {m.sanskrit}
+                    {sanskritShown}
                   </p>
-                  <p className="mt-2 font-serif text-xs sm:text-sm italic text-dharma-muted whitespace-pre-line">
-                    {m.transliteration}
-                  </p>
+                  {showIast && iastShown && (
+                    <p lang="sa-Latn" className="mt-2 font-serif text-xs sm:text-sm italic text-dharma-muted whitespace-pre-line">
+                      {iastShown}
+                    </p>
+                  )}
+                  {hiddenVerses > 0 && !isFull && (
+                    <p className="mt-3 text-footnote text-dharma-muted">
+                      <span data-bi="en">{hiddenVerses} more {hiddenVerses === 1 ? 'verse' : 'verses'}</span>
+                      <span data-bi="sep" aria-hidden="true"> · </span>
+                      <span lang="hi" data-bi="hi" className="font-devanagari">{hiddenVerses} और श्लोक</span>
+                    </p>
+                  )}
                 </div>
 
                 {/* Meanings */}
@@ -325,7 +428,7 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                     <span lang="hi" className="font-devanagari text-xs font-bold uppercase tracking-wider text-saffron-800 dark:text-saffron-300 block mb-1">
                       हिन्दी भावार्थ
                     </span>
-                    <p lang="hi" className="font-devanagari text-sm sm:text-base leading-relaxed text-dharma-text">
+                    <p lang="hi" className={`font-devanagari text-sm sm:text-base leading-relaxed text-dharma-text ${showAll ? '' : 'line-clamp-3'}`}>
                       {m.hindiMeaning}
                     </p>
                   </div>
@@ -333,10 +436,24 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                     <span className="text-xs font-bold uppercase tracking-wider text-dharma-muted block mb-1">
                       English Translation
                     </span>
-                    <p className="font-serif text-xs sm:text-sm italic leading-relaxed text-dharma-muted">
+                    <p className={`font-serif text-xs sm:text-sm italic leading-relaxed text-dharma-muted ${showAll ? '' : 'line-clamp-3'}`}>
                       {m.englishMeaning}
                     </p>
                   </div>
+                  {canOpenFull && (
+                    <button
+                      type="button"
+                      aria-expanded={isFull}
+                      aria-controls={fullId}
+                      onClick={() => toggleFull(m.slug)}
+                      className="focus-ring inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-xl border border-dharma-border bg-dharma-bg/60 px-4 py-2 text-xs font-semibold text-dharma-text transition-colors hover:border-saffron-500/50"
+                    >
+                      <span data-bi="en">{isFull ? 'Show less' : hiddenVerses > 0 ? `Read all ${verses.length} verses` : 'Read the full meaning'}</span>
+                      <span data-bi="sep" aria-hidden="true"> · </span>
+                      <span lang="hi" data-bi="hi" className="font-devanagari">{isFull ? 'कम दिखाएँ' : 'पूरा पढ़ें'}</span>
+                      {isFull ? <ChevronUp className="h-4 w-4 shrink-0" aria-hidden="true" /> : <ChevronDown className="h-4 w-4 shrink-0" aria-hidden="true" />}
+                    </button>
+                  )}
                 </div>
 
                 {/* Footer row — inline toggle (zero page redirection) */}
@@ -359,6 +476,7 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                     )}
                   </div>
 
+                  <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto">
                   <button
                     ref={(el) => {
                       toggleBtnRefs.current[m.slug] = el;
@@ -380,6 +498,28 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                       <ChevronDown className="h-4 w-4 shrink-0" aria-hidden="true" />
                     )}
                   </button>
+                  <div className="ml-auto flex shrink-0 items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() => onCopy(m)}
+                      aria-label={`Copy ${m.title}`}
+                      className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-dharma-border bg-dharma-bg px-3.5 py-2 text-xs font-semibold text-dharma-text hover:border-saffron-500 transition"
+                    >
+                      {isCopied ? <Check className="h-3.5 w-3.5 text-emerald-600" aria-hidden="true" /> : <Copy className="h-3.5 w-3.5" aria-hidden="true" />}
+                      <span className="sr-only sm:not-sr-only">{isCopied ? 'Copied' : 'Copy'}</span>
+                    </button>
+                    <a
+                      href={whatsappHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Share ${m.title} on WhatsApp`}
+                      className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-dharma-border bg-dharma-bg px-3.5 py-2 text-xs font-semibold text-emerald-800 dark:text-emerald-300 hover:border-emerald-500 transition"
+                    >
+                      <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span className="sr-only sm:not-sr-only">WhatsApp</span>
+                    </a>
+                  </div>
+                  </div>
                 </div>
 
                 {/* Inline Detailed Explanation (Padaccheda, Word-by-Word, Significance, FAQs) */}
