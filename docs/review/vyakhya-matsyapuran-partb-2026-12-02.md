@@ -1,8 +1,8 @@
-# Matsya Purana व्याख्या, part B: review note (cumulative, 02 Dec 2026 23:28 UTC)
+# Matsya Purana व्याख्या, part B: review note (cumulative, 02 Dec 2026 23:49 UTC)
 
 ## Status
 
-- **Main list (all.json): 960 entries, 114:40 to 131:36**, in reading order, covering chapters 100 to 149 (chapters 7 to 99 and 150 to 176 are written in other threads). Confidence: 945 high, 15 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 1200 entries, 114:40 to 136:15**, in reading order, covering chapters 100 to 149 (chapters 7 to 99 and 150 to 176 are written in other threads). Confidence: 1179 high, 21 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 0 entries.** These verses (chapters 7 to 176) carry only an English OCR placeholder `commentary: "Sense: ..."` and no व्याख्या. Confidence: 0 high, 0 low.
 - Only keys with no व्याख्या on current master are included; master's own entries are never overwritten.
 - **Model.** Written by Sonnet writers and checked by a separate Sonnet verifier for every verse (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"). Every entry carries `"model": "claude-sonnet"`. Published without a later recheck, as chosen.
@@ -15,6 +15,7 @@
 - **Batch 4** (main list, files mbv048-063): 240 entries, 120:18 to 123:34 (Pururava's boon, Kailasa and the Ganga's descent, the dvipas). Written by Sonnet, verified by a separate Sonnet verifier; 233 high, 7 low. Printed Hindi in chapters 122-123 belongs to another passage and was not followed. Handed over 02 Dec 22:46 UTC.
 - **Batch 5** (main list, files mbv064-079): 240 entries, 123:35 to 126:42 (dvipas, tattvas, the sun's course and chariot). Written by Sonnet, verified by a separate Sonnet verifier; 237 high, 3 low. Also: Urdu words यानी and नक्शा replaced with अर्थात् and मानचित्र in 52 entries of batches 2-5 (fixed_keys_urdu.txt). Handed over 02 Dec 23:07 UTC.
 - **Batch 6** (main list, files mbv080-095): 240 entries, 126:43 to 131:36 (the moon and planets, Dhruva and the Shishumara, the start of the Tripura story). Written by Sonnet, verified by a separate Sonnet verifier; 237 high, 3 low. Handed over 02 Dec 23:28 UTC.
+- **Batch 7** (main list, files mbv096-111): 240 entries, 131:37 to 136:15 (Tripura: the gods' appeal, the cosmic chariot, the siege begins). Written by Sonnet, verified by a separate Sonnet verifier; 234 high, 6 low. Handed over 02 Dec 23:49 UTC.
 
 
 ## How checked
@@ -34,10 +35,11 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA**, 10 entries: 122:16, 129:1, 129:2, 129:3, 129:17, 129:24, 129:25, 129:33, 129:36, 131:23
+- **HINSA**, 107 entries: 122:16, 129:1, 129:2, 129:3, 129:17, 129:24, 129:25, 129:33, 129:36, 131:23, 132:12, 132:13, 132:14, 132:15, 132:16, 132:22, 132:23, 133:4, 133:6, 133:14, 133:15, 133:26, 133:28, 133:40, 133:44, 134:22, 134:26, 134:27, 134:28, 134:30, 135:8, 135:9, 135:10, 135:11, 135:12, 135:13, 135:14, 135:15, 135:16, 135:17, 135:18, 135:19, 135:20, 135:21, 135:22, 135:23, 135:24, 135:25, 135:26, 135:27, 135:28, 135:29, 135:30, 135:31, 135:32, 135:33, 135:34, 135:35, 135:36, 135:37, 135:38, 135:39, 135:40, 135:41, 135:42, 135:43, 135:44, 135:45, 135:46, 135:47, 135:48, 135:49, 135:50, 135:51, 135:52, 135:53, 135:54, 135:55, 135:56, 135:57, 135:58, 135:59, 135:60, 135:61, 135:62, 135:63, 135:64, 135:65, 135:66, 135:67, 135:68, 135:69, 135:70, 135:71, 135:72, 135:73, 135:74, 135:75, 135:76, 135:77, 135:78, 135:79, 135:80, 135:81, 135:82, 135:83, 136:3
 - **PHAL**, 14 entries: 115:1, 115:13, 115:14, 116:7, 116:9, 116:21, 116:23, 117:16, 118:70, 120:48, 126:30, 126:31, 127:20, 127:21
-- **VARNA**, 7 entries: 121:43, 121:51, 122:28, 122:38, 122:42, 122:99, 123:23
-- **STRI**, 3 entries: 131:9, 131:12, 131:15
+- **VARNA**, 8 entries: 121:43, 121:51, 122:28, 122:38, 122:42, 122:99, 123:23, 131:40
+- **STRI**, 7 entries: 131:9, 131:12, 131:15, 133:9, 133:12, 135:4, 136:13
+- **SPARSH**, 3 entries: 131:43, 131:44, 131:45
 
 ## Low confidence (read these first)
 
@@ -56,6 +58,12 @@
 - 128:26: First line is compressed (त्रयस्त्रिषु) and its construction is uncertain; the entry says so.
 - 128:53: Sanskrit of the first half (manojna, ashasthana) is unclear; the editor should check the reading.
 - 131:29: Sanskrit visibly corrupt (merged lines, a four-footed three-eyed man); sense uncertain. Dream with a naked woman, kept brief.
+- 133:19: Second half of the Sanskrit (adidvaya, pakshayantra) is obscure; the explanation says so plainly.
+- 133:25: One word in the verse, 'veshyatmakah', looks corrupt (possibly veshtatmakah); the rest is clear.
+- 134:19: First half of the Sanskrit is corrupt or contradictory (from the wrong path to the path, and from the path to the wrong way); only the second half (destruction is declared, as the Veda-knowers say) is certain.
+- 134:26: Violence: Maya urges the danavas to fight the gods; caveat added. Last pada 'kartavyam capi no bhayam' is unclear or corrupt; draft said it plainly.
+- 135:47: War scene; HINSA caveat added. Sanskrit of the second half is obscure ('tribhagena', 'magnau ... drumavad'); two readings possible, so the sense is stated as uncertain.
+- 135:59: War scene; HINSA caveat added. The closing simile 'vandya-madharmika iva' is unclear or corrupt in the text, so no meaning is asserted for it; the main clause is clear.
 
 ## All other reviewNotes
 
@@ -388,6 +396,162 @@
 - 131:23: Battle wounds and enmity mentioned; HINSA added.
 - 131:26: Dream imagery with young women and fierce figures; kept brief.
 - 131:30: Pronoun 'yena' refers back to verse 29, whose text is corrupt.
+- 131:40: Mentions hatred of virtuous brahmins as a mark of decline; VARNA caveat added.
+- 131:43: Purity/eating rules as marks of asura decline; SPARSH caveat added.
+- 131:44: Hygiene and purity rules; SPARSH caveat added.
+- 131:45: Brief non-graphic mention of marital relations in a purity context; SPARSH caveat added.
+- 131:48: List of divine gardens; the verse is a name list only.
+- 131:49: The compound पूर्वदेववशानुगाः is unclear; read with caution.
+- 132:1: Source line begins with a stray page header (मत्स्य-पुराण १३२); explanation follows the verse proper.
+- 132:4: Mula reads 'पञ्चास्यं चतुराननम्' (five-faced, four-faced) together; likely a textual slip.
+- 132:8: Text reads लोममोह; read as लोभमोह (slip).
+- 132:12: War/destruction of Tripura; HINSA caveat added.
+- 132:13: War context; HINSA caveat added.
+- 132:14: War context; HINSA caveat added.
+- 132:15: War context; HINSA caveat added.
+- 132:16: War context; HINSA caveat added. Text reads योजमानां, read as योजनानां (slip).
+- 132:22: Violence: Shiva as slayer of Andhaka; HINSA caveat added.
+- 132:23: Violence: Shiva praised as destroyer of Kumara's enemy; HINSA caveat added.
+- 133:1: Sanskrit begins with a stray page heading 'मत्स्य-पुराण १३३'; printed Hindi is misaligned (Narasimha passage) and was ignored.
+- 133:3: Printed Hindi is misaligned (Narasimha hymn) and was ignored; verse explained from the Sanskrit.
+- 133:4: Violence: promise to destroy the gods' enemies; HINSA caveat added.
+- 133:5: Printed Hindi is misaligned (Narasimha hymn) and was ignored; verse explained from the Sanskrit.
+- 133:6: Violence: gods being slain by asuras; HINSA caveat added. Printed Hindi is misaligned and was ignored.
+- 133:9: Apsaras listed among stolen possessions; STRI caveat added. Printed Hindi misaligned, ignored.
+- 133:10: Printed Hindi misaligned, ignored.
+- 133:11: Printed Hindi misaligned, ignored.
+- 133:12: Wives listed among stolen possessions; STRI caveat added. Printed Hindi misaligned, ignored.
+- 133:13: Printed Hindi misaligned (it carries a colophon and the next chapter's opening) and was ignored; Sanskrit has no colophon.
+- 133:14: Violence: vow to burn Tripura; HINSA caveat added. Printed Hindi misaligned, ignored.
+- 133:15: Violence: preparation to burn Tripura with the danavas; HINSA caveat added. Printed Hindi misaligned, ignored.
+- 133:17: Terse list of chariot parts; the reading of kubara and adhishthana follows the Sanskrit word order.
+- 133:18: Printed Hindi misaligned, ignored.
+- 133:20: Printed Hindi misaligned, ignored.
+- 133:21: Printed Hindi misaligned, ignored.
+- 133:22: Technical chariot terms (dvijihva-nayana, trivenu) are given literally; the Sanskrit itself is readable.
+- 133:23: List of rivers; the sentence completes in the next verse.
+- 133:26: Weapons imagery in the Tripura story; HINSA caveat added.
+- 133:27: List of personified powers (hunger, thirst, death); no single plain translation, reading is contextual.
+- 133:28: Names grave sins as personified weapons; HINSA caveat added.
+- 133:29: Chaturvarna appears only as a cosmic image beside the yoke (Krita Yuga); no duties or ranking are stated.
+- 133:31: The fourth Veda is only hinted by the word 'parah'; the commentary says so.
+- 133:34: Names ritual categories including pashubandha as a rite title only.
+- 133:40: Describes the weapon used to burn Tripura; HINSA caveat added.
+- 133:44: Speech to Shiva about the chariot made against the asuras; HINSA caveat added.
+- 133:51: The speaker is not named in the verse; the commentary reads him as Brahma from the next verse.
+- 133:52: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:53: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:54: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:55: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:56: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:57: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:58: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:59: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:60: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:61: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:62: Last words of the Sanskrit (shayanam brahmanas tada) are unclear; sense given is tentative. Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:63: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:64: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:65: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:66: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:67: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:68: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:69: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:70: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 134:1: The Sanskrit begins with a stray page header (matsya-purana 134).
+- 134:8: Sanskrit has an unclear phrase (naradodbhave); sense taken from context.
+- 134:16: Sanskrit is only a half-verse linking passage; 'amayavarjitah' read as 'free of illness' is the plain sense.
+- 134:17: The 'dhatu' etymology line is read as in the source; no correction made.
+- 134:22: Violence: Rudra coming to destroy Tripura; caveat added.
+- 134:23: The destination of 'yasyase' (will go) is not stated; advice of taking refuge is clear.
+- 134:27: Violence: Maya's boast of killing gods; caveat added.
+- 134:28: Violence: battle preparations; caveat added.
+- 134:29: Sanskrit 'langhaniyani' is a slip for 'alanghaniyani' (impregnable); sense followed.
+- 134:30: Violence: orders to fight and shoot at the gods; caveat added.
+- 134:31: Long-metre verse; the compound 'suraganavaranavarane' is unclear in detail, read as 'to ward off the host of gods'; main sense certain.
+- 134:32: Sanskrit has a small slip in the epithet 'madanaryandhaka'; sense (destroyer of Kama and Andhaka) is clear.
+- 135:1: Chapter heading ('matsya-purana 135') merged into the verse text; new narrative section begins.
+- 135:4: Kanyadana mentioned only in passing; STRI caveat added.
+- 135:5: Two clauses (lokapalas on Meru; Mahesvara addressing Indra) are run together in the Sanskrit text.
+- 135:7: Sanskrit has an uncertain word ('vrttam'); sense is the city's blazing fame and its mountain-like guards.
+- 135:8: Violence: description of the asura defenders before the attack; caveat added.
+- 135:9: Violence: asuras march out to battle; HINSA caveat added.
+- 135:10: Violence: Shiva orders Indra to slay the great asuras; HINSA caveat added. Text reads 'सहद्भिः', read as 'सुहृद्भिः'.
+- 135:11: Violence: plan of battle against the city; HINSA caveat added.
+- 135:12: Violence: announces the burning of Tripura; HINSA caveat added. Text reads 'पुष्ययोगेण'.
+- 135:13: Violence: Indra marches against Tripura; HINSA caveat added.
+- 135:14: Violence: army advances; HINSA caveat added. Text reads 'पार्षदां गणैः', read as 'पार्षदैर्गणैः'.
+- 135:15: Violence: asuras rush out to fight; HINSA caveat added.
+- 135:16: Violence: war music before battle; HINSA caveat added.
+- 135:17: Violence: battle cries before the fight; HINSA caveat added.
+- 135:18: Violence: asura host swells out of the city; HINSA caveat added. Verse repeats nearly verbatim at 135:38.
+- 135:19: Violence: asuras on the ramparts; HINSA caveat added. 'चलितवादिनः' is obscure.
+- 135:20: Violence: asuras roaring before battle; HINSA caveat added.
+- 135:21: Violence: panic in the city on the eve of battle; HINSA caveat added.
+- 135:22: Violence: panic in the city; HINSA caveat added. The second half of the verse is terse; read as a reply 'you will know presently; telling in detail takes long'.
+- 135:23: Violence: Tripura besieged; HINSA caveat added. The verse's 'सः' is read as Shiva from context.
+- 135:24: Violence: reckless talk before battle; HINSA caveat added.
+- 135:25: Violence: panic spreads in the city; HINSA caveat added.
+- 135:26: Violence: asuras sally out in anger; HINSA caveat added.
+- 135:27: Violence: first clash of the armies; HINSA caveat added.
+- 135:28: Violence: asuras blaze with pride in battle; HINSA caveat added. The verse repeats words and the wording is awkward.
+- 135:29: Violence: archery exchange begins; HINSA caveat added.
+- 135:30: Violence: demons mock the ganas in battle; HINSA caveat added.
+- 135:31: Violence: arrows pierce armour; HINSA caveat added.
+- 135:32: Violence: threats and attack; HINSA caveat added.
+- 135:33: Violence: gana-asura fighting; HINSA caveat added.
+- 135:34: Violence: city crowded with combatants; HINSA caveat added.
+- 135:35: Violence: arrow-rain; HINSA caveat added. Second line repeats a word; शरदुर्दिनम् read as शर+दुर्दिनम्.
+- 135:36: Violence: wounds and bloodshed; HINSA caveat added; kept non-graphic.
+- 135:37: Violence: demons struck down in battle; HINSA caveat added. 'अष्टङ्क' is obscure.
+- 135:38: Verse repeats 135:18 almost verbatim; possible duplicated line in the edition. HINSA caveat added.
+- 135:39: War scene; HINSA caveat added. Tarakakhya here is a Tripura asura warrior.
+- 135:40: War scene; HINSA caveat added.
+- 135:41: War scene with gore kept brief; HINSA caveat added. The word 'kara' can mean hand or elephant trunk.
+- 135:42: War scene; HINSA caveat added. 'patan' in the text is a small slip for 'patanti'.
+- 135:43: War scene; HINSA caveat added. Speakers of the praise are siddhas, apsaras and charanas.
+- 135:44: War scene; HINSA caveat added.
+- 135:45: War scene; HINSA caveat added.
+- 135:46: War scene; HINSA caveat added.
+- 135:48: War scene; HINSA caveat added.
+- 135:49: War scene; HINSA caveat added. The comparison names the earlier Madhu and Narayana episode.
+- 135:50: War scene; HINSA caveat added.
+- 135:51: War scene; HINSA caveat added. The sentence runs on into the next verse; read the two together.
+- 135:52: War scene; HINSA caveat added.
+- 135:53: War scene; HINSA caveat added.
+- 135:54: War scene; HINSA caveat added.
+- 135:55: War scene; HINSA caveat added.
+- 135:56: War scene; HINSA caveat added. The slain daitya is Vidyunmali by context.
+- 135:57: War scene; HINSA caveat added. Verb of the ganadhipas read as charging forward.
+- 135:58: War scene; HINSA caveat added.
+- 135:60: War scene; HINSA caveat added. 'Satarunam' read as the genitive plural of 'satarus' (with trees); the sense is certain.
+- 135:61: War scene; HINSA caveat added. The compound 'bhinna-pada-ankita-ananah' is hard to analyse exactly; the sense of wounded gana-chiefs is certain.
+- 135:62: War scene; HINSA caveat added.
+- 135:63: War scene (burning); HINSA caveat added, kept non-graphic.
+- 135:64: War scene; HINSA caveat added.
+- 135:65: War scene; HINSA caveat added. The list of illusory creatures runs on into the next verse; one or two names are of uncertain exact sense.
+- 135:66: War scene; HINSA caveat added.
+- 135:67: War scene; HINSA caveat added.
+- 135:68: War scene; HINSA caveat added. Sanskrit list of illusory forces is dense; read together with the preceding verses.
+- 135:69: Violence: battle of the gods against the asuras at Tripura; caveat added; first half-line slightly worn.
+- 135:70: Violence: battle; list of gods; caveat added.
+- 135:71: Violence: battle; Sanskrit slip (चोडुनाथः for च उडुनाथः), meaning certain; caveat added.
+- 135:72: Violence: battle similes; caveat added.
+- 135:73: Violence: battle; sentence continues into the next verse; caveat added.
+- 135:74: Violence: battle; sentence continues into the next verse; caveat added.
+- 135:75: Violence: battle; wounded asuras described briefly; caveat added.
+- 135:76: Violence: battle; text repeats 'शक्त्या च' (probable scribal duplication, sense unaffected); caveat added.
+- 135:77: Violence: battle; 'कालेन' and 'सुकेश' not fully identifiable from the verse alone; caveat added.
+- 135:78: Violence: battle; caveat added.
+- 135:79: Violence: Maya wounds Kumara; 'तारकासुतम्' read as 'son of Taraka'; caveat added.
+- 135:80: Violence: battle; speech of the asura Maya; caveat added.
+- 135:81: Violence: battle; speech of the asura Maya; caveat added.
+- 135:82: Violence: battle; the phrase सुतैरदित्या is worn, main sense certain; caveat added.
+- 135:83: Violence: battle; caveat added.
+- 136:1: First verse of a new chapter; the Sanskrit begins with the running title.
+- 136:3: Violence: refers to a slain asura; caveat added.
+- 136:6: Slightly worn phrase एकेषु त्रिषु, read as एतेषु त्रिषु; the sense is certain.
+- 136:13: Women simile (virtuous woman compared to water); STRI caveat added.
 
 
 # Second list (all-sense.json)
@@ -495,3 +659,36 @@ None.
 - 122:104: Mentions a sea of sura (liquor) as a cosmographic name only. Printed Hindi in source is misaligned and was ignored.
 - 123:2: Chapter 123 begins with a new island (name not given in this verse); printed Hindi absent. Geography list verse.
 - 123:3: Geography list verse; printed Hindi absent.
+- 133:1: Sanskrit begins with a stray page heading 'मत्स्य-पुराण १३३'; printed Hindi is misaligned (Narasimha passage) and was ignored.
+- 133:3: Printed Hindi is misaligned (Narasimha hymn) and was ignored; verse explained from the Sanskrit.
+- 133:5: Printed Hindi is misaligned (Narasimha hymn) and was ignored; verse explained from the Sanskrit.
+- 133:6: Violence: gods being slain by asuras; HINSA caveat added. Printed Hindi is misaligned and was ignored.
+- 133:9: Apsaras listed among stolen possessions; STRI caveat added. Printed Hindi misaligned, ignored.
+- 133:10: Printed Hindi misaligned, ignored.
+- 133:11: Printed Hindi misaligned, ignored.
+- 133:12: Wives listed among stolen possessions; STRI caveat added. Printed Hindi misaligned, ignored.
+- 133:13: Printed Hindi misaligned (it carries a colophon and the next chapter's opening) and was ignored; Sanskrit has no colophon.
+- 133:14: Violence: vow to burn Tripura; HINSA caveat added. Printed Hindi misaligned, ignored.
+- 133:15: Violence: preparation to burn Tripura with the danavas; HINSA caveat added. Printed Hindi misaligned, ignored.
+- 133:18: Printed Hindi misaligned, ignored.
+- 133:20: Printed Hindi misaligned, ignored.
+- 133:21: Printed Hindi misaligned, ignored.
+- 133:52: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:53: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:54: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:55: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:56: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:57: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:58: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:59: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:60: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:61: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:62: Last words of the Sanskrit (shayanam brahmanas tada) are unclear; sense given is tentative. Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:63: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:64: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:65: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:66: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:67: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:68: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:69: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:70: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
