@@ -47,14 +47,17 @@ export function OfflineScriptureToggle({ scriptureId, title }: { scriptureId: st
   ) : entry ? (
     <>
       <Check className="h-4 w-4" aria-hidden="true" />
+      <span>Saved offline ({formatBytes(entry.bytes)})</span>
+      <span aria-hidden="true">·</span>
       <span lang="hi" className="font-devanagari">ऑफ़लाइन सुरक्षित</span>
-      <span>· Saved offline ({formatBytes(entry.bytes)}) · tap to remove</span>
+      <span>· tap to remove</span>
     </>
   ) : (
     <>
       <Download className="h-4 w-4" aria-hidden="true" />
+      <span>Available offline</span>
+      <span aria-hidden="true">·</span>
       <span lang="hi" className="font-devanagari">ऑफ़लाइन सहेजें</span>
-      <span>· Available offline</span>
     </>
   );
 

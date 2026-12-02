@@ -18,7 +18,7 @@ const COLUMNS: Array<{ en: string; hi: string; links: FooterLink[] }> = [
     en: 'Read',
     hi: 'पठन',
     links: [
-      { href: '/scriptures/', en: 'Library', hi: 'ग्रन्थालय' },
+      { href: '/scriptures/', en: 'Library', hi: 'ग्रंथालय' },
       { href: '/scripture/bhagavadgita/', en: 'Bhagavad Gita', hi: 'भगवद्गीता' },
       { href: '/ashtavakra/', en: 'Ashtavakra Gita', hi: 'अष्टावक्र गीता' },
       { href: '/daily-verse/', en: 'Daily verse', hi: 'दैनिक श्लोक' },
@@ -62,7 +62,7 @@ export function SiteFooter() {
       <h2 id="footer-heading" className="sr-only">
         Footer
       </h2>
-      <div className="mx-auto max-w-content px-5 pb-24 pt-8 text-xs leading-relaxed sm:px-6 lg:pb-10">
+      <div className="mx-auto max-w-content px-gutter pb-24 pt-8 text-xs leading-relaxed lg:pb-10">
         <p className="border-b border-dharma-text/10 pb-5">
           <span lang="sa" className="text-subhead text-dharma-text">
             सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः ।

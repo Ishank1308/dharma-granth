@@ -222,7 +222,7 @@ export function SiteNav({
         data-library-verse-count={libraryVerses}
         data-theme-options={THEME_IDS.join(',')}
         data-title-folded={fold.folded && fold.title ? 'true' : undefined}
-        className="apple-bar sticky top-0 z-40 border-b transition-colors duration-200"
+        className="apple-bar sticky top-0 z-40 border-b transition-colors duration-fast"
         aria-label="Primary navigation"
       >
         <div className="mx-auto max-w-7xl px-3 sm:px-6 2xl:max-w-[1760px]">
@@ -270,7 +270,7 @@ export function SiteNav({
                     key={item.href}
                     href={item.href}
                     aria-current={isActive(item.href) ? 'page' : undefined}
-                    className={`relative whitespace-nowrap rounded-full px-2.5 2xl:px-3.5 py-1.5 text-footnote transition-all duration-200 ${
+                    className={`relative whitespace-nowrap rounded-full px-2.5 2xl:px-3.5 py-1.5 text-footnote transition-all duration-fast ${
                       isActive(item.href)
                         ? 'bg-dharma-saffron/15 font-semibold text-dharma-saffron shadow-[inset_0_1px_0_var(--glass-specular-top)] ring-1 ring-dharma-saffron/30'
                         : 'text-dharma-text/85 hover:bg-white/50 hover:text-dharma-text dark:hover:bg-white/10'

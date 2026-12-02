@@ -102,7 +102,7 @@ export default function ReadingPlansPage() {
     <main className="min-h-screen bg-dharma-bg text-dharma-text pb-20">
       {/* ── Header Banner ─────────────────────────────────────── */}
       <section className="border-b border-dharma-border bg-gradient-to-b from-amber-50/70 via-dharma-card to-dharma-bg dark:from-amber-950/20 py-12 px-5 sm:px-8">
-        <div className="mx-auto max-w-5xl">
+        <div className="mx-auto max-w-content">
           <Link
             href="/learn/"
             className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg text-xs font-semibold text-dharma-muted hover:text-dharma-text transition mb-4"
@@ -140,19 +140,19 @@ export default function ReadingPlansPage() {
           {/* /learn/paths/ was merged into this page; these jump links keep its two sections easy to find. */}
           <nav aria-label="Kinds of plans on this page" className="mt-4 flex flex-wrap gap-2 text-xs font-semibold">
             <a href="#reading-plans" className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-dharma-border bg-dharma-card px-3.5 py-2 text-dharma-text hover:border-saffron-400">
-              <span lang="hi" data-bi="hi" className="font-devanagari font-normal">दैनिक योजनाएँ</span>
-              <span data-bi="sep" aria-hidden="true">·</span>
               <span data-bi="en">Day-by-day plans</span>
+              <span data-bi="sep" aria-hidden="true">·</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari font-normal">दैनिक योजनाएँ</span>
             </a>
             <a href="#study-orders" className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-dharma-border bg-dharma-card px-3.5 py-2 text-dharma-text hover:border-saffron-400">
-              <span lang="hi" data-bi="hi" className="font-devanagari font-normal">पढ़ने के क्रम</span>
-              <span data-bi="sep" aria-hidden="true">·</span>
               <span data-bi="en">Study orders</span>
+              <span data-bi="sep" aria-hidden="true">·</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari font-normal">पढ़ने के क्रम</span>
             </a>
             <a href="#guided-readings" className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-dharma-border bg-dharma-card px-3.5 py-2 text-dharma-text hover:border-saffron-400">
-              <span lang="hi" data-bi="hi" className="font-devanagari font-normal">निर्देशित स्वाध्याय</span>
-              <span data-bi="sep" aria-hidden="true">·</span>
               <span data-bi="en">Guided readings</span>
+              <span data-bi="sep" aria-hidden="true">·</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari font-normal">निर्देशित स्वाध्याय</span>
             </a>
           </nav>
 
@@ -167,7 +167,7 @@ export default function ReadingPlansPage() {
       </section>
 
       {/* ── Main Content Area ─────────────────────────────────── */}
-      <div className="mx-auto max-w-5xl px-5 sm:px-8 py-8 space-y-8">
+      <div className="mx-auto max-w-content px-5 sm:px-8 py-8 space-y-8">
         {/* Plan Selector Tabs */}
         <section id="reading-plans" aria-label="Available reading plans" className="scroll-mt-24">
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -288,7 +288,7 @@ export default function ReadingPlansPage() {
               className="mt-2 h-2.5 w-full overflow-hidden rounded-full bg-dharma-border/70"
             >
               <div
-                className="h-full rounded-full bg-saffron-600 transition-all duration-300"
+                className="h-full rounded-full bg-saffron-600 transition-all duration-standard"
                 style={{ width: `${completionPercent}%` }}
               />
             </div>

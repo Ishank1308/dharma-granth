@@ -31,7 +31,7 @@ test('Ashtavakra index uses standard scripture breadcrumbs and responsive chapte
   await page.goto('/ashtavakra/');
 
   const breadcrumbs = page.getByRole('navigation', { name: 'Breadcrumb' });
-  await expect(breadcrumbs.getByRole('link', { name: 'Scriptures' })).toHaveAttribute('href', '/scriptures/');
+  await expect(breadcrumbs.getByRole('link', { name: 'Library' })).toHaveAttribute('href', '/scriptures/');
   const chapters = page.locator('#chapters');
   await expect(chapters.getByRole('heading', { name: /Adhyay \/ Sections/ })).toBeVisible();
   const cards = chapters.locator('ol > li');
@@ -47,7 +47,7 @@ test('Ashtavakra chapter shares scripture breadcrumb and reading header', async 
   await page.setViewportSize({ width: 320, height: 740 });
   await page.goto('/ashtavakra/1/');
   const breadcrumb = page.getByRole('navigation', { name: 'Breadcrumb' });
-  await expect(breadcrumb.getByRole('link', { name: 'Scriptures' })).toHaveAttribute('href', '/scriptures/');
+  await expect(breadcrumb.getByRole('link', { name: 'Library' })).toHaveAttribute('href', '/scriptures/');
   await expect(breadcrumb.getByRole('link', { name: 'अष्टावक्र गीता' })).toHaveAttribute('href', '/ashtavakra/');
   await expect(page.getByText('Sacred reading · पवित्र पाठ · अध्याय 1')).toBeVisible();
   await expect(page.locator('#verses')).toBeVisible();

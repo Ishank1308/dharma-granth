@@ -2,7 +2,7 @@
   "bhagavadgita": [
     {
       "id": 1,
-      "title": "Arjuna Visada Yoga",
+      "title": "Arjuna Vishada Yoga",
       "titleSanskrit": "अर्जुनविषादयोग",
       "verseCount": 47
     },
@@ -38,7 +38,7 @@
     },
     {
       "id": 7,
-      "title": "Gyaan Vigyana Yoga",
+      "title": "Jnana Vijnana Yoga",
       "titleSanskrit": "ज्ञानविज्ञानयोग",
       "verseCount": 30
     },
@@ -50,19 +50,19 @@
     },
     {
       "id": 9,
-      "title": "Raja Vidya Yoga",
+      "title": "Raja Vidya Raja Guhya Yoga",
       "titleSanskrit": "राजविद्याराजगुह्ययोग",
       "verseCount": 34
     },
     {
       "id": 10,
-      "title": "Vibhooti Yoga",
+      "title": "Vibhuti Yoga",
       "titleSanskrit": "विभूतियोग",
       "verseCount": 42
     },
     {
       "id": 11,
-      "title": "Vishwaroopa Darshana Yoga",
+      "title": "Vishvarupa Darshana Yoga",
       "titleSanskrit": "विश्वरूपदर्शनयोग",
       "verseCount": 55
     },
@@ -74,7 +74,7 @@
     },
     {
       "id": 13,
-      "title": "Ksetra Ksetrajna Vibhaaga Yoga",
+      "title": "Kshetra Kshetrajna Vibhaga Yoga",
       "titleSanskrit": "क्षेत्र-क्षेत्रज्ञविभागयोग",
       "verseCount": 35
     },
@@ -98,7 +98,7 @@
     },
     {
       "id": 17,
-      "title": "Sraddhatraya Vibhaga Yoga",
+      "title": "Shraddhatraya Vibhaga Yoga",
       "titleSanskrit": "श्रद्धात्रयविभागयोग",
       "verseCount": 28
     },

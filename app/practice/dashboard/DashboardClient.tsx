@@ -17,7 +17,7 @@ export function DashboardClient() {
   return (
     <main className="min-h-screen bg-dharma-bg">
       <section className="border-b border-dharma-border bg-gradient-to-b from-amber-50/70 via-dharma-card to-dharma-bg py-12 text-dharma-text dark:from-amber-950/20 sm:py-14">
-        <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 sm:flex-row sm:items-end sm:justify-between sm:px-6">
+        <div className="mx-auto flex max-w-content flex-col gap-6 px-4 sm:flex-row sm:items-end sm:justify-between sm:px-6">
           <div className="fade-up-in">
             <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-saffron-700 dark:text-saffron-400">
               Private study space · निजी स्वाध्याय
@@ -40,7 +40,7 @@ export function DashboardClient() {
         </div>
       </section>
 
-      <div className="mx-auto max-w-6xl space-y-6 px-4 py-6 sm:px-6 sm:py-8">
+      <div className="mx-auto max-w-content space-y-6 px-4 py-6 sm:px-6 sm:py-8">
         <PracticeSubNav />
         <WellbeingSnapshot />
         <DailyDharmaDashboard />

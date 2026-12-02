@@ -40,7 +40,7 @@ export function RelationshipExplorer({ concepts, relations }: { concepts: Explor
   const at = (id: string) => pos(Math.max(0, concepts.findIndex((c) => c.id === id)));
 
   return (
-    <main id="main" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
+    <main id="main" className="mx-auto max-w-content px-4 py-8 sm:px-6">
       <nav aria-label="Breadcrumb" className="text-sm text-dharma-muted">
         <ol className="flex flex-wrap items-center gap-1">
           <li><Link href="/concepts" className="inline-flex min-h-[44px] items-center underline underline-offset-2">Concepts</Link></li>

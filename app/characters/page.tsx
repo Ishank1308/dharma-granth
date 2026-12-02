@@ -50,7 +50,7 @@ export default function CharactersPage() {
       <CharacterGroups />
 
       {/* ── Interactive Map ──────────────────────────────────────── */}
-      <section id="characters-map" aria-labelledby="characters-map-heading" className="relative z-10 mx-auto max-w-7xl scroll-mt-24 px-gutter pb-20 pt-14">
+      <section id="characters-map" aria-labelledby="characters-map-heading" className="relative z-10 mx-auto max-w-wide scroll-mt-24 px-gutter pb-20 pt-14">
         <SectionTitle
           id="characters-map-heading"
           title="Relationship map"

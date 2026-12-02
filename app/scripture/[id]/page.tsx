@@ -176,7 +176,7 @@ export default async function ScripturePage(props: PageProps) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
-      { '@type': 'ListItem', position: 2, name: 'Scriptures', item: `${siteUrl}/scriptures` },
+      { '@type': 'ListItem', position: 2, name: 'Library', item: `${siteUrl}/scriptures/` },
       { '@type': 'ListItem', position: 3, name: meta.title, item: `${siteUrl}/scripture/${meta.id}` },
     ],
   };
@@ -198,7 +198,7 @@ export default async function ScripturePage(props: PageProps) {
       {/* The scripture opens like a book, in its own colours and emblem (lib/scripture-vibes). */}
       <section className="scripture-vibe-hero relative isolate overflow-hidden border-b border-dharma-border/60 py-6 text-dharma-text sm:py-10" style={{ '--cover-1': vibe.cover[0], '--cover-2': vibe.cover[1], '--cover-3': vibe.cover[2] } as CSSProperties}>
         <Motif id={vibe.motif} className="pointer-events-none absolute -right-10 -top-10 -z-10 h-[420px] w-[420px] text-[color:var(--cover-2)] opacity-[0.07]" />
-        <div className="relative mx-auto grid max-w-5xl grid-cols-1 items-center gap-8 px-6 lg:grid-cols-[1fr_auto]">
+        <div className="relative mx-auto grid max-w-content grid-cols-1 items-center gap-8 px-gutter lg:grid-cols-[1fr_auto]">
         {/* Title and description first; on phones the book illustration follows them. */}
         <div>
           <FadeUp>
@@ -212,7 +212,7 @@ export default async function ScripturePage(props: PageProps) {
                 <li aria-hidden="true"><ChevronRight className="h-4 w-4" /></li>
                 <li>
                   <Link href="/scriptures/" className="rounded-md px-1 py-1 transition hover:text-saffron-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500">
-                    Scriptures
+                    Library
                   </Link>
                 </li>
                 <li aria-hidden="true"><ChevronRight className="h-4 w-4" /></li>
@@ -241,15 +241,15 @@ export default async function ScripturePage(props: PageProps) {
               <div className="mt-4 flex flex-wrap items-center gap-2.5">
                 <Link
                   href={`/scripture/${meta.id}/chapter/${firstReadableChapter.id}/`}
-                  className="focus-ring inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-saffron-700 px-5 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-saffron-800"
+                  className="apple-pill focus-ring gap-2 px-5 text-sm font-bold"
                 >
-                  <span lang="hi" data-bi="hi">पढ़ना शुरू करें</span><span data-bi="sep"> · </span><span data-bi="en">Start reading</span> <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                  <span data-bi="en">Start reading</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">पढ़ना शुरू करें</span> <ChevronRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
                 <a
                   href="#contents-heading"
-                  className="focus-ring inline-flex min-h-11 items-center justify-center rounded-full border border-dharma-border bg-dharma-card px-4 py-2.5 text-sm font-semibold text-dharma-text transition hover:border-dharma-saffron"
+                  className="focus-ring inline-flex min-h-11 items-center justify-center gap-1 rounded-full border border-dharma-border bg-dharma-card px-4 py-2.5 text-sm font-semibold text-dharma-text transition hover:border-dharma-saffron"
                 >
-                  <span lang="hi" data-bi="hi">अध्याय सूची</span><span data-bi="sep"> · </span><span data-bi="en">Browse chapters</span>
+                  <span data-bi="en">Browse chapters</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">अध्याय सूची</span>
                 </a>
               </div>
             )}
@@ -285,7 +285,7 @@ export default async function ScripturePage(props: PageProps) {
       </section>
 
       {meta.id === 'bhagavadgita' && (
-        <div className="mx-auto max-w-5xl px-6 pt-6">
+        <div className="mx-auto max-w-content px-gutter pt-6">
           <div className="relative overflow-hidden rounded-3xl border border-saffron-500/40 bg-gradient-to-r from-saffron-500/15 via-amber-500/10 to-transparent p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xs">
             <div className="space-y-1">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-saffron-500/40 bg-saffron-500/20 px-3 py-0.5 text-xs font-bold text-saffron-900 dark:text-saffron-200">
@@ -300,7 +300,7 @@ export default async function ScripturePage(props: PageProps) {
             </div>
             <Link
               href="/practice/gita-sankalpa/"
-              className="shrink-0 inline-flex items-center gap-2 rounded-2xl bg-saffron-700 hover:bg-saffron-800 text-white px-5 py-3 text-xs sm:text-sm font-bold shadow-xs transition"
+              className="apple-pill focus-ring shrink-0 gap-2 px-5 text-xs font-bold sm:text-sm"
             >
               <span>संकल्प लें · Begin Sankalpa</span>
               <ChevronRight className="h-4 w-4" />
@@ -309,7 +309,7 @@ export default async function ScripturePage(props: PageProps) {
         </div>
       )}
 
-      <div className="mx-auto max-w-5xl px-6 pb-10 pt-5 sm:pt-7">
+      <div className="mx-auto max-w-content px-gutter pb-10 pt-5 sm:pt-7">
         <IllustratedChapterHighlights scriptureId={meta.id} chapters={chapterPreviews} />
         <ScriptureContents
           scriptureId={meta.id}

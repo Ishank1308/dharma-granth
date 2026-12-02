@@ -20,7 +20,7 @@ export function PathwayDetailClient({
   related: Array<{ slug: string; titleEn: string; titleHi: string; questionEn: string }>;
 }) {
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8 pb-20 relative z-10">
+    <div className="max-w-content mx-auto px-4 sm:px-6 py-8 pb-20 relative z-10">
       {/* Contemplative Sage Aura Backdrop */}
       <div
         aria-hidden="true"

@@ -1,5 +1,6 @@
 'use client';
 
+import { FestivalIcon } from './FestivalIcon';
 import { useEffect, useState, type CSSProperties } from 'react';
 import Link from 'next/link';
 import { CalendarDays, Circle, Moon } from 'lucide-react';
@@ -53,7 +54,7 @@ export function FestivalsOpening() {
   const when = next ? away(next.daysAway) : null;
 
   return (
-    <section aria-labelledby="festivals-coming-heading" className="relative z-10 mx-auto max-w-7xl px-gutter pt-8">
+    <section aria-labelledby="festivals-coming-heading" className="relative z-10 mx-auto max-w-wide px-gutter pt-8">
       <h2 id="festivals-coming-heading" className="sr-only">
         <span data-bi="en">Coming up</span> <span lang="hi" data-bi="hi">आगामी पर्व</span>
       </h2>
@@ -66,7 +67,7 @@ export function FestivalsOpening() {
           >
             {next && when ? (
               <>
-                {detail && <span className="bento-glyph" aria-hidden="true">{detail.icon}</span>}
+                {detail && <span className="bento-glyph" aria-hidden="true"><FestivalIcon id={detail.id} className="h-full w-full" /></span>}
                 <p className="bento-kicker">
                   {next.daysAway === 0 ? <Bi en="Today" hi="आज का पर्व" /> : <Bi en="Next festival" hi="आगामी पर्व" />}
                 </p>

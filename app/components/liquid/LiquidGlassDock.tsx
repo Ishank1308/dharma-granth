@@ -117,13 +117,13 @@ export function LiquidGlassDock({ mode, onModeChange, pinned = false }: Props) {
       className={`${reduce ? '' : 'chrome-rise transition-[transform,opacity] duration-[var(--duration-base)] ease-[var(--ease-out)]'} liquid-dock fixed z-40 flex justify-center max-lg:inset-x-0`}
     >
       <div className="liquid-glass relative flex items-center gap-0.5 p-1.5 max-lg:w-full max-lg:justify-around max-lg:rounded-none max-lg:pb-[calc(0.375rem+env(safe-area-inset-bottom,0px))] lg:flex-col lg:rounded-[2rem]">
-        <DockButton active={mode === 'samhita'} label="Saṁhitā" hintHi="पठन" sublabel="संहिता · Read" onClick={() => onModeChange('samhita')}>
+        <DockButton active={mode === 'samhita'} label="Read" hintHi="पठन" sublabel="संहिता · Saṁhitā, the verses alone" onClick={() => onModeChange('samhita')}>
           <BookOpen className="h-[18px] w-[18px]" aria-hidden="true" />
         </DockButton>
-        <DockButton active={mode === 'anvaya'} label="Anvaya" hintHi="शब्दार्थ" sublabel="अन्वय · Word by word" onClick={() => onModeChange('anvaya')}>
+        <DockButton active={mode === 'anvaya'} label="Words" hintHi="शब्दार्थ" sublabel="अन्वय · Anvaya, word by word" onClick={() => onModeChange('anvaya')}>
           <Languages className="h-[18px] w-[18px]" aria-hidden="true" />
         </DockButton>
-        <DockButton active={mode === 'bhashya'} label="Bhāṣya" hintHi="व्याख्या" sublabel="भाष्य · Commentary" onClick={() => onModeChange('bhashya')}>
+        <DockButton active={mode === 'bhashya'} label="Explain" hintHi="व्याख्या" sublabel="भाष्य · Bhāṣya, the commentary" onClick={() => onModeChange('bhashya')}>
           <MessageSquareQuote className="h-[18px] w-[18px]" aria-hidden="true" />
         </DockButton>
         <span aria-hidden="true" className="my-1 h-px w-7 bg-separator max-lg:hidden" />

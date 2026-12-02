@@ -125,7 +125,7 @@ export default function PurnimaPage() {
         <div className="absolute right-[12%] top-24 w-[520px] h-[340px] rounded-full bg-radial from-amber-400/20 via-orange-400/10 to-transparent blur-3xl" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-gutter pt-6">
+      <div className="mx-auto max-w-content px-gutter pt-6">
         <Breadcrumbs
           items={[
             { label: 'Home', href: '/' },

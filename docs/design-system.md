@@ -57,10 +57,19 @@ Page rhythm:
 | --- | --- | --- |
 | `px-gutter` | `--space-gutter` | 20 → 24px side gutter |
 | `py-section`, `pt-section` | `--space-section` | 56 → 96px between sections |
-| `max-w-content` | `--width-content` | 980px, the content column |
+| `max-w-content` | `--width-content` | 1040px, the page column for most pages |
+| `max-w-wide` | `--width-wide` | 1280px, catalogue grids only (Library, Festivals, Characters, Concepts) |
 | `max-w-reading` | `--width-reading` | 760px, the reading column |
 | `max-w-text` | `--width-text` | 680px, a paragraph's measure |
 | `min-h-tap` | `--tap-target` | 44px, the smallest touch target |
+
+`npm run check:tokens` (also a CI step) warns when a file adds a hard-coded text size, radius,
+shadow, duration or hex colour (`text-[13px]`, `rounded-[18px]`, `bg-[#fdf6e3]`, and Tailwind's
+numeric `duration-300`, which Reduce Motion cannot shorten) beyond
+`scripts/design-token-baseline.json`. After replacing some with tokens, run it with `--update` to
+lock the lower count in.
+
+A page uses one of two widths, so titles line up as you move between tabs: `max-w-content px-gutter` (Home, the book pages, Panchang, Mantras, Learn, Practice, Ask, the footer) or `max-w-wide px-gutter` for a catalogue grid. Do not add a third (`max-w-5xl`, `max-w-6xl`, `max-w-[1180px]`).
 
 ## Corner radii
 
@@ -199,7 +208,10 @@ React pieces:
   mirrored on `<html data-ui-lang>`) shows one of them. `PageHeader`, `SectionTitle`, `Eyebrow`
   and the footer mark theirs already; a Sanskrit phrase beside an English title is not its
   translation and stays unmarked. Both halves stay in the HTML. The rules are under
-  "Two-language labels" in `components.css`.
+  "Two-language labels" in `components.css`. One order everywhere: English, then " · ", then
+  Hindi (`Library · ग्रंथालय`), never Hindi first and never Hindi in brackets. Call a place by one
+  name in every spot that links to it (the header, phone tab bar, footer, breadcrumbs and
+  structured data all say Library for `/scriptures/`).
 - `Bento`, `BentoCell` and `Bi` (`app/components/bento/Bento.tsx`): the opening of a hub page, one
   large tile for the reader's next step beside two or three smaller ones, then the full list
   (Learn, Sadhana, Festivals, Characters). The grid is 2 columns on a phone and 4 from 768px; a
@@ -237,6 +249,10 @@ React pieces:
 | `ease-in-soft` | `--ease-in` | | Things leaving |
 | `ease-in-out-soft` | `--ease-in-out` | | Things moving across |
 | `ease-spring` | `--motion-spring` | | A real spring (CSS `linear()`), for settles and presses |
+
+Use the duration tokens, not Tailwind's numbers: `duration-fast` for 150 to 200ms, `duration-standard` for 300,
+`duration-base` for 500, `duration-deliberate` for 700, `duration-slow` for 1000. Under Reduce Motion the tokens
+fall to 1ms, so every transition stills with no extra rule.
 
 Classes in `motion.css`:
 

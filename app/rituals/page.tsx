@@ -130,7 +130,7 @@ export default function RitualsPage() {
       />
 
       {/* Featured Upakarma Deep-Dive Guide */}
-      <section className="mx-auto max-w-7xl px-gutter pt-4 pb-6">
+      <section className="mx-auto max-w-wide px-gutter pt-4 pb-6">
         <Link
           href="/rituals/upakarma/"
           className="focus-ring apple-card group block rounded-card border border-saffron-500/35 bg-gradient-to-r from-amber-500/10 via-saffron-500/5 to-dharma-card p-5 sm:p-6 shadow-xs hover:border-saffron-500 transition-all"
@@ -138,14 +138,14 @@ export default function RitualsPage() {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="space-y-1.5">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-saffron-500/15 text-saffron-800 dark:text-saffron-300 font-semibold text-xs">
-                <span lang="hi" data-bi="hi" className="font-devanagari">विशेष वैदिक दर्शिका</span>
-                <span data-bi="sep" aria-hidden="true">·</span>
                 <span data-bi="en">Featured Vedic Manual</span>
+                <span data-bi="sep" aria-hidden="true">·</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">विशेष वैदिक दर्शिका</span>
               </span>
               <h2 className="text-title-3 font-serif font-bold text-dharma-text group-hover:text-dharma-saffron transition">
-                <span lang="hi" data-bi="hi" className="font-devanagari">श्रावणी उपाकर्म एवं यज्ञोपवीत संस्कार विधान</span>
-                <span data-bi="sep" aria-hidden="true"> (</span>
                 <span data-bi="en">Upakarma Guide</span>
+                <span data-bi="sep" aria-hidden="true"> (</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">श्रावणी उपाकर्म एवं यज्ञोपवीत संस्कार विधान</span>
                 <span data-bi="sep" aria-hidden="true">)</span>
               </h2>
               <p lang="hi" className="font-devanagari text-xs sm:text-sm text-dharma-muted max-w-2xl leading-relaxed">
@@ -161,7 +161,7 @@ export default function RitualsPage() {
       </section>
 
       {/* Search & Category Filter Bar */}
-      <section aria-label="अनुष्ठान खोज व श्रेणी" className="mx-auto max-w-7xl px-gutter pb-6">
+      <section aria-label="अनुष्ठान खोज व श्रेणी" className="mx-auto max-w-wide px-gutter pb-6">
         <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
           <div
             role="group"
@@ -182,9 +182,9 @@ export default function RitualsPage() {
                       : 'border-dharma-border bg-dharma-card text-dharma-muted hover:border-saffron-400 hover:text-dharma-text'
                   }`}
                 >
-                  <span lang="hi" data-bi="hi" className="font-devanagari">{cat.labelHi}</span>
-                  <span data-bi="sep" aria-hidden="true" className="opacity-60">·</span>
                   <span data-bi="en">{cat.labelEn}</span>
+                  <span data-bi="sep" aria-hidden="true" className="opacity-60">·</span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">{cat.labelHi}</span>
                 </button>
               );
             })}
@@ -215,7 +215,7 @@ export default function RitualsPage() {
       </section>
 
       {/* Ritual Grid */}
-      <section className="mx-auto max-w-7xl px-gutter pb-20">
+      <section className="mx-auto max-w-wide px-gutter pb-20">
         {filteredRituals.length === 0 ? (
           <div className="rounded-card border border-dharma-border bg-dharma-card p-8 text-center">
             <p lang="hi" className="font-devanagari text-base font-semibold text-dharma-text">
@@ -416,9 +416,9 @@ function RitualDetail({ ritual, onClose, onStartPuja }: { ritual: Ritual; onClos
               <AlertTriangle className="w-5 h-5 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" aria-hidden="true" />
               <div>
                 <p className="text-xs font-bold text-amber-900 dark:text-amber-200 uppercase mb-1">
-                  <span lang="hi" data-bi="hi" className="font-devanagari">चेतावनी: दीक्षा/निर्देशन आवश्यक</span>
-                  <span data-bi="sep" aria-hidden="true"> (</span>
                   <span data-bi="en">Initiation Guidance</span>
+                  <span data-bi="sep" aria-hidden="true"> (</span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">चेतावनी: दीक्षा/निर्देशन आवश्यक</span>
                   <span data-bi="sep" aria-hidden="true">)</span>
                 </p>
                 <p lang="hi" className="font-devanagari text-sm text-dharma-text leading-relaxed">
@@ -519,9 +519,9 @@ function Section({
       <h3 className="text-xs font-bold text-dharma-muted uppercase tracking-wider mb-2.5 flex items-center gap-1.5">
         <Icon className="w-3.5 h-3.5 text-dharma-saffron" aria-hidden="true" />
         <span>
-          <span lang="hi" data-bi="hi" className="font-devanagari">{titleHi}</span>
-          <span data-bi="sep" aria-hidden="true"> (</span>
           <span data-bi="en">{titleEn}</span>
+          <span data-bi="sep" aria-hidden="true"> (</span>
+          <span lang="hi" data-bi="hi" className="font-devanagari">{titleHi}</span>
           <span data-bi="sep" aria-hidden="true">)</span>
         </span>
       </h3>

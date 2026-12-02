@@ -144,7 +144,7 @@ export function PracticeDashboard() {
             </section>
 
             {/* Parent heading for the tool cards' h3s. */}
-            <h2 className="sr-only"><span lang="hi" data-bi="hi">साधन</span><span data-bi="sep"> · </span><span data-bi="en">Practice tools</span></h2>
+            <h2 className="sr-only"><span data-bi="en">Practice tools</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">साधन</span></h2>
 
             {/* Daily verse (if enabled) — unified with Homepage 3-step Sankalpa Bento */}
             {on('verse') && (

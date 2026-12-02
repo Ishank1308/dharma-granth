@@ -56,7 +56,7 @@ export function MobileReadingProgress({
           : `श्लोक ${verseLabel}, क्रम ${position} / ${totalVerses}, ${percent}% · Verse ${verseLabel}, position ${position} of ${totalVerses}`}
       >
         <div
-          className="h-full origin-left bg-dharma-saffron transition-transform duration-300 ease-out motion-reduce:transition-none"
+          className="h-full origin-left bg-dharma-saffron transition-transform duration-standard ease-out motion-reduce:transition-none"
           style={{ transform: `scaleX(${(percent ?? 0) / 100})` }}
         />
       </div>

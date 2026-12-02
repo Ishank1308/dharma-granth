@@ -90,7 +90,7 @@ export default function MuhurtaPage() {
 
       {/* Hero Header */}
       <section className="relative overflow-hidden border-b border-dharma-border bg-gradient-to-b from-saffron-500/10 via-amber-500/5 to-transparent pt-10 pb-12 z-10">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        <div className="max-w-content mx-auto px-4 sm:px-6">
           {/* Breadcrumbs */}
           <nav className="flex items-center gap-1.5 text-xs text-dharma-muted mb-4">
             <Link href="/" className="hover:text-saffron-600 transition">
@@ -142,7 +142,7 @@ export default function MuhurtaPage() {
       <PanchangLimbSwitcher activeLimb="muhurta" />
 
       {/* Main Interactive Matrix */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-8 relative z-10" aria-label="Muhurta Decision Matrix">
+      <section className="max-w-content mx-auto px-4 sm:px-6 pt-8 relative z-10" aria-label="Muhurta Decision Matrix">
         <MuhurtaMatrixClient
           initialPanchang={{
             isoDate: panchang.isoDate,

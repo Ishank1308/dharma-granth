@@ -44,7 +44,7 @@ export default function PanchangPage() {
       <PanchangCosmos />
 
       {/* ─── MAIN CALENDAR INTERFACE ──────────────────────────────────────── */}
-      <section className="relative mx-auto max-w-6xl px-gutter -mt-6 sm:-mt-8 pb-10 sm:pb-16 z-10">
+      <section className="relative mx-auto max-w-content px-gutter -mt-6 sm:-mt-8 pb-10 sm:pb-16 z-10">
         <ObservanceNotice className="mb-4 bg-dharma-bg/90 backdrop-blur-md" />
         <PanchangCalendar />
         <InteractiveKalaStudio />
@@ -153,7 +153,7 @@ export default function PanchangPage() {
             ))}
           </div>
 
-          <div className="reveal-grid fluid-grid-xs mt-5 sm:mt-8">
+          <div className="reveal-grid fluid-grid-xs fluid-grid-five mt-5 sm:mt-8">
             {/* 1. 16 Tithis Master Directory Banner */}
             <div className="apple-card rounded-2xl border border-dharma-border bg-dharma-card bg-gradient-to-br from-amber-500/10 via-saffron-500/5 to-transparent p-5 flex flex-col justify-between gap-4">
               <div className="space-y-1">
@@ -314,7 +314,7 @@ export default function PanchangPage() {
           <div className="mt-6 rounded-3xl border border-blue-500/40 bg-gradient-to-br from-blue-500/15 via-indigo-500/10 to-transparent p-4 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-xs">
             <div className="space-y-2">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1 rounded-full border border-blue-500/40 bg-blue-500/20 px-3 py-0.5 text-xs font-bold text-blue-900 dark:text-blue-200">
+                <span className="inline-flex items-center gap-1 rounded-full border border-saffron-500/40 bg-saffron-500/15 px-3 py-0.5 text-xs font-bold text-saffron-900 dark:text-saffron-200">
                   <Compass className="w-3.5 h-3.5" />
                   <span>Panchanga-Shuddhi · मुहूर्त निर्णय तालिका</span>
                 </span>
@@ -332,7 +332,7 @@ export default function PanchangPage() {
             <div className="shrink-0 self-start md:self-center">
               <Link
                 href="/panchang/muhurta/"
-                className="inline-flex min-h-[44px] items-center gap-2 rounded-2xl bg-blue-700 hover:bg-blue-800 text-white px-5 py-3 text-sm font-bold transition shadow-xs"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-2xl bg-saffron-700 hover:bg-saffron-800 text-white px-5 py-3 text-sm font-bold transition shadow-xs"
               >
                 <span>Open Muhurta Calendar</span>
                 <ArrowRight className="w-4 h-4" />
@@ -371,7 +371,7 @@ export default function PanchangPage() {
           <SectionTitle id="panchang-faq" title="Questions" titleHi="जिज्ञासा" />
           <div className="apple-group">
             {FAQ.map((f) => (
-              <details key={f.q} className="apple-row group block !py-0 [&_summary::-webkit-details-marker]:hidden">
+              <details key={f.q} className="fold-ease apple-row group block !py-0 [&_summary::-webkit-details-marker]:hidden">
                 <summary className="flex min-h-[52px] cursor-pointer items-center justify-between gap-3 text-callout text-dharma-text">
                   <span>{f.q}</span>
                   <span aria-hidden="true" className="apple-chevron transition group-open:rotate-90">›</span>

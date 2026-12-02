@@ -193,7 +193,7 @@ export default function BookmarksAndAnnotationsPage() {
   }, [highlights, selectedTagFilter, kindFilter]);
 
   return (
-    <main className="min-h-screen py-8 sm:py-12 px-4 sm:px-6 max-w-7xl mx-auto">
+    <main className="min-h-screen py-8 sm:py-12 px-4 sm:px-6 max-w-wide mx-auto">
       <PracticeSubNav className="mb-6" />
       {/* Sanctuary Header */}
       <header className="relative isolate mb-8 overflow-hidden rounded-[28px] border border-dharma-border bg-dharma-card/90 p-5 shadow-sm sm:p-8">

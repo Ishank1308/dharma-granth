@@ -1,21 +1,11 @@
 'use client';
 
 import Link from 'next/link';
-import {
-  Bird,
-  ChevronRight,
-  CircleDot,
-  Compass,
-  Flame,
-  Flower2,
-  Scale,
-  Sparkles,
-  Sun,
-  Sunrise,
-} from 'lucide-react';
+import { Bird, ChevronRight, Compass, Flower2, Scale, Sparkles } from 'lucide-react';
 import { triggerTactileFeedback } from '@/lib/haptics';
 
-/** Content-first entry points. No mood profiling or stored user preference. */
+/** Content-first entry points. No mood profiling or stored user preference. Daily practice
+ * (japa, Panchang, mantras) has its own block further down the page, so only life questions are here. */
 const HOME_GUIDES = [
   {
     id: 'inquiry',
@@ -31,26 +21,12 @@ const HOME_GUIDES = [
       { Icon: Sparkles, hindi: 'आत्मज्ञान', english: 'Self-knowledge', href: '/wisdom-pathways/upanishads-on-self/' },
     ],
   },
-  {
-    id: 'practice',
-    icon: Sunrise,
-    hindi: 'दैनिक साधना',
-    english: 'Daily practice',
-    accent: 'bg-dharma-gold/5',
-    iconAccent: 'bg-dharma-gold/10 text-dharma-saffron',
-    links: [
-      { Icon: CircleDot, hindi: '108 जप साधना', english: 'Japa practice', href: '/practice/' },
-      { Icon: Sunrise, hindi: 'आज का पंचांग', english: 'Daily Panchang', href: '/panchang/' },
-      { Icon: Flame, hindi: 'महामृत्युंजय मन्त्र', english: 'Mahamrityunjaya', href: '/mantras/mahamrityunjaya/' },
-      { Icon: Sun, hindi: 'गायत्री मन्त्र', english: 'Gayatri Mantra', href: '/mantras/gayatri-mantra/' },
-    ],
-  },
 ] as const;
 
 export function HomeInquiryChips() {
   return (
-    <div className="mt-6 grid gap-4 lg:grid-cols-2 lg:gap-5">
-      {HOME_GUIDES.map((guide, index) => (
+    <div className="mt-6">
+      {HOME_GUIDES.map((guide) => (
         <nav
           key={guide.id}
           aria-labelledby={'home-guide-' + guide.id}
@@ -67,11 +43,8 @@ export function HomeInquiryChips() {
                 <span data-bi="en" data-bi-lead className="mt-0.5 block text-xs font-normal text-dharma-muted">{guide.english}</span>
               </h3>
             </div>
-            <span aria-hidden="true" className="text-xs font-semibold tabular-nums text-dharma-muted">
-              0{index + 1} / 02
-            </span>
           </div>
-          <ul className="relative mt-4 grid gap-2 sm:grid-cols-2">
+          <ul className="relative mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
             {guide.links.map((item) => (
               <li key={item.href} className="min-w-0">
                 <Link

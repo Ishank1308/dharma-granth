@@ -130,6 +130,12 @@
     line-height: 1;
     pointer-events: none;
 }
+/* A drawn icon as the glyph (FestivalIcon) takes the glyph's size and the card's hue. */
+.bento-glyph:has(> svg) {
+    width: 1em;
+    height: 1em;
+    color: color-mix(in srgb, var(--card-hue, var(--tint)) 55%, transparent);
+}
 @media (min-width: 768px) {
     .bento-glyph {
         font-size: 4.5rem;
