@@ -1,6 +1,6 @@
 # Matsya Purana व्याख्या: review note (cumulative)
 
-**Status:** 360 verses not yet on master are ready to publish (22:89 to 32:9), files mpv000 to mpv072, out of 3,431 missing in this part (chapters 7 to 99; chapters 100 to 176 and the Sense verses are in part-b/ from another thread). Confidence: 354 high, 6 low, 0 medium. More parts follow, one run at a time. Keys are plain `chapter:verse` (site chapter = adhyaya; chapters 1 to 6 have no verses). Keys already on master (checked at f2401e8f) are left out: 722 in this rebuild.
+**Status:** 720 verses not yet on master are ready to publish (22:89 to 44:67), files mpv000 to mpv096, out of 3,431 missing in this part (chapters 7 to 99; chapters 100 to 176 and the Sense verses are in part-b/ from another thread). Confidence: 703 high, 17 low, 0 medium. More parts follow, one run at a time. Keys are plain `chapter:verse` (site chapter = adhyaya; chapters 1 to 6 have no verses). Keys already on master (checked at f2401e8f) are left out: 722 in this rebuild.
 
 **How checked:** every entry was drafted from the Sanskrit by one writer and verified by a separate reader against the Sanskrit and the chapter (speaker, meaning, quoted words, outside quotations, invented detail, theology, caveats, warmth), who set high or low. Every file passed `chkv.sh` and ran cleanly at handover. Because the larger model had hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for Kurma. The e-text has almost no printed Hindi and few speaker labels, so every entry is translated from the Sanskrit. The two model entries (7:1, 7:2) were written by the lead and verified separately.
 
@@ -12,17 +12,28 @@
 - 25:51: Second half of the verse is syntactically ambiguous (ब्राह्मीं/आसुरी माया, त्वयि स्थिते); the text says so plainly. Mentions the killing and the surā briefly.
 - 27:32: Sanskrit is terse and ambiguous (गायना, who 'I' is, subject of सा प्राह); marked low. Read verses 32 to 35 together.
 - 31:17: Second half of the verse is uncertain in sense; low confidence, editor should check the Sanskrit text.
+- 32:35: Sanskrit terse and possibly corrupt; speaker and exact sense uncertain; explanation says so.
+- 33:8: The middle phrase 'पापान्मातुलसम्बन्धात्' is obscure; its sense is only a guess.
+- 33:24: Curse text; the word 'agni-praskandana-gata' is unclear, so confidence is low. Narrated, not endorsed.
+- 39:10: Corrupt phrase (tava tarayā) in the second line and unclear subject in the first; brief, non-graphic note on conception.
+- 40:15: Obscure pada 'असितं सितकर्मस्थं'; sense given tentatively.
+- 41:4: Text is corrupt ('तदपत् ह्यमाहुः'); sense given tentatively.
+- 41:12: Text partly corrupt ('ब्राह्मणी वीरपत्नी'); VARNA caveat added.
+- 42:12: Last pada corrupt ('भविष्यम्'), reference of 'तस्य' unclear; phala-shruti ('infinite fruit'); sense only partly inferred.
+- 44:17: Verse text is syntactically uncertain; relation of the names not clear.
+- 44:49: Text is compressed and the usage of 'Bahyaka' is ambiguous between a wife's name and a clan; described cautiously.
+- 44:65: Subject of 'samutthitah' is not named; the first half is uncertain, the praise of Punarvasu is clear.
 
 ## Caveats added
 
-- **HINSA** (26): 23:37, 23:38, 23:39, 23:40, 23:41, 23:42, 23:43, 23:44, 23:45, 24:12, 24:23, 24:24, 24:25, 24:37, 24:38, 24:41, 24:49, 25:10, 25:11, 25:12, 25:31, 25:32, 25:39, 27:2, 29:4, 29:5
-- **PHAL** (9): 22:91, 22:92, 22:93, 22:94, 24:20, 24:26, 24:36, 25:2, 25:3
-- **VARNA** (16): 25:55, 25:62, 25:63, 27:10, 27:33, 27:34, 27:35, 29:24, 30:18, 30:19, 30:20, 30:23, 30:25, 30:26, 30:33, 32:5
-- **STRI** (24): 23:23, 23:24, 23:25, 23:26, 23:27, 23:29, 23:30, 23:31, 23:46, 24:6, 24:29, 24:59, 26:20, 30:35, 30:36, 31:5, 31:6, 31:9, 31:12, 31:13, 31:19, 31:21, 31:22, 31:23
-- **NARAK** (1): 25:59
-- **ATMA** (6): 25:35, 25:41, 25:46, 25:53, 29:9, 29:10
-- **NINDA** (2): 24:47, 24:48
-- **BALI** (1): 28:6
+- **HINSA** (33): 23:37, 23:38, 23:39, 23:40, 23:41, 23:42, 23:43, 23:44, 23:45, 24:12, 24:23, 24:24, 24:25, 24:37, 24:38, 24:41, 24:49, 25:10, 25:11, 25:12, 25:31, 25:32, 25:39, 27:2, 29:4, 29:5, 43:17, 43:18, 43:37, 43:40, 43:43, 43:44, 44:26
+- **PHAL** (26): 22:91, 22:92, 22:93, 22:94, 24:20, 24:26, 24:36, 25:2, 25:3, 32:39, 32:41, 35:10, 39:22, 40:7, 40:17, 41:9, 41:14, 42:2, 42:7, 42:12, 42:23, 42:27, 43:51, 43:52, 44:46, 44:59
+- **VARNA** (22): 25:55, 25:62, 25:63, 27:10, 27:33, 27:34, 27:35, 29:24, 30:18, 30:19, 30:20, 30:23, 30:25, 30:26, 30:33, 32:5, 32:22, 33:13, 34:5, 34:30, 41:11, 41:12
+- **STRI** (35): 23:23, 23:24, 23:25, 23:26, 23:27, 23:29, 23:30, 23:31, 23:46, 24:6, 24:29, 24:59, 26:20, 30:35, 30:36, 31:5, 31:6, 31:9, 31:12, 31:13, 31:19, 31:21, 31:22, 31:23, 32:21, 32:32, 32:33, 33:18, 34:11, 44:33, 44:34, 44:35, 44:50, 44:55, 44:66
+- **NARAK** (8): 25:59, 39:4, 39:6, 39:7, 39:8, 39:9, 39:19, 42:10
+- **ATMA** (8): 25:35, 25:41, 25:46, 25:53, 29:9, 29:10, 35:17, 40:16
+- **NINDA** (4): 24:47, 24:48, 33:13, 33:14
+- **BALI** (4): 28:6, 44:23, 44:27, 44:64
 
 ## Other entries with a review note
 
@@ -172,3 +183,135 @@
 - 32:5: Verse ranks the father as an elder and better twice-born; VARNA caveat added.
 - 32:7: Her description of an unnamed radiant sage; no support elsewhere in the story.
 - 32:8: Devayani accepts the story; text does not say how she later learns the truth.
+- 32:14: अर्थ-अंश 'ब्राह्मणः पिता' की वाक्य-रचना अस्पष्ट है; भाव निश्चित है।
+- 32:20: 'यदुक्तम्' अध्याय के पहले कथन की ओर संकेत करता है।
+- 32:21: Sharmishtha's own argument about a friend's husband; woman-related caveat added.
+- 32:22: Ranking of respect (Brahmin lady vs royal sage) is Sharmishtha's argument; varna caveat added.
+- 32:28: 'यातिवृत्तास्ति' का पाठ अनिश्चित है; अर्थ अनुमानित है।
+- 32:32: Yayati's self-defence about a woman's request for offspring; sensitive, not a rule of conduct; woman-related caveat added.
+- 32:33: Second self-justifying argument by Yayati; sensitive, kept brief; woman-related caveat added.
+- 32:39: Yayati promises merit and kingdom to the son who takes his old age; promise of merit, caveat added.
+- 32:41: The guru's promise of rule, long life and descendants; phala-shruti caveat added.
+- 33:1: The word 'द्विजः' at the end looks like a textual oddity; sense unaffected.
+- 33:13: Curse in anger describing peoples in demeaning terms; ninda and varna caveats added.
+- 33:14: Continuation of the curse; offensive terms for peoples and sexual conduct, kept brief; ninda caveat added.
+- 33:18: Women listed among enjoyments in Druhyu's reasoning; STRI caveat added.
+- 33:19: Curse by a father on his son; narrated, not endorsed.
+- 33:20: Curse involving descendants and a people's name; narrated, not endorsed.
+- 33:23: Curse by a father on his son; narrated, not endorsed.
+- 33:30: Compressed wording; sense taken as Puru speaking to his father.
+- 34:1: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:2: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:3: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:4: Mentions sacrifices and shraddha rites in passing; no animal offering stated.
+- 34:5: Varna-based treatment of groups in a king's duties; VARNA caveat added. Site Hindi here is unrelated.
+- 34:6: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:8: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:11: Women listed among possessions in a verse on desire; STRI caveat added.
+- 34:12: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:14: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:15: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:16: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:17: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:18: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:19: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:20: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:21: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:22: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:23: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:24: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:25: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:26: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:27: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:28: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:29: Site Hindi at this key belongs to an unrelated passage (devasura wars); Sanskrit followed.
+- 34:30: Genealogical labels (Yavana, Mleccha) are sensitive; VARNA caveat added. Site Hindi here is unrelated.
+- 34:31: Site Hindi shown for this key belongs to a different passage (Shukra and the asuras); Sanskrit followed.
+- 35:10: Phala-shruti of the story; speaker not named in the verse.
+- 35:17: Severe austerity (fasting, standing on one foot) described; ATMA caveat added so it is not read as encouragement of self-harm.
+- 38:5: The second line (adhigantā tadasmi) has a terse word order; sense given in general terms.
+- 39:1: Chapter 39 begins here; the speaker is taken as Ashtaka from the surrounding questions.
+- 39:4: Hell/lower births; NARAK caveat added.
+- 39:6: Question about torment of the fallen; NARAK caveat added.
+- 39:7: Karma ripening and fall; NARAK caveat added.
+- 39:8: Numbers of years and rakshasas striking the fallen; NARAK caveat added.
+- 39:9: Question on rebirth after torment; NARAK caveat added.
+- 39:19: Rebirth as insects and moths for sinners; NARAK caveat added.
+- 39:22: Seven doors of heaven; PHAL caveat added.
+- 39:23: Line with 'abhimarshakena' is unclear; general sense given.
+- 39:28: One word ('मानयुक्तम्') is obscure; overall sense is clear and the uncertainty is stated.
+- 40:7: Merit promised for ancestors and descendants; death in the forest means the natural end of life only; caveat added.
+- 40:16: Austere ascetic emaciation described; not a licence for self-harm. ATMA caveat added.
+- 40:17: Phala-shruti: immortality promised to the muni.
+- 41:6: 'भौमं नरकम्' means the earthly world seen from heaven, not the hells proper.
+- 41:9: Phala-shruti on measure of heavenly worlds.
+- 41:11: Brahmin/kshatriya roles in giving and receiving gifts; VARNA caveat added.
+- 41:14: Phala-shruti on heavenly worlds; also notes their finitude.
+- 41:16: Partly obscure grammar; sense follows the narrative.
+- 41:18: End of the adhyaya's speech; narrator introduces Vasuman, who speaks in the next adhyaya.
+- 42:2: Phala-shruti: extent of heavenly worlds measured by the sun's reach.
+- 42:7: Phala-shruti on heavenly worlds; a pada ('परीप्समानः') is uncertain.
+- 42:8: Last pada is garbled; Shibi speaker supported by 42:6; sense of the last pada left unstated.
+- 42:10: Hell here is a rhetorical expression of resolve, not a teaching on punishment; speaker (the grandsons together) inferred from plurals.
+- 42:14: Speaker not named; preceding verse 42:13 is not in this batch.
+- 42:15: Speaker not named; addressed king (probably Yayati) inferred from context.
+- 42:16: Speaker not named in the Sanskrit.
+- 42:18: Speaker (probably Ashtaka) inferred from the 'again' of 42:21.
+- 42:19: Speaker (probably Yayati) not named.
+- 42:23: Gift of the earth and horses; phala-shruti hint in last pada ('gods share the merit'), whose construction is not fully clear.
+- 42:24: Gifts to brahmins described in epic hyperbole ('arbuda').
+- 42:27: Phala-shruti for retelling the account; 'द्विजाग्न्येभ्यः' in the text is an OCR slip for 'द्विजाग्र्येभ्यः'.
+- 42:29: Concluding verse of the Yayati account; speaker (Shaunaka) inferred from 43:1.
+- 43:1: The digitisation heading was ignored; the verse opens the next stretch of the narrative after the Yayati account.
+- 43:4: Speaker not named; the sages asking Suta is inferred from the Purana's frame, though the previous verses are Shaunaka and Shatanika.
+- 43:5: Speaker not named; Suta inferred.
+- 43:7: 'लघु' may be a name or an adjective; the text does not settle it.
+- 43:13: The Arjuna named here is Kartavirya Arjuna, not the Pandava.
+- 43:17: War conquest and a death-in-battle boon; HINSA caveat added.
+- 43:18: Conquest of the whole earth; HINSA caveat added.
+- 43:24: Start of the gatha sung at the sacrifice.
+- 43:29: Grammar of the first half is loose in the e-text; sense kept general.
+- 43:32: Slight text irregularity in 'वगाहे' (for अवगाहे).
+- 43:34: Sentence continues into 43:35; syntax is participial.
+- 43:37: War and binding of Ravana; HINSA caveat. Sentence completes in 43:38 (not in this batch).
+- 43:40: Fall of Kartavirya's arms (Parashurama); HINSA caveat.
+- 43:42: The curse is the sage's in-story speech.
+- 43:43: Vocative 'भार्गव' looks irregular; killing foretold in a curse; HINSA caveat.
+- 43:44: Killing/death by curse; HINSA caveat. The boon itself is not described in this verse.
+- 43:46: Names listed exceed five; list may be mixed.
+- 43:49: Two lines run together in the e-text (clans and Anarta's line); 'मित्रकर्शन' uncertain.
+- 43:51: Phala-shruti continues in 43:52; caveat PHAL.
+- 43:52: Phala-shruti; caveat PHAL. Two lines merged in the e-text.
+- 44:1: First verse of chapter; heading 'मत्स्य-पुराण ४४' ignored. Speaker (sages to Suta) inferred.
+- 44:2: Speaker (sages) inferred from 'नः श्रुतम्'.
+- 44:3: Speaker inferred: Suta narrates, then Aditya speaks.
+- 44:4: Last pāda of the verse is syntactically loose; sense kept general.
+- 44:9: Destruction by fire (forests, settlements) follows; editor may consider a caveat.
+- 44:10: Burning of villages and hermitages; HINSA caveat omitted as no battle or slaying is described.
+- 44:11: Devastation of the earth by fire; HINSA caveat omitted as no battle or slaying is described.
+- 44:14: Suta's 'मया' is in quotes; the verse also changes subject to the Kroshtu lineage.
+- 44:15: Wording on Vishnu/Krishna follows the verse and the well-known tradition.
+- 44:21: List of names; meaning of each compound given from the word elements.
+- 44:23: Ashvamedha (horse sacrifice) mentioned in a genealogy; BALI caveat added.
+- 44:25: OCR slip in the text (dual तनयौ for तनयः); sense fixed by the preceding verse.
+- 44:26: War and slaying of enemies; HINSA caveat added.
+- 44:27: Ashvamedha named; BALI caveat added.
+- 44:33: Maiden obtained in battle; STRI caveat added.
+- 44:34: Wife and maiden; STRI caveat added.
+- 44:35: Verb form सम्प्रसूयत is odd; sense settled by v.36. STRI caveat (maiden promised to an unborn son).
+- 44:36: Text merges two lines (colophon-like run-on) about Vidarbha and Lomapada; verse 37 is not in this list.
+- 44:39: Reading of 'ranadhrishta' (epithet or separate name) unclear.
+- 44:40: Textual variants dashārha/dāshārha and obscure 'tadeko'; list verse.
+- 44:42: Karambhi Devarata read as one person (son of Karambha).
+- 44:43: Devakshatra/Devanakshatra read as name variants; identity of the final son inferred from the next verse.
+- 44:46: Phalashruti on knowing the lineage; PHAL caveat added.
+- 44:50: Marriage to two sisters mentioned in a genealogy; STRI caveat added.
+- 44:52: The identity of the Parnasha river is not given; kept general.
+- 44:54: Last word 'sahasraśaḥ' construes uncertainly; the sense (the river resolves to become a woman) is fixed by v.55.
+- 44:55: River becomes a woman and is desired by the king; STRI caveat added.
+- 44:59: Promise of immortality for ancestors (PHAL); the numbers are traditional, their construction uncertain, and not literal.
+- 44:60: The site's English note says the chapter ends here, but the chapter continues to verse 70 and beyond; that note is misplaced.
+- 44:63: Whose name 'nandana' bears is ambiguous in the second half; the line Sarpa, Nala, Nandana is clear.
+- 44:64: Ashvamedha for obtaining a son; BALI caveat added.
+- 44:66: Two obscure phrases; the pair Ahuka and Ahuki is clear.
+- 44:67: Technical chariot terms (upasanga, anukarsha) are uncertain and flagged in the text; the sentence continues in the next verse.
