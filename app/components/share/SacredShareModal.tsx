@@ -14,10 +14,11 @@ import {
   Loader2,
   Palette,
   Layers,
+  RectangleVertical,
 } from 'lucide-react';
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring } from 'framer-motion';
 
-export type ShareFormat = 'story' | 'post' | 'landscape';
+export type ShareFormat = 'story' | 'portrait' | 'post' | 'landscape';
 export type ShareTheme = 'swarna' | 'midnight' | 'ashram' | 'himalaya';
 export type ContentMode = 'full' | 'bilingual' | 'hindi' | 'quote';
 
@@ -36,6 +37,8 @@ interface Props {
   isOpen: boolean;
   onClose: () => void;
   data: SacredShareData;
+  /** The card shape to open on (Download image opens on the 4:5 portrait). */
+  initialFormat?: ShareFormat;
 }
 
 const THEMES: Record<
@@ -130,8 +133,12 @@ const THEMES: Record<
   },
 };
 
-export function SacredShareModal({ isOpen, onClose, data }: Props) {
-  const [format, setFormat] = useState<ShareFormat>('story');
+export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story' }: Props) {
+  const [format, setFormat] = useState<ShareFormat>(initialFormat);
+  // Opened from "Download image" asks for a card format; each opening starts on the one asked for.
+  useEffect(() => {
+    if (isOpen) setFormat(initialFormat);
+  }, [isOpen, initialFormat]);
   const [theme, setTheme] = useState<ShareTheme>('swarna');
   const [contentMode, setContentMode] = useState<ContentMode>('full');
   const [busy, setBusy] = useState(false);
@@ -260,8 +267,8 @@ export function SacredShareModal({ isOpen, onClose, data }: Props) {
   }
 
   // Dimensions based on format
-  const cardWidth = format === 'story' ? 440 : format === 'post' ? 440 : 580;
-  const cardHeight = format === 'story' ? 780 : format === 'post' ? 440 : 326;
+  const cardWidth = format === 'landscape' ? 580 : 440;
+  const cardHeight = format === 'story' ? 780 : format === 'portrait' ? 550 : format === 'post' ? 440 : 326;
 
   return (
     <AnimatePresence>
@@ -320,6 +327,7 @@ export function SacredShareModal({ isOpen, onClose, data }: Props) {
                 <button
                   type="button"
                   onClick={() => setFormat('story')}
+                  aria-pressed={format === 'story'}
                   className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
                     format === 'story'
                       ? 'bg-saffron-600 text-white shadow-2xs'
@@ -331,7 +339,23 @@ export function SacredShareModal({ isOpen, onClose, data }: Props) {
                 </button>
                 <button
                   type="button"
+                  onClick={() => setFormat('portrait')}
+                  aria-pressed={format === 'portrait'}
+                  className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
+                    format === 'portrait'
+                      ? 'bg-saffron-600 text-white shadow-2xs'
+                      : 'border border-dharma-border bg-dharma-card text-dharma-muted hover:text-dharma-text'
+                  }`}
+                  data-testid="share-format-portrait"
+                >
+                  <RectangleVertical className="h-3 w-3" />
+                  <span>4:5 Portrait</span>
+                </button>
+                <button
+                  type="button"
                   onClick={() => setFormat('post')}
+                  aria-pressed={format === 'post'}
+                  data-testid="share-format-square"
                   className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
                     format === 'post'
                       ? 'bg-saffron-600 text-white shadow-2xs'
@@ -344,6 +368,7 @@ export function SacredShareModal({ isOpen, onClose, data }: Props) {
                 <button
                   type="button"
                   onClick={() => setFormat('landscape')}
+                  aria-pressed={format === 'landscape'}
                   className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
                     format === 'landscape'
                       ? 'bg-saffron-600 text-white shadow-2xs'
@@ -445,9 +470,9 @@ export function SacredShareModal({ isOpen, onClose, data }: Props) {
           <div className="flex items-center justify-center bg-stone-900/10 dark:bg-black/30 rounded-2xl p-4 overflow-hidden border border-dharma-border/50 min-h-[300px]">
             <div
               style={{
-                transform: format === 'story' ? 'scale(0.55)' : format === 'post' ? 'scale(0.72)' : 'scale(0.65)',
+                transform: format === 'story' ? 'scale(0.55)' : format === 'portrait' ? 'scale(0.62)' : format === 'post' ? 'scale(0.72)' : 'scale(0.65)',
                 transformOrigin: 'center center',
-                margin: format === 'story' ? '-140px 0' : format === 'post' ? '-50px 0' : '-40px 0',
+                margin: format === 'story' ? '-140px 0' : format === 'portrait' ? '-90px 0' : format === 'post' ? '-50px 0' : '-40px 0',
               }}
             >
               {/* Tilt and sheen live outside the export node so PNGs stay flat and clean. */}
@@ -474,7 +499,7 @@ export function SacredShareModal({ isOpen, onClose, data }: Props) {
                   display: 'flex',
                   flexDirection: 'column',
                   justifyContent: 'space-between',
-                  padding: format === 'story' ? '38px 28px' : format === 'post' ? '28px' : '28px 36px',
+                  padding: format === 'story' ? '38px 28px' : format === 'portrait' ? '32px 28px' : format === 'post' ? '28px' : '28px 36px',
                   background: currentTheme.bgGradient,
                   color: currentTheme.textColor,
                   fontFamily: "'Noto Sans Devanagari', 'Merriweather', 'Inter', serif",
@@ -565,7 +590,7 @@ export function SacredShareModal({ isOpen, onClose, data }: Props) {
                       <p
                         style={{
                           margin: 0,
-                          fontSize: format === 'story' ? 22 : format === 'post' ? 20 : 19,
+                          fontSize: format === 'story' ? 22 : format === 'portrait' ? 21 : format === 'post' ? 20 : 19,
                           lineHeight: format === 'story' ? '38px' : '34px',
                           fontWeight: 700,
                           whiteSpace: 'pre-line',

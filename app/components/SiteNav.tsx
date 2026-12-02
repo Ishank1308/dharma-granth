@@ -23,6 +23,7 @@ import {
 } from './nav/nav-data';
 import { DesktopExploreMenu } from './nav/DesktopExploreMenu';
 import { HeaderThemeMenu } from './nav/HeaderThemeMenu';
+import { HeaderQuietModes } from './nav/HeaderQuietModes';
 import { MobileNavDrawer } from './nav/MobileNavDrawer';
 import { MobileBottomTabBar } from './nav/MobileBottomTabBar';
 
@@ -315,6 +316,9 @@ export function SiteNav({
               <div className="hidden min-[1800px]:inline-block">
                 <ThemeToggle />
               </div>
+
+              {/* Reading Lite, Data Saver and Low Energy; the panel loads on the first press. */}
+              <HeaderQuietModes />
 
               {/* ── Phone controls (44px targets): theme and menu. Search lives in the tab bar below. ── */}
               {/* 1. Theme Button */}

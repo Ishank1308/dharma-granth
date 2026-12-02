@@ -3,13 +3,14 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { Bookmark, BookOpen, ListChecks, FileClock } from 'lucide-react';
+import { Bookmark, BookOpen, Clock3, ListChecks, FileClock } from 'lucide-react';
 import type { CSSProperties, MouseEvent, ReactNode } from 'react';
 import {
   LANGUAGES,
   isBeginnerFriendly,
   plural,
   readingLevelOf,
+  readingTimeOf,
   summaryOf,
   themesOf,
   verificationOf,
@@ -148,6 +149,8 @@ export function LibraryCard({
   const longSanskritWord = (item.titleSanskrit ?? '').split(/\s+/).some((w) => [...w].length >= 15);
   const headingId = `lib-${item.id}-title`;
   const level = readingLevelOf(item);
+  const beginner = isBeginnerFriendly(item);
+  const time = readingTimeOf(item);
   const themes = themesOf(item).slice(0, 6);
   const updated = formatDate(item.facts.lastUpdated, true);
   const fetched = formatDate(item.facts.sourceFetched, false);
@@ -254,6 +257,23 @@ export function LibraryCard({
           <span>{countLabel}</span>
         </p>
 
+        {(beginner || time) && (
+          <p className={`mt-2 flex flex-wrap items-center gap-1.5${row('max-sm:mt-1 max-sm:pr-6')}`} data-testid="library-cues">
+            {beginner && (
+              <span className="library-cue library-cue-start">
+                <span data-bi="en">Good first read</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">आरम्भ के लिए</span>
+              </span>
+            )}
+            {time && (
+              <span className="library-cue" title="An estimate at about 25 seconds a verse">
+                <Clock3 className="h-3 w-3" aria-hidden="true" />
+                {time.scope === 'whole'
+                  ? <span>{time.minutes}-minute read</span>
+                  : <span>About {time.minutes} min a chapter</span>}
+              </span>
+            )}
+          </p>
+        )}
         <p className={`mt-3 text-sm leading-relaxed text-dharma-muted ${detailed ? '' : 'line-clamp-3 max-sm:hidden'}`}>
           {detailed ? item.description : summaryOf(item.description)}
         </p>
@@ -274,7 +294,7 @@ export function LibraryCard({
             <Detail label="Author">{item.author ?? missing}</Detail>
             <Detail label="Estimated reading level">
               {level.label}
-              {isBeginnerFriendly(item) && <span className="ml-2 rounded bg-saffron-100 px-1.5 py-0.5 text-[11px] font-semibold text-saffron-900 dark:bg-saffron-900/40 dark:text-saffron-200">Beginner friendly</span>}
+              {beginner && <span className="ml-2 rounded bg-saffron-100 px-1.5 py-0.5 text-[11px] font-semibold text-saffron-900 dark:bg-saffron-900/40 dark:text-saffron-200">Beginner friendly</span>}
             </Detail>
             <Detail label="Major themes">
               {themes.length > 0 ? themes.join(' · ') : missing}

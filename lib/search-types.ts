@@ -27,13 +27,28 @@ export interface GroupDefinition {
   description: string;
 }
 
+/** Results show in this order: Verse, Concept and Life Question lead; the rest follow. */
 export const SEARCH_GROUPS: ReadonlyArray<GroupDefinition> = [
   {
     id: 'verse',
-    label: 'Exact Verses',
+    label: 'Verses',
     hindiLabel: 'श्लोक',
-    fullLabel: 'श्लोक · Exact Verses',
+    fullLabel: 'श्लोक · Verses',
     description: 'Direct scripture shlokas & mantras',
+  },
+  {
+    id: 'concept',
+    label: 'Concepts',
+    hindiLabel: 'अवधारणाएँ',
+    fullLabel: 'अवधारणाएँ · Concepts',
+    description: 'Core philosophical concepts (Dharma, Karma, Atman, Brahman...)',
+  },
+  {
+    id: 'topic',
+    label: 'Life Questions',
+    hindiLabel: 'जीवन प्रश्न',
+    fullLabel: 'जीवन प्रश्न · Life Questions',
+    description: 'Questions from life, answered from the texts (Wisdom for Life)',
   },
   {
     id: 'scripture',
@@ -48,20 +63,6 @@ export const SEARCH_GROUPS: ReadonlyArray<GroupDefinition> = [
     hindiLabel: 'अध्याय',
     fullLabel: 'अध्याय · Chapters',
     description: 'Specific chapters & adhyayas',
-  },
-  {
-    id: 'concept',
-    label: 'Concepts',
-    hindiLabel: 'अवधारणाएँ',
-    fullLabel: 'अवधारणाएँ · Concepts',
-    description: 'Core philosophical concepts (Dharma, Karma, Atman, Brahman...)',
-  },
-  {
-    id: 'topic',
-    label: 'Topics',
-    hindiLabel: 'विषय',
-    fullLabel: 'विषय · Topics',
-    description: 'Living wisdom topics & life situations',
   },
   {
     id: 'commentary',
