@@ -1,5 +1,6 @@
 'use client';
 
+import { FestivalIcon } from './FestivalIcon';
 import { useMemo, useState } from 'react';
 import { festivals, type Festival } from '@/data/festivals';
 import Link from 'next/link';
@@ -316,8 +317,8 @@ export default function FestivalsPage() {
                 >
                   <div className={`absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r ${festival.gradient}`} />
                   <div className="flex items-start gap-4 mb-3">
-                    <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${festival.gradient} flex items-center justify-center text-3xl shrink-0 shadow-md`}>
-                      {festival.icon}
+                    <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${festival.gradient} flex items-center justify-center text-white shrink-0 shadow-md`}>
+                      <FestivalIcon id={festival.id} className="h-7 w-7" />
                     </div>
                     <div className="flex-1 min-w-0">
                       <h3 className="text-lg font-serif font-bold text-dharma-text group-hover:text-saffron-700 dark:group-hover:text-saffron-300 transition">{festival.name}</h3>

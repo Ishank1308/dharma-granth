@@ -692,7 +692,7 @@ export function ReaderLayers({
           aria-label="श्लोक अध्ययन मार्ग · Verse study guide"
           className="scroll-mt-28 rounded-[18px] border border-dharma-border/80 bg-dharma-card/85 px-3 py-2 shadow-sm sm:px-4"
         >
-          <div className="-mx-1 flex min-w-0 snap-x snap-proximity items-center gap-1.5 overflow-x-auto px-1 py-0.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          <div className="scroll-fade-x -mx-1 flex min-w-0 snap-x snap-proximity items-center gap-1.5 overflow-x-auto py-0.5 pl-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             <span lang="hi" className="mr-1 shrink-0 font-devanagari text-xs font-bold text-dharma-muted">अध्ययन मार्ग:</span>
             <a href="#layer-sanskrit" aria-label="मूल श्लोक · Original Sanskrit" className="focus-ring inline-flex min-h-[44px] shrink-0 snap-start items-center gap-1.5 rounded-full border border-amber-500/40 bg-amber-500/10 px-3 text-xs font-semibold text-dharma-text transition-colors hover:border-amber-500/70">
               <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-amber-600 dark:bg-amber-400" />

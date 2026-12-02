@@ -178,12 +178,14 @@
     --bg-glow-2: rgba(225, 29, 72, 0.05);
     --dharma-gold: #d97706;
     --dharma-gold-border: #f4c284;
-    --dharma-saffron: #c2410c;
+    /* One step deeper than the old #c2410c: small saffron labels over the warm aurora measured
+       about 4.1:1; this keeps them above 4.5:1 and white text on saffron fills gains too. */
+    --dharma-saffron: #a8360a;
     --dharma-maroon: #881337;
     --dharma-maroon-border: #be123c;
     --dharma-manuscript-surface: #fdf5ea;
     --dharma-manuscript-border: #eed5be;
-    --dharma-focus-ring: #c2410c;
+    --dharma-focus-ring: #a8360a;
     --dharma-success: #15803d;
     --dharma-success-bg: #f0fdf4;
     --dharma-success-border: #bbf7d0;
@@ -3037,10 +3039,6 @@ svg.lucide {
 }
 [data-material] .vibe-card:hover {
     border-color: color-mix(in srgb, var(--v2) 45%, var(--dharma-border));
-}
-[data-material] .vibe-cta {
-    background-image: linear-gradient(135deg, var(--v2), var(--v1));
-    color: #fff;
 }
 
 @media (prefers-reduced-motion: reduce) {

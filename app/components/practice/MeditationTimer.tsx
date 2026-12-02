@@ -419,7 +419,7 @@ export function MeditationTimer() {
             <button
               type="button"
               onClick={running ? handlePause : handleStart}
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 px-6 py-2.5 rounded-full text-sm font-bold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow hover:shadow-md transition active:scale-95"
+              className="apple-pill focus-ring gap-1.5 px-6 text-sm font-bold"
             >
               {running ? (
                 <>

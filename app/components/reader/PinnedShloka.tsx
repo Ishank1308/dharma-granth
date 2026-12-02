@@ -114,12 +114,14 @@ export function PinnedShloka({
           <div className="px-3 pb-3">{shloka('text-base leading-[1.95]')}</div>
         </section>
       ) : (
-        <div className="flex justify-end px-3">
+        // The offer floats above the verse bar at the bottom, not under the header: there it sat on the
+        // अर्थ heading and its badges every time the reader scrolled into the meaning.
+        <div className="fixed bottom-[calc(env(safe-area-inset-bottom)+5rem)] right-3 sm:bottom-6">
           <button
             type="button"
             onClick={() => choose(true)}
             aria-expanded={false}
-            className="chrome-fade focus-ring pointer-events-auto inline-flex min-h-[44px] items-center gap-1.5 rounded-pill border border-separator/70 bg-surface-elevated/95 px-3.5 text-footnote font-semibold text-label-primary shadow-raised backdrop-blur-md"
+            className="chrome-fade focus-ring pointer-events-auto inline-flex min-h-[44px] items-center gap-1.5 rounded-pill border border-separator/70 bg-surface-elevated px-3.5 text-footnote font-semibold text-label-primary shadow-lifted"
           >
             <span lang="hi" data-bi="hi" className="font-devanagari">श्लोक देखें</span>
             <span data-bi="sep" aria-hidden="true">·</span>

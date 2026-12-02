@@ -241,7 +241,7 @@ export default async function ScripturePage(props: PageProps) {
               <div className="mt-4 flex flex-wrap items-center gap-2.5">
                 <Link
                   href={`/scripture/${meta.id}/chapter/${firstReadableChapter.id}/`}
-                  className="focus-ring inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-saffron-700 px-5 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-saffron-800"
+                  className="apple-pill focus-ring gap-2 px-5 text-sm font-bold"
                 >
                   <span lang="hi" data-bi="hi">पढ़ना शुरू करें</span><span data-bi="sep"> · </span><span data-bi="en">Start reading</span> <ChevronRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
@@ -300,7 +300,7 @@ export default async function ScripturePage(props: PageProps) {
             </div>
             <Link
               href="/practice/gita-sankalpa/"
-              className="shrink-0 inline-flex items-center gap-2 rounded-2xl bg-saffron-700 hover:bg-saffron-800 text-white px-5 py-3 text-xs sm:text-sm font-bold shadow-xs transition"
+              className="apple-pill focus-ring shrink-0 gap-2 px-5 text-xs font-bold sm:text-sm"
             >
               <span>संकल्प लें · Begin Sankalpa</span>
               <ChevronRight className="h-4 w-4" />

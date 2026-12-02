@@ -1,5 +1,6 @@
 'use client';
 
+import { FestivalIcon } from './FestivalIcon';
 import { useEffect, useState, type CSSProperties } from 'react';
 import Link from 'next/link';
 import { CalendarDays, Circle, Moon } from 'lucide-react';
@@ -66,7 +67,7 @@ export function FestivalsOpening() {
           >
             {next && when ? (
               <>
-                {detail && <span className="bento-glyph" aria-hidden="true">{detail.icon}</span>}
+                {detail && <span className="bento-glyph" aria-hidden="true"><FestivalIcon id={detail.id} className="h-full w-full" /></span>}
                 <p className="bento-kicker">
                   {next.daysAway === 0 ? <Bi en="Today" hi="आज का पर्व" /> : <Bi en="Next festival" hi="आगामी पर्व" />}
                 </p>

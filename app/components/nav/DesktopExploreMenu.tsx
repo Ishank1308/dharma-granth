@@ -79,7 +79,7 @@ export function DesktopExploreMenu({
         <div
           id="desktop-discovery-menu"
           data-closing={discoverMenu.closing || undefined}
-          className="chrome-pop material-thick liquid-glass absolute right-0 top-[calc(100%+0.75rem)] w-[46rem] max-w-[calc(100vw-2rem)] max-h-[calc(100dvh-4.5rem)] overflow-y-auto rounded-2xl border border-dharma-border/80 bg-dharma-card/85 p-4 shadow-2xl backdrop-blur-2xl z-50 divide-y divide-dharma-border/60"
+          className="chrome-pop absolute right-0 top-[calc(100%+0.75rem)] w-[46rem] max-w-[calc(100vw-2rem)] max-h-[calc(100dvh-4.5rem)] overflow-y-auto rounded-2xl border border-dharma-border/80 bg-surface-elevated p-4 shadow-2xl z-50 divide-y divide-dharma-border/60"
         >
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5 pb-3">
             {discoveryGroups.map((group) => {

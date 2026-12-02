@@ -160,7 +160,7 @@ export function ScriptureContents({ scriptureId, chapters, totalChapters }: Scri
             <h2 id="contents-heading" className="editorial-section-title mt-2 scroll-mt-24">Adhyay / Sections</h2>
           </div>
           {firstChapter && (
-            <Link href={chapterHref(scriptureId, firstChapter.id)} className="vibe-cta cta-primary inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-saffron-700 px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-saffron-800 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500 focus-visible:ring-offset-2">
+            <Link href={chapterHref(scriptureId, firstChapter.id)} className="apple-pill focus-ring gap-2 px-5 text-sm font-bold">
               <BookOpen className="h-4 w-4" aria-hidden="true" />
               Start reading
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -278,7 +278,7 @@ export function ScriptureContents({ scriptureId, chapters, totalChapters }: Scri
                     ref={isLastRead ? lastReadLinkRef : undefined}
                     data-vt="open"
                     data-tilt
-                    className={`vibe-card group relative flex min-h-[104px] items-center gap-4 rounded-2xl border bg-dharma-card p-4 hover:border-saffron-300 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500 focus-visible:ring-offset-2 ${isLastRead ? 'border-saffron-400/70' : 'border-dharma-border'
+                    className={`vibe-card group relative flex h-full min-h-[104px] items-center gap-4 rounded-2xl border bg-dharma-card p-4 hover:border-saffron-300 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500 focus-visible:ring-offset-2 ${isLastRead ? 'border-saffron-400/70' : 'border-dharma-border'
                       }`}
                   >
                     <span className="vibe-num flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-saffron-500/10 font-serif text-lg font-bold text-saffron-700 dark:text-saffron-300">

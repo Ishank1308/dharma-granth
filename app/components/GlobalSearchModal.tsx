@@ -1218,7 +1218,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
 
             {/* Filters: which group of results to show */}
             {result && allCategoryMatches > 0 && (
-              <div role="group" aria-label="Show results from" className="flex items-center gap-1.5 overflow-x-auto border-b border-separator bg-surface-canvas/60 px-4 py-2 text-footnote">
+              <div role="group" aria-label="Show results from" className="scroll-fade-x flex items-center gap-1.5 overflow-x-auto border-b border-separator bg-surface-canvas/60 py-2 pl-4 text-footnote">
                 <button
                   type="button"
                   aria-pressed={selectedGroup === null}

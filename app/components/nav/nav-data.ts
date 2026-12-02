@@ -18,7 +18,6 @@ import {
   Sparkles,
   Star,
   Sun,
-  Sunset,
   Users,
 } from 'lucide-react';
 import type { Theme } from '../ThemeProvider';
@@ -44,7 +43,7 @@ export function isNavRouteActive(pathname: string | null, href: string): boolean
 }
 
 export const THEME_ICONS: Record<Theme, typeof Sun> = {
-  sunset: Sunset,
+  sunset: Sun,
   night: Moon,
 };
 

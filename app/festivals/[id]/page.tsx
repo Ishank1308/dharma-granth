@@ -1,3 +1,4 @@
+import { FestivalIcon } from '../FestivalIcon';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -204,8 +205,8 @@ export default async function FestivalDetailPage(props: PageProps) {
               </div>
 
               <div className="flex items-center gap-4">
-                <div className="flex h-16 w-16 sm:h-20 sm:w-20 items-center justify-center rounded-2xl bg-white/20 text-4xl sm:text-5xl backdrop-blur-md shadow-lg border border-white/20">
-                  {festival.icon}
+                <div className="flex h-16 w-16 sm:h-20 sm:w-20 items-center justify-center rounded-2xl bg-white/20 backdrop-blur-md shadow-lg border border-white/20">
+                  <FestivalIcon id={festival.id} className="h-8 w-8 sm:h-10 sm:w-10" />
                 </div>
                 <div>
                   <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">
