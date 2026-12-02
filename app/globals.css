@@ -2726,6 +2726,20 @@ svg.lucide {
         radial-gradient(90% 70% at 10% 90%, #1a1440 0%, transparent 65%),
         linear-gradient(180deg, #05060f 0%, #0a0b1e 55%, #0d0b22 100%);
 }
+/* The night hero's lower edge. Light theme: the sky warms to a dawn glow and then the page, so the
+   join reads as daybreak, not as a grey band where navy meets cream. Dark theme: straight to the page. */
+.cosmos-fade {
+    background: linear-gradient(
+        to top,
+        var(--dharma-bg) 0%,
+        color-mix(in oklab, var(--dharma-bg) 72%, #f0a868) 38%,
+        color-mix(in oklab, #3a2a4a 70%, #f0a868) 72%,
+        transparent 100%
+    );
+}
+:root[data-theme='night'] .cosmos-fade {
+    background: linear-gradient(to top, var(--dharma-bg) 0%, transparent 100%);
+}
 .cosmos-milkyway {
     background: linear-gradient(118deg, transparent 30%, rgba(167, 139, 250, 0.10) 44%, rgba(253, 230, 138, 0.07) 50%, rgba(99, 102, 241, 0.10) 56%, transparent 70%);
     filter: blur(18px);

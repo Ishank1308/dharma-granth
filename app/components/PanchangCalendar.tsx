@@ -374,11 +374,6 @@ export function PanchangCalendar() {
         </div>
       </header>
 
-      {/* ─── 2. ACCURACY NOTICE ─────────────────────────────────────────────── */}
-      <AccuracyNotice
-        onOpenDataSourceModal={() => setIsDataSourceModalOpen(true)}
-      />
-
       {/* ─── 3. WEEK VIEW ───────────────────────────────────────────────────── */}
       {activeView === 'week' && (
         <section aria-labelledby="week-view-heading" className="space-y-4">
@@ -539,6 +534,120 @@ export function PanchangCalendar() {
             </p>
           </div>
         </div>
+      </section>
+
+      {/* ─── 6. SUNRISE AND SUNSET: ONLY WHEN RELIABLE DATA IS AVAILABLE ────── */}
+      <section aria-labelledby="solar-timings-heading" className="apple-card p-6">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-dharma-text/10 pb-3 mb-4">
+          <div className="flex items-center gap-2">
+            <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-amber-500/15 text-amber-600">
+              <Sun className="h-4 w-4" />
+            </div>
+            <div>
+              <h2 id="solar-timings-heading" className="font-serif text-lg font-bold text-dharma-text">
+                <span lang="hi" data-bi="hi">सौर काल एवं सूर्योदय/सूर्यास्त</span><span data-bi="sep"> · </span><span data-bi="en">Solar Day & Horizon Timings</span>
+              </h2>
+              <p className="text-xs text-dharma-muted">
+                Observed local astronomical transit times for {location.name}
+              </p>
+            </div>
+          </div>
+
+          <span className="text-[11px] font-semibold text-dharma-muted">
+            {panchang.solarTimes.isReliable ? 'Verified Horizon Algorithm' : 'Pending Verification'}
+          </span>
+        </div>
+
+        {panchang.solarTimes.isReliable ? (
+          <div>
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+              <div className="rounded-group bg-dharma-text/[0.04] p-3 sm:p-4">
+                <div className="flex items-center gap-1.5 text-xs text-amber-800 dark:text-amber-300 font-semibold">
+                  <Sun className="h-4 w-4 text-amber-500" />
+                  <span>सूर्योदय · Sunrise</span>
+                </div>
+                <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
+                  {panchang.solarTimes.sunrise}
+                </p>
+                <p className="mt-1 text-[11px] text-dharma-muted">
+                  Udaya Tithi determination anchor
+                </p>
+              </div>
+
+              <div className="rounded-group bg-dharma-text/[0.04] p-3 sm:p-4">
+                <div className="flex items-center gap-1.5 text-xs text-orange-700 dark:text-orange-300 font-semibold">
+                  <Sunset className="h-4 w-4 text-orange-500" />
+                  <span>सूर्यास्त · Sunset</span>
+                </div>
+                <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
+                  {panchang.solarTimes.sunset}
+                </p>
+                <p className="mt-1 text-[11px] text-dharma-muted">
+                  Pradosha kala initiation
+                </p>
+              </div>
+
+              <div className="rounded-group bg-dharma-text/[0.04] p-3 sm:p-4">
+                <div className="flex items-center gap-1.5 text-xs text-indigo-700 dark:text-indigo-300 font-semibold">
+                  <Clock className="h-4 w-4 text-indigo-500" />
+                  <span>दिन मान · Day Length</span>
+                </div>
+                <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
+                  {panchang.solarTimes.dayLength}
+                </p>
+                <p className="mt-1 text-[11px] text-dharma-muted">
+                  Total daylight span (Dina Māna)
+                </p>
+              </div>
+
+              <div className="rounded-group bg-dharma-text/[0.04] p-3 sm:p-4">
+                <div className="flex items-center gap-1.5 text-xs text-purple-700 dark:text-purple-300 font-semibold">
+                  <Compass className="h-4 w-4 text-purple-500" />
+                  <span>मध्याह्न · Solar Noon</span>
+                </div>
+                <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
+                  {panchang.solarTimes.solarNoon}
+                </p>
+                <p className="mt-1 text-[11px] text-dharma-muted">
+                  Meridian crossing / Abhijit center
+                </p>
+              </div>
+            </div>
+
+            <p className="mt-4 text-xs text-dharma-muted leading-relaxed">
+              * Note: Times are computed using standard astronomical refraction (-0.833° horizon zenith).
+              Topographical obstructions such as hills, local buildings, and temperature inversions may shift apparent
+              horizon emergence by 1–3 minutes.
+            </p>
+          </div>
+        ) : (
+          /* Graceful Unavailable State */
+          <div className="rounded-group bg-dharma-text/[0.04] p-5 text-center sm:text-left sm:flex sm:items-center sm:justify-between gap-4">
+            <div className="flex items-start gap-3.5">
+              <div className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-500/20 text-amber-700 dark:text-amber-300">
+                <AlertTriangle className="h-5 w-5" />
+              </div>
+              <div>
+                <h3 className="font-serif text-base font-bold text-dharma-text">
+                  <span lang="hi" data-bi="hi">सूर्योदय व सूर्यास्त समय अनुपलब्ध</span><span data-bi="sep"> · </span><span data-bi="en">Solar Timings Unavailable</span>
+                </h3>
+                <p className="mt-1 text-xs text-dharma-muted max-w-xl leading-relaxed">
+                  {panchang.solarTimes.unreliableReason ||
+                    'Reliable sunrise and sunset calculations strictly require verified geographic coordinates and local horizon parameters. We deliberately refrain from displaying estimated or generic placeholder clocks to prevent ritual inaccuracies.'}
+                </p>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              onClick={() => setIsLocationModalOpen(true)}
+              className="apple-pill mt-3 shrink-0 sm:mt-0"
+            >
+              <Sliders className="h-3.5 w-3.5" />
+              <span>स्थान निर्देशांक सेट करें (Set Coordinates)</span>
+            </button>
+          </div>
+        )}
       </section>
 
       {/* ─── 5. PRIMARY DETAILS: THE 5 ANGAS + RITU (Every value with Devanagari, IAST, Explanation, Time) ─── */}
@@ -761,120 +870,6 @@ export function PanchangCalendar() {
         </details>
       </section>
 
-      {/* ─── 6. SUNRISE AND SUNSET: ONLY WHEN RELIABLE DATA IS AVAILABLE ────── */}
-      <section aria-labelledby="solar-timings-heading" className="apple-card p-6">
-        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-dharma-text/10 pb-3 mb-4">
-          <div className="flex items-center gap-2">
-            <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-amber-500/15 text-amber-600">
-              <Sun className="h-4 w-4" />
-            </div>
-            <div>
-              <h2 id="solar-timings-heading" className="font-serif text-lg font-bold text-dharma-text">
-                <span lang="hi" data-bi="hi">सौर काल एवं सूर्योदय/सूर्यास्त</span><span data-bi="sep"> · </span><span data-bi="en">Solar Day & Horizon Timings</span>
-              </h2>
-              <p className="text-xs text-dharma-muted">
-                Observed local astronomical transit times for {location.name}
-              </p>
-            </div>
-          </div>
-
-          <span className="text-[11px] font-semibold text-dharma-muted">
-            {panchang.solarTimes.isReliable ? 'Verified Horizon Algorithm' : 'Pending Verification'}
-          </span>
-        </div>
-
-        {panchang.solarTimes.isReliable ? (
-          <div>
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
-              <div className="rounded-group bg-dharma-text/[0.04] p-3 sm:p-4">
-                <div className="flex items-center gap-1.5 text-xs text-amber-800 dark:text-amber-300 font-semibold">
-                  <Sun className="h-4 w-4 text-amber-500" />
-                  <span>सूर्योदय · Sunrise</span>
-                </div>
-                <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
-                  {panchang.solarTimes.sunrise}
-                </p>
-                <p className="mt-1 text-[11px] text-dharma-muted">
-                  Udaya Tithi determination anchor
-                </p>
-              </div>
-
-              <div className="rounded-group bg-dharma-text/[0.04] p-3 sm:p-4">
-                <div className="flex items-center gap-1.5 text-xs text-orange-700 dark:text-orange-300 font-semibold">
-                  <Sunset className="h-4 w-4 text-orange-500" />
-                  <span>सूर्यास्त · Sunset</span>
-                </div>
-                <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
-                  {panchang.solarTimes.sunset}
-                </p>
-                <p className="mt-1 text-[11px] text-dharma-muted">
-                  Pradosha kala initiation
-                </p>
-              </div>
-
-              <div className="rounded-group bg-dharma-text/[0.04] p-3 sm:p-4">
-                <div className="flex items-center gap-1.5 text-xs text-indigo-700 dark:text-indigo-300 font-semibold">
-                  <Clock className="h-4 w-4 text-indigo-500" />
-                  <span>दिन मान · Day Length</span>
-                </div>
-                <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
-                  {panchang.solarTimes.dayLength}
-                </p>
-                <p className="mt-1 text-[11px] text-dharma-muted">
-                  Total daylight span (Dina Māna)
-                </p>
-              </div>
-
-              <div className="rounded-group bg-dharma-text/[0.04] p-3 sm:p-4">
-                <div className="flex items-center gap-1.5 text-xs text-purple-700 dark:text-purple-300 font-semibold">
-                  <Compass className="h-4 w-4 text-purple-500" />
-                  <span>मध्याह्न · Solar Noon</span>
-                </div>
-                <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
-                  {panchang.solarTimes.solarNoon}
-                </p>
-                <p className="mt-1 text-[11px] text-dharma-muted">
-                  Meridian crossing / Abhijit center
-                </p>
-              </div>
-            </div>
-
-            <p className="mt-4 text-xs text-dharma-muted leading-relaxed">
-              * Note: Times are computed using standard astronomical refraction (-0.833° horizon zenith).
-              Topographical obstructions such as hills, local buildings, and temperature inversions may shift apparent
-              horizon emergence by 1–3 minutes.
-            </p>
-          </div>
-        ) : (
-          /* Graceful Unavailable State */
-          <div className="rounded-group bg-dharma-text/[0.04] p-5 text-center sm:text-left sm:flex sm:items-center sm:justify-between gap-4">
-            <div className="flex items-start gap-3.5">
-              <div className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-500/20 text-amber-700 dark:text-amber-300">
-                <AlertTriangle className="h-5 w-5" />
-              </div>
-              <div>
-                <h3 className="font-serif text-base font-bold text-dharma-text">
-                  <span lang="hi" data-bi="hi">सूर्योदय व सूर्यास्त समय अनुपलब्ध</span><span data-bi="sep"> · </span><span data-bi="en">Solar Timings Unavailable</span>
-                </h3>
-                <p className="mt-1 text-xs text-dharma-muted max-w-xl leading-relaxed">
-                  {panchang.solarTimes.unreliableReason ||
-                    'Reliable sunrise and sunset calculations strictly require verified geographic coordinates and local horizon parameters. We deliberately refrain from displaying estimated or generic placeholder clocks to prevent ritual inaccuracies.'}
-                </p>
-              </div>
-            </div>
-
-            <button
-              type="button"
-              onClick={() => setIsLocationModalOpen(true)}
-              className="apple-pill mt-3 shrink-0 sm:mt-0"
-            >
-              <Sliders className="h-3.5 w-3.5" />
-              <span>स्थान निर्देशांक सेट करें (Set Coordinates)</span>
-            </button>
-          </div>
-        )}
-      </section>
-
       {/* ─── 7. STUDY SUGGESTION (स्वाध्याय प्रेरणा) ───────────────────────── */}
       <section aria-labelledby="study-suggestion-heading" className="apple-card p-6">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-dharma-text/10 pb-3 mb-4">
@@ -1008,6 +1003,11 @@ export function PanchangCalendar() {
           ))}
         </div>
       </section>
+
+      {/* ─── 8b. ACCURACY NOTICE (reference: after the day itself) ─────────────────────────────────────────────── */}
+      <AccuracyNotice
+        onOpenDataSourceModal={() => setIsDataSourceModalOpen(true)}
+      />
 
       {/* ─── 9. LOCATION & DATA SOURCE MODALS ───────────────────────────────── */}
       <LocationSettingsModal

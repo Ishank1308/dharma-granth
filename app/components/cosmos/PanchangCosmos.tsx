@@ -89,7 +89,8 @@ export function PanchangCosmos() {
           ))}
         </svg>
         <span className="cosmos-meteor" />
-        <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-dharma-bg to-transparent" />
+        {/* Into the page: in Light it passes through a dawn glow rather than a grey dusk (globals.css). */}
+        <div className="cosmos-fade absolute inset-x-0 bottom-0 h-56" />
       </div>
 
       <div className="mx-auto grid max-w-content items-center gap-10 px-gutter pb-20 pt-14 lg:grid-cols-[1fr_1.05fr] lg:gap-14 lg:pb-28 lg:pt-20">
@@ -183,7 +184,7 @@ export function PanchangCosmos() {
         </div>
 
         <motion.div
-          className="relative mx-auto aspect-square w-full max-w-[340px] sm:max-w-[460px] lg:max-w-[560px]"
+          className="relative mx-auto aspect-square w-full max-w-[272px] sm:max-w-[460px] lg:max-w-[560px]"
           initial={{ scale: 0.92 }}
           animate={{ scale: 1 }}
           transition={reduce ? NO_MOTION : { ...SPRING, stiffness: 120 }}

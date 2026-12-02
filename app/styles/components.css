@@ -94,6 +94,12 @@
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
 }
 /* A set of exactly four (the Four Vedas) sits on one row on a wide screen instead of three plus one. */
+/* Five reference cards (the five limbs) share one row on a wide screen instead of four plus one. */
+@media (min-width: 1024px) {
+    .fluid-grid-xs.fluid-grid-five {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+}
 @media (min-width: 1024px) {
     .fluid-grid-md.fluid-grid-four {
         grid-template-columns: repeat(4, minmax(0, 1fr));
