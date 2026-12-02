@@ -1,6 +1,6 @@
-# Linga Purana व्याख्या: review note (chapters 4 to 95, cumulative)
+# Linga Purana व्याख्या: review note (chapters 4 to 98, cumulative)
 
-**Status:** 5764 of 6,544 entries ready to publish (4:1 to 95:33), files lpv000 to lpv384. Confidence: 5680 high, 84 low, 0 medium. The rest of the book follows in later parts, one run of 360 verses at a time. All keys are plain `chapter:verse` from lp_miss.json; master has no Linga व्याख्या beyond 1:1, 1:17, 2:1, 3:5, 3:8, 3:23, so none overlap.
+**Status:** 6124 of 6,544 entries ready to publish (4:1 to 98:160), files lpv000 to lpv408. Confidence: 6023 high, 101 low, 0 medium. The rest of the book follows in later parts, one run of 360 verses at a time. All keys are plain `chapter:verse` from lp_miss.json; master has no Linga व्याख्या beyond 1:1, 1:17, 2:1, 3:5, 3:8, 3:23, so none overlap.
 
 **How checked:** every entry was drafted from the Sanskrit by one writer and then verified by a separate reader against the Sanskrit and the chapter context (speaker, meaning, quoted words, outside quotations, invented detail, caveats, warmth of the closing), who set high or low. Every file passed `chkv.sh` again at handover: keys match, 170 to 290 words, no nukta, no first person outside quotes (the only flags are the name केतुमान), register check `sentences to fix 0`. Verifier corrections are listed per file in reports.txt.
 
@@ -98,15 +98,32 @@
 - 92:160: Speaker, addressee and subject of तिष्ठद् are unclear, पुरस्तात् is ambiguous, and the line recurs at 92:165, suggesting dislocation.
 - 92:165: Second half repeats the line of 92:160 with मया for त्वया; its sense here is unclear and may be a scribal repetition.
 - 94:16: Second half is syntactically unclear (वाग्देवता has no clear construction; वारिजसंभवाय read with प्रदत्तस्तु वरः); sense of that half stated as uncertain.
+- 95:56: First pada 'शुक्रं तु वृत्तं' looks corrupt; its sense is guessed from context.
+- 95:57: First half-line 'उन्मीलयेत् त्वयि ब्रह्मन्' is ungrammatical, likely corrupt; sense guessed. SHAIVA caveat added.
+- 95:62: Subject of 'सिंहात् ततो नरो भूत्वा' is ambiguous (Narasimha or Sharabha); both readings given.
+- 96:45: First half (svapunarbhūta) is ambiguous or corrupt (object-compound or vocative); sense uncertain, second half clear. SHAIVA caveat added.
+- 96:50: Middle words look corrupt; sense guessed. Dadhichi's defeat of Vishnu (Kshupa story); SHAIVA and HINSA added.
+- 96:51: Head-scratching phrase obscure; allusion to Vishnu receiving the discus from Shiva. SHAIVA caveat added.
+- 96:54: First half obscure; second half alludes to the lingodbhava. SHAIVA caveat added.
+- 96:55: Inverts Rig Veda 1.22.20 ('sthulah' for 'surayah'); text likely corrupt; sense guessed. SHAIVA caveat added.
+- 96:58: Epithets partly garbled; 'mrigapakshi' anticipates the Sharabha form. SHAIVA caveat added.
+- 96:97: Second half is ambiguous: speaker and sense of 'जीवितान्तं' uncertain; Narasimha called defeated; SHAIVA and HINSA added.
+- 96:98: Sanskrit visibly corrupt in the middle; sense taken from 96:15 and 96:115. HINSA and SHAIVA added.
+- 96:102: Sanskrit visibly corrupt; sense guessed from context.
+- 96:105: Sanskrit visibly corrupt; sense guessed from context.
+- 96:109: Sanskrit looks corrupt (first half unclear, 'उपचेतसम्' uncertain); sense guessed. Vishnu subdued by Shiva; SHAIVA caveat added.
+- 97:22: Sanskrit is unclear (the youth clause has no verb; 'भगवान्' probably Brahma); sense guessed as Jalandhara's boast of winning boons through tapas.
+- 97:23: Ambiguous: 'तपसा किं त्वया ... निर्जितो भगवानपि' may ask whether Shiva too won the Lord by tapas, or scorn Shiva's tapas citing a defeated Lord (Vishnu?); both readings given.
+- 97:33: Middle of this long-metre verse is corrupt (नागाद् वैशसम्); sense construed from context. HINSA added.
 
 ## Caveats added
 
-- **HINSA** (148): 17:32, 21:57, 21:58, 21:59, 21:60, 21:65, 21:83, 30:19, 30:21, 30:22, 30:27, 35:9, 35:12, 35:29, 36:30, 36:46, 36:47, 36:50, 36:51, 36:52, 36:53, 36:54, 36:55, 36:56, 36:57, 36:66, 36:67, 36:73, 36:74, 36:80, 40:42, 40:50, 40:52, 40:53, 40:54, 40:55, 40:56, 40:59, 40:60, 40:62, 44:11, 44:12, 54:24, 64:52, 64:73, 64:74, 64:107, 64:108, 65:35, 65:44, 65:71, 65:76, 65:77, 65:86, 65:98, 66:3, 66:18, 66:36, 66:42, 66:79, 69:58, 69:60, 69:61, 69:63, 69:79, 69:80, 69:81, 69:83, 70:339, 70:347, 71:3, 71:4, 71:5, 71:8, 71:44, 71:47, 71:48, 71:49, 71:54, 71:56, 71:60, 71:61, 71:62, 71:77, 71:78, 71:113, 71:119, 71:162, 72:25, 72:34, 72:35, 72:50, 72:52, 72:54, 72:57, 72:62, 72:66, 72:67, 72:70, 72:71, 72:75, 72:84, 72:101, 72:105, 72:109, 72:110, 72:111, 72:113, 72:114, 72:115, 72:116, 72:152, 72:154, 72:177, 72:183, 73:4, 73:26, 73:27, 76:29, 76:46, 76:47, 76:52, 78:15, 80:48, 82:33, 82:37, 82:101, 82:102, 82:103, 82:108, 92:80, 92:82, 92:96, 93:6, 93:8, 93:11, 93:12, 94:5, 94:6, 94:8, 94:9, 94:14, 95:12, 95:13, 95:15, 95:16, 95:17, 95:25
-- **PHAL** (480): 6:26, 10:35, 10:36, 11:11, 12:15, 13:21, 14:13, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:13, 15:14, 15:15, 15:16, 15:17, 15:27, 15:28, 15:29, 15:30, 15:31, 15:32, 16:16, 16:17, 17:1, 17:2, 17:39, 18:40, 18:41, 18:42, 19:16, 19:17, 21:87, 21:89, 21:90, 21:91, 21:92, 23:7, 23:12, 23:18, 23:48, 23:50, 23:51, 24:81, 24:83, 24:84, 24:85, 24:138, 25:6, 25:7, 25:18, 26:19, 26:20, 26:41, 27:39, 27:40, 27:46, 29:44, 29:45, 30:28, 30:29, 30:34, 30:35, 31:13, 31:19, 31:21, 33:2, 33:8, 34:4, 34:10, 34:16, 34:17, 34:18, 34:19, 34:24, 34:25, 35:17, 35:26, 36:19, 36:20, 36:77, 36:79, 36:80, 40:22, 40:45, 40:47, 41:33, 41:34, 42:34, 42:35, 43:36, 43:48, 44:49, 46:10, 47:16, 57:32, 57:39, 61:2, 62:19, 62:38, 62:42, 65:46, 65:47, 65:50, 65:51, 65:54, 65:171, 65:172, 65:174, 65:175, 67:27, 67:28, 68:51, 69:94, 70:341, 70:342, 70:343, 70:344, 70:348, 71:32, 71:47, 71:69, 71:70, 71:115, 72:38, 72:39, 72:40, 72:41, 72:44, 72:167, 72:180, 72:181, 72:182, 72:183, 72:184, 73:20, 73:24, 73:25, 73:26, 73:27, 74:17, 74:18, 74:22, 74:23, 74:24, 74:25, 74:28, 74:29, 76:1, 76:2, 76:3, 76:4, 76:5, 76:6, 76:7, 76:8, 76:14, 76:15, 76:16, 76:17, 76:18, 76:20, 76:21, 76:25, 76:26, 76:27, 76:28, 76:34, 76:35, 76:37, 76:38, 76:39, 76:40, 76:44, 76:45, 76:46, 76:47, 76:49, 76:51, 76:53, 76:54, 76:55, 76:59, 76:63, 76:64, 77:4, 77:5, 77:6, 77:7, 77:8, 77:10, 77:11, 77:12, 77:13, 77:14, 77:15, 77:16, 77:17, 77:18, 77:19, 77:20, 77:21, 77:22, 77:24, 77:25, 77:26, 77:27, 77:28, 77:29, 77:30, 77:31, 77:32, 77:33, 77:34, 77:38, 77:39, 77:40, 77:41, 77:42, 77:43, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50, 77:51, 77:52, 77:53, 77:54, 77:55, 77:56, 77:57, 77:58, 77:59, 77:60, 77:61, 77:62, 77:63, 77:64, 77:65, 77:66, 77:67, 77:73, 77:74, 77:80, 77:81, 77:98, 77:100, 77:102, 77:103, 77:104, 78:10, 78:11, 78:12, 78:23, 78:25, 78:26, 79:4, 79:6, 79:7, 79:8, 79:9, 79:23, 79:24, 79:25, 79:26, 79:27, 79:28, 79:29, 79:30, 79:31, 79:32, 79:36, 80:49, 80:60, 81:5, 81:6, 81:7, 81:8, 81:31, 81:32, 81:33, 81:34, 81:45, 81:49, 81:50, 81:51, 81:52, 81:53, 81:54, 81:55, 82:1, 82:24, 82:112, 82:113, 82:114, 82:115, 82:116, 82:117, 82:118, 82:119, 82:120, 83:4, 83:5, 83:6, 83:7, 83:9, 83:19, 83:23, 83:26, 83:29, 83:30, 83:34, 83:37, 83:40, 83:43, 83:45, 83:48, 83:51, 83:55, 84:6, 84:8, 84:10, 84:13, 84:14, 84:17, 84:18, 84:21, 84:25, 84:26, 84:28, 84:30, 84:31, 84:34, 84:38, 84:44, 84:45, 84:46, 84:48, 84:50, 84:51, 84:65, 84:70, 84:72, 85:29, 85:30, 85:31, 85:37, 85:38, 85:54, 85:63, 85:80, 85:81, 85:98, 85:101, 85:105, 85:106, 85:107, 85:109, 85:110, 85:111, 85:124, 85:125, 85:178, 85:179, 85:185, 85:186, 85:188, 85:189, 85:190, 85:191, 85:192, 85:193, 85:194, 85:195, 85:196, 85:197, 85:198, 85:200, 85:201, 85:202, 85:203, 85:204, 85:205, 85:206, 85:207, 85:208, 85:214, 85:215, 85:217, 85:218, 85:220, 85:221, 85:222, 85:223, 85:224, 85:225, 85:226, 85:227, 85:228, 85:229, 85:230, 85:231, 86:151, 86:157, 88:31, 88:92, 88:93, 89:10, 89:31, 89:41, 89:42, 89:43, 89:45, 89:46, 89:121, 89:122, 91:61, 91:62, 91:69, 91:70, 91:72, 91:73, 91:74, 91:75, 92:28, 92:38, 92:43, 92:47, 92:48, 92:50, 92:51, 92:52, 92:54, 92:55, 92:63, 92:66, 92:68, 92:78, 92:79, 92:81, 92:84, 92:86, 92:89, 92:92, 92:94, 92:97, 92:98, 92:100, 92:101, 92:105, 92:108, 92:118, 92:121, 92:122, 92:133, 92:140, 92:141, 92:168, 92:169, 92:170, 92:172, 92:173, 92:177, 92:182, 92:183, 92:189, 92:190, 93:17, 93:18, 94:25, 94:26, 95:30, 95:31
-- **VARNA** (84): 7:11, 10:6, 10:7, 15:3, 15:18, 15:28, 15:30, 15:32, 23:6, 23:12, 25:29, 26:18, 26:22, 26:31, 26:41, 28:33, 29:70, 35:4, 35:9, 36:28, 36:75, 39:19, 39:49, 39:50, 39:55, 40:5, 40:6, 40:7, 40:8, 40:10, 40:11, 40:12, 40:13, 40:14, 40:15, 40:16, 40:17, 40:18, 40:34, 40:41, 40:42, 40:54, 40:55, 40:60, 40:98, 40:99, 46:45, 46:46, 52:29, 52:30, 52:31, 66:5, 66:6, 66:52, 71:76, 75:9, 75:10, 78:15, 81:47, 84:42, 84:43, 85:86, 85:133, 85:134, 85:135, 85:136, 85:139, 85:144, 85:154, 85:155, 85:158, 85:161, 85:216, 86:41, 86:150, 89:16, 89:70, 89:75, 89:83, 89:92, 89:95, 89:100, 92:168, 92:190
+- **HINSA** (199): 17:32, 21:57, 21:58, 21:59, 21:60, 21:65, 21:83, 30:19, 30:21, 30:22, 30:27, 35:9, 35:12, 35:29, 36:30, 36:46, 36:47, 36:50, 36:51, 36:52, 36:53, 36:54, 36:55, 36:56, 36:57, 36:66, 36:67, 36:73, 36:74, 36:80, 40:42, 40:50, 40:52, 40:53, 40:54, 40:55, 40:56, 40:59, 40:60, 40:62, 44:11, 44:12, 54:24, 64:52, 64:73, 64:74, 64:107, 64:108, 65:35, 65:44, 65:71, 65:76, 65:77, 65:86, 65:98, 66:3, 66:18, 66:36, 66:42, 66:79, 69:58, 69:60, 69:61, 69:63, 69:79, 69:80, 69:81, 69:83, 70:339, 70:347, 71:3, 71:4, 71:5, 71:8, 71:44, 71:47, 71:48, 71:49, 71:54, 71:56, 71:60, 71:61, 71:62, 71:77, 71:78, 71:113, 71:119, 71:162, 72:25, 72:34, 72:35, 72:50, 72:52, 72:54, 72:57, 72:62, 72:66, 72:67, 72:70, 72:71, 72:75, 72:84, 72:101, 72:105, 72:109, 72:110, 72:111, 72:113, 72:114, 72:115, 72:116, 72:152, 72:154, 72:177, 72:183, 73:4, 73:26, 73:27, 76:29, 76:46, 76:47, 76:52, 78:15, 80:48, 82:33, 82:37, 82:101, 82:102, 82:103, 82:108, 92:80, 92:82, 92:96, 93:6, 93:8, 93:11, 93:12, 94:5, 94:6, 94:8, 94:9, 94:14, 95:12, 95:13, 95:15, 95:16, 95:17, 95:25, 95:53, 95:59, 95:61, 96:15, 96:20, 96:23, 96:39, 96:43, 96:48, 96:49, 96:50, 96:60, 96:61, 96:71, 96:72, 96:73, 96:74, 96:83, 96:97, 96:98, 97:1, 97:3, 97:4, 97:5, 97:6, 97:8, 97:9, 97:10, 97:11, 97:14, 97:16, 97:17, 97:19, 97:20, 97:21, 97:23, 97:32, 97:33, 97:37, 97:38, 97:39, 97:40, 97:41, 98:2, 98:3, 98:10, 98:15, 98:19, 98:39, 98:125, 98:126
+- **PHAL** (494): 6:26, 10:35, 10:36, 11:11, 12:15, 13:21, 14:13, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:13, 15:14, 15:15, 15:16, 15:17, 15:27, 15:28, 15:29, 15:30, 15:31, 15:32, 16:16, 16:17, 17:1, 17:2, 17:39, 18:40, 18:41, 18:42, 19:16, 19:17, 21:87, 21:89, 21:90, 21:91, 21:92, 23:7, 23:12, 23:18, 23:48, 23:50, 23:51, 24:81, 24:83, 24:84, 24:85, 24:138, 25:6, 25:7, 25:18, 26:19, 26:20, 26:41, 27:39, 27:40, 27:46, 29:44, 29:45, 30:28, 30:29, 30:34, 30:35, 31:13, 31:19, 31:21, 33:2, 33:8, 34:4, 34:10, 34:16, 34:17, 34:18, 34:19, 34:24, 34:25, 35:17, 35:26, 36:19, 36:20, 36:77, 36:79, 36:80, 40:22, 40:45, 40:47, 41:33, 41:34, 42:34, 42:35, 43:36, 43:48, 44:49, 46:10, 47:16, 57:32, 57:39, 61:2, 62:19, 62:38, 62:42, 65:46, 65:47, 65:50, 65:51, 65:54, 65:171, 65:172, 65:174, 65:175, 67:27, 67:28, 68:51, 69:94, 70:341, 70:342, 70:343, 70:344, 70:348, 71:32, 71:47, 71:69, 71:70, 71:115, 72:38, 72:39, 72:40, 72:41, 72:44, 72:167, 72:180, 72:181, 72:182, 72:183, 72:184, 73:20, 73:24, 73:25, 73:26, 73:27, 74:17, 74:18, 74:22, 74:23, 74:24, 74:25, 74:28, 74:29, 76:1, 76:2, 76:3, 76:4, 76:5, 76:6, 76:7, 76:8, 76:14, 76:15, 76:16, 76:17, 76:18, 76:20, 76:21, 76:25, 76:26, 76:27, 76:28, 76:34, 76:35, 76:37, 76:38, 76:39, 76:40, 76:44, 76:45, 76:46, 76:47, 76:49, 76:51, 76:53, 76:54, 76:55, 76:59, 76:63, 76:64, 77:4, 77:5, 77:6, 77:7, 77:8, 77:10, 77:11, 77:12, 77:13, 77:14, 77:15, 77:16, 77:17, 77:18, 77:19, 77:20, 77:21, 77:22, 77:24, 77:25, 77:26, 77:27, 77:28, 77:29, 77:30, 77:31, 77:32, 77:33, 77:34, 77:38, 77:39, 77:40, 77:41, 77:42, 77:43, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50, 77:51, 77:52, 77:53, 77:54, 77:55, 77:56, 77:57, 77:58, 77:59, 77:60, 77:61, 77:62, 77:63, 77:64, 77:65, 77:66, 77:67, 77:73, 77:74, 77:80, 77:81, 77:98, 77:100, 77:102, 77:103, 77:104, 78:10, 78:11, 78:12, 78:23, 78:25, 78:26, 79:4, 79:6, 79:7, 79:8, 79:9, 79:23, 79:24, 79:25, 79:26, 79:27, 79:28, 79:29, 79:30, 79:31, 79:32, 79:36, 80:49, 80:60, 81:5, 81:6, 81:7, 81:8, 81:31, 81:32, 81:33, 81:34, 81:45, 81:49, 81:50, 81:51, 81:52, 81:53, 81:54, 81:55, 82:1, 82:24, 82:112, 82:113, 82:114, 82:115, 82:116, 82:117, 82:118, 82:119, 82:120, 83:4, 83:5, 83:6, 83:7, 83:9, 83:19, 83:23, 83:26, 83:29, 83:30, 83:34, 83:37, 83:40, 83:43, 83:45, 83:48, 83:51, 83:55, 84:6, 84:8, 84:10, 84:13, 84:14, 84:17, 84:18, 84:21, 84:25, 84:26, 84:28, 84:30, 84:31, 84:34, 84:38, 84:44, 84:45, 84:46, 84:48, 84:50, 84:51, 84:65, 84:70, 84:72, 85:29, 85:30, 85:31, 85:37, 85:38, 85:54, 85:63, 85:80, 85:81, 85:98, 85:101, 85:105, 85:106, 85:107, 85:109, 85:110, 85:111, 85:124, 85:125, 85:178, 85:179, 85:185, 85:186, 85:188, 85:189, 85:190, 85:191, 85:192, 85:193, 85:194, 85:195, 85:196, 85:197, 85:198, 85:200, 85:201, 85:202, 85:203, 85:204, 85:205, 85:206, 85:207, 85:208, 85:214, 85:215, 85:217, 85:218, 85:220, 85:221, 85:222, 85:223, 85:224, 85:225, 85:226, 85:227, 85:228, 85:229, 85:230, 85:231, 86:151, 86:157, 88:31, 88:92, 88:93, 89:10, 89:31, 89:41, 89:42, 89:43, 89:45, 89:46, 89:121, 89:122, 91:61, 91:62, 91:69, 91:70, 91:72, 91:73, 91:74, 91:75, 92:28, 92:38, 92:43, 92:47, 92:48, 92:50, 92:51, 92:52, 92:54, 92:55, 92:63, 92:66, 92:68, 92:78, 92:79, 92:81, 92:84, 92:86, 92:89, 92:92, 92:94, 92:97, 92:98, 92:100, 92:101, 92:105, 92:108, 92:118, 92:121, 92:122, 92:133, 92:140, 92:141, 92:168, 92:169, 92:170, 92:172, 92:173, 92:177, 92:182, 92:183, 92:189, 92:190, 93:17, 93:18, 94:25, 94:26, 95:30, 95:31, 95:63, 96:117, 96:118, 96:119, 96:120, 96:121, 96:122, 96:125, 96:126, 96:127, 96:128, 97:42, 97:43, 98:84
+- **VARNA** (85): 7:11, 10:6, 10:7, 15:3, 15:18, 15:28, 15:30, 15:32, 23:6, 23:12, 25:29, 26:18, 26:22, 26:31, 26:41, 28:33, 29:70, 35:4, 35:9, 36:28, 36:75, 39:19, 39:49, 39:50, 39:55, 40:5, 40:6, 40:7, 40:8, 40:10, 40:11, 40:12, 40:13, 40:14, 40:15, 40:16, 40:17, 40:18, 40:34, 40:41, 40:42, 40:54, 40:55, 40:60, 40:98, 40:99, 46:45, 46:46, 52:29, 52:30, 52:31, 66:5, 66:6, 66:52, 71:76, 75:9, 75:10, 78:15, 81:47, 84:42, 84:43, 85:86, 85:133, 85:134, 85:135, 85:136, 85:139, 85:144, 85:154, 85:155, 85:158, 85:161, 85:216, 86:41, 86:150, 89:16, 89:70, 89:75, 89:83, 89:92, 89:95, 89:100, 92:168, 92:190, 98:55
 - **STRI** (62): 8:21, 8:22, 8:23, 29:12, 29:21, 29:48, 29:49, 29:52, 29:55, 29:56, 29:57, 29:59, 29:60, 29:61, 29:62, 40:26, 64:36, 64:38, 64:39, 64:63, 65:29, 66:27, 67:17, 69:82, 69:88, 69:89, 69:90, 71:83, 71:84, 71:85, 71:86, 71:87, 71:88, 71:89, 71:95, 73:24, 78:17, 78:18, 78:19, 78:20, 84:16, 84:43, 86:23, 89:75, 89:76, 89:97, 89:99, 89:100, 89:101, 89:102, 89:103, 89:104, 89:105, 89:106, 89:107, 89:108, 89:110, 89:112, 89:114, 89:115, 89:116, 89:117
-- **NARAK** (19): 6:26, 6:27, 6:28, 26:32, 53:44, 53:45, 53:46, 71:87, 71:89, 85:176, 85:177, 85:181, 86:40, 86:41, 88:58, 88:59, 88:60, 88:61, 88:64
-- **SHAIVA** (94): 4:55, 6:28, 9:51, 10:34, 10:35, 10:36, 10:37, 11:11, 17:35, 17:44, 17:45, 17:47, 17:62, 19:2, 19:3, 20:67, 20:68, 20:73, 20:92, 20:96, 21:86, 24:136, 24:138, 24:147, 24:148, 29:25, 29:26, 29:27, 29:28, 29:29, 29:33, 29:34, 29:35, 30:35, 34:11, 34:29, 34:30, 35:1, 36:28, 36:29, 36:30, 36:47, 36:50, 36:55, 36:56, 36:57, 36:62, 36:63, 36:66, 36:67, 36:68, 36:70, 36:73, 38:2, 38:5, 40:27, 40:39, 40:40, 41:13, 41:62, 41:63, 44:11, 44:12, 48:23, 62:18, 64:88, 71:50, 71:53, 71:74, 71:76, 71:94, 72:31, 72:34, 72:35, 72:42, 72:174, 75:39, 76:9, 76:42, 76:43, 78:21, 78:22, 78:24, 82:46, 85:10, 85:19, 91:70, 93:19, 94:28, 94:30, 94:31, 94:32, 95:32, 95:33
+- **NARAK** (20): 6:26, 6:27, 6:28, 26:32, 53:44, 53:45, 53:46, 71:87, 71:89, 85:176, 85:177, 85:181, 86:40, 86:41, 88:58, 88:59, 88:60, 88:61, 88:64, 97:41
+- **SHAIVA** (151): 4:55, 6:28, 9:51, 10:34, 10:35, 10:36, 10:37, 11:11, 17:35, 17:44, 17:45, 17:47, 17:62, 19:2, 19:3, 20:67, 20:68, 20:73, 20:92, 20:96, 21:86, 24:136, 24:138, 24:147, 24:148, 29:25, 29:26, 29:27, 29:28, 29:29, 29:33, 29:34, 29:35, 30:35, 34:11, 34:29, 34:30, 35:1, 36:28, 36:29, 36:30, 36:47, 36:50, 36:55, 36:56, 36:57, 36:62, 36:63, 36:66, 36:67, 36:68, 36:70, 36:73, 38:2, 38:5, 40:27, 40:39, 40:40, 41:13, 41:62, 41:63, 44:11, 44:12, 48:23, 62:18, 64:88, 71:50, 71:53, 71:74, 71:76, 71:94, 72:31, 72:34, 72:35, 72:42, 72:174, 75:39, 76:9, 76:42, 76:43, 78:21, 78:22, 78:24, 82:46, 85:10, 85:19, 91:70, 93:19, 94:28, 94:30, 94:31, 94:32, 95:32, 95:33, 95:54, 95:57, 95:58, 95:59, 95:61, 96:3, 96:6, 96:13, 96:14, 96:15, 96:31, 96:32, 96:35, 96:37, 96:38, 96:39, 96:40, 96:42, 96:43, 96:44, 96:45, 96:46, 96:47, 96:48, 96:49, 96:50, 96:51, 96:52, 96:53, 96:54, 96:55, 96:56, 96:57, 96:58, 96:59, 96:60, 96:61, 96:70, 96:71, 96:72, 96:73, 96:74, 96:75, 96:76, 96:81, 96:83, 96:96, 96:97, 96:98, 96:108, 96:109, 96:112, 96:115, 98:14, 98:35, 98:121, 98:125
 - **YOGA** (123): 8:2, 8:38, 8:42, 8:45, 8:46, 8:47, 8:48, 8:49, 8:50, 8:51, 8:52, 8:53, 8:54, 8:55, 8:56, 8:57, 8:75, 8:78, 8:86, 8:87, 8:88, 8:89, 8:91, 8:92, 8:93, 8:94, 8:95, 8:96, 8:97, 8:98, 8:99, 8:100, 8:101, 8:109, 8:110, 8:111, 8:113, 10:18, 11:10, 15:26, 26:2, 27:2, 28:1, 29:74, 29:78, 29:79, 29:80, 31:24, 31:25, 41:19, 41:20, 41:21, 41:22, 41:23, 42:4, 47:22, 67:25, 69:68, 69:76, 72:40, 73:11, 73:12, 73:13, 73:14, 73:15, 73:16, 73:17, 77:97, 80:50, 81:46, 82:34, 83:4, 83:10, 83:13, 83:15, 83:16, 83:21, 83:24, 83:28, 83:32, 83:41, 83:52, 83:53, 84:2, 84:7, 84:10, 84:15, 84:21, 84:70, 85:92, 85:98, 85:99, 85:103, 85:104, 85:105, 85:198, 85:199, 86:48, 86:119, 86:120, 86:122, 86:123, 86:125, 86:128, 86:135, 86:136, 86:137, 88:2, 88:3, 88:4, 88:5, 88:6, 89:22, 89:23, 90:8, 90:10, 90:14, 90:15, 90:17, 90:18, 90:19, 90:22, 91:59
 
 ## Other entries with a review note
@@ -2051,3 +2068,144 @@
 - 95:31: Phala-shruti; second half turns to the gods approaching Shiva.
 - 95:32: Gods go to Shiva about Narasimha, leading to the Shaiva sequel; caveat added.
 - 95:33: Gods seek refuge with Shiva from Vishnu's Narasimha form; Shaiva framing, caveat added.
+- 95:50: Source has a stray '।*' marker mid-verse; sense is clear.
+- 95:53: Slaying of Hiranyakashipu; HINSA caveat added.
+- 95:54: Sharabha episode: Narasimha described as afflicting the world; SHAIVA caveat added.
+- 95:58: Gods ask Shiva to withdraw Narasimha's energy; SHAIVA caveat added.
+- 95:59: Shiva promises to strike Narasimha; HINSA and SHAIVA caveats added.
+- 95:61: Sharabha takes the prana of Narasimha; sectarian episode, editor should read; HINSA and SHAIVA caveats.
+- 95:63: Phala-shruti; PHAL caveat added.
+- 96:1: Chapter 95 colophon is inside this verse; the questioner is not named in the text.
+- 96:3: Shiva summons Virabhadra to withdraw Narasimha's energy; SHAIVA caveat added.
+- 96:6: Shiva's ganas toss Brahma and others like balls; SHAIVA caveat added.
+- 96:10: The word 'वादखण्डम्' is obscure, probably corrupt; overall sense clear.
+- 96:13: Shiva orders Narasimha's fire pacified; SHAIVA caveat added.
+- 96:14: Shiva orders his Bhairava form shown to Narasimha; SHAIVA caveat added.
+- 96:15: Command to bring Narasimha's face and hide; HINSA and SHAIVA caveats added; editor should read.
+- 96:17: Shaiva framing of Virabhadra addressing Vishnu as a son.
+- 96:18: Shaiva framing: Vishnu appointed for preservation by Shiva.
+- 96:20: Slaying of Hiranyakashipu mentioned; HINSA added.
+- 96:23: Slaying of Hiranyakashipu referred to; HINSA added.
+- 96:25: Shaiva framing of Narasimha's anger as pride.
+- 96:26: Narasimha threatens to destroy the world; Shaiva framing.
+- 96:27: Narasimha's boast within the Shaiva-Vaishnava dispute of this chapter.
+- 96:28: Narasimha's claim of supremacy; part of the sectarian dispute.
+- 96:29: Echo of Gita 10.41 placed in Narasimha's mouth.
+- 96:30: Narasimha claims the gods are his portions; sectarian dispute.
+- 96:31: Ranking of deities by origin (Narasimha's claim, answered later); SHAIVA caveat added.
+- 96:32: Ranking of Brahma, Rudra and Vishnu by the gunas (Narasimha's claim); SHAIVA caveat added.
+- 96:33: Narasimha's claim of supremacy within the sectarian dispute.
+- 96:34: Gita phrases placed in Narasimha's mouth; sectarian dispute.
+- 96:35: Gita 11.32 echoed by Narasimha claiming to be death of death; SHAIVA caveat added.
+- 96:36: Virabhadra's contemptuous laughter; framed as divine authority, not a model for contempt.
+- 96:37: Virabhadra rebukes Vishnu-Narasimha; SHAIVA caveat added.
+- 96:38: Second half obscure; sense construed. Virabhadra's taunt about Vishnu's avataras; SHAIVA caveat added.
+- 96:39: Threat of destruction to Narasimha; SHAIVA and HINSA caveats added.
+- 96:40: Vishnu as Prakriti and Rudra as Purusha, with 'virya' rendered as creative potency; SHAIVA caveat added.
+- 96:41: Shaiva reading of Rudra's appearance from Brahma's forehead.
+- 96:42: Shiva's appearance from Brahma declared no inferiority; SHAIVA caveat added.
+- 96:43: Narasimha's power called a fraction of Shiva's shakti; slaying of Hiranyakashipu; SHAIVA and HINSA added.
+- 96:44: Proverb on helping the wicked applied to Narasimha; framed as discernment; SHAIVA caveat added.
+- 96:46: Shaiva legend of Kurma's shell in Shiva's garland; SHAIVA caveat added.
+- 96:47: Shaiva legends of Kurma's shell and Varaha's tusk, only alluded to; SHAIVA caveat added.
+- 96:48: Alludes to Shaiva legends (Varaha's tusk by Tarakari, Vishnu as Vishvaksena burnt on the trident) not narrated here; SHAIVA and HINSA added.
+- 96:49: Destruction of Daksha's sacrifice, beheading of Yajna and Brahma's fifth head; SHAIVA and HINSA added.
+- 96:52: Taunt on the origin of the discus and Vishnu's cosmic sleep; Vaishnava yoganidra reading noted. SHAIVA caveat added.
+- 96:53: Vishnu's sleep used to question his sattva; SHAIVA caveat added.
+- 96:56: Shiva as Kala of Kala answering Narasimha's 'I am Time'; SHAIVA caveat added.
+- 96:57: Vedic Rudra epithets (sthiradhanva, kshayadvira) slightly garbled; sense clear from context. SHAIVA caveat added.
+- 96:59: Ultimatum to Narasimha to withdraw his form; SHAIVA caveat added.
+- 96:60: Threat of death to Narasimha; SHAIVA and HINSA caveats added.
+- 96:61: Narasimha attacks Virabhadra and the Sharabha form begins to appear; HINSA and SHAIVA added.
+- 96:64: The last half-line is obscure; construed loosely.
+- 96:70: Narasimha loses his strength before Shiva's form; SHAIVA added. 'और्म्यम्' unclear.
+- 96:71: Shiva as Sharabha binds and strikes Narasimha; HINSA and SHAIVA added. 'अभ्युदारयन्' unclear.
+- 96:72: Shiva seizes Narasimha; HINSA and SHAIVA added.
+- 96:73: Narasimha lifted and thrown down repeatedly; HINSA and SHAIVA added.
+- 96:74: Narasimha stunned by wing blows and carried off; HINSA and SHAIVA added.
+- 96:75: Narasimha helpless and with folded hands; SHAIVA added.
+- 96:76: Hymn of Narasimha to Shiva begins; SHAIVA added.
+- 96:81: 'विष्णुकलत्र' (Vishnu as Shiva's consort/shakti) is a Shaiva theological claim; SHAIVA added.
+- 96:83: Shiva named destroyer of Narasimha and ender of Vishnu's maya; SHAIVA and HINSA added.
+- 96:90: 'पञ्चार्थ' given two readings (Pashupata five categories / five acts).
+- 96:96: Narasimha confesses ego and seeks Shiva's correction; SHAIVA added.
+- 96:104: Last pada partly obscure; read as statement or prayer, same sense either way.
+- 96:108: Brahma and Vishnu said to be born from Shiva; framed as the Shaiva Purana's view, SHAIVA caveat added.
+- 96:112: Vishnu said to be merged in Shiva; read as Hari-Hara unity, SHAIVA caveat added.
+- 96:115: Shiva wearing Narasimha's skin and head is a sectarian image; read symbolically, SHAIVA caveat added.
+- 96:117: Phala-shruti; PHAL caveat added.
+- 96:118: Phala-shruti with health and disease-cure claims; text says it is not a substitute for medical care. PHAL added.
+- 96:119: Phala-shruti; PHAL caveat added.
+- 96:120: Claims against poison, spirits and graha affliction; framed as belief, not a substitute for medical care. PHAL added.
+- 96:121: 'शेषलोकस्य' unclear (possibly a variant of शिवलोक). Phala-shruti; PHAL added.
+- 96:122: Phala-shruti; 'विष्णुमाया' explained as cosmic maya, not disparagement. PHAL added.
+- 96:125: Recitation against thieves, wild animals and death; text notes it does not replace practical safety. PHAL added.
+- 96:126: Recitation during natural calamities; framed alongside practical help. PHAL added.
+- 96:127: Phala-shruti continues into the next half-verse; PHAL added.
+- 96:128: Half-verse closing chapter 96 (colophon printed with 97:1). Phala-shruti; PHAL added.
+- 97:1: Colophon of chapter 96 inside this key; chapter 97 (Jalandhara) opens. HINSA added.
+- 97:3: Asura's conquests; HINSA added.
+- 97:4: Brahma defeated by the asura; HINSA added.
+- 97:5: Battle between Jalandhara and Vishnu; HINSA added.
+- 97:6: Vishnu defeated by the asura; framed as narrative setting, not lowering. HINSA added.
+- 97:7: 'न्यायधीः' unclear; rendered tentatively.
+- 97:8: Asura plans to conquer Shiva; HINSA added.
+- 97:12: Brahma's boon to Jalandhara is inferred from 'ब्रह्मणो वचनं'; not stated in detail here.
+- 97:17: Lists Shiva's destructive feats (Daksha, Andhaka, Antaka, Tripura); HINSA added. Metre changes to vasantatilaka.
+- 97:27: नारीणां मम भृत्यैः read as 'by the servants of my women'.
+- 97:30: Boast of imprisoning apsaras; presented as adharma that leads to his fall.
+- 97:32: Battle with Jalandhara; HINSA added.
+- 97:34: Subject of समर्थः (Jalandhara or Shiva) is ambiguous; both readings noted.
+- 97:35: हरिवदन is uncertain (lion-faced attendant or Hari); construe of the challenge is tentative.
+- 97:36: Compound महादेवारिनन्दन construed tentatively.
+- 97:37: Slaying of Jalandhara; HINSA added.
+- 97:38: Slaying of Jalandhara; HINSA added.
+- 97:39: Slaying of Jalandhara; HINSA added.
+- 97:40: Gory aftermath of the slaying; HINSA added.
+- 97:41: Blood of Jalandhara sent to Maharaurava hell; HINSA and NARAK added.
+- 97:42: Phala-shruti begins; PHAL added.
+- 97:43: Phala-shruti and end of chapter 97; PHAL added.
+- 98:1: Key includes the colophon of chapter 97.
+- 98:2: Deva-asura war; speaker (Suta) inferred, no उवाच line; HINSA added.
+- 98:3: Battle; HINSA added.
+- 98:10: Prayer to slay the danavas; HINSA added.
+- 98:11: Sentence runs 98:11 to 98:13.
+- 98:14: Vishnu's discus blunted on Shaiva devotee Dadhichi; SHAIVA added.
+- 98:15: Request to slay the daityas; HINSA added.
+- 98:19: Number अष्टषष्टिशत may be 6800 or 168, and may qualify the daityas or the gods; both noted. HINSA added.
+- 98:22: त्वरिताख्येन रुद्रेण read as the Tvarita Rudra mantra; editor may confirm.
+- 98:26: Homa ritual detail; 'प्रत्येकमयुतं' rendered as ten thousand oblations each.
+- 98:35: Name 'ब्रह्माङ्गहृत्' alludes to the severing of Brahma's fifth head; read as removal of ego; caveat added.
+- 98:38: 'मृगव्याध' alludes to Daksha's sacrifice; mentioned briefly without violence.
+- 98:39: Split of 'धर्मकर्माक्षमः' uncertain; 'भगनेत्रभित्' alludes to Daksha's sacrifice; caveat added.
+- 98:46: Meaning of 'गोशाख' uncertain.
+- 98:48: Names 'कामी' and 'कामदेव' rendered in the traditional sense of divine will.
+- 98:51: Meaning of 'लोकसारङ्ग' uncertain; bee reading offered with सम्भवतः.
+- 98:52: 'हिरण्यरेता' (generative power) rendered with the traditional dignified reading.
+- 98:55: Name 'वर्णाश्रमगुरु' refers to varna-ashrama duties; caveat added.
+- 98:61: 'मृगबाणार्पण' alludes to Daksha's sacrifice; mentioned briefly.
+- 98:62: Split of 'सर्वकर्माचल' offered with सम्भवतः.
+- 98:64: 'महारेता' (generative power) rendered with the traditional dignified reading.
+- 98:65: 'महारेता' (generative power) rendered as mastery of restraint and creative power.
+- 98:82: Name 'पराजय' read cautiously; meaning uncertain.
+- 98:83: Name 'निवारित' read cautiously; meaning uncertain.
+- 98:84: Name promises merit for hearing and chanting; PHAL caveat added.
+- 98:91: Compound 'षड्विंशत्सप्तलोकधृक्' interpreted tentatively.
+- 98:95: Name 'षडाश्रय' left open; meaning unclear from the text.
+- 98:104: Name 'आशुशब्दपति' read tentatively.
+- 98:105: Name 'जर्य' read tentatively.
+- 98:111: Name 'लोकशल्यकृत्' read tentatively.
+- 98:120: The compound शिखिश्रीपर्वतप्रिय is read as Shrishaila with peacocks or fire; editor may confirm.
+- 98:121: Name 'Narasimhanipatana' refers to the Sharabha story of ch 96 (Shaiva claim); reading of विशिष्टम्भ uncertain; SHAIVA caveat added.
+- 98:122: Names नग्न and नग्नव्रतधर rendered as the digambara vow of non-possession; editor may check tone.
+- 98:124: Paradoxical names दम्भ/महादम्भ read as Shiva being the power behind maya; editor may check.
+- 98:125: Names refer to Andhaka's slaying and the destruction of Daksha's sacrifice including Vishnu struck down; HINSA and SHAIVA caveats added.
+- 98:126: Daksha's sacrifice and Pushan's teeth (ch 100, verse 17); HINSA caveat added.
+- 98:129: वसुरेता rendered with the dignified reading as Shiva's creative power; editor may check.
+- 98:134: Meaning of रथाक्षज is unclear; rendered literally with a hedge.
+- 98:135: Reading of वरतुल and मय uncertain; hedged.
+- 98:138: ब्राह्मणप्रिय explained by learning and conduct, not birth; editor may check.
+- 98:142: The final compound सत्यकीर्तिस्तम्भकृतागम is split tentatively; editor may confirm.
+- 98:146: Compound श्रीवल्लभशिवारम्भ is unclear; rendered tentatively.
+- 98:149: Meaning of मध्यनाशक is unclear; left hedged.
+- 98:157: Reading of अविक्रम is tentative.
