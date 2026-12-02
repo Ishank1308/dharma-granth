@@ -627,7 +627,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
 
   const inputRef = useRef<HTMLInputElement>(null);
   // The hint in the field speaks the reader's language (html[data-ui-lang], set before first paint).
-  const [placeholder, setPlaceholder] = useState(PLACEHOLDERS.bilingual);
+  const [placeholder, setPlaceholder] = useState<string>(PLACEHOLDERS.bilingual);
   useEffect(() => {
     if (!isOpen) return;
     const lang = document.documentElement.getAttribute('data-ui-lang');
