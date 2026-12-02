@@ -1,6 +1,6 @@
-# Linga Purana व्याख्या: review note (chapters 4 to 89, cumulative)
+# Linga Purana व्याख्या: review note (chapters 4 to 95, cumulative)
 
-**Status:** 5404 of 6,544 entries ready to publish (4:1 to 89:84), files lpv000 to lpv360. Confidence: 5329 high, 75 low, 0 medium. The rest of the book follows in later parts, one run of 360 verses at a time. All keys are plain `chapter:verse` from lp_miss.json; master has no Linga व्याख्या beyond 1:1, 1:17, 2:1, 3:5, 3:8, 3:23, so none overlap.
+**Status:** 5764 of 6,544 entries ready to publish (4:1 to 95:33), files lpv000 to lpv384. Confidence: 5680 high, 84 low, 0 medium. The rest of the book follows in later parts, one run of 360 verses at a time. All keys are plain `chapter:verse` from lp_miss.json; master has no Linga व्याख्या beyond 1:1, 1:17, 2:1, 3:5, 3:8, 3:23, so none overlap.
 
 **How checked:** every entry was drafted from the Sanskrit by one writer and then verified by a separate reader against the Sanskrit and the chapter context (speaker, meaning, quoted words, outside quotations, invented detail, caveats, warmth of the closing), who set high or low. Every file passed `chkv.sh` again at handover: keys match, 170 to 290 words, no nukta, no first person outside quotes (the only flags are the name केतुमान), register check `sentences to fix 0`. Verifier corrections are listed per file in reports.txt.
 
@@ -89,16 +89,25 @@
 - 89:26: Sanskrit looks corrupt (बीजयोनिगुणा वस्तुबन्धः); sense of bondage by karma inferred from context.
 - 89:81: Elliptical rules on asauca; meaning of 'amutra' and the link to verse 82 are guessed.
 - 89:82: First half depends on the elliptical verse 81, so the condition for bath-only purification cannot be fixed; second half (one day before three seasons) is clear.
+- 89:90: 'sodarāṇām' and 'nīrāṣṭravāsinām' are unclear in this context; part of the verse cannot be construed with certainty.
+- 89:96: Grammar leaves open whether these regions share or lack Bharata's dharma (no negative in the verse); read with verse 95.
+- 89:102: Purification after menses; 'ardhamāsāt saṃśuddhā' and the link to the second half cannot be construed with certainty; STRI caveat added.
+- 89:103: Which case the five-night rule covers (prolonged flow or recurrence after day 16) is not clear from the Sanskrit; STRI caveat; practice points to a physician.
+- 90:3: Sanskrit first half is unclear (possibly a lost negation, cf. Gita 3.5); both readings are given and the sense of the whole verse is uncertain.
+- 91:71: Second half (dashavistarakam brahma ... brahmavistaraih) is obscure and possibly corrupt; sense guessed.
+- 92:160: Speaker, addressee and subject of तिष्ठद् are unclear, पुरस्तात् is ambiguous, and the line recurs at 92:165, suggesting dislocation.
+- 92:165: Second half repeats the line of 92:160 with मया for त्वया; its sense here is unclear and may be a scribal repetition.
+- 94:16: Second half is syntactically unclear (वाग्देवता has no clear construction; वारिजसंभवाय read with प्रदत्तस्तु वरः); sense of that half stated as uncertain.
 
 ## Caveats added
 
-- **HINSA** (130): 17:32, 21:57, 21:58, 21:59, 21:60, 21:65, 21:83, 30:19, 30:21, 30:22, 30:27, 35:9, 35:12, 35:29, 36:30, 36:46, 36:47, 36:50, 36:51, 36:52, 36:53, 36:54, 36:55, 36:56, 36:57, 36:66, 36:67, 36:73, 36:74, 36:80, 40:42, 40:50, 40:52, 40:53, 40:54, 40:55, 40:56, 40:59, 40:60, 40:62, 44:11, 44:12, 54:24, 64:52, 64:73, 64:74, 64:107, 64:108, 65:35, 65:44, 65:71, 65:76, 65:77, 65:86, 65:98, 66:3, 66:18, 66:36, 66:42, 66:79, 69:58, 69:60, 69:61, 69:63, 69:79, 69:80, 69:81, 69:83, 70:339, 70:347, 71:3, 71:4, 71:5, 71:8, 71:44, 71:47, 71:48, 71:49, 71:54, 71:56, 71:60, 71:61, 71:62, 71:77, 71:78, 71:113, 71:119, 71:162, 72:25, 72:34, 72:35, 72:50, 72:52, 72:54, 72:57, 72:62, 72:66, 72:67, 72:70, 72:71, 72:75, 72:84, 72:101, 72:105, 72:109, 72:110, 72:111, 72:113, 72:114, 72:115, 72:116, 72:152, 72:154, 72:177, 72:183, 73:4, 73:26, 73:27, 76:29, 76:46, 76:47, 76:52, 78:15, 80:48, 82:33, 82:37, 82:101, 82:102, 82:103, 82:108
-- **PHAL** (421): 6:26, 10:35, 10:36, 11:11, 12:15, 13:21, 14:13, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:13, 15:14, 15:15, 15:16, 15:17, 15:27, 15:28, 15:29, 15:30, 15:31, 15:32, 16:16, 16:17, 17:1, 17:2, 17:39, 18:40, 18:41, 18:42, 19:16, 19:17, 21:87, 21:89, 21:90, 21:91, 21:92, 23:7, 23:12, 23:18, 23:48, 23:50, 23:51, 24:81, 24:83, 24:84, 24:85, 24:138, 25:6, 25:7, 25:18, 26:19, 26:20, 26:41, 27:39, 27:40, 27:46, 29:44, 29:45, 30:28, 30:29, 30:34, 30:35, 31:13, 31:19, 31:21, 33:2, 33:8, 34:4, 34:10, 34:16, 34:17, 34:18, 34:19, 34:24, 34:25, 35:17, 35:26, 36:19, 36:20, 36:77, 36:79, 36:80, 40:22, 40:45, 40:47, 41:33, 41:34, 42:34, 42:35, 43:36, 43:48, 44:49, 46:10, 47:16, 57:32, 57:39, 61:2, 62:19, 62:38, 62:42, 65:46, 65:47, 65:50, 65:51, 65:54, 65:171, 65:172, 65:174, 65:175, 67:27, 67:28, 68:51, 69:94, 70:341, 70:342, 70:343, 70:344, 70:348, 71:32, 71:47, 71:69, 71:70, 71:115, 72:38, 72:39, 72:40, 72:41, 72:44, 72:167, 72:180, 72:181, 72:182, 72:183, 72:184, 73:20, 73:24, 73:25, 73:26, 73:27, 74:17, 74:18, 74:22, 74:23, 74:24, 74:25, 74:28, 74:29, 76:1, 76:2, 76:3, 76:4, 76:5, 76:6, 76:7, 76:8, 76:14, 76:15, 76:16, 76:17, 76:18, 76:20, 76:21, 76:25, 76:26, 76:27, 76:28, 76:34, 76:35, 76:37, 76:38, 76:39, 76:40, 76:44, 76:45, 76:46, 76:47, 76:49, 76:51, 76:53, 76:54, 76:55, 76:59, 76:63, 76:64, 77:4, 77:5, 77:6, 77:7, 77:8, 77:10, 77:11, 77:12, 77:13, 77:14, 77:15, 77:16, 77:17, 77:18, 77:19, 77:20, 77:21, 77:22, 77:24, 77:25, 77:26, 77:27, 77:28, 77:29, 77:30, 77:31, 77:32, 77:33, 77:34, 77:38, 77:39, 77:40, 77:41, 77:42, 77:43, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50, 77:51, 77:52, 77:53, 77:54, 77:55, 77:56, 77:57, 77:58, 77:59, 77:60, 77:61, 77:62, 77:63, 77:64, 77:65, 77:66, 77:67, 77:73, 77:74, 77:80, 77:81, 77:98, 77:100, 77:102, 77:103, 77:104, 78:10, 78:11, 78:12, 78:23, 78:25, 78:26, 79:4, 79:6, 79:7, 79:8, 79:9, 79:23, 79:24, 79:25, 79:26, 79:27, 79:28, 79:29, 79:30, 79:31, 79:32, 79:36, 80:49, 80:60, 81:5, 81:6, 81:7, 81:8, 81:31, 81:32, 81:33, 81:34, 81:45, 81:49, 81:50, 81:51, 81:52, 81:53, 81:54, 81:55, 82:1, 82:24, 82:112, 82:113, 82:114, 82:115, 82:116, 82:117, 82:118, 82:119, 82:120, 83:4, 83:5, 83:6, 83:7, 83:9, 83:19, 83:23, 83:26, 83:29, 83:30, 83:34, 83:37, 83:40, 83:43, 83:45, 83:48, 83:51, 83:55, 84:6, 84:8, 84:10, 84:13, 84:14, 84:17, 84:18, 84:21, 84:25, 84:26, 84:28, 84:30, 84:31, 84:34, 84:38, 84:44, 84:45, 84:46, 84:48, 84:50, 84:51, 84:65, 84:70, 84:72, 85:29, 85:30, 85:31, 85:37, 85:38, 85:54, 85:63, 85:80, 85:81, 85:98, 85:101, 85:105, 85:106, 85:107, 85:109, 85:110, 85:111, 85:124, 85:125, 85:178, 85:179, 85:185, 85:186, 85:188, 85:189, 85:190, 85:191, 85:192, 85:193, 85:194, 85:195, 85:196, 85:197, 85:198, 85:200, 85:201, 85:202, 85:203, 85:204, 85:205, 85:206, 85:207, 85:208, 85:214, 85:215, 85:217, 85:218, 85:220, 85:221, 85:222, 85:223, 85:224, 85:225, 85:226, 85:227, 85:228, 85:229, 85:230, 85:231, 86:151, 86:157, 88:31, 88:92, 88:93, 89:10, 89:31, 89:41, 89:42, 89:43, 89:45, 89:46
-- **VARNA** (79): 7:11, 10:6, 10:7, 15:3, 15:18, 15:28, 15:30, 15:32, 23:6, 23:12, 25:29, 26:18, 26:22, 26:31, 26:41, 28:33, 29:70, 35:4, 35:9, 36:28, 36:75, 39:19, 39:49, 39:50, 39:55, 40:5, 40:6, 40:7, 40:8, 40:10, 40:11, 40:12, 40:13, 40:14, 40:15, 40:16, 40:17, 40:18, 40:34, 40:41, 40:42, 40:54, 40:55, 40:60, 40:98, 40:99, 46:45, 46:46, 52:29, 52:30, 52:31, 66:5, 66:6, 66:52, 71:76, 75:9, 75:10, 78:15, 81:47, 84:42, 84:43, 85:86, 85:133, 85:134, 85:135, 85:136, 85:139, 85:144, 85:154, 85:155, 85:158, 85:161, 85:216, 86:41, 86:150, 89:16, 89:70, 89:75, 89:83
-- **STRI** (45): 8:21, 8:22, 8:23, 29:12, 29:21, 29:48, 29:49, 29:52, 29:55, 29:56, 29:57, 29:59, 29:60, 29:61, 29:62, 40:26, 64:36, 64:38, 64:39, 64:63, 65:29, 66:27, 67:17, 69:82, 69:88, 69:89, 69:90, 71:83, 71:84, 71:85, 71:86, 71:87, 71:88, 71:89, 71:95, 73:24, 78:17, 78:18, 78:19, 78:20, 84:16, 84:43, 86:23, 89:75, 89:76
+- **HINSA** (148): 17:32, 21:57, 21:58, 21:59, 21:60, 21:65, 21:83, 30:19, 30:21, 30:22, 30:27, 35:9, 35:12, 35:29, 36:30, 36:46, 36:47, 36:50, 36:51, 36:52, 36:53, 36:54, 36:55, 36:56, 36:57, 36:66, 36:67, 36:73, 36:74, 36:80, 40:42, 40:50, 40:52, 40:53, 40:54, 40:55, 40:56, 40:59, 40:60, 40:62, 44:11, 44:12, 54:24, 64:52, 64:73, 64:74, 64:107, 64:108, 65:35, 65:44, 65:71, 65:76, 65:77, 65:86, 65:98, 66:3, 66:18, 66:36, 66:42, 66:79, 69:58, 69:60, 69:61, 69:63, 69:79, 69:80, 69:81, 69:83, 70:339, 70:347, 71:3, 71:4, 71:5, 71:8, 71:44, 71:47, 71:48, 71:49, 71:54, 71:56, 71:60, 71:61, 71:62, 71:77, 71:78, 71:113, 71:119, 71:162, 72:25, 72:34, 72:35, 72:50, 72:52, 72:54, 72:57, 72:62, 72:66, 72:67, 72:70, 72:71, 72:75, 72:84, 72:101, 72:105, 72:109, 72:110, 72:111, 72:113, 72:114, 72:115, 72:116, 72:152, 72:154, 72:177, 72:183, 73:4, 73:26, 73:27, 76:29, 76:46, 76:47, 76:52, 78:15, 80:48, 82:33, 82:37, 82:101, 82:102, 82:103, 82:108, 92:80, 92:82, 92:96, 93:6, 93:8, 93:11, 93:12, 94:5, 94:6, 94:8, 94:9, 94:14, 95:12, 95:13, 95:15, 95:16, 95:17, 95:25
+- **PHAL** (480): 6:26, 10:35, 10:36, 11:11, 12:15, 13:21, 14:13, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:13, 15:14, 15:15, 15:16, 15:17, 15:27, 15:28, 15:29, 15:30, 15:31, 15:32, 16:16, 16:17, 17:1, 17:2, 17:39, 18:40, 18:41, 18:42, 19:16, 19:17, 21:87, 21:89, 21:90, 21:91, 21:92, 23:7, 23:12, 23:18, 23:48, 23:50, 23:51, 24:81, 24:83, 24:84, 24:85, 24:138, 25:6, 25:7, 25:18, 26:19, 26:20, 26:41, 27:39, 27:40, 27:46, 29:44, 29:45, 30:28, 30:29, 30:34, 30:35, 31:13, 31:19, 31:21, 33:2, 33:8, 34:4, 34:10, 34:16, 34:17, 34:18, 34:19, 34:24, 34:25, 35:17, 35:26, 36:19, 36:20, 36:77, 36:79, 36:80, 40:22, 40:45, 40:47, 41:33, 41:34, 42:34, 42:35, 43:36, 43:48, 44:49, 46:10, 47:16, 57:32, 57:39, 61:2, 62:19, 62:38, 62:42, 65:46, 65:47, 65:50, 65:51, 65:54, 65:171, 65:172, 65:174, 65:175, 67:27, 67:28, 68:51, 69:94, 70:341, 70:342, 70:343, 70:344, 70:348, 71:32, 71:47, 71:69, 71:70, 71:115, 72:38, 72:39, 72:40, 72:41, 72:44, 72:167, 72:180, 72:181, 72:182, 72:183, 72:184, 73:20, 73:24, 73:25, 73:26, 73:27, 74:17, 74:18, 74:22, 74:23, 74:24, 74:25, 74:28, 74:29, 76:1, 76:2, 76:3, 76:4, 76:5, 76:6, 76:7, 76:8, 76:14, 76:15, 76:16, 76:17, 76:18, 76:20, 76:21, 76:25, 76:26, 76:27, 76:28, 76:34, 76:35, 76:37, 76:38, 76:39, 76:40, 76:44, 76:45, 76:46, 76:47, 76:49, 76:51, 76:53, 76:54, 76:55, 76:59, 76:63, 76:64, 77:4, 77:5, 77:6, 77:7, 77:8, 77:10, 77:11, 77:12, 77:13, 77:14, 77:15, 77:16, 77:17, 77:18, 77:19, 77:20, 77:21, 77:22, 77:24, 77:25, 77:26, 77:27, 77:28, 77:29, 77:30, 77:31, 77:32, 77:33, 77:34, 77:38, 77:39, 77:40, 77:41, 77:42, 77:43, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50, 77:51, 77:52, 77:53, 77:54, 77:55, 77:56, 77:57, 77:58, 77:59, 77:60, 77:61, 77:62, 77:63, 77:64, 77:65, 77:66, 77:67, 77:73, 77:74, 77:80, 77:81, 77:98, 77:100, 77:102, 77:103, 77:104, 78:10, 78:11, 78:12, 78:23, 78:25, 78:26, 79:4, 79:6, 79:7, 79:8, 79:9, 79:23, 79:24, 79:25, 79:26, 79:27, 79:28, 79:29, 79:30, 79:31, 79:32, 79:36, 80:49, 80:60, 81:5, 81:6, 81:7, 81:8, 81:31, 81:32, 81:33, 81:34, 81:45, 81:49, 81:50, 81:51, 81:52, 81:53, 81:54, 81:55, 82:1, 82:24, 82:112, 82:113, 82:114, 82:115, 82:116, 82:117, 82:118, 82:119, 82:120, 83:4, 83:5, 83:6, 83:7, 83:9, 83:19, 83:23, 83:26, 83:29, 83:30, 83:34, 83:37, 83:40, 83:43, 83:45, 83:48, 83:51, 83:55, 84:6, 84:8, 84:10, 84:13, 84:14, 84:17, 84:18, 84:21, 84:25, 84:26, 84:28, 84:30, 84:31, 84:34, 84:38, 84:44, 84:45, 84:46, 84:48, 84:50, 84:51, 84:65, 84:70, 84:72, 85:29, 85:30, 85:31, 85:37, 85:38, 85:54, 85:63, 85:80, 85:81, 85:98, 85:101, 85:105, 85:106, 85:107, 85:109, 85:110, 85:111, 85:124, 85:125, 85:178, 85:179, 85:185, 85:186, 85:188, 85:189, 85:190, 85:191, 85:192, 85:193, 85:194, 85:195, 85:196, 85:197, 85:198, 85:200, 85:201, 85:202, 85:203, 85:204, 85:205, 85:206, 85:207, 85:208, 85:214, 85:215, 85:217, 85:218, 85:220, 85:221, 85:222, 85:223, 85:224, 85:225, 85:226, 85:227, 85:228, 85:229, 85:230, 85:231, 86:151, 86:157, 88:31, 88:92, 88:93, 89:10, 89:31, 89:41, 89:42, 89:43, 89:45, 89:46, 89:121, 89:122, 91:61, 91:62, 91:69, 91:70, 91:72, 91:73, 91:74, 91:75, 92:28, 92:38, 92:43, 92:47, 92:48, 92:50, 92:51, 92:52, 92:54, 92:55, 92:63, 92:66, 92:68, 92:78, 92:79, 92:81, 92:84, 92:86, 92:89, 92:92, 92:94, 92:97, 92:98, 92:100, 92:101, 92:105, 92:108, 92:118, 92:121, 92:122, 92:133, 92:140, 92:141, 92:168, 92:169, 92:170, 92:172, 92:173, 92:177, 92:182, 92:183, 92:189, 92:190, 93:17, 93:18, 94:25, 94:26, 95:30, 95:31
+- **VARNA** (84): 7:11, 10:6, 10:7, 15:3, 15:18, 15:28, 15:30, 15:32, 23:6, 23:12, 25:29, 26:18, 26:22, 26:31, 26:41, 28:33, 29:70, 35:4, 35:9, 36:28, 36:75, 39:19, 39:49, 39:50, 39:55, 40:5, 40:6, 40:7, 40:8, 40:10, 40:11, 40:12, 40:13, 40:14, 40:15, 40:16, 40:17, 40:18, 40:34, 40:41, 40:42, 40:54, 40:55, 40:60, 40:98, 40:99, 46:45, 46:46, 52:29, 52:30, 52:31, 66:5, 66:6, 66:52, 71:76, 75:9, 75:10, 78:15, 81:47, 84:42, 84:43, 85:86, 85:133, 85:134, 85:135, 85:136, 85:139, 85:144, 85:154, 85:155, 85:158, 85:161, 85:216, 86:41, 86:150, 89:16, 89:70, 89:75, 89:83, 89:92, 89:95, 89:100, 92:168, 92:190
+- **STRI** (62): 8:21, 8:22, 8:23, 29:12, 29:21, 29:48, 29:49, 29:52, 29:55, 29:56, 29:57, 29:59, 29:60, 29:61, 29:62, 40:26, 64:36, 64:38, 64:39, 64:63, 65:29, 66:27, 67:17, 69:82, 69:88, 69:89, 69:90, 71:83, 71:84, 71:85, 71:86, 71:87, 71:88, 71:89, 71:95, 73:24, 78:17, 78:18, 78:19, 78:20, 84:16, 84:43, 86:23, 89:75, 89:76, 89:97, 89:99, 89:100, 89:101, 89:102, 89:103, 89:104, 89:105, 89:106, 89:107, 89:108, 89:110, 89:112, 89:114, 89:115, 89:116, 89:117
 - **NARAK** (19): 6:26, 6:27, 6:28, 26:32, 53:44, 53:45, 53:46, 71:87, 71:89, 85:176, 85:177, 85:181, 86:40, 86:41, 88:58, 88:59, 88:60, 88:61, 88:64
-- **SHAIVA** (86): 4:55, 6:28, 9:51, 10:34, 10:35, 10:36, 10:37, 11:11, 17:35, 17:44, 17:45, 17:47, 17:62, 19:2, 19:3, 20:67, 20:68, 20:73, 20:92, 20:96, 21:86, 24:136, 24:138, 24:147, 24:148, 29:25, 29:26, 29:27, 29:28, 29:29, 29:33, 29:34, 29:35, 30:35, 34:11, 34:29, 34:30, 35:1, 36:28, 36:29, 36:30, 36:47, 36:50, 36:55, 36:56, 36:57, 36:62, 36:63, 36:66, 36:67, 36:68, 36:70, 36:73, 38:2, 38:5, 40:27, 40:39, 40:40, 41:13, 41:62, 41:63, 44:11, 44:12, 48:23, 62:18, 64:88, 71:50, 71:53, 71:74, 71:76, 71:94, 72:31, 72:34, 72:35, 72:42, 72:174, 75:39, 76:9, 76:42, 76:43, 78:21, 78:22, 78:24, 82:46, 85:10, 85:19
-- **YOGA** (114): 8:2, 8:38, 8:42, 8:45, 8:46, 8:47, 8:48, 8:49, 8:50, 8:51, 8:52, 8:53, 8:54, 8:55, 8:56, 8:57, 8:75, 8:78, 8:86, 8:87, 8:88, 8:89, 8:91, 8:92, 8:93, 8:94, 8:95, 8:96, 8:97, 8:98, 8:99, 8:100, 8:101, 8:109, 8:110, 8:111, 8:113, 10:18, 11:10, 15:26, 26:2, 27:2, 28:1, 29:74, 29:78, 29:79, 29:80, 31:24, 31:25, 41:19, 41:20, 41:21, 41:22, 41:23, 42:4, 47:22, 67:25, 69:68, 69:76, 72:40, 73:11, 73:12, 73:13, 73:14, 73:15, 73:16, 73:17, 77:97, 80:50, 81:46, 82:34, 83:4, 83:10, 83:13, 83:15, 83:16, 83:21, 83:24, 83:28, 83:32, 83:41, 83:52, 83:53, 84:2, 84:7, 84:10, 84:15, 84:21, 84:70, 85:92, 85:98, 85:99, 85:103, 85:104, 85:105, 85:198, 85:199, 86:48, 86:119, 86:120, 86:122, 86:123, 86:125, 86:128, 86:135, 86:136, 86:137, 88:2, 88:3, 88:4, 88:5, 88:6, 89:22, 89:23
+- **SHAIVA** (94): 4:55, 6:28, 9:51, 10:34, 10:35, 10:36, 10:37, 11:11, 17:35, 17:44, 17:45, 17:47, 17:62, 19:2, 19:3, 20:67, 20:68, 20:73, 20:92, 20:96, 21:86, 24:136, 24:138, 24:147, 24:148, 29:25, 29:26, 29:27, 29:28, 29:29, 29:33, 29:34, 29:35, 30:35, 34:11, 34:29, 34:30, 35:1, 36:28, 36:29, 36:30, 36:47, 36:50, 36:55, 36:56, 36:57, 36:62, 36:63, 36:66, 36:67, 36:68, 36:70, 36:73, 38:2, 38:5, 40:27, 40:39, 40:40, 41:13, 41:62, 41:63, 44:11, 44:12, 48:23, 62:18, 64:88, 71:50, 71:53, 71:74, 71:76, 71:94, 72:31, 72:34, 72:35, 72:42, 72:174, 75:39, 76:9, 76:42, 76:43, 78:21, 78:22, 78:24, 82:46, 85:10, 85:19, 91:70, 93:19, 94:28, 94:30, 94:31, 94:32, 95:32, 95:33
+- **YOGA** (123): 8:2, 8:38, 8:42, 8:45, 8:46, 8:47, 8:48, 8:49, 8:50, 8:51, 8:52, 8:53, 8:54, 8:55, 8:56, 8:57, 8:75, 8:78, 8:86, 8:87, 8:88, 8:89, 8:91, 8:92, 8:93, 8:94, 8:95, 8:96, 8:97, 8:98, 8:99, 8:100, 8:101, 8:109, 8:110, 8:111, 8:113, 10:18, 11:10, 15:26, 26:2, 27:2, 28:1, 29:74, 29:78, 29:79, 29:80, 31:24, 31:25, 41:19, 41:20, 41:21, 41:22, 41:23, 42:4, 47:22, 67:25, 69:68, 69:76, 72:40, 73:11, 73:12, 73:13, 73:14, 73:15, 73:16, 73:17, 77:97, 80:50, 81:46, 82:34, 83:4, 83:10, 83:13, 83:15, 83:16, 83:21, 83:24, 83:28, 83:32, 83:41, 83:52, 83:53, 84:2, 84:7, 84:10, 84:15, 84:21, 84:70, 85:92, 85:98, 85:99, 85:103, 85:104, 85:105, 85:198, 85:199, 86:48, 86:119, 86:120, 86:122, 86:123, 86:125, 86:128, 86:135, 86:136, 86:137, 88:2, 88:3, 88:4, 88:5, 88:6, 89:22, 89:23, 90:8, 90:10, 90:14, 90:15, 90:17, 90:18, 90:19, 90:22, 91:59
 
 ## Other entries with a review note
 
@@ -1880,3 +1889,165 @@
 - 89:80: Last word's construction with the next verse is uncertain.
 - 89:83: Asauca periods stated by varna; VARNA caveat added.
 - 89:84: Birth asauca for mother; construction of 'pituh sada' uncertain.
+- 89:85: Reading 'striṣu' as applying these periods to the death of girls is probable, not certain.
+- 89:87: First half is elliptical; 'one present nearby keeps the earlier rule' is the probable reading and is hedged in the text.
+- 89:92: Asauca periods ranked by varna; VARNA caveat added.
+- 89:95: Origin and geographic limits of varna-ashrama; VARNA caveat added.
+- 89:97: Decline myth links menstruation with loss of natural sustenance; STRI caveat added.
+- 89:99: Blames menstruation (with men's passion) for loss of plants; STRI caveat added.
+- 89:100: Menstruation rule with comparison to a chandala woman; STRI and VARNA caveats added.
+- 89:101: Menstruating woman compared to a brahmin-slayer; STRI caveat added.
+- 89:104: List of restrictions on menstruating women; STRI caveat added.
+- 89:105: Restrictions including worship and marital relations, kept non-graphic; STRI caveat added.
+- 89:106: Restrictions on menstruating women; STRI caveat added.
+- 89:107: Meaning of 'saṃtyāgaṃ vastrāṇām' uncertain; STRI caveat added.
+- 89:108: Post-menstrual purification rite; STRI caveat added.
+- 89:109: Conception-timing rules (sexual matter), presented as traditional belief and kept non-graphic.
+- 89:110: Conception-timing rules with son preference; STRI caveat added.
+- 89:111: Traditional embryology of the child's sex; framed as belief, not medical guidance.
+- 89:112: Conception timing with son preference; STRI caveat added.
+- 89:113: Traditional etymology of putra (son as rescuer from the hell named 'pum' in this text); son-centred.
+- 89:114: Conception timing with son preference; STRI caveat added.
+- 89:115: Conception timing; STRI caveat added.
+- 89:116: Calls a daughter born on the 13th night dull and disorderly; STRI caveat added.
+- 89:117: Forbids the 13th night because a daughter would be born; STRI caveat added.
+- 89:118: Conception timing and breath-side belief (sexual matter), kept non-graphic.
+- 89:119: Breath-side and astrological conditions for conception (sexual matter); framed as belief.
+- 89:120: Marital conduct (sexual matter), kept non-graphic.
+- 89:121: Phala-shruti begins; PHAL caveat added. Quotes 89:7 of this chapter.
+- 89:122: Phala-shruti promising Brahmaloka; PHAL caveat added.
+- 90:1: Colophon of chapter 89 opens this key; chapter 90 begins.
+- 90:7: Expiation for an ascetic's sexual lapse; kept non-graphic.
+- 90:8: Fasting and pranayama expiations; YOGA caveat added.
+- 90:9: Ascetic's sexual lapse mentioned from the previous verse; kept brief.
+- 90:10: Fasting and a hundred pranayamas as penance; YOGA caveat added.
+- 90:14: Chandrayana fast as penance for theft; YOGA caveat added.
+- 90:15: Year-long Chandrayana penance; YOGA caveat added.
+- 90:17: Ascetic's involuntary seminal lapse; kept non-graphic, fault placed on the ascetic's senses, not the woman; YOGA caveat.
+- 90:18: Pranayama penance for seminal lapse; non-graphic; YOGA caveat.
+- 90:19: Three-night fast and pranayama penance; non-graphic; YOGA caveat.
+- 90:22: Prajapatya krichchhra fast as penance; YOGA caveat.
+- 90:24: Chapter 90 ends here (colophon is printed at 91:1).
+- 91:59: Instruction on sustaining the syllables of Om; YOGA caveat added.
+- 91:61: Phala-shruti comparing Om to a hundred years of monthly ashvamedhas; PHAL caveat.
+- 91:62: Phala-shruti ranking Om above austerity and sacrifice; PHAL caveat.
+- 91:67: Mentions the brahmana as knower of the Vedas through yoga; explained as the contemplative, not birth-based.
+- 91:69: Promise that bowing to Rudra destroys sin; PHAL caveat.
+- 91:70: Claims bowing to other gods does not yield the same fruit; SHAIVA and PHAL caveats.
+- 91:72: Yogi leaving the body in meditation at death; reading as licence for self-ending explicitly disclaimed; PHAL caveat.
+- 91:73: Pilgrimage to Varanasi at the approach of death; PHAL caveat.
+- 91:74: Editor read first: 'leave the body by any means' could be read as endorsing religious suicide; framed as natural death, self-harm explicitly disclaimed, support line added; PHAL.
+- 91:75: Promise of liberation at Varanasi and Shriparvata; PHAL caveat.
+- 91:76: Chapter 91 ends here (colophon printed at 92:1).
+- 92:1: Colophon of chapter 91 at the start of this line; new chapter begins.
+- 92:7: This verse interrupts the Shiva-Parvati narrative; Mahalaya and Tungeshvara left unidentified.
+- 92:8: Compressed sentence across 92:7-8; construed as one day of ascetic life there equalling proper Pashupata yoga.
+- 92:18: Compound 'गन्धकदम्बकैः' is ambiguous (fragrant herds or fragrant kadamba trees); both readings given.
+- 92:20: Sanskrit carries a stray '।*' marker mid-verse; 'दन्तक्षत' rendered as grazing marks on creepers, not in the erotic kavya sense.
+- 92:23: The compound 'दोलाप्रान्तान्तनीलश्रुतिसुखजनकैः' is obscure; rendered tentatively.
+- 92:27: Sanskrit carries a stray '।*' marker mid-verse.
+- 92:28: Garden called giver of liberation to embodied beings; PHAL added.
+- 92:37: Shiva tenderly smelling Parvati's face; rendered as a dignified gesture of affection.
+- 92:38: Phala-shruti: Varanasi as cause of liberation; PHAL added.
+- 92:43: Liberation by dying in Kashi; PHAL added, and the text notes it does not encourage seeking death.
+- 92:46: Comparison with other tirthas begins here and concludes in 92:47.
+- 92:47: Kashi declared superior to other tirthas for liberation; read as arthavada; PHAL added.
+- 92:48: Kashi praised above Prayaga; comparative praise; PHAL added.
+- 92:50: Liberation for anyone dying in Kashi regardless of conduct; PHAL added, noted as no licence for adharma.
+- 92:51: Hyperbole preferring sin-laden pishacha life in Kashi over Indra-hood elsewhere; clarified as no encouragement to sin; editor should read.
+- 92:52: Exhortation to resort to Avimukta for liberation; PHAL added.
+- 92:54: Kaivalya promised through meditation at the cave; PHAL added.
+- 92:55: Liberation in Kashi rare elsewhere; PHAL added.
+- 92:63: Phala-shruti: liberation promised even to the sense-attached who die here; caveat added.
+- 92:66: Phala-shruti: liberation here surpassing yoga of a thousand births; caveat added.
+- 92:68: Phala-shruti for seeing Shiva at Goprekshaka; caveat added.
+- 92:72: Verse spans two episodes; 'brought by Brahma, installed by Parameshthin' is construed with 92:73, where Vishnu installs the linga.
+- 92:75: Vishnu as devotee of Rudra; framed as mutual devotion, no caveat needed.
+- 92:78: Phala-shruti: no rebirth for one who dies at Svarlineshvara; meaning of the name not given in the verse.
+- 92:79: First half completes the death-here promise of 92:78; second half opens the Vyaghreshvara story.
+- 92:80: Slaying of a demon; whether the tiger form is the demon's or Shiva's is grammatically open, read with the Kashi tradition.
+- 92:81: Phala-shruti for Vyaghreshvara; second half opens the Utpala-Vidala story completed in 92:82.
+- 92:82: Devi slays two demons; last pada ('tasyedam deham asthitam') is unclear, read as the ball (Kandukeshvara) per Kashi tradition.
+- 92:83: 'prasthitah' read as 'established' from context.
+- 92:84: Phala-shruti: becoming Shiva's gana by seeing these lingas; caveat added.
+- 92:86: Phala-shruti for seeing Shaileshvara; caveat added.
+- 92:89: Phala-shruti for bathing at the Varuna-Ganga confluence and worshipping Sangameshvara.
+- 92:90: 'svayam bhutvagram asthitah' is obscure; rendered loosely as 'present in foremost form'.
+- 92:92: Phala-shruti for seeing Madhyameshvara; caveat added.
+- 92:94: Phala-shruti for seeing Shukreshvara; last pada slightly awkward, construed as freedom from rebirth.
+- 92:95: Exact sense of 'bandhashankitah' (jackal fearing capture) is uncertain; said so in the text.
+- 92:96: Slaying of the jackal-demon; caveat added.
+- 92:97: Phala-shruti (all desires) for seeing Jambukesha; lingas installed by the planets.
+- 92:98: Phala-shruti (all desires) for the lingas; caveat added.
+- 92:100: Phala-shruti: the kshetra grants immortality at death; caveat added.
+- 92:101: Phala-shruti comparing Kedara (ganahood) with Avimukta (liberation); caveat added.
+- 92:105: Phala-shruti: instant release from sin by seeing the linga; PHAL added.
+- 92:108: Phala-shruti: no rebirth for one who sees these lingas; PHAL added.
+- 92:115: Construal of 'प्रकृतिस्थितम्' (the form abiding at the level of Prakriti) is interpretive.
+- 92:118: Mantra called remover of all sins; PHAL added.
+- 92:121: Promise of liberation in one birth through the kshetra; PHAL added.
+- 92:122: Continues the promise of grace in one birth; PHAL added.
+- 92:131: 'त्रिविष्टप' read from context as a Kashi shrine, not heaven; subject of 131b-132 taken as the tirthas (neuter plural).
+- 92:132: Subject of 'धूतपापानि' taken as the tirthas (neuter plural) from 131.
+- 92:133: Avimukta called destroyer of great sins; PHAL added.
+- 92:134: Half-verse; sentence continues to 92:139.
+- 92:135: Identification of the 'two Gokarnas' left open.
+- 92:136: Some names (एकाग्र, द्रुमचण्डेश्वर) cannot be located from the text.
+- 92:140: Liberation for any creature dying in Kashi; PHAL added and a line that the verse does not encourage seeking death.
+- 92:141: Bathing and darshan equal to countless sacrifices; PHAL added.
+- 92:150: Second half belongs with the name Madhyameshvara in 92:151.
+- 92:156: The sense of रजसा सुप्रतिष्ठितम् and of the name वैशाख is unclear; readings given as tentative.
+- 92:158: शैलजम् read as 'stone-made' or as a name; the text does not settle it.
+- 92:164: तत्कायोपरि is unclear; taken tentatively as 'on its summit'.
+- 92:166: चण्डिकेशा तवात्मजा is grammatically unclear; rendered tentatively, the rest of the list is clear.
+- 92:168: Death at Shrishaila and brahmana-specific liberation; PHAL and VARNA caveats added, explicit note that it does not license ending one's life.
+- 92:169: Liberation promised as at Kashi; PHAL caveat added.
+- 92:170: Sayujya promised for the rite; PHAL caveat added.
+- 92:172: Merit numbers for cleaning and bathing; PHAL caveat added.
+- 92:173: Merit numbers for worship and music; PHAL caveat added.
+- 92:177: Concession named for a poor brahmana; PHAL caveat added.
+- 92:178: तिमिरा is an unidentified instrument name.
+- 92:181: Mantra names रुद्र, त्वरित, शान्ति given with their usual identification.
+- 92:182: Phala-shruti for japa; PHAL caveat added.
+- 92:183: Sayujya promised as at Varanasi; PHAL caveat added.
+- 92:184: Says those who do not perform the rite are not devotees; framed as self-examination, not a judgment of others.
+- 92:187: Subject of कल्पयामास not named; taken as Shiva, Devi also possible, stated in the text.
+- 92:189: Phala-shruti for reading and hearing; PHAL caveat added.
+- 92:190: Merit for reciting to dvija listeners; PHAL and VARNA caveats added.
+- 93:1: Includes the chapter-92 colophon; chapter 93 opens with the sages' question.
+- 93:3: Speaker change to Suta inferred; the chapter has no उवाच line here.
+- 93:6: Gods beaten and bound by the asura; HINSA caveat added.
+- 93:8: Gods wounded by weapons; HINSA caveat added.
+- 93:11: Asura army burnt and Andhaka pierced; HINSA caveat added.
+- 93:12: Andhaka impaled on the trident, read as purification; HINSA caveat added.
+- 93:17: Promise of Shiva-sayujya for remembrance at death; PHAL caveat added.
+- 93:18: Promise of sayujya for remembering Rudra; PHAL caveat added.
+- 93:19: Brahma and Vishnu said to take refuge in Shiva, with exclusive refuge; SHAIVA caveat added.
+- 93:26: Chapter 93 ends here; its colophon line is carried in the next key (94:1).
+- 94:1: Includes the colophon of chapter 93; chapter 94 opens with the sages' question.
+- 94:5: Gods harassed, beaten and bound by Hiranyaksha; HINSA caveat added.
+- 94:6: Continues the gods' oppression by Hiranyaksha; HINSA caveat added.
+- 94:8: Slaying of Hiranyaksha begins; refers to the Lingodbhava episode; HINSA caveat added.
+- 94:9: Hiranyaksha slain with the tusk; HINSA caveat added.
+- 94:13: The compound अनन्तवेदितः is ambiguous and the pada is hypermetric (perhaps अनन्तवेद्यः); readings given, rest of the verse clear.
+- 94:14: Daityas slain with sons and servants; a short clarification and HINSA caveat added.
+- 94:24: Sentence runs from the second half of this verse into 94:25.
+- 94:25: Phala-shruti for wearing the clay; caveat added.
+- 94:26: Phala-shruti continues; the second half begins the next sentence; caveat added.
+- 94:28: Shiva takes Vishnu's Varaha tusk as his ornament; Shaiva framing, caveat added.
+- 94:30: Begins the claim that the bodies of Vishnu and Brahma adorn Shiva at pralaya; caveat added.
+- 94:31: Bodies of Vishnu and Brahma as Shiva's ornaments at pralaya; sectarian, caveat added.
+- 94:32: Half-verse closing chapter 94; liberation tied to Shiva; caveat added.
+- 95:1: Includes the colophon of chapter 94; the sages' question opens chapter 95.
+- 95:12: Father orders his son killed; caveat added.
+- 95:13: Attack on Prahlada; caveat added.
+- 95:14: Sanskrit 'tada surair' read as 'tada asurair' (sandhi); verse is in a different metre.
+- 95:15: Narasimha appears to slay Hiranyakashipu; caveat added.
+- 95:16: Slaying of Hiranyakashipu; caveat added.
+- 95:17: Text says the daitya is slain and then 'the daitya-lord' tormented; sense construed loosely; caveat added.
+- 95:19: 'Hari' among those who fled is taken as Indra; check.
+- 95:25: Slaying of Hiranyakashipu recalled; caveat added.
+- 95:30: Narasimha is not pacified, setting up the Shaiva sequel; phala-shruti begins; caveat added.
+- 95:31: Phala-shruti; second half turns to the gods approaching Shiva.
+- 95:32: Gods go to Shiva about Narasimha, leading to the Shaiva sequel; caveat added.
+- 95:33: Gods seek refuge with Shiva from Vishnu's Narasimha form; Shaiva framing, caveat added.
