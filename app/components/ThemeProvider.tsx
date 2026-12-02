@@ -1,7 +1,7 @@
 'use client';
 
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
-import { DEFAULT_THEME, THEME_IDS, normalizeStoredTheme, type Theme } from '@/lib/site-theme';
+import { DEFAULT_THEME, THEME_CHOSEN_KEY, THEME_IDS, normalizeStoredTheme, type Theme } from '@/lib/site-theme';
 
 export { THEME_NAMES } from '@/lib/site-theme';
 export type { Theme } from '@/lib/site-theme';
@@ -80,24 +80,29 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     let stored: string | null = null;
+    let chosen = false;
     try {
       stored = window.localStorage.getItem(STORAGE_KEY);
+      chosen = window.localStorage.getItem(THEME_CHOSEN_KEY) === '1';
     } catch {
       // Storage may be blocked in private contexts.
     }
     const initialTheme = normalizeStoredTheme(
       stored,
       window.matchMedia('(prefers-color-scheme: dark)').matches,
+      chosen,
     );
     setThemeState(initialTheme);
     setEffectiveTheme(initialTheme);
     document.documentElement.setAttribute('data-theme', initialTheme);
 
     // Replace obsolete day/paper/auto choices with one of the two supported
-    // values so subsequent loads and reader sessions stay consistent.
-    if (stored !== initialTheme) {
+    // values so subsequent loads and reader sessions stay consistent. A first
+    // visit saves nothing, so the default can change later.
+    if (stored !== null && stored !== initialTheme) {
       try {
         window.localStorage.setItem(STORAGE_KEY, initialTheme);
+        if (initialTheme === 'night') window.localStorage.setItem(THEME_CHOSEN_KEY, '1');
       } catch {
         // Storage is optional.
       }
@@ -123,6 +128,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
     paintTheme(t);
     try {
       window.localStorage.setItem(STORAGE_KEY, t);
+      window.localStorage.setItem(THEME_CHOSEN_KEY, '1');
     } catch {
       // quota or private mode
     }

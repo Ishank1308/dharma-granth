@@ -530,6 +530,7 @@ export async function exportFullStudyBackup(): Promise<DharmaStudyBackupV2> {
   if (typeof window !== 'undefined' && window.localStorage) {
     const prefKeys = [
       'dharma-theme',
+      'dharma-theme-chosen',
       'dharma_reader_layers',
       'dharma_reader_fontsize',
       'dharma_haptics_enabled',

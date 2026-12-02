@@ -32,7 +32,7 @@ test('only Light and Dark appear in the site header, with Light using the existi
 
 test('saved day and paper themes migrate to sunset Light before hydration', async ({ page }) => {
   for (const oldTheme of ['day', 'paper']) {
-    await page.addInitScript((value: string) => localStorage.setItem('dharma-theme', value), oldTheme);
+    await page.addInitScript((value: string) => (localStorage.setItem('dharma-theme', value), localStorage.setItem('dharma-theme-chosen', '1')), oldTheme);
     await page.goto('/scriptures/');
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'sunset');
     expect(await page.evaluate(() => localStorage.getItem('dharma-theme'))).toBe('sunset');
@@ -41,7 +41,7 @@ test('saved day and paper themes migrate to sunset Light before hydration', asyn
 
 test('saved auto preference resolves to one of the two fixed themes', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'dark' });
-  await page.addInitScript(() => localStorage.setItem('dharma-theme', 'auto'));
+  await page.addInitScript(() => (localStorage.setItem('dharma-theme', 'auto'), localStorage.setItem('dharma-theme-chosen', '1')));
   await page.goto('/scriptures/');
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'night');
   expect(await page.evaluate(() => localStorage.getItem('dharma-theme'))).toBe('night');
@@ -55,4 +55,31 @@ test('design preview exposes only the two supported themes', async ({ page }) =>
   await expect(page.getByTestId('preview-theme-night')).toHaveText('Dark');
   await page.getByTestId('preview-theme-sunset').click();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'sunset');
+});
+
+test('a first visit opens in Light and saves nothing until the reader picks', async ({ page }) => {
+  await page.goto('/scriptures/');
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'sunset');
+  expect(await page.evaluate(() => localStorage.getItem('dharma-theme'))).toBeNull();
+});
+
+test('the old automatic Dark default opens in Light, while a Dark the reader chose stays', async ({ page, context }) => {
+  // Before Light became the default, every visitor had 'night' saved without choosing it.
+  await page.addInitScript(() => {
+    if (!sessionStorage.getItem('seeded')) {
+      localStorage.setItem('dharma-theme', 'night');
+      sessionStorage.setItem('seeded', '1');
+    }
+  });
+  await page.goto('/scriptures/');
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'sunset');
+  expect(await page.evaluate(() => localStorage.getItem('dharma-theme'))).toBe('sunset');
+
+  const chosen = await context.newPage();
+  await chosen.addInitScript(() => {
+    localStorage.setItem('dharma-theme', 'night');
+    localStorage.setItem('dharma-theme-chosen', '1');
+  });
+  await chosen.goto('/scriptures/');
+  await expect(chosen.locator('html')).toHaveAttribute('data-theme', 'night');
 });
