@@ -1,3 +1,4 @@
+import type React from 'react';
 import Link from 'next/link';
 import { readHref } from '@/lib/verse-paths';
 
@@ -41,12 +42,15 @@ const SAYINGS: Saying[] = [
   { sa: 'आनन्दो ब्रह्मेति व्यजानात्', en: 'He knew that bliss is Brahman', cite: 'Taittirīya 3.6', scriptureId: 'taittiriya', chapter: 3, verse: '6' },
 ];
 
+/** Seconds each saying stays on screen. motion.css (section 10) times its keyframes for 9 sayings. */
+const HOLD = 7;
+
 /**
- * A quiet band of Upaniṣadic sayings that drifts slowly across the page (motion.css, section 10).
- * A server component with no script: the list is in the exported HTML, the marquee is CSS, it
- * pauses under the pointer or keyboard focus, and with reduced motion or a lite mode it is a still,
- * wrapped list. The second copy exists only to make the loop seamless, so it is hidden from
- * assistive tech and its links are out of the tab order.
+ * Upaniṣadic sayings, one at a time (motion.css, section 10). A server component with no script:
+ * the whole list is in the exported HTML and each saying fades in on its own CSS delay. The round
+ * button is a checkbox in a label, so Pause works without JavaScript; the band also pauses under
+ * the pointer, and a saying that takes keyboard focus comes forward and holds. With reduced motion
+ * or a quiet mode it is a still, wrapped list.
  */
 export function WisdomTicker() {
   return (
@@ -54,27 +58,39 @@ export function WisdomTicker() {
       <h2 id="wisdom-band-heading" className="sr-only">
         <span data-bi="en">Sayings of the Upaniṣads</span> <span lang="hi" data-bi="hi">उपनिषद् के महावाक्य</span>
       </h2>
-      <div className="ticker" data-testid="wisdom-ticker">
-        <div className="ticker-track">
-          {[0, 1].map((copy) => (
-            <ul key={copy} aria-hidden={copy === 1 || undefined} className="ticker-group">
-              {SAYINGS.map((s) => (
-                <li key={s.sa}>
-                  <Link
-                    href={readHref(s.scriptureId, s.chapter, s.verse)}
-                    tabIndex={copy === 1 ? -1 : undefined}
-                    className="group inline-flex items-baseline gap-3 text-[length:var(--text-subhead)]"
-                  >
-                    <span lang="sa" className="shloka-text text-[length:var(--text-title-3)] text-dharma-saffron">
-                      {s.sa}
-                    </span>{' '}
-                    <span className="text-dharma-text-secondary group-hover:text-dharma-text">{s.en}</span>{' '}
-                    <span className="text-[length:var(--text-footnote)] text-dharma-muted">{s.cite}</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
+      <div className="sayings mx-auto max-w-content px-gutter" data-testid="wisdom-ticker" style={{ '--hold': `${HOLD}s` } as React.CSSProperties}>
+        <input id="sayings-pause" type="checkbox" className="sayings-pause sr-only" />
+        <ul className="sayings-list">
+          {SAYINGS.map((s, i) => (
+            <li key={s.sa} className="saying" style={{ '--i': i } as React.CSSProperties}>
+              <Link href={readHref(s.scriptureId, s.chapter, s.verse)} className="group saying-link">
+                <span lang="sa" className="shloka-text saying-sa text-dharma-saffron">
+                  {s.sa}
+                </span>{' '}
+                <span className="saying-en text-dharma-text-secondary group-hover:text-dharma-text">{s.en}</span>{' '}
+                <span className="saying-cite text-dharma-muted">{s.cite}</span>
+              </Link>
+            </li>
           ))}
+        </ul>
+        <div className="sayings-bar">
+          <span className="sayings-dots" aria-hidden="true">
+            {SAYINGS.map((s, i) => (
+              <span key={s.sa} style={{ '--i': i } as React.CSSProperties} />
+            ))}
+          </span>
+          <label htmlFor="sayings-pause" className="sayings-toggle focus-ring">
+            <span className="sr-only">
+              <span data-bi="en">Pause the sayings</span> <span lang="hi" data-bi="hi">महावाक्य रोकें</span>
+            </span>
+            <svg className="sayings-icon-pause" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+              <rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor" />
+              <rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor" />
+            </svg>
+            <svg className="sayings-icon-play" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+              <path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z" fill="currentColor" />
+            </svg>
+          </label>
         </div>
       </div>
     </section>
