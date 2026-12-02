@@ -1,8 +1,8 @@
-# Matsya Purana व्याख्या, part B: review note (cumulative, 02 Dec 2026 23:07 UTC)
+# Matsya Purana व्याख्या, part B: review note (cumulative, 02 Dec 2026 23:28 UTC)
 
 ## Status
 
-- **Main list (all.json): 720 entries, 114:40 to 126:42**, in reading order, covering chapters 100 to 149 (chapters 7 to 99 and 150 to 176 are written in other threads). Confidence: 708 high, 12 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 960 entries, 114:40 to 131:36**, in reading order, covering chapters 100 to 149 (chapters 7 to 99 and 150 to 176 are written in other threads). Confidence: 945 high, 15 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 0 entries.** These verses (chapters 7 to 176) carry only an English OCR placeholder `commentary: "Sense: ..."` and no व्याख्या. Confidence: 0 high, 0 low.
 - Only keys with no व्याख्या on current master are included; master's own entries are never overwritten.
 - **Model.** Written by Sonnet writers and checked by a separate Sonnet verifier for every verse (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"). Every entry carries `"model": "claude-sonnet"`. Published without a later recheck, as chosen.
@@ -14,6 +14,7 @@
 - **Batch 3** (main list, files mbv032-047): 240 entries, 114:40 to 120:17 (bhuvanakosha, Pururava's tapas on the Himalaya). Written by Sonnet, verified by a separate Sonnet verifier; 238 high, 2 low. Also in this handover: English loanwords (फोन, मोबाइल) replaced by दूरभाष in batch 2 entries of mbv019 (108:25-109:7). Handed over 02 Dec 22:29 UTC.
 - **Batch 4** (main list, files mbv048-063): 240 entries, 120:18 to 123:34 (Pururava's boon, Kailasa and the Ganga's descent, the dvipas). Written by Sonnet, verified by a separate Sonnet verifier; 233 high, 7 low. Printed Hindi in chapters 122-123 belongs to another passage and was not followed. Handed over 02 Dec 22:46 UTC.
 - **Batch 5** (main list, files mbv064-079): 240 entries, 123:35 to 126:42 (dvipas, tattvas, the sun's course and chariot). Written by Sonnet, verified by a separate Sonnet verifier; 237 high, 3 low. Also: Urdu words यानी and नक्शा replaced with अर्थात् and मानचित्र in 52 entries of batches 2-5 (fixed_keys_urdu.txt). Handed over 02 Dec 23:07 UTC.
+- **Batch 6** (main list, files mbv080-095): 240 entries, 126:43 to 131:36 (the moon and planets, Dhruva and the Shishumara, the start of the Tripura story). Written by Sonnet, verified by a separate Sonnet verifier; 237 high, 3 low. Handed over 02 Dec 23:28 UTC.
 
 
 ## How checked
@@ -33,9 +34,10 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA**, 1 entries: 122:16
-- **PHAL**, 12 entries: 115:1, 115:13, 115:14, 116:7, 116:9, 116:21, 116:23, 117:16, 118:70, 120:48, 126:30, 126:31
+- **HINSA**, 10 entries: 122:16, 129:1, 129:2, 129:3, 129:17, 129:24, 129:25, 129:33, 129:36, 131:23
+- **PHAL**, 14 entries: 115:1, 115:13, 115:14, 116:7, 116:9, 116:21, 116:23, 117:16, 118:70, 120:48, 126:30, 126:31, 127:20, 127:21
 - **VARNA**, 7 entries: 121:43, 121:51, 122:28, 122:38, 122:42, 122:99, 123:23
+- **STRI**, 3 entries: 131:9, 131:12, 131:15
 
 ## Low confidence (read these first)
 
@@ -51,6 +53,9 @@
 - 124:53: Second half of the verse is broken in the source; only Nagavithi north, Ajavithi south, and three beginning with Ajavithi are clear.
 - 124:54: First half of the verse (Abhijit, Svati, 'nagavithyuttaras trayah') is unclear in the source; the Nagavithi list in the second half is clear.
 - 124:111: First half (bhrunahatya-ashvamedha comparison, word order) is compressed and truly ambiguous; the second half (they too decay at dissolution) is clear.
+- 128:26: First line is compressed (त्रयस्त्रिषु) and its construction is uncertain; the entry says so.
+- 128:53: Sanskrit of the first half (manojna, ashasthana) is unclear; the editor should check the reading.
+- 131:29: Sanskrit visibly corrupt (merged lines, a four-footed three-eyed man); sense uncertain. Dream with a naked woman, kept brief.
 
 ## All other reviewNotes
 
@@ -332,6 +337,57 @@
 - 126:40: 'akramaih' probably stands for 'aklamaih' (unwearied); the sense is unaffected.
 - 126:41: Wordplay on 'hari' (sun, horse, ray); the last word 'muhyamanah' is slightly irregular, the sense is secure.
 - 126:42: Cosmography numbers (seven continents, seven oceans, 'saptabhih saptabhih') kept exactly as printed; the verb continues in the next verse.
+- 126:63: Numbers in the second half run into the next verse; kept as given, not summed.
+- 126:64: The verse says the kalas grow in the dark half while being drunk; kept literally, the next verse pairs it with the dark kalas filling.
+- 126:70: The kavya pitrs and five-year samvatsaras are named briefly; their detailed meaning is not given in the verse.
+- 126:73: Terse verse; mrtau read as a figure for the moon's extreme wane.
+- 127:1: Sanskrit begins with the chapter heading; previous chapter ends here, new one begins.
+- 127:10: Eclipse passage in traditional terms.
+- 127:13: One word (vaya) is a digitisation slip; sense certain from context.
+- 127:20: Phala-shruti: freedom from sin by seeing the Shishumara constellation.
+- 127:21: Phala-shruti: long life promised for seeing the Shishumara; PHAL caveat added.
+- 127:24: Body-part list of the Shishumara; the verse names lower body parts, kept non-graphic.
+- 128:1: Sanskrit begins with the next chapter heading; previous chapter ends, new one opens with a question to the speaker (speaker not named in data).
+- 128:3: Sanskrit has a small slip (ब्रह्मणाव्यक्तयोनिना run together); sense is clear.
+- 128:5: Last pada has a small digitisation slip (संश्रिता); sense of the verse is clear.
+- 128:7: Sanskrit repeats 'वैद्युत'; likely a digitisation slip.
+- 128:19: Names of the rays are given as in the verse, without glosses.
+- 128:21: Names of rays listed as given; no glosses beyond the verse.
+- 128:33: Etymological verse; literal sense is clear, the link between the two etymologies is not spelled out.
+- 128:34: Mentions the passage of the virtuous to the next world; tradition's belief, read neutrally.
+- 128:65: Sentence continues into the next verse; the two bodies referred to by 'tayoh' are named in earlier verses.
+- 128:67: Figures kept exactly as the Sanskrit gives them; the unit is not stated in this verse.
+- 128:68: Verse says the grahas are 'above' the star-circuits as printed; not reconciled with the previous verse.
+- 128:69: Names Saura, Angirasa, Vakra read as Saturn, Jupiter, Mars by tradition.
+- 128:75: Distance given as doubled thousands and hundreds of yojanas; no total computed.
+- 128:84: Verse closes the description of the heavens; two clauses run together in the edition.
+- 129:1: Chapter heading words 'matsya-purana 129' are merged into the Sanskrit; Tripura burning (violence) caveat added.
+- 129:2: Burning of Tripura by one arrow; violence caveat added.
+- 129:3: Tripura-daha story opens; violence caveat added.
+- 129:5: The name 'tarakakhya' is read as Tarakaksha of the well-known story.
+- 129:10: Verse is continued in the next verse (the world dimming).
+- 129:17: Violence: defeat and slaying of daityas recalled; HINSA caveat added.
+- 129:24: Violence: the single-arrow condition for destroying the fortress; HINSA caveat added.
+- 129:25: Violence: Maya's boon-condition for the fortress and its destroyer; HINSA caveat added.
+- 129:26: Compound 'mayaravi-prabhah' read as Maya together with the sun-bright daityas.
+- 129:30: Sentence continues from the previous verse; figure kept as in the Sanskrit (100 yojana).
+- 129:33: Violence: the single blow that would destroy the cities; HINSA caveat added.
+- 129:34: Figures as the Sanskrit gives them (hundred-yojana intervals).
+- 129:36: Violence: foreshadows the slaying of Tripura; HINSA caveat added.
+- 130:1: Chapter heading (130) merged into the Sanskrit; boundary noted.
+- 130:11: Sanskrit is run on across two verses; the sentence completes in the next verse (130:12).
+- 130:12: The verse also has the word त्रिनेत्रः whose exact attachment in the text is unclear; the explanation does not rely on it.
+- 130:24: Description of the women's quarters (kanyapura); kept brief and non-graphic.
+- 130:28: Asura army massing; no HINSA caveat added since no killing is described here.
+- 131:1: Sanskrit begins with a stray page header (Matsya Purana 131) merged into the verse.
+- 131:8: Mild description of adornment and pleasure; kept brief. Printed Sanskrit has a stray anusvara.
+- 131:9: Pleasure and women described briefly; STRI added.
+- 131:12: Wives' service mentioned in passing; STRI added.
+- 131:15: Mild pleasure imagery; STRI added.
+- 131:20: Simile word 'bhaskarabhyam' (dual) is unclear in the printed text; the explanation says so and keeps to the certain sense.
+- 131:23: Battle wounds and enmity mentioned; HINSA added.
+- 131:26: Dream imagery with young women and fierce figures; kept brief.
+- 131:30: Pronoun 'yena' refers back to verse 29, whose text is corrupt.
 
 
 # Second list (all-sense.json)
