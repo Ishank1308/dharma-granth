@@ -2,16 +2,14 @@ import { chapterScene, type SceneId } from './chapter-scenes';
 import { chapterPainting, type PaintingId } from './chapter-paintings';
 import { AVAILABLE_PHOTOS, PHOTO_CREDITS, PHOTO_FX } from './scene-photos.generated';
 import type { ScriptureCategory } from '@/data/types';
-import { BHAVAS, bhavaPhoto, scriptureBhava, type BhavaId } from './scripture-bhava';
+import { bhavaPhoto, scriptureBhava, type BhavaId } from './scripture-bhava';
 
 /**
- * A real photograph or classical painting behind a chapter's verses, in place of the
- * drawn scene or painting. Every scene and painting maps to one photo subject here;
- * data/scene-photos/manifest.json names the public-domain or freely licensed image for
- * each, and scripts/build-scene-photos.mjs fetches, checks and compresses it. A chapter
- * whose photo has not been fetched yet keeps its drawing, so nothing ever points at a
- * missing file. app/styles/scene-photos.css draws it, with slow drift and a little light
- * moving over it (mist, embers, glints on water).
+ * The designed picture behind a chapter's verses, in place of the drawn scene or painting.
+ * Every scene and painting maps to one picture subject here; scripts/build-designed-art.mjs
+ * draws each subject as a deep ground in its own colour with a quiet pattern (and, where the
+ * picture stands alone, one large Devanagari letter), all in CSS with no image files.
+ * app/styles/scene-photos.css lays it, faint, behind the verses.
  *
  * Which picture a chapter ends up with also depends on the scripture's bhāva
  * (lib/scripture-bhava.ts): a picture that does not belong to the text's feeling, or a
@@ -153,11 +151,10 @@ export function photoAttrs(
 ): { 'data-photo'?: PhotoId; 'data-photo-fx'?: string; 'data-bhava'?: BhavaId } {
   const photo = chapterPhoto(scriptureId, chapterId, category);
   if (!photo) return {};
-  const own = PHOTO_FX[photo] ?? 'none';
-  if (!category) return { 'data-photo': photo, 'data-photo-fx': own };
-  const bhava = scriptureBhava(scriptureId, category);
-  // A picture with no light of its own (a painting, a temple) takes the light of the bhāva.
-  return { 'data-photo': photo, 'data-photo-fx': own === 'none' ? BHAVAS[bhava].light : own, 'data-bhava': bhava };
+  // The pictures are designed and still (scripts/build-designed-art.mjs), so no moving light runs over them.
+  const fx = PHOTO_FX[photo] ?? 'none';
+  if (!category) return { 'data-photo': photo, 'data-photo-fx': fx };
+  return { 'data-photo': photo, 'data-photo-fx': fx, 'data-bhava': scriptureBhava(scriptureId, category) };
 }
 
 export { PHOTO_CREDITS };

@@ -1,8 +1,8 @@
 import type { CSSProperties } from 'react';
-import Link from 'next/link';
 import type { ScriptureVibe } from '@/lib/scripture-vibes';
 import type { PhotoId } from '@/lib/scene-photos';
 import { Motif } from './Motif';
+import { ArtGlyph } from '../PagePhoto';
 import './book-cover.css';
 
 /**
@@ -77,7 +77,7 @@ export function ScriptureBook({
                   <Motif id={vibe.motif} className="sbook-frontis-motif" />
                   {picture && (
                     <span className="sbook-frontis-art" data-photo={picture}>
-                      <span className="cinemagraph-beam" />
+                      <ArtGlyph />
                     </span>
                   )}
                 </div>
@@ -113,17 +113,6 @@ export function ScriptureBook({
           </div>
         </div>
       </div>
-      {picture && (
-        <p className="sbook-credit text-dharma-muted">
-          <Link href="/sources/#picture-credits" className="focus-ring rounded">
-            <span data-bi="en">Picture credit</span>{' '}
-            <span data-bi="sep">· </span>
-            <span lang="hi" data-bi="hi" className="font-devanagari">
-              चित्र-श्रेय
-            </span>
-          </Link>
-        </p>
-      )}
     </div>
   );
 }
