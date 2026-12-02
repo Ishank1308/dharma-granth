@@ -1,6 +1,8 @@
+import type { ShowcaseCover } from './showcase-covers';
+
 /**
  * The books the home page's library tabs show. Plain data with no 'use client', so HomeLibrary
- * (a server component) reads it, adds each book's painting and hands it to HomeScriptureTabs:
+ * (a server component) reads it, adds each book's cover and hands it to HomeScriptureTabs:
  * none of it ships in the page's script.
  */
 
@@ -17,8 +19,8 @@ export interface ShowcaseScripture {
   essenceMeaning: string;
   colour: string;
   href: string;
-  /** The book's licensed painting (lib/book-covers.ts), added on the server by HomeLibrary. */
-  photo?: string;
+  /** The book's designed cover (showcase-covers.ts), added on the server by HomeLibrary. */
+  cover?: ShowcaseCover;
 }
 
 export const SHOWCASE_ITEMS: Record<ShowcaseTabId, ShowcaseScripture[]> = {

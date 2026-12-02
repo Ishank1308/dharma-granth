@@ -1017,25 +1017,123 @@ nav a[data-limb][aria-current='page'] {
 /* Local museum-style category illustrations: the verse remains the content,
    while only the decorative crop responds gently to desktop pointer/focus.
    No scroll parallax or extra JS in the reader or on touch devices. */
-.library-book-art-image {
-    background: var(--photo, none) var(--photo-focus, 50% 45%) / cover no-repeat;
-    filter: saturate(0.92) contrast(1.04);
-    transform: translateZ(0) scale(1);
+/* The designed cover on each home library card (HomeScriptureTabs, data from showcase-covers.ts):
+   the book's letter, large and cropped by the edge, over a fine pattern of its subject, on a deep
+   ground of the book's colour lit from one corner. Like a cloth-bound edition, it stays deep in
+   both themes. Everything is gradients and type, painted once; a hover moves only the letter. */
+.library-cover {
+    --cover-ink: rgba(255, 243, 222, 0.17);
+    --cover-deep: color-mix(in oklab, var(--cover) 42%, #0c0a14);
+    isolation: isolate;
+    background:
+        radial-gradient(120% 90% at 0% 0%, color-mix(in oklab, var(--cover) 70%, #fff3de) 0%, transparent 55%),
+        linear-gradient(150deg, var(--cover) 0%, color-mix(in oklab, var(--cover) 68%, #0c0a14) 55%, var(--cover-deep) 100%);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.22),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.08),
+        0 10px 24px -14px color-mix(in oklab, var(--cover) 70%, #000);
 }
-:root[data-data-saver='true'] .library-book-art-image {
-    background-image: none;
+:root:is([data-theme='night'], [data-theme='dark']) .library-cover {
+    --cover-ink: rgba(255, 243, 222, 0.13);
+    --cover-deep: color-mix(in oklab, var(--cover) 30%, #07060c);
 }
-:root:is([data-theme='night'], [data-theme='dark']) .library-book-art-image {
-    filter: saturate(1) brightness(0.9);
+.library-cover-motif {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
 }
-
+.library-cover-title {
+    position: absolute;
+    left: 14px;
+    top: 13px;
+    max-width: 55%;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    line-height: 1.35;
+    text-transform: uppercase;
+    color: rgba(255, 246, 230, 0.86);
+}
+.library-cover-title::after {
+    content: '';
+    display: block;
+    width: 22px;
+    height: 1.5px;
+    margin-top: 9px;
+    border-radius: 1px;
+    background: #f3c97a;
+    opacity: 0.85;
+}
+.library-cover-glyph {
+    position: absolute;
+    right: 12px;
+    bottom: -0.27em;
+    font-size: 132px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: rgba(255, 246, 230, 0.94);
+    text-shadow: 0 10px 30px color-mix(in oklab, var(--cover) 50%, #000);
+    transform: translateZ(0);
+}
+@container (min-width: 22rem) {
+    .library-cover-glyph { font-size: 150px; }
+}
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-    :root:not([data-low-power='true']):not([data-data-saver='true']):not([data-lite-mode='true']):not([data-reading-lite='true']) .library-book-art-image {
+    :root:not([data-low-power='true']):not([data-data-saver='true']):not([data-lite-mode='true']):not([data-reading-lite='true']) .library-cover-glyph {
         transition: transform 650ms var(--ease-out-quint);
     }
-    :root:not([data-low-power='true']):not([data-data-saver='true']):not([data-lite-mode='true']):not([data-reading-lite='true']) .library-showcase-book:is(:hover, :focus-within) .library-book-art-image {
-        transform: translate3d(0, -3px, 0) scale(1.065);
+    :root:not([data-low-power='true']):not([data-data-saver='true']):not([data-lite-mode='true']):not([data-reading-lite='true']) .library-showcase-book:is(:hover, :focus-within) .library-cover-glyph {
+        transform: translate3d(-6px, -6px, 0);
     }
+}
+
+/* The patterns, one per subject (showcase-covers.ts). */
+[data-motif='rays'] .library-cover-motif {
+    background: repeating-conic-gradient(from -8deg at 16% 118%, var(--cover-ink) 0deg 1.4deg, transparent 1.4deg 7deg);
+    mask-image: radial-gradient(130% 130% at 16% 118%, #000 30%, transparent 85%);
+}
+[data-motif='rings'] .library-cover-motif {
+    background: repeating-radial-gradient(circle at 82% 30%, transparent 0 13px, var(--cover-ink) 13px 14px);
+    mask-image: radial-gradient(circle at 82% 30%, #000 20%, transparent 75%);
+}
+[data-motif='bands'] .library-cover-motif {
+    background:
+        linear-gradient(var(--cover-ink), var(--cover-ink)) 14px 58% / 46% 1px no-repeat,
+        linear-gradient(var(--cover-ink), var(--cover-ink)) 14px 68% / 38% 1px no-repeat,
+        linear-gradient(var(--cover-ink), var(--cover-ink)) 14px 78% / 30% 1px no-repeat,
+        repeating-linear-gradient(180deg, transparent 0 11px, color-mix(in srgb, var(--cover-ink) 45%, transparent) 11px 12px);
+    mask-image: linear-gradient(100deg, #000 30%, transparent 80%);
+}
+[data-motif='arches'] .library-cover-motif {
+    background: radial-gradient(circle at 50% 100%, transparent 0 19px, var(--cover-ink) 19px 20.5px, transparent 21px) 0 0 / 42px 28px;
+    mask-image: linear-gradient(to top, #000 10%, transparent 90%);
+}
+[data-motif='lotus'] .library-cover-motif {
+    background:
+        repeating-radial-gradient(circle at 78% 62%, transparent 0 22px, var(--cover-ink) 22px 23px, transparent 23px 44px),
+        repeating-conic-gradient(from 0deg at 78% 62%, var(--cover-ink) 0deg 9deg, transparent 9deg 22.5deg);
+    mask-image: radial-gradient(circle at 78% 62%, #000 0 34%, transparent 62%);
+}
+[data-motif='waves'] .library-cover-motif {
+    background:
+        radial-gradient(circle at 50% 0%, transparent 0 15px, var(--cover-ink) 15px 16.5px, transparent 17px) 0 0 / 34px 20px,
+        radial-gradient(circle at 50% 0%, transparent 0 15px, var(--cover-ink) 15px 16.5px, transparent 17px) 17px 10px / 34px 20px;
+    mask-image: linear-gradient(to top, #000 0%, transparent 85%);
+}
+[data-motif='lattice'] .library-cover-motif {
+    background:
+        repeating-linear-gradient(45deg, transparent 0 15px, var(--cover-ink) 15px 16px),
+        repeating-linear-gradient(-45deg, transparent 0 15px, var(--cover-ink) 15px 16px);
+    mask-image: linear-gradient(110deg, transparent 15%, #000 70%);
+}
+[data-motif='dots'] .library-cover-motif {
+    background: radial-gradient(circle, var(--cover-ink) 0 1.3px, transparent 1.7px) 0 0 / 14px 14px;
+    mask-image: radial-gradient(90% 120% at 100% 0%, #000 10%, transparent 75%);
+}
+[data-motif='stripes'] .library-cover-motif {
+    background: repeating-linear-gradient(118deg, transparent 0 9px, var(--cover-ink) 9px 10px, transparent 10px 22px);
+    mask-image: linear-gradient(to left, #000 15%, transparent 75%);
 }
 
 .library-showcase-book {
