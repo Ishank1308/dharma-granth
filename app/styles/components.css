@@ -820,6 +820,8 @@ p.verse-folio[lang='sa'] > span {
     color: var(--vc-main);
 }
 
+/* Chapter verse cards (.book-verse, and .vt inside a chapter) do not rise in: 70+ tall cards each held as its own
+   moving layer made long chapters stutter while reading. */
 /* Life: cards rise into place as they scroll in, the light drifts across the shloka,
    and under a mouse the card glows in its colour. Cards on the first screen are
    already placed; reduced motion and the quiet modes keep everything still. */
@@ -832,7 +834,7 @@ p.verse-folio[lang='sa'] > span {
 @media (prefers-reduced-motion: no-preference) {
     @supports (animation-timeline: view()) {
         :root:not([data-low-power='true']):not([data-data-saver='true']):not([data-lite-mode='true']):not([data-reading-lite='true'])
-            :is(.verse-card.book-verse, .verse-card.vt, .verse-card.today-verse, .verse-card.single-verse):not(.spatial-focused > *) {
+            :is(.verse-card.vt, .verse-card.today-verse, .verse-card.single-verse):not(.spatial-focused > *, main[data-chapter-reading] .verse-card) {
             animation: verse-arrive linear both;
             animation-timeline: view();
             animation-range: entry 0% entry 55%;
