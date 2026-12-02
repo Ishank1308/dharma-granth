@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-// Each card shows the photo or classical painting its chapter opens with (lib/scene-photos.ts), held
+// Each card shows the picture its chapter opens with (lib/scene-photos.ts), held
 // still; when Data Saver is on it falls back to the SVG still drawing.
 test('Gita chapter highlights use real linked chapters and static local artwork', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 720 });

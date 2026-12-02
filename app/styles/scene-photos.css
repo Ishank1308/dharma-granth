@@ -1,5 +1,5 @@
-/* Real photographs and classical paintings behind the verses (lib/scene-photos.ts).
-   A chapter whose photo has been fetched (scripts/build-scene-photos.mjs) carries
+/* Pictures behind the verses (lib/scene-photos.ts), illustrations made with Adobe Firefly.
+   A chapter whose picture exists (scripts/build-scene-pictures.mjs) carries
    data-photo on its wrapper; the photo then replaces the drawn scene (scenes.css) or
    painting (colour.css, "Chapter paintings") behind each verse's Sanskrit panel and the
    chapter's opening picture. scene-photos.generated.css sets, per photo:

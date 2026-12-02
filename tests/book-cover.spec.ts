@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 
 // The scripture book (app/components/vibe/ScriptureBook.tsx, book-cover.css): a foil-stamped cover that
-// opens on a frontispiece picture facing the title page. The picture is one of the licensed photos,
+// opens on a frontispiece picture facing the title page. The picture is one of the site's illustrations,
 // credited on /sources/; Data Saver fetches no picture and drops the credit.
 
 test('the Gita book opens on its frontispiece, with a credit link for the picture', async ({ page }) => {

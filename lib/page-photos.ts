@@ -2,13 +2,12 @@ import type { PhotoId } from './scene-photos';
 
 /**
  * Pictures for pages outside the reader: festival, character and mantra pages, and the main
- * section pages (Library, Learn, Practice and the rest). They reuse the photographs and
- * classical paintings already behind the chapters (app/styles/photos/, chosen in
- * data/scene-photos/manifest.json, each public domain or under a Creative Commons licence and
- * credited on /sources/#picture-credits). Next emits a picture a stylesheet names once, as one
+ * section pages (Library, Learn, Practice and the rest). They reuse the pictures already
+ * behind the chapters (app/styles/photos/, illustrations made with Adobe Firefly, listed in
+ * data/scene-pictures/pictures.json and on /sources/#picture-credits). Next emits a picture a stylesheet names once, as one
  * hashed file, so showing it on more pages adds no file to the export.
  *
- * Every PhotoId in manifest.json now has a verified file on disk in app/styles/photos/.
+ * Every PhotoId in pictures.json has a file on disk in app/styles/photos/.
  * tests/page-photos.spec.ts checks that a festival, a character, a mantra and a section page
  * each load their picture.
  */

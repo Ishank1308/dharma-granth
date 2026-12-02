@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 
 // Pictures on pages outside the reader (lib/page-photos.ts, app/components/PagePhoto.tsx). They
-// reuse the chapter photos in app/styles/photos/; the picture each page shows must load, its credit
+// reuse the chapter pictures in app/styles/photos/; the picture each page shows must load, its credit
 // link must land on its entry on /sources/, and Data Saver loads none. CI runs these specs with
 // only tests/ checked out, so they read the pages, not lib/.
 
@@ -40,7 +40,7 @@ test('a festival hero shows its picture under the colour band, with a credit tha
   await credit.click();
   await expect(page).toHaveURL(/\/sources\/#picture-lamp$/);
   await expect(page.locator('#picture-lamp')).toBeInViewport();
-  await expect(page.locator('#picture-lamp a')).toHaveAttribute('href', /commons\.wikimedia\.org/);
+  await expect(page.locator('#picture-lamp a')).toHaveAttribute('href', /firefly\.adobe\.com/);
 });
 
 test('section and mantra pages open with a cover picture', async ({ page }) => {
