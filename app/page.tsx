@@ -3,7 +3,6 @@ import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { SplashScreen } from '@/app/components/SplashScreen';
 import { HomeDynamicBackground } from '@/app/components/home/HomeDynamicBackground';
 import { HomeHero } from '@/app/components/home/HomeHero';
-import { HomeTodayVerse } from '@/app/components/home/HomeTodayVerse';
 import { ContinueReading } from '@/app/components/ContinueReading';
 import { HomeLibrary } from '@/app/components/home/HomeLibrary';
 import { HomeSanctuaryGateway } from '@/app/components/home/HomeSanctuaryGateway';
@@ -54,10 +53,10 @@ export default function HomePage() {
         {/* 1. The promise, the way in, and search */}
         <HomeHero />
 
-        {/* 2. The reader's own place (nothing on a first visit), then today's verse */}
+        {/* 2. The reader's own place (nothing on a first visit). The hero already carries the one
+            featured verse and a link to today's verse, so the home page shows no second verse card. */}
         <div className="mx-auto flex max-w-content flex-col gap-4 px-gutter">
           <ContinueReading />
-          <HomeTodayVerse />
         </div>
 
         {/* 3. The library as book tiles */}

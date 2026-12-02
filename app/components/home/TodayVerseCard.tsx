@@ -29,8 +29,8 @@ const PatrikaShareStudioModal = dynamic(
   { ssr: false }
 );
 
-/** Cover colours for each scripture the daily pool can pick, worked out on the server (see HomeTodayVerse)
- * so the browser never loads the whole scripture catalogue to colour one card. */
+/** Cover colours for each scripture the daily pool can pick, worked out on the server by the
+ * caller, so the browser never loads the whole scripture catalogue to colour one card. */
 export type TodayVerseVibes = Record<string, ReturnType<typeof vibeAttrs>>;
 
 type StepTab = 'apply' | 'reflect' | 'sadhana';

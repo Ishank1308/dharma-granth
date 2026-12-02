@@ -442,10 +442,11 @@ export function HomeScriptureTabs() {
                   className="library-category-indicator pointer-events-none absolute inset-0 -z-10 rounded-full"
                 />
               )}
-              <span lang="hi" className="font-devanagari text-sm">
+              <span data-bi="en" className="text-sm">{tab.labelEn}</span>
+              <span data-bi="sep" aria-hidden="true" className="text-xs font-normal">·</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari text-xs font-normal">
                 {tab.labelHi}
               </span>
-              <span className="text-[11px] font-normal">({tab.labelEn})</span>
             </button>
           );
         })}
