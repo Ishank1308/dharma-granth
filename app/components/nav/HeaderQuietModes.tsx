@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
 import { Gauge } from 'lucide-react';
+import { usePerformanceMode } from '@/lib/performance-mode';
 
 // The panel and the performance-mode code load on the first press (or hover), never with the page.
 const loadPanel = () => import('./QuietModesPanel');
@@ -14,6 +15,10 @@ const QuietModesPanel = dynamic(loadPanel, { ssr: false });
  */
 export function HeaderQuietModes() {
   const [open, setOpen] = useState(false);
+  // Reading the modes here also applies the saved choice to <html> on every page (data-low-power,
+  // data-data-saver, data-reading-lite), which the footer's old switches used to do.
+  const { isDataSaver, isLowPower, isReadingLite } = usePerformanceMode();
+  const anyOn = isDataSaver || isLowPower || isReadingLite;
   const rootRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
 
@@ -48,12 +53,13 @@ export function HeaderQuietModes() {
         onFocus={() => void loadPanel()}
         aria-expanded={open}
         aria-controls="quiet-modes-panel"
-        className="apple-icon-button h-11 w-11 min-h-[44px] min-w-[44px] lg:h-9 lg:w-9 lg:min-h-0 lg:min-w-0"
-        aria-label="Reading comfort: Lite, Data Saver, Low Energy · पठन सुविधा"
+        className="apple-icon-button relative h-11 w-11 min-h-[44px] min-w-[44px] lg:h-9 lg:w-9 lg:min-h-0 lg:min-w-0"
+        aria-label={`Reading comfort: Lite, Data Saver, Low Energy${anyOn ? ' (one is on)' : ''} · पठन सुविधा`}
         title="Reading comfort · पठन सुविधा"
         data-testid="quiet-modes-button"
       >
         <Gauge className="h-5 w-5 lg:h-4 lg:w-4" aria-hidden="true" />
+        {anyOn && <span aria-hidden="true" className="absolute right-2 top-2 h-1.5 w-1.5 rounded-full bg-accent lg:right-1 lg:top-1" />}
       </button>
       {open && <QuietModesPanel />}
     </div>
