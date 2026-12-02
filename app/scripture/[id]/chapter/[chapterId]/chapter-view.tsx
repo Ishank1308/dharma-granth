@@ -43,7 +43,7 @@ import { getLiteraryVerseMeta, type LiteraryVerseMeta } from '@/lib/literary-com
 import { MeaningPendingNotice } from '@/app/components/MeaningPending';
 import { commentaryOf, verseHasMeaning } from '@/lib/verse-has-meaning';
 import { commentaryAmbiguities } from '@/lib/commentary-lookup';
-import { budgetPageCommentary } from '@/lib/commentary-budget';
+import { budgetPageCommentary, inlineCommentaryBudget } from '@/lib/commentary-budget';
 import { clipDescription, pickTitle } from '@/lib/meta-text';
 
 export interface ChapterParams {
@@ -270,16 +270,19 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
   const pageVerses = part ? allVerses.slice(part.start, part.end) : allVerses;
   // The page's commentary goes into the HTML up to a byte budget; the reader loads the rest from the
   // published section files (lib/commentary-budget.ts, docs/commentary-storage.md).
+  // Verse data and commentary share one allowance, so a chapter with many verses carries less commentary inline.
+  const pageVerseBytes = Buffer.byteLength(JSON.stringify(pageVerses));
   const pageBudget = budgetPageCommentary(
     readChapterCommentary<HiCommentaryEntry>(meta.id, chapterId),
     chapterId,
     pageVerses.map((v) => v.number),
     ambiguity,
+    inlineCommentaryBudget(pageVerseBytes),
   );
   const initialChapter: InitialChapter | undefined =
     seeded &&
     pageVerses.length > 0 &&
-    (part || Buffer.byteLength(JSON.stringify(pageVerses)) <= INLINE_CHAPTER_MAX_BYTES)
+    (part || pageVerseBytes <= INLINE_CHAPTER_MAX_BYTES)
       ? {
           verses: pageVerses,
           commentary: pageBudget.inline,
