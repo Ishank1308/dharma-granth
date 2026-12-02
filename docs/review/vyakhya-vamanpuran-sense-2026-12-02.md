@@ -2,9 +2,9 @@
 
 ## Status
 
-- 360 of 1739 entries so far, keys 4:1 to 11:45 in list order. These are verses whose only note on the site is a garbled OCR English line ("Sense: ...", the `commentary` field, often shifted onto the wrong verse) and which have no व्याख्या. None of these keys is on master (checked against master f685f0f); the 3,845 main-list keys are already on master from Ishank's other tool and are not touched.
-- Confidence after independent verification: 350 high, 10 low, none medium. Low only where the Sanskrit is corrupt or truly ambiguous; each says what is uncertain.
-- 184 entries carry a reviewNote.
+- 720 of 1739 entries so far, keys 4:1 to 47:45 in list order. These are verses whose only note on the site is a garbled OCR English line ("Sense: ...", the `commentary` field, often shifted onto the wrong verse) and which have no व्याख्या. None of these keys is on master (checked against master f685f0f); the 3,845 main-list keys are already on master from Ishank's other tool and are not touched.
+- Confidence after independent verification: 698 high, 22 low, none medium. Low only where the Sanskrit is corrupt or truly ambiguous; each says what is uncertain.
+- 366 entries carry a reviewNote.
 
 ## How checked
 
@@ -20,13 +20,15 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA** (war and killing), 123 entries: 4:23, 4:24, 4:25, 4:26, 4:27, 4:28, 4:29, 4:31, 4:32, 4:33, 4:34, 4:35, 4:36, 4:37, 4:38, 4:42, 4:43, 4:44, 4:45, 4:46, 4:47, 4:48, 4:49, 4:50, 4:51, 5:10, 5:12, 5:15, 7:52, 7:53, 7:54, 7:55, 7:56, 7:57, 7:58, 7:59, 7:60, 7:61, 7:62, 7:63, 7:65, 8:6, 8:20, 8:22, 8:52, 9:7, 9:30, 9:31, 9:32, 9:33, 9:34, 9:35, 9:36, 9:37, 9:38, 9:39, 9:40, 9:41, 9:42, 9:43, 9:44, 9:45, 9:46, 9:47, 9:48, 9:49, 9:50, 9:51, 9:52, 10:1, 10:2, 10:3, 10:4, 10:5, 10:6, 10:7, 10:8, 10:9, 10:11, 10:12, 10:13, 10:14, 10:15, 10:16, 10:17, 10:18, 10:19, 10:20, 10:21, 10:22, 10:23, 10:24, 10:25, 10:26, 10:27, 10:28, 10:29, 10:30, 10:31, 10:32, 10:33, 10:34, 10:35, 10:36, 10:37, 10:38, 10:39, 10:40, 10:41, 10:42, 10:43, 10:44, 10:45, 10:46, 10:47, 10:48, 10:49, 10:50, 10:51, 10:52, 10:53, 10:54, 10:55
+- **HINSA** (war and killing), 182 entries: 4:23, 4:24, 4:25, 4:26, 4:27, 4:28, 4:29, 4:31, 4:32, 4:33, 4:34, 4:35, 4:36, 4:37, 4:38, 4:42, 4:43, 4:44, 4:45, 4:46, 4:47, 4:48, 4:49, 4:50, 4:51, 5:10, 5:12, 5:15, 7:52, 7:53, 7:54, 7:55, 7:56, 7:57, 7:58, 7:59, 7:60, 7:61, 7:62, 7:63, 7:65, 8:6, 8:20, 8:22, 8:52, 9:7, 9:30, 9:31, 9:32, 9:33, 9:34, 9:35, 9:36, 9:37, 9:38, 9:39, 9:40, 9:41, 9:42, 9:43, 9:44, 9:45, 9:46, 9:47, 9:48, 9:49, 9:50, 9:51, 9:52, 10:1, 10:2, 10:3, 10:4, 10:5, 10:6, 10:7, 10:8, 10:9, 10:11, 10:12, 10:13, 10:14, 10:15, 10:16, 10:17, 10:18, 10:19, 10:20, 10:21, 10:22, 10:23, 10:24, 10:25, 10:26, 10:27, 10:28, 10:29, 10:30, 10:31, 10:32, 10:33, 10:34, 10:35, 10:36, 10:37, 10:38, 10:39, 10:40, 10:41, 10:42, 10:43, 10:44, 10:45, 10:46, 10:47, 10:48, 10:49, 10:50, 10:51, 10:52, 10:53, 10:54, 10:55, 16:36, 16:44, 20:36, 21:4, 21:6, 21:8, 21:10, 21:11, 21:12, 21:14, 21:16, 21:17, 21:18, 21:23, 21:24, 21:25, 21:26, 21:37, 21:38, 21:42, 21:45, 21:46, 21:47, 21:48, 21:50, 22:4, 29:57, 30:24, 30:26, 30:42, 32:28, 42:20, 42:28, 42:33, 42:38, 43:1, 45:12, 45:13, 45:30, 45:34, 47:6, 47:8, 47:10, 47:11, 47:13, 47:14, 47:16, 47:18, 47:25, 47:27, 47:28, 47:29, 47:32, 47:34, 47:35, 47:39, 47:42, 47:44, 47:45
 
-- **STRI** (statements about women), 2 entries: 6:62, 6:63
+- **STRI** (statements about women), 10 entries: 6:62, 6:63, 12:35, 14:40, 14:46, 20:29, 46:7, 46:9, 46:12, 46:53
 
-- **VARNA** (varna duties), 2 entries: 7:24, 7:25
+- **VARNA** (varna duties), 11 entries: 7:24, 7:25, 12:39, 13:12, 14:3, 14:36, 14:37, 15:10, 15:36, 15:62, 15:63
 
-- **PHAL** (promises of merit), 1 entries: 7:33
+- **PHAL** (promises of merit), 10 entries: 7:33, 14:22, 17:29, 17:31, 17:63, 21:3, 22:20, 24:1, 36:55, 44:91
+
+- **NARAK** (hells and punishments), 22 entries: 11:48, 11:49, 11:50, 11:51, 11:52, 11:53, 11:54, 11:55, 11:56, 11:57, 11:58, 12:2, 12:11, 12:17, 12:21, 12:33, 12:35, 12:39, 12:41, 12:55, 35:5, 35:8
 
 ## Low confidence (read these first)
 
@@ -40,6 +42,18 @@
 - 11:25: 'अशौण्डीर्य' is ambiguous (lack of valour or lack of haughtiness); both readings given. 'शकरर्चनम्' read as 'शङ्करार्चनम्'.
 - 11:41: The figure 'कोट्यश्चतस्रो लक्षाणां द्विपञ्चाशच्च' is unclear and does not fit the doubling sequence; rendered tentatively.
 - 11:42: The second line 'लक्षमण्डकटाहेन समन्तादिभिपूरितम्' looks corrupt; only the main sense (bounded by the shell of the cosmic egg) is given.
+- 11:58: Hells list ends; the split of names (Kshuragradhara and Ananta as names or as adjectives) is uncertain; reading them as adjectives gives exactly twenty-one; caveat added.
+- 12:35: Sensitive: condemns husbands of remarried women alongside those who violate girls; caveats STRI and NARAK added; the phrase तद्गर्भश्राद्धभुक् is unclear; the printed Hindi attached to this key belongs to chapter 14.
+- 14:30: Second half (purvaparam ... gam) is unclear; read as a ban on facing east or west, which is a guess.
+- 14:31: Ritual purity detail; the place of 'chatuh' (four) in the count is unclear in the text.
+- 19:32: Last quarter of the verse (kale vrajamy atra yada munindrah) looks corrupt; sense of that line is uncertain.
+- 20:13: Sensual description of the Goddess by the asura messengers, kept brief; second half of the verse is corrupt and its sense is a guess.
+- 31:81: Middle phrase 'prabhavartham saham pradat' is corrupt; giver and attendant there uncertain.
+- 31:89: Tirtha-list verse; two attendant names appear misspelt in the e-text (read as Suchakraksha and Makaraksha) and the giver of the first half is uncertain.
+- 32:24: Corrupt line: first pada seems repeated from 32:23 and 'uvarishtat' read as 'uparishtat'; sense reconstructed.
+- 34:72: Syntax of this verse is unclear (who would not give knowledge to whom); a probable reading is given and flagged in the text.
+- 36:11: Ritual quantities; the doubling of water pots is ambiguous in the text.
+- 42:33: Battle; who or what 'स' is (split in two like wood) cannot be settled from the text; both readings are given and flagged. HINSA caveat added.
 
 ## Sensitive entries an editor should read
 
@@ -53,6 +67,17 @@
 - **10:37**: compares a fallen warrior to the Ashvamedha animal, with a note that this does not endorse animal sacrifice.
 - **11:16 and 11:26**: the rakshasas' "dharma" that includes jealousy and violating other men's wives.
 - **7:22**: mentions Hiranyakashipu's death briefly without HINSA; an editor may add it.
+- **12:35**: condemns husbands of remarried women alongside men who violate girls (STRI, NARAK); the entry keeps the two apart.
+- **11:58**: split of the hell names is uncertain.
+- **14:40 and 14:46**: marital rules (STRI), kept brief and non-graphic.
+- **14:36, 14:37, 15:10, 15:36, 15:62, 15:63**: varna (15:63 gives Shudras householder life only; 15:36 uses "chandala" for conduct).
+- **15:44**: violent and unnatural deaths, given only for ritual-impurity rules.
+- **18:47**: self-harm, with a pointer to help; **18:56**: Rambha and the she-buffalo, short and non-graphic.
+- **19:16**: 'वसुशिल्पकर्ता' read as Vishvakarma (flagged uncertain); **20:11, 20:13, 20:29**: sensual descriptions of the Goddess (STRI on 20:29).
+- **31:40 and 31:43 to 31:45**: the boy's names go to different claimants; the mismatch is in the source.
+- **36:7**: the gods' interruption called "killing Mridani's embryo", brief and non-graphic.
+- **37:25, 37:29, 38:1, 40:1**: the Danda and Araja assault episode, non-graphic.
+- **46:7, 46:9, 46:53, 46:55, 46:65**: pyre and self-harm entries.
 
 ## All reviewNotes
 
@@ -240,3 +265,185 @@
 - 11:40: The figure (40 crore 95 lakh yojanas) is read as 40 crore + 90 + 5 lakh; it matches the doubling sequence.
 - 11:41: The figure 'कोट्यश्चतस्रो लक्षाणां द्विपञ्चाशच्च' is unclear and does not fit the doubling sequence; rendered tentatively.
 - 11:42: The second line 'लक्षमण्डकटाहेन समन्तादिभिपूरितम्' looks corrupt; only the main sense (bounded by the shell of the cosmic egg) is given.
+- 11:48: Hells: the sages say Pushkara-dvipa holds Raurava and the other hells; caveat added.
+- 11:49: Hells: Sukeshi asks the number, size and nature of the hells; caveat added.
+- 11:50: Hells: the sages announce twenty-one hells; caveat added.
+- 11:51: Hells: Raurava, the first hell of burning coals; caveat added.
+- 11:52: Hells: Maharaurava, ground of heated copper; caveat added.
+- 11:53: Hells: Tamisra and Andhatamisra; caveat added.
+- 11:54: Hells: Kalachakra, Apratishtha and Ghatiyantra; caveat added.
+- 11:55: Hells: Asipatravana, the forest of sword-leaves; caveat added.
+- 11:56: Hells list; the text reads नमकं, taken as a slip for नवमं (ninth) from the sequence; caveat added.
+- 11:57: Hells: Sandamsha to Vaitarani; caveat added.
+- 11:58: Hells list ends; the split of names (Kshuragradhara and Ananta as names or as adjectives) is uncertain; reading them as adjectives gives exactly twenty-one; caveat added.
+- 12:2: Hells and karma; the printed Hindi attached to this key belongs to the sadachara teaching of chapter 14, not to this verse, so the vyakhya follows the Sanskrit; caveat added.
+- 12:11: Hells: those who disrespect parents and gurus; त्प्रतिष्ठे read as अप्रतिष्ठे; the printed Hindi attached to this key belongs to chapter 14, not this verse; caveat added.
+- 12:17: Hells: looking at sun, moon and stars while ritually impure; the printed Hindi attached to this key belongs to chapter 14, not this verse; caveat added.
+- 12:21: Hells: listening to slander of gurus, gods and Vedas, completed in 12:22; the last phrase is slightly unclear; the printed Hindi attached to this key belongs to chapter 14; caveat added.
+- 12:33: Hells: reciprocal feeding at shraddha and hospitality; the reading of अन्योन्यम् as an exchange is hedged; the printed Hindi attached to this key belongs to chapter 14; caveat added.
+- 12:35: Sensitive: condemns husbands of remarried women alongside those who violate girls; caveats STRI and NARAK added; the phrase तद्गर्भश्राद्धभुक् is unclear; the printed Hindi attached to this key belongs to chapter 14.
+- 12:39: Hells: list of grave sins continued (sellers of cows, soma and Veda among dvijas); caveats VARNA and NARAK added; the printed Hindi attached to this key belongs to chapter 14.
+- 12:41: Hells: ten thousand years in each of several hells; the printed Hindi attached to this key belongs to chapter 14; caveat added.
+- 12:55: Hells: Vaitarani as chief of hells in a chain of comparisons leading to ingratitude (12:56); the printed Hindi attached to this key belongs to chapter 14; caveat added.
+- 13:2: Sanskrit has slips निसामय and स्वर्गसोक्ष, read as निशामय and स्वर्गमोक्ष.
+- 13:5: Sanskrit reads केकुमाल, read as केतुमाल.
+- 13:12: Varna: the four varnas named with their works; VARNA caveat added; Gita 18.46 quoted.
+- 13:36: List of peoples of the Madhyadesha; names kept neutral.
+- 13:50: List of peoples of the west; names explained neutrally.
+- 13:57: List of mountain peoples; the name चपुण्य is unclear.
+- 14:3: Varna and ashrama: Sukeshi asks about the four ashramas prescribed for brahmins; VARNA caveat added; Gita 10.18 quoted.
+- 14:11: Marriage rule: avoid the same rishi-lineage (gotra/pravara); framed neutrally.
+- 14:13: No speaker line precedes this verse in the text; the sense (युष्माभिर्मम) shows Sukeshi is asking.
+- 14:22: Phala-shruti: freedom from all sins promised for hearing or reciting the Suprabhata; caveat added.
+- 14:30: Second half (purvaparam ... gam) is unclear; read as a ban on facing east or west, which is a guess.
+- 14:31: Ritual purity detail; the place of 'chatuh' (four) in the count is unclear in the text.
+- 14:35: Text has a typing slip ('athangidkam'), read as 'angikam' (bath of the body without the head).
+- 14:36: List of auspicious objects ends with 'a Brahmin maiden'; varna caveat added and the item explained neutrally.
+- 14:37: Ends with 'one's own jati-dharma'; varna caveat added.
+- 14:39: Third pada is corrupt ('dharmah-edi'), read as 'dharmabhedi'.
+- 14:40: Rules on marital intercourse, including menstruation; kept brief and non-graphic; women caveat added.
+- 14:46: Rule against sharing a seat with mother, sister, daughter or another's wife; framed as self-restraint; women caveat added.
+- 14:48: Tithi-based rules for oil massage, shaving, meat and intercourse; traditional calendar lore.
+- 14:49: Weekday rules for oil, shaving, meat and intercourse; traditional astrological lore.
+- 14:50: Nakshatra-based rules for oil, shaving, meat and intercourse; traditional astrological lore.
+- 15:10: List of things declared pure, including nursing mothers and the speech-droplets of Brahmins; varna caveat added.
+- 15:36: Uses 'chandala' as a label for conduct (refusing the needy, abandoning the refugee); varna caveat added.
+- 15:44: Lists violent and unnatural deaths (poison, hanging, weapon, drowning, fire, falling) for rules of ritual impurity; handled factually; editor should check tone.
+- 15:62: Assigns ashramas by varna (three for Kshatriyas); varna caveat added.
+- 15:63: Assigns ashramas by varna (two for Vaishyas, only householder life for Shudras); varna caveat added; editor should read.
+- 16:36: Surya resolves to destroy the city of the dharmic rakshasas; violence caveat added.
+- 16:44: Shiva's glance hurls the Sun from the sky; violence caveat added.
+- 17:3: The text reads उत्तरायणम्; taken as nominative ('as Uttarayana departs'), since 17:12 puts Dakshinayana at the sun's entry into Karka.
+- 17:5: Text reads कुरादीनां, taken as a slip for सुरादीनां.
+- 17:29: Phala-shruti: freedom from separation promised for the vrata; caveat added.
+- 17:31: Phala-shruti: worship on Kalashtami called imperishable; caveat added.
+- 17:32: Gomutra bathing is described as ritual purification only; no health claim made.
+- 17:42: पदम्ब is probably a slip for कदम्ब; the incense name is uncertain.
+- 17:50: Deer-skin as dakshina is explained as the ascetic's seat in old practice, read for its purpose.
+- 17:60: मृगभोज्य (bathing substance) is unidentified; noted in the text.
+- 17:63: Phala-shruti: imperishable desires promised for the year-long Kalashtami vrata; caveat added.
+- 18:47: Self-harm: Rambha tries to cut off his own head and is stopped by Agni; the text's own condemnation is stated and a gentle pointer to help is added.
+- 18:56: Sexual content: Rambha and the she-buffalo, kept to a short non-graphic note; the text's own censure (18:58) is cited.
+- 19:16: The giver 'vasu-shilpa-kartri' is read as Vishvakarma from context; please confirm.
+- 19:32: Last quarter of the verse (kale vrajamy atra yada munindrah) looks corrupt; sense of that line is uncertain.
+- 20:11: Sensual nakha-shikha description of the Goddess by the asura messengers; kept brief and non-graphic.
+- 20:13: Sensual description of the Goddess by the asura messengers, kept brief; second half of the verse is corrupt and its sense is a guess.
+- 20:29: Asura's message treats the Goddess as a 'jewel among women' to be won; STRI caveat added.
+- 20:36: Mahisha marches to battle; the Goddess is called Sarasvati here; HINSA caveat added.
+- 21:3: Phala-style claim that the story removes fear of sin; PHAL caveat added.
+- 21:4: Battle begins against Namara; HINSA caveat added.
+- 21:6: Battle with Namara; HINSA caveat added.
+- 21:8: Goddess fells asuras with many weapons; HINSA caveat added.
+- 21:10: Graphic battle list (vajra, shakti, plough, axe); kept restrained; HINSA caveat added.
+- 21:11: Battle; asuras struck and routed; HINSA caveat added.
+- 21:12: Asuras flee from Durga as Kalaratri; HINSA caveat added.
+- 21:14: Namara attacks the Goddess and her lion; HINSA caveat added.
+- 21:16: The lion kills Namara; HINSA caveat added.
+- 21:17: Goddess whirls Namara's body like a drum; HINSA caveat added.
+- 21:18: Goddess laughs and bhuta hosts arise from her laughter; HINSA caveat added.
+- 21:23: Commander Chikshura enters the battle; 'devatah' read as the Goddess's side; HINSA caveat added.
+- 21:24: Chikshura's arrow storm; HINSA caveat added.
+- 21:25: Durga counters Chikshura; the sixteen arrows are accounted for in 21:26-30; HINSA caveat added.
+- 21:26: Durga kills Chikshura's horses and charioteer; HINSA caveat added.
+- 21:37: Goddess seizes asuras by the hair, dances and drinks; the drink is not named in the text; HINSA caveat added.
+- 21:38: Asuras slain by the Goddess; last quarter runs into the next verse; HINSA caveat added.
+- 21:42: Mahisha shape-shifts into an elephant and back; HINSA caveat added.
+- 21:45: Gods' weapons fail against Mahisha, called unslayable by the gods in 20:42; HINSA caveat added.
+- 21:46: Indra's vajra fails; Durga mounts Mahisha; HINSA caveat added.
+- 21:47: Goddess crushes Mahisha with her feet (answers Narada's question in 21:2); HINSA caveat added.
+- 21:48: Mahisha's throat pierced; a sword-bearing man emerges; HINSA caveat added.
+- 21:50: Violence: Mahisha's generals are beaten and flee to Patala; caveat added.
+- 22:4: Violence: foretells Kaushiki slaying Shumbha and Nishumbha; caveat added.
+- 22:10: Key holds only a half-shloka (one line); sense completed from verses 22:9 and 22:11.
+- 22:20: Tirtha merit: Kurukshetra and Prithudaka called of great fruit; caveat added.
+- 22:38: Second line read as a simile (like a free-roaming god going to Meru's peak); the word order is loose.
+- 23:40: Ambiguous 'mahodevam ca pavakam' (Mahadeva and Agni, or the great god Agni); both readings given.
+- 23:42: Text has slips (dharnurdharanam, stavanyasya); sense of the guards barring evildoers is clear, the last clause is loose (flagged in the text).
+- 24:1: Key opens with a separator line marking the end of chapter 23; tirtha merit (removes fear of sin); caveat added.
+- 24:7: Brihaspati's condition (lord of the year) is not explained in the text; rendered literally.
+- 24:8: Ashadha month with Mrigashira and amavasya as given in the text; not harmonised.
+- 25:1: Sanskrit for this key begins with the colophon of chapter 24; the verse proper introduces Mena's children.
+- 29:45: Devi's ironic reply to a threat of abduction by force; 'abala' explained as irony.
+- 29:57: Violence: fierce form of Kali with blood and garland of heads before slaying Chanda-Munda's army; caveat added.
+- 30:24: Violence: asuras routed by the Matrikas flee to Raktabija; caveat added.
+- 30:26: Violence: Raktabija multiplying from drops of blood under the Matrikas' weapons; caveat added.
+- 30:37: Nishumbha's boast calls the Goddess fragile and timid; explained as the asura's delusion, refuted by the story.
+- 30:42: Violence: Nishumbha hurls his sword at Kaushiki after her refusal; caveat added.
+- 31:10: Agni bearing Shiva's seed (tejas); kept non-graphic.
+- 31:64: List of attendants given to Skanda; names glossed only where the sense is clear.
+- 31:68: List of attendants given to Skanda.
+- 31:70: List of attendants given to Skanda; 'chataka' gloss is tentative.
+- 31:78: River-list verse; 'Vegari' left unglossed as uncertain.
+- 31:79: River-list verse; Kashi appears among the river-givers.
+- 31:81: Middle phrase 'prabhavartham saham pradat' is corrupt; giver and attendant there uncertain.
+- 31:89: Tirtha-list verse; two attendant names appear misspelt in the e-text (read as Suchakraksha and Makaraksha) and the giver of the first half is uncertain.
+- 31:93: List of Mothers given to Skanda; 'Palasada' gloss is tentative.
+- 31:94: List of Mothers given to Skanda by tirthas.
+- 31:95: List of Mothers; giver of the last three names is probably in the next verse.
+- 31:101: List of eleven Mothers given by Shvetatirtha; 'Utmukakshi' read as Ulmukakshi.
+- 32:24: Corrupt line: first pada seems repeated from 32:23 and 'uvarishtat' read as 'uparishtat'; sense reconstructed.
+- 32:28: Violence: the Mothers set out with Skanda intending to slay the asuras; caveat added.
+- 34:6: Mentions Shiva's 'mahamoha' only as the text names it; no further detail given.
+- 34:71: Sentence continues into 34:72; Vodhu and Asuri as named Sankhya teachers.
+- 34:72: Syntax of this verse is unclear (who would not give knowledge to whom); a probable reading is given and flagged in the text.
+- 35:5: Hells: list of sins leading to the fifth hell; caveat added; two e-text slips read as mithya and mishtaikashanam.
+- 35:8: Hells: greed and the hell 'Lalasankirna'; caveat added.
+- 36:1: Sanskrit for this key begins with the colophon of chapter 35; the verse proper resumes the frame story of the gods going to Vishnu.
+- 36:6: Gods' quoted speech uses first-person plural inside quotation marks.
+- 36:7: Refers to the gods' interruption of Shiva and Parvati (ch 28) as 'killing Mridani's embryo'; kept brief and non-graphic.
+- 36:11: Ritual quantities; the doubling of water pots is ambiguous in the text.
+- 36:16: Describes a severe 12-day fast (taptakrichchhra); the explanation adds that such fasts are done only under guidance.
+- 36:29: Description of the combined Hari-Hara form; the pairing reading is interpretive and 'सार्द्धं', 'समाधवं' are unclear words, flagged in the text.
+- 36:37: Sanskrit slightly corrupt ('शङ्करद्रत्म्', 'त्वत्तेसावृताः'); sense read as 'शङ्कर व्रतम्', 'त्वत्तेजसा आवृताः'.
+- 36:55: Tirtha merit (fruit of a Soma sacrifice) promised; PHAL caveat added. 'सोमपालफलं' read as 'सोमपानफलं'.
+- 37:17: Context: Andhaka's desire for Parvati; Prahlada's warning, handled briefly.
+- 37:25: Opening of the Danda-Araja episode, which leads to sexual violence in the next chapters; no detail given here.
+- 37:29: Danda-Araja episode: Araja receives the king innocently before his assault; responsibility placed on the king.
+- 38:1: Sanskrit begins with the colophon of chapter 37; Danda continues the Chitrangada story to pressure Araja, who has refused him.
+- 40:1: Sanskrit begins with the colophon of chapter 39; Araja's refusal right before Danda's sexual assault (next verse); kept non-graphic, editor should review.
+- 40:47: Context: Andhaka's demand for Parvati, conveyed by Shambara; handled briefly.
+- 40:49: Shiva leaves the choice to Parvati when Andhaka demands her; Andhaka's desire handled briefly.
+- 42:1: Sanskrit begins with the colophon of chapter 41; verse proper is Andhaka's arrival at Mandara.
+- 42:20: Battle: Shiva's ganas crush Andhaka's army; HINSA caveat added.
+- 42:28: Battle: Vinayaka charges the danava Tuhunda; HINSA caveat added.
+- 42:33: Battle; who or what 'स' is (split in two like wood) cannot be settled from the text; both readings are given and flagged. HINSA caveat added.
+- 42:38: Battle: Bali (on Andhaka's side) strikes Vinayaka; HINSA caveat added.
+- 43:1: Sanskrit begins with the colophon of chapter 42; Andhaka turns to Shukra after his army is slaughtered.
+- 43:129: Indra-Jambha episode seems out of place in this chapter; the Katha Upanishad chariot image is cited only as a comparison.
+- 44:91: Andhaka's hymn is called sin-destroying (phala-shruti); PHAL caveat added.
+- 45:12: Battle: Indra attacks the asuras on Malaya; HINSA caveat added.
+- 45:13: Battle: Indra slays the danava Paka; 'हरि' here means Indra. 'कङ्गवाससैः' read as heron-feathered. HINSA caveat added.
+- 45:28: Ritual-purity rule of the vow (sleeping with loosened hair touching the feet) is described neutrally as the vow's own rule.
+- 45:30: Violence: Indra enters Diti's womb in anger to destroy the embryo; caveat added.
+- 45:34: Violence: Indra cuts Diti's embryo into seven with the vajra; caveat added.
+- 45:39: Indra blames Diti's lapse for his own act; presented neutrally with Diti's reply in the next verse.
+- 46:1: Sanskrit for this key begins with the colophon of chapter 45; the verse proper is Narada's question about the earlier Maruts.
+- 46:7: Sensitive: a sky-voice tells the widowed queen to enter the fire with her husband (he revives); explicit note that it does not support sati; caveat added.
+- 46:9: Sensitive: the voice urges the queen onto the pyre with a promise of seven sons; note that it does not support self-immolation; caveat added.
+- 46:11: Continues the pyre episode: the king revives with his queen and they rise to the sky.
+- 46:12: Mentions the queen's menstruation and the custom of waiting; kept brief and non-graphic; caveat added.
+- 46:16: Sexual content (the king's seed taken by the sages' wives) kept brief and non-graphic.
+- 46:33: Sexual content (the princes' seed swallowed by a water-creature) kept brief and non-graphic.
+- 46:53: Sensitive: pregnant queen insists on mounting her husband's pyre despite the ministers; explicit rejection of sati and a support-oriented ending; caveat added.
+- 46:55: Continues the pyre episode: the embryo saved from the fire becomes the seven Maruts.
+- 46:65: Sensitive: the grieving daughter resolves to give up her life; ending points the reader to support.
+- 47:2: The word समयाः looks corrupt; read as kinsmen per कुलजान् in the next verse.
+- 47:6: Violence: the elders recount Narasimha tearing Hiranyakashipu to stir Bali; caveat added.
+- 47:8: Violence: the elders recount the killing of Jambha and Kujambha to provoke Bali; caveat added.
+- 47:10: Violence: Bali musters the asuras for war; corrupt word गो६क्षयं read as गोत्रक्षयम्; caveat added.
+- 47:11: War: the asura army sets out; caveat added.
+- 47:13: War: the asura battle formation; caveat added.
+- 47:14: War: the size of the asura host; caveat added.
+- 47:16: War: Indra mounts his chariot for battle; caveat added.
+- 47:18: War: list of the divine host; caveat added.
+- 47:25: War: the divine army reaches the enemy; the long compound naming its guardians is partly corrupt; caveat added.
+- 47:27: War: simile of a monkey and an elephant fighting; no specific story is named in the verse, so none is supplied.
+- 47:28: War: battle dust compared to a twilight cloud; caveat added.
+- 47:29: War: the din of battle; caveat added.
+- 47:32: War: gods and daityas strike each other under Skanda and Maya; caveat added.
+- 47:34: War: Vishnu enters the battle with the Sharnga bow; caveat added.
+- 47:35: War: the daityas flee from Vishnu's arrows to Kalanemi; caveat added.
+- 47:39: Long sragdhara verse with some corrupt readings (रिपम् for रिपुम्); war; caveat added.
+- 47:42: War: Vishnu takes up the discus against Kalanemi; caveat added.
+- 47:44: War: Kalanemi's boast against Vishnu; caveat added.
+- 47:45: War: Kalanemi hurls his mace at Garuda; caveat added.
