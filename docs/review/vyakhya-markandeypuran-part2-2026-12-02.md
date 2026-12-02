@@ -1,8 +1,8 @@
-# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 19:30 UTC)
+# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 19:54 UTC)
 
 ## Status
 
-- **Main list (all.json): 2280 entries, 15:68 to 61:37**, contiguous in reading order. Confidence: 2263 high, 17 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 2520 entries, 15:68 to 68:6**, contiguous in reading order. Confidence: 2502 high, 18 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 117 entries, 7:1 to 8:49.** These verses carry an English placeholder `commentary: "Sense: ..."` (Pargiter text, often on the wrong verse) and had no व्याख्या. Confidence: 117 high, 0 low.
 - Only keys with no व्याख्या on current master are included. Master's own Markandeya entries (4:1 to 15:67, PR #490) are not in these files and are not touched.
 
@@ -17,6 +17,7 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - Batch 5 (2 Dec): main list 48:21 to 51:24 (225; 221 high, 4 low). Written by Sonnet (except 48:36 to 49:5, written by Opus), verified by Sonnet. 49:47 was left at medium by its verifier; the coordinating thread checked it against the Sanskrit and set it high.
 - Batch 6 (2 Dec): main list 51:25 to 56:12 (240; 237 high, 3 low). Written and verified by Sonnet.
 - Batch 7 (3 Dec): main list 56:13 to 61:37 (240, all high). Written and verified by Sonnet.
+- Batch 8 (3 Dec): main list 61:38 to 68:6 (240; 239 high, 1 low). Written and verified by Sonnet.
 
 
 ## How checked
@@ -39,12 +40,12 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 
 ## Standing caveats and where they are used
 
-- **HINSA**, 45 entries: 17:13, 17:14, 18:14, 18:16, 18:19, 18:21, 18:27, 18:34, 18:35, 18:36, 18:37, 18:38, 18:54, 18:55, 19:22, 19:23, 20:52, 21:6, 21:7, 21:33, 21:35, 21:36, 21:37, 21:49, 21:81, 21:82, 21:83, 21:84, 21:85, 21:86, 21:87, 21:89, 22:18, 22:41, 22:43, 22:45, 23:15, 26:35, 26:38, 26:40, 37:14, 37:15, 37:16, 43:62, 43:74
-- **PHAL**, 39 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25, 49:76, 49:77, 49:78, 49:79, 49:80, 52:32, 57:31, 58:72, 58:73
-- **VARNA**, 69 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13, 41:10, 43:73, 49:2, 49:3, 49:4, 49:5, 49:6, 49:7, 49:47, 49:76, 49:77, 49:78, 50:60, 50:74, 50:75, 50:76, 50:77, 50:96, 51:24, 51:109, 51:110, 51:111, 51:113, 53:31, 54:17, 57:8, 57:9, 57:15, 57:36, 57:38, 58:31, 59:2
-- **STRI**, 90 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2, 49:9, 50:47, 50:50, 50:51, 50:66, 50:73, 50:78, 50:79, 50:83, 50:87, 51:42, 51:45, 51:63, 51:64, 51:74, 51:77, 51:78, 51:79, 51:80, 51:89, 51:91, 51:101, 51:102, 51:103, 51:104, 51:115, 51:117
+- **HINSA**, 48 entries: 17:13, 17:14, 18:14, 18:16, 18:19, 18:21, 18:27, 18:34, 18:35, 18:36, 18:37, 18:38, 18:54, 18:55, 19:22, 19:23, 20:52, 21:6, 21:7, 21:33, 21:35, 21:36, 21:37, 21:49, 21:81, 21:82, 21:83, 21:84, 21:85, 21:86, 21:87, 21:89, 22:18, 22:41, 22:43, 22:45, 23:15, 26:35, 26:38, 26:40, 37:14, 37:15, 37:16, 43:62, 43:74, 63:28, 63:34, 64:11
+- **PHAL**, 40 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25, 49:76, 49:77, 49:78, 49:79, 49:80, 52:32, 57:31, 58:72, 58:73, 61:62
+- **VARNA**, 73 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13, 41:10, 43:73, 49:2, 49:3, 49:4, 49:5, 49:6, 49:7, 49:47, 49:76, 49:77, 49:78, 50:60, 50:74, 50:75, 50:76, 50:77, 50:96, 51:24, 51:109, 51:110, 51:111, 51:113, 53:31, 54:17, 57:8, 57:9, 57:15, 57:36, 57:38, 58:31, 59:2, 61:49, 61:50, 61:51, 61:70
+- **STRI**, 109 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2, 49:9, 50:47, 50:50, 50:51, 50:66, 50:73, 50:78, 50:79, 50:83, 50:87, 51:42, 51:45, 51:63, 51:64, 51:74, 51:77, 51:78, 51:79, 51:80, 51:89, 51:91, 51:101, 51:102, 51:103, 51:104, 51:115, 51:117, 62:31, 63:53, 63:58, 64:17, 65:9, 65:13, 65:14, 65:15, 65:16, 65:17, 65:22, 65:23, 65:24, 66:59, 66:60, 67:15, 67:23, 67:30, 67:33
 - **NARAK**, 20 entries: 15:68, 15:69, 15:70, 15:71, 15:72, 15:73, 15:74, 15:75, 15:76, 15:77, 15:79, 15:80, 15:81, 18:7, 28:9, 29:12, 29:31, 31:6, 55:23, 57:61
-- **SPARSH**, 44 entries: 17:25, 18:32, 31:26, 31:27, 32:21, 32:23, 32:24, 32:25, 34:23, 34:30, 34:79, 34:82, 34:83, 35:12, 35:13, 35:14, 35:20, 35:28, 35:33, 35:34, 35:35, 35:36, 35:37, 35:40, 35:41, 35:43, 35:44, 35:45, 35:46, 35:47, 35:48, 35:49, 35:50, 35:54, 50:44, 50:45, 50:47, 50:90, 50:95, 51:1, 51:97, 51:98, 51:116, 51:118
+- **SPARSH**, 45 entries: 17:25, 18:32, 31:26, 31:27, 32:21, 32:23, 32:24, 32:25, 34:23, 34:30, 34:79, 34:82, 34:83, 35:12, 35:13, 35:14, 35:20, 35:28, 35:33, 35:34, 35:35, 35:36, 35:37, 35:40, 35:41, 35:43, 35:44, 35:45, 35:46, 35:47, 35:48, 35:49, 35:50, 35:54, 50:44, 50:45, 50:47, 50:90, 50:95, 51:1, 51:97, 51:98, 51:116, 51:118, 66:58
 - **MAMSA**, 15 entries: 19:10, 29:46, 32:2, 32:3, 32:4, 32:5, 32:6, 32:7, 32:8, 32:33, 32:34, 34:56, 35:2, 35:3, 35:4
 
 ## Low confidence (read these first)
@@ -66,6 +67,7 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - 53:12: Phrase repeated from the previous verse and the Treta-yuga reference is unclear; probable digitisation duplication.
 - 53:13: Sanskrit is unclear (Prajavati, 'virat', Kardama's daughter); sense of the relationships not certain.
 - 54:32: Last word of the verse (पाठकाः) is unclear in the source; sense of the final clause uncertain.
+- 66:53: Sanskrit begins with the colophon of the 65th adhyaya (Svarochisha manvantara) followed by corrupt characters; the sage's speech follows.
 
 ## All other reviewNotes
 
@@ -1018,6 +1020,94 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - 61:1: Sanskrit for this key begins with the colophon of adhyaya 60 (Kimpurushadivarshavarnana); the verse proper is Kraushtuki's opening speech in the next adhyaya.
 - 61:30: Printed Sanskrit reads shaktadrishti, likely a slip for saktadrishti (as the printed Hindi reads it).
 - 61:36: Desire/apsara theme kept brief and non-graphic.
+- 61:49: Duties of a dvija stated; VARNA caveat added.
+- 61:50: Traveller's duties and a Brahmin's staying at home; VARNA caveat added.
+- 61:51: Brahmin's household rites; VARNA caveat added.
+- 61:60: Sexual-advance episode kept brief and non-graphic; consent theme.
+- 61:61: Sexual-advance episode kept brief and non-graphic; clear refusal.
+- 61:62: Phala-shruti style claim about offerings; PHAL caveat added.
+- 61:66: Printed Sanskrit labels this verse as spoken by the Brahmin, but sense and printed Hindi give it to Varuthini; followed the sense.
+- 61:67: Self-harm theme: a threat to end her life is voiced; story does not commend it; gentle support note added.
+- 61:69: Sexual/temptation theme kept non-graphic; speakers inferred from chapter context (Markandeya narrating to Kraushtuki).
+- 61:70: Duty stated for brahmins specifically; VARNA caveat added. Speaker is the Brahmin in Markandeya's narration.
+- 61:71: Self-harm theme (Varuthini speaks of dying); the story does not commend it. Sexual-temptation theme kept non-graphic.
+- 61:72: Self-harm theme (threat of death used as pressure); the story does not commend it.
+- 61:73: Conduct rule about another's wife, stated for the Brahmin; the harsh phrase is explained as firmness, not contempt.
+- 61:79: Mentions another's wife/wealth as objects of desire in a conduct vow; sensitive-theme note only.
+- 62:1: Sanskrit begins with the colophon of the chapter titled Brahmanavakyam (61st adhyaya) and the heading of the 62nd; colophon merged in.
+- 62:3: Desire theme (apsara's attachment) kept brief and non-graphic.
+- 62:5: Sanskrit for the first half corresponds to the printed Hindi; desire theme kept non-graphic.
+- 62:7: Desire theme kept brief and non-graphic.
+- 62:8: Grief of the apsara depicted; mild self-reproach, no self-harm.
+- 62:9: Mild mention of low mood; gentle suggestion to seek support added.
+- 62:12: Metaphor of burning by desire; no self-harm intended, noted for the editor. Desire theme non-graphic.
+- 62:14: Desire theme; the printed Hindi says she wandered about, Sanskrit says only she went.
+- 62:15: Kali here is a gandharva named Kali, not Kali yuga; desire/rejection theme non-graphic.
+- 62:20: Sensitive: Kali plans to deceive Varuthini (impersonation, sexual theme); kept non-graphic and the plan is not endorsed.
+- 62:21: Sensitive: planned impersonation to win a woman; narrated, not endorsed.
+- 62:22: Sensitive: impersonation of a brahmin to deceive; narrated, not endorsed.
+- 62:23: Sensitive: Varuthini is deceived; she is not blamed.
+- 62:24: Self-harm theme: Varuthini threatens to give up her life; no endorsement, support note added. Also sensitive: she is being deceived.
+- 62:25: Sensitive: desire framed as dharma while Varuthini is deceived.
+- 62:26: Sensitive: Varuthini is being deceived.
+- 62:27: Sensitive: Kali, in a brahmin's form, speaks deceptively.
+- 62:28: Sensitive: conditional pressure toward intimacy; narrated, not endorsed.
+- 62:29: Sensitive: Varuthini promises obedience to a deceiver.
+- 62:30: Sensitive: sexual theme kept non-graphic; deceit depends on the woman not seeing. Not endorsed.
+- 62:31: Sensitive: Varuthini submits to a deceiver, not blamed; woman's submission, STRI caveat added.
+- 63:1: Colophon of adhyaya 62 merged into the Sanskrit; sensitive theme (deception) narrated, not endorsed.
+- 63:3: Sensitive: sexual theme narrated non-graphically; deception not endorsed.
+- 63:4: Birth by deception; sexual theme kept non-graphic; belief that the mother's thought shapes the child is presented as tradition.
+- 63:5: Sensitive: the deception continues; narrated, not endorsed.
+- 63:16: Shapa episode: the sage curses a girl who mocked him; narrated without endorsement.
+- 63:17: Harsh words of the sage are given as in the verse; not endorsed.
+- 63:18: Curse (shapa) narrated; not endorsed.
+- 63:21: Curse of disease in the story; it must not be read as illness being a punishment.
+- 63:23: Sanskrit text is partly corrupt after the word hrid (OCR); sense fixed by the following verses and the printed Hindi.
+- 63:28: Violence: request to slay a rakshasa; HINSA caveat added.
+- 63:34: Violence: weapon turned upon a rakshasa; HINSA caveat added.
+- 63:43: The verse narrates theft of knowledge; neutral retelling of a story element.
+- 63:47: Curse turning a Vidyadhara into a rakshasa; reading about conduct not birth.
+- 63:50: Printed Hindi sentence is cut off mid-verse; sense taken from the Sanskrit and the next verse.
+- 63:53: Kanyadana offer; STRI caveat added.
+- 63:58: Statement about women's nature; STRI caveat added.
+- 63:61: Last word of the Sanskrit is garbled (probably 'चारुलोचनाम्'); sense is clear from the Hindi.
+- 64:1: Sanskrit begins with the colophon of the previous adhyaya (Svarochisha manvantara, sixty-third); the verse proper is the first girl beginning to speak.
+- 64:3: Last word of the Sanskrit is garbled (probably 'प्रसादपरगो'); sense follows the printed Hindi.
+- 64:7: Sensitive theme (a sage's lapse and the birth that followed), kept short and non-graphic.
+- 64:8: Child abandonment described plainly; no judgment on the mother.
+- 64:9: Printed Hindi adds 'until the end of the bright fortnight' which the Sanskrit does not clearly say.
+- 64:10: First word of the Sanskrit is garbled (probably 'गृहीतायाः'); sense follows the printed Hindi.
+- 64:11: Killing of the foster father by the asura Ali; HINSA caveat added.
+- 64:12: Self-harm theme: the girl is stopped from ending her life; handled with care.
+- 64:17: Gratitude expressed as offering of herself; STRI caveat added.
+- 65:1: Sanskrit begins with the colophon of the 64th adhyaya (Svarochisha manvantara, text garbled); the verse proper is Svarochi's life on the mountain.
+- 65:9: STRI caveat: the verse judges couples by looks; verse is a bird's remark.
+- 65:13: STRI caveat: bird's critique of a man with several wives.
+- 65:14: STRI caveat: statements on a man's several wives, spoken by a bird.
+- 65:15: STRI caveat: comment on co-wives; spoken by a bird.
+- 65:16: Self-harm theme (rhetorical, not endorsed); STRI caveat.
+- 65:17: STRI caveat: comment on the marriage as exchange.
+- 65:22: STRI caveat: a deer's blunt words to the does.
+- 65:23: STRI caveat: deer's critique of promiscuity, addressed to Svarochi.
+- 65:24: STRI caveat: statement about women and men on matters of conduct; same standard for both.
+- 66:55: The word 'uttamam' may be the king's name or an adjective; the printed Hindi reads it as an adjective.
+- 66:58: Purity rule: neglect of daily rites makes one 'asparsha'; SPARSH caveat added. The word vinmutrair is unclear and left unglossed.
+- 66:59: Wife's and husband's duties; STRI caveat added.
+- 66:60: Wife described as hostile in temperament; STRI caveat added.
+- 67:1: Sanskrit begins with the colophon of adhyaya 69 (Auttama manvantara) and the heading of adhyaya 70; the verse proper is the king setting out for the Utpalavataka forest.
+- 67:6: A curse wish against the rakshasa, voiced in grief; no caveat added.
+- 67:15: Possible motives for the abduction are discussed in terms of marriage or food, non-graphically; STRI caveat added.
+- 67:19: Mentions desire (rati); kept short and non-graphic.
+- 67:23: Ritual eligibility tied to wife's presence; STRI caveat added.
+- 67:30: Woman's ill-conduct to be removed by the rakshasa; STRI caveat added.
+- 67:32: Rakshasa enters the woman by maya; kept short and non-graphic.
+- 67:33: Sanskrit 'tena' is ambiguous (ill-conduct left her, or husband abandoned her for it); explanation states both readings. STRI caveat added.
+- 67:34: Karma reading in a woman's own words; not to be read as blaming victims.
+- 67:35: Karma-based self-reproach in the woman's own words; not endorsing blaming victims. Printed 'sukritam' is probably 'svakritam'; the printed Hindi reads 'one's own deed'.
+- 67:36: Past-birth karma explanation in the woman's own words; not to be read as blaming the sufferer. Referent of 'asya mahatmanah' is ambiguous.
+- 67:39: Printed Sanskrit has OCR slips (नथेति for तथेति, दौःशोल्य for दौःशील्य).
+- 68:1: Sanskrit for this key begins with the colophon of adhyaya 70 (Auttama manvantara); the verse proper is the king sighing and thinking.
 
 
 # Second list (all-sense.json)
@@ -1347,6 +1437,16 @@ None.
 - 60:6: Printed Hindi inserts the span of ten thousand years in brackets; the Sanskrit only says 'that much time'.
 - 60:10: Printed Hindi of this verse also carries the first half of the next verse.
 - 61:30: Printed Sanskrit reads shaktadrishti, likely a slip for saktadrishti (as the printed Hindi reads it).
+- 61:66: Printed Sanskrit labels this verse as spoken by the Brahmin, but sense and printed Hindi give it to Varuthini; followed the sense.
+- 62:5: Sanskrit for the first half corresponds to the printed Hindi; desire theme kept non-graphic.
+- 62:14: Desire theme; the printed Hindi says she wandered about, Sanskrit says only she went.
+- 63:23: Sanskrit text is partly corrupt after the word hrid (OCR); sense fixed by the following verses and the printed Hindi.
+- 63:50: Printed Hindi sentence is cut off mid-verse; sense taken from the Sanskrit and the next verse.
+- 64:3: Last word of the Sanskrit is garbled (probably 'प्रसादपरगो'); sense follows the printed Hindi.
+- 64:9: Printed Hindi adds 'until the end of the bright fortnight' which the Sanskrit does not clearly say.
+- 64:10: First word of the Sanskrit is garbled (probably 'गृहीतायाः'); sense follows the printed Hindi.
+- 66:55: The word 'uttamam' may be the king's name or an adjective; the printed Hindi reads it as an adjective.
+- 67:35: Karma-based self-reproach in the woman's own words; not endorsing blaming victims. Printed 'sukritam' is probably 'svakritam'; the printed Hindi reads 'one's own deed'.
 - 7:3: Second half can be read two ways (no childbearing before maturity, as the printed Hindi; or no girl dying before youth); both are given, read as care for women's lives; no caveat constant.
 - 7:7: Sanskrit 'प्रागसिद्धा भवादीनां विद्याः' (run together in the source, साध्यति for साधयति) means vidyas not attained before even by Bhava (Shiva) and others; printed Hindi reads 'अणिमा आदि विद्याएँ'; the explanation follows the Sanskrit and mentions the printed reading.
 - 7:21: 'निर्वेष्टुकामः' follows the printed Hindi (wishing to marry), a recognised sense of nir-viś.
