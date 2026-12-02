@@ -416,9 +416,10 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
       <header data-vt-hero className="mx-auto max-w-3xl px-4 pb-3 pt-4 sm:px-6 sm:pb-6 sm:pt-8">
         {painting && <div className="chapter-painting" aria-hidden="true" />}
         <div className="flex flex-wrap items-center gap-2">
+          {/* Phones only: from sm up the breadcrumb above already leads back to the book. */}
           <Link
-            href={`/scripture/${meta.id}`}
-            className="focus-ring tap-halo inline-flex items-center gap-1.5 rounded-pill border border-separator/80 bg-surface-raised px-3 py-1 text-caption-1 font-semibold text-label-secondary transition hover:bg-fill-quaternary hover:text-label-primary shadow-xs"
+            href={`/scripture/${meta.id}/`}
+            className="focus-ring tap-halo inline-flex items-center gap-1.5 rounded-pill sm:hidden border border-separator/80 bg-surface-raised px-3 py-1 text-caption-1 font-semibold text-label-secondary transition hover:bg-fill-quaternary hover:text-label-primary shadow-xs"
           >
             <span>{meta.title}</span>
             <span aria-hidden="true" className="opacity-40">›</span>

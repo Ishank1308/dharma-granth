@@ -340,153 +340,12 @@ export function ReaderLayers({
             {/* The light over a chapter photo (scene-photos.css); hidden everywhere else. */}
             <span className="photo-light" />
           </p>
-          {/* Interactive Padachheda word pills: updates selectedWordIndex in StudyCompanionRail without layout shift */}
-          {!settings.liteMode && glosses.length > 0 && onSelectWord && (
-            <div className="hidden lg:block mt-3 rounded-2xl border border-amber-700/20 bg-amber-50/45 dark:border-amber-500/20 dark:bg-amber-950/20 px-3 py-2.5 [[data-lite-mode=true]_&]:hidden">
-              <div className="mb-1.5 flex items-center justify-between gap-2 text-[11px] font-semibold text-dharma-muted">
-                <span>
-                  <span lang="hi" className="font-devanagari text-dharma-text">पदच्छेद</span>{' '}
-                  <span>· Tap a word to inspect grammar</span>
-                </span>
-                <span className="hidden xl:inline-flex items-center gap-1 font-mono text-[10px] text-dharma-muted" aria-hidden="true">
-                  <kbd className="rounded border border-amber-700/30 dark:border-amber-500/30 px-1">[</kbd>
-                  <kbd className="rounded border border-amber-700/30 dark:border-amber-500/30 px-1">]</kbd>
-                  <span>Jump</span>
-                </span>
-              </div>
-              <div role="group" aria-label="Interactive padachheda words" className="flex flex-wrap gap-1.5">
-                {glosses.map((g, idx) => {
-                  const isSelected = selectedWordIndex === idx;
-                  const lex = verse.lexicon?.[g.pada];
-                  return (
-                    <button
-                      key={`${g.pada}-${idx}`}
-                      type="button"
-                      aria-pressed={isSelected}
-                      onClick={() => onSelectWord(idx)}
-                      className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
-                        isSelected
-                          ? 'border-amber-700 bg-amber-800 text-amber-50 shadow-2xs dark:border-amber-300 dark:bg-amber-300 dark:text-stone-950'
-                          : 'border-amber-700/30 bg-dharma-card/90 text-dharma-text hover:border-amber-600/60 hover:bg-amber-100/60 dark:border-amber-500/25 dark:hover:bg-amber-900/35'
-                      }`}
-                    >
-                      {lex?.termDevanagari ? (
-                        <span lang="sa" className="font-devanagari">{lex.termDevanagari}</span>
-                      ) : (
-                        <span lang="sa-Latn" className="font-serif italic">{g.pada}</span>
-                      )}
-                    </button>
-                  );
-                })}
-              </div>
-              {glosses[selectedWordIndex] && (() => {
-                const active = glosses[selectedWordIndex];
-                const lex = verse.lexicon?.[active.pada];
-                return (
-                  <div
-                    aria-live={settings.focusMode ? 'polite' : undefined}
-                    className={`mt-2.5 border-t border-amber-700/15 dark:border-amber-500/15 pt-2 text-xs text-dharma-text ${
-                      settings.focusMode ? '' : 'lg:sr-only'
-                    }`}
-                  >
-                    <p className="leading-relaxed">
-                      {lex?.termDevanagari && (
-                        <span lang="sa" className="font-devanagari font-bold mr-1.5">{lex.termDevanagari}</span>
-                      )}
-                      <span lang="sa-Latn" className="font-serif italic font-semibold text-amber-900 dark:text-amber-200 mr-1.5">
-                        {active.pada}:
-                      </span>
-                      <span>{lex?.simpleHindi || lex?.contextualMeaningHi || active.meaning}</span>
-                    </p>
-                    {lex?.simpleEnglish && lex.simpleEnglish !== active.meaning && (
-                      <p className="mt-0.5 text-[11px] text-dharma-muted">{lex.simpleEnglish}</p>
-                    )}
-                    {(lex?.rootDhatu || lex?.grammarCategory) && (
-                      <p className="mt-0.5 text-[11px] text-dharma-muted">
-                        {lex.rootDhatu ? `धातु: ${lex.rootDhatu}` : ''}
-                        {lex.rootDhatu && lex.grammarCategory ? ' · ' : ''}
-                        {lex.grammarCategory ?? ''}
-                      </p>
-                    )}
-                  </div>
-                );
-              })()}
-            </div>
-          )}
-          {!settings.liteMode && Boolean(verse.lineExplanations?.length) && (
-            <ExplainLine lines={lines} scopeId="sanskrit-text" verseLabel={formatVerseRef(scriptureId, chapterId, verse.number)} fullTranslation={cleanVerseField(verse.translation)} entries={verse.lineExplanations} />
-          )}
           </>
         ) : (
           <p className="text-center text-sm text-dharma-muted">The Sanskrit text is not available for this verse.</p>
         )}
-        {!isQuick && (verse.transliteration || hasPadas || (!settings.liteMode && lines.length > 0)) && (
+        {!isQuick && verse.transliteration && (
           <div className="mt-2.5">
-            {/* Reading aids for the shloka: folded until the reader asks for them. */}
-            <div className="flex flex-wrap items-center justify-center gap-2">
-              {verse.transliteration && (
-                <button
-                  type="button"
-                  onClick={() => onUpdateSetting?.('showTransliteration', !settings.showTransliteration)}
-                  aria-expanded={settings.showTransliteration}
-                  aria-controls="iast-text"
-                  className={aidToggle}
-                >
-                  <Languages className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span data-bi="en">IAST</span>
-                  <span lang="hi" data-bi="hi" className="font-devanagari">लिप्यन्तरण</span>
-                  <kbd aria-hidden="true" className="hidden rounded border border-current/25 px-1 font-mono text-[10px] opacity-70 lg:inline">I</kbd>
-                </button>
-              )}
-              {hasPadas && (
-                <button
-                  type="button"
-                  onClick={() => setShowPadas((v) => !v)}
-                  aria-expanded={showPadas}
-                  aria-controls="layer-padas"
-                  className={aidToggle}
-                >
-                  <ScrollText className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span lang="hi" data-bi="hi" className="font-devanagari">पदच्छेद</span>
-                  <span data-bi="en">Word by word</span>
-                  <kbd aria-hidden="true" className="hidden rounded border border-current/25 px-1 font-mono text-[10px] opacity-70 lg:inline">W</kbd>
-                </button>
-              )}
-              {!settings.liteMode && lines.length > 0 && (
-                <button
-                  ref={svadhyayaTriggerRef}
-                  type="button"
-                  onClick={() => setShowSvadhyayaFlow((v) => !v)}
-                  aria-expanded={showSvadhyayaFlow}
-                  aria-controls={showSvadhyayaFlow ? 'svadhyaya-studio' : undefined}
-                  className={aidToggle}
-                >
-                  <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span lang="hi" data-bi="hi" className="font-devanagari">स्वाध्याय पथ</span>{' '}
-                  <span data-bi="en">4-Step Studio</span>
-                  <kbd aria-hidden="true" className="hidden rounded border border-current/25 px-1 font-mono text-[10px] opacity-70 lg:inline">S</kbd>
-                </button>
-              )}
-              {!settings.liteMode && !settings.focusMode && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    const noteBox = document.querySelector<HTMLTextAreaElement>(
-                      'aside[aria-label="Study companion"] textarea',
-                    );
-                    if (noteBox) {
-                      noteBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                      noteBox.focus();
-                    }
-                  }}
-                  className={`${aidToggle} hidden lg:inline-flex`}
-                >
-                  <span lang="hi" data-bi="hi" className="font-devanagari">टिप्पणी</span>
-                  <span data-bi="en">Note</span>
-                  <kbd aria-hidden="true" className="rounded border border-current/25 px-1 font-mono text-[10px] opacity-70">N</kbd>
-                </button>
-              )}
-            </div>
             {/* Always in the HTML (crawlers, no-JS); hidden until the reader asks for it. */}
             {verse.transliteration && (
               <p
@@ -501,6 +360,244 @@ export function ReaderLayers({
           </div>
         )}
       </Layer>
+
+      {/* 2 · Direct Meaning (भावार्थ): immediately below the shloka so Hindi & English meaning
+          are visible above the fold on both phone and desktop without scrolling past navigation. */}
+      {hasArth && (
+        <div id={`${anchorPrefix}-arth`} className="scroll-mt-32 space-y-3 sm:scroll-mt-24 sm:space-y-4">
+          {bothPending && (
+            <p className={`${noticeBox} italic`}>
+              <span lang="hi" className="font-devanagari">{MEANING_COPY.bothPendingHi}</span>
+              {' · '}
+              <span lang="en">{MEANING_COPY.bothPendingEn}</span>
+            </p>
+          )}
+          {showHindiTrans && !bothPending && meaningNow.hi === 'with' && (
+            <p lang="hi" className={`${noticeBox} font-devanagari`}>
+              <a href={`../${verse.hindiSeeVerse}/`} className="font-semibold text-saffron-800 underline underline-offset-2 dark:text-saffron-300">
+                {MEANING_COPY.hiWith(verse.hindiSeeVerse!)}
+              </a>
+            </p>
+          )}
+          {showHindiTrans && !bothPending && (meaningNow.hi === 'pending' || meaningNow.hi === 'review') && (
+            <p lang="hi" className={`${noticeBox} font-devanagari italic`}>
+              {meaningNow.hi === 'review' ? MEANING_COPY.hiReview : MEANING_COPY.hiPending}
+            </p>
+          )}
+          {((showHindiTrans && meaningNow.hi === 'text') || (showEnglishTrans && meaningNow.en === 'text')) && (
+            <div
+              className={
+                showHindiTrans && meaningNow.hi === 'text' && showEnglishTrans && meaningNow.en === 'text'
+                  ? 'grid grid-cols-1 gap-3 md:grid-cols-2 [[data-ui-lang=hindi]_&]:grid-cols-1 [[data-ui-lang=english]_&]:grid-cols-1'
+                  : 'space-y-3'
+              }
+            >
+              {showHindiTrans && meaningNow.hi === 'text' && (
+                <div className="[[data-ui-lang=english]_&]:hidden h-full">
+                  <Layer
+                    id="layer-hindi"
+                    kind="translation"
+                    title={verse.hindiRange ? `Hindi Translation · verses ${verse.hindiRange.replace('-', '–')}` : 'Hindi Meaning'}
+                    titleHi={verse.hindiRange ? MEANING_COPY.hiRange(verse.hindiRange) : 'भावार्थ (हिन्दी)'}
+                    badge={
+                      p.hindiIsAi ? (
+                        <AiBadge title={EDITORIAL_DRAFT_LABEL.detail}>AI-सहायता प्राप्त प्रारूप</AiBadge>
+                      ) : (
+                        <span className={literalBadge}>मूलानुवाद · Literal</span>
+                      )
+                    }
+                  >
+                    <p lang="hi" className={`whitespace-pre-line font-devanagari text-dharma-text ${tSize} ${devLeading}`}>
+                      {cleanVerseField(verse.hindi)}
+                    </p>
+                  </Layer>
+                </div>
+              )}
+              {showEnglishTrans && meaningNow.en === 'text' && (
+                <div className="[[data-ui-lang=hindi]_&]:hidden h-full">
+                  <Layer
+                    id="layer-english"
+                    kind="translation"
+                    title={verse.translationRange ? MEANING_COPY.enRange(verse.translationRange) : 'English Translation'}
+                    badge={
+                      p.englishIsAi ? (
+                        <AiBadge title={EDITORIAL_DRAFT_LABEL.detail}>AI-assisted draft</AiBadge>
+                      ) : (
+                        <span className={literalBadge}>Literal Text</span>
+                      )
+                    }
+                  >
+                    <p lang="en" className={`whitespace-pre-line font-serif text-dharma-text ${tSize} ${latinLeading}`}>
+                      {cleanVerseField(verse.translation)}
+                    </p>
+                  </Layer>
+                </div>
+              )}
+            </div>
+          )}
+          {showEnglishTrans && !bothPending && meaningNow.en === 'with' && (
+            <p lang="en" className={noticeBox}>
+              <a href={`../${verse.translationSeeVerse}/`} className="font-semibold text-saffron-800 underline underline-offset-2 dark:text-saffron-300">
+                {MEANING_COPY.enWith(verse.translationSeeVerse!)}
+              </a>
+            </p>
+          )}
+          {showEnglishTrans && !bothPending && meaningNow.en === 'pending' && (
+            <p lang="en" className={`${noticeBox} italic`}>
+              {MEANING_COPY.enPending}
+            </p>
+          )}
+        </div>
+      )}
+
+      {/* Study tools come after the meaning: the verse and what it says are read first, then the
+          reader can open the word-by-word, line explanations, IAST and the studio. Before, about ten
+          controls stood between the shloka and its meaning, and on a phone the meaning began a full
+          screen down. */}
+      {!isQuick && lines.length > 0 && (verse.transliteration || hasPadas || !settings.liteMode) && (
+        <section aria-label="अध्ययन साधन · Study tools" className="space-y-2.5">
+        {/* Interactive Padachheda word pills: updates selectedWordIndex in StudyCompanionRail without layout shift */}
+        {!settings.liteMode && glosses.length > 0 && onSelectWord && (
+          <div className="hidden lg:block mt-3 rounded-2xl border border-amber-700/20 bg-amber-50/45 dark:border-amber-500/20 dark:bg-amber-950/20 px-3 py-2.5 [[data-lite-mode=true]_&]:hidden">
+            <div className="mb-1.5 flex items-center justify-between gap-2 text-[11px] font-semibold text-dharma-muted">
+              <span>
+                <span lang="hi" className="font-devanagari text-dharma-text">पदच्छेद</span>{' '}
+                <span>· Tap a word to inspect grammar</span>
+              </span>
+              <span className="hidden xl:inline-flex items-center gap-1 font-mono text-[10px] text-dharma-muted" aria-hidden="true">
+                <kbd className="rounded border border-amber-700/30 dark:border-amber-500/30 px-1">[</kbd>
+                <kbd className="rounded border border-amber-700/30 dark:border-amber-500/30 px-1">]</kbd>
+                <span>Jump</span>
+              </span>
+            </div>
+            <div role="group" aria-label="Interactive padachheda words" className="flex flex-wrap gap-1.5">
+              {glosses.map((g, idx) => {
+                const isSelected = selectedWordIndex === idx;
+                const lex = verse.lexicon?.[g.pada];
+                return (
+                  <button
+                    key={`${g.pada}-${idx}`}
+                    type="button"
+                    aria-pressed={isSelected}
+                    onClick={() => onSelectWord(idx)}
+                    className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
+                      isSelected
+                        ? 'border-amber-700 bg-amber-800 text-amber-50 shadow-2xs dark:border-amber-300 dark:bg-amber-300 dark:text-stone-950'
+                        : 'border-amber-700/30 bg-dharma-card/90 text-dharma-text hover:border-amber-600/60 hover:bg-amber-100/60 dark:border-amber-500/25 dark:hover:bg-amber-900/35'
+                    }`}
+                  >
+                    {lex?.termDevanagari ? (
+                      <span lang="sa" className="font-devanagari">{lex.termDevanagari}</span>
+                    ) : (
+                      <span lang="sa-Latn" className="font-serif italic">{g.pada}</span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+            {glosses[selectedWordIndex] && (() => {
+              const active = glosses[selectedWordIndex];
+              const lex = verse.lexicon?.[active.pada];
+              return (
+                <div
+                  aria-live={settings.focusMode ? 'polite' : undefined}
+                  className={`mt-2.5 border-t border-amber-700/15 dark:border-amber-500/15 pt-2 text-xs text-dharma-text ${
+                    settings.focusMode ? '' : 'lg:sr-only'
+                  }`}
+                >
+                  <p className="leading-relaxed">
+                    {lex?.termDevanagari && (
+                      <span lang="sa" className="font-devanagari font-bold mr-1.5">{lex.termDevanagari}</span>
+                    )}
+                    <span lang="sa-Latn" className="font-serif italic font-semibold text-amber-900 dark:text-amber-200 mr-1.5">
+                      {active.pada}:
+                    </span>
+                    <span>{lex?.simpleHindi || lex?.contextualMeaningHi || active.meaning}</span>
+                  </p>
+                  {lex?.simpleEnglish && lex.simpleEnglish !== active.meaning && (
+                    <p className="mt-0.5 text-[11px] text-dharma-muted">{lex.simpleEnglish}</p>
+                  )}
+                  {(lex?.rootDhatu || lex?.grammarCategory) && (
+                    <p className="mt-0.5 text-[11px] text-dharma-muted">
+                      {lex.rootDhatu ? `धातु: ${lex.rootDhatu}` : ''}
+                      {lex.rootDhatu && lex.grammarCategory ? ' · ' : ''}
+                      {lex.grammarCategory ?? ''}
+                    </p>
+                  )}
+                </div>
+              );
+            })()}
+          </div>
+        )}
+        {!settings.liteMode && Boolean(verse.lineExplanations?.length) && (
+          <ExplainLine lines={lines} scopeId="sanskrit-text" verseLabel={formatVerseRef(scriptureId, chapterId, verse.number)} fullTranslation={cleanVerseField(verse.translation)} entries={verse.lineExplanations} />
+        )}
+        <div className="flex flex-wrap items-center justify-center gap-2">
+          {verse.transliteration && (
+            <button
+              type="button"
+              onClick={() => onUpdateSetting?.('showTransliteration', !settings.showTransliteration)}
+              aria-expanded={settings.showTransliteration}
+              aria-controls="iast-text"
+              className={aidToggle}
+            >
+              <Languages className="h-3.5 w-3.5" aria-hidden="true" />
+              <span data-bi="en">IAST</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">लिप्यन्तरण</span>
+              <kbd aria-hidden="true" className="hidden rounded border border-current/25 px-1 font-mono text-[10px] opacity-70 lg:inline">I</kbd>
+            </button>
+          )}
+          {hasPadas && (
+            <button
+              type="button"
+              onClick={() => setShowPadas((v) => !v)}
+              aria-expanded={showPadas}
+              aria-controls="layer-padas"
+              className={aidToggle}
+            >
+              <ScrollText className="h-3.5 w-3.5" aria-hidden="true" />
+              <span lang="hi" data-bi="hi" className="font-devanagari">पदच्छेद</span>
+              <span data-bi="en">Word by word</span>
+              <kbd aria-hidden="true" className="hidden rounded border border-current/25 px-1 font-mono text-[10px] opacity-70 lg:inline">W</kbd>
+            </button>
+          )}
+          {!settings.liteMode && lines.length > 0 && (
+            <button
+              ref={svadhyayaTriggerRef}
+              type="button"
+              onClick={() => setShowSvadhyayaFlow((v) => !v)}
+              aria-expanded={showSvadhyayaFlow}
+              aria-controls={showSvadhyayaFlow ? 'svadhyaya-studio' : undefined}
+              className={aidToggle}
+            >
+              <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+              <span lang="hi" data-bi="hi" className="font-devanagari">स्वाध्याय पथ</span>{' '}
+              <span data-bi="en">4-Step Studio</span>
+              <kbd aria-hidden="true" className="hidden rounded border border-current/25 px-1 font-mono text-[10px] opacity-70 lg:inline">S</kbd>
+            </button>
+          )}
+          {!settings.liteMode && !settings.focusMode && (
+            <button
+              type="button"
+              onClick={() => {
+                const noteBox = document.querySelector<HTMLTextAreaElement>(
+                  'aside[aria-label="Study companion"] textarea',
+                );
+                if (noteBox) {
+                  noteBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                  noteBox.focus();
+                }
+              }}
+              className={`${aidToggle} hidden lg:inline-flex`}
+            >
+              <span lang="hi" data-bi="hi" className="font-devanagari">टिप्पणी</span>
+              <span data-bi="en">Note</span>
+              <kbd aria-hidden="true" className="rounded border border-current/25 px-1 font-mono text-[10px] opacity-70">N</kbd>
+            </button>
+          )}
+        </div>
+        </section>
+      )}
 
       {/* Word by word: a reading aid for the shloka, kept apart from the व्याख्या and
           hidden by default. In the HTML either way, so crawlers and no-JS readers get it. */}
@@ -594,95 +691,6 @@ export function ReaderLayers({
             svadhyayaTriggerRef.current?.focus({ preventScroll: true });
           }}
         />
-      )}
-
-      {/* 2 · Direct Meaning (भावार्थ): immediately below the shloka so Hindi & English meaning
-          are visible above the fold on both phone and desktop without scrolling past navigation. */}
-      {hasArth && (
-        <div id={`${anchorPrefix}-arth`} className="scroll-mt-32 space-y-3 sm:scroll-mt-24 sm:space-y-4">
-          {bothPending && (
-            <p className={`${noticeBox} italic`}>
-              <span lang="hi" className="font-devanagari">{MEANING_COPY.bothPendingHi}</span>
-              {' · '}
-              <span lang="en">{MEANING_COPY.bothPendingEn}</span>
-            </p>
-          )}
-          {showHindiTrans && !bothPending && meaningNow.hi === 'with' && (
-            <p lang="hi" className={`${noticeBox} font-devanagari`}>
-              <a href={`../${verse.hindiSeeVerse}/`} className="font-semibold text-saffron-800 underline underline-offset-2 dark:text-saffron-300">
-                {MEANING_COPY.hiWith(verse.hindiSeeVerse!)}
-              </a>
-            </p>
-          )}
-          {showHindiTrans && !bothPending && (meaningNow.hi === 'pending' || meaningNow.hi === 'review') && (
-            <p lang="hi" className={`${noticeBox} font-devanagari italic`}>
-              {meaningNow.hi === 'review' ? MEANING_COPY.hiReview : MEANING_COPY.hiPending}
-            </p>
-          )}
-          {((showHindiTrans && meaningNow.hi === 'text') || (showEnglishTrans && meaningNow.en === 'text')) && (
-            <div
-              className={
-                showHindiTrans && meaningNow.hi === 'text' && showEnglishTrans && meaningNow.en === 'text'
-                  ? 'grid grid-cols-1 gap-3 md:grid-cols-2 [[data-ui-lang=hindi]_&]:grid-cols-1 [[data-ui-lang=english]_&]:grid-cols-1'
-                  : 'space-y-3'
-              }
-            >
-              {showHindiTrans && meaningNow.hi === 'text' && (
-                <div className="[[data-ui-lang=english]_&]:hidden h-full">
-                  <Layer
-                    id="layer-hindi"
-                    kind="translation"
-                    title={verse.hindiRange ? `Hindi Translation · verses ${verse.hindiRange.replace('-', '–')}` : 'Hindi Meaning'}
-                    titleHi={verse.hindiRange ? MEANING_COPY.hiRange(verse.hindiRange) : 'भावार्थ (हिन्दी)'}
-                    badge={
-                      p.hindiIsAi ? (
-                        <AiBadge title={EDITORIAL_DRAFT_LABEL.detail}>AI-सहायता प्राप्त प्रारूप</AiBadge>
-                      ) : (
-                        <span className={literalBadge}>मूलानुवाद · Literal</span>
-                      )
-                    }
-                  >
-                    <p lang="hi" className={`whitespace-pre-line font-devanagari text-dharma-text ${tSize} ${devLeading}`}>
-                      {cleanVerseField(verse.hindi)}
-                    </p>
-                  </Layer>
-                </div>
-              )}
-              {showEnglishTrans && meaningNow.en === 'text' && (
-                <div className="[[data-ui-lang=hindi]_&]:hidden h-full">
-                  <Layer
-                    id="layer-english"
-                    kind="translation"
-                    title={verse.translationRange ? MEANING_COPY.enRange(verse.translationRange) : 'English Translation'}
-                    badge={
-                      p.englishIsAi ? (
-                        <AiBadge title={EDITORIAL_DRAFT_LABEL.detail}>AI-assisted draft</AiBadge>
-                      ) : (
-                        <span className={literalBadge}>Literal Text</span>
-                      )
-                    }
-                  >
-                    <p lang="en" className={`whitespace-pre-line font-serif text-dharma-text ${tSize} ${latinLeading}`}>
-                      {cleanVerseField(verse.translation)}
-                    </p>
-                  </Layer>
-                </div>
-              )}
-            </div>
-          )}
-          {showEnglishTrans && !bothPending && meaningNow.en === 'with' && (
-            <p lang="en" className={noticeBox}>
-              <a href={`../${verse.translationSeeVerse}/`} className="font-semibold text-saffron-800 underline underline-offset-2 dark:text-saffron-300">
-                {MEANING_COPY.enWith(verse.translationSeeVerse!)}
-              </a>
-            </p>
-          )}
-          {showEnglishTrans && !bothPending && meaningNow.en === 'pending' && (
-            <p lang="en" className={`${noticeBox} italic`}>
-              {MEANING_COPY.enPending}
-            </p>
-          )}
-        </div>
       )}
 
       {/* Study path strip: jumps across Original Sanskrit, Meaning, Vyakhya, Modern Context, Reflection & Sources. */}
