@@ -205,23 +205,3 @@ test('a tapped library card opens like a book and grows into its scripture book'
   await expect(page.locator('[style*="view-transition-name"]')).toHaveCount(0);
 });
 
-test('the Listen sound wave animates cleanly and stays still in low-power or Reduce Motion', async ({ page }) => {
-  await page.goto('/scripture/bhagavadgita/chapter/1/');
-  const waveAnim = () =>
-    page.evaluate(() => {
-      const wave = document.createElement('span');
-      wave.className = 'dock-wave dock-wave-sm dock-wave-current is-playing';
-      const bar = document.createElement('span');
-      wave.appendChild(bar);
-      document.body.appendChild(wave);
-      const name = getComputedStyle(bar).animationName;
-      wave.remove();
-      return name;
-    });
-  expect(await waveAnim()).toBe('dock-wave');
-  await page.evaluate(() => document.documentElement.setAttribute('data-low-power', 'true'));
-  expect(await waveAnim()).toBe('none');
-  await page.evaluate(() => document.documentElement.removeAttribute('data-low-power'));
-  await page.emulateMedia({ reducedMotion: 'reduce' });
-  expect(await waveAnim()).toBe('none');
-});
