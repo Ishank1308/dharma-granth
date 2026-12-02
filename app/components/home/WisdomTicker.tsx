@@ -80,9 +80,7 @@ export function WisdomTicker() {
             ))}
           </span>
           <label htmlFor="sayings-pause" className="sayings-toggle focus-ring">
-            <span className="sr-only">
-              <span data-bi="en">Pause the sayings</span> <span lang="hi" data-bi="hi">महावाक्य रोकें</span>
-            </span>
+            <span className="sr-only">Pause the sayings · महावाक्य रोकें</span>
             <svg className="sayings-icon-pause" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
               <rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor" />
               <rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor" />
