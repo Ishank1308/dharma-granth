@@ -1,8 +1,8 @@
-# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 18:22 UTC)
+# Markandeya Purana व्याख्या: review note (cumulative, 02 Dec 2026 18:51 UTC)
 
 ## Status
 
-- **Main list (all.json): 1575 entries, 15:68 to 48:20**, contiguous in reading order. Confidence: 1565 high, 10 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 1800 entries, 15:68 to 51:24**, contiguous in reading order. Confidence: 1786 high, 14 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 117 entries, 7:1 to 8:49.** These verses carry an English placeholder `commentary: "Sense: ..."` (Pargiter text, often on the wrong verse) and had no व्याख्या. Confidence: 117 high, 0 low.
 - Only keys with no व्याख्या on current master are included. Master's own Markandeya entries (4:1 to 15:67, PR #490) are not in these files and are not touched.
 
@@ -14,6 +14,7 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - Batch 2 (2 Dec): main list 23:31 to 40:5 (735; 726 high, 9 low).
 - Batch 3 (2 Dec): main list 40:6 to 45:38 (240; 239 high, 1 low).
 - Batch 4 (2 Dec): main list 45:39 to 48:20 (135, all high). Written by Opus, verified by Sonnet.
+- Batch 5 (2 Dec): main list 48:21 to 51:24 (225; 221 high, 4 low). Written by Sonnet (except 48:36 to 49:5, written by Opus), verified by Sonnet. 49:47 was left at medium by its verifier; the coordinating thread checked it against the Sanskrit and set it high.
 
 
 ## How checked
@@ -37,11 +38,11 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 ## Standing caveats and where they are used
 
 - **HINSA**, 45 entries: 17:13, 17:14, 18:14, 18:16, 18:19, 18:21, 18:27, 18:34, 18:35, 18:36, 18:37, 18:38, 18:54, 18:55, 19:22, 19:23, 20:52, 21:6, 21:7, 21:33, 21:35, 21:36, 21:37, 21:49, 21:81, 21:82, 21:83, 21:84, 21:85, 21:86, 21:87, 21:89, 22:18, 22:41, 22:43, 22:45, 23:15, 26:35, 26:38, 26:40, 37:14, 37:15, 37:16, 43:62, 43:74
-- **PHAL**, 30 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25
-- **VARNA**, 39 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13, 41:10, 43:73
-- **STRI**, 63 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2
+- **PHAL**, 35 entries: 15:73, 15:76, 15:77, 16:39, 16:44, 19:12, 19:34, 29:13, 29:32, 29:42, 31:18, 32:30, 32:36, 32:38, 33:1, 33:2, 33:3, 33:4, 33:5, 33:8, 33:9, 33:10, 33:11, 33:12, 33:13, 33:14, 33:15, 33:16, 35:53, 45:25, 49:76, 49:77, 49:78, 49:79, 49:80
+- **VARNA**, 56 entries: 16:56, 16:59, 21:31, 26:32, 26:37, 27:29, 28:3, 28:4, 28:5, 28:6, 28:7, 28:8, 28:9, 28:10, 28:18, 28:33, 28:34, 28:35, 28:36, 29:8, 29:23, 29:28, 29:45, 30:23, 31:16, 31:23, 31:25, 31:26, 31:29, 34:34, 35:38, 35:40, 35:41, 35:50, 35:53, 35:54, 37:13, 41:10, 43:73, 49:2, 49:3, 49:4, 49:5, 49:6, 49:7, 49:47, 49:76, 49:77, 49:78, 50:60, 50:74, 50:75, 50:76, 50:77, 50:96, 51:24
+- **STRI**, 73 entries: 16:15, 16:16, 16:17, 16:18, 16:24, 16:25, 16:26, 16:31, 16:54, 16:55, 16:60, 16:61, 16:62, 16:63, 16:66, 16:67, 16:80, 16:83, 16:84, 17:21, 18:30, 18:31, 18:50, 19:4, 21:66, 21:68, 21:71, 21:73, 21:75, 21:76, 21:101, 22:32, 22:33, 22:34, 22:35, 22:36, 22:39, 22:45, 23:12, 24:20, 25:17, 26:38, 27:20, 28:18, 30:18, 30:22, 31:28, 32:24, 33:3, 34:23, 34:41, 34:76, 34:77, 34:78, 34:79, 34:80, 34:81, 34:88, 35:28, 35:31, 35:34, 35:37, 40:2, 49:9, 50:47, 50:50, 50:51, 50:66, 50:73, 50:78, 50:79, 50:83, 50:87
 - **NARAK**, 18 entries: 15:68, 15:69, 15:70, 15:71, 15:72, 15:73, 15:74, 15:75, 15:76, 15:77, 15:79, 15:80, 15:81, 18:7, 28:9, 29:12, 29:31, 31:6
-- **SPARSH**, 34 entries: 17:25, 18:32, 31:26, 31:27, 32:21, 32:23, 32:24, 32:25, 34:23, 34:30, 34:79, 34:82, 34:83, 35:12, 35:13, 35:14, 35:20, 35:28, 35:33, 35:34, 35:35, 35:36, 35:37, 35:40, 35:41, 35:43, 35:44, 35:45, 35:46, 35:47, 35:48, 35:49, 35:50, 35:54
+- **SPARSH**, 40 entries: 17:25, 18:32, 31:26, 31:27, 32:21, 32:23, 32:24, 32:25, 34:23, 34:30, 34:79, 34:82, 34:83, 35:12, 35:13, 35:14, 35:20, 35:28, 35:33, 35:34, 35:35, 35:36, 35:37, 35:40, 35:41, 35:43, 35:44, 35:45, 35:46, 35:47, 35:48, 35:49, 35:50, 35:54, 50:44, 50:45, 50:47, 50:90, 50:95, 51:1
 - **MAMSA**, 15 entries: 19:10, 29:46, 32:2, 32:3, 32:4, 32:5, 32:6, 32:7, 32:8, 32:33, 32:34, 34:56, 35:2, 35:3, 35:4
 
 ## Low confidence (read these first)
@@ -56,6 +57,10 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - 37:35: Sense of तृतीयांशे and of the first half is unclear; explanation follows the printed Hindi.
 - 39:27: Sanskrit begins with the colophon of adhyaya 38 (Prashnadhyaya); the next heading, speaker line and apparently the first half of the shloka are garbled characters in the source, so only the second half survives.
 - 44:22: Second half (dharmo hi dharmabhave nirashrayah) is unclear, possibly a slip for dharmi (the bearer); the printed Hindi reads it as dharma and adharma; both senses are given.
+- 49:44: Sanskrit terms look corrupt and the dimensions in the printed Hindi are uncertain.
+- 49:45: Sanskrit and printed Hindi on proportions are garbled; the last unit is uncertain.
+- 50:70: Sanskrit of the second half is unclear (marmabheda puMsaH); the sense is tentative; omen-lore about doors.
+- 50:93: Sense of 'आहवं विना' is uncertain; the printed Hindi reads it as 'without war'. The explanation says so plainly.
 
 ## All other reviewNotes
 
@@ -665,6 +670,96 @@ From batch 4 on (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"),
 - 48:1: Sanskrit for this key begins with the colophon of adhyaya 47 (Prakrita-vaikrita-sarga); the verse proper is Kraushtuki's request at the start of adhyaya 48.
 - 48:2: Sanskrit 'ख्याता तथा' looks slightly corrupt; the explanation follows the printed Hindi for the sense.
 - 48:14: Sanskrit has a gap mark (तथैवाह---) and the slip ज्योत्स्तना; sense follows the printed Hindi.
+- 48:21: Brahma's creation story; hair turning into serpents (symbolic, no sensitive content).
+- 48:28: Mentions yajna after creating animals; read as offering/gratitude, no killing described in this verse.
+- 48:29: List of domestic animals includes 'पुरुष' (man) in the Sanskrit; read as classification language, not a ranking.
+- 48:32: Sanskrit has typo 'धन्दः' for 'छन्दः'.
+- 48:33: Printed Hindi says 'सप्तदश (पञ्चदश)' while the Sanskrit repeats 'पञ्चदश'; explanation avoids relying on the stoma number.
+- 48:36: Sanskrit reads 'gatrebhyas talasya', probably a slip for 'tasya'; explained with the printed Hindi's sense.
+- 49:1: Sanskrit for this key begins with the colophon of adhyaya 48 (Srishtiprakarana); the verse proper is Kraushtuki's question.
+- 49:2: Question on the creation and duties of the varnas; VARNA caveat added.
+- 49:3: Begins the body-part creation sequence that parallels the Purusha Sukta and the varna question; VARNA caveat added.
+- 49:4: Part of the body-part creation sequence read with the varna question; VARNA caveat added.
+- 49:5: Part of the body-part creation sequence read with the varna question; VARNA caveat added.
+- 49:6: Varna/gunas: classification of born groups; VARNA caveat added.
+- 49:7: Harsh words (निःश्रीक, अल्पचेतस) about the group born from the feet; VARNA caveat added.
+- 49:8: Origin of paired creation; brief, non-graphic treatment of desire.
+- 49:9: Statement about women's physiology; STRI caveat added.
+- 49:16: Lists beings (incl. 'envious men') as arising from adharma; read as symbolic classification.
+- 49:17: Obscure word 'अवारकाः' (OCR/meaning unclear); explanation says so and relies only on the clear parts.
+- 49:19: Printed Hindi says 'अतृप्ति' where the Sanskrit reads 'वितृप्तता'; sense taken as hunger arising and being met by wish.
+- 49:20: Printed Hindi ends mid-sentence ('एक दूसरी सिद्धि'); continues in the next verse.
+- 49:25: Sentence runs on into the next verse.
+- 49:26: Sentence continues in the next verse.
+- 49:29: Gentle note on procreation only; the sentence runs on into the next verse.
+- 49:30: First half of the Sanskrit is obscure and the printed Hindi differs; the explanation relies on the clear second half. The sentence runs on from the previous verse.
+- 49:39: Printed Hindi has a garbled phrase ('ब्राह्मतीर्थ आदि माप से'); the Sanskrit term is unclear, but the units themselves are clear.
+- 49:42: List of settlement-type names; definitions follow in later verses.
+- 49:47: Verse names a varna (shudra) in describing a village; VARNA caveat added.
+- 49:49: Verse describes a settlement as 'mostly wicked people' (दुष्टप्रायः); read as a trait of the situation, not a community.
+- 49:71: Sanskrit numbering line is partly corrupt; printed Hindi gloss of the ordinal is unclear.
+- 49:76: Varna and ashrama duties and lokas; VARNA and PHAL caveats added.
+- 49:77: Varna-wise lokas and phala claim; VARNA and PHAL caveats added.
+- 49:78: Varna-wise lokas for vaishyas and shudras; VARNA and PHAL caveats added.
+- 49:79: Phala-style claim about ashrama lokas; PHAL caveat added.
+- 49:80: Ashrama lokas and a concluding phala-like statement; PHAL caveat added.
+- 50:1: Sanskrit for this key begins with the colophon of the 49th adhyaya (Srishtiprakarana); the verse proper is Markandeya resuming the account of creation.
+- 50:18: The meaning of the word 'yama' is not given in the verse; kept to the plain statement.
+- 50:19: Printed Sanskrit reads 'sabhasvarah'; likely a slip for 'subhasvarah'.
+- 50:27: The word 'vinaya' is repeated from the previous verse as printed; cause unknown.
+- 50:28: Sanskrit 'kamadatimudam' is garbled; sense (Kama via Rati to Harsha) taken from printed Hindi.
+- 50:29: Allegorical genealogy of vice (Himsa, Anrita, Naraka, Bhaya); no caveat constant, personified abstractions only.
+- 50:30: Death personified; gentle note added for readers who may be grieving.
+- 50:32: The word ऊर्ध्वरेतसः is read here as childless/ending the line, following the printed Hindi; the Sanskrit begins with a stray verse number.
+- 50:33: Sanskrit begins with a stray verse number (३२ ॥); content is the birth of Alakshmi's fourteen sons.
+- 50:37: Sanskrit line is slightly corrupt (महोसंश्रिताः); sense follows the printed Hindi.
+- 50:39: Verse continues into the next in the printed Hindi (the sentence is split across verses).
+- 50:44: Food-purity list continues into the next verses; SPARSH caveat added.
+- 50:45: Food-purity list; SPARSH caveat added.
+- 50:46: Food rules continue; they concern manner and setting of eating, not people.
+- 50:47: Menstruation purity rule; SPARSH and STRI caveats added.
+- 50:50: Mentions remarried women's sons in rites; STRI caveat added.
+- 50:51: Remarriage and bride-price; STRI caveat added.
+- 50:53: Pregnancy and conduct; kept short and non-explicit.
+- 50:58: Translation of त्वद्भाषणोपकर्तारः follows the printed Hindi loosely; the sense is uncertain.
+- 50:60: Varna duties; VARNA caveat. Verse ends mid-sentence, continues into 50:61.
+- 50:66: Women: traditional domestic ideal; STRI caveat added, read as the tradition's view.
+- 50:72: Printed number of the previous verse is fused into the Sanskrit start.
+- 50:73: Women: wife's duties; STRI caveat added.
+- 50:74: Varna duties; VARNA caveat added.
+- 50:75: Varna duties; VARNA caveat added.
+- 50:76: Varna duties; VARNA caveat added.
+- 50:77: Varna and service livelihood; VARNA caveat added.
+- 50:78: Sentence is incomplete and continues in the next verse; STRI caveat added.
+- 50:79: Wife's duty to husband; STRI caveat added.
+- 50:83: Omen list including punarbhu (remarried woman); STRI caveat added; read as the tradition's omen-lore only.
+- 50:84: Obscure numerical omen; the sense follows the printed Hindi and is tentative.
+- 50:85: Odd numerical list; sense follows the printed Hindi and the purpose of the list is uncertain.
+- 50:87: Women's acts; STRI caveat added; read as the tradition's household-order lore.
+- 50:90: Death and impurity; SPARSH caveat added; verse not read as blaming mourners.
+- 50:91: Ancestral rites; traditional duty, no merit promise.
+- 50:92: 'मोकाशिनी' is obscure and the Hindi lists it without explanation.
+- 50:95: Purity rules (SPARSH caveat); the Hindi gloss 'inauspicious touch' is the printed translator's reading.
+- 50:96: Printed Hindi reads 'जातिधर्म' where the Sanskrit has 'ज्ञातिधर्म' (kin duties); VARNA caveat kept.
+- 51:1: Colophon of adhyaya 50 (Yakshanushasana) merged in; a myth mentions a chandala, handled without blaming any community.
+- 51:3: Sanskrit has 'तन्ताकृष्टि' (a digitisation slip for 'दन्ताकृष्टि'); list verse.
+- 51:4: Names of two sons; 'गर्भहा' is handled briefly and without detail.
+- 51:5: Meaning of 'स्वयंहारकरी' is uncertain; list verse.
+- 51:8: Folk-belief remedy context; not medical advice.
+- 51:9: Ritual remedy using white mustard seeds; presented as an old rite, not medical advice.
+- 51:10: Remedies include animal-derived items; presented as old protective custom only.
+- 51:12: Sentence continues into the next verse (51:13).
+- 51:13: Sentence runs across 51:12-51:14; the verse ends mid-clause.
+- 51:14: Sentence continues from 51:13 and into 51:15.
+- 51:15: Omen belief (body twitches); presented as folk belief.
+- 51:16: Omen belief; presented as folk belief.
+- 51:17: Omen belief; the passage should not be read as a rule against urgent duties such as care of the sick.
+- 51:18: Astrological term 'gandanta'; omen belief.
+- 51:19: Technical term 'मूलोत्खात' left unexplained in the printed Hindi; sentence continues in 51:20.
+- 51:20: Folk-ritual remedies (cow urine bath, planet worship); sentence continues from 51:19.
+- 51:21: Sanskrit phrase 'अनज्ञया जन्मनश्च' is garbled, so the printed Hindi is followed for it. Sensitive theme (pregnancy loss) handled gently; sentence continues from 51:19-20.
+- 51:22: Protective rites around pregnancy; sentence continues in 51:23.
+- 51:24: Mentions bringing in a chandala as a protective rite; VARNA caveat added; sentence continues beyond this verse.
 
 
 # Second list (all-sense.json)
@@ -878,6 +973,26 @@ None.
 - 47:32: Sanskrit 'बुद्धैपूर्वकः' is corrupt; printed Hindi reads it as अबुद्धिपूर्वक, which the explanation follows.
 - 48:2: Sanskrit 'ख्याता तथा' looks slightly corrupt; the explanation follows the printed Hindi for the sense.
 - 48:14: Sanskrit has a gap mark (तथैवाह---) and the slip ज्योत्स्तना; sense follows the printed Hindi.
+- 48:33: Printed Hindi says 'सप्तदश (पञ्चदश)' while the Sanskrit repeats 'पञ्चदश'; explanation avoids relying on the stoma number.
+- 48:36: Sanskrit reads 'gatrebhyas talasya', probably a slip for 'tasya'; explained with the printed Hindi's sense.
+- 49:19: Printed Hindi says 'अतृप्ति' where the Sanskrit reads 'वितृप्तता'; sense taken as hunger arising and being met by wish.
+- 49:20: Printed Hindi ends mid-sentence ('एक दूसरी सिद्धि'); continues in the next verse.
+- 49:30: First half of the Sanskrit is obscure and the printed Hindi differs; the explanation relies on the clear second half. The sentence runs on from the previous verse.
+- 49:39: Printed Hindi has a garbled phrase ('ब्राह्मतीर्थ आदि माप से'); the Sanskrit term is unclear, but the units themselves are clear.
+- 49:44: Sanskrit terms look corrupt and the dimensions in the printed Hindi are uncertain.
+- 49:45: Sanskrit and printed Hindi on proportions are garbled; the last unit is uncertain.
+- 49:71: Sanskrit numbering line is partly corrupt; printed Hindi gloss of the ordinal is unclear.
+- 50:28: Sanskrit 'kamadatimudam' is garbled; sense (Kama via Rati to Harsha) taken from printed Hindi.
+- 50:32: The word ऊर्ध्वरेतसः is read here as childless/ending the line, following the printed Hindi; the Sanskrit begins with a stray verse number.
+- 50:37: Sanskrit line is slightly corrupt (महोसंश्रिताः); sense follows the printed Hindi.
+- 50:39: Verse continues into the next in the printed Hindi (the sentence is split across verses).
+- 50:58: Translation of त्वद्भाषणोपकर्तारः follows the printed Hindi loosely; the sense is uncertain.
+- 50:84: Obscure numerical omen; the sense follows the printed Hindi and is tentative.
+- 50:85: Odd numerical list; sense follows the printed Hindi and the purpose of the list is uncertain.
+- 50:93: Sense of 'आहवं विना' is uncertain; the printed Hindi reads it as 'without war'. The explanation says so plainly.
+- 50:96: Printed Hindi reads 'जातिधर्म' where the Sanskrit has 'ज्ञातिधर्म' (kin duties); VARNA caveat kept.
+- 51:19: Technical term 'मूलोत्खात' left unexplained in the printed Hindi; sentence continues in 51:20.
+- 51:21: Sanskrit phrase 'अनज्ञया जन्मनश्च' is garbled, so the printed Hindi is followed for it. Sensitive theme (pregnancy loss) handled gently; sentence continues from 51:19-20.
 - 7:3: Second half can be read two ways (no childbearing before maturity, as the printed Hindi; or no girl dying before youth); both are given, read as care for women's lives; no caveat constant.
 - 7:7: Sanskrit 'प्रागसिद्धा भवादीनां विद्याः' (run together in the source, साध्यति for साधयति) means vidyas not attained before even by Bhava (Shiva) and others; printed Hindi reads 'अणिमा आदि विद्याएँ'; the explanation follows the Sanskrit and mentions the printed reading.
 - 7:21: 'निर्वेष्टुकामः' follows the printed Hindi (wishing to marry), a recognised sense of nir-viś.
