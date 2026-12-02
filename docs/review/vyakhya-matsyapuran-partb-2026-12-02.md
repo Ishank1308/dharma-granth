@@ -1,8 +1,8 @@
-# Matsya Purana व्याख्या, part B: review note (cumulative, 02 Dec 2026 22:12 UTC)
+# Matsya Purana व्याख्या, part B: review note (cumulative, 02 Dec 2026 23:49 UTC)
 
 ## Status
 
-- **Main list (all.json): 480 entries, 100:2 to 114:39**, in reading order, from chapter 100 onward (chapters 7 to 99 are written in another thread). Confidence: 476 high, 4 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 1200 entries, 114:40 to 136:15**, in reading order, covering chapters 100 to 149 (chapters 7 to 99 and 150 to 176 are written in other threads). Confidence: 1179 high, 21 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 0 entries.** These verses (chapters 7 to 176) carry only an English OCR placeholder `commentary: "Sense: ..."` and no व्याख्या. Confidence: 0 high, 0 low.
 - Only keys with no व्याख्या on current master are included; master's own entries are never overwritten.
 - **Model.** Written by Sonnet writers and checked by a separate Sonnet verifier for every verse (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"). Every entry carries `"model": "claude-sonnet"`. Published without a later recheck, as chosen.
@@ -11,6 +11,11 @@
 
 - **Batch 1** (main list, files mbv000-015): 240 entries, 100:2 to 106:50 (vrata chapters 100-102, Prayaga mahatmya 103-106). Written by Sonnet, verified by a separate Sonnet verifier; 240 high. Handed over 02 Dec 21:50 UTC.
 - **Batch 2** (main list, files mbv016-031): 240 entries, 106:51 to 114:39 (end of Prayaga mahatmya, start of bhuvanakosha). Written by Sonnet, verified by a separate Sonnet verifier; 236 high, 4 low (corrupt or verbless Sanskrit). Handed over 02 Dec 22:12 UTC.
+- **Batch 3** (main list, files mbv032-047): 240 entries, 114:40 to 120:17 (bhuvanakosha, Pururava's tapas on the Himalaya). Written by Sonnet, verified by a separate Sonnet verifier; 238 high, 2 low. Also in this handover: English loanwords (फोन, मोबाइल) replaced by दूरभाष in batch 2 entries of mbv019 (108:25-109:7). Handed over 02 Dec 22:29 UTC.
+- **Batch 4** (main list, files mbv048-063): 240 entries, 120:18 to 123:34 (Pururava's boon, Kailasa and the Ganga's descent, the dvipas). Written by Sonnet, verified by a separate Sonnet verifier; 233 high, 7 low. Printed Hindi in chapters 122-123 belongs to another passage and was not followed. Handed over 02 Dec 22:46 UTC.
+- **Batch 5** (main list, files mbv064-079): 240 entries, 123:35 to 126:42 (dvipas, tattvas, the sun's course and chariot). Written by Sonnet, verified by a separate Sonnet verifier; 237 high, 3 low. Also: Urdu words यानी and नक्शा replaced with अर्थात् and मानचित्र in 52 entries of batches 2-5 (fixed_keys_urdu.txt). Handed over 02 Dec 23:07 UTC.
+- **Batch 6** (main list, files mbv080-095): 240 entries, 126:43 to 131:36 (the moon and planets, Dhruva and the Shishumara, the start of the Tripura story). Written by Sonnet, verified by a separate Sonnet verifier; 237 high, 3 low. Handed over 02 Dec 23:28 UTC.
+- **Batch 7** (main list, files mbv096-111): 240 entries, 131:37 to 136:15 (Tripura: the gods' appeal, the cosmic chariot, the siege begins). Written by Sonnet, verified by a separate Sonnet verifier; 234 high, 6 low. Handed over 02 Dec 23:49 UTC.
 
 
 ## How checked
@@ -30,368 +35,523 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA**, 4 entries: 103:5, 103:6, 103:21, 103:22
-- **PHAL**, 193 entries: 100:30, 100:33, 100:37, 101:1, 101:3, 101:4, 101:5, 101:6, 101:7, 101:8, 101:9, 101:11, 101:12, 101:13, 101:14, 101:15, 101:16, 101:17, 101:18, 101:20, 101:21, 101:22, 101:23, 101:26, 101:27, 101:28, 101:30, 101:31, 101:32, 101:33, 101:34, 101:35, 101:36, 101:37, 101:38, 101:39, 101:40, 101:41, 101:42, 101:43, 101:44, 101:45, 101:46, 101:47, 101:48, 101:49, 101:50, 101:51, 101:52, 101:53, 101:54, 101:55, 101:56, 101:57, 101:58, 101:59, 101:60, 101:62, 101:63, 101:64, 101:65, 101:66, 101:67, 101:68, 101:69, 101:70, 101:71, 101:72, 101:73, 101:74, 101:75, 101:76, 101:77, 101:78, 101:79, 101:80, 101:81, 101:82, 101:83, 101:84, 102:8, 103:9, 103:25, 104:6, 104:7, 104:11, 104:13, 104:14, 104:15, 104:17, 104:18, 104:20, 105:1, 105:3, 105:4, 105:5, 105:6, 105:7, 105:9, 105:10, 105:11, 105:12, 105:13, 105:14, 105:16, 105:17, 105:18, 105:19, 105:20, 105:21, 105:22, 106:1, 106:9, 106:10, 106:19, 106:21, 106:23, 106:25, 106:26, 106:28, 106:31, 106:33, 106:35, 106:37, 106:38, 106:39, 106:40, 106:41, 106:42, 106:43, 106:45, 106:47, 106:48, 106:49, 106:52, 106:53, 106:54, 106:55, 106:58, 107:2, 107:3, 107:4, 107:5, 107:6, 107:8, 107:9, 107:10, 107:11, 107:12, 107:13, 107:14, 107:15, 107:16, 107:17, 107:18, 107:19, 107:21, 108:3, 108:5, 108:6, 108:9, 108:11, 108:14, 108:17, 108:20, 108:21, 108:24, 108:25, 108:28, 108:31, 108:32, 108:33, 108:34, 109:2, 109:12, 109:19, 110:3, 110:11, 110:15, 110:16, 110:18, 110:20, 111:5, 111:11, 112:6, 112:9, 112:10, 112:11, 112:14, 112:15, 112:19, 112:20, 114:33
-- **VARNA**, 10 entries: 105:15, 105:22, 110:15, 113:14, 113:15, 113:16, 113:37, 114:11, 114:12, 114:13
-- **STRI**, 8 entries: 105:21, 106:8, 106:9, 106:37, 106:38, 106:39, 106:41, 109:20
-- **NARAK**, 4 entries: 106:5, 108:17, 109:22, 109:24
-- **PRANA**, 21 entries: 104:6, 105:3, 105:4, 105:8, 106:24, 106:34, 106:35, 106:54, 107:4, 107:5, 107:9, 107:12, 107:13, 107:15, 107:17, 107:18, 108:2, 108:3, 108:28, 108:31, 109:12
+- **HINSA**, 107 entries: 122:16, 129:1, 129:2, 129:3, 129:17, 129:24, 129:25, 129:33, 129:36, 131:23, 132:12, 132:13, 132:14, 132:15, 132:16, 132:22, 132:23, 133:4, 133:6, 133:14, 133:15, 133:26, 133:28, 133:40, 133:44, 134:22, 134:26, 134:27, 134:28, 134:30, 135:8, 135:9, 135:10, 135:11, 135:12, 135:13, 135:14, 135:15, 135:16, 135:17, 135:18, 135:19, 135:20, 135:21, 135:22, 135:23, 135:24, 135:25, 135:26, 135:27, 135:28, 135:29, 135:30, 135:31, 135:32, 135:33, 135:34, 135:35, 135:36, 135:37, 135:38, 135:39, 135:40, 135:41, 135:42, 135:43, 135:44, 135:45, 135:46, 135:47, 135:48, 135:49, 135:50, 135:51, 135:52, 135:53, 135:54, 135:55, 135:56, 135:57, 135:58, 135:59, 135:60, 135:61, 135:62, 135:63, 135:64, 135:65, 135:66, 135:67, 135:68, 135:69, 135:70, 135:71, 135:72, 135:73, 135:74, 135:75, 135:76, 135:77, 135:78, 135:79, 135:80, 135:81, 135:82, 135:83, 136:3
+- **PHAL**, 14 entries: 115:1, 115:13, 115:14, 116:7, 116:9, 116:21, 116:23, 117:16, 118:70, 120:48, 126:30, 126:31, 127:20, 127:21
+- **VARNA**, 8 entries: 121:43, 121:51, 122:28, 122:38, 122:42, 122:99, 123:23, 131:40
+- **STRI**, 7 entries: 131:9, 131:12, 131:15, 133:9, 133:12, 135:4, 136:13
+- **SPARSH**, 3 entries: 131:43, 131:44, 131:45
 
 ## Low confidence (read these first)
 
-- 109:14: Sanskrit of the first half is garbled (abrahma); sense of the analogy kept, wording uncertain.
-- 109:20: Sanskrit is incomplete (a list of eight objects with no verb); STRI added because women appear in the list.
-- 113:23: Meaning of 'rishabha' is unclear in this verse; the four mountain names are clear but the sentence cannot be read with certainty.
-- 113:56: Sanskrit visibly corrupt (speaker and sense uncertain); only the plain reading is given. Printed Hindi belongs to the Diti story and does not match.
+- 114:69: Last pada 'न च जानन्ति मानवाः' has no object and the text is probably corrupt.
+- 120:11: Celestial water-play scene; kept brief. Grammar of the Sanskrit is uncertain (plural subject with singular verb), so who sees whom is left open.
+- 121:23: Sanskrit is slightly corrupt around 'सा चक्षुसी'; the referent of तयोः is uncertain.
+- 121:66: Second half of the verse looks corrupt; only the lake name and location are treated as certain.
+- 121:80: The sense of 'uditasya' in the first line is uncertain; general sense given.
+- 122:13: Sanskrit word shabdamrityuh is obscure and the phrasing is partly corrupt; the sense of that part is uncertain. Printed Hindi belongs to another passage.
+- 122:63: Sanskrit is corrupt or displaced: the first half does not complete in sense; only the doubled interval is clear. Printed Hindi belongs to a different passage.
+- 122:99: Varna/ashrama mentioned; first half of the Sanskrit is defective (negation apparently dropped; sense taken from context, 'graha' unclear). Printed Hindi in source is misaligned and was ignored.
+- 123:29: Sanskrit is visibly corrupt (ऋषद्वसन्त्यो, ऋषिरत्येव रमणे); only 'four kinds of people in the regions' and a varsha etymology are readable.
+- 124:53: Second half of the verse is broken in the source; only Nagavithi north, Ajavithi south, and three beginning with Ajavithi are clear.
+- 124:54: First half of the verse (Abhijit, Svati, 'nagavithyuttaras trayah') is unclear in the source; the Nagavithi list in the second half is clear.
+- 124:111: First half (bhrunahatya-ashvamedha comparison, word order) is compressed and truly ambiguous; the second half (they too decay at dissolution) is clear.
+- 128:26: First line is compressed (त्रयस्त्रिषु) and its construction is uncertain; the entry says so.
+- 128:53: Sanskrit of the first half (manojna, ashasthana) is unclear; the editor should check the reading.
+- 131:29: Sanskrit visibly corrupt (merged lines, a four-footed three-eyed man); sense uncertain. Dream with a naked woman, kept brief.
+- 133:19: Second half of the Sanskrit (adidvaya, pakshayantra) is obscure; the explanation says so plainly.
+- 133:25: One word in the verse, 'veshyatmakah', looks corrupt (possibly veshtatmakah); the rest is clear.
+- 134:19: First half of the Sanskrit is corrupt or contradictory (from the wrong path to the path, and from the path to the wrong way); only the second half (destruction is declared, as the Veda-knowers say) is certain.
+- 134:26: Violence: Maya urges the danavas to fight the gods; caveat added. Last pada 'kartavyam capi no bhayam' is unclear or corrupt; draft said it plainly.
+- 135:47: War scene; HINSA caveat added. Sanskrit of the second half is obscure ('tribhagena', 'magnau ... drumavad'); two readings possible, so the sense is stated as uncertain.
+- 135:59: War scene; HINSA caveat added. The closing simile 'vandya-madharmika iva' is unclear or corrupt in the text, so no meaning is asserted for it; the main clause is clear.
 
 ## All other reviewNotes
 
-- 100:7: Sanskrit run-on: the end of this verse and the start of the next are merged in the text.
-- 100:11: Birth in a hunter family is described as terrible; the explanation keeps the blame on deeds, not on any community.
-- 100:12: Last pada partly garbled ('tvadrik svasa', 'abhishasta'); the sense of utter loneliness is certain, the exact wording about sister and mother is not.
-- 100:18: Anangavati is called a courtesan; explanation avoids judging her. Describes a vrata with a salt-mountain gift.
-- 100:23: The reason for refusal ('bahusattvavalambanat') is not explained in the Sanskrit; the explanation gives only the literal sense.
-- 100:24: Mentions fasting; the practice is made conditional on health.
-- 100:29: Final word 'na pujanat' looks like a slip in the text; the sense (worship of Keshava as the cause) is clear from context.
-- 100:30: Merit promise (phala-shruti); presented as the tradition's faith.
-- 100:32: Mentions Kama's wives Rati and Priti; kept brief and non-graphic. Anangavati called a courtesan; handled without judgement.
-- 100:33: Promise of nirvana for a vrata (phala-shruti); presented as the tradition's faith.
-- 100:36: Dakshina to brahmins is part of the vrata rule; explanation reads it as generosity, not ranking.
-- 100:37: Closing phala-shruti of the chapter; PHAL added.
-- 101:1: Sanskrit begins with a page heading 'मत्स्य-पुराण १०१' merged into the verse; speaker not stated in the data; PHAL added for the sins-destroying claim.
-- 101:2: Gift of a golden wheel, trident, cow and clothes for a year of nakta.
-- 101:3: Sanskrit has a likely slip ('ऽस्माभिः'); PHAL added for the promised fruit.
-- 101:4: Rudravrata: sesame cow and golden bull; PHAL added.
-- 101:5: Lilavrata; PHAL added.
-- 101:6: Pritivrata: abstain from oil massage in the four rainy months; PHAL added.
-- 101:7: Verse is an incomplete sentence completed by the next; PHAL added for the promised gifts.
-- 101:8: Gaurivrata: worship of a brahmin couple; PHAL added.
-- 101:9: Incomplete verse; begins the Kamavrata completed in the next verse; PHAL added.
-- 101:11: Incomplete verse, begins Shivavrata; PHAL added.
-- 101:12: Conclusion of the Shivavrata; PHAL added.
-- 101:13: Incomplete verse, begins Saumyavrata; PHAL added.
-- 101:14: Completes Saumyavrata; Shiva and Keshava invoked together; PHAL added.
-- 101:15: Incomplete verse, begins Saubhagyavrata (salt abstention and gift of bed and house); PHAL added.
-- 101:16: Completes Saubhagyavrata; PHAL added.
-- 101:17: Incomplete verse, begins Sarasvatavrata (evening silence); PHAL added.
-- 101:18: Completes Sarasvatavrata; PHAL added.
-- 101:20: Fruit of Sampadvrata; PHAL added.
-- 101:21: First half of Ayurvrata; PHAL added in anticipation of the fruit in the next verse.
-- 101:22: Completes Ayurvrata; PHAL added.
-- 101:23: Incomplete verse, begins the Kirtivrata (completed in the next verses); PHAL added for the promised fruit.
-- 101:26: Concluding verse of Samavrata (the same verse also names the vrata); PHAL added.
-- 101:27: Vow involving feeding and gifts to girls; PHAL added; kept respectful, no statement about women's duties.
-- 101:28: Completes Viravrata; PHAL added for the promised fruit.
-- 101:30: Fruit of Pitrivrata (ancestors saved); PHAL added.
-- 101:31: First half of Anandavrata (gift of water); PHAL added.
-- 101:32: Completes Anandavrata; PHAL added.
-- 101:33: First half of Dhritivrata; PHAL added.
-- 101:34: Completes Dhritivrata; PHAL added.
-- 101:35: Phala-shruti (ashvamedha merit, kingship); gift of a golden deer.
-- 101:36: Phala-shruti (sun-world for a kalpa).
-- 101:37: Phala-shruti (Vishnu's abode); chaturmasya observance.
-- 101:38: Sentence continues in the next verse; gift of garlands and a ghee-cow.
-- 101:39: Completes the previous verse; phala-shruti (Shiva's abode, health).
-- 101:40: Sentence continues in the next verse; phala-shruti follows there.
-- 101:41: Completes the previous verse; phala-shruti (Rudra's world).
-- 101:42: Ritual detail: barley cooked in cow's urine (traditional purificatory rite); phala-shruti continues in next verse.
-- 101:43: Completes the previous verse; phala-shruti (Gauri's world, kingship).
-- 101:44: Phala-shruti (Varuna's world).
-- 101:45: Phala-shruti (Vishnu's abode, kingship, beauty and fame).
-- 101:46: Sentence continues in the next two verses; fire oblation.
-- 101:47: Middle of a three-verse sentence; phala-shruti follows.
-- 101:48: Completes the three-verse sentence; phala-shruti of liberation.
-- 101:49: Gift of a cow with gold; phala-shruti (supreme state, no return).
-- 101:50: Phala-shruti (Brahma's world); gift of a golden wish-tree.
-- 101:51: Month-long fast: editor may add a health note; text has the slip 'यति' for 'याति'.
-- 101:52: Phala-shruti (Rudra's world; seven hundred kalpas); gift of a golden earth.
-- 101:53: Phala-shruti (Gauri's world); gift of a cow made of jaggery.
-- 101:54: Phala-shruti (Brahma's world, 'rajaraja'); fortnight fast and gift of two tawny cows.
-- 101:55: Phala-shruti (Shiva's world); gift of a water-pot with food.
-- 101:56: Phala-shruti (Indra's city).
-- 101:57: Phala-shruti (destruction of all sins).
-- 101:58: Phala-shruti (Vishnu's abode, kingship); gift of a golden discus.
-- 101:59: Phala-shruti (Lakshmi's world); gift of a pair of cows.
-- 101:60: Phala-shruti (sun-world); gift of a milch cow.
-- 101:62: Phala-shruti (Vishnu's world); gift of golden fruits and two cows.
-- 101:63: Phala-shruti (sun-world); gift of a golden lotus and cows.
-- 101:64: Phala-shruti (supreme state).
-- 101:65: Phala-shruti (Shiva's abode); release of a bull (vrishotsarga).
-- 101:66: Phala-shruti: promise of Shiva's world; cow-gift.
-- 101:67: Phala-shruti: Shiva's world; fasting by day, eating at night.
-- 101:68: Phala-shruti: Brahmaloka; seven-night fast.
-- 101:69: Phala-shruti: Indra's world; sleeping outdoors is an ancient discipline, not advice.
-- 101:70: Phala-shruti: Shiva, non-return; uncooked-food vow.
-- 101:71: Phala-shruti: hundred kalpas in heaven; gift of a golden chariot.
-- 101:72: Phala-shruti: Satyaloka; gift of a golden chariot with elephants.
-- 101:73: Phala-shruti: lordship of Yakshas; cow-gift at the close of a fast.
-- 101:74: Phala-shruti: Varuna's world; night in water is a literal ancient austerity and is not recommended.
-- 101:75: Phala-shruti: moon's world; chandrayana is a demanding fast, not advice.
-- 101:76: Phala-shruti: heaven; panchatapa is a severe fire austerity, not advice.
-- 101:77: Phala-shruti: good destination after gift of a cow.
-- 101:78: Phala-shruti: a kalpa in heaven, then kingship; wet clothes in Magha is a literal austerity, not advice.
-- 101:79: Phala-shruti: sun's world; gift of a house.
-- 101:80: Phala-shruti: food, cows and moksha; worship of a married couple.
-- 101:81: Phala-shruti: Shiva's temple; gift of a salt vessel.
-- 101:82: Phala-shruti: Vaishvanara's state; once-a-day meal.
-- 101:83: Phala-shruti: lordship of the universe, destruction of great sins; ten cows and gold.
-- 101:84: Phala-shruti for reciting and hearing the list of sixty vratas.
-- 101:85: Closing of the sixty-vrata teaching, addressed to Narada; the speaker is not named in the data.
-- 102:1: Sanskrit begins with the new chapter heading 'मत्स्य-पुराण १०२'; verse proper says bathing brings purity of body and mind.
-- 102:5: Names a speaker 'Vayu' as quoted in the verse; the number is three and a half crore.
-- 102:8: Ritual promise: Ganga becomes present when the names are recited.
-- 102:16: Janeu/upavita posture instruction paraphrased; verse has first-person 'mayā', quoted.
-- 102:20: Ritual posture paraphrased (apasavya, left knee); pitri classes only named.
-- 102:21: Names of pitri classes only listed; no specific claims beyond the verse.
-- 102:22: Names of Yama; tradition's view of death, not a hell passage.
-- 102:23: Yama's epithets; Chitragupta's role stated as tradition's view.
-- 102:26: Transition from tarpana to sun worship.
-- 102:31: Ritual closing; touching a dvija, cow and gold is described as auspicious contact only.
-- 103:1: Verse text begins with the page-heading marker 'matsya-purana 103' (a chapter start, not a colophon); first-person narrator quoted.
-- 103:4: Mentions war casualties as the king's reflection.
-- 103:5: War and killing described as the king's grief; HINSA caveat added.
-- 103:6: Despair in grief after the war ('what use is life'); no resolve to die. HINSA caveat for the war context; an editor may wish to check tone.
-- 103:9: Phala-shruti style promise (Vishnuloka); sin and release as Yudhishthira's own thought.
-- 103:13: The verse does not say how Markandeya learned of the king's state; commentary stays within the text.
-- 103:20: Yudhishthira alludes to the war and kinsmen's death; mild Himsa context, no caveat needed.
-- 103:21: Violence: Markandeya consoles Yudhishthira about war-guilt; HINSA caveat added.
-- 103:22: Violence: kshatriya duty consoling war-guilt; HINSA caveat added.
-- 103:25: Phala-shruti begins: Prayaga as remover of sins; PHAL caveat added.
-- 104:6: Self-harm theme: praise of dying at Prayaga; PHAL and PRANA added.
-- 104:7: Other tirthas said to remove all sin; PHAL added.
-- 104:11: Phala-shruti about sins destroyed by remembering Prayaga; PHAL added.
-- 104:13: Phala-shruti: sin said to vanish on entering Prayaga; PHAL added. The five kundas are not named in the verse.
-- 104:14: Phala-shruti: supreme state by merely remembering the Ganga; PHAL added.
-- 104:15: Phala-shruti: purification of seven generations; PHAL added.
-- 104:17: Phala-shruti: freedom from sin and fulfilled wishes at the confluence; PHAL added.
-- 104:18: Phala-shruti: month-long stay at Prayaga with tarpana; PHAL added.
-- 104:20: Phala-shruti: heaven for all beings who touch the Prayaga waters; PHAL added.
-- 105:1: Printed page header 'मत्स्य-पुराण १०५' is merged into the Sanskrit; phala-shruti, PHAL added.
-- 105:2: Last pada says Prayaga is never to be told; the verse does not give the reason.
-- 105:3: Self-harm theme: praise of giving up life between Ganga and Yamuna; PHAL and PRANA added. Sentence completes in the next verse.
-- 105:4: Self-harm theme: heavenly reward for dying at the confluence; PHAL and PRANA added.
-- 105:5: Heaven description includes women (kept brief and non-graphic); phala-shruti.
-- 105:6: Phala-shruti about heaven.
-- 105:7: Phala-shruti about rebirth after heaven.
-- 105:8: Self-harm theme: commends leaving life while remembering Prayaga; PRANA caveat added.
-- 105:9: Phala-shruti about heaven.
-- 105:10: Heaven description mentions women; kept non-graphic. Phala-shruti.
-- 105:11: Phala-shruti: heaven, fall, kingship.
-- 105:12: Phala-shruti: rebirth in a virtuous, wealthy state.
-- 105:13: Gift of a cow (phala-shruti); verse is syntactically incomplete without the next ones.
-- 105:14: Gift of gold and jewels, fruit of the tirtha (phala-shruti); read with the verses before and after.
-- 105:15: Verse addresses the dvija; VARNA caveat added.
-- 105:16: Gift of a cow; verse continues into the next two.
-- 105:17: Gift of a cow; verse continues from 105:16 and into 105:18.
-- 105:18: Gift of a cow; phala-shruti. Verse completes the sentence begun in 105:16.
-- 105:19: Phala-shruti about a cow-gift.
-- 105:20: Phala-shruti: cow-gift, avoiding hell, Uttarakuru.
-- 105:21: Phala-shruti: cow-gift carries dependents (sons, wife, servants); STRI caveat added because the wife is listed among dependents.
-- 105:22: Phala-shruti: cow-gift as protection; recipient is the best of the twice-born, so VARNA caveat added.
-- 106:1: Sanskrit begins with a page-header artifact (Matsya Purana 106); listener's claim of freedom from sins is phala-shruti.
-- 106:3: The Sanskrit uses 'ते'; the speaker is not named in the data.
-- 106:5: Hell and ancestors; NARAK caveat added. The phrase 'gavam krosta' is obscure and may be corrupt.
-- 106:8: Marriage of a daughter; STRI caveat added. The verse does not mention the bride's own consent.
-- 106:9: Phala-shruti; mentions wives and sons as fruits, kept neutral; STRI caveat added.
-- 106:10: Phala-shruti about heaven until dissolution.
-- 106:15: Stray 'यत्' after 'संस्तुवंश्च' is a digitisation slip; sense certain.
-- 106:19: Verse merges two statements; praise of Prayaga as most meritorious (phala-shruti).
-- 106:21: Phala-shruti equating bathing with Rajasuya and Ashvamedha.
-- 106:23: Phala-shruti; large numbers are traditional glorification.
-- 106:24: Self-harm theme: verse praises giving up life at the confluence; caveat added.
-- 106:25: Hyperbolic devotional claim about those who have not reached Prayaga; not a condemnation of anyone.
-- 106:26: Phala-shruti: freedom from all sins by seeing Prayaga.
-- 106:28: Phala-shruti about ferrying ten ancestors and ten descendants.
-- 106:31: Phala-shruti: Ashvamedha fruit for three nights' stay.
-- 106:33: Phala-shruti: Ashvamedha fruit and heaven for as long as sun and moon last.
-- 106:34: Self-harm theme: introduces fruit of giving up life at Urvashi-ramana; caveat added.
-- 106:35: Self-harm theme and phala-shruti: years in heaven for giving up life at the tirtha; caveats added.
-- 106:37: Phala-shruti and statement about women as a reward; caveats added.
-- 106:38: Phala-shruti with royal pleasure imagery and women; caveats added.
-- 106:39: Phala-shruti with luxurious household imagery; kept non-graphic; caveats added.
-- 106:40: Phala-shruti: kingship for a month of one meal a day.
-- 106:41: Phala-shruti with women and gold imagery; caveats added.
-- 106:42: Phala-shruti: wealth and return to the tirtha.
-- 106:43: Phala-shruti: Brahmaloka for sandhya at Sandhyavata.
-- 106:45: Phala-shruti: rebirth in a wealthy family.
-- 106:47: Phala-shruti: Ashvamedha fruit and prosperity.
-- 106:48: Phala-shruti equating going to the tirtha with Vedic study, truthfulness and ahimsa.
-- 106:49: Phala-shruti; Ganga at Vindhya region compared with Kurukshetra.
-- 106:52: Phala-shruti (merit of bones kept in the Ganga).
-- 106:53: Two sentences appear merged in the Sanskrit; phala-shruti.
-- 106:54: Phala-shruti; mentions dying at the three tirthas, not commended (self-harm caveat).
-- 106:57: Yuga-wise ranking of tirthas, traditional view.
-- 106:58: Phala-shruti; chapter-closing exhortation.
-- 107:2: Phala-shruti; fasting rule, health caveat in text.
-- 107:3: Phala-shruti comparing tirtha-memory to gifts.
-- 107:4: Self-harm theme: commendation of dying in the Ganga; phala-shruti about hell.
-- 107:5: Heaven imagery following praise of dying in the Ganga; phala-shruti; self-harm caveat.
-- 107:6: Phala-shruti; rebirth in wealthy family.
-- 107:8: Phala-shruti comparing bathing to gift of 100,000 cows.
-- 107:9: Obscure ascetic fire practice (karshagni); possible self-harm reading, not commended.
-- 107:10: Phala-shruti; hyperbolic number idiom.
-- 107:11: Phala-shruti.
-- 107:12: Self-harm theme: jala-pravesha may be read as drowning; read here as bathing at the eclipse.
-- 107:13: Continues the jala-pravesha verse; phala-shruti; self-harm caveat added.
-- 107:14: Phala-shruti; Sanskrit has a digitisation slip (नृषि for ऋषि).
-- 107:15: Self-harm theme: extreme fire ascetic practice described; not commended.
-- 107:16: Phala-shruti.
-- 107:17: Self-harm theme: offering one's body to birds; not commended.
-- 107:18: Continues the self-harm-adjacent verse (body offered to birds); phala-shruti.
-- 107:19: Phala-shruti.
-- 107:21: Phala-shruti; end of chapter 107.
-- 108:1: Chapter heading 'मत्स्य-पुराण १०८' is merged into the verse; speaker Yudhishthira follows the Prayaga frame.
-- 108:2: Self-harm theme: question on anashaka (fasting unto death) at the tirtha; question only.
-- 108:3: Self-harm theme: anashaka (fast unto death) at Prayaga; PRANA caveat added.
-- 108:5: Phala-shruti on merit and liberation; PHAL caveat added.
-- 108:6: Listener's doubt about great merit from small effort; PHAL caveat added.
-- 108:9: Phala-shruti: merit of an Ashvamedha at each step; PHAL caveat added.
-- 108:11: Phala-shruti; faithless and sin-struck persons do not reach Prayaga; PHAL caveat added.
-- 108:14: Phala-shruti: a month of bathing at Prayaga frees from sin; PHAL caveat added.
-- 108:17: Phala-shruti: ancestors rescued from hell; PHAL and NARAK caveats added.
-- 108:20: Phala-shruti: freedom from sin by seeing the sage; PHAL caveat added.
-- 108:21: Phala-shruti on hearing and reciting; PHAL caveat added.
-- 108:24: Phala-shruti: names of Ganga and Yamuna destroy sin; PHAL caveat added.
-- 108:25: Phala-shruti; PHAL caveat added.
-- 108:27: Names of tirthas on the Yamuna; the tirtha called 'naraka' is named as such in the text.
-- 108:28: Self-harm theme: dying at a tirtha is praised; PRANA and PHAL caveats added.
-- 108:31: Phala-shruti and praise of dying at tirthas; PHAL and PRANA caveats added.
-- 108:32: Phala-shruti; equal fruit of Ganga and Yamuna; PHAL caveat added.
-- 108:33: Phala-shruti: lifelong sin destroyed at once; PHAL caveat added.
-- 108:34: Phala-shruti for reading and hearing at dawn; PHAL caveat added.
-- 109:1: Chapter heading 'मत्स्य-पुराण १०९' merged into the verse text; the verse is Brahma's report of tirthas.
-- 109:2: Phala-shruti: Somatirtha bath saves a hundred persons; PHAL caveat added.
-- 109:3: Speaker not given in the data; the verse belongs to a list of tirthas that the next verses question.
-- 109:7: Mild condemnatory language ('sinners') about faithless or impure persons; speaker not given in the data.
-- 109:11: Merit-of-gifts claim; the sentence continues in the next verse.
-- 109:12: Self-harm theme: commends dying at Prayaga; PRANA and PHAL added.
-- 109:19: Merit-of-gifts language (PHAL).
-- 109:22: Hell reference (NARAK).
-- 109:24: NARAK used; hell language.
-- 110:1: Chapter heading 'मत्स्य-पुराण ११०' is merged into the verse text.
-- 110:3: Number-based glory of Prayaga (PHAL).
-- 110:6: Literal text has Prayaga in the accusative with no subject; sense fixed by the full parallel in the same chapter (110:19).
-- 110:11: Number-based glory of Prayaga (PHAL); figure differs from 110:3 (30 koti vs 3 koti).
-- 110:15: Phalashruti (merit for study); verse names the dvija as student.
-- 110:16: Phalashruti (jatismaratva, heaven).
-- 110:18: Phalashruti (ancestors delivered); speaker Markandeya, listener Yudhishthira.
-- 110:19: Comparative praise of Prayaga; hyperbole of the mahatmya genre.
-- 110:20: Phalashruti; closing summary of the Prayaga mahatmya.
-- 111:1: Sanskrit begins with a stray book-title heading (Matsya-Purana 111); speaker inferred as Yudhishthira.
-- 111:5: Phalashruti; echo of Gita 13.27 phrase.
-- 111:11: Phalashruti (freedom from hell); tirtha promises.
-- 111:13: Pronoun 'tat' read as Prayaga from the chapter's frame.
-- 112:1: Sanskrit begins with a stray book-title heading (Matsya-Purana 112).
-- 112:5: Gift (mahadana) mentioned; no phala claim in the verse.
-- 112:6: Phalashruti (final merit of reading the mahatmya).
-- 112:9: Phalashruti (pilgrimage or residence at Prayaga).
-- 112:10: Phalashruti; gives ethical qualifications for tirtha-fruit.
-- 112:11: Phalashruti; ethical qualifications for tirtha-fruit.
-- 112:14: Promise of merit equal to sacrifices (phala-shruti); PHAL caveat added.
-- 112:15: Pilgrimage said to surpass sacrifices (phala-shruti); PHAL caveat added.
-- 112:19: Supreme peace promised for bathing (phala-shruti); PHAL caveat added.
-- 112:20: Fulfilment promised for bathing at Prayaga (phala-shruti); PHAL caveat added. Speaker identified from the next verse.
-- 113:1: Stray page heading in Sanskrit text; printed Hindi (OCR) belongs to other verses and was ignored; new chapter begins here.
-- 113:2: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:3: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:4: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:5: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:6: Printed Sanskrit lacks the negative 'na' before 'tarkena sadhayet' (apparent digitisation slip); sense follows the paired lines.
-- 113:7: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:8: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:9: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:10: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:11: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:12: Word 'ulbamaya' is figurative (womb-like covering); sense of the verse is clear; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:13: Round and four-sided terms appear together; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:14: Varna symbolism of Meru's colours; VARNA caveat added; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:15: Varna and colour symbolism including shudra; VARNA caveat added; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:16: Varna symbolism (kshatra, north side); VARNA caveat added; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:17: Colours of mountains; which adjective belongs to which mountain follows the name order; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:18: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:19: Name of the region (Ilavrita) and its central position are traditional; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:20: Phrase 'vedyardham' read as half-altar comparison; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:21: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:22: Sentence runs into next verse; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:24: Printed Hindi attached to this key belongs to other verses (list of rishis); written from the Sanskrit. Numbers are as the Sanskrit gives them.
-- 113:25: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit. Numbers are as the Sanskrit gives them.
-- 113:26: Printed Hindi attached to this key belongs to other verses (rishi lists); written from the Sanskrit.
-- 113:27: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:28: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:29: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:30: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:31: Sanskrit last name reads shRiNgashAkaMkura (likely corrupt for Shringavan/Shringashakunkura); sense of order is clear. Printed Hindi belongs to other verses.
-- 113:32: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:33: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:34: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:35: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit. Numbers are as the Sanskrit gives them.
-- 113:36: Numbers as the Sanskrit gives them; the dimension of the one thousand is not stated in the verse. Printed Hindi attached to this key belongs to other verses.
-- 113:37: Mentions the four varna colours of Meru; VARNA caveat added. Printed Hindi attached to this key belongs to other verses.
-- 113:38: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:39: Printed Hindi attached to this key is a chapter-end line of an earlier chapter and does not belong to this verse; written from the Sanskrit.
-- 113:40: Printed Hindi attached to this key belongs to other passages (it includes a chapter-end line); written from the Sanskrit. Numbers are as the Sanskrit gives them.
-- 113:41: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit.
-- 113:42: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit.
-- 113:43: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit.
-- 113:44: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit.
-- 113:45: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit.
-- 113:46: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit.
-- 113:47: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit. The reading of 'vipule' and the order of the trees follows the printed Sanskrit.
-- 113:48: Numbers are as the Sanskrit gives them; sarvatah samah is read as equal measure on all sides. Printed Hindi attached to this key belongs to other passages.
-- 113:49: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit. 'kalanalah' is taken as a people's name.
-- 113:50: Describes the beauty of women only as a comparison with the blue lotus; no caveat needed. Printed Hindi attached to this key belongs to other passages.
-- 113:51: Long-life claim is the Purana's poetic description of the country; printed Hindi attached to this key belongs to other passages.
-- 113:52: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit.
-- 113:53: Describes colours and beauty of people of Bhadrashva as a comparison; no ranking intended. Printed Hindi attached to this key belongs to other passages.
-- 113:54: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:55: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:57: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:58: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:59: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:60: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:61: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:62: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:63: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:64: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:65: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:66: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:67: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:68: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:69: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:70: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:71: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:72: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:73: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:74: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:75: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:76: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:77: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:78: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:79: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 114:1: Sanskrit begins with a stray heading 'matsya-purana 114' (no chapter-end colophon). Printed Hindi absent.
-- 114:2: Printed Hindi absent; no issues.
-- 114:4: Printed Hindi absent; no issues.
-- 114:5: Etymology of Bharata is the text's own (nirukti); printed Hindi absent.
-- 114:11: Names peoples at the borders (mlecchas, yavanas, kiratas); VARNA-style caveat added so the passage is not read as ranking communities.
-- 114:12: Varna description; VARNA caveat added. The compound idyayutavanijyadi is unclear in the text.
-- 114:13: Varna duties; VARNA caveat added.
-- 114:14: The term sankalpapancama is obscure; reading given as tentative.
-- 114:16: The sense of antariksajitam is not certain from the text.
-- 114:21: List of river names.
-- 114:22: List of river names.
-- 114:24: List of river names; some forms look corrupt.
-- 114:25: List of river names.
-- 114:26: List of river names.
-- 114:27: List of river names; Vaitarani here is an ordinary river name.
-- 114:28: List of river names.
-- 114:29: List of river names.
-- 114:30: List of river names.
-- 114:31: List of river names; possible repeated name Tamraparni.
-- 114:33: Phala-shruti about rivers removing sins; PHAL caveat added.
-- 114:34: List of janapadas.
-- 114:35: List of janapada names; some names are unclear.
-- 114:36: List of janapada names; Andhaka vs Andhra not certain.
-- 114:38: The Rama referred to is unclear in the text.
+- 114:40: List of peoples; 'शूद्राः' here is a people's name in the list, not a varna statement.
+- 114:43: Some names in this verse are garbled by digitisation; sense of the list is clear.
+- 114:44: Several compound names are unclear in the digitised text; sense of the list is certain.
+- 114:47: Some names are unclear in the digitised text.
+- 114:49: 'तापस' may be a people or ascetics; both readings noted.
+- 114:55: Names in this list may also read as descriptive epithets; no pejorative sense intended.
+- 114:56: Many names in the list are uncertain in form.
+- 114:63: Descriptions of lifespans and golden complexion are traditional puranic idealisation.
+- 114:65: Idealised description of a mythical region; not a literal account.
+- 114:70: Idealised mythic description.
+- 115:1: Heading artifact merged into verse text; speaker not named in data. Phala-shruti caveat added.
+- 115:5: Brief note on Urvashi's attachment kept non-graphic.
+- 115:9: Speaker/addressee unclear in data; nested dialogue.
+- 115:11: Verse continues into the next; vrata detail follows.
+- 115:13: Karma-fruit claim about fasting and oil bath; presented as tradition's belief.
+- 115:14: Vrata rule; presented as tradition's custom; claim that oil bath destroys beauty carries the phala caveat.
+- 115:19: Verse is a short half-line; Airavati is named here.
+- 116:1: Stray page header 'मत्स्य-पुराण ११६' merged into the verse text.
+- 116:7: Phala-shruti: sin-destroying and heaven-ladder claims for the river, presented as faith.
+- 116:9: Phala-shruti: heaven-path claim presented as faith.
+- 116:10: Poetic personification of the river as a woman (non-graphic).
+- 116:11: Poetic personification of the river as a woman; Sanskrit has a run-on of several verse-halves.
+- 116:12: Poetic personification of the river as a woman, non-graphic; Sanskrit 'पयोधर' imagery kept brief.
+- 116:14: Textual slip in Sanskrit ('ताम् अप्सरो-विनिर्मुक्तं' should agree with 'कुङ्कुमम्'); read through; non-graphic.
+- 116:16: Mentions sandal paste of celestial women; non-graphic, noted for editor.
+- 116:18: Mention of desire (kama) among deer, brief and non-graphic.
+- 116:19: Verb 'लभन्ते' takes its object from the previous verse; sense read as a continuation.
+- 116:20: Lists forest dwellers (Pulindas), kings and tigers as visitors; no ranking implied.
+- 116:21: Wish-fulfilment claim for the good, a phala-shruti statement.
+- 116:23: Phala-shruti: sin-destroying claim for devotees, presented as faith.
+- 116:25: Closing verse of the long river description; Sanskrit is awkward but sense is clear.
+- 117:10: Gandharva flower-beds; kept non-graphic, only a scenic reading.
+- 117:16: Phala-shruti (darshan destroys sins); PHAL caveat added.
+- 118:7: Several tree names (prachinamalaka, dhanaka, samarataka) are unfamiliar; read as names only, no identification given.
+- 118:10: List of trees; some names are plant names whose modern identification is uncertain.
+- 118:11: List of trees; some names are of uncertain identification.
+- 118:12: List of plants; 'सुकलिङ्ग' and 'निकोटक' are little-known names, kept as names without identification.
+- 118:14: List of flowering plants; some names have uncertain identification.
+- 118:15: List of plants; several names are of uncertain identification.
+- 118:16: List of trees; some names have uncertain identification.
+- 118:17: List of plants; some names have uncertain identification.
+- 118:18: List of plants; 'पालीवन' and other names have uncertain identification.
+- 118:19: List of plants; 'हिमवर' and other names have uncertain identification.
+- 118:20: List of plants; 'बिम्ब', 'प्रतिबिम्ब' and some other names are of uncertain identification.
+- 118:21: List of plants; 'तृणशून्य' and a few other names have uncertain identification.
+- 118:22: List of plants; some names have uncertain identification.
+- 118:23: List of plants; some names have uncertain identification.
+- 118:25: List of plants; 'कंकोल' and some other names have uncertain identification.
+- 118:26: List of plants; some names have uncertain identification.
+- 118:27: List of vines; 'नर्तिका' and some names have uncertain identification.
+- 118:28: List of vegetable vines; some names have uncertain identification.
+- 118:29: Very long list of vegetables, herbs and grains; many names have uncertain identification.
+- 118:31: Health and ageing claims are traditional praise of herbs, not medical advice.
+- 118:32: List of grasses and canes; some names have uncertain identification.
+- 118:33: List of grasses and cotton; some names have uncertain identification.
+- 118:34: List of plants; description of lawns and banana groves.
+- 118:35: List of fragrant plants; 'इरापुष्प' and some names have uncertain identification.
+- 118:36: List of plants; 'शुक' and some names have uncertain identification.
+- 118:39: List of colours and plants; some names have uncertain identification.
+- 118:41: List of aquatic plants; 'करट' and some names have uncertain identification.
+- 118:49: Text is a list of bird names, some uncertain to identify.
+- 118:55: Text partly garbled (e.g. 'द्रुममनोहरान्'); list of animal names, some identifications uncertain.
+- 118:56: List of animal names, partly uncertain.
+- 118:57: List of animal names, some unidentifiable; sense of the whole is certain.
+- 118:62: Last word 'कण्टकम्' unclear; subject of 'क्षरन्ति' taken from the following verse.
+- 118:66: Second half of the verse is elliptical; sense taken from context.
+- 118:69: Last compounds are terse; sense taken from context.
+- 118:70: Phala-shruti style claim (destruction of all sins); PHAL caveat added.
+- 119:1: Text begins with the running chapter heading 'मत्स्य-पुराण ११९'; not a colophon.
+- 119:2: Sanskrit has a few digitisation slips (run-together words); sense is clear.
+- 119:8: Sanskrit syntax is run together in the edition; rendered by sense.
+- 119:10: Second half of the Sanskrit read as 'not [merely] filled with diamonds', completed by the next verse; sense follows.
+- 119:13: List of gem names; some names (karkotaka) are obscure but the text is not corrupt.
+- 119:14: Obscure mineral names and an unclear 'sheshasya'; list sense is certain, individual identifications are not.
+- 119:15: List of gem names; some obscure ('jyotirasa', 'varnantima') but the text is not corrupt.
+- 119:16: Run-together first word makes some gem names uncertain; the rest of the list is readable.
+- 119:17: List of gem names.
+- 119:18: Single-line verse; star-pearl imagery. The svati-pearl tradition is mentioned only as tradition.
+- 119:20: Dhanu is an old measure (about four hands); the size is stated as in the text.
+- 119:21: Loose syntax (no verb) and an unclear 'biladvarasama'; the sense (golden region of the lovely island) is readable.
+- 119:30: Sanskrit has a likely slip ('lakshayut' for Lakshmi); rendered by sense.
+- 119:43: Austerity of fasting described; not endorsed as practice; mentioned briefly.
+- 119:44: Fasting austerity (water only); described as one ascetic's feat, no endorsement added.
+- 120:1: Opens a long scene of celestial couples at play; kept brief and non-graphic.
+- 120:4: Celestial love-play scene; kept to a brief, non-graphic note.
+- 120:5: Celestial love-play scene; kept brief.
+- 120:6: Celestial love-play scene; kept brief.
+- 120:7: Celestial love-play scene; kept brief.
+- 120:8: Celestial love-play scene; kept brief and non-graphic.
+- 120:9: Celestial love-play scene; romantic content kept to a short, non-graphic note.
+- 120:10: Celestial love-play scene; kept brief.
+- 120:12: Celestial water-play scene; kept brief.
+- 120:13: Celestial water-play scene; kept brief and non-graphic.
+- 120:14: Celestial water-play scene; kept brief.
+- 120:16: Celestial water-play scene; romantic content kept to a short, non-graphic note.
+- 120:17: Celestial water-play scene; sensual detail kept to a brief, non-graphic note.
+- 120:18: Pleasure-park scene of apsaras and gandharvas; kept short and non-graphic.
+- 120:19: Verse compound sakhidattajanudeshe is hard to resolve; gist clear. Pleasure-park scene, non-graphic.
+- 120:20: Pleasure-park scene; desire kept brief and non-graphic.
+- 120:21: Simile of the lake compared to an intimate scene; kept brief and non-graphic.
+- 120:23: Pleasure-park scene of women adorning themselves; non-graphic.
+- 120:24: Pleasure-park scene; non-graphic.
+- 120:25: Pleasure-park scene; desire kept brief.
+- 120:27: Mentions intoxicating drink (maireya) in a celestial pleasure scene; caveat that it is not commended.
+- 120:28: Light pleasure-park scene.
+- 120:29: Light pleasure-park scene.
+- 120:30: Mentions intoxicating drink in a celestial pleasure scene; not commended.
+- 120:32: Evening dance of apsaras before Janardana; non-graphic.
+- 120:33: Pleasure-park scene continued; desire not described.
+- 120:34: Description of a pleasure grotto; non-graphic.
+- 120:38: Speaker of this verse (the king replying) is inferred from the next verse, where 'so be it' is said to him.
+- 120:39: Speaker reading: 'so be it' is said by the gandharvas and apsaras to the king (uktas taih).
+- 120:41: Fasting vow on water alone described; note added that it should not be forced or imitated by the unwell.
+- 120:47: Verse is a continuation across two verses; sentence completes in the next.
+- 120:48: Fruit-of-worship statement (granting of all wishes); presented as tradition's faith; PHAL added.
+- 121:1: Sanskrit begins with a stray book-title fragment (digitisation slip).
+- 121:9: Sanskrit repeats the river names; text appears slightly corrupt or merged from two verses.
+- 121:27: Ancestors' bones in Ganga water; the verse is a descendant's wish, not a commendation of ending one's life.
+- 121:36: Speaker of this verse is not named in the data; it may be Brahma, stated as such only tentatively.
+- 121:40: Names of the seven streams; identification of Sita/Chakshu with modern rivers not asserted.
+- 121:43: Ethnonym list including 'mleccha'; VARNA caveat added.
+- 121:47: Obscure ethnonyms; some readings uncertain.
+- 121:51: Uses the word 'arya' for janapadas; VARNA caveat added.
+- 121:53: Unfamiliar ethnonyms; only literal readings given.
+- 121:56: Unfamiliar place and tribe names; only literal readings given.
+- 121:58: Unfamiliar ethnonyms; only literal readings given.
+- 121:59: Name shaimimandalakostha unfamiliar; sense of ending in a great lake is clear.
+- 121:62: The phrase 'yajnadapetah' is rendered literally; the verse gives no reason for it.
+- 121:74: One word of the Sanskrit ('udgayata') is a digitisation slip; the sense is certain.
+- 121:76: Two words ('divi san') look like a digitisation slip; the main sense is unaffected.
+- 122:1: Stray page header 'मत्स्य-पुराण १२२' in the Sanskrit. The printed Hindi belongs to an unrelated passage (a battle) and was ignored.
+- 122:6: One word ('mahachitah') is unusual; the sense of the verse is unaffected.
+- 122:11: The verse names two mountains, Narada and Parvata; no link to the sages is claimed.
+- 122:12: Printed Hindi in the source belongs to a different passage (Taraka story); explained from the Sanskrit. Shakadvipa geography.
+- 122:14: Names of shalmala and asta mountains; first line read plainly from the Sanskrit. Printed Hindi belongs to another passage.
+- 122:15: Printed Hindi belongs to another passage; explained from the Sanskrit. Garuda-amrita story referred to in plain terms.
+- 122:16: Violence: Varaha slaying Hiranyaksha, mentioned as place-lore; caveat added. Printed Hindi belongs to another passage.
+- 122:20: List of varsha names. Printed Hindi belongs to another passage (Taraka story); explained from the Sanskrit.
+- 122:21: Printed Hindi belongs to another passage; explained from the Sanskrit. Names of varshas.
+- 122:22: Printed Hindi in the source is mostly a chapter-end summary of a different story; explained from the Sanskrit. List of varsha names.
+- 122:23: Both names refer to the same varsha (tadeva). Printed Hindi belongs to another passage (Taraka story); explained from the Sanskrit.
+- 122:24: Printed Hindi in the source belongs to another passage (commentary note and Taraka story); explained from the Sanskrit. Varsha names.
+- 122:25: Names of varshas; the Sanskrit is readable though names such as Mainaka, Dhava are unfamiliar. Printed Hindi belongs to another passage.
+- 122:26: Printed Hindi in the source belongs to another passage (Taraka story and hymn); explained from the Sanskrit.
+- 122:27: Printed Hindi belongs to another passage (hymn to Brahma); explained from the Sanskrit. Shaka tree and the Shakadvipa name.
+- 122:28: Varna mention: caveat added. Printed Hindi in the source belongs to another passage (hymn to Brahma); explained from the Sanskrit.
+- 122:29: Printed Hindi belongs to another passage (Taraka story); explained from the Sanskrit. River names follow in later keys.
+- 122:31: Names of the second and third rivers (second: Tapahsiddha/Sati; third: Nanda/Pavani); printed Hindi belongs to a different passage; explained from the Sanskrit.
+- 122:32: Names of the fourth and fifth rivers; the printed Hindi belongs to a different passage; explained from the Sanskrit.
+- 122:33: Names of the sixth and seventh rivers; the printed Hindi belongs to a different passage (hymn to Brahma); explained from the Sanskrit.
+- 122:34: Printed Hindi belongs to a different passage; explained from the Sanskrit. River-glory verse.
+- 122:35: Printed Hindi belongs to a different passage (hymn and Brahma's address to the gods); explained from the Sanskrit.
+- 122:36: Printed Hindi belongs to a different passage (address of Brahma to the gods); explained from the Sanskrit.
+- 122:37: Printed Hindi belongs to a different passage; explained from the Sanskrit. Names of countries begin here and continue.
+- 122:38: Varna/ashrama mention; VARNA caveat added. The seventh country name is only hinted by 'navaih saha'. Printed Hindi belongs to a different passage.
+- 122:39: Printed Hindi belongs to a different passage; explained from the Sanskrit. Ideal-land description; the claim of deathlessness is presented as the text's idealisation.
+- 122:40: Printed Hindi belongs to a different passage (Brahma's address to Indra and the gods); explained from the Sanskrit. Yuga cosmology.
+- 122:41: Printed Hindi belongs to a different passage (Brahma's address to the gods); explained from the Sanskrit. The phrase about the five islands follows the text.
+- 122:42: Mentions varna-ashrama and sankara (mixture); VARNA caveat added. Printed Hindi belongs to a different passage.
+- 122:43: Printed Hindi belongs to a different passage (Brahma, Vayu and the gods); explained from the Sanskrit.
+- 122:44: Printed Hindi belongs to a different passage; explained from the Sanskrit. Ideal-land description; kala read as death/Yama.
+- 122:45: Start of the Kushadvipa description; printed Hindi belongs to a different passage; explained from the Sanskrit.
+- 122:46: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:47: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:48: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:49: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:50: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:51: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:52: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:53: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:54: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:55: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:57: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:58: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:59: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:60: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:61: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit. Verse is a grammatical etymology of the name Mandara.
+- 122:62: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:64: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:65: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:66: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:67: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:68: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:69: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:70: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:71: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:72: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:73: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:74: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:75: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:76: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:77: Geography list verse; the printed Hindi in the source belongs to a different story (OCR misalignment) and was ignored.
+- 122:78: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:79: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:80: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:81: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:82: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:83: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:84: Geography list verse; the referent of 'Vamana' is unclear in the Sanskrit; printed Hindi in source is misaligned and was ignored.
+- 122:85: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:86: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:87: Mentions complexion (gaura) as a descriptive epithet; caveat given in the text. Printed Hindi in source is misaligned and was ignored.
+- 122:88: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:89: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:90: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:91: Geography list verse; the first half's connection to the second is unclear in the Sanskrit; printed Hindi in source is misaligned and was ignored.
+- 122:92: Geography list verse; the printed Hindi in the source belongs to a different story (OCR misalignment) and was ignored.
+- 122:93: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:94: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:95: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:96: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:97: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:98: The first half continues the previous verse (Indra guarding the gems); the grammatical link is inferred from context.
+- 122:100: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:101: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:102: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:103: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:104: Mentions a sea of sura (liquor) as a cosmographic name only. Printed Hindi in source is misaligned and was ignored.
+- 123:2: Chapter 123 begins with a new island (name not given in this verse); printed Hindi absent. Geography list verse.
+- 123:3: Geography list verse; printed Hindi absent.
+- 123:15: Numbers are given as printed (27 thousand, 24 yojanas); editor may compare with other editions.
+- 123:23: Varna/ashrama mention (absence of the varnashrama order in the ideal islands); VARNA caveat added.
+- 123:57: Source reads ह्यालोक (read as अलोक) in the pot-simile; check.
+- 123:58: Source has अन्योन्यहीनानि, read as अन्योन्याधीनानि from context.
+- 124:2: Read as: extent of the earth with seven continents and oceans, half of it said to lie outside; figures none.
+- 124:3: Minor slip in Sanskrit (पर्यास for पर्याप्त) read through.
+- 124:7: Figures kept exactly as the verse gives them.
+- 124:10: Reading of the abhimani lines confirmed against the next verse; sense is that earlier and present presiding deities are alike.
+- 124:12: Figure kept as given: fifty crore yojanas.
+- 124:13: Figure kept as given: one crore yojanas in each direction from Meru.
+- 124:14: Dense figures kept exactly as the verse gives them; editor may verify.
+- 124:15: Sanskrit slip कृत्यं read as कृत्स्नं; figure kept: three crore yojanas in four directions.
+- 124:16: Figure kept as given: seventy-nine lakh; editor may verify.
+- 124:17: Figure kept as given: eleven crore yojanas, continued in the next verse.
+- 124:18: Figure kept as given: eleven crore and thirty-seven lakh yojanas.
+- 124:20: Slip पर्यास for पर्याप्त read through; Manasottara in Pushkara is the well-known Puranic setting, not stated in this verse.
+- 124:21: Vastvekasara is read as the name of Indra's city.
+- 124:28: Sunrise in Samyamana, midnight in Susha, sunset in Vibhavari; read from the verse as given.
+- 124:44: Compressed word order in the source; read as the sun going a month toward the southern limit, through the middle of Pushkara.
+- 124:55: Verse names the rohini-ardra-mrigashira group Nagavithi, repeating the previous verse name; nakshatras are clear.
+- 124:95: List of names; the verse does not assign directions to the names.
+- 124:101: Rebirth cycle among families (tradition's belief).
+- 124:103: Rebirth/cremation-ground imagery as the cycle of return, not literal.
+- 124:104: Mentions conjugal union only briefly (non-graphic).
+- 124:106: Praise of aversion to progeny reflects the ascetic path; the word प्रजौषणि is kept as printed.
+- 124:108: Ascetic path (renunciation of conjugal life) described briefly; the path is not prescribed for everyone.
+- 125:1: Chapter heading ('मत्स्य-पुराण १२५') is merged into the Sanskrit; the verse itself is the sages' request to Suta.
+- 125:9: Verse contains both the end of the previous list and the start of the cloud topic.
+- 125:10: Measure words (yojanamatra, adhyardha) kept exactly as the Sanskrit gives them.
+- 125:12: Mythic account of Indra clipping the mountains' wings; no violence against persons.
+- 125:14: Describes cosmic dissolution (kalpanta) rain; no human harm.
+- 125:15: First half closes the list of dissolution clouds; second half begins the egg-shell account that the next verse completes.
+- 125:23: Sanskrit has run-together words (udagdhimavatah, shailasyottare); read as separate words, sense is clear.
+- 125:26: The word 'varshadvaya' (two varsha: rains or regions) is left as the text gives it; 'ibhasya' (elephant-mouth) is not identified further.
+- 125:35: Etymology of megha (from the root mih) is given as the text states it.
+- 125:36: Minor slip in 'grahannivrittya' (doubled n); read as graha-nivritti.
+- 125:38: Dense chariot-measure verse; the numerals are kept exactly as the Sanskrit gives them and are not reconciled with other accounts.
+- 125:39: Measures (yojana) are traditional and given as the text states.
+- 126:1: Stray text 'मत्स्य-पुराण १२६' (page/chapter heading) is merged at the start of the Sanskrit.
+- 126:5: Names of yatudhanas (rakshasas) appear as attendants of the sun; no caveat needed.
+- 126:8: Names of rakshasas (Purushada, Vadha) appear only as a list; no killing is described.
+- 126:12: Name list of the sun's attendants; 'vasantashcha' read as 'vasanti cha'.
+- 126:15: Name list; 'senani' and 'gramani' are offices, not personal names.
+- 126:18: Name list of nagas and gandharvas.
+- 126:19: Name list; 'Tarkshya' and 'Aristanemi' are the senani and gramani of this group.
+- 126:20: 'Saha' and 'Sahasya' gloss as the two winter months is traditional; the verse only names them.
+- 126:22: Name list; 'Kambala' and 'Ashvatara' are nagas, 'Dhritarashtra' here is a gandharva, not the Kuru king.
+- 126:23: Name list of apsaras and attendants.
+- 126:24: Name list; Brahmopeta and Yajnopeta are rakshasas by the text's own terms.
+- 126:30: Merit/sin-removal claim; PHAL caveat added.
+- 126:31: Merit/sin-removal claim; PHAL caveat added.
+- 126:34: Numbers (fourteen groups of seven; fourteen manvantaras) kept exactly as the Sanskrit gives them and not reconciled with the twelve of the earlier verse.
+- 126:35: 'Dharma' in the printed text read as 'gharma' (heat); the verb comes in the next verse.
+- 126:36: Long verse with compressed construction; the pitri/deva satisfaction is the Puranic frame.
+- 126:37: Terms 'saumya' and 'kavya' (classes named among the drinkers) as printed.
+- 126:40: 'akramaih' probably stands for 'aklamaih' (unwearied); the sense is unaffected.
+- 126:41: Wordplay on 'hari' (sun, horse, ray); the last word 'muhyamanah' is slightly irregular, the sense is secure.
+- 126:42: Cosmography numbers (seven continents, seven oceans, 'saptabhih saptabhih') kept exactly as printed; the verb continues in the next verse.
+- 126:63: Numbers in the second half run into the next verse; kept as given, not summed.
+- 126:64: The verse says the kalas grow in the dark half while being drunk; kept literally, the next verse pairs it with the dark kalas filling.
+- 126:70: The kavya pitrs and five-year samvatsaras are named briefly; their detailed meaning is not given in the verse.
+- 126:73: Terse verse; mrtau read as a figure for the moon's extreme wane.
+- 127:1: Sanskrit begins with the chapter heading; previous chapter ends here, new one begins.
+- 127:10: Eclipse passage in traditional terms.
+- 127:13: One word (vaya) is a digitisation slip; sense certain from context.
+- 127:20: Phala-shruti: freedom from sin by seeing the Shishumara constellation.
+- 127:21: Phala-shruti: long life promised for seeing the Shishumara; PHAL caveat added.
+- 127:24: Body-part list of the Shishumara; the verse names lower body parts, kept non-graphic.
+- 128:1: Sanskrit begins with the next chapter heading; previous chapter ends, new one opens with a question to the speaker (speaker not named in data).
+- 128:3: Sanskrit has a small slip (ब्रह्मणाव्यक्तयोनिना run together); sense is clear.
+- 128:5: Last pada has a small digitisation slip (संश्रिता); sense of the verse is clear.
+- 128:7: Sanskrit repeats 'वैद्युत'; likely a digitisation slip.
+- 128:19: Names of the rays are given as in the verse, without glosses.
+- 128:21: Names of rays listed as given; no glosses beyond the verse.
+- 128:33: Etymological verse; literal sense is clear, the link between the two etymologies is not spelled out.
+- 128:34: Mentions the passage of the virtuous to the next world; tradition's belief, read neutrally.
+- 128:65: Sentence continues into the next verse; the two bodies referred to by 'tayoh' are named in earlier verses.
+- 128:67: Figures kept exactly as the Sanskrit gives them; the unit is not stated in this verse.
+- 128:68: Verse says the grahas are 'above' the star-circuits as printed; not reconciled with the previous verse.
+- 128:69: Names Saura, Angirasa, Vakra read as Saturn, Jupiter, Mars by tradition.
+- 128:75: Distance given as doubled thousands and hundreds of yojanas; no total computed.
+- 128:84: Verse closes the description of the heavens; two clauses run together in the edition.
+- 129:1: Chapter heading words 'matsya-purana 129' are merged into the Sanskrit; Tripura burning (violence) caveat added.
+- 129:2: Burning of Tripura by one arrow; violence caveat added.
+- 129:3: Tripura-daha story opens; violence caveat added.
+- 129:5: The name 'tarakakhya' is read as Tarakaksha of the well-known story.
+- 129:10: Verse is continued in the next verse (the world dimming).
+- 129:17: Violence: defeat and slaying of daityas recalled; HINSA caveat added.
+- 129:24: Violence: the single-arrow condition for destroying the fortress; HINSA caveat added.
+- 129:25: Violence: Maya's boon-condition for the fortress and its destroyer; HINSA caveat added.
+- 129:26: Compound 'mayaravi-prabhah' read as Maya together with the sun-bright daityas.
+- 129:30: Sentence continues from the previous verse; figure kept as in the Sanskrit (100 yojana).
+- 129:33: Violence: the single blow that would destroy the cities; HINSA caveat added.
+- 129:34: Figures as the Sanskrit gives them (hundred-yojana intervals).
+- 129:36: Violence: foreshadows the slaying of Tripura; HINSA caveat added.
+- 130:1: Chapter heading (130) merged into the Sanskrit; boundary noted.
+- 130:11: Sanskrit is run on across two verses; the sentence completes in the next verse (130:12).
+- 130:12: The verse also has the word त्रिनेत्रः whose exact attachment in the text is unclear; the explanation does not rely on it.
+- 130:24: Description of the women's quarters (kanyapura); kept brief and non-graphic.
+- 130:28: Asura army massing; no HINSA caveat added since no killing is described here.
+- 131:1: Sanskrit begins with a stray page header (Matsya Purana 131) merged into the verse.
+- 131:8: Mild description of adornment and pleasure; kept brief. Printed Sanskrit has a stray anusvara.
+- 131:9: Pleasure and women described briefly; STRI added.
+- 131:12: Wives' service mentioned in passing; STRI added.
+- 131:15: Mild pleasure imagery; STRI added.
+- 131:20: Simile word 'bhaskarabhyam' (dual) is unclear in the printed text; the explanation says so and keeps to the certain sense.
+- 131:23: Battle wounds and enmity mentioned; HINSA added.
+- 131:26: Dream imagery with young women and fierce figures; kept brief.
+- 131:30: Pronoun 'yena' refers back to verse 29, whose text is corrupt.
+- 131:40: Mentions hatred of virtuous brahmins as a mark of decline; VARNA caveat added.
+- 131:43: Purity/eating rules as marks of asura decline; SPARSH caveat added.
+- 131:44: Hygiene and purity rules; SPARSH caveat added.
+- 131:45: Brief non-graphic mention of marital relations in a purity context; SPARSH caveat added.
+- 131:48: List of divine gardens; the verse is a name list only.
+- 131:49: The compound पूर्वदेववशानुगाः is unclear; read with caution.
+- 132:1: Source line begins with a stray page header (मत्स्य-पुराण १३२); explanation follows the verse proper.
+- 132:4: Mula reads 'पञ्चास्यं चतुराननम्' (five-faced, four-faced) together; likely a textual slip.
+- 132:8: Text reads लोममोह; read as लोभमोह (slip).
+- 132:12: War/destruction of Tripura; HINSA caveat added.
+- 132:13: War context; HINSA caveat added.
+- 132:14: War context; HINSA caveat added.
+- 132:15: War context; HINSA caveat added.
+- 132:16: War context; HINSA caveat added. Text reads योजमानां, read as योजनानां (slip).
+- 132:22: Violence: Shiva as slayer of Andhaka; HINSA caveat added.
+- 132:23: Violence: Shiva praised as destroyer of Kumara's enemy; HINSA caveat added.
+- 133:1: Sanskrit begins with a stray page heading 'मत्स्य-पुराण १३३'; printed Hindi is misaligned (Narasimha passage) and was ignored.
+- 133:3: Printed Hindi is misaligned (Narasimha hymn) and was ignored; verse explained from the Sanskrit.
+- 133:4: Violence: promise to destroy the gods' enemies; HINSA caveat added.
+- 133:5: Printed Hindi is misaligned (Narasimha hymn) and was ignored; verse explained from the Sanskrit.
+- 133:6: Violence: gods being slain by asuras; HINSA caveat added. Printed Hindi is misaligned and was ignored.
+- 133:9: Apsaras listed among stolen possessions; STRI caveat added. Printed Hindi misaligned, ignored.
+- 133:10: Printed Hindi misaligned, ignored.
+- 133:11: Printed Hindi misaligned, ignored.
+- 133:12: Wives listed among stolen possessions; STRI caveat added. Printed Hindi misaligned, ignored.
+- 133:13: Printed Hindi misaligned (it carries a colophon and the next chapter's opening) and was ignored; Sanskrit has no colophon.
+- 133:14: Violence: vow to burn Tripura; HINSA caveat added. Printed Hindi misaligned, ignored.
+- 133:15: Violence: preparation to burn Tripura with the danavas; HINSA caveat added. Printed Hindi misaligned, ignored.
+- 133:17: Terse list of chariot parts; the reading of kubara and adhishthana follows the Sanskrit word order.
+- 133:18: Printed Hindi misaligned, ignored.
+- 133:20: Printed Hindi misaligned, ignored.
+- 133:21: Printed Hindi misaligned, ignored.
+- 133:22: Technical chariot terms (dvijihva-nayana, trivenu) are given literally; the Sanskrit itself is readable.
+- 133:23: List of rivers; the sentence completes in the next verse.
+- 133:26: Weapons imagery in the Tripura story; HINSA caveat added.
+- 133:27: List of personified powers (hunger, thirst, death); no single plain translation, reading is contextual.
+- 133:28: Names grave sins as personified weapons; HINSA caveat added.
+- 133:29: Chaturvarna appears only as a cosmic image beside the yoke (Krita Yuga); no duties or ranking are stated.
+- 133:31: The fourth Veda is only hinted by the word 'parah'; the commentary says so.
+- 133:34: Names ritual categories including pashubandha as a rite title only.
+- 133:40: Describes the weapon used to burn Tripura; HINSA caveat added.
+- 133:44: Speech to Shiva about the chariot made against the asuras; HINSA caveat added.
+- 133:51: The speaker is not named in the verse; the commentary reads him as Brahma from the next verse.
+- 133:52: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:53: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:54: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:55: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:56: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:57: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:58: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:59: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:60: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:61: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:62: Last words of the Sanskrit (shayanam brahmanas tada) are unclear; sense given is tentative. Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:63: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:64: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:65: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:66: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:67: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:68: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:69: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:70: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 134:1: The Sanskrit begins with a stray page header (matsya-purana 134).
+- 134:8: Sanskrit has an unclear phrase (naradodbhave); sense taken from context.
+- 134:16: Sanskrit is only a half-verse linking passage; 'amayavarjitah' read as 'free of illness' is the plain sense.
+- 134:17: The 'dhatu' etymology line is read as in the source; no correction made.
+- 134:22: Violence: Rudra coming to destroy Tripura; caveat added.
+- 134:23: The destination of 'yasyase' (will go) is not stated; advice of taking refuge is clear.
+- 134:27: Violence: Maya's boast of killing gods; caveat added.
+- 134:28: Violence: battle preparations; caveat added.
+- 134:29: Sanskrit 'langhaniyani' is a slip for 'alanghaniyani' (impregnable); sense followed.
+- 134:30: Violence: orders to fight and shoot at the gods; caveat added.
+- 134:31: Long-metre verse; the compound 'suraganavaranavarane' is unclear in detail, read as 'to ward off the host of gods'; main sense certain.
+- 134:32: Sanskrit has a small slip in the epithet 'madanaryandhaka'; sense (destroyer of Kama and Andhaka) is clear.
+- 135:1: Chapter heading ('matsya-purana 135') merged into the verse text; new narrative section begins.
+- 135:4: Kanyadana mentioned only in passing; STRI caveat added.
+- 135:5: Two clauses (lokapalas on Meru; Mahesvara addressing Indra) are run together in the Sanskrit text.
+- 135:7: Sanskrit has an uncertain word ('vrttam'); sense is the city's blazing fame and its mountain-like guards.
+- 135:8: Violence: description of the asura defenders before the attack; caveat added.
+- 135:9: Violence: asuras march out to battle; HINSA caveat added.
+- 135:10: Violence: Shiva orders Indra to slay the great asuras; HINSA caveat added. Text reads 'सहद्भिः', read as 'सुहृद्भिः'.
+- 135:11: Violence: plan of battle against the city; HINSA caveat added.
+- 135:12: Violence: announces the burning of Tripura; HINSA caveat added. Text reads 'पुष्ययोगेण'.
+- 135:13: Violence: Indra marches against Tripura; HINSA caveat added.
+- 135:14: Violence: army advances; HINSA caveat added. Text reads 'पार्षदां गणैः', read as 'पार्षदैर्गणैः'.
+- 135:15: Violence: asuras rush out to fight; HINSA caveat added.
+- 135:16: Violence: war music before battle; HINSA caveat added.
+- 135:17: Violence: battle cries before the fight; HINSA caveat added.
+- 135:18: Violence: asura host swells out of the city; HINSA caveat added. Verse repeats nearly verbatim at 135:38.
+- 135:19: Violence: asuras on the ramparts; HINSA caveat added. 'चलितवादिनः' is obscure.
+- 135:20: Violence: asuras roaring before battle; HINSA caveat added.
+- 135:21: Violence: panic in the city on the eve of battle; HINSA caveat added.
+- 135:22: Violence: panic in the city; HINSA caveat added. The second half of the verse is terse; read as a reply 'you will know presently; telling in detail takes long'.
+- 135:23: Violence: Tripura besieged; HINSA caveat added. The verse's 'सः' is read as Shiva from context.
+- 135:24: Violence: reckless talk before battle; HINSA caveat added.
+- 135:25: Violence: panic spreads in the city; HINSA caveat added.
+- 135:26: Violence: asuras sally out in anger; HINSA caveat added.
+- 135:27: Violence: first clash of the armies; HINSA caveat added.
+- 135:28: Violence: asuras blaze with pride in battle; HINSA caveat added. The verse repeats words and the wording is awkward.
+- 135:29: Violence: archery exchange begins; HINSA caveat added.
+- 135:30: Violence: demons mock the ganas in battle; HINSA caveat added.
+- 135:31: Violence: arrows pierce armour; HINSA caveat added.
+- 135:32: Violence: threats and attack; HINSA caveat added.
+- 135:33: Violence: gana-asura fighting; HINSA caveat added.
+- 135:34: Violence: city crowded with combatants; HINSA caveat added.
+- 135:35: Violence: arrow-rain; HINSA caveat added. Second line repeats a word; शरदुर्दिनम् read as शर+दुर्दिनम्.
+- 135:36: Violence: wounds and bloodshed; HINSA caveat added; kept non-graphic.
+- 135:37: Violence: demons struck down in battle; HINSA caveat added. 'अष्टङ्क' is obscure.
+- 135:38: Verse repeats 135:18 almost verbatim; possible duplicated line in the edition. HINSA caveat added.
+- 135:39: War scene; HINSA caveat added. Tarakakhya here is a Tripura asura warrior.
+- 135:40: War scene; HINSA caveat added.
+- 135:41: War scene with gore kept brief; HINSA caveat added. The word 'kara' can mean hand or elephant trunk.
+- 135:42: War scene; HINSA caveat added. 'patan' in the text is a small slip for 'patanti'.
+- 135:43: War scene; HINSA caveat added. Speakers of the praise are siddhas, apsaras and charanas.
+- 135:44: War scene; HINSA caveat added.
+- 135:45: War scene; HINSA caveat added.
+- 135:46: War scene; HINSA caveat added.
+- 135:48: War scene; HINSA caveat added.
+- 135:49: War scene; HINSA caveat added. The comparison names the earlier Madhu and Narayana episode.
+- 135:50: War scene; HINSA caveat added.
+- 135:51: War scene; HINSA caveat added. The sentence runs on into the next verse; read the two together.
+- 135:52: War scene; HINSA caveat added.
+- 135:53: War scene; HINSA caveat added.
+- 135:54: War scene; HINSA caveat added.
+- 135:55: War scene; HINSA caveat added.
+- 135:56: War scene; HINSA caveat added. The slain daitya is Vidyunmali by context.
+- 135:57: War scene; HINSA caveat added. Verb of the ganadhipas read as charging forward.
+- 135:58: War scene; HINSA caveat added.
+- 135:60: War scene; HINSA caveat added. 'Satarunam' read as the genitive plural of 'satarus' (with trees); the sense is certain.
+- 135:61: War scene; HINSA caveat added. The compound 'bhinna-pada-ankita-ananah' is hard to analyse exactly; the sense of wounded gana-chiefs is certain.
+- 135:62: War scene; HINSA caveat added.
+- 135:63: War scene (burning); HINSA caveat added, kept non-graphic.
+- 135:64: War scene; HINSA caveat added.
+- 135:65: War scene; HINSA caveat added. The list of illusory creatures runs on into the next verse; one or two names are of uncertain exact sense.
+- 135:66: War scene; HINSA caveat added.
+- 135:67: War scene; HINSA caveat added.
+- 135:68: War scene; HINSA caveat added. Sanskrit list of illusory forces is dense; read together with the preceding verses.
+- 135:69: Violence: battle of the gods against the asuras at Tripura; caveat added; first half-line slightly worn.
+- 135:70: Violence: battle; list of gods; caveat added.
+- 135:71: Violence: battle; Sanskrit slip (चोडुनाथः for च उडुनाथः), meaning certain; caveat added.
+- 135:72: Violence: battle similes; caveat added.
+- 135:73: Violence: battle; sentence continues into the next verse; caveat added.
+- 135:74: Violence: battle; sentence continues into the next verse; caveat added.
+- 135:75: Violence: battle; wounded asuras described briefly; caveat added.
+- 135:76: Violence: battle; text repeats 'शक्त्या च' (probable scribal duplication, sense unaffected); caveat added.
+- 135:77: Violence: battle; 'कालेन' and 'सुकेश' not fully identifiable from the verse alone; caveat added.
+- 135:78: Violence: battle; caveat added.
+- 135:79: Violence: Maya wounds Kumara; 'तारकासुतम्' read as 'son of Taraka'; caveat added.
+- 135:80: Violence: battle; speech of the asura Maya; caveat added.
+- 135:81: Violence: battle; speech of the asura Maya; caveat added.
+- 135:82: Violence: battle; the phrase सुतैरदित्या is worn, main sense certain; caveat added.
+- 135:83: Violence: battle; caveat added.
+- 136:1: First verse of a new chapter; the Sanskrit begins with the running title.
+- 136:3: Violence: refers to a slain asura; caveat added.
+- 136:6: Slightly worn phrase एकेषु त्रिषु, read as एतेषु त्रिषु; the sense is certain.
+- 136:13: Women simile (virtuous woman compared to water); STRI caveat added.
 
 
 # Second list (all-sense.json)
@@ -409,84 +569,126 @@ None.
 
 ## Printed Hindi differs from the Sanskrit, or is followed for an obscure word (both lists)
 
-- 113:1: Stray page heading in Sanskrit text; printed Hindi (OCR) belongs to other verses and was ignored; new chapter begins here.
-- 113:2: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:3: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:4: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:5: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:7: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:8: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:9: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:10: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:11: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:12: Word 'ulbamaya' is figurative (womb-like covering); sense of the verse is clear; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:13: Round and four-sided terms appear together; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:14: Varna symbolism of Meru's colours; VARNA caveat added; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:15: Varna and colour symbolism including shudra; VARNA caveat added; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:16: Varna symbolism (kshatra, north side); VARNA caveat added; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:17: Colours of mountains; which adjective belongs to which mountain follows the name order; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:18: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:19: Name of the region (Ilavrita) and its central position are traditional; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:20: Phrase 'vedyardham' read as half-altar comparison; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:21: Printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:22: Sentence runs into next verse; printed Hindi (OCR) belongs to other verses and was ignored.
-- 113:24: Printed Hindi attached to this key belongs to other verses (list of rishis); written from the Sanskrit. Numbers are as the Sanskrit gives them.
-- 113:25: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit. Numbers are as the Sanskrit gives them.
-- 113:26: Printed Hindi attached to this key belongs to other verses (rishi lists); written from the Sanskrit.
-- 113:27: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:28: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:29: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:30: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:31: Sanskrit last name reads shRiNgashAkaMkura (likely corrupt for Shringavan/Shringashakunkura); sense of order is clear. Printed Hindi belongs to other verses.
-- 113:32: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:33: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:34: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:35: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit. Numbers are as the Sanskrit gives them.
-- 113:36: Numbers as the Sanskrit gives them; the dimension of the one thousand is not stated in the verse. Printed Hindi attached to this key belongs to other verses.
-- 113:37: Mentions the four varna colours of Meru; VARNA caveat added. Printed Hindi attached to this key belongs to other verses.
-- 113:38: Printed Hindi attached to this key belongs to other verses; written from the Sanskrit.
-- 113:39: Printed Hindi attached to this key is a chapter-end line of an earlier chapter and does not belong to this verse; written from the Sanskrit.
-- 113:40: Printed Hindi attached to this key belongs to other passages (it includes a chapter-end line); written from the Sanskrit. Numbers are as the Sanskrit gives them.
-- 113:41: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit.
-- 113:42: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit.
-- 113:43: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit.
-- 113:44: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit.
-- 113:45: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit.
-- 113:46: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit.
-- 113:47: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit. The reading of 'vipule' and the order of the trees follows the printed Sanskrit.
-- 113:48: Numbers are as the Sanskrit gives them; sarvatah samah is read as equal measure on all sides. Printed Hindi attached to this key belongs to other passages.
-- 113:49: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit. 'kalanalah' is taken as a people's name.
-- 113:50: Describes the beauty of women only as a comparison with the blue lotus; no caveat needed. Printed Hindi attached to this key belongs to other passages.
-- 113:51: Long-life claim is the Purana's poetic description of the country; printed Hindi attached to this key belongs to other passages.
-- 113:52: Printed Hindi attached to this key belongs to other passages; written from the Sanskrit.
-- 113:53: Describes colours and beauty of people of Bhadrashva as a comparison; no ranking intended. Printed Hindi attached to this key belongs to other passages.
-- 113:54: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:55: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:56: Sanskrit visibly corrupt (speaker and sense uncertain); only the plain reading is given. Printed Hindi belongs to the Diti story and does not match.
-- 113:57: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:58: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:59: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:60: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:61: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:62: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:63: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:64: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:65: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:66: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:67: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:68: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:69: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:70: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:71: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:72: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:73: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:74: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:75: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:76: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:77: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:78: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 113:79: Printed Hindi belongs to the Diti/Vajranga story and does not match this verse; written from the Sanskrit.
-- 114:1: Sanskrit begins with a stray heading 'matsya-purana 114' (no chapter-end colophon). Printed Hindi absent.
-- 114:2: Printed Hindi absent; no issues.
-- 114:4: Printed Hindi absent; no issues.
-- 114:5: Etymology of Bharata is the text's own (nirukti); printed Hindi absent.
+- 122:1: Stray page header 'मत्स्य-पुराण १२२' in the Sanskrit. The printed Hindi belongs to an unrelated passage (a battle) and was ignored.
+- 122:12: Printed Hindi in the source belongs to a different passage (Taraka story); explained from the Sanskrit. Shakadvipa geography.
+- 122:13: Sanskrit word shabdamrityuh is obscure and the phrasing is partly corrupt; the sense of that part is uncertain. Printed Hindi belongs to another passage.
+- 122:14: Names of shalmala and asta mountains; first line read plainly from the Sanskrit. Printed Hindi belongs to another passage.
+- 122:15: Printed Hindi belongs to another passage; explained from the Sanskrit. Garuda-amrita story referred to in plain terms.
+- 122:16: Violence: Varaha slaying Hiranyaksha, mentioned as place-lore; caveat added. Printed Hindi belongs to another passage.
+- 122:20: List of varsha names. Printed Hindi belongs to another passage (Taraka story); explained from the Sanskrit.
+- 122:21: Printed Hindi belongs to another passage; explained from the Sanskrit. Names of varshas.
+- 122:22: Printed Hindi in the source is mostly a chapter-end summary of a different story; explained from the Sanskrit. List of varsha names.
+- 122:23: Both names refer to the same varsha (tadeva). Printed Hindi belongs to another passage (Taraka story); explained from the Sanskrit.
+- 122:24: Printed Hindi in the source belongs to another passage (commentary note and Taraka story); explained from the Sanskrit. Varsha names.
+- 122:25: Names of varshas; the Sanskrit is readable though names such as Mainaka, Dhava are unfamiliar. Printed Hindi belongs to another passage.
+- 122:26: Printed Hindi in the source belongs to another passage (Taraka story and hymn); explained from the Sanskrit.
+- 122:27: Printed Hindi belongs to another passage (hymn to Brahma); explained from the Sanskrit. Shaka tree and the Shakadvipa name.
+- 122:28: Varna mention: caveat added. Printed Hindi in the source belongs to another passage (hymn to Brahma); explained from the Sanskrit.
+- 122:29: Printed Hindi belongs to another passage (Taraka story); explained from the Sanskrit. River names follow in later keys.
+- 122:31: Names of the second and third rivers (second: Tapahsiddha/Sati; third: Nanda/Pavani); printed Hindi belongs to a different passage; explained from the Sanskrit.
+- 122:32: Names of the fourth and fifth rivers; the printed Hindi belongs to a different passage; explained from the Sanskrit.
+- 122:33: Names of the sixth and seventh rivers; the printed Hindi belongs to a different passage (hymn to Brahma); explained from the Sanskrit.
+- 122:34: Printed Hindi belongs to a different passage; explained from the Sanskrit. River-glory verse.
+- 122:35: Printed Hindi belongs to a different passage (hymn and Brahma's address to the gods); explained from the Sanskrit.
+- 122:36: Printed Hindi belongs to a different passage (address of Brahma to the gods); explained from the Sanskrit.
+- 122:37: Printed Hindi belongs to a different passage; explained from the Sanskrit. Names of countries begin here and continue.
+- 122:38: Varna/ashrama mention; VARNA caveat added. The seventh country name is only hinted by 'navaih saha'. Printed Hindi belongs to a different passage.
+- 122:39: Printed Hindi belongs to a different passage; explained from the Sanskrit. Ideal-land description; the claim of deathlessness is presented as the text's idealisation.
+- 122:40: Printed Hindi belongs to a different passage (Brahma's address to Indra and the gods); explained from the Sanskrit. Yuga cosmology.
+- 122:41: Printed Hindi belongs to a different passage (Brahma's address to the gods); explained from the Sanskrit. The phrase about the five islands follows the text.
+- 122:42: Mentions varna-ashrama and sankara (mixture); VARNA caveat added. Printed Hindi belongs to a different passage.
+- 122:43: Printed Hindi belongs to a different passage (Brahma, Vayu and the gods); explained from the Sanskrit.
+- 122:44: Printed Hindi belongs to a different passage; explained from the Sanskrit. Ideal-land description; kala read as death/Yama.
+- 122:45: Start of the Kushadvipa description; printed Hindi belongs to a different passage; explained from the Sanskrit.
+- 122:46: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:47: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:48: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:49: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:50: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:51: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:52: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:53: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:54: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:55: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:57: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:58: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:59: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:60: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:61: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit. Verse is a grammatical etymology of the name Mandara.
+- 122:62: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:63: Sanskrit is corrupt or displaced: the first half does not complete in sense; only the doubled interval is clear. Printed Hindi belongs to a different passage.
+- 122:64: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:65: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:66: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:67: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:68: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:69: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:70: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:71: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:72: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:73: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:74: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:75: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:76: Printed Hindi here belongs to a different passage (Taraka story); explained from the Sanskrit.
+- 122:77: Geography list verse; the printed Hindi in the source belongs to a different story (OCR misalignment) and was ignored.
+- 122:78: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:79: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:80: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:81: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:82: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:83: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:84: Geography list verse; the referent of 'Vamana' is unclear in the Sanskrit; printed Hindi in source is misaligned and was ignored.
+- 122:85: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:86: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:87: Mentions complexion (gaura) as a descriptive epithet; caveat given in the text. Printed Hindi in source is misaligned and was ignored.
+- 122:88: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:89: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:90: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:91: Geography list verse; the first half's connection to the second is unclear in the Sanskrit; printed Hindi in source is misaligned and was ignored.
+- 122:92: Geography list verse; the printed Hindi in the source belongs to a different story (OCR misalignment) and was ignored.
+- 122:93: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:94: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:95: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:96: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:97: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:99: Varna/ashrama mentioned; first half of the Sanskrit is defective (negation apparently dropped; sense taken from context, 'graha' unclear). Printed Hindi in source is misaligned and was ignored.
+- 122:100: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:101: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:102: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:103: Geography list verse; printed Hindi in source is misaligned (different story) and was ignored.
+- 122:104: Mentions a sea of sura (liquor) as a cosmographic name only. Printed Hindi in source is misaligned and was ignored.
+- 123:2: Chapter 123 begins with a new island (name not given in this verse); printed Hindi absent. Geography list verse.
+- 123:3: Geography list verse; printed Hindi absent.
+- 133:1: Sanskrit begins with a stray page heading 'मत्स्य-पुराण १३३'; printed Hindi is misaligned (Narasimha passage) and was ignored.
+- 133:3: Printed Hindi is misaligned (Narasimha hymn) and was ignored; verse explained from the Sanskrit.
+- 133:5: Printed Hindi is misaligned (Narasimha hymn) and was ignored; verse explained from the Sanskrit.
+- 133:6: Violence: gods being slain by asuras; HINSA caveat added. Printed Hindi is misaligned and was ignored.
+- 133:9: Apsaras listed among stolen possessions; STRI caveat added. Printed Hindi misaligned, ignored.
+- 133:10: Printed Hindi misaligned, ignored.
+- 133:11: Printed Hindi misaligned, ignored.
+- 133:12: Wives listed among stolen possessions; STRI caveat added. Printed Hindi misaligned, ignored.
+- 133:13: Printed Hindi misaligned (it carries a colophon and the next chapter's opening) and was ignored; Sanskrit has no colophon.
+- 133:14: Violence: vow to burn Tripura; HINSA caveat added. Printed Hindi misaligned, ignored.
+- 133:15: Violence: preparation to burn Tripura with the danavas; HINSA caveat added. Printed Hindi misaligned, ignored.
+- 133:18: Printed Hindi misaligned, ignored.
+- 133:20: Printed Hindi misaligned, ignored.
+- 133:21: Printed Hindi misaligned, ignored.
+- 133:52: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:53: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:54: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:55: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:56: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:57: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:58: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:59: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:60: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:61: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:62: Last words of the Sanskrit (shayanam brahmanas tada) are unclear; sense given is tentative. Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:63: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:64: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:65: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:66: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:67: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:68: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:69: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
+- 133:70: Printed Hindi for this key belongs to other verses (misaligned OCR); written from the Sanskrit.
