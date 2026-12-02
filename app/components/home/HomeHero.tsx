@@ -140,7 +140,9 @@ export function HomeHero() {
             </div>
           </Link>
 
-          <div className="mt-3 grid grid-cols-2 gap-3 sm:mt-4 sm:gap-4">
+          {/* On a phone these two wait further down the page (the Upanishads tab and Verse of the day),
+              so the first screens stay short. */}
+          <div className="mt-3 hidden grid-cols-2 gap-3 sm:mt-4 sm:grid sm:gap-4">
             <Link
               href="/scripture/ishavasya/"
               data-vt="open"
