@@ -9,6 +9,7 @@ import {
   Calendar,
   CalendarDays,
   CheckCircle2,
+  ChevronDown,
   ChevronLeft,
   ChevronRight,
   Clock,
@@ -536,20 +537,26 @@ export function PanchangCalendar() {
       </section>
 
       {/* ─── 5. PRIMARY DETAILS: THE 5 ANGAS + RITU (Every value with Devanagari, IAST, Explanation, Time) ─── */}
+      {/* The page's opening already shows today's five limbs, so their full detail is folded here and
+          opens by itself once the reader picks another day. */}
       <section aria-labelledby="primary-panchang-angas">
-        <div className="mb-3 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between sm:gap-4">
+        <details className="group" open={dateWasPicked}>
+        <summary className="focus-ring mb-3 flex cursor-pointer list-none flex-col gap-1 rounded-card py-1 sm:flex-row sm:items-end sm:justify-between sm:gap-4 [&::-webkit-details-marker]:hidden">
           <div>
-            <h2 id="primary-panchang-angas" className="font-serif text-xl font-bold text-dharma-text">
-              <span lang="hi" data-bi="hi">पञ्चाङ्ग मुख्य विवरण</span><span data-bi="sep"> · </span><span data-bi="en">Primary Limbs & Season</span>
+            <h2 id="primary-panchang-angas" className="flex items-center gap-2 font-serif text-xl font-bold text-dharma-text">
+              <span>
+                <span data-bi="en">Each limb in detail</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">पञ्चाङ्ग विवरण</span>
+              </span>
+              <ChevronDown className="h-5 w-5 shrink-0 text-dharma-muted transition-transform group-open:rotate-180" aria-hidden="true" />
             </h2>
             <p className="text-xs text-dharma-muted">
-              Every anga with Sanskrit name, transliteration, educational explanation, and time range
+              Time range, meaning and transliteration for each limb, and the season
             </p>
           </div>
           <span lang="hi" className="shrink-0 text-xs text-dharma-muted">
             स्थान: <span lang="en">{location.name}</span>
           </span>
-        </div>
+        </summary>
 
         <div className="panchang-limbs grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {/* 1. TITHI CARD */}
@@ -746,6 +753,7 @@ export function PanchangCalendar() {
             </p>
           </div>
         </div>
+        </details>
       </section>
 
       {/* ─── 6. SUNRISE AND SUNSET: ONLY WHEN RELIABLE DATA IS AVAILABLE ────── */}

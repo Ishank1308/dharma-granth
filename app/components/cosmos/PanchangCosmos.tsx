@@ -16,6 +16,9 @@ import { KalaChakra, type ChakraState } from './KalaChakra';
 import { makeStars } from './starfield';
 
 const FAR = makeStars(140, 7);
+// Server HTML cannot know the reader's motion setting, so the starting pose is the same for every
+// reader (a different `initial` broke hydration under Reduce Motion); with Reduce Motion it settles at once.
+const NO_MOTION = { duration: 0 } as const;
 const NEAR = makeStars(46, 29);
 
 function limbsOf(p: PanchangDayData | null) {
@@ -89,7 +92,7 @@ export function PanchangCosmos() {
         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-dharma-bg to-transparent" />
       </div>
 
-      <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 pb-20 pt-14 sm:px-6 lg:grid-cols-[1fr_1.05fr] lg:gap-14 lg:pb-28 lg:pt-20">
+      <div className="mx-auto grid max-w-content items-center gap-10 px-gutter pb-20 pt-14 lg:grid-cols-[1fr_1.05fr] lg:gap-14 lg:pb-28 lg:pt-20">
         <div>
           <p className="text-[13px] font-semibold text-[#f3e3b3]"><span>Panchang</span> <span aria-hidden="true">·</span> <span lang="hi">काल दर्शन</span></p>
           <h1 id="panchang-title" className="mt-3 text-[44px] font-semibold leading-[1.05] tracking-[-0.035em] sm:text-7xl">
@@ -119,9 +122,9 @@ export function PanchangCosmos() {
               {limbs.map((l, i) => (
                 <motion.li
                   key={l.en}
-                  initial={reduce ? false : { y: 14 }}
+                  initial={{ y: 14 }}
                   animate={{ y: 0 }}
-                  transition={{ ...SPRING, delay: 0.15 + i * 0.08 }}
+                  transition={reduce ? NO_MOTION : { ...SPRING, delay: 0.15 + i * 0.08 }}
                   className="cosmos-limb min-w-0 rounded-2xl px-3 py-2.5 sm:px-4 sm:py-3"
                 >
                   <p className="flex flex-wrap items-baseline gap-x-1.5 text-[13px] text-[#9d96bd] sm:gap-x-2">
@@ -144,9 +147,9 @@ export function PanchangCosmos() {
               ))}
             </ol>
             <motion.div
-              initial={reduce ? false : { y: 14 }}
+              initial={{ y: 14 }}
               animate={{ y: 0 }}
-              transition={{ ...SPRING, delay: 0.15 + limbs.length * 0.08 }}
+              transition={reduce ? NO_MOTION : { ...SPRING, delay: 0.15 + limbs.length * 0.08 }}
               className="cosmos-limb min-w-0 rounded-2xl px-3 py-2.5 sm:px-4 sm:py-3"
             >
               <p className="flex flex-wrap items-baseline gap-x-1.5 text-[13px] text-[#9d96bd] sm:gap-x-2">
@@ -181,9 +184,9 @@ export function PanchangCosmos() {
 
         <motion.div
           className="relative mx-auto aspect-square w-full max-w-[340px] sm:max-w-[460px] lg:max-w-[560px]"
-          initial={reduce ? false : { scale: 0.92 }}
+          initial={{ scale: 0.92 }}
           animate={{ scale: 1 }}
-          transition={{ ...SPRING, stiffness: 120 }}
+          transition={reduce ? NO_MOTION : { ...SPRING, stiffness: 120 }}
         >
           <div aria-hidden="true" className="cosmos-halo absolute inset-[8%] rounded-full" />
           <KalaChakra state={chakra} />

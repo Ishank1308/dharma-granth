@@ -44,7 +44,7 @@ export default function PanchangPage() {
       <PanchangCosmos />
 
       {/* ─── MAIN CALENDAR INTERFACE ──────────────────────────────────────── */}
-      <section className="relative mx-auto max-w-6xl px-gutter -mt-6 sm:-mt-8 pb-10 sm:pb-16 z-10">
+      <section className="relative mx-auto max-w-content px-gutter -mt-6 sm:-mt-8 pb-10 sm:pb-16 z-10">
         <ObservanceNotice className="mb-4 bg-dharma-bg/90 backdrop-blur-md" />
         <PanchangCalendar />
         <InteractiveKalaStudio />

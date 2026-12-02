@@ -367,8 +367,9 @@ export function ScriptureLibraryClient({
           </button>
         </div>
 
-        {/* Quick Category & Tradition Pills */}
-        <div className="mx-auto mt-2.5 flex max-w-7xl items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+        {/* Quick category pills: a shortcut beside the Filters sheet on phones and tablets. On a wide
+            screen the sidebar holds the same choices, so the pills step aside there. */}
+        <div className="mx-auto mt-2.5 flex max-w-7xl items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 lg:hidden">
           {[
             { id: 'all', label: `सभी ${items.length}` },
             { id: 'vedanta', label: 'वेदान्त', matchCat: ['vedanta'] },
@@ -418,7 +419,7 @@ export function ScriptureLibraryClient({
 
       <div className="pt-6 lg:grid lg:grid-cols-[17.5rem_minmax(0,1fr)] lg:gap-10">
         <aside aria-label="Filters" className="hidden lg:block">
-          <div className="sticky top-[168px] max-h-[calc(100dvh-188px)] overflow-y-auto rounded-[18px] bg-dharma-card p-3">
+          <div className="sticky top-[136px] max-h-[calc(100dvh-156px)] overflow-y-auto rounded-[18px] bg-dharma-card p-3">
             <div className="flex items-center justify-between px-2 pb-2">
               <h2 className="text-body font-semibold text-dharma-text">
                 <span data-bi="en">Filters</span> <span lang="hi" data-bi="hi" data-bi-lead className="ml-1 font-devanagari text-sm font-normal text-dharma-muted">फ़िल्टर</span>

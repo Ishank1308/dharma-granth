@@ -198,7 +198,7 @@ export default async function ScripturePage(props: PageProps) {
       {/* The scripture opens like a book, in its own colours and emblem (lib/scripture-vibes). */}
       <section className="scripture-vibe-hero relative isolate overflow-hidden border-b border-dharma-border/60 py-6 text-dharma-text sm:py-10" style={{ '--cover-1': vibe.cover[0], '--cover-2': vibe.cover[1], '--cover-3': vibe.cover[2] } as CSSProperties}>
         <Motif id={vibe.motif} className="pointer-events-none absolute -right-10 -top-10 -z-10 h-[420px] w-[420px] text-[color:var(--cover-2)] opacity-[0.07]" />
-        <div className="relative mx-auto grid max-w-5xl grid-cols-1 items-center gap-8 px-6 lg:grid-cols-[1fr_auto]">
+        <div className="relative mx-auto grid max-w-content grid-cols-1 items-center gap-8 px-gutter lg:grid-cols-[1fr_auto]">
         {/* Title and description first; on phones the book illustration follows them. */}
         <div>
           <FadeUp>
@@ -285,7 +285,7 @@ export default async function ScripturePage(props: PageProps) {
       </section>
 
       {meta.id === 'bhagavadgita' && (
-        <div className="mx-auto max-w-5xl px-6 pt-6">
+        <div className="mx-auto max-w-content px-gutter pt-6">
           <div className="relative overflow-hidden rounded-3xl border border-saffron-500/40 bg-gradient-to-r from-saffron-500/15 via-amber-500/10 to-transparent p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xs">
             <div className="space-y-1">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-saffron-500/40 bg-saffron-500/20 px-3 py-0.5 text-xs font-bold text-saffron-900 dark:text-saffron-200">
@@ -309,7 +309,7 @@ export default async function ScripturePage(props: PageProps) {
         </div>
       )}
 
-      <div className="mx-auto max-w-5xl px-6 pb-10 pt-5 sm:pt-7">
+      <div className="mx-auto max-w-content px-gutter pb-10 pt-5 sm:pt-7">
         <IllustratedChapterHighlights scriptureId={meta.id} chapters={chapterPreviews} />
         <ScriptureContents
           scriptureId={meta.id}

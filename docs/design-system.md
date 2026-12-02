@@ -57,10 +57,13 @@ Page rhythm:
 | --- | --- | --- |
 | `px-gutter` | `--space-gutter` | 20 → 24px side gutter |
 | `py-section`, `pt-section` | `--space-section` | 56 → 96px between sections |
-| `max-w-content` | `--width-content` | 980px, the content column |
+| `max-w-content` | `--width-content` | 1040px, the page column for most pages |
+| `max-w-wide` | `--width-wide` | 1280px, catalogue grids only (Library, Festivals, Characters, Concepts) |
 | `max-w-reading` | `--width-reading` | 760px, the reading column |
 | `max-w-text` | `--width-text` | 680px, a paragraph's measure |
 | `min-h-tap` | `--tap-target` | 44px, the smallest touch target |
+
+A page uses one of two widths, so titles line up as you move between tabs: `max-w-content px-gutter` (Home, the book pages, Panchang, Mantras, Learn, Practice, Ask, the footer) or `max-w-wide px-gutter` for a catalogue grid. Do not add a third (`max-w-5xl`, `max-w-6xl`, `max-w-[1180px]`).
 
 ## Corner radii
 
