@@ -134,9 +134,9 @@ export function InteractiveShravanaStudio() {
           <div className="min-w-0 space-y-1">
             <p className="inline-flex flex-wrap items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-dharma-saffron">
               <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <span lang="hi" data-bi="hi" className="font-devanagari normal-case">संपादकीय अभ्यास · मूल शास्त्र नहीं · उपकरण पर सुरक्षित</span>
-              <span data-bi="sep"> · </span>
               <span data-bi="en">Editorial Application · Not Scripture · Saved on Device</span>
+              <span data-bi="sep"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari normal-case">संपादकीय अभ्यास · मूल शास्त्र नहीं · उपकरण पर सुरक्षित</span>
             </p>
             <h2 id="learn-shravana-heading" className="text-title-2 font-semibold text-dharma-text">
               <span data-bi="en">Quick Concept Studio</span>

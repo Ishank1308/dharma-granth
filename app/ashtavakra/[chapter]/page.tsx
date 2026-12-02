@@ -157,14 +157,14 @@ export default async function ChapterPage(props: { params: Promise<{ chapter: st
         <details className="ash-card">
           <summary className="focus-ring flex min-h-[48px] cursor-pointer list-none items-center justify-between gap-3 rounded-xl font-bold text-dharma-text [&::-webkit-details-marker]:hidden">
             <span>
-              <span lang="hi" data-bi="hi" className="font-devanagari">अध्याय परिचय, मुख्य शिक्षा और प्रमुख अवधारणाएँ</span>
-              <span data-bi="sep"> · </span>
               <span data-bi="en">Chapter overview &amp; key concepts</span>
+              <span data-bi="sep"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">अध्याय परिचय, मुख्य शिक्षा और प्रमुख अवधारणाएँ</span>
             </span>
             <span className="shrink-0 text-xs font-medium text-dharma-muted">
-              <span lang="hi" data-bi="hi" className="font-devanagari">पढ़ें</span>
-              <span data-bi="sep"> · </span>
               <span data-bi="en">Read</span>
+              <span data-bi="sep"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">पढ़ें</span>
             </span>
           </summary>
           <div className="mt-4 grid gap-6 border-t border-dharma-border/60 pt-5">
@@ -200,7 +200,7 @@ export default async function ChapterPage(props: { params: Promise<{ chapter: st
 
         <section id="verses" aria-labelledby="verses-h" className="grid gap-6 sm:gap-8 scroll-mt-6">
           <div>
-            <h2 id="verses-h" className="font-bold text-xl sm:text-2xl text-dharma-text"><span lang="hi" data-bi="hi">श्लोक-दर-श्लोक स्वाध्याय</span><span data-bi="sep"> · </span><span data-bi="en">Sacred Reading</span></h2>
+            <h2 id="verses-h" className="font-bold text-xl sm:text-2xl text-dharma-text"><span data-bi="en">Sacred Reading</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">श्लोक-दर-श्लोक स्वाध्याय</span></h2>
             <p className="ash-meta mt-1">
               {d.verses.length} श्लोक, पुस्तक के क्रम में।{' '}
               {reviewCount > 0 ? `${reviewCount} श्लोकों पर पुस्तक के छपे पाठ में भेद मिला है और उन पर “समीक्षा आवश्यक” दर्शाया गया है।` : 'सभी श्लोक मूल पृष्ठ से मिलान किए गए हैं।'}

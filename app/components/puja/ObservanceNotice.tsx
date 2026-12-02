@@ -112,33 +112,33 @@ export function ObservanceNotice({ className = '' }: { className?: string }) {
       <CalendarHeart className="h-4 w-4 shrink-0 text-dharma-saffron" aria-hidden="true" />
       <p className="min-w-0 flex-1 text-footnote leading-snug">
         <span className="font-semibold">
-          <span lang="hi" data-bi="hi" className="font-devanagari">
-            {whenHi} {notice.items.map((o) => o.hi).join(' · ')}
-          </span>
-          <span data-bi="sep"> · </span>
           <span data-bi="en">
             {whenEn}: {notice.items.map((o) => o.en).join(' · ')}
+          </span>
+          <span data-bi="sep"> · </span>
+          <span lang="hi" data-bi="hi" className="font-devanagari">
+            {whenHi} {notice.items.map((o) => o.hi).join(' · ')}
           </span>
         </span>{' '}
         <Link href={first.href} className="focus-ring tap-target font-semibold text-dharma-saffron underline underline-offset-4">
           {hasGuide ? (
             <>
-              <span lang="hi" data-bi="hi" className="font-devanagari">विधि देखें</span>
-              <span data-bi="sep"> · </span>
               <span data-bi="en">How to observe</span>
+              <span data-bi="sep"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">विधि देखें</span>
             </>
           ) : (
             <>
-              <span lang="hi" data-bi="hi" className="font-devanagari">पंचांग</span>
-              <span data-bi="sep"> · </span>
               <span data-bi="en">Calendar</span>
+              <span data-bi="sep"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">पंचांग</span>
             </>
           )}
         </Link>
         <span className="block text-caption-1 text-dharma-muted">
-          <span lang="hi" data-bi="hi" className="font-devanagari">तिथि अपने स्थानीय पंचांग से मिला लें।</span>
-          <span data-bi="sep"> · </span>
           <span data-bi="en">Confirm the date with your local panchang.</span>
+          <span data-bi="sep"> · </span>
+          <span lang="hi" data-bi="hi" className="font-devanagari">तिथि अपने स्थानीय पंचांग से मिला लें।</span>
         </span>
       </p>
       <button

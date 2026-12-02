@@ -123,9 +123,9 @@ export function PinnedShloka({
             aria-expanded={false}
             className="chrome-fade focus-ring pointer-events-auto inline-flex min-h-[44px] items-center gap-1.5 rounded-pill border border-separator/70 bg-surface-elevated px-3.5 text-footnote font-semibold text-label-primary shadow-lifted"
           >
-            <span lang="hi" data-bi="hi" className="font-devanagari">श्लोक देखें</span>
-            <span data-bi="sep" aria-hidden="true">·</span>
             <span data-bi="en">Show verse</span>
+            <span data-bi="sep" aria-hidden="true">·</span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">श्लोक देखें</span>
             <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
           </button>
         </div>

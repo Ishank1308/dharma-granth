@@ -432,7 +432,7 @@ export function VerseReader(props: VerseReaderProps) {
 
       {/* 1 · Sticky reader header */}
       <header className={`apple-bar sticky top-0 z-40 border-b ${LITE_COMPAT}`}>
-        <div className="mx-auto flex min-h-[52px] max-w-7xl items-center gap-1 px-2 sm:gap-2 sm:px-6 lg:px-8">
+        <div className="mx-auto flex min-h-[52px] max-w-wide items-center gap-1 px-2 sm:gap-2 sm:px-6 lg:px-8">
           <Link href={slashedChapterHref} aria-label={`Back to chapter ${chapterId}`} title={`Chapter ${chapterId}`} className={iconBtn}>
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
           </Link>

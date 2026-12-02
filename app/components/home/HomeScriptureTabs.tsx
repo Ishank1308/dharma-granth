@@ -157,9 +157,9 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
                 data-vt="open"
                 className="library-showcase-link chevron-nudge flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-xl border border-dharma-border bg-dharma-bg/80 py-2.5 text-xs font-semibold text-dharma-text transition-all group-hover:border-dharma-saffron/50 group-hover:bg-dharma-saffron/10 group-hover:text-dharma-saffron focus-ring"
               >
-                <span lang="hi" data-bi="hi">अध्ययन आरम्भ करें</span>
+                <span data-bi="en">Read</span>
                 <span data-bi="sep" aria-hidden="true"> · </span>
-                <span data-bi="en">Read</span>{' '}
+                <span lang="hi" data-bi="hi">अध्ययन आरम्भ करें</span>{' '}
                 <span aria-hidden="true">›</span>
               </Link>
             </div>

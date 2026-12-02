@@ -326,9 +326,9 @@ export function TodayVerseCard({
             {item.hindi && (
               <div className="rounded-2xl border border-dharma-border/75 bg-dharma-bg/70 p-4 shadow-2xs">
                 <p className="mb-1.5 text-[11px] font-bold text-dharma-saffron">
-                  <span lang="hi" data-bi="hi" className="font-devanagari">हिन्दी भावार्थ</span>
-                  <span data-bi="sep" aria-hidden="true"> · </span>
                   <span data-bi="en" className="uppercase tracking-wider">Hindi Meaning</span>
+                  <span data-bi="sep" aria-hidden="true"> · </span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">हिन्दी भावार्थ</span>
                 </p>
                 <p lang="hi" className="font-devanagari text-sm sm:text-[15px] leading-[1.85] text-dharma-text">
                   {item.hindi}

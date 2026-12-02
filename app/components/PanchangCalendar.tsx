@@ -380,7 +380,7 @@ export function PanchangCalendar() {
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div className="min-w-0">
               <h2 id="week-view-heading" className="font-serif text-xl font-bold text-dharma-text">
-                <span lang="hi" data-bi="hi">साप्ताहिक चंद्र प्रवाह</span><span data-bi="sep"> · </span><span data-bi="en">7-Day Lunar Rhythm</span>
+                <span data-bi="en">7-Day Lunar Rhythm</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">साप्ताहिक चंद्र प्रवाह</span>
               </h2>
               <p className="text-xs text-dharma-muted">
                 Select any day to inspect full educational details and scriptural contemplation
@@ -545,7 +545,7 @@ export function PanchangCalendar() {
             </div>
             <div>
               <h2 id="solar-timings-heading" className="font-serif text-lg font-bold text-dharma-text">
-                <span lang="hi" data-bi="hi">सौर काल एवं सूर्योदय/सूर्यास्त</span><span data-bi="sep"> · </span><span data-bi="en">Solar Day & Horizon Timings</span>
+                <span data-bi="en">Solar Day & Horizon Timings</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">सौर काल एवं सूर्योदय/सूर्यास्त</span>
               </h2>
               <p className="text-xs text-dharma-muted">
                 Observed local astronomical transit times for {location.name}
@@ -629,7 +629,7 @@ export function PanchangCalendar() {
               </div>
               <div>
                 <h3 className="font-serif text-base font-bold text-dharma-text">
-                  <span lang="hi" data-bi="hi">सूर्योदय व सूर्यास्त समय अनुपलब्ध</span><span data-bi="sep"> · </span><span data-bi="en">Solar Timings Unavailable</span>
+                  <span data-bi="en">Solar Timings Unavailable</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">सूर्योदय व सूर्यास्त समय अनुपलब्ध</span>
                 </h3>
                 <p className="mt-1 text-xs text-dharma-muted max-w-xl leading-relaxed">
                   {panchang.solarTimes.unreliableReason ||
@@ -879,7 +879,7 @@ export function PanchangCalendar() {
             </div>
             <div>
               <h2 id="study-suggestion-heading" className="font-serif text-lg font-bold text-dharma-text">
-                <span lang="hi" data-bi="hi">आज का स्वाध्याय</span><span data-bi="sep"> · </span><span data-bi="en">Curated Study Suggestion</span>
+                <span data-bi="en">Curated Study Suggestion</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">आज का स्वाध्याय</span>
               </h2>
               <p className="text-xs text-dharma-muted">
                 Scriptural reflection paired with today&apos;s lunar quality and seasonal mood
@@ -946,7 +946,7 @@ export function PanchangCalendar() {
             </div>
             <div>
               <h2 id="festival-preview-heading" className="font-serif text-lg font-bold text-dharma-text">
-                <span lang="hi" data-bi="hi">आगामी पर्व व उत्सव</span><span data-bi="sep"> · </span><span data-bi="en">Festival Preview</span>
+                <span data-bi="en">Festival Preview</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">आगामी पर्व व उत्सव</span>
               </h2>
               <p className="text-xs text-dharma-muted">
                 Upcoming sacred observances and tithi requirements with educational context

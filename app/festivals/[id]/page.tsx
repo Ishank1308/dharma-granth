@@ -188,7 +188,7 @@ export default async function FestivalDetailPage(props: PageProps) {
         {/* Only the hero's foot fades into the page, so the timing card's white text stays on the hero's colour. */}
         <div className="absolute inset-x-0 bottom-0 h-12 sm:h-16 bg-gradient-to-t from-dharma-bg to-transparent pointer-events-none" />
 
-        <div className="relative mx-auto max-w-5xl px-gutter">
+        <div className="relative mx-auto max-w-content px-gutter">
           <Link
             href="/festivals/"
             className="inline-flex items-center gap-2 text-white/90 hover:text-white text-xs sm:text-sm font-semibold mb-6 transition px-4 py-2 rounded-full bg-black/20 backdrop-blur-md border border-white/20 hover:bg-black/30 shadow-xs"
@@ -255,7 +255,7 @@ export default async function FestivalDetailPage(props: PageProps) {
       </section>
 
       {/* Main Content Layout */}
-      <section className="relative mx-auto max-w-5xl px-gutter -mt-6 sm:-mt-8 space-y-8 z-10">
+      <section className="relative mx-auto max-w-content px-gutter -mt-6 sm:-mt-8 space-y-8 z-10">
         <OnThisPage
           items={[
             { id: 'fest-meaning', hi: 'दार्शनिक अर्थ व महत्व', en: 'Spiritual Significance' },
@@ -361,7 +361,7 @@ export default async function FestivalDetailPage(props: PageProps) {
           >
             <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
               <ListChecks className="h-4 w-4" />
-              <span><span lang="hi" data-bi="hi">घर पर पूजा, चरण-दर-चरण</span><span data-bi="sep"> (</span><span data-bi="en">Step by step at home</span><span data-bi="sep">)</span></span>
+              <span><span data-bi="en">Step by step at home</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">घर पर पूजा, चरण-दर-चरण</span><span data-bi="sep">)</span></span>
             </div>
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
               <h2 className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
@@ -392,12 +392,12 @@ export default async function FestivalDetailPage(props: PageProps) {
               })}
             </ol>
             <p className="text-xs text-dharma-muted leading-relaxed border-t border-dharma-border/60 pt-3">
-              <span lang="hi" data-bi="hi" className="font-devanagari">
-                ये चरण सामान्य गृह-परम्परा का सार हैं और AI की सहायता से तैयार किए गए हैं। विधि परिवार, क्षेत्र और सम्प्रदाय के अनुसार बदलती है; अपनी कुल-परम्परा या आचार्य के निर्देश को प्राथमिकता दें।
-              </span>
-              <span data-bi="sep"> </span>
               <span data-bi="en">
                 A summary of common household practice, drafted with AI help. Practice differs by family, region and sampradaya; follow your own tradition or acharya first.
+              </span>
+              <span data-bi="sep"> </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">
+                ये चरण सामान्य गृह-परम्परा का सार हैं और AI की सहायता से तैयार किए गए हैं। विधि परिवार, क्षेत्र और सम्प्रदाय के अनुसार बदलती है; अपनी कुल-परम्परा या आचार्य के निर्देश को प्राथमिकता दें।
               </span>
             </p>
           </div>

@@ -1182,7 +1182,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
         </div>
 
         {/* Gives each verse's h3 a parent heading (h1 chapter → h2 verses → h3 verse). */}
-        <h2 className="sr-only"><span lang="hi" data-bi="hi">श्लोक</span><span data-bi="sep"> · </span><span data-bi="en">Verses</span></h2>
+        <h2 className="sr-only"><span data-bi="en">Verses</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">श्लोक</span></h2>
         {isConversationMode && scriptureId === 'bhagavadgita' ? (
           <ConversationModeView
             scriptureId={scriptureId}

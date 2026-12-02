@@ -59,7 +59,7 @@ export default function VisualConceptsHubPage() {
 
       {/* ── Top Header & Breadcrumb ────────────────────────────────────────── */}
       <header className="border-b border-dharma-border bg-dharma-card/60 backdrop-blur-md sticky top-[52px] z-20">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between text-xs sm:text-sm text-dharma-muted">
+        <div className="max-w-wide mx-auto px-4 sm:px-6 py-3 flex items-center justify-between text-xs sm:text-sm text-dharma-muted">
           <div className="flex items-center gap-2">
             <Link
               href="/concepts/"
@@ -80,7 +80,7 @@ export default function VisualConceptsHubPage() {
 
       {/* ── Hero Banner ────────────────────────────────────────────────────── */}
       <section className="relative overflow-hidden border-b border-dharma-border bg-gradient-to-b from-amber-500/10 via-saffron-500/5 to-transparent py-12 sm:py-16">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 text-center space-y-4">
+        <div className="max-w-wide mx-auto px-4 sm:px-6 text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-saffron-500/30 bg-saffron-500/10 text-xs font-semibold text-saffron-800 dark:text-saffron-300">
             <Compass className="w-4 h-4 animate-spin-slow" />
             <span className="font-devanagari">परम दार्शनिक तत्त्वों का जीवंत दृश्य निरूपण</span>
@@ -99,7 +99,7 @@ export default function VisualConceptsHubPage() {
       </section>
 
       {/* ── Interactive Visual Explorer ────────────────────────────────────── */}
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-8">
+      <div className="max-w-wide mx-auto px-4 sm:px-6 pt-8">
         <VisualExplorerClient />
       </div>
     </main>

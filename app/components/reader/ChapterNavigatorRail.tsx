@@ -235,9 +235,9 @@ export function ChapterNavigatorRail({
           <p className="mt-2.5 flex shrink-0 items-center gap-1.5 border-t border-stone-300/40 dark:border-stone-800 pt-2 text-caption-1 text-dharma-muted">
             <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-dharma-saffron" />
             <span>
-              <span lang="hi" data-bi="hi" className="font-devanagari">सहेजे गए श्लोक</span>
-              <span data-bi="sep"> · </span>
               <span data-bi="en">Saved verses</span>
+              <span data-bi="sep"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">सहेजे गए श्लोक</span>
             </span>
           </p>
         )}

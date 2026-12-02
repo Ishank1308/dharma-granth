@@ -132,7 +132,7 @@ export function CoursePageClient({ course }: CoursePageClientProps) {
         <div aria-hidden="true" className="pointer-events-none absolute -right-20 top-10 h-80 w-80 rounded-full bg-saffron-500/10 blur-3xl" />
         <div aria-hidden="true" className="pointer-events-none absolute -left-36 bottom-0 h-72 w-72 rounded-full bg-amber-500/10 blur-3xl" />
 
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+        <div className="max-w-content mx-auto px-4 sm:px-6 relative z-10">
           {/* Back to Hub Breadcrumb */}
           <div className="flex flex-wrap items-center justify-between gap-3 mb-7 text-xs">
             <Link
@@ -308,7 +308,7 @@ export function CoursePageClient({ course }: CoursePageClientProps) {
 
       {/* ── Tabbed Navigation Bar ───────────────────────────────────────── */}
       <section className="sticky top-[52px] z-30 bg-dharma-card/95 backdrop-blur-md border-b border-dharma-border shadow-xs">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 overflow-x-auto scrollbar-none">
+        <div className="max-w-content mx-auto px-4 sm:px-6 overflow-x-auto scrollbar-none">
           <div
             role="tablist"
             aria-label="Course Sections"
@@ -390,7 +390,7 @@ export function CoursePageClient({ course }: CoursePageClientProps) {
       </section>
 
       {/* ── Main Tab Content Panels ─────────────────────────────────────── */}
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-8">
+      <div className="max-w-content mx-auto px-4 sm:px-6 pt-8">
         {/* TAB 1: OVERVIEW & LESSONS */}
         {activeTab === 'overview' && (
           <div id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" className="space-y-10">

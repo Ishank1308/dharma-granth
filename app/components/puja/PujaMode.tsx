@@ -217,15 +217,15 @@ export function PujaMode({ title, titleEn, steps, storageKey, onClose }: PujaMod
             )}
           </h2>
           <p className="mt-0.5 text-footnote text-dharma-muted">
-            <span lang="hi" data-bi="hi" className="font-devanagari">चरण {position} / {total}</span>
-            <span data-bi="sep"> · </span>
             <span data-bi="en">Step {position} of {total}</span>
+            <span data-bi="sep"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">चरण {position} / {total}</span>
             {wake === 'on' && (
               <span className="ml-2 inline-flex items-center gap-1 text-dharma-saffron">
                 <Sun className="h-3.5 w-3.5" aria-hidden="true" />
-                <span lang="hi" data-bi="hi" className="font-devanagari">स्क्रीन जागृत</span>
-                <span data-bi="sep"> · </span>
                 <span data-bi="en">Screen stays on</span>
+                <span data-bi="sep"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">स्क्रीन जागृत</span>
               </span>
             )}
           </p>
@@ -264,9 +264,9 @@ export function PujaMode({ title, titleEn, steps, storageKey, onClose }: PujaMod
             <div key="done" className={`${styles.stepNext} text-center`} aria-live="polite">
               <p aria-hidden="true" className="text-5xl">🪔</p>
               <p className="mt-4 text-title-1 font-semibold">
-                <span lang="hi" data-bi="hi" className="font-devanagari">पूजा सम्पन्न हुई</span>
-                <span data-bi="sep"> · </span>
                 <span data-bi="en">Puja complete</span>
+                <span data-bi="sep"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">पूजा सम्पन्न हुई</span>
               </p>
               <p lang="sa" className="mt-4 font-devanagari text-title-2 text-saffron-800 dark:text-saffron-300">
                 ॐ शान्तिः शान्तिः शान्तिः
@@ -278,18 +278,18 @@ export function PujaMode({ title, titleEn, steps, storageKey, onClose }: PujaMod
                   className="focus-ring inline-flex min-h-[48px] items-center gap-2 rounded-full border border-dharma-border bg-dharma-card px-5 text-subhead font-semibold"
                 >
                   <RotateCcw className="h-4 w-4" aria-hidden="true" />
-                  <span lang="hi" data-bi="hi" className="font-devanagari">फिर से आरम्भ</span>
-                  <span data-bi="sep"> · </span>
                   <span data-bi="en">Start again</span>
+                  <span data-bi="sep"> · </span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">फिर से आरम्भ</span>
                 </button>
                 <button
                   type="button"
                   onClick={onClose}
                   className="focus-ring inline-flex min-h-[48px] items-center gap-2 rounded-full bg-dharma-saffron px-6 text-subhead font-semibold text-dharma-bg"
                 >
-                  <span lang="hi" data-bi="hi" className="font-devanagari">बंद करें</span>
-                  <span data-bi="sep"> · </span>
                   <span data-bi="en">Close</span>
+                  <span data-bi="sep"> · </span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">बंद करें</span>
                 </button>
               </div>
             </div>
@@ -297,20 +297,20 @@ export function PujaMode({ title, titleEn, steps, storageKey, onClose }: PujaMod
             <div key={index} className={dir === 'next' ? styles.stepNext : styles.stepPrev} aria-live="polite">
               {resumed && (
                 <p className="mb-4 text-footnote text-dharma-muted">
-                  <span lang="hi" data-bi="hi" className="font-devanagari">आप पिछली बार यहीं रुके थे।</span>
+                  <span data-bi="en">You stopped here last time.</span>
                   <span data-bi="sep"> · </span>
-                  <span data-bi="en">You stopped here last time.</span>{' '}
+                  <span lang="hi" data-bi="hi" className="font-devanagari">आप पिछली बार यहीं रुके थे।</span>{' '}
                   <button type="button" onClick={restart} className="focus-ring tap-target font-semibold text-dharma-saffron underline underline-offset-4">
-                    <span lang="hi" data-bi="hi" className="font-devanagari">पहले चरण से</span>
-                    <span data-bi="sep"> · </span>
                     <span data-bi="en">From step 1</span>
+                    <span data-bi="sep"> · </span>
+                    <span lang="hi" data-bi="hi" className="font-devanagari">पहले चरण से</span>
                   </button>
                 </p>
               )}
               <p className="text-caption-1 font-bold uppercase tracking-wider text-dharma-saffron">
-                <span lang="hi" data-bi="hi" className="font-devanagari">चरण {index + 1}</span>
-                <span data-bi="sep"> · </span>
                 <span data-bi="en">Step {index + 1}</span>
+                <span data-bi="sep"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">चरण {index + 1}</span>
               </p>
               <p lang="hi" className="mt-2 font-devanagari text-large-title font-bold leading-snug [overflow-wrap:anywhere]">
                 {step.title}
@@ -337,9 +337,9 @@ export function PujaMode({ title, titleEn, steps, storageKey, onClose }: PujaMod
           className="focus-ring inline-flex min-h-[56px] items-center justify-center gap-1.5 rounded-control border border-dharma-border bg-dharma-bg px-5 text-callout font-semibold disabled:opacity-40"
         >
           <ChevronLeft className="h-5 w-5" aria-hidden="true" />
-          <span lang="hi" data-bi="hi" className="font-devanagari">पीछे</span>
-          <span data-bi="sep"> · </span>
           <span data-bi="en">Back</span>
+          <span data-bi="sep"> · </span>
+          <span lang="hi" data-bi="hi" className="font-devanagari">पीछे</span>
         </button>
         <button
           ref={nextRef}
@@ -349,21 +349,21 @@ export function PujaMode({ title, titleEn, steps, storageKey, onClose }: PujaMod
         >
           {done ? (
             <>
-              <span lang="hi" data-bi="hi" className="font-devanagari">बंद करें</span>
-              <span data-bi="sep"> · </span>
               <span data-bi="en">Close</span>
+              <span data-bi="sep"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">बंद करें</span>
             </>
           ) : index === total - 1 ? (
             <>
-              <span lang="hi" data-bi="hi" className="font-devanagari">सम्पन्न</span>
-              <span data-bi="sep"> · </span>
               <span data-bi="en">Finish</span>
+              <span data-bi="sep"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">सम्पन्न</span>
             </>
           ) : (
             <>
-              <span lang="hi" data-bi="hi" className="font-devanagari">आगे</span>
-              <span data-bi="sep"> · </span>
               <span data-bi="en">Next</span>
+              <span data-bi="sep"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">आगे</span>
               <ChevronRight className="h-5 w-5" aria-hidden="true" />
             </>
           )}

@@ -54,7 +54,7 @@ export function FestivalsOpening() {
   const when = next ? away(next.daysAway) : null;
 
   return (
-    <section aria-labelledby="festivals-coming-heading" className="relative z-10 mx-auto max-w-7xl px-gutter pt-8">
+    <section aria-labelledby="festivals-coming-heading" className="relative z-10 mx-auto max-w-wide px-gutter pt-8">
       <h2 id="festivals-coming-heading" className="sr-only">
         <span data-bi="en">Coming up</span> <span lang="hi" data-bi="hi">आगामी पर्व</span>
       </h2>

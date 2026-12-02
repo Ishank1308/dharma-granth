@@ -303,9 +303,9 @@ export function WisdomClient({ wisdomTopics, wisdomCategories }: { wisdomTopics:
             </div>
             <div className="space-y-2">
               <h3 className="text-base sm:text-lg font-serif font-bold text-dharma-text flex flex-wrap items-center gap-2">
-                <span lang="hi" data-bi="hi" className="font-devanagari">शास्त्रीय मार्गदर्शन एवं संदर्भ सूचना</span>
-                <span data-bi="sep" aria-hidden="true">·</span>
                 <span data-bi="en">Editorial Guide &amp; Contextual Note</span>
+                <span data-bi="sep" aria-hidden="true">·</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">शास्त्रीय मार्गदर्शन एवं संदर्भ सूचना</span>
                 <span className="editorial-meta-pill text-amber-800 dark:text-amber-300 bg-amber-500/10 border-amber-500/20">
                   Editorial Application · Not Scripture
                 </span>

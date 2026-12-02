@@ -271,7 +271,7 @@ export function WisdomOperatingSystem() {
 
       {/* ── Surface 1: QUESTION-FIRST EXPLORATION ──────────────────────────── */}
       {activeSurface === 'questions' && (
-        <section className="max-w-5xl mx-auto py-8 px-4">
+        <section className="max-w-content mx-auto py-8 px-4">
           <div className="text-center max-w-2xl mx-auto mb-8">
             <h2 className="text-2xl sm:text-3xl font-serif font-bold text-stone-900 dark:text-stone-100 mb-2">
               Begin with an Existential Inquiry
@@ -417,7 +417,7 @@ export function WisdomOperatingSystem() {
 
       {/* ── Surface 2: EMOTION-FIRST EXPLORATION ───────────────────────────── */}
       {activeSurface === 'emotions' && (
-        <section className="max-w-5xl mx-auto py-8 px-4">
+        <section className="max-w-content mx-auto py-8 px-4">
           <div className="text-center max-w-2xl mx-auto mb-8">
             <h2 className="text-2xl sm:text-3xl font-serif font-bold text-stone-900 dark:text-stone-100 mb-2">
               Where Is Your Heart Right Now?
@@ -653,7 +653,7 @@ export function WisdomOperatingSystem() {
 
       {/* ── Surface 4: WISDOM JOURNEYS ─────────────────────────────────────── */}
       {activeSurface === 'journeys' && (
-        <section className="max-w-5xl mx-auto py-8 px-4">
+        <section className="max-w-content mx-auto py-8 px-4">
           <div className="text-center max-w-2xl mx-auto mb-8">
             <h2 className="text-2xl sm:text-3xl font-serif font-bold text-stone-900 dark:text-stone-100 mb-2">
               Structured Wisdom Journeys

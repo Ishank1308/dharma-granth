@@ -340,7 +340,7 @@ export function MeditationTimer() {
 
             <div>
               <h4 className="font-serif text-base font-bold text-dharma-text">
-                <span lang="hi" data-bi="hi">सत्र पूर्ण</span><span data-bi="sep"> · </span><span data-bi="en">Session Complete</span>
+                <span data-bi="en">Session Complete</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">सत्र पूर्ण</span>
               </h4>
               <p className="text-xs text-dharma-muted mt-0.5">
                 आपने {minutes} मिनट का ध्यान पूर्ण किया।

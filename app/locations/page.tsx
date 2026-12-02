@@ -228,7 +228,7 @@ export default function LocationsPage() {
       />
 
       {/* ── Content ──────────────────────────────────────────────── */}
-      <section className="mx-auto max-w-7xl px-gutter pt-8 pb-20 relative z-10">
+      <section className="mx-auto max-w-wide px-gutter pt-8 pb-20 relative z-10">
         {/* ── Filter Bar ──────────────────────────────────────────── */}
         <FadeUp>
           <div className="flex flex-wrap gap-2 mb-4" role="group" aria-label="स्थान श्रेणी फ़िल्टर · Location type filter">
@@ -279,9 +279,9 @@ export default function LocationsPage() {
             <div className="flex items-center gap-2 mb-2.5 text-xs font-bold text-dharma-muted">
               <Route className="w-4 h-4 text-teal-700 dark:text-teal-400 shrink-0" aria-hidden="true" />
               <span>
-                <span lang="hi" data-bi="hi" className="font-devanagari">यात्रा-पथ मानचित्र पटल</span>
-                <span data-bi="sep" aria-hidden="true"> · </span>
                 <span data-bi="en">Yatra Circuit Overlays</span>
+                <span data-bi="sep" aria-hidden="true"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">यात्रा-पथ मानचित्र पटल</span>
               </span>
             </div>
             <div
@@ -307,9 +307,9 @@ export default function LocationsPage() {
                         : 'bg-dharma-bg/70 text-dharma-text border-dharma-border hover:border-teal-500/60'
                     }`}
                   >
-                    <span lang="hi" data-bi="hi" className="font-devanagari">{circuit.hi}</span>
-                    <span data-bi="sep" aria-hidden="true"> · </span>
                     <span data-bi="en">{circuit.en}</span>
+                    <span data-bi="sep" aria-hidden="true"> · </span>
+                    <span lang="hi" data-bi="hi" className="font-devanagari">{circuit.hi}</span>
                   </button>
                 );
               })}
@@ -348,9 +348,9 @@ export default function LocationsPage() {
                         </>
                       ) : (
                         <>
-                          <span lang="hi" data-bi="hi" className="font-devanagari">तीर्थ भ्रमण क्रम</span>
-                          <span data-bi="sep" aria-hidden="true"> · </span>
                           <span data-bi="en">Tirtha Tour</span>
+                          <span data-bi="sep" aria-hidden="true"> · </span>
+                          <span lang="hi" data-bi="hi" className="font-devanagari">तीर्थ भ्रमण क्रम</span>
                         </>
                       )}
                     </span>
@@ -762,9 +762,9 @@ export default function LocationsPage() {
                     className="focus-ring inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-gradient-to-r from-teal-700 to-cyan-700 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:opacity-95"
                   >
                     <Compass className="w-4 h-4" aria-hidden="true" />
-                    <span lang="hi" data-bi="hi" className="font-devanagari">तीर्थ भ्रमण आरंभ करें</span>
-                    <span data-bi="sep" aria-hidden="true"> · </span>
                     <span data-bi="en">Start Tirtha Tour</span>
+                    <span data-bi="sep" aria-hidden="true"> · </span>
+                    <span lang="hi" data-bi="hi" className="font-devanagari">तीर्थ भ्रमण आरंभ करें</span>
                   </button>
                 </div>
               </div>

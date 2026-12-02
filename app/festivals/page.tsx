@@ -133,7 +133,7 @@ export default function FestivalsPage() {
       <FestivalsOpening />
 
       {/* Festival Grid */}
-      <section aria-labelledby="festivals-all-heading" className="relative z-10 mx-auto max-w-7xl px-gutter pb-20 pt-14">
+      <section aria-labelledby="festivals-all-heading" className="relative z-10 mx-auto max-w-wide px-gutter pb-20 pt-14">
         <SectionTitle
           id="festivals-all-heading"
           title="The festivals"
@@ -164,9 +164,9 @@ export default function FestivalsPage() {
                   className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border border-dharma-saffron/45 bg-dharma-saffron/12 px-3.5 py-2 text-xs font-semibold text-dharma-saffron transition-colors hover:bg-dharma-saffron/20"
                 >
                   <RotateCcw className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                  <span lang="hi" data-bi="hi" className="font-devanagari">रीसेट करें</span>
-                  <span data-bi="sep" aria-hidden="true">·</span>
                   <span data-bi="en">Reset</span>
+                  <span data-bi="sep" aria-hidden="true">·</span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">रीसेट करें</span>
                 </button>
               )}
             </div>
@@ -214,9 +214,9 @@ export default function FestivalsPage() {
                   : 'border border-dharma-border/80 bg-dharma-bg/65 text-dharma-text hover:border-dharma-saffron/50 hover:text-dharma-saffron'
               }`}
             >
-              <span lang="hi" data-bi="hi" className="font-devanagari">सभी</span>
-              <span data-bi="sep" aria-hidden="true">·</span>
               <span data-bi="en">All</span>
+              <span data-bi="sep" aria-hidden="true">·</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">सभी</span>
               <span className="tabular-nums opacity-85">({festivals.length})</span>
             </button>
 
@@ -265,9 +265,9 @@ export default function FestivalsPage() {
                   >
                     {lens.id === 'all' ? (
                       <>
-                        <span lang="hi" data-bi="hi" className="font-devanagari">{lens.hi}</span>
-                        <span data-bi="sep" aria-hidden="true">·</span>
                         <span data-bi="en">{lens.en}</span>
+                        <span data-bi="sep" aria-hidden="true">·</span>
+                        <span lang="hi" data-bi="hi" className="font-devanagari">{lens.hi}</span>
                       </>
                     ) : (
                       <>
@@ -300,9 +300,9 @@ export default function FestivalsPage() {
               onClick={resetAll}
               className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-dharma-saffron px-4 py-2 text-xs font-semibold text-dharma-bg transition-opacity hover:opacity-90"
             >
-              <span lang="hi" data-bi="hi" className="font-devanagari">सभी पर्व दिखाएँ</span>
-              <span data-bi="sep" aria-hidden="true">·</span>
               <span data-bi="en">Show all festivals</span>
+              <span data-bi="sep" aria-hidden="true">·</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">सभी पर्व दिखाएँ</span>
             </button>
           </div>
         ) : (

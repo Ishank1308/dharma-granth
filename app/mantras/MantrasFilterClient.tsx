@@ -326,9 +326,9 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
             }}
             className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-saffron-700 px-4 py-2 text-xs font-semibold text-white transition hover:bg-saffron-800"
           >
-            <span lang="hi" data-bi="hi" className="font-devanagari">सभी मन्त्र दिखाएँ</span>
-            <span data-bi="sep" aria-hidden="true">·</span>
             <span data-bi="en">Show all mantras</span>
+            <span data-bi="sep" aria-hidden="true">·</span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">सभी मन्त्र दिखाएँ</span>
           </button>
         </div>
       ) : (
@@ -371,9 +371,9 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
                       <span className="inline-flex items-center gap-1 rounded-full border border-saffron-500/30 bg-saffron-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-saffron-800 dark:text-saffron-300">
-                        <span lang="hi" data-bi="hi" className="font-devanagari">{m.categoryLabelHi}</span>
-                        <span data-bi="sep" aria-hidden="true">·</span>
                         <span data-bi="en">{m.categoryLabel}</span>
+                        <span data-bi="sep" aria-hidden="true">·</span>
+                        <span lang="hi" data-bi="hi" className="font-devanagari">{m.categoryLabelHi}</span>
                       </span>
                       <span className="text-xs text-dharma-muted font-medium">
                         {m.sourceCoordinates}
@@ -487,11 +487,11 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                     onClick={() => toggleExpanded(m.slug)}
                     className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border border-saffron-500/35 bg-saffron-500/10 px-4 py-2 text-xs font-bold text-saffron-800 dark:text-saffron-300 transition hover:bg-saffron-500/15"
                   >
+                    <span lang="en" data-bi="en">{isExpanded ? 'Hide Explanation' : 'Detailed Explanation'}</span>
+                    <span data-bi="sep" aria-hidden="true">·</span>
                     <span lang="hi" data-bi="hi" className="font-devanagari">
                       {isExpanded ? 'व्याख्या छिपाएँ' : 'पदच्छेद व विस्तृत व्याख्या देखें'}
                     </span>
-                    <span data-bi="sep" aria-hidden="true">·</span>
-                    <span lang="en" data-bi="en">{isExpanded ? 'Hide Explanation' : 'Detailed Explanation'}</span>
                     {isExpanded ? (
                       <ChevronUp className="h-4 w-4 shrink-0" aria-hidden="true" />
                     ) : (
@@ -571,9 +571,9 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                             <thead className="border-b border-dharma-border bg-dharma-bg/80 text-xs font-bold uppercase tracking-wider text-dharma-muted">
                               <tr>
                                 <th scope="col" className="p-3.5 sm:px-4">
-                                  <span lang="sa" data-bi="hi" className="font-devanagari">पद</span>
-                                  <span data-bi="sep" aria-hidden="true"> (</span>
                                   <span data-bi="en">Sanskrit</span>
+                                  <span data-bi="sep" aria-hidden="true"> (</span>
+                                  <span lang="sa" data-bi="hi" className="font-devanagari">पद</span>
                                   <span data-bi="sep" aria-hidden="true">)</span>
                                 </th>
                                 <th scope="col" className="p-3.5 sm:px-4">IAST</th>
@@ -680,11 +680,11 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                         className="focus-ring inline-flex min-h-[44px] items-center gap-2 rounded-full border border-dharma-border bg-dharma-bg px-4 py-2 text-xs font-semibold text-dharma-muted transition-colors hover:border-saffron-400 hover:text-dharma-text"
                       >
                         <ChevronUp className="h-4 w-4" aria-hidden="true" />
+                        <span lang="en" data-bi="en">Close detailed explanation</span>
+                        <span data-bi="sep" aria-hidden="true">·</span>
                         <span lang="hi" data-bi="hi" className="font-devanagari">
                           व्याख्या छिपाएँ
                         </span>
-                        <span data-bi="sep" aria-hidden="true">·</span>
-                        <span lang="en" data-bi="en">Close detailed explanation</span>
                       </button>
                     </div>
                   </div>

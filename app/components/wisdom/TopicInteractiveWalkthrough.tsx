@@ -484,9 +484,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
           </span>
           <div className="min-w-0">
             <p className="text-[11px] font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-300">
-              <span lang="hi" data-bi="hi">संवादात्मक स्वाध्याय स्टूडियो · संपादकीय अभ्यास</span>
-              <span data-bi="sep"> · </span>
               <span data-bi="en">5-Step Dharmic Inquiry · Editorial Practice</span>
+              <span data-bi="sep"> · </span>
+              <span lang="hi" data-bi="hi">संवादात्मक स्वाध्याय स्टूडियो · संपादकीय अभ्यास</span>
             </p>
             <h2 id="wisdom-studio-heading" className="text-base sm:text-lg font-serif font-bold text-dharma-text truncate">
               <span data-bi="en">{topic.titleEn}</span>
@@ -508,9 +508,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
           >
             <X className="h-4 w-4" aria-hidden="true" />
             <span>
-              <span lang="hi" data-bi="hi">बंद करें</span>
-              <span data-bi="sep"> · </span>
               <span data-bi="en">Close</span>
+              <span data-bi="sep"> · </span>
+              <span lang="hi" data-bi="hi">बंद करें</span>
             </span>
           </button>
         </div>
@@ -553,9 +553,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
                 {step.num}
               </span>
               <span className="truncate leading-snug">
-                <span lang="hi" data-bi="hi" className="font-devanagari">{step.hi}</span>
-                <span data-bi="sep"> · </span>
                 <span data-bi="en">{step.en}</span>
+                <span data-bi="sep"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">{step.hi}</span>
               </span>
             </button>
           );
@@ -576,9 +576,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-300">
               <Heart className="h-4 w-4" aria-hidden="true" />
               <span>
-                01 <span lang="hi" data-bi="hi">संवेदना — अपनी वर्तमान स्थिति को स्वीकारें</span>
+                01 <span data-bi="en">Acknowledge Where You Stand</span>
                 <span data-bi="sep"> · </span>
-                <span data-bi="en">Acknowledge Where You Stand</span>
+                <span lang="hi" data-bi="hi">संवेदना — अपनी वर्तमान स्थिति को स्वीकारें</span>
               </span>
             </div>
 
@@ -614,9 +614,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-300">
                 <Sparkles className="h-4 w-4" aria-hidden="true" />
                 <span>
-                  <span lang="hi" data-bi="hi">शाश्वत आध्यात्मिक आधार</span>
-                  <span data-bi="sep"> · </span>
                   <span data-bi="en">Core Spiritual Ground</span>
+                  <span data-bi="sep"> · </span>
+                  <span lang="hi" data-bi="hi">शाश्वत आध्यात्मिक आधार</span>
                 </span>
               </div>
               <p lang="hi" className="font-devanagari text-sm sm:text-base font-medium text-dharma-text leading-loose">
@@ -635,9 +635,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
                     >
                       {themeHi ? (
                         <>
-                          <span lang="hi" data-bi="hi" className="font-devanagari">{themeHi}</span>
-                          <span data-bi="sep"> · </span>
                           <span data-bi="en">{theme}</span>
+                          <span data-bi="sep"> · </span>
+                          <span lang="hi" data-bi="hi" className="font-devanagari">{themeHi}</span>
                         </>
                       ) : (
                         theme
@@ -657,9 +657,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-300">
                 <BookOpen className="h-4 w-4" aria-hidden="true" />
                 <span>
-                  02 <span lang="hi" data-bi="hi">शास्त्र-दृष्टि — प्रमाणित श्लोक चयन</span>
+                  02 <span data-bi="en">Scriptural Shift</span>
                   <span data-bi="sep"> · </span>
-                  <span data-bi="en">Scriptural Shift</span>
+                  <span lang="hi" data-bi="hi">शास्त्र-दृष्टि — प्रमाणित श्लोक चयन</span>
                 </span>
               </div>
               <span className="text-xs font-mono tabular-nums text-dharma-muted">
@@ -734,9 +734,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
             <div className="rounded-2xl border border-dharma-border bg-dharma-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="space-y-1.5">
                 <p className="text-[11px] font-bold uppercase tracking-wider text-dharma-muted">
-                  <span lang="hi" data-bi="hi">व्यावहारिक दृष्टि (संपादकीय अध्ययन नोट · शास्त्र नहीं)</span>
-                  <span data-bi="sep"> · </span>
                   <span data-bi="en">Practical Takeaway (Editorial Application · Not Scripture)</span>
+                  <span data-bi="sep"> · </span>
+                  <span lang="hi" data-bi="hi">व्यावहारिक दृष्टि (संपादकीय अध्ययन नोट · शास्त्र नहीं)</span>
                 </p>
                 <p lang="hi" className="font-devanagari text-sm text-dharma-text leading-relaxed">
                   {selectedVerse.traditionalContext.commentaryNoteHi ||
@@ -755,9 +755,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
                 className="inline-flex min-h-[44px] shrink-0 items-center justify-center gap-1.5 rounded-xl bg-saffron-700 px-4 py-2.5 text-xs font-bold text-white hover:bg-saffron-800 transition shadow-sm"
               >
                 <span>
-                  <span lang="hi" data-bi="hi">ग्रंथालय में पढ़ें</span>
-                  <span data-bi="sep"> · </span>
                   <span data-bi="en">Read in Reader</span>
+                  <span data-bi="sep"> · </span>
+                  <span lang="hi" data-bi="hi">ग्रंथालय में पढ़ें</span>
                 </span>
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
               </Link>
@@ -772,9 +772,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-300">
                 <Wind className="h-4 w-4" aria-hidden="true" />
                 <span>
-                  03 <span lang="hi" data-bi="hi">श्वास-संतुलन — निर्देशित प्राणायाम लय</span>
+                  03 <span data-bi="en">Calm Breath Pacer</span>
                   <span data-bi="sep"> · </span>
-                  <span data-bi="en">Calm Breath Pacer</span>
+                  <span lang="hi" data-bi="hi">श्वास-संतुलन — निर्देशित प्राणायाम लय</span>
                 </span>
               </div>
 
@@ -789,9 +789,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
                       : 'border-dharma-border bg-dharma-bg text-dharma-text hover:border-saffron-400'
                   }`}
                 >
-                  4-4-6 <span lang="hi" data-bi="hi">संतुलित</span>
+                  4-4-6 <span data-bi="en">Balanced</span>
                   <span data-bi="sep"> · </span>
-                  <span data-bi="en">Balanced</span>
+                  <span lang="hi" data-bi="hi">संतुलित</span>
                 </button>
                 <button
                   type="button"
@@ -803,9 +803,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
                       : 'border-dharma-border bg-dharma-bg text-dharma-text hover:border-saffron-400'
                   }`}
                 >
-                  4-0-6 <span lang="hi" data-bi="hi">सौम्य (बिना कुम्भक)</span>
+                  4-0-6 <span data-bi="en">Gentle</span>
                   <span data-bi="sep"> · </span>
-                  <span data-bi="en">Gentle</span>
+                  <span lang="hi" data-bi="hi">सौम्य (बिना कुम्भक)</span>
                 </button>
               </div>
             </div>
@@ -870,17 +870,17 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
                       {secondsLeft}s
                     </span>
                     <span className="text-xs font-bold text-saffron-700 dark:text-saffron-300 mt-0.5">
-                      <span lang="hi" data-bi="hi" className="font-devanagari">{currentPhase.labelHi}</span>
-                      <span data-bi="sep" aria-hidden="true"> · </span>
                       <span data-bi="en">{currentPhase.labelEn}</span>
+                      <span data-bi="sep" aria-hidden="true"> · </span>
+                      <span lang="hi" data-bi="hi" className="font-devanagari">{currentPhase.labelHi}</span>
                     </span>
                   </div>
                 </div>
                 {reducedMotion && (
                   <p className="mt-1 text-[11px] text-dharma-muted text-center">
-                    <span lang="hi" data-bi="hi">स्थिर चरण संकेतक सक्रिय (कम गति वरीयता)</span>
-                    <span data-bi="sep"> · </span>
                     <span data-bi="en">Static phase indicator active (Reduced Motion)</span>
+                    <span data-bi="sep"> · </span>
+                    <span lang="hi" data-bi="hi">स्थिर चरण संकेतक सक्रिय (कम गति वरीयता)</span>
                   </p>
                 )}
               </div>
@@ -901,9 +901,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
                       >
                         <div className="font-mono tabular-nums font-bold text-dharma-text">{p.seconds}s</div>
                         <div>
-                          <span lang="hi" data-bi="hi" className="font-devanagari">{p.labelHi}</span>
-                          <span data-bi="sep" aria-hidden="true"> · </span>
                           <span data-bi="en">{p.labelEn}</span>
+                          <span data-bi="sep" aria-hidden="true"> · </span>
+                          <span lang="hi" data-bi="hi" className="font-devanagari">{p.labelHi}</span>
                         </div>
                       </div>
                     );
@@ -928,18 +928,18 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
                         <>
                           <Pause className="h-4 w-4" aria-hidden="true" />
                           <span>
-                            <span lang="hi" data-bi="hi">विराम</span>
-                            <span data-bi="sep"> · </span>
                             <span data-bi="en">Pause</span>
+                            <span data-bi="sep"> · </span>
+                            <span lang="hi" data-bi="hi">विराम</span>
                           </span>
                         </>
                       ) : (
                         <>
                           <Play className="h-4 w-4" aria-hidden="true" />
                           <span>
-                            <span lang="hi" data-bi="hi">प्रारंभ करें</span>
-                            <span data-bi="sep"> · </span>
                             <span data-bi="en">Start</span>
+                            <span data-bi="sep"> · </span>
+                            <span lang="hi" data-bi="hi">प्रारंभ करें</span>
                           </span>
                         </>
                       )}
@@ -952,17 +952,17 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
                     >
                       <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
                       <span>
-                        <span lang="hi" data-bi="hi">रीसेट</span>
-                        <span data-bi="sep"> · </span>
                         <span data-bi="en">Reset</span>
+                        <span data-bi="sep"> · </span>
+                        <span lang="hi" data-bi="hi">रीसेट</span>
                       </span>
                     </button>
                   </div>
 
                   <div className="rounded-xl border border-dharma-border bg-dharma-card px-3.5 py-2 text-xs font-semibold text-dharma-text tabular-nums">
-                    <span lang="hi" data-bi="hi">पूर्ण चक्र:</span>
+                    <span data-bi="en">Cycles:</span>
                     <span data-bi="sep"> </span>
-                    <span data-bi="en">Cycles:</span>{' '}
+                    <span lang="hi" data-bi="hi">पूर्ण चक्र:</span>{' '}
                     <strong className="font-mono tabular-nums text-saffron-700 dark:text-saffron-300">{cycles}</strong>
                   </div>
                 </div>
@@ -977,14 +977,14 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div className="space-y-1">
                 <p className="text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-300">
-                  04 <span lang="hi" data-bi="hi">सूक्ष्म अभ्यास — आज के जीवन में प्रयोग</span>
+                  04 <span data-bi="en">Action Checklist</span>
                   <span data-bi="sep"> · </span>
-                  <span data-bi="en">Action Checklist</span>
+                  <span lang="hi" data-bi="hi">सूक्ष्म अभ्यास — आज के जीवन में प्रयोग</span>
                 </p>
                 <p className="text-xs text-dharma-muted">
-                  <span lang="hi" data-bi="hi" className="font-devanagari">संपादकीय अभ्यास · मूल शास्त्र नहीं · आपकी प्रगति इसी उपकरण पर सुरक्षित रहती है।</span>
-                  <span data-bi="sep"> · </span>
                   <span data-bi="en">Editorial Application · Not Scripture · Progress is saved locally on this device.</span>
+                  <span data-bi="sep"> · </span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">संपादकीय अभ्यास · मूल शास्त्र नहीं · आपकी प्रगति इसी उपकरण पर सुरक्षित रहती है।</span>
                 </p>
               </div>
 
@@ -1022,9 +1022,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
                     onClick={resetChecklist}
                     className="min-h-[44px] rounded-xl border border-dharma-border bg-dharma-bg px-3 text-xs font-semibold text-dharma-muted hover:text-dharma-text transition"
                   >
-                    <span lang="hi" data-bi="hi">साफ़ करें</span>
-                    <span data-bi="sep"> · </span>
                     <span data-bi="en">Reset</span>
+                    <span data-bi="sep"> · </span>
+                    <span lang="hi" data-bi="hi">साफ़ करें</span>
                   </button>
                 )}
               </div>
@@ -1075,9 +1075,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
                         <span className="font-mono tabular-nums text-xs text-saffron-700 dark:text-saffron-400 mr-1.5">
                           {String(i + 1).padStart(2, '0')}
                         </span>
-                        <span lang="hi" data-bi="hi" className="font-devanagari">{step.titleHi}</span>
-                        <span data-bi="sep"> · </span>
                         <span data-bi="en">{step.titleEn}</span>
+                        <span data-bi="sep"> · </span>
+                        <span lang="hi" data-bi="hi" className="font-devanagari">{step.titleHi}</span>
                       </span>
                       <span lang="hi" className="block font-devanagari text-xs sm:text-sm text-dharma-text leading-relaxed">
                         {step.bodyHi}
@@ -1099,14 +1099,14 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-300">
-                  05 <span lang="hi" data-bi="hi">आत्म-चिंतन — शांत प्रश्न एवं निजी मनन</span>
+                  05 <span data-bi="en">Self-Inquiry &amp; Private Reflection</span>
                   <span data-bi="sep"> · </span>
-                  <span data-bi="en">Self-Inquiry &amp; Private Reflection</span>
+                  <span lang="hi" data-bi="hi">आत्म-चिंतन — शांत प्रश्न एवं निजी मनन</span>
                 </p>
                 <p className="mt-0.5 text-[11px] text-dharma-muted">
-                  <span lang="hi" data-bi="hi" className="font-devanagari">संपादकीय अभ्यास · मूल शास्त्र नहीं</span>
-                  <span data-bi="sep" aria-hidden="true"> · </span>
                   <span data-bi="en">Editorial Application · Not Scripture</span>
+                  <span data-bi="sep" aria-hidden="true"> · </span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">संपादकीय अभ्यास · मूल शास्त्र नहीं</span>
                 </p>
               </div>
 
@@ -1137,9 +1137,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
 
             <div className="rounded-2xl border border-dharma-border bg-dharma-bg p-5 space-y-3">
               <p className="text-[11px] font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-300">
-                <span lang="hi" data-bi="hi" className="font-devanagari">{selectedQuestion.badgeHi}</span>
-                <span data-bi="sep"> · </span>
                 <span data-bi="en">{selectedQuestion.badgeEn}</span>
+                <span data-bi="sep"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">{selectedQuestion.badgeHi}</span>
               </p>
               <p lang="hi" className="font-devanagari text-base sm:text-lg font-semibold text-dharma-text leading-loose">
                 {selectedQuestion.questionHi}
@@ -1160,15 +1160,15 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
             <div className="space-y-2.5">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <label htmlFor={`wisdom-note-${topic.slug}`} className="text-xs font-bold text-dharma-text">
-                  <span lang="hi" data-bi="hi">निजी आत्म-चिंतन नोट (वैकल्पिक)</span>
-                  <span data-bi="sep"> · </span>
                   <span data-bi="en">Private Reflection Note (Optional)</span>
+                  <span data-bi="sep"> · </span>
+                  <span lang="hi" data-bi="hi">निजी आत्म-चिंतन नोट (वैकल्पिक)</span>
                 </label>
                 {noteSavedAt && (
                   <span className="text-[11px] font-medium text-emerald-700 dark:text-emerald-400">
-                    <span lang="hi" data-bi="hi">इसी उपकरण पर सुरक्षित</span>
-                    <span data-bi="sep"> · </span>
                     <span data-bi="en">Saved on this device</span>
+                    <span data-bi="sep"> · </span>
+                    <span lang="hi" data-bi="hi">इसी उपकरण पर सुरक्षित</span>
                   </span>
                 )}
               </div>
@@ -1185,12 +1185,12 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
               <div className="flex items-start gap-2 rounded-xl border border-dharma-border bg-dharma-bg/60 p-3 text-xs text-dharma-muted">
                 <Lock className="h-4 w-4 shrink-0 text-saffron-700 dark:text-saffron-300 mt-0.5" aria-hidden="true" />
                 <p className="leading-relaxed">
-                  <span lang="hi" data-bi="hi" className="font-devanagari">
-                    गोपनीयता: आपका यह लेखन केवल आपके इसी ब्राउज़र (localStorage) में सुरक्षित रहता है और किसी सर्वर या खाते पर कभी नहीं भेजा जाता।
-                  </span>
-                  <span data-bi="sep"> </span>
                   <span data-bi="en">
                     On-device privacy: Your reflection stays strictly in this browser&apos;s localStorage and is never sent to any server or account.
+                  </span>
+                  <span data-bi="sep"> </span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">
+                    गोपनीयता: आपका यह लेखन केवल आपके इसी ब्राउज़र (localStorage) में सुरक्षित रहता है और किसी सर्वर या खाते पर कभी नहीं भेजा जाता।
                   </span>
                 </p>
               </div>
@@ -1208,9 +1208,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
           >
             <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
             <span>
-              <span lang="hi" data-bi="hi">पिछला चरण</span>
-              <span data-bi="sep"> · </span>
               <span data-bi="en">Previous</span>
+              <span data-bi="sep"> · </span>
+              <span lang="hi" data-bi="hi">पिछला चरण</span>
             </span>
           </button>
 
@@ -1221,9 +1221,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
               className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl bg-saffron-700 px-4 py-2 text-xs font-bold text-white hover:bg-saffron-800 transition shadow-sm"
             >
               <span>
-                <span lang="hi" data-bi="hi">अगला: {STUDIO_STEPS[activeStep + 1].hi}</span>
-                <span data-bi="sep"> · </span>
                 <span data-bi="en">Next: {STUDIO_STEPS[activeStep + 1].en}</span>
+                <span data-bi="sep"> · </span>
+                <span lang="hi" data-bi="hi">अगला: {STUDIO_STEPS[activeStep + 1].hi}</span>
               </span>
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
             </button>
@@ -1235,9 +1235,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
             >
               <Check className="h-3.5 w-3.5" aria-hidden="true" />
               <span>
-                <span lang="hi" data-bi="hi">स्वाध्याय पूर्ण</span>
-                <span data-bi="sep"> · </span>
                 <span data-bi="en">Complete Inquiry</span>
+                <span data-bi="sep"> · </span>
+                <span lang="hi" data-bi="hi">स्वाध्याय पूर्ण</span>
               </span>
             </button>
           )}

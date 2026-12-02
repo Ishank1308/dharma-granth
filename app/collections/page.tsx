@@ -28,7 +28,7 @@ export default function CollectionsPage() {
   // the reader's collections below wait for localStorage.
   const header = (
     <section className="border-b border-dharma-border bg-gradient-to-b from-amber-50/70 via-dharma-card to-dharma-bg py-12 text-dharma-text dark:from-amber-950/20 sm:py-14">
-      <div className="max-w-6xl mx-auto px-6">
+      <div className="max-w-wide mx-auto px-6">
         <PageCover photo="corridor" />
         <FadeUp>
           <p className="text-xs font-semibold uppercase tracking-widest text-saffron-700 dark:text-saffron-400 mb-2">
@@ -56,7 +56,7 @@ export default function CollectionsPage() {
         ये सूचियाँ पहले से बने पृष्ठ खोलती हैं। खाता सर्वर नहीं है। दूसरी ब्राउज़र पर ले जाने के लिए साधना पृष्ठ की बैकअप फ़ाइल उपयोग करें।
       </p>
       <p className="mt-2 text-sm">
-        <Link href="/practice/desk/" className="focus-ring rounded font-semibold text-saffron-800 dark:text-saffron-300 underline underline-offset-2"><span lang="hi" data-bi="hi">अध्ययन-पटल</span><span data-bi="sep"> · </span><span data-bi="en">Backup &amp; restore</span></Link>
+        <Link href="/practice/desk/" className="focus-ring rounded font-semibold text-saffron-800 dark:text-saffron-300 underline underline-offset-2"><span data-bi="en">Backup &amp; restore</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">अध्ययन-पटल</span></Link>
       </p>
       <ul className="mt-4 grid gap-4 md:grid-cols-2">
         {STUDY_PLAYLISTS.map((playlist) => (
@@ -85,7 +85,7 @@ export default function CollectionsPage() {
     return (
       <main className="min-h-screen bg-dharma-bg">
         {header}
-        <div className="max-w-6xl mx-auto px-6 pt-10">{playlists}</div>
+        <div className="max-w-wide mx-auto px-6 pt-10">{playlists}</div>
         <div className="flex min-h-[300px] items-center justify-center" aria-busy="true">
           <div className="h-8 w-8 animate-spin rounded-full border-4 border-saffron-200 border-t-saffron-600" />
         </div>
@@ -131,7 +131,7 @@ export default function CollectionsPage() {
     <main className="min-h-screen bg-dharma-bg">
       {header}
 
-      <div className="max-w-6xl mx-auto px-6 py-10 space-y-10">
+      <div className="max-w-wide mx-auto px-6 py-10 space-y-10">
         {/* First, as in the exported HTML, so nothing above it moves on load. */}
         {playlists}
 

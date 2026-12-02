@@ -40,7 +40,7 @@ export function PageHeader({
 }) {
   const bi = Boolean(titleHi) && titleLang === 'hi';
   return (
-    <header className={`relative mx-auto min-w-0 ${width === 'wide' ? 'max-w-7xl' : 'max-w-content'} px-gutter pb-2 ${cover ? 'pt-6 sm:pt-10' : 'pt-10 sm:pt-16'}`}>
+    <header className={`relative mx-auto min-w-0 ${width === 'wide' ? 'max-w-wide' : 'max-w-content'} px-gutter pb-2 ${cover ? 'pt-6 sm:pt-10' : 'pt-10 sm:pt-16'}`}>
       <div className="aura-header pointer-events-none absolute -top-10 left-1/2 -z-10 h-64 w-[90%] -translate-x-1/2 rounded-full opacity-60 blur-3xl transition-opacity duration-deliberate" aria-hidden="true" />
       {cover}
       <Eyebrow text={eyebrow} hi={eyebrowHi} lang={eyebrowLang} className="eyebrow-capsule" />

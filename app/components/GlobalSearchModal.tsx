@@ -1345,9 +1345,9 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                     </span>
                     <div className="min-w-0">
                       <div className="flex items-center gap-1.5 text-[10px] font-bold text-saffron-800 dark:text-saffron-300">
-                        <span lang="hi" data-bi="hi" className="font-devanagari">त्वरित श्लोक दर्शन</span>
-                        <span data-bi="sep" aria-hidden="true">·</span>
                         <span data-bi="en" className="uppercase tracking-wider">Direct Verse Jump</span>
+                        <span data-bi="sep" aria-hidden="true">·</span>
+                        <span lang="hi" data-bi="hi" className="font-devanagari">त्वरित श्लोक दर्शन</span>
                       </div>
                       <p className="truncate text-sm sm:text-base font-bold text-label-primary group-hover:text-saffron-700 dark:group-hover:text-saffron-300 transition">
                         {verseShortcut.scriptureTitleHi} · अध्याय {verseShortcut.chapter}, श्लोक {verseShortcut.verse}
@@ -1387,9 +1387,9 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                     <div className="min-w-0">
                       <div className="flex items-center gap-1.5">
                         <span className="inline-flex items-center gap-1 text-[10px] font-bold text-saffron-800 dark:text-saffron-300">
-                          <span lang="hi" data-bi="hi" className="font-devanagari">त्वरित प्रवेश</span>
-                          <span data-bi="sep" aria-hidden="true">·</span>
                           <span data-bi="en" className="uppercase tracking-wider">Instant Jump</span>
+                          <span data-bi="sep" aria-hidden="true">·</span>
+                          <span lang="hi" data-bi="hi" className="font-devanagari">त्वरित प्रवेश</span>
                         </span>
                         <span className="rounded-full bg-saffron-100 dark:bg-saffron-900/50 px-2 py-0.5 text-[10px] font-semibold text-saffron-800 dark:text-saffron-300">
                           {typeaheadSuggestion.category}
@@ -1473,9 +1473,9 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                     <h3 className="flex items-center gap-1.5 text-footnote font-semibold text-tint">
                       <Compass className="h-3.5 w-3.5" aria-hidden="true" />
                       <span>
-                        <span lang="hi" data-bi="hi" className="font-devanagari">शास्त्र-सीमा चुनें</span>
-                        <span data-bi="sep"> · </span>
                         <span data-bi="en">Scope Search by Scripture (@)</span>
+                        <span data-bi="sep"> · </span>
+                        <span lang="hi" data-bi="hi" className="font-devanagari">शास्त्र-सीमा चुनें</span>
                       </span>
                     </h3>
                     <span className="text-caption font-mono text-label-tertiary">↑↓ · Tab / Enter</span>
@@ -1531,7 +1531,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                   <div className="flex items-center justify-between px-1">
                     <h3 className="flex items-center gap-1.5 text-footnote font-semibold text-tint">
                       <Sparkles className="h-3.5 w-3.5" />
-                      <span><span lang="hi" data-bi="hi">पवित्र क्रियाएँ</span><span data-bi="sep"> · </span><span data-bi="en">Sacred Commands (/ or &gt;)</span></span>
+                      <span><span data-bi="en">Sacred Commands (/ or &gt;)</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">पवित्र क्रियाएँ</span></span>
                     </h3>
                     <span className="text-caption font-mono text-label-tertiary">Use ↑↓ and Enter</span>
                   </div>
@@ -1585,9 +1585,9 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                     <div className="space-y-1">
                       <p className="text-caption font-mono font-bold text-tint">{activeScope.token} · Active Scripture Scope</p>
                       <h3 className="text-title-3 font-semibold text-label-primary">
-                        <span lang="hi" data-bi="hi" className="font-devanagari">{activeScope.titleHi}</span>
-                        <span data-bi="sep" aria-hidden="true"> · </span>
                         <span data-bi="en">{activeScope.titleEn}</span>
+                        <span data-bi="sep" aria-hidden="true"> · </span>
+                        <span lang="hi" data-bi="hi" className="font-devanagari">{activeScope.titleHi}</span>
                       </h3>
                       <p className="text-footnote text-label-secondary">
                         Type any verse number, Sanskrit word, or Hindi/English theme to search solely within {activeScope.titleEn}.
@@ -1625,9 +1625,9 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                     <div className="mb-2 flex items-center justify-between px-1">
                       <h3 className="flex items-center gap-1.5 text-footnote font-semibold text-tint">
                         <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                        <span lang="hi" data-bi="hi" className="font-devanagari">पवित्र क्रियाएँ</span>
-                        <span data-bi="sep" aria-hidden="true">·</span>
                         <span data-bi="en">Quick Commands</span>
+                        <span data-bi="sep" aria-hidden="true">·</span>
+                        <span lang="hi" data-bi="hi" className="font-devanagari">पवित्र क्रियाएँ</span>
                         <code className="rounded border border-separator bg-fill-quaternary px-1.5 py-0.5 font-mono text-[11px] text-label-secondary">/</code>
                       </h3>
                     </div>
@@ -1654,9 +1654,9 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                     <div className="mb-2 flex items-center justify-between px-1">
                       <h3 className="flex items-center gap-1.5 text-footnote font-semibold text-label-secondary">
                         <Compass className="h-3.5 w-3.5 text-tint" aria-hidden="true" />
-                        <span lang="hi" data-bi="hi" className="font-devanagari">शास्त्र-सीमा</span>
-                        <span data-bi="sep" aria-hidden="true">·</span>
                         <span data-bi="en">Scope by Scripture</span>
+                        <span data-bi="sep" aria-hidden="true">·</span>
+                        <span lang="hi" data-bi="hi" className="font-devanagari">शास्त्र-सीमा</span>
                         <code className="rounded border border-separator bg-fill-quaternary px-1.5 py-0.5 font-mono text-[11px] text-label-secondary">@</code>
                       </h3>
                     </div>
@@ -1681,9 +1681,9 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                       <div className="mb-2 flex items-center justify-between px-1">
                         <h3 id={`${listboxId}-recent`} className="flex items-center gap-1.5 text-footnote font-semibold text-label-secondary">
                           <Clock className="h-3.5 w-3.5 text-tint" aria-hidden="true" />
-                          <span lang="hi" data-bi="hi" className="font-devanagari">हाल की खोज</span>
-                          <span data-bi="sep" aria-hidden="true">·</span>
                           <span data-bi="en">Recent searches</span>
+                          <span data-bi="sep" aria-hidden="true">·</span>
+                          <span lang="hi" data-bi="hi" className="font-devanagari">हाल की खोज</span>
                         </h3>
                         <button
                           type="button"
@@ -1714,9 +1714,9 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                   <section aria-labelledby={`${listboxId}-suggested`}>
                     <h3 id={`${listboxId}-suggested`} className="mb-2 flex items-center gap-1.5 px-1 text-footnote font-semibold text-label-secondary">
                       <Sparkles className="h-3.5 w-3.5 text-tint" aria-hidden="true" />
-                      <span lang="hi" data-bi="hi" className="font-devanagari">सुझाई खोज</span>
-                      <span data-bi="sep" aria-hidden="true">·</span>
                       <span data-bi="en">Try searching</span>
+                      <span data-bi="sep" aria-hidden="true">·</span>
+                      <span lang="hi" data-bi="hi" className="font-devanagari">सुझाई खोज</span>
                     </h3>
                     <ul className="flex flex-wrap gap-2">
                       {SUGGESTED_SEARCHES.map((s) => (
@@ -1736,9 +1736,9 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                   <section aria-labelledby={`${listboxId}-topics`}>
                     <h3 id={`${listboxId}-topics`} className="mb-2 flex items-center gap-1.5 px-1 text-footnote font-semibold text-label-secondary">
                       <Flame className="h-3.5 w-3.5 text-tint" aria-hidden="true" />
-                      <span lang="hi" data-bi="hi" className="font-devanagari">अध्ययन विषय</span>
-                      <span data-bi="sep" aria-hidden="true">·</span>
                       <span data-bi="en">Study topics</span>
+                      <span data-bi="sep" aria-hidden="true">·</span>
+                      <span lang="hi" data-bi="hi" className="font-devanagari">अध्ययन विषय</span>
                     </h3>
                     <ul className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
                       {studyTopics.map((t) => (
@@ -1788,9 +1788,9 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                   )}
                   <HelpCircle className="mx-auto mb-3 h-10 w-10 text-label-tertiary" aria-hidden="true" />
                   <h3 className="text-title-3 font-semibold text-label-primary">
-                    <span lang="hi" data-bi="hi" className="font-devanagari">कोई परिणाम नहीं मिला</span>
-                    <span data-bi="sep" aria-hidden="true"> · </span>
                     <span data-bi="en">{selectedGroup ? 'Nothing in this category' : 'Nothing found'} for “{effectiveTrimmed}”</span>
+                    <span data-bi="sep" aria-hidden="true"> · </span>
+                    <span lang="hi" data-bi="hi" className="font-devanagari">कोई परिणाम नहीं मिला</span>
                   </h3>
                   <ul className="mx-auto mt-3 max-w-md space-y-1 text-left text-footnote text-label-secondary">
                     <li>• You could try part of the verse in Devanagari or Roman letters (“karmanye vadhikaraste”).</li>
@@ -1840,9 +1840,9 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                         <div aria-hidden="true" className="flex items-center justify-between border-b border-separator px-1 pb-1.5">
                           <h3 id={headingId} className="flex items-center gap-2 text-footnote font-semibold text-label-secondary">
                             {groupIcon(group.id)}
-                            <span lang="hi" data-bi="hi" className="font-devanagari">{group.hindiLabel}</span>
-                            <span data-bi="sep" aria-hidden="true">·</span>
                             <span data-bi="en">{group.label}</span>
+                            <span data-bi="sep" aria-hidden="true">·</span>
+                            <span lang="hi" data-bi="hi" className="font-devanagari">{group.hindiLabel}</span>
                           </h3>
                           <span className="font-mono text-caption text-label-tertiary">{items.length}</span>
                         </div>

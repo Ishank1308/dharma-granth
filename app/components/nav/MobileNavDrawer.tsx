@@ -258,11 +258,11 @@ export function MobileNavDrawer({
 
                       <div className="flex flex-col min-w-0">
                         <div className="flex items-center gap-1.5 min-w-0">
-                          <span lang="hi" data-bi="hi" className="truncate font-devanagari text-sm font-bold">{item.label}</span>
-                          <span data-bi="sep" aria-hidden="true" className="hidden min-[380px]:inline text-xs font-normal text-dharma-muted">·</span>
-                          <span data-bi="en" data-bi-lead className="hidden min-[380px]:inline truncate text-xs font-normal text-dharma-muted">
+                          <span data-bi="en" className="truncate text-sm font-bold">
                             {item.labelEn}
                           </span>
+                          <span data-bi="sep" aria-hidden="true" className="hidden min-[380px]:inline text-xs font-normal text-dharma-muted">·</span>
+                          <span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari hidden min-[380px]:inline truncate text-xs font-normal text-dharma-muted">{item.label}</span>
                         </div>
                         <span className="truncate text-[11px] font-normal text-dharma-muted">
                           {item.description}

@@ -49,7 +49,7 @@ export default function AshtavakraHome() {
       {/* 1. Hero */}
       <header data-vt-hero className="scripture-vibe-hero relative isolate overflow-hidden border-b border-dharma-border/60 text-dharma-text">
         <HeroEnvironment />
-        <div className="relative mx-auto max-w-5xl px-6 pb-10 pt-10 sm:py-14">
+        <div className="relative mx-auto max-w-content px-6 pb-10 pt-10 sm:py-14">
           <nav aria-label="Breadcrumb" className="mb-5 text-sm text-dharma-muted">
             <ol className="flex flex-wrap items-center gap-2">
               <li><Link href="/" className="focus-ring hover:text-saffron-700">Home</Link></li>
@@ -82,7 +82,7 @@ export default function AshtavakraHome() {
         </div>
       </header>
 
-      <div className="mx-auto grid max-w-5xl gap-14 px-4 pb-24 sm:px-6">
+      <div className="mx-auto grid max-w-content gap-14 px-4 pb-24 sm:px-6">
         {/* 2. Why read */}
         <section aria-labelledby="why" className="ash-card">
           <h2 id="why" lang="hi" className="font-bold" style={{ fontSize: '1.5rem' }}>अष्टावक्र गीता क्यों पढ़ें?</h2>

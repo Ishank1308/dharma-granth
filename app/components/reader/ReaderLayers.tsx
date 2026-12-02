@@ -296,9 +296,9 @@ export function ReaderLayers({
           <div className="flex flex-wrap items-center gap-2">
             <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-500" aria-hidden="true" />
             <span className="font-semibold text-dharma-text">
-              <span lang="hi" data-bi="hi" className="font-devanagari">विशुद्ध पाठ</span>
-              <span data-bi="sep" aria-hidden="true"> · </span>
               <span data-bi="en">Reading Lite Mode</span>
+              <span data-bi="sep" aria-hidden="true"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">विशुद्ध पाठ</span>
             </span>
             <span className="hidden sm:inline">· Distraction-free scripture focus</span>
           </div>
@@ -307,9 +307,9 @@ export function ReaderLayers({
             onClick={() => onUpdateSetting?.('liteMode', false)}
             className="focus-ring inline-flex min-h-[44px] items-center rounded-lg px-3 font-semibold text-saffron-700 dark:text-saffron-300 hover:underline"
           >
-            <span lang="hi" data-bi="hi" className="font-devanagari">पूर्ण दृश्य</span>
-            <span data-bi="sep" aria-hidden="true"> · </span>
             <span data-bi="en">Exit Lite Mode</span>
+            <span data-bi="sep" aria-hidden="true"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">पूर्ण दृश्य</span>
           </button>
         </div>
       )}
