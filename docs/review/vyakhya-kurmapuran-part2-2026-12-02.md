@@ -1,5 +1,8 @@
 # Kurma Purana व्याख्या: review note (from 51:19, cumulative)
 
+> **Publisher's note (2 Dec, 20:05 UTC):** after this note was written, master gained 883 Kurma व्याख्या for 51:19 to 68:40 from Ishank's other tool (PR #504). As agreed, master's version stays, so this PR's drafts for those keys were dropped. What this PR adds for the main list is **1,397 verses, 68:41 to 90:44** (1,384 high, 13 low: 70:29, 71:38, 74:3, 74:36, 74:69, 78:9, 81:19, 82:38, 82:42, 82:76, 82:90, 84:35, 84:45). Notes below on entries before 68:41 now describe drafts that are not published.
+
+
 **Status:** 2280 of the 2,648 verses still missing on master are ready to publish (51:19 to 90:44), files kpv187 to kpv338. Confidence: 2257 high, 23 low, 0 medium. More parts follow, one run at a time. Master already holds every earlier key (4:1 to 51:18, PR 490), so nothing here overlaps it. Keys are plain `chapter:verse` in kp_miss.json order (indexes 2791 onward).
 
 **How checked:** every entry was drafted from the Sanskrit by one writer and verified by a separate reader against the Sanskrit and the chapter context (speaker, meaning, quoted words, outside quotations, invented detail, theology, caveats, warmth), who set high or low. Every file passed `chkv.sh` again at handover. Files 187 to 264 were written and verified by the earlier Kurma thread; this thread re-checked them, re-verified 259, 260, 265 and 266, and wrote the rest. Because the weekly limit on the larger model ran out on 2 Dec, files 291 onward were written and verified by Sonnet subagents (Ishank chose to continue on Sonnet); the same brief, checks and separate verifier apply.
