@@ -4,10 +4,10 @@ import { libraryLocation } from '@/lib/wisdom-links';
 import { coveredVerses, wisdomTopicsForVerse } from '@/lib/wisdom-verse-topics';
 import { hasVersePages } from '@/lib/verse-paths';
 
-// Gita 2.47 is cited under two topics; each link opens that topic's verse card.
+// Gita 2.47 is cited under several topics; each link opens that topic's verse card.
 const gita = wisdomTopicsForVerse('bhagavadgita', 2, '47');
-assert.equal(gita.length, 2);
-assert.notEqual(gita[0].slug, gita[1].slug);
+assert.ok(gita.length >= 2);
+assert.equal(new Set(gita.map((t) => t.slug)).size, gita.length);
 assert.match(gita[0].href, /^\/wisdom-for-life\/[a-z0-9-]+\/#verse-.+$/);
 
 // A range citation (Gita 2.62–63) is found from both verses.
