@@ -35,6 +35,12 @@ export const FESTIVAL_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   'bhai-dooj': 'dusk', // the river at evening: Yamuna
   'kartik-purnima': 'ganga', // lamps on the Ganga ghats
   'rath-yatra': 'temple',
+  'mauni-amavasya': 'ganga', // the bath at the confluence
+  'ratha-saptami': 'dawn', // the rising sun
+  'ugadi-gudi-padwa': 'cosmos', // the day Brahma made the world
+  'vat-savitri': 'forest', // the forest where Savitri followed Yama
+  'ganga-dussehra': 'kailash', // where Shiva caught the falling river
+  'nag-panchami': 'shiva', // who wears Vasuki
 };
 
 export const CHARACTER_PHOTOS: Readonly<Record<string, CoverPhoto>> = {

@@ -33,6 +33,12 @@ const CATEGORY_EN: Record<string, string> = {
   'भाई-बहन का पर्व': 'Brothers and Sisters',
   'दीपदान का पर्व': 'Festival of Lamps',
   'रथ उत्सव': 'Chariot Festival',
+  'माघ स्नान का पर्व': 'The Magha Bath',
+  'सूर्य उपासना का पर्व': 'Festival of the Sun',
+  'नव संवत्सर का पर्व': 'The New Year',
+  'सावित्री का व्रत': 'The Vow of Savitri',
+  'गंगावतरण का पर्व': 'Descent of the Ganga',
+  'नाग पूजन का पर्व': 'Honouring the Nagas',
 };
 
 type LensId = 'all' | 'vasanta' | 'varsha' | 'sharad' | 'vrata';
