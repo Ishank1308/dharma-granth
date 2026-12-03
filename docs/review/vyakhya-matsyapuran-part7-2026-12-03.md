@@ -1,6 +1,6 @@
 # Matsya Purana व्याख्या: review note (cumulative)
 
-**Status:** 360 verses not yet on master are ready to publish (53:33 to 63:1), files mpv000 to mpv168, out of 3,431 missing in this part (chapters 7 to 99; chapters 100 to 176 and the Sense verses are in part-b/ from another thread). Confidence: 358 high, 2 low, 0 medium. More parts follow, one run at a time. Keys are plain `chapter:verse` (site chapter = adhyaya; chapters 1 to 6 have no verses). Keys already on master (checked at b50481fe) are left out: 2162 in this rebuild.
+**Status:** 720 verses not yet on master are ready to publish (53:33 to 74:11), files mpv000 to mpv192, out of 3,431 missing in this part (chapters 7 to 99; chapters 100 to 176 and the Sense verses are in part-b/ from another thread). Confidence: 710 high, 10 low, 0 medium. More parts follow, one run at a time. Keys are plain `chapter:verse` (site chapter = adhyaya; chapters 1 to 6 have no verses). Keys already on master (checked at b50481fe) are left out: 2162 in this rebuild.
 
 **How checked:** every entry was drafted from the Sanskrit by one writer and verified by a separate reader against the Sanskrit and the chapter (speaker, meaning, quoted words, outside quotations, invented detail, theology, caveats, warmth), who set high or low. Every file passed `chkv.sh` and ran cleanly at handover. Because the larger model had hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for Kurma. The e-text has almost no printed Hindi and few speaker labels, so every entry is translated from the Sanskrit. The two model entries (7:1, 7:2) were written by the lead and verified separately.
 
@@ -8,15 +8,23 @@
 
 - 60:49: Final half-verse is corrupt or truncated; sense given tentatively. Marks end of adhyaya 60.
 - 62:35: STRI: ritual impurity of pregnant, postpartum and ill women; 'नक्तम्' and 'वारयेत्' readings uncertain.
+- 66:14: The Sanskrit words sitanetre and shikhara are unclear; Hindi marks the uncertainty.
+- 67:24: Text of 67:24 is obscure ('निशां पत्ये' unclear); meaning given with stated uncertainty.
+- 68:13: Second half of the verse ('किंतु कल्मषनाशनम्') is syntactically incomplete; the Sun speaks to Kritavirya.
+- 69:60: Corrupt or ambiguous syntax (who was vaishya-born); the editor should check against the printed text.
+- 70:30: Text of this verse is unclear (especially nidhanena); meaning given tentatively; STRI caveat added.
+- 70:58: Syntax unclear and sensitive (sexual context, non-graphic note); meaning tentative; STRI caveat added.
+- 70:59: Ambiguous (58 observances; syntax); sensitive context; STRI caveat added.
+- 73:6: The last phrase 'tribhiḥ kāmārthasiddhaye' is unclear; the text says so.
 
 ## Caveats added
 
-- **HINSA** (6): 55:16, 57:12, 61:3, 61:4, 61:38, 61:52
-- **PHAL** (57): 53:33, 53:36, 53:38, 53:41, 53:44, 53:46, 53:49, 53:52, 53:54, 53:57, 53:63, 53:73, 53:74, 54:25, 54:29, 54:30, 54:31, 55:2, 55:4, 55:30, 55:31, 55:32, 55:33, 56:1, 56:11, 57:25, 57:26, 57:27, 57:28, 58:53, 58:54, 58:55, 58:56, 59:17, 59:18, 59:19, 59:20, 60:12, 60:44, 60:45, 60:46, 60:47, 60:48, 61:41, 61:55, 61:56, 61:57, 62:3, 62:4, 62:6, 62:33, 62:34, 62:36, 62:37, 62:38, 62:39, 63:1
-- **VARNA** (14): 54:20, 54:21, 54:22, 54:23, 54:27, 55:15, 55:19, 57:6, 58:11, 58:12, 60:30, 60:42, 61:47, 61:48
-- **STRI** (13): 55:31, 57:27, 61:24, 61:26, 61:28, 61:29, 61:30, 61:31, 62:7, 62:8, 62:20, 62:35, 62:38
-- **NARAK** (1): 55:33
-- **NINDA** (2): 55:29, 57:6
+- **HINSA** (12): 55:16, 57:12, 61:3, 61:4, 61:38, 61:52, 70:26, 70:27, 72:11, 72:12, 72:13, 72:14
+- **PHAL** (125): 53:33, 53:36, 53:38, 53:41, 53:44, 53:46, 53:49, 53:52, 53:54, 53:57, 53:63, 53:73, 53:74, 54:25, 54:29, 54:30, 54:31, 55:2, 55:4, 55:30, 55:31, 55:32, 55:33, 56:1, 56:11, 57:25, 57:26, 57:27, 57:28, 58:53, 58:54, 58:55, 58:56, 59:17, 59:18, 59:19, 59:20, 60:12, 60:44, 60:45, 60:46, 60:47, 60:48, 61:41, 61:55, 61:56, 61:57, 62:3, 62:4, 62:6, 62:33, 62:34, 62:36, 62:37, 62:38, 62:39, 63:1, 63:26, 63:27, 63:28, 63:29, 64:13, 64:23, 64:24, 64:25, 64:26, 64:27, 64:28, 65:1, 65:2, 65:3, 65:4, 65:5, 65:6, 65:7, 66:3, 66:16, 66:17, 66:18, 66:19, 67:22, 67:23, 67:25, 68:37, 68:38, 68:40, 68:42, 69:17, 69:18, 69:20, 69:55, 69:57, 69:58, 69:59, 69:61, 69:62, 69:63, 69:64, 70:22, 70:23, 70:33, 70:43, 70:47, 70:51, 70:52, 70:53, 70:54, 70:62, 70:63, 70:64, 71:4, 71:19, 71:20, 72:17, 72:22, 72:39, 72:41, 72:42, 72:43, 72:44, 72:45, 73:5, 73:11, 74:2, 74:4
+- **VARNA** (31): 54:20, 54:21, 54:22, 54:23, 54:27, 55:15, 55:19, 57:6, 58:11, 58:12, 60:30, 60:42, 61:47, 61:48, 63:12, 64:14, 68:31, 69:32, 70:31, 70:42, 70:48, 70:54, 70:55, 70:56, 71:15, 72:19, 72:20, 72:21, 72:22, 72:28, 72:35
+- **STRI** (60): 55:31, 57:27, 61:24, 61:26, 61:28, 61:29, 61:30, 61:31, 62:7, 62:8, 62:20, 62:35, 62:38, 63:28, 64:25, 64:28, 66:17, 68:25, 69:59, 70:1, 70:6, 70:7, 70:12, 70:15, 70:16, 70:17, 70:18, 70:19, 70:20, 70:21, 70:22, 70:25, 70:27, 70:28, 70:30, 70:32, 70:33, 70:34, 70:35, 70:36, 70:37, 70:38, 70:39, 70:40, 70:41, 70:42, 70:43, 70:44, 70:45, 70:46, 70:47, 70:52, 70:53, 70:56, 70:57, 70:58, 70:59, 70:60, 70:61, 71:19
+- **NARAK** (2): 55:33, 69:63
+- **NINDA** (3): 55:29, 57:6, 69:34
 
 ## Other entries with a review note
 
@@ -218,3 +226,197 @@
 - 62:38: PHAL, STRI: maiden and widow explicitly included.
 - 62:39: PHAL; closing verse of adhyaya 62; 'इन्द्रवाससंस्थः' reading unclear.
 - 63:1: PHAL: the vrata is called sin-destroying; first verse of adhyaya 63.
+- 63:4: Names of limbs in the Devi's image-worship; kept non-graphic.
+- 63:5: Body-part worship names, one rare word (कन्दराम्) unclear; kept non-graphic.
+- 63:7: The repeated 'bhruvau' may be a copy variant or a separate step.
+- 63:9: Body-part worship names; kept non-graphic.
+- 63:10: Body-part worship names; kept non-graphic.
+- 63:12: Ritual feeding restricted to a dvija couple; varna caveat added.
+- 63:15: Dietary abstentions are traditional; not binding.
+- 63:17: 'Makshika' is ambiguous (honey would repeat the Vaishakha item); sense of the list is still clear.
+- 63:19: Several food names are archaic; identifications are uncertain.
+- 63:20: Archaic food names; identification uncertain.
+- 63:22: Panchagavya consumption is a traditional rite.
+- 63:26: Phala-shruti: freedom from all sins.
+- 63:27: Phala-shruti with exaggerated numbers.
+- 63:28: Phala-shruti; statements about women (kumari, widow); caveats added.
+- 63:29: Closing phala-shruti of the chapter.
+- 64:1: First verse of the chapter; chapter heading in the Sanskrit ignored.
+- 64:4: Last line of the verse (the word 'haram') is unclear in context.
+- 64:6: Body-part worship names; kept non-graphic.
+- 64:7: Body-part worship names; kept non-graphic.
+- 64:13: Phala-shruti with 'thousand years' in Shivaloka.
+- 64:14: Gift to a dvija; varna caveat added.
+- 64:16: The list has no verb; connection with the earlier giving is inferred. 'Gosrngodaka' preparation unclear.
+- 64:17: List of herbal waters; some items cannot be identified with certainty.
+- 64:21: Sarjika is not securely identifiable; kept uncertain in the text.
+- 64:24: Merit promise; PHAL caveat added.
+- 64:25: Statement about women (kumari, vidhava); STRI and PHAL caveats added.
+- 64:28: Closing verse; woman's merit promise including widows; STRI and PHAL caveats added.
+- 65:5: Second half of the Sanskrit is compressed; Hindi follows the plain sense.
+- 66:3: Phala claim (Sarasvati pleased by recital alone); PHAL caveat added.
+- 66:16: Merit promise; PHAL caveat added.
+- 66:17: Woman's merit promise; STRI and PHAL caveats added.
+- 66:18: Half-verse; large number of kalpas is a traditional figure; PHAL caveat added.
+- 67:2: Traditional astrological belief about eclipses; no modern claim made.
+- 67:7: The identity of rajadanta is uncertain; Hindi marks the uncertainty.
+- 67:9: Chapter 67 speaker is not stated; ritual procedure for the lunar-eclipse bath.
+- 67:12: The verse does not name the deity; Nirriti association is traditional, stated cautiously.
+- 67:18: Ritual procedure; Vedic mantras, gift of a cow and clothes to brahmins described as tradition, not instruction.
+- 67:19: Pada 'करकान्वितान्' is uncertain and how the five gems accompany the mantras is unclear; the text says so and names no specific gems.
+- 67:22: Phala-shruti: freedom from graha affliction and loss of kin promised for the eclipse bath.
+- 67:23: Phala-shruti promising supreme attainment; also the sun-eclipse instruction begins here.
+- 67:25: Closing phala-shruti of chapter 67 (hearing/narrating the rite).
+- 68:1: Heading 'मत्स्य-पुराण ६८' ignored; speaker of this question is not stated.
+- 68:2: Karma-phala doctrine about suffering; reader told not to read it as blame.
+- 68:7: The count 'twenty-fifth Krita yuga' follows the Purana's own yuga reckoning; not explained further.
+- 68:9: Curse of Chyavana and death of sons; cause not stated in the verse.
+- 68:11: Fasting is described as the tradition's practice; not an instruction to harm the body.
+- 68:14: Ambiguity about 'seventh month' (pregnancy or infant age) noted in text.
+- 68:15: Astrological timing rules; presented as the tradition's procedure.
+- 68:17: Name of the Sun's saptarcha hymn not given in the verse.
+- 68:22: Panchagavya and herbs are as in the tradition; the specific 'solar tirtha' is not named.
+- 68:24: The mantras are not named; likely the saptarcha already mentioned, but uncertain.
+- 68:25: Seven women 'with unblemished limbs'; caveat added so it is not read as devaluing disabled persons.
+- 68:26: Abhisheka mantra for child and mother begins; formula marker 'एते ऽभिषेकमन्त्राः' merged in the verse.
+- 68:28: Mention of bala-grahas (child-afflicting powers): traditional belief, neutral reading; 'मा' negation noted.
+- 68:29: Rite details; the sevenfold group is read as the seven women of 68:25.
+- 68:30: Gift of a golden image of Dharmaraja to the guru; ritual detail.
+- 68:31: Dakshina and feeding rules for Brahmins; ritual detail; VARNA caveat added.
+- 68:35: Gift of a Kapila cow; ritual detail.
+- 68:36: Prescribes a rite against omens and bad dreams; read as the tradition's practice, not a guarantee.
+- 68:37: Ritual timing rule; claim of not 'sinking' is the tradition's belief; PHAL added.
+- 68:38: Phala-shruti with an example of a ruler of 10,000 years; PHAL added.
+- 68:40: Promises of benefit (phala-shruti); PHAL added.
+- 68:41: Names Surya, Agni, Shiva and Vishnu as givers of four boons; no ranking intended.
+- 68:42: Phala-shruti and colophon-like close of ch. 68; PHAL added.
+- 69:1: Chapter heading in the data was ignored; opens the Bhimadvadashi chapter.
+- 69:2: Brahma's question to Shiva; speaker inferred from 69:1 and 69:4.
+- 69:3: The grammar of 'किमज्ञातम्' is open to two readings and 'अधोक्षज' is a vocative for Mahadeva; the request itself is clear.
+- 69:5: Cosmic time-measures (kalpa, manvantara); read in general terms.
+- 69:6: Names Vaivasvata manvantara and the 28th Dvapara; counts as given in the text.
+- 69:7: Vishnu called Mahadeva; Puranic view that Shiva and Vishnu are both honoured.
+- 69:12: Subject corrected: Krishna, asked by Bhima, reveals the secret (see 69:13, 69:17); the grammar at the start is loose.
+- 69:14: Etymology of Vrikodara as the Puranic text gives it.
+- 69:16: Fasting by one unable to fast; no pressure to fast intended.
+- 69:17: Phala-shruti of the Bhimadvadashi vrata; PHAL added.
+- 69:18: Superlative praise of the vrata; PHAL added.
+- 69:19: Krishna speaks to Bhima; the 'you' in the verse is Bhima. No pressure to fast intended.
+- 69:20: Promise of reaching Vishnu's supreme abode; PHAL added.
+- 69:21: Start of the Bhimadvadashi rite; ritual procedure.
+- 69:23: Limb-worship mantra sequence; the verse's syntax is loose, so the general sense is given.
+- 69:24: Limb-worship names include a brief reference to the generative organ; treated neutrally.
+- 69:25: Names goddess-powers (Devi, Shanti, Lakshmi, Shri); limb-worship concluded.
+- 69:26: Names of powers (pushti, tushti, dhrishti, hrishti) and Garuda; the names are only listed.
+- 69:27: Offering to Shiva and Vinayaka within a Vishnu vrata; mutual respect among deities.
+- 69:30: Surrender-mantra spoken by the votary; quoted first person is the mantra's.
+- 69:31: Ekadashi fast and night vigil; not a binding instruction, health caution added in text.
+- 69:32: Brahmin feeding at the vrata's conclusion; VARNA caveat added; the vocative is the votary's address to Vishnu in the vow.
+- 69:34: Mentions avoiding pashandas; NINDA caveat added.
+- 69:38: Elaborate ritual; hole-pot detail unclear in the Sanskrit; reader told it is not an instruction.
+- 69:40: Technical term yonivaktra (kunda shape) noted briefly; no further detail.
+- 69:41: Nishpava measure uncertain.
+- 69:44: Meaning of arishta-varga unclear; stated as such.
+- 69:47: Verse is split mid-sentence; continues in 69:48.
+- 69:48: Sentence continues from 69:47; gift of cows is ritual dana, not an instruction.
+- 69:50: Dietary restraint described; reader told it is not a rule for today.
+- 69:55: Phala-shruti: prosperity promised.
+- 69:57: Phala-shruti: removal of all sins promised.
+- 69:58: Phala-shruti: destruction of sins and Indra-hood promised.
+- 69:59: Verse is elliptical; sense (Urvashi, earlier a courtesan and an Abhira girl, rose through the vrata) is clear. Phala-shruti and women/courtesan caveats added.
+- 69:61: Phala-shruti: solar legend attached to the vrata.
+- 69:62: Phala-shruti: fruit beyond telling.
+- 69:63: Phala-shruti and hell reference: ancestors lifted from naraka.
+- 69:64: Phala-shruti; the main verb of the sentence is unclear in the Sanskrit.
+- 69:65: Closing verse of adhyaya 69.
+- 70:1: Chapter opening verse (heading ignored); question concerns courtesans (panya-stri); STRI caveat added.
+- 70:4: Description of a spring revel with drinking; kept brief and neutral.
+- 70:5: Description of Samba's beauty; no caveat needed.
+- 70:6: Brief non-graphic mention of desire; STRI caveat added.
+- 70:7: A curse spoken against women in the narrative; STRI caveat added.
+- 70:9: The word 'samudrat' is ambiguous in syntax.
+- 70:12: Abduction and servitude of women described; STRI caveat added; read with compassion.
+- 70:15: Prophecy about Krishna's wives after his departure; STRI caveat added.
+- 70:16: The sentence runs on from the previous verse; the women are the subject. STRI caveat added.
+- 70:17: Violence against women in the story (force); STRI caveat added.
+- 70:18: The women address a sage named only in the previous verse's context; STRI caveat added.
+- 70:19: The verse introduces teaching on courtesans' dharma; STRI caveat added.
+- 70:20: Dalbhya begins recalling the past of the women; STRI caveat added.
+- 70:21: Apsaras are called Agni's daughters here; STRI caveat added.
+- 70:22: Boon and curse; gift of two beds as expiation; STRI and PHAL caveats added.
+- 70:23: Promise of a future-birth result; PHAL caveat added.
+- 70:25: Colophon of the curse story; STRI caveat added.
+- 70:26: War of gods and asuras recalled; HINSA caveat added.
+- 70:27: Women taken in war, some by force; speaker 'deveśa' presumably Indra but unnamed. STRI and HINSA caveats added.
+- 70:28: Sensitive: prescribes courtesan's role to war-widowed women; STRI caveat added.
+- 70:31: Gifts on holy days; obedience to brahmins' words; VARNA caveat added.
+- 70:32: Instruction to the women to follow vows without hesitation; STRI caveat added.
+- 70:33: The word 'yatha' is read as 'vatha' (or); meaning is clear. PHAL and STRI caveats added.
+- 70:34: Vrata procedure with Kamadeva worship; STRI caveat added.
+- 70:35: Limb-by-limb worship of Kamadeva (non-graphic note); kiitam probably a slip for katim. STRI caveat added.
+- 70:36: Continuation of limb-worship (non-graphic note); STRI caveat added.
+- 70:37: Vaikuntham read as vai kantham (throat); worship of limbs; STRI caveat added.
+- 70:38: Conclusion of limb-worship; STRI caveat added.
+- 70:39: Mantra naming Shiva and Vishnu attributes together; STRI caveat added.
+- 70:40: Salutations to Narayana as Kamadeva with Shanti, Priti, Rati, Shri; STRI caveat added.
+- 70:41: End of mantra list; offerings; STRI caveat added.
+- 70:42: Qualifications of the brahmin recipient incl. physical wholeness; VARNA and STRI caveats added.
+- 70:43: Gift of rice and ghee to a brahmin with the formula 'Madhava be pleased'; PHAL and STRI caveats added.
+- 70:44: Sensitive: sexual-ritual context (non-graphic note); STRI caveat added.
+- 70:45: Sensitive: erotic ritual instruction in the courtesans' vrata (non-graphic note); STRI caveat added.
+- 70:46: Duration of the vow: Sundays for thirteen months; STRI caveat added.
+- 70:47: Concluding gift of a bed in the thirteenth month; STRI and PHAL caveats added.
+- 70:48: Items given with the bed; VARNA caveat added (gift to brahmin).
+- 70:49: Object of the adorning is inferred from the next verse (Kamadeva image with consort); the earlier draft took it as the brahmin couple. Ritual description only.
+- 70:50: Image of Kamadeva and consort on jaggery pot; ritual description only.
+- 70:51: Gift of a milch cow with mantra; PHAL caveat added.
+- 70:52: Mantra for the gift; PHAL and STRI caveats added.
+- 70:53: Second half of the mantra; PHAL and STRI caveats added.
+- 70:54: Brahmin recites a Vedic formula on receiving the gift; VARNA and PHAL caveats added.
+- 70:55: Dismissal and delivery of the gifts to the brahmin's house; VARNA caveat added.
+- 70:56: Sensitive: erotic-ritual conduct toward brahmin guests (non-graphic note); STRI and VARNA caveats added.
+- 70:57: Who is 'away' (proshita) is not stated; sensitive context; STRI caveat added.
+- 70:60: Conclusion of the teaching to courtesans; STRI caveat added.
+- 70:61: Closing verse linking to Indra's earlier teaching; STRI caveat added.
+- 70:62: Phala-shruti addressed to women of a vrata given in a chapter on courtesans; PHAL added.
+- 70:63: Phala-shruti (reaching Vishnu's world); PHAL added.
+- 70:64: Closing of ch. 70; the teacher (tapodhana) is not named in the verse; PHAL for the vehicle-journey promise.
+- 71:1: Sensitive: adultery and atonement; the speaker of the question is not named in the verse.
+- 71:4: Phala-shruti (all desires, gifts for hundreds of kalpas); PHAL added.
+- 71:6: The prayer is in the worshipper's own first person; kept inside the account of the mantra.
+- 71:11: The 'four' (chatushtaya) is unspecified; read as probably four months (Chaturmasya), stated as uncertain.
+- 71:12: Ritual gift of a bed; kept as tradition, not a present instruction.
+- 71:13: Ritual gift description; tradition, not a present instruction.
+- 71:15: Recipient described by varna and bodily criteria; VARNA added.
+- 71:19: Promise concerning widowhood and separation; PHAL and STRI added; the verse must not be read as blaming widows.
+- 71:20: Phala-shruti with vast kalpa counts; PHAL added; closes ch. 71.
+- 72:1: Speaker of the opening is not named; the audience is addressed as pitamaha.
+- 72:5: In the verse Pippalada addresses Yudhishthira as 'bhadra'; the speaker's 'I' is reported, not used in the commentator's own voice.
+- 72:9: In the verse Virochana says 'me' (mām, me); quoted, not used in the commentator's voice.
+- 72:11: Retelling of the Daksha-yajna destruction; HINSA added.
+- 72:12: Cosmic-destruction imagery of Shiva's wrath; HINSA added.
+- 72:13: Veerabhadra and the destruction of Daksha's sacrifice; HINSA added.
+- 72:14: Shiva speaker inferred from context; HINSA added for the 'burning of the world' imagery.
+- 72:17: Phala-shruti (beauty, health, lordship); PHAL added; day identified by tradition as Tuesday-chaturthi.
+- 72:18: Speaker (Shukra) addresses Virochana as 'rajan'.
+- 72:19: Mentions a shudra performing the worship; VARNA added; read as tradition, not as ranking.
+- 72:20: Etymological aside; VARNA added because the cause is a shudra's rite; the verse praises the effect and does not rank persons.
+- 72:21: Etymology of Virochana given in the verse; VARNA added for the shudra-vrata reference.
+- 72:22: Closing exclamation with kaimutika argument; PHAL and VARNA added.
+- 72:23: Compressed syntax; who is reviled and the prior-birth context come from verses 72:19-22.
+- 72:28: Varna-based difference in mantra practice (mantra for others, silent remembrance for a Shudra); VARNA caveat added.
+- 72:33: Text of the first half is slightly corrupt (suraiḥ for khuraiḥ?, saptāmbara unclear); the explanation says so.
+- 72:35: Recipient described as a self-controlled dvija/Brahmin; VARNA caveat added.
+- 72:39: Promise of imperishable merit (akshaya); PHAL caveat added.
+- 72:41: Introduces the promised merit of the vrata; PHAL caveat added.
+- 72:42: Phala-shruti: beauty, fortune, rule of seven continents; PHAL caveat added.
+- 72:43: Long-term heaven promise (Rudraloka); PHAL caveat added.
+- 72:44: Closes Shukra-Virochana story and turns to Pippalada addressing Yudhishthira; PHAL caveat added.
+- 72:45: Closing phala-shruti of the chapter (listening with undivided mind); PHAL caveat added.
+- 73:1: 'Pratishukra' is unclear; speaker not named.
+- 73:5: All desires and Vishnuloka promised; PHAL caveat added.
+- 73:10: Astrological belief about 'cruel planets' presented as tradition.
+- 73:11: Promise of all desires; PHAL caveat added.
+- 74:2: Merit/sin-removal claims for the Saptami vratas; PHAL caveat added.
+- 74:3: 'Mandara' plant identity uncertain.
+- 74:4: Endless-merit claim; PHAL caveat added.
