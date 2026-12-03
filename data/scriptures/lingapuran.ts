@@ -19,6 +19,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'नमो रुद्राय हरये ब्रह्मणे परमात्मने प्रधानपुरुषेशाय सर्गस्थित्यन्तकारिणे',
           transliteration: 'namo rudrāya haraye brahmaṇe paramātmane pradhānapuruṣeśāya sargasthityantakāriṇe',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -26,6 +27,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'नारदो ऽभ्यर्च्य शैलेशे शङ्करं सङ्गमेश्वरे हिरण्यगर्भे स्वर्लीने ह्य् अविमुक्ते महालये',
           transliteration: 'nārado \'bhyarcya śaileśe śaṅkaraṃ saṅgameśvare hiraṇyagarbhe svarlīne hy avimukte mahālaye',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -33,6 +35,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'रौद्रे गोप्रेक्षके चैव श्रेष्ठे पाशुपते तथा विघ्नेश्वरे च केदारे तथा गोमायुकेश्वरे',
           transliteration: 'raudre goprekṣake caiva śreṣṭhe pāśupate tathā vighneśvare ca kedāre tathā gomāyukeśvare',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -40,6 +43,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'हिरण्यगर्भे चन्द्रेशे ईशान्ये च त्रिविष्टपे शुक्रेश्वरे यथान्यायं नैमिषं प्रययौ मुनिः',
           transliteration: 'hiraṇyagarbhe candreśe īśānye ca triviṣṭape śukreśvare yathānyāyaṃ naimiṣaṃ prayayau muniḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -47,6 +51,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'नैमिषेयास्तदा दृष्ट्वा नारदं हृष्टमानसाः समभ्यर्च्यासनं तस्मै तद्योग्यं समकल्पयन्',
           transliteration: 'naimiṣeyāstadā dṛṣṭvā nāradaṃ hṛṣṭamānasāḥ samabhyarcyāsanaṃ tasmai tadyogyaṃ samakalpayan',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -54,6 +59,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'सो ऽपि हृष्टो मुनिवरैर् दत्तं भेजे तदासनम् सम्पूज्यमानो मुनिभिः सुखासीनो वरासने',
           transliteration: 'so \'pi hṛṣṭo munivarair dattaṃ bheje tadāsanam sampūjyamāno munibhiḥ sukhāsīno varāsane',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -61,6 +67,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'चक्रे कथां विचित्रार्थां लिङ्गमाहात्म्यमाश्रिताम् एतस्मिन्नेवकाले तु सूतः पौराणिकः स्वयम्',
           transliteration: 'cakre kathāṃ vicitrārthāṃ liṅgamāhātmyamāśritām etasminnevakāle tu sūtaḥ paurāṇikaḥ svayam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -68,6 +75,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'जगाम नैमिषं धीमान् प्रणामार्थं तपस्विनाम् तस्मै साम च पूजां च यथावच्चक्रिरे तदा',
           transliteration: 'jagāma naimiṣaṃ dhīmān praṇāmārthaṃ tapasvinām tasmai sāma ca pūjāṃ ca yathāvaccakrire tadā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -75,6 +83,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'नैमिषेयास्तु शिष्याय कृष्णद्वैपायनस्य तु अथ तेषां पुराणस्य शुश्रूषा समपद्यत',
           transliteration: 'naimiṣeyāstu śiṣyāya kṛṣṇadvaipāyanasya tu atha teṣāṃ purāṇasya śuśrūṣā samapadyata',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -82,6 +91,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'दृष्ट्वा तम् अतिविश्वस्तं विद्वांसं रोमहर्षणम् अपृच्छंश्च ततः सूतम् ऋषिं सर्वे तपोधनाः',
           transliteration: 'dṛṣṭvā tam ativiśvastaṃ vidvāṃsaṃ romaharṣaṇam apṛcchaṃśca tataḥ sūtam ṛṣiṃ sarve tapodhanāḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -89,6 +99,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'पुराणसंहितां पुण्यां लिङ्गमाहात्म्यसंयुताम् नैमिषेया ऊचुः त्वया सूत महाबुद्धे कृष्णद्वैपायनो मुनिः',
           transliteration: 'purāṇasaṃhitāṃ puṇyāṃ liṅgamāhātmyasaṃyutām naimiṣeyā ūcuḥ tvayā sūta mahābuddhe kṛṣṇadvaipāyano muniḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -96,6 +107,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'उपासितः पुराणार्थं लब्धा तस्माच्च संहिता तस्माद्भवन्तं पृच्छामः सूत पौराणिकोत्तमम्',
           transliteration: 'upāsitaḥ purāṇārthaṃ labdhā tasmācca saṃhitā tasmādbhavantaṃ pṛcchāmaḥ sūta paurāṇikottamam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -103,6 +115,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'पुराणसंहितां दिव्यां लिङ्गमाहात्म्यसंयुताम् नारदो ऽप्यस्य देवस्य रुद्रस्य परमात्मनः',
           transliteration: 'purāṇasaṃhitāṃ divyāṃ liṅgamāhātmyasaṃyutām nārado \'pyasya devasya rudrasya paramātmanaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -110,6 +123,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'क्षेत्राण्यासाद्य चाभ्यर्च्य लिङ्गानि मुनिपुङ्गवः इह संनिहितः श्रीमान् नारदो ब्रह्मणः सुतः',
           transliteration: 'kṣetrāṇyāsādya cābhyarcya liṅgāni munipuṅgavaḥ iha saṃnihitaḥ śrīmān nārado brahmaṇaḥ sutaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -117,6 +131,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'भवभक्तो भवांश्चैव वयं वै नारदस्तथा अस्याग्रतो मुनेः पुण्यं पुराणं वक्तुमर्हसि',
           transliteration: 'bhavabhakto bhavāṃścaiva vayaṃ vai nāradastathā asyāgrato muneḥ puṇyaṃ purāṇaṃ vaktumarhasi',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -124,6 +139,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'सफलं साधितं सर्वं भवता विदितं भवेत् एवमुक्तः स हृष्टात्मा सूतः पौराणिकोत्तमः',
           transliteration: 'saphalaṃ sādhitaṃ sarvaṃ bhavatā viditaṃ bhavet evamuktaḥ sa hṛṣṭātmā sūtaḥ paurāṇikottamaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -131,6 +147,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'अभिवाद्याग्रतो धीमान् नारदं ब्रह्मणः सुतम् नैमिषेयांश्च पुण्यात्मा पुराणं व्याजहार सः',
           transliteration: 'abhivādyāgrato dhīmān nāradaṃ brahmaṇaḥ sutam naimiṣeyāṃśca puṇyātmā purāṇaṃ vyājahāra saḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -138,6 +155,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'सूत उवाच नमस्कृत्य महादेवं ब्रह्माणं च जनार्दनम् मुनीश्वरं तथा व्यासं वक्तुं लिङ्गं स्मराम्यहम्',
           transliteration: 'sūta uvāca namaskṛtya mahādevaṃ brahmāṇaṃ ca janārdanam munīśvaraṃ tathā vyāsaṃ vaktuṃ liṅgaṃ smarāmyaham',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -145,6 +163,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'शब्दं ब्रह्मतनुं साक्षाच् छब्दब्रह्मप्रकाशकम् वर्णावयवम् अव्यक्तलक्षणं बहुधा स्थितम्',
           transliteration: 'śabdaṃ brahmatanuṃ sākṣāc chabdabrahmaprakāśakam varṇāvayavam avyaktalakṣaṇaṃ bahudhā sthitam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -152,6 +171,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'अकारोकारमकारं स्थूलं सूक्ष्मं परात्परम् ओङ्काररूपम् ऋग्वक्त्रं समजिह्वासमन्वितम्',
           transliteration: 'akārokāramakāraṃ sthūlaṃ sūkṣmaṃ parātparam oṅkārarūpam ṛgvaktraṃ samajihvāsamanvitam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -159,6 +179,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'यजुर्वेदमहाग्रीवम् अथर्वहृदयं विभुम् प्रधानपुरुषातीतं प्रलयोत्पत्तिवर्जितम्',
           transliteration: 'yajurvedamahāgrīvam atharvahṛdayaṃ vibhum pradhānapuruṣātītaṃ pralayotpattivarjitam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -166,6 +187,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'तमसा कालरुद्राख्यं रजसा कनकाण्डजम् सत्त्वेन सर्वगं विष्णुं निर्गुणत्वे महेश्वरम्',
           transliteration: 'tamasā kālarudrākhyaṃ rajasā kanakāṇḍajam sattvena sarvagaṃ viṣṇuṃ nirguṇatve maheśvaram',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -173,6 +195,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'प्रधानावयवं व्याप्य सप्तधाधिष्ठितं क्रमात् पुनः षोडशधा चैव षड्विंशकम् अजोद्भवम्',
           transliteration: 'pradhānāvayavaṃ vyāpya saptadhādhiṣṭhitaṃ kramāt punaḥ ṣoḍaśadhā caiva ṣaḍviṃśakam ajodbhavam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -180,6 +203,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'सर्गप्रतिष्ठासंहारलीलार्थं लिङ्गरूपिणम् प्रणम्य च यथान्यायं वक्ष्ये लिङ्गोद्भवं शुभम्',
           transliteration: 'sargapratiṣṭhāsaṃhāralīlārthaṃ liṅgarūpiṇam praṇamya ca yathānyāyaṃ vakṣye liṅgodbhavaṃ śubham',
           translation: '',
+          explanation: '',
           keywords: [],
         },
       ],
@@ -194,6 +218,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'सूत उवाच ईशानकल्पवृत्तान्तम् अधिकृत्य महात्मना ब्रह्मणा कल्पितं पूर्वं पुराणं लैङ्गम् उत्तमम्',
           transliteration: 'sūta uvāca īśānakalpavṛttāntam adhikṛtya mahātmanā brahmaṇā kalpitaṃ pūrvaṃ purāṇaṃ laiṅgam uttamam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -201,6 +226,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'ग्रन्थकोटिप्रमाणं तु शतकोटिप्रविस्तरे चतुर्लक्षेण संक्षिप्ते व्यासैः सर्वान्तरेषु वै',
           transliteration: 'granthakoṭipramāṇaṃ tu śatakoṭipravistare caturlakṣeṇa saṃkṣipte vyāsaiḥ sarvāntareṣu vai',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -208,6 +234,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'व्यस्तेष्टा दशधा चैव ब्रह्मादौ द्वापरादिषु लिङ्गमेकादशं प्रोक्तं मया व्यासाच्छ्रुतं च तत्',
           transliteration: 'vyasteṣṭā daśadhā caiva brahmādau dvāparādiṣu liṅgamekādaśaṃ proktaṃ mayā vyāsācchrutaṃ ca tat',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -215,6 +242,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'अस्यैकादशसाहस्रे ग्रन्थमानमिह द्विजाः तस्मात्संक्षेपतो वक्ष्ये न श्रुतं विस्तरेण यत्',
           transliteration: 'asyaikādaśasāhasre granthamānamiha dvijāḥ tasmātsaṃkṣepato vakṣye na śrutaṃ vistareṇa yat',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -222,6 +250,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'चतुर्लक्षेण संक्षिप्ते कृष्णद्वैपायनेन तु अत्रैकादशसाहस्रैः कथितो लिङ्गसम्भवः',
           transliteration: 'caturlakṣeṇa saṃkṣipte kṛṣṇadvaipāyanena tu atraikādaśasāhasraiḥ kathito liṅgasambhavaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -229,6 +258,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'सर्गः प्राधानिकः पश्चात् प्राकृतो वैकृतानि च अण्डस्यास्य च सम्भूतिर् अण्डस्यावरणाष्टकम्',
           transliteration: 'sargaḥ prādhānikaḥ paścāt prākṛto vaikṛtāni ca aṇḍasyāsya ca sambhūtir aṇḍasyāvaraṇāṣṭakam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -236,6 +266,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'अण्डोद्भवत्वं शर्वस्य रजोगुणसमाश्रयात् विष्णुत्वं कालरुद्रत्वं शयनं चाप्सु तस्य च',
           transliteration: 'aṇḍodbhavatvaṃ śarvasya rajoguṇasamāśrayāt viṣṇutvaṃ kālarudratvaṃ śayanaṃ cāpsu tasya ca',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -243,6 +274,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'प्रजापतीनां सर्गश् च पृथिव्युद्धरणं तथा ब्रह्मणश् च दिवारात्रम् आयुषो गणनं पुनः',
           transliteration: 'prajāpatīnāṃ sargaś ca pṛthivyuddharaṇaṃ tathā brahmaṇaś ca divārātram āyuṣo gaṇanaṃ punaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -250,6 +282,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'सवनं ब्रह्मणश्चैव युगकल्पश् च तस्य तु दिव्यं च मानुषं वर्षम् आर्षं वै ध्रौव्यमेव च',
           transliteration: 'savanaṃ brahmaṇaścaiva yugakalpaś ca tasya tu divyaṃ ca mānuṣaṃ varṣam ārṣaṃ vai dhrauvyameva ca',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -257,6 +290,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'पित्र्यं पितॄणां सम्भूतिर् धर्मश्चाश्रमिणां तथा अवृद्धिर्जगतो भूयो देव्याः शक्त्युद्भवस्तथा',
           transliteration: 'pitryaṃ pitṝṇāṃ sambhūtir dharmaścāśramiṇāṃ tathā avṛddhirjagato bhūyo devyāḥ śaktyudbhavastathā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -264,6 +298,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'स्त्रीपुम्भावो विरिञ्चस्य सर्गो मिथुनसम्भवः आख्याष्टकं हि रुद्रस्य कथितं रोदनान्तरे',
           transliteration: 'strīpumbhāvo viriñcasya sargo mithunasambhavaḥ ākhyāṣṭakaṃ hi rudrasya kathitaṃ rodanāntare',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -271,6 +306,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'ब्रह्मविष्णुविवादश् च पुनर्लिङ्गस्य सम्भवः शिलादस्य तपश्चैव वृत्रारेर्दर्शनं तथा',
           transliteration: 'brahmaviṣṇuvivādaś ca punarliṅgasya sambhavaḥ śilādasya tapaścaiva vṛtrārerdarśanaṃ tathā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -278,6 +314,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'प्रार्थना योनिजस्याथ दुर्लभत्वं सुतस्य तु शिलादशक्रसंवादः पद्मयोनित्वमेव च',
           transliteration: 'prārthanā yonijasyātha durlabhatvaṃ sutasya tu śilādaśakrasaṃvādaḥ padmayonitvameva ca',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -285,6 +322,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'भवस्य दर्शनं चैव तिष्येष्वाचार्यशिष्ययोः व्यासावताराश् च तथा कल्पमन्वन्तराणि च',
           transliteration: 'bhavasya darśanaṃ caiva tiṣyeṣvācāryaśiṣyayoḥ vyāsāvatārāś ca tathā kalpamanvantarāṇi ca',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -292,6 +330,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'कल्पत्वं चैव कल्पानाम् आख्याभेदेष्वनुक्रमात् कल्पेषु कल्पे वाराहे वाराहत्वं हरेस् तथा',
           transliteration: 'kalpatvaṃ caiva kalpānām ākhyābhedeṣvanukramāt kalpeṣu kalpe vārāhe vārāhatvaṃ hares tathā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -299,6 +338,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'मेघवाहनकल्पस्य वृत्तान्तं रुद्रगौरवम् पुनर्लिङ्गोद्भवश्चैव ऋषिमध्ये पिनाकिनः',
           transliteration: 'meghavāhanakalpasya vṛttāntaṃ rudragauravam punarliṅgodbhavaścaiva ṛṣimadhye pinākinaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -306,6 +346,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'लिङ्गस्याराधनं स्नानविधानं शौचलक्षणम् वाराणस्याश् च माहात्म्यं क्षेत्रमाहात्म्यवर्णनम्',
           transliteration: 'liṅgasyārādhanaṃ snānavidhānaṃ śaucalakṣaṇam vārāṇasyāś ca māhātmyaṃ kṣetramāhātmyavarṇanam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -313,6 +354,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'भुवि रुद्रालयानां तु संख्या विष्णोर्गृहस्य च अन्तरिक्षे तथाण्डे ऽस्मिन् देवायतनवर्णनम्',
           transliteration: 'bhuvi rudrālayānāṃ tu saṃkhyā viṣṇorgṛhasya ca antarikṣe tathāṇḍe \'smin devāyatanavarṇanam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -320,6 +362,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'दक्षस्य पतनं भूमौ पुनः स्वारोचिषे ऽन्तरे दक्षशापश् च दक्षस्य शापमोक्षस्तथैव च',
           transliteration: 'dakṣasya patanaṃ bhūmau punaḥ svārociṣe \'ntare dakṣaśāpaś ca dakṣasya śāpamokṣastathaiva ca',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -327,6 +370,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'कैलासवर्णनं चैव योगः पाशुपतस् तथा चतुर्युगप्रमाणं च युगधर्मः सुविस्तरः',
           transliteration: 'kailāsavarṇanaṃ caiva yogaḥ pāśupatas tathā caturyugapramāṇaṃ ca yugadharmaḥ suvistaraḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -334,6 +378,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'संध्यांशकप्रमाणं च संध्यावृत्तं भवस्य च श्मशाननिलयश्चैव चन्द्ररेखासमुद्भवः',
           transliteration: 'saṃdhyāṃśakapramāṇaṃ ca saṃdhyāvṛttaṃ bhavasya ca śmaśānanilayaścaiva candrarekhāsamudbhavaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -341,6 +386,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'उद्वाहः शंकरस्याथ पुत्रोत्पादनमेव च मैथुनातिप्रसङ्गेन विनाशो जगतां भयम्',
           transliteration: 'udvāhaḥ śaṃkarasyātha putrotpādanameva ca maithunātiprasaṅgena vināśo jagatāṃ bhayam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -348,6 +394,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'शापः सत्या कृतो देवान्पुरा विष्णुं च पालितम् शुक्रोत्सर्गस्तु रुद्रस्य गाङ्गेयोद्भव एव च',
           transliteration: 'śāpaḥ satyā kṛto devānpurā viṣṇuṃ ca pālitam śukrotsargastu rudrasya gāṅgeyodbhava eva ca',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -355,6 +402,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'ग्रहणादिषु कालेषु स्नाप्य लिङ्गं फलं तथा क्षुब्धधी च विवादश् च दधीचोपेन्द्रयोस् तथा',
           transliteration: 'grahaṇādiṣu kāleṣu snāpya liṅgaṃ phalaṃ tathā kṣubdhadhī ca vivādaś ca dadhīcopendrayos tathā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -362,6 +410,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'उत्पत्तिर्नन्दिनाम्ना तु देवदेवस्य शूलिनः पतिव्रतायाश्चाख्यानं पशुपाशविचारणा',
           transliteration: 'utpattirnandināmnā tu devadevasya śūlinaḥ pativratāyāścākhyānaṃ paśupāśavicāraṇā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -369,6 +418,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'प्रवृत्तिलक्षणं ज्ञानं निवृत्त्यधिकृता तथा वसिष्ठतनयोत्पत्तिर् वासिष्ठानां महात्मनाम्',
           transliteration: 'pravṛttilakṣaṇaṃ jñānaṃ nivṛttyadhikṛtā tathā vasiṣṭhatanayotpattir vāsiṣṭhānāṃ mahātmanām',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -376,6 +426,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'मुनीनां वंशविस्तारो राज्ञां शक्तेर्विनाशनम् दौरात्म्यं कौशिकस्याथ सुरभेर्बन्धनं तथा',
           transliteration: 'munīnāṃ vaṃśavistāro rājñāṃ śaktervināśanam daurātmyaṃ kauśikasyātha surabherbandhanaṃ tathā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -383,6 +434,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'सुतशोको वसिष्ठस्य अरुन्धत्याः प्रलापनम् स्नुषायाः प्रेषणं चैव गर्भस्थस्य वचस् तथा',
           transliteration: 'sutaśoko vasiṣṭhasya arundhatyāḥ pralāpanam snuṣāyāḥ preṣaṇaṃ caiva garbhasthasya vacas tathā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -390,6 +442,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'पराशरस्यावतारो व्यासस्य च शुकस्य च विनाशो राक्षसानां च कृतो वै शक्तिसूनुना',
           transliteration: 'parāśarasyāvatāro vyāsasya ca śukasya ca vināśo rākṣasānāṃ ca kṛto vai śaktisūnunā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -397,6 +450,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'देवतापरमार्थं तु विज्ञानं च प्रसादतः पुराणकरणं चैव पुलस्त्यस्याज्ञया गुरोः',
           transliteration: 'devatāparamārthaṃ tu vijñānaṃ ca prasādataḥ purāṇakaraṇaṃ caiva pulastyasyājñayā guroḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -404,6 +458,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'भुवनानां प्रमाणं च ग्रहाणां ज्योतिषां गतिः जीवच्छ्राद्धविधानं च श्राद्धार्हाः श्राद्धमेव च',
           transliteration: 'bhuvanānāṃ pramāṇaṃ ca grahāṇāṃ jyotiṣāṃ gatiḥ jīvacchrāddhavidhānaṃ ca śrāddhārhāḥ śrāddhameva ca',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -411,6 +466,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'नान्दीश्राद्धविधानं च तथाध्ययनलक्षणम् पञ्चयज्ञप्रभावश् च पञ्चयज्ञविधिस् तथा',
           transliteration: 'nāndīśrāddhavidhānaṃ ca tathādhyayanalakṣaṇam pañcayajñaprabhāvaś ca pañcayajñavidhis tathā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -418,6 +474,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'रजस्वलानां वृत्तिश् च वृत्त्या पुत्रविशिष्टता मैथुनस्य विधिश्चैव प्रतिवर्णमनुक्रमात्',
           transliteration: 'rajasvalānāṃ vṛttiś ca vṛttyā putraviśiṣṭatā maithunasya vidhiścaiva prativarṇamanukramāt',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -425,6 +482,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'भोज्याभोज्यविधानं च सर्वेषामेव वर्णिनाम् प्रायश्चित्तम् अशेषस्य प्रत्येकं चैव विस्तरात्',
           transliteration: 'bhojyābhojyavidhānaṃ ca sarveṣāmeva varṇinām prāyaścittam aśeṣasya pratyekaṃ caiva vistarāt',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -432,6 +490,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'नरकाणां स्वरूपं च दण्डः कर्मानुरूपतः स्वर्गिनारकिणां पुंसां चिह्नं जन्मान्तरेषु च',
           transliteration: 'narakāṇāṃ svarūpaṃ ca daṇḍaḥ karmānurūpataḥ svarginārakiṇāṃ puṃsāṃ cihnaṃ janmāntareṣu ca',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -439,6 +498,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'नानाविधानि दानानि प्रेतराजपुरं तथा कल्पं पञ्चाक्षरस्याथ रुद्रमाहात्म्यमेव च',
           transliteration: 'nānāvidhāni dānāni pretarājapuraṃ tathā kalpaṃ pañcākṣarasyātha rudramāhātmyameva ca',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -446,6 +506,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'वृत्रेन्द्रयोर्महायुद्धं विश्वरूपविमर्दनम् श्वेतस्य मृत्योः संवादः श्वेतार्थे कालनाशनम्',
           transliteration: 'vṛtrendrayormahāyuddhaṃ viśvarūpavimardanam śvetasya mṛtyoḥ saṃvādaḥ śvetārthe kālanāśanam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -453,6 +514,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'देवदारुवने शम्भोः प्रवेशः शंकरस्य तु सुदर्शनस्य चाख्यानं क्रमसंन्यासलक्षणम्',
           transliteration: 'devadāruvane śambhoḥ praveśaḥ śaṃkarasya tu sudarśanasya cākhyānaṃ kramasaṃnyāsalakṣaṇam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -460,6 +522,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'श्रद्धासाध्यो ऽथ रुद्रस्तु कथितं ब्रह्मणा तदा मधुना कैटभेनैव पुरा हृतगतेर्विभोः',
           transliteration: 'śraddhāsādhyo \'tha rudrastu kathitaṃ brahmaṇā tadā madhunā kaiṭabhenaiva purā hṛtagatervibhoḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -467,6 +530,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'ब्रह्मणः परमं ज्ञानम् आदातुं मीनता हरेः सर्वावस्थासु विष्णोश् च जननं लीलयैव तु',
           transliteration: 'brahmaṇaḥ paramaṃ jñānam ādātuṃ mīnatā hareḥ sarvāvasthāsu viṣṇoś ca jananaṃ līlayaiva tu',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -474,6 +538,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'रुद्रप्रसादाद्विष्णोश् च जिष्णोश्चैव तु सम्भवः मन्थानधारणार्थाय हरेः कूर्मत्वमेवच',
           transliteration: 'rudraprasādādviṣṇoś ca jiṣṇoścaiva tu sambhavaḥ manthānadhāraṇārthāya hareḥ kūrmatvamevaca',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -481,6 +546,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'संकर्षणस्य चोत्पत्तिः कौशिक्याश् च पुनर्भवः यदूनां चैव सम्भूतिर् यादवत्वं हरेः स्वयम्',
           transliteration: 'saṃkarṣaṇasya cotpattiḥ kauśikyāś ca punarbhavaḥ yadūnāṃ caiva sambhūtir yādavatvaṃ hareḥ svayam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -488,6 +554,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'भोजराजस्य दौरात्म्यं मातुलस्य हरेर्विभोः बालभावे हरेः क्रीडा पुत्रार्थं शंकरार्चनम्',
           transliteration: 'bhojarājasya daurātmyaṃ mātulasya harervibhoḥ bālabhāve hareḥ krīḍā putrārthaṃ śaṃkarārcanam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -495,6 +562,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'नारस्य च तथोत्पत्तिः कपाले वैष्णवाद्धरात् भूभारनिग्रहार्थे तु रुद्रस्याराधनं हरेः',
           transliteration: 'nārasya ca tathotpattiḥ kapāle vaiṣṇavāddharāt bhūbhāranigrahārthe tu rudrasyārādhanaṃ hareḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -502,6 +570,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'वैन्येन पृथुना भूमेः पुरा दोहप्रवर्तनम् देवासुरे पुरा लब्धो भृगुशापश् च विष्णुना',
           transliteration: 'vainyena pṛthunā bhūmeḥ purā dohapravartanam devāsure purā labdho bhṛguśāpaś ca viṣṇunā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -509,6 +578,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'कृष्णत्वे द्वारकायां तु निलयो माधवस्य तु लब्धो हिताय शापस्तु दुर्वासस्याननाद्धरेः',
           transliteration: 'kṛṣṇatve dvārakāyāṃ tu nilayo mādhavasya tu labdho hitāya śāpastu durvāsasyānanāddhareḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -516,6 +586,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'वृष्ण्यन्धकविनाशाय शापः पिण्डारवासिनाम् एरकस्य तथोत्पत्तिस् तोमरस्योद्भवस् तथा',
           transliteration: 'vṛṣṇyandhakavināśāya śāpaḥ piṇḍāravāsinām erakasya tathotpattis tomarasyodbhavas tathā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -523,6 +594,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'एरकालाभतो ऽन्योन्यं विवादे वृष्णिविग्रहः लीलया चैव कृष्णेन स्वकुलस्य च संहृतिः',
           transliteration: 'erakālābhato \'nyonyaṃ vivāde vṛṣṇivigrahaḥ līlayā caiva kṛṣṇena svakulasya ca saṃhṛtiḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -530,6 +602,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'एरकास्त्रबलेनैव गमनं स्वेच्छयैव तु ब्रह्मणश्चैव मोक्षस्य विज्ञानं तु सुविस्तरम्',
           transliteration: 'erakāstrabalenaiva gamanaṃ svecchayaiva tu brahmaṇaścaiva mokṣasya vijñānaṃ tu suvistaram',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -537,6 +610,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'पुरान्धकाग्निदक्षाणां शक्रेभमृगरूपिणाम् मदनस्यादिदेवस्य ब्रह्मणश् चामरारिणाम्',
           transliteration: 'purāndhakāgnidakṣāṇāṃ śakrebhamṛgarūpiṇām madanasyādidevasya brahmaṇaś cāmarāriṇām',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -544,6 +618,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'हलाहलस्य दैत्यस्य कृतावज्ञा पिनाकिना जालंधरवधश्चैव सुदर्शनसमुद्भवः',
           transliteration: 'halāhalasya daityasya kṛtāvajñā pinākinā jālaṃdharavadhaścaiva sudarśanasamudbhavaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -551,6 +626,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'विष्णोर्वरायुधावाप्तिस् तथा रुद्रस्य चेष्टितम् तथान्यानि च रुद्रस्य चरितानि सहस्रशः',
           transliteration: 'viṣṇorvarāyudhāvāptis tathā rudrasya ceṣṭitam tathānyāni ca rudrasya caritāni sahasraśaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -558,6 +634,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'हरेः पितामहस्याथ शक्रस्य च महात्मनः प्रभावानुभवश्चैव शिवलोकस्य वर्णनम्',
           transliteration: 'hareḥ pitāmahasyātha śakrasya ca mahātmanaḥ prabhāvānubhavaścaiva śivalokasya varṇanam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -565,6 +642,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'भूमौ रुद्रस्य लोकं च पाताले हाटकेश्वरम् तपसां लक्षणं चैव द्विजानां वैभवं तथा',
           transliteration: 'bhūmau rudrasya lokaṃ ca pātāle hāṭakeśvaram tapasāṃ lakṣaṇaṃ caiva dvijānāṃ vaibhavaṃ tathā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -572,6 +650,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'आधिक्यं सर्वमूर्तीनां लिङ्गमूर्तेर्विशेषतः लिङ्गे ऽस्मिन्नानुपूर्व्येण विस्तरेणानुकीर्त्यते',
           transliteration: 'ādhikyaṃ sarvamūrtīnāṃ liṅgamūrterviśeṣataḥ liṅge \'sminnānupūrvyeṇa vistareṇānukīrtyate',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -579,6 +658,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'एतज्ज्ञात्वा पुराणस्य संक्षेपं कीर्तयेत्तु यः सर्वपापविनिर्मुक्तो ब्रह्मलोकं स गच्छति',
           transliteration: 'etajjñātvā purāṇasya saṃkṣepaṃ kīrtayettu yaḥ sarvapāpavinirmukto brahmalokaṃ sa gacchati',
           translation: '',
+          explanation: '',
           keywords: [],
         },
       ],
@@ -593,6 +673,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'सूत उवाच अलिङ्गो लिङ्गमूलं तु अव्यक्तं लिङ्गमुच्यते अलिङ्गः शिव इत्युक्तो लिङ्गं शैवमिति स्मृतम्',
           transliteration: 'sūta uvāca aliṅgo liṅgamūlaṃ tu avyaktaṃ liṅgamucyate aliṅgaḥ śiva ityukto liṅgaṃ śaivamiti smṛtam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -600,6 +681,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'प्रधानं प्रकृतिश्चेति यदाहुर्लिङ्गमुत्तमम् गन्धवर्णरसैर्हीनं शब्दस्पर्शादिवर्जितम्',
           transliteration: 'pradhānaṃ prakṛtiśceti yadāhurliṅgamuttamam gandhavarṇarasairhīnaṃ śabdasparśādivarjitam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -607,6 +689,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'अगुणं ध्रुवमक्षय्यम् अलिङ्गं शिवलक्षणम् गन्धवर्णरसैर्युक्तं शब्दस्पर्शादिलक्षणम्',
           transliteration: 'aguṇaṃ dhruvamakṣayyam aliṅgaṃ śivalakṣaṇam gandhavarṇarasairyuktaṃ śabdasparśādilakṣaṇam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -614,6 +697,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'जगद्योनिं महाभूतं स्थूलं सूक्ष्मं द्विजोत्तमाः विग्रहो जगतां लिङ्गम् अलिङ्गाद् अभवत्स्वयम्',
           transliteration: 'jagadyoniṃ mahābhūtaṃ sthūlaṃ sūkṣmaṃ dvijottamāḥ vigraho jagatāṃ liṅgam aliṅgād abhavatsvayam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -621,6 +705,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'सप्तधाचाष्टधा चैव तथैकादशधा पुनः लिङ्गान्यलिङ्गस्य तथा मायया विततानि तु',
           transliteration: 'saptadhācāṣṭadhā caiva tathaikādaśadhā punaḥ liṅgānyaliṅgasya tathā māyayā vitatāni tu',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -628,6 +713,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'तेभ्यः प्रधानदेवानां त्रयमासीच्छिवात्मकम् एकस्मात्त्रिष्वभूद्विश्वम् एकेन परिरक्षितम्',
           transliteration: 'tebhyaḥ pradhānadevānāṃ trayamāsīcchivātmakam ekasmāttriṣvabhūdviśvam ekena parirakṣitam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -635,6 +721,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'एकेनैव हृतं विश्वं व्याप्तं त्वेवं शिवेन तु अलिङ्गं चैव लिङ्गं च लिङ्गालिङ्गानि मूर्तयः',
           transliteration: 'ekenaiva hṛtaṃ viśvaṃ vyāptaṃ tvevaṃ śivena tu aliṅgaṃ caiva liṅgaṃ ca liṅgāliṅgāni mūrtayaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -642,6 +729,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'यथावत्कथिताश्चैव तस्माद्ब्रह्म स्वयं जगत् अलिङ्गी भगवान् बीजी स एव परमेश्वरः',
           transliteration: 'yathāvatkathitāścaiva tasmādbrahma svayaṃ jagat aliṅgī bhagavān bījī sa eva parameśvaraḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -649,6 +737,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'बीजं योनिश् च निर्बीजं निर्बीजो बीजमुच्यते बीजयोनिप्रधानानाम् आत्माख्या वर्तते त्विह',
           transliteration: 'bījaṃ yoniś ca nirbījaṃ nirbījo bījamucyate bījayonipradhānānām ātmākhyā vartate tviha',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -656,6 +745,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'परमात्मा मुनिर्ब्रह्म नित्यबुद्धस्वभावतः विशुद्धो ऽयं तथा रुद्रः पुराणे शिव उच्यते',
           transliteration: 'paramātmā munirbrahma nityabuddhasvabhāvataḥ viśuddho \'yaṃ tathā rudraḥ purāṇe śiva ucyate',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -663,6 +753,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'शिवेन दृष्टा प्रकृतिः शैवी समभवद्द्विजाः सर्गादौ सा गुणैर्युक्ता पुराव्यक्ता स्वभावतः',
           transliteration: 'śivena dṛṣṭā prakṛtiḥ śaivī samabhavaddvijāḥ sargādau sā guṇairyuktā purāvyaktā svabhāvataḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -670,6 +761,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'अव्यक्तादिविशेषान्तं विश्वं तस्याः समुच्छ्रितम् विश्वधात्री त्वजाख्या च शैवी सा प्रकृतिः स्मृता',
           transliteration: 'avyaktādiviśeṣāntaṃ viśvaṃ tasyāḥ samucchritam viśvadhātrī tvajākhyā ca śaivī sā prakṛtiḥ smṛtā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -677,6 +769,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'तामजां लोहितां शुक्लां कृष्णामेकां बहुप्रजाम् जनित्रीमनुशेते स्म जुषमाणः स्वरूपिणीम्',
           transliteration: 'tāmajāṃ lohitāṃ śuklāṃ kṛṣṇāmekāṃ bahuprajām janitrīmanuśete sma juṣamāṇaḥ svarūpiṇīm',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -684,6 +777,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'तामेवाजामजो ऽन्यस्तु भुक्तभोगां जहाति च अजा जनित्री जगतां साजेन समधिष्ठिता',
           transliteration: 'tāmevājāmajo \'nyastu bhuktabhogāṃ jahāti ca ajā janitrī jagatāṃ sājena samadhiṣṭhitā',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -691,6 +785,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'प्रादुर्बभूव स महान् पुरुषाधिष्ठितस्य च अजाज्ञया प्रधानस्य सर्गकाले गुणैस् त्रिभिः',
           transliteration: 'prādurbabhūva sa mahān puruṣādhiṣṭhitasya ca ajājñayā pradhānasya sargakāle guṇais tribhiḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -698,6 +793,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'सिसृक्षया चोद्यमानः प्रविश्याव्यक्तमव्ययम् व्यक्तसृष्टिं विकुरुते चात्मनाधिष्ठितो महान्',
           transliteration: 'sisṛkṣayā codyamānaḥ praviśyāvyaktamavyayam vyaktasṛṣṭiṃ vikurute cātmanādhiṣṭhito mahān',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -705,6 +801,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'महतस्तु तथा वृत्तिः संकल्पाध्यवसायिका महतस् त्रिगुणस् तस्माद् अहंकारो रजो ऽधिकः',
           transliteration: 'mahatastu tathā vṛttiḥ saṃkalpādhyavasāyikā mahatas triguṇas tasmād ahaṃkāro rajo \'dhikaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -712,6 +809,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'तेनैव चावृतः सम्यग् अहंकारस् तमो ऽधिकः महतो भूततन्मात्रं सर्गकृद्वै बभूव च',
           transliteration: 'tenaiva cāvṛtaḥ samyag ahaṃkāras tamo \'dhikaḥ mahato bhūtatanmātraṃ sargakṛdvai babhūva ca',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -719,6 +817,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'अहंकाराच्छब्दमात्रं तस्मादाकाशमव्ययम् सशब्दमावृणोत्पश्चाद् आकाशं शब्दकारणम्',
           transliteration: 'ahaṃkārācchabdamātraṃ tasmādākāśamavyayam saśabdamāvṛṇotpaścād ākāśaṃ śabdakāraṇam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -726,6 +825,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'तन्मात्राद्भूतसर्गश् च द्विजास्त्वेवं प्रकीर्तितः स्पर्शमात्रं तथाकाशात् तस्माद्वायुर् महान्मुने',
           transliteration: 'tanmātrādbhūtasargaś ca dvijāstvevaṃ prakīrtitaḥ sparśamātraṃ tathākāśāt tasmādvāyur mahānmune',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -733,6 +833,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'तस्माच्च रूपमात्रं तु ततो ऽग्निश्च रसस्ततः रसादापः शुभास्ताभ्यो गन्धमात्रं धरा ततः',
           transliteration: 'tasmācca rūpamātraṃ tu tato \'gniśca rasastataḥ rasādāpaḥ śubhāstābhyo gandhamātraṃ dharā tataḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -740,6 +841,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'आवृणोद्धि तथाकाशं स्पर्शमात्रं द्विजोत्तमाः आवृणोद्रूपमात्रं तु वायुर्वाति क्रियात्मकः',
           transliteration: 'āvṛṇoddhi tathākāśaṃ sparśamātraṃ dvijottamāḥ āvṛṇodrūpamātraṃ tu vāyurvāti kriyātmakaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -747,6 +849,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'आवृणोद्रसमात्रं वै देवः साक्षाद्विभावसुः आवृण्वाना गन्धमात्रम् आपः सर्वरसात्मिकाः',
           transliteration: 'āvṛṇodrasamātraṃ vai devaḥ sākṣādvibhāvasuḥ āvṛṇvānā gandhamātram āpaḥ sarvarasātmikāḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -754,6 +857,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'क्ष्मा सा पञ्चगुणा तस्माद् एकोना रससम्भवाः त्रिगुणो भगवान्वह्निर् द्विगुणः स्पर्शसम्भवः',
           transliteration: 'kṣmā sā pañcaguṇā tasmād ekonā rasasambhavāḥ triguṇo bhagavānvahnir dviguṇaḥ sparśasambhavaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -761,6 +865,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'अवकाशस्ततो देव एकमात्रस्तु निष्कलः तन्मात्राद्भूतसर्गश् च विज्ञेयश् च परस्परम्',
           transliteration: 'avakāśastato deva ekamātrastu niṣkalaḥ tanmātrādbhūtasargaś ca vijñeyaś ca parasparam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -768,6 +873,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'वैकारिकः सात्त्विको वै युगपत्सम्प्रवर्तते सर्गस् तथाप्यहंकाराद् एवमत्र प्रकीर्तितः',
           transliteration: 'vaikārikaḥ sāttviko vai yugapatsampravartate sargas tathāpyahaṃkārād evamatra prakīrtitaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -775,6 +881,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'पञ्च बुद्धीन्द्रियाण्यस्य पञ्च कर्मेन्द्रियाणि तु शब्दादीनामवाप्त्यर्थं मनश्चैवोभयात्मकम्',
           transliteration: 'pañca buddhīndriyāṇyasya pañca karmendriyāṇi tu śabdādīnāmavāptyarthaṃ manaścaivobhayātmakam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -782,6 +889,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'महदादिविशेषान्ता ह्य् अण्डमुत्पादयन्ति च जलबुद्बुदवत्तस्माद् अवतीर्णः पितामहः',
           transliteration: 'mahadādiviśeṣāntā hy aṇḍamutpādayanti ca jalabudbudavattasmād avatīrṇaḥ pitāmahaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -789,6 +897,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'स एव भगवान् रुद्रो विष्णुर्विश्वगतः प्रभुः तस्मिन्नण्डे त्विमे लोका अन्तर्विश्वमिदं जगत्',
           transliteration: 'sa eva bhagavān rudro viṣṇurviśvagataḥ prabhuḥ tasminnaṇḍe tvime lokā antarviśvamidaṃ jagat',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -796,6 +905,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'अण्डं दशगुणेनैव वारिणा प्रावृतं बहिः आपो दशगुणेनैव तद्बाह्यस्तेजसा वृताः',
           transliteration: 'aṇḍaṃ daśaguṇenaiva vāriṇā prāvṛtaṃ bahiḥ āpo daśaguṇenaiva tadbāhyastejasā vṛtāḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -803,6 +913,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'तेजो दशगुणेनैव बाह्यतो वायुना वृतम् वायुर्दशगुणेनैव बाह्यतो नभसा वृतः',
           transliteration: 'tejo daśaguṇenaiva bāhyato vāyunā vṛtam vāyurdaśaguṇenaiva bāhyato nabhasā vṛtaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -810,6 +921,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'आकाशेनावृतो वायुर् अहंकारेण शब्दजः महता शब्दहेतुर्वै प्रधानेनावृतः स्वयम्',
           transliteration: 'ākāśenāvṛto vāyur ahaṃkāreṇa śabdajaḥ mahatā śabdaheturvai pradhānenāvṛtaḥ svayam',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -817,6 +929,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'सप्ताण्डावरणान्याहुस् तस्यात्मा कमलासनः कोटिकोटियुतान्यत्र चाण्डानि कथितानि तु',
           transliteration: 'saptāṇḍāvaraṇānyāhus tasyātmā kamalāsanaḥ koṭikoṭiyutānyatra cāṇḍāni kathitāni tu',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -824,6 +937,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'तत्रतत्र चतुर्वक्त्रा ब्रह्माणो हरयो भवाः सृष्टाः प्रधानेन तदा लब्ध्वा शम्भोस्तु संनिधिम्',
           transliteration: 'tatratatra caturvaktrā brahmāṇo harayo bhavāḥ sṛṣṭāḥ pradhānena tadā labdhvā śambhostu saṃnidhim',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -831,6 +945,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'लयश्चैव तथान्योन्यम् आन्द्यन्तम् इति कीर्तितम् सर्गस्य प्रतिसर्गस्य स्थितेः कर्ता महेश्वरः',
           transliteration: 'layaścaiva tathānyonyam āndyantam iti kīrtitam sargasya pratisargasya sthiteḥ kartā maheśvaraḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -838,6 +953,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'सर्गे च रजसा युक्तः सत्त्वस्थः प्रतिपालने प्रतिसर्गे तमोद्रिक्तः स एव त्रिविधः क्रमात्',
           transliteration: 'sarge ca rajasā yuktaḥ sattvasthaḥ pratipālane pratisarge tamodriktaḥ sa eva trividhaḥ kramāt',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -845,6 +961,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'आदिकर्ता च भूतानां संहर्ता परिपालकः तस्मान्महेश्वरो देवो ब्रह्मणो ऽधिपतिः शिवः',
           transliteration: 'ādikartā ca bhūtānāṃ saṃhartā paripālakaḥ tasmānmaheśvaro devo brahmaṇo \'dhipatiḥ śivaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -852,6 +969,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'सदाशिवो भवो विष्णुर् ब्रह्मा सर्वात्मको यतः एकदण्डे तथा लोका इमे कर्ता पितामहः',
           transliteration: 'sadāśivo bhavo viṣṇur brahmā sarvātmako yataḥ ekadaṇḍe tathā lokā ime kartā pitāmahaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -859,6 +977,7 @@ export const lingapuran: Scripture = {
           sanskrit: 'प्राकृतः कथितस्त्वेष पुरुषाधिष्ठितो मया सर्गश् चाबुद्धिपूर्वस्तु द्विजाः प्राथमिकः शुभः',
           transliteration: 'prākṛtaḥ kathitastveṣa puruṣādhiṣṭhito mayā sargaś cābuddhipūrvastu dvijāḥ prāthamikaḥ śubhaḥ',
           translation: '',
+          explanation: '',
           keywords: [],
         },
       ],

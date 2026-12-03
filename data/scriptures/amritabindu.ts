@@ -75,6 +75,7 @@ export const amritabindu: Scripture = {
           sanskrit: 'नैव चिन्त्यं न चाचिन्त्यम् अचिन्त्यं चिन्त्यम् एव च ।\nपक्षपातविनिर्मुक्तं ब्रह्म सम्पद्यते तदा ॥',
           transliteration: 'naiva cintyaṃ na cācintyam acintyaṃ cintyam eva ca |\npakṣapātavinirmuktaṃ brahma sampadyate tadā ||',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -93,6 +94,7 @@ export const amritabindu: Scripture = {
           sanskrit: 'तद् एव निष्कलं ब्रह्म निर्विकल्पं निरञ्जनम् ।\nतद् ब्रह्माहम् इति ज्ञात्वा ब्रह्म सम्पद्यते ध्रुवम् ॥',
           transliteration: 'tad eva niṣkalaṃ brahma nirvikalpaṃ nirañjanam |\ntad brahmāham iti jñātvā brahma sampadyate dhruvam ||',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -111,6 +113,7 @@ export const amritabindu: Scripture = {
           sanskrit: 'न निरोधो न चोत्पत्तिर् न वन्द्यो न च शासनम् ।\nन मुमुक्षा न मुक्तिश् च इत्य् एषा परमार्थता ॥',
           transliteration: 'na nirodho na cotpattir na vandyo na ca śāsanam |\nna mumukṣā na muktiś ca ity eṣā paramārthatā ||',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -129,6 +132,7 @@ export const amritabindu: Scripture = {
           sanskrit: 'एक एव हि भूतात्मा भूते भूते व्यवस्थितः ।\nएकधा बहुधा चैव दृश्यते जलचन्द्रवत् ॥',
           transliteration: 'eka eva hi bhūtātmā bhūte bhūte vyavasthitaḥ |\nekadhā bahudhā caiva dṛśyate jalacandravat ||',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -158,6 +162,7 @@ export const amritabindu: Scripture = {
           sanskrit: 'शब्दमायावृतो यावत् तावत् तिष्ठति पुष्करे ।\nभिन्ने तमसि चैकत्वम् एकम् एवानुपश्यति ॥',
           transliteration: 'śabdamāyāvṛto yāvat tāvat tiṣṭhati puṣkare |\nbhinne tamasi caikatvam ekam evānupaśyati ||',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -187,6 +192,7 @@ export const amritabindu: Scripture = {
           sanskrit: 'ग्रन्थम् अभ्यस्य मेधावी ज्ञानविज्ञानतत्त्वतः ।\nपलालम् इव धान्यार्थी त्यजेद् ग्रन्थम् अशेषतः ॥',
           transliteration: 'grantham abhyasya medhāvī jñānavijñānatattvataḥ |\npalālam iva dhānyārthī tyajed grantham aśeṣataḥ ||',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -205,6 +211,7 @@ export const amritabindu: Scripture = {
           sanskrit: 'घृतम् इव पयसि निगूढं भूते भूते च वसति विज्ञानम् ।\nसततं मन्थयितव्यं मनसा मन्थानभूतेन ॥',
           transliteration: 'ghṛtam iva payasi nigūḍhaṃ bhūte bhūte ca vasati vijñānam |\nsatataṃ manthayitavyaṃ manasā manthānabhūtena ||',
           translation: '',
+          explanation: '',
           keywords: [],
         },
         {
@@ -223,6 +230,7 @@ export const amritabindu: Scripture = {
           sanskrit: 'सर्वभूताधिवासं च यद् भूतेषु वसत्य् अधि ।\nसर्वानुग्राहकत्वेन तद् अस्म्य् अहं वासुदेव ॥',
           transliteration: 'sarvabhūtādhivāsaṃ ca yad bhūteṣu vasaty adhi |\nsarvānugrāhakatvena tad asmy ahaṃ vāsudeva ||',
           translation: '',
+          explanation: '',
           keywords: [],
         },
       ],
