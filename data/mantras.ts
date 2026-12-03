@@ -2297,28 +2297,70 @@ gopanīyaṃ prayatnena prakāśaṃ jananānvitam || 5 ||`,
     slug: 'tantroktam-ratri-suktam',
     title: 'Tantroktam Ratri Suktam',
     titleHi: 'तन्त्रोक्तं रात्रिसूक्तम्',
-    sanskrit: `ॐ विश्वेश्वरीं जगद्धात्रीं स्थितिसंहारकारिणीम् ।
-निद्रां भगवतीं विष्णोरतुलां तेजसः प्रभुः ॥ 1 ॥
+    sanskrit: `विबोधनार्थाय हरेर्हरिनेत्रकृतालयाम् ।
+विश्वेश्वरीं जगद्धात्रीं स्थितिसंहारकारिणीम् ॥ 70 ॥
+निद्रां भगवतीं विष्णोरतुलां तेजसः प्रभुः ॥ 71 ॥
 ब्रह्मोवाच ।
-त्वं स्वाहा त्वं स्वधा त्वं हि वषट्कारः स्वरात्मिका ।
-सुधा त्वमक्षरे नित्ये त्रिधा मात्रात्मिका स्थिता ॥ 2 ॥
-अर्धमात्रा स्थिता नित्या यानुच्चार्या विशेषतः ।
-त्वमेव सन्ध्या सावित्री त्वं देवि जननी परा ॥ 3 ॥
-त्वयैतद्धार्यते विश्वं त्वयैतत्सृज्यते जगत् ।
-त्वयैतत्पाल्यते देवि त्वमत्स्यन्ते च सर्वदा ॥ 4 ॥
-विमर्शिनी महाविद्या महामाया महामेधा महास्मृतिः ।
-महामोहरूपा च भवती महादेवी महेश्वरी ॥ 5 ॥`,
-    transliteration: `oṃ viśveśvarīṃ jagaddhātrīṃ sthitisaṃhārakāriṇīm |
-nidrāṃ bhagavatīṃ viṣṇoratulāṃ tejasaḥ prabhuḥ || 1 ||
+त्वं स्वाहा त्वं स्वधा त्वं हि वषट्कारः स्वरात्मिका ॥ 73 ॥
+सुधा त्वमक्षरे नित्ये त्रिधा मात्रात्मिका स्थिता ।
+अर्धमात्रा स्थिता नित्या यानुच्चार्याविशेषतः ॥ 74 ॥
+त्वमेव सन्ध्या सावित्री त्वं देवि जननी परा ।
+त्वयैतद्धार्यते विश्वं त्वयैतत् सृज्यते जगत् ॥ 75 ॥
+त्वयैतत् पाल्यते देवि त्वमत्स्यन्ते च सर्वदा ।
+विसृष्टौ सृष्टिरूपा त्वं स्थितिरूपा च पालने ॥ 76 ॥
+तथा संहृतिरूपान्ते जगतोऽस्य जगन्मये ।
+महाविद्या महामाया महामेधा महास्मृतिः ॥ 77 ॥
+महामोहा च भवती महादेवी महेश्वरी ।
+प्रकृतिस्त्वं च सर्वस्य गुणत्रयविभाविनी ॥ 78 ॥
+कालरात्रिर्महारात्रिर्मोहरात्रिश्च दारुणा ।
+त्वं श्रीस्त्वमीश्वरी त्वं ह्रीस्त्वं बुद्धिर्बोधलक्षणा ॥ 79 ॥
+लज्जा पुष्टिस्तथा तुष्टिस्त्वं शान्तिः क्षान्तिरेव च ।
+खड्गिनी शूलिनी घोरा गदिनी चक्रिणी तथा ॥ 80 ॥
+शङ्खिनी चापिनी बाणभुशुण्डीपरिघायुधा ।
+सौम्या सौम्यतराशेषसौम्येभ्यस्त्वतिसुन्दरी ॥ 81 ॥
+परापराणां परमा त्वमेव परमेश्वरी ।
+यच्च किञ्चित्क्वचिद्वस्तु सदसद्वाखिलात्मिके ॥ 82 ॥
+तस्य सर्वस्य या शक्तिः सा त्वं किं स्तूयसे मया ।
+यया त्वया जगत्स्रष्टा जगत्पात्यत्ति यो जगत् ॥ 83 ॥
+सोऽपि निद्रावशं नीतः कस्त्वां स्तोतुमिहेश्वरः ।
+विष्णुः शरीरग्रहणमहमीशान एव च ॥ 84 ॥
+कारितास्ते यतोऽतस्त्वां कः स्तोतुं शक्तिमान् भवेत् ।
+सा त्वमित्थं प्रभावैः स्वैरुदारैर्देवि संस्तुता ॥ 85 ॥
+मोहयैतौ दुराधर्षावसुरौ मधुकैटभौ ।
+प्रबोधं च जगत्स्वामी नीयतामच्युतो लघु ॥ 86 ॥
+बोधश्च क्रियतामस्य हन्तुमेतौ महासुरौ ॥ 87 ॥`,
+    transliteration: `vibodhanārthāya harerharinetrakṛtālayām |
+viśveśvarīṃ jagaddhātrīṃ sthitisaṃhārakāriṇīm || 70 ||
+nidrāṃ bhagavatīṃ viṣṇoratulāṃ tejasaḥ prabhuḥ || 71 ||
 brahmovāca |
-tvaṃ svāhā tvaṃ svadhā tvaṃ hi vaṣaṭkāraḥ svarātmikā |
-sudhā tvamakṣare nitye tridhā mātrātmikā sthitā || 2 ||
-ardhamātrā sthitā nityā yānuccāryā viśeṣataḥ |
-tvameva sandhyā sāvitrī tvaṃ devi jananī parā || 3 ||
-tvayaitaddhāryate viśvaṃ tvayaitatsṛjyate jagat |
-tvayaitatpālyate devi tvamatsyante ca sarvadā || 4 ||
-vimarśinī mahāvidyā mahāmāyā mahāmedhā mahāsmṛtiḥ |
-mahāmoharūpā ca bhavatī mahādevī maheśvarī || 5 ||`,
+tvaṃ svāhā tvaṃ svadhā tvaṃ hi vaṣaṭkāraḥ svarātmikā || 73 ||
+sudhā tvamakṣare nitye tridhā mātrātmikā sthitā |
+ardhamātrā sthitā nityā yānuccāryāviśeṣataḥ || 74 ||
+tvameva sandhyā sāvitrī tvaṃ devi jananī parā |
+tvayaitaddhāryate viśvaṃ tvayaitat sṛjyate jagat || 75 ||
+tvayaitat pālyate devi tvamatsyante ca sarvadā |
+visṛṣṭau sṛṣṭirūpā tvaṃ sthitirūpā ca pālane || 76 ||
+tathā saṃhṛtirūpānte jagato'sya jaganmaye |
+mahāvidyā mahāmāyā mahāmedhā mahāsmṛtiḥ || 77 ||
+mahāmohā ca bhavatī mahādevī maheśvarī |
+prakṛtistvaṃ ca sarvasya guṇatrayavibhāvinī || 78 ||
+kālarātrirmahārātrirmoharātriśca dāruṇā |
+tvaṃ śrīstvamīśvarī tvaṃ hrīstvaṃ buddhirbodhalakṣaṇā || 79 ||
+lajjā puṣṭistathā tuṣṭistvaṃ śāntiḥ kṣāntireva ca |
+khaḍginī śūlinī ghorā gadinī cakriṇī tathā || 80 ||
+śaṅkhinī cāpinī bāṇabhuśuṇḍīparighāyudhā |
+saumyā saumyatarāśeṣasaumyebhyastvatisundarī || 81 ||
+parāparāṇāṃ paramā tvameva parameśvarī |
+yacca kiñcitkvacidvastu sadasadvākhilātmike || 82 ||
+tasya sarvasya yā śaktiḥ sā tvaṃ kiṃ stūyase mayā |
+yayā tvayā jagatsraṣṭā jagatpātyatti yo jagat || 83 ||
+so'pi nidrāvaśaṃ nītaḥ kastvāṃ stotumiheśvaraḥ |
+viṣṇuḥ śarīragrahaṇamahamīśāna eva ca || 84 ||
+kāritāste yato'tastvāṃ kaḥ stotuṃ śaktimān bhavet |
+sā tvamitthaṃ prabhāvaiḥ svairudārairdevi saṃstutā || 85 ||
+mohayaitau durādharṣāvasurau madhukaiṭabhau |
+prabodhaṃ ca jagatsvāmī nīyatāmacyuto laghu || 86 ||
+bodhaśca kriyatāmasya hantumetau mahāsurau || 87 ||`,
     category: 'vedic',
     categoryLabel: 'Devi Mahatmya Sukta',
     categoryLabelHi: 'रात्रिसूक्त पाठ',
@@ -2326,7 +2368,7 @@ mahāmoharūpā ca bhavatī mahādevī maheśvarī || 5 ||`,
     devata: 'महामाया / योगनिद्रा (Yoganidra / Mahamaya)',
     chhandas: 'अनुष्टुप् (Anushtup)',
     source: 'Markandeya Purana / Devi Mahatmya Chapter 1',
-    sourceCoordinates: 'Durga Saptashati, Chapter 1, Brahma Stuti 72-76',
+    sourceCoordinates: 'Durga Saptashati 1.70–87 (complete)',
     sourceHref: '/scripture/durgasaptashati/chapter/1/',
     wordMeanings: [
       { sanskrit: 'विश्वेश्वरीं जगद्धात्रीं', iast: 'viśveśvarīṃ jagaddhātrīm', hindi: 'सम्पूर्ण विश्व की अधीश्वरी तथा जगत् को धारण करने वाली', english: 'Sovereign Queen and Sustainer of the Cosmos' },
@@ -2338,8 +2380,40 @@ mahāmoharūpā ca bhavatī mahādevī maheśvarī || 5 ||`,
       { sanskrit: 'अर्धमात्रा स्थिता नित्या', iast: 'ardhamātrā sthitā nityā', hindi: 'आप ही अनिर्वचनीय नित्य अर्धमात्रा (नाद-बिन्दु) हैं', english: 'You are the eternal transcendent half-measure (Ardhamatra)' },
       { sanskrit: 'महाविद्या महामाया', iast: 'mahāvidyā mahāmāyā', hindi: 'आप ही परम विद्या, महामाया और महान् स्मृति हैं', english: 'You are Supreme Wisdom, Mahamaya, and Cosmic Memory' },
     ],
-    hindiMeaning: 'ब्रह्मा जी ने योगनिद्रा की स्तुति करते हुए कहा: हे विश्वेश्वरी! आप ही जगत् को धारण करने वाली, स्थिति और संहार करने वाली पराशक्ति हैं। आप ही स्वाहा, स्वधा और वषट्कार हैं। आप ही ओंकार (ॐ) की तीन मात्राएँ (अकार, उकार, मकार) और परम नित्य, अनिर्वचनीय अर्धमात्रा हैं। आप ही सन्ध्या, सावित्री और परम जननी हैं। आप ही इस सम्पूर्ण चराचर जगत् को धारण करती हैं, रचती हैं, इसका पालन करती हैं और अंत में सबको अपने भीतर समेट लेती हैं। हे महादेवी! आप ही महाविद्या, महामाया, महामेधा और महेश्वरी हैं।',
-    englishMeaning: 'Lord Brahma prayed to Goddess Yoganidra: You are the sovereign Ruler of the universe, the Mother who sustains all creation, and the primordial cause of cosmic subsistence and dissolution. You are Svaha, You are Svadha, and You are the sacred utterance Vashatkara. In the imperishable Pranava (Om), You abide as the three syllables (A, U, M) and as the transcendent, unutterable half-measure (Ardhamatra). You are the sacred twilight contemplation (Sandhya), You are Savitri, and You are the supreme Mother. By You alone is this cosmos upheld, by You is it created, by You is it nurtured, and by You is it drawn back at the close of time. You are Mahavidya, Mahamaya, supreme memory, and the sovereign Goddess Maheshvari.',
+    hindiMeaning: `70. श्रीहरि को जगाने के लिए, तेजस्वी प्रभु ब्रह्मा ने हरि के नेत्रों में निवास करने वाली, विश्व की ईश्वरी, जगत को धारण करने वाली, उसका पालन और संहार करने वाली,
+71. भगवान विष्णु की अनुपम योगनिद्रा भगवती की स्तुति की।
+73. ब्रह्मा बोले: हे देवी, तुम्हीं स्वाहा हो, तुम्हीं स्वधा हो, तुम्हीं वषट्कार हो; स्वर भी तुम्हारा ही रूप हैं।
+74. हे नित्य अक्षर-स्वरूपा, तुम्हीं अमृत हो; तुम तीन मात्राओं (अ, उ, म) के रूप में स्थित हो, और वह नित्य अर्धमात्रा भी तुम्हीं हो जिसका अलग से उच्चारण नहीं हो सकता।
+75. तुम्हीं सन्ध्या, सावित्री और परम जननी हो; तुम्हीं से यह विश्व धारण किया जाता है और तुम्हीं से यह जगत रचा जाता है।
+76. हे देवी, तुम्हीं इसका पालन करती हो और अन्त में सदा तुम्हीं इसे अपने में लीन कर लेती हो। सृष्टि के समय तुम सृष्टि-रूपा हो, पालन के समय स्थिति-रूपा,
+77. और हे जगन्मयी, अन्त में इस जगत की संहार-रूपा हो। तुम्हीं महाविद्या, महामाया, महामेधा और महास्मृति हो,
+78. तुम्हीं महामोहा, महादेवी और महेश्वरी हो; तुम्हीं सबकी प्रकृति हो, जो तीनों गुणों को प्रकट करती है।
+79. तुम्हीं कालरात्रि, महारात्रि और भयंकर मोहरात्रि हो; तुम्हीं श्री, ईश्वरी, लज्जा और बोध-रूपा बुद्धि हो।
+80. तुम्हीं लज्जा, पुष्टि, तुष्टि, शान्ति और क्षमा हो; तुम खड्ग, शूल, गदा और चक्र धारण करने वाली घोर रूपा भी हो,
+81. शंख, धनुष, बाण, भुशुण्डी और परिघ भी तुम्हारे आयुध हैं। तुम सौम्य हो, सौम्यतर हो; सब सौम्य वस्तुओं से बढ़कर अत्यन्त सुन्दर हो।
+82. पर और अपर सबसे परे तुम्हीं परमेश्वरी हो। हे सर्वात्मिका, जहाँ कहीं जो कुछ भी सत् या असत् वस्तु है,
+83. उस सबकी जो शक्ति है, वह तुम्हीं हो; फिर मैं तुम्हारी क्या स्तुति करूँ? जो जगत की रचना, पालन और संहार करते हैं,
+84. उन्हें भी जब तुमने निद्रा के वश में कर दिया है, तो यहाँ तुम्हारी स्तुति करने में कौन समर्थ है? विष्णु, मैं और शंकर भी
+85. तुम्हारे ही कारण शरीर धारण करते हैं, इसलिए तुम्हारी स्तुति करने की शक्ति किसमें है? हे देवी, अपने उदार प्रभावों के लिए इस प्रकार स्तुति की गई तुम
+86. इन दोनों दुर्जय असुरों मधु और कैटभ को मोहित कर दो, और जगत के स्वामी अच्युत को शीघ्र जगा दो,
+87. और इन दोनों महासुरों को मारने के लिए उन्हें सचेत कर दो।`,
+    englishMeaning: `70. To wake Hari, the radiant lord Brahma praised her who dwells in Hari's eyes, ruler of the universe, upholder of the world, cause of its preservation and dissolution,
+71. the incomparable Goddess who is Vishnu's sleep.
+73. Brahma said: You are Svaha, you are Svadha, you are Vashat; the sounds of speech are your very self.
+74. Eternal, imperishable one, you are the nectar; you abide as the three measures of sound (a, u, m), and as the eternal half-measure that cannot be uttered on its own.
+75. You are Sandhya, you are Savitri, you are the supreme mother. By you this universe is upheld; by you this world is created.
+76. By you, Goddess, it is protected, and at the end you always consume it. In creation you are its creative form, in preservation its sustaining form,
+77. and at the end, you who are the world, the form of its dissolution. You are the great knowledge, the great illusion, the great intelligence, the great memory,
+78. the great delusion, the great goddess, the great sovereign. You are the nature of all things, bringing forth the three gunas.
+79. You are the night of time, the great night, the terrible night of delusion. You are Shri, you are the sovereign, you are modesty, you are intelligence whose mark is understanding.
+80. You are modesty, nourishment and contentment, peace and forbearance. Terrible, you bear the sword, the trident, the mace and the discus,
+81. the conch, the bow, arrows, the bhushundi and the iron club. You are gentle, more gentle still, more beautiful than all gentle things.
+82. Beyond the higher and the lower, you alone are the supreme sovereign. Whatever thing exists anywhere, real or unreal, you who are the self of all,
+83. the power of all of it is you: how then can I praise you? Even he who creates the world, protects it and consumes it
+84. has been brought under sleep by you: who here is able to praise you? Vishnu, I and Ishana too
+85. were made to take bodies by you; so who could have the power to praise you? Goddess, praised thus for your own noble powers,
+86. bewilder these two unassailable demons, Madhu and Kaitabha, and let Achyuta, lord of the world, be quickly awakened,
+87. and let him be roused to slay these two great demons.`,
     significance: 'The Tantroktam Ratri Suktam is the mystical invocation uttered by Lord Brahma when the universe was inundated in the causal ocean (Pralaya) and the demons Madhu and Kaitabha arose to slay Him. Brahma praised Mahamaya (Yoganidra) to release Her gentle slumber over Lord Vishnu so that the Preserver could awake and establish cosmic dharma. It illuminates how even the cosmic architects depend entirely upon Divine Consciousness.',
     significanceHi: 'तन्त्रोक्तं रात्रिसूक्तम् प्रलयकाल में ब्रह्मा जी द्वारा भगवान् विष्णु के नेत्रों में स्थित योगनिद्रा की स्तुति है। जब मधु और कैटभ नामक असुरों ने ब्रह्मा जी पर आक्रमण किया, तब ब्रह्मा जी ने इस स्तुति द्वारा महामाया को प्रसन्न कर भगवान् विष्णु को जाग्रत करने की प्रार्थना की थी। यह स्तोत्र चित्त के अज्ञान और तमस को दूर कर अंतरात्मा को जाग्रत करने वाला सिद्ध स्तोत्र है।',
     faqs: [
