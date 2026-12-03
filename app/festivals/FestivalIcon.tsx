@@ -1,4 +1,4 @@
-import { BedDouble, BellRing, Bird, BookOpen, CloudMoon, CookingPot, Crown, Dog, DoorOpen, Droplet, Droplets, Feather, Flame, FlameKindling, Flag, Flower, Flower2, Footprints, Heart, HeartPulse, Leaf, LifeBuoy, Infinity as InfinityIcon, Moon, MoonStar, Mountain, MountainSnow, Music, Palette, PawPrint, Shell, Shield, Sparkles, Sprout, Sun, SunMedium, Sunrise, Sunset, Swords, Target, TreeDeciduous, Trees, Umbrella, Waves, type LucideIcon } from 'lucide-react';
+import { BedDouble, BellRing, Bird, BookOpen, CloudMoon, CookingPot, Crown, Dog, DoorOpen, Droplet, Droplets, Feather, Flame, FlameKindling, Flag, Flower, Flower2, Footprints, Heart, HeartPulse, Leaf, LifeBuoy, Infinity as InfinityIcon, Moon, MoonStar, Mountain, MountainSnow, Music, Palette, PawPrint, Shell, Shield, Snowflake, Sparkles, Star, Sprout, Sun, SunMedium, Sunrise, Sunset, Swords, Target, TreeDeciduous, Trees, Umbrella, Waves, type LucideIcon } from 'lucide-react';
 
 /**
  * A drawn icon for each festival, in place of the emoji in data/festivals.ts. Emoji are drawn by
@@ -60,6 +60,11 @@ const ICONS: Record<string, LucideIcon> = {
   'bhishma-ashtami': Target, // the archer on his bed of arrows
   'magha-purnima': Waves, // the last bath of Magha
   'hariyali-teej': Trees, // the green of Shravana
+  'narmada-jayanti': Waves, // the river
+  'sheetala-ashtami': Snowflake, // the goddess who cools
+  gangaur: Flower2, // the flowers and durva offered to Gauri
+  'rishi-panchami': Star, // the seven sages in the night sky
+  'akshaya-navami': TreeDeciduous, // the amla tree
 };
 
 export function FestivalIcon({ id, className }: { id: string; className?: string }) {
