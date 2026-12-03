@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 3,192 of 3,337 notes written (5:1 to 64:91; 21 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 3,337 of 3,337 notes written (5:1 to 68:11; 22 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -1516,6 +1516,86 @@ All other notes (64:17 to 64:19, 64:21 to 64:25, 64:27 to 64:32, 64:34, 64:37, 6
 - 64:90 (168): the link read "यह श्लोक नारद पूछते हैं", which is ungrammatical. It now reads "नारद के इस प्रश्न को रखता है: … ?".
 - 64:91 (168): I replaced the Jesuit motto, to lower the Christian-tradition count, with the Zoroastrian division of the day into five gāh, each with its own prayer, and the kusti cord. I rewrote the practices, today line and question to match.
 - I appended the four new claims to `nm_claims_r21.txt`.
+
+### 64:92 to 65:5 (files nmml169 to nmml170)
+
+- **64:102 (publisher check).** Wood, Quinn and Kashy's 2002 diary study of habits was already published (Vidura Niti 7:35). Replaced with William James's 1890 chapter on habit in The Principles of Psychology (habit as the flywheel of society; allow no exception until the new habit is rooted).
+
+Replaced because the fact was already published (screened against the corpus and the nmml files):
+- 64:97: Ashoka Rock Edict 2 was a repeat. Now the Iranian qanat (UNESCO 2016, eleven qanats). Today-phrase changed to "बिना श्रेय की चाह के परोपकार में लगे रहना".
+- 64:98: Severance and Washburn was a repeat. Now Nichiren's 1253 first chanting of the Daimoku.
+- 64:99: Chandogya 8.3.3 "हृदि अयम्" was a repeat. Now the heart left in the body in Egyptian mummification. SN added.
+- 64:104: the Shakuntalam ashram deer was a repeat. Now the Nalagiri elephant (Vinaya Cullavagga), with PK kept.
+- 64:109: the Kailash circuit was a repeat. Now Alexander's attempt to introduce proskynesis in 327 BCE.
+- 64:115: the Bayon faces were too close to the published Angkor Thom faces, and the link was weak. Now Quran 98:8.
+- 64:119: the Dwarkadhish flag link was weak. Now Quran 17:1 (Isra), with PK kept.
+- 64:121: the Periyalvar and Andal garland was a repeat. Now Talmud Menachot 110a ("much or little, if the heart is directed to heaven"), PH kept. Today-phrase reworded.
+- 64:122: the Harmandir Sahib and 1604 Adi Granth was a repeat. Now Ramakrishna's practice of several paths.
+- 64:124: the Pando aspen was a repeat. Now the Super-Kamiokande proton-decay limit, RK kept and the closing line changed to "भौतिकी में भी कुछ अनादि-अनन्त सिद्ध नहीं है".
+- 65:1: the Ashtadhyayi structure and anuvritti was a repeat. Now the secrecy of the Eleusinian Mysteries.
+- 65:3: the Camino (already at 65:29) was a repeat. Now the Hajj (Quran 3:97, ihram).
+- 64:92: replaced "जागृत जन" with the five named pada-holders (arihant, siddha, acharya, upadhyaya, sadhu).
+- 64:93: "भस्म" changed to "धूल-मैल" to match the Pali.
+- 64:95: removed the unsourced "अनेक बार". The link said the verse gives the outcome, but the sentence is unfinished until the next verse, so I rewrote it.
+- 64:96: "नौ शताब्दी" changed to "लगभग नौ शताब्दी".
+- 64:101: Wilson and McNaughton 1994 showed co-activation patterns returning in sleep, not the same order. Corrected the wording.
+- 64:103: Yom Kippur is not the new year, so I reworded that sentence.
+- 64:106: fixed the typo "चक्रम" to "चक्र".
+- 64:118: removed "श्रोता का दायित्व माना गया", which I could not vouch for. Now "श्रोता की सहभागिता का रूप है".
+
+### 65:6 to 66:13 (files nmml171 to nmml172)
+
+- **65:6 (publisher check).** Rogers and Farson's 1957 booklet on active listening was already published (Yajurveda 7:34). Replaced with Plutarch's essay On Listening, written for the young Nicander (listen quietly without interrupting, attend to meaning over style; the mind is fuel to be kindled, not a vessel to be filled).
+- 65:21 (Leighton, 1962, five-minute solar oscillation): repeat of an existing note ("सन् 1960 में ... रॉबर्ट लेटन"). I replaced it with the Mo-Jing pinhole image, c. 4th century BCE. The link now names भास्कर as the sun, and the RK constant is removed because the note no longer sets a modern finding beside a traditional idea.
+- 65:23 (Argo floats): repeat of an existing 2000 Argo note, and the fit to the verse was forced. I replaced it with the Yellow Sea (पीत सागर), named for the Yellow River's silt, which fits क्षीरसागर and the chapter's theme of names.
+- 65:9 (Anamudi): I removed the unsupported "क्योंकि आकार वैसा दिखता है" and wrote "बताया जाता है". I added Eravikulam National Park.
+- 65:10 (kodo): the line that participants describe the scent in one word each, and the deep breath, were not accurate. I replaced them with the gentle breath and the kumiko games. The link now says गन्धमादन means "intoxicating with fragrance", so the fact fits the verse.
+- 65:11: "पुराना मलय नाम" is now "पुराना नाम तेमासेक बताया जाता है".
+- 65:14: I replaced the unsupported claim about a long-held human memory of the lion with a modest line tied to the name नरसिंह.
+- 65:18: I removed the unverified detail that the ornaments differ on the two sides and kept only the headdresses. I added PH, since the verse says darshan frees one from sin.
+- 65:19: the link now explains 'विश्वरूप' (the RK constant stays).
+- 65:20: "निकट-पूर्व और पूर्वी एशिया" was a detail I could not vouch for. It now says "यूरेशिया में कम से कम दो अलग केन्द्रों पर".
+- 65:22: I rewrote the awkward closing sentence.
+- 65:26: I added DN for the praise of gifting a lakh of cows and trimmed the length to 189 words.
+- 65:27: I toned down two overstated causal claims ("इसीलिए", "निश्चित").
+- 65:28: PH was attached to the link instead of the fact, so I moved it and added SN. "शहरित" is now "शाखरित", and "एक मत" is added because the Talmud gives more than one view.
+- 65:29: I removed the invented causal "इसी नियम के कारण".
+- 65:30: I added the missing space before PH.
+- 66:3: I removed the geological "क्योंकि जड़ें गहरी हैं". The link now glosses अर्बुद as आबू.
+- 66:6: the writer's "Krishna's south bank" location was doubtful. It now says Alampur in Telangana near the Tungabhadra–Krishna meeting, 7th–8th century.
+- 66:8: the label "छानिए" did not match its practice, so it is now "ढकिए".
+- 66:9: the writer's journal was wrong. Lohmann, Putman and Lohmann 2008 on geomagnetic imprinting is in PNAS, not Current Biology, so I corrected it.
+
+### 66:14 to 67:7 (files nmml173 to nmml174)
+
+- 66:17: the shields detail comes from Lactantius, not Eusebius. I removed "ढालों" and kept the ensign on the standard (ध्वज) only.
+- 66:18: Venus de Milo replaced by the 1974 Terracotta Army find near Xi'an. This is for variety, since the file had 7 Greek or Roman notes.
+- 66:19: Theophrastus on perfumes replaced by the daily morning and evening food offering at the Toyouke shrine in Ise, "by tradition about 1,500 years". This is also for variety.
+- 66:27: the Eleusinian "halade mystai" note replaced by the Zoroastrian nine-night barashnum purification, which is done before priestly initiation. Variety again. PH and SN kept.
+- 66:36: the lekythoi note had a forced and speculative link and claimed purposes I could not vouch for (making images "stand out", and white clay as a "form of" the sacred). I now state only that the clay was white-ground and the scenes often show relatives at graves. My first replacement, kaolin, was already used in the corpus.
+- 66:38: Castalian spring replaced by the Tirta Empul spring temple in Bali, tied to a 10th-century inscription, with pilgrims bathing under a row of spouts. Variety.
+- 66:43: the Roman October Horse replaced by the Temple of Heaven in Beijing (completed 1420; the emperor performed the winter-solstice rite alone). Variety. PH and SN kept.
+- I kept 66:29 (Livy, Publilius) for the verse's debt theme. Hammurabi's debt-bondage law was already used, so I did not switch to it.
+- Backups of the writer's originals are at `/tmp/claude-0/-home-user-dharma-granth/a773cd55-c569-595c-83a3-d1e667d1c395/scratchpad/nm173.bak` and `nm174.bak`.
+
+### 67:8 to 68:11 (files nmml175 to nmml176)
+
+Six facts were repeats of published notes, so I replaced them.
+- **67:14.** The sugarcane crossed with wild Saccharum spontaneum is already published (the Venkataraman cane x Saccharum note). It is now Satyajit Ray's 1955 *Pather Panchali*, with Apu and Durga running through a kans-flower field to see a train. I rewrote the today line, two practices and the question to fit.
+- **67:16.** The 380,000-year recombination fact overlaps the published samaveda 1:20 note. I removed that number and kept only the dark-ages concept: no star yet, hydrogen clouds, an estimated 10 to 20 crore years until the first stars. RK and PH are kept.
+- **67:24.** The Lake Suwa omiwatari is already published (samaveda 4:1821). It is now Chuine et al., *Nature* 2004, which reconstructs summer temperature from Burgundy grape-harvest dates for 1370 to 2003.
+- **68:3.** The CERN web release of 30 April 1993 is already published. It is now the 1996 Bermuda principles of the Human Genome Project (sequence data released within 24 hours).
+- **68:5.** The ancestor-doubling arithmetic is already published (chandogya 141:1). It is now Hoshi Ryokan in Ishikawa, founded 718, run by one family for about 46 generations "according to tradition". SN is kept.
+- **68:6.** The Morris bus-conductor study is already published. It is now the BBC radio serial *The Archers*, on national air since 1951. The practices were changed to match.
+
+Three smaller fixes.
+- **67:13.** I removed the University of Chicago. Raup was not there in the early 1960s.
+- **67:15.** I softened the causal "क्योंकि" about why Atlantropa was not built.
+- **67:9.** "दोनों परम्पराएँ" became "दोनों मान", because four schools are involved.
+
+I trimmed 67:16, 67:24, 68:3 and 68:6 to bring the word counts within range.
+
+Everything else I checked against the व्याख्या and the facts, and I vouch for it. The caveat constants fit as listed in the writer's table, except that 68:5 now rests on the Hoshi fact.
 
 ## Facts to spot-check
 
@@ -4262,3 +4342,135 @@ Everything else is clean. No verse is so unclear that an honest note was impossi
 - 64:89: Jagannatha Dasa, 16th century, Odia Bhagabata, "bhagabata tungi".
 - 64:90: Tagore's English Gitanjali, 1912, song 1.
 - 64:91: the Zoroastrian five gāh (Hawan and Ushahin named) and the kusti cord. I gave no clock times, because they vary.
+
+### 64:92 to 65:5
+
+- 64:92: the five-pada wording of the Namokar mantra, and that the main Jain sects accept it.
+- 64:96: Suryavarman II's posthumous name Paramavishnuloka. Two earlier notes cover Suryavarman and Angkor Wat, but none use this name.
+- 64:95: bronze statues of Krishnadevaraya and two queens at Tirumala, and the temple records of his gifts.
+- 64:100: Dungeshwari caves in Gaya district, tied by tradition to the Buddha's austerities, and the emaciated Buddha image inside.
+- 64:105: Nanda Devi Raj Jat every 12 years, about 280 km, with a four-horned ram.
+- 64:106: Nihang chakra worn on the turban.
+- 64:107: Catatumbo lightning on "more than 100 nights a year".
+- 64:108: nine-tiered white umbrella at the Thai coronation.
+- 64:110: the Kellerman, Lewis and Laird 1989 comparison condition (partner's hands). I am about 85% sure, so it needs checking.
+- 64:112: Bhagavata 7.10.4 (the "vanik" line) and the wish for no desire-seeds in the heart (7.10.7).
+- 64:114: Wilson et al. 1993 poster study; "a few weeks later" is from memory.
+- 64:116: pancha-samskara (tapa, pundra, nama, mantra, yaga) and the shoulder branding.
+- 64:117: Rigveda 6.47.29–31 as the dundubhi hymn.
+- 64:97: the UNESCO 2016 count of eleven qanats.
+- 64:98: Nichiren's 1253 date.
+- 64:104: the Nalagiri episode being in the Cullavagga.
+- 64:109: Alexander's 327 BCE proskynesis and Callisthenes' opposition (Arrian).
+- 64:121: Menachot 110a wording.
+- 64:122: Ramakrishna's dates (1836–1886) and his Islamic and Christian practice.
+- 64:124: the proton lifetime bound "above 10^34 years" and the 50,000-ton water tank.
+- 65:3: Quran 3:97 and the ihram description for men.
+- 65:5: ISKCON founded in New York in 1966, and 16 rounds of 108 beads = 1,728 repetitions.
+
+### 65:6 to 66:13
+
+- 65:6: Rogers and Farson "Active Listening" booklet, Univ. of Chicago, 1957.
+- 65:7: Cartier, Stadacona, "kanata" meaning village, 1535.
+- 65:8: Regina named 1882 for Queen Victoria; earlier "Pile of Bones".
+- 65:9: Anamudi 2,695 m; "elephant's forehead".
+- 65:12: Varanasi ghats face east on the west bank.
+- 65:14: Herodotus 7.125-126, lions and camels between the Nestos and Achelous.
+- 65:15: cougar with over 40 names, Guinness record.
+- 65:16: Sivanasamudra station 1902, supplying the Kolar gold fields.
+- 65:18: Harihara from Prasat Andet, 7th century, Phnom Penh National Museum.
+- 65:19: Zwicky, Coma cluster, 1933.
+- 65:20: Larson et al., Science 2005, at least two independent pig domestications in Eurasia.
+- 65:21: Mo-Jing pinhole description, c. 4th century BCE, "earliest known" (hedged as "माना जाता है").
+- 65:22: Beas rises at Beas Kund near Rohtang and is the only one of Punjab's five rivers wholly in India.
+- 65:23: Yellow Sea name from Yellow River silt (hedged as "जोड़ा जाता है").
+- 65:24: Whitman et al., PNAS 1998, 4–6 × 10^30 prokaryote cells.
+- 65:25: Valiya Hamza's 2011 Amazon groundwater-flow claim, with the dispute noted.
+- 65:26: Toh, Fu and Ptáček on PER2 familial advanced sleep phase, Science 2001.
+- 65:27: Revonsuo, Behavioral and Brain Sciences, 2000.
+- 65:28: Berakhot 26b links the three prayers to the three patriarchs (one opinion).
+- 65:29: Compostela needs the last 100 km on foot or 200 km by bicycle.
+- 65:30: Nicaea 325, canon 20, standing prayer on Sundays and in the Pentecost season.
+- 66:1: Greek kolophon means "summit" or "finishing touch".
+- 66:2: Chandra and Bhaga meet at Tandi; both rise near Baralacha La.
+- 66:3: Guru Shikhar 1,722 m; Aravalli about 700 km.
+- 66:4: Khartoum confluence; the Blue Nile brings most of the flood-season water.
+- 66:5: Godavari about 1,465 km; Brahmagiri near Trimbak.
+- 66:6: Alampur Navabrahma, nine Shiva temples, ASI-protected.
+- 66:7: Krishna, Koyna, Venna, Savitri and Gayatri rise at Mahabaleshwar.
+- 66:8: slow sand filters "stop most pathogens" (stated as "अधिकांश").
+- 66:9: Lohmann et al., PNAS 2008, geomagnetic imprinting, worded as a hypothesis.
+- 66:10: Gruber, Gelman and Ranganath, Neuron 2014.
+- 66:11: palolo worm spawning in October or November after a lunar phase (phase left unspecified).
+- 66:12: Manas epic, over 500,000 lines in one singer's version; UNESCO 2013.
+- 66:13: Árbol del Tule, trunk circumference about 36 m, age estimates over 1,000 years.
+
+### 66:14 to 67:7
+
+- 66:15: Raghuvamsa canto 4 has Raghu's southern campaign reaching Sahya. The note names the canto only, and the exact verse is unverified.
+- 66:16: Exodus 16:15 "man hu" is the text's own etymology of manna. Scholars debate it, and the note says "according to the text".
+- 66:17: Eusebius, Vita Constantini 1.28 to 1.31, with the vision dated to the 312 campaign.
+- 66:18: Terracotta Army found in 1974 by farmers digging a well near Xi'an. The note says the pit roofs were of wood and collapsed, and the army numbers "thousands".
+- 66:19: the Toyouke Daijingu twice-daily offering and the "about 1,500 years by tradition" figure.
+- 66:20: Plato, Seventh Letter 341c-d, called "attributed" in the note.
+- 66:21: Exodus 28:15-21, twelve stones in four rows with the tribes' names.
+- 66:22: Tibetan Kailash river mouths: Indus lion, Brahmaputra horse, Sutlej elephant, Karnali peacock.
+- 66:24: the Roman Ides were originally tied to the full moon; the Ides of March was 15 March 44 BCE.
+- 66:26: Acts 9:9 and 9:18, three days without eating or drinking, then baptism.
+- 66:27: barashnum, nine nights, performed before priestly initiation.
+- 66:28: Nehemiah 5, debt relief and the creditors' agreement.
+- 66:29: Livy 8.28, Gaius Publilius, with the end of nexum dated c. 326 BCE.
+- 66:30: Orthodox kollyva with boiled wheat, sugar, pomegranate seeds and nuts.
+- 66:31: Shinto Ōharae at the end of June and December, with the chinowa passed through in a figure-eight.
+- 66:32: Nachi Falls, about 133 m, worshipped as a kami, with ascetics standing under it.
+- 66:33: Old English charter names "Grendel's mere" and "Grendel's pit".
+- 66:34: Vendidad 10.9 lists Indra among the daevas. The paragraph numbering varies by edition.
+- 66:35: Tacitus, Germania 11, counting by nights; "fortnight" as fourteen nights.
+- 66:36: white-ground lekythoi from fifth-century BCE Athens.
+- 66:37: the carting of stone to Chartres around 1145, known from the letter of Abbot Haimo.
+- 66:38: Tirta Empul, tied to a 10th-century inscription.
+- 66:39: Egeria's Itinerarium, written in the late 4th century and found in 1884 at Arezzo.
+- 66:40: the Instruction of Ptahhotep in the Prisse Papyrus in Paris, "over four thousand years old".
+- 66:41: the Acaranga Sutra, first part: all beings wish to live. The note gives no verse number.
+- 66:42: the folk etymology of Bosporus as "cow's crossing", from Io.
+- 66:43: Temple of Heaven completed in 1420, with the emperor alone performing the winter-solstice rite.
+- 67:1: Mencius 7A.4, "all things are complete within".
+- 67:2: Vatthupama Sutta (Majjhima Nikaya 7), Sundarika Bharadvaja and the Bahuka river.
+- 67:3: the Instruction of Ani on repaying the mother's care, "over three thousand years old".
+- 67:4: the Pali Vinaya rule against solid food after noon.
+- 67:5: the Uposatha and Bimbisara, from the Mahavagga.
+- 67:6: the three-stars nightfall custom, resting on Talmudic discussion.
+- 67:7: the Tirmidhi hadith that the Prophet fasted on Mondays and Thursdays.
+
+### 67:8 to 68:11
+
+- 67:8: Rollier opened his heliotherapy clinic at Leysin in 1903, and treatment began with the feet.
+- 67:9: Hanafi Asr begins at twice the object's shadow plus the noon shadow. The other three schools use once.
+- 67:10: the Taiwanese "silent mentor" donor programme, with a family meeting before and a ceremony after. It has no year or institution. I could not check it independently, and it is the writer's least certain item.
+- 67:11: Friedewald, Levy and Fredrickson, *Clin. Chem.* 1972.
+- 67:12: Canopus star tracker on Mariner 4 and Voyager.
+- 67:13: David Raup's shell-coiling parameters, early 1960s.
+- 67:14: *Pather Panchali* (1955) and its kans-field train scene. The claim that kans flowers mark the start of autumn in Bengal is the usual seasonal association.
+- 67:15: Sörgel's Atlantropa, about 1928, lowering the Mediterranean by 100 to 200 m.
+- 67:16: dark ages of 10 to 20 crore years (an estimate, worded as "अनुमान").
+- 67:17: Euler's letters of 1760 to 62, more than 200 of them, printed 1768 to 72 in three volumes.
+- 67:19: Bodleian MS D'Orville 301, copied 888 for Arethas of Caesarea.
+- 67:20: Barbrook et al., *Nature* 1998.
+- 67:21: Dirichlet died in 1859, and Dedekind published the lectures in 1863 with his own supplements.
+- 67:22: Randy Pausch's last lecture, September 2007.
+- 67:23: Šrámek et al. 2000, 14 °C water for one hour.
+- 67:24: Chuine et al., *Nature* 2004, Burgundy harvest dates 1370 to 2003.
+- 67:25: Changadeva's 1207 Patan inscription; the *Siddhanta Shiromani* is dated 1150.
+- 67:26: Dickens's public readings, 1858 to 1870.
+- 67:27: Einstein's 1905 photoelectric threshold argument.
+- 68:1: the General Scholium was added in 1713.
+- 68:2: Einstein's 1905 mass-energy paper, three pages (*Ann. Phys.* 18, 639 to 641). The writer was unsure about "three pages", but it matches the page range.
+- 68:3: the Bermuda principles (1996, the 24-hour rule).
+- 68:4: naloxone synthesised in the early 1960s by Jack Fishman, US approval in 1971.
+- 68:5: Hoshi Ryokan, 718, "about 46 generations" (hedged as tradition).
+- 68:6: *The Archers*, national broadcast from 1951, "considered the longest-running radio serial".
+- 68:7: Fouchier and Kawaoka H5N1 ferret work in 2011, the NSABB redaction advice, papers printed in 2012.
+- 68:8: the Hippocratic Oath clause on teaching only sons, the teacher's sons and sworn pupils.
+- 68:9: Gauss's seal motto "pauca sed matura", worded as "attributed".
+- 68:10: Zajonc's 1968 mere-exposure study.
+- 68:11: the July 1957 Pugwash meeting (22 scientists from 10 countries, at Cyrus Eaton's home) and the 1995 Nobel Peace Prize. The writer was unsure of the numbers, and I could not verify them independently.
