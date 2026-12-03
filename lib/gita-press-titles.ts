@@ -15,7 +15,6 @@ export const GITA_PRESS_COVER_TITLES: Readonly<Record<string, string>> = {
   garudpurana: 'Garuda Puran',
   harivanshpuran: 'Harivansh Puran',
   naradapuran: 'Narad Puran',
-  padmapuran: 'Padma Puran',
   brahmasutra: 'Vedant Darshan (Brahma Sutra)',
   vivekchudamani: 'Vivek Chudamani',
   viduraniti: 'Vidura Niti',

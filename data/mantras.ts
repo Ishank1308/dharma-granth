@@ -435,9 +435,8 @@ tasya sthirāṃ rathagajendraturaṅgayuktāṃ lakṣmīṃ prasādasamaye pra
     rishi: 'रावण (Composed by Ravana)',
     devata: 'नटराज शिव (Lord Shiva, Master of the Cosmic Dance)',
     chhandas: 'पञ्चचामर (Pancacamara metre)',
-    source: 'Ravana Samhita & Shiva Purana tradition',
+    source: 'Traditionally attributed to Ravana',
     sourceCoordinates: 'Verses 1–15 with phala-shruti (complete)',
-    sourceHref: '/scripture/ravanasamhita/',
     wordMeanings: [
       { sanskrit: 'जटा-अटवी', iast: 'jaṭā-aṭavī', hindi: 'सघन वन-समान जटाओं से', english: 'Dense forest of matted hair' },
       { sanskrit: 'गलत्-जल-प्रवाह-पावित-स्थले', iast: 'galat-jala-pravāha-pāvita-sthale', hindi: 'बहते हुए गंगाजल से पवित्र कण्ठ प्रदेश में', english: 'Whose throat is purified by the flowing streams of celestial water' },

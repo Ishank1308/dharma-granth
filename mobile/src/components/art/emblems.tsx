@@ -145,11 +145,9 @@ const BY_BOOK: Record<string, EmblemName> = {
   // Puranas
   agnipuran: 'altar',
   bhagavatapurana: 'feather',
-  brahmavaivartapuran: 'feather',
   harivanshpuran: 'feather',
   brahmandpuran: 'egg',
   brahmapuran: 'lotus',
-  padmapuran: 'lotus',
   devibhagavat: 'yantra',
   markandeypuran: 'yantra',
   garudpurana: 'garuda',

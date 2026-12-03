@@ -37,13 +37,10 @@ const BY_ID: Record<string, PhotoId> = {
   // Krishna and Vishnu
   bhagavatapurana: 'krishna',
   harivanshpuran: 'vrindavan',
-  brahmavaivartapuran: 'krishna',
   vishnupurana: 'vishnu',
   matsyapuran: 'vishnu',
   kurmapuran: 'vishnu',
-  varahapuran: 'vishnu',
   vamanpuran: 'vishnu',
-  padmapuran: 'lotus',
   narasimhapuran: 'pillar',
   // The Goddess (the Markandeya Purana holds the Devi Mahatmya)
   devibhagavat: 'devi',

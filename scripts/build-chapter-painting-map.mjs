@@ -146,11 +146,7 @@ const CURATED = {
   shandilyabhaktisutra: range(1, 3, 'lotus'),
   nityakarmakriya: list('dawn', 'yajna', 'temple', 'temple', 'dawn'),
   kalkipuran: list('storm', 'storm', 'dawn'),
-  varahapuran: list('ocean', 'ashram', 'lotus'),
-  brahmavaivartapuran: list('cosmos', 'devi', 'kailash', 'vrindavan'),
-  padmapuran: list('cosmos', 'lotus', 'ganga', 'stars', 'kailash', 'temple', 'kailash', 'lotus'),
   shivpurana: list('kailash', 'cosmos', 'yajna', 'kailash', 'kurukshetra', 'lanka', 'kailash', 'temple', 'devi', 'kailash', 'yogi'),
-  yogavasishtha: list('palace', 'ashram', 'cosmos', 'ashram', 'lotus', 'vishvarupa'),
   vamanpuran: { 1: 'yajna', 2: 'yajna', 3: 'lotus' },
   narasimhapuran: { 1: 'pillar', 2: 'pillar' },
 };

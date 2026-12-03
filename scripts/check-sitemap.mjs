@@ -157,7 +157,7 @@ for (const [label, loc] of [
   if (!seen.has(loc)) fail('coverage', `${label} ${loc} is not in the sitemap`);
 }
 
-if (counts.scriptures < 65) fail('coverage', `scriptures sitemap has ${counts.scriptures} entries; expected all 65+ library texts`);
+if (counts.scriptures < 60) fail('coverage', `scriptures sitemap has ${counts.scriptures} entries; expected all 60+ library texts`);
 if (noCanonical > 0) fail('canonical', `${noCanonical} sitemap page(s) have no canonical URL`);
 
 if (errors.length) {
