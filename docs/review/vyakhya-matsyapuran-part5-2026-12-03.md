@@ -1,6 +1,6 @@
 # Matsya Purana व्याख्या: review note (cumulative)
 
-**Status:** 360 verses not yet on master are ready to publish (44:68 to 48:18), files mpv000 to mpv120, out of 3,431 missing in this part (chapters 7 to 99; chapters 100 to 176 and the Sense verses are in part-b/ from another thread). Confidence: 343 high, 17 low, 0 medium. More parts follow, one run at a time. Keys are plain `chapter:verse` (site chapter = adhyaya; chapters 1 to 6 have no verses). Keys already on master (checked at 48ccc6b6) are left out: 1442 in this rebuild.
+**Status:** 720 verses not yet on master are ready to publish (44:68 to 53:32), files mpv000 to mpv144, out of 3,431 missing in this part (chapters 7 to 99; chapters 100 to 176 and the Sense verses are in part-b/ from another thread). Confidence: 689 high, 31 low, 0 medium. More parts follow, one run at a time. Keys are plain `chapter:verse` (site chapter = adhyaya; chapters 1 to 6 have no verses). Keys already on master (checked at 5670c928) are left out: 1442 in this rebuild.
 
 **How checked:** every entry was drafted from the Sanskrit by one writer and verified by a separate reader against the Sanskrit and the chapter (speaker, meaning, quoted words, outside quotations, invented detail, theology, caveats, warmth), who set high or low. Every file passed `chkv.sh` and ran cleanly at handover. Because the larger model had hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for Kurma. The e-text has almost no printed Hindi and few speaker labels, so every entry is translated from the Sanskrit. The two model entries (7:1, 7:2) were written by the lead and verified separately.
 
@@ -23,16 +23,31 @@
 - 47:219: Obscure syntax and unclear referents ('अस्य', 'तस्य'); explanation kept to the plain sense.
 - 47:250: Part of the text (tadvapuh) is obscure; shudra kings and brahmadvesha; VARNA and HINSA added.
 - 47:258: Obscure compounds (attasula, sivasula, kesasula); meaning uncertain; STRI caveat added.
+- 48:73: Text is unclear (phala, putra and pautrau); uncertain reading flagged.
+- 48:74: First half of the verse is unclear (whose apana, meaning of yogyabhava); STRI caveat added.
+- 48:75: Garbled syntax (prashitam, sopastham); meaning is conjectural.
+- 48:93: Text reads 'shukrena'; likely 'shakrena' (Indra); Vishnupada mountain not identified.
+- 48:100: Last half-line is incomplete: 'from him a mahatma was born' with no name; likely text damage.
+- 49:9: Text is garbled (Ilina, Yama's daughter, Shubhada); genealogy uncertain.
+- 49:41: Last pada (संभृताङ्गिरसो दक्षा बृहत्क्षत्रस्य च क्षितिः) is unclear; list structure only.
+- 50:25: Text partly unclear: 'ऋक्षाज्जज्ञे महातपाः' relation uncertain; lineage compressed.
+- 50:59: Text is obscure; speaker, addressee and the subject of the final verb are unclear.
+- 50:62: Text appears corrupt; subject and object of the verbs are missing, so only the general sense is given.
+- 51:6: The first half and the count 'forty and so also' are unclear in the text.
+- 51:9: Obscure verse; relation of Atharvan, Pushkara and the dakshina fire is not fully clear.
+- 51:10: Text appears disordered: 'laukika' for Atharvan in 51:9 and 'alaukika' here; sense given cautiously.
+- 51:32: Second half-line (sons of Sauviirya seized by gandharvas and asuras) is obscure; meaning uncertain.
 
 ## Caveats added
 
-- **HINSA** (56): 45:10, 45:13, 45:15, 45:16, 46:6, 46:13, 46:16, 47:4, 47:6, 47:12, 47:26, 47:27, 47:38, 47:41, 47:42, 47:43, 47:44, 47:45, 47:46, 47:47, 47:48, 47:49, 47:50, 47:51, 47:52, 47:53, 47:55, 47:68, 47:69, 47:70, 47:73, 47:85, 47:93, 47:99, 47:101, 47:102, 47:103, 47:147, 47:149, 47:150, 47:225, 47:226, 47:227, 47:228, 47:230, 47:234, 47:235, 47:238, 47:243, 47:248, 47:249, 47:250, 47:251, 47:252, 47:254, 47:256
-- **PHAL** (4): 44:85, 45:34, 46:29, 48:17
-- **VARNA** (7): 47:243, 47:249, 47:250, 47:251, 47:252, 47:257, 47:260
-- **STRI** (13): 45:21, 46:8, 47:101, 47:102, 47:103, 47:104, 47:105, 47:115, 47:116, 47:119, 47:120, 47:258, 48:16
+- **HINSA** (62): 45:10, 45:13, 45:15, 45:16, 46:6, 46:13, 46:16, 47:4, 47:6, 47:12, 47:26, 47:27, 47:38, 47:41, 47:42, 47:43, 47:44, 47:45, 47:46, 47:47, 47:48, 47:49, 47:50, 47:51, 47:52, 47:53, 47:55, 47:68, 47:69, 47:70, 47:73, 47:85, 47:93, 47:99, 47:101, 47:102, 47:103, 47:147, 47:149, 47:150, 47:225, 47:226, 47:227, 47:228, 47:230, 47:234, 47:235, 47:238, 47:243, 47:248, 47:249, 47:250, 47:251, 47:252, 47:254, 47:256, 49:59, 49:62, 49:66, 49:67, 49:77, 53:20
+- **PHAL** (16): 44:85, 45:34, 46:29, 48:17, 49:69, 52:16, 52:26, 53:13, 53:15, 53:17, 53:19, 53:22, 53:24, 53:27, 53:29, 53:30
+- **VARNA** (23): 47:243, 47:249, 47:250, 47:251, 47:252, 47:257, 47:260, 48:28, 48:62, 48:63, 48:66, 48:79, 48:86, 48:108, 49:33, 49:38, 49:40, 50:5, 50:75, 50:76, 52:18, 52:25, 53:19
+- **STRI** (44): 45:21, 46:8, 47:101, 47:102, 47:103, 47:104, 47:105, 47:115, 47:116, 47:119, 47:120, 47:258, 48:16, 48:24, 48:33, 48:34, 48:36, 48:38, 48:50, 48:53, 48:54, 48:55, 48:56, 48:57, 48:60, 48:61, 48:62, 48:66, 48:67, 48:68, 48:69, 48:70, 48:71, 48:72, 48:74, 48:75, 48:76, 48:78, 49:12, 49:18, 49:21, 49:44, 50:46, 52:10
+- **NARAK** (1): 49:67
 - **ATMA** (1): 45:15
 - **NINDA** (2): 47:246, 47:248
-- **BALI** (1): 47:160
+- **BALI** (2): 47:160, 51:33
 
 ## Other entries with a review note
 
@@ -175,3 +190,162 @@
 - 48:16: Names of five queens; STRI caveat added since marriage and queens are listed; no practice is prescribed.
 - 48:17: Birth of sons attributed to tapas; PHAL caveat added.
 - 48:18: The Shibi-and-pigeon tale is mentioned as the wider well-known story, not from this verse.
+- 48:20: Text is condensed; the relation of Nriga to the Kekayas is unclear in the Sanskrit.
+- 48:23: Bali is placed as a king of the Anga-Vanga line; later verses call him Vairochani, so identity with the Vamana-story Bali is left open.
+- 48:24: Kshetraja (niyoga) custom described neutrally, STRI caveat added; sense of 'baddho bandhaih' is unclear and the begetter is not named in this verse.
+- 48:28: Varna ordering attributed to Bali; VARNA caveat added.
+- 48:30: Speaker inferred to be the sages questioning the narrator.
+- 48:33: Sensitive: lust and approach to a brother's wife; narrated neutrally with STRI caveat.
+- 48:34: Sensitive: a woman declines an unwelcome advance; STRI caveat added.
+- 48:36: Woman's refusal in a story of unwelcome advance; STRI caveat. Link of 'cApi' in the Sanskrit is unclear.
+- 48:38: Sensitive: sexual act without the woman's consent; narrated briefly and neutrally with STRI caveat.
+- 48:41: Curse by Brihaspati; narrated neutrally.
+- 48:43: Sense of 'urdhvaretas' not fully clear here.
+- 48:49: Bull describes cow-kind nature; not presented as a human rule.
+- 48:50: Sensitive: 'cow-dharma' of unrestricted sexual conduct is described, not endorsed; STRI caveat added.
+- 48:53: Sensitive: advance toward a daughter-in-law; narrated briefly with STRI caveat. Subject of 'kritavalepam' is unclear.
+- 48:54: Sensitive: attempted improper conduct toward a daughter-in-law; narrated neutrally with STRI caveat. Subject of the verbs is unclear.
+- 48:56: Sensitive: family expels the elder; STRI caveat. 'sutam' read as the daughter-in-law in the preceding sense.
+- 48:57: Sensitive: a blind elder is cast into the river in a box; narrated neutrally with STRI caveat for the preceding woman's decision.
+- 48:58: Bali called Vairochani here; identity with the Vamana-story Bali is not stated.
+- 48:60: Kshetraja (niyoga) request; STRI caveat added.
+- 48:61: Niyoga request; the queen declines; STRI caveat added.
+- 48:62: Sensitive: niyoga with a servant woman and varna reference; VARNA and STRI caveats added.
+- 48:63: Sensitive: varna reference; VARNA caveat. Sentence is cut mid-speech and completes in the next verse.
+- 48:66: Shudra dasi and queen's disrespect; STRI and VARNA caveats added.
+- 48:67: Bali rebukes his wife Sudeshna; STRI caveat added.
+- 48:68: Niyoga-style arrangement; Sudeshna sent to the sage again; STRI caveat added.
+- 48:69: Ritual prescription by the sage kept brief and non-graphic; STRI caveat; mathuka identification uncertain.
+- 48:70: Brief non-graphic note on the omitted rite; STRI caveat added.
+- 48:71: Narrative consequence of the omitted rite; STRI caveat; not a rule about children.
+- 48:72: Sudeshna pleads with the sage; STRI caveat added.
+- 48:76: Sage's blessing of five sons; STRI caveat added.
+- 48:77: Names Anga, Kalinga, Pundra, Suhma; Vanga completes the five in the next verse.
+- 48:78: Kshetraja (niyoga) sons of Bali; STRI caveat added; compare Hindi-less verse.
+- 48:79: Obscure brahmanya sentence; VARNA caveat added.
+- 48:81: Surabhi removes the sage's darkness; no caveat needed.
+- 48:82: Removal of Brihaspati-related fault, old age and death is story-language; fault not specified.
+- 48:83: The word asita is unclear; sense given conjecturally.
+- 48:84: Etymology of Gautama; story-explanation of a name.
+- 48:86: Sage's son Kakshivan 'shakes off the mother-born body'; VARNA caveat added.
+- 48:87: Departure of the father to Brahma's world; phrase muktva atmanam read as leaving the body; no instruction.
+- 48:90: The verb 'aha' has no stated content; verse merges Bali's close with the next topic.
+- 48:91: Closes Bali's story; begins Anga dynasty with Dadhivahana.
+- 48:95: Lomapada is the name the Anga Dasharatha is known by; Shanta's marriage is not stated in this verse.
+- 48:98: Purnabhadra and Vibhandaka relations not specified in the verse.
+- 48:101: Possible repetition in the Sanskrit text; same name as the Sindhu king is not linked here.
+- 48:102: Vishvajit Janamejaya may be one king or two; Anga repeats as a later name.
+- 48:104: Question by the sages; Karna of the Anga line is meant.
+- 48:108: The verse closes the Karna question with Adhiratha as foster father; Karna's own birth is not stated; VARNA caveat for the suta label.
+- 49:3: 'बहुविधः' may be a name (Dhundhu's son) or an epithet; sense of the verse is otherwise clear.
+- 49:10: Rishyanta/Dushyanta/Pravira/Anagha; 'अनधं' likely a variant of Anagha.
+- 49:12: Voice calls the mother a 'bellows' (patriarchal lineage idiom); STRI caveat added.
+- 49:14: Killing of sons by anger of mothers; agent unclear in the text.
+- 49:17: Sexual-misconduct episode begins (Brihaspati and brother's pregnant wife); non-graphic.
+- 49:18: Non-graphic sexual proposal by Brihaspati to his brother's wife; STRI caveat added.
+- 49:19: Mother warns Brihaspati; adharma condemned.
+- 49:21: Forced union described very briefly (non-graphic); STRI caveat added.
+- 49:23: Curse by Brihaspati; the text does not endorse it, only shows the consequence.
+- 49:24: Birth of the child described briefly; non-graphic.
+- 49:25: Mother (Mamata) leaves the newborn with Brihaspati; bharadvaja etymology is traditional, not stated here.
+- 49:28: Sacrifice (marutsoma) mentioned; offering is soma, no animal sacrifice stated.
+- 49:31: Pada 'आदौ आत्महिताय' is syntactically unclear; Bharata's gratitude to Bharadvaja.
+- 49:32: Name 'Vitatha' explained per tradition (earlier births made futile); text itself is brief.
+- 49:33: Dvyamushyayana/kaulina terms only touched on; varna reference is genealogical.
+- 49:37: Rantideva appears only by name here.
+- 49:38: Varna fluidity noted (Kshatriya-origin lineages called dvija); VARNA caveat added.
+- 49:40: Varna change by tapas/knowledge stated as genealogy; VARNA caveat added.
+- 49:44: Wives named as bearers of the Kuru line; mild STRI caveat.
+- 49:45: Second half ('वृद्धस्य', 'तपसोऽन्ते') is terse; interpretation tentative.
+- 49:46: Sūta speaks; verse also introduces Kanva as son of Ajamidha's line from Keshini.
+- 49:51: Second half of the first line (परिवत्सकाः) is terse; reading hedged.
+- 49:54: Textual: 'सदेष्टसमरः' is obscure; meaning hedged.
+- 49:58: Rebirth line has no context in the verse; reading kept close to the words.
+- 49:59: War and destruction of the Nipas; HINSA caveat added.
+- 49:62: War between Ugrayudha's side and the Nipas; HINSA added. Referent of 'तस्य' unclear.
+- 49:63: Speaker of the curse is not named; the curse is quoted and described neutrally.
+- 49:64: Curse text quoted from the verse; speaker unnamed.
+- 49:66: Speaker of the first line unclear; battle with Yama is mythic; HINSA added.
+- 49:67: Mythic battle with Yama and hellish diseases; HINSA and NARAK added.
+- 49:68: Liberation (mukti-jnana) and Krishna named as goal; both Advaita and bhakti readings noted.
+- 49:69: Phala-shruti; PHAL caveat added.
+- 49:72: Compound महापौरवनन्दनः is ambiguous; reading hedged.
+- 49:76: Details of the Karta/Prachya Saman lineage hedged; verse is terse.
+- 49:77: Context of 'पृथुक के पिता' is not given; HINSA added.
+- 49:78: Relation between Nila and Ugrayudha is not stated in the verse.
+- 50:1: Chapter 50 begins here; no colophon text is merged in this key.
+- 50:5: Varna/gotra membership of Mudgala's line; VARNA caveat added.
+- 50:6: 'ब्रह्मिष्ठः' may be a name or an epithet; reading hedged.
+- 50:7: Origin of the twins from Menaka is given 'as heard'; wording kept close to the verse.
+- 50:9: Brief, non-graphic reference to semen; kept to the verse's own statement.
+- 50:10: Mild sexual theme (non-graphic); kept short and close to the verse.
+- 50:11: Names Kripa and Kripi are from the well-known story, not from this verse.
+- 50:14: Phrase 'यतेः पक्षाः' is unclear in the e-text; kept to a cautious reading.
+- 50:19: Dhumini and Dhumavarna appear to name the same queen.
+- 50:24: Name of Sudhanva's son is not given in the verse; King Chyavana seems distinct from the sage Chyavana; text does not say.
+- 50:30: Compressed lineage line; father-son links partly unclear.
+- 50:31: Well-known Jarasandha birth story referred to in outline only; the verse's own wording attributes the two halves to 'tasya' (Brihadratha).
+- 50:37: Name 'Daksha' here is a king, not the Prajapati.
+- 50:41: Mentions a prince shunned for leprosy (kushtha); the verse reports the people's attitude, it does not endorse it.
+- 50:43: The healing-touch etymology of Shantanu is traditional lore.
+- 50:45: Refers back to Shantanu's choice of Jahnavi (Ganga) in the omitted 50:44.
+- 50:46: Niyoga (Vyasa begetting sons in the field of Vichitravirya) is only alluded to; STRI caveat added.
+- 50:49: Divine paternity of the Pandavas is traditional; stated briefly.
+- 50:54: Phrase 'काशी बलधराद्भीमात्' is unclear in the e-text.
+- 50:55: Text names Madri as mother of Suhotra; likely scribal irregularity, rendered as given.
+- 50:56: 'देवकी' appears for Devika; names as given.
+- 50:58: Curse episode only alluded to; the subject of 'सः' is not named in the verse and is read from the following verses.
+- 50:60: Brief verse; subject of the arriving people is not stated.
+- 50:61: Which curse is meant is not stated in this verse.
+- 50:64: Subject of the curse and exile is not named in the Sanskrit; Janamejaya is inferred from the preceding verse.
+- 50:67: Syntax of the first half is slightly unclear; the long sattra at Pushkara and Kurukshetra is clear.
+- 50:75: Mentions varna and mixed-birth categories (parashava, shudra, bahishchara); VARNA caveat added.
+- 50:76: List of peoples with the term mleccha; VARNA caveat added. Identification of peoples is traditional, not exact.
+- 50:81: Text 'शुचिर्नृपः' is slightly unclear (epithet or name).
+- 50:86: 'वीगे' appears corrupt but does not affect the sequence Vasudama, Shatanika, Udayana, Vahinara.
+- 50:89: Closes the Paurava genealogy; the chapter ends near here.
+- 51:1: First verse of chapter 51; the digitised heading is ignored.
+- 51:3: Grouping of the three fires and their epithets is slightly unclear in the Sanskrit.
+- 51:4: 'स्थावराः' context is not explicit in the verse.
+- 51:5: The grouping of epithets among Pavaka, Saharaksha and Shuchi is ambiguous.
+- 51:8: Brief and partly obscure (the 'death' of Havyavaha and the identity of Bharata); read as the verse states it.
+- 51:13: River identifications are traditional and given in general terms.
+- 51:14: River identifications are traditional and given in general terms.
+- 51:17: Viharaniya and upastheya are ritual terms; sense given is the traditional general one.
+- 51:19: Names in the list are run together; the split into eight is uncertain.
+- 51:33: Mentions the animal rite (pashu-yajna) in passing; BALI caveat added.
+- 51:38: The epithet rakshohayatikrit is unclear.
+- 52:1: The verse begins with the chapter heading, which was ignored.
+- 52:10: The verse mentions not coveting others' wives, listed beside others' wealth; stated as self-restraint, STRI caveat added.
+- 52:14: Bali-karma here is a food-offering to beings, not animal sacrifice.
+- 52:16: Heaven-and-sin language (phala); caveat added.
+- 52:17: The count 22 plus 8 is given without a list; the eight atma-gunas are those listed earlier in the chapter.
+- 52:18: Mentions go-brahmana; VARNA caveat added, no varna superiority endorsed.
+- 52:19: Shiva presented as the self of Brahma, Vishnu, Surya, Rudra and Vasu; neutral to all traditions.
+- 52:20: Vasudeva as the unmanifest source; harmonised with the previous verse's Shiva.
+- 52:21: List of deities and powers; no polemic.
+- 52:22: Very terse syntax; both Advaita and theistic readings noted.
+- 52:23: 'Aum Aum' opens the verse; likely a text marker.
+- 52:24: Sun praised as the abode of the three; neither Shiva nor Vishnu is lowered.
+- 52:25: Dvija named as a medium of worship; VARNA caveat added, no varna ranking intended.
+- 52:26: Closes the chapter's teaching; PHAL caveat added for the promise that nothing remains to be attained.
+- 53:1: Chapter opening heading ignored; the sages ask Suta.
+- 53:2: Speaker is Suta replying to the sages; the Purana-purusha is read as Matsya from the previous chapter.
+- 53:3: Matsya's address to Manu begins here (the 'anagha' of the next verse and 'maya' later show it).
+- 53:4: 'Hundred crore' read as a symbol of vastness.
+- 53:5: Hayagriva allusion is the well-known story; the verse itself says only 'vajirupena'.
+- 53:6: Verse continues the previous one; the telling itself is in the next verse.
+- 53:9: First-person quote from Lord Matsya kept inside quotes.
+- 53:11: Spelling 'nivashitah' is an OCR slip for 'niveshitah'; sense is clear.
+- 53:12: Speaker not named in the verse; Suta is only the likely speaker.
+- 53:13: Page-count word 'tridasha-sahasra' is ambiguous (thirty or thirteen thousand); merit promise added (PHAL).
+- 53:14: Count 55,000 as given in the text.
+- 53:15: Merit promise (ashvamedha fruit) is the tradition's claim; PHAL added.
+- 53:17: Merit promise (Varuna's abode) is the tradition's claim; PHAL added.
+- 53:19: Merit promise (Shivaloka for a kalpa); PHAL and VARNA added. Recipient is a householder brahmin.
+- 53:20: Mentions the slaying of Vritrasura; HINSA added.
+- 53:22: Merit promise (supreme goal); PHAL added. The text prints 'dhema' for 'hema', an OCR slip.
+- 53:24: Merit and liberation promise; PHAL added. The Gita line is Gita 15.6.
+- 53:27: Merit promise (Pundarika yajna); PHAL added.
+- 53:29: Verse is syntactically incomplete; the result follows in 53:30. PHAL added.
+- 53:30: Merit promise (svarga, all sacrifices); the form 'pradadhan' looks like an OCR slip. PHAL added.
