@@ -183,12 +183,12 @@ export const metadata: Metadata = {
   // Two tokens: the original one, and the one for the Google account that
   // owns the dharmagranth.in property (needed for Change of address).
   verification: {
-    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-      ? process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-      : [
-          "YWMSMR_2e_0e1w2nqm5_sMRIgnkVNgF-6IRNRRdyYS4",
-          "t9brLjsi00E56cVIRni03_3yypFjqsJ5NRA0WQBLhRk",
-        ],
+    // Both tags stay; NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION adds a third instead of replacing them.
+    google: [
+      "YWMSMR_2e_0e1w2nqm5_sMRIgnkVNgF-6IRNRRdyYS4",
+      "t9brLjsi00E56cVIRni03_3yypFjqsJ5NRA0WQBLhRk",
+      ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim() ? [process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION.trim()] : []),
+    ].filter((token, index, all) => all.indexOf(token) === index),
   },
   category: "religion",
 };
