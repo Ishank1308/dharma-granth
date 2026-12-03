@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { useRouter } from 'next/navigation';
 import { Search } from 'lucide-react';
 import { THEMES, THEME_NAMES, type Theme } from '@/app/components/ThemeProvider';

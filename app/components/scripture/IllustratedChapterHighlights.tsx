@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowUpRight } from 'lucide-react';
 import type { ChapterPreview } from '@/lib/read-seeded-chapters';
 import { SCENES, type SceneId } from '@/lib/chapter-scenes';

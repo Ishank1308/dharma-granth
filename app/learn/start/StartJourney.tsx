@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import {
   Compass,
   BookOpen,

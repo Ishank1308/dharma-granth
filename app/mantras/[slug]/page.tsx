@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { notFound } from 'next/navigation';
 import { SACRED_MANTRAS, getMantraBySlug } from '@/data/mantras';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';

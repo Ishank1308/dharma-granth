@@ -2,7 +2,7 @@
 
 import { FestivalIcon } from './FestivalIcon';
 import { useEffect, useState, type CSSProperties } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { CalendarDays, Circle, Moon } from 'lucide-react';
 import { Bento, BentoCell, Bi } from '@/app/components/bento/Bento';
 import { upcomingFestivals, type UpcomingFestival } from '@/data/festival-dates';

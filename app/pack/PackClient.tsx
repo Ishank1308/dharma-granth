@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { readBookmarks } from '@/lib/reader-actions';
 import { READING_JOURNEYS } from '@/data/reading-journeys';
 import { cleanVerseField, verseLines } from '@/lib/verse-format';

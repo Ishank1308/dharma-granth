@@ -3,7 +3,7 @@
 import { FestivalIcon } from './FestivalIcon';
 import { useMemo, useState } from 'react';
 import { festivals, type Festival } from '@/data/festivals';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { RotateCcw, Search, Sparkles, X } from 'lucide-react';
 import { PageHeader, SectionTitle } from '@/app/components/apple/PageHeader';
 import { PageCover } from '@/app/components/PagePhoto';
@@ -21,6 +21,9 @@ const CATEGORY_EN: Record<string, string> = {
   'राम जन्मोत्सव': 'Rama Janmotsava',
   'ज्ञान एवं शास्त्र पर्व': 'Scripture & Wisdom',
   'गुरु एवं ज्ञान पर्व': 'Guru & Tradition',
+  'सूर्य का उत्तरायण पर्व': 'The Sun Turns North',
+  'सरस्वती पूजा': 'Sarasvati Puja',
+  'हनुमान जन्मोत्सव': 'Hanuman Janmotsava',
 };
 
 type LensId = 'all' | 'vasanta' | 'varsha' | 'sharad' | 'vrata';

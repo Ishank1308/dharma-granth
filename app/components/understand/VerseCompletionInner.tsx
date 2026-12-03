@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Bookmark, BookmarkCheck } from 'lucide-react';
 import { isBookmarked, toggleBookmark, type ReaderRef, type ReaderVerseText } from '@/lib/reader-actions';
 

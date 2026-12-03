@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { motion, useReducedMotion } from 'framer-motion';
 import {
   PRESET_LOCATIONS,

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Compass, Sparkles, ShieldCheck, ChevronRight, BookOpen } from 'lucide-react';
 import { calculateEducationalPanchang, PRESET_LOCATIONS, todayForLocation } from '@/lib/panchang';
 import { MUHURTA_FAQS } from '@/data/muhurta-data';

@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import type { AshtavakraVerse } from '@/lib/ashtavakra';
 import { keepDanda, verseHref } from '@/lib/ashtavakra';
 import { ConceptVisual } from './visuals';

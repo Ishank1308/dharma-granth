@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useCallback, useMemo } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { useRouter } from 'next/navigation';
 import type { LearningPath, LearningFormat } from '@/data/learning-paths';
 import { learningPaths } from '@/data/learning-paths';

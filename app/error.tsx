@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { AlertTriangle, Home, RotateCcw } from 'lucide-react';
 import { ErrorRecoveryVerse } from './components/ErrorRecoveryVerse';
 import {

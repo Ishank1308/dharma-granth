@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowRight, ArrowUpRight, BookOpen, Compass, ScrollText } from 'lucide-react';
 import { HeroSearchButton } from './HeroSearchButton';
 import { HeroHalo } from './HeroHalo';

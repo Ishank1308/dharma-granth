@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { SCRIPTURE_COMPARISONS } from '@/data/scripture-comparisons';
 
 export const metadata: Metadata = {

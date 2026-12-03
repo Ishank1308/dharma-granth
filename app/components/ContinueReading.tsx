@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { X } from 'lucide-react';
 import { forgetScripture, useRecentChapters, type ChapterVisit } from '@/lib/reading-history';
 

@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useRef, useEffect, type ReactNode, type CSSProperties } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { BookOpen, Sparkles, X } from 'lucide-react';
 // The slim generated index, not data/dictionary: the reader only needs these fields for the tooltip.
 import { READER_GLOSSARY as dictionary, type ReaderGlossaryTerm as DictionaryTerm } from '@/lib/reader-glossary.generated';

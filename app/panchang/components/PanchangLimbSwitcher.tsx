@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Calendar, Compass, Sparkles, Moon, Sun, Clock } from 'lucide-react';
 import { triggerTactileFeedback } from '@/lib/haptics';
 

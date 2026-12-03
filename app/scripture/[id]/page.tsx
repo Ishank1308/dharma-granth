@@ -2,7 +2,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import type { CSSProperties } from 'react';
 import { scriptureVibe, vibeAttrs } from '@/lib/scripture-vibes';
 import { Motif } from '@/app/components/vibe/Motif';

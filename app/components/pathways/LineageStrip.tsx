@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { getLineageMaster } from '@/data/wisdom-lineage';
 
 /** Wisdom Lineage Layer strip (Phase 3). */

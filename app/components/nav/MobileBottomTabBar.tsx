@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Bookmark, BookOpen, Home, Search, Sparkles } from 'lucide-react';
 import { triggerTactileFeedback } from '@/lib/haptics';
 

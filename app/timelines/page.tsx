@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { FadeUp, FadeUpOnView } from '@/app/components/motion/primitives';
 import { PageCover } from '@/app/components/PagePhoto';
 import { timelines, timelineTypeLabels, type TimelineType } from '@/data/timelines';

@@ -1,6 +1,6 @@
 import { FestivalIcon } from '../FestivalIcon';
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { notFound } from 'next/navigation';
 import { festivals, type Festival } from '@/data/festivals';
 import { nextFestivalDate, type FestivalDate } from '@/data/festival-dates';

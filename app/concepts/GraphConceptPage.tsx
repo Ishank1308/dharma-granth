@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowLeft } from 'lucide-react';
 import type { GraphLink, GraphPageModel, GraphVerseLink } from '@/lib/knowledge-graph';
 

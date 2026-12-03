@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Breadcrumbs } from '@/app/components/Breadcrumbs';
 import { GitaJourneyClient } from './GitaJourneyClient';
 import { GITA_CHAPTER_JOURNEYS } from '@/data/gita-journey-data';
