@@ -108,7 +108,8 @@ export interface WisdomTopic {
     bodyHi: string;
     clinicalDisclaimerEn: string;
     clinicalDisclaimerHi: string;
-  };
+  };  /** 'library' when every quoted verse is the library's own text and translation (data/wisdom-real-life-verses.ts). */
+  verseText?: 'library';
 }
 
 export const wisdomCategories = [
