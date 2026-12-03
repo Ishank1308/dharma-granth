@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 152 of 3,337 notes written (5:1 to 7:40; run 1). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 304 of 3,337 notes written (5:1 to 11:10; 2 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -10,9 +10,10 @@
 
 **These notes are modern readings kept apart from the verse meaning.** The facts were checked from the models' knowledge, not against sources, so the spot-check lists below are worth a human glance.
 
+
 ## Notes the verifiers changed
 
-### Files nmml001 and nmml002 (5:1 to 5:38)
+### 5:1 to 5:38 (files nmml001 to nmml002)
 
 - 5:3: Dropped the invented claim that Gauss "first built the argument, then drew the lines". Gauss's 1796 result was algebraic and he drew no construction. The note now says that.
 - 5:8: Reworded a muddled sentence so it is now about 2047 splitting into two smaller primes.
@@ -30,7 +31,8 @@
 - 5:33: Ötzi belongs to the Copper Age, not "pre-Bronze". Changed to "ताम्र-युग".
 - 5:35: Added `RK`.
 - 5:37: Added a turn sentence and trimmed to stay within the length limit.
-### Files nmml003 and nmml004 (5:39 to 6:9)
+
+### 5:39 to 6:9 (files nmml003 to nmml004)
 
 - 5:43: "भारत में निर्मित पहला जेट लड़ाकू विमान" was wrong, because HAL built jets under licence earlier. It now reads "भारत में रचा गया". The name claim is now only "नाम मरुतों का है".
 - 5:44: "प्राचीन काल से दृष्टि की परीक्षा" was an unsupported claim. It now says "अनेक संस्कृतियों में ... माना जाता रहा है".
@@ -44,7 +46,8 @@
 - 6:5: the Hindu Marriage Act section 5 conditions now include "जब तक प्रथा उसकी अनुमति न दे". The unsupported line that Kashyapa is the oldest gotra sage became "गोत्र-ऋषियों में कश्यप भी हैं". I also trimmed it from 201 words.
 - 6:6: the Abhidhanachintamani kanda order is corrected to देवाधिदेव, देव, मर्त्य, तिर्यक्, नारक, सामान्य.
 - 6:9: trimmed slightly.
-### Files nmml005 and nmml006 (6:10 to 7:2)
+
+### 6:10 to 7:2 (files nmml005 to nmml006)
 
 - 6:10: "साढ़े चौदह मिनट पीछे" was too exact, since the February figure is about 14.2. It now reads "चौदह मिनट से कुछ अधिक पीछे".
 - 6:16: the Nagarjuni caves carry Dasharatha's inscriptions, not Ashoka's. I limited the note to the Barabar hills, where the 12th and 19th year inscriptions are.
@@ -59,7 +62,8 @@
 - 6:44 and 6:45: both mention the Vishnu lok / Hari's lok, so I added SN. I trimmed a sentence from each to stay within length.
 - 6:45: I replaced the year 1871 with "उन्नीसवीं शताब्दी". I am about 85% sure of 1871, and my rule is no medium-certainty facts.
 - 7:2: I removed "इक्कीस" and "7,000 से 10,000 वर्ष". It now says "अनेक" stories and "सात सहस्र वर्ष से भी पहले", which matches the paper's title.
-### Files nmml007 and nmml008 (7:3 to 7:40)
+
+### 7:3 to 7:40 (files nmml007 to nmml008)
 
 - **7:4:** replaced the word जिम्मेदारी with दायित्व.
 - **7:5:** removed the claim that no single one of the three means is enough, because Gita 4.34 does not say that. It now says only that they are listed together.
@@ -78,6 +82,67 @@
 - **7:37:** removed the unsupported claim that counting many names keeps attention from wandering. Replaced it with a neutral sentence.
 - **7:39:** the Mangala Sutta list has no "श्रद्धा", so I replaced it with "आदर". The 38 blessings, Sutta Nipata 2.4, humility, contentment, gratitude and timely hearing of the Dhamma are correct.
 - **7:40:** removed the overclaim that the Vishnudharmottara passage "answers" the question of how and where to worship Vishnu. It now says only that the question connects to art and images.
+
+### 7:41 to 8:3 (files nmml009 to nmml010)
+
+- **7:47:** the link used the wrong tense ("स्थापना करने वाले हैं"). The verse says Markandeya installed Vishnu there. Rewritten to match.
+- **7:48:** the link missed the verse's main point, which is worship followed by very hard tapas. Rewritten to say that.
+- **7:50:** the closing claim that both Greek and Indian traditions treat this as an ideal was unverifiable. Replaced with a plain comparison to Markandeya.
+- **7:54:** "मार्गशीर्ष, अर्थात् मार्गळि" equated two months that do not line up. Now it says only "तमिल पंचांग के मार्गळि मास".
+- **7:55:** the fact contained the words "यह श्लोक" (forbidden by the brief) and a questionable 'तत्रैव' remark. Both removed.
+- **7:59:** the Holbein sentences ("calm figure stands out") were an unverifiable reading of the woodcuts. Replaced with the safe point that death reaches every rank and station, set beside Markandeya's story.
+- **7:60:** the link said they "ask to kill" death. The verse says they will slay death by Vishnu's order. Corrected. I also cut one filler sentence to bring the word count under the limit.
+- **7:63:** replaced "मंजिली" (Persian-derived) with "तल".
+- **7:68:** the PH constant did not fit, since the fact says nothing about merit. I removed it and added a short, safe sentence that the lotus is a symbol of purity and welfare.
+- **7:71:** replaced "कब्र" with "समाधि".
+- **7:74:** Nitnem's morning prayers include more than Japji, so the note now says "जपुजी साहिब आदि".
+- **7:75:** the fact contained "यह श्लोक भी…". Reworded.
+- **8:2:** "the king's main duty is hearing true accounts" over-read the edict. Now it says the king calls listening to the people's reports his duty.
+- **8:3:** Pausanias is no longer described as travelling "around Athens". He is now a Greek travel-writer.
+
+### 8:4 to 8:41 (files nmml011 to nmml012)
+
+- 8:5: "within four months" was wrong, since 1 July to 7 Nov is a little over four months. I changed it to "about four months later".
+- 8:7: The claim that the sky-colour question was solved only then was overstated. I reworded it to say the answer came by maths once the question was posed narrowly.
+- 8:10: Trimmed to cut the word count from 192.
+- 8:13 and 8:19: Fixed Hindi grammar in the practice text ("तीन ऐसी अभ्यास" and "आपकी कौन-सा").
+- 8:18: "Because of this one event" became "under the influence of this event", since the Clean Air Act had more than one cause.
+- 8:22: "Shows that humans always held water sacred" overreached, because the ritual use is an inference. I rewrote it to say the structure shows great care in handling water, and that linking it to ritual bathing is a guess. I also trimmed the note from 195 words.
+- 8:28: "प्रमाण है" (is proof) became "दिखाती है" (shows).
+- 8:29: Added the missing comma before "इसका आज का रूप है".
+- 8:33: "In every language the name differs" is false, because Serbian and Bulgarian share Dunav. It now says "in many languages".
+- 8:35: Removed the unsupported claims "watched for many generations" and "the mythic Varaha is a form of this same strength". I replaced them with neutral wording.
+- 8:36: Removed the section number "12.19" from the Nirukta reference and wrote "chapter 12", because I could not vouch for the section number. I also changed the sunset practice so it no longer invites looking at the sun.
+- 8:38:
+  - Replaced "औजार" with "उपकरण" because the word is of Arabic or Persian origin.
+  - The Attirampakkam date now says the culture "goes back to about 385,000 years ago", since the 2018 paper's range is 385,000 to 172,000.
+  - The tool practice now says to check the edge carefully, not to sharpen it.
+- 8:28: Replaced "तैयार रखिए", a flagged word, with "बनाकर रखिए".
+
+### 8:42 to 10:23 (files nmml013 to nmml014)
+
+- 8:44: the link lacked the speaker, so it now says यमराज के शब्दों में. The line "सबसे सरल मार्ग" about Haripath was an overclaim, so it now says हरिनाम-स्मरण की महिमा.
+- 8:45: the khal-vandana fact did not match a verse that bows to those who bow to Narasimha. I replaced it with Tulsidas in the Ramcharitmanas Balakanda bowing to all beings, seeing the world as Sita-Rama-filled. The link now names Yama as the speaker.
+- 9:1: the Madhurashtakam claims (verse count, "every verse begins with a body part") were not certain, and PH did not fit this verse. I replaced the fact with the Rigveda's division into eight ashtakas of eight adhyayas, and dropped PH. The link now states Yama's order about those who have taken refuge in Madhusudana.
+- 9:2: respelled "ऐआकस" as "एआकस".
+- 9:3: removed the first-person "हमारे लिए" from the Rigveda line paraphrase.
+- 9:4: the 1936 Sotheby sale was described as including "गणित और भौतिकी". It is now "रसविद्या और धर्मशास्त्र".
+- 9:7: added SN, because the verse speaks of merit-won human birth.
+- 9:8: removed the claim that the Natyashastra assigns the anjali to "देवता, गुरु और बड़ों". It now says only that it is used in salutation.
+- 10:3: added DN and replaced PK with it to stay inside the word limit. The note's own sentence "यह कथा की भाषा है" still marks the mongoose as legend. The sentence about the family was also shortened.
+- 10:9: removed the Shesha-couch detail. The note now keeps only what I am sure of: the gods, tormented by Ravana, take refuge in Vishnu and he promises birth as Dasharatha's son.
+- 10:13: the Jain claim that Vasupujya attained nirvana on Mandar hill was not certain. It now says only that the hill is a sacred site connected with Vasupujya.
+- 10:14: this was a repeat of the corpus note (Maimonides, c. 1190, 3:3.2.17), and it also used the first-person "हम". I replaced it with Brihadaranyaka 3.8.8, where Yajnavalkya describes the akshara by negation, and removed RK because there is no longer a modern finding.
+- 10:18: replaced the Urdu-derived "जबरन" with "बलपूर्वक".
+- 10:19: the link read "बताता है कि आकाशवाणी बताती है". It now says "आकाशवाणी मार्कण्डेय से कहती है".
+- 10:21: I changed the transliteration to "जननिय". I also removed "खड़े होकर गाया जाता है", which I could not confirm.
+
+### 10:24 to 11:10 (files nmml015 to nmml016)
+
+- **10:34** (Wundt): the claim that later researchers turned the "attention fixing" practice into rigorous measurement was vague and tied to Wundt's work without support. I replaced it with the safe statement that the trained observers' introspection became a regular experimental method.
+- **10:40** (Carnot): "इसी चक्र से यह नियम निकला" made it sound as if Carnot himself stated the second law. It now says the rule became clear later, through understanding of this cycle.
+- **10:48** (Plateau): the note said persistence of vision is what made the phenakistoscope work. That explanation is contested, so I dropped it. The note now says only that the device is regarded as an early ancestor of motion pictures. The 1832 date and the invention are certain.
+- **11:7** (Clausius): "प्रत्येक व्यवस्था क्रम से बिखरती है" overstated the law. It now says that in an isolated system useful energy declines progressively. I also appended `RK`, because the note sets a scientific finding beside the verse's "अक्षर" and "काल" names.
 
 ## Facts to spot-check
 
@@ -121,6 +186,7 @@
 - 5:36: Turing's 1936 paper "On Computable Numbers".
 - 5:37: Maxwell's 1867 letter to Tait describing the demon.
 - 5:38: Verhulst's 1838 logistic growth equation.
+
 ### 5:39 to 6:9
 
 - 5:62: Sidrapong 1897 as India's first hydroelectric station. It is a common claim and is hedged with "माना जाता है", but it is the least certain.
@@ -141,6 +207,7 @@
 - 6:1: the Gita sits in Bhishma Parva, with 18 chapters.
 
 Everything is clean.
+
 ### 6:10 to 7:2
 
 - 6:10: the equation of time is about +16.4 min in early November and about −14.2 min in mid-February.
@@ -162,6 +229,7 @@ Everything is clean.
 - 7:2: Nunn and Reid 2016 is cited only as a hypothesis about sea-level-rise memory, with no count of stories.
 
 Everything else is clean. I found no verse so unclear that no honest note was possible.
+
 ### 7:3 to 7:40
 
 - 7:3: the Razmnama was ordered in 1582, and the illustrated copy is in the City Palace Museum, Jaipur.
@@ -186,3 +254,123 @@ Everything else is clean. I found no verse so unclear that no honest note was po
 - 7:38: Simhachalam, the sandalwood covering all year, and the nijarupa darshan on Akshaya Tritiya.
 - 7:39: Sutta Nipata 2.4 has 38 blessings.
 - 7:40: Vishnudharmottara is a Markandeya–Vajra dialogue, and the Chitrasutra line "कलानां प्रवरं चित्रं धर्मकामार्थमोक्षदम्" is in the third khanda.
+
+### 7:41 to 8:3
+
+- 7:44: the Ghosundi-Hathibada inscription is dated to the 1st century BCE, with Gajayana Sarvatata, the ashvamedha and the stone enclosure for Sankarshana and Vasudeva. Some sources date it to the 2nd to 1st century BCE.
+- 7:45: Zhang Qian left around 138 BCE and was held by the Xiongnu for about ten years.
+- 7:47: Las Pinas bamboo organ, built by Diego Cera, completed 1824.
+- 7:48: last Mamankam in 1755 at Tirunavaya.
+- 7:51 and 7:58: Guru Granth Sahib compiled in 1604, and Namdev's 61 hymns.
+- 7:57: Papyrus of Ani around 1250 BCE, with 42 judges.
+- 7:59: Holbein's Dance of Death, Lyon 1538, 41 woodcuts.
+- 7:60: Pollilur 1780, with iron-cased Mysore rockets.
+- 7:63: Hawa Mahal built 1799, 953 jharokhas.
+- 7:64: Ramayana 6.18.33 (the verse numbering varies by edition).
+- 7:65: Panini 4.3.98 and the 5th to 4th century BCE date.
+- 7:66: Parashara Bhatta in 12th-century Srirangam.
+- 7:72: Yadadri temple reopened in 2022.
+- 7:73: the Nepal-German manuscript project began in 1970.
+- 8:1: Mackenzie was India's first Surveyor General, collecting from around 1800.
+- 8:3: Pausanias 1.1.4, altars of "unknown gods" near Phaleron.
+
+Nothing is left unclean. 7:61 gives no dates, and no verse is too unclear for an honest note.
+
+### 8:4 to 8:41
+
+- 8:4: NASA's confidential aviation safety reporting system began in 1976.
+- 8:5: Tacoma Narrows bridge opened July 1940 and fell on 7 Nov 1940 in wind of about 65 km/h.
+- 8:6: Cook crossed the Antarctic Circle on 17 Jan 1773 and turned back on 30 Jan 1774 at about 71°S. The note says his conclusion was that any southern land was unreachable.
+- 8:7: Rayleigh's 1871 scattering law (inverse fourth power of wavelength).
+- 8:8: The 2021 cuttlefish delay-of-gratification study, published in a Royal Society journal. The journal is not named, and the foods are paraphrased.
+- 8:9: Katy Payne felt throbbing air near elephants at an Oregon zoo in 1984.
+- 8:10: The Ming clam, dredged in 2006, with an age of 507 years from shell growth lines. That figure comes from a later revision.
+- 8:11: Darwin read his earthworm paper to the Geological Society in 1837; the book is 1881.
+- 8:12: Foucault's pendulum at the Panthéon in 1851, on a 67 m wire.
+- 8:13: Ferrario et al., Nature Communications 2014, reefs reduce wave energy by about 97%.
+- 8:14: Schwendener's 1867 dual hypothesis for lichens.
+- 8:15: The shrimp-and-goby partnership. No year or study is named.
+- 8:16: Johnston sent an okapi skin and skull to London in 1901.
+- 8:17: Newton's 1691 letter to Locke about looking at the sun's reflection in a mirror.
+- 8:18: The London smog of 5 to 9 Dec 1952 and the Clean Air Act of 1956.
+- 8:19: The Jharia coalfield fires have burned since 1916.
+- 8:20: Plotnik and de Waal, PeerJ 2014, elephants consoling at a Thai sanctuary.
+- 8:21: Laveran saw the malaria parasite on 6 Nov 1880 at Constantine and won the 1907 Nobel Prize.
+- 8:22: The Great Bath at Mohenjo-daro is about 12 m by 7 m, over 2 m deep, with a bitumen layer. "About 4,500 years old" is a rough date.
+- 8:23: Penzias and Wilson at Holmdel in 1964, including the pigeon droppings.
+- 8:24: Tiktaalik found in 2004 on Ellesmere Island, described in 2006, about 375 million years old.
+- 8:25: Speke reached Lake Victoria on 3 Aug 1858.
+- 8:26: Brent et al., Current Biology 2015, on post-reproductive female killer whales leading salmon foraging.
+- 8:27: The Caldwells' 1965 signature-whistle work and King and Janik 2013 on dolphins answering copies of their own whistle.
+- 8:28: Derinkuyu was found in 1963 when a resident discovered a room behind a wall.
+- 8:29: Cabo Pulmo became a park in 1995; biomass rose 463% from 1999 to 2009.
+- 8:30: Hugh Smith's 1935 Science article on synchronous fireflies in Siam.
+- 8:31: Lake Suigetsu has annual layers covering more than 50,000 years, used to correct radiocarbon dating.
+- 8:32: George Mason students in 2012 put out flames with sound of about 30 to 60 Hz; names given as Viet Tran and Seth Robertson.
+- 8:33: The Danube runs through ten countries; the local names listed are Donau, Duna, Dunav and Dunărea.
+- 8:34: Eratosthenes, dated "third century BCE", with a shadow of about 7 degrees and no stadia figure.
+- 8:35: The Leang Tedongnge pig painting, at least 45,500 years old, reported in Science Advances in 2021.
+- 8:36: Rigveda 1.154 and Yaska's Nirukta (chapter 12) give two readings of Vishnu's three steps.
+- 8:37: Onam falls in the month Chingam when the moon is at Thiruvonam nakshatra.
+- 8:38: Attirampakkam, Nature 2018, tools going back to about 385,000 years.
+- 8:39: Dhanushkodi cyclone of 22 to 23 Dec 1964 and the train swept away.
+- 8:40: Koller's 1884 demonstration of cocaine as an eye anaesthetic in Vienna.
+- 8:41: Merian's 1705 Surinam insect book, based on a two-year trip.
+
+### 8:42 to 10:23
+
+- 8:42: the Gospel of Nicodemus, second part, has the descent into Hades.
+- 8:43: Enma comes from Yama through the Chinese Yanluo.
+- 8:44: Haripath is attributed to Dnyaneshwar, 13th century.
+- 8:45: Ramcharitmanas Balakanda has "सीय राममय सब जग जानी" in the vandana passage. I cited no verse number.
+- 8:46: the Jigoku-zoshi hell scrolls date to about the 12th century.
+- 9:1: the Rigveda has 8 ashtakas of 8 adhyayas each.
+- 9:2: Plato, Gorgias 523–524, has Zeus appointing Minos, Rhadamanthys and Aeacus as judges.
+- 9:3: Rigveda 10.14 has the line "यमो नो गातुं प्रथमो विवेद".
+- 9:4: Newton's papers were sold at Sotheby's in 1936, and Keynes bought many lots.
+- 9:5: Kumarasambhava 1.3 has "एको हि दोषो गुणसन्निपाते निमज्जतीन्दोः किरणेष्विवाङ्कः".
+- 9:6: Plato, Apology 21d.
+- 9:7: sandalwood is a hemiparasite, and its heartwood oil takes years to form.
+- 9:8: the Natyashastra's samyuta hastas begin with Anjali. No chapter is cited.
+- 9:9: the Hanuman Chalisa has 40 chaupais, 2 opening dohas and 1 closing doha, and the quoted line is "जो यह पढ़ै हनुमान चलीसा, होय सिद्धि साखी गौरीसा".
+- 9:10: the Shukasaptati has 70 tales, and Nakhshabi's Tutinama dates to the 14th century.
+- 10:1: the Vana Parva's Markandeyasamasya upaparva has the child on a banyan leaf.
+- 10:2: Rigveda 10.85 has 47 mantras, and one blesses the bride as "सम्राज्ञी".
+- 10:3: the Ashvamedhika Parva has the half-golden mongoose, and the sattu family is in Kurukshetra.
+- 10:4: Xuanzang attended Harsha's assembly at Prayaga in the 7th century.
+- 10:5: Gita 11.8.
+- 10:6: Tirukkural 261–270 is the tapas chapter.
+- 10:7: marigold is native to Mexico and Central America.
+- 10:8: the Hathigumpha inscription opens "नमो अरहन्तानं, नमो सव-सिधानं".
+- 10:9: Raghuvamsa canto 10 has the gods taking refuge in Vishnu, and his promise to be born as Dasharatha's son.
+- 10:10: the Colossus of Rhodes was about 33 m high, built in the 3rd century BCE, and felled by an earthquake.
+- 10:11: Shakuntala's list of witnesses in the Adi Parva.
+- 10:12: "Thiruvananthapuram" means the sacred city of Ananta.
+- 10:13: Mandar hill in Banka, Bihar, has a Madhusudan temple, and Jains connect it with Vasupujya.
+- 10:14: Brihadaranyaka 3.8.8, "अस्थूलम् अनण्वह्रस्वम् अदीर्घम्", and "अचक्षुष्कम् अश्रोत्रम्".
+- 10:15: Hooke's Micrographia of 1665 coined "cell" for cork.
+- 10:16: Odyssey 14.327–328 has Odysseus consulting the Dodona oak.
+- 10:17: "मन चंगा तो कठौती में गंगा" is popularly attributed to Ravidas, and the story is given as a folk tale.
+- 10:18: the Khotan Dharmapada was found around 1892, in Kharoshthi on birch bark, in Gandhari Prakrit.
+- 10:19: the Aditya Hridayam has about 31 verses and is taught by Agastya in the Yuddhakanda.
+- 10:20: Sukhmani Sahib has 24 ashtapadis.
+- 10:21: Kuvempu's "Jaya Bharata Jananiya Tanujate" was declared the Karnataka state song in 2004.
+- 10:22: the Adi Parva calls the work "Jaya".
+- 10:23: the Chalukya emblem was a boar, and southern gold coins were called "varaha".
+
+### 10:24 to 11:10
+
+- 10:29: pitch poured 1927, stem cut 1930, first drop December 1938.
+- 10:32: about 200 wing shapes tested in the autumn 1901 wind tunnel.
+- 10:35: Ravidat and "three" friends (Lascaux, 12 Sept 1940); paintings about 17,000 years old.
+- 10:36: Zhaozhou bridge built about 605 CE, span about 37 m.
+- 10:38: Sanders is dated "1960s" (J. V. Sanders, circa 1964).
+- 10:39: Varna gold is described as among the oldest known worked gold (5th millennium BCE).
+- 10:45: Gompertz's 1825 paper (exponential rise of adult mortality).
+- 10:46: Mahalanabis, 1971 camps; the note says only that mortality fell "greatly", with no number.
+- 10:50: Yongle Encyclopedia, about 22,000 chapters and more than 11,000 volumes.
+- 10:51: coelacanth caught December 1938 off East London; the note says "about 66 million years" for the group.
+- 11:2: Arecibo message, 16 Nov 1974, 1679 bits, aimed at the Hercules star cluster (M13).
+- 11:5: Bowlby's 1951 WHO report; the "permanent intimate relationship" paraphrase is loose.
+
+Nothing is left unclean. Every verse's sense was clear enough for an honest note.
