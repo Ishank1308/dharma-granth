@@ -53,6 +53,11 @@ export const FESTIVAL_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   'narasimha-jayanti': 'pillar', // the pillar he came out of
   'tulsi-vivah': 'vrindavan', // the grove of Vrinda
   'buddha-purnima': 'yogi', // the one who sat still and woke
+  'sankashti-chaturthi': 'stars', // the night sky at moonrise
+  'pradosh-vrat': 'shiva', // worshipped at dusk
+  'radha-ashtami': 'vrindavan', // her home
+  'skanda-shashthi': 'kailash', // the son of Shiva and Parvati
+  'vamana-jayanti': 'yajna', // Bali's sacrifice, where he asked for three steps
 };
 
 export const CHARACTER_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
