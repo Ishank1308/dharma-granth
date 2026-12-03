@@ -98,6 +98,7 @@ function Layer({
   titleHi,
   badge,
   collapsible = false,
+  quietTitle = false,
   children,
 }: {
   id: string;
@@ -106,6 +107,8 @@ function Layer({
   titleHi?: string;
   badge?: ReactNode;
   collapsible?: boolean;
+  /** The branch heading above already names this layer: keep the title for screen readers only. */
+  quietTitle?: boolean;
   children: ReactNode;
 }) {
   const k = KINDS[kind];
@@ -124,7 +127,7 @@ function Layer({
           <span aria-hidden="true"> · </span>
           <span>{k.chip}</span>
         </span>
-        <span className={`mt-0.5 block font-sans font-semibold tracking-[-0.02em] text-dharma-text ${kind === 'source' ? 'sr-only' : 'text-body sm:text-[19px]'}`}>
+        <span className={`mt-0.5 block font-sans font-semibold tracking-[-0.02em] text-dharma-text ${kind === 'source' || quietTitle ? 'sr-only' : 'text-body sm:text-[19px]'}`}>
           <span id={`${id}-title`}>{title}</span>{' '}
           {titleHi && (
             <span lang="hi" className="ml-1 font-devanagari text-[0.95rem] font-normal text-dharma-muted">
@@ -761,6 +764,7 @@ export function ReaderLayers({
                     titleHi={isQuick ? 'मुख्य संदेश' : undefined}
                     badge={p.explanationIsAi ? <AiBadge title={EDITORIAL_DRAFT_LABEL.detail}>{EDITORIAL_DRAFT_LABEL.en}</AiBadge> : undefined}
                     collapsible={false}
+                    quietTitle={!isQuick}
                   >
                     <p
                       lang={expHi ? 'hi' : 'en'}
@@ -806,6 +810,7 @@ export function ReaderLayers({
                     titleHi={isQuick ? "दैनिक आचरण" : "आधुनिक संदर्भ"}
                     badge={aiCommentary}
                     collapsible={perspective === 'researcher'}
+                    quietTitle={!isQuick && perspective !== 'researcher'}
                   >
                     <ModernContextBody
                       parsed={modernParsed}
@@ -847,6 +852,7 @@ export function ReaderLayers({
                 titleHi="चिंतन प्रश्न"
                 badge={aiCommentary}
                 collapsible={false}
+                quietTitle
               >
                 <ReflectionBody
                   question={modernParsed.reflectionQuestion}

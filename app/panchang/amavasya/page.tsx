@@ -142,13 +142,12 @@ export default function AmavasyaPage() {
         titleHi="अमावस्या तिथियाँ व पितृ तर्पण माहात्म्य"
         cover={<PageCover photo="stars" />}
         lead="अमावस्या वह तिथि है जब सूर्य और चंद्रमा एक ही राशि में स्थित होते हैं। यह बाह्य चकाचौंध से हटकर अंतर्मुखी होने, मौन साधना करने और पूर्वजों के प्रति कृतज्ञता ज्ञापित करने का पावन दिन है।"
-        width="wide"
       />
 
       <PanchangLimbSwitcher activeLimb="tithis" />
 
       {/* Main Content */}
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 mt-10 space-y-12">
+      <div className="mx-auto max-w-content px-gutter mt-10 space-y-12">
         {/* Core Principles Bento */}
         <section aria-labelledby="amavasya-pillars" className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">

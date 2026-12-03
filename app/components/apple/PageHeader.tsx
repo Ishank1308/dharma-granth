@@ -43,7 +43,7 @@ export function PageHeader({
     <>
       <Eyebrow text={eyebrow} hi={eyebrowHi} lang={eyebrowLang} className="eyebrow-capsule" />
       <h1 id={id} className="title-kinetic mt-3 min-w-0 text-large-title leading-tight font-semibold text-dharma-text [overflow-wrap:anywhere]">
-        <span className="ink-dawn" data-bi={bi ? 'en' : undefined}>{title}</span>
+        <span data-bi={bi ? 'en' : undefined}>{inkLastWord(title)}</span>
         {titleHi && (
           <>
             {' '}
@@ -76,6 +76,27 @@ export function PageHeader({
       )}
       {children}
     </header>
+  );
+}
+
+/**
+ * The dawn colour goes on the title's last word, as on the home hero ("Living wisdom."). A
+ * gradient across the whole title changed colour in the middle of a word ("Lib|rary",
+ * "Kno|wledge"); a whole word in colour reads as one deliberate accent.
+ */
+function inkLastWord(title: ReactNode): ReactNode {
+  if (typeof title !== 'string') return <span className="ink-dawn">{title}</span>;
+  // A trailing bracket such as "(2026–2028)" stays plain; the word before it takes the colour.
+  const m = /^(.*?)(\s*\([^()]*\))?\s*$/.exec(title);
+  const main = m?.[1] ?? title;
+  const tail = m?.[2] ?? '';
+  const cut = main.lastIndexOf(' ');
+  return (
+    <>
+      {cut >= 0 && main.slice(0, cut + 1)}
+      <span className="ink-dawn ink-dawn-full">{main.slice(cut + 1)}</span>
+      {tail}
+    </>
   );
 }
 

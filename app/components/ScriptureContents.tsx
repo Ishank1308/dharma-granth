@@ -2,6 +2,7 @@
 
 import { useMemo, useRef, useState } from 'react';
 import Link from '@/app/components/SiteLink';
+import { SectionTitle } from '@/app/components/apple/PageHeader';
 import { ArrowRight, BookOpen, History, Search, X } from 'lucide-react';
 import { useRecentChapters, type ChapterVisit } from '@/lib/reading-history';
 import type { ChapterPreview } from '@/lib/read-seeded-chapters';
@@ -51,8 +52,6 @@ export function ScriptureContents({ scriptureId, chapters, totalChapters }: Scri
     setRangeStart(next);
   }
 
-  const readableChapters = chapters.filter((chapter) => chapter.verseCount > 0);
-  const firstChapter = readableChapters[0];
   const chapterTotal = totalChapters || chapters.length;
   // A visited chapter tells us where reading last stopped, not how much was completed.
   // Use its position in the actual contents list, rather than treating its ID as a completion count.
@@ -154,18 +153,16 @@ export function ScriptureContents({ scriptureId, chapters, totalChapters }: Scri
       )}
 
       <section aria-labelledby="contents-heading">
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <p className="editorial-section-eyebrow">पाठ संरचना · Reading structure</p>
-            <h2 id="contents-heading" className="editorial-section-title mt-2 scroll-mt-24">Adhyay / Sections</h2>
-          </div>
-          {firstChapter && (
-            <Link href={chapterHref(scriptureId, firstChapter.id)} className="apple-pill focus-ring gap-2 px-5 text-sm font-bold">
-              <BookOpen className="h-4 w-4" aria-hidden="true" />
-              Start reading
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          )}
+        {/* One heading in the shared section style. "Start reading" is already the first
+            button in the hero, so it is not repeated here. */}
+        <div className="scroll-mt-24">
+          <SectionTitle
+            id="contents-heading"
+            eyebrow="Reading structure"
+            eyebrowHi="पाठ संरचना"
+            title="Chapters"
+            titleHi="अध्याय"
+          />
         </div>
 
         {/* Range Jump & Instant Filter for Long Scriptures (>18 chapters) */}

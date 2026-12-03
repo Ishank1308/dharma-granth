@@ -169,13 +169,12 @@ export default function PradoshPage() {
         titleHi="प्रदोष व्रत तिथियाँ व शिव महात्म्य"
         cover={<PageCover photo="shiva" />}
         lead="शिव पुराण एवं स्कंद पुराण के अनुसार प्रत्येक पक्ष की त्रयोदशी तिथि का प्रदोष काल आशुतोष भगवान शिव की कृपा प्राप्त करने का सर्वश्रेष्ठ मुहूर्त है।"
-        width="wide"
       />
 
       <PanchangLimbSwitcher activeLimb="tithis" />
 
       {/* Main Content */}
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 mt-10 space-y-12">
+      <div className="mx-auto max-w-content px-gutter mt-10 space-y-12">
         {/* Core Principles Bento */}
         <section aria-labelledby="pradosh-meaning" className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">

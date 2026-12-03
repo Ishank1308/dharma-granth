@@ -1,4 +1,5 @@
 import Link from '@/app/components/SiteLink';
+import { SectionTitle } from '@/app/components/apple/PageHeader';
 import { ArrowUpRight } from 'lucide-react';
 import type { ChapterPreview } from '@/lib/read-seeded-chapters';
 import { SCENES, type SceneId } from '@/lib/chapter-scenes';
@@ -58,13 +59,8 @@ export function IllustratedChapterHighlights({
 
   return (
     <section className="mb-8" aria-labelledby="chapter-highlights-title">
-      <div className="flex flex-wrap items-end justify-between gap-2">
-        <div>
-          <p className="editorial-section-eyebrow">ग्रन्थ प्रवेश · Illustrated entry points</p>
-          <h2 id="chapter-highlights-title" className="editorial-section-title mt-1">Explore a section</h2>
-        </div>
-      </div>
-      <ol className="mt-4 grid snap-x snap-mandatory grid-flow-col auto-cols-[minmax(248px,82vw)] gap-3 overflow-x-auto pb-3 scrollbar-none md:auto-cols-auto md:grid-flow-row md:grid-cols-3 md:overflow-visible">
+      <SectionTitle id="chapter-highlights-title" eyebrow="Where to begin" eyebrowHi="ग्रन्थ प्रवेश" title="Explore a section" titleHi="प्रमुख प्रसंग" />
+      <ol className="grid snap-x snap-mandatory grid-flow-col auto-cols-[minmax(248px,82vw)] gap-3 overflow-x-auto pb-3 scrollbar-none md:auto-cols-auto md:grid-flow-row md:grid-cols-3 md:overflow-visible">
         {items.map(({ id, painting, scene, chapter }) => (
           <li key={id} className="min-w-0 snap-start">
             <Link

@@ -39,6 +39,8 @@ import {
   getTodayWisdom,
   type DailyWisdomItem,
 } from '@/data/daily-wisdom-engine';
+import { verseLines } from '@/lib/verse-format';
+import { PadaLine } from '@/app/components/PadaLine';
 import { readHref, shareVerseUrl } from '@/lib/verse-paths';
 import { SITE_URL } from '@/lib/jsonld';
 import { recordSadhanaActivity, useSadhanaStreak } from '@/lib/sadhana-streak';
@@ -354,7 +356,13 @@ export function DailyDharmaJourneySession({
             lang="sa"
             className="font-devanagari text-2xl sm:text-3xl md:text-4xl font-semibold text-stone-900 dark:text-stone-100 leading-relaxed sm:leading-[1.9] tracking-wide"
           >
-            {session.sanskritDevanagari}
+            {/* One half-verse per line, as printed, so a line never breaks mid-pada. */}
+            {verseLines(session.sanskritDevanagari).map((line, i, all) => (
+              <span key={i} className="block">
+                <PadaLine line={line} />
+                {i === all.length - 1 && /॥/.test(session.sanskritDevanagari) ? ' ॥' : ''}
+              </span>
+            ))}
           </p>
 
           <p className="font-serif italic text-xs sm:text-sm text-stone-600 dark:text-stone-400 max-w-2xl mx-auto leading-relaxed">
@@ -362,7 +370,7 @@ export function DailyDharmaJourneySession({
           </p>
 
           {session.meter && (
-            <span className="inline-block text-[11px] font-medium text-stone-500 dark:text-stone-400 bg-[#F0E9DA] dark:bg-[#28221B] px-3 py-1 rounded-full">
+            <span className="inline-block text-[11px] font-medium text-stone-600 dark:text-stone-400 bg-[#F0E9DA] dark:bg-[#28221B] px-3 py-1 rounded-full">
               छन्द: {session.meter}
             </span>
           )}
@@ -877,8 +885,8 @@ export function DailyDharmaJourneySession({
             disabled={isSadhanaCompleted}
             className={`focus-ring inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold transition shadow-2xs ${
               isSadhanaCompleted
-                ? 'bg-emerald-600 text-white cursor-default'
-                : 'bg-emerald-600 hover:bg-emerald-700 text-white active:scale-95'
+                ? 'bg-emerald-700 text-white cursor-default'
+                : 'bg-emerald-700 hover:bg-emerald-800 text-white active:scale-95'
             }`}
           >
             <CheckCircle2 className="w-4 h-4" />

@@ -111,13 +111,12 @@ export default function EkadashiPage() {
         titleHi="एकादशी व्रत तिथियाँ व माहात्म्य"
         cover={<PageCover photo="vishnu" />}
         lead="पद्म पुराण एवं विष्णु पुराण के अनुसार प्रत्येक मास के शुक्ल व कृष्ण पक्ष की एकादशी तिथि मन, प्राण और इंद्रियों के शुद्धिकरण का परम साधन है।"
-        width="wide"
       />
 
       <PanchangLimbSwitcher activeLimb="tithis" />
 
       {/* Main Content */}
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 mt-10 space-y-12">
+      <div className="mx-auto max-w-content px-gutter mt-10 space-y-12">
         {/* Core Principles Bento */}
         <section aria-labelledby="ekadashi-meaning" className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">
