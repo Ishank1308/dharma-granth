@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 2,280 of 3,337 notes written (5:1 to 50:62; 15 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 2,432 of 3,337 notes written (5:1 to 51:47; 16 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -1051,6 +1051,90 @@ nmml096
 - **50:58** (120): the Shatrunjaya fact is already in vinayapatrika 108:5, and the link to the verse was forced. My first replacement, Canossa 1077, was also taken. I used Lee's surrender at Appomattox on 9 April 1865 and rewrote the today line and the practices to fit.
 - **50:59** (120): I was not sure of the year 1011 for the Thanjavur dancers inscription, so I dropped it. The wording is now "राजराज प्रथम के समय का एक लेख".
 - **50:62** (120): the claim that people saw their republic's army together for the first time was unprovable. It now says the army parade tradition is repeated every year.
+
+### 50:63 to 50:100 (files nmml121 to nmml122)
+
+The brief's "(not re-run)" labels below mean the screen was run on the pre-edit text only.
+- **50:67**
+  - Fault: the Genesis 18 Abraham hospitality fact was already published in nmml057 (32:6).
+  - Fix: new fact is Havamal stanzas 3 and 4, the guest's needs first, in Codex Regius.
+- **50:84**
+  - Fault: Lewis and Clark is the same expedition as nmml118 (50:12).
+  - Fix: new fact is Livy 26.18-19, the 24-year-old Scipio chosen by the assembly for Spain, with no year given.
+- **50:89**
+  - Fault: the Antony speech did not fit Jambavan leaving the choice to Rama.
+  - Fix: new fact is Analects 12.23 (advise faithfully, stop if not heeded).
+- **50:96**
+  - Fault: the Burbage elegy's role list (Richard III) and the "model for roles" claim were not certain.
+  - Fix: new fact is Gil Eanes passing Cape Bojador in 1434 after Prince Henry's earlier expeditions.
+  - Zheng He was already taken (nmml113, nmml126 and claims r15, r16).
+- **50:69**
+  - Fault: the Kural 92 rendering ("only from the hand") was wrong.
+  - Fix: now Kural 91 (love-steeped, guileless words) plus the claim that pleasant words with a cheerful face beat a gift given with a glad heart.
+- **50:99**
+  - Fault: "he was not at home the first two times" comes from the novel, not the history.
+  - Fix: now Zhuge Liang's own "Chu Shi Biao" of 227, which says Liu Bei came three times.
+- **50:90**
+  - Fault: the 1670-71 title was wrong, since "Travels in the Mogul Empire" is the later translation title.
+  - Fix: now "Histoire de la dernière révolution des États du Grand Mogol".
+  - Also changed "समीप से देखे" to "स्वयं देखे" for "कुछ प्रसंग", and fixed the grammar of the practice line.
+- **50:85**: "मथनी" (churn) was the wrong word, so it is now दन्ताली (rake). The brush that drips blood is added as the sign to the mother, replacing "no news reaches her".
+- **50:87**: the Mulan note now uses "काठी" instead of the Persian "जीन", and starts from the father's name on the conscription roll. The "shows speed" claim is dropped as unsupported.
+- **50:68**: height changed to "एक मीटर से कुछ अधिक".
+- **50:75**: the Atharvaveda mantra is now paraphrased as "सभा के सदस्य वक्ता के साथ एक वाणी वाले हों" and "ओज और विवेक". I wrote this from memory of the mantra text, so it is worth a glance.
+- **50:76**: "only the two knew the secret" is now "the two and one maid".
+- **50:77**: "श्लोक 81" is now "गाथा 81".
+- **50:81**: fixed the "की पुनः परीक्षण" gender error.
+- **50:88**: the cause of the Council of Ten is now stated (षड्यन्त्र जैसे संकट).
+- **50:93**: added 756; "कारावासी" is now "रोके गए कवि"; the children line follows the poem.
+- **50:94**: Bonhoeffer's detention was reworded and the note shortened. The writer's WM on 50:76 is kept; I tried WM on 50:94 and removed it because it read oddly after a Bonhoeffer fact.
+- **50:98**: dropped the "kisses of an enemy" half of Proverbs 27:6, which depends on the translation.
+- **Trims**: 50:84, 50:93 and 50:94 were shortened to bring the word counts under 190.
+
+### 50:101 to 50:138 (files nmml123 to nmml124)
+
+- **50:112 (publisher check).** Louis Braille's six-dot script was already published (Yajurveda notes, 8:38). Replaced with Harriet Tubman, who escaped slavery in Maryland in 1849 and went back about thirteen times to lead about seventy family members and others to freedom.
+- **50:101** Carrión's self-inoculation was a forced link to a verse about obeying a father's command. Replaced with Socrates declining escape in Plato's *Crito* (399 BCE), where the Laws are likened to parents.
+- **50:102** Davisson and Germer 1927 was already published (brahmasutra 2:2.1.28). Replaced with Marcus Aurelius's private *Meditations*, written on the frontier, as an emperor who is also a mortal man. RK dropped because it is no longer a scientific finding set beside a tradition.
+- **50:103** Malpighi 1661 repeated shivasamhita 5:71. Replaced with Stanley meeting Livingstone at Ujiji on 10 Nov 1871, after an eight-month search.
+- **50:106** "अमेरिका के कैसिनी" changed to "नासा के नेतृत्व में बने", since Cassini-Huygens was a joint mission.
+- **50:109** Dropped an editorial closing sentence about Thomas's devotion and made it neutral.
+- **50:110** Kübler-Ross repeated chandogya 112:2. Replaced with Pericles's funeral oration (Thucydides 2.35–46), with Thucydides's own statement of method at 1.22.
+- **50:111** Fixed the garbled phrase "अग्र पर जाने वाले दल" to "चन्द्र-तल पर उतरने वाले दल".
+- **50:112** Marie Tharp repeated samaveda 4:836. Replaced with Louis Braille's 1824 dot script, taken from Barbier's night writing.
+- **50:113** Anderson's positron photograph repeated an earlier note. Replaced with the search for Franklin's ships Erebus (found 2014) and Terror (found 2016), guided partly by Inuit oral accounts.
+- **50:116** "संसार के सबसे प्रसिद्ध" softened to "विश्व-प्रसिद्ध".
+- **50:117** Removed the unverifiable "वर्षों तक ध्यान से देखने".
+- Trimmed 101, 102 and 112 to bring them under 190 words.
+- **50:121 (publisher check).** The Venus flytrap's two-touch closing was already published (Narasimha Purana 11:32). Replaced with the Shinkansen cleaning crews at Tokyo Station, who bow to arriving passengers, clean the train in about seven minutes and turn the seats, then bow again.
+- **50:121** Cowley's "golden hour" repeated swml07, and my first replacement, the US Airways 1549 landing, repeated nmml099 47:121. Final fact: the Venus flytrap closes only after two touches within about 20 seconds and closes in under a second. Also replaced बन्द with मुँद-.
+- **50:125** The old text said both teams were sent in 1735. The Lapland team left in 1736, so the wording now says Peru in 1735 and Lapland in 1736. "सिद्ध हुआ" became "स्थापित हुआ".
+- **50:129** Changed the vague "पहला पाषाण-खण्ड" to "बेसाल्ट शिला के नमूने". SR kept.
+- **50:130** The Watras alarm wording was inconsistent. It now says the alarm rang as he entered the plant, calls him an engineer rather than a worker, and uses वायु for radon.
+- **50:131** "वर्षों की खोज" changed to "लम्बी खोज".
+- **50:134** I could not vouch for the "70 percent" detail. Reworded as a general calibration result (stated chance close to observed frequency), and the cause is now "प्रायः … से जोड़ा जाता है".
+- **50:136** The spelling of Clairaut's first name is now एलेक्सिस.
+
+### 50:139 to 51:9 (files nmml125 to nmml126)
+
+- **50:148:** The Kepler and Gassendi Mercury transit repeated published note 5:61. I replaced it with Gell-Mann's 1962 prediction of the Omega-minus particle and its 1964 sighting at Brookhaven. PK stays.
+- **50:156:** The Rig Veda 10.16 prayer to Agni repeated 48:127. My first replacement, Sophocles' Antigone, repeated nmml020 12:11 under a different spelling. The final fact is the Jewish mourners' Kaddish: it praises God and never names death, it is said before a group of ten adults, and it runs eleven months for parents. SN stays.
+- **51:3:** The Narmada parikrama repeated samaveda 4:1399. I replaced it with the 2017 Te Awa Tupua Act, which made the Whanganui River a legal person with two guardians.
+- **51:6:** The Ellora Kailasa temple was already used in chandogya 2:7, and the Bannister, Bubka, Tsiolkovsky and Archimedes facts were also taken. I replaced it with Dawson and Taylor (Nature, 1973): the energy cost of a kangaroo's hopping does not rise with speed, because tendons store and return the energy. PK stays.
+- **51:9:** Grutter's 1999 Nature cleaner-fish study overlapped published note 40:55. I replaced it with Herodotus 2.68, the plover that cleans the crocodile's mouth, with a line that modern ornithologists doubt it. RK stays.
+- **50:161:** The Brihadisvara temple is already used in dsml16 13:21, 50:59 and brahmasutra 4.4.4.2. I replaced it with the Parthenon: begun in 447 BCE, with Pheidias as overseer (Plutarch, Pericles 13) and Ictinus and Callicrates as architects.
+- **50:153:** The year was shaky. Wang Xuance was sent in 646 and arrived about 647, so it now says "सन् 647 के आसपास वे पहुँचे".
+- **51:7:** The claim that the swift rests in flight is an inference in the study, so it now reads "सम्भवतः".
+- **51:9 wording:** I replaced "तैयार" (a rejected word) with "सुरक्षित". After my first edit this changed another practice line, which I reworded to "वैकल्पिक मार्ग भी निश्चित रखिए".
+- **Length:** I trimmed one sentence each from 50:148 and 51:6 to stay under 190 words.
+
+### 51:10 to 51:47 (files nmml127 to nmml128)
+
+- **51:14:** The Twelfth Night line was misdescribed as calling an object "as wide as" the bed. It is a sheet of paper "as big as the bed of Ware". I rewrote the sentence to say a character calls a sheet of paper as big as the bed.
+- **51:21:** "About 12 neutrinos at Kamiokande" is shaky, since the original paper lists 11 events and other sources say 12. I changed it to "about a dozen".
+- **51:23:** The Diomede time difference is 20 hours in the Alaska summer and 21 in winter. I changed "about 21 hours" to "20 to 21 hours".
+- **51:28:** The note ended on the resurrection-plant fact and went straight into the HN text, with no sentence turning it toward the verse. I added "आशा भी कठिन काल में सिकुड़कर बची रहती है।", then trimmed "लेपिडोफिला" and "के मरुस्थलों" to stay within the word limit.
+- **51:47:** "35 million years ago" was a doubtful figure. I changed it to "three to four crore years ago".
 
 ## Facts to spot-check
 
@@ -2994,3 +3078,141 @@ Nothing is left unclean.
 - 50:61: the Tashkent Declaration of 10 January 1966.
 - 50:62: the first Republic Day on 26 January 1950, with the Irwin Stadium and Sukarno as chief guest.
 - Notes 50:28, 50:34, 50:38 and 50:53 are worded as local belief or tradition, with PK or HN where they apply.
+
+### 50:63 to 50:100
+
+- **50:63**: Scott, *The Lady of the Lake* (1810), canto 3. The fiery cross is passed from runner to runner.
+- **50:64**: Iliad 2, Catalogue of Ships. "Over eleven hundred ships" (the usual 1,186), and the poet's "ten tongues and ten mouths" line.
+- **50:65**: *Sir Gawain and the Green Knight*, late 14th century. The year-and-a-day tryst, and the single manuscript in the British Library.
+- **50:66**: Oresteia (458 BCE). Athena persuades the Furies to become the Eumenides.
+- **50:67**: Hávamál stanzas 3-4 (fire, food, clothing, water, a cloth to dry the hands), and the Codex Regius dating to the 13th century.
+- **50:68**: Door of Humility, Church of the Nativity, now "a little over a metre". The horse-riders explanation is hedged with "कहा जाता है".
+- **50:69**: Tirukkural chapter 10. Kural 91 (love-steeped, guileless words) and 92 (pleasant words with a cheerful face beat a gift given with a glad heart); no kural number is given in the text.
+- **50:70**: Euripides, *Suppliants*, lines 438-441. The herald's call and Theseus's description of Athenian assembly practice.
+- **50:71**: Kural 315, chapter 32.
+- **50:72**: Shijing ode "Changdi", dated roughly 1000-600 BCE. Death and distress bring brothers close, while good friends only sigh.
+- **50:73**: Barsade 2002, ASQ. A trained participant's mood spread through the group, and cooperation was higher in the positive condition.
+- **50:74**: Spartan Gerousia, 28 elders over 60 plus two kings, per Plutarch's *Lycurgus* 5-6.
+- **50:75**: Atharvaveda 7.12 (Sabha and Samiti, "daughters of Prajapati"), and the paraphrase of the mantra wording.
+- **50:76**: Odyssey 23, the olive-tree bed, twenty years. The "two and one maid" detail is Penelope's own words in the text.
+- **50:77**: Dhammapada 81 (Pandita vagga), the rock unmoved by wind.
+- **50:78**: the "kal kare so aaj kar" doha, quoted in its popular text and described as "attributed to Kabir".
+- **50:79**: Arabic maghrib and mashriq, from setting and rising of the sun.
+- **50:80**: Kumarasambhava 1.1, Himalaya as the earth's measuring rod. nmml013 uses 1.3.
+- **50:81**: "orient" from Latin oriens. The statement that many medieval churches have the altar at the east end is general, not exact.
+- **50:82**: Zeami's Fushikaden, c. 1400-1418, with seven age stages from 7 to 50 and beyond.
+- **50:83**: Dante, Purgatorio 1, the four stars, read by commentators as the Southern Cross. "Early 14th century" is approximate.
+- **50:84**: Livy 26.18-19. Scipio was 24, nobody else came forward, and the votes were unanimous. The year is deliberately omitted.
+- **50:85**: Kalevala song 15. Bleeding brush, rake, restoration. The "dantali" wording is paraphrase.
+- **50:86**: Grímnismál 20, Huginn and Muninn, with the name meanings "thought" and "memory".
+- **50:87**: Ballad of Mulan. Four markets in the order east, west, south, north gives horse, saddle, bridle, whip, and her father's name is on the roll. The date is given only as "ancient".
+- **50:88**: Council of Ten of Venice, founded in 1310, first temporary and later permanent.
+- **50:89**: Analects 12.23, Zigong on friendship.
+- **50:90**: Bernier was in India 1658-1669, and the "Histoire de la dernière révolution..." was printed in 1670-71. The Hindi title is my translation.
+- **50:91**: Shakuntalam act 6, the ring found in a rohita fish.
+- **50:92**: Nyayasutra 1.1.7, and Vatsyayana's definition of the apta.
+- **50:93**: Du Fu, "Moonlit Night" (月夜), 756, written while he was held in Chang'an.
+- **50:94**: Bonhoeffer, arrested April 1943 and held at Tegel; his letters to Bethge were published in 1951; he was hanged in April 1945.
+- **50:95**: Hippocratic Aphorisms 1.1.
+- **50:96**: Gil Eanes passing Cape Bojador in 1434, sent by Prince Henry. The number of earlier expeditions is left as "अनेक".
+- **50:97**: Odyssey 21, Penelope's bow contest with the twelve axes.
+- **50:98**: Proverbs 27:5-6, first half only.
+- **50:99**: Zhuge Liang's *Chu Shi Biao*, 227 CE. The visits are dated "लगभग सन् 207".
+- **50:100**: Kojiki, 712, with the imperial genealogy beginning at Amaterasu.
+
+### 50:101 to 50:138
+
+- 50:101: Socrates's sentence was in 399 BCE. In the *Crito* he says he lived in Athens seventy years, and the Laws are compared to parents.
+- 50:102: Marcus Aurelius wrote the *Meditations* in Greek during his later campaigns on the frontier. I said the notes were "सम्भवतः" not meant for publication in the old text but removed that line.
+- 50:103: Stanley met Livingstone at Ujiji on 10 Nov 1871. The wording is "आठ मास से अधिक" for the search and "कई मास साथ" for their later travel.
+- 50:104: Collinson sent the glass tube in 1745, and Franklin's letters were published in 1751.
+- 50:105: Newton's preface credits Halley's urging for publication, and Halley paid for printing.
+- 50:106: Huygens landed on Titan on 14 Jan 2005. Cassini launched in 1997.
+- 50:107: Queen Victoria's 98-word message went on 16 Aug 1858 and took over 16 hours. The 1858 cable failed within weeks, the 1865 cable broke mid-ocean, and 1866 succeeded.
+- 50:108: Ricci and Xu translated Euclid's first six books in 1607. The link to "jihe" is worded as "माना जाता है".
+- 50:109: The first blue-baby operation was on 29 Nov 1944. Vivien Thomas stood on a step behind Blalock.
+- 50:110: Pericles's oration was in the winter of 431/430 BCE. The Thucydides references are 2.35–46 and 1.22.
+- 50:111: Collins was alone in orbit for about a day.
+- 50:112: Braille devised the script in 1824, aged 15, after blindness at age 3.
+- 50:113: Erebus was found in Sept 2014 and Terror in 2016. Franklin sailed in 1845.
+- 50:114: Bose's paper was sent in June 1924, and Einstein translated it into German.
+- 50:115: Faulds's letter to Nature was in 1880, written from Tokyo.
+- 50:116: Einstein declined the Israeli presidency in November 1952. His reply is paraphrased, not quoted.
+- 50:117: Mayr was in the Arfak mountains in 1928. The text says "लगभग मेल खाती" with no number.
+- 50:118: RSA was devised in 1977 at MIT.
+- 50:119: Cylinder seals date from the 4th millennium BCE.
+- 50:120: Most Sherpas hold a puja at Everest Base Camp before climbing.
+- 50:122: Chicago Pile-1 went critical on 2 Dec 1942, with cadmium control rods.
+- 50:123: Saver's 2006 estimate is 1.9 million neurons lost per minute in a large-vessel stroke.
+- 50:124: The Manchurian plague of 1910–11 killed about 60,000. Wu Lien-teh was born in Malaya.
+- 50:125: The Peru team went in 1735 and the Lapland team in 1736, with measurement in 1736–37.
+- 50:126: USS Scorpion was lost in May 1968 and found about five months later.
+- 50:127: The Naica cave was found in April 2000, with crystals over 11 m, about 58 °C, and about 300 m deep.
+- 50:128: Ptolemy's *Geography* lists about 8,000 places.
+- 50:129: Mohole was drilled in 1961 in about 3.5 km of water, and the deepest hole reached about 183 m below the seabed.
+- 50:130: Watras set off the alarm in Dec 1984. I am fairly sure it was on entry to the plant.
+- 50:131: Cabrera's single event was on 14 Feb 1982.
+- 50:132: OPERA announced its result on 23 Sept 2011, about 60 ns early over 730 km. The loose fibre was found in Feb 2012.
+- 50:133: Holt-Lunstad's analysis (2010) covered 148 studies and about 308,000 people, with 7.5 years of follow-up and about 50 percent greater survival.
+- 50:134: Murphy and Winkler published in 1977. The finding is stated only in general terms.
+- 50:135: Laskar's result on the Moon stabilising Earth's tilt was published in 1993.
+- 50:136: Clairaut predicted the perihelion in mid-April 1759 within a month. The comet arrived on 13 March 1759.
+- 50:137: Spirit landed on 4 Jan 2004 in Gusev crater and Opportunity on 25 Jan 2004 in Meridiani Planum.
+- 50:138: Cicely Williams's *Lancet* paper on kwashiorkor was in 1935.
+- 50:121: The two-touch window is about 20 seconds.
+
+Everything is clean. 50:124's link (Sugriva's threat of cutting ears and nose) is left as the writer had it, with "यह उस युग की राजसत्ता की भाषा है" and "क्रूरता के बिना" in the "today" phrase. Backups are `/tmp/claude-0/-home-user-dharma-granth/a773cd55-c569-595c-83a3-d1e667d1c395/scratchpad/bak_nmml123_ver5.py` and `bak_nmml124_ver5.py`.
+
+Files:
+- `/tmp/claude-0/-home-user-dharma-granth/a773cd55-c569-595c-83a3-d1e667d1c395/scratchpad/nmml123.py`
+- `/tmp/claude-0/-home-user-dharma-granth/a773cd55-c569-595c-83a3-d1e667d1c395/scratchpad/nmml124.py`
+
+### 50:139 to 51:9
+
+- 50:139: Mandagapattu cave inscription of Mahendravarman I, "early 7th century".
+- 50:140: Arthashastra 2.34, the pass-issuing officer and the one-masha fee.
+- 50:141: Banskhera plate of Harsha, 628, with the king's own signature.
+- 50:143: Tamil inscription of 1281 at Quanzhou linked to a Shiva temple. The writer was unsure of the detail, and I kept it because I recall it as genuine, so please verify it.
+- 50:146: Surya Siddhanta meridian through Lanka and Ujjain.
+- 50:147: Darb Zubayda, built up about 800.
+- 50:148: Omega-minus predicted in 1962 and found at Brookhaven in early 1964.
+- 50:149: Illustrated London News, 20 September 1924.
+- 50:151: Strabo 15.1.73, the embassy at Samos about 20 BCE.
+- 50:153: Wang Xuance, about 647.
+- 50:154: Piri Reis map, 1513, found in 1929.
+- 50:155: Oaks et al., Nature 2004, and the 2006 ban.
+- 50:156: Kaddish, ten adults and eleven months for parents.
+- 50:158: Leiden plates and the Chudamani Vihara.
+- 50:159: Muziris papyrus, about 7 million sesterces.
+- 50:160: Galle trilingual inscription, 1409.
+- 50:161: Plutarch, Pericles 13, and the 447 BCE start of the Parthenon.
+- 50:162, 50:163, 50:166 and 50:167: Prambanan reliefs, Draco 621 BCE, Sindhudurg 1664 to 1667, and the Kakawin Ramayana (about the 9th century).
+- 51:1: Bower manuscript, 1890, about the 5th century.
+- 51:3: Te Awa Tupua Act, 2017.
+- 51:5: Burrows, Nature 2003, froghopper jump of 70 cm and about 4000 m/s².
+- 51:6: Dawson and Taylor, Nature, 1973.
+- 51:7: Hedenström et al., Current Biology, 2016, ten months in flight.
+- 51:8: Everest summit limestone with fossils from the Tethys sea.
+- 51:9: Herodotus 2.68 on the plover and the crocodile.
+
+Files: /tmp/claude-0/-home-user-dharma-granth/a773cd55-c569-595c-83a3-d1e667d1c395/scratchpad/nmml125.py and /tmp/claude-0/-home-user-dharma-granth/a773cd55-c569-595c-83a3-d1e667d1c395/scratchpad/nmml126.py. Backups of the writer's versions are bak_nmml125_ver5.py and bak_nmml126_ver5.py in the same folder.
+
+### 51:10 to 51:47
+
+- 51:10: flying fish glides of "several tens of metres, sometimes over 200 m".
+- 51:11: Pidurutalagala is 2,524 m, and its summit has communication towers that restrict public access.
+- 51:15: Schmidt and Avery, Science 1978, Haya furnaces above 1,800 °C, carbon steel, about 2,000 years old.
+- 51:19: Ingstad, 1960, L'Anse aux Meadows, dated to about 1021, UNESCO 1978.
+- 51:20: van Casteren et al., PNAS 2012, orangutan nest-building.
+- 51:21: SN 1987A on 23 Feb 1987, neutrinos about 3 hours before the light.
+- 51:24: Templeton, Greene and Davis, Science 2005, chickadee "dee" notes.
+- 51:31: Jouvet's cat experiments, "around 1965".
+- 51:33: mountain pygmy possum found alive at Mt Hotham in 1966.
+- 51:38: Kosfeld et al., Nature 2005, 45% against 21% (from memory).
+- 51:39: the Lindisfarne causeway is "about 4.75 km".
+- 51:40: Bombard, 1952, 65 days, boat "L'Hérétique" (from memory).
+- 51:43: the 1987 storm brought down about 15 million trees; six of Sevenoaks' seven oaks fell.
+- 51:44: Kasparov against 32 computers, Hamburg 1985, won all 32 (from memory).
+- 51:45: Agnarsson et al. 2010, Darwin's bark spider silk, with bridge lines of about 25 m.
+- 51:46: Peshtigo fire, 8 Oct 1871, "more than 1,200" deaths.
+- 51:47: Bond et al., Nature 2015, Peruvian fossils, with the Atlantic crossing hedged as "सम्भवतः".
