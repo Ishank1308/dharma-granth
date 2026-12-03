@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Sparkles, Compass, Eye, ArrowLeft, Layers } from 'lucide-react';
 import { VisualExplorerClient } from './VisualExplorerClient';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';

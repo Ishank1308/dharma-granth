@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowRight, LayoutGrid, LayoutList, Search, SlidersHorizontal, X } from 'lucide-react';
 import type { ScriptureCategory } from '@/data/types';
 import type { DirectCitation } from '@/lib/search-citation';

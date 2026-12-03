@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { useEffect, useRef, type RefObject } from 'react';
 import { Check, ChevronRight, Search, Settings2, X } from 'lucide-react';
 import { usePresence } from '@/app/components/motion/usePresence';

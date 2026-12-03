@@ -1,7 +1,7 @@
 'use client';
 
 import dynamic from 'next/dynamic';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowRight, BookOpen } from 'lucide-react';
 import { BackupRestore } from '@/app/components/BackupRestore';
 import { PracticeSubNav } from '@/app/components/practice/PracticeSubNav';

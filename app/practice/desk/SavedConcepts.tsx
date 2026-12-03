@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Trash2 } from 'lucide-react';
 import { readSavedConcepts, toggleSavedConcept } from '@/lib/saved-concepts';
 

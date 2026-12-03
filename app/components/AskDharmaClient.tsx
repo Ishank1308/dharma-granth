@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { useRouter } from 'next/navigation';
 import {
   ArrowRight,

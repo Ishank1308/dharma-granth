@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { CONCEPT_DETAILS } from '@/data/concept-details';
 import { RELATION_LABEL, relationsFor } from '@/data/concept-relations';
 import { REVIEW_LABEL } from '@/data/study-content';

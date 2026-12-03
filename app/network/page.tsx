@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Suspense } from 'react';
 import { readHref } from '@/lib/verse-paths';
 import { FEATURED_SEEDS } from './network-seeds';

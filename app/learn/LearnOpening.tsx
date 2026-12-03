@@ -1,7 +1,7 @@
 'use client';
 
 import type { CSSProperties } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Clock, Compass, Flame, GraduationCap } from 'lucide-react';
 import { Bento, BentoCell, Bi } from '@/app/components/bento/Bento';
 import { learningPaths, type LearningPath, type LearningPathLesson } from '@/data/learning-paths';

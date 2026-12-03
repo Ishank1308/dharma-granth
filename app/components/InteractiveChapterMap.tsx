@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowRight, CheckCircle2, Compass, HelpCircle, Key, Layers, ListOrdered, MapPin } from 'lucide-react';
 import type { ChapterMapNode } from '@/data/chapter-orientation';
 import { readHref } from '@/lib/verse-paths';

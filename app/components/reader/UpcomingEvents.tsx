@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import type { UpcomingEvent } from '@/lib/upcoming-events';
 
 /** Matches the CSS that shows the reader's side rails (.reader-side in components.css). */

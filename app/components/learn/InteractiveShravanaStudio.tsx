@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowRight, Check, ChevronLeft, ChevronRight, Eye, EyeOff, RotateCcw, Sparkles } from 'lucide-react';
 import { learningPaths } from '@/data/learning-paths';
 

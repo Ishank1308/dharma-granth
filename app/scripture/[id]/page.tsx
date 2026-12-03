@@ -2,7 +2,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import type { CSSProperties } from 'react';
 import { scriptureVibe, vibeAttrs } from '@/lib/scripture-vibes';
 import { Motif } from '@/app/components/vibe/Motif';
@@ -149,13 +149,13 @@ export default async function ScripturePage(props: PageProps) {
             name: ch.title,
             alternateName: ch.titleSanskrit,
             position: ch.id,
-            url: `${siteUrl}/scripture/${meta.id}/chapter/${ch.id}`,
+            url: `${siteUrl}/scripture/${meta.id}/chapter/${ch.id}/`,
           }))
       : undefined;
   const bookJsonLd: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'Book',
-    '@id': `${siteUrl}/scripture/${meta.id}`,
+    '@id': `${siteUrl}/scripture/${meta.id}/`,
     name: meta.title,
     alternateName: meta.titleSanskrit,
     description: meta.description,
@@ -175,9 +175,9 @@ export default async function ScripturePage(props: PageProps) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
       { '@type': 'ListItem', position: 2, name: 'Library', item: `${siteUrl}/scriptures/` },
-      { '@type': 'ListItem', position: 3, name: meta.title, item: `${siteUrl}/scripture/${meta.id}` },
+      { '@type': 'ListItem', position: 3, name: meta.title, item: `${siteUrl}/scripture/${meta.id}/` },
     ],
   };
 

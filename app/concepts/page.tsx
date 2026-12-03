@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Sparkles, Compass } from 'lucide-react';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { ConceptGraph } from '@/app/components/ConceptGraph';

@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 
 /**
  * The site footer: the site's name and the Shanti mantra on one side, four short link columns on

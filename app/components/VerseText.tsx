@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { cleanVerseField, isLongPassage, meaningState, MEANING_COPY, verseLines, verseMarkNumber, formatVerseRef, extractVerseSpeaker, cleanTransliteration } from '@/lib/verse-format';
 
 interface Props {

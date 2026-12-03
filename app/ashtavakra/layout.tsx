@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { publishedTotals } from '@/lib/ashtavakra';
 import { AshShell, ASH_INIT_SCRIPT } from './AshShell';
 import './ashtavakra.css';

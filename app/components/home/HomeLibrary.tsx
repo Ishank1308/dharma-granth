@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { SectionTitle } from '@/app/components/apple/PageHeader';
 import { getLibraryStats } from '@/lib/library-stats';
 import { HomeScriptureTabs } from './HomeScriptureTabs';

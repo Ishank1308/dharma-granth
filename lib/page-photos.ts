@@ -23,6 +23,9 @@ export const FESTIVAL_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   ramnavami: 'rama', // Rama with Sita, Lakshmana and Hanuman
   'gita-jayanti': 'gita-chariot',
   'guru-purnima': 'ashram',
+  'makar-sankranti': 'dawn', // the sun turning north
+  'vasant-panchami': 'lotus', // Sarasvatī on her white lotus
+  'hanuman-jayanti': 'setu', // the leap across the sea
 };
 
 export const CHARACTER_PHOTOS: Readonly<Record<string, CoverPhoto>> = {

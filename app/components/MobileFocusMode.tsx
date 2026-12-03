@@ -13,7 +13,7 @@ import {
   SlidersHorizontal,
   X,
 } from 'lucide-react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import type { ScriptureCategory } from '@/data/types';
 import type { HiCommentaryFragment } from '@/data/hi-commentary/_types';
 import { lookupCommentary, type CommentaryAmbiguities } from '@/lib/commentary-lookup';

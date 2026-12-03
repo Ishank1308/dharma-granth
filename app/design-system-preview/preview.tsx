@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowRight, Flame, Layers, LayoutGrid, Maximize2, MoveRight, Smartphone, Sparkles, Tablet } from 'lucide-react';
 import { PageCover } from '@/app/components/PagePhoto';
 import type { CoverPhoto } from '@/lib/page-photos';
