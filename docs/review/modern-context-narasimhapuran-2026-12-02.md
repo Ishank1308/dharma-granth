@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 1,368 of 3,337 notes written (5:1 to 39:17; 9 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 1,520 of 3,337 notes written (5:1 to 42:24; 10 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -553,6 +553,82 @@ The other notes passed unchanged. All 38 links match the existing व्या�
 - 38:34 (`nmml071.py`): The fact said the Shri Sukta calls the goddess one who "delights in elephant trumpeting". That wording depends on a manuscript variant (pramodinim or prabodhinim). I changed it to "in one mantra, the sound of elephants is mentioned with her arrival". That holds under either reading.
 
 I changed nothing else. The link of every note matches its व्याख्या and printed translation.
+
+### 39:18 to 40:35 (files nmml073 to nmml074)
+
+- **40:34 (publisher check):** The Abhaneri Chand Baori was already used in a published Shiva Swarodaya note, and its link to the verse was weak. I replaced it with the Chera king Kulashekhara Alvar's Perumal Tirumozhi prayer to lie as a step before the Lord at Venkatachala, the source of the name 'Kulashekhara-padi' for the Tirumala sanctum threshold.
+- **39:18:** The granite and sandstone claims were inconsistent, so I removed both material words. It now says only "एक ही शिला-खण्ड".
+- **39:19:** The verse describes creation and the yugas, so I added SR. To stay within the word limit I cut the "जो नदी बार-बार उजाड़ती थी..." sentence and shortened the link.
+- **40:1:** I removed the claim about the reliefs' purpose ("ताकि परिक्रमा करता भक्त..."). It now says only that they can be read in sequence.
+- **40:2:** I replaced "दुगुना बड़ा" with "और बड़ा", because "enlarged to double" is a disputed reading of the edict. The link said "अनेक वर्ष", but the verse says सहस्र, so I fixed it.
+- **40:3:** I removed the unverified "मध्यम मार्ग" label for the Buddhacharita episode.
+- **40:4:** The Damodarpur plates record a sale at a fixed rate, not a free grant. I changed "भूमि देते थे" to "मूल्य पर बेचते थे" and dropped the unsupported "विनय" claim.
+- **40:6:** The poem does not say lightning or rocks set the course of life, so I rewrote that sentence. It now says the raft follows the stream, not the other way round.
+- **40:7:** I replaced the exact object counts (424 and 102) with "सैकड़ों" and kept the year 1870, because I could not vouch for the counts. This also removed the `##` pair with nmml025 14:1.
+- **40:10:** I limited the inscription claim to the lion-capital pillar, which I am sure carries Ashoka's edicts.
+- **40:12:** I removed WM, because the verse says nothing about women.
+- **40:13:** I changed the formula to "आचन्द्रार्क-क्षिति-समकालीन" (moon, sun and earth), which is the safe standard form.
+- **40:14:** The Kapalika does not quarrel with his companion in the plot. I changed it to "उलझनों में पड़ता है".
+- **40:15:** I rewrote the muddled sentence to "विजय गिनी जाती है, पर उसमें उन लोगों की हानि नहीं गिनी जाती जिन्होंने उसे सहा।"
+- **40:16:** I removed "जयपुर जनपद", because Bairat now falls in Kotputli-Behror district (formed 2023). The note says "राजस्थान का बैराट".
+- **40:18:** The Queen's Edict sentence was garbled and had no verb. I rewrote it ("आदेश है कि... गिने जाएँ"). I removed DN, because the verse bans gifts to the gods and does not praise them.
+- **40:23:** I removed the inference about defence planned with the city. It now says that gateway traces were found in the rampart.
+- **40:24:** I softened this to "यूनानी प्रभाव की नगर-योजना माना गया".
+- **40:26:** The Piprahwa find was one stone coffer holding vessels, one with a Brahmi inscription. I rewrote the sentence to match.
+- **40:28:** I changed Xuanzang's date from "आरम्भ" to "पूर्वार्ध".
+- **40:29:** I changed "मोड़" to "उपमार्ग" for what the Strabo milestones showed.
+- **40:33:** The Gudimallam axe is not in the figure's hand. I wrote "साथ परशु अंकित है" and removed the district, which is now Tirupati.
+
+### 40:36 to 41:12 (files nmml075 to nmml076)
+
+- 40:36: "पूरी समुदाय" corrected to "पूरा समुदाय".
+- 40:45: Son Doong height was "over 200 m" in the draft. I changed it to "लगभग दो सौ मीटर तक" because I could not vouch for "over".
+- 40:47: I removed the claim that pulsed spray stops the chamber from burning itself, since I could not vouch for it. The note now says only that the spray comes in pulses and is controlled.
+- 40:50: the draft said leafcutter ants began farming fungus 50 million years ago, which is wrong. Schultz and Brady's date is for the whole attine ant group. Leafcutters are a much later branch, and the note now says so.
+- 40:51: the researcher's name "नोमी" was wrong. It is now "नामा गोरेन-इनबार" (Naama Goren-Inbar).
+- 40:52: I removed "श्वेत द्रव". Flamingo crop milk is red, and pigeon crop milk is a thick curd-like substance, so the note now says "गाढ़ा, पोषक पदार्थ".
+- 40:53: "अनेक भागों में गरुड़ माना जाता है" is now "कुछ भागों में लोक-परम्परा इसे गरुड़ का रूप मानती है".
+- 40:59: "उसी पर वॉयेजर-2" is now "उसी अवसर पर वॉयेजर-2". This also trimmed the word count to 187.
+- 41:4: the Allah Bund length is now "अस्सी से नब्बे किलोमीटर", because I was not sure "over 80 km" was right.
+- 41:7: I replaced the 1969 DeVries and Wohlschlag attribution with DeVries, *Science*, 1971 ("Glycoproteins as biological antifreeze agents in Antarctic fishes"). I am sure of that paper, and the note also became shorter.
+- 41:8: the wild yak range of "4,000 to 6,000 m" is now "प्रायः चार सहस्र मीटर के निकट और उससे ऊँचे भागों में", because I could not vouch for the upper figure.
+- 41:9: the draft said Sahara dust "उठती है" over the Atlantic. The study counts dust crossing the Atlantic, so it now reads "उठकर … पार करती है".
+- 40:55 to 41:3 and 41:5, 41:6, 41:10 to 41:12: no change needed.
+
+### 41:13 to 41:50 (files nmml077 to nmml078)
+
+- 41:13: the Basho 1689 journey was already in the corpus (ml_corpus `165:3`). The writer also called it a "पैदल" (on foot) journey and dated it to "वसन्त" (spring), neither of which I could vouch for. I replaced it with the 12th-century Codex Calixtinus, whose Book V is a guide for pilgrims to Santiago de Compostela, plus the pilgrims' scallop-shell badge. The corpus had no other use of it.
+- 41:22: "none of the masons saw the finished building" was too absolute, so I made it "सम्भवतः किसी ने" (probably none).
+- 41:24: the link said Hiranyakashipu "performed tapas" at the grove, but the verse says he heard the voice there. I rewrote the link to match the verse.
+- 41:26: "many months" for the hide glue to dry was from memory. I changed it to "a long time".
+- 41:28: the line "everything is decided in a hundredth of a second" was not a sourced claim. I replaced it with Cartier-Bresson's own point that the photographer deals with things that keep vanishing and cannot be brought back. "भूमिका में" (in the preface) became "आरम्भ में" (at the start), because the Cardinal de Retz line is an epigraph.
+- 41:33: the link now also lists "कीर्ति" (fame), as the व्याख्या does.
+- 41:36: the claim that the most important sentence sat at the top of the hornbook was wrong. The top held a cross, which is why the alphabet line was called the "Christ-cross row". I fixed that and cut the cord-hole sentence for length.
+- 41:38: "स्थिर क्या है" (what is firmly settled) did not match the verse's "सम्यग् आयाति" (what comes well). I corrected it.
+- 41:40: the "sardonion" smile was glossed as "क्रोध और कठोर संकल्प" (anger and hard resolve), which is interpretation. It now reads "कड़वी, भीतर दबी मुस्कान" (a bitter, suppressed smile).
+- 41:42: Ashoka's Rock Edict XII was already used in the corpus (viduraniti `1:119`). I replaced it with the Peace of Augsburg of 1555, which let rulers choose Catholic or Lutheran, let dissenting subjects emigrate, and left out the Calvinists. I trimmed the note to fit the length limit.
+- 41:50: the writer had the pupil himself invite the teacher home. In the text the pupil tells his father to do it, so I fixed that. The dating is now "प्राचीन बेबीलोन काल की प्रतियाँ" (Old Babylonian-period copies), and the note is shortened.
+
+I added no caveat constants and removed none. PK on 41:14 and 41:29 and PH on 41:44 fit as the writer set them.
+
+### 41:51 to 42:24 (files nmml079 to nmml080)
+
+- 41:53: the Bandura sentence said "अनेक ... शेष ने बहुत कम", which misdescribed the groups. It now says those who saw the aggressive model repeated more blows than those who saw a calm adult. I also trimmed the note from 206 words.
+- 41:55: the link left out the verse's "विष्णु-पक्ष का नाश", which is why HN is attached. I added it and kept HN.
+- 41:59: the writer credited Simond's 1898 experiment with the plague jumping from rat fleas to humans. It now credits Simond only with rat-to-rat transmission by fleas, and the human route is marked as shown by later studies.
+- 41:60: the claim that this was the first snake antivenom, and the exact year, were doubtful. I replaced them with "1890 के दशक" and the Saigon Pasteur Institute detail, and dropped "first".
+- 41:61: "सबसे अधिक भूल कर बैठा" overstated the winner's curse. It now says the winner is the one most likely to have overestimated.
+- 41:63: "निपुण शिक्षक" is now "निपुणता-अधिगम की विधि से एक शिक्षक", closer to Bloom's mastery-learning plus tutoring.
+- 41:64: added the missing turn sentence ("आजीविका छिनने पर भी उन्होंने विद्या नहीं छोड़ी"), and trimmed the link and one practice to keep the length down.
+- 42:8: the link began with "कहता है कि राजा ... कहता है"; the first verb is now "बताता है".
+- 42:12: the English title "false" was rendered "अशुद्ध"; it is now "असत्य".
+- 42:14 and 42:15: the links began with "में", which read as "यह श्लोक में". Both now begin "बताता है कि". In 42:15 I also added a turn sentence and trimmed the note from 204 words.
+- 42:16: the safety line "गीली वस्तु सावधानी से रखिए" was ambiguous. It now says never to put a wet object into hot oil and never to pour water on an oil fire.
+- 42:17: "नेत्र गढ़ा गया है" implied design, and the closing sentence did not follow from the owl facts. It now says that in folk tales the owl is shown shrinking from daylight, but its real trait is turning the neck past the limit of fixed eyes. RK is kept.
+- 42:19: Merton listed five causes and the writer gave four, so I added "आदि" and trimmed the note.
+- 42:24: "लगभग चौबीस सहस्र" tiles on Columbia's first flight was medium-certainty, so it is now "सहस्रों".
+
+All other notes I judged true, matched to the verse and व्याख्या, and correctly caveated. HN at 41:55, 42:18, 42:19 and 42:20, VN at 41:53, 41:63 and 41:64, PK at 42:22 to 42:24, and RK at 41:54, 41:60, 42:13, 42:17 and 42:21 all fit and stay. I considered adding HN to 42:9 (war wounds, a foe's poverty) and left it off. The note is about social comparison, and the extra text would push it past the length limit.
 
 ## Facts to spot-check
 
@@ -1739,3 +1815,161 @@ I did not append my replacement facts to `nm_claims_r*.txt`, because the brief l
 - 39:14: Snorri's Prose Edda, about 1220, Ymir.
 - 39:16: Taittiriya Samhita 7.1.5, Prajapati as boar.
 - 39:9: Homeric Hymn to Demeter, about 7th century BCE.
+
+### 39:18 to 40:35
+
+- 39:19: Suyya and the Vitasta embankments under Avantivarman (Rajatarangini 5), and the founding of Suyyapura.
+- 39:20: The Kankali Tila excavation was in 1888-91, and the ayagapatas carry donor names and homage to arhats.
+- 40:1: The Hazara Rama temple has Ramayana panels and dates to the 15th century.
+- 40:2: The Nigali Sagar pillar records the stupa enlarged in regnal year 14 and Ashoka's visit in year 20.
+- 40:4: The Damodarpur plates (5th century) show the district office, the pustapala record-keepers and a sale at a fixed rate.
+- 40:5: The Chandragupta I and Kumaradevi coin has the lion-seated goddess and the legend "Lichchhavayah".
+- 40:6: Purananuru 192 by Kaniyan Pungundranar uses the raft-on-river image.
+- 40:7: The Gungeria hoard was found in 1870.
+- 40:8: Kinner Kailash is about 6,050 m.
+- 40:9: The Kumbhalgarh wall is about 36 km, UNESCO listed it in 2013, and it is in Rajsamand.
+- 40:10: The Rampurva lion-capital pillar carries Ashoka's edicts, and a second pillar has a bull capital.
+- 40:11: The Ajanta Cave 16 inscription of Varahadeva, minister of Harishena.
+- 40:12: Prabhavatigupta was regent, and the Poona plates are in her own name.
+- 40:14: Mahendravarman I wrote the Mattavilasa Prahasana in the early 7th century.
+- 40:15: The Srivijaya raid around 1025, and the Tirumalai inscription naming Kadaram.
+- 40:16: The Bairat edict was found by Captain Burt in 1840 and is now in Kolkata.
+- 40:17: The Kandahar Greek and Aramaic edict, found in the mid-20th century.
+- 40:19: The Mat devakula (1911) and the Kanishka statue legend.
+- 40:20: The Dhauli separate Kalinga edict ("all men are my children" and the warning to the city judges).
+- 40:21: The Nasik inscription of Gautami Balashri says Gautamiputra stopped the samkara of the four varnas.
+- 40:22: Arthashastra 1.2 on the Barhaspatya view.
+- 40:23: Shishupalgarh was excavated by B. B. Lal in 1948 and is identified as Kalinganagara.
+- 40:24: Sirkap was excavated by Marshall in 1913-34, with a grid plan, a Greco-Bactrian founding in the 2nd century BCE and the Kushan Sirsukh nearby.
+- 40:26: Piprahwa was excavated by Peppe in 1898, and the inscription reading is disputed.
+- 40:27: The Mora well inscription of the five Vrishni heroes.
+- 40:28: Xuanzang at Thanesar in the first half of the 7th century.
+- 40:29: Strabo, quoting Megasthenes, on pillars every 10 stadia on the road to Pataliputra.
+- 40:30: Rana Kumbha's Sangitaraja and Rasikapriya commentary.
+- 40:31: The Chandraketugarh terracotta plaques.
+- 40:32: Ashoka Rock Edict IX on mangala ceremonies versus the dhamma mangala.
+- 40:33: The Gudimallam lingam figure with an axe and a dwarf beneath its feet.
+- 40:34: Chand Baori has 13 levels and about 3,500 steps and is 9th century.
+- 40:35: The Harihareshwara temple at Harihar was built by Polalva in about 1223 under Narasimha II.
+
+Nothing is left unclean, and every verse has an honest note.
+
+Files: `/tmp/claude-0/-home-user-dharma-granth/a773cd55-c569-595c-83a3-d1e667d1c395/scratchpad/nmml073.py` and `/tmp/claude-0/-home-user-dharma-granth/a773cd55-c569-595c-83a3-d1e667d1c395/scratchpad/nmml074.py`.
+
+### 40:36 to 41:12
+
+- 40:36: whale fall found 1987 at about 1,240 m, Santa Catalina Basin off California. Craig Smith's team, using the submersible Alvin.
+- 40:37: arctic fox, Svalbard to Ellesmere, 3,506 km in 76 days. *Polar Research* 2019, Fuglei and Tarroux.
+- 40:38: Peter Scott recognised Bewick's swans by bill pattern at Slimbridge, 1964.
+- 40:40: Barber 2015, limpet tooth strength 3.0 to 6.5 GPa, goethite.
+- 40:43: Le Grand K, 1889, three bell jars, redefined 2019.
+- 40:44: Namcha Barwa 7,782 m, first climbed 1992.
+- 40:45: Son Doong, found 1991 by Ho Khanh, explored 2009 by British cavers.
+- 40:47: bombardier beetle, about 100 °C spray, X-ray pulse study 2015.
+- 40:48: South Georgia rats, baiting 2011, 2013 and 2015, declared rat-free 2018.
+- 40:49: Sintashta, spoked-wheel chariot graves about 2000 BCE.
+- 40:50: Schultz and Brady, PNAS 2008, about 50 million years for the whole attine ant group.
+- 40:51: Gesher Benot Ya'aqov, *Science* 2004, about 790,000 years.
+- 40:54: Silberschlag's Brocken spectre, 1780.
+- 40:55: Grutter, *Nature* 1999, parasites rose on reefs after cleaner wrasses were removed.
+- 40:56: Takahashi et al., *Science* 2015, marmoset parental feedback.
+- 40:57: Deccan Traps about 66 million years old, about 500,000 km².
+- 40:58: Brest tide gauge records since 1711.
+- 40:59: Flandro 1964, 175-year alignment, Voyager 2 launched 1977.
+- 40:60: *Puya raimondii*, 3,200 to 4,800 m, flower spike about 10 m.
+- 41:1: Surtsey, eruption began 14 November 1963, ended mid-1967, first flowering plant 1965, UNESCO 2008.
+- 41:2: Tambora, April 1815, sulphate in both polar ice cores, 1816.
+- 41:4: Kutch earthquake, 16 June 1819, scarp about 6 m high and 80 to 90 km long.
+- 41:5: Spottiswoode et al., *Science* 2016, guidance chance about one-third rising to two-thirds with the call.
+- 41:6: Belyaev's tameness selection from 1959.
+- 41:7: DeVries, *Science* 1971; seawater near -1.9 °C.
+- 41:8: Qiu et al., *Nature Genetics* 2012, yak genome.
+- 41:9: Yu et al., *Geophysical Research Letters* 2015: 182 million tons of dust a year, 27.7 million tons reaching the Amazon, about 22,000 tons of phosphorus.
+- 41:10: Schmidt, search from 1904, announced 1922.
+- 41:11: Pale Blue Dot, 14 February 1990, about 6 billion km.
+- 41:12: Four Pests campaign 1958, sparrow replaced by bedbug in 1960.
+
+### 41:13 to 41:50
+
+- 41:13: Codex Calixtinus, Book V is a pilgrim's guide, 12th century.
+- 41:14: World Sparrow Day, 20 March, from 2010, started by Nature Forever Society and Mohammed Dilawar of Nashik.
+- 41:15: the Shinto chozuya order is left hand, right hand, then rinsing the mouth with water from the palm.
+- 41:16: Isaiah 6:3, and its use as the Sanctus.
+- 41:17: Salim Ali's "The Book of Indian Birds", 1941, published by the Bombay Natural History Society.
+- 41:18: Herrigel's book, 1948, and his teacher Awa Kenzo.
+- 41:19: the Iliad's first word "menin", then Achilles withdrawing to his camp.
+- 41:20: Balakanda, the line "hoihi soi jo Ram rachi rakha". The second line, "karm pradhan bisva kari rakha", is actually in the Ayodhyakanda. The note only says "same epic", so it is not wrong.
+- 41:21: Aranyakanda sarga 9, where Sita names the three faults.
+- 41:22: Notre-Dame de Paris, foundation 1163, main work finished about 1345.
+- 41:23: Kural 291, the first Kural of the chapter on truthfulness.
+- 41:24: Kailash at about 6,638 m. The note says the Indus, Sutlej, Brahmaputra and Karnali are "माने जाते हैं" (held to rise near it).
+- 41:25: 1 Kings 19:11-12, the "still small voice".
+- 41:27: Herodotus 1.91, the Pythia to Croesus, and Apollo delaying Sardis's fall by three years.
+- 41:28: Cartier-Bresson, "The Decisive Moment", 1952, with the Cardinal de Retz epigraph.
+- 41:29: DeCasper and Spence, 1986, mothers reading aloud in the last six weeks of pregnancy.
+- 41:30: Kadambari left unfinished and completed by Bhushanabhatta, which the note presents as tradition.
+- 41:31: the Rahim doha "jo rahim uttam prakriti".
+- 41:32: Purandaradasa's sarali and janta varisai in Mayamalavagowla, and his 16th-century date.
+- 41:33: the Tirukkural's 133 chapters, 1330 kurals and three parts, with the renunciation chapters inside the aram section.
+- 41:34: Bhagavata 7.6.1.
+- 41:35: Luke 15:20 and Rembrandt's Prodigal Son, dated only "late 17th century".
+- 41:36: the hornbook, 15th to 18th century, with alphabet, Lord's Prayer, horn covering and the "Christ-cross row".
+- 41:37: Aitareya Brahmana 7.13, the verse on a father seeing his living son's face.
+- 41:38: Kural 391, the first Kural of the learning chapter.
+- 41:39: Mirabai's 16th-century date and the ending "Meera ke prabhu Giridhar Nagar".
+- 41:40: Odyssey 20.301-302, the "sardonion" smile.
+- 41:41: Quran 7.180, and the tradition of 99 names.
+- 41:42: the Peace of Augsburg, 1555, including that Calvinists were excluded.
+- 41:43: Appar as a 7th-century Shaiva saint, with the "nam arkkum kudiyallom" hymn in Tirumurai 6, given only as its sense.
+- 41:44: Chaitanya 1486 to 1534, and the second verse of the Shikshashtaka.
+- 41:45: Proverbs 18:21.
+- 41:46: Ramanuja's three gadyas, 11th to 12th century.
+- 41:47: Horace, Epistles 1.2.62.
+- 41:48: Dhammapada verse 133.
+- 41:49: Analects 2.15.
+- 41:50: the Sumerian "Schooldays", where the pupil urges his father to honour the teacher. The "Old Babylonian copies" dating is kept vague on purpose.
+
+Nothing is left unclean, and no verse was too unclear for an honest note. The check script flags a few words as false alarms: दिलावर, मिनट, सालिम, उत्तेजना, राखा, and "काम" in 41:33, where it means the purushartha kama. I did not append to `nm_claims_r10.txt`, so its lines for 41:13 and 41:42 still list the replaced facts.
+
+### 41:51 to 42:24
+
+- 41:51: Fröbel opened the Bad Blankenburg institute in 1837 and named it Kindergarten in 1840.
+- 41:52: Harvard Mark II, 9 Sep 1947, moth taped into the log, held by the Smithsonian.
+- 41:53: Bandura, Ross and Ross 1961, 72 children, Stanford nursery school.
+- 41:54: Alexandrite found in the Urals in the 1830s, named for the future Alexander II, blue-green in daylight and reddish in lamplight (chromium).
+- 41:55: John Dollond, silk-weaver family, achromatic lens patent 1758, son Peter continued the business.
+- 41:56: Faraday apprenticed about 1805, heard Davy in 1812, became his assistant in March 1813.
+- 41:57: Marshall drank H. pylori culture in 1984 and got gastritis. Marshall and Warren won the Nobel in 2005.
+- 41:58: Kepler conjecture 1611, Hales announced a proof in 1998, Flyspeck completed in 2014.
+- 41:59: Simond 1898, rat-to-rat flea transmission.
+- 41:60: Calmette founded the Saigon Pasteur Institute and did the snake-venom serum work in the 1890s.
+- 41:61: Capen, Clapp and Campbell 1971, Gulf of Mexico leases, winner's curse.
+- 41:62: Mittleman et al., Circulation 1995, 1,623 patients, relative risk about 2.3 in the two hours after intense anger.
+- 41:63: Bloom 1984, tutoring about 2 SD above conventional class.
+- 41:64: Noether dismissed April 1933, Bryn Mawr, died 1935.
+- 42:1: Aryabhatiya 499, 121 verses, split 13, 33, 25 and 50.
+- 42:2: Gogtay et al., PNAS 2004, 13 children, scanned every 2 years for 8 to 10 years, ages 4 to 21.
+- 42:3: Planck at 16 in 1874, advised by Jolly, quantum hypothesis in 1900.
+- 42:4: Terman began in 1921 with 1,528 children, and Shockley and Alvarez were not selected.
+- 42:5: Hubel and Wiesel kitten eyelid suturing from 1963, Nobel 1981, adult cats unaffected.
+- 42:6: J. Herschel at the Cape 1834 to 1838, results published 1847.
+- 42:7: J. J. Thomson's Nobel 1906 (conduction of electricity in gases), G. P. Thomson's electron diffraction around 1927, Nobel 1937.
+- 42:8: Henslow recommended Darwin in 1831, and the voyage lasted about five years.
+- 42:9: Festinger 1954, Human Relations.
+- 42:10: Shapley–Curtis debate, 26 Apr 1920, Washington.
+- 42:11: Kahneman and Klein 2009, American Psychologist, "Failure to Disagree".
+- 42:12: Ioannidis 2005, PLoS Medicine.
+- 42:13: Vickhoff et al. 2013, Frontiers in Psychology, Gothenburg, choir heart-rate synchrony.
+- 42:14: Radium Girls, five women sued in 1927 and the case settled in 1928.
+- 42:15: Domagk, Prontosil on mice in Dec 1932, Nobel 1939, medal received in 1947.
+- 42:16: Steam expands about 1,700 times.
+- 42:17: Owl has 14 neck vertebrae and turns its head about 270 degrees.
+- 42:18: UN Convention on the Rights of the Child adopted 20 Nov 1989, Article 6.
+- 42:19: Merton 1936, American Sociological Review.
+- 42:20: NIOSH 1998 recommended limit of 85 dB over 8 hours, and about 140 dB as the immediate-injury level.
+- 42:21: Wave motion falls to about 4 percent at half a wavelength depth.
+- 42:22: Hetrick conceived the airbag in 1952 and received the patent in 1953.
+- 42:23: Hadfield manganese steel 1882, 12 to 13 percent Mn, used in WWI British helmets.
+- 42:24: Columbia's first flight in 1981 carried silica tiles.
+
+Nothing is left unclean. Every verse had enough sense for an honest note.
