@@ -224,7 +224,7 @@ export default async function KnowledgeHubPage(props: { params: Promise<{ slug: 
               </Link>
             )}
           </div>
-          <Link href="/wisdom-for-life/" className="text-sm text-dharma-muted underline underline-offset-2">
+          <Link href="/wisdom-for-life/" className="inline-flex min-h-11 items-center text-sm text-dharma-muted underline underline-offset-2">
             All life topics
           </Link>
           <div>

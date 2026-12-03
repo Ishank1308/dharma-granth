@@ -187,7 +187,7 @@ export function WisdomOperatingSystem() {
     <div className="w-full text-stone-900 dark:text-stone-100 transition-colors duration-fast">
       {/* ── Top WOS Navigation Pills ────────────────────────────────────────── */}
       {/* The pills keep their width and the row scrolls sideways on a phone; from 1024px they fit on one line. */}
-      <nav aria-label="Wisdom Operating System surfaces" className="flex items-center justify-start lg:justify-center overflow-x-auto gap-2 py-4 px-gutter border-b border-stone-200 dark:border-stone-800 scrollbar-none">
+      <nav aria-label="Wisdom Operating System surfaces" className="flex flex-wrap items-center justify-center gap-2 py-4 px-gutter border-b border-stone-200 dark:border-stone-800">
         <button
           onClick={() => { setActiveSurface('questions'); setSelectedQuestion(null); setSelectedEmotion(null); }}
           className={`flex shrink-0 items-center gap-1.5 whitespace-nowrap px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all ${

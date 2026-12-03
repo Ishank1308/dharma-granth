@@ -22,7 +22,7 @@ export default function ContactPage() {
         सहयोग की इस भावना के लिए धन्यवाद। पाठ-सुधार और सुझाव भेजने का सार्वजनिक माध्यम अभी उपलब्ध नहीं है। तैयार होते ही उसकी जानकारी यहीं दी जाएगी।
       </p>
       <section className="mt-8 rounded-2xl border border-dharma-border bg-dharma-card/70 p-5 text-sm leading-relaxed text-dharma-muted">
-        <h2 className="font-serif text-base font-bold text-dharma-text">Source Editions &amp; Editorial Transparency</h2>
+        <h2 className="font-serif text-base font-bold text-dharma-text">Where each text comes from</h2>
         <p className="mt-2">
           While a public correction form is being prepared, every verse page names the printed edition and translator behind its text, and shows its verification status.
         </p>
