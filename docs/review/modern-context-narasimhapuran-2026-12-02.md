@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 2,432 of 3,337 notes written (5:1 to 51:47; 16 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 2,584 of 3,337 notes written (5:1 to 53:16; 17 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -1135,6 +1135,101 @@ The brief's "(not re-run)" labels below mean the screen was run on the pre-edit 
 - **51:23:** The Diomede time difference is 20 hours in the Alaska summer and 21 in winter. I changed "about 21 hours" to "20 to 21 hours".
 - **51:28:** The note ended on the resurrection-plant fact and went straight into the HN text, with no sentence turning it toward the verse. I added "आशा भी कठिन काल में सिकुड़कर बची रहती है।", then trimmed "लेपिडोफिला" and "के मरुस्थलों" to stay within the word limit.
 - **51:47:** "35 million years ago" was a doubtful figure. I changed it to "three to four crore years ago".
+
+### 51:48 to 52:26 (files nmml129 to nmml130)
+
+- 51:58: Bem 1972 was already in `vinayapatrika 70:1`. Now Bandura's 1977 self-efficacy theory (mastery experience as the strongest source).
+- 52:7: Levi-Montalcini was already published. The first replacement, Dante's 1302 exile, was also taken (`nmml104 48:49`). Now Ibn Khaldun at Qal'at Ibn Salama, writing the Muqaddimah in 1377.
+- 52:15: Trieste and the Mariana Trench was already published. Now Willy Brandt kneeling at the Warsaw ghetto memorial on 7 Dec 1970. PK stays.
+- 52:16: Leonardo's Golden Horn bridge was claimed by another writer. Now Kublai Khan and Guo Shoujing, with the Shoushi calendar of 1281 (365.2425 days).
+- 52:19: the Vienna Convention 1961 was already in `viduraniti 5:27`. Now the Hague Regulations of 1899 and 1907 on the inviolability of an envoy under a white flag.
+- 52:20: Pettenkofer drinking the cholera culture was already published. Now John Stapp's rocket-sled run of 10 Dec 1954. HN stays.
+- 52:23: Beal's seed bottles were already published. Now Goddard's 1926 launch, the 1920 New York Times mockery and its 1969 retraction.
+- 52:25: the St Paul's whispering gallery was already published. Now the Chatham House Rule, 1927.
+- 52:2: Maury's charts overlapped a published Flying Cloud note and fitted a palm-fringed shore only weakly. Now Darwin at the Cocos (Keeling) Islands, April 1836.
+- 52:3: the Moon's 13 degrees a day with 27 nakshatras was too close to a published nakshatra note. Now full-moon light outshining the combined starlight, with faint stars lost in moonlight.
+
+### 52:27 to 52:64 (files nmml131 to nmml132)
+
+- 52:28: the Pamban rail bridge was already published in another note. Replaced with the 1944 Mulberry harbours, with the remains at Arromanches.
+- 52:32: "धीरज" was not in Manu's list. Changed to "निर्भयता".
+- 52:34: the closing sentence was an unsupported claim. Reworded to say the king cross-checked several sources.
+- 52:36: the Reamker fact did not fit the "do not underestimate the enemy" link. Replaced with Isandlwana, 22 January 1879. I dropped HN to stay within the word limit.
+- 52:39: the Shore Temple was already in nm 30:39 and 33:80, and the "reason it survived" sentence was unsupported. Replaced with the seven pol gates of Chittorgarh and its 2013 UNESCO listing.
+- 52:50: I removed the attribution to Nearchus, because I could not vouch for it. I also removed the "three yards" arrow length, because I was unsure of the unit. It now says only "असामान्य रूप से लम्बा", with the bow as long as the archer and drawn with the left foot.
+- 52:51: Mysore Dasara 1610 was already in durgasaptashati 12:10, and the "Ravana-victory" framing was also inaccurate. Replaced with the Kullu Dussehra (starts on Vijayadashami, lasts seven days, Raghunath's chariot procession, village deities in palanquins), with HN.
+- 52:54 and 52:56: removed a double space before HN.
+- 52:55: the Pancha Rathas were already used (27:16 and the corpus), and the claim that the wheel is shown in stone was false. Replaced with the six dismantled chariots in Tutankhamun's tomb.
+- 52:57: the Sushruta fact was vague and overlapped other Sushruta notes. Replaced with Jonathan Letterman's 1862 ambulance system.
+- 52:58: the Hampi elephant stables were already in 47:129. Replaced with the Xi'an Bell Tower (1384) and Drum Tower (1380). I rewrote today, the three practices and the question.
+- 52:59: "नींद" changed to "निद्रा" in today, and the "रोग मानकर" wording softened.
+- 52:60: removed the Anjanadri birthplace sentence, which overlapped a published Hanuman-birthplaces note. I reworded the sentence on Anegundi's early role in Vijayanagara.
+- 52:61: the Ranganatha Ramayana fact did not fit the delegation theme. Replaced with Adam Smith's pin workshop (1776).
+- 52:62: Hoysaleswara was already in yogarasayanam 2:198. Replaced with Trajan's Column (113 CE), with HN.
+- 52:63: "सलामी" is Urdu, so I changed it to "सैनिक-सम्मान".
+
+I appended the replacement lines to `nm_claims_r17.txt`.
+
+### 52:65 to 52:102 (files nmml133 to nmml134)
+
+- **52:98 (publisher check).** Wickhoff's 2013 finding that choir singers' heart rates fall into step was already published (Durga Saptashati 5:8). Replaced with the 2011 meta-analysis by Hatzigeorgiadis and colleagues of 32 studies on athletes' self-talk, which found that short cue phrases said to oneself improve performance.
+
+The writer's `##` screen missed some repeats because the writer searched different spellings. My first screening script treated `|` as a literal, so it missed Gotthard, Selaginella and Schwabe until I fixed it. I re-screened every fact with `grep -E`.
+
+| Key | Why it failed | New fact |
+|---|---|---|
+| 52:69 | Wind/Vayu link was a pun, not the verse's meaning | Aristides de Sousa Mendes issuing visas at Bordeaux, June 1940 (Vibhishana turning against his own clan) |
+| 52:71 | Hubble Deep Field is already in ml_corpus, nmml053 and yvml05; the link also ignored what the verse says | Simplon tunnel, 19.8 km, opened 1906 (mountain-like obstacle) |
+| 52:73 | Hailstone fact did not fit "one rises when all fall" | Marie Curie's mobile X-ray cars, 1914 |
+| 52:76 | Delta Works duplicated the Thames Barrier already in 52:82. My first replacements (Banting/Best, Halley's Principia) were also already used. | Wright brothers: coin toss, first flight 17 Dec 1903, credit shared |
+| 52:79 | Sinharaja was a weak fit | France's war declaration and "À Berlin", then Sedan, 2 Sept 1870 |
+| 52:80 | King penguin voice recognition (Aubin and Jouventin) is already in nmml114 49:76 | McAuliffe's "Nuts" reply at Bastogne, 22 Dec 1944 |
+| 52:95 | Herodotus sandstorm did not fit the verse | Silver Bridge collapse, 15 Dec 1967, with HN added |
+| 52:96 | Selaginella is already in ml_corpus and nmml127 | Sleep inertia, review by Tassi and Muzet, 2000 |
+| 52:98 | Janssen, Guntur and helium are already in ml_corpus and `nm_claims_r9.txt`. Schwabe's sunspot cycle (my first replacement) was also in ml_corpus. | Vickhoff and colleagues' 2013 study of choir singers' heart-rate synchrony; RK and PK added |
+| 52:99 | Fajada Sun Dagger is already in nmml060 | Eastern Airlines Flight 212 (1974) and the FAA sterile cockpit rule (1981) |
+| 52:101 | Ascham's Toxophilus fit weakly, and three tool/weapon facts in a row | Borg v McEnroe, Wimbledon final, 5 July 1980 |
+- 52:66, 52:67, 52:85 and 52:97: added HN, because the fact itself is a battle. I trimmed the text to stay within word limits.
+- 52:66: fixed the doubled "से से".
+- 52:67: fixed the gender in the `today` phrase (सामने आते जनसमूह).
+- 52:68: Eciton burchellii is Central and South American, not only Central.
+- 52:77: the 2007 publication is a paper, so I reworded the baiji sentence.
+- 52:78: Holmes discovered the comet during an outburst, not as a faint object. The 2007 brightening took one to two days, not hours.
+- 52:87: Ensisheim is in present-day France, so the phrase "near the French border" was wrong. The Ensisheim claim in `nm_claims_r12.txt` was dropped by that writer, so there is no repeat.
+- 52:91: I removed the unsupported "काँपते हाथ" rationale for choosing 911.
+- 52:102: gender fix, "रह गया".
+- Several smaller word-list fixes: याद to स्मरण, बारी to क्रम, तय to निश्चित, and two phrase-level cleanups.
+
+### 52:103 to 53:16 (files nmml135 to nmml136)
+
+**nmml135**
+- **52:109, replaced.** The Ramnami tattoo fact was already published (vinayapatrika 1:4). The new fact is the Shinto belief that Japan's gods gather at Izumo Taisha in the old tenth month (Kamiarizuki and Kannazuki), framed as folk belief. The today line, practices and question now fit it.
+- **52:117, replaced.** The Eibhlín Dubh lament had no real link to "Lokaravana". The new fact is Æthelred II: the name "noble counsel" against the epithet Unræd ("no counsel"). It is a name-against-deed pun like Lokaravana, and the today line and practices follow it. HN added.
+- **52:118, replaced.** The bharatavakya link to the verse was forced. The new fact is the Qingming festival (4 or 5 April, tomb-sweeping, a public holiday in China since 2008). It fits Shiva showing Rama his father Dasharatha. The link was reworded to include the Dasharatha darshan.
+- **52:106, 52:107, 52:108, HN caveat.** These verses describe killing Ravana, so HN was added to 106 and 107. In 108 I swapped PK for HN and kept RK. All three were trimmed to stay at or under 190 words; 52:106 also got shorter practices, a shorter question and a shorter link.
+- **52:106, wording.** I also changed "छूट गई" (a rejected word) to "छोड़ दी गई".
+- **52:107, wording.** The claim that Aeschylus fought at Salamis became "fought on the Greek side".
+- **52:108, wording.** The note was also reworded to fit.
+- **52:111:** "बिन्दु" became "गोला", since the Aleph is described as a small sphere.
+- **52:113:** I removed "इस पुस्तक के अनुसार…", an attribution to Malory that I could not back. It is now a neutral framing.
+- **52:119:** Leontes repents on the news of his son's death, then does sixteen years of penance. The old text said he repented only after sixteen years.
+- **52:121:** I dropped the years 1671 to 1710 and wrote "सत्रहवीं शताब्दी में रामनाथपुरम को राजधानी बनाया". The `##` pair with nmml087 (shared year 1671) is gone.
+- **52:122:** "उनकी भक्ति" was ambiguous. It now says Rama's devotion, matching the Manas lines (संकर बिमुख भगति चह मोरी; सिव द्रोही मम भगत कहावा, सो नर सपनेहुँ मोहि न पावा).
+
+**nmml136**
+- **53:5, replaced.** The raga Bhairav morning-time fact was already published (a note on raga timing). The new fact is the Egyptian daily temple ritual of waking the god with hymns, with scenes at Abydos in Seti I's temple. The Abydos temple appears in nmml048 29:13, but that note is about the king list.
+- **53:12, replaced.** Pseudo-Dionysius was already used (vinayapatrika 61:8, "Divine Names", God beyond all names). The new fact is Kabbalah's Ein Sof, with the Zohar as the main text, plus RK.
+- **53:7:** "कवि की त्सुरायुकी" read as "कवि की", so it is now "कवि कि-नो-त्सुरायुकी".
+- **53:3:** The Cypria survives only through Proclus's summary and quotations in commentaries, so I reworded the attribution to say that.
+- **53:2:** I removed the unsupported claim about the earth's burden. It now reads "पृथ्वी जीवित माता है और मनुष्य उसकी सन्तान".
+- **53:10:** I removed the invented "रिक्त हाथों का भाव" reading of the ka sign.
+- **53:15:** "कई दिन का श्रम" became "कारीगर का लम्बा श्रम", because I could not vouch for "several days".
+- **53:16:** PK swapped for HN, since the verse is about Vishnu slaying asuras. Trimmed to 190 words.
+- **52:123:** Softened to "पश्चात्ताप और सुधार का मार्ग रहता है", consistent with the vyakhya.
+- **52:124:** Now says "कोरिया के गया राज्य" to avoid confusion with Gaya in Bihar.
+- **52:125:** The haiku is now "माना जाता है" as the last one, since not every source says it was strictly his final verse.
+
+I rewrote the other notes only where the checks above required it. I judged 53:8 (Analects 12.7 on priorities, from Zigong's question) a loose but acceptable fit and kept it.
 
 ## Facts to spot-check
 
@@ -3216,3 +3311,138 @@ Files: /tmp/claude-0/-home-user-dharma-granth/a773cd55-c569-595c-83a3-d1e667d1c3
 - 51:45: Agnarsson et al. 2010, Darwin's bark spider silk, with bridge lines of about 25 m.
 - 51:46: Peshtigo fire, 8 Oct 1871, "more than 1,200" deaths.
 - 51:47: Bond et al., Nature 2015, Peruvian fossils, with the Atlantic crossing hedged as "सम्भवतः".
+
+### 51:48 to 52:26
+
+- 51:48: Telstar, 1962 (July), first live transatlantic TV by satellite.
+- 51:49: Bennet-Clark and Lucey 1967, flea jump and resilin.
+- 51:50: Barentsz 1596–97, de Veer's account published 1598.
+- 51:51: Triana, about 2 a.m. on 12 Oct 1492, from the Pinta.
+- 51:52: first gyrocompass fitted to a German navy ship, 1908.
+- 51:53: Belgica 1898, Cook urging seal and penguin meat. The "some hesitated, those who complied stayed healthier" detail is from memory.
+- 51:54: Osler, "Aequanimitas", University of Pennsylvania, 1 May 1889.
+- 51:55: bullae and tokens in the fourth millennium BCE, Schmandt-Besserat's theory stated as one view.
+- 51:56: Diffie and Hellman 1976.
+- 51:57: Brown and Kulik 1977.
+- 51:58: Bandura 1977, mastery experience as the strongest source of self-efficacy.
+- 51:59: Gelstein et al., Science 2011, tears and testosterone. The note calls it preliminary and carries RK.
+- 52:1: Diophantus, 13 books, 6 Greek, 4 Arabic found at Mashhad in 1968.
+- 52:2: Darwin at the Cocos (Keeling) Islands in April 1836; the coral-reef book was published in 1842.
+- 52:3: full-moon light far above the combined starlight. The note says only "कहीं अधिक", with no number.
+- 52:4: Vajont, 9 Oct 1963, about 2,000 dead. The Semenza warning and the Tina Merlin trial and acquittal are from memory; I am fairly sure of them.
+- 52:5: Kepler's closing prayer in Harmonices Mundi, 1619, paraphrased.
+- 52:6: Champollion's letter to Dacier, September 1822.
+- 52:7: Ibn Khaldun at Qal'at Ibn Salama. Check the 1375 start, the "about four years", the 1377 date and the "five months" for the draft.
+- 52:8: Sugihara, Kaunas, summer 1940, "more than two thousand" visas.
+- 52:9: Cavendish Laboratory opened 1874; the 7th Duke of Devonshire paid, and Maxwell was first professor.
+- 52:10: Afsluitdijk, last gap closed 28 May 1932, 32 km.
+- 52:11: Oxford Electric Bell, "from about 1840". This is medium certainty, so it is hedged.
+- 52:12: Los Angeles aqueduct 1913, Owens Lake dry by about 1926.
+- 52:13: Rotblat left at the end of 1944, 11 signatories of the 1955 manifesto, Nobel Peace Prize 1995.
+- 52:14: Szilard petition of 17 July 1945, about 70 signatures, which did not reach Truman in time.
+- 52:15: Brandt, Warsaw, 7 Dec 1970, kneeling at the ghetto memorial.
+- 52:16: Guo Shoujing. Check that Kublai put him in charge of waterworks, and the 1281 calendar with a year of 365.2425 days.
+- 52:17: Gotthard rail tunnel, started 1872, about 15 km, met in Feb 1880 with a 33 cm deviation, Favre died in 1879. A published note on the 2010 Gotthard base tunnel (`shivasamhita 4:44`) is about a different tunnel, but a reviewer may see it as close.
+- 52:18: Bailey bridge, designed 1940–41.
+- 52:19: Hague Regulations 1899 and 1907, Art. 32, the envoy under a white flag and his trumpeter, flag-bearer and interpreter.
+- 52:20: Stapp, 10 Dec 1954, about 1,000 km/h, stopped in 1.4 s, about 46 g.
+- 52:21: Sabin, no patent, trials in the USSR in the late 1950s.
+- 52:22: Vauban's parallel trenches at Maastricht in 1673; the note says the city fell in under a month.
+- 52:23: Goddard, 16 Mar 1926, 56 m in about 2.5 s; New York Times mockery in 1920 and retraction in 1969; he died in 1945.
+- 52:24: Pasteur, Lille, 7 Dec 1854, "chance favours the prepared mind", paraphrased.
+- 52:25: Chatham House Rule, 1927.
+- 52:26: Arthur Kornberg's 1959 Nobel and Roger Kornberg's 2006 Nobel.
+
+### 52:27 to 52:64
+
+- 52:27: Thai wai hand heights by rank, with the monk/king level at the forehead.
+- 52:28: Mulberry B at Arromanches, June 1944, remains still visible.
+- 52:30: Arrian's account of Alexander's summons to Porus and the reply that he would meet him armed at the frontier.
+- 52:31: Sariputraprakarana, nine acts, Lüders 1911.
+- 52:33: Nyayasutra 1.2.1-3 definitions of vada, jalpa and vitanda.
+- 52:34: Arthashastra 1.11-12 spy types.
+- 52:36: Isandlwana, 22 January 1879, about 1,300 killed, no laager or trench.
+- 52:39: Chittorgarh seven pols and their order, UNESCO 2013.
+- 52:40: Rajaraja's Lanka campaign c. 993 and Polonnaruwa renamed Jananathamangalam.
+- 52:42: Angkor Thom's five gates and 54+54 statues per causeway.
+- 52:43: Tanaji's attack on Sinhagad, February 1670, with the rope-climb stated as tradition.
+- 52:44: Surat raid, January 1664.
+- 52:48: Baburnama account before Khanwa (wine renounced, goblets broken, oath).
+- 52:49: Vibhishana shrine at Kelaniya and his place among Lanka's guardian deities (local tradition).
+- 52:50: Arrian, Indika 16, bow as long as the man and drawn with the left foot.
+- 52:51: Kullu Dussehra, seven days from Vijayadashami, and the King Jagat Singh link given as tradition.
+- 52:53: Alauddin's horse-branding and descriptive rolls, per Barani.
+- 52:55: six dismantled chariots in Tutankhamun's tomb.
+- 52:56: Sushruta Sharirasthana 6, 107 marmas, sthapani and shankha.
+- 52:57: Letterman's 1862 ambulance corps and three-stage evacuation.
+- 52:58: Xi'an Bell Tower 1384 and Drum Tower 1380; "morning bell, evening drum".
+- 52:59: Kleine 1925 and Levin 1929.
+- 52:61: Smith's Wealth of Nations 1776: about 18 operations, ten workers making over 48,000 pins a day.
+- 52:62: Trajan's Column dedicated in 113.
+- 52:63: Orchha Ram Raja temple, idol brought from Ayodhya in the 16th century (stated as tradition).
+- 52:64: Kanpur Dashanan temple opens only on Vijayadashami.
+
+### 52:65 to 52:102
+
+- 52:66: Pétain's noria at Verdun, 1916, and the road from Bar-le-Duc called the Voie Sacrée.
+- 52:67: Horatius Cocles at the Tiber bridge, Livy 2.10, traditional date about 508 BCE.
+- 52:69: Sousa Mendes, June 1940; dismissal, death in poverty, and rehabilitation in 1988.
+- 52:71: Simplon tunnel, 19.8 km, opened 1906.
+- 52:73: Marie Curie, about 20 mobile X-ray cars from 1914.
+- 52:74: Taxol: Barclay's collection in 1962 and the 1971 structure paper by Wall and Wani.
+- 52:76: the 1903 coin toss before Wilbur's failed attempt, and Orville's 12-second first flight.
+- 52:77: baiji survey in late 2006 and the 2007 paper.
+- 52:78: comet 17P/Holmes outburst in October 2007 and its dust coma larger than the Sun.
+- 52:79: France declared war on 19 July 1870 and surrendered at Sedan on 2 September.
+- 52:80: McAuliffe's reply on 22 December 1944.
+- 52:81: Oates walked out on 17 March 1912, his 32nd birthday.
+- 52:85: Teutoburg 9 CE, with two eagles recovered under Germanicus in 15 and 16 CE.
+- 52:86: the "more than 30 m" height of the La Quebrada cliff dive.
+- 52:87: Ensisheim meteorite, 7 November 1492, about 127 kg.
+- 52:90: Bågenholm, 1999, about 80 minutes under ice, core temperature 13.7 °C.
+- 52:91: first 911 call at Haleyville, Alabama, 16 February 1968.
+- 52:92: Baer's maggot therapy at Johns Hopkins, 1929.
+- 52:93: Vakil's 1949 Rauwolfia paper in the British Heart Journal.
+- 52:94: Soufrière Hills began erupting on 18 July 1995; the "more than 300 years" dormant is approximate.
+- 52:95: Silver Bridge, 15 December 1967, 46 dead, and the inspection standards that followed.
+- 52:96: Tassi and Muzet's sleep-inertia review in 2000, with a typical duration of minutes to about 30 minutes.
+- 52:98: Vickhoff's 2013 choir study at Gothenburg; I left out the participant count, but the finding is heart-rate synchrony in unison singing.
+- 52:99: Eastern 212 crashed 11 September 1974, and the FAA rule dates from 1981.
+- 52:101: Wimbledon 1980 final, fourth-set tiebreak 18–16, fifth set 8–6.
+
+### 52:103 to 53:16
+
+- 52:103: Tulsidas Lankakand, "रावनु रथी बिरथ रघुबीरा", with the dharma-ratha parts (wheels sauraj and dheeraj, flag satya and sheel, horses bal and bibek).
+- 52:104: Shakuntala act 7, descent in Indra's chariot with Matali to Hemakuta. This act is also used in nmml051 31:5, but that note is about the lion cub scene.
+- 52:105: Trundholm sun chariot, found in 1902, c. 1400 BCE, gilded on one side.
+- 52:107: Persians, 472 BCE, oldest surviving Greek tragedy. Aeschylus is described only as a soldier on the Greek side.
+- 52:108: "avatar" in Habitat, 1986, Morningstar and Farmer.
+- 52:109: the Izumo gathering is presented as folk belief, with the folk etymology of Kannazuki.
+- 52:111: Borges "El Aleph", 1945.
+- 52:112: François Vase, c. 570 BCE, Kleitias and Ergotimos, "over 200 figures".
+- 52:113: Caxton printed Malory in 1485.
+- 52:114: Genzano Infiorata, from 1778.
+- 52:116: Sankardev's traditional dates (1449 to 1568).
+- 52:117: Æthelred II, reign 978 to 1016 with the 1013 to 1014 break. Unræd is rendered "परामर्शहीन" and the "Unready" derivation is stated simply.
+- 52:118: Qingming around 4 or 5 April, about 15 days after the equinox, public holiday since 2008.
+- 52:119: Winter's Tale, c. 1610. Leontes repents on Mamillius's death and does sixteen years of penance.
+- 52:121: Sethupati title and Kilavan Sethupati making Ramanathapuram the capital in the 17th century.
+- 52:122: paraphrase of the Manas passage, no quotation.
+- 52:124: Samguk Yusa, Heo Hwang-ok in 48 CE, Ayuta, King Suro of Gaya, stated as tradition.
+- 52:125: Bashō, 1694 Osaka, the "last haiku" claim.
+- 53:1: the Latin colophon "tres digiti scribunt, totum corpus laborat".
+- 53:2: Maori Papatuanuku and Ranginui, separated by Tane.
+- 53:3: Cypria, via Proclus and the commentaries.
+- 53:4: Shahnameh, c. 1010, Kaveh's apron and Zahhak.
+- 53:5: Seti I reign dates (about 1290 to 1279 BCE), and the Abydos reliefs showing the daily ritual including the breaking of the clay seal.
+- 53:6: kodo with a mica plate over the ember.
+- 53:7: Kokinshu c. 905, Tsurayuki's preface (heart as seed, words as leaves).
+- 53:8: Analects 12.7, with the order arms, then food, then trust.
+- 53:9: Niane published Soundiata in 1960 from Mamadou Kouyaté's telling.
+- 53:10: the ka sign, with scholars not fully agreed on its meaning.
+- 53:11: Manjushri-nama-samgiti, recited in Nepal and Tibet.
+- 53:12: Ein Sof, the ten sefirot, and the Zohar placed in 13th-century Spain.
+- 53:13: Thanjavur painting materials (gesso, gold leaf, glass).
+- 53:14: club swinging at the 1904 and 1932 Olympics.
+- 53:15: Cuttack tarakasi, silver filigree.
+- 53:16: Nahua five suns, Nahui Ollin.
