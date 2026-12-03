@@ -10,11 +10,10 @@ import {
   BookmarkCheck,
   Copy,
   Focus,
-  MessageCircle,
   MoreHorizontal,
   Share2,
 } from 'lucide-react';
-import { formatVerseRef, toAsciiDigits } from '@/lib/verse-format';
+import { toAsciiDigits } from '@/lib/verse-format';
 import { triggerTactileFeedbackLazy as triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { useEverTrue } from '@/lib/use-ever-true';
 import type { ReaderProvenance, ReaderVerseText } from '@/lib/reader-actions';
@@ -66,7 +65,6 @@ export interface VerseStageCardProps {
   onBookmark: () => void;
   onCopy: () => void;
   onShare: () => void;
-  whatsappHref: string;
   onDownloadImage: () => void;
   onDownload: () => void;
   pinnedShlokaBar?: ReactNode;
@@ -123,7 +121,6 @@ export function VerseStageCard({
   onBookmark,
   onCopy,
   onShare,
-  whatsappHref,
   onDownloadImage,
   onDownload,
   pinnedShlokaBar,
@@ -193,13 +190,11 @@ export function VerseStageCard({
     );
   };
 
-  const refShort = formatVerseRef(scriptureId, chapterId, verse.number);
-
   return (
     <div className={`${STAGE_WIDTH[settings.readingWidth]} mx-auto w-full min-w-0`}>
       {pinnedShlokaBar}
 
-      {/* Stage Header Card: Tradition badge, Chandas meter, Verse H1, and Focus (स्वाध्याय) */}
+      {/* Stage Header Card: Tradition badge, Chandas meter and the verse H1 */}
       <header className={`mb-3 sm:mb-4 ${RAIL_CARD} !p-3 sm:!px-5 sm:!py-4`}>
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-1.5">
@@ -219,35 +214,9 @@ export function VerseStageCard({
               </span>
             )}
 
-            <span className="inline-flex items-center rounded-full bg-stone-200/70 dark:bg-stone-800 px-2.5 py-0.5 font-mono text-[11px] font-semibold tabular-nums text-dharma-muted">
-              {toAsciiDigits(refShort)}
-            </span>
           </div>
 
           <div className="flex items-center gap-1.5">
-
-            <button
-              type="button"
-              onClick={onToggleFocus}
-              aria-pressed={focusMode}
-              aria-label={focusMode ? 'Exit focus mode · स्वाध्याय बंद करें' : 'Focus mode · स्वाध्याय'}
-              className={`focus-ring hidden sm:inline-flex min-h-[44px] items-center gap-1.5 rounded-full border px-3 text-xs font-semibold transition ${LITE_COMPAT} ${
-                focusMode
-                  ? 'border-amber-700 bg-amber-800 text-amber-50 dark:border-amber-300 dark:bg-amber-300 dark:text-stone-950'
-                  : 'border-stone-300/75 dark:border-stone-700 bg-stone-100/80 dark:bg-stone-800/70 text-dharma-text hover:border-amber-600/50'
-              }`}
-            >
-              <Focus className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <span lang="hi" className="font-devanagari">स्वाध्याय</span>
-              <span className="hidden sm:inline">· Focus</span>
-              <kbd
-                aria-hidden="true"
-                className="hidden rounded border border-current/25 px-1 py-0.2 font-mono text-[10px] opacity-75 lg:inline"
-              >
-                F
-              </kbd>
-            </button>
-
             <button
               ref={shortcutsBtnRef}
               type="button"
@@ -373,15 +342,6 @@ export function VerseStageCard({
           <Share2 className="h-4 w-4" aria-hidden="true" />
           <span>Share Card</span>
         </button>
-        <a
-          href={whatsappHref}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={actionBtn}
-          aria-label="Share this verse on WhatsApp"
-        >
-          <MessageCircle className="h-4 w-4" aria-hidden="true" /> WhatsApp
-        </a>
         <button
           type="button"
           onClick={() => setMoreActions((v) => !v)}

@@ -18,7 +18,6 @@ import {
 } from 'lucide-react';
 import { THEMES, THEME_NAMES, useTheme } from '@/app/components/ThemeProvider';
 import { toAsciiDigits } from '@/lib/verse-format';
-import { whatsappShareUrl } from '@/lib/whatsapp';
 import { useReaderSettings } from '@/lib/useReaderSettings';
 import { triggerTactileFeedbackLazy as triggerTactileFeedback } from '@/lib/haptics-lazy';
 import {
@@ -51,7 +50,6 @@ const MobileSwipeIndicator = dynamic(() => import('./MobileSwipeIndicator').then
 const MobileVerseCarousel = dynamic(() => import('./MobileVerseCarousel').then((m) => m.MobileVerseCarousel), { ssr: false });
 const PinnedShloka = dynamic(() => import('./PinnedShloka').then((m) => m.PinnedShloka), { ssr: false });
 // The quick type controls show from wide screens only, after hydration, so they add nothing to the page's first scripts.
-const QuickTypeBar = dynamic(() => import('./QuickTypeBar').then((m) => m.QuickTypeBar), { ssr: false });
 import { useScrolledPast } from '@/lib/useScrolledPast';
 import { useEverTrue } from '@/lib/use-ever-true';
 
@@ -302,11 +300,6 @@ export function VerseReader(props: VerseReaderProps) {
     setShareFormat('story');
     setShowShareModal(true);
   };
-  const whatsappHref = whatsappShareUrl({
-    heading: `${label} · Dharma Granth`,
-    body: [(verse.sanskrit ?? '').trim(), (verse.hindi ?? verse.translation ?? '').trim()],
-    url: pageUrl,
-  });
   // Download image opens the card preview on the 4:5 portrait; square and story are one tap away.
   const onDownloadImage = () => {
     setShareFormat('portrait');
@@ -451,17 +444,6 @@ export function VerseReader(props: VerseReaderProps) {
           >
             {saved ? <BookmarkCheck className="h-4 w-4" aria-hidden="true" /> : <Bookmark className="h-4 w-4" aria-hidden="true" />}
           </button>
-          <QuickTypeBar settings={settings} update={update} className="hidden xl:inline-flex" />
-          <button
-            type="button"
-            onClick={() => update('liteMode', !settings.liteMode)}
-            aria-pressed={settings.liteMode}
-            aria-label={settings.liteMode ? 'Exit reading lite mode' : 'Reading Lite Mode (विशुद्ध पाठ)'}
-            title={settings.liteMode ? 'Exit reading lite mode' : 'Reading Lite Mode (विशुद्ध पाठ)'}
-            className={`${iconBtn} max-sm:!hidden ${settings.liteMode ? '!text-dharma-saffron' : ''}`}
-          >
-            <span className="font-serif text-[11px] font-bold">LITE</span>
-          </button>
           <button
             type="button"
             onClick={toggleFocusMode}
@@ -591,7 +573,6 @@ export function VerseReader(props: VerseReaderProps) {
             onBookmark={onBookmark}
             onCopy={onCopy}
             onShare={onShare}
-            whatsappHref={whatsappHref}
             onDownloadImage={onDownloadImage}
             onDownload={onDownload}
             pinnedShlokaBar={pinnedShloka('bar')}

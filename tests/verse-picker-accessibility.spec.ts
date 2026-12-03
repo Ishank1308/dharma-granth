@@ -52,18 +52,3 @@ test('verse picker controls are touch-sized and respect reduced motion', async (
     await expect(ping).toHaveCSS('animation-name', 'none');
   }
 });
-
-test('study-guide links reopen a previously collapsed commentary branch', async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto(gita);
-  const branch = page.locator('#reader-study-bhagavadgita-2-47-vyakhya');
-  const details = branch.locator('details').first();
-  await expect(details).toHaveAttribute('open', '');
-  await details.locator('summary').click();
-  await expect(details).not.toHaveAttribute('open', '');
-
-  await page.getByRole('navigation', { name: /Verse study guide/ })
-    .getByRole('link', { name: /व्याख्या/ }).click();
-  await expect(page).toHaveURL(/#reader-study-bhagavadgita-2-47-vyakhya$/);
-  await expect(details).toHaveAttribute('open', '');
-});

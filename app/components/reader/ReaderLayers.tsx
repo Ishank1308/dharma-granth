@@ -28,7 +28,6 @@ import { EDITORIAL_DRAFT_LABEL } from '@/lib/editorial-terminology';
 import { VerseTreeStructure, type VerseTreeBranch } from '@/app/components/reader/VerseTreeStructure';
 import { ModernContextBody, ReflectionBody, parseModernContext } from '@/app/components/ModernContextBlock';
 import { SACRED_SECTION_LABEL } from '@/lib/sacred-reading-order';
-import Link from '@/app/components/SiteLink';
 
 /* ── Type scale: full class strings so Tailwind keeps them ──────────── */
 
@@ -173,8 +172,6 @@ const isHi = (s?: string) => /[ऀ-ॿ]/.test(s ?? '');
 
 const aidToggle =
   'focus-ring inline-flex min-h-[44px] items-center gap-2 rounded-full border border-separator/60 bg-dharma-text/[0.06] px-4 py-2 text-footnote font-medium text-dharma-text transition hover:bg-dharma-text/[0.1] active:scale-[0.98] aria-expanded:border-dharma-saffron/40 aria-expanded:bg-dharma-saffron/15 aria-expanded:text-dharma-saffron';
-const guideChip =
-  'focus-ring inline-flex min-h-[44px] shrink-0 snap-start items-center gap-1.5 rounded-full border border-dharma-border bg-dharma-bg/70 px-3 text-xs font-semibold text-dharma-text transition-colors hover:border-saffron-500/60 hover:bg-saffron-500/10';
 const literalBadge =
   'inline-flex items-center gap-1 rounded-full border border-saffron-500/40 bg-saffron-100/60 dark:bg-saffron-900/30 px-2.5 py-0.5 text-[11px] font-bold text-saffron-900 dark:text-saffron-200';
 const noticeBox = 'rounded-2xl border border-dharma-border bg-dharma-card px-4 py-3 text-sm text-dharma-muted';
@@ -280,9 +277,6 @@ export function ReaderLayers({
   const hasModern = settings.showCommentary && (showModernLesson || Boolean(!isQuick && !settings.liteMode && verse.research));
   const hasReflection = Boolean(settings.showCommentary && !settings.liteMode && modernParsed?.hasStructuredFormat && modernParsed.reflectionQuestion);
   const anchorPrefix = `reader-study-${scriptureId}-${chapterId}-${String(verse.number).replace(/[^A-Za-z0-9_-]/g, '-')}`;
-  const studySteps = (['arth', 'vyakhya', 'modern', 'reflection'] as const).filter(
-    (_, i) => [hasArth, hasVyakhya, hasModern, hasReflection][i],
-  );
 
   const handleInspectPada = (pada: string) => {
     const entry = verse.lexicon?.[pada];
@@ -547,7 +541,6 @@ export function ReaderLayers({
               <Languages className="h-3.5 w-3.5" aria-hidden="true" />
               <span data-bi="en">IAST</span>
               <span lang="hi" data-bi="hi" className="font-devanagari">लिप्यन्तरण</span>
-              <kbd aria-hidden="true" className="hidden rounded border border-current/25 px-1 font-mono text-[10px] opacity-70 lg:inline">I</kbd>
             </button>
           )}
           {hasPadas && (
@@ -561,7 +554,6 @@ export function ReaderLayers({
               <ScrollText className="h-3.5 w-3.5" aria-hidden="true" />
               <span lang="hi" data-bi="hi" className="font-devanagari">पदच्छेद</span>
               <span data-bi="en">Word by word</span>
-              <kbd aria-hidden="true" className="hidden rounded border border-current/25 px-1 font-mono text-[10px] opacity-70 lg:inline">W</kbd>
             </button>
           )}
           {!settings.liteMode && lines.length > 0 && (
@@ -576,26 +568,6 @@ export function ReaderLayers({
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
               <span lang="hi" data-bi="hi" className="font-devanagari">स्वाध्याय पथ</span>{' '}
               <span data-bi="en">4-Step Studio</span>
-              <kbd aria-hidden="true" className="hidden rounded border border-current/25 px-1 font-mono text-[10px] opacity-70 lg:inline">S</kbd>
-            </button>
-          )}
-          {!settings.liteMode && !settings.focusMode && (
-            <button
-              type="button"
-              onClick={() => {
-                const noteBox = document.querySelector<HTMLTextAreaElement>(
-                  'aside[aria-label="Study companion"] textarea',
-                );
-                if (noteBox) {
-                  noteBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                  noteBox.focus();
-                }
-              }}
-              className={`${aidToggle} hidden lg:inline-flex`}
-            >
-              <span lang="hi" data-bi="hi" className="font-devanagari">टिप्पणी</span>
-              <span data-bi="en">Note</span>
-              <kbd aria-hidden="true" className="rounded border border-current/25 px-1 font-mono text-[10px] opacity-70">N</kbd>
             </button>
           )}
         </div>
@@ -694,37 +666,6 @@ export function ReaderLayers({
             svadhyayaTriggerRef.current?.focus({ preventScroll: true });
           }}
         />
-      )}
-
-      {/* Study path strip: jumps across Original Sanskrit, Meaning, Vyakhya, Modern Context, Reflection & Sources. */}
-      {!settings.liteMode && !settings.focusMode && (
-        <nav
-          id="reader-study-guide"
-          aria-label="श्लोक अध्ययन मार्ग · Verse study guide"
-          className="scroll-mt-28 rounded-[18px] border border-dharma-border/80 bg-dharma-card/85 px-3 py-2 shadow-sm sm:px-4"
-        >
-          <div className="scroll-fade-x -mx-1 flex min-w-0 snap-x snap-proximity items-center gap-1.5 overflow-x-auto py-0.5 pl-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-            <span lang="hi" className="mr-1 shrink-0 font-devanagari text-xs font-bold text-dharma-muted">अध्ययन मार्ग:</span>
-            <a href="#layer-sanskrit" aria-label="मूल श्लोक · Original Sanskrit" className="focus-ring inline-flex min-h-[44px] shrink-0 snap-start items-center gap-1.5 rounded-full border border-amber-500/40 bg-amber-500/10 px-3 text-xs font-semibold text-dharma-text transition-colors hover:border-amber-500/70">
-              <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-amber-600 dark:bg-amber-400" />
-              <span lang="hi" className="font-devanagari">मूल श्लोक</span>
-            </a>
-            {studySteps.map((id, i) => (
-              <a
-                key={id}
-                href={`#${anchorPrefix}-${id}`}
-                aria-label={`${SACRED_SECTION_LABEL[id].hi} · ${SACRED_SECTION_LABEL[id].en}`}
-                className={guideChip}
-              >
-                <span aria-hidden="true" className="font-mono text-[10px] font-bold tabular-nums text-saffron-700 dark:text-saffron-300">{String(i + 1).padStart(2, '0')}</span>
-                <span lang="hi" className="font-devanagari">{SACRED_SECTION_LABEL[id].hi}</span>
-              </a>
-            ))}
-            <a href="#layer-sources" aria-label="स्रोत एवं संस्करण · Sources and edition" className={guideChip}>
-              <span lang="hi" className="font-devanagari">स्रोत</span>
-            </a>
-          </div>
-        </nav>
       )}
 
       {/* 3–9 · Deeper study tree in sacred reading order (lib/sacred-reading-order):
@@ -865,23 +806,6 @@ export function ReaderLayers({
           ] as Array<VerseTreeBranch | false>
         ).filter((b): b is VerseTreeBranch => Boolean(b))}
       />
-
-      {insight && insight.situations.length > 0 && settings.showCommentary && !settings.liteMode && (
-        <nav aria-label="जीवन प्रसंग · Life situations" className="flex flex-wrap items-center gap-1.5">
-          <span lang="hi" className="mr-1 font-devanagari text-xs font-semibold text-dharma-muted">जीवन प्रसंग:</span>
-          {insight.situations.map((s) => (
-            <Link
-              key={s.slug}
-              href={s.href}
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-indigo-200/80 bg-indigo-50/70 px-3 py-1 text-xs font-semibold text-indigo-800 transition hover:border-indigo-400 hover:bg-indigo-100 dark:border-indigo-400/30 dark:bg-indigo-500/10 dark:text-indigo-200 dark:hover:bg-indigo-500/20"
-            >
-              <span lang="en">{s.en}</span>
-              <span aria-hidden="true" className="opacity-50">·</span>
-              <span lang="hi" className="font-devanagari">{s.hi}</span>
-            </Link>
-          ))}
-        </nav>
-      )}
 
       {isDeep && settings.showCommentary && !settings.liteMode && (
         <CompareViews scriptureId={scriptureId} chapterId={chapterId} verse={verse} provenance={p} />

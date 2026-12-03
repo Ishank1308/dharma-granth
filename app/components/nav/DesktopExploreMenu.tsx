@@ -138,12 +138,6 @@ export function DesktopExploreMenu({
                 </Link>
               ))}
             </div>
-            <Link
-              href="/about/funding/"
-              className="text-[11px] font-medium text-dharma-muted hover:text-dharma-text underline-offset-2 hover:underline"
-            >
-              Funding · <span lang="hi" className="font-devanagari">वित्तीय पारदर्शिता</span>
-            </Link>
           </div>
         </div>
       )}
