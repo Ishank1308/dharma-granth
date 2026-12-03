@@ -7,9 +7,12 @@ export const dynamic = 'force-static';
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://dharmagranth.dev').replace(/\/+$/, '');
 
 /**
- * Only the personal, client-side pages are disallowed (they hold the reader's
- * own bookmarks and progress and are also noindex). Scripture, chapters,
- * verses, assets (/_next/, /fonts/, /og/) and everything else stay crawlable.
+ * Everything is crawlable: scripture, chapters, verses and assets (/_next/,
+ * /fonts/, /og/). The personal pages (/practice/dashboard/, /practice/bookmarks/)
+ * hold the reader's own bookmarks and progress in their browser and carry
+ * `noindex` instead. They are deliberately NOT disallowed here: a crawler that
+ * obeys a disallow never fetches the page, never sees its noindex, and can still
+ * index the bare URL from links.
  * robots.txt is a crawl hint, not access control: nothing private lives here.
  *
  * AI answer-retrieval crawlers (GPTBot, OAI-SearchBot, PerplexityBot,
@@ -19,18 +22,15 @@ const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://dharmagranth.dev'
  * shadows this route.
  */
 export default function robots(): MetadataRoute.Robots {
-  const privatePaths = ['/practice/dashboard/', '/practice/bookmarks/'];
   return {
     rules: [
       {
         userAgent: '*',
         allow: '/',
-        disallow: privatePaths,
       },
       {
         userAgent: ['GPTBot', 'OAI-SearchBot', 'PerplexityBot', 'ClaudeBot', 'Bytespider'],
         allow: '/',
-        disallow: privatePaths,
       },
       {
         userAgent: 'Google-Extended',
