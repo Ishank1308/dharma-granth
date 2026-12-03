@@ -67,7 +67,7 @@ export function MantraDetailClient({ mantra, pageUrl }: { mantra: SacredMantra; 
           <span className="font-devanagari text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400 block mb-1.5">
             हिन्दी भावार्थ
           </span>
-          <p lang="hi" className="font-devanagari text-base sm:text-lg leading-relaxed text-dharma-text">
+          <p lang="hi" className="whitespace-pre-line font-devanagari text-base sm:text-lg leading-relaxed text-dharma-text">
             {mantra.hindiMeaning}
           </p>
         </div>
@@ -76,8 +76,9 @@ export function MantraDetailClient({ mantra, pageUrl }: { mantra: SacredMantra; 
           <span className="text-xs font-bold uppercase tracking-wider text-dharma-muted block mb-1.5">
             English Translation
           </span>
-          <p className="font-serif text-sm sm:text-base italic leading-relaxed text-dharma-muted">
-            &ldquo;{mantra.englishMeaning}&rdquo;
+          <p className="whitespace-pre-line font-serif text-sm sm:text-base italic leading-relaxed text-dharma-muted">
+            {/* A complete stotra carries one numbered meaning per verse, one per line. */}
+            {/\n/.test(mantra.englishMeaning) ? mantra.englishMeaning : <>&ldquo;{mantra.englishMeaning}&rdquo;</>}
           </p>
         </div>
       </div>

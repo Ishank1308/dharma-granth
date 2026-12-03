@@ -293,8 +293,30 @@ export const SACRED_MANTRAS: SacredMantra[] = [
     slug: 'nirvana-shatakam',
     title: 'Nirvana Shatakam',
     titleHi: 'निर्वाणषट्कम् (शिवोऽहम्)',
-    sanskrit: 'मनोबुद्ध्यहङ्कारचित्तानि नाहं न च श्रोत्रजिह्वे न च घ्राणनेत्रे । न च व्योम भूमिर्न तेजो न वायुश्चिदानन्दरूपः शिवोऽहम् शिवोऽहम् ॥',
-    transliteration: "manobuddhyahaṅkāracittāni nāhaṃ na ca śrotrajihve na ca ghrāṇanetre | na ca vyoma bhūmirna tejo na vāyuścidānandarūpaḥ śivo'ham śivo'ham ||",
+    sanskrit: `मनोबुद्ध्यहङ्कारचित्तानि नाहं न च श्रोत्रजिह्वे न च घ्राणनेत्रे ।
+न च व्योम भूमिर्न तेजो न वायुश्चिदानन्दरूपः शिवोऽहं शिवोऽहम् ॥ 1 ॥
+न च प्राणसंज्ञो न वै पञ्चवायुर्न वा सप्तधातुर्न वा पञ्चकोशः ।
+न वाक्पाणिपादं न चोपस्थपायू चिदानन्दरूपः शिवोऽहं शिवोऽहम् ॥ 2 ॥
+न मे द्वेषरागौ न मे लोभमोहौ मदो नैव मे नैव मात्सर्यभावः ।
+न धर्मो न चार्थो न कामो न मोक्षश्चिदानन्दरूपः शिवोऽहं शिवोऽहम् ॥ 3 ॥
+न पुण्यं न पापं न सौख्यं न दुःखं न मन्त्रो न तीर्थं न वेदा न यज्ञाः ।
+अहं भोजनं नैव भोज्यं न भोक्ता चिदानन्दरूपः शिवोऽहं शिवोऽहम् ॥ 4 ॥
+न मृत्युर्न शङ्का न मे जातिभेदः पिता नैव मे नैव माता न जन्म ।
+न बन्धुर्न मित्रं गुरुर्नैव शिष्यश्चिदानन्दरूपः शिवोऽहं शिवोऽहम् ॥ 5 ॥
+अहं निर्विकल्पो निराकाररूपो विभुत्वाच्च सर्वत्र सर्वेन्द्रियाणाम् ।
+न चासङ्गतं नैव मुक्तिर्न मेयश्चिदानन्दरूपः शिवोऽहं शिवोऽहम् ॥ 6 ॥`,
+    transliteration: `manobuddhyahaṅkāracittāni nāhaṃ na ca śrotrajihve na ca ghrāṇanetre |
+na ca vyoma bhūmirna tejo na vāyuścidānandarūpaḥ śivo'haṃ śivo'ham || 1 ||
+na ca prāṇasaṃjño na vai pañcavāyurna vā saptadhāturna vā pañcakośaḥ |
+na vākpāṇipādaṃ na copasthapāyū cidānandarūpaḥ śivo'haṃ śivo'ham || 2 ||
+na me dveṣarāgau na me lobhamohau mado naiva me naiva mātsaryabhāvaḥ |
+na dharmo na cārtho na kāmo na mokṣaścidānandarūpaḥ śivo'haṃ śivo'ham || 3 ||
+na puṇyaṃ na pāpaṃ na saukhyaṃ na duḥkhaṃ na mantro na tīrthaṃ na vedā na yajñāḥ |
+ahaṃ bhojanaṃ naiva bhojyaṃ na bhoktā cidānandarūpaḥ śivo'haṃ śivo'ham || 4 ||
+na mṛtyurna śaṅkā na me jātibhedaḥ pitā naiva me naiva mātā na janma |
+na bandhurna mitraṃ gururnaiva śiṣyaścidānandarūpaḥ śivo'haṃ śivo'ham || 5 ||
+ahaṃ nirvikalpo nirākārarūpo vibhutvācca sarvatra sarvendriyāṇām |
+na cāsaṅgataṃ naiva muktirna meyaścidānandarūpaḥ śivo'haṃ śivo'ham || 6 ||`,
     category: 'stotra',
     categoryLabel: 'Advaita Vedanta Stotram',
     categoryLabelHi: 'अद्वैत वेदान्त स्तोत्र',
@@ -302,7 +324,7 @@ export const SACRED_MANTRAS: SacredMantra[] = [
     devata: 'शुद्ध आत्मचैतन्य (Shiva / Pure Consciousness)',
     chhandas: 'भुजङ्गप्रयात (Bhujangaprayata)',
     source: 'Adi Shankara Stotra Sangraha',
-    sourceCoordinates: 'Verse 1 of 6',
+    sourceCoordinates: 'Verses 1–6 (complete)',
     wordMeanings: [
       { sanskrit: 'मनः-बुद्धि-अहङ्कार-चित्तानि', iast: 'mano-buddhy-ahaṅkāra-cittāni', hindi: 'मन, बुद्धि, अहंकार और चित्त (अन्तःकरण)', english: 'Mind, intellect, ego, and memory' },
       { sanskrit: 'न अहम्', iast: 'na aham', hindi: 'मैं नहीं हूँ', english: 'I am not' },
@@ -313,8 +335,18 @@ export const SACRED_MANTRAS: SacredMantra[] = [
       { sanskrit: 'चिदानन्दरूपः', iast: 'cidānandarūpaḥ', hindi: 'विशुद्ध चैतन्य और आनन्द-स्वरूप', english: 'The nature of pure consciousness and absolute bliss' },
       { sanskrit: 'शिवोऽहम्', iast: 'śivo\'ham', hindi: 'मैं ही शिव (कल्याणकारी आत्मा) हूँ', english: 'I am Shiva (the auspicious Witness)' },
     ],
-    hindiMeaning: 'मैं न मन हूँ, न बुद्धि हूँ, न अहंकार हूँ और न ही चित्त हूँ। न मैं कान, जिह्वा, नासिका या नेत्र हूँ। न मैं आकाश, पृथ्वी, अग्नि या वायु हूँ। मैं तो विशुद्ध चैतन्य और आनन्द-स्वरूप शिव हूँ, मैं ही शिव हूँ।',
-    englishMeaning: 'I am neither the mind, nor the intellect, nor the ego, nor the subconscious memory. I am neither the ears, nor the tongue, nor the nose, nor the eyes. Nor am I ether, earth, fire, or air. I am pure consciousness and bliss supreme: I am Shiva, I am Shiva.',
+    hindiMeaning: `1. मैं मन, बुद्धि, अहंकार और चित्त नहीं हूँ; न कान और जीभ हूँ, न नासिका और नेत्र। न आकाश हूँ, न पृथ्वी, न अग्नि, न वायु। मैं चैतन्य और आनन्द-स्वरूप शिव हूँ, मैं शिव हूँ।
+2. न मैं प्राण कहलाने वाला हूँ, न पाँच वायु; न शरीर की सात धातुएँ हूँ, न पाँच कोश। न वाणी, हाथ और पैर हूँ, न उपस्थ और गुदा। मैं चैतन्य और आनन्द-स्वरूप शिव हूँ, मैं शिव हूँ।
+3. मुझमें न द्वेष है न राग, न लोभ है न मोह; न मद है, न ईर्ष्या का भाव। धर्म, अर्थ, काम और मोक्ष भी मैं नहीं हूँ। मैं चैतन्य और आनन्द-स्वरूप शिव हूँ, मैं शिव हूँ।
+4. मैं न पुण्य हूँ न पाप, न सुख न दुःख; न मन्त्र, न तीर्थ, न वेद, न यज्ञ। मैं न भोजन हूँ, न भोग्य वस्तु, न भोगने वाला। मैं चैतन्य और आनन्द-स्वरूप शिव हूँ, मैं शिव हूँ।
+5. न मेरी मृत्यु है, न मुझे कोई भय, न मुझमें जाति का भेद; न मेरा कोई पिता है, न माता, न मेरा जन्म ही हुआ। न बन्धु है, न मित्र, न गुरु, न शिष्य। मैं चैतन्य और आनन्द-स्वरूप शिव हूँ, मैं शिव हूँ।
+6. मैं सब विकल्पों से रहित और निराकार हूँ; सर्वव्यापक होने से मैं सब जगह, सब इन्द्रियों के पीछे विद्यमान हूँ। न मुझमें कोई आसक्ति है, न मेरे लिए पाने को कोई मुक्ति है, और न मुझे मापा जा सकता है। मैं चैतन्य और आनन्द-स्वरूप शिव हूँ, मैं शिव हूँ।`,
+    englishMeaning: `1. I am not the mind, the intellect, the ego or the memory; not the ears or the tongue, not the nose or the eyes; not space, earth, fire or air. I am consciousness and bliss: I am Shiva, I am Shiva.
+2. I am not what is called the life-breath, nor the five vital airs; not the seven tissues of the body, nor its five sheaths; not speech, hands or feet, nor the organs of generation and excretion. I am consciousness and bliss: I am Shiva, I am Shiva.
+3. I have no aversion and no attachment, no greed and no delusion, no pride and no envy. I am not dharma, nor wealth, nor desire, nor even liberation. I am consciousness and bliss: I am Shiva, I am Shiva.
+4. I am neither merit nor sin, neither pleasure nor pain; not mantra, not pilgrimage, not the Vedas, not sacrifice. I am not the eating, nor what is eaten, nor the one who eats. I am consciousness and bliss: I am Shiva, I am Shiva.
+5. For me there is no death and no fear, no division of birth or caste; no father, no mother, and no birth at all; no kin, no friend, no teacher and no disciple. I am consciousness and bliss: I am Shiva, I am Shiva.
+6. I am free of every mental modification and without form; being all-pervading, I am present everywhere, behind all the senses. Nothing clings to me, there is no liberation for me to gain, and I cannot be measured. I am consciousness and bliss: I am Shiva, I am Shiva.`,
     significance: 'Composed when a young Shankaracharya encountered Sage Govinda Bhagavatpada and was asked "Who are you?". Rather than giving a bodily or caste identity, he sang these verses affirming pure, non-dual consciousness.',
     significanceHi: 'जब गुरु गोविन्द भगवत्पाद ने आदि शंकराचार्य से पूछा "तुम कौन हो?", तब उन्होंने देह या कुल का परिचय न देकर यह स्तोत्र गाया, जो आत्मा के शुद्ध साक्षी भाव (शिवोऽहम्) की घोषणा करता है।',
     faqs: [
@@ -612,13 +644,37 @@ mālā dṛśoramadhukarīva mahotpale yā sā me śriyaṃ diśatu sāgarasaṃ
     title: 'Madhurashtakam',
     titleHi: 'मधुराष्टकम्',
     sanskrit: `अधरं मधुरं वदनं मधुरं नयनं मधुरं हसितं मधुरम् ।
-हृदयं मधुरं गमनं मधुरं मधुराधिपतेरखिलं मधुरम् ॥
-वचनं मधुरं चरितं मधुरं वसनं मधुरं वलितं मधुरम् ।
-चलितं मधुरं भ्रमितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥`,
+हृदयं मधुरं गमनं मधुरं मधुराधिपतेरखिलं मधुरम् ॥ 1 ॥
+वसनं मधुरं चरितं मधुरं वचनं मधुरं वलितं मधुरम् ।
+चलितं मधुरं भ्रमितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥ 2 ॥
+वेणुर्मधुरो रेणुर्मधुरः पाणिर्मधुरः पादौ मधुरौ ।
+नृत्यं मधुरं सख्यं मधुरं मधुराधिपतेरखिलं मधुरम् ॥ 3 ॥
+गीतं मधुरं पीतं मधुरं भुक्तं मधुरं सुप्तं मधुरम् ।
+रूपं मधुरं तिलकं मधुरं मधुराधिपतेरखिलं मधुरम् ॥ 4 ॥
+करणं मधुरं तरणं मधुरं हरणं मधुरं रमणं मधुरम् ।
+वमितं मधुरं शमितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥ 5 ॥
+गुञ्जा मधुरा माला मधुरा यमुना मधुरा वीची मधुरा ।
+सलिलं मधुरं कमलं मधुरं मधुराधिपतेरखिलं मधुरम् ॥ 6 ॥
+गोपी मधुरा लीला मधुरा राधा मधुरा मिलनं मधुरम् ।
+दृष्टं मधुरं शिष्टं मधुरं मधुराधिपतेरखिलं मधुरम् ॥ 7 ॥
+गोपा मधुरा गावो मधुरा यष्टिर्मधुरा सृष्टिर्मधुरा ।
+दलितं मधुरं फलितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥ 8 ॥`,
     transliteration: `adharaṃ madhuraṃ vadanaṃ madhuraṃ nayanaṃ madhuraṃ hasitaṃ madhuram |
-hṛdayaṃ madhuraṃ gamanaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram ||
-vacanaṃ madhuraṃ caritaṃ madhuraṃ vasanaṃ madhuraṃ valitaṃ madhuram |
-calitaṃ madhuraṃ bhramitaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram ||`,
+hṛdayaṃ madhuraṃ gamanaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram || 1 ||
+vasanaṃ madhuraṃ caritaṃ madhuraṃ vacanaṃ madhuraṃ valitaṃ madhuram |
+calitaṃ madhuraṃ bhramitaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram || 2 ||
+veṇurmadhuro reṇurmadhuraḥ pāṇirmadhuraḥ pādau madhurau |
+nṛtyaṃ madhuraṃ sakhyaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram || 3 ||
+gītaṃ madhuraṃ pītaṃ madhuraṃ bhuktaṃ madhuraṃ suptaṃ madhuram |
+rūpaṃ madhuraṃ tilakaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram || 4 ||
+karaṇaṃ madhuraṃ taraṇaṃ madhuraṃ haraṇaṃ madhuraṃ ramaṇaṃ madhuram |
+vamitaṃ madhuraṃ śamitaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram || 5 ||
+guñjā madhurā mālā madhurā yamunā madhurā vīcī madhurā |
+salilaṃ madhuraṃ kamalaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram || 6 ||
+gopī madhurā līlā madhurā rādhā madhurā milanaṃ madhuram |
+dṛṣṭaṃ madhuraṃ śiṣṭaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram || 7 ||
+gopā madhurā gāvo madhurā yaṣṭirmadhurā sṛṣṭirmadhurā |
+dalitaṃ madhuraṃ phalitaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram || 8 ||`,
     category: 'stotra',
     categoryLabel: 'Bhakti Ashtakam',
     categoryLabelHi: 'भक्ति अष्टकम्',
@@ -626,7 +682,7 @@ calitaṃ madhuraṃ bhramitaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram |
     devata: 'श्री कृष्ण (Madhuradhipati Sri Krishna)',
     chhandas: 'तोटक (Toṭaka)',
     source: 'Pushtimarg Sahitya',
-    sourceCoordinates: 'Vallabhacharya Shodasha Grantha',
+    sourceCoordinates: 'Verses 1–8 (complete)',
     sourceHref: '/scripture/bhagavatapurana/',
     wordMeanings: [
       { sanskrit: 'अधरं मधुरं', iast: 'adharaṃ madhuram', hindi: 'ओंठ मधुर हैं', english: 'His lips are sweet' },
@@ -640,8 +696,22 @@ calitaṃ madhuraṃ bhramitaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram |
       { sanskrit: 'वचनं मधुरं', iast: 'vacanaṃ madhuram', hindi: 'वाणी मधुर है', english: 'His speech is sweet' },
       { sanskrit: 'चरितं मधुरं', iast: 'caritaṃ madhuram', hindi: 'चरित्र व लीलाएँ मधुर हैं', english: 'His divine character is sweet' },
     ],
-    hindiMeaning: 'माधुर्य के अधिपति भगवान् श्री कृष्ण के ओंठ मधुर हैं, मुख मधुर है, नेत्र मधुर हैं, मुस्कान मधुर है, हृदय मधुर है और उनकी चाल भी मधुर है—माधुर्य के स्वामी का सब कुछ ही मधुर और आनन्दमय है! उनकी वाणी मधुर है, उनका चरित्र मधुर है, उनके वस्त्र मधुर हैं, उनकी भाव-भंगिमा मधुर है, उनका चलना मधुर है और उनका घूमना मधुर है—माधुर्य के स्वामी का सब कुछ ही मधुर है।',
-    englishMeaning: 'Sweet are His lips, sweet is His face, sweet are His eyes, and sweet is His gentle smile. Sweet is His heart and sweet is His graceful gait — everything about the Lord of Sweetness is utterly sweet! Sweet are His words, sweet is His character, sweet are His garments, and sweet is His posture. Sweet is His wandering, sweet is His dancing — everything about the Lord of Sweetness is utterly sweet!',
+    hindiMeaning: `1. उनके अधर मधुर हैं, मुख मधुर है, नेत्र मधुर हैं, मुस्कान मधुर है, हृदय मधुर है और चाल भी मधुर है। माधुर्य के स्वामी श्रीकृष्ण का सब कुछ मधुर है।
+2. उनके वस्त्र मधुर हैं, चरित्र मधुर है, वचन मधुर हैं, अंगों का मुड़ना मधुर है, चलना मधुर है और घूमना-फिरना भी मधुर है। माधुर्य के स्वामी का सब कुछ मधुर है।
+3. उनकी बाँसुरी मधुर है, चरणों की धूल मधुर है, हाथ मधुर हैं, चरण मधुर हैं, नृत्य मधुर है और मित्रता भी मधुर है। माधुर्य के स्वामी का सब कुछ मधुर है।
+4. उनका गीत मधुर है, पीना मधुर है, खाना मधुर है, सोना मधुर है, रूप मधुर है और तिलक भी मधुर है। माधुर्य के स्वामी का सब कुछ मधुर है।
+5. उनके कर्म मधुर हैं, (भवसागर से) तारना मधुर है, (मन) हर लेना मधुर है, क्रीड़ा मधुर है, (प्रेम) उँडेलना मधुर है और शान्त करना भी मधुर है। माधुर्य के स्वामी का सब कुछ मधुर है।
+6. उनकी गुंजा की माला मधुर है, पुष्पमाला मधुर है, यमुना मधुर है, उसकी लहरें मधुर हैं, उसका जल मधुर है और उसमें खिले कमल भी मधुर हैं। माधुर्य के स्वामी का सब कुछ मधुर है।
+7. उनकी गोपियाँ मधुर हैं, लीला मधुर है, राधा मधुर हैं, उनका मिलन मधुर है, देखना मधुर है और शिष्टाचार भी मधुर है। माधुर्य के स्वामी का सब कुछ मधुर है।
+8. उनके ग्वाल-बाल मधुर हैं, गायें मधुर हैं, छड़ी मधुर है, सृष्टि मधुर है, (दुष्टों का) दमन मधुर है और (कृपा का) फल देना भी मधुर है। माधुर्य के स्वामी का सब कुछ मधुर है।`,
+    englishMeaning: `1. His lips are sweet, his face is sweet, his eyes are sweet, his smile is sweet, his heart is sweet, his gait is sweet. Everything about the Lord of sweetness is sweet.
+2. His garments are sweet, his deeds are sweet, his words are sweet, the curve of his posture is sweet, his walking is sweet, his wandering is sweet. Everything about the Lord of sweetness is sweet.
+3. His flute is sweet, the dust of his feet is sweet, his hands are sweet, his feet are sweet, his dance is sweet, his friendship is sweet. Everything about the Lord of sweetness is sweet.
+4. His song is sweet, his drinking is sweet, his eating is sweet, his sleep is sweet, his form is sweet, the mark on his brow is sweet. Everything about the Lord of sweetness is sweet.
+5. His doings are sweet, his carrying across is sweet, his stealing of hearts is sweet, his play is sweet, his giving forth is sweet, his calming is sweet. Everything about the Lord of sweetness is sweet.
+6. His gunja-berry necklace is sweet, his garland is sweet, the Yamuna is sweet, its ripples are sweet, its water is sweet, its lotuses are sweet. Everything about the Lord of sweetness is sweet.
+7. The gopis are sweet, his play is sweet, Radha is sweet, their meeting is sweet, his glance is sweet, his courtesy is sweet. Everything about the Lord of sweetness is sweet.
+8. The cowherd boys are sweet, the cows are sweet, his staff is sweet, his creation is sweet, his crushing of wrong is sweet, his bearing of fruit is sweet. Everything about the Lord of sweetness is sweet.`,
     significance: 'Composed by Mahaprabhu Vallabhacharya, the Madhurashtakam is the quintessential hymn of Pure Non-Dual Devotion (Shuddhadvaita). It views God not as a distant, fearsome judge, but as Supreme Beauty, Delight, and Unconditional Sweetness accessible through love.',
     significanceHi: 'मधुराष्टकम् प्रेम-लक्षणा भक्ति का शिखर है। वल्लभाचार्य जी ने इसमें दिखाया है कि परमात्मा को भय या दूरस्थ शक्ति के रूप में नहीं, बल्कि परम प्रेम, माधुर्य और आनन्द के रूप में अनुभव करना ही भक्ति की पराकाष्ठा है।',
     faqs: [
@@ -661,13 +731,41 @@ calitaṃ madhuraṃ bhramitaṃ madhuraṃ madhurādhipaterakhilaṃ madhuram |
     title: 'Lingashtakam',
     titleHi: 'लिङ्गाष्टकम्',
     sanskrit: `ब्रह्ममुरारिसुरार्चितलिङ्गं निर्मलभासितशोभितलिङ्गम् ।
-जन्मजदुःखविनाशकलिङ्गं तत् प्रणमामि सदाशिवलिङ्गम् ॥
-देवमुनिप्रवरार्चितलिङ्गं कामदहं करुणाकरलिङ्गम् ।
-रावणदर्पविनाशनलिङ्गं तत् प्रणमामि सदाशिवलिङ्गम् ॥`,
+जन्मजदुःखविनाशकलिङ्गं तत् प्रणमामि सदाशिवलिङ्गम् ॥ 1 ॥
+देवमुनिप्रवरार्चितलिङ्गं कामदहनकरुणाकरलिङ्गम् ।
+रावणदर्पविनाशकलिङ्गं तत् प्रणमामि सदाशिवलिङ्गम् ॥ 2 ॥
+सर्वसुगन्धसुलेपितलिङ्गं बुद्धिविवर्धनकारणलिङ्गम् ।
+सिद्धसुरासुरवन्दितलिङ्गं तत् प्रणमामि सदाशिवलिङ्गम् ॥ 3 ॥
+कनकमहामणिभूषितलिङ्गं फणिपतिवेष्टितशोभितलिङ्गम् ।
+दक्षसुयज्ञविनाशनलिङ्गं तत् प्रणमामि सदाशिवलिङ्गम् ॥ 4 ॥
+कुङ्कुमचन्दनलेपितलिङ्गं पङ्कजहारसुशोभितलिङ्गम् ।
+सञ्चितपापविनाशकलिङ्गं तत् प्रणमामि सदाशिवलिङ्गम् ॥ 5 ॥
+देवगणार्चितसेवितलिङ्गं भावैर्भक्तिभिरेव च लिङ्गम् ।
+दिनकरकोटिप्रभाकरलिङ्गं तत् प्रणमामि सदाशिवलिङ्गम् ॥ 6 ॥
+अष्टदलोपरिवेष्टितलिङ्गं सर्वसमुद्भवकारणलिङ्गम् ।
+अष्टदरिद्रविनाशनलिङ्गं तत् प्रणमामि सदाशिवलिङ्गम् ॥ 7 ॥
+सुरगुरुसुरवरपूजितलिङ्गं सुरवनपुष्पसदार्चितलिङ्गम् ।
+परात्परपरमात्मकलिङ्गं तत् प्रणमामि सदाशिवलिङ्गम् ॥ 8 ॥
+लिङ्गाष्टकमिदं पुण्यं यः पठेच्छिवसन्निधौ ।
+शिवलोकमवाप्नोति शिवेन सह मोदते ॥ 9 ॥`,
     transliteration: `brahmamurārisurārcitaliṅgaṃ nirmalabhāsitaśobhitaliṅgam |
-janmajaduḥkhavināśakaliṅgaṃ tat praṇamāmi sadāśivaliṅgam ||
-devamunipravarārcitaliṅgaṃ kāmadahaṃ karuṇākaraliṅgam |
-rāvaṇadarpavināśanaliṅgaṃ tat praṇamāmi sadāśivaliṅgam ||`,
+janmajaduḥkhavināśakaliṅgaṃ tat praṇamāmi sadāśivaliṅgam || 1 ||
+devamunipravarārcitaliṅgaṃ kāmadahanakaruṇākaraliṅgam |
+rāvaṇadarpavināśakaliṅgaṃ tat praṇamāmi sadāśivaliṅgam || 2 ||
+sarvasugandhasulepitaliṅgaṃ buddhivivardhanakāraṇaliṅgam |
+siddhasurāsuravanditaliṅgaṃ tat praṇamāmi sadāśivaliṅgam || 3 ||
+kanakamahāmaṇibhūṣitaliṅgaṃ phaṇipativeṣṭitaśobhitaliṅgam |
+dakṣasuyajñavināśanaliṅgaṃ tat praṇamāmi sadāśivaliṅgam || 4 ||
+kuṅkumacandanalepitaliṅgaṃ paṅkajahārasuśobhitaliṅgam |
+sañcitapāpavināśakaliṅgaṃ tat praṇamāmi sadāśivaliṅgam || 5 ||
+devagaṇārcitasevitaliṅgaṃ bhāvairbhaktibhireva ca liṅgam |
+dinakarakoṭiprabhākaraliṅgaṃ tat praṇamāmi sadāśivaliṅgam || 6 ||
+aṣṭadalopariveṣṭitaliṅgaṃ sarvasamudbhavakāraṇaliṅgam |
+aṣṭadaridravināśanaliṅgaṃ tat praṇamāmi sadāśivaliṅgam || 7 ||
+suragurusuravarapūjitaliṅgaṃ suravanapuṣpasadārcitaliṅgam |
+parātparaparamātmakaliṅgaṃ tat praṇamāmi sadāśivaliṅgam || 8 ||
+liṅgāṣṭakamidaṃ puṇyaṃ yaḥ paṭhecchivasannidhau |
+śivalokamavāpnoti śivena saha modate || 9 ||`,
     category: 'stotra',
     categoryLabel: 'Shaiva Stotra',
     categoryLabelHi: 'शैव स्तोत्र',
@@ -675,7 +773,7 @@ rāvaṇadarpavināśanaliṅgaṃ tat praṇamāmi sadāśivaliṅgam ||`,
     devata: 'सदाशिव / शिवलिङ्ग (Sadashiva / Paramashiva)',
     chhandas: 'तोटक (Toṭaka)',
     source: 'Shaiva Agamas & Puranas',
-    sourceCoordinates: 'Linga Purana / Traditional Shaiva Liturgy',
+    sourceCoordinates: 'Verses 1–8 with phala-shruti (complete)',
     sourceHref: '/scripture/lingapuran/',
     wordMeanings: [
       { sanskrit: 'ब्रह्ममुरारिसुरार्चित', iast: 'brahmamurārisurārcita', hindi: 'ब्रह्मा, विष्णु तथा देवताओं द्वारा पूजित', english: 'Worshipped by Brahma, Vishnu, and all celestials' },
@@ -686,8 +784,24 @@ rāvaṇadarpavināśanaliṅgaṃ tat praṇamāmi sadāśivaliṅgam ||`,
       { sanskrit: 'करुणाकर', iast: 'karuṇākara', hindi: 'करुणा की अगाध खान', english: 'The ocean of compassion' },
       { sanskrit: 'रावणदर्पविनाशन', iast: 'rāvaṇadarpavināśana', hindi: 'रावण के अहंकार का मर्दन करने वाला', english: 'The subduer of Ravana’s arrogant pride' },
     ],
-    hindiMeaning: 'ब्रह्मा, विष्णु तथा समस्त देवताओं द्वारा पूजित, निर्मल और दिव्य आभा से सुशोभित, तथा जन्म-मरण के समस्त दुःखों का नाश करने वाले उस परम पावन सदाशिव लिङ्ग को मैं नमन करता हूँ। श्रेष्ठ देवताओं और मुनियों द्वारा वन्दित, काम (वासना) को भस्म करने वाले, करुणा के सागर और रावण के मिथ्या अहंकार का नाश करने वाले उस परम कल्याणकारी सदाशिव लिङ्ग को मैं प्रणाम करता हूँ।',
-    englishMeaning: 'I bow before that eternal Linga of Sadashiva, which is worshipped by Brahma, Vishnu, and all the gods, adorned with spotless, radiant splendour, and which destroys the sorrows born of worldly rebirth. I bow before that auspicious Linga of Sadashiva, worshipped by the foremost sages and deities, the burner of lust, the boundless ocean of compassion, and the destroyer of Ravana’s arrogant pride.',
+    hindiMeaning: `1. जिस लिंग की पूजा ब्रह्मा, विष्णु और देवता करते हैं, जो निर्मल प्रकाश से सुशोभित है और जो जन्म से उपजे दुःखों का नाश करता है, उस सदाशिव-लिंग को मैं प्रणाम करता हूँ।
+2. जो देवताओं और श्रेष्ठ मुनियों द्वारा पूजित है, जिसने कामदेव को भस्म किया, जो करुणा का भण्डार है और जिसने रावण के अभिमान को नष्ट किया, उस सदाशिव-लिंग को मैं प्रणाम करता हूँ।
+3. जो सब सुगन्धित द्रव्यों से भली-भाँति लेपित है, जो बुद्धि के विकास का कारण है और जिसकी वन्दना सिद्ध, देवता और असुर करते हैं, उस सदाशिव-लिंग को मैं प्रणाम करता हूँ।
+4. जो सोने और बड़ी-बड़ी मणियों से अलंकृत है, जो नागराज से लिपटकर शोभा पाता है और जिसने दक्ष के यज्ञ का विनाश किया, उस सदाशिव-लिंग को मैं प्रणाम करता हूँ।
+5. जो कुमकुम और चन्दन से लेपित है, कमल की माला से सुशोभित है और संचित पापों का नाश करता है, उस सदाशिव-लिंग को मैं प्रणाम करता हूँ।
+6. जिसकी देवगण पूजा और सेवा करते हैं, जो भाव और भक्ति से ही प्राप्त होता है और जो करोड़ों सूर्यों के समान प्रकाशमान है, उस सदाशिव-लिंग को मैं प्रणाम करता हूँ।
+7. जो आठ दलों वाले कमल पर विराजमान है, जो सबकी उत्पत्ति का कारण है और जो आठ प्रकार की दरिद्रता का नाश करता है, उस सदाशिव-लिंग को मैं प्रणाम करता हूँ।
+8. जो देवगुरु बृहस्पति और श्रेष्ठ देवताओं द्वारा पूजित है, जिसकी अर्चना सदा देव-उद्यान के पुष्पों से होती है और जो परे से भी परे, परमात्म-स्वरूप है, उस सदाशिव-लिंग को मैं प्रणाम करता हूँ।
+9. जो इस पुण्यदायी लिंगाष्टक का पाठ शिव के सान्निध्य में करता है, वह शिवलोक को प्राप्त होता है और शिव के साथ आनन्द पाता है।`,
+    englishMeaning: `1. The Linga worshipped by Brahma, Vishnu and the gods, shining with spotless radiance, which ends the sorrows born of birth: to that eternal Shiva-linga I bow.
+2. Worshipped by gods and the foremost sages, burner of desire, a mine of compassion, destroyer of Ravana's pride: to that eternal Shiva-linga I bow.
+3. Anointed with every fragrance, the cause of growth in wisdom, revered by siddhas, gods and asuras alike: to that eternal Shiva-linga I bow.
+4. Adorned with gold and great gems, beautiful with the king of serpents coiled around it, destroyer of Daksha's sacrifice: to that eternal Shiva-linga I bow.
+5. Smeared with saffron and sandal paste, graced with a garland of lotuses, destroyer of sins gathered over time: to that eternal Shiva-linga I bow.
+6. Worshipped and served by hosts of gods, reached through feeling and devotion alone, radiant as ten million suns: to that eternal Shiva-linga I bow.
+7. Enthroned upon the eight-petalled lotus, the cause from which all things arise, destroyer of the eight kinds of poverty: to that eternal Shiva-linga I bow.
+8. Worshipped by the teacher of the gods and the best of gods, ever honoured with flowers from the celestial gardens, beyond the highest, the supreme Self: to that eternal Shiva-linga I bow.
+9. Whoever recites this sacred Lingashtakam in the presence of Shiva attains the world of Shiva and rejoices with him.`,
     significance: 'The Shiva Linga symbolizes the formless, infinite, and unmanifest ground of pure consciousness. The Lingashtakam reminds spiritual seekers that devotion to Shiva dissolves the illusion of ego, cleanses desire, and leads to liberation from samsara.',
     significanceHi: 'शिवलिङ्ग परमात्मा के निराकार, असीम और शाश्वत स्वरूप का प्रतीक है। लिङ्गाष्टकम् हमें सिखाता है कि शिव पूजा केवल बाह्य अनुष्ठान नहीं, बल्कि वासना, अहंकार और अज्ञान को भस्म करके अंतरात्मा की शुद्धि प्राप्त करने की साधना है।',
     faqs: [
@@ -707,13 +821,29 @@ rāvaṇadarpavināśanaliṅgaṃ tat praṇamāmi sadāśivaliṅgam ||`,
     title: 'Shiva Panchakshara Stotram',
     titleHi: 'शिवपञ्चाक्षरस्तोत्रम्',
     sanskrit: `नागेन्द्रहाराय त्रिलोचनाय भस्माङ्गरागाय महेश्वराय ।
-नित्याय शुद्धाय दिगम्बराय तस्मै नकाराय नमः शिवाय ॥
+नित्याय शुद्धाय दिगम्बराय तस्मै नकाराय नमः शिवाय ॥ 1 ॥
 मन्दाकिनीसलिलचन्दनचर्चिताय नन्दीश्वरप्रमथनाथमहेश्वराय ।
-मन्दारमुख्यबहुपुष्पसुपूजिताय तस्मै मकाराय नमः शिवाय ॥`,
+मन्दारमुख्यबहुपुष्पसुपूजिताय तस्मै मकाराय नमः शिवाय ॥ 2 ॥
+शिवाय गौरीवदनाब्जवृन्दसूर्याय दक्षाध्वरनाशकाय ।
+श्रीनीलकण्ठाय वृषध्वजाय तस्मै शिकाराय नमः शिवाय ॥ 3 ॥
+वसिष्ठकुम्भोद्भवगौतमार्यमुनीन्द्रदेवार्चितशेखराय ।
+चन्द्रार्कवैश्वानरलोचनाय तस्मै वकाराय नमः शिवाय ॥ 4 ॥
+यक्षस्वरूपाय जटाधराय पिनाकहस्ताय सनातनाय ।
+दिव्याय देवाय दिगम्बराय तस्मै यकाराय नमः शिवाय ॥ 5 ॥
+पञ्चाक्षरमिदं पुण्यं यः पठेच्छिवसन्निधौ ।
+शिवलोकमवाप्नोति शिवेन सह मोदते ॥ 6 ॥`,
     transliteration: `nāgendrahārāya trilocanāya bhasmāṅgarāgāya maheśvarāya |
-nityāya śuddhāya digambarāya tasmai nakārāya namaḥ śivāya ||
+nityāya śuddhāya digambarāya tasmai nakārāya namaḥ śivāya || 1 ||
 mandākinīsalilacandanacarcitāya nandīśvarapramathanāthamaheśvarāya |
-mandāramukhyabahupuṣpasupūjitāya tasmai makārāya namaḥ śivāya ||`,
+mandāramukhyabahupuṣpasupūjitāya tasmai makārāya namaḥ śivāya || 2 ||
+śivāya gaurīvadanābjavṛndasūryāya dakṣādhvaranāśakāya |
+śrīnīlakaṇṭhāya vṛṣadhvajāya tasmai śikārāya namaḥ śivāya || 3 ||
+vasiṣṭhakumbhodbhavagautamāryamunīndradevārcitaśekharāya |
+candrārkavaiśvānaralocanāya tasmai vakārāya namaḥ śivāya || 4 ||
+yakṣasvarūpāya jaṭādharāya pinākahastāya sanātanāya |
+divyāya devāya digambarāya tasmai yakārāya namaḥ śivāya || 5 ||
+pañcākṣaramidaṃ puṇyaṃ yaḥ paṭhecchivasannidhau |
+śivalokamavāpnoti śivena saha modate || 6 ||`,
     category: 'stotra',
     categoryLabel: 'Panchakshara Stotra',
     categoryLabelHi: 'पञ्चाक्षर स्तोत्र',
@@ -721,7 +851,7 @@ mandāramukhyabahupuṣpasupūjitāya tasmai makārāya namaḥ śivāya ||`,
     devata: 'भगवान् शिव (Bhagavan Shiva / The Supreme Consciousness)',
     chhandas: 'उपजाति (Upajāti)',
     source: 'Stotra Sahitya of Adi Shankara',
-    sourceCoordinates: 'Adi Shankara Stotra Collection, Verses 1-2',
+    sourceCoordinates: 'Verses 1–5 with phala-shruti (complete)',
     sourceHref: '/scripture/shivpurana/',
     wordMeanings: [
       { sanskrit: 'नागेन्द्रहाराय', iast: 'nāgendrahārāya', hindi: 'सर्पों के राजा का हार धारण करने वाले', english: 'Who wears the king of serpents as a garland' },
@@ -733,8 +863,18 @@ mandāramukhyabahupuṣpasupūjitāya tasmai makārāya namaḥ śivāya ||`,
       { sanskrit: 'मन्दाकिनीसलिल', iast: 'mandākinīsalila', hindi: 'आकाशगंगा के पवित्र जल से', english: 'With the celestial Ganga waters' },
       { sanskrit: 'तस्मै मकाराय नमः शिवाय', iast: 'tasmai makārāya namaḥ śivāya', hindi: 'उस ‘म’ अक्षर स्वरूप शिव को नमस्कार है', english: 'To that Shiva embodied as syllable "Ma", salutations!' },
     ],
-    hindiMeaning: 'जिनके गले में नागराज का हार है, जो तीन नेत्रों वाले हैं, जिनका शरीर पवित्र भस्म से सुशोभित है, जो देवाधिदेव महेश्वर हैं, जो नित्य, शुद्ध और दिगम्बर (अनन्त) हैं—उस ‘न’ अक्षर स्वरूप भगवान् शिव को मेरा नमस्कार है। जो मन्दाकिनी (आकाशगंगा) के पवित्र जल और चन्दन से चर्चित हैं, जो नन्दीश्वर तथा प्रमथगणों के स्वामी हैं, और मन्दार आदि दिव्य पुष्पों से पूजित हैं—उस ‘म’ अक्षर स्वरूप भगवान् शिव को मेरा नमस्कार है।',
-    englishMeaning: 'Salutations to the Supreme Lord Shiva, who wears the king of serpents as His garland, who possesses three eyes of transcendental wisdom, whose limbs are adorned with holy ashes, who is eternal, immaculate, and clothed in the infinite directions — to that Lord embodied in the first syllable ‘Na’, salutations to Shiva! Salutations to the great Lord anointed with the waters of the celestial Mandakini river and fragrant sandalwood paste, who is the master of Nandi and the guardian of all beings, worshipped with Mandara flowers — to that Lord embodied in the second syllable ‘Ma’, salutations to Shiva!',
+    hindiMeaning: `1. जिनका हार नागराज है, जिनके तीन नेत्र हैं, जिनके अंगों पर भस्म का लेप है, जो महेश्वर हैं, नित्य हैं, शुद्ध हैं और दिशाएँ ही जिनके वस्त्र हैं, उन 'न' कार-स्वरूप शिव को नमस्कार है।
+2. जो गंगाजल और चन्दन से चर्चित हैं, नन्दीश्वर और प्रमथगणों के स्वामी महेश्वर हैं, और मन्दार तथा अनेक पुष्पों से भली-भाँति पूजित हैं, उन 'म' कार-स्वरूप शिव को नमस्कार है।
+3. जो कल्याण-स्वरूप हैं, गौरी के मुख-कमल को खिलाने वाले सूर्य हैं, दक्ष के यज्ञ का नाश करने वाले हैं, नीलकण्ठ हैं और जिनकी ध्वजा पर वृषभ है, उन 'शि' कार-स्वरूप शिव को नमस्कार है।
+4. जिनके मस्तक की पूजा वसिष्ठ, अगस्त्य, गौतम आदि श्रेष्ठ मुनि और देवता करते हैं, और चन्द्रमा, सूर्य तथा अग्नि जिनके नेत्र हैं, उन 'व' कार-स्वरूप शिव को नमस्कार है।
+5. जो यक्ष-रूप धारण करते हैं, जटाधारी हैं, हाथ में पिनाक धनुष रखते हैं, सनातन हैं, दिव्य हैं, देव हैं और दिगम्बर हैं, उन 'य' कार-स्वरूप शिव को नमस्कार है।
+6. जो इस पुण्यदायी पञ्चाक्षर स्तोत्र का पाठ शिव के सान्निध्य में करता है, वह शिवलोक को प्राप्त होता है और शिव के साथ आनन्द पाता है।`,
+    englishMeaning: `1. To him whose necklace is the king of serpents, the three-eyed one, whose body is smeared with ash, the great Lord, eternal, pure, clothed in the directions: to that Shiva, the syllable 'na', salutations.
+2. To him anointed with the waters of the Ganga and sandal paste, the great Lord, master of Nandi and the pramatha hosts, richly worshipped with mandara and many other flowers: to that Shiva, the syllable 'ma', salutations.
+3. To the auspicious one, the sun that opens the lotus of Gauri's face, destroyer of Daksha's sacrifice, the blue-throated one whose banner bears the bull: to that Shiva, the syllable 'shi', salutations.
+4. To him whose crown is worshipped by Vasishtha, Agastya, Gautama and other great sages and by the gods, whose eyes are the moon, the sun and fire: to that Shiva, the syllable 'va', salutations.
+5. To him who took the form of a yaksha, who wears matted locks and holds the Pinaka bow, the eternal one, divine, the god clothed in the directions: to that Shiva, the syllable 'ya', salutations.
+6. Whoever recites this sacred hymn of the five syllables in the presence of Shiva attains the world of Shiva and rejoices with him.`,
     significance: 'Composed by Adi Shankaracharya, this stotra meditates on the esoteric significance of each syllable in the great five-syllable mantra "Na-Ma-Shi-Va-Ya". It represents the mastery of the five elements and complete surrender of individual ego to the transcendent Divine.',
     significanceHi: 'आदिशंकराचार्य विरचित शिवपञ्चाक्षर स्तोत्र ‘ॐ नमः शिवाय’ मन्त्र के पाँचों अक्षरों (न, म, शि, वा, य) में निहित तत्त्व-दर्शन का ध्यान कराता है। यह पाँचों तत्त्वों (पृथ्वी, जल, अग्नि, वायु, आकाश) के स्वामी परमात्मा के प्रति पूर्ण समर्पण का मार्ग है।',
     faqs: [
@@ -754,13 +894,41 @@ mandāramukhyabahupuṣpasupūjitāya tasmai makārāya namaḥ śivāya ||`,
     title: 'Achyutashtakam',
     titleHi: 'अच्युताष्टकम्',
     sanskrit: `अच्युतं केशवं रामनारायणं कृष्णदामोदरं वासुदेवं हरिम् ।
-श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचंद्रं भजे ॥
+श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचन्द्रं भजे ॥ 1 ॥
 अच्युतं केशवं सत्यभामाधवं माधवं श्रीधरं राधिकाराधितम् ।
-इन्दिरामन्दिरं चेतसा सुन्दरं देवकीनन्दनं नन्दजं संदधे ॥`,
+इन्दिरामन्दिरं चेतसा सुन्दरं देवकीनन्दनं नन्दजं सन्दधे ॥ 2 ॥
+विष्णवे जिष्णवे शङ्खिने चक्रिणे रुक्मिणीरागिणे जानकीजानये ।
+वल्लवीवल्लभायार्चितायात्मने कंसविध्वंसिने वंशिने ते नमः ॥ 3 ॥
+कृष्ण गोविन्द हे राम नारायण श्रीपते वासुदेवाजित श्रीनिधे ।
+अच्युतानन्त हे माधवाधोक्षज द्वारकानायक द्रौपदीरक्षक ॥ 4 ॥
+राक्षसक्षोभितः सीतया शोभितो दण्डकारण्यभूपुण्यताकारणः ।
+लक्ष्मणेनान्वितो वानरैः सेवितोऽगस्त्यसम्पूजितो राघवः पातु माम् ॥ 5 ॥
+धेनुकारिष्टहानिष्टकृद्द्वेषिणां केशिहा कंसहृद्वंशिकावादकः ।
+पूतनाकोपकः सूरजाखेलनो बालगोपालकः पातु मां सर्वदा ॥ 6 ॥
+विद्युदुद्योतवत्प्रस्फुरद्वाससं प्रावृडम्भोदवत्प्रोल्लसद्विग्रहम् ।
+वन्यया मालया शोभितोरःस्थलं लोहिताङ्घ्रिद्वयं वारिजाक्षं भजे ॥ 7 ॥
+कुञ्चितैः कुन्तलैर्भ्राजमानाननं रत्नमौलिं लसत्कुण्डलं गण्डयोः ।
+हारकेयूरकं कङ्कणप्रोज्ज्वलं किङ्किणीमञ्जुलं श्यामलं तं भजे ॥ 8 ॥
+अच्युतस्याष्टकं यः पठेदिष्टदं प्रेमतः प्रत्यहं पूरुषः सस्पृहम् ।
+वृत्ततः सुन्दरं वेद्यविश्वम्भरं तस्य वश्यो हरिर्जायते सत्वरम् ॥ 9 ॥`,
     transliteration: `acyutaṃ keśavaṃ rāmanārāyaṇaṃ kṛṣṇadāmodaraṃ vāsudevaṃ harim |
-śrīdharaṃ mādhavaṃ gopikāvallabhaṃ jānakīnāyakaṃ rāmacandraṃ bhaje ||
+śrīdharaṃ mādhavaṃ gopikāvallabhaṃ jānakīnāyakaṃ rāmacandraṃ bhaje || 1 ||
 acyutaṃ keśavaṃ satyabhāmādhavaṃ mādhavaṃ śrīdharaṃ rādhikārādhitam |
-indirāmandiraṃ cetasā sundaraṃ devakīnandanaṃ nandajaṃ saṃdadhe ||`,
+indirāmandiraṃ cetasā sundaraṃ devakīnandanaṃ nandajaṃ sandadhe || 2 ||
+viṣṇave jiṣṇave śaṅkhine cakriṇe rukmiṇīrāgiṇe jānakījānaye |
+vallavīvallabhāyārcitāyātmane kaṃsavidhvaṃsine vaṃśine te namaḥ || 3 ||
+kṛṣṇa govinda he rāma nārāyaṇa śrīpate vāsudevājita śrīnidhe |
+acyutānanta he mādhavādhokṣaja dvārakānāyaka draupadīrakṣaka || 4 ||
+rākṣasakṣobhitaḥ sītayā śobhito daṇḍakāraṇyabhūpuṇyatākāraṇaḥ |
+lakṣmaṇenānvito vānaraiḥ sevito'gastyasampūjito rāghavaḥ pātu mām || 5 ||
+dhenukāriṣṭahāniṣṭakṛddveṣiṇāṃ keśihā kaṃsahṛdvaṃśikāvādakaḥ |
+pūtanākopakaḥ sūrajākhelano bālagopālakaḥ pātu māṃ sarvadā || 6 ||
+vidyududyotavatprasphuradvāsasaṃ prāvṛḍambhodavatprollasadvigraham |
+vanyayā mālayā śobhitoraḥsthalaṃ lohitāṅghridvayaṃ vārijākṣaṃ bhaje || 7 ||
+kuñcitaiḥ kuntalairbhrājamānānanaṃ ratnamauliṃ lasatkuṇḍalaṃ gaṇḍayoḥ |
+hārakeyūrakaṃ kaṅkaṇaprojjvalaṃ kiṅkiṇīmañjulaṃ śyāmalaṃ taṃ bhaje || 8 ||
+acyutasyāṣṭakaṃ yaḥ paṭhediṣṭadaṃ premataḥ pratyahaṃ pūruṣaḥ saspṛham |
+vṛttataḥ sundaraṃ vedyaviśvambharaṃ tasya vaśyo harirjāyate satvaram || 9 ||`,
     category: 'stotra',
     categoryLabel: 'Bhakti Ashtakam',
     categoryLabelHi: 'भक्ति अष्टकम्',
@@ -768,7 +936,7 @@ indirāmandiraṃ cetasā sundaraṃ devakīnandanaṃ nandajaṃ saṃdadhe ||`
     devata: 'श्री हरि विष्णु / राम व कृष्ण (Sri Hari Vishnu, Rama & Krishna)',
     chhandas: 'भुजङ्गप्रयात (Bhujaṅgaprayāta)',
     source: 'Stotra Sahitya of Adi Shankara',
-    sourceCoordinates: 'Adi Shankara Stotra Collection, Verses 1-2',
+    sourceCoordinates: 'Verses 1–8 with phala-shruti (complete)',
     sourceHref: '/scripture/bhagavatapurana/',
     wordMeanings: [
       { sanskrit: 'अच्युतं', iast: 'acyutam', hindi: 'जो अपने स्वरूप से कभी विचलित नहीं होते', english: 'The Infallible One who never falls from His divine state' },
@@ -780,8 +948,24 @@ indirāmandiraṃ cetasā sundaraṃ devakīnandanaṃ nandajaṃ saṃdadhe ||`
       { sanskrit: 'राधिका-आराधितम्', iast: 'rādhikā-ārādhitam', hindi: 'श्री राधा जी द्वारा सुपूजित', english: 'Lovingly worshipped by Sri Radhika' },
       { sanskrit: 'इन्दिरामन्दिरं', iast: 'indirāmandiram', hindi: 'भगवती लक्ष्मी का नित्य निवास-स्थल', english: 'The eternal abode of Goddess Lakshmi' },
     ],
-    hindiMeaning: 'जो अच्युत (स्वरूप से कभी विचलित न होने वाले), केशव, राम, नारायण, कृष्ण, दामोदर, वासुदेव, हरि, श्रीधर (लक्ष्मीपति), माधव, गोपिकाओं के प्रियतम और जानकी के स्वामी हैं—उन परम कृपालु भगवान् श्री रामचन्द्र का मैं नित्य भजन करता हूँ। जो अच्युत, केशव, सत्यभामा के प्रियतम, माधव, श्रीधर, श्री राधा जी द्वारा पूजित, भगवती लक्ष्मी के निवास-स्थान, मन से परम सुन्दर तथा देवकी और नन्द के नन्दन हैं—उन प्रभु का मैं हृदय में ध्यान करता हूँ।',
-    englishMeaning: 'I revere the compassionate Lord Ramachandra, who is Achyuta (the Infallible), Keshava, Rama, Narayana, Krishna, Damodara, Vasudeva, Hari, Shridhara, Madhava, the beloved of the Gopis, and the Lord of Janaki (Sita). In my heart I contemplate that Lord who is the beloved of Satyabhama, worshipped by Sri Radhika, the eternal dwelling-place of Lakshmi, supremely beautiful in spirit, and the joy of Devaki and Nanda.',
+    hindiMeaning: `1. मैं अच्युत, केशव, राम, नारायण, कृष्ण, दामोदर, वासुदेव, हरि, श्रीधर, माधव, गोपियों के प्रिय और जानकी के स्वामी रामचन्द्र का भजन करता हूँ।
+2. अच्युत, केशव, सत्यभामा के पति, माधव, श्रीधर, राधा द्वारा आराधित, लक्ष्मी के निवास-स्थान, मन को सुन्दर लगने वाले, देवकी के पुत्र और नन्द के लाड़ले को मैं अपने हृदय में धारण करता हूँ।
+3. सर्वव्यापक, विजयी, शंख और चक्र धारण करने वाले, रुक्मिणी के प्रेमी, जानकी के पति, गोपियों के प्रिय, सबसे पूजित, सबके आत्मा, कंस का विनाश करने वाले और बाँसुरी बजाने वाले, आपको नमस्कार है।
+4. हे कृष्ण! हे गोविन्द! हे राम! हे नारायण! हे लक्ष्मीपति! हे वासुदेव! हे अजित! हे श्रीनिधि! हे अच्युत! हे अनन्त! हे माधव! हे अधोक्षज! हे द्वारका के स्वामी! हे द्रौपदी के रक्षक!
+5. जिन्होंने राक्षसों को विचलित किया, जो सीता के साथ शोभित हैं, जो दण्डकवन की भूमि को पवित्र करने वाले हैं, लक्ष्मण जिनके साथ हैं, वानर जिनकी सेवा करते हैं और अगस्त्य मुनि जिनकी पूजा करते हैं, वे रघुवंशी राम मेरी रक्षा करें।
+6. जिन्होंने धेनुक, अरिष्ट आदि अनिष्ट करने वाले द्वेषियों को मारा, केशी और कंस का वध किया, जो बाँसुरी बजाते हैं, पूतना पर कुपित हुए और यमुना में क्रीड़ा करते हैं, वे बालगोपाल सदा मेरी रक्षा करें।
+7. जिनका वस्त्र बिजली की चमक के समान दमकता है, जिनका शरीर वर्षा के मेघ के समान शोभित है, जिनका वक्षःस्थल वनमाला से सुशोभित है और जिनके दोनों चरण लाल हैं, उन कमलनयन का मैं भजन करता हूँ।
+8. जिनका मुख घुँघराले केशों से दमकता है, जिनके सिर पर रत्नजटित मुकुट है, गालों पर कुण्डल झिलमिलाते हैं, जो हार और बाजूबन्द पहनते हैं, कंगनों से जगमगाते हैं और करधनी की घण्टियों से मनोहर लगते हैं, उन श्यामसुन्दर का मैं भजन करता हूँ।
+9. जो मनुष्य मनोकामना पूरी करने वाले, छन्द से सुन्दर इस अच्युताष्टक का प्रतिदिन प्रेम और लगन से पाठ करता है, विश्व का पालन करने वाले हरि शीघ्र ही उसके वश में हो जाते हैं।`,
+    englishMeaning: `1. I worship Achyuta, Keshava, Rama, Narayana, Krishna, Damodara, Vasudeva, Hari, Shridhara, Madhava, the beloved of the gopis, and Ramachandra, the lord of Janaki.
+2. Achyuta, Keshava, husband of Satyabhama, Madhava, Shridhara, worshipped by Radha, the dwelling of Lakshmi, beautiful to the heart, son of Devaki and darling of Nanda: him I hold in my heart.
+3. To you, the all-pervading, the victorious, bearer of conch and discus, beloved of Rukmini, husband of Janaki, darling of the cowherd women, the worshipped one, the Self of all, destroyer of Kamsa, player of the flute: salutations.
+4. O Krishna, O Govinda, O Rama, O Narayana, lord of Shri, O Vasudeva, the unconquered, treasure of Shri; O Achyuta, the endless, O Madhava, Adhokshaja, lord of Dvaraka, protector of Draupadi!
+5. He who shook the rakshasas, radiant beside Sita, who made the land of the Dandaka forest holy, accompanied by Lakshmana, served by the vanaras and honoured by Agastya: may that Raghava protect me.
+6. Slayer of Dhenuka, Arishta and other hostile evildoers, slayer of Keshi and Kamsa, player of the flute, who was wrathful towards Putana and played in the Yamuna: may that young cowherd protect me always.
+7. I worship the lotus-eyed one, whose garment flashes like lightning, whose body glows like a rain cloud, whose chest is adorned with a garland of forest flowers, and whose two feet are rosy red.
+8. I worship that dark-hued one, whose face shines framed by curling locks, who wears a jewelled crown and earrings gleaming against his cheeks, a necklace and armlets, who sparkles with bracelets and is charming with tinkling waist-bells.
+9. Whoever recites daily, with love and longing, this Achyutashtakam, which grants what is wished for and is beautiful in its metre, wins over Hari, the sustainer of the universe, swiftly.`,
     significance: 'Composed by Adi Shankaracharya, the Achyutashtakam weaves together the sacred names of Vishnu, Rama, and Krishna. It highlights the Vedantic insight that the various divine incarnations are manifestations of the one infallible, changeless Reality (Achyuta).',
     significanceHi: 'अच्युताष्टकम् भगवन्नाम-संकीर्तन का अनुपम स्तोत्र है। आदिशंकराचार्य ने इसमें दर्शाया है कि राम, कृष्ण और नारायण एक ही अविभाज्य परब्रह्म के विविध रूप हैं। निष्काम भाव से इन पवित्र नामों का स्मरण अंतःकरण को शांत और भयमुक्त बनाता है।',
     faqs: [
