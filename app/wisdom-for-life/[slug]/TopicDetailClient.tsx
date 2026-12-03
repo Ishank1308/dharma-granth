@@ -319,33 +319,37 @@ export function TopicDetailClient({
                     </div>
                   </div>
 
-                  <div className="flex items-center gap-2">
+                  {/* One short label per action; on a phone the row wraps onto a second line instead of
+                      running off the card. */}
+                  <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto">
                     <button
                       type="button"
                       onClick={() => setActiveStoryVerse(verse)}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-amber-300/80 bg-amber-50/80 text-xs font-bold text-amber-900 hover:bg-amber-100 transition shadow-2xs dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-200"
-                      aria-label={`60-सेकंड सार ${verse.referenceDisplay}`}
+                      className="inline-flex min-h-[40px] items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-xl border border-amber-300/80 bg-amber-50/80 text-xs font-bold text-amber-900 hover:bg-amber-100 transition shadow-2xs dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-200"
+                      aria-label={`60-second summary · 60-सेकंड सार ${verse.referenceDisplay}`}
                       title="60-सेकंड सार (5-Card Visual Story Deck)"
                     >
-                      <Zap className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
-                      <span>60-सेकंड सार</span>
+                      <Zap className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" aria-hidden="true" />
+                      <span data-bi="en">60-second summary</span>
+                      <span data-bi="sep" aria-hidden="true">·</span>
+                      <span lang="hi" data-bi="hi" className="font-devanagari">60-सेकंड सार</span>
                     </button>
 
                     <button
                       type="button"
                       onClick={() => handleCopyVerse(verse)}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card text-xs font-semibold text-dharma-text hover:border-saffron-400 hover:text-saffron-700 transition"
+                      className="inline-flex min-h-[40px] items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card text-xs font-semibold text-dharma-text hover:border-saffron-400 hover:text-saffron-700 transition"
                       aria-label={`Copy verse ${verse.referenceDisplay}`}
                     >
                       {copiedVerseId === verse.id ? (
                         <>
                           <Check className="w-3.5 h-3.5 text-emerald-600" />
-                          <span className="text-emerald-600">Copied!</span>
+                          <span className="text-emerald-600">Copied</span>
                         </>
                       ) : (
                         <>
                           <Copy className="w-3.5 h-3.5" />
-                          <span>Copy Verse</span>
+                          <span>Copy</span>
                         </>
                       )}
                     </button>
@@ -353,21 +357,21 @@ export function TopicDetailClient({
                     <button
                       type="button"
                       onClick={() => handleWhatsAppVerse(verse)}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card text-xs font-semibold text-dharma-text hover:border-emerald-500 hover:text-emerald-800 transition"
+                      className="inline-flex min-h-[40px] items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card text-xs font-semibold text-dharma-text hover:border-emerald-500 hover:text-emerald-800 transition"
                       aria-label={`WhatsApp Share ${verse.referenceDisplay}`}
                     >
                       <MessageCircle className="w-3.5 h-3.5" />
-                      <span>WhatsApp Share</span>
+                      <span>WhatsApp</span>
                     </button>
 
                     <button
                       type="button"
                       onClick={() => handleDownloadVerse(verse)}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card text-xs font-semibold text-dharma-text hover:border-saffron-400 hover:text-saffron-800 transition"
+                      className="inline-flex min-h-[40px] items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card text-xs font-semibold text-dharma-text hover:border-saffron-400 hover:text-saffron-800 transition"
                       aria-label={`Download Image ${verse.referenceDisplay}`}
                     >
                       <Download className="w-3.5 h-3.5" />
-                      <span>Download Image</span>
+                      <span>Image</span>
                     </button>
 
                     <ShareVerseButton
@@ -385,7 +389,7 @@ export function TopicDetailClient({
 
                     <Link
                       href={wisdomVerseHref(verse)}
-                      className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-saffron-700 text-white text-xs font-bold hover:bg-saffron-800 transition shadow-sm"
+                      className="inline-flex min-h-[40px] items-center gap-1.5 whitespace-nowrap px-3.5 py-1.5 rounded-xl bg-saffron-700 text-white text-xs font-bold hover:bg-saffron-800 transition shadow-sm"
                     >
                       <span>Open in library</span>
                       <ExternalLink className="w-3 h-3" />
