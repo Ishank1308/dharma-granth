@@ -283,7 +283,6 @@ export default function RootLayout({
         {/* The splash logo is preloaded by its own priority <Image> on the home page only, not
             on every page (it was fetched at high priority everywhere and never shown). */}
 
-        {/* eslint-disable-next-line @next/next/no-sync-scripts */}
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
         <JsonLd data={siteJsonLd} />
       </head>
