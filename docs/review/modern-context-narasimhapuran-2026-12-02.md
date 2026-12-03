@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 2,128 of 3,337 notes written (5:1 to 49:47; 14 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 2,280 of 3,337 notes written (5:1 to 50:62; 15 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -989,6 +989,68 @@ nmml096
 - **Caveat constants:** RK is on 49:10, 49:13, 49:24, 49:36. PK is on 49:16, 49:23. DH is on 49:19. WM is on 49:41. HN is on 49:24, 49:44, 49:46, 49:47.
 - **Fit and consistency:** the writer's own PK on 49:24 is replaced by HN as above, and every link was re-read against its व्याख्या.
 - **No other repeats found:** I screened every other fact against the corpus and the nmml files, and none turned up.
+
+### 49:48 to 49:85 (files nmml113 to nmml114)
+
+- **49:57, repeat and weak link:** Mont Pelée 1902 is already published in vinayapatrika 214:1, and it fitted a verse about Rama's arrows poorly. I replaced it with the Sanjusangen-do toshiya contest in Kyoto, where Wasa Daihachiro shot over 13,000 arrows in 24 hours in 1686. Its point is that "क्षणेन" skill rests on years of practice. HN is kept.
+- **49:60, grammar:** "उसकी मूल्य" is now "उसका मूल्य".
+- **49:73, accuracy and words:**
+  - Livy says the sentries and dogs failed to notice the Gauls, not that they were asleep, so I corrected that line.
+  - I also replaced "खतरे" and "तुरन्त" with "संकट" and "तत्काल".
+- **49:78, forced link:** the generic orca fact was replaced with the Rempel, Holmes and colleagues 1985 model of trust in close relationships (predictability, dependability, faith). It fits Lakshmana's experience-based trust in Rama.
+- **49:80, finding overstated:**
+  - The writer's description of Cheney and Seyfarth 1989 said the redirected aggression fell on whoever was "nearby and safe". The study's real finding was that vervets attack the relatives of their opponent, so the text was not accurate.
+  - A vervet study by the same authors is already in the corpus (vpml37 121:4), which was too close anyway.
+  - I replaced it with the Marcus-Newhall et al. 2000 meta-analysis of displaced aggression, which I worded generally.
+- **49:83, misattribution:** the Ems telegram was sent by an official of King Wilhelm, not by the king, and Bismarck then edited it. I corrected the text and its closing line.
+- **49:85, repeat:** Hiroo Onoda is already in the corpus, so I replaced it with Kunda's 1990 review of motivated reasoning (Psychological Bulletin). The link now says Rama "has regained" the kingdom ("संप्राप्तराज्यः"). The Balcetis and Dunning 2006 study I first considered is also taken, so I did not use it.
+
+### 49:86 to 49:123 (files nmml115 to nmml116)
+
+- 49:88: Removed "सर्ग 26" from the Nalakubara curse. The writer was unsure of the number, so the note now says only "उत्तरकाण्ड".
+- 49:98: The clause "रथ पर बैठा योद्धा पैदल पर" is not safely in Manu 7.91 to 7.93, so I cut it. The list now holds only prohibitions I can vouch for: hands folded, sitting, asleep, unarmoured, unarmed, a spectator.
+- 49:99: "उस पर ... उसका वध" was ambiguous about whose death Hector means. It now says Hector warns Achilles that Achilles may face the gods' wrath, on the day Paris and Apollo kill Achilles at the Scaean gate.
+- 49:100: The Androcles and lion story (Gellius 5.14) was already published in nmml083 (43:35). I replaced it with the Aesop fable of the lion and the mouse, stated as a tale, and kept `SN`.
+- 49:104: The Malavikagnimitra detail was only about 85% certain, so it failed. I replaced it with the IUCN Red List status of the Ashoka tree (Saraca asoca) as "Vulnerable", with bark collection for the traditional medicine trade named as a threat. The link to the verse's Ashokavatika irony is unchanged.
+- 49:115: The Gita 2.3 rendering used the तुम-imperatives "अपनाओ" and "खड़े हो". It now uses third-person forms ("न अपनाएँ", "उठ खड़े हों"). I also softened the claim about "आँसू पोंछना नहीं".
+- 49:119: The Larrey flying-ambulance note repeated the same person as a published note (chandogya 10:4, Larrey's triage by need). It also carried an unsupported line about "asking first". I replaced it with Ashoka's Rock Edict II, which provides medical treatment for both humans and animals, and a fit for a wounded bird.
+- 49:121: Dropped the "Lanka" clause, which I could not vouch for in Kishkindha sarga 41. The note keeps the Vindhya, Narmada, Godavari and Krishnaveni markers and adds "दक्षिणी समुद्र तक के चिह्न". I also added one sentence to bring the note to 150 words.
+- 49:122: Changed "एकमात्र प्रत्यक्ष विवरण" to "सबसे प्रत्यक्ष विवरण", because "only" overclaimed.
+
+### 49:124 to 50:24 (files nmml117 to nmml118)
+
+- 49:125: Lilienthal was already used (keys 16:36 and 3:204). Now the New Orleans jazz funeral (slow dirge to the grave, lively music on the way back), with SN.
+- 49:126: the Ain Mallaha dog burial duplicates the Bonn-Oberkassel and Burzahom dog-burial notes. Now the votive ibis mummies of Saqqara and Tuna el-Gebel.
+- 50:7: Sophie Germain and Gauss is in vinayapatrika 144:5. Now Samoset walking into Plymouth in March 1621.
+- 50:11: the Sydney Opera House is in viduraniti 2:9. Now Edward VIII's abdication, with his coronation date 12 May 1937 kept by George VI.
+- 50:15: the mimic octopus is in an earlier note, and Joseph and his brothers is in vinayapatrika 63:4. Now Henry V in disguise among his soldiers (Shakespeare, Act 4 Scene 1), with Williams given a glove of crowns.
+- 50:17: Hall's proxemics is in an earlier note (key 7:4). Now the three Japanese bow angles (about 15, 30 and 45 degrees). I also changed the practice line that mentioned "निकटता".
+- 49:137: the writer said the sinan sat on a smooth bronze plate "according to the text". That detail is not in the Lunheng, and "so the compass began with a south-pointer" was speculation. I rewrote it: the spoon's handle points south when it is cast on the ground, and scholars mostly think it was magnetic but disagree.
+- 49:130: the fact now sits only with PK. RK would have read oddly there.
+- 49:136: Calvert is now "among the early" identifiers of Hisarlik, not "the first". I added a turn toward the verse and changed "परतें" to "स्तर".
+- 50:1: "the Spanish never found it" became "it is not mentioned in the Spanish conquerors' accounts".
+- 50:3: "फिल्म" became "चलचित्र".
+- 50:9: the link quoted Lakshmana in the first person ("कहता हूँ"). It is now third person, and I fixed a broken sentence in the fact.
+- 50:10: the closing line was a non sequitur ("इसीलिए ... सबसे पुराना सूत्र"). Rewritten, and "Y-गुणसूत्र" became "वाई-गुणसूत्र".
+- 50:11: the link ended in an ellipsis. It now ends with "।".
+- 50:12: Sacagawea was called the guide. She is now the interpreter, and "निर्णायक" became "बहुत सहायक".
+- 50:13: "global vigilance began" was softened to "got a boost".
+- 50:16: the Granovetter finding was misstated. It is now "among those who found the job through a personal contact, most heard from someone seen only occasionally or rarely".
+- 50:18: Kipling wrote the text at the engineers' request, the ring was originally iron (today usually steel), and the reminder purpose is now "कहा जाता है". The practice label "सार्वजनिक" became "साक्षी".
+- 50:21: the Ur-Nammu prologue is now "according to translations", and the note is trimmed.
+- 50:22: Roger II's decree says "officials and judges", not "scholars". Fixed.
+- 50:23: the English words "क्रॉसबो-त्रिगर" were replaced by "यन्त्र-धनुष (क्रॉसबो) के चालक-पुर्जे". The parts-matching claim is now "अध्ययनों में", and I added PK for Rama cutting the seven trees.
+- Word-list fixes: "तय" to "निश्चित", "रोज" to "प्रतिदिन", "अचानक" to "सहसा".
+
+### 50:25 to 50:62 (files nmml119 to nmml120)
+
+- **50:29** (119): the Ajanta 1819 discovery is already used in brahmasutra 1:1.3.19, so it was the same event. I replaced it with the 1985 Titanic wreck search (Ballard, the towed camera sled Argo, the debris trail found first). It fits the verse where Rama asks Sugriva to search for Sita.
+- **50:36** (119): the link ended "वे आपके पास आएँगे", which mixed quoted and reported speech. It now reads "वे श्रीराम के पास आएँगे".
+- **50:41** (119): the Hampi coracle fact was a forced link to the verse, and the Anegundi crossing is close to an existing note. I replaced it with Moltke's 1869 instructions to commanders: state the aim of an order and leave the method to the subordinate.
+- **50:49** (120): I added "परम्परा से नागार्जुन के नाम से प्रचलित" before 'सुहृल्लेख', because the authorship is traditional.
+- **50:58** (120): the Shatrunjaya fact is already in vinayapatrika 108:5, and the link to the verse was forced. My first replacement, Canossa 1077, was also taken. I used Lee's surrender at Appomattox on 9 April 1865 and rewrote the today line and the practices to fit.
+- **50:59** (120): I was not sure of the year 1011 for the Thanjavur dancers inscription, so I dropped it. The wording is now "राजराज प्रथम के समय का एक लेख".
+- **50:62** (120): the claim that people saw their republic's army together for the first time was unprovable. It now says the army parade tradition is repeated every year.
 
 ## Facts to spot-check
 
@@ -2830,3 +2892,105 @@ Nothing is left unclean, and no verse was too unclear to write an honest note fo
 - 49:45: Sophocles, *Women of Trachis*, 5th century BCE.
 - 49:46: Zimmermann telegram, January 1917, published 1 March 1917.
 - 49:47: Nuremberg Principle IV, ILC 1950.
+
+### 49:48 to 49:85
+
+- 49:57: Wasa Daihachiro, 1686, Sanjusangen-do. The shot counts are about 13,053 arrows fired and about 8,133 reaching the far end, and I wrote them as "over 13,000" and "over 8,000".
+- 49:52: Zheng He's 1405 fleet of over 300 ships and about 28,000 men. The roles and signal flags are from the Ming records.
+- 49:56: Carrhae 53 BCE, with about 10,000 Parthian horsemen and the camel-borne arrow supply, per Plutarch.
+- 49:66: Nieh 2010, Current Biology, the honeybee "stop" head-butt signal.
+- 49:70: the gold-leaf thickness is stated as "about" 0.0001 mm.
+- 49:71: Poincaré, Oscar II prize 1889, with the error found before the final publication.
+- 49:73: Livy 5.47, the Capitoline geese, dated "about" 390 BCE.
+- 49:76: Aubin and Jouventin 1998 on king penguins and the two-voiced call.
+- 49:78: Rempel, Holmes and colleagues 1985, as a summary of the three components only.
+- 49:80: Marcus-Newhall et al. 2000, a general statement of the meta-analysis only.
+- 49:83: the Ems telegram of 13 July 1870, with France declaring war on 19 July.
+- 49:85: Kunda 1990, Psychological Bulletin.
+- 49:72: the Shakuntalam act 4 fawn (ingudi oil, shyamaka grain). Another published note covers act 4's farewell, but a search found no repeat of the fawn.
+
+Nothing is left unclean.
+
+### 49:86 to 49:123
+
+- 49:98: Manusmriti 7.91 to 7.93 as the numbering of the prohibitions.
+- 49:104: IUCN "Vulnerable" for Saraca asoca; I am confident but not certain.
+- 49:119: Ashoka Rock Edict II, medical treatment for humans and animals, herbs imported and planted, wells and trees along roads.
+- 49:88: Nalakubara's curse (head splitting in seven) is in the Uttarakanda.
+- 49:109: Kishkindha sarga 6, Lakshmana recognises only the anklets.
+- 49:121: Kishkindha sarga 41, the southern region and the four named landmarks.
+- 49:93: Karna silencing Vikarna in the Sabha Parva.
+- 49:106: Richard III 2.3, the cloaks line.
+- 49:108: Comus performed at Ludlow in 1634.
+- 49:117: Coe's sentence of about 14,000 words.
+- 49:118: Hobson found the record in 1859, with entries from 1847 and 1848.
+- 49:122: Scott's last entry 29 March 1912; the tent found in November 1912.
+- 49:97, 49:99, 49:102, 49:105, 49:111 to 49:114, 49:116, 49:120: the Iliad line numbers, Apollodorus Epitome 1.8, Apollodorus 2.4.1, Apollodorus 2.5.3 with Pindar Olympian 3, 2 Samuel 19, Ecclesiastes 4.9 and 4.10, Seneca Letter 63, Cicero Laelius 22, Richard II 2.1.
+
+### 49:124 to 50:24
+
+- 49:124: the egg tooth falls off a few days after hatching.
+- 49:125: the New Orleans jazz funeral (slow dirge out, lively tunes back, onlookers join).
+- 49:126: millions of ibis mummies at Saqqara and Tuna el-Gebel, in pottery jars or coffins, linked to Thoth.
+- 49:127: Peekskill, 9 October 1992, a stone of more than 12 kg hit a parked car, filmed by many cameras.
+- 49:128: Geoffroy Saint-Hilaire, 1832, coined "teratology".
+- 49:129: Swammerdam, 1669.
+- 49:130: Hansen, Bergen, 1873, "considered the first bacterium tied to a human disease".
+- 49:131: Hardy and Littlewood from 1911, about 35 years and about 100 papers; Harald Bohr's account of their unwritten rules (paraphrased).
+- 49:132: Tabula Peutingeriana, over 6 m long and about 34 cm high, named after Konrad Peutinger of Augsburg, India at the eastern end.
+- 49:133: the 1850 storm at Skaill Bay, Skara Brae about 5,000 years old.
+- 49:134: Caroline Herschel found 8 comets and received the RAS gold medal in 1828.
+- 49:135: Odyssey 14.58, Eumaeus's gift "small but dear".
+- 49:136: nine main layers at Hisarlik, and Calvert bought part of the mound and made trial digs before Schliemann.
+- 49:137: Wang Chong's Lunheng (1st century CE) mentions the sinan as a spoon whose handle points south.
+- 50:1: Bingham 1911, a local farmer as guide, Machu Picchu at about 2,400 m, 15th-century Inca, not mentioned in Spanish accounts.
+- 50:2: Joseph Bell (1837 to 1911), Conan Doyle as his outpatient clerk in 1877.
+- 50:3: the 1951 Princeton v Dartmouth game, the 1954 Hastorf and Cantril result.
+- 50:4: Mauthner, 1859, called Austrian.
+- 50:5: five Lunar Orbiters in 1966 and 1967, used to choose Apollo sites.
+- 50:6: Barking Creek, 6 September 1939, two Hurricanes lost and one pilot killed. The line that friend-or-foe development "became faster" afterwards is the softest claim.
+- 50:7: Samoset, March 1621, English learned from Maine fishermen, brought Squanto a few days later, and Massasoit as Wampanoag leader.
+- 50:8: Hebert 2003, barcode of about 650 letters.
+- 50:9: Balakanda sarga 1, Narada's summary in about 100 shlokas.
+- 50:10: Sykes and Irven 2000, about half of Sykes men share one Y-chromosome type.
+- 50:11: Edward VIII abdicated in December 1936, and his coronation date, 12 May 1937, was kept for George VI.
+- 50:12: Lewis and Clark wintered near the Mandan in 1804 to 1805, and Sacagawea travelled with her infant as interpreter.
+- 50:13: Urbani in Hanoi in February 2003, died 29 March 2003.
+- 50:14: Weed 1968, the four SOAP parts.
+- 50:15: Henry V Act 4 Scene 1 disguise, and the glove filled with crowns at the end of the play. The glove-and-crowns detail is from memory, so verify it.
+- 50:16: Granovetter 1973, the Newton survey, and the occasionally-or-rarely-seen contact finding.
+- 50:17: Japanese bow angles of about 15, 30 and 45 degrees.
+- 50:18: Kipling's 1922 text for the engineers' ritual, iron ring on the little finger of the working hand.
+- 50:19: Wilkinson 1984, about three nights as the fasting limit.
+- 50:20: Lanchester's square law, 1914.
+- 50:21: Ur-Nammu code, about 2100 BCE, prologue wording.
+- 50:22: Roger II of Sicily, 1140 decree requiring examination of physicians by officials and judges.
+- 50:23: standardised, interchangeable bronze crossbow-trigger parts at the Qin tomb complex.
+- 50:24: Mortensen, 1899, zinc rings on starlings, Denmark. "तिलियर" is used for starling, as in an existing corpus note.
+
+### 50:25 to 50:62
+
+- 50:25: Bloch's Basarh dig of 1903-04 and the seal of Dhruvasvamini, queen of Chandragupta II.
+- 50:27: Chand Bibi's defence of Ahmadnagar in 1595. The wording on her role (widow of the Bijapur ruler, guardian of the child heir) is correct as far as I know.
+- 50:29: the Titanic wreck was found on 1 September 1985 by Ballard's team. The details on the Argo sled and the debris trail being seen first are from memory.
+- 50:30: Siddi Jauhar's siege of Panhala and the Ghod Khind stand in 1660.
+- 50:31: the Cochin Jewish copper plates, about 1000 CE.
+- 50:36: the Treaty of Mangalore, 11 March 1784.
+- 50:37: Song records of Chola embassies in 1015 and 1033.
+- 50:40: Article 25, Explanation I (the kirpan).
+- 50:41: Moltke's 1869 instructions to commanders.
+- 50:42: Nadir Shah at Karnal in 1739.
+- 50:43 and 50:51: Kural 101 and Kural 110.
+- 50:45: the Zafarnama of 1705.
+- 50:46: the Treaty of Amritsar, 25 April 1809.
+- 50:47: the premiere of Raja Harishchandra on 3 May 1913.
+- 50:49: the fifth-century Chinese translation of the Suhrllekha, about 85% sure, and "a little over a hundred verses".
+- 50:52: the Dalai Lama crossed the border on 31 March 1959 and reached Tezpur on 18 April.
+- 50:55: Luna Vasahi at Dilwara, about 1230.
+- 50:56: the attack on Gandhi on 10 February 1908.
+- 50:57: the Treaty of Salbai, 17 May 1782, and the roughly 20 years without direct war after it.
+- 50:58: Lee's surrender at Appomattox on 9 April 1865, with the horses and mules and the rations.
+- 50:60: the missions of Moggaliputta Tissa as told in Buddhist tradition.
+- 50:61: the Tashkent Declaration of 10 January 1966.
+- 50:62: the first Republic Day on 26 January 1950, with the Irwin Stadium and Sukarno as chief guest.
+- Notes 50:28, 50:34, 50:38 and 50:53 are worded as local belief or tradition, with PK or HN where they apply.
