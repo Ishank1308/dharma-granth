@@ -145,7 +145,7 @@ const CURATED = {
   naradabhaktisutra: list('lotus'),
   shandilyabhaktisutra: range(1, 3, 'lotus'),
   nityakarmakriya: list('dawn', 'yajna', 'temple', 'temple', 'dawn'),
-  kalkipuran: list('storm', 'storm', 'dawn'),
+  kalkipuran: { 1: 'storm', 17: 'lanka', 34: 'ganga', 35: 'dawn' },
   varahapuran: list('ocean', 'ashram', 'lotus'),
   brahmavaivartapuran: list('cosmos', 'devi', 'kailash', 'vrindavan'),
   padmapuran: list('cosmos', 'lotus', 'ganga', 'stars', 'kailash', 'temple', 'kailash', 'lotus'),
