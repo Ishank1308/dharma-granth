@@ -421,8 +421,10 @@ export function VerseCard({
   const lessonIsHi = meaning.lessonIsHi || isMostlyDevanagari(lesson);
   // The अर्थ slot is always there for each language the reader shows; a meaning not written yet says so.
   const state = meaningState(v);
-  const showHindi = layers.hindi;
-  const showEnglish = layers.english;
+  // A side whose translation is not published is left out when the other side has text, so a
+  // verse does not carry a "not yet available" box beside its Hindi on every card.
+  const showHindi = layers.hindi && !(state.hi === 'pending' && layers.english && state.en === 'text');
+  const showEnglish = layers.english && !(state.en === 'pending' && layers.hindi && state.hi === 'text');
   const bothPending = showHindi && showEnglish && state.hi === 'pending' && state.en === 'pending';
 
   const modernParsed = useMemo(() => (lesson ? parseModernContext(lesson) : null), [lesson]);

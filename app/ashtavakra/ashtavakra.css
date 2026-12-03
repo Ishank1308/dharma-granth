@@ -204,6 +204,20 @@
   width: 100%;
   height: 100%;
 }
+/* Keep the artwork off the text: the hero and chapter headings sit on the
+   left, so the picture fades in from the middle and the chapter-1 mirror
+   stays faint behind the facts on the right. */
+@media (min-width: 641px) {
+  .ash-hero-env .ash-parallax {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0 50%, #000 82%);
+    mask-image: linear-gradient(90deg, transparent 0 50%, #000 82%);
+  }
+  .ash-mirror-env {
+    opacity: 0.38;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0 45%, #000 85%);
+    mask-image: linear-gradient(90deg, transparent 0 45%, #000 85%);
+  }
+}
 
 /* floating points: few, small, behind content, offscreen-safe */
 .ash-dust {

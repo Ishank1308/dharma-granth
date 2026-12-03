@@ -297,7 +297,7 @@ export default async function MantraDetailPage({ params }: PageProps) {
 
           <Link
             href="/mantras/"
-            className="text-xs sm:text-sm font-bold text-saffron-800 dark:text-saffron-300 underline underline-offset-2"
+            className="inline-flex min-h-11 items-center text-xs sm:text-sm font-bold text-saffron-800 dark:text-saffron-300 underline underline-offset-2"
           >
             All Mantras (सम्पूर्ण मन्त्र संग्रह)
           </Link>

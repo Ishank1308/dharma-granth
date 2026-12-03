@@ -57,7 +57,7 @@ export default function TimelinesPage() {
         <div className="relative mx-auto max-w-wide px-6">
           <PageCover photo="stepwell" />
           <FadeUp>
-            <p className="mb-4 inline-flex flex-wrap items-center gap-1 rounded-full border border-saffron-500/25 bg-saffron-500/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-saffron-800 dark:text-saffron-300">
+            <p className="mb-4 inline-block rounded-full border border-saffron-500/25 bg-saffron-500/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-saffron-800 dark:text-saffron-300">
               <span data-bi="en">Scriptural Timelines</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">कालरेखा — शास्त्रीय कालखंड</span><span data-bi="sep">)</span>
             </p>
             <h1 className="mb-4 font-serif text-4xl font-bold text-dharma-text sm:text-5xl">

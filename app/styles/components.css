@@ -1082,3 +1082,51 @@ html[data-ui-lang='english'] [data-bi='en-only'] {
   .quiet-switch { border: 1px solid CanvasText; }
   .quiet-switch.is-on { background: Highlight; }
 }
+
+/* Breadcrumb links on touch screens: at least 32px tall so a thumb can hit "Home" or the
+   section name (the shared <Breadcrumbs /> already uses 44px). */
+@media (pointer: coarse) {
+  nav[aria-label='Breadcrumb'] a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2rem;
+  }
+}
+
+/* Reader side rails (ReaderSideRails): the margins beside the chapter reader on a wide screen
+   hold the chapter at a glance (left) and the coming festivals (right). They live inside the
+   reading column's box, so they scroll with the chapter and never cover the footer. The right
+   rail stops short of the floating verse tools (about 7rem from the window edge). */
+.reader-side { display: none; }
+@media (min-width: 1360px) {
+  .reader-side {
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: min(17rem, calc((100vw - 48rem) / 2 - 8.25rem));
+  }
+  .reader-side-left { right: 100%; margin-right: 1.25rem; }
+  .reader-side-right { left: 100%; margin-left: 1.25rem; }
+  /* On a short laptop screen the rail scrolls on its own rather than running off the bottom. */
+  .reader-side-sticky { position: sticky; top: 8.5rem; max-height: calc(100vh - 9.5rem); overflow-y: auto; scrollbar-width: none; }
+  .reader-side-sticky::-webkit-scrollbar { display: none; }
+}
+.reader-side-card {
+  border-radius: var(--radius-card, 1rem);
+  border: 1px solid color-mix(in srgb, var(--dharma-border, #e7d9c3) 80%, transparent);
+  background: color-mix(in srgb, var(--dharma-card, #fffaf2) 72%, transparent);
+  padding: 0.875rem 1rem;
+}
+.reader-side-heading {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--dharma-text, inherit);
+}
+.reader-side-sub {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--dharma-muted, inherit);
+}

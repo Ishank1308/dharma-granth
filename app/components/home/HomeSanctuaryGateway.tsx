@@ -7,7 +7,7 @@ import { HomeSadhanaPulse } from './HomeSadhanaPulse';
 
 export function HomeSanctuaryGateway() {
   return (
-    <section aria-labelledby="home-sanctuary-heading" className="mx-auto max-w-content px-gutter pb-14 sm:pb-20">
+    <section aria-labelledby="home-sanctuary-heading" className="mx-auto max-w-content px-gutter pb-10 sm:pb-12">
       <SectionTitle
         id="home-sanctuary-heading"
         size="title-1"
