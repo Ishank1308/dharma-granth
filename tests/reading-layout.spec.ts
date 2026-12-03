@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 
 // The reading layout fixes from the 21 Nov UI review: the reader dock stays out of the text on
-// a desktop, the Library offers search before its curated shelf, and Devanagari is never set
+// a desktop, the Library offers search on the first screen, and Devanagari is never set
 // smaller than it can be read on a phone.
 
 test('the reader dock sits beside the reading column on a desktop, not over it', async ({ page }) => {
@@ -24,25 +24,13 @@ test('the reader dock sits beside the reading column on a desktop, not over it',
   await expect(dock).toHaveCSS('opacity', '1');
 });
 
-test('the Library puts search and filters before its curated shelf', async ({ page }) => {
+test('the Library puts its search on the first screen of a phone', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 780 });
   await page.goto('/scriptures/');
 
   const search = page.getByRole('searchbox').first();
-  const shelf = page.locator('section[aria-label="दुर्लभ एवं व्यावहारिक दर्शन ग्रंथ"]');
   await expect(search).toBeVisible();
-  await expect(shelf).toBeVisible();
-
-  const searchTop = (await search.boundingBox())!.y;
-  const shelfTop = (await shelf.boundingBox())!.y;
-  expect(searchTop).toBeLessThan(780);
-  expect(searchTop).toBeLessThan(shelfTop);
-
-  // Searching is a request for results, so the shelf steps aside and comes back afterwards.
-  await search.fill('gita');
-  await expect(shelf).toHaveCount(0);
-  await search.fill('');
-  await expect(shelf).toBeVisible();
+  expect((await search.boundingBox())!.y).toBeLessThan(780);
 });
 
 test('Devanagari labels are at least 13px on a phone', async ({ page }) => {

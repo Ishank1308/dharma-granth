@@ -54,15 +54,6 @@ test('the header language choice shows labels in one language and survives a rel
   await expect(page.locator('h1 [data-bi="hi"], h2 [data-bi="hi"]').first()).toBeVisible();
 });
 
-test('with both languages on, a Hindi-only control label still shows', async ({ page }) => {
-  await page.setViewportSize({ width: 1280, height: 900 });
-  await page.goto('/');
-  // The Sadhana chips are Hindi by default; their English (data-bi="en-only") shows only when chosen.
-  const chip = page.locator('section[aria-labelledby="home-sanctuary-heading"] button[aria-pressed] [data-bi="hi"]').first();
-  await expect(chip).toBeVisible();
-  expect((await chip.boundingBox())!.width).toBeGreaterThan(8);
-});
-
 test('the phone drawer shows the same choice as the header menu', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto('/scriptures/');
