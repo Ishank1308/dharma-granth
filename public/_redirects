@@ -156,3 +156,5 @@
 # Removed 2026-12-03: the private journal page. Old links land on the practice page.
 /practice/journal /practice/ 301
 /practice/journal/ /practice/ 301
+# Removed 2026-12-03: the verse-of-the-day embed widget. Old widget links land on the daily verse page.
+/embed/* /daily-verse/ 301

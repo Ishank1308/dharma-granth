@@ -305,9 +305,6 @@
   "app/dictionary/[id]/page.tsx": {
     "text size": 2
   },
-  "app/embed/verse-of-the-day/EmbedCard.tsx": {
-    "text size": 2
-  },
   "app/festivals/FestivalsOpening.tsx": {
     "text size": 1
   },
