@@ -1,0 +1,697 @@
+# Matsya Purana व्याख्या, part B: review note (cumulative, 03 Dec 2026 01:19 UTC)
+
+## Status
+
+- **Main list (all.json): 923 entries, 136:16 to 149:16**, in reading order, covering chapters 100 to 149 (chapters 7 to 99 and 150 to 176 are written in other threads). Confidence: 889 high, 34 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Second list (all-sense.json): 220 entries, 7:15 to 176:14.** These verses (chapters 7 to 176) carry only an English OCR placeholder `commentary: "Sense: ..."` and no व्याख्या. Confidence: 218 high, 2 low.
+- Only keys with no व्याख्या on current master are included; master's own entries are never overwritten.
+- **Model.** Written by Sonnet writers and checked by a separate Sonnet verifier for every verse (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"). Every entry carries `"model": "claude-sonnet"`. Published without a later recheck, as chosen.
+
+## Batches handed over
+
+- **Batch 1** (main list, files mbv000-015): 240 entries, 100:2 to 106:50 (vrata chapters 100-102, Prayaga mahatmya 103-106). Written by Sonnet, verified by a separate Sonnet verifier; 240 high. Handed over 02 Dec 21:50 UTC.
+- **Batch 2** (main list, files mbv016-031): 240 entries, 106:51 to 114:39 (end of Prayaga mahatmya, start of bhuvanakosha). Written by Sonnet, verified by a separate Sonnet verifier; 236 high, 4 low (corrupt or verbless Sanskrit). Handed over 02 Dec 22:12 UTC.
+- **Batch 3** (main list, files mbv032-047): 240 entries, 114:40 to 120:17 (bhuvanakosha, Pururava's tapas on the Himalaya). Written by Sonnet, verified by a separate Sonnet verifier; 238 high, 2 low. Also in this handover: English loanwords (फोन, मोबाइल) replaced by दूरभाष in batch 2 entries of mbv019 (108:25-109:7). Handed over 02 Dec 22:29 UTC.
+- **Batch 4** (main list, files mbv048-063): 240 entries, 120:18 to 123:34 (Pururava's boon, Kailasa and the Ganga's descent, the dvipas). Written by Sonnet, verified by a separate Sonnet verifier; 233 high, 7 low. Printed Hindi in chapters 122-123 belongs to another passage and was not followed. Handed over 02 Dec 22:46 UTC.
+- **Batch 5** (main list, files mbv064-079): 240 entries, 123:35 to 126:42 (dvipas, tattvas, the sun's course and chariot). Written by Sonnet, verified by a separate Sonnet verifier; 237 high, 3 low. Also: Urdu words यानी and नक्शा replaced with अर्थात् and मानचित्र in 52 entries of batches 2-5 (fixed_keys_urdu.txt). Handed over 02 Dec 23:07 UTC.
+- **Batch 6** (main list, files mbv080-095): 240 entries, 126:43 to 131:36 (the moon and planets, Dhruva and the Shishumara, the start of the Tripura story). Written by Sonnet, verified by a separate Sonnet verifier; 237 high, 3 low. Handed over 02 Dec 23:28 UTC.
+- **Batch 7** (main list, files mbv096-111): 240 entries, 131:37 to 136:15 (Tripura: the gods' appeal, the cosmic chariot, the siege begins). Written by Sonnet, verified by a separate Sonnet verifier; 234 high, 6 low. Handed over 02 Dec 23:49 UTC.
+- **Batch 8** (main list, files mbv112-127): 240 entries, 136:16 to 140:48 (Tripura: the battle, the burning, the aftermath). Written by Sonnet, verified by a separate Sonnet verifier (re-run after a container restart); 234 high, 6 low. Handed over 03 Dec 00:11 UTC.
+- **Batch 9** (main list, files mbv128-143): 240 entries, 140:49 to 143:41 (end of Tripura, pitris and the moon's phases, yugas and manvantaras, the start of King Vasu's story). Written by Sonnet, verified by a separate Sonnet verifier; 223 high, 17 low (technical tithi and calendar verses with obscure Sanskrit). Handed over 03 Dec 00:34 UTC.
+- **Batch 10** (main list, files mbv144-159): 240 entries, 143:42 to 146:15 (Kali yuga and the Pramati prophecy, the new Krita age, body measures, the rishi lineages, the start of the Vajranga story). Written by Sonnet, verified by a separate Sonnet verifier; 230 high, 10 low. Varna-decline and prophecy verses carry VARNA/HINSA caveats with a plain statement that no ranking or violence is endorsed. Handed over 03 Dec 00:53 UTC.
+- **Sense batch 1** (second list, files mbsv002-014): 190 entries, 49:8 to 176:14 in reading order (verses whose only commentary was an English 'Sense:' OCR line). Written by Sonnet, verified by a separate Sonnet verifier; 188 high, 2 low. The first 30 Sense verses (mbsv000-001) follow with the last main batch. Handed over 03 Dec 01:14 UTC.
+- **Batch 11, final main batch** (main list, files mbv160-173): 203 entries, 146:16 to 149:16 (Vajranga's tapas, Taraka's boon and the war on the gods). Written by Sonnet, verified by a separate Sonnet verifier (re-run after a container restart); 202 high, 1 low. The main list of part B is complete. Handed over 03 Dec 01:18 UTC.
+- **Sense batch 2** (second list, files mbsv000-001): 30 entries, 7:15 to 47:135. Written by Sonnet, verified by a separate Sonnet verifier; 30 high. The second list is complete (220). Handed over 03 Dec 01:19 UTC.
+
+
+## How checked
+
+- **Drafting.** Writers worked from one brief (voice of docs/vyakhya-guide.md, 170 to 290 words, plain sense early, three movements, the Warmth rule for the closing practice).
+- **Independent verification.** A second set of readers, who did not write the drafts, compared every entry with the Sanskrit: speaker (none invented); meaning (subject, names, numbers, negations); quoted key words really in the verse and correctly glossed; no invented events, names or etymologies; outside story details marked as the well-known story; warm, open closing; sensitive content carrying its caveat. Their reports are in reports.txt.
+- **Mechanical checks on every file after verification:** keys match the verse list exactly; 170 to 290 words without caveats; no nukta letters other than ड़ and ढ़; no first person or तुम outside quotations; no repeated openings or sentences inside a file; loan-word list; `scripts/check-hindi-register.mjs` reports `sentences to fix 0`.
+- **Not done:** review by a human Sanskrit reader. The lists below say where to look first.
+
+## Data facts about the source (not fixed here)
+
+- From chapter 100 on, only about 243 of 4,638 verses have printed Hindi; the rest are Sanskrit only, so the व्याख्या works directly from the Sanskrit.
+- The data rarely carries speaker lines (उवाच); the व्याख्या names a speaker only when the verse or its chapter makes it certain.
+- Praise of giving up the body at a tirtha (Prayaga chapters) carries the standing PRANA caveat.
+
+# Main list (all.json)
+
+## Standing caveats and where they are used
+
+- **HINSA**, 240 entries: 136:19, 136:20, 136:26, 136:27, 136:28, 136:30, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:39, 136:40, 136:41, 136:42, 136:43, 136:44, 136:45, 136:46, 136:47, 136:49, 136:50, 136:52, 136:53, 136:54, 136:55, 136:56, 136:57, 136:58, 136:59, 136:60, 136:61, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 137:1, 137:2, 137:3, 137:4, 137:5, 137:6, 137:7, 137:21, 137:27, 137:28, 137:29, 137:30, 137:31, 137:32, 137:33, 137:34, 137:35, 137:36, 138:1, 138:2, 138:3, 138:4, 138:5, 138:6, 138:7, 138:8, 138:9, 138:10, 138:11, 138:12, 138:13, 138:14, 138:15, 138:16, 138:17, 138:18, 138:19, 138:20, 138:21, 138:22, 138:23, 138:24, 138:25, 138:26, 138:27, 138:28, 138:29, 138:30, 138:31, 138:32, 138:33, 138:34, 138:35, 138:36, 138:37, 138:38, 138:39, 138:40, 138:43, 138:44, 138:45, 138:46, 138:54, 138:55, 139:1, 139:4, 139:5, 139:7, 139:11, 139:45, 140:5, 140:6, 140:7, 140:8, 140:9, 140:10, 140:11, 140:12, 140:13, 140:14, 140:15, 140:16, 140:17, 140:18, 140:19, 140:20, 140:21, 140:22, 140:23, 140:24, 140:25, 140:26, 140:27, 140:29, 140:30, 140:31, 140:32, 140:33, 140:34, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:45, 140:46, 140:47, 140:49, 140:50, 140:51, 140:52, 140:53, 140:54, 140:55, 140:56, 140:57, 140:58, 140:59, 140:60, 140:61, 140:62, 140:63, 140:64, 140:65, 140:66, 140:67, 140:68, 140:69, 140:70, 140:71, 140:72, 140:73, 140:74, 140:75, 140:77, 140:78, 140:84, 144:43, 144:44, 144:53, 144:54, 144:55, 144:56, 144:57, 144:58, 144:59, 144:61, 144:62, 144:63, 144:64, 146:1, 146:7, 146:11, 146:14, 146:24, 146:26, 146:33, 146:45, 146:46, 146:47, 146:77, 147:18, 148:3, 148:19, 148:20, 148:23, 148:37, 148:43, 148:44, 148:45, 148:46, 148:49, 148:51, 148:54, 148:59, 148:71, 148:72, 148:77, 148:78, 148:79, 148:99, 149:1, 149:3, 149:4, 149:5, 149:6, 149:7, 149:8, 149:9, 149:10, 149:11, 149:12, 149:13, 149:14, 149:15, 149:16
+- **PHAL**, 17 entries: 140:85, 140:86, 140:87, 141:63, 141:64, 141:72, 141:75, 141:76, 141:77, 141:78, 141:80, 141:82, 143:29, 143:31, 143:39, 146:12, 147:7
+- **VARNA**, 36 entries: 142:42, 142:50, 142:52, 142:53, 142:55, 142:74, 144:4, 144:6, 144:26, 144:36, 144:38, 144:39, 144:40, 144:42, 144:43, 144:53, 144:54, 144:56, 144:57, 144:58, 144:73, 144:77, 144:78, 144:94, 144:96, 145:21, 145:22, 145:31, 145:33, 145:36, 145:40, 145:51, 145:56, 145:115, 145:116, 145:117
+- **STRI**, 4 entries: 139:37, 140:61, 142:63, 145:30
+- **NARAK**, 7 entries: 141:68, 141:69, 141:70, 141:71, 141:73, 141:74, 141:83
+- **SPARSH**, 1 entries: 144:39
+- **MAMSA**, 9 entries: 143:9, 143:12, 143:13, 143:16, 143:20, 143:21, 143:29, 145:18, 145:43
+- **PRANA**, 3 entries: 147:2, 147:14, 148:12
+
+## Low confidence (read these first)
+
+- 137:17: Second half of the Sanskrit (वृतं बुधैः) is unclear or corrupt; sense given with caution.
+- 137:34: Violence; Sanskrit grammar of the second half is ambiguous (who attacks whom); caveat added.
+- 138:38: Sanskrit text is obscure and the grammar of the names unclear; sense approximate; HINSA caveat added.
+- 138:39: Text is corrupt or elliptical (subject unclear); sense approximate; HINSA caveat added.
+- 138:50: Last pada is corrupt ('tarako', 'tapati'); the praise is clear but the end of the sentence is uncertain.
+- 139:32: Second half of the first line ('kamasya banaih sukrtam nidhanam') is unclear; general sense only.
+- 140:62: Sanskrit of the first half is unclear (shayitam, shivaya); only the plea to the fire to leave the house and the beloved is certain.
+- 140:78: The two halves are only loosely connected and the sense of 'amayavarjitam' in this context is unclear; the first half is clear.
+- 140:81: Verse text is garbled (आप्तोर्यामाः, तत्राशक्तं ... तं चैकं पुरमुत्तमम्); only the general sense is certain and the explanation says so.
+- 141:7: Second half unclear (प्रचस्कन्द ततः सोमम् अर्चयित्वा परिश्रमात्); first half certain, explanation says so.
+- 141:9: Technical tithi terms (dvilava, kuhumatra, sinivali) with unclear syntax; only the general sense is certain and the text says so.
+- 141:35: Technical astronomical verse; the terms vyatipata, lekha and yugantara are unclear here, so the sense is uncertain.
+- 141:36: Technical astronomical verse; who the two (tau) are and the limit pratipadyavat are unclear, so only a literal sense is given.
+- 141:45: Corrupt or tangled Sanskrit; the daytime and night parts do not connect clearly, so only a literal sense is given.
+- 141:53: First compound (candra-bhu-surya-vyatipata) is unclear in the printed Sanskrit; the sense is a tentative reading.
+- 141:54: Sanskrit appears corrupt in the second half (samuddho, arkanirmandale); the reading of the time-units is tentative.
+- 141:61: Sanskrit is syntactically corrupt (accusative vyavasthitan with no governing verb); the sense is tentative.
+- 141:82: The word aila and the summary-style Sanskrit are unclear, so the sense is tentative; PHAL caveat added.
+- 142:34: Numeral 'forty thousand' sits oddly beside 'hundreds of thousands' in the previous verse; text may be corrupt.
+- 142:44: Verse has no stated subject or verb ('तेन' unresolved, words run together); the sense cannot be fixed with certainty.
+- 143:10: Sanskrit is compressed; the part about 'kalyadishu' is uncertain, only the general sense is given.
+- 143:14: Last word 'trivargaparimoshitaih' is unclear (possible slip); only the general sense is given and the report says so.
+- 143:22: Middle of the verse ('tarakadinidarshibhih' and what 'that authority' refers to) is unclear; only the general sense is given.
+- 144:28: Sanskrit is garbled ('धर्मस्य द्वापरस्य तु … पादेन अंशस्तस्यां'); sense is tentative.
+- 144:45: Second half of the verse is unclear in the digitised text; sense not certain. Mentions foeticide.
+- 145:3: Sanskrit measure ('न्यूनं तत्स्याद्द्वयेन च') is obscure; sense given only in general terms.
+- 145:8: Obscure Sanskrit about the eight divine classes and the nine-angula unit; sense given only generally.
+- 145:9: Obscure Sanskrit on the measure of devas and asuras at yuga junctions; sense given only generally.
+- 145:13: Numbers in the second half-verse look corrupt (1042 angulas, object missing); sense uncertain.
+- 145:20: Sanskrit of the second half is garbled (terms run together without clear syntax); the sense of the last line is uncertain.
+- 145:26: The phrase 'maunamurtina' is compressed and its sense is uncertain.
+- 145:84: Sanskrit first half is garbled (दृशपरत्वेन सह); the sense of the maharshi etymology is uncertain.
+- 145:116: Second half-line ('मन्त्रायैश्च बहिष्कृताः') is corrupt or obscure in the text; no sense is given for it. VARNA caveat added.
+- 148:73: Sanskrit of the first half is doubtful (a negative may have dropped out); the explanation says so plainly.
+
+## All other reviewNotes
+
+- 136:18: Opening half of the Sanskrit is compressed (who greets whom is not clear); the main sense, Vidyunmali rises and addresses Maya, is certain.
+- 136:19: Violence: asura war-resolve; HINSA added.
+- 136:20: Violence: asura war-resolve; HINSA added.
+- 136:24: The word 'महानिधि' is not explained in the verse; the link to the pool is only inference.
+- 136:26: Violence: asuras urged to fight; HINSA added.
+- 136:27: Violence: war drum before battle; HINSA added.
+- 136:28: Violence: army rushes to battle; HINSA added.
+- 136:30: Violence: army arms for battle; HINSA added.
+- 136:33: Violence: the hosts of Shiva rush to battle; HINSA added.
+- 136:34: Violence: battle begins; HINSA added.
+- 136:35: Violence: weapons clash; HINSA added.
+- 136:36: Violence: battle imagery; HINSA added.
+- 136:37: Violence: wounded warriors; hell appears only as a simile; HINSA added.
+- 136:38: Violence: severed heads, kept brief; HINSA added.
+- 136:39: Violence: weapons and the fallen; HINSA added.
+- 136:40: Violence: battle; the compound 'युद्धगान्धर्व' has more than one possible reading, the general sense is clear.
+- 136:41: Violence: warriors' taunts; HINSA added.
+- 136:42: Violence: wounded followers of Shiva; HINSA added.
+- 136:43: Violence: asuras slain; HINSA added.
+- 136:44: Violence: bodies thrown into the pool; HINSA added.
+- 136:45: Violence: asuras revived by the pool; HINSA added.
+- 136:46: Battle verse; HINSA caveat added.
+- 136:47: Battle verse; HINSA caveat added.
+- 136:48: The simile in the second half-line (agragraha-samnibhah) is obscure in the printed text; sense taken from context.
+- 136:49: Battle verse; HINSA caveat added.
+- 136:50: Battle verse; HINSA caveat added.
+- 136:51: Omens/battle context; no caveat needed.
+- 136:52: Battle verse; HINSA caveat added.
+- 136:53: Battle verse; HINSA caveat added.
+- 136:54: Battle verse; HINSA caveat added.
+- 136:55: Battle verse; HINSA caveat added.
+- 136:56: Battle verse; HINSA caveat added.
+- 136:57: Battle verse; HINSA caveat added.
+- 136:58: Battle verse; HINSA caveat added.
+- 136:59: Battle verse; HINSA caveat added.
+- 136:60: Battle verse; HINSA caveat added.
+- 136:61: Battle verse; HINSA caveat added.
+- 136:62: Battle verse; HINSA caveat added.
+- 136:63: Battle verse; HINSA caveat added.
+- 136:64: Battle verse; syntax of the long compound is dense, sense taken from context. HINSA caveat added.
+- 136:65: Battle verse; HINSA caveat added.
+- 136:66: Battle verse with blood imagery; HINSA caveat added.
+- 136:67: Battle verse; second-half simile is obscure in the printed text. HINSA caveat added.
+- 136:68: Battle verse; last line's subject is ambiguous in the Sanskrit. HINSA caveat added.
+- 137:1: Starts with a stray page-header ('Matsya-purana 137'), not a colophon; battle context, HINSA caveat added.
+- 137:2: Battle aftermath; HINSA caveat added.
+- 137:3: Battle aftermath; HINSA caveat added.
+- 137:4: Battle aftermath; HINSA caveat added.
+- 137:5: Verse is a participial clause completed in the next verses; battle context; HINSA caveat added.
+- 137:6: Syntax is incomplete (continues in next verse); battle aftermath; HINSA caveat added.
+- 137:7: Battle aftermath; speaker is Maya per the previous verse; HINSA caveat added.
+- 137:12: Simile of a lifeless woman; no statement about women intended.
+- 137:21: Violence: war strategy; caveat added.
+- 137:27: Violence: armed march to battle; caveat added.
+- 137:28: Violence: armed march to battle; caveat added. The epithet 'amarāmaragurum' is slightly irregular but clearly refers to Shiva.
+- 137:29: Violence: war description; caveat added.
+- 137:30: Violence: battle clamour; caveat added.
+- 137:31: Violence: war metaphor of hunting; caveat added. Speaker taken as Shiva from the next verse and from 137:36.
+- 137:32: Violence: god of destruction announces attack; caveat added.
+- 137:33: Violence; compound-heavy text, sense given cautiously.
+- 137:35: Speaker corrected to Shiva addressing Indra (clear from the next verse); battle context, caveat added.
+- 137:36: Violence: Indra advances to attack; caveat added.
+- 138:1: Page header merged into the Sanskrit; battle verse, caveat added.
+- 138:2: War story (march against Tripura); HINSA caveat added.
+- 138:3: War story; HINSA caveat added.
+- 138:4: War story; HINSA caveat added.
+- 138:5: War story; HINSA caveat added.
+- 138:6: War story; HINSA caveat added.
+- 138:7: War story; HINSA caveat added.
+- 138:8: War story; HINSA caveat added.
+- 138:9: War story; HINSA caveat added.
+- 138:10: War story; HINSA caveat added.
+- 138:11: War story; HINSA caveat added.
+- 138:12: War story; direct taunts of warriors; HINSA caveat added.
+- 138:13: War story; battle cries; HINSA caveat added.
+- 138:14: War story; casualties; HINSA caveat added.
+- 138:15: War story; casualties; HINSA caveat added.
+- 138:16: War story; falling dead bodies; HINSA caveat added.
+- 138:17: War story; sea creatures drawn by blood; HINSA caveat added.
+- 138:18: War story; sea creatures; HINSA caveat added.
+- 138:19: War story; HINSA caveat added.
+- 138:20: War story; HINSA caveat added.
+- 138:21: War story; HINSA caveat added.
+- 138:22: War story; HINSA caveat added.
+- 138:23: War story; HINSA caveat added.
+- 138:24: War story; simile of the aged sun on the setting peak; HINSA caveat added.
+- 138:25: War story; HINSA caveat added.
+- 138:26: War story; HINSA caveat added.
+- 138:27: War story; HINSA caveat added.
+- 138:28: War story; destruction of homes; HINSA caveat added.
+- 138:29: War story; grief of residents; HINSA caveat added.
+- 138:30: War story; HINSA caveat added.
+- 138:31: War story; summary verse of the battle; HINSA caveat added.
+- 138:32: Battle description; HINSA caveat added.
+- 138:33: Battle description; HINSA caveat added.
+- 138:34: Battle description; 'sukhena gantum' lacks a negation, sense supplied from context; HINSA caveat added.
+- 138:35: Battle description; 'rirakso' read as 'rirakshu'; HINSA caveat added.
+- 138:36: Battle description; 'chatan' read as 'shatayan'; HINSA caveat added.
+- 138:37: Battle description; HINSA caveat added.
+- 138:40: Shiva's stance in the Tripura battle; HINSA caveat added.
+- 138:41: Etiological detail attached to Shiva's footing.
+- 138:42: Etiological detail (horses' udders, cows' teeth).
+- 138:43: Battle description (Nandi stops Taraka); HINSA caveat added.
+- 138:44: Battle description (Nandi strikes Taraka); HINSA caveat added.
+- 138:45: Battle description (Taraka attacks Nandi); word order is tangled but sense is clear; HINSA caveat added.
+- 138:46: Battle description (Taraka slain); subject of the first half is not named; HINSA caveat added.
+- 138:48: Maya's questions; last pada read as two questions.
+- 138:54: Battle description; HINSA caveat added.
+- 138:55: Battle description (Vidyunmali and Maya clear the ganas); HINSA caveat added.
+- 138:57: Printed 'ditijaih' read as 'divijaih' (gods), following the previous verse; sense certain.
+- 139:1: Sanskrit begins with a chapter heading (Matsya-purana 139), not a closing colophon; battle context; HINSA caveat added.
+- 139:2: First-person speech of Maya is rendered inside quotes; the Upanishad line is cited from Katha 1.3.14.
+- 139:3: Refers to the Tripura legend of the three cities aligning once under Pushya; no violence described.
+- 139:4: Planning for the Tripura battle; HINSA caveat added; kokila cue is as in the verse.
+- 139:5: War planning against Shiva's arrow; HINSA caveat added.
+- 139:7: War planning against Shiva; HINSA caveat added.
+- 139:11: Resolve to slay Rudra; HINSA caveat added.
+- 139:12: Difficult word order in the second half-verse.
+- 139:14: Revelry begins; kept brief and non-graphic.
+- 139:15: Some words look digitisation-corrupted (first half-verse).
+- 139:20: Last line of the verse looks corrupt; sense given in general terms.
+- 139:21: Last line of the verse is corrupt; read through in general terms.
+- 139:22: Revelry of the asuras; kept brief and non-graphic.
+- 139:23: Kama and desire mentioned briefly; 'vinodita' is a hard word.
+- 139:24: Desire imagery; kept non-graphic.
+- 139:27: Romantic scene; kept brief and non-graphic.
+- 139:28: Desire imagery; kept brief and non-graphic.
+- 139:29: Drinking and desire; kept brief.
+- 139:31: Last pada 'punar-viraktah' is slightly uncertain; intimate content kept brief.
+- 139:37: Sensual content in a drunken-revel scene; kept brief and non-graphic; STRI caveat added.
+- 139:41: Syntax of this verse is somewhat complex; sense is clear.
+- 139:45: Foreshadowing of the battle; HINSA caveat added.
+- 140:1: Stray page heading at the start of the Sanskrit text.
+- 140:5: Battle narrative; HINSA caveat added.
+- 140:6: List of weapons; HINSA caveat added.
+- 140:7: Battle verse; HINSA caveat added.
+- 140:8: Battle verse; HINSA caveat added.
+- 140:9: Battle verse; last simile (abalavayava) is brief; HINSA caveat added.
+- 140:10: Battle verse; HINSA caveat added.
+- 140:11: Battle verse; HINSA caveat added.
+- 140:12: Battle verse; HINSA caveat added.
+- 140:13: Battle verse; HINSA caveat added.
+- 140:14: List verse (weapons) continuing into next verse; HINSA caveat added.
+- 140:15: Battle verse; HINSA caveat added.
+- 140:16: Battle verse; HINSA caveat added.
+- 140:17: Battle verse; HINSA caveat added.
+- 140:18: Violence: Tripura war duel begins; caveat added.
+- 140:19: Violence: battle context; caveat added.
+- 140:20: Violence: battle context. The Sanskrit runs Vidyunmali's challenge into the start of a reply; flagged for the editor.
+- 140:21: Violence: battle context; caveat added.
+- 140:22: Violence plus a taunt about 'jati-dosha' (inborn asura nature); explained as not about any human community.
+- 140:23: Violence: battle context; caveat added.
+- 140:24: Violence: heroic boasting in battle; caveat added.
+- 140:25: Violence: battle context; caveat added.
+- 140:26: Violence: battle context, brief; caveat added.
+- 140:27: Violence: battle context; caveat added.
+- 140:29: Violence: battle context; caveat added.
+- 140:30: Violence: battle context; caveat added.
+- 140:31: Violence: battle context; caveat added.
+- 140:32: Violence: battle context; caveat added.
+- 140:33: Violence: battle context; 'vishirah' is not fully specified in the verse and the sage's curse is only an allusion.
+- 140:34: Violence: battle context; caveat added.
+- 140:35: Violence: battle context; the verb 'vinishkramya' looks like a scribal slip for 'vinishkrishya'; sense certain.
+- 140:36: Violence: death of Vidyunmali; caveat added.
+- 140:37: Violence: aftermath of battle; caveat added.
+- 140:38: Violence: battle context; caveat added. Maya as builder of Tripura is from the well-known story, marked as such.
+- 140:39: Violence: casualties in battle, kept brief; caveat added.
+- 140:40: Violence: battle context; caveat added. Identification of the gods follows tradition and the next verse.
+- 140:41: Violence: battle context; caveat added. The grammar of 'nagam tu nagadhipateh shatakṣam' is compressed; read as Indra's elephant.
+- 140:42: Violence: battle context; 'chakradhara' as Vishnu is traditional, not explicit in the verse.
+- 140:43: Violence: battle context; caveat added.
+- 140:44: Tripura story; the alignment of the three cities is the well-known tradition, marked as such.
+- 140:45: Violence: the arrow released at Tripura; caveat added.
+- 140:46: Violence: burning of Tripura begins; caveat added.
+- 140:47: Violence: Shiva's remorse after the arrow; caveat added. The reason (Maya as devotee) comes from the next verse.
+- 140:48: Aftermath of the Tripura arrow; Shiva's reply comes in the next verse.
+- 140:49: Violence theme (Tripura burning); HINSA caveat added.
+- 140:51: Fixed: the golden radiance belongs to Nandi (nominative), not to Maya.
+- 140:55: Ambiguity of 'balibhih' (strong ones or offerings) noted in the text; the sense of the verse is unaffected.
+- 140:56: List-like description of the city; the word 'samakhyani' is read as an adjective.
+- 140:58: Incomplete sentence, continues in the next verse.
+- 140:59: Suffering of women in the burning city; kept non-graphic.
+- 140:60: Sensitive: a woman perishes in the fire beside her beloved; not commended (no PRANA constant, since it is a calamity, not praise).
+- 140:61: Violence plus a woman's plea as another's wife; HINSA and STRI caveats added.
+- 140:65: Women fleeing into the sea: described as suffering, not as self-harm; the text says so plainly.
+- 140:75: The sentence is left unfinished and continues in the following verses.
+- 140:77: Statement about Maya's house; the speaker is not named in the verse (the preceding verse is missing from the data), so none is named.
+- 140:79: The questioners are not named in the verse.
+- 140:80: Maya's flight after his house is cursed; Sanskrit is terse but readable.
+- 140:84: Violence: burning of Tripura; HINSA caveat added. The verse does not name the subject of each action.
+- 140:85: Phala-shruti: victory promised for recitation.
+- 140:86: Phala-shruti: merit promised for reciting at shraddha.
+- 140:87: Concluding phala-shruti; mentions the punsavana rite (kept brief).
+- 141:1: Chapter heading ('मत्स्य-पुराण १४१') is merged into the Sanskrit; new chapter begins here.
+- 141:4: List of pitri-ganas; no printed translation.
+- 141:15: Symbolic genealogy of pitris by time units; the printed text repeats ऋतवः for both pitaras and pitamahas, editor may check the reading.
+- 141:16: The verse names four classes but says 'in three ways'; explanation notes this without resolving it.
+- 141:17: Printed text gives यज्वानः for both barhishad and agnishvatta definitions; editor may check.
+- 141:18: List of the five years of the yuga cycle.
+- 141:63: Promise of heaven for sustained practice; PHAL caveat added.
+- 141:64: Statement about ritual offerings for ancestors; PHAL caveat added.
+- 141:66: Mentions those fallen from ashrama duties; presented neutrally.
+- 141:68: Description of suffering of the fallen ancestors; NARAK caveat added.
+- 141:69: Hell/preta imagery; NARAK caveat added.
+- 141:70: Hell names (Shalmali, Vaitarani, Kumbhipaka); NARAK caveat added; Sanskrit has run-together words.
+- 141:71: Hell description (Asipatravana); NARAK caveat added.
+- 141:72: Pinda-offering rite; PHAL caveat added.
+- 141:73: Rebirth in lower forms; NARAK caveat added; the fivefold fall is not specified in the verse.
+- 141:74: Tiryag-yoni theme; NARAK caveat added.
+- 141:75: Shraddha rules; PHAL caveat added.
+- 141:76: Calf-and-mother simile; PHAL caveat added.
+- 141:77: Shraddha authority (Manu, Sanatkumara); PHAL caveat added.
+- 141:78: Pitr day-and-night by fortnights; PHAL caveat added.
+- 141:80: Pitr genealogy (father, grandfather, great-grandfather); PHAL caveat added.
+- 141:83: Summary of parva timings and hell places; NARAK caveat added.
+- 141:84: Closing of the pitri section; 'vairupya' rendered as difference and distortion of forms.
+- 142:1: Chapter heading merged into the verse text; question about the four yugas.
+- 142:3: Last phrase (nimesha-tulya-kala, matra-labdha-akshara) is compressed; only its general sense is given.
+- 142:4: Unit ladder of time: 15 nimesha, 30 kashtha, 30 kala, 30 muhurta.
+- 142:6: Repeats a line from the preceding chapter (141:78); lunar fortnights as the pitris' day and night.
+- 142:7: Figures kept exactly as the Sanskrit gives them and not reconciled with neighbouring verses.
+- 142:8: Figures kept exactly as given (three years and twelve months for a hundred human years); not reconciled.
+- 142:11: Figures kept exactly as given (thirty years a divine month; a hundred years three divine months); not reconciled.
+- 142:13: Seven-rishi year of 3030 human years; the identification with the seven stars is traditional.
+- 142:14: Figure (9090 human years for the Dhruva year) kept exactly as given.
+- 142:15: Figures kept exactly as the Sanskrit gives them (thirty-six thousand and sixty thousand human years for a divine thousand years); not reconciled.
+- 142:19: Sanskrit slip 'tav acchati' read as 'tavacchati'; Krita 4000 years with a 400-year sandhya and sandhyamsha.
+- 142:22: Figures kept exactly as given; the Kali sandhya clause is compressed ('two hundreds and others'), so the numbers are stated literally.
+- 142:23: Total of twelve thousand (divine) years kept as the Sanskrit gives it.
+- 142:24: Krita in human years kept exactly as given (seventeen niyuta and twenty-eight thousand).
+- 142:25: Treta in human years kept exactly as given.
+- 142:26: Dvapara in human years kept exactly as given.
+- 142:27: Kali in human years kept exactly as given (four niyuta and thirty-two thousand); no prophecy in the verse.
+- 142:30: Numerals are given in parts across verses 30-32; check against the standard reckoning.
+- 142:31: Numeral phrasing is compressed; editor should compare with the standard manvantara figure.
+- 142:35: Verse repeats the definition given earlier in the chapter.
+- 142:37: Day-and-night reading of the doubling is the tradition's, not stated in the verse.
+- 142:41: Mention of wife in the context of the agnihotra is kept to the verse's own words.
+- 142:42: Varna-ashrama duties mentioned; VARNA caveat added.
+- 142:43: Sentence is incomplete here and continues in the next verse.
+- 142:46: The word 'प्रमाणेषु' is compressed; the main statement is clear.
+- 142:50: Varna-wise assignment of yajnas; caveat added.
+- 142:52: Varna ordering described; caveat added.
+- 142:53: Varna-ashrama mentioned; caveat added.
+- 142:55: Varna and ashrama arrangement attributed to Brahma; caveat added.
+- 142:57: Mostly a list of divine groups (Yama, Shukla and Jaya gods, the Vishvasrijs) and Indra.
+- 142:63: Lists a wife among the seven royal jewels; caveat added.
+- 142:70: Obscure body-mark terms (parimarjani etc.) are glossed literally only.
+- 142:74: Yuga-dharma and varna-ashrama division; VARNA caveat added.
+- 142:77: Terse technical verse about the sandhya-quarter of Treta; sense stated plainly.
+- 143:1: Chapter heading 'matsya-purana 143' merged into the verse; the rishis' question to Suta.
+- 143:4: Rishis' question merged with Suta's reply-opening in one verse.
+- 143:9: Animal offering in the ashvamedha; MAMSA caveat added.
+- 143:12: Sages object to animal sacrifice; MAMSA caveat added.
+- 143:13: Sages' argument that violence is not dharma; MAMSA caveat added.
+- 143:16: Dispute over animal versus plant offerings; MAMSA caveat added.
+- 143:20: Vasu rules that animals may be offered in yajna; MAMSA caveat added.
+- 143:21: Vasu's claim that yajna is by nature violent; MAMSA caveat added.
+- 143:24: Sages curse Vasu; keep the tone neutral.
+- 143:29: Animal sacrifice: verse argues against violence in yajna; heaven by tapas (phala-shruti); MAMSA and PHAL caveats added.
+- 143:31: Phala-shruti (heaven promised); PHAL caveat added. Verse completes the sentence begun in 143:30.
+- 143:36: Sages leave after the dispute; the verse does not say whose force took dharma away.
+- 143:38: Name list of tapas-siddha kings.
+- 143:39: Phala-shruti (heaven by tapas); PHAL caveat added. Name list.
+- 144:1: The Sanskrit begins with the digitised chapter heading 'मत्स्य-पुराण १४४'; the verse proper opens the account of Dvapara.
+- 144:3: Sanskrit 'धृतिः' read as 'अधृतिः' (missing avagraha), as the list of faults requires.
+- 144:4: Mentions the ruin of varna order, killing and harsh punishment as features of the age, described not commended; varna caveat added.
+- 144:6: Describes mixing of varna and ashrama duties as a mark of the age; varna caveat added; not an endorsement of ranking by birth.
+- 144:21: Verse text has a digitisation slip 'उत्पस्यन्ति'; read as 'उत्पत्स्यन्ति' (future).
+- 144:26: Lists varna-ashrama ruin among the marks of the age; varna caveat added; description of the age, not an endorsement of ranking by birth.
+- 144:29: Pushya (Tishya) is a traditional name of the Kali age.
+- 144:36: Mentions the karma-doshas of vipras as a cause of social fear; text's view of Kali, VARNA caveat added.
+- 144:38: Varna-based description of decline; caveat added.
+- 144:39: Varna and purity restrictions described as marks of the age; caveats added, text of 'mantrayoni' looks uncertain.
+- 144:40: Mentions pashanda, kashayin and kapalika as signs of the age; read neutrally, caveat for varna added.
+- 144:42: Varna and Vedic-study restriction described as a mark of Kali; caveat added.
+- 144:43: Violence against women, children and cows in the Kali prophecy; VARNA and HINSA caveats added.
+- 144:44: Mutual killing in the Kali prophecy; HINSA caveat added.
+- 144:48: Count of 'three by three quarters' is unclear; verse kept general.
+- 144:49: Very terse technical verse on yuga-sandhya portions; exact sense not certain.
+- 144:50: Prophecy of a punisher in Bhrigu line at yuga's end; violence caveat to be read with following verses.
+- 144:51: Manvantara reference (Svayambhuva) looks inconsistent with Kali sandhya; editor should check.
+- 144:53: Slaying of mlecchas in the prophecy; terms read as historical vocabulary; HINSA and VARNA caveats added.
+- 144:54: Slaying of kings and heterodox sects; HINSA and VARNA caveats added.
+- 144:55: Geographic list in the prophecy of slaughter; HINSA caveat added.
+- 144:56: Ethnic and regional list in a prophecy of slaughter; HINSA and VARNA caveats added.
+- 144:57: List of peoples in a prophecy of slaughter; read as ancient geography; HINSA and VARNA caveats added.
+- 144:58: Names tribes and 'thief castes' and speaks of ending shudras; HINSA and VARNA caveats added; editor should read.
+- 144:59: End of the Pramati prophecy; HINSA caveat to be read with the preceding verses.
+- 144:61: Violence: killing of beings at the end of the Kali yuga; HINSA caveat added.
+- 144:62: Violence: devastation of the earth at the yuga's end; HINSA caveat added.
+- 144:63: Army of Pramati; HINSA caveat added; 'siddhi by samadhi' may also be read as the army's death.
+- 144:64: Slaying of kings at the yuga's end; HINSA caveat added; verse is a syntactically incomplete clause.
+- 144:66: The opening word 'स्वाप्रदानाः' looks corrupt; sense read from context.
+- 144:70: Age/stature description in the yuga-end passage; read as the Purana's conventional imagery.
+- 144:73: Varna/ashrama and 'samkara' language; VARNA caveat added.
+- 144:75: Meat-eating in famine at the yuga's end; described as compulsion, not as a rule.
+- 144:77: Varna language ('ekavarna') in the yuga-end description; VARNA caveat added.
+- 144:78: Varna language ('ekavarna', 'shudrībhūta') used as yuga imagery; VARNA caveat added.
+- 144:80: Killing of animals in famine; described as consequence, not as a rule.
+- 144:83: Last clause 'dhana-shuddhi' is read as a statement of effect.
+- 144:86: Pairing and procreation are mentioned only briefly; no graphic detail.
+- 144:87: The comparison with heaven and hell bodies is passing only; no NARAK caveat used.
+- 144:93: Siddhas living unseen is the Purana's tradition, stated as faith.
+- 144:94: Varna terms; caveat added.
+- 144:96: Varnashrama conduct; caveat added.
+- 145:1: Chapter heading text 'मत्स्य-पुराण १४५' is merged into the Sanskrit; verse proper starts after it.
+- 145:11: List of body measures continues into the next verse; this verse's sentence is unfinished.
+- 145:14: The figure of 50 angulas for trees is kept exactly as the text gives it; it looks small, so an editor may wish to compare editions.
+- 145:18: Animal sacrifice context (yajniya animals as offerings to gods); MAMSA caveat added.
+- 145:21: Varna reference; VARNA caveat added.
+- 145:22: Varna/ashrama and heaven promise; VARNA caveat added.
+- 145:30: Wife's role in the household fire rites mentioned; STRI caveat added.
+- 145:31: Varna/ashrama reference; VARNA caveat added.
+- 145:33: Varna/ashrama division mentioned; VARNA caveat added.
+- 145:36: Varna/ashrama reference; VARNA caveat added.
+- 145:38: The word 'loka' in the list of eight practices is kept as the text gives it; its exact sense in the list is not explained.
+- 145:40: Varna/ashrama reference; VARNA caveat added.
+- 145:43: Animal mentioned as one part of yajna; MAMSA caveat added.
+- 145:47: Sexual theme (brahmacharya as a definition of shama); kept brief and non-graphic.
+- 145:49: Mentions 'eight-featured cause' without explanation; rendered cautiously.
+- 145:51: Varna-ashrama as basis of dharma; VARNA caveat added.
+- 145:54: Sanskrit text has a slip ('इकारे' for 'विकारे'); sense read through it.
+- 145:56: Announces chaturvarnya as a topic; VARNA caveat added.
+- 145:63: Sanskrit syntax of the first half is unclear ('तारका ... यदृच्छया'); sense taken from context.
+- 145:71: Sanskrit has 'विटपा' (probably sparks); simile rendered cautiously.
+- 145:78: Sanskrit word अनभिसंधितः is read here as 'unattached'; the digital text may carry a slip.
+- 145:80: Sanskrit has run-together words (ब्राह्मणस्तुततस् read as ब्राह्मणस् ततस्); sense is clear.
+- 145:86: ऋषिक/ऋषीक spellings vary in the text; sense of the grades is clear.
+- 145:95: Name list; includes ऋषि-नाम and a king (वैश्रवण) in the list.
+- 145:98: Name list; ऊर्षः read as और्व; च्यवन also occurs in an earlier list.
+- 145:99: Names of the three verses total nineteen if Vainya and Prithu are counted separately.
+- 145:102: Name list.
+- 145:103: List of Angirasa mantra-seers; the form 'अपस्यौषः' kept as printed.
+- 145:104: List closes with total of 33 Angirasa rishis.
+- 145:107: Names only; 'सिद्ध' read as an epithet of Karnaka (the six of the Atri line are counted in the next verse).
+- 145:109: Printed 'सत्तमः' read as 'सप्तमः' (seventh) from the ordinal sequence and the count of seven in the next verse.
+- 145:111: The last name printed 'माम्बुधिः' kept as in the text.
+- 145:112: 'देवरात' appears in this verse and in the previous one; text kept as printed.
+- 145:115: Varna-wise list of mantra-seers; VARNA caveat added.
+- 145:117: Announces rishi-sons of the three varnas (sons of the earlier 'ऋषीक'); VARNA caveat added.
+- 146:1: Chapter heading 'मत्स्य-पुराण १४६' is merged at the start of the Sanskrit; sages ask Suta about the slaying of Taraka; HINSA caveat added.
+- 146:3: Quoted question of Manu is relayed inside the sages' question.
+- 146:4: 'ब्रह्मसूनुः' and 'महामतिम्' are not named in the verse; speaker and listener left unresolved.
+- 146:5: Asura Taraka drives the gods from their cities.
+- 146:7: Prophecy of Taraka's slaying; HINSA caveat added.
+- 146:8: Shiva and Parvati; union theme kept short and non-graphic.
+- 146:9: Mythic imagery; to be read symbolically.
+- 146:10: Printed 'सरिद्वराम्' read as 'the best of rivers'.
+- 146:11: Slaying of Taraka by the child Guha; HINSA caveat added.
+- 146:12: Sages praise the story as sin-destroying; PHAL caveat added.
+- 146:14: Question about the birth of Guha and the slaying of Taraka; HINSA caveat added.
+- 146:15: Start of Daksha's genealogy leading to Vajranga.
+- 146:20: Printed text has dititja for the gods Indra etc.; read as te 'ditija (sons of Aditi) with a lost initial a; sense certain.
+- 146:21: Printed lokah read in the sense of 'beings/people'; probably a slip.
+- 146:24: Violence: Vishnu and Indra slay the daityas and danavas; HINSA caveat added.
+- 146:26: Violence: boon of a son who will slay Indra in battle; HINSA caveat added.
+- 146:28: Indra's hidden purpose is the well-known story, not stated in this verse; marked as such in the text.
+- 146:31: Sentence continues from the previous verse; phrase hatakantakam kept literal.
+- 146:33: Violence: embryo cut into parts by Indra; HINSA added; Marut birth explained in later verses.
+- 146:44: First person occurs only inside the quoted question of the speaker.
+- 146:45: Violence/vengeance theme; HINSA added; speaker's sentence continues in next verse.
+- 146:46: Violence: Vajranga sent to slay Indra; caveat added.
+- 146:47: Violence: Indra bound by Vajranga; caveat added.
+- 146:50: Brahma's argument that insult equals death; read carefully so it is not taken as endorsement of humiliating anyone.
+- 146:57: Brahma creates a bride for Vajranga; kept non-graphic.
+- 146:59: Austerity described; caveat in prose about not endorsing bodily harm.
+- 146:60: Extreme austerities described; not recommended as practice.
+- 146:62: Fasting austerity mentioned; not recommended as practice.
+- 146:65: Indra torments Varangi; violence described briefly.
+- 146:77: Violence: an angry threat of death against the wrongdoer; caveat added.
+- 147:1: Sanskrit begins with a stray page header 'मत्स्य-पुराण १४७'; verse is Varangi's complaint.
+- 147:2: Self-harm theme: Varangi says she has resolved to give up her life.
+- 147:4: Sanskrit has a digitisation slip 'व्यवस्वेत' (read 'व्यवस्येत').
+- 147:7: Merit-promise language (fruit of a thousand years of fasting); PHAL added.
+- 147:13: Variant of 147:1; the 'ताडिता' there is 'कर्षिता' here.
+- 147:14: Self-harm theme: Varangi resolves to give up her life (retold); sanskrit has slip 'ह्य् अस्माद्'.
+- 147:18: Boon foretells grief of the gods' wives and defeat of the gods; HINSA caveat added; no violence described.
+- 148:1: Printed header fragment 'मत्स्य-पुराण १४८' is merged into the Sanskrit text.
+- 148:3: Violence: asura leader declares war on the gods; caveat added.
+- 148:4: Sentence runs on into the next verse (148:5, not in this list).
+- 148:11: Extreme austerities (fasting, panchagni) in the story; not commended as a practice.
+- 148:12: Self-harm theme: the asura cuts his own flesh into the fire as austerity; caveat added.
+- 148:19: Sanskrit has run-together words (sandhi slips); taraka's war grievance, HINSA added.
+- 148:20: Asura asks to be unkillable and supreme; caveat added.
+- 148:23: Foreshadows slaying of Taraka; caveat added.
+- 148:34: Envy of heaven's pleasures; kept non-graphic.
+- 148:36: Asura's speech mixes valid duties with self-serving aim.
+- 148:37: Violence: Taraka's declaration of war against the gods; HINSA caveat added.
+- 148:41: Long chariot description continues; Indra's vimana as the model.
+- 148:42: List of daitya generals.
+- 148:43: Asura army list; HINSA caveat added.
+- 148:44: Asura army description; HINSA caveat added.
+- 148:45: Banners of the asura army; HINSA caveat added.
+- 148:46: Banners of asura generals; HINSA caveat added.
+- 148:48: Chariot description.
+- 148:49: Chariots of Grasana and Jambha; HINSA caveat added.
+- 148:50: Chariots of daitya generals.
+- 148:51: Chariots of asura generals; the Sanskrit reads मेषस्य where Megha is meant (corrected once); HINSA caveat added.
+- 148:52: Elephants and horses of the asura army.
+- 148:53: Description of Mathana in the march.
+- 148:54: Mathana with noose; HINSA caveat added.
+- 148:55: Shumbha on a ram.
+- 148:56: Description of asura warriors' dress.
+- 148:57: Description of the march.
+- 148:58: Summary of the army's assembly.
+- 148:59: Army marches against the gods; HINSA caveat added.
+- 148:60: Vayu sees the danava army.
+- 148:61: Vayu reports to Indra's assembly.
+- 148:67: Nitishastra statement about the wicked; read as a general observation, not a judgment of any person.
+- 148:68: Verse refers to daitya groups as a bloc; read as a description of their situation, not of any community.
+- 148:69: Advocates danda (force) as the only remaining expedient; cross-reference to the sama-first order in the previous verses.
+- 148:71: Violence/force theme: counsel to meet the wicked with strength; caveat added.
+- 148:72: Force against the wicked; the claim that the wicked never become good is read as Nitishastra rhetoric. Caveat added.
+- 148:77: War preparation against the asuras; caveat added.
+- 148:78: War preparation: weapons and chariots made ready; caveat added.
+- 148:79: War preparation; Yama named commander. Caveat added.
+- 148:80: Descriptive list of the army; no caveat needed.
+- 148:82: Imagery of Yama's fierce form; no caveat needed.
+- 148:84: The lord of the rakshasas is listed among the gods' army; he is not named in the verse, so no name is given.
+- 148:87: List of banners and colours; sense of 'nakaprishtha-shikhanda' is uncertain.
+- 148:88: Rakshasas fighting on the gods' side in this passage.
+- 148:91: Macabre imagery; description only.
+- 148:93: List continues from the Kinnaras of the previous verse; the owner of the silver swan is not named in this verse.
+- 148:97: Sanskrit runs on into the next verse (Indra's banner); the verse gives no reason for the pot emblem.
+- 148:98: Verse is syntactically joined to the previous verse; the final words appear to read 'ahoraga nishacharah'.
+- 148:99: War theme (army of the gods); the meaning of 'koti' (crore or class) is ambiguous in the verse.
+- 148:101: Long compound verse; the printed Sanskrit has a stray fifth-pada fragment; the sense is Indra on Airavata praised by bards.
+- 149:1: Page-heading slip 'matsya-purana 149' merged into the Sanskrit (start of a new chapter); war theme.
+- 149:3: War theme.
+- 149:4: War theme; anger described as the state of mind of the fighters.
+- 149:5: War theme; the sentence is syntactically incomplete and continues in the next verse.
+- 149:6: War theme.
+- 149:7: War theme; weapon list; sentence continues in the next verses.
+- 149:8: War theme; weapon list. Some weapon names (kunapa, shanku) are of uncertain exact form.
+- 149:9: War theme; weapon list; some arrow-names (karni, nalika) are technical and their forms may be corrupt.
+- 149:10: War theme.
+- 149:11: War theme; sentence continues into the next verse.
+- 149:12: War theme; sentence continues into the next verse.
+- 149:13: War theme (aftermath described through a simile).
+- 149:14: War theme; graphic aftermath kept brief. Sanskrit 'shalanibhah' is probably 'shailanibhah' (mountain-like); sense unaffected.
+- 149:15: War theme; graphic aftermath kept brief.
+- 149:16: War theme; the most graphic verse of the batch, kept brief and non-glorifying. Sanskrit 'asrigghardadustara' looks slightly corrupt (probably asragdarda-dustara).
+
+
+# Second list (all-sense.json)
+
+## Standing caveats and where they are used
+
+- **HINSA**, 19 entries: 133:16, 140:28, 148:5, 148:47, 148:94, 149:2, 150:39, 150:70, 150:94, 150:100, 150:131, 150:156, 153:12, 153:60, 158:24, 163:27, 175:6, 175:75, 176:14
+- **PHAL**, 28 entries: 60:1, 60:31, 74:20, 75:13, 82:29, 93:115, 93:118, 93:119, 93:136, 93:138, 101:10, 101:19, 101:24, 101:61, 104:12, 106:11, 106:20, 106:27, 106:29, 106:36, 106:44, 107:1, 108:4, 108:10, 108:15, 108:16, 108:26, 112:8
+- **VARNA**, 6 entries: 18:4, 60:31, 93:113, 114:20, 114:42, 165:5
+- **STRI**, 5 entries: 11:6, 70:10, 70:24, 70:29, 82:29
+- **NARAK**, 1 entries: 141:67
+- **SPARSH**, 1 entries: 18:4
+- **MAMSA**, 2 entries: 15:35, 93:20
+- **PRANA**, 5 entries: 106:11, 106:36, 106:44, 108:10, 108:26
+
+## Low confidence (read these first)
+
+- 154:37: Sanskrit text is visibly corrupt (metre and syntax broken); sense is tentative.
+- 154:151: Rebirth theme; the Sanskrit is very brief and its construction is uncertain, so the sense is tentative.
+
+## All other reviewNotes
+
+- 11:6: Wife's duty toward husband (STRI); Sanjna hands her husband and children to Chhaya.
+- 14:10: Syntax of the verse is loose; sense given generally (the pitrs address the weeping Acchoda).
+- 15:35: Ancient shraddha list includes flesh (MAMSA caveat); the exact creatures meant by 'khadga' and 'loha' are not named in this explanation.
+- 18:4: Impurity rules and varna distinctions (SPARSH, VARNA).
+- 27:11: Quoted insulting speech by Sharmishtha; the verse is a character's anger, not an endorsement.
+- 32:19: Tense quarrel between Devayani and Sharmishtha; word 'asuradharma' used in the verse's own terms.
+- 38:4: Last pada is compact; its sense (the good speak against the wicked and do not follow them) is stated plainly.
+- 44:37: Vidarbha lineage; Sanskrit has small digitisation slips ('शरान्' for 'शूरान्', 'पुत्रा' for 'पुत्रः'), the sense is clear.
+- 49:8: Genealogy; name Amurtarayas looks slightly corrupt in the digital text.
+- 53:34: Purana-list verse; sense follows the next verse's naming of Brahmavaivarta.
+- 55:14: Nakshatra-wise limb-worship list; pairing of crown and ears with Magha reads loosely, editor to confirm.
+- 60:1: Page-header text merged into the verse; vrata introduction with PHAL caveat.
+- 60:31: Vrata dana verse; PHAL and VARNA caveats (gift to a Brahmin as the text says); the object (bed) is inferred from the vrata's name.
+- 61:2: Speakers not named in the data; the question is addressed to a Purasudana (destroyer of the cities).
+- 61:33: Nimi-Vasishtha mutual curse; context from neighbouring verses; sentence continues into next verse.
+- 61:51: Arghya mantra to Agastya; the epithets ratnavallabha and lankavasin may be digitisation variants; the salutation is certain.
+- 69:42: Ritual-detail verse; the word 'mahavirya' is not identified in the data.
+- 70:10: Krishna's queens under a curse; STRI caveat added because the story concerns women's servitude.
+- 70:24: Narada's curse; sensitive content about women and courtesans; STRI added; read with the following redemption vrata.
+- 70:29: Women's lot in the Krishna-queens story; STRI added; speaker not named in the data; the word 'suta' is unclear in the text.
+- 74:20: Phala-shruti of Kalyana Saptami; PHAL caveat.
+- 75:13: Phala-shruti of Vishoka Saptami; PHAL caveat.
+- 81:13: Ritual-detail verse (shape of the altar).
+- 81:18: Ritual-detail verse; the previous verses supply the context of the winnowing basket.
+- 82:29: Phala-shruti addressing women; PHAL and STRI caveats.
+- 93:2: Mentions abhichara (hostile rite) in passing, with a plain statement that no harm is endorsed; speaker lines are not preserved in the data.
+- 93:15: Planet-deity list; the six names after Chitragupta are the pratyadhidevatas, as the next verse says.
+- 93:16: Deity-invocation list.
+- 93:20: Meat offering to Rahu (goat flesh); MAMSA caveat; 'shakraya' read as Shukra from the planet order.
+- 93:21: Ritual-detail verse; the noun (kumbha) comes in the next verse.
+- 93:35: Vedic mantra-incipit list; mantra identification should be confirmed against the Vedic texts.
+- 93:36: Vedic mantra-incipit list.
+- 93:37: Vedic mantra-incipit list; the plural 'ketunam' is read as the group of ketus mentioned earlier.
+- 93:39: Vedic mantra-incipit list; the middle mantra ('tam isha...') is only partially quoted in the data.
+- 93:40: Mantras are cited by opening words only; the Sanskrit text has the words run together.
+- 93:41: Mantra for Chitragupta is cited by one word only; opening words are merged in the Sanskrit.
+- 93:42: Vedic opening words are cited as printed; the Sanskrit is slightly irregular.
+- 93:44: The word 'devi' is not named in the verse; context suggests Aindri from the preceding list.
+- 93:46: Vinayaka mantra is cited by one word only; the words are run together in the Sanskrit.
+- 93:50: The verse asks for officiants with sound limbs; read as the rite's own requirement, with a plain note in the text.
+- 93:70: Speaker is the donor addressing the cow; the gift is the black cow for Saturn from the preceding verses.
+- 93:113: Verse names a Vedic brahmin for the rite; VARNA caveat added.
+- 93:115: Phalashruti: heaven and liberation promised; PHAL caveat added.
+- 93:118: Phalashruti: worldly boons and Brahman promised; PHAL caveat added.
+- 93:119: Phalashruti comparing lakshahoma and kotihoma; PHAL caveat added.
+- 93:134: The name 'mahārājyam' is given without detail in the verse; explained cautiously.
+- 93:135: The noun counted by 'five or seven' is not stated in the verse; explained from context.
+- 93:136: Phalashruti: all wishes and Vishnu's abode promised; PHAL caveat added.
+- 93:138: Phalashruti: fruit of 18,000 ashvamedhas promised; PHAL caveat added.
+- 93:153: Hostile abhichara rite (cutting effigy of enemy); no caveat constant fits, disclaimer written in text; editor should read.
+- 93:155: Critique of abhichara rites; editor should read with 93:153.
+- 100:1: Starts a new story; Sanskrit text carries a stray book-title heading ('matsya-purana 100').
+- 100:25: Vocative forms are garbled in the Sanskrit; sense is certain. Speaker is the sage addressing the king, from the surrounding verses.
+- 101:10: Phalashruti (Kamavrata fruit); PHAL caveat added. The vrata's start is in the previous verse.
+- 101:19: Phala-shruti and gold gift.
+- 101:24: Phala-shruti (ashvamedha fruit) for a gift.
+- 101:61: Phala-shruti and gold gift.
+- 104:1: Stray page heading merged into the verse; speaker not named in the data.
+- 104:12: Phala-shruti: freedom from sin by seeing, naming, touching.
+- 106:11: Self-harm theme (death at Akshayavata praised); phala-shruti.
+- 106:20: Phala-shruti: freedom from sin by hearing, naming, touching clay.
+- 106:27: Phala-shruti: freedom from sins by bathing and drinking.
+- 106:29: Phala-shruti (ashvamedha fruit, heaven until dissolution).
+- 106:36: Self-harm theme (death at tirtha praised); phala-shruti of heaven.
+- 106:44: Self-harm theme (death at Kotitirtha praised); phala-shruti.
+- 107:1: Stray page heading merged into verse; phala-shruti.
+- 108:4: Phala-shruti (ashvamedha fruit); context is the anashaka (fasting) question.
+- 108:10: Self-harm theme (death at Prayaga praised); phala-shruti.
+- 108:13: Speaker not named in the data; the question is posed to the one addressed as 'Pitamaha'.
+- 108:15: Phala-shruti (expiation for betrayers of trust); penance wording.
+- 108:16: Phala-shruti; PHAL caveat added.
+- 108:26: Self-harm theme (giving up life at a tirtha); PRANA and PHAL caveats added.
+- 109:4: The questioner is not named in the data, so none is named.
+- 111:2: Speaker (Markandeya to Yudhishthira) follows the Prayaga account of this chapter.
+- 111:6: Speaker (Yudhishthira) taken from the next verse's address.
+- 112:8: Phala-shruti (heaven promised for remembrance); PHAL caveat added.
+- 114:8: List of divisions of Bharata; names as printed.
+- 114:20: Mentions Aryas and Mlecchas; VARNA caveat added.
+- 114:23: Two lines of river names appear merged in the Sanskrit; names kept as printed.
+- 114:32: Names of rivers printed; Shuktimat range.
+- 114:42: Peoples list with varna terms; VARNA caveat added.
+- 114:72: Description of a mythic land; age figures are traditional.
+- 115:21: King identified as the Madra king from the chapter's story; 'tuhinayashah' read as an epithet.
+- 118:13: Forest description; plant names as printed.
+- 118:24: Plant-name list; some identifications uncertain but meaning of the verse is clear.
+- 118:37: Printed 'वणैः' is unclear; plant names as printed.
+- 118:48: Bird names as printed; several identifications uncertain.
+- 120:15: Courtly water-sport scene; kept brief and non-graphic.
+- 120:26: Depicts a woman drinking maireya (alcohol) in a pleasure-garden scene; kept neutral, with a plain note that the explanation does not endorse drinking.
+- 121:68: Lake names as printed; whether 'नील' is the mountain or an adjective is left open in the text.
+- 122:4: Printed Hindi is unrelated (battle text) and was ignored.
+- 122:7: Printed Hindi is unrelated (battle text) and was ignored.
+- 122:17: Printed Hindi is unrelated (battle text) and was ignored.
+- 122:18: Printed Hindi is a misplaced fragment about the Taraka battle; explained from the Sanskrit only.
+- 122:19: Printed Hindi belongs to a different passage (Taraka battle); explained from the Sanskrit.
+- 122:30: Printed Hindi is a misplaced fragment (praise of Vishnu) and does not match the verse; explained from the Sanskrit.
+- 122:56: Printed Hindi is a misplaced passage about a daitya; explained from the Sanskrit.
+- 123:1: Page-header text 'मत्स्य-पुराण १२३' is merged into the verse; ignored in the explanation.
+- 123:5: Sanskrit has run-together words; Dhataki and Kumuda read as the two sons of Havya.
+- 133:7: Printed Hindi describes Hiranyakashipu, not this verse; 'trinetra' is a vocative to Rudra.
+- 133:8: Printed Hindi is a misplaced praise of Vishnu by Brahma; explained from the Sanskrit.
+- 133:16: Violence: the burning of Tripura is only announced; caveat added. Printed Hindi belongs to a different passage (lotus creation); explained from the Sanskrit.
+- 140:28: Violence: battle at Tripura; caveat added. Speaker of the previous verse (who hurled the tree) is not named in the data.
+- 141:67: Hells/torment and preta state; NARAK caveat added.
+- 148:5: Asura council planning conquest of the gods; HINSA caveat added. Speaker not named in the data.
+- 148:47: Violence: asura army arrayed for battle; caveat added.
+- 148:94: Violence: armies arrayed for battle; caveat added.
+- 149:2: Violence: battle description; caveat added.
+- 150:39: Violence: battle with Yama; caveat added.
+- 150:70: Violence: Kubera hurls his mace in battle; caveat added.
+- 150:94: Violence: battle spoils of the asuras; caveat added.
+- 150:100: Violence: battle; caveat added.
+- 150:131: Violence: battle, Mahisha attacks Varuna and Nirriti; caveat added.
+- 150:156: Violence: battle of gods and asuras; caveat added.
+- 153:12: Violence: slaying of danavas; caveat added.
+- 153:60: Violence: battle scene; caveat added.
+- 154:212: Desire/Kama theme: Kama's warning before the burning of Kama is kept short and non-graphic.
+- 158:22: Desire/union theme: kept to a short, non-graphic note; a physical description of the goddess is summarised only.
+- 158:24: Violence/Bhairava form; the specific object of 'jighamsu' is not stated in the verse; also a desire-theme context.
+- 158:32: Marital union theme; kept short and non-graphic.
+- 158:34: Marital union theme; kept short and non-graphic.
+- 163:27: Violence: battle with the asuras (Narasimha and Hiranyakashipu's army); caveat added.
+- 165:5: Varna-related phrase (nicajanmanam); VARNA caveat added.
+- 171:29: List of Daksha's daughters; names only. Printed text has a slip (krodhatha for krodha ca).
+- 175:6: Battle of devas and danavas; HINSA caveat added.
+- 175:75: Battle context; HINSA caveat added. Speaker Varuna, per 175:22.
+- 176:14: Battle context; HINSA caveat added.
+
+
+## Printed Hindi differs from the Sanskrit, or is followed for an obscure word (both lists)
+
+- 122:4: Printed Hindi is unrelated (battle text) and was ignored.
+- 122:7: Printed Hindi is unrelated (battle text) and was ignored.
+- 122:17: Printed Hindi is unrelated (battle text) and was ignored.
+- 122:18: Printed Hindi is a misplaced fragment about the Taraka battle; explained from the Sanskrit only.
+- 122:19: Printed Hindi belongs to a different passage (Taraka battle); explained from the Sanskrit.
+- 122:30: Printed Hindi is a misplaced fragment (praise of Vishnu) and does not match the verse; explained from the Sanskrit.
+- 122:56: Printed Hindi is a misplaced passage about a daitya; explained from the Sanskrit.
+- 133:7: Printed Hindi describes Hiranyakashipu, not this verse; 'trinetra' is a vocative to Rudra.
+- 133:8: Printed Hindi is a misplaced praise of Vishnu by Brahma; explained from the Sanskrit.
+- 133:16: Violence: the burning of Tripura is only announced; caveat added. Printed Hindi belongs to a different passage (lotus creation); explained from the Sanskrit.
