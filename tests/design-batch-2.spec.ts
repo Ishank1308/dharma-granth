@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { waitForHeaderHydrated } from './header-hydrated';
 
 /**
  * Design batch 2: the reader's quick type controls and keys, word chips, Library cues, search
@@ -87,6 +88,7 @@ test('Library cards show a first-read cue and a reading time', async ({ page }) 
 test('search hint follows the site language and groups lead with verses', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('dharma.language_preference', JSON.stringify('english')));
   await page.goto('/');
+  await waitForHeaderHydrated(page);
   await page.keyboard.press('Control+k');
   const field = page.getByRole('dialog', { name: 'Global Search' }).getByRole('combobox');
   await expect(field).toHaveAttribute('placeholder', /^Try Gita 2\.47/);
