@@ -55,7 +55,10 @@ test('every festival cover colour resolves, light and deep', () => {
       const [a, b] = festivalColors(f.gradient, deep);
       assert.match(a, /^#[0-9a-f]{6}$/);
       assert.match(b, /^#[0-9a-f]{6}$/);
-      assert.notEqual(a, '#ea580c', `${f.id} from-stop (deep=${deep}) is missing from the colour table`);
+      // '#ea580c' is the fallback, but also the real orange-600 (Hanuman Jayanti starts there).
+      if (!(!deep && /from-orange-600\b/.test(f.gradient))) {
+        assert.notEqual(a, '#ea580c', `${f.id} from-stop (deep=${deep}) is missing from the colour table`);
+      }
     }
   }
 });
