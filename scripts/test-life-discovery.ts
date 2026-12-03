@@ -13,7 +13,7 @@ const normalizeCitationText = (value: string) => value
 
 assert.equal(new Set(intentSlugs).size, intentSlugs.length, 'Discovery topics must be unique.');
 assert.ok(LIFE_DISCOVERY_INTENTS.length >= 20, 'Keep broad access to questions, situations, and practices.');
-assert.equal(LIFE_DISCOVERY_QUICK_PICKS.length, 13, 'Quick picks are a curated subset, not a second label catalog.');
+assert.equal(LIFE_DISCOVERY_QUICK_PICKS.length, 16, 'Quick picks are a curated subset, not a second label catalog.');
 assert.deepEqual(
   [...new Set(LIFE_DISCOVERY_QUICK_PICKS.map((intent) => intent.kind))].sort(),
   ['emotion', 'practice', 'question', 'situation'],
