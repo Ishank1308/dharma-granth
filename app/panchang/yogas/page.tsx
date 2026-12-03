@@ -6,6 +6,7 @@ import { TodayBadge, TodayCard } from '@/app/panchang/components/TodayMarkers';
 import { Breadcrumbs } from '@/app/components/Breadcrumbs';
 import { PanchangLimbSwitcher } from '@/app/panchang/components/PanchangLimbSwitcher';
 import { Sparkles, Sun, Moon, ArrowRight, BookOpen, Layers, ShieldCheck, Compass, HelpCircle } from 'lucide-react';
+import { JsonLd } from '@/app/components/JsonLd';
 
 export const metadata: Metadata = {
   title: { absolute: '27 Nitya Yogas (27 नित्य योग) — Meaning & Deities | Dharma Granth' },
@@ -120,10 +121,7 @@ export default function YogasPage() {
         className="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 h-[460px] w-full max-w-5xl rounded-full bg-radial from-rose-500/18 via-amber-500/12 to-transparent blur-3xl"
       />
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
-      />
+      <JsonLd data={JSON_LD} />
 
       <div className="mx-auto max-w-content px-gutter pt-8 pb-16 relative z-10">
         <Breadcrumbs

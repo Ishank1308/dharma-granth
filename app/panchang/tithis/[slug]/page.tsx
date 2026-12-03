@@ -8,6 +8,7 @@ import { clipDescription, pickTitle } from '@/lib/meta-text';
 import { Breadcrumbs } from '@/app/components/Breadcrumbs';
 import { PanchangLimbSwitcher } from '@/app/panchang/components/PanchangLimbSwitcher';
 import { Moon, Sun, ArrowLeft, ArrowRight, BookOpen, Sparkles, Calendar, Layers, ShieldCheck, ExternalLink } from 'lucide-react';
+import { JsonLd } from '@/app/components/JsonLd';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -162,10 +163,7 @@ export default async function TithiDetailPage({ params }: PageProps) {
         className="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 h-[460px] w-full max-w-5xl rounded-full bg-radial from-indigo-500/22 via-saffron-500/10 to-transparent blur-3xl"
       />
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
 
       <div className="relative z-10">
         <Breadcrumbs

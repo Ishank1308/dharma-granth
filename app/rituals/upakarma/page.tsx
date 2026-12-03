@@ -3,6 +3,7 @@ import Link from '@/app/components/SiteLink';
 import { Sparkles, ShieldCheck, ChevronRight, Layers, Sun } from 'lucide-react';
 import { UPAKARMA_STEPS, UPAKARMA_FAQS } from '@/data/upakarma-data';
 import { UpakarmaClient } from './UpakarmaClient';
+import { JsonLd } from '@/app/components/JsonLd';
 
 export const metadata: Metadata = {
   title: { absolute: 'उपाकर्म व यज्ञोपवीत विधान · Upakarma Guide | Dharma Granth' },
@@ -84,10 +85,7 @@ export default function UpakarmaPage() {
 
   return (
     <main className="min-h-screen bg-dharma-bg text-dharma-text pb-20">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
 
       {/* Hero Header */}
       <section className="relative overflow-hidden border-b border-dharma-border bg-gradient-to-b from-amber-500/15 via-saffron-500/5 to-transparent pt-10 pb-12">

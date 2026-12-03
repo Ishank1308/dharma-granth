@@ -80,10 +80,12 @@ export function CoursePageClient({ course }: CoursePageClientProps) {
     }
   };
 
+  // completePathway is a stable useCallback; taking it out of `progress` lets the hook rule see that.
+  const { hydrated: progressHydrated, completePathway } = progress;
   useEffect(() => {
-    if (!progress.hydrated || !isAllComplete || pathwayProgress?.completedAt) return;
-    progress.completePathway(course.id);
-  }, [progress.hydrated, isAllComplete, pathwayProgress?.completedAt, course.id, progress.completePathway]);
+    if (!progressHydrated || !isAllComplete || pathwayProgress?.completedAt) return;
+    completePathway(course.id);
+  }, [progressHydrated, isAllComplete, pathwayProgress?.completedAt, course.id, completePathway]);
 
   const handleNextCard = () => {
     setCardIndex((prev) => (prev + 1) % deck.length);

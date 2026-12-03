@@ -182,10 +182,7 @@ export default async function WisdomTopicPage(
           }),
         )}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
+      <JsonLd data={jsonLdFaq} />
       {/* Breadcrumb and the way back to the list. Rendered here on the server: it is static, and a
           link rendered by this page keeps the link code in this page's own script files. */}
       <nav

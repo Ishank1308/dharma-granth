@@ -130,11 +130,7 @@ export default async function CharacterPage(props: { params: Promise<{ id: strin
         )}
       />
       {jsonLdFaq && (
-        <script
-          type="application/ld+json"
-          // eslint-disable-next-line react/no-danger
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-        />
+        <JsonLd data={jsonLdFaq} />
       )}
       {/* ── Hero ─────────────────────────────────────────────────── */}
       <section className={`relative isolate bg-gradient-to-br ${character.gradient} text-white py-16 overflow-hidden`}>

@@ -31,6 +31,7 @@ import type { VerseLink, VerseQuestionLink } from '@/data/types';
 import { LINE_EXPLANATIONS, verseKey } from '@/data/study-content';
 import { findLexiconEntry, type SanskritLexiconEntry } from '@/data/sanskrit-lexicon';
 import { parseWordMeanings } from '@/lib/word-gloss';
+import { JsonLd } from '@/app/components/JsonLd';
 
 /** The lexicon entries this verse's padas match, so the reader does not ship the whole lexicon. */
 function lexiconFor(wordMeaning?: string): Record<string, SanskritLexiconEntry> | undefined {
@@ -453,11 +454,7 @@ export default async function VersePage(props: PageProps) {
       {/* The scripture's palette and folio material for everything on the page (display: contents, no box). */}
       <div className="contents" data-scripture={meta.category} data-scripture-id={meta.id} {...vibeAttrs(scriptureVibe(meta.id, meta.category))} {...sceneAttrs(meta.id, chapterId)} {...photoAttrs(meta.id, chapterId, meta.category)} data-painting={chapterPainting(meta.id, chapterId)}>
       <FolioMotion />
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
       <Breadcrumbs
         className="hidden sm:block"
         items={[

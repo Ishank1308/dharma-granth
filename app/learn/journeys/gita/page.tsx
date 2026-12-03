@@ -4,6 +4,7 @@ import { Breadcrumbs } from '@/app/components/Breadcrumbs';
 import { GitaJourneyClient } from './GitaJourneyClient';
 import { GITA_CHAPTER_JOURNEYS } from '@/data/gita-journey-data';
 import { Compass, BookOpen, Sparkles, ArrowLeft } from 'lucide-react';
+import { JsonLd } from '@/app/components/JsonLd';
 
 export const metadata: Metadata = {
   title: { absolute: 'Bhagavad Gita 18 Chapters Journey · गीता यात्रा | Dharma Granth' },
@@ -98,11 +99,7 @@ export default function GitaJourneyPage() {
 
   return (
     <main className="min-h-screen bg-dharma-bg text-dharma-text pb-24">
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
 
       <Breadcrumbs
         items={[

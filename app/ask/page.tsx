@@ -5,6 +5,7 @@ import { ANSWER_THEMES, GRANTH_ANSWERS, granthAnswersByTheme } from '@/data/gran
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { PageHeader, SectionTitle } from '@/app/components/apple/PageHeader';
 import { PageCover } from '@/app/components/PagePhoto';
+import { JsonLd } from '@/app/components/JsonLd';
 
 export const metadata: Metadata = {
   title: {
@@ -107,10 +108,7 @@ const questionBank = GRANTH_ANSWERS.map(({ slug, questionHi, questionEn, sarHi, 
 export default function AskDharmaPage() {
   return (
     <main className="min-h-screen bg-dharma-bg pb-24">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-      />
+      <JsonLd data={faqJsonLd} />
 
       <PageHeader
         eyebrow="Ask"
