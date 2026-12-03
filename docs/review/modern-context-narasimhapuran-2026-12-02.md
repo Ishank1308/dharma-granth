@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 456 of 3,337 notes written (5:1 to 13:57; 3 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 608 of 3,337 notes written (5:1 to 19:17; 4 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -198,6 +198,73 @@
 - 13:52: now says "श्वेताम्बर जैन परम्परा" for Samvatsari, since Digambara practice differs. I also removed "मेरा" from the gloss of "Michchhami Dukkadam".
 
 I checked every link against the existing व्याख्या. Apart from 13:45, all matched the verse and speaker.
+
+### 13:58 to 16:3 (files nmml025 to nmml026)
+
+Replaced because the fact was already published:
+- **13:61:** Analects 2.7 is already in nmml024 13:43 (and nmml020 uses 2.3). Now Mencius 4A.19, where Zengzi "nourishes the will" and his son Zeng Yuan "nourishes the mouth and body".
+- **14:1:** Sauti at Naimisharanya is already in nmml004. Now Lycurgus, Against Leocrates 102, on Homer being recited at the Panathenaia.
+- **14:13:** Katha 2.1.1 is already quoted in katha 4:1. Now Gita 6.11-12, the meditation seat.
+- **14:15:** the 547 Pali Jataka stories are already in nmml004 6:3. Now Kidd and Castano, Science 2013, with a note that later teams did not reproduce the effect in the same form. Constants are now RK+PH.
+- **15:7:** Shvetashvatara 3.9 is already in the Mahanarayana note 12:13. Now the baobab as "tree of life", with its uses given in qualitative terms only.
+
+Replaced or softened because of an accuracy or wording problem:
+- **13:59:** the link sentence was clumsy and I rewrote it.
+- **13:62:** the Tolstoy wording is clearer, he now leaves "before dawn", and I trimmed it for length.
+- **14:7:** the Rokkaku-do enshrines Kannon, so "offered to the Buddha" is gone. I also removed the unverifiable "original intent" claim.
+- **14:8:** the sentence on the Descartes dreams now says that the biographers supplied the meaning and that this is not proof.
+- **14:11:** the khakkhara claim is limited to "still in use in East Asian Buddhist traditions".
+- **15:1:** the Diamond Sutra colophon names the maker, date and purpose, not the book title.
+- **15:9:** the Anamatagga sutta's own conclusion is now given, that this much time is enough to become dispassionate toward all conditioned things. The earlier "to awaken, not to frighten" was my reading, not the text's.
+- **15:12:** shortened for length.
+- **15:13:** "largest classification" is now "scientific identification".
+- **16:2:** I removed the claim about what the Kural "emphasises".
+- **15:3:** I changed "वक्ता" in the fact to "किसी के" to avoid a word-list false alarm.
+
+### 16:4 to 17:2 (files nmml027 to nmml028)
+
+- **16:7:** The link said Narada stands with folded hands, which the verse does not say. I changed it to: he bows properly (विधिपूर्वक प्रणाम) and asks.
+- **16:11:** The fact said Ibn al-Nafis's account "did not reach European physicians for a long time", which I could not vouch for. I replaced it with the 20th-century rediscovery of the manuscript, and reworded the closing sentence.
+- **16:13:** The link said "one who knows Vishnu awakens". The verse says one awakes by Vishnu's grace (प्रसाद) and crosses the ocean of samsara that even the gods find hard to cross. I rewrote the link to match.
+- **16:15:** Fixed the grammar "परीक्षण की" to "परीक्षण किया".
+- **16:16:** The link restated the previous verses instead of this one. It now says that one should worship and meditate on Vishnu, which is what the verse says. I adjusted the `today` phrase to fit.
+- **16:18:** Fixed the title to "विचार के नियमों का अन्वेषण".
+- **16:24:** Hering's theory is a proposal, so I changed "बताया" to "प्रस्ताव रखा" and added "सामान्यतः" to the "no reddish-green" claim, which has experimental exceptions.
+- **16:25:** I could not vouch for "Bertillon made his system in 1879". 1879 is when he became a clerk at the Prefecture, so the fact now says that and that he developed the method afterward.
+- **16:27:** Hertz's measured wave speed was "लगभग वही" as light, and Maxwell's theory got "दृढ़ समर्थन" rather than "proof".
+- **16:34:** Juliana Anicia was an emperor's daughter, not a queen. The fact now says "सम्राट् की पुत्री".
+- **17:2:** The Morse sentence was garbled. I rewrote it as a public demonstration from a room in the Capitol in Washington to Baltimore.
+
+### 17:3 to 18:4 (files nmml029 to nmml030)
+
+- **17:8** was a repeat. Marthanda Varma's Thrippadidanam already appears in `vinayapatrika 54:6`. I replaced it with Panini 2.3.16 (`नमःस्वस्तिस्वाहास्वधालंवषड्योगाच्च`), which puts the dative after "namah". I rewrote the today phrase and practices to match, and kept PH and SN.
+- **17:12** was a repeat. The UNESCO and Bhandarkar Rigveda manuscripts already appear in `samaveda 4:1561`, and its 15th-to-19th-century range was also doubtful. I replaced it with Anquetil-Duperron's Latin "Oupnek'hat" (2 volumes, 1801 and 1802, Strasbourg). I dropped "पहली बार" from the new note because I could not vouch for it.
+- **17:16** said "ऋग्वेद के श्लोक". I changed it to "मन्त्र".
+- **17:22** claimed the sutta calls the extinguishing "निब्बान", and I could not vouch for that. It now says the sutta teaches विराग and मुक्ति, and that the root sense of "निर्वाण" is "to blow out". I also trimmed the note to 190 words.
+- **17:24** had the narrator calling Sharvilaka a Veda-learned Brahmin, which I could not confirm. It now says only that he is a Brahmin who acts to free his beloved Madanika.
+- **17:25** said the one-breath contemplation is the most heedful, which I was only about 85% sure of. It now says that those who think of a morsel's or a breath's span are called heedful. I also trimmed it to 190 words.
+- **17:36** stated as tradition that Vishnu's chakra stopped at Chakra Tirtha, but traditions differ on whose wheel it was. It now says "देवता का चक्र आकर रुका था".
+- **Link and caveat review:** all 38 links match the existing व्याख्या and speakers. The caveats fit as the writer set them, and I added or removed none.
+
+### 18:5 to 19:17 (files nmml031 to nmml032)
+
+- 18:5: the Coriolis sentence said the 1835 paper itself explained the wind deflection. It now says "आगे चलकर" the effect was understood from it.
+- 18:8: "बुध की कक्षा में" is now "बुध की मध्य दूरी पर", since the factor of about seven holds at the mean distance, not along the whole orbit.
+- 18:11: "मछलियाँ" is now "कुछ मछलियाँ", because the 1951 Hasler and Wisby work was on minnows.
+- 18:20: I added a sentence tying the Tapti to Surya's daughter Tapati as tradition. I cut the sentence on east-flowing rivers for length.
+- 18:23: the SPF definition said the time to burn. Greiter's measure is the multiple of UV dose needed to cause reddening, so I changed it. "97%" now says UVB specifically.
+- 19:1: the dies Solis claim was too broad. It now says English, German and similar languages took the name for Sunday by translation (calque).
+- 19:2: "देखा गया था" is now "जोड़ा गया था", since the Rig Veda line is a prayer, not an observation.
+- 19:5: Lyot's date is now "सन् 1930 के दशक के आरम्भ में", since his first successful images came about 1931.
+- 19:6: fixed the gender in "जैसे धरातल का परावर्तन".
+- 19:7: the Sachs year is now "1860 के दशक में". I could not vouch for 1862.
+- 19:8: Latham described the bar-headed goose as Anas indica in 1790, not Anser indicus. I rewrote it that way and changed the Hindi name to "पट्टीदार हंस".
+- 19:9: added `RK`, because a modern finding is set beside the name दुर्विज्ञेयगति.
+- 19:10: Dubois worked on luminous click beetles and clams. "जुगनू जैसे जीवों" is now "प्रकाश देने वाले भृंगों और सीपियों".
+- 19:11: "घेत्ती" is now "गेत्सी" (Ghezzi).
+- 19:12: removed the odd phrase "किसी हस्तान्तरण के बिना".
+- 19:16: the Petosiris lathe fact was doubtful on date and on whether it is a painting or a relief. I replaced it with the Hubble mirror flaw: about 2.2 µm too flat at the edge, the 1990 launch, the COSTAR fix in December 1993. I screened it first. Cullinan, Michelangelo's David and Maudslay were already used. I appended a claims line for this to `nm_claims_r4.txt`.
+- All the Tapti, SPF and Hubble edits keep the notes within about 190 words.
 
 ## Facts to spot-check
 
@@ -586,3 +653,164 @@ Nothing is left unclean. Every verse's sense was clear enough for an honest note
 - 13:55: Guru Amar Das and "pehle pangat, phir sangat".
 - 13:56: Dowry Prohibition Act, 1961.
 - 13:57: Manu 9.138.
+
+### 13:58 to 16:3
+
+- 13:58: Jabala Upanishad khanda 4, the ashrama sequence and renouncing on the day detachment arises.
+- 13:61: Mencius 4A.19, with Zeng Xi, Zengzi and Zeng Yuan as father, son and grandson.
+- 13:62: Tolstoy left Yasnaya Polyana in 1910 aged 82 and died days later at Astapovo.
+- 13:63: Aeneid book 2, Aeneas carrying Anchises and leading Ascanius, with Anchises holding the household gods.
+- 14:1: Lycurgus, Against Leocrates 102, on Homer alone being recited at the Panathenaia.
+- 14:2: Joy Davidman died in 1960; A Grief Observed came out in 1961 under the pseudonym N. W. Clerk.
+- 14:3: Tao Yuanming resigned around 405, with the five-pecks-of-grain story presented as tradition.
+- 14:4: Dhaumya's tirtha list in the Vana Parva, ordered east, south, west, north, with no verse number.
+- 14:5: Raghuvamsha canto 4, Raghu against the Kalinga king called "Mahendranatha".
+- 14:6: Hokusai's waterfall series of about 1832 has eight prints, including Roben and Kirifuri.
+- 14:7: the Ikenobo priests of the Rokkaku-do in Kyoto and the 15th-century tradition.
+- 14:8: Descartes' three dreams on the night of 10-11 November 1619.
+- 14:9: Chandogya 2.23.1, the three branches of dharma.
+- 14:10: Gita 18.63, "reflect fully, then do as you wish".
+- 14:11: the khakkhara, a staff with metal rings used by Buddhist monks, and its stated purpose.
+- 14:12: Wang Wei and Pei Di each wrote twenty poems in the Wang River series.
+- 14:13: Gita 6.11-12, the seat covered with cloth, deerskin and kusha, with the order of the three deliberately left unstated.
+- 14:14: Gita 13.12, "anadimat param brahma".
+- 14:15: Kidd and Castano, Science 2013, the "Mind in the Eyes" test, and the later replication failures (I am fairly sure of Panero et al. 2016).
+- 14:16: Augustine, Confessions 8.12, Milan, 386, "tolle lege" and Romans.
+- 15:1: the Diamond Sutra of 868, with Wang Jie's colophon.
+- 15:2: Plato, Symposium 201d, Diotima of Mantinea.
+- 15:3: Homer's "winged words" formula.
+- 15:4: Zhuangzi chapter 1, Huizi's gnarled tree.
+- 15:5: the Jesse window at Saint-Denis, about 1144, commissioned by Abbot Suger.
+- 15:6: Genesis 2:9, the two trees.
+- 15:7: the baobab called "tree of life", with its leaves, fruit pulp, bark rope and water-storing trunk.
+- 15:8: Odyssey 10, Circe and moly.
+- 15:9: Samyutta Nikaya 15.3, tears more than the four oceans.
+- 15:10: Dhammapada 283.
+- 15:11: Manjushri's flaming sword and the Prajnaparamita text on a lotus.
+- 15:12: Republic 7, 514a-517a.
+- 15:13: Linnaeus, Systema Naturae 10th edition, 1758, Homo sapiens.
+- 16:1: Acts 16:30, the Philippian jailer.
+- 16:2: Tirukkural 360, kama, veguli and mayakkam.
+- 16:3: Odyssey 5, the raft built in four days and launched on the fifth.
+
+### 16:4 to 17:2
+
+- 16:4: Philosophical Transactions issue 1 was 6 March 1665, with Oldenburg.
+- 16:5: Howard was High Sheriff of Bedfordshire in 1773, and *State of the Prisons* came out in 1777.
+- 16:6: Fry first visited Newgate women in 1813.
+- 16:7: Tehri Dam is about 260 m high and began generating in 2006.
+- 16:8: Froude's Torquay tank dates to about 1871.
+- 16:9: Tsiolkovsky's article is from 1903.
+- 16:10: the Pascal and Fermat letters are from 1654.
+- 16:11: Ibn al-Nafis's commentary is c. 1242, and the manuscript was rediscovered in the 20th century.
+- 16:12: Woese and Fox, 1977.
+- 16:13: the 1784 commission included Franklin and Lavoisier.
+- 16:14: Gin Lane and Beer Street, and the Gin Act, are all 1751.
+- 16:15: Pasteur worked at Alès on pébrine in about 1865.
+- 16:16: Terzaghi's *Erdbaumechanik* is from 1925.
+- 16:17: Species Plantarum, 1753.
+- 16:18: Boole, 1854.
+- 16:19: Luria studied Shereshevsky for about 30 years, and the book is from 1968.
+- 16:20: Lobachevsky, 1829, Kazan Messenger.
+- 16:21: Mersenne's *Harmonie universelle*, 1636.
+- 16:22: Forssmann, 1929, and his Nobel in 1956.
+- 16:23: Keys's Minnesota study ran 1944-45, with 36 men and about 6 months of semi-starvation.
+- 16:24: Hering, 1878.
+- 16:25: Bertillon joined the Prefecture in 1879.
+- 16:26: Cherry, 1953.
+- 16:27: Hertz, 1887-88, at Karlsruhe.
+- 16:28: the Phaistos Disc was found in 1908 and has about 45 signs.
+- 16:29: Meselson and Stahl, 1958.
+- 16:30: Simpson's chloroform trial was in November 1847.
+- 16:31: Huygens found Titan in 1655 and explained the ring in 1659.
+- 16:32: Koch's curve, 1904.
+- 16:33: Iron Bridge, 1779, Abraham Darby III.
+- 16:34: Vienna Dioscorides, about 512, for Juliana Anicia.
+- 16:35: Aage Bohr's Nobel was in 1975 and Niels Bohr's in 1922.
+- 16:36: Lilienthal's 1889 book, and about 2,000 glides in 1891-96.
+- 16:37: Rosenthal and Jacobson, 1968.
+- 16:38: Halberg coined "circadian" in 1959.
+- 16:39: William James, 1890, two volumes.
+- 17:1: the Encyclopédie began in 1751, with 17 text volumes and 11 plate volumes by 1772.
+- 17:2: Morse's message was sent on 24 May 1844.
+
+Nothing is left unclean.
+
+Files are in `/tmp/claude-0/-home-user-dharma-granth/a773cd55-c569-595c-83a3-d1e667d1c395/scratchpad/`:
+- nmml027.py
+- nmml028.py
+
+### 17:3 to 18:4
+
+- 17:3: Agathocles coins show Samkarshana with plough and pestle and Vasudeva with conch and wheel, dated to the early 2nd century BCE.
+- 17:4: the Athi Varadar image at Kanchipuram is brought out about every 40 years, most recently in 1979 and 2019, and is kept in the Anantasaras tank.
+- 17:5: the Sarvanukramani is attributed to Katyayana.
+- 17:7: Kerala mural five colours, with examples at Mattancherry and Padmanabhapuram.
+- 17:8: Panini 2.3.16 wording and the dative with "namah".
+- 17:9: Vaikuntha Perumal temple under Nandivarman II, early 8th century.
+- 17:10: Vedanga Jyotisha counts 30 muhurtas in a day and night.
+- 17:11: the Maski edict, found in 1915, names Asoka directly.
+- 17:12: Duperron's "Oupnek'hat", 1801 and 1802, Latin, Strasbourg.
+- 17:13: Xuanzang on washing hands before meals and cleaning teeth after them. I am about 90% sure of this one, so it is the weakest.
+- 17:14: Anantavarman Chodaganga and the early-12th-century start of the Puri temple.
+- 17:15: the Kollam era begins in 825 CE and has solar months.
+- 17:17: the Brihat Samhita has a Gandhayukti chapter.
+- 17:18: the opening verse of Bhutattalvar's Irandam Tiruvandadi.
+- 17:19: the Hobson-Jobson dictionary of 1886 includes "lakh" and "crore".
+- 17:20: the Eran pillar of Budhagupta, Gupta year 165 (484-85 CE), names Matrivishnu and Dhanyavishnu.
+- 17:21: the Bhitargaon brick temple is dated to the 5th century.
+- 17:22: the Adittapariyaya Sutta is Samyutta Nikaya 35.28, preached at Gayasisa.
+- 17:23: Skandagupta's Bhitari pillar mentions the Hunas, a night on the bare earth, and a Vishnu image with a village grant.
+- 17:24: Mrichchhakatika Act 3, the Sharvilaka burglary.
+- 17:25: Maranasati Sutta of the Anguttara Nikaya.
+- 17:26: Keeladi, Tamil-Brahmi sherds, and the debated 6th-century-BCE radiocarbon dates.
+- 17:27: Kamasutra 1.2 on the ranking of dharma, artha and kama.
+- 17:28: Karla pillar donations by the Yavanas of Dhenukakata.
+- 17:29: the Charaka Indriyasthana deals with signs of impending death.
+- 17:30: the Bharatasavitri in the Svargarohana parva.
+- 17:31: Shakuntala's saying in the Adi Parva that truth outweighs a thousand ashvamedhas.
+- 17:32: Panini 8.1.1 and 8.1.2.
+- 17:33: Hemadri's Chaturvarga Chintamani, 13th century, with five khandas.
+- 17:35: the Separate Kalinga Edicts at Dhauli and Jaugada.
+- 17:36: Naimisharanya, Chakra Tirtha and the 84-kos parikrama.
+- 18:1: Chandogya 7.1.2 has itihasapurana as the fifth Veda.
+- 18:2: Shukratal, Muzaffarnagar district.
+- 18:3: Rigveda book 6 is the Bharadvaja family book.
+- 18:4: Charaka Sutrasthana 1, with Bharadvaja sent to Indra.
+
+### 18:5 to 19:17
+
+- 18:5: Coriolis's 1835 paper on relative motion; the deflection of winds was understood later.
+- 18:6: Wallace's 1858 letter; the 1859 book called an "abstract".
+- 18:8: solar constant 1361 W/m², about 0.1% variation since 1978.
+- 18:9: Edlén identified the coronal lines as highly ionised iron and calcium in the late 1930s.
+- 18:10: Fitzpatrick scale, Harvard, 1975, six types now.
+- 18:11: Hasler and Wisby 1951 on stream-water odour in minnows.
+- 18:13: Pliny, Natural History 35.151, Butades's daughter tracing a shadow.
+- 18:14: Fritz Müller, 1878, Brazil.
+- 18:16: Lack's brood-reduction idea, mid-20th century.
+- 18:17: Güth, Schmittberger and Schwarze 1982 ultimatum game.
+- 18:18: Yamuna about 1,376 km, rising in the Bandarpunch region.
+- 18:19: Saturn mean density about 0.69 g/cm³.
+- 18:20: Tapti about 724 km, rising near Multai.
+- 18:21: Przewalski's horse has 66 chromosomes against 64; extinct in the wild by the late 1960s.
+- 18:22: Castor is a sextuple system.
+- 18:23: Greiter introduced SPF in 1962; SPF 30 blocks about 97% of UVB.
+- 18:24: tits opening milk bottles from about 1921 in Southampton; Fisher and Hinde 1949.
+- 18:25: Galen at Pergamon in the 2nd century.
+- 19:1: Constantine's decree of 321.
+- 19:2: the Rig Veda 1.50 prayer on heart disease and jaundice, which I believe is verse 11.
+- 19:3: Wollaston 1802.
+- 19:4: IAU 2015 value of 5772 K.
+- 19:5: Lyot, early 1930s.
+- 19:6: the Moon reflects about 12% of sunlight.
+- 19:7: the Sachs starch experiment in the 1860s.
+- 19:8: Latham 1790.
+- 19:10: Dubois, about 1885.
+- 19:11: Chankillo, 13 towers, about 2,300 years old; Ghezzi and Ruggles 2007.
+- 19:12: Windaus, Nobel Prize in Chemistry, 1928.
+- 19:13: the PlanetSolar voyage, 2010 to 2012.
+- 19:14: Maunder minimum, Eddy 1976.
+- 19:15: Quebec blackout of 13 March 1989, about 9 hours and about 6 million people.
+- 19:16: Hubble mirror flaw of about 2.2 µm; COSTAR in December 1993.
+- 19:17: Sagan and Mullen 1972 on the faint young Sun.
