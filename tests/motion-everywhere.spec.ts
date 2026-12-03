@@ -140,35 +140,45 @@ test.describe('the time of day on home', () => {
 });
 
 test('a tapped festival card grows into the festival page', async ({ page }) => {
-  await page.goto('/festivals/');
-  // Record every element that carries a transition name while the page changes.
-  await page.evaluate(() => {
-    const seen: string[] = [];
-    (window as unknown as { __vt: string[] }).__vt = seen;
-    new MutationObserver(() => {
-      const kind = document.documentElement.getAttribute('data-vt');
-      if (kind) seen.push(`kind:${kind}`);
-      document.querySelectorAll<HTMLElement>('[style*="view-transition-name"]').forEach((el) => {
-        seen.push(`${el.tagName}:${el.style.getPropertyValue('view-transition-name')}`);
-      });
-    }).observe(document.documentElement, { attributes: true, subtree: true, attributeFilter: ['style', 'data-vt'] });
-  });
-  const card = page.locator('a[data-vt="open"][href="/festivals/diwali/"]');
-  // React has taken over the page (its handle is on the link), so the tap is a client navigation.
-  await card.evaluate((el) => new Promise<void>((resolve) => {
-    const hydrated = () => Object.keys(el).some((key) => key.startsWith('__reactFiber'));
-    const check = () => (hydrated() ? requestAnimationFrame(() => resolve()) : setTimeout(check, 50));
-    check();
-  }));
-  // Rest the mouse on the card first, as a visitor does: that prefetches the festival page, so the
-  // route is ready inside the short hold and the page change animates. A cold click on a slow
-  // machine drops the animation by design (see COMMIT_TIMEOUT_MS in lib/view-transition.ts).
-  await card.hover();
-  await page.waitForLoadState('networkidle');
-  await card.click();
-  await expect(page).toHaveURL(/\/festivals\/diwali\/$/);
-  await expect(page.locator('section[data-vt-hero]')).toBeVisible();
-  const seen = await page.evaluate(() => (window as unknown as { __vt: string[] }).__vt);
+  const tapCard = async (): Promise<string[]> => {
+    await page.goto('/festivals/');
+    // Record every element that carries a transition name while the page changes.
+    await page.evaluate(() => {
+      const seen: string[] = [];
+      (window as unknown as { __vt: string[] }).__vt = seen;
+      new MutationObserver(() => {
+        const kind = document.documentElement.getAttribute('data-vt');
+        if (kind) seen.push(`kind:${kind}`);
+        document.querySelectorAll<HTMLElement>('[style*="view-transition-name"]').forEach((el) => {
+          seen.push(`${el.tagName}:${el.style.getPropertyValue('view-transition-name')}`);
+        });
+      }).observe(document.documentElement, { attributes: true, subtree: true, attributeFilter: ['style', 'data-vt'] });
+    });
+    const card = page.locator('a[data-vt="open"][href="/festivals/diwali/"]');
+    // React has taken over the page (its handle is on the link), so the tap is a client navigation.
+    await card.evaluate((el) => new Promise<void>((resolve) => {
+      const hydrated = () => Object.keys(el).some((key) => key.startsWith('__reactFiber'));
+      const check = () => (hydrated() ? requestAnimationFrame(() => resolve()) : setTimeout(check, 50));
+      check();
+    }));
+    // Rest the mouse on the card first, as a visitor does: that prefetches the festival page, so the
+    // route is ready inside the short hold and the page change animates. A cold click on a slow
+    // machine drops the animation by design (see COMMIT_TIMEOUT_MS in lib/view-transition.ts).
+    await card.hover();
+    await page.waitForLoadState('networkidle');
+    await card.click();
+    await expect(page).toHaveURL(/\/festivals\/diwali\/$/);
+    await expect(page.locator('section[data-vt-hero]')).toBeVisible();
+    return page.evaluate(() => (window as unknown as { __vt: string[] }).__vt);
+  };
+  // A busy test machine can take longer than the hold to render even a prefetched route, and the
+  // animation is then dropped by design. Tap again with the route's files already loaded: the
+  // animation has to run on one of three taps.
+  let seen = await tapCard();
+  for (let attempt = 1; attempt < 3 && !seen.includes('SECTION:verse-hero'); attempt += 1) {
+    await expect(page.locator('html')).not.toHaveAttribute('data-vt', /./);
+    seen = await tapCard();
+  }
   expect(seen).toContain('kind:open');
   expect(seen).toContain('A:verse-hero');
   expect(seen).toContain('SECTION:verse-hero');
