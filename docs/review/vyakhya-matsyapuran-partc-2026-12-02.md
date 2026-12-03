@@ -2,9 +2,9 @@
 
 ## Status
 
-- 1440 of 2035 entries so far, keys 150:1 to 163:3 in list order. The list is every chapter 150-176 verse with no व्याख्या on master (built from origin/master 82e74a5); the "Sense" verses (garbled OCR English in `commentary`) are excluded and left to the part-B thread. Keys are plain chapter:verse.
-- Confidence after independent verification: 1409 high, 31 low, none medium. Low only where the Sanskrit is corrupt or truly ambiguous; each says what is uncertain.
-- 789 entries carry a reviewNote.
+- 1800 of 2035 entries so far, keys 150:1 to 171:55 in list order. The list is every chapter 150-176 verse with no व्याख्या on master (built from origin/master 82e74a5); the "Sense" verses (garbled OCR English in `commentary`) are excluded and left to the part-B thread. Keys are plain chapter:verse.
+- Confidence after independent verification: 1767 high, 33 low, none medium. Low only where the Sanskrit is corrupt or truly ambiguous; each says what is uncertain.
+- 927 entries carry a reviewNote.
 - Model: Opus writers, each group checked by a separate Opus verifier (Sonnet parts, if any, are listed below).
 
 ## How checked
@@ -16,17 +16,19 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA** (war and killing), 530 entries: 150:1, 150:2, 150:3, 150:4, 150:5, 150:6, 150:7, 150:8, 150:9, 150:10, 150:11, 150:12, 150:14, 150:15, 150:16, 150:17, 150:18, 150:19, 150:20, 150:21, 150:22, 150:23, 150:24, 150:25, 150:26, 150:27, 150:28, 150:29, 150:30, 150:31, 150:32, 150:33, 150:34, 150:35, 150:36, 150:37, 150:38, 150:40, 150:41, 150:42, 150:43, 150:44, 150:45, 150:46, 150:47, 150:48, 150:49, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 150:61, 150:62, 150:63, 150:64, 150:65, 150:66, 150:67, 150:68, 150:69, 150:71, 150:72, 150:73, 150:74, 150:75, 150:76, 150:77, 150:78, 150:79, 150:80, 150:81, 150:82, 150:83, 150:84, 150:85, 150:86, 150:87, 150:88, 150:89, 150:90, 150:91, 150:92, 150:93, 150:96, 150:103, 150:106, 150:107, 150:111, 150:112, 150:116, 150:117, 150:119, 150:120, 150:121, 150:124, 150:126, 150:127, 150:128, 150:129, 150:130, 150:136, 150:138, 150:145, 150:152, 150:157, 150:158, 150:159, 150:160, 150:161, 150:162, 150:163, 150:168, 150:169, 150:170, 150:171, 150:172, 150:173, 150:174, 150:175, 150:180, 150:181, 150:182, 150:183, 150:184, 150:185, 150:186, 150:187, 150:188, 150:189, 150:190, 150:191, 150:192, 150:193, 150:194, 150:195, 150:196, 150:197, 150:198, 150:199, 150:200, 150:201, 150:202, 150:203, 150:204, 150:205, 150:206, 150:207, 150:208, 150:209, 150:210, 150:211, 150:212, 150:213, 150:214, 150:215, 150:216, 150:217, 150:218, 150:219, 150:220, 150:221, 150:222, 150:223, 150:224, 150:225, 150:226, 150:227, 150:228, 150:229, 150:230, 150:231, 150:232, 150:233, 150:234, 150:235, 150:236, 150:237, 150:238, 150:239, 150:240, 150:241, 150:242, 151:1, 151:2, 151:3, 151:5, 151:6, 151:7, 151:8, 151:9, 151:10, 151:11, 151:12, 151:13, 151:14, 151:15, 151:16, 151:17, 151:18, 151:19, 151:20, 151:21, 151:22, 151:23, 151:24, 151:25, 151:26, 151:27, 151:28, 151:29, 151:30, 151:31, 151:32, 151:33, 151:34, 151:35, 151:36, 152:1, 152:2, 152:3, 152:4, 152:5, 152:6, 152:7, 152:8, 152:9, 152:10, 152:11, 152:12, 152:13, 152:14, 152:15, 152:16, 152:17, 152:18, 152:19, 152:20, 152:21, 152:22, 152:23, 152:24, 152:25, 152:26, 152:27, 152:28, 152:29, 152:30, 152:31, 152:32, 152:33, 152:34, 152:35, 152:36, 153:1, 153:3, 153:6, 153:7, 153:8, 153:11, 153:13, 153:14, 153:15, 153:20, 153:27, 153:28, 153:29, 153:30, 153:31, 153:32, 153:33, 153:34, 153:35, 153:36, 153:37, 153:38, 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:50, 153:51, 153:52, 153:53, 153:54, 153:55, 153:56, 153:57, 153:58, 153:59, 153:61, 153:62, 153:63, 153:64, 153:65, 153:66, 153:67, 153:68, 153:69, 153:70, 153:71, 153:72, 153:73, 153:74, 153:75, 153:76, 153:77, 153:78, 153:79, 153:80, 153:81, 153:82, 153:83, 153:84, 153:85, 153:86, 153:87, 153:88, 153:89, 153:90, 153:91, 153:92, 153:93, 153:94, 153:95, 153:96, 153:97, 153:98, 153:99, 153:100, 153:101, 153:102, 153:103, 153:104, 153:105, 153:106, 153:107, 153:108, 153:109, 153:110, 153:111, 153:112, 153:113, 153:114, 153:115, 153:116, 153:117, 153:118, 153:119, 153:120, 153:121, 153:122, 153:123, 153:124, 153:125, 153:126, 153:127, 153:128, 153:129, 153:130, 153:131, 153:132, 153:133, 153:134, 153:135, 153:136, 153:137, 153:138, 153:139, 153:140, 153:141, 153:142, 153:143, 153:144, 153:145, 153:146, 153:147, 153:148, 153:149, 153:150, 153:151, 153:152, 153:153, 153:154, 153:155, 153:157, 153:158, 153:159, 153:163, 153:165, 153:169, 153:170, 153:171, 153:172, 153:173, 153:174, 153:175, 153:176, 153:177, 153:178, 153:179, 153:180, 153:181, 153:182, 153:183, 153:184, 153:185, 153:186, 153:187, 153:188, 153:189, 153:190, 153:191, 153:192, 153:193, 153:194, 153:195, 153:196, 153:197, 153:198, 153:199, 153:200, 153:201, 153:202, 153:203, 153:204, 153:205, 153:206, 153:207, 153:208, 153:209, 153:210, 153:211, 153:212, 153:213, 153:214, 153:215, 153:216, 153:217, 154:47, 154:49, 154:50, 154:60, 154:64, 154:70, 154:71, 154:72, 154:249, 154:262, 154:266, 154:398, 154:437, 156:11, 156:12, 156:14, 156:26, 156:37, 158:14, 158:15, 158:16, 158:50, 159:14, 159:18, 159:21, 159:23, 159:40, 159:41, 159:43, 160:9, 160:10, 160:11, 160:12, 160:13, 160:14, 160:15, 160:16, 160:17, 160:18, 160:19, 160:20, 160:21, 160:22, 160:23, 160:24, 160:25, 160:26, 160:27, 161:13, 161:19, 161:22, 161:26, 161:30, 161:33, 161:34, 162:15, 162:16, 162:17, 162:18, 162:19, 162:20, 162:21, 162:22, 162:23, 162:24, 162:25, 162:26, 162:27, 162:28, 162:29, 162:30, 162:31, 162:32, 162:33, 162:36, 162:37, 162:38, 163:1
+- **HINSA** (war and killing), 563 entries: 150:1, 150:2, 150:3, 150:4, 150:5, 150:6, 150:7, 150:8, 150:9, 150:10, 150:11, 150:12, 150:14, 150:15, 150:16, 150:17, 150:18, 150:19, 150:20, 150:21, 150:22, 150:23, 150:24, 150:25, 150:26, 150:27, 150:28, 150:29, 150:30, 150:31, 150:32, 150:33, 150:34, 150:35, 150:36, 150:37, 150:38, 150:40, 150:41, 150:42, 150:43, 150:44, 150:45, 150:46, 150:47, 150:48, 150:49, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 150:61, 150:62, 150:63, 150:64, 150:65, 150:66, 150:67, 150:68, 150:69, 150:71, 150:72, 150:73, 150:74, 150:75, 150:76, 150:77, 150:78, 150:79, 150:80, 150:81, 150:82, 150:83, 150:84, 150:85, 150:86, 150:87, 150:88, 150:89, 150:90, 150:91, 150:92, 150:93, 150:96, 150:103, 150:106, 150:107, 150:111, 150:112, 150:116, 150:117, 150:119, 150:120, 150:121, 150:124, 150:126, 150:127, 150:128, 150:129, 150:130, 150:136, 150:138, 150:145, 150:152, 150:157, 150:158, 150:159, 150:160, 150:161, 150:162, 150:163, 150:168, 150:169, 150:170, 150:171, 150:172, 150:173, 150:174, 150:175, 150:180, 150:181, 150:182, 150:183, 150:184, 150:185, 150:186, 150:187, 150:188, 150:189, 150:190, 150:191, 150:192, 150:193, 150:194, 150:195, 150:196, 150:197, 150:198, 150:199, 150:200, 150:201, 150:202, 150:203, 150:204, 150:205, 150:206, 150:207, 150:208, 150:209, 150:210, 150:211, 150:212, 150:213, 150:214, 150:215, 150:216, 150:217, 150:218, 150:219, 150:220, 150:221, 150:222, 150:223, 150:224, 150:225, 150:226, 150:227, 150:228, 150:229, 150:230, 150:231, 150:232, 150:233, 150:234, 150:235, 150:236, 150:237, 150:238, 150:239, 150:240, 150:241, 150:242, 151:1, 151:2, 151:3, 151:5, 151:6, 151:7, 151:8, 151:9, 151:10, 151:11, 151:12, 151:13, 151:14, 151:15, 151:16, 151:17, 151:18, 151:19, 151:20, 151:21, 151:22, 151:23, 151:24, 151:25, 151:26, 151:27, 151:28, 151:29, 151:30, 151:31, 151:32, 151:33, 151:34, 151:35, 151:36, 152:1, 152:2, 152:3, 152:4, 152:5, 152:6, 152:7, 152:8, 152:9, 152:10, 152:11, 152:12, 152:13, 152:14, 152:15, 152:16, 152:17, 152:18, 152:19, 152:20, 152:21, 152:22, 152:23, 152:24, 152:25, 152:26, 152:27, 152:28, 152:29, 152:30, 152:31, 152:32, 152:33, 152:34, 152:35, 152:36, 153:1, 153:3, 153:6, 153:7, 153:8, 153:11, 153:13, 153:14, 153:15, 153:20, 153:27, 153:28, 153:29, 153:30, 153:31, 153:32, 153:33, 153:34, 153:35, 153:36, 153:37, 153:38, 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:50, 153:51, 153:52, 153:53, 153:54, 153:55, 153:56, 153:57, 153:58, 153:59, 153:61, 153:62, 153:63, 153:64, 153:65, 153:66, 153:67, 153:68, 153:69, 153:70, 153:71, 153:72, 153:73, 153:74, 153:75, 153:76, 153:77, 153:78, 153:79, 153:80, 153:81, 153:82, 153:83, 153:84, 153:85, 153:86, 153:87, 153:88, 153:89, 153:90, 153:91, 153:92, 153:93, 153:94, 153:95, 153:96, 153:97, 153:98, 153:99, 153:100, 153:101, 153:102, 153:103, 153:104, 153:105, 153:106, 153:107, 153:108, 153:109, 153:110, 153:111, 153:112, 153:113, 153:114, 153:115, 153:116, 153:117, 153:118, 153:119, 153:120, 153:121, 153:122, 153:123, 153:124, 153:125, 153:126, 153:127, 153:128, 153:129, 153:130, 153:131, 153:132, 153:133, 153:134, 153:135, 153:136, 153:137, 153:138, 153:139, 153:140, 153:141, 153:142, 153:143, 153:144, 153:145, 153:146, 153:147, 153:148, 153:149, 153:150, 153:151, 153:152, 153:153, 153:154, 153:155, 153:157, 153:158, 153:159, 153:163, 153:165, 153:169, 153:170, 153:171, 153:172, 153:173, 153:174, 153:175, 153:176, 153:177, 153:178, 153:179, 153:180, 153:181, 153:182, 153:183, 153:184, 153:185, 153:186, 153:187, 153:188, 153:189, 153:190, 153:191, 153:192, 153:193, 153:194, 153:195, 153:196, 153:197, 153:198, 153:199, 153:200, 153:201, 153:202, 153:203, 153:204, 153:205, 153:206, 153:207, 153:208, 153:209, 153:210, 153:211, 153:212, 153:213, 153:214, 153:215, 153:216, 153:217, 154:47, 154:49, 154:50, 154:60, 154:64, 154:70, 154:71, 154:72, 154:249, 154:262, 154:266, 154:398, 154:437, 156:11, 156:12, 156:14, 156:26, 156:37, 158:14, 158:15, 158:16, 158:50, 159:14, 159:18, 159:21, 159:23, 159:40, 159:41, 159:43, 160:9, 160:10, 160:11, 160:12, 160:13, 160:14, 160:15, 160:16, 160:17, 160:18, 160:19, 160:20, 160:21, 160:22, 160:23, 160:24, 160:25, 160:26, 160:27, 161:13, 161:19, 161:22, 161:26, 161:30, 161:33, 161:34, 162:15, 162:16, 162:17, 162:18, 162:19, 162:20, 162:21, 162:22, 162:23, 162:24, 162:25, 162:26, 162:27, 162:28, 162:29, 162:30, 162:31, 162:32, 162:33, 162:36, 162:37, 162:38, 163:1, 163:5, 163:6, 163:7, 163:8, 163:9, 163:10, 163:11, 163:12, 163:13, 163:14, 163:15, 163:16, 163:17, 163:18, 163:19, 163:20, 163:21, 163:22, 163:23, 163:24, 163:25, 163:26, 163:28, 163:30, 163:31, 163:52, 163:53, 163:92, 163:94, 163:95, 170:20, 170:28, 170:30
 
 - **MAMSA** (meat offerings), 1 entries: 153:142
 
 - **STRI** (statements about women), 14 entries: 154:18, 154:143, 154:156, 154:157, 154:158, 154:159, 154:163, 154:164, 154:165, 154:166, 154:414, 154:415, 154:450, 154:474
 
-- **VARNA** (varna duties), 1 entries: 154:77
+- **VARNA** (varna duties), 7 entries: 154:77, 165:3, 165:8, 165:13, 165:17, 165:18, 167:29
 
 - **PHAL** (promises of merit), 8 entries: 154:84, 154:284, 154:511, 154:512, 160:30, 160:31, 160:32, 160:33
 
 - **PRANA** (giving up life), 5 entries: 154:273, 154:285, 154:290, 155:9, 155:27
+
+- **NARAK** (hells and punishments), 2 entries: 164:20, 169:13
 
 ## Low confidence (read these first)
 
@@ -61,6 +63,8 @@
 - 154:572: Middle of the Sanskrit is corrupt ('agnidevyanyatho'); only the general sense (Parvati sends Viraka and the ganas to play in the falls) is given.
 - 154:575: Sanskrit partly obscure ('bhavijagadvedhasa tejasah kalpitah'); the sense of the middle clauses is tentative.
 - 154:581: Sense of the first half ('jale 'pyesha vyavastheti') is uncertain; the explanation gives a tentative reading.
+- 168:11: Second half (बहुजन्मा ... ब्रह्मणो हविरुच्यते) is obscure, possibly corrupt; sense inferred from 168:12-13.
+- 171:8: The end of the line ('tamasam avyayam') looks corrupt; the explanation reads Brahma as the one standing silent and flags the rest as uncertain.
 
 ## Sensitive entries an editor should read
 
@@ -87,6 +91,11 @@
 - **156:37**: sexual detail of Adi's slaying; **158:21, 158:23 to 158:28, 158:35, 158:36**: desire, union and Shiva's seed, kept short and non-graphic.
 - **159:13**: 'स्कन्दितदानवाय' has no HINSA caveat; an editor may add one to match 159:14.
 - **161:81**: the Ramayana names Dashagriva and Vali in the asura court, not identified with those figures.
+- **163:34 to 163:49**: portents before Hiranyakashipu's death, framed as signs within the story, not as astrology; **163:94**: the slaying, with the unusual reading 'तद्ॐकारसहायेन'.
+- **164:13 to 164:18**: speaker passage; **165:3, 165:8, 165:13, 165:17, 165:18, 167:29**: varna (VARNA); **165:16**: 'नास्तिका ब्रह्मभक्ता वा' in a list of Kali-yuga faults, unclear.
+- **167:43**: names Markandeya's father 'अङ्गिरस' (tradition: Mrikandu of the Bhrigu line), flagged as a variant.
+- **168:9**: fire from space and wind, though 168:6 had fire rise from the churned waters.
+- **170:28**: the asuras ask to be slain (HINSA, with a line against seeking death); **171:35**: Brahma's union with Surabhi, kept brief.
 
 ## All reviewNotes
 
@@ -879,3 +888,141 @@
 - 163:1: Chapter heading 'मत्स्य-पुराण १६३' is merged into the verse text; list of the asuras' animal faces in battle; caveat added.
 - 163:2: Description of the asuras' faces; 'ardhachandrardhavaktrah' unclear in sense.
 - 163:3: Description of the asuras' faces in battle.
+- 163:4: Last verse of the list of the asura army's faces before Narasimha.
+- 163:5: Battle of Narasimha with the asuras; violence caveat added.
+- 163:6: Battle of Narasimha with the asuras; violence caveat added.
+- 163:7: Battle of Narasimha with the asuras; violence caveat added.
+- 163:8: Battle of Narasimha with the asuras; violence caveat added.
+- 163:9: Battle of Narasimha with the asuras; violence caveat added.
+- 163:10: Battle of Narasimha with the asuras; violence caveat added.
+- 163:11: Battle of Narasimha with the asuras; violence caveat added.
+- 163:12: Battle of Narasimha with Hiranyakashipu; violence caveat added.
+- 163:13: Battle of Narasimha with Hiranyakashipu; violence caveat added.
+- 163:14: Battle of Narasimha with Hiranyakashipu; violence caveat added.
+- 163:15: Battle of Narasimha with the asuras; violence caveat added.
+- 163:16: Battle of Narasimha with the asuras; violence caveat added.
+- 163:17: Battle of Narasimha with the asuras; violence caveat added.
+- 163:18: Battle of Narasimha with the asuras; violence caveat added.
+- 163:19: Battle of Narasimha with the asuras; violence caveat added.
+- 163:20: Battle of Narasimha with the asuras; violence caveat added.
+- 163:21: Battle of Narasimha with the asuras; violence caveat added.
+- 163:22: Battle of Narasimha with the asuras; violence caveat added.
+- 163:23: Battle of Narasimha with the asuras; violence caveat added; Gita 5.10 quoted.
+- 163:24: Battle of Narasimha; 'mayaya' may refer to the Lord's yoga-maya or the asuras' illusion; both readings given.
+- 163:25: Battle of Narasimha with the asuras; violence caveat added.
+- 163:26: Battle of Narasimha; Indra puts out the asura's fire; violence caveat added.
+- 163:28: Battle of Narasimha with the asuras; violence caveat added.
+- 163:29: Narasimha's brow compared to the Ganga; no violence in the verse itself.
+- 163:30: Battle of Narasimha; the asuras flee to Hiranyakashipu; violence caveat added.
+- 163:31: Hiranyakashipu's wrath; violence caveat added.
+- 163:32: List of the seven Maruts (wind layers); continues into the next verse.
+- 163:33: Seventh Marut named; start of the portents before Hiranyakashipu's death.
+- 163:34: Portents before Hiranyakashipu's death; framed as narrative signs, not astrology.
+- 163:35: Portent verse; 'aakapatih' looks corrupt (probably an epithet of the moon such as taarapatih); main sense clear.
+- 163:36: Portent verse (discoloured sun, headless trunk in the sky); framed as narrative signs.
+- 163:37: Portent verse; 'vibhavasu' may mean fire or sun, so the second half is ambiguous.
+- 163:38: Portent verse (seven smoky suns, planets on the moon's horns); framed as narrative signs.
+- 163:39: Portent verse (planets around the moon); framed as narrative signs.
+- 163:40: Portent verse (planets mounting the moon's horns); framed as narrative signs.
+- 163:41: Portent verse (the moon not delighting in Rohini); framed as narrative signs.
+- 163:42: Portent verse (Rahu seizing the moon, meteors); framed as narrative signs.
+- 163:43: Portent verse (rain of blood, meteors); 'devanam api yo devah' probably Indra as lord of rain.
+- 163:44: Portent verse (untimely flowering foretelling the asura's end); framed as narrative signs.
+- 163:45: Portent verse; second half runs into the next verse (images of the gods); framed as narrative signs.
+- 163:46: Portent verse (images of the gods crying out and smoking); framed as narrative signs.
+- 163:47: Portent verse (wild and tame animals mingling); they fight a fierce battle among themselves; framed as narrative signs.
+- 163:48: Portent verse (rivers flowing backward, red dust); framed as narrative signs.
+- 163:49: Portent verse (sacred trees unworshipped and broken by wind); framed as narrative signs.
+- 163:51: Honey/beehive in the treasury read as an omen; the omen tradition is stated only in general terms.
+- 163:52: Destruction of the asuras foretold; HINSA caveat added.
+- 163:53: Destruction of Hiranyakashipu foretold; HINSA caveat added.
+- 163:60: 'varaha iva purvajah' read as the primeval Boar.
+- 163:64: 'Ratnavata' is not clearly identifiable; place-name or epithet of Jambudvipa, stated as uncertain.
+- 163:65: 'Lauhitya' identified with the Brahmaputra as is traditional; 'Suvarnaprakata' treated as a place-name.
+- 163:66: 'Koshakarana' is uncertain; taken as a city-name.
+- 163:73: 'Vamachuda' (left-tufted) taken as a people's name.
+- 163:75: The place described may continue Agastya's abode or begin the next mountain; the verse does not name it.
+- 163:82: Mentions the danava Naraka; later story (Krishna) referred to only in widely known terms.
+- 163:83: The vocative 'dvijottamah' shows the narrator addressing the sages; the speaker is not named in the data.
+- 163:90: 'Kapila, Mahiputra, Vyaghravan' are not clearly identifiable; treated as names.
+- 163:91: 'Satiputrah' is unclear (possibly a corrupt reading); not interpreted. 'meghanamankushayudhah' read as epithets of the one gana.
+- 163:92: Hiranyakashipu takes up weapons for battle; HINSA caveat added.
+- 163:94: Slaying of Hiranyakashipu by Narasimha; HINSA caveat added. The reading 'tadomkarasahayena' is unusual; given literally.
+- 163:95: Aftermath of the slaying of Hiranyakashipu; HINSA caveat added.
+- 163:107: The eight-wheel symbolism is offered only as a possible reading.
+- 164:1: Chapter heading 'मत्स्य-पुराण १६४' is merged into the verse text; speaker line missing.
+- 164:10: Sentence runs over verses 10 to 12.
+- 164:11: Sentence runs over verses 10 to 12.
+- 164:13: Vocatives 'brahman' and 'dharmishtha' fit a sage narrator rather than Matsya; the data keeps this in Manu's questions.
+- 164:14: Half-verse; plural 'upavishtanam' suggests an assembly of listeners.
+- 164:15: Speaker unnamed: Manu is addressed, but verse 18 has the speaker call himself a mere rishi.
+- 164:18: Speaker calls himself 'rishimatra' and addresses 'sattamah' (plural), which fits a sage narrating to an assembly rather than Matsya; speaker left unnamed.
+- 164:20: Mentions hell for wrongdoers; NARAK caveat added.
+- 164:23: Reading 'dhruva akshara' taken as 'dhruvo 'kshara'.
+- 164:25: The phrase 'so 'tyeti vyakulikritan' is terse; read as 'he passes beyond us whom he keeps bewildered'.
+- 165:1: Chapter heading 'मत्स्य-पुराण १६५' is merged into the verse text.
+- 165:2: The compound 'padavigrahah' admits two readings (footless, or one-footed); both are given.
+- 165:3: Varna duties in the Krita age; VARNA caveat added.
+- 165:7: Text gives adharma two feet in Treta (common scheme: one); explained as written.
+- 165:8: Varna and ashrama decline in Treta; VARNA caveat added.
+- 165:12: Text gives adharma three feet in Dvapara (common scheme: two); explained as written.
+- 165:13: Mentions brahmanhood (brahmanya) declining; read as an ideal of study and restraint; VARNA caveat added.
+- 165:16: The phrase 'brahmabhakta va' sits oddly in a list of Kali faults; possible textual variant.
+- 165:17: Says vipras behave like shudras in Kali; varna-ranking language; VARNA caveat and neutral reading added.
+- 165:18: Varna and ashrama confusion in Kali; VARNA caveat added.
+- 166:1: Chapter heading ('Matsya-purana 166') is merged into the start of the Sanskrit line.
+- 166:4: Mentions bodily fluids (urine, blood); kept factual and brief.
+- 166:10: Sentence runs from 166:9; 'ya...tam' read as Hrishikesha the kshetrajna, in whom Parameshthi Brahma takes refuge; the place of 'mano buddhis ca' is loose.
+- 166:21: Sentence runs into the half-verse 166:22.
+- 166:22: Half-verse; completes the question begun in 166:21.
+- 166:24: Long-metre verse; the list is read as things stilled before the Lord's sleep.
+- 167:1: Chapter heading ('Matsya-purana 167') merged into the Sanskrit line; 'lokemahadyutih' read as two words.
+- 167:2: Sentence continues into 167:3; 'mahato rajaso madhye' read as amid rajas while himself free of it.
+- 167:8: Text reads 'pratiprastara' (likely pratiprasthata) and 'brahmanah' is ambiguous (stated in the text); explanation follows the standard list of sixteen ritviks.
+- 167:29: Varna order ('brahmins first') mentioned; VARNA caveat added.
+- 167:40: The sage's angry threat of death to the child; framed as human weakness, not as a model.
+- 167:42: The EN field for this verse carries an unrelated stray chapter-end line; the Sanskrit has no colophon and the explanation ignores it.
+- 167:43: Text names Markandeya's father 'Angiras(a)'; tradition makes him son of Mrikandu of the Bhrigu line. Noted as a variant.
+- 167:44: Second half ('uktavan aham atmastham') is unclear; the sense (the Lord granted the boon) is given tentatively.
+- 167:60: Sentence runs on into 61.
+- 167:65: Sentence runs on into 66.
+- 167:67: Closing stanza in a different metre merged into this verse; its first-person reading is uncertain.
+- 168:1: Chapter heading 'मत्स्य-पुराण १६८' merged into the verse; the phrase यादसां कुलसंभवम् is ambiguous.
+- 168:3: Sentence runs on into 4.
+- 168:9: Reads आभ्यां as space and wind; 168:6 had fire arise from the churned waters.
+- 168:11: Second half (बहुजन्मा ... ब्रह्मणो हविरुच्यते) is obscure, possibly corrupt; sense inferred from 168:12-13.
+- 168:16: Ornate closing stanza of the chapter in a different metre.
+- 169:1: Chapter heading 'मत्स्य-पुराण १६९' merged into the verse.
+- 169:2: Sentence runs on into 3.
+- 169:11: Mentions mleccha lands; explained as a geographic term of its time, with a line against belittling any people.
+- 169:13: Sinners sinking in the lower ocean (Rasa); NARAK caveat added.
+- 169:18: Syntax of the closing verse is loose (वरुणः, perhaps अरुण; शयनं सृजत्); explanation gives the general sense and flags the doubtful word.
+- 170:1: Heading line marks the start of a new chapter (Madhu and Kaitabha).
+- 170:11: Asuras challenge Brahma to battle; no killing in this verse, so no caveat.
+- 170:13: Speaker not marked in the data; read as Brahma's reply from context. Sense of तत्संयोगेन ... अवगच्छताम् is slightly uncertain.
+- 170:15: Some words (छाद्यमानौ, धर्मशीलौ, ऋषीणाम् अवलङ्घितौ) fit the context poorly and may be corrupt; explanation flags them and rests on the clear words.
+- 170:20: Foretells the slaying of Madhu and Kaitabha; HINSA added. नांशे read as नाशे.
+- 170:21: Text joins नारायणो ब्रह्मा; read as Narayana (as the Supreme) extending his arm, per the following verses.
+- 170:24: The phrase हेत्वर्थम् इदं नौ बुद्धिकारणम् is terse; read as stating the purpose of their coming.
+- 170:27: Speaker (Vishnu) not marked in the data; the sense of रहो जीवितुम् इच्छथः is uncertain.
+- 170:28: Asuras ask to be slain by Vishnu; HINSA added, with a line that this does not commend seeking death.
+- 170:29: Speaker (Vishnu) inferred from context; the meaning of the 'future eminence' promise is not expanded in the verse.
+- 170:30: Slaying of Madhu and Kaitabha on Vishnu's thigh; HINSA added. Thigh detail explained from the well-known story.
+- 171:1: Heading line marks the start of a new chapter.
+- 171:3: Shambhu here is an epithet of Narayana per the verse; noted in the explanation.
+- 171:4: क्षेत्रतत्परौ is ambiguous (the holy place, or the kshetra of the Gita); both readings given.
+- 171:6: Verse has no finite verb; read as the two teachers' words praising Brahma, possibly a fragment.
+- 171:7: अभ्याहृतयोगवित् is unusual; read as 'knowing the yoga conveyed to him'.
+- 171:8: The end of the line ('tamasam avyayam') looks corrupt; the explanation reads Brahma as the one standing silent and flags the rest as uncertain.
+- 171:12: The 'eighteenfold' Brahman is not explained in the verse and is left uninterpreted.
+- 171:15: The phrase 'brahmanam samupasthitah' is ambiguous (Brahma or the teachers); the explanation stays with the literal sense.
+- 171:23: Brahma's delight with his consort is mentioned; kept brief and non-graphic.
+- 171:28: The thirteen qualities or forms of dharma are not listed in the verse and are left unspecified.
+- 171:31: Daughters are 'given' in marriage; described as the custom of the time.
+- 171:35: Brahma's union with his consort as Surabhi; kept brief and non-graphic.
+- 171:41: Words 'mayah' and 'aksharah' are unclear in this context and are left unexplained.
+- 171:42: 'Surasyah' read as Surabhi from context (uncertain); Kama is named as the son of Dharma and Lakshmi.
+- 171:45: The mother of these gods is identified as Sudevi only from verse 48; the verse itself says 'vasavanugata devi'; 'brihatkantih' (nominative) is read as an epithet of Sadhya, not a name.
+- 171:47: The fifth name ('anurupam ayam') is uncertain; the list of Vasus differs from other Puranas.
+- 171:50: The first quarter ('vishrantakavapur balo') is unclear; the division into names is uncertain.
+- 171:54: Some names ('mandapannagam', 'putananugam') may be corrupt; meanings are not guessed.
