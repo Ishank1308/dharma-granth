@@ -2,9 +2,9 @@
 
 ## Status
 
-- 360 of 2035 entries so far, keys 150:1 to 153:55 in list order. The list is every chapter 150-176 verse with no व्याख्या on master (built from origin/master 82e74a5); the "Sense" verses (garbled OCR English in `commentary`) are excluded and left to the part-B thread. Keys are plain chapter:verse.
-- Confidence after independent verification: 359 high, 1 low, none medium. Low only where the Sanskrit is corrupt or truly ambiguous; each says what is uncertain.
-- 306 entries carry a reviewNote.
+- 720 of 2035 entries so far, keys 150:1 to 154:206 in list order. The list is every chapter 150-176 verse with no व्याख्या on master (built from origin/master 82e74a5); the "Sense" verses (garbled OCR English in `commentary`) are excluded and left to the part-B thread. Keys are plain chapter:verse.
+- Confidence after independent verification: 709 high, 11 low, none medium. Low only where the Sanskrit is corrupt or truly ambiguous; each says what is uncertain.
+- 533 entries carry a reviewNote.
 - Model: Opus writers, each group checked by a separate Opus verifier (Sonnet parts, if any, are listed below).
 
 ## How checked
@@ -16,11 +16,29 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA** (war and killing), 299 entries: 150:1, 150:2, 150:3, 150:4, 150:5, 150:6, 150:7, 150:8, 150:9, 150:10, 150:11, 150:12, 150:14, 150:15, 150:16, 150:17, 150:18, 150:19, 150:20, 150:21, 150:22, 150:23, 150:24, 150:25, 150:26, 150:27, 150:28, 150:29, 150:30, 150:31, 150:32, 150:33, 150:34, 150:35, 150:36, 150:37, 150:38, 150:40, 150:41, 150:42, 150:43, 150:44, 150:45, 150:46, 150:47, 150:48, 150:49, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 150:61, 150:62, 150:63, 150:64, 150:65, 150:66, 150:67, 150:68, 150:69, 150:71, 150:72, 150:73, 150:74, 150:75, 150:76, 150:77, 150:78, 150:79, 150:80, 150:81, 150:82, 150:83, 150:84, 150:85, 150:86, 150:87, 150:88, 150:89, 150:90, 150:91, 150:92, 150:93, 150:96, 150:103, 150:106, 150:107, 150:111, 150:112, 150:116, 150:117, 150:119, 150:120, 150:121, 150:124, 150:126, 150:127, 150:128, 150:129, 150:130, 150:136, 150:138, 150:145, 150:152, 150:157, 150:158, 150:159, 150:160, 150:161, 150:162, 150:163, 150:168, 150:169, 150:170, 150:171, 150:172, 150:173, 150:174, 150:175, 150:180, 150:181, 150:182, 150:183, 150:184, 150:185, 150:186, 150:187, 150:188, 150:189, 150:190, 150:191, 150:192, 150:193, 150:194, 150:195, 150:196, 150:197, 150:198, 150:199, 150:200, 150:201, 150:202, 150:203, 150:204, 150:205, 150:206, 150:207, 150:208, 150:209, 150:210, 150:211, 150:212, 150:213, 150:214, 150:215, 150:216, 150:217, 150:218, 150:219, 150:220, 150:221, 150:222, 150:223, 150:224, 150:225, 150:226, 150:227, 150:228, 150:229, 150:230, 150:231, 150:232, 150:233, 150:234, 150:235, 150:236, 150:237, 150:238, 150:239, 150:240, 150:241, 150:242, 151:1, 151:2, 151:3, 151:5, 151:6, 151:7, 151:8, 151:9, 151:10, 151:11, 151:12, 151:13, 151:14, 151:15, 151:16, 151:17, 151:18, 151:19, 151:20, 151:21, 151:22, 151:23, 151:24, 151:25, 151:26, 151:27, 151:28, 151:29, 151:30, 151:31, 151:32, 151:33, 151:34, 151:35, 151:36, 152:1, 152:2, 152:3, 152:4, 152:5, 152:6, 152:7, 152:8, 152:9, 152:10, 152:11, 152:12, 152:13, 152:14, 152:15, 152:16, 152:17, 152:18, 152:19, 152:20, 152:21, 152:22, 152:23, 152:24, 152:25, 152:26, 152:27, 152:28, 152:29, 152:30, 152:31, 152:32, 152:33, 152:34, 152:35, 152:36, 153:1, 153:3, 153:6, 153:7, 153:8, 153:11, 153:13, 153:14, 153:15, 153:20, 153:27, 153:28, 153:29, 153:30, 153:31, 153:32, 153:33, 153:34, 153:35, 153:36, 153:37, 153:38, 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:50, 153:51, 153:52, 153:53, 153:54, 153:55
+- **HINSA** (war and killing), 460 entries: 150:1, 150:2, 150:3, 150:4, 150:5, 150:6, 150:7, 150:8, 150:9, 150:10, 150:11, 150:12, 150:14, 150:15, 150:16, 150:17, 150:18, 150:19, 150:20, 150:21, 150:22, 150:23, 150:24, 150:25, 150:26, 150:27, 150:28, 150:29, 150:30, 150:31, 150:32, 150:33, 150:34, 150:35, 150:36, 150:37, 150:38, 150:40, 150:41, 150:42, 150:43, 150:44, 150:45, 150:46, 150:47, 150:48, 150:49, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 150:61, 150:62, 150:63, 150:64, 150:65, 150:66, 150:67, 150:68, 150:69, 150:71, 150:72, 150:73, 150:74, 150:75, 150:76, 150:77, 150:78, 150:79, 150:80, 150:81, 150:82, 150:83, 150:84, 150:85, 150:86, 150:87, 150:88, 150:89, 150:90, 150:91, 150:92, 150:93, 150:96, 150:103, 150:106, 150:107, 150:111, 150:112, 150:116, 150:117, 150:119, 150:120, 150:121, 150:124, 150:126, 150:127, 150:128, 150:129, 150:130, 150:136, 150:138, 150:145, 150:152, 150:157, 150:158, 150:159, 150:160, 150:161, 150:162, 150:163, 150:168, 150:169, 150:170, 150:171, 150:172, 150:173, 150:174, 150:175, 150:180, 150:181, 150:182, 150:183, 150:184, 150:185, 150:186, 150:187, 150:188, 150:189, 150:190, 150:191, 150:192, 150:193, 150:194, 150:195, 150:196, 150:197, 150:198, 150:199, 150:200, 150:201, 150:202, 150:203, 150:204, 150:205, 150:206, 150:207, 150:208, 150:209, 150:210, 150:211, 150:212, 150:213, 150:214, 150:215, 150:216, 150:217, 150:218, 150:219, 150:220, 150:221, 150:222, 150:223, 150:224, 150:225, 150:226, 150:227, 150:228, 150:229, 150:230, 150:231, 150:232, 150:233, 150:234, 150:235, 150:236, 150:237, 150:238, 150:239, 150:240, 150:241, 150:242, 151:1, 151:2, 151:3, 151:5, 151:6, 151:7, 151:8, 151:9, 151:10, 151:11, 151:12, 151:13, 151:14, 151:15, 151:16, 151:17, 151:18, 151:19, 151:20, 151:21, 151:22, 151:23, 151:24, 151:25, 151:26, 151:27, 151:28, 151:29, 151:30, 151:31, 151:32, 151:33, 151:34, 151:35, 151:36, 152:1, 152:2, 152:3, 152:4, 152:5, 152:6, 152:7, 152:8, 152:9, 152:10, 152:11, 152:12, 152:13, 152:14, 152:15, 152:16, 152:17, 152:18, 152:19, 152:20, 152:21, 152:22, 152:23, 152:24, 152:25, 152:26, 152:27, 152:28, 152:29, 152:30, 152:31, 152:32, 152:33, 152:34, 152:35, 152:36, 153:1, 153:3, 153:6, 153:7, 153:8, 153:11, 153:13, 153:14, 153:15, 153:20, 153:27, 153:28, 153:29, 153:30, 153:31, 153:32, 153:33, 153:34, 153:35, 153:36, 153:37, 153:38, 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:50, 153:51, 153:52, 153:53, 153:54, 153:55, 153:56, 153:57, 153:58, 153:59, 153:61, 153:62, 153:63, 153:64, 153:65, 153:66, 153:67, 153:68, 153:69, 153:70, 153:71, 153:72, 153:73, 153:74, 153:75, 153:76, 153:77, 153:78, 153:79, 153:80, 153:81, 153:82, 153:83, 153:84, 153:85, 153:86, 153:87, 153:88, 153:89, 153:90, 153:91, 153:92, 153:93, 153:94, 153:95, 153:96, 153:97, 153:98, 153:99, 153:100, 153:101, 153:102, 153:103, 153:104, 153:105, 153:106, 153:107, 153:108, 153:109, 153:110, 153:111, 153:112, 153:113, 153:114, 153:115, 153:116, 153:117, 153:118, 153:119, 153:120, 153:121, 153:122, 153:123, 153:124, 153:125, 153:126, 153:127, 153:128, 153:129, 153:130, 153:131, 153:132, 153:133, 153:134, 153:135, 153:136, 153:137, 153:138, 153:139, 153:140, 153:141, 153:142, 153:143, 153:144, 153:145, 153:146, 153:147, 153:148, 153:149, 153:150, 153:151, 153:152, 153:153, 153:154, 153:155, 153:157, 153:158, 153:159, 153:163, 153:165, 153:169, 153:170, 153:171, 153:172, 153:173, 153:174, 153:175, 153:176, 153:177, 153:178, 153:179, 153:180, 153:181, 153:182, 153:183, 153:184, 153:185, 153:186, 153:187, 153:188, 153:189, 153:190, 153:191, 153:192, 153:193, 153:194, 153:195, 153:196, 153:197, 153:198, 153:199, 153:200, 153:201, 153:202, 153:203, 153:204, 153:205, 153:206, 153:207, 153:208, 153:209, 153:210, 153:211, 153:212, 153:213, 153:214, 153:215, 153:216, 153:217, 154:47, 154:49, 154:50, 154:60, 154:64, 154:70, 154:71, 154:72
+
+- **MAMSA** (meat offerings), 1 entries: 153:142
+
+- **STRI** (statements about women), 10 entries: 154:18, 154:143, 154:156, 154:157, 154:158, 154:159, 154:163, 154:164, 154:165, 154:166
+
+- **VARNA** (varna duties), 1 entries: 154:77
+
+- **PHAL** (promises of merit), 1 entries: 154:84
 
 ## Low confidence (read these first)
 
 - 150:117: First half unclear ('भुजंगास्त्रं विनोदितम्': serpent-weapon launched or dispelled?); both readings stated. Violence caveat added.
+- 153:89: Violence; text unclear: sense of 'gandharvam astram sandhaya ... caparam' uncertain; caveat added.
+- 153:128: Violence: Jambha disgorges the swallowed host; the phrase रणागारमिवोद्गारम् looks corrupt, sense taken from context and flagged as uncertain.
+- 153:138: Graphic battlefield description (pishacha women and trophies); second half of the verse is garbled and runs into the next verse, sense uncertain; kept non-graphic; caveat added.
+- 153:140: Graphic battlefield description; Sanskrit is badly garbled, only the general sense is clear; kept non-graphic; caveat added.
+- 153:171: First half of the verse ('jagaddharana-sambhutaih shalyair iva') is obscure; only the second half is certain.
+- 153:185: Middle phrase ('vasum tasya savye smaran kshudrabhavam') is obscure; which deity 'Vasu' means is uncertain.
+- 154:9: First half of the verse is corrupt ('यज्जनायुः' unclear); its sense is given tentatively.
+- 154:36: Second half of the verse is obscure; only the first half is rendered with confidence.
+- 154:200: Second half ('तवास्मान्प्रति चापल्यं व्यक्तं मम') is obscure, possibly corrupt; two readings offered.
+- 154:201: Text obscure ('निवासायात्मरूपिणाम्', 'स्वयंकर्तापि कल्मषम्'); sense tentative, editor should check.
 
 ## Sensitive entries an editor should read
 
@@ -31,6 +49,11 @@
 - **152:36**: brings in Krishna's popular name 'रणछोड़' from outside the verse; the editor may prefer to drop it.
 - **152:24 and 152:32**: mention the well-known story that the Devi slays Mahisha and Shumbha.
 - Uncertain words flagged in the text: 150:44, 150:160, 150:182, 150:187, 150:213, 150:215, 151:16, 151:23, 151:32, 152:35, 153:54.
+- **153:132 to 153:142**: graphic battlefield scenes, kept brief; **153:142**: pishachas' mock offering of flesh (HINSA, MAMSA).
+- **153:87, 153:90, 153:97**: outside references (Mausala parva, Rigveda on Tvashta's vajra, Ashvatthama's grass-blade weapon), checked.
+- **154:18**: widow simile (STRI); **154:87**: pregnancy wording.
+- **154:155 to 154:159 and 154:163 to 154:166**: Himavan's lament on son-preference, women's nature and a daughter as a cause of grief (STRI on 156-159 and 163-166).
+- **154:26, 154:36, 154:44, 154:51**: the addressee is inferred; **154:199**: a 'यदि' clause with no main clause.
 
 ## All reviewNotes
 
@@ -340,3 +363,230 @@
 - 153:53: Violence: the daityas see the fierce Rudra everywhere; Gita 6.30 quoted; caveat added.
 - 153:54: Violence: a new asura charges on an elephant; 'hatadundubhina' is unclear in the text; caveat added.
 - 153:55: Violence: Nimi charges the gods' army; half-verse; caveat added.
+- 153:56: Violence: Nimi routs the deva army; caveat added.
+- 153:57: Violence: battle context; caveat added.
+- 153:58: Violence: battle context; caveat added.
+- 153:59: Violence: battle context; caveat added.
+- 153:61: Violence: Indra strikes Nimi's elephant; caveat added.
+- 153:62: Violence: Nimi strikes Airavata; caveat added.
+- 153:63: Violence: battle context; caveat added.
+- 153:64: Violence: battle context; caveat added.
+- 153:65: Violence: wounded elephant described; 'javanacalakampanah' unclear; caveat added.
+- 153:66: Violence: Kubera strikes Nimi's elephant; 'daityendrah' case slip noted; caveat added.
+- 153:67: Violence: Nimi's elephant falls; caveat added.
+- 153:68: Violence: battle context; caveat added.
+- 153:69: Violence: battle context; caveat added.
+- 153:70: Violence: Jambha enters the battle; caveat added.
+- 153:71: Violence: Jambha challenges the devas; caveat added.
+- 153:72: Violence: battle context; caveat added.
+- 153:73: Violence: battle context; caveat added.
+- 153:74: Violence: battle context; caveat added.
+- 153:75: Violence: Indra aims at Jambha; caveat added.
+- 153:76: Violence: Indra cuts Jambha's bow; caveat added.
+- 153:77: Violence: Jambha takes up another bow; caveat added.
+- 153:78: Violence: Indra wounded by Jambha's arrows; caveat added.
+- 153:79: Violence: exchange of arrows; caveat added.
+- 153:80: Violence: exchange of arrows; caveat added.
+- 153:81: Violence: exchange of arrows; caveat added.
+- 153:82: Violence: battle context; caveat added.
+- 153:83: Violence: Indra uses the Gandharva astra; caveat added.
+- 153:84: Violence: astra rains weapons; caveat added.
+- 153:85: Violence: daitya army slain by the astra; caveat added.
+- 153:86: Violence: battle context; asura shown protecting the frightened; caveat added.
+- 153:87: Violence: Jambha's Mausala astra; caveat added.
+- 153:88: Violence: Mausala astra; sentence runs into the next verse and the subject is implied; caveat added.
+- 153:89: Violence; text unclear: sense of 'gandharvam astram sandhaya ... caparam' uncertain; caveat added.
+- 153:90: Violence: battle losses; Indra invokes the Tvashtra astra; caveat added.
+- 153:91: Violence: Tvashtra astra produces divine machines; 'sandhyamane' slip noted; caveat added.
+- 153:92: Violence: battle context; caveat added.
+- 153:93: Violence: Shaila astra; caveat added.
+- 153:94: Violence: battle context; caveat added.
+- 153:95: Violence: Shaila astra falls on the devas; run-together text read as nipapata ativegena adarayat; caveat added.
+- 153:96: Violence: Indra's Vajra astra; caveat added.
+- 153:97: Violence: Jambha's Aishika astra; caveat added.
+- 153:98: Violence: Indra's Vajra destroyed; caveat added.
+- 153:99: Violence: deva armies burned by the Aishika astra; caveat added.
+- 153:100: Violence: Indra's Agneya astra; caveat added.
+- 153:101: Violence: Indra's fire astra burns Jambha; caveat added.
+- 153:102: Violence: astra duel between Indra and Jambha; caveat added.
+- 153:103: Violence: Jambha's Varuna astra in the battle; caveat added.
+- 153:104: Violence: astra-rain in the Indra-Jambha battle; caveat added.
+- 153:105: Violence: Indra's Vayavya astra against Jambha; caveat added.
+- 153:106: Violence: Indra's wind astra clears Jambha's clouds; caveat added.
+- 153:107: Violence: the asura army shaken by Indra's wind astra; caveat added.
+- 153:108: Violence: Jambha takes mountain form to shield the asuras; caveat added.
+- 153:109: Violence: weapons burn the mountain-form of Jambha; caveat added.
+- 153:110: Violence: Indra hurls the thunderbolt at Jambha; caveat added.
+- 153:111: Violence: Jambha's mountain illusion shattered by Indra; caveat added.
+- 153:112: Violence: Jambha turns into a giant elephant in battle; caveat added.
+- 153:113: Violence: Jambha as elephant tramples the gods' army; caveat added.
+- 153:114: Violence: Indra releases the Narasimha astra against Jambha; caveat added.
+- 153:115: Violence: lions from the Narasimha astra attack Jambha; caveat added.
+- 153:116: Violence: Jambha, torn by the lions, becomes a many-hooded serpent; caveat added.
+- 153:117: Violence: Jambha's serpent form burns the army; Indra uses the Garuda astra; caveat added.
+- 153:118: Violence: Garudas cut Jambha's serpent form to pieces; caveat added.
+- 153:119: Violence: Jambha grows to the sky to swallow the gods; caveat added.
+- 153:120: Violence: Jambha swallows the gods' army; caveat added.
+- 153:121: Violence: Indra dejected as Jambha swallows the army; caveat added.
+- 153:122: Violence: Indra asks Vishnu for counsel amid the battle; caveat added.
+- 153:123: Violence: Indra's question completed; Vishnu begins to answer; caveat added.
+- 153:124: Violence: Vishnu urges Indra not to abandon the battle; caveat added.
+- 153:125: Violence: Vishnu tells Indra to remember his astra; caveat added.
+- 153:126: Violence: Indra fires the Narayana astra as Jambha swallows three lakh beings; caveat added.
+- 153:127: Violence: the Narayana astra pierces Jambha's heart; caveat added.
+- 153:128: Violence: Jambha disgorges the swallowed host; the phrase रणागारमिवोद्गारम् looks corrupt, sense taken from context and flagged as uncertain.
+- 153:129: Violence: Jambha attacks invisibly from the sky; caveat added.
+- 153:130: Violence: list of weapons rained by Jambha; caveat added.
+- 153:131: Violence: Jambha's invisible weapon-rain continues; caveat added.
+- 153:132: Graphic battlefield description (severed limbs); kept brief and non-graphic; caveat added.
+- 153:133: Graphic battlefield description (broken chariots, fallen bodies); kept non-graphic; caveat added.
+- 153:134: Graphic battlefield description (blood, corpses); kept brief and non-graphic; caveat added.
+- 153:135: Graphic battlefield description (headless trunks, carrion birds); kept non-graphic; metre changes to pramanika; caveat added.
+- 153:136: Graphic battlefield description (scavengers on corpses); kept brief and non-graphic; caveat added.
+- 153:137: Graphic battlefield description (pishachas drinking blood, taking trophies); kept non-graphic; caveat added.
+- 153:138: Graphic battlefield description (pishacha women and trophies); second half of the verse is garbled and runs into the next verse, sense uncertain; kept non-graphic; caveat added.
+- 153:139: Graphic battlefield description (yakshas, elephant pearls, drinking blood); first quarter is unclear; kept non-graphic; caveat added.
+- 153:140: Graphic battlefield description; Sanskrit is badly garbled, only the general sense is clear; kept non-graphic; caveat added.
+- 153:141: Graphic battlefield description (yaksha women, skull-bearing pishachas); second sentence of the verse is unclear; kept non-graphic; caveat added.
+- 153:142: Graphic battlefield description; pishachas mock rites by offering flesh to ancestors and gods; framed as inversion, not a rite; HINSA and MAMSA caveats added.
+- 153:143: Violence: close of the battlefield passage; 'समुझ्य' read as 'समुज्झ्य'; 'स्फुटन्ति' ambiguous; caveat added.
+- 153:144: Violence: the Lokapalas raise divine astras; caveat added.
+- 153:145: Violence: the gods' astras fail against the asuras; caveat added.
+- 153:146: Violence: the gods fight on, exhausted, unable to track Jambha; caveat added.
+- 153:147: Battle context (gods wounded by the asura's weapons); caveat added.
+- 153:148: Battle context (Brahmastra invoked against the asura Jambha); caveat added.
+- 153:149: Battle context (Indra readies the Brahmastra); caveat added.
+- 153:150: Battle context (Indra looses the arrow to slay Jambha); caveat added.
+- 153:151: Battle context (Jambha faces the Brahmastra); caveat added.
+- 153:152: Battle context (the arrow that slays Jambha); caveat added.
+- 153:153: Slaying of Jambha (beheading); kept non-graphic; caveat added.
+- 153:154: Battle context (the danavas flee after Jambha's death); caveat added.
+- 153:155: Battle context (Taraka enraged at Jambha's death); caveat added.
+- 153:156: 'Anakaram' admits more than one reading; the explanation gives the likely sense and says so.
+- 153:157: Battle context (Taraka rides out to fight the gods); caveat added.
+- 153:158: Battle context (Taraka armed for war); caveat added.
+- 153:159: Battle context (Taraka charges; the wounded Airavata is left behind); caveat added.
+- 153:163: Battle context (the gods array for war; portents); caveat added.
+- 153:165: Battle context (Taraka against the gods); caveat added.
+- 153:167: Second half ('khilibhuta-vibhutikam') is obscure; the explanation gives the likely sense and says so.
+- 153:169: Battle context (the gods' arrows strike Taraka); caveat added.
+- 153:170: Battle context (Taraka strikes back at the gods); caveat added.
+- 153:171: First half of the verse ('jagaddharana-sambhutaih shalyair iva') is obscure; only the second half is certain.
+- 153:172: Battle context; simile of beloveds' tears of separation; caveat added.
+- 153:173: Battle context; simile of a bad son ruining his family; caveat added.
+- 153:174: Battle context (Taraka's storm of arrows); caveat added.
+- 153:175: Battle context (Taraka cuts down the gods' arrows); caveat added.
+- 153:176: Battle context; simile from scholastic debate; caveat added.
+- 153:177: Battle context (Taraka wounds Indra, Narayana and Agni); caveat added.
+- 153:178: Battle context (Taraka wounds the lokapalas); caveat added.
+- 153:179: Battle context (repeated wounds to the gods); caveat added.
+- 153:180: Battle context (Matali and Garuda wounded); caveat added.
+- 153:181: Battle context (the gods disarmed); caveat added.
+- 153:182: Battle context (the lokapalas renew the fight); caveat added.
+- 153:183: Battle context (Indra struck in the chest); caveat added.
+- 153:184: Battle context (Vishnu struck, his bow falls); read as lila; caveat added.
+- 153:185: Middle phrase ('vasum tasya savye smaran kshudrabhavam') is obscure; which deity 'Vasu' means is uncertain.
+- 153:186: Battle context (rakshasas and Vayu routed); caveat added.
+- 153:187: Battle context (the gods regroup); caveat added.
+- 153:188: Battle context (the gods strike Taraka's charioteer, banner, crown and armour); last phrase admits two readings, both given; caveat added.
+- 153:189: Battle context (Taraka prepares a counter-blow); caveat added.
+- 153:190: Battle context (Taraka hurls a mace at Indra); caveat added.
+- 153:191: Battle context (Indra leaps from his chariot as the mace strikes it); caveat added.
+- 153:192: Violence: Taraka smashes Indra's chariot and strikes Vishnu; caveat added.
+- 153:193: Violence: Vishnu falls unconscious, Nirriti's mount is cut down; caveat added.
+- 153:194: Violence: Yama and Agni struck down by Taraka; caveat added.
+- 153:195: Violence: Vayu and Kubera beaten by Taraka; caveat added.
+- 153:196: Violence: Taraka strikes down the hosts of gods one by one; caveat added.
+- 153:197: Violence: Vishnu takes up the discus smeared with the fat of danavas; kept brief; caveat added.
+- 153:198: Violence: Vishnu's discus strikes Taraka's chest; caveat added.
+- 153:199: Violence: the discus shatters on Taraka; Indra hurls the vajra; caveat added.
+- 153:200: Violence: Indra's vajra reaches Taraka; caveat added.
+- 153:201: Violence: Indra's vajra and Vayu's goad shatter on Taraka; caveat added.
+- 153:202: Violence: Vayu's goad is destroyed; caveat added.
+- 153:203: Violence: Vayu hurls an uprooted mountain at Taraka; caveat added.
+- 153:204: Violence: Taraka catches the hurled mountain; caveat added.
+- 153:205: Violence: Yama hurls his staff at Taraka; caveat added.
+- 153:206: Violence: Yama's staff falls unnoticed on Taraka; Agni takes up his spear; caveat added.
+- 153:207: Violence: Agni's spear rests on Taraka like a garland; caveat added.
+- 153:208: Violence: Nirriti draws his sword against Taraka; caveat added.
+- 153:209: Violence: Nirriti's sword shatters on Taraka's head; caveat added.
+- 153:210: Violence: Varuna casts his noose at Taraka; caveat added.
+- 153:211: Violence: Varuna's serpent-noose dies on touching Taraka; caveat added.
+- 153:212: Violence: list of divine hosts attacking Taraka; caveat added.
+- 153:213: Violence: weapons of all the hosts fail on Taraka; caveat added.
+- 153:214: Violence: Taraka slays crores of gods with bare hands; caveat added.
+- 153:215: Violence: the gods' armies flee in fear; caveat added.
+- 153:216: Violence: Taraka binds the lokapalas and Vishnu like a slaughterer binds animals; caveat added.
+- 153:217: Violence (aftermath): Taraka returns home victorious; caveat added.
+- 154:1: Chapter heading 'मत्स्य-पुराण १५४' is merged at the start of the verse text.
+- 154:9: First half of the verse is corrupt ('यज्जनायुः' unclear); its sense is given tentatively.
+- 154:12: Second half of the verse is syntactically obscure; its sense is given tentatively.
+- 154:13: Second half of the verse is obscure; its sense is given tentatively.
+- 154:15: Middle of the first half is obscure; rendered tentatively.
+- 154:17: Text pairs the boon-giving gesture with the left hand (वामहस्तेन); explanation keeps the text's wording.
+- 154:18: Simile of a widowed woman who has given up ornaments; context note and STRI caveat added.
+- 154:20: Sanskrit reads अकृच्छ्रः; sense requires कृच्छ्रः, read as a slip.
+- 154:21: Addressee not named; identified as Nirriti from the lokapala sequence.
+- 154:26: Addressee not named; Vishnu inferred from context (follows Madhusudana).
+- 154:32: Last word विचिगुणाः is a slip for विचित्रगुणाः (metre confirms); it qualifies देवगणाः in the next verse.
+- 154:35: Reads दितिजने as a slip for दितिजेन (metre confirms).
+- 154:36: Second half of the verse is obscure; only the first half is rendered with confidence.
+- 154:38: Data merges the end of the long-metre speech with the next anushtubh verse; first half depends on verse 37.
+- 154:41: Meaning of समय in this taunt is uncertain.
+- 154:43: Word उपधा is unclear; meaning of तन्त्रीत्रय is interpretive.
+- 154:44: First half compounds are uncertain.
+- 154:47: Violence: slaying of Taraka; caveat added.
+- 154:49: Violence: slaying of Taraka; caveat added.
+- 154:50: Violence: slaying of Taraka; caveat added.
+- 154:51: Reference to an earlier statement of Brahma is unclear; tentatively linked to his boon-giving left hand earlier in the scene.
+- 154:60: Violence: slaying of Taraka; caveat added.
+- 154:61: Sati's death is mentioned in passing; verse does not praise it, so no PRANA caveat.
+- 154:64: Violence: slaying of Taraka; caveat added.
+- 154:65: Longing and union of Shiva and Parvati; kept brief and non-graphic.
+- 154:66: Sense of the second half (doubt about Taraka) read from context.
+- 154:67: Conjugal union of Shiva and Parvati mentioned; kept brief and non-graphic.
+- 154:68: Dark complexion theme handled neutrally; Purana does not rank complexion.
+- 154:70: Violence: foretells the slaying of the asuras; caveat added. Reads 'शर्वा' as 'शर्वात्' or 'शर्वः'.
+- 154:71: Violence: Night is told to slay the danavas; caveat added. 'सती' may be participle or name.
+- 154:72: Violence: slaying of daityas mentioned; caveat added.
+- 154:74: Sense of 'सैकानंशा' and 'रूपांशेन' interpreted from context.
+- 154:77: Lists forms of worship by varna (Vaishyas, Shudras); VARNA caveat added.
+- 154:84: Phala-shruti: all desires promised to worshippers; PHAL caveat added.
+- 154:86: Pregnancy of Mena described; kept respectful.
+- 154:87: Pregnancy described; bodily detail kept brief and non-graphic.
+- 154:88: 'जीवरक्षामहोरगाम्' read as serpent-shaped protective amulets; sense interpreted.
+- 154:89: 'मनोजपरिवारके' read as 'मनोज्ञपरिवारके' (with pleasing attendants).
+- 154:93: Embrace of loving couples mentioned; kept brief and non-graphic.
+- 154:94: 'सुचिरस्फुटसंगमा' sense uncertain; interpreted from context.
+- 154:95: Reads 'गुहारण्ये' as 'गुहारणेः' (fire-stick of Guha); first half's syntax uncertain.
+- 154:98: Mentions hell-dwellers receiving relief; no punishment described, so no caveat.
+- 154:99: Corrupt 'सुरतोन्नता': two readings given (radiance greatly raised, or herbs flourishing); sense of auspicious increase is clear.
+- 154:103: 'शस्त्राणि' (weapons) may be a slip for 'शास्त्राणि' (scriptures); both readings given.
+- 154:106: Reads 'दिव्यप्रभृत' as 'दिव्यप्राभृत' (divine gifts).
+- 154:109: Compound 'शैलशीलावनीगुणैः' and 'स्वयंपूर्विकया' interpreted from context.
+- 154:110: Reads run-together 'लक्ष्मीवानलसैः' as 'लक्ष्मीवती, अनलसैः'.
+- 154:121: Digitisation slip: हिमशैले न read as हिमशैलेन.
+- 154:127: First half read as 'nothing is left outside the caves' (शिष्यते = remains); sense clear from context.
+- 154:141: उद्धृत्य चरणौ interpreted as stepping forward quickly; editor may check.
+- 154:142: Mentions belief in bodily marks (samudrika); told as the period's belief.
+- 154:143: Verse attributes worry to 'woman's nature'; STRI caveat added. Masculine participle समुद्वहन् leaves open whether the worrier is Mena or Himavat; both readings given.
+- 154:144: Compressed phrase अनुद्गीर्णो ऽक्षतिर्मेने read from context.
+- 154:146: Narada's riddle about inauspicious body marks; later verses of the chapter give the auspicious reading.
+- 154:149: Dense philosophical line; sense taken from context of Himavan's lament.
+- 154:152: अपुत्रजन्मिनः read as 'without the dharma of begetting sons', from the argument of vv. 153-155.
+- 154:153: First half (यतो न गृहधर्मिणः) read as 'humans are not householders from birth'; ashrama order is clear.
+- 154:155: Son-preference and 'protection from hell' in a grieving character's speech; framed as such.
+- 154:156: Strongly negative statement about women's nature and capacity, in Himavan's grief-speech; STRI caveat added, editor should read.
+- 154:157: Daughter praised as equal to ten sons, with a condition of virtue; STRI caveat added.
+- 154:158: Daughter called pitiable and a source of grief, in Himavan's lament; STRI caveat added, editor should read.
+- 154:159: Measures a daughter's fortune by husband, sons and wealth, in Himavan's lament; STRI caveat added.
+- 154:163: Statement about women's fulfilment through a husband (Himavan's lament); STRI caveat added.
+- 154:164: Statement about women and husbands (Himavan's lament); STRI caveat added.
+- 154:165: Wife's dharma, love and wealth said to rest in the husband; STRI caveat added.
+- 154:166: Says even a poor, foolish husband is a wife's supreme deity; STRI caveat and explicit disclaimer added; editor should read.
+- 154:179: Shaiva praise calling Brahma, Vishnu and Indra playthings of Shiva; framed as stuti language, not ranking of deities.
+- 154:191: Sentence continues into 154:192.
+- 154:192: Completes the sentence begun in 154:191 (explains the 'shadow' riddle).
+- 154:199: Verse breaks off mid-sentence (the 'yadi' clause has no main clause); sense supplied from context.
+- 154:200: Second half ('तवास्मान्प्रति चापल्यं व्यक्तं मम') is obscure, possibly corrupt; two readings offered.
+- 154:201: Text obscure ('निवासायात्मरूपिणाम्', 'स्वयंकर्तापि कल्मषम्'); sense tentative, editor should check.
