@@ -33,6 +33,7 @@ import { ShareCardButton } from '@/app/components/understand/ShareCard';
 import { OnThisPage } from '@/app/components/OnThisPage';
 import { PujaModeLauncher } from '@/app/components/puja/PujaModeLauncher';
 import { splitStep } from '@/app/components/puja/steps';
+import { JsonLd } from '@/app/components/JsonLd';
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -206,10 +207,7 @@ export default async function FestivalDetailPage(props: PageProps) {
         className="pointer-events-none absolute -top-32 left-1/2 -translate-x-1/2 h-[500px] w-full max-w-6xl rounded-full bg-radial from-amber-400/20 via-saffron-500/10 to-transparent blur-3xl"
       />
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
 
       <Breadcrumbs items={[{ label: 'Festivals', href: '/festivals/' }, { label: festival.name }]} />
 

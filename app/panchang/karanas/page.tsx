@@ -6,6 +6,7 @@ import { TodayBadge, TodayCard } from '@/app/panchang/components/TodayMarkers';
 import { Breadcrumbs } from '@/app/components/Breadcrumbs';
 import { PanchangLimbSwitcher } from '@/app/panchang/components/PanchangLimbSwitcher';
 import { Sparkles, Moon, Sun, ArrowRight, BookOpen, Layers, ShieldCheck, Compass, HelpCircle, AlertCircle } from 'lucide-react';
+import { JsonLd } from '@/app/components/JsonLd';
 
 export const metadata: Metadata = {
   title: { absolute: '11 Vedic Karanas (11 करण) — Chara & Sthira Guide | Dharma Granth' },
@@ -200,10 +201,7 @@ export default function KaranasPage() {
         className="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 h-[460px] w-full max-w-5xl rounded-full bg-radial from-emerald-500/18 via-teal-500/12 to-transparent blur-3xl"
       />
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
-      />
+      <JsonLd data={JSON_LD} />
 
       <div className="mx-auto max-w-content px-gutter pt-8 pb-16 relative z-10">
         <Breadcrumbs

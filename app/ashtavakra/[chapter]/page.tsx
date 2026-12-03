@@ -6,6 +6,7 @@ import { getChapterData, getChapterMeta, publishedChapterNumbers, verseHref } fr
 import { ChapterEnvironment, ChapterFigureCaption } from '../visuals';
 import { VerseCompact, Paras } from '../VerseView';
 import { VerificationBadge } from '../VerseView';
+import { JsonLd } from '@/app/components/JsonLd';
 
 
 export function generateStaticParams() {
@@ -114,11 +115,7 @@ export default async function ChapterPage(props: { params: Promise<{ chapter: st
 
   return (
     <main id="main" className="min-h-screen bg-dharma-bg text-dharma-text">
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
       <header className="scripture-vibe-hero relative isolate overflow-hidden border-b border-dharma-border/60">
         <ChapterEnvironment meta={m} />
         <div className="relative mx-auto max-w-4xl px-6 pb-10 pt-10 sm:py-14">

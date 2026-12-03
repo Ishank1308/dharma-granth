@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
+import { JsonLd } from '@/app/components/JsonLd';
 
 export const metadata: Metadata = {
   title: { absolute: 'Hindu Rituals & Practices (पूजा, आरती, होम) | Dharma Granth' },
@@ -96,11 +97,7 @@ const jsonLd = {
 export default function RitualsLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
       {children}
     </>
   );

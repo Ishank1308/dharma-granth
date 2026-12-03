@@ -8,6 +8,7 @@ import { STUDY_LAYER_GUIDE } from '@/lib/study-layers';
 import { OnThisPage } from '@/app/components/OnThisPage';
 import { PageHeader, SectionTitle } from '@/app/components/apple/PageHeader';
 import { PageCover } from '@/app/components/PagePhoto';
+import { JsonLd } from '@/app/components/JsonLd';
 
 export const metadata: Metadata = {
   title: 'How Dharma Granth works',
@@ -73,10 +74,7 @@ export default function HowDharmaGranthWorksPage() {
   );
   return (
     <main id="main" className="apple-scope long-read min-h-screen bg-dharma-bg pb-24 text-dharma-text">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
       <div data-vt-hero>
         <PageHeader
           eyebrow={EDITION_NAME}

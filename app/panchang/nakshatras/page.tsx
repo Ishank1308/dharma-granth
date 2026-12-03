@@ -7,6 +7,7 @@ import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { Breadcrumbs } from '@/app/components/Breadcrumbs';
 import { PanchangLimbSwitcher } from '@/app/panchang/components/PanchangLimbSwitcher';
 import { Sparkles, Compass, Moon, Sun, ArrowRight, BookOpen, Star, Calendar } from 'lucide-react';
+import { JsonLd } from '@/app/components/JsonLd';
 
 export const metadata: Metadata = {
   title: { absolute: '27 Vedic Nakshatras (27 नक्षत्र) — Deities, Meaning | Dharma Granth' },
@@ -114,10 +115,7 @@ export default function NakshatrasHubPage() {
         className="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 h-[460px] w-full max-w-5xl rounded-full bg-radial from-teal-500/20 via-indigo-500/12 to-transparent blur-3xl"
       />
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
-      />
+      <JsonLd data={JSON_LD} />
 
       <div className="relative z-10">
         <Breadcrumbs

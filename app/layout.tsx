@@ -34,6 +34,7 @@ import "./styles/page-photos.css";
 import ServiceWorkerRegister from "./components/ServiceWorkerRegister";
 import { PwaInstallBanner } from "./components/PwaInstallBanner";
 import { StoragePersistenceRequest } from "@/app/components/StoragePersistenceRequest";
+import { JsonLd } from '@/app/components/JsonLd';
 
 /**
  * Inline script that runs synchronously before React hydrates so the
@@ -182,12 +183,12 @@ export const metadata: Metadata = {
   // Two tokens: the original one, and the one for the Google account that
   // owns the dharmagranth.in property (needed for Change of address).
   verification: {
-    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-      ? process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-      : [
-          "YWMSMR_2e_0e1w2nqm5_sMRIgnkVNgF-6IRNRRdyYS4",
-          "t9brLjsi00E56cVIRni03_3yypFjqsJ5NRA0WQBLhRk",
-        ],
+    // Both tags stay; NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION adds a third instead of replacing them.
+    google: [
+      "YWMSMR_2e_0e1w2nqm5_sMRIgnkVNgF-6IRNRRdyYS4",
+      "t9brLjsi00E56cVIRni03_3yypFjqsJ5NRA0WQBLhRk",
+      ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim() ? [process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION.trim()] : []),
+    ].filter((token, index, all) => all.indexOf(token) === index),
   },
   category: "religion",
 };
@@ -282,12 +283,8 @@ export default function RootLayout({
         {/* The splash logo is preloaded by its own priority <Image> on the home page only, not
             on every page (it was fetched at high priority everywhere and never shown). */}
 
-        {/* eslint-disable-next-line @next/next/no-sync-scripts */}
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }}
-        />
+        <JsonLd data={siteJsonLd} />
       </head>
       <body className="font-sans bg-dharma-bg text-dharma-text antialiased">
         <ThemeProvider>

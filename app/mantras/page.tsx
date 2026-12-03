@@ -6,6 +6,7 @@ import { PageCover } from '@/app/components/PagePhoto';
 import { PageHeader } from '@/app/components/apple/PageHeader';
 import { Sparkles, BookOpen, Share2, Copy, ArrowRight, ShieldCheck, Heart } from 'lucide-react';
 import { MantrasFilterClient, type IndexMantra } from './MantrasFilterClient';
+import { JsonLd } from '@/app/components/JsonLd';
 
 // A very long hymn (Lalita Sahasranama) would put its whole text on this page twice (HTML and
 // payload) and break the page-weight budget. The index carries its first whole verses and links
@@ -148,11 +149,7 @@ const jsonLd = {
 export default function MantrasPage() {
   return (
     <main data-deva-labels className="long-read min-h-screen bg-dharma-bg text-dharma-text pb-24">
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
 
       {/* The same header as the other hub pages: title at the left, picture beside it. */}
       <PageHeader

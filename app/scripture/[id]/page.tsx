@@ -19,6 +19,7 @@ import { getLibraryFacts } from '@/lib/library-server';
 import { OfflineScriptureToggle } from '@/app/components/scripture/OfflineScriptureToggle';
 import { clipDescription, pickTitle } from '@/lib/meta-text';
 import { getCoverEnglishTitle } from '@/lib/gita-press-titles';
+import { JsonLd } from '@/app/components/JsonLd';
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -185,16 +186,8 @@ export default async function ScripturePage(props: PageProps) {
 
   return (
     <main className="min-h-screen bg-dharma-bg" data-scripture={meta.category} data-scripture-id={meta.id} {...vibeAttrs(vibe)}>
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(bookJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
-      />
+      <JsonLd data={bookJsonLd} />
+      <JsonLd data={breadcrumbJsonLd} />
       {/* The scripture opens like a book, in its own colours and emblem (lib/scripture-vibes). */}
       <section className="scripture-vibe-hero relative isolate overflow-hidden border-b border-dharma-border/60 py-6 text-dharma-text sm:py-10" style={{ '--cover-1': vibe.cover[0], '--cover-2': vibe.cover[1], '--cover-3': vibe.cover[2] } as CSSProperties}>
         <Motif id={vibe.motif} className="pointer-events-none absolute -right-10 -top-10 -z-10 h-[420px] w-[420px] text-[color:var(--cover-2)] opacity-[0.07]" />
