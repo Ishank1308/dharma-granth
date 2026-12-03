@@ -428,7 +428,7 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                     <span lang="hi" className="font-devanagari text-xs font-bold uppercase tracking-wider text-saffron-800 dark:text-saffron-300 block mb-1">
                       हिन्दी भावार्थ
                     </span>
-                    <p lang="hi" className={`font-devanagari text-sm sm:text-base leading-relaxed text-dharma-text ${showAll ? '' : 'line-clamp-3'}`}>
+                    <p lang="hi" className={`whitespace-pre-line font-devanagari text-sm sm:text-base leading-relaxed text-dharma-text ${showAll ? '' : 'line-clamp-3'}`}>
                       {m.hindiMeaning}
                     </p>
                   </div>
@@ -436,7 +436,7 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                     <span className="text-xs font-bold uppercase tracking-wider text-dharma-muted block mb-1">
                       English Translation
                     </span>
-                    <p className={`font-serif text-xs sm:text-sm italic leading-relaxed text-dharma-muted ${showAll ? '' : 'line-clamp-3'}`}>
+                    <p className={`whitespace-pre-line font-serif text-xs sm:text-sm italic leading-relaxed text-dharma-muted ${showAll ? '' : 'line-clamp-3'}`}>
                       {m.englishMeaning}
                     </p>
                   </div>
