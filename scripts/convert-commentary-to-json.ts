@@ -263,6 +263,14 @@ async function main(): Promise<void> {
       curated[p.commentaryKey] = entry;
     }
 
+    // Research notes (modern-science parallels) are not published: many overreached or were wrong (Ishank, 2026-12-03).
+    for (const [key, entry] of Object.entries(curated)) {
+      if (!entry || (entry.science === undefined && !("scienceAi" in entry))) continue;
+      const { science: _note, scienceAi: _label, ...kept } = entry as typeof entry & { scienceAi?: boolean };
+      if (kept.explanation || kept.lifeLesson) curated[key] = kept as typeof entry;
+      else delete curated[key];
+    }
+
     const entryCount = Object.keys(curated).length;
     if (entryCount === 0) {
       skipped++;

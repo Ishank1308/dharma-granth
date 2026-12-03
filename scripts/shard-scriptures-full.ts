@@ -22,7 +22,7 @@ import { applySourceCheckedMeanings, verifiedMeaningOverlayBytes } from "./lib/s
 const PILOT = loadPilotOverlay();
 
 /** Bump when shard output logic changes (stubs, templates, echo rules, alignment exemptions, manifest shape). */
-const SHARD_REV = "11";
+const SHARD_REV = "12";
 
 interface ShardStamp {
   rev: string;
@@ -147,6 +147,8 @@ function main(): void {
         for (const f of ["translation", "hindi", "explanation", "commentary", "science", "lifeLesson", "wordMeaning"]) if (isMeaningStub(v[f])) delete v[f];
         // "Sense:" lines from a scanned printed translation repeat the English, are OCR noise or bare footnotes.
         if (isScannedSenseNote(v.commentary)) delete v.commentary;
+        // Research notes (modern-science parallels) are not published (Ishank, 2026-12-03).
+        delete v.science;
         // "English" that is OCR of Hindi type read as Latin letters, or a stray footnote: the reader shows "not yet translated".
         if (isOcrJunkEnglish(v.translation)) {
           delete v.translation;
