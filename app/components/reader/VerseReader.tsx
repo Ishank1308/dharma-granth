@@ -45,7 +45,6 @@ const VerseNavigationDialogs = dynamic(
   () => import('./VerseNavigationDialogs').then((m) => m.VerseNavigationDialogs),
   { ssr: false },
 );
-const EmbedVerseDialog = dynamic(() => import('@/app/components/EmbedVerseDialog').then((m) => m.EmbedVerseDialog), { ssr: false });
 const ReaderSettingsPanel = dynamic(() => import('./ReaderSettingsPanel').then((m) => m.ReaderSettingsPanel), { ssr: false });
 const SacredShareModal = dynamic(() => import('@/app/components/share/SacredShareModal').then((m) => m.SacredShareModal), { ssr: false });
 import { useSwipeGesture } from '@/lib/useSwipeGesture';
@@ -185,11 +184,10 @@ export function VerseReader(props: VerseReaderProps) {
   }, []);
 
   /* ── Dialog state ── */
-  const [dialog, setDialog] = useState<null | 'settings' | 'chapters' | 'verses' | 'embed' | 'site'>(null);
+  const [dialog, setDialog] = useState<null | 'settings' | 'chapters' | 'verses' | 'site'>(null);
   const close = useCallback(() => setDialog(null), []);
   const settingsLoaded = useEverTrue(dialog === 'settings');
   const navDialogsLoaded = useEverTrue(dialog === 'site' || dialog === 'chapters' || dialog === 'verses');
-  const embedLoaded = useEverTrue(dialog === 'embed');
 
   /* ── Toast ── */
   const [toast, setToast] = useState<string | null>(null);
@@ -615,7 +613,6 @@ export function VerseReader(props: VerseReaderProps) {
             whatsappHref={whatsappHref}
             onDownloadImage={onDownloadImage}
             onDownload={onDownload}
-            onOpenEmbed={() => setDialog('embed')}
             pinnedShlokaBar={pinnedShloka('bar')}
           >
             {children}
@@ -695,19 +692,6 @@ export function VerseReader(props: VerseReaderProps) {
           savedInChapter={savedInChapter}
           theme={theme}
           setTheme={setTheme}
-        />
-      )}
-
-      {embedLoaded && (
-        <EmbedVerseDialog
-          open={dialog === 'embed'}
-          onClose={close}
-          label={label}
-          url={pageUrl}
-          sanskrit={verse.sanskrit}
-          hindi={verse.hindi}
-          english={verse.translation}
-          onNotice={say}
         />
       )}
 

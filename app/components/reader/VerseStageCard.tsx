@@ -69,7 +69,6 @@ export interface VerseStageCardProps {
   whatsappHref: string;
   onDownloadImage: () => void;
   onDownload: () => void;
-  onOpenEmbed: () => void;
   pinnedShlokaBar?: ReactNode;
   children?: ReactNode;
 }
@@ -127,7 +126,6 @@ export function VerseStageCard({
   whatsappHref,
   onDownloadImage,
   onDownload,
-  onOpenEmbed,
   pinnedShlokaBar,
   children,
 }: VerseStageCardProps) {
@@ -402,7 +400,6 @@ export function VerseStageCard({
           chapterHref={chapterHref}
           verseNumber={verse.number}
           onDownloadImage={onDownloadImage}
-          onOpenEmbed={onOpenEmbed}
           onDownload={onDownload}
         />
       )}
