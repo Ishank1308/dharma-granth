@@ -1,4 +1,4 @@
-import { BookOpen, Feather, Flame, Flower2, Moon, MoonStar, Mountain, Music, Palette, Sparkles, Sun, Sunrise, type LucideIcon } from 'lucide-react';
+import { BookOpen, Feather, Flame, Flower2, Infinity as InfinityIcon, Moon, MoonStar, Mountain, Music, Palette, Shield, Sparkles, Sun, Sunrise, Swords, type LucideIcon } from 'lucide-react';
 
 /**
  * A drawn icon for each festival, in place of the emoji in data/festivals.ts. Emoji are drawn by
@@ -19,6 +19,9 @@ const ICONS: Record<string, LucideIcon> = {
   'makar-sankranti': Sunrise, // the sun turning north
   'vasant-panchami': Music, // Sarasvatī's vīṇā
   'hanuman-jayanti': Mountain, // the mountain of herbs he carried
+  'akshaya-tritiya': InfinityIcon, // akṣaya, what never wanes
+  'raksha-bandhan': Shield, // rakṣā, protection
+  dussehra: Swords, // the weapons taken down from the śamī tree
 };
 
 export function FestivalIcon({ id, className }: { id: string; className?: string }) {
