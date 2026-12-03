@@ -974,6 +974,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about repeating the divine name',
     },
   },
+  {
+    slug: 'what-is-surrender',
+    kind: 'practice',
+    labelEn: 'What does surrender mean?',
+    labelHi: 'शरणागति का अर्थ क्या है',
+    searchTerms: ['surrender to god', 'sharanagati', 'leave it to god', 'शरणागति', 'भगवान पर छोड़ देना', 'समर्पण'],
+    seo: {
+      titleHi: 'शरणागति क्या है: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about surrender to God',
+      libraryTitle: 'What the scriptures say about taking refuge in God',
+    },
+  },
+  {
+    slug: 'is-god-angry-with-me',
+    kind: 'emotion',
+    labelEn: 'Is God angry with me?',
+    labelHi: 'क्या भगवान मुझसे रुष्ट हैं',
+    searchTerms: ['is god angry with me', 'god punishing me', 'missed puja', 'क्या भगवान नाराज़ हैं', 'भगवान का दंड', 'पूजा छूट गई'],
+    seo: {
+      titleHi: 'क्या भगवान नाराज़ होते हैं: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says when you fear God is angry with you',
+      libraryTitle: 'What the scriptures say about fear of divine anger',
+    },
+  },
+  {
+    slug: 'steady-in-good-and-bad-times',
+    kind: 'emotion',
+    labelEn: 'Steady in good times and bad',
+    labelHi: 'अच्छे और बुरे समय में स्थिर रहना',
+    searchTerms: ['equanimity', 'handling success', 'ups and downs', 'समता', 'सुख दुःख में समान', 'स्थितप्रज्ञ'],
+    seo: {
+      titleHi: 'सुख-दुःख में सम रहने पर गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about staying steady in success and failure',
+      libraryTitle: 'What the scriptures say about equanimity in good times and bad',
+    },
+  },
+  {
+    slug: 'asking-god-for-things',
+    kind: 'practice',
+    labelEn: 'Is it wrong to ask God for things?',
+    labelHi: 'क्या भगवान से माँगना अनुचित है',
+    searchTerms: ['asking god for things', 'praying for a job', 'selfish prayer', 'भगवान से माँगना', 'मन्नत माँगना', 'सकाम भक्ति'],
+    seo: {
+      titleHi: 'क्या भगवान से माँगना उचित है: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about asking God for things',
+      libraryTitle: 'What the scriptures say about praying for what you need',
+    },
+  },
+  {
+    slug: 'how-to-meditate',
+    kind: 'practice',
+    labelEn: 'How do I start meditating?',
+    labelHi: 'ध्यान कैसे आरम्भ करें',
+    searchTerms: ['how to meditate', 'meditation for beginners', 'meditation posture', 'ध्यान कैसे करें', 'ध्यान की विधि', 'ध्यान में कैसे बैठें'],
+    seo: {
+      titleHi: 'ध्यान कैसे करें: गीता में कृष्ण के निर्देश',
+      gitaTitle: 'What the Bhagavad Gita says about how to meditate',
+      libraryTitle: 'How to begin meditation, from the scriptures',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
