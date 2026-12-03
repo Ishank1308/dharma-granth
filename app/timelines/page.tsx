@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import Link from '@/app/components/SiteLink';
 import { FadeUp, FadeUpOnView } from '@/app/components/motion/primitives';
 import { PageCover } from '@/app/components/PagePhoto';
+import { PageHeader } from '@/app/components/apple/PageHeader';
 import { timelines, timelineTypeLabels, type TimelineType } from '@/data/timelines';
 import '@/app/styles/long-read.css';
 
@@ -52,23 +53,20 @@ export default function TimelinesPage() {
 
   return (
     <main className="long-read long-read-hi min-h-screen bg-dharma-bg">
-      {/* ── Hero ─────────────────────────────────────────────────── */}
-      <section className="relative overflow-hidden border-b border-dharma-border bg-gradient-to-b from-amber-50/70 via-dharma-card to-dharma-bg py-12 text-dharma-text dark:from-amber-950/20 sm:py-16">
-        <div className="relative mx-auto max-w-wide px-6">
-          <PageCover photo="stepwell" />
-          <FadeUp>
-            <p className="mb-4 inline-block rounded-full border border-saffron-500/25 bg-saffron-500/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-saffron-800 dark:text-saffron-300">
-              <span data-bi="en">Scriptural Timelines</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">कालरेखा — शास्त्रीय कालखंड</span><span data-bi="sep">)</span>
-            </p>
-            <h1 className="mb-4 font-serif text-4xl font-bold text-dharma-text sm:text-5xl">
-              <span data-bi="en">Timelines &amp; Traditions</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">कालखंड एवं परंपरा</span><span data-bi="sep">)</span>
-            </h1>
-            <p className="max-w-2xl text-lg text-dharma-muted sm:text-xl">
-              कथा-क्रम, पारंपरिक कालगणना, ऐतिहासिक-शैक्षणिक दिनांक, टीका-परंपरा का विकास, प्रमुख आचार्यों और संतों का काल, और पांडुलिपियों का इतिहास — सभी अलग-अलग कालखंडों में। पारंपरिक पवित्र कालगणना और ऐतिहासिक-शैक्षणिक दिनांक अलग-अलग प्रस्तुत किए गए हैं, एकाकृत नहीं।
-            </p>
-          </FadeUp>
-        </div>
-      </section>
+      {/* The same header as the other hub pages: title at the left, picture beside it. */}
+      <PageHeader
+        width="wide"
+        eyebrow="Vedic reference"
+        eyebrowHi="वैदिक संदर्भ"
+        title="Timelines"
+        titleHi="कालखंड एवं परंपरा"
+        cover={<PageCover photo="stepwell" />}
+        lead={
+          <span lang="hi">
+            कथा-क्रम, पारंपरिक कालगणना, ऐतिहासिक-शैक्षणिक दिनांक, टीका-परंपरा का विकास, प्रमुख आचार्यों और संतों का काल, और पांडुलिपियों का इतिहास — सभी अलग-अलग कालखंडों में। पारंपरिक पवित्र कालगणना और ऐतिहासिक-शैक्षणिक दिनांक अलग-अलग प्रस्तुत किए गए हैं, एकाकृत नहीं।
+          </span>
+        }
+      />
 
       {/* ── Content ──────────────────────────────────────────────── */}
       <section className="max-w-wide mx-auto px-4 sm:px-6 py-8 pb-20">

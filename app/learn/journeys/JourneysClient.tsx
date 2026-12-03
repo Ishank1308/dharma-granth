@@ -19,6 +19,30 @@ import { READING_JOURNEYS, type ReadingJourney, type JourneyCategory } from '@/d
 import { REVIEW_LABEL } from '@/data/study-content';
 import type { ReviewStatus } from '@/data/study-content';
 import { useJourneyProgress } from './JourneyProgress';
+import { PageHeader } from '@/app/components/apple/PageHeader';
+import { PageCover } from '@/app/components/PagePhoto';
+
+/** One line icon per kind of journey, in place of a different emoji on every card. */
+const CATEGORY_ICON: Record<JourneyCategory, typeof BookOpen> = {
+  foundations: BookOpen,
+  yoga: Sun,
+  life: GraduationCap,
+  healing: Heart,
+};
+
+function JourneyIcon({ journey }: { journey: ReadingJourney }) {
+  const Icon = (journey.category && CATEGORY_ICON[journey.category]) || Compass;
+  return (
+    <span className="grid h-10 w-10 shrink-0 place-items-center rounded-group bg-saffron-500/10 text-saffron-700 dark:text-saffron-300" aria-hidden="true">
+      <Icon className="h-5 w-5" />
+    </span>
+  );
+}
+
+/** When every journey has the same review state it is said once above the list, not on each card. */
+const SHARED_REVIEW: ReviewStatus | null = READING_JOURNEYS.every((j) => j.review === READING_JOURNEYS[0]?.review)
+  ? (READING_JOURNEYS[0]?.review ?? null)
+  : null;
 
 const REVIEW_LABEL_HI: Record<ReviewStatus, string> = {
   draft: 'प्रारूप · समीक्षा शेष',
@@ -54,30 +78,18 @@ export function JourneysClient() {
   }, [progress, ready]);
 
   return (
-    <main id="main" className="mx-auto max-w-content px-4 py-8 sm:px-6 sm:py-12 space-y-8">
-      {/* ─── SACRED HERO HEADER ────────────────────────────────────────────── */}
-      <section className="space-y-4">
-        <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-          <div className="space-y-1.5">
-            <div className="inline-flex items-center gap-2 rounded-full border border-saffron-500/30 bg-saffron-500/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-saffron-800 dark:text-saffron-300">
-              <Compass className="h-3.5 w-3.5 text-saffron-600" />
-              <span>Structured Spiritual Pathways · स्वाध्याय पथ</span>
-            </div>
-            <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-dharma-text tracking-tight">
-              Guided Learning Journeys
-            </h1>
-            <p lang="hi" className="font-devanagari text-lg sm:text-xl text-dharma-muted">
-              दैनिक जीवन में ज्ञान, समत्व और साधना का क्रमिक मार्ग
-            </p>
-          </div>
+    <main id="main">
+      {/* The same header as the other hub pages: title at the left, picture beside it. */}
+      <PageHeader
+        eyebrow="Learn"
+        eyebrowHi="अध्ययन"
+        title="Guided Learning Journeys"
+        titleHi="स्वाध्याय यात्राएँ"
+        lead="Choose a short reading path or open any lesson directly. You can pause at any point; optional reading markers stay on this device."
+        cover={<PageCover photo="rama" />}
+      />
 
-        </div>
-
-        <p className="max-w-3xl text-sm sm:text-base text-dharma-muted leading-relaxed">
-          Choose a short reading path or open any lesson directly. You can pause at any point; optional reading markers stay on this device.
-        </p>
-      </section>
-
+      <div className="mx-auto max-w-content space-y-8 px-gutter pb-8 pt-8 sm:pb-12">
       {/* ─── FLAGSHIP GITA JOURNEY SPOTLIGHT ─────────────────────────────── */}
       <section
         aria-labelledby="gita-spotlight-heading"
@@ -131,7 +143,7 @@ export function JourneysClient() {
                 <span id="resume-heading">Resume Where You Left Off · अध्ययन जारी रखें</span>
               </div>
               <div className="flex items-center gap-2">
-                <span className="text-2xl">{activeJourney.journey.icon || '📖'}</span>
+                <JourneyIcon journey={activeJourney.journey} />
                 <div>
                   <h2 className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
                     {activeJourney.journey.title}
@@ -158,10 +170,17 @@ export function JourneysClient() {
 
       {/* ─── CATEGORY FILTER PILLS ────────────────────────────────────────── */}
       <section className="space-y-3">
-        <div className="flex items-center justify-between">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
           <p className="text-xs font-bold uppercase tracking-wider text-dharma-muted">
             Explore by Spiritual Focus ({filteredJourneys.length} Pathways)
           </p>
+          {SHARED_REVIEW && (
+            <p aria-label="Editorial status" className="text-footnote text-dharma-muted">
+              <span data-bi="en">All pathways: {REVIEW_LABEL[SHARED_REVIEW].toLowerCase()}</span>
+              <span aria-hidden="true" data-bi="sep"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">{REVIEW_LABEL_HI[SHARED_REVIEW]}</span>
+            </p>
+          )}
         </div>
 
         <div className="flex flex-wrap gap-2">
@@ -179,7 +198,7 @@ export function JourneysClient() {
                 key={cat.id}
                 type="button"
                 onClick={() => setSelectedCategory(cat.id as JourneyCategory | 'all')}
-                className={`inline-flex items-center gap-2 rounded-xl border px-3.5 py-2 text-xs sm:text-sm font-semibold transition ${
+                className={`inline-flex min-h-11 items-center gap-2 rounded-xl border px-3.5 py-2 text-xs sm:text-sm font-semibold transition ${
                   active
                     ? 'border-saffron-500 bg-saffron-600 text-white shadow-xs'
                     : 'border-dharma-border bg-dharma-card text-dharma-text hover:border-saffron-300'
@@ -217,7 +236,7 @@ export function JourneysClient() {
               <div className="space-y-3">
                 {/* Card Top: Icon, Difficulty, Time */}
                 <div className="flex items-center justify-between text-xs">
-                  <span className="text-2xl">{j.icon || '📜'}</span>
+                  <JourneyIcon journey={j} />
                   <div className="flex items-center gap-1.5">
                     {j.difficulty && (
                       <span className="rounded-full bg-dharma-panel px-2.5 py-0.5 text-2xs font-bold uppercase tracking-wider text-dharma-muted">
@@ -234,7 +253,7 @@ export function JourneysClient() {
                 {/* Card Title & Objective */}
                 <div>
                   <h2 className="font-serif text-lg sm:text-xl font-bold text-dharma-text leading-snug">
-                    <Link href={`/learn/journeys/${j.id}`} className="hover:underline">
+                    <Link href={`/learn/journeys/${j.id}`} className="-my-3 inline-block py-3 hover:underline">
                       {j.title}
                     </Link>
                   </h2>
@@ -246,11 +265,13 @@ export function JourneysClient() {
                 <p className="text-xs sm:text-sm text-dharma-muted leading-relaxed line-clamp-2">
                   {j.objective}
                 </p>
-                <p aria-label="Editorial status" className="inline-flex flex-wrap gap-x-1 rounded-lg border border-amber-700/20 bg-amber-500/5 px-2.5 py-1 text-2xs text-dharma-muted">
-                  <span>{REVIEW_LABEL[j.review]}</span>
-                  <span aria-hidden="true">·</span>
-                  <span lang="hi" className="font-devanagari">{REVIEW_LABEL_HI[j.review]}</span>
-                </p>
+                {!SHARED_REVIEW && (
+                  <p aria-label="Editorial status" className="inline-flex flex-wrap gap-x-1 rounded-lg border border-amber-700/20 bg-amber-500/5 px-2.5 py-1 text-2xs text-dharma-muted">
+                    <span data-bi="en">{REVIEW_LABEL[j.review]}</span>
+                    <span aria-hidden="true" data-bi="sep">·</span>
+                    <span lang="hi" data-bi="hi" className="font-devanagari">{REVIEW_LABEL_HI[j.review]}</span>
+                  </p>
+                )}
               </div>
 
               {/* Card Footer: Progress & Action Button */}
@@ -277,7 +298,7 @@ export function JourneysClient() {
           );
         })}
       </section>
-
+      </div>
     </main>
   );
 }

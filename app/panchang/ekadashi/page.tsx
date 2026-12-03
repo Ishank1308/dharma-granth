@@ -9,7 +9,7 @@ import { PanchangLimbSwitcher } from '@/app/panchang/components/PanchangLimbSwit
 import { VrataDatesTable } from '@/app/panchang/components/VrataDatesTable';
 import { EKADASHI_DATES } from '@/data/ekadashi-dates';
 import { JsonLd } from '@/app/components/JsonLd';
-import { BookOpen } from 'lucide-react';
+import { BookOpen, Leaf, Brain } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'एकादशी व्रत तिथियाँ 2026–2028 · Ekadashi Dates & Vrata Mahatmya',
@@ -105,8 +105,8 @@ export default function EkadashiPage() {
       </div>
 
       <PageHeader
-        eyebrow="Hari-Vasara & Vrata Mahatmya"
-        eyebrowHi="हरि-वासर एवं व्रत दर्शन"
+        eyebrow="Panchang"
+        eyebrowHi="पंचांग"
         title="Ekadashi Vrata Dates (2026–2028)"
         titleHi="एकादशी व्रत तिथियाँ व माहात्म्य"
         cover={<PageCover photo="vishnu" />}
@@ -120,21 +120,21 @@ export default function EkadashiPage() {
         {/* Core Principles Bento */}
         <section aria-labelledby="ekadashi-meaning" className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">
-            <span className="text-2xl mb-2 block" aria-hidden="true">🌿</span>
-            <h3 className="font-serif font-bold text-base text-label-primary">कायिक शुद्धि (Metabolic Alignment)</h3>
+            <span className="mb-3 grid h-10 w-10 place-items-center rounded-group bg-saffron-500/10 text-saffron-700 dark:text-saffron-300" aria-hidden="true"><Leaf className="h-5 w-5" /></span>
+            <h3 className="font-serif font-bold text-base text-label-primary"><span data-bi="en">Metabolic Alignment</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">कायिक शुद्धि</span></h3>
             <p className="mt-1.5 text-xs leading-relaxed text-label-secondary">
               चंद्रमा के गुरुत्वाकर्षण और शरीर के जलीय संतुलन को साधने के लिए अन्न का त्याग और सात्विक फलाहार।
             </p>
           </div>
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">
-            <span className="text-2xl mb-2 block" aria-hidden="true">📿</span>
-            <h3 className="font-serif font-bold text-base text-label-primary">मानसिक एकाग्रता (Mental Sattva)</h3>
+            <span className="mb-3 grid h-10 w-10 place-items-center rounded-group bg-saffron-500/10 text-saffron-700 dark:text-saffron-300" aria-hidden="true"><Brain className="h-5 w-5" /></span>
+            <h3 className="font-serif font-bold text-base text-label-primary"><span data-bi="en">Mental Sattva</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">मानसिक एकाग्रता</span></h3>
             <p className="mt-1.5 text-xs leading-relaxed text-label-secondary">
               दस इंद्रियां और ग्यारहवां मन — इन ग्यारहों को परमात्मा के चिंतन और स्वाध्याय में लगाने का संकल्प।
             </p>
           </div>
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">
-            <span className="text-2xl mb-2 block" aria-hidden="true">📖</span>
+            <span className="mb-3 grid h-10 w-10 place-items-center rounded-group bg-saffron-500/10 text-saffron-700 dark:text-saffron-300" aria-hidden="true"><BookOpen className="h-5 w-5" /></span>
             <h3 className="font-serif font-bold text-base text-label-primary"><span data-bi="en">Scriptural Study</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">शास्त्रीय स्वाध्याय</span><span data-bi="sep">)</span></h3>
             <p className="mt-1.5 text-xs leading-relaxed text-label-secondary">
               श्रीमद्भगवद्गीता के 18 अध्यायों का पाठ, विष्णु सहस्रनाम और नारायण सूक्त का जप।

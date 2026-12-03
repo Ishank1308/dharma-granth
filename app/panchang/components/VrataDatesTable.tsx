@@ -141,7 +141,7 @@ export function VrataDatesTable({ dates, title, subtitle, vrataType }: VrataDate
                   : 'text-label-secondary hover:text-label-primary'
               }`}
             >
-              सभी (All)
+              <span data-bi="en">All</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">सभी</span>
             </button>
             {availableYears.map((yr) => (
               <button

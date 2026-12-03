@@ -218,7 +218,7 @@ export function CoursePageClient({ course }: CoursePageClientProps) {
               <div className="rounded-2xl border border-saffron-400/25 bg-stone-950/55 p-4 md:p-5 relative shadow-inner">
                 <div className="flex items-center gap-2 text-saffron-400 text-xs font-serif font-bold mb-2">
                   <Sparkles className="w-3.5 h-3.5" />
-                  <span>मङ्गलाचरणम् (Invocatory Verse)</span>
+                  <span><span data-bi="en">Invocatory Verse</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">मङ्गलाचरणम्</span></span>
                   <span className="text-stone-400 font-normal">
                     — {course.overview.mangalCharan.source}
                   </span>

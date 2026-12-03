@@ -334,7 +334,7 @@ export function NavagrahaMandalam({ inlineOnly = false }: { inlineOnly?: boolean
                   {/* Beeja Mantra */}
                   <div className="rounded-lg bg-amber-50/50 dark:bg-amber-950/20 border border-amber-300/30 p-2.5">
                     <div className="flex items-center justify-between gap-2 mb-1">
-                      <span className="text-[11px] font-bold text-amber-900 dark:text-amber-300">बीज मन्त्र (Beeja Mantra)</span>
+                      <span className="text-[11px] font-bold text-amber-900 dark:text-amber-300"><span data-bi="en">Beeja Mantra</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">बीज मन्त्र</span></span>
                       <button
                         type="button"
                         onClick={() => copyText(graha.beejaMantra, beejaKey)}
@@ -410,7 +410,7 @@ export function NavagrahaMandalam({ inlineOnly = false }: { inlineOnly?: boolean
                     </Link>
                   )
                 ) : (
-                  <span className="text-[11px] text-dharma-muted italic">छायाग्रह (Lunar Node)</span>
+                  <span className="text-[11px] text-dharma-muted italic"><span data-bi="en">Lunar Node</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">छायाग्रह</span></span>
                 )}
               </div>
             </div>

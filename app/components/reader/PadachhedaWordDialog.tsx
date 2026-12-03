@@ -41,7 +41,7 @@ export function PadachhedaWordDialog({
         <div className="grid gap-3 sm:grid-cols-2">
           <div className="rounded-xl border border-dharma-border bg-dharma-card p-3.5">
             <span className="text-2xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
-              हिन्दी अर्थ (Hindi Meaning)
+              <span data-bi="en">Hindi Meaning</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">हिन्दी अर्थ</span>
             </span>
             <p lang="hi" className="mt-1 font-devanagari text-sm font-medium text-dharma-text">
               {selectedWordGloss.lexicon?.simpleHindi ||
@@ -64,7 +64,7 @@ export function PadachhedaWordDialog({
         {selectedWordGloss.lexicon ? (
           <div className="rounded-xl border border-amber-500/25 bg-amber-500/5 p-3.5">
             <span className="text-2xs font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300">
-              मूल धातु व व्याकरण (Root & Grammar)
+              <span data-bi="en">Root & Grammar</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">मूल धातु व व्याकरण</span>
             </span>
             <p className="mt-1 text-xs font-semibold text-dharma-text">
               धातु: {selectedWordGloss.lexicon.rootDhatu}
@@ -82,7 +82,7 @@ export function PadachhedaWordDialog({
               className="mt-3 focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-saffron-500/40 bg-saffron-100/80 dark:bg-saffron-900/40 px-3.5 py-2 text-xs font-bold text-saffron-800 dark:text-saffron-200 hover:border-saffron-600 transition"
             >
               <Search className="h-3.5 w-3.5" />
-              <span>विस्तृत धातु अन्वेषण (Deep Dhatu Analysis)</span>
+              <span><span data-bi="en">Deep Dhatu Analysis</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">विस्तृत धातु अन्वेषण</span></span>
             </button>
           </div>
         ) : (

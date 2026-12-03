@@ -3,6 +3,7 @@ import Link from '@/app/components/SiteLink';
 import { SACRED_MANTRAS } from '@/data/mantras';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { PageCover } from '@/app/components/PagePhoto';
+import { PageHeader } from '@/app/components/apple/PageHeader';
 import { Sparkles, BookOpen, Share2, Copy, ArrowRight, ShieldCheck, Heart } from 'lucide-react';
 import { MantrasFilterClient, type IndexMantra } from './MantrasFilterClient';
 
@@ -153,28 +154,18 @@ export default function MantrasPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-amber-950/25 via-saffron-950/15 to-transparent pt-8 sm:pt-12 pb-14 border-b border-dharma-border">
-        <div className="mx-auto max-w-content px-gutter text-center">
-          <PageCover photo="yajna" className="mx-auto max-w-3xl" />
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-saffron-500/10 text-saffron-700 dark:text-saffron-300 border border-saffron-500/20 mb-4">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span><span lang="hi">शाश्वत मन्त्र कोश</span> · Eternal Vedic Chants</span>
-          </span>
-          <h1 className="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-dharma-text mb-4">
-            Sacred Mantras & Shanti Suktas
-          </h1>
-          <p lang="sa" className="font-devanagari text-lg sm:text-xl text-saffron-800 dark:text-saffron-300 font-semibold mb-4">
-            वैदिक मन्त्र, उपनिषद् शान्ति पाठ एवं स्तोत्र
-          </p>
-          <p className="max-w-2xl mx-auto text-sm sm:text-base text-dharma-muted leading-relaxed">
-            Every mantra presented with original Devanagari, IAST transliteration, word-by-word meaning (पदच्छेद), dignified Hindi, English translation, and scriptural source coordinates.
-          </p>
-        </div>
-      </section>
+      {/* The same header as the other hub pages: title at the left, picture beside it. */}
+      <PageHeader
+        eyebrow="Vedic reference"
+        eyebrowHi="वैदिक संदर्भ"
+        title="Sacred Mantras"
+        titleHi="वैदिक मन्त्र व शान्ति पाठ"
+        lead="Every mantra with its original Devanagari, IAST transliteration, word-by-word meaning (पदच्छेद), Hindi and English translation, and where it comes from in the scriptures."
+        cover={<PageCover photo="yajna" />}
+      />
 
       {/* Client Filter & Interactive Cards */}
-      <section className="mx-auto max-w-content px-gutter pt-10">
+      <section className="mx-auto max-w-content px-gutter pt-8">
         <MantrasFilterClient mantras={INDEX_MANTRAS} />
       </section>
     </main>

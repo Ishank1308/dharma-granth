@@ -23,11 +23,11 @@ export default function DictionaryPage() {
     <main className="min-h-screen bg-dharma-bg">
       <PageHeader
         width="wide"
-        eyebrow="Dictionary"
-        eyebrowHi="शब्दकोश"
-        title="Terminology Dictionary"
+        eyebrow="Vedic reference"
+        eyebrowHi="वैदिक संदर्भ"
+        title="Dictionary"
         cover={<PageCover photo="palmleaf" />}
-        titleHi="हिन्दू पारिभाषिक शब्दकोश"
+        titleHi="शब्दकोश"
         lead={
           <p>
               A structured reference for foundational concepts of Hindu philosophy. Each term includes permanent identifiers, Sanskrit etymology, cross-tradition interpretations, and related scriptural verses.

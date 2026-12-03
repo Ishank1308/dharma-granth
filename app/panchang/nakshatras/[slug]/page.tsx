@@ -209,7 +209,7 @@ export default async function NakshatraDetailPage({ params }: PageProps) {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <div className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
               <span className="text-xs font-bold uppercase tracking-wider text-dharma-muted block mb-1">
-                अधिष्ठाता देवता (Vedic Deity)
+                <span data-bi="en">Vedic Deity</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">अधिष्ठाता देवता</span>
               </span>
               <p className="font-serif text-base font-bold text-saffron-900 dark:text-saffron-200">
                 {nakshatra.deity}
@@ -218,7 +218,7 @@ export default async function NakshatraDetailPage({ params }: PageProps) {
 
             <div className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
               <span className="text-xs font-bold uppercase tracking-wider text-dharma-muted block mb-1">
-                स्वामी ग्रह (Ruling Planet)
+                <span data-bi="en">Ruling Planet</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">स्वामी ग्रह</span>
               </span>
               <p className="font-serif text-base font-bold text-saffron-900 dark:text-saffron-200">
                 {nakshatra.rulingPlanet}
@@ -227,7 +227,7 @@ export default async function NakshatraDetailPage({ params }: PageProps) {
 
             <div className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
               <span className="text-xs font-bold uppercase tracking-wider text-dharma-muted block mb-1">
-                प्रतीक चिन्ह (Sacred Symbol)
+                <span data-bi="en">Sacred Symbol</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">प्रतीक चिन्ह</span>
               </span>
               <p className="font-serif text-base font-bold text-saffron-900 dark:text-saffron-200">
                 {nakshatra.symbol}
@@ -236,7 +236,7 @@ export default async function NakshatraDetailPage({ params }: PageProps) {
 
             <div className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
               <span className="text-xs font-bold uppercase tracking-wider text-dharma-muted block mb-1">
-                वैदिक स्रोत (Vedic Source)
+                <span data-bi="en">Vedic Source</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">वैदिक स्रोत</span>
               </span>
               <p className="font-serif text-base font-bold text-saffron-900 dark:text-saffron-200">
                 Taittiriya Br. 3.1.4
@@ -260,7 +260,7 @@ export default async function NakshatraDetailPage({ params }: PageProps) {
             </p>
             <div className="rounded-2xl bg-amber-50/70 dark:bg-amber-950/20 border border-amber-300/40 dark:border-amber-800/40 p-5 sm:p-6">
               <span className="font-devanagari text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400 block mb-1.5">
-                स्वाध्याय एवं साधना संकेत (Spiritual Contemplation Theme)
+                <span data-bi="en">Spiritual Contemplation Theme</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">स्वाध्याय एवं साधना संकेत</span>
               </span>
               <p className="font-serif text-sm sm:text-base italic text-amber-950 dark:text-amber-100">
                 &ldquo;{nakshatra.studyTheme}&rdquo;

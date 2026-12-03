@@ -5,6 +5,7 @@ import { SACRED_MANTRAS, getMantraBySlug } from '@/data/mantras';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { MANTRA_PHOTOS } from '@/lib/page-photos';
 import { PageCover } from '@/app/components/PagePhoto';
+import { PageHeader } from '@/app/components/apple/PageHeader';
 import { clipDescription, pickTitle } from '@/lib/meta-text';
 import { Breadcrumbs } from '@/app/components/Breadcrumbs';
 import { Copy, MessageCircle, ArrowLeft, ArrowRight, BookOpen, Sparkles, Check, ExternalLink, ChevronDown } from 'lucide-react';
@@ -158,33 +159,26 @@ export default async function MantraDetailPage({ params }: PageProps) {
         ]}
       />
 
-      <article className="max-w-4xl mx-auto px-4 sm:px-6 pt-6">
-        {/* Header */}
-        <header className="text-center pb-8 border-b border-dharma-border">
-          {photo && <PageCover photo={photo} />}
-          <div className="flex flex-wrap items-center justify-center gap-2 mb-3">
-            <span className="inline-flex items-center gap-1 rounded-full border border-saffron-500/30 bg-saffron-500/10 px-3 py-1 text-xs font-semibold text-saffron-800 dark:text-saffron-300">
-              {mantra.categoryLabelHi} · {mantra.categoryLabel}
-            </span>
-            <span className="text-xs text-dharma-muted font-medium border border-dharma-border rounded-full px-3 py-1">
-              {mantra.sourceCoordinates}
-            </span>
-          </div>
-
-          <h1 className="font-serif text-3xl sm:text-5xl font-bold text-dharma-text">
-            {mantra.title}
-          </h1>
-          <p lang="sa" className="font-devanagari text-[clamp(1.35rem,calc(1.05rem+1.5vw),2rem)] leading-[1.9] [overflow-wrap:anywhere] text-saffron-800 dark:text-saffron-300 font-semibold mt-2">
-            {mantra.titleHi}
-          </p>
-
-          <dl className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-dharma-muted">
-            {mantra.rishi && <div><dt className="inline font-medium">ऋषि: </dt><dd className="inline text-dharma-text">{mantra.rishi}</dd></div>}
-            {mantra.devata && <div><dt className="inline font-medium">देवता: </dt><dd className="inline text-dharma-text">{mantra.devata}</dd></div>}
-            {mantra.chhandas && <div><dt className="inline font-medium">छन्द: </dt><dd className="inline text-dharma-text">{mantra.chhandas}</dd></div>}
+      {/* The same header as the hub pages: title at the left, the mantra's picture beside it. */}
+      <PageHeader
+        width="article"
+        eyebrow={mantra.categoryLabel}
+        eyebrowHi={mantra.categoryLabelHi}
+        title={mantra.title}
+        titleHi={mantra.titleHi}
+        titleLang="sa"
+        cover={photo ? <PageCover photo={photo} /> : undefined}
+        lead={
+          <dl className="flex flex-wrap items-baseline gap-x-6 gap-y-1 text-subhead">
+            <div><dt className="inline font-medium"><span data-bi="en">Source</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">स्रोत</span>: </dt><dd className="inline text-dharma-text">{mantra.sourceCoordinates}</dd></div>
+            {mantra.rishi && <div><dt className="inline font-medium" lang="hi">ऋषि: </dt><dd className="inline text-dharma-text">{mantra.rishi}</dd></div>}
+            {mantra.devata && <div><dt className="inline font-medium" lang="hi">देवता: </dt><dd className="inline text-dharma-text">{mantra.devata}</dd></div>}
+            {mantra.chhandas && <div><dt className="inline font-medium" lang="hi">छन्द: </dt><dd className="inline text-dharma-text">{mantra.chhandas}</dd></div>}
           </dl>
-        </header>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 sm:px-6 pt-4">
         {/* Shloka Card with Interactive Toolbar */}
         <MantraDetailClient mantra={mantra} pageUrl={pageUrl} />
 
@@ -202,7 +196,7 @@ export default async function MantraDetailPage({ params }: PageProps) {
             <table className="w-full text-left text-sm">
               <thead className="border-b border-dharma-border bg-dharma-card/80 text-xs font-bold uppercase tracking-wider text-dharma-muted">
                 <tr>
-                  <th scope="col" className="p-3.5 sm:px-4">पद (Sanskrit)</th>
+                  <th scope="col" className="p-3.5 sm:px-4"><span data-bi="en">Sanskrit</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">पद</span></th>
                   <th scope="col" className="p-3.5 sm:px-4">IAST</th>
                   <th scope="col" className="p-3.5 sm:px-4">हिन्दी अर्थ</th>
                   <th scope="col" className="p-3.5 sm:px-4">English Meaning</th>

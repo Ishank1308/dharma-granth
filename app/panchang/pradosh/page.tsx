@@ -8,7 +8,7 @@ import { PageCover } from '@/app/components/PagePhoto';
 import { PanchangLimbSwitcher } from '@/app/panchang/components/PanchangLimbSwitcher';
 import { VrataDatesTable, type VrataDateItem } from '@/app/panchang/components/VrataDatesTable';
 import { JsonLd } from '@/app/components/JsonLd';
-import { BookOpen } from 'lucide-react';
+import { BookOpen, Moon, Sunset, Bell } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: { absolute: 'प्रदोष व्रत तिथियाँ 2026–2028 · Pradosh Vrat Dates | Dharma Granth' },
@@ -163,8 +163,8 @@ export default function PradoshPage() {
       </div>
 
       <PageHeader
-        eyebrow="Trayodashi & Shiva Sandhya"
-        eyebrowHi="शिव सायुज्य एवं प्रदोष काल"
+        eyebrow="Panchang"
+        eyebrowHi="पंचांग"
         title="Pradosh Vrat Dates (2026–2028)"
         titleHi="प्रदोष व्रत तिथियाँ व शिव महात्म्य"
         cover={<PageCover photo="shiva" />}
@@ -178,22 +178,22 @@ export default function PradoshPage() {
         {/* Core Principles Bento */}
         <section aria-labelledby="pradosh-meaning" className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">
-            <span className="text-2xl mb-2 block" aria-hidden="true">🌙</span>
+            <span className="mb-3 grid h-10 w-10 place-items-center rounded-group bg-saffron-500/10 text-saffron-700 dark:text-saffron-300" aria-hidden="true"><Moon className="h-5 w-5" /></span>
             <h3 className="font-serif font-bold text-base text-label-primary"><span data-bi="en">13th Lunar Day</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">त्रयोदशी तिथि</span><span data-bi="sep">)</span></h3>
             <p className="mt-1.5 text-xs leading-relaxed text-label-secondary">
               पूर्णिमा और अमावस्या से दो दिन पूर्व, जब चित्त की वृत्तियों को शांत और अंतर्मुखी करना अत्यंत सहज होता है।
             </p>
           </div>
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">
-            <span className="text-2xl mb-2 block" aria-hidden="true">🔱</span>
-            <h3 className="font-serif font-bold text-base text-label-primary">कैलाश तांडव (Divine Twilight)</h3>
+            <span className="mb-3 grid h-10 w-10 place-items-center rounded-group bg-saffron-500/10 text-saffron-700 dark:text-saffron-300" aria-hidden="true"><Sunset className="h-5 w-5" /></span>
+            <h3 className="font-serif font-bold text-base text-label-primary"><span data-bi="en">Divine Twilight</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">कैलाश तांडव</span></h3>
             <p className="mt-1.5 text-xs leading-relaxed text-label-secondary">
               संध्याकाल में शिवजी का आनंद नृत्य — समस्त नकारात्मक ऊर्जा व क्लेशों के भस्म होने की पावन बेला।
             </p>
           </div>
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">
-            <span className="text-2xl mb-2 block" aria-hidden="true">🔔</span>
-            <h3 className="font-serif font-bold text-base text-label-primary">महामृत्युंजय साधना (Japa & Peace)</h3>
+            <span className="mb-3 grid h-10 w-10 place-items-center rounded-group bg-saffron-500/10 text-saffron-700 dark:text-saffron-300" aria-hidden="true"><Bell className="h-5 w-5" /></span>
+            <h3 className="font-serif font-bold text-base text-label-primary"><span data-bi="en">Japa & Peace</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">महामृत्युंजय साधना</span></h3>
             <p className="mt-1.5 text-xs leading-relaxed text-label-secondary">
               महामृत्युंजय मंत्र, रुद्राष्टकम् और शिव पंचाक्षर स्तोत्र के जप से अंतःकरण की शुद्धि व आरोग्य।
             </p>

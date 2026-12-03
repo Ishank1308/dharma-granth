@@ -15,7 +15,7 @@ function shownPicture(page: Page, selector: string, pseudo: '::before' | null) {
 
 test('the picture each kind of page shows loads', async ({ page, request }) => {
   for (const [route, selector, pseudo] of [
-    ['/festivals/shivaratri/', '.hero-photo', '::before'],
+    ['/festivals/shivaratri/', '.page-cover-art', null],
     ['/characters/prahlada/', '.hero-photo', '::before'],
     ['/mantras/hanuman-chalisa/', '.page-cover-art', null],
     ['/learn/', '.page-cover-art', null],
@@ -30,9 +30,11 @@ test('the picture each kind of page shows loads', async ({ page, request }) => {
   }
 });
 
-test('a festival hero shows its picture under the colour band', async ({ page }) => {
+test('a festival page shows its picture whole in the header, and a character hero under its colour band', async ({ page }) => {
   await page.goto('/festivals/diwali/');
-  expect(await shownPicture(page, '.hero-photo', '::before')).toContain('/_next/static/media/lamp.');
+  expect(await shownPicture(page, '.page-cover-art', null)).toContain('/_next/static/media/lamp.');
+  await page.goto('/characters/hanuman/');
+  expect(await shownPicture(page, '.hero-photo', '::before')).toContain('/_next/static/media/setu.');
 });
 
 test('section and mantra pages open with a cover picture', async ({ page }) => {

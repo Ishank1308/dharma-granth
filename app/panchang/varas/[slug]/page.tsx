@@ -173,25 +173,25 @@ export default async function VaraDetailPage({ params }: Props) {
         {/* ─── ATTRIBUTES CARD GRID ────────────────────────────────────────── */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
           <div className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
-            <div className="text-caption-2 uppercase tracking-wider text-dharma-muted">ग्रह अधिपति (Lord)</div>
+            <div className="text-caption-2 uppercase tracking-wider text-dharma-muted"><span data-bi="en">Lord</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">ग्रह अधिपति</span></div>
             <div className="mt-1 text-headline font-bold text-dharma-text">{vara.grahaLordHi}</div>
             <div className="text-caption-1 text-dharma-saffron font-medium">{vara.grahaLord}</div>
           </div>
 
           <div className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
-            <div className="text-caption-2 uppercase tracking-wider text-dharma-muted">महाभूत तत्त्व (Element)</div>
+            <div className="text-caption-2 uppercase tracking-wider text-dharma-muted"><span data-bi="en">Element</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">महाभूत तत्त्व</span></div>
             <div className="mt-1 text-headline font-bold text-dharma-text">{vara.elementHi}</div>
             <div className="text-caption-1 text-dharma-saffron font-medium">{vara.element}</div>
           </div>
 
           <div className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
-            <div className="text-caption-2 uppercase tracking-wider text-dharma-muted">अधिष्ठाता देवता (Deity)</div>
+            <div className="text-caption-2 uppercase tracking-wider text-dharma-muted"><span data-bi="en">Deity</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">अधिष्ठाता देवता</span></div>
             <div className="mt-1 text-subhead font-bold text-dharma-text">{vara.deityHi}</div>
             <div className="text-caption-1 text-dharma-saffron font-medium">{vara.deity}</div>
           </div>
 
           <div className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
-            <div className="text-caption-2 uppercase tracking-wider text-dharma-muted">रत्न व धातु (Gem & Metal)</div>
+            <div className="text-caption-2 uppercase tracking-wider text-dharma-muted"><span data-bi="en">Gem & Metal</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">रत्न व धातु</span></div>
             <div className="mt-1 text-subhead font-bold text-dharma-text">{vara.gemstoneHi}</div>
             <div className="text-caption-1 text-dharma-saffron font-medium">धातु: {vara.metalHi}</div>
           </div>
@@ -220,17 +220,17 @@ export default async function VaraDetailPage({ params }: Props) {
 
           <div className="border-t border-dharma-border pt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
             <div>
-              <div className="text-caption-1 font-semibold text-dharma-muted uppercase tracking-wider">प्राकृतिक स्वभाव (Nature)</div>
+              <div className="text-caption-1 font-semibold text-dharma-muted uppercase tracking-wider"><span data-bi="en">Nature</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">प्राकृतिक स्वभाव</span></div>
               <div className="mt-1 text-body font-bold text-dharma-text">{vara.natureHi}</div>
               <div className="text-caption-1 text-dharma-muted">{vara.nature}</div>
             </div>
             <div>
-              <div className="text-caption-1 font-semibold text-dharma-muted uppercase tracking-wider">त्रिगुण वर्गीकरण (Guna)</div>
+              <div className="text-caption-1 font-semibold text-dharma-muted uppercase tracking-wider"><span data-bi="en">Guna</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">त्रिगुण वर्गीकरण</span></div>
               <div className="mt-1 text-body font-bold text-dharma-text">{vara.gunaHi} गुण</div>
               <div className="text-caption-1 text-dharma-muted">{vara.guna} quality</div>
             </div>
             <div>
-              <div className="text-caption-1 font-semibold text-dharma-muted uppercase tracking-wider">शुभ वर्ण (Auspicious Color)</div>
+              <div className="text-caption-1 font-semibold text-dharma-muted uppercase tracking-wider"><span data-bi="en">Auspicious Color</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">शुभ वर्ण</span></div>
               <div className="mt-1 text-body font-bold text-dharma-text">{vara.colorHi}</div>
               <div className="text-caption-1 text-dharma-muted">{vara.color}</div>
             </div>
@@ -348,7 +348,7 @@ export default async function VaraDetailPage({ params }: Props) {
           >
             <ArrowLeft className="h-5 w-5 text-dharma-muted group-hover:text-dharma-saffron transition-colors" />
             <div className="text-left">
-              <div className="text-caption-2 uppercase text-dharma-muted">पिछला वार (Previous)</div>
+              <div className="text-caption-2 uppercase text-dharma-muted"><span data-bi="en">Previous</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">पिछला वार</span></div>
               <div className="text-subhead font-bold text-dharma-text group-hover:text-dharma-saffron transition-colors">
                 {prevVara.nameHi} ({prevVara.name})
               </div>
@@ -360,7 +360,7 @@ export default async function VaraDetailPage({ params }: Props) {
             className="group flex items-center gap-3 rounded-2xl border border-dharma-border bg-dharma-card p-4 hover:border-dharma-saffron transition-all"
           >
             <div className="text-right">
-              <div className="text-caption-2 uppercase text-dharma-muted">अगला वार (Next)</div>
+              <div className="text-caption-2 uppercase text-dharma-muted"><span data-bi="en">Next</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">अगला वार</span></div>
               <div className="text-subhead font-bold text-dharma-text group-hover:text-dharma-saffron transition-colors">
                 {nextVara.nameHi} ({nextVara.name})
               </div>

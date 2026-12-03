@@ -333,31 +333,31 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
 
             <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 pt-4 text-center">
               <div className="p-2.5 rounded-xl bg-dharma-bg/60 border border-dharma-border/40">
-                <span className="text-[11px] text-dharma-muted uppercase block">तिथि (Tithi)</span>
+                <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Tithi</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">तिथि</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.tithiNameHi}</span>
                 <span className="text-[11px] text-dharma-muted">{livePanchang.pakshaHi}</span>
               </div>
 
               <div className="p-2.5 rounded-xl bg-dharma-bg/60 border border-dharma-border/40">
-                <span className="text-[11px] text-dharma-muted uppercase block">वार (Vara)</span>
+                <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Vara</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">वार</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.dayOfWeekHi}</span>
                 <span className="text-[11px] text-dharma-muted">{livePanchang.dayOfWeek}</span>
               </div>
 
               <div className="p-2.5 rounded-xl bg-dharma-bg/60 border border-dharma-border/40">
-                <span className="text-[11px] text-dharma-muted uppercase block">नक्षत्र (Nakshatra)</span>
+                <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Nakshatra</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">नक्षत्र</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.nakshatraNameHi}</span>
                 <span className="text-[11px] text-dharma-muted">{livePanchang.nakshatraName}</span>
               </div>
 
               <div className="p-2.5 rounded-xl bg-dharma-bg/60 border border-dharma-border/40">
-                <span className="text-[11px] text-dharma-muted uppercase block">करण (Karana)</span>
+                <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Karana</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">करण</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.karanaNameHi}</span>
                 <span className="text-[11px] text-dharma-muted">{livePanchang.karanaName}</span>
               </div>
 
               <div className="p-2.5 rounded-xl bg-dharma-bg/60 border border-dharma-border/40 col-span-2 sm:col-span-1">
-                <span className="text-[11px] text-dharma-muted uppercase block">योग (Yoga)</span>
+                <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Yoga</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">योग</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.yogaNameHi}</span>
                 <span className="text-[11px] text-dharma-muted">{livePanchang.yogaName}</span>
               </div>

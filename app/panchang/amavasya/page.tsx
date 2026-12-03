@@ -8,7 +8,7 @@ import { PageCover } from '@/app/components/PagePhoto';
 import { PanchangLimbSwitcher } from '@/app/panchang/components/PanchangLimbSwitcher';
 import { VrataDatesTable, type VrataDateItem } from '@/app/panchang/components/VrataDatesTable';
 import { JsonLd } from '@/app/components/JsonLd';
-import { BookOpen, Sparkles, HeartHandshake, Compass } from 'lucide-react';
+import { BookOpen, Sparkles, HeartHandshake, Compass, Moon, Bird, Wheat } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'अमावस्या तिथियाँ 2026–2028 · Amavasya Dates, Pitru Tarpan & Shanti',
@@ -136,8 +136,8 @@ export default function AmavasyaPage() {
       </div>
 
       <PageHeader
-        eyebrow="New Moon & Pitru Tarpan"
-        eyebrowHi="पितृ तर्पण एवं मौन साधना"
+        eyebrow="Panchang"
+        eyebrowHi="पंचांग"
         title="Amavasya Calendar (2026–2028)"
         titleHi="अमावस्या तिथियाँ व पितृ तर्पण माहात्म्य"
         cover={<PageCover photo="stars" />}
@@ -151,7 +151,7 @@ export default function AmavasyaPage() {
         {/* Core Principles Bento */}
         <section aria-labelledby="amavasya-pillars" className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">
-            <span className="text-2xl mb-2 block" aria-hidden="true">🌑</span>
+            <span className="mb-3 grid h-10 w-10 place-items-center rounded-group bg-saffron-500/10 text-saffron-700 dark:text-saffron-300" aria-hidden="true"><Moon className="h-5 w-5" /></span>
             <h3 className="font-serif font-bold text-base text-label-primary">आत्म-चिंतन व मौन</h3>
             <p className="mt-1.5 text-xs leading-relaxed text-label-secondary">
               सूर्य-चंद्र की युति पर बाह्य विक्षेपों से दूर रहकर मौन व्रत, ध्यान और अंतर्मुखी चेतना की शुद्धि।
@@ -159,7 +159,7 @@ export default function AmavasyaPage() {
           </div>
 
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">
-            <span className="text-2xl mb-2 block" aria-hidden="true">🕊️</span>
+            <span className="mb-3 grid h-10 w-10 place-items-center rounded-group bg-saffron-500/10 text-saffron-700 dark:text-saffron-300" aria-hidden="true"><Bird className="h-5 w-5" /></span>
             <h3 className="font-serif font-bold text-base text-label-primary">पितृ तर्पण व कृतज्ञता</h3>
             <p className="mt-1.5 text-xs leading-relaxed text-label-secondary">
               अर्यमा देव और पूर्वजों के प्रति तिल-जल से तर्पण, जिससे कुल में शांति और आत्म-संतोष का संचार होता है।
@@ -167,7 +167,7 @@ export default function AmavasyaPage() {
           </div>
 
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">
-            <span className="text-2xl mb-2 block" aria-hidden="true">🌾</span>
+            <span className="mb-3 grid h-10 w-10 place-items-center rounded-group bg-saffron-500/10 text-saffron-700 dark:text-saffron-300" aria-hidden="true"><Wheat className="h-5 w-5" /></span>
             <h3 className="font-serif font-bold text-base text-label-primary">अन्नदान व पंचबलि</h3>
             <p className="mt-1.5 text-xs leading-relaxed text-label-secondary">
               दीन-दुखियों को अन्नदान तथा गौ, श्वान, काक और चींटियों को भोजन समर्पण से पाप-क्षय और पुण्य-संचय।
