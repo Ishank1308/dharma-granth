@@ -1,9 +1,11 @@
 import { expect, test } from '@playwright/test';
+import { waitForHeaderHydrated } from './header-hydrated';
 
 async function openSearch(page: import('@playwright/test').Page) {
   await page.goto('/scriptures/');
   await page.waitForLoadState('networkidle');
   await page.locator('body').click({ position: { x: 5, y: 5 } });
+  await waitForHeaderHydrated(page);
   await page.keyboard.press('Control+k');
   const dialog = page.getByRole('dialog', { name: 'Global Search' });
   const input = dialog.getByRole('combobox');
