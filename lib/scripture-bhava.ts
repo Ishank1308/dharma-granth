@@ -68,9 +68,7 @@ const OWN: Record<string, { home: readonly PhotoId[]; fits?: readonly PhotoId[];
   viduraniti: { home: ['palace', 'vyasa'] },
   vishnupurana: { home: ['vishnu', 'lotus', 'krishna'] },
   matsyapuran: { home: ['vishnu', 'ocean', 'lotus'] },
-  varahapuran: { home: ['vishnu', 'ocean', 'lotus'] },
   vamanpuran: { home: ['vishnu', 'lotus', 'temple'] },
-  padmapuran: { home: ['vishnu', 'lotus', 'temple'] },
   naradapuran: { home: ['vishnu', 'lotus', 'temple'] },
   // Every chapter's picture is chosen by hand from what the chapter tells (35 adhyayas in 3 amshas).
   // 'storm' is Indra on Airavata, so it is not used here.
@@ -145,14 +143,11 @@ const BY_ID: Record<string, BhavaId> = {
   // Krishna, Vishnu and his avatars
   bhagavatapurana: 'bhakti',
   harivanshpuran: 'bhakti',
-  brahmavaivartapuran: 'bhakti',
   vishnupurana: 'bhakti',
   narasimhapuran: 'bhakti',
   naradapuran: 'bhakti',
-  padmapuran: 'bhakti',
   kalkipuran: 'bhakti',
   vamanpuran: 'bhakti',
-  varahapuran: 'bhakti',
   matsyapuran: 'bhakti',
   naradabhaktisutra: 'bhakti',
   shandilyabhaktisutra: 'bhakti',

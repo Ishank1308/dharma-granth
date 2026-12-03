@@ -9,7 +9,7 @@ import { gunzipSync } from 'node:zlib';
 export const ALWAYS_BUNDLE = new Set(['ramcharitmanas']);
 
 /** Alias ids redirect to a canonical book on the website (data/scripture-aliases.ts); never list them twice. */
-export const ALIASES = new Set(['yogavasistha']);
+export const ALIASES = new Set();
 
 /** Books with at most this much chapter data ship inside the app; larger ones are downloaded on demand. */
 export const DEFAULT_MAX_MB = 2.6;

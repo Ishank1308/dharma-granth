@@ -2734,20 +2734,17 @@
     {
       "id": 1,
       "title": "Book 1 - Adhyaya 1",
-      "titleSanskrit": "प्रथम अंश",
-      "verseCount": 0
+      "verseCount": 31
     },
     {
       "id": 2,
       "title": "Book 1 - Adhyaya 2",
-      "titleSanskrit": "प्रह्लाद चरित्र",
-      "verseCount": 0
+      "verseCount": 69
     },
     {
       "id": 3,
       "title": "Book 1 - Adhyaya 3",
-      "titleSanskrit": "पञ्चम अंश — ध्रुव चरित्र",
-      "verseCount": 0
+      "verseCount": 28
     },
     {
       "id": 4,
@@ -6696,20 +6693,17 @@
     {
       "id": 1,
       "title": "Book 1 - Adhyaya 1",
-      "titleSanskrit": "प्रेतकल्प",
-      "verseCount": 0
+      "verseCount": 35
     },
     {
       "id": 2,
       "title": "Book 1 - Adhyaya 2",
-      "titleSanskrit": "नीतिसार",
-      "verseCount": 0
+      "verseCount": 59
     },
     {
       "id": 3,
       "title": "Book 1 - Adhyaya 3",
-      "titleSanskrit": "मोक्षधर्म",
-      "verseCount": 0
+      "verseCount": 9
     },
     {
       "id": 4,
@@ -8286,20 +8280,17 @@
     {
       "id": 1,
       "title": "Adhyaya 1",
-      "titleSanskrit": "धर्मज्ञान",
-      "verseCount": 0
+      "verseCount": 18
     },
     {
       "id": 2,
       "title": "Adhyaya 2",
-      "titleSanskrit": "राजधर्म",
-      "verseCount": 0
+      "verseCount": 17
     },
     {
       "id": 3,
       "title": "Adhyaya 3",
-      "titleSanskrit": "आयुर्वेदसार",
-      "verseCount": 0
+      "verseCount": 22
     },
     {
       "id": 4,
@@ -10196,26 +10187,22 @@
     {
       "id": 1,
       "title": "Adhyaya 1",
-      "titleSanskrit": "सृष्टि खण्ड",
-      "verseCount": 2
+      "verseCount": 56
     },
     {
       "id": 2,
       "title": "Adhyaya 2",
-      "titleSanskrit": "भुवन कोश",
-      "verseCount": 2
+      "verseCount": 57
     },
     {
       "id": 3,
       "title": "Adhyaya 3",
-      "titleSanskrit": "सावित्री-सत्यवान् चरित्र",
-      "verseCount": 2
+      "verseCount": 126
     },
     {
       "id": 4,
       "title": "Adhyaya 4",
-      "titleSanskrit": "तीर्थ माहात्म्य",
-      "verseCount": 2
+      "verseCount": 122
     },
     {
       "id": 5,
@@ -11428,74 +11415,21 @@
       "verseCount": 40
     }
   ],
-  "padmapuran": [
-    {
-      "id": 1,
-      "title": "Srishti Khanda — Sacred Relationships",
-      "titleSanskrit": "सृष्टिखण्ड",
-      "verseCount": 2
-    },
-    {
-      "id": 2,
-      "title": "Uttara Khanda — The Path of Bhakti",
-      "titleSanskrit": "उत्तरखण्ड — भक्तिमार्ग",
-      "verseCount": 2
-    },
-    {
-      "id": 3,
-      "title": "Bhoomi Khanda — Earth, Pilgrimage and Sacred Geography",
-      "titleSanskrit": "भूमिखण्ड — तीर्थ माहात्म्य",
-      "verseCount": 1
-    },
-    {
-      "id": 4,
-      "title": "Svarga Khanda — Heaven, Virtue, and What Actually Lasts",
-      "titleSanskrit": "स्वर्गखण्ड — स्वर्ग, धर्म और स्थायित्व",
-      "verseCount": 2
-    },
-    {
-      "id": 5,
-      "title": "Patala Khanda — The Teaching to Shiva, on Rama",
-      "titleSanskrit": "पातालखण्ड — शिव को राम का उपदेश",
-      "verseCount": 2
-    },
-    {
-      "id": 6,
-      "title": "Kriya Yoga Khanda — The Yoga of Sacred Action",
-      "titleSanskrit": "क्रियायोगखण्ड",
-      "verseCount": 2
-    },
-    {
-      "id": 7,
-      "title": "Shiva-Gita — Shiva's Teaching on Brahman to Kartikeya",
-      "titleSanskrit": "शिवगीता",
-      "verseCount": 4
-    },
-    {
-      "id": 8,
-      "title": "Uttara Khanda — Marks of the True Devotee",
-      "titleSanskrit": "उत्तरखण्ड — भागवत लक्षण",
-      "verseCount": 3
-    }
-  ],
   "brahmandpuran": [
     {
       "id": 1,
       "title": "Book 1 - Adhyaya 1",
-      "titleSanskrit": "ब्रह्माण्ड उत्पत्ति",
-      "verseCount": 0
+      "verseCount": 174
     },
     {
       "id": 2,
       "title": "Book 1 - Adhyaya 2",
-      "titleSanskrit": "ललितासहस्रनाम",
-      "verseCount": 0
+      "verseCount": 48
     },
     {
       "id": 3,
       "title": "Book 1 - Adhyaya 3",
-      "titleSanskrit": "कालचक्र",
-      "verseCount": 0
+      "verseCount": 38
     },
     {
       "id": 4,
@@ -12267,20 +12201,17 @@
     {
       "id": 1,
       "title": "Adhyaya 1",
-      "titleSanskrit": "मार्कण्डेय चरित्र",
-      "verseCount": 0
+      "verseCount": 54
     },
     {
       "id": 2,
       "title": "Adhyaya 2",
-      "titleSanskrit": "धर्मोपदेश",
-      "verseCount": 0
+      "verseCount": 65
     },
     {
       "id": 3,
       "title": "Adhyaya 3",
-      "titleSanskrit": "देवीमाहात्म्य",
-      "verseCount": 0
+      "verseCount": 85
     },
     {
       "id": 4,
@@ -14576,26 +14507,22 @@
     {
       "id": 1,
       "title": "Adhyaya 1",
-      "titleSanskrit": "नृसिंह — असम्भव क्षण का अवतार",
-      "verseCount": 0
+      "verseCount": 67
     },
     {
       "id": 2,
       "title": "Adhyaya 2",
-      "titleSanskrit": "प्रह्लाद चरित्र",
-      "verseCount": 0
+      "verseCount": 28
     },
     {
       "id": 3,
       "title": "Adhyaya 3",
-      "titleSanskrit": "नृसिंह कवचम्",
-      "verseCount": 0
+      "verseCount": 29
     },
     {
       "id": 4,
       "title": "Adhyaya 4",
-      "titleSanskrit": "अभय — शरणागति का फल",
-      "verseCount": 0
+      "verseCount": 9
     },
     {
       "id": 5,
@@ -14922,38 +14849,32 @@
     {
       "id": 1,
       "title": "Book 1 - Adhyaya 2",
-      "titleSanskrit": "नारद — दिव्य दूत",
-      "verseCount": 0
+      "verseCount": 55
     },
     {
       "id": 2,
       "title": "Book 1 - Adhyaya 3",
-      "titleSanskrit": "नवविधा भक्ति",
-      "verseCount": 0
+      "verseCount": 83
     },
     {
       "id": 3,
       "title": "Book 1 - Adhyaya 4",
-      "titleSanskrit": "नाम-संकीर्तन महिमा",
-      "verseCount": 0
+      "verseCount": 99
     },
     {
       "id": 4,
       "title": "Book 1 - Adhyaya 5",
-      "titleSanskrit": "गान्धर्व वेद — संगीत और मोक्ष",
-      "verseCount": 0
+      "verseCount": 83
     },
     {
       "id": 5,
       "title": "Book 1 - Adhyaya 6",
-      "titleSanskrit": "पाञ्चरात्र आगम",
-      "verseCount": 0
+      "verseCount": 70
     },
     {
       "id": 6,
       "title": "Book 1 - Adhyaya 7",
-      "titleSanskrit": "उत्तर खण्ड — सृष्टि, मृत्यु और मोक्ष",
-      "verseCount": 0
+      "verseCount": 76
     },
     {
       "id": 7,
@@ -15765,38 +15686,32 @@
     {
       "id": 1,
       "title": "Adhyaya 1",
-      "titleSanskrit": "मत्स्यावतार",
-      "verseCount": 0
+      "verseCount": 34
     },
     {
       "id": 2,
       "title": "Adhyaya 2",
-      "titleSanskrit": "धर्म-नियम",
-      "verseCount": 0
+      "verseCount": 37
     },
     {
       "id": 3,
       "title": "Adhyaya 3",
-      "titleSanskrit": "वास्तु एवं मूर्तिविज्ञान",
-      "verseCount": 0
+      "verseCount": 47
     },
     {
       "id": 4,
       "title": "Adhyaya 4",
-      "titleSanskrit": "काल विचार — चतुर्युग",
-      "verseCount": 0
+      "verseCount": 55
     },
     {
       "id": 5,
       "title": "Adhyaya 5",
-      "titleSanskrit": "तीर्थ माहात्म्य",
-      "verseCount": 0
+      "verseCount": 32
     },
     {
       "id": 6,
       "title": "Adhyaya 6",
-      "titleSanskrit": "राजधर्म",
-      "verseCount": 0
+      "verseCount": 47
     },
     {
       "id": 7,
@@ -16653,20 +16568,17 @@
     {
       "id": 1,
       "title": "Book 1 - Adhyaya 1",
-      "titleSanskrit": "पूर्व खण्ड — लिङ्गोत्पत्ति",
-      "verseCount": 0
+      "verseCount": 24
     },
     {
       "id": 2,
       "title": "Book 1 - Adhyaya 2",
-      "titleSanskrit": "शिव सहस्रनाम",
-      "verseCount": 0
+      "verseCount": 56
     },
     {
       "id": 3,
       "title": "Book 1 - Adhyaya 3",
-      "titleSanskrit": "उत्तर खण्ड — शैव योग",
-      "verseCount": 0
+      "verseCount": 39
     },
     {
       "id": 4,
@@ -17198,20 +17110,17 @@
     {
       "id": 1,
       "title": "Book 1 - Adhyaya 1",
-      "titleSanskrit": "पूर्व खण्ड — कूर्मावतार",
-      "verseCount": 0
+      "verseCount": 126
     },
     {
       "id": 2,
       "title": "Book 1 - Adhyaya 2",
-      "titleSanskrit": "ईश्वर गीता",
-      "verseCount": 0
+      "verseCount": 108
     },
     {
       "id": 3,
       "title": "Book 1 - Adhyaya 3",
-      "titleSanskrit": "उत्तर खण्ड — धर्म और मोक्ष",
-      "verseCount": 0
+      "verseCount": 28
     },
     {
       "id": 4,
@@ -17851,160 +17760,6 @@
       "title": "Chapter 13 — Suratha and Samadhi Receive Boons",
       "titleSanskrit": "त्रयोदश अध्याय",
       "verseCount": 29
-    }
-  ],
-  "yogavasishtha": [
-    {
-      "id": 1,
-      "title": "Vairagya Prakarana — The Arising of Dispassion",
-      "titleSanskrit": "वैराग्यप्रकरण",
-      "verseCount": 2
-    },
-    {
-      "id": 2,
-      "title": "Mumukshu Vyavahara — The Seeker's Conduct & Four Qualifications",
-      "titleSanskrit": "मुमुक्षुव्यवहारप्रकरण",
-      "verseCount": 2
-    },
-    {
-      "id": 3,
-      "title": "Utpatti Prakarana — Consciousness Projecting the World",
-      "titleSanskrit": "उत्पत्तिप्रकरण",
-      "verseCount": 2
-    },
-    {
-      "id": 4,
-      "title": "Sthiti Prakarana — The Persistence of the World",
-      "titleSanskrit": "स्थितिप्रकरण",
-      "verseCount": 1
-    },
-    {
-      "id": 5,
-      "title": "Upashama Prakarana — The Dissolution of Vasanas & Quieting of the Mind",
-      "titleSanskrit": "उपशमप्रकरण",
-      "verseCount": 2
-    },
-    {
-      "id": 6,
-      "title": "Nirvana Prakarana — Jivan-Mukti & Final Liberation",
-      "titleSanskrit": "निर्वाणप्रकरण",
-      "verseCount": 4
-    }
-  ],
-  "ravanasamhita": [
-    {
-      "id": 1,
-      "title": "Ravana as Devotee — The Paradox of the Learned Sinner",
-      "titleSanskrit": "रावण-भक्ति — विद्वान पापी का विरोधाभास",
-      "verseCount": 2
-    },
-    {
-      "id": 2,
-      "title": "Shiva Upasana — The Science of Shiva Worship",
-      "titleSanskrit": "शिवोपासना",
-      "verseCount": 2
-    },
-    {
-      "id": 3,
-      "title": "Mantra Shastra — The Science of Sacred Sound",
-      "titleSanskrit": "मन्त्रशास्त्र",
-      "verseCount": 2
-    },
-    {
-      "id": 4,
-      "title": "Jyotisha — The Ravana Samhita's Astrology",
-      "titleSanskrit": "ज्योतिष",
-      "verseCount": 3
-    },
-    {
-      "id": 5,
-      "title": "The Final Teaching — Knowledge, Surrender, and the Price of Ego",
-      "titleSanskrit": "अन्तिम उपदेश — ज्ञान, शरणागति और अहंकार का मूल्य",
-      "verseCount": 2
-    },
-    {
-      "id": 6,
-      "title": "Ravana's Ayurveda — The Physician-King's Medical Teaching",
-      "titleSanskrit": "रावण-चिकित्सा",
-      "verseCount": 2
-    },
-    {
-      "id": 7,
-      "title": "Samudrika Shastra — The Science of Bodily Signs",
-      "titleSanskrit": "सामुद्रिकशास्त्र",
-      "verseCount": 2
-    },
-    {
-      "id": 8,
-      "title": "Niti and Vastu — Ravana's Statecraft and Sacred Space",
-      "titleSanskrit": "नीति और वास्तुविद्या",
-      "verseCount": 3
-    },
-    {
-      "id": 9,
-      "title": "Sangita Shastra — Music as the Science of Consciousness",
-      "titleSanskrit": "सङ्गीतशास्त्र",
-      "verseCount": 2
-    },
-    {
-      "id": 10,
-      "title": "Yoga and Pranayama — The Eight-Limbed Practice",
-      "titleSanskrit": "योग-प्राणायाम",
-      "verseCount": 2
-    },
-    {
-      "id": 11,
-      "title": "Moksha Vichara — The Final Philosophical Synthesis",
-      "titleSanskrit": "मोक्षविचार",
-      "verseCount": 3
-    },
-    {
-      "id": 12,
-      "title": "Tantra Vidhi — The Ritual Science of Transformation",
-      "titleSanskrit": "तन्त्रविधि",
-      "verseCount": 2
-    },
-    {
-      "id": 13,
-      "title": "Shakti Upasana — The Goddess as Dynamic Consciousness",
-      "titleSanskrit": "शक्त्युपासना",
-      "verseCount": 2
-    },
-    {
-      "id": 14,
-      "title": "Karma Vichara — The Philosophy of Action and Consequence",
-      "titleSanskrit": "कर्मविचार",
-      "verseCount": 2
-    },
-    {
-      "id": 15,
-      "title": "Upadesa-Sara — The Final Distillation",
-      "titleSanskrit": "उपदेशसार",
-      "verseCount": 3
-    },
-    {
-      "id": 16,
-      "title": "Stotras and Hymns — Ravana's Own Voice",
-      "titleSanskrit": "स्तोत्राणि",
-      "verseCount": 2
-    },
-    {
-      "id": 17,
-      "title": "Yuddha Niti — The Science of War",
-      "titleSanskrit": "युद्धनीति",
-      "verseCount": 2
-    },
-    {
-      "id": 18,
-      "title": "Mrityu Vichara — The Contemplation of Death",
-      "titleSanskrit": "मृत्युविचार",
-      "verseCount": 2
-    },
-    {
-      "id": 19,
-      "title": "Bhakti Rahasya — The Secret of Devotion",
-      "titleSanskrit": "भक्तिरहस्य",
-      "verseCount": 3
     }
   ],
   "shivasamhita": [
@@ -19451,50 +19206,21 @@
       "verseCount": 3
     }
   ],
-  "brahmavaivartapuran": [
-    {
-      "id": 1,
-      "title": "Brahma Khanda — The Cosmic Krishna",
-      "titleSanskrit": "ब्रह्मखण्ड",
-      "verseCount": 2
-    },
-    {
-      "id": 2,
-      "title": "Prakriti Khanda — The Divine Feminine",
-      "titleSanskrit": "प्रकृतिखण्ड",
-      "verseCount": 2
-    },
-    {
-      "id": 3,
-      "title": "Ganesha Khanda — The Cosmic Remover of Obstacles",
-      "titleSanskrit": "गणेशखण्ड",
-      "verseCount": 1
-    },
-    {
-      "id": 4,
-      "title": "Shrikrishna Janma Khanda — The Theology of Krishna",
-      "titleSanskrit": "श्रीकृष्णजन्मखण्ड",
-      "verseCount": 5
-    }
-  ],
   "vamanpuran": [
     {
       "id": 1,
       "title": "Adhyaya 1",
-      "titleSanskrit": "बलिचरित्र",
-      "verseCount": 0
+      "verseCount": 29
     },
     {
       "id": 2,
       "title": "Adhyaya 2",
-      "titleSanskrit": "वामनावतार",
-      "verseCount": 0
+      "verseCount": 55
     },
     {
       "id": 3,
       "title": "Adhyaya 3",
-      "titleSanskrit": "बलिमुक्ति",
-      "verseCount": 0
+      "verseCount": 51
     },
     {
       "id": 4,
@@ -19957,44 +19683,21 @@
       "verseCount": 35
     }
   ],
-  "varahapuran": [
-    {
-      "id": 1,
-      "title": "Varaha Avatara — The Rescue of Earth",
-      "titleSanskrit": "वाराहावतार",
-      "verseCount": 2
-    },
-    {
-      "id": 2,
-      "title": "Bhudevi Samvada — The Earth Speaks",
-      "titleSanskrit": "भूदेवी संवाद",
-      "verseCount": 2
-    },
-    {
-      "id": 3,
-      "title": "Prapatti Yoga — Complete Surrender to Vishnu",
-      "titleSanskrit": "प्रपत्तियोग",
-      "verseCount": 6
-    }
-  ],
   "vayupuran": [
     {
       "id": 1,
       "title": "Adhyaya 1",
-      "titleSanskrit": "पूर्वखण्ड",
-      "verseCount": 0
+      "verseCount": 54
     },
     {
       "id": 2,
       "title": "Adhyaya 2",
-      "titleSanskrit": "वायुस्वरूप महेश्वर",
-      "verseCount": 0
+      "verseCount": 59
     },
     {
       "id": 3,
       "title": "Adhyaya 3",
-      "titleSanskrit": "उत्तरखण्ड",
-      "verseCount": 0
+      "verseCount": 41
     },
     {
       "id": 4,
@@ -21196,26 +20899,22 @@
     {
       "id": 1,
       "title": "Adhyaya 1",
-      "titleSanskrit": "माहेश्वर खण्ड",
-      "verseCount": 0
+      "verseCount": 53
     },
     {
       "id": 2,
       "title": "Adhyaya 2",
-      "titleSanskrit": "काशी खण्ड",
-      "verseCount": 0
+      "verseCount": 77
     },
     {
       "id": 3,
       "title": "Adhyaya 3",
-      "titleSanskrit": "आवन्त्य खण्ड",
-      "verseCount": 0
+      "verseCount": 78
     },
     {
       "id": 4,
       "title": "Adhyaya 4",
-      "titleSanskrit": "प्रभास खण्ड",
-      "verseCount": 0
+      "verseCount": 72
     },
     {
       "id": 5,

@@ -19,7 +19,6 @@
  *    - vivekchudamani  (single text, 580 verses)
  *    - brahmasutra     (4 adhyāyas, 555 sutras)
  *    - manusmriti      (12 adhyāyas, ~2684 verses)
- *    - yogavasishtha   (6 prakaranas — large, ~32k verses; seeded in summary form)
  *    - samaveda        (2 archekas)
  *
  * Run: npm run seed:missing
@@ -752,67 +751,6 @@ async function seedNityaKarmaKriya(): Promise<FullScripture> {
   };
 }
 
-async function seedYogaVasishtha(): Promise<FullScripture> {
-  log("Fetching Yoga Vasishtha (parts 01–18 from doc_yoga)...");
-  // yogavAsiShTha is split across numbered files 01–18 in doc_yoga
-  const prakaranaTitles: Record<number, string> = {
-    1: "Vairagya Prakarana — Dispassion",
-    2: "Mumukshu Vyavahara Prakarana — Conduct of the Seeker",
-    3: "Utpatti Prakarana — Origin of the World",
-    4: "Sthiti Prakarana — Sustaining the World",
-    5: "Upashama Prakarana — Dissolution",
-    6: "Nirvana Prakarana — Liberation (Part 1)",
-    7: "Nirvana Prakarana — Liberation (Part 2)",
-  };
-
-  const chapters: FullChapter[] = [];
-  let totalVerses = 0;
-  let partsFetched = 0;
-
-  // Only file 18 (Vairagya Prakarana, adhyayas 1-18) is confirmed available
-  const knownFiles = [18];
-  for (const i of knownFiles) {
-    const url = `${SD}/doc_yoga/yogavAsiShTha${i}.itx`;
-    try {
-      const raw = await fetchText(url);
-      const body = cleanItx(raw);
-      const verses: FullVerse[] = extractVerses(body).map((v) => ({
-        number: v.number,
-        sanskrit: itxToDevanagari(v.itx),
-        transliteration: normalizeItxLine(v.itx),
-      }));
-      if (verses.length === 0) continue;
-      chapters.push({
-        number: chapters.length + 1,
-        title: prakaranaTitles[1] ?? `Part ${i}`,
-        verses,
-      });
-      totalVerses += verses.length;
-      partsFetched++;
-    } catch {
-      log(`  yogavAsiShTha${i}.itx: SKIPPED`);
-    }
-  }
-
-  if (chapters.length === 0) throw new Error("No Yoga Vasishtha parts fetched");
-
-  log(`  ${partsFetched} parts fetched · ${chapters.length} chapters · ${totalVerses} verses`);
-  return {
-    id: "yogavasishtha",
-    title: "Yoga Vasishtha",
-    titleSanskrit: "योगवासिष्ठ",
-    category: "other",
-    source: {
-      repo: `${SD}/doc_yoga/yogavAsiShTha01.itx (parts 01–${String(partsFetched).padStart(2,"0")})`,
-      license: "Sanskrit mūla — public domain. Digitized by sanskritdocuments.org.",
-      fetchedAt: new Date().toISOString(),
-    },
-    totalVerses,
-    totalChapters: chapters.length,
-    chapters,
-  };
-}
-
 // ---------------------------------------------------------------------------
 // Minor / Additional Upanishads (Kalyan Upanishad Ank)
 // ---------------------------------------------------------------------------
@@ -1425,24 +1363,6 @@ async function seedHarivanshPurana(): Promise<FullScripture> {
 // Main
 // ---------------------------------------------------------------------------
 
-async function seedRavanaSamhita(): Promise<FullScripture> {
-  log("Ravana Samhita — no structured itx available; writing empty scaffold.");
-  return {
-    id: "ravanasamhita",
-    title: "Ravana Samhita",
-    titleSanskrit: "रावण संहिता",
-    category: "tantra",
-    source: {
-      repo: "https://sanskritdocuments.org/",
-      license: "Full structured text not yet available as open-source data. Curated highlights are hand-authored.",
-      fetchedAt: new Date().toISOString(),
-    },
-    totalVerses: 0,
-    totalChapters: 0,
-    chapters: [],
-  };
-}
-
 async function seedBrahmaPurana(): Promise<FullScripture> {
   log("Fetching Brahma Purana...");
   const url = `${SD}/doc_purana/brahmapur.itx`;
@@ -1489,20 +1409,6 @@ async function seedViduraNiti(): Promise<FullScripture> {
   };
 }
 
-async function seedPadmaPurana(): Promise<FullScripture> {
-  log("Padma Purana — no full itx available; writing curated fallback.");
-  return {
-    id: "padmapuran",
-    title: "Padma Purana",
-    titleSanskrit: "पद्मपुराण",
-    category: "purana",
-    source: { repo: "https://sanskritdocuments.org/", license: "Full text not available. Curated highlights are hand-authored.", fetchedAt: new Date().toISOString() },
-    totalVerses: 0,
-    totalChapters: 0,
-    chapters: [],
-  };
-}
-
 async function seedBrahmandaPurana(): Promise<FullScripture> {
   log("Brahmanda Purana — no full itx available; writing curated fallback.");
   return {
@@ -1524,20 +1430,6 @@ async function seedShivaSamhita(): Promise<FullScripture> {
     title: "Shiva Samhita",
     titleSanskrit: "शिवसंहिता",
     category: "tantra",
-    source: { repo: "https://sanskritdocuments.org/", license: "Full text not available. Curated highlights are hand-authored.", fetchedAt: new Date().toISOString() },
-    totalVerses: 0,
-    totalChapters: 0,
-    chapters: [],
-  };
-}
-
-async function seedYogaVasistha(): Promise<FullScripture> {
-  log("Yoga Vasistha — no full itx available; writing curated fallback.");
-  return {
-    id: "yogavasistha",
-    title: "Yoga Vasistha",
-    titleSanskrit: "योगवासिष्ठ",
-    category: "other",
     source: { repo: "https://sanskritdocuments.org/", license: "Full text not available. Curated highlights are hand-authored.", fetchedAt: new Date().toISOString() },
     totalVerses: 0,
     totalChapters: 0,
@@ -1573,40 +1465,12 @@ async function seedVinayaPatrika(): Promise<FullScripture> {
   };
 }
 
-async function seedBrahmavaivartaPurana(): Promise<FullScripture> {
-  log("Brahmavaivarta Purana — no full itx available; writing curated fallback.");
-  return {
-    id: "brahmavaivartapuran",
-    title: "Brahmavaivarta Purana",
-    titleSanskrit: "ब्रह्मवैवर्तपुराण",
-    category: "purana",
-    source: { repo: "https://sanskritdocuments.org/", license: "Full text not available. Curated highlights are hand-authored.", fetchedAt: new Date().toISOString() },
-    totalVerses: 0,
-    totalChapters: 0,
-    chapters: [],
-  };
-}
-
 async function seedVamanaPurana(): Promise<FullScripture> {
   log("Vamana Purana — no full itx available; writing curated fallback.");
   return {
     id: "vamanpuran",
     title: "Vamana Purana",
     titleSanskrit: "वामनपुराण",
-    category: "purana",
-    source: { repo: "https://sanskritdocuments.org/", license: "Full text not available. Curated highlights are hand-authored.", fetchedAt: new Date().toISOString() },
-    totalVerses: 0,
-    totalChapters: 0,
-    chapters: [],
-  };
-}
-
-async function seedVarahaPurana(): Promise<FullScripture> {
-  log("Varaha Purana — no full itx available; writing curated fallback.");
-  return {
-    id: "varahapuran",
-    title: "Varaha Purana",
-    titleSanskrit: "वाराहपुराण",
     category: "purana",
     source: { repo: "https://sanskritdocuments.org/", license: "Full text not available. Curated highlights are hand-authored.", fetchedAt: new Date().toISOString() },
     totalVerses: 0,
@@ -1655,7 +1519,6 @@ const SEEDERS: Array<{ name: string; fn: () => Promise<FullScripture> }> = [
   { name: "brahmasutra", fn: seedBrahmasutra },
   { name: "manusmriti", fn: seedManusmriti },
   { name: "samaveda", fn: seedSamaveda },
-  { name: "yogavasishtha", fn: seedYogaVasishtha },
   { name: "naradabhaktisutra", fn: seedNaradaBhaktiSutra },
   { name: "shandilyabhaktisutra", fn: seedShandilya },
   { name: "narasimhapuran", fn: seedNarasimhaPurana },
@@ -1675,18 +1538,13 @@ const SEEDERS: Array<{ name: string; fn: () => Promise<FullScripture> }> = [
   { name: "muktika", fn: seedMuktika },
   { name: "kalkipuran", fn: seedKalkiPurana },
   { name: "harivanshpuran", fn: seedHarivanshPurana },
-  { name: "ravanasamhita", fn: seedRavanaSamhita },
   { name: "brahmapuran", fn: seedBrahmaPurana },
   { name: "viduraniti", fn: seedViduraNiti },
-  { name: "padmapuran", fn: seedPadmaPurana },
   { name: "brahmandpuran", fn: seedBrahmandaPurana },
   { name: "shivasamhita", fn: seedShivaSamhita },
-  { name: "yogavasistha", fn: seedYogaVasistha },
   { name: "yogarasayanam", fn: seedYogaRasayanam },
   { name: "vinayapatrika", fn: seedVinayaPatrika },
-  { name: "brahmavaivartapuran", fn: seedBrahmavaivartaPurana },
   { name: "vamanpuran", fn: seedVamanaPurana },
-  { name: "varahapuran", fn: seedVarahaPurana },
   { name: "vayupuran", fn: seedVayuPurana },
   { name: "skandapuran", fn: seedSkandaPurana },
   { name: "nityakarmakriya", fn: seedNityaKarmaKriya },
