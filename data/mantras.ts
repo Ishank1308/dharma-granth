@@ -533,18 +533,104 @@ tasya sthirāṃ rathagajendraturaṅgayuktāṃ lakṣmīṃ prasādasamaye pra
     slug: 'hanuman-chalisa',
     title: 'Hanuman Chalisa',
     titleHi: 'श्री हनुमान चालीसा',
-    sanskrit: `श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि ।
+    sanskrit: `दोहा:
+श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि ।
 बरनउँ रघुबर बिमल जसु जो दायकु फल चारि ॥
 बुद्धिहीन तनु जानिके सुमिरौं पवन-कुमार ।
 बल बुधि बिद्या देहु मोहिं हरहु कलेस बिकार ॥
-जय हनुमान ज्ञान गुन सागर । जय कपीस तिहुँ लोक उजागर ॥
-राम दूत अतुलित बल धामा । अंजनि-पुत्र पवनसुत नामा ॥`,
-    transliteration: `śrīguru carana saroja raja nija manu mukuru sudhāri |
-baranau raghubara bimala jasu jo dāyaku phala cāri ||
-buddhihīna tanu jānike sumirau pavana-kumāra |
-bala budhi bidyā dehu mohi harahu kalesa bikāra ||
-jaya hanumāna jñāna guna sāgara | jaya kapīsa tihu loka ujāgara ||
-rāma dūta atulita bala dhāmā | añjani-putra pavanasuta nāmā ||`,
+चौपाई:
+जय हनुमान ज्ञान गुन सागर । जय कपीस तिहुँ लोक उजागर ॥ 1 ॥
+राम दूत अतुलित बल धामा । अंजनि-पुत्र पवनसुत नामा ॥ 2 ॥
+महाबीर बिक्रम बजरंगी । कुमति निवार सुमति के संगी ॥ 3 ॥
+कंचन बरन बिराज सुबेसा । कानन कुंडल कुंचित केसा ॥ 4 ॥
+हाथ बज्र औ ध्वजा बिराजै । काँधे मूँज जनेऊ साजै ॥ 5 ॥
+संकर सुवन केसरीनंदन । तेज प्रताप महा जग बंदन ॥ 6 ॥
+बिद्यावान गुनी अति चातुर । राम काज करिबे को आतुर ॥ 7 ॥
+प्रभु चरित्र सुनिबे को रसिया । राम लखन सीता मन बसिया ॥ 8 ॥
+सूक्ष्म रूप धरि सियहिं दिखावा । बिकट रूप धरि लंक जरावा ॥ 9 ॥
+भीम रूप धरि असुर सँहारे । रामचंद्र के काज सँवारे ॥ 10 ॥
+लाय सजीवन लखन जियाये । श्रीरघुबीर हरषि उर लाये ॥ 11 ॥
+रघुपति कीन्ही बहुत बड़ाई । तुम मम प्रिय भरतहि सम भाई ॥ 12 ॥
+सहस बदन तुम्हरो जस गावैं । अस कहि श्रीपति कंठ लगावैं ॥ 13 ॥
+सनकादिक ब्रह्मादि मुनीसा । नारद सारद सहित अहीसा ॥ 14 ॥
+जम कुबेर दिगपाल जहाँ ते । कबि कोबिद कहि सके कहाँ ते ॥ 15 ॥
+तुम उपकार सुग्रीवहिं कीन्हा । राम मिलाय राज पद दीन्हा ॥ 16 ॥
+तुम्हरो मंत्र बिभीषन माना । लंकेस्वर भए सब जग जाना ॥ 17 ॥
+जुग सहस्र जोजन पर भानू । लील्यो ताहि मधुर फल जानू ॥ 18 ॥
+प्रभु मुद्रिका मेलि मुख माहीं । जलधि लाँघि गये अचरज नाहीं ॥ 19 ॥
+दुर्गम काज जगत के जेते । सुगम अनुग्रह तुम्हरे तेते ॥ 20 ॥
+राम दुआरे तुम रखवारे । होत न आज्ञा बिनु पैसारे ॥ 21 ॥
+सब सुख लहै तुम्हारी सरना । तुम रच्छक काहू को डर ना ॥ 22 ॥
+आपन तेज सम्हारो आपै । तीनों लोक हाँक तें काँपै ॥ 23 ॥
+भूत पिसाच निकट नहिं आवै । महाबीर जब नाम सुनावै ॥ 24 ॥
+नासै रोग हरै सब पीरा । जपत निरंतर हनुमत बीरा ॥ 25 ॥
+संकट तें हनुमान छुड़ावै । मन क्रम बचन ध्यान जो लावै ॥ 26 ॥
+सब पर राम तपस्वी राजा । तिन के काज सकल तुम साजा ॥ 27 ॥
+और मनोरथ जो कोई लावै । सोइ अमित जीवन फल पावै ॥ 28 ॥
+चारों जुग परताप तुम्हारा । है परसिद्ध जगत उजियारा ॥ 29 ॥
+साधु संत के तुम रखवारे । असुर निकंदन राम दुलारे ॥ 30 ॥
+अष्ट सिद्धि नौ निधि के दाता । अस बर दीन जानकी माता ॥ 31 ॥
+राम रसायन तुम्हरे पासा । सदा रहो रघुपति के दासा ॥ 32 ॥
+तुम्हरे भजन राम को पावै । जनम जनम के दुख बिसरावै ॥ 33 ॥
+अंत काल रघुबर पुर जाई । जहाँ जन्म हरि-भक्त कहाई ॥ 34 ॥
+और देवता चित्त न धरई । हनुमत सेइ सर्ब सुख करई ॥ 35 ॥
+संकट कटै मिटै सब पीरा । जो सुमिरै हनुमत बलबीरा ॥ 36 ॥
+जै जै जै हनुमान गोसाईं । कृपा करहु गुरु देव की नाईं ॥ 37 ॥
+जो सत बार पाठ कर कोई । छूटहि बंदि महा सुख होई ॥ 38 ॥
+जो यह पढ़ै हनुमान चालीसा । होय सिद्धि साखी गौरीसा ॥ 39 ॥
+तुलसीदास सदा हरि चेरा । कीजै नाथ हृदय महँ डेरा ॥ 40 ॥
+दोहा:
+पवन तनय संकट हरन मंगल मूरति रूप ।
+राम लखन सीता सहित हृदय बसहु सुर भूप ॥`,
+    transliteration: `dohā:
+śrīguru carana saroja raja nija manu mukuru sudhāri |
+baranaum̐ raghubara bimala jasu jo dāyaku phala cāri ||
+buddhihīna tanu jānike sumirauṃ pavana-kumāra |
+bala budhi bidyā dehu mohiṃ harahu kalesa bikāra ||
+caupāī:
+jaya hanumāna jñāna guna sāgara | jaya kapīsa tihum̐ loka ujāgara || 1 ||
+rāma dūta atulita bala dhāmā | aṃjani-putra pavanasuta nāmā || 2 ||
+mahābīra bikrama bajaraṃgī | kumati nivāra sumati ke saṃgī || 3 ||
+kaṃcana barana birāja subesā | kānana kuṃḍala kuṃcita kesā || 4 ||
+hātha bajra au dhvajā birājai | kām̐dhe mūm̐ja janeū sājai || 5 ||
+saṃkara suvana kesarīnaṃdana | teja pratāpa mahā jaga baṃdana || 6 ||
+bidyāvāna gunī ati cātura | rāma kāja karibe ko ātura || 7 ||
+prabhu caritra sunibe ko rasiyā | rāma lakhana sītā mana basiyā || 8 ||
+sūkṣma rūpa dhari siyahiṃ dikhāvā | bikaṭa rūpa dhari laṃka jarāvā || 9 ||
+bhīma rūpa dhari asura sam̐hāre | rāmacaṃdra ke kāja sam̐vāre || 10 ||
+lāya sajīvana lakhana jiyāye | śrīraghubīra haraṣi ura lāye || 11 ||
+raghupati kīnhī bahuta baḍāī | tuma mama priya bharatahi sama bhāī || 12 ||
+sahasa badana tumharo jasa gāvaiṃ | asa kahi śrīpati kaṃṭha lagāvaiṃ || 13 ||
+sanakādika brahmādi munīsā | nārada sārada sahita ahīsā || 14 ||
+jama kubera digapāla jahām̐ te | kabi kobida kahi sake kahām̐ te || 15 ||
+tuma upakāra sugrīvahiṃ kīnhā | rāma milāya rāja pada dīnhā || 16 ||
+tumharo maṃtra bibhīṣana mānā | laṃkesvara bhae saba jaga jānā || 17 ||
+juga sahasra jojana para bhānū | līlyo tāhi madhura phala jānū || 18 ||
+prabhu mudrikā meli mukha māhīṃ | jaladhi lām̐ghi gaye acaraja nāhīṃ || 19 ||
+durgama kāja jagata ke jete | sugama anugraha tumhare tete || 20 ||
+rāma duāre tuma rakhavāre | hota na ājñā binu paisāre || 21 ||
+saba sukha lahai tumhārī saranā | tuma racchaka kāhū ko ḍara nā || 22 ||
+āpana teja samhāro āpai | tīnoṃ loka hām̐ka teṃ kām̐pai || 23 ||
+bhūta pisāca nikaṭa nahiṃ āvai | mahābīra jaba nāma sunāvai || 24 ||
+nāsai roga harai saba pīrā | japata niraṃtara hanumata bīrā || 25 ||
+saṃkaṭa teṃ hanumāna chuḍāvai | mana krama bacana dhyāna jo lāvai || 26 ||
+saba para rāma tapasvī rājā | tina ke kāja sakala tuma sājā || 27 ||
+aura manoratha jo koī lāvai | soi amita jīvana phala pāvai || 28 ||
+cāroṃ juga paratāpa tumhārā | hai parasiddha jagata ujiyārā || 29 ||
+sādhu saṃta ke tuma rakhavāre | asura nikaṃdana rāma dulāre || 30 ||
+aṣṭa siddhi nau nidhi ke dātā | asa bara dīna jānakī mātā || 31 ||
+rāma rasāyana tumhare pāsā | sadā raho raghupati ke dāsā || 32 ||
+tumhare bhajana rāma ko pāvai | janama janama ke dukha bisarāvai || 33 ||
+aṃta kāla raghubara pura jāī | jahām̐ janma hari-bhakta kahāī || 34 ||
+aura devatā citta na dharaī | hanumata sei sarba sukha karaī || 35 ||
+saṃkaṭa kaṭai miṭai saba pīrā | jo sumirai hanumata balabīrā || 36 ||
+jai jai jai hanumāna gosāīṃ | kṛpā karahu guru deva kī nāīṃ || 37 ||
+jo sata bāra pāṭha kara koī | chūṭahi baṃdi mahā sukha hoī || 38 ||
+jo yaha paḍhai hanumāna cālīsā | hoya siddhi sākhī gaurīsā || 39 ||
+tulasīdāsa sadā hari cerā | kījai nātha hṛdaya maham̐ ḍerā || 40 ||
+dohā:
+pavana tanaya saṃkaṭa harana maṃgala mūrati rūpa |
+rāma lakhana sītā sahita hṛdaya basahu sura bhūpa ||`,
     category: 'stotra',
     categoryLabel: 'Devotional Stotra / Awadhi Hymn',
     categoryLabelHi: 'भक्ति स्तोत्र व चालीसा',
@@ -552,7 +638,7 @@ rāma dūta atulita bala dhāmā | añjani-putra pavanasuta nāmā ||`,
     devata: 'श्री हनुमान जी (Bhagavan Hanuman)',
     chhandas: 'दोहा एवं चौपाई (Doha & Chaupai)',
     source: 'Awadhi Devotional Literature',
-    sourceCoordinates: 'Goswami Tulsidas Composition, c. 16th Century CE',
+    sourceCoordinates: 'Opening dohas, 40 chaupais and closing doha (complete)',
     sourceHref: '/scripture/ramcharitmanas/chapter/5/',
     wordMeanings: [
       { sanskrit: 'श्रीगुरु चरन सरोज रज', iast: 'śrīguru carana saroja raja', hindi: 'श्री गुरु के चरण-कमलों की पावन धूलि से', english: "With the dust of the holy Guru's lotus feet" },
@@ -566,8 +652,92 @@ rāma dūta atulita bala dhāmā | añjani-putra pavanasuta nāmā ||`,
       { sanskrit: 'बल बुधि बिद्या देहु मोहिं', iast: 'bala budhi bidyā dehu mohi', hindi: 'मुझे बल, सद्बुद्धि और आत्मविद्या प्रदान कीजिए', english: 'Grant me strength, wisdom, and spiritual insight' },
       { sanskrit: 'हरहु कलेस बिकार', iast: 'harahu kalesa bikāra', hindi: 'मेरे समस्त क्लेशों और मानसिक विकारों को हर लीजिए', english: 'And dispel all my afflictions and inner impurities' },
     ],
-    hindiMeaning: 'श्री गुरु के चरण-कमलों की धूलि से अपने मन रूपी दर्पण को पवित्र करके, मैं श्री रघुनाथ जी के निर्मल यश का गान करता हूँ, जो धर्म, अर्थ, काम और मोक्ष—इन चारों फलों को देने वाला है। स्वयं को बुद्धिहीन जानकर मैं पवनपुत्र श्री हनुमान का स्मरण करता हूँ; वे मुझे बल, सद्बुद्धि और विद्या प्रदान करें तथा मेरे समस्त क्लेशों और मानसिक विकारों का नाश करें। हे हनुमान जी! आपकी जय हो, आप ज्ञान और सद्गुणों के महासागर हैं!',
-    englishMeaning: 'Cleansing the mirror of my mind with the dust of my holy Guru’s lotus feet, I chant the pure glory of Sri Raghuvara, which bestows the four supreme fruits of life (Dharma, Artha, Kama, and Moksha). Knowing myself to be deficient in wisdom, I meditate upon Pavana-kumara (Hanuman). May He grant me strength, wisdom, and spiritual discernment, and dispel all my afflictions and inner impurities. Victory to Lord Hanuman, the ocean of divine wisdom and virtuous qualities!',
+    hindiMeaning: `दोहा 1. श्री गुरु के चरण-कमलों की धूल से अपने मन रूपी दर्पण को स्वच्छ करके मैं श्री रघुनाथ जी के निर्मल यश का वर्णन करता हूँ, जो धर्म, अर्थ, काम और मोक्ष, चारों फल देने वाला है।
+दोहा 2. अपने को बुद्धिहीन जानकर मैं पवनपुत्र हनुमान का स्मरण करता हूँ। हे प्रभु, मुझे बल, बुद्धि और विद्या दीजिए और मेरे क्लेश और विकार दूर कीजिए।
+1. हे हनुमान, आपकी जय हो; आप ज्ञान और गुणों के सागर हैं। हे वानरराज, आपकी जय हो; आपकी कीर्ति तीनों लोकों में फैली है।
+2. आप श्री राम के दूत हैं, अतुलित बल के धाम हैं, और अंजनी-पुत्र तथा पवनसुत के नाम से जाने जाते हैं।
+3. आप महावीर, पराक्रमी और वज्र जैसे अंग वाले हैं; आप दुर्बुद्धि दूर करते हैं और सद्बुद्धि वालों के साथी हैं।
+4. आपका रंग सोने जैसा है, आप सुन्दर वेश में शोभित हैं, कानों में कुण्डल हैं और बाल घुँघराले हैं।
+5. आपके हाथ में वज्र और ध्वजा शोभा पाते हैं और कन्धे पर मूँज का जनेऊ सजा है।
+6. आप शंकर के अंश और केसरी के पुत्र हैं; आपका तेज और प्रताप महान है और सारा जगत आपकी वन्दना करता है।
+7. आप विद्वान, गुणवान और अत्यन्त चतुर हैं, और श्री राम का काम करने को सदा उत्सुक रहते हैं।
+8. आप प्रभु का चरित्र सुनने के रसिक हैं; राम, लक्ष्मण और सीता आपके मन में बसते हैं।
+9. आपने छोटा रूप धरकर सीता जी को दर्शन दिए और विकराल रूप धरकर लंका जलाई।
+10. आपने भयंकर रूप धरकर राक्षसों का संहार किया और श्री रामचन्द्र के काम पूरे किए।
+11. आपने संजीवनी बूटी लाकर लक्ष्मण को जीवित किया, तो श्री रघुवीर ने प्रसन्न होकर आपको हृदय से लगा लिया।
+12. श्री रघुनाथ ने आपकी बहुत प्रशंसा की और कहा कि तुम मुझे भरत के समान प्रिय भाई हो।
+13. 'हज़ार मुखों वाले शेषनाग तुम्हारा यश गाते हैं', ऐसा कहकर लक्ष्मीपति श्री राम ने आपको गले लगा लिया।
+14. सनक आदि ऋषि, ब्रह्मा आदि देवता, मुनिश्रेष्ठ, नारद, सरस्वती और शेषनाग भी आपका गुणगान करते हैं।
+15. यम, कुबेर और दिशाओं के रक्षक जहाँ आपका यश पूरा नहीं कह पाते, वहाँ कवि और विद्वान उसे कैसे कह सकते हैं।
+16. आपने सुग्रीव पर उपकार किया; उन्हें श्री राम से मिलाया और राजपद दिलाया।
+17. विभीषण ने आपकी सलाह मानी और वे लंका के राजा बने, यह सारा संसार जानता है।
+18. सहस्र युग योजन की दूरी पर स्थित सूर्य को आपने मीठा फल समझकर निगल लिया।
+19. प्रभु की अँगूठी मुँह में रखकर आपने समुद्र लाँघ लिया, इसमें कोई आश्चर्य नहीं।
+20. संसार में जितने भी कठिन काम हैं, वे सब आपकी कृपा से सरल हो जाते हैं।
+21. आप श्री राम के द्वार के रखवाले हैं; आपकी आज्ञा के बिना वहाँ कोई प्रवेश नहीं कर सकता।
+22. आपकी शरण में आने वाला सब सुख पाता है; जब आप रक्षक हैं तो किसी का डर नहीं।
+23. अपना तेज आप ही सँभाल सकते हैं; आपकी एक हुंकार से तीनों लोक काँप उठते हैं।
+24. जहाँ महावीर हनुमान का नाम सुनाया जाता है, वहाँ भूत-पिशाच पास नहीं आते।
+25. वीर हनुमान का निरन्तर जप करने से रोग नष्ट होते हैं और सारी पीड़ा दूर होती है।
+26. जो मन, कर्म और वचन से हनुमान जी का ध्यान करता है, उसे वे संकट से छुड़ा लेते हैं।
+27. तपस्वी राजा श्री राम सबसे श्रेष्ठ हैं, और उनके सब काम आपने ही सँवारे।
+28. जो कोई और कोई भी मनोरथ लेकर आता है, वह जीवन का अपार फल पाता है।
+29. चारों युगों में आपका प्रताप है; आपकी प्रसिद्धि से सारा जगत प्रकाशित है।
+30. आप साधु-सन्तों के रक्षक, राक्षसों का नाश करने वाले और श्री राम के दुलारे हैं।
+31. माता जानकी ने आपको यह वर दिया है कि आप आठ सिद्धियाँ और नौ निधियाँ दे सकते हैं।
+32. आपके पास राम-नाम रूपी रसायन है; आप सदा श्री रघुनाथ के दास बने रहें।
+33. आपका भजन करके मनुष्य श्री राम को पाता है और जन्म-जन्म के दुख भूल जाता है।
+34. अन्त समय में वह श्री राम के धाम जाता है, और जहाँ भी जन्म ले, हरि-भक्त कहलाता है।
+35. दूसरे देवताओं को मन में न लाकर भी, केवल हनुमान जी की सेवा से सब सुख मिल जाते हैं।
+36. जो बलवान वीर हनुमान का स्मरण करता है, उसके संकट कट जाते हैं और सब पीड़ा मिट जाती है।
+37. हे स्वामी हनुमान, आपकी जय हो, जय हो, जय हो; गुरुदेव की तरह मुझ पर कृपा कीजिए।
+38. जो कोई इसका सौ बार पाठ करता है, वह बन्धनों से छूट जाता है और महान सुख पाता है।
+39. जो यह हनुमान चालीसा पढ़ता है, उसे सिद्धि मिलती है; इसके साक्षी स्वयं गौरीपति शंकर हैं।
+40. तुलसीदास सदा हरि के सेवक हैं; हे नाथ, मेरे हृदय में निवास कीजिए।
+अन्तिम दोहा. हे पवनपुत्र, संकट हरने वाले, मंगल की मूर्ति, देवताओं के राजा, आप राम, लक्ष्मण और सीता सहित मेरे हृदय में बसिए।`,
+    englishMeaning: `Doha 1. Cleaning the mirror of my mind with the dust of my Guru's lotus feet, I sing the spotless glory of Raghuvara, which gives the four fruits of life: dharma, wealth, desire fulfilled and liberation.
+Doha 2. Knowing myself to be without wisdom, I call to mind the son of the Wind. Give me strength, understanding and knowledge, and take away my troubles and faults.
+1. Victory to Hanuman, ocean of wisdom and virtue. Victory to the lord of the monkeys, whose fame lights up the three worlds.
+2. You are Rama's messenger, home of matchless strength, known as Anjani's son and the son of the Wind.
+3. Great hero, mighty, with a body strong as a thunderbolt, you drive away bad thinking and stand beside those whose thinking is good.
+4. Golden in colour, handsomely dressed, with earrings and curly hair.
+5. In your hands shine the thunderbolt and the banner; a sacred thread of munja grass adorns your shoulder.
+6. Born of Shankara's grace, son of Kesari, your radiance and might are great, and the whole world honours you.
+7. Learned, virtuous and very wise, you are always eager to do Rama's work.
+8. You delight in hearing the Lord's story; Rama, Lakshmana and Sita live in your heart.
+9. Taking a tiny form you showed yourself to Sita; taking a fearsome form you set Lanka ablaze.
+10. Taking a terrible form you destroyed the demons and accomplished Ramachandra's tasks.
+11. You brought the life-giving herb and revived Lakshmana, and Raghuvira, overjoyed, held you to his heart.
+12. Raghupati praised you greatly: 'You are as dear to me as my brother Bharata.'
+13. 'The thousand-mouthed serpent sings your glory,' said the Lord of Lakshmi, and embraced you.
+14. Sanaka and the sages, Brahma and the gods, the great munis, Narada, Sarasvati and the king of serpents all sing your praise.
+15. Where Yama, Kubera and the guardians of the directions cannot tell it all, how can poets and scholars?
+16. You did Sugriva a great service: you brought him to Rama and gave him back his throne.
+17. Vibhishana took your counsel and became king of Lanka, as the whole world knows.
+18. The sun, thousands of yojanas away, you swallowed, taking it for a sweet fruit.
+19. With the Lord's ring in your mouth you leapt across the ocean; no wonder in that.
+20. Every hard task in the world becomes easy by your grace.
+21. You guard Rama's door; no one enters without your leave.
+22. Whoever takes refuge in you finds every joy; with you as protector there is nothing to fear.
+23. Only you can contain your own power; the three worlds tremble at your roar.
+24. Ghosts and evil spirits come nowhere near when the great hero's name is spoken.
+25. Disease is destroyed and all pain removed by constantly repeating the name of brave Hanuman.
+26. Hanuman frees from trouble whoever holds him in mind, deed and word.
+27. Rama, the ascetic king, is above all, and it was you who carried out all his work.
+28. Whoever comes to you with any other wish receives the boundless fruit of life.
+29. Your glory shines through all four ages; your fame lights up the world.
+30. You protect the holy and the good, destroy the demons, and are Rama's beloved.
+31. You give the eight powers and nine treasures; this boon was granted to you by Mother Janaki.
+32. You hold the elixir of Rama's name; may you always remain Raghupati's servant.
+33. By worshipping you one reaches Rama and forgets the sorrows of many lives.
+34. At the end one goes to Raghuvara's abode, and wherever one is born is known as Hari's devotee.
+35. Even without holding any other god in mind, serving Hanuman brings every happiness.
+36. Troubles are cut away and all pain ends for whoever remembers mighty, heroic Hanuman.
+37. Victory, victory, victory to Lord Hanuman: be gracious to me as my Guru is.
+38. Whoever recites this a hundred times is freed from bondage and finds great joy.
+39. Whoever reads this Hanuman Chalisa gains perfection; Shiva, Lord of Gauri, is witness.
+40. Tulsidas is forever Hari's servant: Lord, make your home in my heart.
+Closing doha. Son of the Wind, remover of troubles, embodiment of blessing, king of the gods: dwell in my heart with Rama, Lakshmana and Sita.`,
     significance: 'The supreme hymn of devotion, unshakeable courage, and dedicated service. Goswami Tulsidas demonstrates that surrender to divine dharma removes inner fear, despair, and obstacles.',
     significanceHi: 'हनुमान चालीसा भक्ति, निष्ठा और आत्म-संयम का परम स्तोत्र है। तुलसीदास जी ने इसमें दर्शाया है कि अहंकार-रहित सेवा और राम-स्मरण से असंभव कार्य भी सुगम हो जाते हैं।',
     faqs: [
@@ -1466,34 +1636,102 @@ jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 3 ||`,
 जय गणेश गिरिजा सुवन, मंगल मूल सुजान ।
 कहत अयोध्यादास तुम, देहु अभय वरदान ॥
 चौपाई:
-जय गिरिजा पति दीन दयाला । सदा करत संतन प्रतिपाला ॥
-भाल चंद्रमा सोहत नीके । कानन कुंडल नागफनी के ॥
-अंग गौर शिर गंग बहाये । मुंडमाल तन क्षार लगाये ॥
-वस्त्र खाल बाघंबर सोहे । छवि को देखि नाग मुनि मोहे ॥
-मैना मातु की ह्वै दुलारी । बाम अंग सोहत छवि न्यारी ॥
-कर त्रिशूल सोहत शुभगारी । करत सदा शत्रुन क्षयकारी ॥
-नंदि गणेश सोहैं तहँ कैसे । सागर मध्य कमल हैं जैसे ॥
-कार्तिक श्याम और गणराऊ । या छवि को कहि जात न काऊ ॥
-देवन जबहीं जाय पुकारा । तबहीं दुख प्रभु आप निवारा ॥
-किया उपद्रव तारक भारी । देवन सब मिलि तुमहिं जुहारी ॥
-तुरत षडानन आप पठायौ । लवनिमेष महँ मारि गिरायौ ॥
-आप जलंधर असुर संहारा । सुयश तुम्हार विदित संसारा ॥`,
-    transliteration: `doha:
+जय गिरिजा पति दीन दयाला । सदा करत संतन प्रतिपाला ॥ 1 ॥
+भाल चंद्रमा सोहत नीके । कानन कुंडल नागफनी के ॥ 2 ॥
+अंग गौर शिर गंग बहाये । मुंडमाल तन क्षार लगाये ॥ 3 ॥
+वस्त्र खाल बाघंबर सोहे । छवि को देखि नाग मुनि मोहे ॥ 4 ॥
+मैना मातु की ह्वै दुलारी । बाम अंग सोहत छवि न्यारी ॥ 5 ॥
+कर त्रिशूल सोहत छवि भारी । करत सदा शत्रुन क्षयकारी ॥ 6 ॥
+नंदि गणेश सोहैं तहँ कैसे । सागर मध्य कमल हैं जैसे ॥ 7 ॥
+कार्तिक श्याम और गणराऊ । या छवि को कहि जात न काऊ ॥ 8 ॥
+देवन जबहीं जाय पुकारा । तबहीं दुख प्रभु आप निवारा ॥ 9 ॥
+किया उपद्रव तारक भारी । देवन सब मिलि तुमहिं जुहारी ॥ 10 ॥
+तुरत षडानन आप पठायउ । लवनिमेष महँ मारि गिरायउ ॥ 11 ॥
+आप जलंधर असुर संहारा । सुयश तुम्हार विदित संसारा ॥ 12 ॥
+त्रिपुरासुर सन युद्ध मचाई । सबहिं कृपा कर लीन बचाई ॥ 13 ॥
+किया तपहिं भागीरथ भारी । पुरब प्रतिज्ञा तासु पुरारी ॥ 14 ॥
+दानिन महँ तुम सम कोउ नाहीं । सेवक स्तुति करत सदाहीं ॥ 15 ॥
+वेद नाम महिमा तव गाई । अकथ अनादि भेद नहिं पाई ॥ 16 ॥
+प्रकटी उदधि मंथन में ज्वाला । जरत सुरासुर भए विहाला ॥ 17 ॥
+कीन्ह दया तहँ करी सहाई । नीलकंठ तब नाम कहाई ॥ 18 ॥
+पूजन रामचंद्र जब कीन्हा । जीत के लंक विभीषण दीन्हा ॥ 19 ॥
+सहस कमल में हो रहे धारी । कीन्ह परीक्षा तबहिं पुरारी ॥ 20 ॥
+एक कमल प्रभु राखेउ जोई । कमल नयन पूजन चहँ सोई ॥ 21 ॥
+कठिन भक्ति देखी प्रभु शंकर । भए प्रसन्न दिए इच्छित वर ॥ 22 ॥
+जय जय जय अनंत अविनाशी । करत कृपा सब के घटवासी ॥ 23 ॥
+दुष्ट सकल नित मोहि सतावैं । भ्रमत रहौं मोहि चैन न आवै ॥ 24 ॥
+त्राहि त्राहि मैं नाथ पुकारो । यहि अवसर मोहि आन उबारो ॥ 25 ॥
+लै त्रिशूल शत्रुन को मारो । संकट ते मोहि आन उबारो ॥ 26 ॥
+मात पिता भ्राता सब कोई । संकट में पूछत नहिं कोई ॥ 27 ॥
+स्वामी एक है आस तुम्हारी । आय हरहु मम संकट भारी ॥ 28 ॥
+धन निर्धन को देत सदा हीं । जो कोई जाँचे सो फल पाहीं ॥ 29 ॥
+अस्तुति केहि विधि करौं तुम्हारी । क्षमहु नाथ अब चूक हमारी ॥ 30 ॥
+शंकर हो संकट के नाशन । मंगल कारण विघ्न विनाशन ॥ 31 ॥
+योगी यति मुनि ध्यान लगावैं । शारद नारद शीश नवावैं ॥ 32 ॥
+नमो नमो जय नमः शिवाय । सुर ब्रह्मादिक पार न पाय ॥ 33 ॥
+जो यह पाठ करे मन लाई । ता पर होत है शंभु सहाई ॥ 34 ॥
+ऋनियाँ जो कोई हो अधिकारी । पाठ करे सो पावन हारी ॥ 35 ॥
+पुत्र हीन कर इच्छा कोई । निश्चय शिव प्रसाद तेहि होई ॥ 36 ॥
+पंडित त्रयोदशी को लावे । ध्यान पूर्वक होम करावे ॥ 37 ॥
+त्रयोदशी व्रत करे हमेशा । तन नहिं ताके रहे कलेशा ॥ 38 ॥
+धूप दीप नैवेद्य चढ़ावे । शंकर सम्मुख पाठ सुनावे ॥ 39 ॥
+जन्म जन्म के पाप नसावे । अंत वास शिवपुर में पावे ॥ 40 ॥
+कहैं अयोध्यादास आस तुम्हारी । जानि सकल दुख हरहु हमारी ॥
+दोहा:
+नित्त नेम कर प्रातः ही, पाठ करौं चालीसा ।
+तुम मेरी मनोकामना, पूर्ण करो जगदीश ॥
+मगसर छठि हेमंत ऋतु, संवत चौसठ जान ।
+अस्तुति चालीसा शिवहि, पूर्ण कीन कल्याण ॥`,
+    transliteration: `dohā:
 jaya gaṇeśa girijā suvana, maṃgala mūla sujāna |
 kahata ayodhyādāsa tuma, dehu abhaya varadāna ||
 caupāī:
-jaya girijā pati dīna dayālā | sadā karata saṃtana pratipālā ||
-bhāla caṃdramā sohata nīke | kānana kuṃḍala nāgaphanī ke ||
-aṃga gaura śira gaṃga bahāye | muṃḍamāla tana kṣāra lagāye ||
-vastra khāla bāghaṃbara sohe | chavi ko dekhi nāga muni mohe ||
-mainā mātu kī hvai dulārī | bāma aṃga sohata chavi nyārī ||
-kara triśūla sohata śubhagārī | karata sadā śatruna kṣayakārī ||
-naṃdi gaṇeśa sohaiṃ taha~ kaise | sāgara madhya kamala haiṃ jaise ||
-kārtika śyāma aura gaṇarāū | yā chavi ko kahi jāta na kāū ||
-devana jabahīṃ jāya pukārā | tabahīṃ dukha prabhu āpa nivārā ||
-kiyā upadrava tāraka bhārī | devana saba mili tumahiṃ juhārī ||
-turata ṣaḍānana āpa paṭhāyau | lavanimeṣa maha~ māri girāyau ||
-āpa jalaṃdhara asura saṃhārā | suyaśa tumhāra vidita saṃsārā ||`,
+jaya girijā pati dīna dayālā | sadā karata saṃtana pratipālā || 1 ||
+bhāla caṃdramā sohata nīke | kānana kuṃḍala nāgaphanī ke || 2 ||
+aṃga gaura śira gaṃga bahāye | muṃḍamāla tana kṣāra lagāye || 3 ||
+vastra khāla bāghaṃbara sohe | chavi ko dekhi nāga muni mohe || 4 ||
+mainā mātu kī hvai dulārī | bāma aṃga sohata chavi nyārī || 5 ||
+kara triśūla sohata chavi bhārī | karata sadā śatruna kṣayakārī || 6 ||
+naṃdi gaṇeśa sohaiṃ taham̐ kaise | sāgara madhya kamala haiṃ jaise || 7 ||
+kārtika śyāma aura gaṇarāū | yā chavi ko kahi jāta na kāū || 8 ||
+devana jabahīṃ jāya pukārā | tabahīṃ dukha prabhu āpa nivārā || 9 ||
+kiyā upadrava tāraka bhārī | devana saba mili tumahiṃ juhārī || 10 ||
+turata ṣaḍānana āpa paṭhāyau | lavanimeṣa maham̐ māri girāyau || 11 ||
+āpa jalaṃdhara asura saṃhārā | suyaśa tumhāra vidita saṃsārā || 12 ||
+tripurāsura sana yuddha macāī | sabahiṃ kṛpā kara līna bacāī || 13 ||
+kiyā tapahiṃ bhāgīratha bhārī | puraba pratijñā tāsu purārī || 14 ||
+dānina maham̐ tuma sama kou nāhīṃ | sevaka stuti karata sadāhīṃ || 15 ||
+veda nāma mahimā tava gāī | akatha anādi bheda nahiṃ pāī || 16 ||
+prakaṭī udadhi maṃthana meṃ jvālā | jarata surāsura bhae vihālā || 17 ||
+kīnha dayā taham̐ karī sahāī | nīlakaṃṭha taba nāma kahāī || 18 ||
+pūjana rāmacaṃdra jaba kīnhā | jīta ke laṃka vibhīṣaṇa dīnhā || 19 ||
+sahasa kamala meṃ ho rahe dhārī | kīnha parīkṣā tabahiṃ purārī || 20 ||
+eka kamala prabhu rākheu joī | kamala nayana pūjana caham̐ soī || 21 ||
+kaṭhina bhakti dekhī prabhu śaṃkara | bhae prasanna die icchita vara || 22 ||
+jaya jaya jaya anaṃta avināśī | karata kṛpā saba ke ghaṭavāsī || 23 ||
+duṣṭa sakala nita mohi satāvaiṃ | bhramata rahauṃ mohi caina na āvai || 24 ||
+trāhi trāhi maiṃ nātha pukāro | yahi avasara mohi āna ubāro || 25 ||
+lai triśūla śatruna ko māro | saṃkaṭa te mohi āna ubāro || 26 ||
+māta pitā bhrātā saba koī | saṃkaṭa meṃ pūchata nahiṃ koī || 27 ||
+svāmī eka hai āsa tumhārī | āya harahu mama saṃkaṭa bhārī || 28 ||
+dhana nirdhana ko deta sadā hīṃ | jo koī jām̐ce so phala pāhīṃ || 29 ||
+astuti kehi vidhi karauṃ tumhārī | kṣamahu nātha aba cūka hamārī || 30 ||
+śaṃkara ho saṃkaṭa ke nāśana | maṃgala kāraṇa vighna vināśana || 31 ||
+yogī yati muni dhyāna lagāvaiṃ | śārada nārada śīśa navāvaiṃ || 32 ||
+namo namo jaya namaḥ śivāya | sura brahmādika pāra na pāya || 33 ||
+jo yaha pāṭha kare mana lāī | tā para hota hai śaṃbhu sahāī || 34 ||
+ṛniyām̐ jo koī ho adhikārī | pāṭha kare so pāvana hārī || 35 ||
+putra hīna kara icchā koī | niścaya śiva prasāda tehi hoī || 36 ||
+paṃḍita trayodaśī ko lāve | dhyāna pūrvaka homa karāve || 37 ||
+trayodaśī vrata kare hameśā | tana nahiṃ tāke rahe kaleśā || 38 ||
+dhūpa dīpa naivedya caḍhāve | śaṃkara sammukha pāṭha sunāve || 39 ||
+janma janma ke pāpa nasāve | aṃta vāsa śivapura meṃ pāve || 40 ||
+kahaiṃ ayodhyādāsa āsa tumhārī | jāni sakala dukha harahu hamārī ||
+dohā:
+nitta nema kara prātaḥ hī, pāṭha karauṃ cālīsā |
+tuma merī manokāmanā, pūrṇa karo jagadīśa ||
+magasara chaṭhi hemaṃta ṛtu, saṃvata causaṭha jāna |
+astuti cālīsā śivahi, pūrṇa kīna kalyāṇa ||`,
     category: 'stotra',
     categoryLabel: 'Stuti & Chalisa',
     categoryLabelHi: 'स्तुति व चालीसा',
@@ -1501,7 +1739,7 @@ turata ṣaḍānana āpa paṭhāyau | lavanimeṣa maha~ māri girāyau ||
     devata: 'भगवान् सदाशिव (Lord Sadashiva)',
     chhandas: 'दोहा एवं चौपाई (Doha & Chaupai — 40 verses)',
     source: 'Shiva Purana Bhakti Tradition',
-    sourceCoordinates: 'Shiv Chalisa, Opening Doha & Verses 1-12',
+    sourceCoordinates: 'Opening doha, 40 chaupais and closing dohas (complete)',
     sourceHref: '/scripture/shivpurana/',
     wordMeanings: [
       { sanskrit: 'गिरिजा पति', iast: 'girijā pati', hindi: 'माता पार्वती (गिरिजा) के स्वामी भगवान् शिव', english: 'Lord of Parvati, Lord Shiva' },
@@ -1512,8 +1750,92 @@ turata ṣaḍānana āpa paṭhāyau | lavanimeṣa maha~ māri girāyau ||
       { sanskrit: 'तन क्षार लगाये', iast: 'tana kṣāra lagāye', hindi: 'सम्पूर्ण शरीर पर पावन भस्म रमाए हुए', english: 'Whose body is smeared with sacred ashes (bhasma)' },
       { sanskrit: 'देहु अभय वरदान', iast: 'dehu abhaya varadāna', hindi: 'मुझे निर्भयता का वरदान प्रदान करें', english: 'Grant me the boon of fearlessness' },
     ],
-    hindiMeaning: 'हे माता पार्वती के प्राणप्रिय, दीनबंधु भगवान् शिव! आपकी सदा जय हो। आप सदा साधु-संतों और शरणागतों का पालन-पोषण करते हैं। आपके ललाट पर सुकोमल चन्द्रमा सुशोभित है और कानों में सर्प के कुण्डल हैं। आपकी जटाओं से पतितपावनी गंगा प्रवाहित होती है और दिव्य देह पर भस्म रमी हुई है। आप बाघाम्बर धारण किए हुए हैं और वाम अंग में जगन्माता उमा विराजित हैं। हे भोलेनाथ! आप मुझे निर्भयता और भक्ति का वरदान प्रदान करें।',
-    englishMeaning: 'Victory unto You, Lord of Parvati, Ocean of Compassion for the humble and distressed! You are the eternal protector of saints and devotees. The graceful crescent moon adorns Your forehead, and celestial serpents form Your ear-ornaments. From Your matted locks flows the purifying river Ganga, and Your resplendent body is anointed with sacred ashes. Clad in tiger-skin with Mother Parvati gracefully adorning Your left side, You enchant sages and gods alike. O merciful Bholenath, bless us with eternal fearlessness and devotion.',
+    hindiMeaning: `दोहा. हे गिरिजा-पुत्र, मंगल के मूल, सब जानने वाले गणेश जी, आपकी जय हो। अयोध्यादास कहते हैं कि आप अभय का वरदान दीजिए।
+1. हे गिरिजापति, दीनों पर दया करने वाले शिव, आपकी जय हो; आप सदा सन्तों का पालन करते हैं।
+2. आपके ललाट पर चन्द्रमा सुन्दर लगता है और कानों में नाग के फन के कुण्डल हैं।
+3. आपके अंग गोरे हैं, सिर पर गंगा बहती है, गले में मुण्डमाला है और शरीर पर भस्म लगी है।
+4. आप बाघम्बर का वस्त्र पहने शोभित हैं; आपकी छवि देखकर नाग और मुनि मोहित हो जाते हैं।
+5. मैना माता की दुलारी पार्वती आपके बाएँ अंग में विराजती हैं, जिनकी छवि निराली है।
+6. आपके हाथ में त्रिशूल बड़ी शोभा देता है, जो सदा शत्रुओं का नाश करता है।
+7. वहाँ नन्दी और गणेश ऐसे शोभा पाते हैं जैसे सागर के बीच कमल।
+8. कार्तिकेय और गणेश के साथ इस छवि का वर्णन कोई नहीं कर सकता।
+9. देवताओं ने जब भी जाकर पुकारा, प्रभु, आपने तुरन्त उनका दुख दूर किया।
+10. जब तारकासुर ने भारी उपद्रव किया, तब सब देवताओं ने मिलकर आपसे विनती की।
+11. आपने तुरन्त षडानन कार्तिकेय को भेजा, जिन्होंने पलक झपकते ही उसे मार गिराया।
+12. आपने जलन्धर असुर का संहार किया; आपका सुयश सारा संसार जानता है।
+13. त्रिपुरासुर से युद्ध करके आपने कृपा कर सबको बचा लिया।
+14. भगीरथ ने भारी तप किया, तब त्रिपुरारि, आपने उनकी प्रतिज्ञा पूरी की।
+15. दानियों में आपके समान कोई नहीं; सेवक सदा आपकी स्तुति करते हैं।
+16. वेदों ने आपके नाम की महिमा गाई, पर आप अकथनीय और अनादि हैं; आपका भेद कोई नहीं पा सका।
+17. समुद्र-मन्थन में विष की ज्वाला प्रकट हुई, जिससे देवता और असुर जलकर व्याकुल हो गए।
+18. तब आपने दया करके सहायता की और विष पीकर नीलकण्ठ कहलाए।
+19. श्री रामचन्द्र ने जब आपकी पूजा की, तो उन्होंने लंका जीतकर विभीषण को दे दी।
+20. वे सहस्र कमलों से पूजा कर रहे थे, तब त्रिपुरारि ने उनकी परीक्षा ली।
+21. प्रभु ने एक कमल छिपा लिया, तो कमलनयन श्री राम अपना नेत्र ही अर्पित करना चाहने लगे।
+22. यह कठिन भक्ति देखकर प्रभु शंकर प्रसन्न हुए और मनचाहा वर दिया।
+23. हे अनन्त, अविनाशी, सबके हृदय में बसने वाले, आपकी जय हो, जय हो, जय हो; आप सब पर कृपा करते हैं।
+24. सब दुष्ट मुझे नित्य सताते हैं; मैं भटकता रहता हूँ और मुझे चैन नहीं मिलता।
+25. हे नाथ, मैं 'रक्षा करो, रक्षा करो' पुकारता हूँ; इस समय आकर मुझे उबारिए।
+26. त्रिशूल लेकर शत्रुओं को मारिए और संकट से मुझे आकर बचाइए।
+27. माता, पिता, भाई सब होते हैं, पर संकट में कोई नहीं पूछता।
+28. हे स्वामी, एक आपकी ही आशा है; आकर मेरा भारी संकट हर लीजिए।
+29. आप निर्धन को सदा धन देते हैं; जो कोई माँगता है, वह फल पाता है।
+30. मैं किस विधि से आपकी स्तुति करूँ; हे नाथ, अब मेरी भूल क्षमा कीजिए।
+31. हे शंकर, आप संकट का नाश करने वाले, मंगल के कारण और विघ्नों का विनाश करने वाले हैं।
+32. योगी, यति और मुनि आपका ध्यान लगाते हैं; सरस्वती और नारद आपको सिर नवाते हैं।
+33. 'नमो नमो, जय नमः शिवाय'; ब्रह्मा आदि देवता भी आपका पार नहीं पाते।
+34. जो यह पाठ मन लगाकर करता है, शम्भु उसकी सहायता करते हैं।
+35. जो कर्ज़ से दबा हो, वह इसका पाठ करे तो ऋण से मुक्त होता है।
+36. जिसे सन्तान की इच्छा हो, उसे शिव के प्रसाद से निश्चय ही सन्तान मिलती है।
+37. त्रयोदशी के दिन पण्डित को बुलाकर ध्यानपूर्वक हवन कराना चाहिए।
+38. जो सदा त्रयोदशी का व्रत करता है, उसके शरीर में कोई क्लेश नहीं रहता।
+39. धूप, दीप और नैवेद्य चढ़ाकर शंकर के सामने पाठ सुनाना चाहिए।
+40. इससे जन्म-जन्म के पाप नष्ट होते हैं और अन्त में शिवपुर में निवास मिलता है।
+समापन. अयोध्यादास कहते हैं कि आपकी ही आशा है; यह जानकर हमारे सब दुख हर लीजिए।
+अन्तिम दोहे. मैं नित्य नियम से प्रातःकाल यह चालीसा पढ़ता हूँ; हे जगदीश, मेरी मनोकामना पूरी कीजिए। मार्गशीर्ष की षष्ठी, हेमन्त ऋतु और संवत चौंसठ में शिव की स्तुति का यह कल्याणकारी चालीसा पूरा हुआ।`,
+    englishMeaning: `Doha. Victory to Ganesha, son of Girija, root of all blessing, all-knowing. Ayodhyadas says: grant the boon of fearlessness.
+1. Victory to the Lord of Girija, kind to the humble, who always protects the saints.
+2. The moon shines on your forehead, and your earrings are serpent hoods.
+3. Your body is fair, the Ganga flows from your head, a garland of skulls hangs on you and your body is smeared with ash.
+4. You are clad in tiger skin; seeing your form, serpents and sages are enchanted.
+5. The beloved daughter of Mother Maina sits at your left side, her beauty beyond compare.
+6. The trident in your hand looks magnificent and always destroys enemies.
+7. Nandi and Ganesha shine beside you like lotuses in the middle of the ocean.
+8. With Kartikeya and Ganesha, this sight is beyond anyone's power to describe.
+9. Whenever the gods came and called to you, Lord, you took away their suffering.
+10. When the demon Taraka caused great havoc, all the gods together came to you in prayer.
+11. At once you sent six-faced Kartikeya, who struck him down in the blink of an eye.
+12. You yourself destroyed the demon Jalandhara; your fame is known throughout the world.
+13. Battling the Tripura demons, in your grace you saved everyone.
+14. Bhagiratha performed great austerities, and you, destroyer of the three cities, fulfilled his vow.
+15. Among givers there is none like you; your servants praise you always.
+16. The Vedas sang the glory of your name, yet you are beyond words and without beginning; none has found your secret.
+17. When the ocean was churned, the fire of poison arose, and gods and demons burned in distress.
+18. Then in your compassion you came to their aid, and so you are called the Blue-throated.
+19. When Ramachandra worshipped you, he conquered Lanka and gave it to Vibhishana.
+20. He was offering a thousand lotuses when you, destroyer of the three cities, put him to the test.
+21. You hid one lotus, and lotus-eyed Rama wished to offer his own eye in its place.
+22. Seeing such hard devotion, Lord Shankara was pleased and granted the boon he wished.
+23. Victory, victory, victory to the endless, the imperishable, who dwells in every heart and shows grace to all.
+24. Evil ones torment me every day; I wander about and find no peace.
+25. Lord, I cry out, 'Save me, save me': come now and rescue me.
+26. Take up your trident, strike down my enemies, and come and save me from trouble.
+27. Mother, father, brothers, all are there, yet in trouble no one asks after me.
+28. Master, you are my only hope: come and take away my heavy trouble.
+29. You always give wealth to the poor; whoever asks receives the fruit.
+30. How can I praise you? Lord, forgive my faults now.
+31. Shankara, you destroy trouble, you are the cause of blessing and the destroyer of obstacles.
+32. Yogis, ascetics and sages meditate on you; Sarasvati and Narada bow their heads to you.
+33. 'Namo namo, jaya namah Shivaya': even Brahma and the gods cannot reach your end.
+34. Whoever recites this with a whole heart, Shambhu becomes their helper.
+35. One weighed down by debt who recites this is set free of it.
+36. Whoever longs for a child will surely receive one by Shiva's grace.
+37. On Trayodashi one should invite a priest and have a fire offering performed with care.
+38. Whoever keeps the Trayodashi fast always has no affliction of the body.
+39. Offering incense, lamp and food, one should recite this before Shankara.
+40. The sins of many lives are destroyed, and at the end one dwells in Shiva's city.
+Closing line. Ayodhyadas says: you are my only hope; knowing this, take away all our sorrows.
+Closing dohas. Rising each morning, I recite this Chalisa as my daily rule: Lord of the world, fulfil my heart's wish. In the month of Margashirsha, on the sixth day, in the season of Hemanta, in the year sixty-four of the era, this praise of Shiva in forty verses was completed for the good of all.`,
     significance: 'The Shiv Chalisa is a 40-verse hymn of profound devotion recited daily by millions of devotees across the globe, especially on Mondays, Pradosha Vrata, and Maha Shivaratri. It describes Lord Shiva\'s ascetic glory, the churning of the cosmic ocean (Samudra Manthan) where He consumed the Halahala poison to save all beings, and His limitless boons to the pure-hearted.',
     significanceHi: 'श्री शिव चालीसा भगवान् आशुतोष महादेव की स्तुति का सरल, मधुर और अत्यंत लोकप्रिय पाठ है। इसमें भगवान् शिव के स्वरूप, गंगावतरण, हलाहल विष-पान और भक्तों पर उनकी सहज करुणा का पावन वर्णन है। सोमवार, प्रदोष व्रत और महाशिवरात्रि पर इसका पाठ समस्त पापों का शमन कर जीवन में शांति, आरोग्य और मोक्ष का मार्ग प्रशस्त करता है।',
     faqs: [
