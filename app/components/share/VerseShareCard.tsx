@@ -5,7 +5,8 @@ import React, { forwardRef, useEffect, useLayoutEffect, useRef, useState } from 
 /**
  * The picture people share from a verse.
  *
- * The page's painting fills the card; the verse sits on a frosted-glass panel over it. From the
+ * The page's painting fills the card and dissolves into frosted colour under the verse: one
+ * surface, no box. From the
  * manuscript tradition it keeps the red ink of the daṇḍas and verse numbers (rubrication) and
  * a lotus rule between verse and meaning. One quiet line at the foot carries the mark, the name
  * and the address. A page with no painting gets a plain parchment leaf with a ruled hairline.
@@ -59,10 +60,7 @@ const TONES = {
     hair: 'rgba(163, 52, 26, 0.55)',
     quoteBg: 'rgba(185, 138, 60, 0.13)',
     logoRing: '#b98a3c',
-    wash: 'rgba(255, 244, 222, 0.22)',
-    glass: 'linear-gradient(180deg, rgba(255, 250, 238, 0.86) 0%, rgba(253, 244, 226, 0.8) 100%)',
-    glassEdge: 'rgba(255, 255, 255, 0.85)',
-    glassShadow: '0 14px 34px -14px rgba(90, 45, 10, 0.45)',
+    wash: ['rgba(253, 245, 228, 0)', 'rgba(253, 245, 228, 0.6)', 'rgba(253, 245, 228, 0.82)'],
   },
   night: {
     paper: 'linear-gradient(180deg, #2a1a14 0%, #2a1a14 55%, #170d0a 100%)',
@@ -74,10 +72,7 @@ const TONES = {
     hair: 'rgba(240, 160, 75, 0.55)',
     quoteBg: 'rgba(201, 151, 74, 0.14)',
     logoRing: '#c9974a',
-    wash: 'rgba(20, 10, 8, 0.5)',
-    glass: 'linear-gradient(180deg, rgba(38, 23, 18, 0.8) 0%, rgba(24, 14, 11, 0.86) 100%)',
-    glassEdge: 'rgba(255, 226, 170, 0.34)',
-    glassShadow: '0 14px 34px -14px rgba(0, 0, 0, 0.7)',
+    wash: ['rgba(24, 13, 10, 0.25)', 'rgba(24, 13, 10, 0.68)', 'rgba(24, 13, 10, 0.84)'],
   },
 } as const;
 
@@ -267,11 +262,15 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
   const base = format === 'story' ? 1.08 : format === 'square' ? 0.92 : side ? 0.9 : 1;
   const refIsDevanagari = DEVANAGARI.test(reference);
 
-  // Two copies of the page's painting: a blurred one fills the whole card, so the panel over it
-  // reads as frosted glass (a real backdrop-filter does not survive the PNG export), and a sharp
-  // one fills the head of the card (the side, on the banner) and fades out under the panel.
+  // Two copies of the page's painting: a blurred one fills the whole card (a real backdrop-filter
+  // does not survive the PNG export), and a sharp one at the head of the card (the side, on the
+  // banner) dissolves into it. A wash over both grows stronger toward the text.
   const fadeTo = side ? 'right' : 'bottom';
-  const mask = `linear-gradient(to ${fadeTo}, #000 0%, #000 68%, transparent 100%)`;
+  const mask = `linear-gradient(to ${fadeTo}, #000 0%, #000 42%, rgba(0,0,0,0.55) 70%, transparent 100%)`;
+  // The paper is the painting itself, blurred and washed with cream (or lamp-black): no panel, no edge.
+  const total = side ? width : height;
+  const pct = (px: number) => `${Math.round((px / total) * 100)}%`;
+  const wash = `linear-gradient(to ${fadeTo}, ${t.wash[0]} 0%, ${t.wash[0]} ${pct(artSize * 0.4)}, ${t.wash[1]} ${pct(artSize * 0.8)}, ${t.wash[2]} ${pct(artSize * 1.05)}, ${t.wash[2]} 100%)`;
   const painting = art ? (
     <>
       <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden' }}>
@@ -292,7 +291,6 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
             }}
           />
         )}
-        <div style={{ position: 'absolute', inset: 0, background: t.wash }} />
       </div>
       <div
         aria-hidden="true"
@@ -315,12 +313,12 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
             style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover', objectPosition: art.focus }}
           />
         )}
-        {tone === 'night' && <div style={{ position: 'absolute', inset: 0, background: 'rgba(20, 10, 8, 0.18)' }} />}
       </div>
+      <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: wash }} />
     </>
   ) : null;
   const spacer = art ? (
-    <div aria-hidden="true" style={{ flex: 'none', width: side ? artSize - edge - 44 : 1, height: side ? 1 : artSize - edge - (format === 'story' ? 64 : 44) }} />
+    <div aria-hidden="true" style={{ flex: 'none', width: side ? artSize - edge - 40 : 1, height: side ? 1 : artSize - edge - (format === 'story' ? 70 : format === 'square' ? 34 : 50) }} />
   ) : null;
 
   // One quiet line: the mark, the name, the address.
@@ -364,10 +362,6 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
         position: 'relative',
         boxSizing: 'border-box',
         padding: `${pad}px ${pad}px ${Math.round(pad * 0.6)}px`,
-        borderRadius: 22,
-        background: art ? t.glass : undefined,
-        border: art ? `1px solid ${t.glassEdge}` : undefined,
-        boxShadow: art ? `${t.glassShadow}, inset 0 1px 0 ${t.glassEdge}` : undefined,
       }}
     >
       {/* Where the verse is from, in red ink like a manuscript's chapter heading. */}
