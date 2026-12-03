@@ -27,6 +27,12 @@ const CATEGORY_EN: Record<string, string> = {
   'अक्षय पुण्य की तिथि': 'The Imperishable Day',
   'रक्षा सूत्र का पर्व': 'The Thread of Protection',
   'विजय का पर्व': 'Festival of Victory',
+  'कोजागर पूर्णिमा': 'The Night of Kojagara',
+  'दीपोत्सव का पहला दिन': 'First Day of Deepotsava',
+  'गिरिराज और गोधन का पर्व': 'The Hill and the Herds',
+  'भाई-बहन का पर्व': 'Brothers and Sisters',
+  'दीपदान का पर्व': 'Festival of Lamps',
+  'रथ उत्सव': 'Chariot Festival',
 };
 
 type LensId = 'all' | 'vasanta' | 'varsha' | 'sharad' | 'vrata';
