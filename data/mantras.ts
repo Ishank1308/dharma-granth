@@ -494,8 +494,70 @@ tasya sthirāṃ rathagajendraturaṅgayuktāṃ lakṣmīṃ prasādasamaye pra
     slug: 'purusha-sukta',
     title: 'Purusha Sukta',
     titleHi: 'पुरुषसूक्तम्',
-    sanskrit: 'सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात् । स भूमिं विश्वतो वृत्वात्यतिष्ठद्दशाङ्गुलम् ॥',
-    transliteration: 'sahasraśīrṣā puruṣaḥ sahasrākṣaḥ sahasrapāt | sa bhūmiṃ viśvato vṛtvātyatiṣṭhaddaśāṅgulam ||',
+    sanskrit: `सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात् ।
+स भूमिं विश्वतो वृत्वाऽत्यतिष्ठद्दशाङ्गुलम् ॥ 1 ॥
+पुरुष एवेदं सर्वं यद्भूतं यच्च भव्यम् ।
+उतामृतत्वस्येशानो यदन्नेनातिरोहति ॥ 2 ॥
+एतावानस्य महिमाऽतो ज्यायाँश्च पूरुषः ।
+पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि ॥ 3 ॥
+त्रिपादूर्ध्व उदैत्पुरुषः पादोऽस्येहाभवत्पुनः ।
+ततो विष्वङ्व्यक्रामत्साशनानशने अभि ॥ 4 ॥
+तस्माद्विराळजायत विराजो अधि पूरुषः ।
+स जातो अत्यरिच्यत पश्चाद्भूमिमथो पुरः ॥ 5 ॥
+यत्पुरुषेण हविषा देवा यज्ञमतन्वत ।
+वसन्तो अस्यासीदाज्यं ग्रीष्म इध्मः शरद्धविः ॥ 6 ॥
+तं यज्ञं बर्हिषि प्रौक्षन्पुरुषं जातमग्रतः ।
+तेन देवा अयजन्त साध्या ऋषयश्च ये ॥ 7 ॥
+तस्माद्यज्ञात्सर्वहुतः सम्भृतं पृषदाज्यम् ।
+पशून्ताँश्चक्रे वायव्यानारण्यान्ग्राम्याश्च ये ॥ 8 ॥
+तस्माद्यज्ञात्सर्वहुत ऋचः सामानि जज्ञिरे ।
+छन्दांसि जज्ञिरे तस्माद्यजुस्तस्मादजायत ॥ 9 ॥
+तस्मादश्वा अजायन्त ये के चोभयादतः ।
+गावो ह जज्ञिरे तस्मात्तस्माज्जाता अजावयः ॥ 10 ॥
+यत्पुरुषं व्यदधुः कतिधा व्यकल्पयन् ।
+मुखं किमस्य कौ बाहू का ऊरू पादा उच्येते ॥ 11 ॥
+ब्राह्मणोऽस्य मुखमासीद्बाहू राजन्यः कृतः ।
+ऊरू तदस्य यद्वैश्यः पद्भ्यां शूद्रो अजायत ॥ 12 ॥
+चन्द्रमा मनसो जातश्चक्षोः सूर्यो अजायत ।
+मुखादिन्द्रश्चाग्निश्च प्राणाद्वायुरजायत ॥ 13 ॥
+नाभ्या आसीदन्तरिक्षं शीर्ष्णो द्यौः समवर्तत ।
+पद्भ्यां भूमिर्दिशः श्रोत्रात्तथा लोकाँ अकल्पयन् ॥ 14 ॥
+सप्तास्यासन्परिधयस्त्रिः सप्त समिधः कृताः ।
+देवा यद्यज्ञं तन्वाना अबध्नन्पुरुषं पशुम् ॥ 15 ॥
+यज्ञेन यज्ञमयजन्त देवास्तानि धर्माणि प्रथमान्यासन् ।
+ते ह नाकं महिमानः सचन्त यत्र पूर्वे साध्याः सन्ति देवाः ॥ 16 ॥`,
+    transliteration: `sahasraśīrṣā puruṣaḥ sahasrākṣaḥ sahasrapāt |
+sa bhūmiṃ viśvato vṛtvā'tyatiṣṭhaddaśāṅgulam || 1 ||
+puruṣa evedaṃ sarvaṃ yadbhūtaṃ yacca bhavyam |
+utāmṛtatvasyeśāno yadannenātirohati || 2 ||
+etāvānasya mahimā'to jyāyām̐śca pūruṣaḥ |
+pādo'sya viśvā bhūtāni tripādasyāmṛtaṃ divi || 3 ||
+tripādūrdhva udaitpuruṣaḥ pādo'syehābhavatpunaḥ |
+tato viṣvaṅvyakrāmatsāśanānaśane abhi || 4 ||
+tasmādvirāḻajāyata virājo adhi pūruṣaḥ |
+sa jāto atyaricyata paścādbhūmimatho puraḥ || 5 ||
+yatpuruṣeṇa haviṣā devā yajñamatanvata |
+vasanto asyāsīdājyaṃ grīṣma idhmaḥ śaraddhaviḥ || 6 ||
+taṃ yajñaṃ barhiṣi praukṣanpuruṣaṃ jātamagrataḥ |
+tena devā ayajanta sādhyā ṛṣayaśca ye || 7 ||
+tasmādyajñātsarvahutaḥ sambhṛtaṃ pṛṣadājyam |
+paśūntām̐ścakre vāyavyānāraṇyāngrāmyāśca ye || 8 ||
+tasmādyajñātsarvahuta ṛcaḥ sāmāni jajñire |
+chandāṃsi jajñire tasmādyajustasmādajāyata || 9 ||
+tasmādaśvā ajāyanta ye ke cobhayādataḥ |
+gāvo ha jajñire tasmāttasmājjātā ajāvayaḥ || 10 ||
+yatpuruṣaṃ vyadadhuḥ katidhā vyakalpayan |
+mukhaṃ kimasya kau bāhū kā ūrū pādā ucyete || 11 ||
+brāhmaṇo'sya mukhamāsīdbāhū rājanyaḥ kṛtaḥ |
+ūrū tadasya yadvaiśyaḥ padbhyāṃ śūdro ajāyata || 12 ||
+candramā manaso jātaścakṣoḥ sūryo ajāyata |
+mukhādindraścāgniśca prāṇādvāyurajāyata || 13 ||
+nābhyā āsīdantarikṣaṃ śīrṣṇo dyauḥ samavartata |
+padbhyāṃ bhūmirdiśaḥ śrotrāttathā lokām̐ akalpayan || 14 ||
+saptāsyāsanparidhayastriḥ sapta samidhaḥ kṛtāḥ |
+devā yadyajñaṃ tanvānā abadhnanpuruṣaṃ paśum || 15 ||
+yajñena yajñamayajanta devāstāni dharmāṇi prathamānyāsan |
+te ha nākaṃ mahimānaḥ sacanta yatra pūrve sādhyāḥ santi devāḥ || 16 ||`,
     category: 'vedic',
     categoryLabel: 'Vedic Sukta',
     categoryLabelHi: 'वैदिक सूक्त',
@@ -503,7 +565,7 @@ tasya sthirāṃ rathagajendraturaṅgayuktāṃ lakṣmīṃ prasādasamaye pra
     devata: 'विराट् पुरुष (The Cosmic Person / Supreme Reality)',
     chhandas: 'अनुष्टुप् (Anuṣṭubh)',
     source: 'Rigveda',
-    sourceCoordinates: 'Rigveda 10.90.1; Shukla Yajurveda 31.1',
+    sourceCoordinates: 'Rigveda 10.90.1–16 (complete)',
     sourceHref: '/scripture/mahanarayana/chapter/1/',
     wordMeanings: [
       { sanskrit: 'सहस्रशीर्षा', iast: 'sahasraśīrṣā', hindi: 'हजारों (असंख्य) सिरों वाला', english: 'Having thousands of heads' },
@@ -517,8 +579,38 @@ tasya sthirāṃ rathagajendraturaṅgayuktāṃ lakṣmīṃ prasādasamaye pra
       { sanskrit: 'अत्यतिष्ठत्', iast: 'atyatiṣṭhat', hindi: 'परे स्थित है', english: 'Transcends / extends beyond' },
       { sanskrit: 'दशाङ्गुलम्', iast: 'daśāṅgulam', hindi: 'दस अंगुल परिमाण से (अनन्त में)', english: 'By ten fingers (into the transcendent realm)' },
     ],
-    hindiMeaning: 'वह परम पुरुष सहस्रों (असंख्य) सिरों, सहस्रों आँखों और सहस्रों चरणों वाला है। उसने संपूर्ण ब्रह्मांड और पृथ्वी को सब ओर से व्याप्त करके दस अंगुल परिमाण से परे (अनन्त में) स्थित है।',
-    englishMeaning: 'The Supreme Cosmic Person has thousands of heads, thousands of eyes, and thousands of feet. Pervading the entire cosmos on every side, He extends beyond it into the transcendent infinity.',
+    hindiMeaning: `1. पुरुष के हज़ारों सिर, हज़ारों आँखें और हज़ारों पैर हैं। वह पृथ्वी को सब ओर से घेरकर भी उससे दस अंगुल ऊपर स्थित है।
+2. जो कुछ हो चुका है और जो होने वाला है, यह सब पुरुष ही है। वह अमरता का भी स्वामी है, जो अन्न से (भोजन से पलने वाले जगत से) भी परे उठ जाता है।
+3. इतनी उसकी महिमा है, और पुरुष इससे भी बड़ा है। सारे प्राणी उसका एक चरण हैं; उसके तीन चरण द्युलोक में अमर हैं।
+4. तीन चरणों वाला पुरुष ऊपर उठ गया; उसका एक चरण यहाँ बार-बार प्रकट हुआ। वहाँ से वह खाने वाले और न खाने वाले, चेतन और जड़, सब में चारों ओर फैल गया।
+5. उससे विराट् उत्पन्न हुआ, और विराट् से पुरुष। उत्पन्न होकर वह आगे और पीछे पृथ्वी से भी बढ़कर फैल गया।
+6. जब देवताओं ने पुरुष को ही हवि बनाकर यज्ञ किया, तब वसन्त उसका घी था, ग्रीष्म ईंधन और शरद् हवि।
+7. सबसे पहले उत्पन्न उस यज्ञ रूपी पुरुष का उन्होंने कुशा पर अभिषेक किया। उसी से देवताओं, साध्यों और ऋषियों ने यज्ञ किया।
+8. उस सर्वहुत यज्ञ से दही मिला घी इकट्ठा हुआ। उसी से वायु में रहने वाले, वन के और गाँव के पशु बने।
+9. उस सर्वहुत यज्ञ से ऋचाएँ और साम उत्पन्न हुए; उसी से छन्द उत्पन्न हुए और उसी से यजुस्।
+10. उससे घोड़े और वे पशु उत्पन्न हुए जिनके दोनों जबड़ों में दाँत हैं; उससे गायें उत्पन्न हुईं, और उसी से बकरियाँ और भेड़ें।
+11. जब उन्होंने पुरुष का विभाजन किया, तो कितने भागों में उसकी कल्पना की? उसका मुख क्या था, भुजाएँ क्या, जंघाएँ क्या, और पैर क्या कहलाए?
+12. ब्राह्मण उसका मुख था, राजन्य उसकी भुजाएँ बने, जो वैश्य है वह उसकी जंघाएँ थीं, और पैरों से शूद्र उत्पन्न हुआ। (यह समाज को एक ही देह के अंगों के रूप में देखने का सृष्टि-रूपक है।)
+13. उसके मन से चन्द्रमा उत्पन्न हुआ, आँख से सूर्य, मुख से इन्द्र और अग्नि, और प्राण से वायु।
+14. उसकी नाभि से अन्तरिक्ष हुआ, सिर से द्युलोक, पैरों से पृथ्वी और कानों से दिशाएँ; इस प्रकार उन्होंने लोकों की रचना की।
+15. जब देवताओं ने यज्ञ फैलाते हुए पुरुष को ही पशु के रूप में बाँधा, तब उसकी सात परिधियाँ थीं और इक्कीस समिधाएँ बनाई गईं।
+16. देवताओं ने यज्ञ से ही यज्ञ किया; वे ही पहले धर्म (विधान) थे। वे महिमाशाली उस स्वर्ग को प्राप्त हुए जहाँ पहले के साध्य देवता रहते हैं।`,
+    englishMeaning: `1. The Purusha has a thousand heads, a thousand eyes, a thousand feet. Covering the earth on every side, he stands beyond it by ten fingers' breadth.
+2. The Purusha is all this, whatever has been and whatever is to be. He is lord of immortality too, rising beyond all that grows by food.
+3. Such is his greatness, and the Purusha is greater still. All beings are one quarter of him; three quarters of him are the immortal in heaven.
+4. With three quarters the Purusha rose up; one quarter of him came into being here again and again. From there he spread out in every direction, into what eats and what does not.
+5. From him Viraj was born, and from Viraj the Purusha. Once born, he reached beyond the earth, behind and before.
+6. When the gods performed the sacrifice with the Purusha as the offering, spring was its butter, summer its fuel, autumn its oblation.
+7. They sprinkled on the sacred grass that sacrifice, the Purusha born first of all. With him the gods, the Sadhyas and the seers made offering.
+8. From that sacrifice, offered whole, the clotted butter was gathered. From it he made the creatures of the air, of the forest and of the village.
+9. From that sacrifice, offered whole, the verses (Rik) and the chants (Saman) were born; from it the metres were born; from it the sacrificial formulas (Yajus) arose.
+10. From it horses were born, and all animals with teeth in both jaws; from it cattle were born; from it goats and sheep.
+11. When they divided the Purusha, into how many parts did they arrange him? What was his mouth, what his arms, what are his thighs and feet called?
+12. The Brahmin was his mouth, the Rajanya was made his arms, his thighs were the Vaishya, from his feet the Shudra was born. (The hymn pictures society as the limbs of a single body.)
+13. The moon was born from his mind, the sun from his eye; from his mouth Indra and Agni, from his breath the wind.
+14. From his navel came the mid-air, from his head the sky took shape, from his feet the earth, from his ear the directions: so they fashioned the worlds.
+15. Seven were its enclosing sticks, thrice seven its fuel sticks, when the gods, spreading out the sacrifice, bound the Purusha as the offering.
+16. With the sacrifice the gods offered the sacrifice: these were the first ordinances. Those great ones reached the vault of heaven, where the ancient Sadhyas, the gods, dwell.`,
     significance: 'The foundational Vedic hymn of cosmic unity. It reveals that all beings are limbs of the one universal Divinity — teaching that reverence for nature and humanity is direct worship of God.',
     significanceHi: 'पुरुष सूक्त वेदों का ब्रह्माण्डीय एकता का उद्घोष है। यह दर्शाता है कि समस्त सृष्टि एक ही विराट् परमेश्वर का स्वरूप है, अतः प्रत्येक प्राणी के प्रति आदर ईश्वर की प्रत्यक्ष आराधना है।',
     faqs: [
@@ -757,21 +849,129 @@ Closing doha. Son of the Wind, remover of troubles, embodiment of blessing, king
     title: 'Aditya Hridaya Stotra',
     titleHi: 'आदित्यहृदयस्तोत्रम्',
     sanskrit: `ततो युद्धपरिश्रान्तं समरे चिन्तया स्थितम् ।
-रावणं चाग्रतो दृष्ट्वा युद्धाय समुपस्थितम् ॥
+रावणं चाग्रतो दृष्ट्वा युद्धाय समुपस्थितम् ॥ 1 ॥
 दैवतैश्च समागम्य द्रष्टुमभ्यागतो रणम् ।
-उपागम्याब्रवीद्राममगस्त्यो भगवान् ऋषिः ॥
+उपगम्याब्रवीद् राममगस्त्यो भगवांस्तदा ॥ 2 ॥
 राम राम महाबाहो शृणु गुह्यं सनातनम् ।
-येन सर्वानरीन् वत्स समरे विजयिष्यसि ॥
+येन सर्वानरीन् वत्स समरे विजयिष्यसे ॥ 3 ॥
 आदित्यहृदयं पुण्यं सर्वशत्रुविनाशनम् ।
-जयावहं जपेन्नित्यमक्षय्यं परमं शिवम् ॥`,
-    transliteration: `tato yuddhaparāśrāntaṃ samare cintayā sthitam |
-rāvaṇaṃ cāgrato dṛṣṭvā yuddhāya samupasthitam ||
+जयावहं जपं नित्यमक्षयं परमं शिवम् ॥ 4 ॥
+सर्वमङ्गलमाङ्गल्यं सर्वपापप्रणाशनम् ।
+चिन्ताशोकप्रशमनमायुर्वर्धनमुत्तमम् ॥ 5 ॥
+रश्मिमन्तं समुद्यन्तं देवासुरनमस्कृतम् ।
+पूजयस्व विवस्वन्तं भास्करं भुवनेश्वरम् ॥ 6 ॥
+सर्वदेवात्मको ह्येष तेजस्वी रश्मिभावनः ।
+एष देवासुरगणाल्ँ लोकान् पाति गभस्तिभिः ॥ 7 ॥
+एष ब्रह्मा च विष्णुश्च शिवः स्कन्दः प्रजापतिः ।
+महेन्द्रो धनदः कालो यमः सोमो ह्यपां पतिः ॥ 8 ॥
+पितरो वसवः साध्या अश्विनौ मरुतो मनुः ।
+वायुर्वह्निः प्रजाः प्राण ऋतुकर्ता प्रभाकरः ॥ 9 ॥
+आदित्यः सविता सूर्यः खगः पूषा गभस्तिमान् ।
+सुवर्णसदृशो भानुर्हिरण्यरेता दिवाकरः ॥ 10 ॥
+हरिदश्वः सहस्रार्चिः सप्तसप्तिर्मरीचिमान् ।
+तिमिरोन्मथनः शम्भुस्त्वष्टा मार्तण्डकोऽंशुमान् ॥ 11 ॥
+हिरण्यगर्भः शिशिरस्तपनोऽहस्करो रविः ।
+अग्निगर्भोऽदितेः पुत्रः शङ्खः शिशिरनाशनः ॥ 12 ॥
+व्योमनाथस्तमोभेदी ऋग्यजुःसामपारगः ।
+घनवृष्टिरपां मित्रो विन्ध्यवीथीप्लवङ्गमः ॥ 13 ॥
+आतपी मण्डली मृत्युः पिङ्गलः सर्वतापनः ।
+कविर्विश्वो महातेजा रक्तः सर्वभवोद्भवः ॥ 14 ॥
+नक्षत्रग्रहताराणामधिपो विश्वभावनः ।
+तेजसामपि तेजस्वी द्वादशात्मन् नमोऽस्तु ते ॥ 15 ॥
+नमः पूर्वाय गिरये पश्चिमायाद्रये नमः ।
+ज्योतिर्गणानां पतये दिनाधिपतये नमः ॥ 16 ॥
+जयाय जयभद्राय हर्यश्वाय नमो नमः ।
+नमो नमः सहस्रांशो आदित्याय नमो नमः ॥ 17 ॥
+नम उग्राय वीराय सारङ्गाय नमो नमः ।
+नमः पद्मप्रबोधाय प्रचण्डाय नमोऽस्तु ते ॥ 18 ॥
+ब्रह्मेशानाच्युतेशाय सूरायादित्यवर्चसे ।
+भास्वते सर्वभक्षाय रौद्राय वपुषे नमः ॥ 19 ॥
+तमोघ्नाय हिमघ्नाय शत्रुघ्नायामितात्मने ।
+कृतघ्नघ्नाय देवाय ज्योतिषां पतये नमः ॥ 20 ॥
+तप्तचामीकराभाय हरये विश्वकर्मणे ।
+नमस्तमोऽभिनिघ्नाय रुचये लोकसाक्षिणे ॥ 21 ॥
+नाशयत्येष वै भूतं तमेव सृजति प्रभुः ।
+पायत्येष तपत्येष वर्षत्येष गभस्तिभिः ॥ 22 ॥
+एष सुप्तेषु जागर्ति भूतेषु परिनिष्ठितः ।
+एष चैवाग्निहोत्रं च फलं चैवाग्निहोत्रिणाम् ॥ 23 ॥
+देवाश्च क्रतवश्चैव क्रतूनां फलमेव च ।
+यानि कृत्यानि लोकेषु सर्वेषु परमप्रभुः ॥ 24 ॥
+एनमापत्सु कृच्छ्रेषु कान्तारेषु भयेषु च ।
+कीर्तयन् पुरुषः कश्चिन्नावसीदति राघव ॥ 25 ॥
+पूजयस्वैनमेकाग्रो देवदेवं जगत्पतिम् ।
+एतत् त्रिगुणितं जप्त्वा युद्धेषु विजयिष्यति ॥ 26 ॥
+अस्मिन् क्षणे महाबाहो रावणं त्वं जहिष्यसि ।
+एवमुक्त्वा ततोऽगस्त्यो जगाम स यथागतम् ॥ 27 ॥
+एतच्छ्रुत्वा महातेजा नष्टशोकोऽभवत् तदा ।
+धारयामास सुप्रीतो राघवः प्रयतात्मवान् ॥ 28 ॥
+आदित्यं प्रेक्ष्य जप्त्वेदं परं हर्षमवाप्तवान् ।
+त्रिराचम्य शुचिर्भूत्वा धनुरादाय वीर्यवान् ॥ 29 ॥
+रावणं प्रेक्ष्य हृष्टात्मा जयार्थं समुपागमत् ।
+सर्वयत्नेन महता वृतस्तस्य वधेऽभवत् ॥ 30 ॥
+अथ रविरवदन्निरीक्ष्य रामं मुदितमनाः परमं प्रहृष्यमाणः ।
+निशिचरपतिसङ्क्षयं विदित्वा सुरगणमध्यगतो वचस्त्वरेति ॥ 31 ॥`,
+    transliteration: `tato yuddhapariśrāntaṃ samare cintayā sthitam |
+rāvaṇaṃ cāgrato dṛṣṭvā yuddhāya samupasthitam || 1 ||
 daivataiśca samāgamya draṣṭumabhyāgato raṇam |
-upāgamyābravīdrāmamagastyo bhagavān ṛṣiḥ ||
+upagamyābravīd rāmamagastyo bhagavāṃstadā || 2 ||
 rāma rāma mahābāho śṛṇu guhyaṃ sanātanam |
-yena sarvān'arīn vatsa samare vijayiṣyasi ||
+yena sarvānarīn vatsa samare vijayiṣyase || 3 ||
 ādityahṛdayaṃ puṇyaṃ sarvaśatruvināśanam |
-jayāvahaṃ japennityamakṣayyaṃ paramaṃ śivam ||`,
+jayāvahaṃ japaṃ nityamakṣayaṃ paramaṃ śivam || 4 ||
+sarvamaṅgalamāṅgalyaṃ sarvapāpapraṇāśanam |
+cintāśokapraśamanamāyurvardhanamuttamam || 5 ||
+raśmimantaṃ samudyantaṃ devāsuranamaskṛtam |
+pūjayasva vivasvantaṃ bhāskaraṃ bhuvaneśvaram || 6 ||
+sarvadevātmako hyeṣa tejasvī raśmibhāvanaḥ |
+eṣa devāsuragaṇālm̐ lokān pāti gabhastibhiḥ || 7 ||
+eṣa brahmā ca viṣṇuśca śivaḥ skandaḥ prajāpatiḥ |
+mahendro dhanadaḥ kālo yamaḥ somo hyapāṃ patiḥ || 8 ||
+pitaro vasavaḥ sādhyā aśvinau maruto manuḥ |
+vāyurvahniḥ prajāḥ prāṇa ṛtukartā prabhākaraḥ || 9 ||
+ādityaḥ savitā sūryaḥ khagaḥ pūṣā gabhastimān |
+suvarṇasadṛśo bhānurhiraṇyaretā divākaraḥ || 10 ||
+haridaśvaḥ sahasrārciḥ saptasaptirmarīcimān |
+timironmathanaḥ śambhustvaṣṭā mārtaṇḍako'ṃśumān || 11 ||
+hiraṇyagarbhaḥ śiśirastapano'haskaro raviḥ |
+agnigarbho'diteḥ putraḥ śaṅkhaḥ śiśiranāśanaḥ || 12 ||
+vyomanāthastamobhedī ṛgyajuḥsāmapāragaḥ |
+ghanavṛṣṭirapāṃ mitro vindhyavīthīplavaṅgamaḥ || 13 ||
+ātapī maṇḍalī mṛtyuḥ piṅgalaḥ sarvatāpanaḥ |
+kavirviśvo mahātejā raktaḥ sarvabhavodbhavaḥ || 14 ||
+nakṣatragrahatārāṇāmadhipo viśvabhāvanaḥ |
+tejasāmapi tejasvī dvādaśātman namo'stu te || 15 ||
+namaḥ pūrvāya giraye paścimāyādraye namaḥ |
+jyotirgaṇānāṃ pataye dinādhipataye namaḥ || 16 ||
+jayāya jayabhadrāya haryaśvāya namo namaḥ |
+namo namaḥ sahasrāṃśo ādityāya namo namaḥ || 17 ||
+nama ugrāya vīrāya sāraṅgāya namo namaḥ |
+namaḥ padmaprabodhāya pracaṇḍāya namo'stu te || 18 ||
+brahmeśānācyuteśāya sūrāyādityavarcase |
+bhāsvate sarvabhakṣāya raudrāya vapuṣe namaḥ || 19 ||
+tamoghnāya himaghnāya śatrughnāyāmitātmane |
+kṛtaghnaghnāya devāya jyotiṣāṃ pataye namaḥ || 20 ||
+taptacāmīkarābhāya haraye viśvakarmaṇe |
+namastamo'bhinighnāya rucaye lokasākṣiṇe || 21 ||
+nāśayatyeṣa vai bhūtaṃ tameva sṛjati prabhuḥ |
+pāyatyeṣa tapatyeṣa varṣatyeṣa gabhastibhiḥ || 22 ||
+eṣa supteṣu jāgarti bhūteṣu pariniṣṭhitaḥ |
+eṣa caivāgnihotraṃ ca phalaṃ caivāgnihotriṇām || 23 ||
+devāśca kratavaścaiva kratūnāṃ phalameva ca |
+yāni kṛtyāni lokeṣu sarveṣu paramaprabhuḥ || 24 ||
+enamāpatsu kṛcchreṣu kāntāreṣu bhayeṣu ca |
+kīrtayan puruṣaḥ kaścinnāvasīdati rāghava || 25 ||
+pūjayasvainamekāgro devadevaṃ jagatpatim |
+etat triguṇitaṃ japtvā yuddheṣu vijayiṣyati || 26 ||
+asmin kṣaṇe mahābāho rāvaṇaṃ tvaṃ jahiṣyasi |
+evamuktvā tato'gastyo jagāma sa yathāgatam || 27 ||
+etacchrutvā mahātejā naṣṭaśoko'bhavat tadā |
+dhārayāmāsa suprīto rāghavaḥ prayatātmavān || 28 ||
+ādityaṃ prekṣya japtvedaṃ paraṃ harṣamavāptavān |
+trirācamya śucirbhūtvā dhanurādāya vīryavān || 29 ||
+rāvaṇaṃ prekṣya hṛṣṭātmā jayārthaṃ samupāgamat |
+sarvayatnena mahatā vṛtastasya vadhe'bhavat || 30 ||
+atha raviravadannirīkṣya rāmaṃ muditamanāḥ paramaṃ prahṛṣyamāṇaḥ |
+niśicarapatisaṅkṣayaṃ viditvā suragaṇamadhyagato vacastvareti || 31 ||`,
     category: 'stotra',
     categoryLabel: 'Ramayana Solar Hymn',
     categoryLabelHi: 'रामायण सौर स्तोत्र',
@@ -779,7 +979,7 @@ jayāvahaṃ japennityamakṣayyaṃ paramaṃ śivam ||`,
     devata: 'भगवान् सूर्य (Bhagavan Surya / The Supreme Sun)',
     chhandas: 'अनुष्टुप् (Anuṣṭubh)',
     source: 'Valmiki Ramayana',
-    sourceCoordinates: 'Valmiki Ramayana, Yuddha Kanda, Sarga 105.1-4',
+    sourceCoordinates: 'Valmiki Ramayana, Yuddha Kanda, Sarga 105 (verses 1–31, complete)',
     sourceHref: '/scripture/ramayana/',
     wordMeanings: [
       { sanskrit: 'युद्धपरिश्रान्तम्', iast: 'yuddhaparāśrāntam', hindi: 'युद्ध से थके हुए', english: 'Exhausted by relentless combat' },
@@ -793,8 +993,68 @@ jayāvahaṃ japennityamakṣayyaṃ paramaṃ śivam ||`,
       { sanskrit: 'जयावहं जपेन्नित्यम्', iast: 'jayāvahaṃ japennityam', hindi: 'सदा विजय दिलाने वाला, नित्य जप करने योग्य', english: 'Conferring victory, to be chanted daily' },
       { sanskrit: 'अक्षय्यं परमं शिवम्', iast: 'akṣayyaṃ paramaṃ śivam', hindi: 'अक्षय और परम कल्याणकारी', english: 'Imperishable and supremely auspicious' },
     ],
-    hindiMeaning: 'युद्ध से थके हुए और रणभूमि में चिन्तामग्न भगवान् राम को सामने रावण के उपस्थित होने पर देखकर, देवताओं के साथ युद्ध देखने आए पूज्य महर्षि अगस्त्य ने राम के पास आकर कहा: "हे महाबाहो राम! उस सनातन परम गोपनीय रहस्य को सुनो, जिससे तुम युद्ध में समस्त शत्रुओं पर विजय प्राप्त करोगे। यह परम पवित्र ‘आदित्यहृदय स्तोत्र’ समस्त शत्रुओं का नाश करने वाला, नित्य विजय दिलाने वाला, अक्षय और परम कल्याणकारी है। इसका नित्य जप करो।"',
-    englishMeaning: 'Beholding Lord Rama exhausted by relentless combat and standing in deep contemplation on the battlefield as Ravana advanced, the venerable sage Agastya approached Him and said: "O mighty-armed Rama, listen to this eternal, esoteric truth by which you shall conquer all adversaries in battle. This sacred Aditya Hridaya hymn destroys all foes, brings perpetual victory, is imperishable, and supremely auspicious. Meditate upon it daily."',
+    hindiMeaning: `1. युद्ध से थककर रणभूमि में चिन्ता में डूबे खड़े श्री राम ने देखा कि रावण युद्ध के लिए सामने आ खड़ा है।
+2. तब देवताओं के साथ युद्ध देखने आए भगवान अगस्त्य ऋषि श्री राम के पास आकर बोले।
+3. हे महाबाहु राम, यह सनातन रहस्य सुनो, जिससे हे वत्स, तुम युद्ध में सब शत्रुओं पर विजय पाओगे।
+4. यह पवित्र आदित्यहृदय सब शत्रुओं का नाश करने वाला, विजय दिलाने वाला, अक्षय और परम कल्याणकारी है; इसका नित्य जप करना चाहिए।
+5. यह सब मंगलों में मंगल है, सब पापों का नाश करता है, चिन्ता और शोक को शान्त करता है और आयु बढ़ाने वाला उत्तम स्तोत्र है।
+6. किरणों से युक्त, उदय होते हुए, देवताओं और असुरों द्वारा नमस्कृत, प्रकाश फैलाने वाले, लोकों के स्वामी विवस्वान् सूर्य की पूजा करो।
+7. ये सब देवताओं के स्वरूप हैं, तेजस्वी हैं और किरणों से सबको जीवन देते हैं; ये अपनी किरणों से देवों, असुरों और सब लोकों की रक्षा करते हैं।
+8. यही ब्रह्मा, विष्णु, शिव, स्कन्द और प्रजापति हैं; यही इन्द्र, कुबेर, काल, यम, चन्द्रमा और जल के स्वामी वरुण हैं।
+9. यही पितर, वसु, साध्य, दोनों अश्विनीकुमार, मरुद्गण, मनु, वायु और अग्नि हैं; यही प्रजा के प्राण, ऋतुओं को बनाने वाले और प्रकाश के स्रोत हैं।
+10. ये आदित्य, सविता, सूर्य, आकाश में चलने वाले, पूषा, किरणों वाले, सोने जैसे चमकने वाले भानु, हिरण्यरेता और दिन करने वाले दिवाकर हैं।
+11. ये हरे घोड़ों वाले, हज़ार किरणों वाले, सात घोड़ों वाले, किरणमाली, अन्धकार का नाश करने वाले, कल्याणकारी, त्वष्टा, मार्तण्ड और अंशुमान् हैं।
+12. ये हिरण्यगर्भ, शीतल, तपाने वाले, प्रकाश करने वाले रवि, अग्नि को भीतर धारण करने वाले, अदिति के पुत्र, शंख जैसे उज्ज्वल और ठण्ड का नाश करने वाले हैं।
+13. ये आकाश के स्वामी, अन्धकार को चीरने वाले, ऋग्, यजुः और साम के पारंगत, घनी वर्षा कराने वाले, जल के मित्र और विन्ध्य के मार्ग पर तेज़ी से चलने वाले हैं।
+14. ये ताप देने वाले, मण्डल वाले, मृत्यु रूप, पिंगल वर्ण वाले, सबको तपाने वाले, कवि, विश्वरूप, महातेजस्वी, लाल रंग वाले और सबकी उत्पत्ति के कारण हैं।
+15. नक्षत्र, ग्रह और तारों के स्वामी, विश्व को उत्पन्न करने वाले, तेजस्वियों में भी तेजस्वी, बारह रूपों वाले आदित्य, आपको नमस्कार है।
+16. पूर्व के उदयगिरि और पश्चिम के अस्ताचल रूप आपको नमस्कार; ज्योतिर्गणों के स्वामी और दिन के अधिपति को नमस्कार।
+17. विजय देने वाले, विजय से कल्याण करने वाले, हरे घोड़ों वाले को बार-बार नमस्कार; हज़ार किरणों वाले आदित्य को बार-बार नमस्कार।
+18. उग्र, वीर और तीव्र गति वाले को बार-बार नमस्कार; कमल को खिलाने वाले, प्रचण्ड तेज वाले आपको नमस्कार है।
+19. ब्रह्मा, शिव और विष्णु के भी स्वामी, आदित्य के तेज वाले सूर्य, प्रकाशमान, सबको अपने में लीन करने वाले, रौद्र रूप वाले को नमस्कार।
+20. अन्धकार, हिम और शत्रुओं का नाश करने वाले, अपरिमित स्वरूप वाले, कृतघ्नों को दण्ड देने वाले देव, ज्योतियों के स्वामी को नमस्कार।
+21. तपे हुए सोने जैसी आभा वाले, हरि रूप, विश्व के रचयिता, अन्धकार को मिटाने वाले, कान्तिमान, लोक के साक्षी को नमस्कार।
+22. यही प्रभु सब प्राणियों का नाश करते हैं और उन्हें फिर रचते हैं; यही अपनी किरणों से पालते, तपाते और बरसाते हैं।
+23. यह सब प्राणियों में स्थित होकर उनके सोते समय भी जागते रहते हैं; यही अग्निहोत्र हैं और अग्निहोत्र करने वालों का फल भी।
+24. देवता, यज्ञ और यज्ञों का फल, और सब लोकों में जितने भी कर्म हैं, उन सबके परम स्वामी यही हैं।
+25. हे राघव, विपत्ति में, कठिनाई में, दुर्गम वन में और भय के समय इनका कीर्तन करने वाला कोई भी मनुष्य दुखी नहीं होता।
+26. एकाग्र होकर देवों के देव, जगत के स्वामी इन सूर्य की पूजा करो; इसका तीन बार जप करके तुम युद्ध में विजयी होगे।
+27. हे महाबाहु, इसी क्षण तुम रावण का वध करोगे। ऐसा कहकर अगस्त्य जैसे आए थे वैसे ही चले गए।
+28. यह सुनकर महातेजस्वी राघव का शोक दूर हो गया; प्रसन्न और संयत मन से उन्होंने इसे धारण किया।
+29. सूर्य की ओर देखकर और इसका जप करके उन्हें परम हर्ष हुआ। तीन बार आचमन करके, शुद्ध होकर, उन पराक्रमी ने धनुष उठाया।
+30. रावण को देखकर प्रसन्न मन से वे विजय के लिए आगे बढ़े, और पूरे प्रयत्न से उसके वध में लग गए।
+31. तब देवताओं के बीच स्थित सूर्य ने, राक्षसराज का अन्त निकट जानकर, प्रसन्न और अत्यन्त हर्षित मन से राम की ओर देखकर कहा, 'शीघ्रता करो'।`,
+    englishMeaning: `1. Rama stood on the battlefield, worn out by the fighting and lost in thought, and saw Ravana before him, ready to fight.
+2. Then the sage Agastya, who had come with the gods to watch the battle, approached Rama and spoke.
+3. Rama, mighty-armed Rama, hear this eternal secret, by which, my son, you will conquer all your enemies in battle.
+4. This holy Aditya Hridaya destroys every enemy, brings victory, never fails and is supremely auspicious. It should be recited every day.
+5. It is the blessing of all blessings, destroys all sin, calms worry and grief, and lengthens life: a hymn of the highest kind.
+6. Worship Vivasvan, the sun, crowned with rays, rising, honoured by gods and demons, the maker of light, lord of the worlds.
+7. He holds all the gods within him; radiant, he sustains all with his rays. With his rays he protects the gods, the demons and all the worlds.
+8. He is Brahma and Vishnu, Shiva, Skanda and Prajapati; he is great Indra, Kubera, Time, Yama, the moon and Varuna, lord of the waters.
+9. He is the ancestors, the Vasus, the Sadhyas, the two Ashvins, the Maruts and Manu; the wind and fire; the breath of all creatures, maker of the seasons, source of light.
+10. He is Aditya, Savitar, Surya, the sky-traveller, Pushan, the rayed one, golden-hued Bhanu, Hiranyareta, the maker of day.
+11. Drawn by green horses, thousand-rayed, seven-horsed, full of light, destroyer of darkness, source of blessing, Tvashtar, Martanda, the radiant.
+12. He is Hiranyagarbha, the cool and the burning, the light-maker Ravi, who holds fire within, Aditi's son, bright as a conch, destroyer of cold.
+13. Lord of the sky, piercer of darkness, master of the Rig, Yajur and Sama Vedas, bringer of heavy rain, friend of the waters, swift on the path over the Vindhyas.
+14. He gives heat, he is the orb, he is death, tawny, scorching all, the seer, the universe, of great brilliance, red, the origin of all that comes to be.
+15. Lord of the stars, planets and constellations, creator of the universe, brightest of the bright: salutations to you of twelve forms.
+16. Salutations to the eastern mountain and to the western mountain; salutations to the lord of the hosts of light, the lord of the day.
+17. Salutations again and again to the giver of victory, to the blessing of victory, to the green-horsed one; salutations again and again to the thousand-rayed Aditya.
+18. Salutations again and again to the fierce, the hero, the swift; salutations to you who open the lotus, the blazing one.
+19. Salutations to the lord of Brahma, Shiva and Vishnu, to Surya of solar splendour, the shining one, who consumes all, whose form is fierce.
+20. Salutations to the destroyer of darkness, of frost and of enemies, of boundless being, the god who punishes the ungrateful, lord of all lights.
+21. Salutations to him who shines like molten gold, who is Hari, maker of the universe, destroyer of darkness, the radiant witness of the world.
+22. This lord destroys all that exists and creates it again; with his rays he nourishes, he heats and he sends rain.
+23. Dwelling in all beings, he stays awake while they sleep. He is the fire offering and the fruit of those who make it.
+24. The gods, the sacrifices and their fruit, and every act performed in all the worlds: he is the supreme lord of them all.
+25. Raghava, no one who praises him in misfortune, in hardship, in the wilderness or in danger comes to grief.
+26. Worship him with a single mind, god of gods, lord of the world. Recite this three times and you will win the battle.
+27. Mighty-armed one, at this very moment you will slay Ravana. Saying this, Agastya went back the way he had come.
+28. Hearing this, the radiant Raghava was freed of his grief. Glad and composed, he took it to heart.
+29. Gazing at the sun and reciting it, he felt the highest joy. Sipping water three times and purifying himself, the mighty one took up his bow.
+30. Seeing Ravana, his heart glad, he advanced to win, bent with all his strength on Ravana's death.
+31. Then the Sun, standing among the gods, knowing the end of the lord of the night-wanderers was near, looked at Rama with a glad and joyful heart and said: 'Make haste.'`,
     significance: 'The Aditya Hridaya hymn from Valmiki Ramayana embodies the triumph of luminous cosmic energy over darkness and despair. Sage Agastya teaches that when righteous duty faces formidable odds, invoking the supreme light within dispels fatigue and guarantees righteous victory.',
     significanceHi: 'आदित्यहृदय स्तोत्र अन्धकार, निराशा और थकान पर दिव्य प्रकाश, आत्मबल और विजय का प्रतीक है। महर्षि अगस्त्य ने श्रीराम को स्मरण कराया कि सूर्य केवल खगोलीय पिण्ड नहीं, बल्कि समस्त जीवन, तेज और चेतना का शाश्वत केन्द्र है।',
     faqs: [
