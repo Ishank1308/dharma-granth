@@ -1,9 +1,9 @@
-# Matsya Purana व्याख्या, part B: review note (cumulative, 03 Dec 2026 01:14 UTC)
+# Matsya Purana व्याख्या, part B: review note (cumulative, 03 Dec 2026 01:19 UTC)
 
 ## Status
 
-- **Main list (all.json): 720 entries, 136:16 to 146:15**, in reading order, covering chapters 100 to 149 (chapters 7 to 99 and 150 to 176 are written in other threads). Confidence: 687 high, 33 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
-- **Second list (all-sense.json): 190 entries, 49:8 to 176:14.** These verses (chapters 7 to 176) carry only an English OCR placeholder `commentary: "Sense: ..."` and no व्याख्या. Confidence: 188 high, 2 low.
+- **Main list (all.json): 923 entries, 136:16 to 149:16**, in reading order, covering chapters 100 to 149 (chapters 7 to 99 and 150 to 176 are written in other threads). Confidence: 889 high, 34 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Second list (all-sense.json): 220 entries, 7:15 to 176:14.** These verses (chapters 7 to 176) carry only an English OCR placeholder `commentary: "Sense: ..."` and no व्याख्या. Confidence: 218 high, 2 low.
 - Only keys with no व्याख्या on current master are included; master's own entries are never overwritten.
 - **Model.** Written by Sonnet writers and checked by a separate Sonnet verifier for every verse (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"). Every entry carries `"model": "claude-sonnet"`. Published without a later recheck, as chosen.
 
@@ -19,7 +19,9 @@
 - **Batch 8** (main list, files mbv112-127): 240 entries, 136:16 to 140:48 (Tripura: the battle, the burning, the aftermath). Written by Sonnet, verified by a separate Sonnet verifier (re-run after a container restart); 234 high, 6 low. Handed over 03 Dec 00:11 UTC.
 - **Batch 9** (main list, files mbv128-143): 240 entries, 140:49 to 143:41 (end of Tripura, pitris and the moon's phases, yugas and manvantaras, the start of King Vasu's story). Written by Sonnet, verified by a separate Sonnet verifier; 223 high, 17 low (technical tithi and calendar verses with obscure Sanskrit). Handed over 03 Dec 00:34 UTC.
 - **Batch 10** (main list, files mbv144-159): 240 entries, 143:42 to 146:15 (Kali yuga and the Pramati prophecy, the new Krita age, body measures, the rishi lineages, the start of the Vajranga story). Written by Sonnet, verified by a separate Sonnet verifier; 230 high, 10 low. Varna-decline and prophecy verses carry VARNA/HINSA caveats with a plain statement that no ranking or violence is endorsed. Handed over 03 Dec 00:53 UTC.
-- **Sense batch 1** (second list, files mbsv002-014): 190 entries, 49:8 to 176:x in reading order (verses whose only commentary was an English 'Sense:' OCR line). Written by Sonnet, verified by a separate Sonnet verifier; 188 high, 2 low. The first 30 Sense verses (mbsv000-001) follow with the last main batch. Handed over 03 Dec 01:14 UTC.
+- **Sense batch 1** (second list, files mbsv002-014): 190 entries, 49:8 to 176:14 in reading order (verses whose only commentary was an English 'Sense:' OCR line). Written by Sonnet, verified by a separate Sonnet verifier; 188 high, 2 low. The first 30 Sense verses (mbsv000-001) follow with the last main batch. Handed over 03 Dec 01:14 UTC.
+- **Batch 11, final main batch** (main list, files mbv160-173): 203 entries, 146:16 to 149:16 (Vajranga's tapas, Taraka's boon and the war on the gods). Written by Sonnet, verified by a separate Sonnet verifier (re-run after a container restart); 202 high, 1 low. The main list of part B is complete. Handed over 03 Dec 01:18 UTC.
+- **Sense batch 2** (second list, files mbsv000-001): 30 entries, 7:15 to 47:135. Written by Sonnet, verified by a separate Sonnet verifier; 30 high. The second list is complete (220). Handed over 03 Dec 01:19 UTC.
 
 
 ## How checked
@@ -39,13 +41,14 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA**, 198 entries: 136:19, 136:20, 136:26, 136:27, 136:28, 136:30, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:39, 136:40, 136:41, 136:42, 136:43, 136:44, 136:45, 136:46, 136:47, 136:49, 136:50, 136:52, 136:53, 136:54, 136:55, 136:56, 136:57, 136:58, 136:59, 136:60, 136:61, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 137:1, 137:2, 137:3, 137:4, 137:5, 137:6, 137:7, 137:21, 137:27, 137:28, 137:29, 137:30, 137:31, 137:32, 137:33, 137:34, 137:35, 137:36, 138:1, 138:2, 138:3, 138:4, 138:5, 138:6, 138:7, 138:8, 138:9, 138:10, 138:11, 138:12, 138:13, 138:14, 138:15, 138:16, 138:17, 138:18, 138:19, 138:20, 138:21, 138:22, 138:23, 138:24, 138:25, 138:26, 138:27, 138:28, 138:29, 138:30, 138:31, 138:32, 138:33, 138:34, 138:35, 138:36, 138:37, 138:38, 138:39, 138:40, 138:43, 138:44, 138:45, 138:46, 138:54, 138:55, 139:1, 139:4, 139:5, 139:7, 139:11, 139:45, 140:5, 140:6, 140:7, 140:8, 140:9, 140:10, 140:11, 140:12, 140:13, 140:14, 140:15, 140:16, 140:17, 140:18, 140:19, 140:20, 140:21, 140:22, 140:23, 140:24, 140:25, 140:26, 140:27, 140:29, 140:30, 140:31, 140:32, 140:33, 140:34, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:45, 140:46, 140:47, 140:49, 140:50, 140:51, 140:52, 140:53, 140:54, 140:55, 140:56, 140:57, 140:58, 140:59, 140:60, 140:61, 140:62, 140:63, 140:64, 140:65, 140:66, 140:67, 140:68, 140:69, 140:70, 140:71, 140:72, 140:73, 140:74, 140:75, 140:77, 140:78, 140:84, 144:43, 144:44, 144:53, 144:54, 144:55, 144:56, 144:57, 144:58, 144:59, 144:61, 144:62, 144:63, 144:64, 146:1, 146:7, 146:11, 146:14
-- **PHAL**, 16 entries: 140:85, 140:86, 140:87, 141:63, 141:64, 141:72, 141:75, 141:76, 141:77, 141:78, 141:80, 141:82, 143:29, 143:31, 143:39, 146:12
+- **HINSA**, 240 entries: 136:19, 136:20, 136:26, 136:27, 136:28, 136:30, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:39, 136:40, 136:41, 136:42, 136:43, 136:44, 136:45, 136:46, 136:47, 136:49, 136:50, 136:52, 136:53, 136:54, 136:55, 136:56, 136:57, 136:58, 136:59, 136:60, 136:61, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 137:1, 137:2, 137:3, 137:4, 137:5, 137:6, 137:7, 137:21, 137:27, 137:28, 137:29, 137:30, 137:31, 137:32, 137:33, 137:34, 137:35, 137:36, 138:1, 138:2, 138:3, 138:4, 138:5, 138:6, 138:7, 138:8, 138:9, 138:10, 138:11, 138:12, 138:13, 138:14, 138:15, 138:16, 138:17, 138:18, 138:19, 138:20, 138:21, 138:22, 138:23, 138:24, 138:25, 138:26, 138:27, 138:28, 138:29, 138:30, 138:31, 138:32, 138:33, 138:34, 138:35, 138:36, 138:37, 138:38, 138:39, 138:40, 138:43, 138:44, 138:45, 138:46, 138:54, 138:55, 139:1, 139:4, 139:5, 139:7, 139:11, 139:45, 140:5, 140:6, 140:7, 140:8, 140:9, 140:10, 140:11, 140:12, 140:13, 140:14, 140:15, 140:16, 140:17, 140:18, 140:19, 140:20, 140:21, 140:22, 140:23, 140:24, 140:25, 140:26, 140:27, 140:29, 140:30, 140:31, 140:32, 140:33, 140:34, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:45, 140:46, 140:47, 140:49, 140:50, 140:51, 140:52, 140:53, 140:54, 140:55, 140:56, 140:57, 140:58, 140:59, 140:60, 140:61, 140:62, 140:63, 140:64, 140:65, 140:66, 140:67, 140:68, 140:69, 140:70, 140:71, 140:72, 140:73, 140:74, 140:75, 140:77, 140:78, 140:84, 144:43, 144:44, 144:53, 144:54, 144:55, 144:56, 144:57, 144:58, 144:59, 144:61, 144:62, 144:63, 144:64, 146:1, 146:7, 146:11, 146:14, 146:24, 146:26, 146:33, 146:45, 146:46, 146:47, 146:77, 147:18, 148:3, 148:19, 148:20, 148:23, 148:37, 148:43, 148:44, 148:45, 148:46, 148:49, 148:51, 148:54, 148:59, 148:71, 148:72, 148:77, 148:78, 148:79, 148:99, 149:1, 149:3, 149:4, 149:5, 149:6, 149:7, 149:8, 149:9, 149:10, 149:11, 149:12, 149:13, 149:14, 149:15, 149:16
+- **PHAL**, 17 entries: 140:85, 140:86, 140:87, 141:63, 141:64, 141:72, 141:75, 141:76, 141:77, 141:78, 141:80, 141:82, 143:29, 143:31, 143:39, 146:12, 147:7
 - **VARNA**, 36 entries: 142:42, 142:50, 142:52, 142:53, 142:55, 142:74, 144:4, 144:6, 144:26, 144:36, 144:38, 144:39, 144:40, 144:42, 144:43, 144:53, 144:54, 144:56, 144:57, 144:58, 144:73, 144:77, 144:78, 144:94, 144:96, 145:21, 145:22, 145:31, 145:33, 145:36, 145:40, 145:51, 145:56, 145:115, 145:116, 145:117
 - **STRI**, 4 entries: 139:37, 140:61, 142:63, 145:30
 - **NARAK**, 7 entries: 141:68, 141:69, 141:70, 141:71, 141:73, 141:74, 141:83
 - **SPARSH**, 1 entries: 144:39
 - **MAMSA**, 9 entries: 143:9, 143:12, 143:13, 143:16, 143:20, 143:21, 143:29, 145:18, 145:43
+- **PRANA**, 3 entries: 147:2, 147:14, 148:12
 
 ## Low confidence (read these first)
 
@@ -82,6 +85,7 @@
 - 145:26: The phrase 'maunamurtina' is compressed and its sense is uncertain.
 - 145:84: Sanskrit first half is garbled (दृशपरत्वेन सह); the sense of the maharshi etymology is uncertain.
 - 145:116: Second half-line ('मन्त्रायैश्च बहिष्कृताः') is corrupt or obscure in the text; no sense is given for it. VARNA caveat added.
+- 148:73: Sanskrit of the first half is doubtful (a negative may have dropped out); the explanation says so plainly.
 
 ## All other reviewNotes
 
@@ -438,6 +442,96 @@
 - 146:12: Sages praise the story as sin-destroying; PHAL caveat added.
 - 146:14: Question about the birth of Guha and the slaying of Taraka; HINSA caveat added.
 - 146:15: Start of Daksha's genealogy leading to Vajranga.
+- 146:20: Printed text has dititja for the gods Indra etc.; read as te 'ditija (sons of Aditi) with a lost initial a; sense certain.
+- 146:21: Printed lokah read in the sense of 'beings/people'; probably a slip.
+- 146:24: Violence: Vishnu and Indra slay the daityas and danavas; HINSA caveat added.
+- 146:26: Violence: boon of a son who will slay Indra in battle; HINSA caveat added.
+- 146:28: Indra's hidden purpose is the well-known story, not stated in this verse; marked as such in the text.
+- 146:31: Sentence continues from the previous verse; phrase hatakantakam kept literal.
+- 146:33: Violence: embryo cut into parts by Indra; HINSA added; Marut birth explained in later verses.
+- 146:44: First person occurs only inside the quoted question of the speaker.
+- 146:45: Violence/vengeance theme; HINSA added; speaker's sentence continues in next verse.
+- 146:46: Violence: Vajranga sent to slay Indra; caveat added.
+- 146:47: Violence: Indra bound by Vajranga; caveat added.
+- 146:50: Brahma's argument that insult equals death; read carefully so it is not taken as endorsement of humiliating anyone.
+- 146:57: Brahma creates a bride for Vajranga; kept non-graphic.
+- 146:59: Austerity described; caveat in prose about not endorsing bodily harm.
+- 146:60: Extreme austerities described; not recommended as practice.
+- 146:62: Fasting austerity mentioned; not recommended as practice.
+- 146:65: Indra torments Varangi; violence described briefly.
+- 146:77: Violence: an angry threat of death against the wrongdoer; caveat added.
+- 147:1: Sanskrit begins with a stray page header 'मत्स्य-पुराण १४७'; verse is Varangi's complaint.
+- 147:2: Self-harm theme: Varangi says she has resolved to give up her life.
+- 147:4: Sanskrit has a digitisation slip 'व्यवस्वेत' (read 'व्यवस्येत').
+- 147:7: Merit-promise language (fruit of a thousand years of fasting); PHAL added.
+- 147:13: Variant of 147:1; the 'ताडिता' there is 'कर्षिता' here.
+- 147:14: Self-harm theme: Varangi resolves to give up her life (retold); sanskrit has slip 'ह्य् अस्माद्'.
+- 147:18: Boon foretells grief of the gods' wives and defeat of the gods; HINSA caveat added; no violence described.
+- 148:1: Printed header fragment 'मत्स्य-पुराण १४८' is merged into the Sanskrit text.
+- 148:3: Violence: asura leader declares war on the gods; caveat added.
+- 148:4: Sentence runs on into the next verse (148:5, not in this list).
+- 148:11: Extreme austerities (fasting, panchagni) in the story; not commended as a practice.
+- 148:12: Self-harm theme: the asura cuts his own flesh into the fire as austerity; caveat added.
+- 148:19: Sanskrit has run-together words (sandhi slips); taraka's war grievance, HINSA added.
+- 148:20: Asura asks to be unkillable and supreme; caveat added.
+- 148:23: Foreshadows slaying of Taraka; caveat added.
+- 148:34: Envy of heaven's pleasures; kept non-graphic.
+- 148:36: Asura's speech mixes valid duties with self-serving aim.
+- 148:37: Violence: Taraka's declaration of war against the gods; HINSA caveat added.
+- 148:41: Long chariot description continues; Indra's vimana as the model.
+- 148:42: List of daitya generals.
+- 148:43: Asura army list; HINSA caveat added.
+- 148:44: Asura army description; HINSA caveat added.
+- 148:45: Banners of the asura army; HINSA caveat added.
+- 148:46: Banners of asura generals; HINSA caveat added.
+- 148:48: Chariot description.
+- 148:49: Chariots of Grasana and Jambha; HINSA caveat added.
+- 148:50: Chariots of daitya generals.
+- 148:51: Chariots of asura generals; the Sanskrit reads मेषस्य where Megha is meant (corrected once); HINSA caveat added.
+- 148:52: Elephants and horses of the asura army.
+- 148:53: Description of Mathana in the march.
+- 148:54: Mathana with noose; HINSA caveat added.
+- 148:55: Shumbha on a ram.
+- 148:56: Description of asura warriors' dress.
+- 148:57: Description of the march.
+- 148:58: Summary of the army's assembly.
+- 148:59: Army marches against the gods; HINSA caveat added.
+- 148:60: Vayu sees the danava army.
+- 148:61: Vayu reports to Indra's assembly.
+- 148:67: Nitishastra statement about the wicked; read as a general observation, not a judgment of any person.
+- 148:68: Verse refers to daitya groups as a bloc; read as a description of their situation, not of any community.
+- 148:69: Advocates danda (force) as the only remaining expedient; cross-reference to the sama-first order in the previous verses.
+- 148:71: Violence/force theme: counsel to meet the wicked with strength; caveat added.
+- 148:72: Force against the wicked; the claim that the wicked never become good is read as Nitishastra rhetoric. Caveat added.
+- 148:77: War preparation against the asuras; caveat added.
+- 148:78: War preparation: weapons and chariots made ready; caveat added.
+- 148:79: War preparation; Yama named commander. Caveat added.
+- 148:80: Descriptive list of the army; no caveat needed.
+- 148:82: Imagery of Yama's fierce form; no caveat needed.
+- 148:84: The lord of the rakshasas is listed among the gods' army; he is not named in the verse, so no name is given.
+- 148:87: List of banners and colours; sense of 'nakaprishtha-shikhanda' is uncertain.
+- 148:88: Rakshasas fighting on the gods' side in this passage.
+- 148:91: Macabre imagery; description only.
+- 148:93: List continues from the Kinnaras of the previous verse; the owner of the silver swan is not named in this verse.
+- 148:97: Sanskrit runs on into the next verse (Indra's banner); the verse gives no reason for the pot emblem.
+- 148:98: Verse is syntactically joined to the previous verse; the final words appear to read 'ahoraga nishacharah'.
+- 148:99: War theme (army of the gods); the meaning of 'koti' (crore or class) is ambiguous in the verse.
+- 148:101: Long compound verse; the printed Sanskrit has a stray fifth-pada fragment; the sense is Indra on Airavata praised by bards.
+- 149:1: Page-heading slip 'matsya-purana 149' merged into the Sanskrit (start of a new chapter); war theme.
+- 149:3: War theme.
+- 149:4: War theme; anger described as the state of mind of the fighters.
+- 149:5: War theme; the sentence is syntactically incomplete and continues in the next verse.
+- 149:6: War theme.
+- 149:7: War theme; weapon list; sentence continues in the next verses.
+- 149:8: War theme; weapon list. Some weapon names (kunapa, shanku) are of uncertain exact form.
+- 149:9: War theme; weapon list; some arrow-names (karni, nalika) are technical and their forms may be corrupt.
+- 149:10: War theme.
+- 149:11: War theme; sentence continues into the next verse.
+- 149:12: War theme; sentence continues into the next verse.
+- 149:13: War theme (aftermath described through a simile).
+- 149:14: War theme; graphic aftermath kept brief. Sanskrit 'shalanibhah' is probably 'shailanibhah' (mountain-like); sense unaffected.
+- 149:15: War theme; graphic aftermath kept brief.
+- 149:16: War theme; the most graphic verse of the batch, kept brief and non-glorifying. Sanskrit 'asrigghardadustara' looks slightly corrupt (probably asragdarda-dustara).
 
 
 # Second list (all-sense.json)
@@ -446,10 +540,11 @@
 
 - **HINSA**, 19 entries: 133:16, 140:28, 148:5, 148:47, 148:94, 149:2, 150:39, 150:70, 150:94, 150:100, 150:131, 150:156, 153:12, 153:60, 158:24, 163:27, 175:6, 175:75, 176:14
 - **PHAL**, 28 entries: 60:1, 60:31, 74:20, 75:13, 82:29, 93:115, 93:118, 93:119, 93:136, 93:138, 101:10, 101:19, 101:24, 101:61, 104:12, 106:11, 106:20, 106:27, 106:29, 106:36, 106:44, 107:1, 108:4, 108:10, 108:15, 108:16, 108:26, 112:8
-- **VARNA**, 5 entries: 60:31, 93:113, 114:20, 114:42, 165:5
-- **STRI**, 4 entries: 70:10, 70:24, 70:29, 82:29
+- **VARNA**, 6 entries: 18:4, 60:31, 93:113, 114:20, 114:42, 165:5
+- **STRI**, 5 entries: 11:6, 70:10, 70:24, 70:29, 82:29
 - **NARAK**, 1 entries: 141:67
-- **MAMSA**, 1 entries: 93:20
+- **SPARSH**, 1 entries: 18:4
+- **MAMSA**, 2 entries: 15:35, 93:20
 - **PRANA**, 5 entries: 106:11, 106:36, 106:44, 108:10, 108:26
 
 ## Low confidence (read these first)
@@ -459,6 +554,14 @@
 
 ## All other reviewNotes
 
+- 11:6: Wife's duty toward husband (STRI); Sanjna hands her husband and children to Chhaya.
+- 14:10: Syntax of the verse is loose; sense given generally (the pitrs address the weeping Acchoda).
+- 15:35: Ancient shraddha list includes flesh (MAMSA caveat); the exact creatures meant by 'khadga' and 'loha' are not named in this explanation.
+- 18:4: Impurity rules and varna distinctions (SPARSH, VARNA).
+- 27:11: Quoted insulting speech by Sharmishtha; the verse is a character's anger, not an endorsement.
+- 32:19: Tense quarrel between Devayani and Sharmishtha; word 'asuradharma' used in the verse's own terms.
+- 38:4: Last pada is compact; its sense (the good speak against the wicked and do not follow them) is stated plainly.
+- 44:37: Vidarbha lineage; Sanskrit has small digitisation slips ('शरान्' for 'शूरान्', 'पुत्रा' for 'पुत्रः'), the sense is clear.
 - 49:8: Genealogy; name Amurtarayas looks slightly corrupt in the digital text.
 - 53:34: Purana-list verse; sense follows the next verse's naming of Brahmavaivarta.
 - 55:14: Nakshatra-wise limb-worship list; pairing of crown and ears with Magha reads loosely, editor to confirm.
