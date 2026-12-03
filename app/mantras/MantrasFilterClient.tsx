@@ -532,20 +532,22 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                   >
                     {/* 1. Padaccheda & Word-by-Word Meaning */}
                     {m.wordMeanings.length > 0 && (
-                      <section aria-label={`पदच्छेद एवं शब्दार्थ — ${m.title}`}>
-                        <div className="flex items-center gap-2 mb-4">
+                      <details aria-label={`पदच्छेद एवं शब्दार्थ — ${m.title}`} className="fold-ease group/pada" data-testid="mantra-padaccheda">
+                        {/* Folded until a reader opens it. */}
+                        <summary className="focus-ring flex min-h-[48px] cursor-pointer list-none items-center gap-2 rounded-xl border border-dharma-border bg-dharma-bg/60 px-3.5 py-2.5 [&::-webkit-details-marker]:hidden">
                           <BookOpen className="h-5 w-5 text-saffron-700 dark:text-saffron-300 shrink-0" aria-hidden="true" />
-                          <h3 className="font-serif text-lg sm:text-xl font-bold text-dharma-text">
+                          <h3 className="min-w-0 flex-1 font-serif text-lg sm:text-xl font-bold text-dharma-text">
                             <span lang="hi" data-bi="hi" className="font-devanagari">
                               पदच्छेद, अन्वय एवं शब्दार्थ
                             </span>{' '}
                             <span data-bi="sep" className="text-sm font-normal text-dharma-muted">· </span>
                             <span data-bi="en" data-bi-lead className="text-sm font-normal text-dharma-muted">Word-by-Word Meaning</span>
                           </h3>
-                        </div>
+                          <ChevronDown className="h-4 w-4 shrink-0 text-dharma-muted transition-transform group-open/pada:rotate-180" aria-hidden="true" />
+                        </summary>
 
                         {/* Compact mobile padaccheda: short rows, optional IAST/English on demand. */}
-                        <div className="grid gap-1.5 sm:hidden">
+                        <div className="mt-3 grid gap-1.5 sm:hidden">
                           {m.wordMeanings.map((w, idx) => (
                             <details key={idx} className="fold-ease group rounded-xl border border-dharma-border/80 bg-dharma-bg/60 px-3 py-2">
                               <summary className="focus-ring flex min-h-[44px] cursor-pointer list-none items-center gap-2 rounded-md [&::-webkit-details-marker]:hidden">
@@ -566,7 +568,7 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                         </div>
 
                         {/* Tablet & Desktop 4-column table */}
-                        <div className="hidden sm:block overflow-x-auto rounded-2xl border border-dharma-border shadow-xs">
+                        <div className="mt-3 hidden sm:block overflow-x-auto rounded-2xl border border-dharma-border shadow-xs">
                           <table className="w-full text-left text-sm">
                             <thead className="border-b border-dharma-border bg-dharma-bg/80 text-xs font-bold uppercase tracking-wider text-dharma-muted">
                               <tr>
@@ -606,7 +608,7 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                             </tbody>
                           </table>
                         </div>
-                      </section>
+                      </details>
                     )}
 
                     {/* 2. Dedicated Navagraha Mandalam inline for Navagraha Stotram */}

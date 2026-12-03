@@ -189,6 +189,11 @@ test('sacred mantras reveal detailed explanation inline without redirecting', as
   const detail = card.locator('#mantra-detail-gayatri-mantra');
   await expect(detail).toBeVisible();
   await expect(detail.getByText('पदच्छेद, अन्वय एवं शब्दार्थ')).toBeVisible();
+  // The word-by-word meanings stay folded until the reader opens them.
+  const pada = detail.getByTestId('mantra-padaccheda');
+  await expect(pada).not.toHaveAttribute('open', '');
+  await pada.locator(':scope > summary').click();
+  await expect(pada).toHaveAttribute('open', '');
   await expect(detail.getByText('दार्शनिक रहस्य एवं साधना-महत्त्व')).toBeVisible();
   await expect(detail.getByText('जिज्ञासा समाधान')).toBeVisible();
 

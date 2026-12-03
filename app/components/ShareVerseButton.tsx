@@ -64,12 +64,14 @@ export function ShareVerseButton(props: Props) {
         <button
           type="button"
           onClick={handleOpen}
-          className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border border-dharma-border/70 bg-dharma-bg px-3.5 py-2 text-xs font-medium text-dharma-text-secondary transition hover:border-dharma-saffron/60 hover:bg-saffron-500/10 hover:text-saffron-800 dark:hover:text-saffron-300 cursor-pointer"
+          className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 whitespace-nowrap rounded-full border border-dharma-border/70 bg-dharma-bg px-3.5 py-2 text-xs font-medium text-dharma-text-secondary transition hover:border-dharma-saffron/60 hover:bg-saffron-500/10 hover:text-saffron-800 dark:hover:text-saffron-300 cursor-pointer"
           aria-label="पत्रिका साझा करें (Share Quote Card)"
           title="पत्रिका कोट स्टूडियो (9:16, 4:5, 1:1)"
         >
           <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
-          <span lang="hi" className="font-devanagari">साझा करें</span>
+          <span data-bi="en">Share</span>
+          <span data-bi="sep" aria-hidden="true">·</span>
+          <span lang="hi" data-bi="hi" className="font-devanagari">साझा करें</span>
         </button>
       ) : (
         <button
