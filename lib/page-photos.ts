@@ -63,6 +63,10 @@ export const FESTIVAL_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   'vaikuntha-ekadashi': 'vishnu', // whose gate is opened
   pongal: 'dawn', // the rice is offered to the rising sun
   lohri: 'yajna', // the fire that everyone gathers round
+  'kalabhairav-jayanti': 'shiva', // the fierce form of Shiva
+  'bhishma-ashtami': 'kurukshetra', // where he lay on the bed of arrows
+  'magha-purnima': 'ganga', // the bath at the confluence
+  'hariyali-teej': 'forest', // the green of the rains
 };
 
 export const CHARACTER_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
