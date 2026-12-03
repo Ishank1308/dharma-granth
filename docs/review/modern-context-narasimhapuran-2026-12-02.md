@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 1,064 of 3,337 notes written (5:1 to 31:115; 7 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 1,216 of 3,337 notes written (5:1 to 34:41; 8 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -460,6 +460,50 @@ I changed nothing else. The other facts match the writer's list and my own knowl
 - **31:106 (056):** "इसका अर्थ है कि" became "इससे प्रतीत होता है कि", so the sun-chariot relief is not over-read.
 - **31:108 (056):** The Chichen Itza equinox alignment now reads "बना माना जाता है", since the intent behind the alignment is debated.
 - **31:113 (056):** I removed the unverified claim that sunlight rarely reaches the Bagh cave interiors. It now says only a few fragments of the paintings survive and their colours are still recognisable.
+
+### 31:116 to 33:12 (files nmml057 to nmml058)
+
+- **32:18 (058):** The fact said the Gita 9.25 worshippers of Krishna reach "those same ones", which misreads the verse. I rewrote it to say that those who worship Krishna reach Krishna.
+- **33:4 (058):** The string ran straight into the PH constant with no space after the full stop. I added the space.
+- **32:9 (057):** I added PH because the fact repeats the promise of the supreme goal.
+- **32:14 (057):** I added SN because the verse promises release from the body's bondage.
+- Word counts: the 32:9 and 32:14 additions took 057 to a maximum of 200 words. Three notes now run over the 185-word guide: 31:116 at 188, 31:117 at 187 and the one at 200. 058 tops out at 192. The checker accepts all of this. The longest ones are mostly the caveat constants, so I left them.
+
+### 33:13 to 33:50 (files nmml059 to nmml060)
+
+- 33:15: Pierre Louis's finding was overstated ("does not improve the outcome"). It now says bloodletting's effect was smaller than centuries had assumed. The link now matches the व्याख्या: Markandeya says an ancient history exists.
+- 33:16: link now includes Draupadi, as in the व्याख्या.
+- 33:18: the "engineers" claim for the Harvard Kumbh team was unverified. It now names town-planning, medicine, public-health and management scholars. The link now says the muni teaches तीर्थ-धर्म, as in the व्याख्या.
+- 33:19: "उसी अंकुश का नाम है" equated the finding with the verse. It now reads "उसी अंकुश का स्मरण कराती है". The `RK` constant stays.
+- 33:25: the link did not match the verse. It now says Sthulashira arrives, wearing a muni's form, before Yudhishthira finishes speaking.
+- 33:28: the Drew thesis title "Banked Blood" was mistranslated as "सुरक्षित रक्त". It now reads "संचित रक्त".
+- 33:29: the Darley and Latané experiment was placed at Columbia, which I am not sure of (I believe it ran with NYU students). It now says only "न्यूयॉर्क". "मूर्च्छा" became "मिर्गी जैसे लक्षण" (seizure symptoms), which is what the experiment played.
+- 33:30: removed "अभिलेखागारों", because the fact concerns the Biblioteca Nazionale.
+- 33:31: replaced the banned word चोट with "रीढ़ की क्षति".
+
+### 33:51 to 34:3 (files nmml061 to nmml062)
+
+- **33:60**: the Ananta Vasudeva temple's date and builder were uncertain, and the verse is about humble questioning. I replaced the fact with the Mishnah (Hagigah 2.1) restriction on expounding creation or the chariot vision, which matches "if not secret". I also reworded the link, today-phrase and bullets, and kept PH. A Nuremberg Code fact was already published (nmml002) and Hippocratic Oath is already published (12:1), so I did not use either.
+- **33:62**: the Alberuni fact came too close to nmml006 6:41, which also uses Alberuni's India book. I replaced it with the Xenophanes fragment about Pythagoras recognising a friend's soul in a beaten puppy, preserved in Diogenes Laertius. It is framed as faith, with SN kept. The Plato Meno fact was already claimed in r7, so I did not use it.
+- **33:63**: I removed "और उसमें आगम की शिक्षा तथा योग्यता देखी जाए", because I could not vouch for that part of the 2015 ruling. The fact now says only that appointments are to follow the temple's agama.
+- **33:72**: the last sentence ("भी यही करती है") was unclear and unfair to the verse. I rewrote it to say the "सौ से कुछ अधिक ब्रह्मकल्प" is a poetic marker of how long the heaven-enjoyment lasts, not measured time. SR kept.
+- **33:82**: the claim that the Kuntapa hymns' Parikshit is the Pandava-line Parikshit is debated among scholars. I now say the tradition links them and that scholars differ.
+- **33:83**: Gita Press 1923 was already published in ml_corpus. I replaced it with William Tyndale's English New Testament, printed at Worms in 1526 (small format, in the reader's own language).
+- **34:1**: the Cambridge Paramesvaratantra date of c. 828 was unverified, and the Stephen Langton chapter-division fact is in nmml016. I replaced it with Bluma Zeigarnik, 1927, Lewin's laboratory: interrupted tasks are better remembered. The text notes that later studies found the effect inconsistent.
+- **34:2**: the Koyil Olugu is now described as a temple chronicle, not a manual.
+- **34:4 trims and wording**: shortened 33:60, 33:83 and 34:1 for length. I also replaced "बाद के" with "पश्चात् के" and "याद रहते" with "स्मरण में रहते" in 34:1, and "पैमाना" with "अवधि" in 33:72.
+
+### 34:4 to 34:41 (files nmml063 to nmml064)
+
+- **34:6:** the sentence had a gender error ("झील की ऊपरी स्तर ... तैरती"). It now reads "झील का ऊपरी स्तर ... तैरता है".
+- **34:12:** the date "8 से 10 सहस्र वर्ष पूर्व" is not firm, so I changed it to "कई सहस्र वर्ष पूर्व".
+- **34:19:** "तीन मीटर से अधिक" overstated the leaf size. It now says "लगभग तीन मीटर".
+- **34:21:** "खोजा" was inaccurate because Deschamps had seen the plant earlier. It now says the Arnold and Raffles party "को ... फूल मिला".
+- **34:35:** I could not vouch for Rayleigh's 1878 date, so I kept only the 1910 paper.
+- **34:38:** 1992 QB1 was not strictly the first Kuiper belt object, because Pluto and Charon came before it. It now says "प्लूटो और उसके चन्द्रमा के पश्चात् ... पहली वस्तु". I also changed "नन्हा" to "छोटा".
+- **34:40:** the claim that the Varna gold shows "श्रद्धा" was interpretation. It now reads "सोने को आदर की भेंट बनाने की परम्परा बहुत पुरानी है।".
+
+The other notes passed unchanged. All 38 links match the existing व्याख्या and the speakers, and the caveat constants fit.
 
 ## Facts to spot-check
 
@@ -1357,3 +1401,155 @@ I found no verse where the sense was too unclear for an honest note.
 - 31:113: Bagh caves, 6th century or so, discovered 1818 by Dangerfield.
 - 31:114: Rakhigarhi, a single-skeleton ancient DNA paper in Cell, 2019.
 - 31:115: Parasurameshvara temple, Bhubaneswar, 7th century.
+
+### 31:116 to 33:12
+
+- 31:116 (057): the Thai coronation Mahashvetachatra has nine tiers, and the tier count marks rank.
+- 31:117 (057): Dante finished the Divine Comedy around 1320. Paradiso has nine spheres with the Empyrean beyond them.
+- 31:118 (057): the Isha Upanishad is chapter 40 of the Vajasaneyi Samhita and has 18 mantras. Mantra 8 is the "shuddham apapaviddham" line.
+- 31:119 (057): Shvetashvatara 1.11, on cutting the "pasha" and weakening the "klesha".
+- 31:120 (057): Raghuvamsha canto 10 has the gods' hymn to Vishnu before the birth of Rama.
+- 32:1 (057): the Sangitaratnakara has seven chapters in the order the note gives. It is 13th-century, at the Yadava court.
+- 32:2 (057): Dashavatara ganjifa has 120 round cards, in ten suits of twelve. It is made in Sawantwadi and Odisha.
+- 32:3 (057): in 754 Pope Stephen II anointed Pepin and his two sons.
+- 32:4 (057): Swati Tirunal lived 1813 to 1846 and was king of Travancore from 1829.
+- 32:5 (057): Gita 10.25, "maharshinam bhrigur aham".
+- 32:6 (057): Genesis 18, Abraham and the three visitors.
+- 32:7 (057): the Manasara has no date or chapter count, and the note says its dating is disputed.
+- 32:8 (057): Kshemendra's Dashavatarcharita is 11th-century Kashmir and counts Buddha among the ten avatars.
+- 32:9 (057): Bhagavata 12.3.51, the "kaler dosha-nidhe" verse.
+- 32:10 (057): the Chaitanya Charitamrita says Chaitanya brought back the Krishnakarnamrita from his southern journey.
+- 32:11 (057): UNESCO proclaimed wayang kulit a Masterpiece in 2003.
+- 32:12 (057): the Sarangapani temple in Kumbakonam has a chariot-shaped sanctum and an 11-tier gopuram.
+- 32:13 (057): the Kondapalli toys are made of a soft wood, with dashavatara sets.
+- 32:14 (057): "netra pinkama" is the eye-painting rite.
+- 32:15 (058): the Pancharatra five-fold daily division, from abhigamana to yoga.
+- 32:16 (058): Aitareya Brahmana 1.1, "agnir avamo, vishnuh paramah".
+- 32:17 (058): the Omkareshwar island is called Mandhata, and tradition links the name to King Mandhata's tapas.
+- 32:18 (058): Gita 9.25, as corrected above.
+- 32:19 (058): Nathdwara's eight darshans, in the order given.
+- 32:20 (058): the Dwarka Jagat Mandir flag is changed several times a day, and families request the offering in advance. This is the least sure fact; the note gives no number, and I kept it because I recall five daily changes and advance booking.
+- 32:21 (058): Madalasa's lullabies in the Markandeya Purana, including "the name is only imagined".
+- 33:1 (058): Samannaphala Sutta (Digha Nikaya 2), with Ajatasattu having asked other teachers first.
+- 33:2 (058): Koil Alwar Tirumanjanam at Tirumala is held four times a year.
+- 33:3 (058): Hana Matsuri is around 8 April, with amacha poured over a baby Buddha.
+- 33:4 (058): the yuzu bath at the winter solstice is a folk belief, and the note says there is no proven medical claim.
+- 33:5 (058): Ovid, Metamorphoses 8, Philemon and Baucis.
+- 33:6 (058): Kerala's nilavilakku is a standing multi-wick lamp lit at dusk.
+- 33:7 (058): the "chhappan bhog" legend counts 7 days times 8 meals as 56.
+- 33:8 (058): the talipot palm flowers once and then dies. Its leaves make fans, umbrellas and writing leaves.
+- 33:9 (058): Raghuvamsha 1.2, "kva suryaprabhavo vamsah".
+- 33:10 (058): Paluskar founded the Gandharva Mahavidyalaya in Lahore in 1901. His students were Omkarnath Thakur, Vinayakrao Patwardhan and Narayanrao Vyas.
+- 33:11 (058): the Srikrishnakirtana manuscript was found in 1909 at Kankilya, Bankura, in a cowshed. The attribution to Baru Chandidas is traditional.
+- 33:12 (058): Someshvara III of the Western Chalukyas wrote the Manasollasa in the early 12th century.
+
+### 33:13 to 33:50
+
+- 33:13: Great Stink, summer 1858, lime-soaked curtains at Parliament; Bazalgette's sewers opened 1865.
+- 33:14: Hassan Fathy's New Gourna, planned 1945 (construction began a little later).
+- 33:15: Louis's 1835 pneumonia and bloodletting study.
+- 33:17: Trésaguet's road method in the 1760s.
+- 33:18: Harvard team on the 2013 Kumbh; the disciplines are now generic.
+- 33:19: Bard's 1928 "sham rage" in cats.
+- 33:21: Edward I's 1300 silver statute and the leopard's-head mark.
+- 33:22: Ishango bone, found 1950, about 20,000 years old.
+- 33:23: Narmada, about 1,300 km.
+- 33:26: the 108 service started 2005 in Hyderabad.
+- 33:27: Dunant at Solferino in June 1859; book published 1862.
+- 33:28: Drew's 1940 thesis and the Blood for Britain programme.
+- 33:29: Darley and Latané, 1968, qualitative result only.
+- 33:30: Florence flood, 4 November 1966.
+- 33:31: Stoke Mandeville games, 29 July 1948.
+- 33:33: Therac-25, 1985 to 1987, six overdoses.
+- 33:34: Petrov, 26 September 1983, five missiles.
+- 33:35: Open Science Collaboration 2015, about 36% against about 97%.
+- 33:36: Sofaer, 1977, Fajada Butte.
+- 33:37: Wow signal, 15 August 1977, about 72 seconds.
+- 33:38: Pfungst and Clever Hans, 1907.
+- 33:39: Martland, JAMA 1928.
+- 33:40: mimic octopus, 1998, Sulawesi.
+- 33:41: Leonardo's skull drawings, 1489.
+- 33:42: Nadar's 1858 balloon photograph.
+- 33:43: Heimlich, 1974.
+- 33:44: Chappe's telegraph, about 1792, and the Paris to Lille line of 1794.
+- 33:45: Broughton bridge, 12 April 1831.
+- 33:46: rinderpest declared eradicated in 2011.
+- 33:47: Marsoulas conch, found 1931, studied 2021.
+- 33:48: Kanizsa, 1955.
+- 33:49: Simons and Chabris, 1999.
+- 33:50: Bertillon's 1880s measurements.
+
+No verse was too unclear for an honest note.
+
+### 33:51 to 34:3
+
+- 33:51: Borobudur hidden base has 160 Karmavibhangga panels, uncovered 1885, photographed by Kassian Cephas in 1890–91.
+- 33:52: Draupadi Amman festivals in northern Tamil Nadu run about 18 days and stage Terukkuttu Mahabharata plays.
+- 33:53: Gupta kings style themselves "paramabhagavata", and their coins and seals carry Garuda.
+- 33:55: Gandhi cleaned the latrines himself at the 1901 Calcutta Congress, as told in his autobiography.
+- 33:56: the Kauthuma Samaveda has 1,875 mantras.
+- 33:57: the Madurai Meenakshi temple's thousand-pillar hall has 985 pillars.
+- 33:60: Mishnah Hagigah 2.1 wording on expounding creation to two and the chariot to one who is wise.
+- 33:62: Xenophanes' fragment on Pythagoras and the puppy, preserved in Diogenes Laertius 8.36.
+- 33:63: 2015 Supreme Court ruling on Tamil Nadu archakas; the wording is general.
+- 33:64: the Spinoza herem is dated 27 July 1656.
+- 33:66: Xuanzang's biography has river pirates choosing him for a Durga sacrifice and a storm making them release him.
+- 33:67: Sirpur Lakshmana temple is a brick Vishnu temple of about the 7th century, built by Vasata in memory of Harshagupta.
+- 33:68: Ayodhya Deepotsav 2023 lit more than 22 lakh lamps and set a Guinness record.
+- 33:69: Fabian et al., Nature Communications 2024, on insects tilting their backs toward the brightest light.
+- 33:70: Ashoka's Pillar Edict IV gives condemned prisoners a three-day respite.
+- 33:72: Patterson 1956 lead-isotope age of the Earth, about 4.55 billion years.
+- 33:73: tricolour adopted 22 July 1947, 24-spoke chakra, original design by Pingali Venkayya.
+- 33:75: Ashoka's Rock Edict XII on praising one's own sect.
+- 33:76: Bath curse tablets from the 1979–80 excavation, to Sulis Minerva.
+- 33:77: Bhedaghat marble gorge, with Dhuandhar falls upstream.
+- 33:78: Ahichchhatra excavations 1940–44 at Ramnagar near Aonla.
+- 33:79: Thai Garuda emblem formalised by Vajiravudh in 1911.
+- 33:80: Shore Temple, Rajasimha, early 8th century, UNESCO 1984.
+- 33:81: Ashokavadana's boy Jaya gives a handful of dust to the Buddha.
+- 33:82: Kuntapa hymns of the Atharvaveda praise Parikshit.
+- 33:83: Tyndale's English New Testament, printed at Worms in 1526.
+- 33:84: "juggernaut" derives from Jagannath, via travellers' accounts of the Puri chariot festival.
+- 33:85: Nathlaung Kyaung at Bagan is a Vishnu temple.
+- 34:1: Zeigarnik 1927, Lewin's laboratory.
+- 34:2: the Koyil Olugu of Srirangam, with Ramanuja's reorganisation of temple services.
+- 34:3: Rameswaram temple has 22 tirthams.
+
+Nothing is left unclean. The least certain is 33:63, which I trimmed to the part I am sure of.
+
+### 34:4 to 34:41
+
+- 34:4: Sprengel's 1793 book on flower guide lines and insect pollination.
+- 34:5: Ogallala named by Darton in 1898 after the town of Ogallala, Nebraska. The aquifer lies under eight states.
+- 34:7: milk pH about 6.7, and casein sets near pH 4.6.
+- 34:8: Apis laboriosa builds one comb on cliffs, and Gurung honey hunters harvest in spring and autumn.
+- 34:11: the Great Lakes hold about one fifth of the world's surface fresh water.
+- 34:12: bread wheat arose from emmer crossed with Aegilops tauschii near the Caspian. The date is now only "several thousand years".
+- 34:13: Dokuchaev's "Russian Chernozem" of 1883.
+- 34:14: GW170817 on 17 August 2017, with evidence that neutron-star mergers make heavy elements such as gold.
+- 34:15: Komppa's first camphor synthesis in 1903.
+- 34:16: Rennell's Bengal Atlas of 1779.
+- 34:17: Leonardo explaining earthshine around 1510.
+- 34:18: Buck and Axel found about 1,000 odorant-receptor genes in 1991 and won the 2004 Nobel Prize.
+- 34:19: Schomburgk's 1837 find of the giant water lily, leaves about 3 m across.
+- 34:20: Smythe found the Valley of Flowers in 1931 and published his book in 1938.
+- 34:21: Rafflesia arnoldii was found in 1818 and grows up to 1 m across.
+- 34:22: mautam flowering about every 48 years, with the 1958 famine.
+- 34:24: Cayley's 1799 silver disc.
+- 34:25: Aitken's early-1880s work on condensation nuclei.
+- 34:26: Hadley's 1735 trade-wind explanation.
+- 34:27: candle flames are spherical and dim blue in microgravity.
+- 34:28: Kepler's supernova of October 1604, the last naked-eye supernova in the Milky Way.
+- 34:29: Pokkali rice in saline Kerala fields, with prawns after the harvest.
+- 34:30: de Laulanié's System of Rice Intensification, Madagascar 1983.
+- 34:31: Lindeman 1942 at Cedar Bog Lake, about 10% of energy passing to the next level.
+- 34:32: Struve Geodetic Arc 1816 to 1855, about 2,820 km, UNESCO listed in 2005.
+- 34:33: galactic year of 220 to 250 million years.
+- 34:34: Bekoff on the canid play bow.
+- 34:35: Rayleigh's 1910 whispering-gallery paper.
+- 34:36: Harrison and colleagues on coral mass spawning in Science, 1984.
+- 34:37: Dolbear's 1897 "The Cricket as a Thermometer".
+- 34:38: 1992 QB1 found by Jewitt and Luu in 1992.
+- 34:39: Aquila is one of Ptolemy's 48 constellations, and Altair comes from the Arabic for "the flying eagle".
+- 34:40: the Varna necropolis found in 1972 and dated about 4600 to 4200 BCE.
+- 34:41: one gram of gold beaten to about 0.5 to 1 m² of leaf, about 100 nm thick.
