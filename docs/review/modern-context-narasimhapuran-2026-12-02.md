@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 3,040 of 3,337 notes written (5:1 to 63:60; 20 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 3,192 of 3,337 notes written (5:1 to 64:91; 21 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -1455,6 +1455,67 @@ The writer's screen missed these. Each hit is in `ml_corpus.txt`.
 - 63:55: the muskox formation repeated 49:55. Now Yudhishthira's "five and a hundred, but a hundred and five against outsiders" in the Vana Parva Ghosha-yatra episode.
 - 63:57: Apollo 13 repeated durgasaptashati 9:33, Gimli glider repeated nmml033 20:5, Brunelleschi's dome repeated vinayapatrika 223:3, and Bertha Benz repeated svml69. Now Joe Simpson on Siula Grande, 1985.
 - 63:59: Langford 2006 repeated 49:54. Now Masserman and colleagues, 1964, rhesus monkeys and a companion's shock.
+
+### 63:61 to 63:98 (files nmml161 to nmml162)
+
+- **63:88 (nmml162):** The Great Moon Hoax of 1835 was already claimed as `49:82` and is in `nmml114`. I replaced it with the Han van Meegeren forgery. Abraham Bredius called the "Supper at Emmaus" a genuine Vermeer in 1937, and in 1945 Van Meegeren said he had painted it and began a new "Vermeer" under supervision. Nothing in the corpus matches it. It fits the verse's "he deceived me", and the practice and question still match.
+- **63:91 (nmml162):** Katy Payne's elephant infrasound is already in `nmml011` (claimed as `8:9`). I replaced it with Raoul Wallenberg in Budapest. He arrived in July 1944 and issued Swedish protective passes. He disappeared in January 1945 after contact with Soviet forces, and his fate is still disputed. I changed the `today` phrase to "संकट की पुकार सुनकर अपने सुरक्षित स्थान से बाहर निकलना".
+  - I tried the Cospas-Sarsat first rescue, the SOFAR channel, the 911 call, the Samaritans, Mampe's newborn cry study, owl hearing, Chile 2010, Quecreek 2002, Winton, Sugihara and Titanic's Carpathia. Each was already published or claimed.
+- **63:75 (nmml161):** The old text said Halmos wrote that he was probably the first to use "iff". His autobiography says he invented it but could not believe he was its first user. I rewrote the sentence to say that.
+- **63:81:** "जॉर्डन" is now "आज के जॉर्डन", since Jordan did not exist in 1812.
+- **63:82:** Galileo sent the anagram through Giuliano de' Medici, the Tuscan ambassador in Prague, not a "patron". The note now says the Tuscan ambassador in Prague.
+- **63:90:**
+  - The old text said "पकड़े गए लोग और नागरिक". The 1899 clause covers "inhabitants and belligerents", so I changed it to "नागरिक और योद्धा दोनों".
+  - The old text also called it Martens' own wording. It now says "के सुझाव पर जुड़े अनुच्छेद का आशय".
+  - I removed a leftover `if False else` expression from the practice tuple.
+- **63:92:** The paper appeared in 1969, so the note now says it was published in 1969 instead of stating 1968 as the experiment year.
+- **63:97:** I changed "लाखों बालकों" to "बड़ी संख्या में बालकों", because I am not sure of the count.
+- **Extra edits:** I tightened the 63:91 wording to avoid the flagged word दिलाया. The previous versions are saved as `bak_nmml161_v9.py` and `bak_nmml162_v9.py`.
+
+### 63:99 to 64:15 (files nmml163 to nmml164)
+
+- **64:7 (publisher check).** Gandhi's talisman (recall the face of the poorest person) was already published (Yajurveda notes, 8:23). Replaced with Analects 15.24, where Zigong asks for one word to live by and is told 'shu': do not impose on others what you do not want yourself.
+- **63:100 (repeat):** The Jahangir chain-of-justice fact was already published as vinayapatrika 139:1. The first replacement, the Swedish Ombudsman of 1809, was also taken (vnml06 3:20). The note now uses the Ottoman shikayet defterleri (complaint registers) instead. It says that from the 16th century subjects' complaints went to the imperial council in Istanbul, and that the registers show distant villagers petitioning the centre directly against local officials. I cleared it with `scr.sh` under several spellings.
+- **63:110:** The last sentence said the news "sometimes arrived untimely", which I could not vouch for. I replaced it with a sentence about the system's aim, set beside the verse's messenger who sets off without waiting.
+- **63:111:** Changed "by telegraph it reached in hours" to "once the undersea cable was also joined". The England link was completed after the line itself.
+- **63:115:** Hippocratic Oath date softened to "around the 4th century BCE".
+- **63:118:** Removed the "total four lakh" claim, because the counts vary by school. It now says each practice is traditionally counted at 100,000 and that details differ between lineages.
+- **63:119:** "Every verse" became "most verses", since the refrain is probably missing from one of the 37.
+- **64:4:** The Jagatgram altar is now phrased as "described as falcon-shaped" rather than stated flatly. I recall it as ASI-documented but could not check it here.
+- **64:7:** The Gandhi sentence was garbled ("उसके किसी के उपयोग का"), so I corrected it. I also dropped "in his last period", an undated claim, and now say the talisman is a decision-rule "popularly attributed to Gandhi".
+- **64:9:** I removed the unverifiable claim about the Lotus Sutra's "student". The note now says only that "Pundarika" means white lotus and is also the name of this story's brahmachari.
+
+### 64:16 to 64:53 (files nmml165 to nmml166)
+
+- 64:16: leaf nitrogen resorption was already published in the corpus. Replaced with the dandelion seed's separated vortex ring (Nature 2018, Edinburgh). DH kept.
+- 64:20: the Rigveda 10.75 river hymn had been claimed and was already in the corpus. Replaced with the Harike wetland at the Sutlej–Beas confluence (headworks 1952, Ramsar 1990). The corpus mentions Harike only as the canal intake, so the fact is different.
+- 64:26: "दखल" replaced with "हस्तक्षेप".
+- 64:33: the rod dark-adaptation fact was already published in nmml015 10:43. Replaced with Emil Zátopek's three golds at Helsinki 1952. The "प्रकाश" practice line became "विश्राम", and YG is kept.
+- 64:35: Lohmann's turtle imprinting overlaps samaveda 1:372, so I replaced it. New fact is Aristotle, Nicomachean Ethics 1.7, on the final end chosen only for its own sake. PK removed, since the verse is not a miracle.
+- 64:36: the Oxford electric bell was already published in nmml130 52:11. Replaced with Jonathan the tortoise on St Helena (brought 1882, hatched about 1832).
+- 64:38: the Tycho eclipse link was weak. Replaced with Strabo 15.1.63-65: Alexander sending Onesicritus to the Indian ascetics near Taxila.
+- 64:40: the Māori pōwhiri and hongi was already published in nmml095 47:47. Replaced with the Fijian sevusevu kava welcome.
+- 64:42: "सन् 2015" now says the finding was announced in 2015, and "कमी" became "न्यूनता".
+- 64:45: "श्लोक 136" became "गाथा 136".
+- 64:49: the Burke and Wills Cooper Creek story was already in vinayapatrika 276:1. Replaced with Mitchell, Russo and Pennington 1989 on prospective hindsight (about 30 percent more reasons), plus Klein's pre-failure analysis.
+- 64:51: the Codex Calixtinus Book V fact was already in nmml077 41:13. Replaced with the Tōkaidō and Nakasendō roads (53 and 69 stations) and Hiroshige's 1833-34 series. RK kept.
+- 64:52: Penzias and Wilson was already in nmml012 8:23. Replaced with the Alpher–Bethe–Gamow 1948 paper. SR kept.
+- 64:53: "पतली परत" became "पतले स्तर"; the Alvarez fact stays.
+
+All other notes (64:17 to 64:19, 64:21 to 64:25, 64:27 to 64:32, 64:34, 64:37, 64:39, 64:41, 64:43, 64:44, 64:46 to 64:48, 64:50) I kept. No fact in them turned up as a repeat in the corpus or claims.
+
+### 64:54 to 64:91 (files nmml167 to nmml168)
+
+- 64:60 (167): the Aristotle unmoved-mover fact repeated the Aristotle prime-mover note at brahmasutra 2:2.2.12. I replaced it with George Fox's 1656 letter ("that of God in every one"), a Quaker source. I dropped RK, since this is a comparison between traditions and not a modern finding.
+- 64:66 (167): I removed the DN constant. The verse asks what use gifts are and does not praise them. The Hosea fact is unchanged.
+- 64:68 (167): the Augustus golden milestone repeated brahmasutra 3:3.1.13. I replaced it with the Kumano Kodo pilgrimage routes: Nakahechi, Kohechi and Iseji, with UNESCO inscription in 2004.
+- 64:75 (168): I dropped RK, because it was not needed for a literary fact.
+- 64:78 (168): I changed "(1625)" to "(1625 का संस्करण)". "Of Studies" first appeared in an earlier edition, and the passage is certain only for the 1625 text.
+- 64:81 (168): John Newton's Olney Hymns and "Amazing Grace" were already used in an earlier note. I replaced them with Pascal's Memorial (night of 23 November 1654, found sewn into his coat after his death in 1662) and kept PH.
+- 64:85 (168): the original sentence about a "second Indian tradition in this sutra" was garbled and false. It now says the sequence resembles the Vedantic shravana, manana and nididhyasana triad.
+- 64:90 (168): the link read "यह श्लोक नारद पूछते हैं", which is ungrammatical. It now reads "नारद के इस प्रश्न को रखता है: … ?".
+- 64:91 (168): I replaced the Jesuit motto, to lower the Christian-tradition count, with the Zoroastrian division of the day into five gāh, each with its own prayer, and the kusti cord. I rewrote the practices, today line and question to match.
+- I appended the four new claims to `nm_claims_r21.txt`.
 
 ## Facts to spot-check
 
@@ -4072,3 +4133,132 @@ Nothing is left unclean. Every verse allows an honest note.
 - 63:58: Poole and Moss, Amboseli greeting ceremony. The "longer separation, closer bond, more intense greeting" statement is from memory.
 - 63:59: Masserman, Wechkin and Terris 1964, *American Journal of Psychiatry*.
 - 63:60: Rakus the orangutan, *Scientific Reports* 2024.
+
+### 63:61 to 63:98
+
+- 63:61: La Pérouse left Botany Bay in March 1788. Dillon found a sword hilt on Tikopia in 1826 and reached Vanikoro in 1827.
+- 63:62: Hofer's Basel dissertation, 1688.
+- 63:63: Tracing bureau started in London in 1943, later at Bad Arolsen.
+- 63:64: Kryptonite U-lock opened with a ballpoint pen, September 2004; registered owners got a replacement.
+- 63:65: Balmis expedition, 1803, with 22 orphan boys and Isabel Zendal.
+- 63:66: Koopman's report, 1946.
+- 63:67: Wilkinson, 1917; "thousands" of ships were painted.
+- 63:68: Venus de Milo found 1820, in the Louvre by 1821, dated to the 2nd century BCE.
+- 63:69: Hall (February 1886) and Héroult were both born in 1863 and both died in 1914.
+- 63:70: Fahlberg, 1879, in Remsen's laboratory.
+- 63:71: Tinbergen's oystercatcher giant-egg preference, given only as "mid-20th century".
+- 63:72: Percival wrote his code in 1794, published it in 1803, and the American Medical Association drew on it in 1847.
+- 63:73: Tomlinson's first networked message and the "@", 1971.
+- 63:74: RFC 793, September 1981, edited by Postel.
+- 63:75: Halmos's "iff" wording, as I rewrote it.
+- 63:76: Esther 5:3, "up to half the kingdom".
+- 63:77: Blum's "Coin Flipping by Telephone", 1981.
+- 63:78: Stoll, 1986, a 75-cent accounting gap, leading to Hanover.
+- 63:79: Dhahran, 25 February 1991; clock drift of about 0.34 s after more than 100 hours; 28 killed.
+- 63:80: Dreyer's New General Catalogue, 1888, 7,840 objects.
+- 63:81: Burckhardt at Petra, 1812, as "Sheikh Ibrahim".
+- 63:82: Galileo's anagram of December 1610, solved in about three weeks.
+- 63:83: Blanchard and Jeffries, 7 January 1785.
+- 63:84: Bateson, Nettle and Roberts, 2006, in Biology Letters.
+- 63:85: Edison's August 1877 letter to T. B. A. David; Bell favoured "ahoy".
+- 63:86: Morse "fist" recognition in the Second World War.
+- 63:87: NRC polygraph report, 2003.
+- 63:88: Bredius, 1937; Van Meegeren, 1945.
+- 63:89: Hunter died 16 October 1793 at St George's.
+- 63:90: Martens clause, Hague 1899.
+- 63:91: Wallenberg arrived July 1944 and disappeared January 1945.
+- 63:92: Piliavin et al., published 1969.
+- 63:93: Columbia, 1 February 2003; Rocha and the cancelled imagery requests.
+- 63:94: Shubik's dollar auction, 1971.
+- 63:95: Nelson, BMJ, 2002.
+- 63:96: United 173, 28 December 1978, 10 dead.
+- 63:97: El Salvador 1985, three "days of tranquility", UNICEF's James Grant and the Church.
+- 63:98: Aloha 243, 28 April 1988, landed at Kahului.
+
+### 63:99 to 64:15
+
+- 63:99: Althing, about 930 CE at Thingvellir.
+- 63:100: Ottoman complaint registers from the 16th century.
+- 63:101: Tapussa and Bhallika after seven weeks, offering sattu and honey balls.
+- 63:102: 1895 Gongche Shangshu, about 10,000 characters, led by Kang Youwei.
+- 63:104: Livy 1.57–60, 509 BCE, marked as semi-legendary.
+- 63:105: Cylon about 632 BCE, Thucydides 1.126.
+- 63:106: Rudd's apology on 13 Feb 2008, Bringing Them Home 1997.
+- 63:107: Axum obelisk, about 24 m, taken 1937, returned 2005, re-erected 2008.
+- 63:109: Winton, 669 children, 8 trains, the 9th stopped on 1 Sep 1939.
+- 63:110: Scinde Dawk, 1 Jul 1852, Bartle Frere, half-anna stamp.
+- 63:111: Overland Telegraph, 22 Aug 1872, about 3,200 km.
+- 63:113: Akhetaten, about 1346 BCE.
+- 63:117: Muktinath, about 3,700 m, 108 spouts.
+- 63:119: Uttaradhyayana ch. 10 refrain.
+- 63:120: Mir Baqar Ali d. 1928, revival 2005.
+- 63:121: Krishnadevaraya 1509–1529, Amuktamalyada.
+- 63:123: Grotefend 1802.
+- 64:1: 62 views in the Brahmajala Sutta.
+- 64:2: ten Pali paramis in the Jataka-nidana order.
+- 64:3: McCarty, 1995, about $150,000, age 87.
+- 64:4: Jagatgram falcon-shaped altar, 3rd century, Shilavarman's ashvamedhas (my weakest recall).
+- 64:5: Flatland, 1884.
+- 64:6: Sartre's 1945 lecture.
+- 64:8: Langdell, 1870.
+- 64:9: Kumarajiva, 406 CE, Chang'an.
+- 64:10: Manusmriti 3.1, 36/18/9 years.
+- 64:11: Rigveda 3.29.
+- 64:12: Carr's Synopsis, about 5,000 results.
+- 64:15: Zhuangzi ch. 6.
+
+Everything else is clean. No verse is so unclear that an honest note was impossible.
+
+### 64:16 to 64:53
+
+- 64:16: Cummins, Nakayama and others, Nature 2018, on the dandelion pappus vortex ring.
+- 64:20: Harike barrage 1952 and Ramsar listing 1990.
+- 64:33: Zátopek won the 5,000 m, 10,000 m and marathon at Helsinki 1952, and the marathon was his first.
+- 64:35: Aristotle, NE 1.7 (1097a–b), paraphrase of the final end.
+- 64:36: Jonathan arrived on St Helena in 1882, was reported fully grown, and is estimated to have hatched around 1832.
+- 64:38: Strabo 15.1.63-65 on Onesicritus; the "through translators" detail is the least certain part.
+- 64:40: sevusevu, a kava root presented to the village chief.
+- 64:49: Mitchell, Russo and Pennington 1989, about 30 percent; Klein's pre-failure method.
+- 64:51: Tōkaidō 53 stations, Nakasendō 69, Hiroshige's series 1833-34.
+- 64:52: the Alpher–Bethe–Gamow paper (Physical Review, 1948, Bethe's name added by Gamow).
+- The writer's own spot-check list still applies for the notes I kept. I did not recheck the 64:19 gorge-depth wording or the 64:27 depth figure beyond reading them.
+
+### 64:54 to 64:91
+
+- 64:54: Rumi, Masnavi book III, the elephant in the dark house, with trunk as water-pipe, ear as fan, leg as pillar and back as throne.
+- 64:55: Tirukkural 411 and 412, chapter 42.
+- 64:56: Dante, Inferno canto 10, Farinata on seeing the far but not the near.
+- 64:57: the "yādṛśaṃ pustakaṃ dṛṣṭvā" colophon verse, paraphrased.
+- 64:58: Analects 7.7, the bundle of dried meat.
+- 64:59: Wolfram's Parzival, dated about 1200 to 1210.
+- 64:61: Xu Shen's Shuowen jiezi, about 100 CE, 9,353 characters in 540 radicals.
+- 64:62: Lucretius, about 99 to 55 BCE.
+- 64:63: Stein's "Sacred Emily", 1913, "rose" four times.
+- 64:64: Plato, Republic 509b.
+- 64:65: Zhuangzi chapter 22.
+- 64:66: Hosea 6:6, 8th century BCE.
+- 64:67: Zhuangzi chapter 19, the cicada catcher.
+- 64:68: Kumano Kodo, UNESCO 2004, with Tanabe, Koyasan and Ise as starting points.
+- 64:69: Ecclesiastes 1:7.
+- 64:70: Hormazd Yasht (Yasht 1).
+- 64:71: Tirukkural 1, "a" and Adi Bhagavan, and the inherent "a" of Tamil consonants.
+- 64:72: Buddhaghosa, 5th century, Visuddhimagga on the derivations of "Bhagava".
+- 64:73: Shukla Yajurveda 32.8.
+- 64:74: Atharvaveda 19.53.
+- 64:75: Attar's Conference of Birds, 12th century, seven valleys, "si morgh".
+- 64:76: Pliny, Natural History book 7, Cicero and the Iliad in a nutshell.
+- 64:77: Tatian's Diatessaron, about 170 CE.
+- 64:78: Bacon's "Of Studies", 1625 edition.
+- 64:79: Aquinas, 6 December 1273, "straw", death three months later.
+- 64:80: Mahaparinibbana Sutta (DN 16), "appamāda".
+- 64:81: Pascal's Memorial, 23 November 1654, found in 1662.
+- 64:82: Epictetus, Enchiridion 46.
+- 64:83: Berakhot 61b, Rabbi Akiva.
+- 64:84: Marcus Aurelius 5.16. This is his third use in the corpus, a different passage from 50:102 and 45:45; I accepted it.
+- 64:85: Sangiti Sutta (DN 33), the three kinds of wisdom.
+- 64:86: Karaniya Metta Sutta, Sutta Nipata 1.8.
+- 64:87: Keats's "negative capability", December 1817.
+- 64:88: Hildegard of Bingen, 1098 to 1179, "more than seventy" compositions.
+- 64:89: Jagannatha Dasa, 16th century, Odia Bhagabata, "bhagabata tungi".
+- 64:90: Tagore's English Gitanjali, 1912, song 1.
+- 64:91: the Zoroastrian five gāh (Hawan and Ushahin named) and the kusti cord. I gave no clock times, because they vary.
