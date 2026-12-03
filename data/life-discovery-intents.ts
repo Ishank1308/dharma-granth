@@ -734,6 +734,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about pride and ego',
     },
   },
+  {
+    slug: 'heartbreak-and-breakup',
+    kind: 'emotion',
+    labelEn: 'Heartbreak and breakup',
+    labelHi: 'टूटा हुआ सम्बन्ध',
+    searchTerms: ['heartbreak', 'breakup', 'moving on', 'ब्रेकअप', 'दिल टूटना'],
+    seo: {
+      titleHi: 'दिल टूटने और बिछड़ने पर गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about heartbreak',
+      libraryTitle: 'What the scriptures say about heartbreak and breakup',
+    },
+  },
+  {
+    slug: 'greed-and-never-enough',
+    kind: 'emotion',
+    labelEn: 'Greed and never enough',
+    labelHi: 'लोभ और असंतोष',
+    searchTerms: ['greed', 'never enough', 'contentment', 'लोभ', 'लालच', 'संतोष'],
+    seo: {
+      titleHi: 'लोभ और लालच पर गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about greed',
+      libraryTitle: 'What the scriptures say about greed and never having enough',
+    },
+  },
+  {
+    slug: 'doubt-and-losing-faith',
+    kind: 'emotion',
+    labelEn: 'Doubt and losing faith',
+    labelHi: 'संशय और श्रद्धा',
+    searchTerms: ['doubt', 'losing faith', 'prayer not answered', 'संशय', 'श्रद्धा', 'भगवान पर विश्वास'],
+    seo: {
+      titleHi: 'संशय और डगमगाती श्रद्धा पर गीता',
+      gitaTitle: 'What the Bhagavad Gita says about doubt and faith',
+      libraryTitle: 'What the scriptures say about doubt and losing faith',
+    },
+  },
+  {
+    slug: 'why-is-this-happening-to-me',
+    kind: 'situation',
+    labelEn: 'Why is this happening to me',
+    labelHi: 'मेरे साथ ही ऐसा क्यों',
+    searchTerms: ['why me', 'suffering', 'unfair', 'मेरे साथ ही क्यों', 'अच्छे लोगों के साथ बुरा क्यों'],
+    seo: {
+      titleHi: 'मेरे साथ ही ऐसा क्यों: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says when you ask "why me"',
+      libraryTitle: 'What the scriptures say about undeserved suffering',
+    },
+  },
+  {
+    slug: 'harsh-words',
+    kind: 'emotion',
+    labelEn: 'Harsh words',
+    labelHi: 'कठोर वचन',
+    searchTerms: ['harsh words', 'bitter speech', 'sharp tongue', 'कड़वा बोलना', 'कटु वचन', 'वाणी पर संयम'],
+    seo: {
+      titleHi: 'कड़वा बोलने और वाणी के संयम पर गीता और विदुरनीति',
+      gitaTitle: 'What the Bhagavad Gita says about harsh words',
+      libraryTitle: 'What the scriptures say about harsh words and speech',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
