@@ -228,7 +228,7 @@ export default function NakshatrasHubPage() {
                   </span>
                   <Link
                     href={`/panchang/nakshatras/${slug}/`}
-                    className="inline-flex items-center gap-1 font-bold text-saffron-700 dark:text-saffron-300 hover:underline shrink-0"
+                    className="inline-flex min-h-11 items-center gap-1 font-bold text-saffron-700 dark:text-saffron-300 hover:underline shrink-0"
                   >
                     <span>View details</span>
                     <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />

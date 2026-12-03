@@ -122,7 +122,7 @@ export default async function GranthAnswerPage(props: { params: Promise<{ slug: 
       <section className="border-b border-dharma-border bg-gradient-to-b from-amber-50/70 via-dharma-card to-dharma-bg px-5 py-10 dark:from-amber-950/20 sm:px-8 sm:py-14">
         <div className="mx-auto max-w-3xl">
           <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-xs text-dharma-muted">
-            <Link href="/ask/" className="inline-flex items-center gap-1 hover:text-saffron-700 dark:hover:text-saffron-300">
+            <Link href="/ask/" className="inline-flex min-h-11 items-center gap-1 hover:text-saffron-700 dark:hover:text-saffron-300">
               <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
               <span lang="hi">ग्रन्थ से पूछिए</span> <span>Ask the scriptures</span>
             </Link>

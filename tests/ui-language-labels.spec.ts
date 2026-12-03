@@ -106,9 +106,10 @@ for (const choice of [
     if (choice.shown === 'hi') expect(look.sameColour).toBe(true);
 
     // The eyebrow's second part here is a Sanskrit phrase, not a translation: both parts stay.
+    // The label sits in one inner span (so the capsule keeps it on one line beside its dot).
     const eyebrow = page.locator('#main-content header p').first();
-    await expect(eyebrow.locator('span').first()).toHaveText('Learn');
-    await expect(eyebrow.locator('span').first()).toBeVisible();
+    await expect(eyebrow.locator('span span').first()).toHaveText('Learn');
+    await expect(eyebrow.locator('span span').first()).toBeVisible();
     await expect(eyebrow.locator('[lang="sa"]')).toBeVisible();
 
     // SectionTitle

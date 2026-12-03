@@ -101,12 +101,12 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
           <article
             key={`${activeTab}-${book.id}`}
             data-vt-source
-            className="library-showcase-book fluid-cq group relative flex flex-col overflow-hidden rounded-2xl border border-dharma-border/80 bg-dharma-card/75 p-5 shadow-raised transition-all hover:border-dharma-saffron/40 hover:shadow-hover sm:p-6"
+            className="library-showcase-book fluid-cq group relative flex flex-col overflow-hidden rounded-2xl border border-dharma-border/80 bg-dharma-card/75 shadow-raised transition-all hover:border-dharma-saffron/40 hover:shadow-hover p-4 sm:p-6"
           >
             {/* The book's designed cover (showcase-covers.ts, drawn in colour.css .library-cover): its
                 letter over a pattern of its subject, on a ground of its own colour. No image, no script. */}
             <div
-              className="library-book-art library-cover relative mb-4 h-36 shrink-0 overflow-hidden rounded-xl sm:h-40"
+              className="library-book-art library-cover relative mb-3 h-24 shrink-0 overflow-hidden rounded-xl sm:mb-4 sm:h-40"
               style={{ '--cover': book.colour } as CSSProperties}
               data-motif={book.cover?.motif}
               aria-hidden="true"
@@ -118,7 +118,7 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
             </div>
 
             {/* Top row: Tags & Tradition */}
-            <div className="pb-5">
+            <div className="pb-1 sm:pb-5">
               <div className="flex items-center justify-between gap-2">
                 <span className="inline-flex items-center rounded-md bg-dharma-bg px-2 py-0.5 text-xs font-medium text-dharma-muted border border-dharma-border/60">
                   {book.categoryTag}

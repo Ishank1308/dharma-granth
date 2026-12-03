@@ -17,7 +17,7 @@ export function HomeHero() {
   return (
     <section
       aria-labelledby="hero-title"
-      className="hero-stage relative isolate overflow-x-clip pb-10 pt-8 text-left sm:pb-16 sm:pt-20 lg:pt-24"
+      className="hero-stage relative isolate overflow-x-clip pb-8 pt-6 text-left sm:pb-10 sm:pt-12 lg:pt-14"
     >
       <HeroHalo />
       <div
@@ -125,8 +125,8 @@ export function HomeHero() {
         <HomeTodayVerse />
       </div>
 
-      <div className="relative mx-auto mt-12 max-w-content px-gutter sm:mt-16">
-        <div className="border-t border-dharma-border/70 pt-6 sm:pt-10">
+      <div className="relative mx-auto mt-8 max-w-content px-gutter sm:mt-10">
+        <div className="border-t border-dharma-border/70 pt-6 sm:pt-8">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.15em] text-dharma-saffron">Begin with a question</p>

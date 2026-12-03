@@ -56,12 +56,19 @@ test('the Wisdom page has a title and its tabs keep their labels on a phone', as
   const boxes = await tabs.evaluateAll((buttons) =>
     buttons.map((button) => {
       const box = button.getBoundingClientRect();
-      return { left: box.left, right: box.right, clipped: button.scrollWidth > button.clientWidth + 1 };
+      return { left: box.left, right: box.right, top: box.top, bottom: box.bottom, clipped: button.scrollWidth > button.clientWidth + 1 };
     }),
   );
   expect(boxes.filter((box) => box.clipped)).toEqual([]);
+  // The tabs wrap onto more rows on a phone: every tab is on screen, and none overlaps the one before.
+  for (let i = 0; i < boxes.length; i += 1) {
+    expect(boxes[i].left, `tab ${i + 1} starts on screen`).toBeGreaterThanOrEqual(0);
+    expect(boxes[i].right, `tab ${i + 1} ends on screen`).toBeLessThanOrEqual(390);
+  }
   for (let i = 1; i < boxes.length; i += 1) {
-    expect(boxes[i].left, `tab ${i + 1} starts after tab ${i} ends`).toBeGreaterThanOrEqual(boxes[i - 1].right);
+    const besidePrevious = boxes[i].left >= boxes[i - 1].right - 0.5;
+    const belowPrevious = boxes[i].top >= boxes[i - 1].bottom - 0.5;
+    expect(besidePrevious || belowPrevious, `tab ${i + 1} does not overlap tab ${i}`).toBe(true);
   }
 });
 

@@ -94,6 +94,9 @@ export function Eyebrow({
   const bi = Boolean(hi) && lang === 'hi';
   return (
     <p className={`min-w-0 text-footnote font-semibold text-dharma-saffron [overflow-wrap:anywhere] ${className}`}>
+      {/* One inner span, so a capsule (inline-flex) lays the label out as one line of text
+          beside its dot instead of a column per language. */}
+      <span className="min-w-0">
       <span data-bi={bi ? 'en' : undefined}>{text}</span>
       {hi && (
         <>
@@ -104,6 +107,7 @@ export function Eyebrow({
           </span>
         </>
       )}
+      </span>
     </p>
   );
 }

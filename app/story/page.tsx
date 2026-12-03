@@ -25,13 +25,14 @@ export const metadata: Metadata = {
 export default function StoryPage() {
   const narratives = timelines.filter((timeline) => timeline.type === 'narrative');
   return (
-    <>
-      <section aria-labelledby="katha-kram" className="mx-auto max-w-4xl px-4 pt-8 sm:px-6">
+    // The list of whole stories comes after the page title (it used to sit above the h1).
+    <StoryClient>
+      <section aria-labelledby="katha-kram" className="mt-8">
         <h2 id="katha-kram" className="font-serif text-2xl font-bold text-dharma-text">
           <span lang="hi" className="font-devanagari">कथा-क्रम</span>
         </h2>
         <p lang="hi" className="mt-2 text-sm leading-relaxed text-dharma-text">
-          ये वही कालरेखाएँ हैं जो पहले से दर्ज हैं। नया प्रसंग नहीं जोड़ा गया। आधुनिक अर्थ अलग से नहीं लिखा गया।
+          पूरी कथा क्रम से पढ़ने के लिए एक कथा चुनें।
         </p>
         <ul className="mt-3 space-y-2">
           {narratives.map((timeline) => {
@@ -52,7 +53,6 @@ export default function StoryPage() {
           })}
         </ul>
       </section>
-      <StoryClient />
-    </>
+    </StoryClient>
   );
 }

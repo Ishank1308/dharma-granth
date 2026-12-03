@@ -1,5 +1,6 @@
 import { lifeProblemTopics } from './wisdom-life-problems';
 import { coreTeachingTopics } from './wisdom-core-teachings';
+import { realLifeTopics } from './wisdom-real-life';
 
 export interface ScriptureReference {
   id: string;
@@ -70,7 +71,7 @@ export interface WisdomTopic {
   titleEn: string;
   titleHi: string;
   sanskritSubtitle: string;
-  category: 'inner-peace' | 'action-duty' | 'discipline-focus' | 'relationships-devotion' | 'self-knowledge-purpose';
+  category: 'inner-peace' | 'action-duty' | 'discipline-focus' | 'relationships-devotion' | 'self-knowledge-purpose' | 'life-situations';
   categoryLabelEn: string;
   categoryLabelHi: string;
   shortDescEn: string;
@@ -107,7 +108,8 @@ export interface WisdomTopic {
     bodyHi: string;
     clinicalDisclaimerEn: string;
     clinicalDisclaimerHi: string;
-  };
+  };  /** 'library' when every quoted verse is the library's own text and translation (data/wisdom-real-life-verses.ts). */
+  verseText?: 'library';
 }
 
 export const wisdomCategories = [
@@ -146,6 +148,12 @@ export const wisdomCategories = [
     labelEn: 'Self-Knowledge & Purpose',
     labelHi: 'आत्मज्ञान और जीवन का अर्थ',
     description: 'Ultimate liberation, identity, and the meaning of life',
+  },
+  {
+    key: 'life-situations',
+    labelEn: 'Life Situations',
+    labelHi: 'जीवन की परिस्थितियाँ',
+    description: 'Family property, ageing parents, marriage, honesty and debt: situations people often bring to court',
   },
 ] as const;
 
@@ -2013,6 +2021,7 @@ export const wisdomTopics: WisdomTopic[] = [
   },
   ...lifeProblemTopics,
   ...coreTeachingTopics,
+  ...realLifeTopics,
 ];
 
 export function getAllWisdomTopics(): WisdomTopic[] {

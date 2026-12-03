@@ -27,12 +27,12 @@ export function PathwayDetailClient({
         className="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 h-[480px] w-full max-w-5xl rounded-full bg-radial from-amber-400/20 via-saffron-500/10 to-transparent blur-3xl"
       />
 
-      <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm text-dharma-muted">
-        <Link href="/" className="hover:underline">Home</Link>
-        <span>/</span>
-        <Link href="/wisdom-pathways/" className="hover:underline">Wisdom Pathways</Link>
-        <span>/</span>
-        <span className="text-dharma-text">{pathway.titleEn}</span>
+      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-0 text-sm text-dharma-muted">
+        <Link href="/" className="shrink-0 hover:underline">Home</Link>
+        <span aria-hidden="true">/</span>
+        <Link href="/wisdom-pathways/" className="shrink-0 hover:underline">Wisdom Pathways</Link>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" className="min-w-0 text-dharma-text">{pathway.titleEn}</span>
       </nav>
       <p className="mt-6 text-xs font-bold uppercase tracking-wider text-dharma-muted">{pathway.questionEn}</p>
       <h1 className="mt-2 font-serif text-3xl sm:text-4xl">{pathway.titleEn}</h1>

@@ -49,13 +49,13 @@ export function HeroEnvironment() {
           </linearGradient>
         </defs>
         <rect width="1200" height="330" fill="url(#ash-sky)" />
-        <Geometry cx={600} cy={250} />
+        <Geometry cx={960} cy={250} />
         <line x1="0" y1="330" x2="1200" y2="330" stroke="#e8c27a" strokeWidth="1.5" opacity="0.9" />
         <rect y="330" width="1200" height="270" fill="url(#ash-water)" />
         {[352, 378, 410, 450, 500].map((y, i) => (
-          <line key={y} x1={420 - i * 40} y1={y} x2={780 + i * 40} y2={y} stroke="#f7f0df" strokeWidth="1" opacity={0.5 - i * 0.07} />
+          <line key={y} x1={780 - i * 40} y1={y} x2={1140 + i * 40} y2={y} stroke="#f7f0df" strokeWidth="1" opacity={0.5 - i * 0.07} />
         ))}
-        <circle cx="600" cy="330" r="46" fill="#f7f0df" opacity="0.5" />
+        <circle cx="960" cy="330" r="46" fill="#f7f0df" opacity="0.5" />
       </svg>
       <Dust />
     </div>
@@ -69,7 +69,7 @@ export function HeroEnvironment() {
  */
 function MirrorEnvironment() {
   return (
-    <svg viewBox="0 0 1200 520" preserveAspectRatio="xMaxYMid slice" className="ash-parallax">
+    <svg viewBox="0 0 1200 520" preserveAspectRatio="xMaxYMid slice" className="ash-parallax ash-mirror-env">
       <defs>
         <radialGradient id="ash-mirror" cx="0.5" cy="0.45" r="0.6">
           <stop offset="0" stopColor="#f7f0df" stopOpacity="0.95" />

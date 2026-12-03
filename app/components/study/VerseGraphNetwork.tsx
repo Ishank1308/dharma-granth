@@ -71,8 +71,9 @@ export function VerseGraphNetwork({ scriptureId, chapterId, verseId, currentVers
     const list = filteredNodes.length > 0 ? filteredNodes : graphData.nodes;
     return list.map((node, idx) => {
       const angle = (2 * Math.PI * idx) / list.length - Math.PI / 2;
-      const x = centerX + radius * Math.cos(angle);
-      const y = centerY + radius * Math.sin(angle);
+      // Rounded so the server and browser write the same SVG numbers (no hydration mismatch).
+      const x = Math.round((centerX + radius * Math.cos(angle)) * 100) / 100;
+      const y = Math.round((centerY + radius * Math.sin(angle)) * 100) / 100;
       return { ...node, x, y };
     });
   }, [filteredNodes, graphData.nodes, centerX, centerY, radius]);

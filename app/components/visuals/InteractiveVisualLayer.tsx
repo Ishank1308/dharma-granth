@@ -607,7 +607,7 @@ export function InteractiveVisualLayer({
         <span>स्रोत प्रमाण: {data.scriptureSource}</span>
         <Link
           href={`/concepts/${data.id}/`}
-          className="font-semibold text-saffron-700 dark:text-saffron-400 hover:underline inline-flex items-center gap-1"
+          className="font-semibold text-saffron-700 dark:text-saffron-400 hover:underline inline-flex min-h-11 items-center gap-1"
         >
           <span>विस्तृत शास्त्रीय टीका पढ़ें</span>
           <ArrowRight className="h-3 w-3" />

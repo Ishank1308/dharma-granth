@@ -63,7 +63,7 @@ function RelationMap({ c }: { c: Character }) {
   );
 }
 
-export function StoryClient() {
+export function StoryClient({ children }: { children?: ReactNode }) {
   const [narrative, setNarrative] = useState<Narrative>('mahabharata');
   const [view, setView] = useState<View>('characters');
   const cast = useMemo(() => characters.filter((c) => c.category === narrative), [narrative]);
@@ -110,7 +110,7 @@ export function StoryClient() {
           <Block kind="traditional" title={`${selected.name} · ${selected.sanskrit}`}>
             <p className="text-sm text-dharma-text">{selected.shortDesc}</p>
             <p className="mt-2 text-sm text-dharma-muted">{selected.biography}</p>
-            <Link href={`/characters/${selected.id}`} className="mt-2 inline-block text-sm font-semibold text-saffron-800 underline underline-offset-2 dark:text-saffron-300">Full character page</Link>
+            <Link href={`/characters/${selected.id}`} className="mt-1 inline-flex min-h-11 items-center text-sm font-semibold text-saffron-800 underline underline-offset-2 dark:text-saffron-300">Full character page</Link>
           </Block>
         )}
 
@@ -203,8 +203,9 @@ export function StoryClient() {
         <ul className="mt-2 space-y-1 text-dharma-muted">
           {(Object.keys(KIND) as Kind[]).map((k) => <li key={k}><Chip kind={k} /> {k === 'scriptural' ? 'A verse or description taken from a text, with its reference.' : k === 'traditional' ? 'How tradition tells or depicts it.' : k === 'editorial' ? 'Arranged or paraphrased by the editors for study; not a historical record.' : 'A modern illustration. None is used on this page yet.'}</li>)}
         </ul>
-        <p className="mt-2 text-dharma-muted">Maps of places are on the <Link href="/locations" className="underline underline-offset-2">Locations page</Link>.</p>
+        <p className="mt-2 text-dharma-muted">Maps of places are on the <Link href="/locations/" className="underline underline-offset-2">Locations page</Link>.</p>
       </section>
+      {children}
     </main>
   );
 }

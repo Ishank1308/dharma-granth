@@ -68,7 +68,8 @@ export default async function TermPage(props: { params: Promise<{ id: string }> 
         )}
       />
       {/* ── Hero ─────────────────────────────────────────────────── */}
-      <section className={`relative bg-gradient-to-br ${cat?.gradient ?? 'from-saffron-500 to-amber-600'} text-white py-16 overflow-hidden`}>
+      {/* One warm hero for every term (the old per-category blues and greens clashed with the site palette). */}
+      <section className="relative bg-gradient-to-br from-saffron-700 via-amber-800 to-stone-900 text-white py-16 overflow-hidden">
         <div className="absolute inset-0 mandala-bg opacity-10" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
         <div className="max-w-4xl mx-auto px-6 relative">

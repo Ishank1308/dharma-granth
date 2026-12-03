@@ -2,9 +2,9 @@
 
 ## Status
 
-- 720 of 2035 entries so far, keys 150:1 to 154:206 in list order. The list is every chapter 150-176 verse with no व्याख्या on master (built from origin/master 82e74a5); the "Sense" verses (garbled OCR English in `commentary`) are excluded and left to the part-B thread. Keys are plain chapter:verse.
-- Confidence after independent verification: 709 high, 11 low, none medium. Low only where the Sanskrit is corrupt or truly ambiguous; each says what is uncertain.
-- 533 entries carry a reviewNote.
+- 1440 of 2035 entries so far, keys 150:1 to 163:3 in list order. The list is every chapter 150-176 verse with no व्याख्या on master (built from origin/master 82e74a5); the "Sense" verses (garbled OCR English in `commentary`) are excluded and left to the part-B thread. Keys are plain chapter:verse.
+- Confidence after independent verification: 1409 high, 31 low, none medium. Low only where the Sanskrit is corrupt or truly ambiguous; each says what is uncertain.
+- 789 entries carry a reviewNote.
 - Model: Opus writers, each group checked by a separate Opus verifier (Sonnet parts, if any, are listed below).
 
 ## How checked
@@ -16,15 +16,17 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA** (war and killing), 460 entries: 150:1, 150:2, 150:3, 150:4, 150:5, 150:6, 150:7, 150:8, 150:9, 150:10, 150:11, 150:12, 150:14, 150:15, 150:16, 150:17, 150:18, 150:19, 150:20, 150:21, 150:22, 150:23, 150:24, 150:25, 150:26, 150:27, 150:28, 150:29, 150:30, 150:31, 150:32, 150:33, 150:34, 150:35, 150:36, 150:37, 150:38, 150:40, 150:41, 150:42, 150:43, 150:44, 150:45, 150:46, 150:47, 150:48, 150:49, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 150:61, 150:62, 150:63, 150:64, 150:65, 150:66, 150:67, 150:68, 150:69, 150:71, 150:72, 150:73, 150:74, 150:75, 150:76, 150:77, 150:78, 150:79, 150:80, 150:81, 150:82, 150:83, 150:84, 150:85, 150:86, 150:87, 150:88, 150:89, 150:90, 150:91, 150:92, 150:93, 150:96, 150:103, 150:106, 150:107, 150:111, 150:112, 150:116, 150:117, 150:119, 150:120, 150:121, 150:124, 150:126, 150:127, 150:128, 150:129, 150:130, 150:136, 150:138, 150:145, 150:152, 150:157, 150:158, 150:159, 150:160, 150:161, 150:162, 150:163, 150:168, 150:169, 150:170, 150:171, 150:172, 150:173, 150:174, 150:175, 150:180, 150:181, 150:182, 150:183, 150:184, 150:185, 150:186, 150:187, 150:188, 150:189, 150:190, 150:191, 150:192, 150:193, 150:194, 150:195, 150:196, 150:197, 150:198, 150:199, 150:200, 150:201, 150:202, 150:203, 150:204, 150:205, 150:206, 150:207, 150:208, 150:209, 150:210, 150:211, 150:212, 150:213, 150:214, 150:215, 150:216, 150:217, 150:218, 150:219, 150:220, 150:221, 150:222, 150:223, 150:224, 150:225, 150:226, 150:227, 150:228, 150:229, 150:230, 150:231, 150:232, 150:233, 150:234, 150:235, 150:236, 150:237, 150:238, 150:239, 150:240, 150:241, 150:242, 151:1, 151:2, 151:3, 151:5, 151:6, 151:7, 151:8, 151:9, 151:10, 151:11, 151:12, 151:13, 151:14, 151:15, 151:16, 151:17, 151:18, 151:19, 151:20, 151:21, 151:22, 151:23, 151:24, 151:25, 151:26, 151:27, 151:28, 151:29, 151:30, 151:31, 151:32, 151:33, 151:34, 151:35, 151:36, 152:1, 152:2, 152:3, 152:4, 152:5, 152:6, 152:7, 152:8, 152:9, 152:10, 152:11, 152:12, 152:13, 152:14, 152:15, 152:16, 152:17, 152:18, 152:19, 152:20, 152:21, 152:22, 152:23, 152:24, 152:25, 152:26, 152:27, 152:28, 152:29, 152:30, 152:31, 152:32, 152:33, 152:34, 152:35, 152:36, 153:1, 153:3, 153:6, 153:7, 153:8, 153:11, 153:13, 153:14, 153:15, 153:20, 153:27, 153:28, 153:29, 153:30, 153:31, 153:32, 153:33, 153:34, 153:35, 153:36, 153:37, 153:38, 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:50, 153:51, 153:52, 153:53, 153:54, 153:55, 153:56, 153:57, 153:58, 153:59, 153:61, 153:62, 153:63, 153:64, 153:65, 153:66, 153:67, 153:68, 153:69, 153:70, 153:71, 153:72, 153:73, 153:74, 153:75, 153:76, 153:77, 153:78, 153:79, 153:80, 153:81, 153:82, 153:83, 153:84, 153:85, 153:86, 153:87, 153:88, 153:89, 153:90, 153:91, 153:92, 153:93, 153:94, 153:95, 153:96, 153:97, 153:98, 153:99, 153:100, 153:101, 153:102, 153:103, 153:104, 153:105, 153:106, 153:107, 153:108, 153:109, 153:110, 153:111, 153:112, 153:113, 153:114, 153:115, 153:116, 153:117, 153:118, 153:119, 153:120, 153:121, 153:122, 153:123, 153:124, 153:125, 153:126, 153:127, 153:128, 153:129, 153:130, 153:131, 153:132, 153:133, 153:134, 153:135, 153:136, 153:137, 153:138, 153:139, 153:140, 153:141, 153:142, 153:143, 153:144, 153:145, 153:146, 153:147, 153:148, 153:149, 153:150, 153:151, 153:152, 153:153, 153:154, 153:155, 153:157, 153:158, 153:159, 153:163, 153:165, 153:169, 153:170, 153:171, 153:172, 153:173, 153:174, 153:175, 153:176, 153:177, 153:178, 153:179, 153:180, 153:181, 153:182, 153:183, 153:184, 153:185, 153:186, 153:187, 153:188, 153:189, 153:190, 153:191, 153:192, 153:193, 153:194, 153:195, 153:196, 153:197, 153:198, 153:199, 153:200, 153:201, 153:202, 153:203, 153:204, 153:205, 153:206, 153:207, 153:208, 153:209, 153:210, 153:211, 153:212, 153:213, 153:214, 153:215, 153:216, 153:217, 154:47, 154:49, 154:50, 154:60, 154:64, 154:70, 154:71, 154:72
+- **HINSA** (war and killing), 530 entries: 150:1, 150:2, 150:3, 150:4, 150:5, 150:6, 150:7, 150:8, 150:9, 150:10, 150:11, 150:12, 150:14, 150:15, 150:16, 150:17, 150:18, 150:19, 150:20, 150:21, 150:22, 150:23, 150:24, 150:25, 150:26, 150:27, 150:28, 150:29, 150:30, 150:31, 150:32, 150:33, 150:34, 150:35, 150:36, 150:37, 150:38, 150:40, 150:41, 150:42, 150:43, 150:44, 150:45, 150:46, 150:47, 150:48, 150:49, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 150:61, 150:62, 150:63, 150:64, 150:65, 150:66, 150:67, 150:68, 150:69, 150:71, 150:72, 150:73, 150:74, 150:75, 150:76, 150:77, 150:78, 150:79, 150:80, 150:81, 150:82, 150:83, 150:84, 150:85, 150:86, 150:87, 150:88, 150:89, 150:90, 150:91, 150:92, 150:93, 150:96, 150:103, 150:106, 150:107, 150:111, 150:112, 150:116, 150:117, 150:119, 150:120, 150:121, 150:124, 150:126, 150:127, 150:128, 150:129, 150:130, 150:136, 150:138, 150:145, 150:152, 150:157, 150:158, 150:159, 150:160, 150:161, 150:162, 150:163, 150:168, 150:169, 150:170, 150:171, 150:172, 150:173, 150:174, 150:175, 150:180, 150:181, 150:182, 150:183, 150:184, 150:185, 150:186, 150:187, 150:188, 150:189, 150:190, 150:191, 150:192, 150:193, 150:194, 150:195, 150:196, 150:197, 150:198, 150:199, 150:200, 150:201, 150:202, 150:203, 150:204, 150:205, 150:206, 150:207, 150:208, 150:209, 150:210, 150:211, 150:212, 150:213, 150:214, 150:215, 150:216, 150:217, 150:218, 150:219, 150:220, 150:221, 150:222, 150:223, 150:224, 150:225, 150:226, 150:227, 150:228, 150:229, 150:230, 150:231, 150:232, 150:233, 150:234, 150:235, 150:236, 150:237, 150:238, 150:239, 150:240, 150:241, 150:242, 151:1, 151:2, 151:3, 151:5, 151:6, 151:7, 151:8, 151:9, 151:10, 151:11, 151:12, 151:13, 151:14, 151:15, 151:16, 151:17, 151:18, 151:19, 151:20, 151:21, 151:22, 151:23, 151:24, 151:25, 151:26, 151:27, 151:28, 151:29, 151:30, 151:31, 151:32, 151:33, 151:34, 151:35, 151:36, 152:1, 152:2, 152:3, 152:4, 152:5, 152:6, 152:7, 152:8, 152:9, 152:10, 152:11, 152:12, 152:13, 152:14, 152:15, 152:16, 152:17, 152:18, 152:19, 152:20, 152:21, 152:22, 152:23, 152:24, 152:25, 152:26, 152:27, 152:28, 152:29, 152:30, 152:31, 152:32, 152:33, 152:34, 152:35, 152:36, 153:1, 153:3, 153:6, 153:7, 153:8, 153:11, 153:13, 153:14, 153:15, 153:20, 153:27, 153:28, 153:29, 153:30, 153:31, 153:32, 153:33, 153:34, 153:35, 153:36, 153:37, 153:38, 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:50, 153:51, 153:52, 153:53, 153:54, 153:55, 153:56, 153:57, 153:58, 153:59, 153:61, 153:62, 153:63, 153:64, 153:65, 153:66, 153:67, 153:68, 153:69, 153:70, 153:71, 153:72, 153:73, 153:74, 153:75, 153:76, 153:77, 153:78, 153:79, 153:80, 153:81, 153:82, 153:83, 153:84, 153:85, 153:86, 153:87, 153:88, 153:89, 153:90, 153:91, 153:92, 153:93, 153:94, 153:95, 153:96, 153:97, 153:98, 153:99, 153:100, 153:101, 153:102, 153:103, 153:104, 153:105, 153:106, 153:107, 153:108, 153:109, 153:110, 153:111, 153:112, 153:113, 153:114, 153:115, 153:116, 153:117, 153:118, 153:119, 153:120, 153:121, 153:122, 153:123, 153:124, 153:125, 153:126, 153:127, 153:128, 153:129, 153:130, 153:131, 153:132, 153:133, 153:134, 153:135, 153:136, 153:137, 153:138, 153:139, 153:140, 153:141, 153:142, 153:143, 153:144, 153:145, 153:146, 153:147, 153:148, 153:149, 153:150, 153:151, 153:152, 153:153, 153:154, 153:155, 153:157, 153:158, 153:159, 153:163, 153:165, 153:169, 153:170, 153:171, 153:172, 153:173, 153:174, 153:175, 153:176, 153:177, 153:178, 153:179, 153:180, 153:181, 153:182, 153:183, 153:184, 153:185, 153:186, 153:187, 153:188, 153:189, 153:190, 153:191, 153:192, 153:193, 153:194, 153:195, 153:196, 153:197, 153:198, 153:199, 153:200, 153:201, 153:202, 153:203, 153:204, 153:205, 153:206, 153:207, 153:208, 153:209, 153:210, 153:211, 153:212, 153:213, 153:214, 153:215, 153:216, 153:217, 154:47, 154:49, 154:50, 154:60, 154:64, 154:70, 154:71, 154:72, 154:249, 154:262, 154:266, 154:398, 154:437, 156:11, 156:12, 156:14, 156:26, 156:37, 158:14, 158:15, 158:16, 158:50, 159:14, 159:18, 159:21, 159:23, 159:40, 159:41, 159:43, 160:9, 160:10, 160:11, 160:12, 160:13, 160:14, 160:15, 160:16, 160:17, 160:18, 160:19, 160:20, 160:21, 160:22, 160:23, 160:24, 160:25, 160:26, 160:27, 161:13, 161:19, 161:22, 161:26, 161:30, 161:33, 161:34, 162:15, 162:16, 162:17, 162:18, 162:19, 162:20, 162:21, 162:22, 162:23, 162:24, 162:25, 162:26, 162:27, 162:28, 162:29, 162:30, 162:31, 162:32, 162:33, 162:36, 162:37, 162:38, 163:1
 
 - **MAMSA** (meat offerings), 1 entries: 153:142
 
-- **STRI** (statements about women), 10 entries: 154:18, 154:143, 154:156, 154:157, 154:158, 154:159, 154:163, 154:164, 154:165, 154:166
+- **STRI** (statements about women), 14 entries: 154:18, 154:143, 154:156, 154:157, 154:158, 154:159, 154:163, 154:164, 154:165, 154:166, 154:414, 154:415, 154:450, 154:474
 
 - **VARNA** (varna duties), 1 entries: 154:77
 
-- **PHAL** (promises of merit), 1 entries: 154:84
+- **PHAL** (promises of merit), 8 entries: 154:84, 154:284, 154:511, 154:512, 160:30, 160:31, 160:32, 160:33
+
+- **PRANA** (giving up life), 5 entries: 154:273, 154:285, 154:290, 155:9, 155:27
 
 ## Low confidence (read these first)
 
@@ -39,6 +41,26 @@
 - 154:36: Second half of the verse is obscure; only the first half is rendered with confidence.
 - 154:200: Second half ('तवास्मान्प्रति चापल्यं व्यक्तं मम') is obscure, possibly corrupt; two readings offered.
 - 154:201: Text obscure ('निवासायात्मरूपिणाम्', 'स्वयंकर्तापि कल्मषम्'); sense tentative, editor should check.
+- 154:275: Text reads 'sharabhyam' (two arrows), probably a slip for 'sakhibhyam' (two friends) as in verse 300; flagged in the explanation.
+- 154:291: Second half 'yad aham prapya durlabha' is syntactically incomplete; sense inferred from context.
+- 154:343: Last pada (यत्रेहासद्ग्रहावितौ) looks corrupt, so the second line has two possible readings; the first line is clear.
+- 154:354: Very compressed cosmogony; the last pada's construction is uncertain.
+- 154:361: Syntax of the verse is compressed and admits two readings (both given); Parvati's comparison subordinates Vishnu to Shiva.
+- 154:402: Second half (अदर्शनं तेन मनोरथो यथा...) is unclear in the text; sense tentative.
+- 154:456: Text is obscure ('pṛthumukhamaṇḍam', 'prakaṭitadantakoṭaram'); only the broad sense of Viraka's rebuke to Bhringi and Yama is given.
+- 154:457: Syntax of the verse is unclear ('dviguṇapathān'); the explanation gives an approximate sense.
+- 154:459: Musical terms are partly obscure ('ajātijāḥ'); the sense is approximate.
+- 154:460: Highly obscure musical verse (sound-play, 'gauḍakāḥ'); only the broad sense is offered.
+- 154:461: Text reads 'ṣāḍgava', probably for 'ṣāḍava'; syntax unclear, sense approximate.
+- 154:463: Musical terms and syntax are obscure ('kathāḥ', 'mūrchitāḥ'); the sense is approximate.
+- 154:550: Second half of the verse is obscure and seems corrupt; Vijaya's words read as a playful pretext from context.
+- 154:551: Last compound of the verse is unclear in sense; meaning reconstructed from context.
+- 154:559: Second half of the verse is unclear in the edition; sense of the warnings reconstructed.
+- 154:562: Fragment is corrupt or elliptical; meaning tentative.
+- 154:569: Sanskrit is badly garbled; the speaker (probably Viraka) and the exact questions are uncertain, only the probable sense is given.
+- 154:572: Middle of the Sanskrit is corrupt ('agnidevyanyatho'); only the general sense (Parvati sends Viraka and the ganas to play in the falls) is given.
+- 154:575: Sanskrit partly obscure ('bhavijagadvedhasa tejasah kalpitah'); the sense of the middle clauses is tentative.
+- 154:581: Sense of the first half ('jale 'pyesha vyavastheti') is uncertain; the explanation gives a tentative reading.
 
 ## Sensitive entries an editor should read
 
@@ -54,6 +76,17 @@
 - **154:18**: widow simile (STRI); **154:87**: pregnancy wording.
 - **154:155 to 154:159 and 154:163 to 154:166**: Himavan's lament on son-preference, women's nature and a daughter as a cause of grief (STRI on 156-159 and 163-166).
 - **154:26, 154:36, 154:44, 154:51**: the addressee is inferred; **154:199**: a 'यदि' clause with no main clause.
+- **154:248 and 154:249**: the burning of Kama (HINSA); **154:236, 154:244, 154:473, 154:495, 154:499, 154:500, 154:521**: desire and the divine couple, kept non-graphic.
+- **154:273, 154:285, 154:290**: self-harm theme (PRANA); 154:285 shows Rati choosing to live, so its caveat may want adjusting. **154:309**: extreme fasting.
+- **154:324, 154:325, 154:338**: the barren-woman simile, and "another body" read as the next life; **154:509**: son preference.
+- **154:342, 154:363, 154:451, 154:477**: readings that could go two ways (154:477 could describe Brahma or Shiva).
+- **154:502**: this Purana's version of Ganesha's birth; **154:539**: folk belief that ganas enter children and disturbed people, with a note against stigma.
+- **155:1, 155:2, 155:30, 157:9 to 157:11**: Shiva teases Parvati about her dark complexion; notes against colour prejudice are included.
+- **155:9, 155:27, 155:29**: self-harm theme (PRANA): Parvati and Viraka.
+- **155:31 and 155:32**: Parvati calls Shiva 'स्त्रीलम्पट' in anger.
+- **156:37**: sexual detail of Adi's slaying; **158:21, 158:23 to 158:28, 158:35, 158:36**: desire, union and Shiva's seed, kept short and non-graphic.
+- **159:13**: 'स्कन्दितदानवाय' has no HINSA caveat; an editor may add one to match 159:14.
+- **161:81**: the Ramayana names Dashagriva and Vali in the asura court, not identified with those figures.
 
 ## All reviewNotes
 
@@ -590,3 +623,259 @@
 - 154:199: Verse breaks off mid-sentence (the 'yadi' clause has no main clause); sense supplied from context.
 - 154:200: Second half ('तवास्मान्प्रति चापल्यं व्यक्तं मम') is obscure, possibly corrupt; two readings offered.
 - 154:201: Text obscure ('निवासायात्मरूपिणाम्', 'स्वयंकर्तापि कल्मषम्'); sense tentative, editor should check.
+- 154:214: Second half of the verse is elliptical; its verb completes in the next verse.
+- 154:221: Text partly obscure (sentence runs into the next verse); reading follows context.
+- 154:231: Compound 'श्रवस्तरस…' looks corrupt; reading kept to the clear lion-skin garment.
+- 154:236: Desire theme (Shiva remembers Sati); kept brief and non-graphic.
+- 154:237: Wording of the first half is obscure; reading follows the context.
+- 154:239: Second half (Madana 'blazed') is terse; 'समाव्रतः' read as 'समावृतः'.
+- 154:244: Desire theme (Shiva struck by Kama's arrow); kept non-graphic.
+- 154:248: Burning of Kama begins here; the sentence ends in the next verse.
+- 154:249: Burning of Kama; HINSA caveat added.
+- 154:252: Syntax of the first half is unclear (whether Hara or the fire is 'pierced'); reading follows context.
+- 154:262: Epithet 'Andhaka-mardaka' (slayer of the asura Andhaka); caveat added.
+- 154:266: Epithet 'Purantaka' (destroyer of Tripura); caveat added.
+- 154:267: The second half ('priya aprameyam') is read as Rati calling herself the beloved; sense certain enough.
+- 154:268: Second half of the verse is syntactically loose; sense of Rati's plea is clear.
+- 154:273: Self-harm theme: Rati turns back from her resolve to die; caveat added.
+- 154:275: Text reads 'sharabhyam' (two arrows), probably a slip for 'sakhibhyam' (two friends) as in verse 300; flagged in the explanation.
+- 154:284: Phala-shruti for reciting Rati's hymn (desired wish, turning back from death); caveat added.
+- 154:285: Self-harm theme: Rati chooses to preserve her life after an earlier resolve to die; caveat added.
+- 154:288: Parvati calls her body ill-fated; read as a moment of despair that turns to tapas in the next verses.
+- 154:290: Self-harm theme: 'death is better than an ill-fated life' and drying the body by austerities; caveat added, read as a vow of tapas.
+- 154:291: Second half 'yad aham prapya durlabha' is syntactically incomplete; sense inferred from context.
+- 154:296: Text reads 'guhaya', probably a slip for 'grihaya' (homeward); noted in the explanation.
+- 154:309: Extreme fasting in the story; explanation notes it is not a practice for ordinary readers.
+- 154:319: Second half of the verse is syntactically loose (its verb comes in the next verse); its general sense is given.
+- 154:321: Text reads 'vagyamam' in an odd case; probably a slip, sense taken as 'giving up restraint of speech'.
+- 154:324: 'Dehantara' (another body) read as merit for the next life, not as ending life.
+- 154:325: Barren-woman simile (classic example of impossibility); explanation frames it respectfully.
+- 154:328: Introduces the sages' test; the following verses disparage Shiva only to test Parvati.
+- 154:329: 'Sambhoga' rendered broadly as bodily comforts; kept non-graphic.
+- 154:330: Sages disparage Shiva as a test of Parvati; explanation frames it so. Text 'pitrivana' misspelt.
+- 154:331: Sages disparage Shiva as a test of Parvati; explanation frames it so.
+- 154:332: Sages' test-speech disparages Shiva; 'bhoga' kept to bodily comfort, non-graphic.
+- 154:333: Sages' test-speech; gruesome imagery of Shiva's ornaments kept brief and symbolic.
+- 154:334: Sages' test-speech continues; contrast of Shiva's attendants with Vishnu's glory.
+- 154:338: 'Another body' read as merit in the next life, not as ending life.
+- 154:342: Compressed, ironic rhetorical questions; sense read together with 154:343.
+- 154:343: Last pada (यत्रेहासद्ग्रहावितौ) looks corrupt, so the second line has two possible readings; the first line is clear.
+- 154:345: Half-verse only; it completes the previous line.
+- 154:346: Devotional ranking of Shiva above Hari and Brahma; framed as Parvati's bhakti, not sectarian disparagement.
+- 154:350: Parvati cites Vishnu's birth to exalt Shiva; framed as devotional argument, not disparagement.
+- 154:353: Obscure phrase तृतीयायां प्रकृतौ; Parvati subordinates Vishnu's birth to Shiva's creation (devotional argument).
+- 154:354: Very compressed cosmogony; the last pada's construction is uncertain.
+- 154:356: Devotional comparison: Parvati presents Vishnu's avatars as subordinate to Shiva; noted as bhakti, not disparagement.
+- 154:357: Parvati places Vishnu's births within samsara to exalt Shiva; the Gita 4.6 counterpoint is added for balance.
+- 154:358: Devotional argument contrasting Vishnu's maya-born births with Shiva; framed neutrally.
+- 154:361: Syntax of the verse is compressed and admits two readings (both given); Parvati's comparison subordinates Vishnu to Shiva.
+- 154:362: Devotional comparison with Vishnu; Vaishnava reading added for balance.
+- 154:363: Corrupt readings अन्तरग्रम् (prob. अन्तमग्रम्) and कचिन्म्रियेत्.
+- 154:364: Mentions death in the womb and in childhood; handled gently.
+- 154:366: Parvati ranks Vishnu and the gods below Shiva; devotional argument.
+- 154:367: Parvati calls the gods 'stained, of little glory'; framed as devotional resolve, not disparagement of any worship.
+- 154:391: Text reads भूभङ्ग; taken as भ्रूभङ्ग (eyebrow sign).
+- 154:396: सुरेश्वरो वरो भविष्यति is ambiguous (Shiva as bridegroom, or Indra's wish fulfilled); both readings given.
+- 154:397: Reading of महाफलोदयः (Taraka's tyranny as occasion of the great outcome) is interpretive.
+- 154:398: Syntax compressed; Taraka's release through Shiva's son and Brahma/Vishnu's distress read from context. Slaying of Taraka foretold; HINSA added.
+- 154:400: Sages' loving reproach of Shiva; syntax partly obscure.
+- 154:401: Sages' loving reproach of Shiva continues; last line slightly obscure.
+- 154:402: Second half (अदर्शनं तेन मनोरथो यथा...) is unclear in the text; sense tentative.
+- 154:403: Sentence runs on into the half-verse 154:404 (simile of the farmers).
+- 154:404: Half-verse completing the simile of 154:403.
+- 154:406: Last word संकेतकनिरूपणाः unclear; reading tentative.
+- 154:413: Second half (दुहितुस्तान्मुनींश्चैव चरणाश्रयम् अर्थवित्) is garbled; sense tentative.
+- 154:414: Mena's remark that people do not wish for a daughter's birth; STRI added.
+- 154:415: Rule on giving a daughter in marriage (अयाचतः read as to one who has not asked). STRI added.
+- 154:419: Compressed syntax (यस्योपयोगि यद्रूपं); reading tentative.
+- 154:424: Half-verse; end of the sages' speech to Uma.
+- 154:432: किंकराः repeated in the text, possibly a scribal repetition.
+- 154:434: Sentence continues into the next verse.
+- 154:435: Sentence continues into the next verse.
+- 154:437: Violence: Chamunda asks for a son who will slay the daityas and satisfy her with blood; caveat added.
+- 154:438: 'Sauri' is ambiguous here (usually Shani, also a name of Vishnu); the explanation leaves it open.
+- 154:439: Last compound may describe the hide or Indra's sweating face; both readings noted.
+- 154:442: Ash and a garland of human bones (Shiva's ascetic attire); the doer is not named in the verse.
+- 154:443: Verse continues into the next one (Kubera's jewels).
+- 154:445: The object brought by Varuna is not named in the verse.
+- 154:449: Rati's widowhood after Kama was burned by Shiva; handled briefly.
+- 154:450: Speakers read as the Mothers from context; Rati 'does not shine without Madana' framed as her grief; caveat added.
+- 154:451: Text reads 'saṃnirvāya', likely a slip for 'saṃnivārya' or 'saṃnirvāpya'; both readings given.
+- 154:454: 'kāntakam' is unclear; the sense of Viraka's order to the sky-goers is approximate.
+- 154:456: Text is obscure ('pṛthumukhamaṇḍam', 'prakaṭitadantakoṭaram'); only the broad sense of Viraka's rebuke to Bhringi and Yama is given.
+- 154:457: Syntax of the verse is unclear ('dviguṇapathān'); the explanation gives an approximate sense.
+- 154:459: Musical terms are partly obscure ('ajātijāḥ'); the sense is approximate.
+- 154:460: Highly obscure musical verse (sound-play, 'gauḍakāḥ'); only the broad sense is offered.
+- 154:461: Text reads 'ṣāḍgava', probably for 'ṣāḍava'; syntax unclear, sense approximate.
+- 154:463: Musical terms and syntax are obscure ('kathāḥ', 'mūrchitāḥ'); the sense is approximate.
+- 154:472: Kavya motif of city women rushing to see the groom; kept gentle.
+- 154:473: Erotic undertone (the women say Shiva 'desires to sport'); kept brief and non-graphic.
+- 154:474: City women's teasing about being stirred by Shiva (kavya motif, 'capale'); kept gentle; caveat added.
+- 154:477: The ascetic description (tall jata, deerskin) is read as Brahma's by grammar; it could also refer to Shiva.
+- 154:482: 'Hari' who stops the gods at the door is not identified further in the verse.
+- 154:486: Subject of 'mumoca' (the Earth) is named in the next verse; the explanation reads it so.
+- 154:495: Wedding night mentioned; kept brief and non-graphic.
+- 154:499: Divine couple's leisure; kept non-graphic.
+- 154:500: Love of Shiva and Parvati and Kama's presence; kept brief and non-graphic.
+- 154:502: This Purana's account of Ganesha's birth (elephant-faced from the start, then placed in the Ganga) differs from the better-known version.
+- 154:509: Son-preference and childlessness 'due to fate'; explanation reads putra as child and stresses that childlessness is not a fault.
+- 154:511: Phala-shruti: a year in heaven for every drop of a well's water; PHAL caveat added.
+- 154:512: Famous 'a tree equals ten sons' verse; merit comparison treated as phala language, and the explanation states that it does not lower the worth of children.
+- 154:517: Sense of 'alakshitam' (unseen/secluded) is not fully certain.
+- 154:519: Construal of 'asambhrantya' in the first half is not fully certain; the explanation flags it.
+- 154:521: Divine couple at leisure; kept non-graphic.
+- 154:539: Folk belief that ganas enter children and the mentally disturbed; note added against stigma.
+- 154:542: Speaker (Parvati) inferred from 544 and context.
+- 154:550: Second half of the verse is obscure and seems corrupt; Vijaya's words read as a playful pretext from context.
+- 154:551: Last compound of the verse is unclear in sense; meaning reconstructed from context.
+- 154:552: Source of the movement ('from the palace top') is grammatically ambiguous.
+- 154:553: Maternal lactation motif (vatsalya); kept brief and non-physical in tone.
+- 154:554: Change of metre from here; the verse is a fragment of a longer rhythmic passage.
+- 154:559: Second half of the verse is unclear in the edition; sense of the warnings reconstructed.
+- 154:561: Unusual syntax and unclear speaker; the explanation gives the parse with the address 'vatsa' and leaves the speaker open.
+- 154:562: Fragment is corrupt or elliptical; meaning tentative.
+- 154:567: Verse moralises on attachment to children; body described in traditional vairagya terms.
+- 154:568: Sentence fragment; its main clause continues in the next verse.
+- 154:569: Sanskrit is badly garbled; the speaker (probably Viraka) and the exact questions are uncertain, only the probable sense is given.
+- 154:570: Questioner inferred as Viraka from the next verse (asmai); the armed figure is not named.
+- 154:571: First half partly unclear; the gods' reply ('it is just so') is clear.
+- 154:572: Middle of the Sanskrit is corrupt ('agnidevyanyatho'); only the general sense (Parvati sends Viraka and the ganas to play in the falls) is given.
+- 154:573: A compound in the Sanskrit ('hemarutasphota') is unclear; general sense of free play is certain.
+- 154:575: Sanskrit partly obscure ('bhavijagadvedhasa tejasah kalpitah'); the sense of the middle clauses is tentative.
+- 154:581: Sense of the first half ('jale 'pyesha vyavastheti') is uncertain; the explanation gives a tentative reading.
+- 154:587: Affection between Shiva and Parvati; kept brief and non-graphic.
+- 154:588: Sets up Shiva's teasing about Parvati's dark complexion; the explanation treats the complexion as beauty, not a flaw.
+- 155:1: Chapter heading 'Matsya Purana 155' merged into the verse; Shiva teases Parvati about her dark complexion (colour theme handled with a note).
+- 155:2: Continues the teasing about complexion.
+- 155:3: Start of the quarrel between Shiva and Parvati.
+- 155:6: Parvati's angry puns on Shiva's emblems (crescent, poison, moon); handled respectfully.
+- 155:7: Alludes to Pushan's teeth and Bhaga's eyes at Daksha's sacrifice.
+- 155:9: Self-harm theme: Parvati says she has no purpose in living; she turns to tapas. Caveat added. Also calls Shiva 'dhurta' in anger.
+- 155:12: Sentence continues into the next verse.
+- 155:17: Shiva taunts Parvati by comparing her to her father; part of the quarrel.
+- 155:19: Shiva's taunt about Parvati's 'inherited' hardness; Sanskrit 'asmabhyam' read as 'ashmabhyah' (from the rocks).
+- 155:22: Parvati's angry puns about Shiva's emblems; the traditional positive reading is given.
+- 155:23: Parvati's angry words about Shiva's cremation-ground life, nakedness and skull; traditional reading as signs of renunciation given.
+- 155:24: Half-verse; Parvati leaves the palace after the quarrel.
+- 155:27: Self-harm theme: Viraka threatens to throw himself from the peak; next verse has Parvati forbid it; caveat added.
+- 155:29: Parvati forbids Viraka's threatened self-harm; the explanation stresses the prohibition.
+- 155:30: Parvati seeks a fair complexion after being called dark; explanation notes that no skin colour is ranked. Reading 'sArhaM' taken as 'sAhaM'.
+- 155:31: Parvati calls Shiva 'strIlampaTa' in anger; presented as her reproach, not a judgement.
+- 155:32: Parvati's jealousy and instruction to bar other women; presented neutrally as part of the plot.
+- 156:1: Verse opens with a page heading 'matsya-purANa 156' marking the new chapter; not a colophon.
+- 156:5: Parvati asks that no other woman be allowed to enter; presented neutrally as part of the plot.
+- 156:9: Describes severe austerities; the practice is made conditional on health.
+- 156:11: Violence: Adi seeks revenge for Andhaka's slaying; caveat added.
+- 156:12: Violence: Adi has conquered the gods in battle; caveat added.
+- 156:14: Violence: mentions the slaying of Andhaka by Shiva; caveat added.
+- 156:23: 'gaNeza' here means Viraka as chief of the ganas, not Ganesha; noted in the text.
+- 156:26: Violence: Adi's intent to kill Shiva with hidden teeth; kept to the text's 'mukhAntare'; caveat added.
+- 156:28: Shiva embraces Adi thinking him Parvati; kept brief and non-graphic.
+- 156:29: Shiva unknowingly addresses the disguised asura with endearment; kept non-graphic.
+- 156:35: Mentions a lotus mark on Parvati's body; kept brief and non-graphic.
+- 156:37: Slaying of Adi; 'मेढ्रे' (Shiva bears the vajra on his own private organ) rendered non-graphically; caveat added.
+- 157:1: Chapter heading 'मत्स्य-पुराण १५७' merged into the verse text; 'मा परित्यज्य' read as 'मां परित्यज्य'.
+- 157:6: The phrase 'तस्याशु वर्तितुं' (provide for it or stay with it) is open to two readings.
+- 157:9: Colour theme: Parvati's wish for a fair complexion after Shiva's teasing; note added that the story ranks no complexion.
+- 157:10: Colour theme: Shiva calling Parvati dark; note added that the story ranks no complexion.
+- 157:11: Parvati asks for a golden complexion and to become half of Shiva's body (Ardhanarishvara); colour theme.
+- 157:13: Half-verse only. Colour theme: Parvati sheds her dark skin; the text itself compares it to a blue lotus.
+- 157:16: 'एकानंशा' is an old name of the goddess; left unelaborated.
+- 157:21: 'व्यभिचारिणीम्' here means 'differing in form', not a moral charge; explained in the text.
+- 158:1: Chapter heading 'मत्स्य-पुराण १५८' merged into the verse text.
+- 158:12: 'निषङ्ग' (quiver) in the serpent compound is read loosely as serpents worn like a band; the exact image is unclear.
+- 158:14: The long compound about Maheshvara's mandala created by yoga is hard to parse; the core sense (destruction of Andhaka's kin) is clear. Violence caveat added.
+- 158:16: The compound 'प्रणतचिन्तितदानवदानवप्रमथनैकरतिः' is hard to parse; both readings (granting devotees' wishes / crushing danavas who trouble them) are given. Mentions the well-known Devi Mahatmya story of Shumbha and Nishumbha.
+- 158:19: The compound 'नुतिलवाप्तिफलाशयहेतुतः' is obscure; its reading is tentative.
+- 158:21: Shiva beholding Parvati on her return; the description of beauty and desire is kept brief and non-graphic.
+- 158:23: Describes Parvati's beauty and Shiva's desire; kept brief. Reading 'mado mandena karinim' is unclear.
+- 158:26: 'Tararupa' is ambiguous (star-like form or the goddess Tara); both readings given.
+- 158:27: Union of Shiva and Parvati; kept brief and non-graphic.
+- 158:28: Divine union over a thousand years; kept brief and non-graphic.
+- 158:35: Shiva's seed (virya) given to Agni; kept symbolic and non-graphic.
+- 158:36: Shiva's tejas bursting from the gods' bellies; told briefly and non-graphically.
+- 158:50: Kumara born to slay the daityas; violence caveat added.
+- 159:1: Line opens with a chapter marker ('Matsya-purana 159'); the name etymology from Shiva's tejas is kept non-graphic.
+- 159:2: The 'shakha' naming is compressed; read as preparing the Vishakha etymology in the next verse.
+- 159:11: Half-verse that completes the previous line.
+- 159:14: Hymn praises Skanda as render of danavas in battle; violence caveat added.
+- 159:18: Skanda promises to slay the gods' enemies; violence caveat added.
+- 159:21: Gods ask Skanda to slay Taraka; violence caveat added.
+- 159:23: March to slay Taraka; violence caveat added.
+- 159:25: Read 'घटशक्त्या' as 'घट शक्त्या' (exert yourself with your might).
+- 159:31: Omen list.
+- 159:33: Corrected slip 'तदचिन्त्वैव' to 'तदचिन्त्यैव'; sentence runs to 159:37.
+- 159:37: Sentence begun at 159:33 ends here.
+- 159:40: Hymn to Kumara (prose metre); 'destroyer of daityas' imagery, violence caveat added.
+- 159:41: Hymn to Kumara; 'forest fire to the daitya race' imagery, violence caveat added.
+- 159:42: Prose hymn with some run-together or uncertain compounds.
+- 159:43: End of chapter 159 (no colophon in data); seven-day-old-child boon is the one this Purana gives at 148:23 (शिशोर्वै सप्तवासरात्); violence caveat added.
+- 160:1: Verse opens with the chapter heading label 'मत्स्य-पुराण १६०'.
+- 160:9: Battle with Taraka begins; violence caveat added.
+- 160:10: Battle; violence caveat added.
+- 160:11: Battle; violence caveat added.
+- 160:12: Battle; violence caveat added.
+- 160:13: Battle; violence caveat added; who is 'कुपित' (Taraka or Kumara) is unclear in the Sanskrit and the entry says so.
+- 160:14: Battle; violence caveat added.
+- 160:15: Battle; violence caveat added.
+- 160:16: Battle; violence caveat added.
+- 160:17: Battle; violence caveat added.
+- 160:18: Battle; violence caveat added.
+- 160:19: Battle; violence caveat added.
+- 160:20: Battle; violence caveat added.
+- 160:21: Battle; injury to Kumara's peacock; violence caveat added.
+- 160:22: Battle; violence caveat added.
+- 160:23: Battle; violence caveat added.
+- 160:24: Battle; Kumara's challenge before the final blow; violence caveat added.
+- 160:25: Slaying of Taraka; violence caveat added.
+- 160:26: Death of Taraka; violence caveat added.
+- 160:27: Violence: slaying of Taraka; caveat added.
+- 160:30: Phala-shruti for the Skanda story; presented as the tradition's faith.
+- 160:31: Phala-shruti (long life, wealth, fearlessness); presented as the tradition's faith.
+- 160:32: Phala-shruti (freedom from sin, wealth); presented as the tradition's faith.
+- 160:33: Phala-shruti (all desires, sayujya); end of the Skanda story.
+- 161:1: Chapter heading 'मत्स्य-पुराण १६१' is merged into the verse text; the speakers (rishis to Suta) are inferred from the vocative in the next verse.
+- 161:13: Boon conditions; the explanation refers to the well-known slaying by Narasimha at twilight; caveat added.
+- 161:19: Violence: the gods ask for the asura's slaying; caveat added.
+- 161:22: Violence: foretelling of the asura's slaying by Vishnu; caveat added.
+- 161:25: Oppression of sages by the asura; described without caveat since no slaying is narrated.
+- 161:26: Violence: conquest of the three worlds; caveat added.
+- 161:30: Violence: the gods pray for the asura's slaying; caveat added.
+- 161:33: Violence: Vishnu vows to slay the asura; caveat added.
+- 161:34: Violence: Vishnu resolves on the asura's slaying; caveat added.
+- 161:37: The gesture 'पाणिं संस्पृश्य पाणिना' (touching hand with hand) is unclear and left literal.
+- 161:39: The measure 'पञ्चयोजनविस्तृताम्' after a width of 100 yojanas is unclear; it is read as probably the height.
+- 161:45: Text reads 'cakshapa', probably a slip for 'cakshaya' (imperishable); explained in that sense.
+- 161:63: Text reads 'kundalaktah', probably a slip for 'kundalatah'; explained in that sense.
+- 161:70: Describes the asura king surrounded by thousands of women; kept brief and neutral.
+- 161:78: List places Virochana and Bali (Prahlada's son and grandson) in Hiranyakashipu's court; noted as a Puranic list, not chronology.
+- 161:81: Names Dashagriva and Vali also known from the Ramayana; explanation does not identify them with those figures.
+- 162:1: Chapter heading 'मत्स्य-पुराण १६२' is merged into the verse text.
+- 162:5: 'samshativa' read as 'shamsativa' (seems to say); a digitisation slip.
+- 162:15: Violence: order to seize or kill Narasimha; caveat added.
+- 162:16: Violence: the danavas surround Narasimha; caveat added. 'danavagana' read as 'danavaganah'.
+- 162:17: Violence: Narasimha shatters the hall; caveat added.
+- 162:18: Violence: Hiranyakashipu attacks Narasimha; caveat added.
+- 162:19: Weapons list; 'dandamantram' unclear (perhaps danda-astra). Violence caveat added.
+- 162:20: Weapons list; violence caveat added.
+- 162:21: Weapons list; violence caveat added.
+- 162:22: Weapons list; 'kainkara' uncertain. Violence caveat added.
+- 162:23: Weapons list; violence caveat added.
+- 162:24: Weapons list; violence caveat added.
+- 162:25: Weapons list; violence caveat added.
+- 162:26: Weapons list; violence caveat added.
+- 162:27: Weapons list; 'shoshada' possibly a variant of 'shoshana'. Violence caveat added.
+- 162:28: Violence: weapons hurled at Narasimha; caveat added.
+- 162:29: Violence: Hiranyakashipu's weapons cover Narasimha; caveat added.
+- 162:30: Violence: the asura army attacks; caveat added.
+- 162:31: Violence: list of weapons used by the asura army; caveat added.
+- 162:32: Violence: weapons of the asura army; caveat added.
+- 162:33: Violence: the asuras surround Narasimha with nooses; caveat added.
+- 162:34: Description of the asura warriors' ornaments; no violence in this verse itself.
+- 162:35: Description of the asura warriors' ornaments; no violence in this verse itself.
+- 162:36: Violence: Narasimha under a storm of weapons; caveat added.
+- 162:37: Violence: Narasimha unmoved by the assault; caveat added.
+- 162:38: Violence: the asuras flee in terror; caveat added.
+- 163:1: Chapter heading 'मत्स्य-पुराण १६३' is merged into the verse text; list of the asuras' animal faces in battle; caveat added.
+- 163:2: Description of the asuras' faces; 'ardhachandrardhavaktrah' unclear in sense.
+- 163:3: Description of the asuras' faces in battle.
