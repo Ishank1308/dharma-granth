@@ -7,7 +7,7 @@ import { MANTRA_PHOTOS } from '@/lib/page-photos';
 import { PageCover } from '@/app/components/PagePhoto';
 import { clipDescription, pickTitle } from '@/lib/meta-text';
 import { Breadcrumbs } from '@/app/components/Breadcrumbs';
-import { Copy, MessageCircle, ArrowLeft, ArrowRight, BookOpen, Sparkles, Check, ExternalLink } from 'lucide-react';
+import { Copy, MessageCircle, ArrowLeft, ArrowRight, BookOpen, Sparkles, Check, ExternalLink, ChevronDown } from 'lucide-react';
 import { MantraDetailClient } from './MantraDetailClient';
 import { NavagrahaMandalam } from '../NavagrahaMandalam';
 import '@/app/styles/long-read.css';
@@ -188,16 +188,17 @@ export default async function MantraDetailPage({ params }: PageProps) {
         {/* Shloka Card with Interactive Toolbar */}
         <MantraDetailClient mantra={mantra} pageUrl={pageUrl} />
 
-        {/* Padaccheda & Word-by-word meaning table */}
-        <section aria-labelledby="word-meanings-heading" className="fade-up-on-view my-10">
-          <div className="flex items-center gap-2 mb-4">
-            <BookOpen className="w-5 h-5 text-saffron-600" />
-            <h2 id="word-meanings-heading" className="font-serif text-xl sm:text-2xl font-bold">
+        {/* Padaccheda & Word-by-word meaning table: folded until a reader opens it. */}
+        <details aria-labelledby="word-meanings-heading" className="fold-ease group fade-up-on-view my-10" data-testid="mantra-padaccheda">
+          <summary className="focus-ring flex min-h-[52px] cursor-pointer list-none items-center gap-2 rounded-2xl border border-dharma-border bg-dharma-card px-4 py-3 [&::-webkit-details-marker]:hidden">
+            <BookOpen className="w-5 h-5 shrink-0 text-saffron-600" aria-hidden="true" />
+            <h2 id="word-meanings-heading" className="min-w-0 flex-1 font-serif text-xl sm:text-2xl font-bold">
               <span data-bi="en">Word-by-Word Meaning</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">पदच्छेद, अन्वय एवं शब्दार्थ</span><span data-bi="sep">)</span>
             </h2>
-          </div>
+            <ChevronDown className="h-5 w-5 shrink-0 text-dharma-muted transition-transform group-open:rotate-180" aria-hidden="true" />
+          </summary>
 
-          <div className="long-read-table rounded-2xl border border-dharma-border shadow-xs" tabIndex={0} role="region" aria-label="Word-by-word meaning table">
+          <div className="long-read-table mt-3 rounded-2xl border border-dharma-border shadow-xs" tabIndex={0} role="region" aria-label="Word-by-word meaning table">
             <table className="w-full text-left text-sm">
               <thead className="border-b border-dharma-border bg-dharma-card/80 text-xs font-bold uppercase tracking-wider text-dharma-muted">
                 <tr>
@@ -227,7 +228,7 @@ export default async function MantraDetailPage({ params }: PageProps) {
               </tbody>
             </table>
           </div>
-        </section>
+        </details>
 
         {/* Dedicated Navagraha Mandalam breakdown for Navagraha Stotram */}
         {mantra.slug === 'navagraha-stotram' && <NavagrahaMandalam />}
