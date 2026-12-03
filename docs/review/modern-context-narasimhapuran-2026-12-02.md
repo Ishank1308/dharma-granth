@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 1,672 of 3,337 notes written (5:1 to 45:5; 11 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 1,824 of 3,337 notes written (5:1 to 47:68; 12 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -775,6 +775,81 @@ Caveat constants: HN, PK, RK, SR and PH are used as the writer reported. I judge
 - **44:39 (088):** "India's largest tiger reserve" now reads "counted among the country's largest tiger reserves", which I am sure of.
 - **44:42 (088):** the Travancore Temple Entry Proclamation was already published (`viduraniti 7:46`). My first replacement, the South African Truth and Reconciliation Commission with Tutu, was also already published (`dsml06 4:19`). The note now uses the Probation of Offenders Act 1958, with PH kept and VN dropped. VN no longer fits, because the verse is about wrongdoers and not about caste.
 - **45:5 (088):** the Khajuraho Vamana temple was a forced fit, because the verse is about God standing before Aditi and answering. I replaced it with Akbar's jharokha darshan from the Ain-i-Akbari: an answer given face to face, not by announcement from afar.
+
+### 45:6 to 45:43 (files nmml089 to nmml090)
+
+- **45:9:** The writer's claim that the journey begins "with the guru-mother's permission" was not backed by Atharvaveda 11.5.3. I replaced it with "and going to the guru's house is the start of a new journey".
+- **45:10:** "महत्ता आकार से नहीं… नापी जाती है" was wrong. The Mercalli scale measures intensity, not magnitude. It now reads "नाप स्रोत के आकार से नहीं, पड़े प्रभाव से होता है".
+- **45:22:** Two fixes. "संकेत थीं" is now "संकेत थे", since the noun is masculine. The line saying the arrival was certain, so the signal was fixed, was inaccurate framing. The route was unknown, so the signal was agreed in advance.
+- **45:30:** "बड़ी बुद्धि मानी गई" was an unsupported claim. It now says the episode is an example of recognising the limit of one's need.
+- **45:31:** The Aeneid book 1 passage names no local king. It now says "तट पर स्थानीय लोगों से भूमि खरीदती हैं".
+- **45:36:** The Kacha story was a forced link. Shukra in the pot and Kacha in his belly share nothing beyond a container, and the writer's note had no turn sentence. I replaced it with Aruni lying in the breach of Dhaumya's field to stop the water (Adi Parva). The shared image is a body that blocks flowing water, and the note sets the disciple's body against the guru's. PK is kept and no unused claim collides.
+- **45:38:** The moso species and the Guinness species attribution were not certain. It now says "बाँस की कुछ विशाल प्रजातियाँ… एक दिन में लगभग 91 सेण्टीमीटर तक", with full height reached "कुछ ही मासों में".
+- **45:41:** The Nanda lamp story could not be confirmed, so I replaced it. The first alternative, the widow's mite, is already claimed at 43:12. The new fact is Matthew 10:42, a cup of cold water given to a little one. It is a small gift of water, which matches the verse's gift of water, and its PH constant is added in place of PK. The 40 words I cut from the fact were the extra DN constant and some wording. I appended the 45:36 and 45:41 claims to `nm_claims_r12.txt`.
+- **45:43:** "कई धाराओं में" is now "दो शाखाओं में बँटती है", the Arrian wording for the Indus at Patala.
+
+### 45:44 to 46:35 (files nmml091 to nmml092)
+
+- `45:44`: it repeated Cayley's 1799 silver-disc fact from `nmml064`. I dropped the 1799 sentence and kept only the 1853 glider flight.
+- `45:45`: the cortisol awakening response was already published (`brahmasutra` 3:3.2.8). I replaced it with Marcus Aurelius, Meditations 2.1, the morning exercise. PH kept.
+- `46:4`: the wording "दे दिया" overstated the succession. It now says Barrow resigned and Newton was appointed.
+- `46:6`: the Marker progesterone note was a forced fit with a doubtful date. I replaced it with the Odyssey 14.56-58 hospitality passage (Eumaeus and the disguised Odysseus).
+- `46:9`: the Home Insurance Building claim of a "large share of load" on the iron frame was uncertain. I softened it to say the frame had a major role beside the walls.
+- `46:12`: "early 19th century" was imprecise. It now says the 1820s.
+- `46:14`: Sen's 1981 finding was already in `nmml065`. I replaced it with the founding of the Food Corporation of India (Act of 1964, set up 14 January 1965). PK kept.
+- `46:15`: the twilight limits of 6, 12 and 18 degrees were already in `nmml087`. I replaced them with Sackett and others (2010, Psychological Science) on time seeming to fly when an activity is enjoyable.
+- `46:16`: Loewi's dream was already published twice, and Coleridge's Kubla Khan also turned out to be taken. I used Prospero's speech in The Tempest (4.1) on palaces dissolving like a dream, and added PK.
+- `46:17`: the Bristol anecdote was stated as fact. It now opens with "कथा है कि", and "चाय/काढ़ा" is made consistent.
+- `46:18`: Ross's mosquito finding was already published, and "सिद्ध हुआ" overclaimed. I replaced it with Lavoisier and phlogiston, with PK.
+- `46:19`: the Martha passenger pigeon was already published. I replaced it with the last great auk pair at Eldey, 3 June 1844, with PK.
+- `46:23`: the Asch note was a weak fit, since the verse is about flattery. I replaced it with Machiavelli's The Prince, ch. 23, on flatterers, and rewrote the `today`, the three practices and the question to match. I left out years because The Prince is already used twice.
+- `46:26`: the B12 note had no turning sentence. I added a short one, since the cow's milk is the plant-eater's source of B12, and kept the advice line.
+- `46:29`: Sato's 1990 paper was said to describe patients after severe emotional shock, which I could not vouch for. The note now says the emotional-trigger link and the "broken heart" name came later.
+- `46:30`: the writer had "लियोनार्ड" Seltzer, but the author is Leslie Seltzer. I corrected the name.
+- `46:31`: I added a short turning sentence and trimmed length.
+- `46:32`: the Newton third-law note was a weak fit and brushed against the earlier Newton note. I replaced it with the South African Truth and Reconciliation Commission (Act of 1995, chaired by Tutu). HN kept.
+- `46:34`: Darwin's 1872 note on bristling hair was already published. I replaced it with Takamine's 1901 isolation of adrenaline. HN kept.
+- `46:35`: "Turin" and "siege" were uncertain. It now says the "Italian campaign" of the 16th century.
+
+### 46:36 to 47:30 (files nmml093 to nmml094)
+
+- **47:10:** The Mahasthan inscription already appears at samaveda 4:1154. I replaced it with von Frisch's 1938 finding that fright spreads through a minnow shoal, with RK added.
+- **47:13:** The galaxy-and-milk etymology was already published at samaveda 1:76. I replaced it with the Jain tradition that the infant Tirthankara's bathing water is brought from the Kshirasagara, set beside the gods reaching the Kshirasagara in the verse.
+- **47:25:** Ashoka's Rock Edict VI on reporters (`प्रतिवेदक`) was already used at nmml010 8:2. I replaced it with Nestor feeding his guests before asking who they are (Odyssey, book 3), with no line number given.
+- **47:27:** I replaced the Kamandaka Nitisara opening because I could not vouch for the wording "नीति रूपी वज्र" (the original has `अभिचार`), and the link was weak. The new fact is Athenian ostracism: a name written on a potsherd, ten years' exile, property kept, thousands of ostraka found.
+- **46:37:** The link now says he cut the forest of arms and then the head, as the verse does, instead of "आगे बढ़े".
+- **46:42:** The Bhaktamara has 48 verses in the Digambara text and 44 in the Svetambara. I now say "दिगम्बर पाठ".
+- **47:1:** The murals run along the gallery around the whole Wat Phra Kaew compound, not just around the Emerald Buddha image. I corrected that.
+- **47:8:** I changed "नगर" to "लंका" and "जहाज" to "पोत". The sentence now attributes the trade-hub description to Cosmas, not to history in general.
+- **47:14:** I removed the tank detail, since I could not vouch for it. Only the flower garden remains, framed as tradition.
+- **47:21:** I replaced a final sentence that claimed the building names showed calm and learning together, because the names do not say that.
+- **47:24:** "मार्गशीर्ष" became "धनुर्मास", which avoids the Tamil/North Indian calendar mismatch.
+- **47:26:** Arthashastra 1.15 speaks of consulting the council, not of petitions. I changed the claim to "सामूहिक परामर्श".
+- **47:28:** I removed the speculative claim about why sacrificial purity was stressed. The line "यज्ञो वै विष्णुः" stays as a plain textual statement.
+- **47:29:** I added HN, because the verse asks Vishnu to slay Ravana. I also shortened the fact to stay within the word limit.
+
+### 47:31 to 47:68 (files nmml095 to nmml096)
+
+nmml095
+- **47:31:** The sunspot fact had only a name link to the verse (the Sun and the solar dynasty). I replaced it with "Son of Ra", a pharaonic title said to begin with Djedefre of Egypt's Fourth Dynasty (about 2560 BCE). Constant `SR` kept.
+- **47:33:** The meteorite link was forced. I replaced it with Halley's 1716 proposal and the coordinated 1761 and 1769 Venus-transit expeditions, including Cook at Tahiti. I also reworded the link. `PK` kept.
+- **47:37:** "उसी से अन्य प्रकार निकले" was imprecise. It now says the indica type arose by crossing with local wild rice.
+- **47:40:** I added `RK`, because the note sets the armadillo beside the idea of one source taking four forms.
+- **47:44:** The Lumière link did not match the verse (Bharata studying the Veda and weapon-science). I replaced it with the 1615 Tokugawa Buke Shohatto, whose first article calls for literature and martial arts together. I rewrote the link, `today` and the practices to match.
+- **47:47:** "अन्त में होंगी" was too strong, so it now reads "जिसमें होंगी भी आती है".
+
+nmml096
+- **47:52:** I changed "टिटहरी की एक प्रजाति" to "टिटहरी के कुल का पक्षी". I also fixed a gender error: "अपनी सन्तान".
+- **47:53:** The cell is now named as a cytotoxic T cell.
+- **47:54:** d'Hérelle now "described" the bacteriophages (विषाणु), where the draft said he found "सूक्ष्म जीव".
+- **47:57:** I softened the claim that the calf's death "breaks" the mother to "her behaviour changes".
+- **47:58:** The elephant-matriarch link was loose. I replaced it with Maximilian Kolbe volunteering at Auschwitz in July 1941 in place of a father of children, which matches Dasharatha offering himself in place of his sons. I rewrote `today` and the practices, and added `HN`.
+- **47:60:** I trimmed a few words for length. `HN` kept.
+- **47:61:** The link said the sage "will protect" the princes. The verse says he will return them as a deposit (धरोहर), so I corrected it.
+- **47:62:** I removed the claim that a predator retreats "from fear, not discernment". It now says the predator learns to read the warning, and ties that to Dasharatha's fear of the curse. I also changed भेक to मेढक.
+- **47:63:** The Tipeshwar tiger detail was only medium-certain (I could not vouch for the tiger's sex or the 2019 and 1,000 km figures), so I dropped it. The note now uses the general facts that cubs stay 18 to 24 months and that males disperse farther than females.
+- **47:64:** The crane-migration fact did not speak to a father following behind his departing sons. I replaced it with Shakuntala's farewell in Kalidasa's Abhijnanashakuntalam, Act 4, where the disciple says a loved one should be escorted only to the water's edge.
+- **47:68:** I replaced "194 saved" with "about two hundred, by popular accounts", and "आघात" with "घायल".
 
 ## Facts to spot-check
 
@@ -2208,3 +2283,146 @@ Nothing is left unclean. I did not re-read `nm_claims_r11.txt` for conflicts wit
 - 45:2: the Arthashastra's three kinds of conqueror, with the asuravijayi's takings simplified.
 - 45:4: Gandhi's fast, 17 Sept to 8 Oct 1924, at Mohammad Ali's house in Delhi.
 - 45:5: Akbar's daily jharokha darshan as described in the Ain-i-Akbari, including that people could bring their matters to him there.
+
+### 45:6 to 45:43
+
+- 45:6: Rigveda 1.89.10, "Aditi is sky, atmosphere, mother, father, son".
+- 45:7: Garbha Upanishad, stages by night, week, fortnight and month.
+- 45:8: Manusmriti 2.29, jatakarma before the navel cord is cut, with gold, honey and ghee.
+- 45:9: Atharvaveda 11.5.3, the teacher holds the student in his womb for three nights.
+- 45:10: Mercalli scale, 1902.
+- 45:11: Torah scribe rule, a single wrong letter invalidates the scroll.
+- 45:12: 1 Kings 10:1-3.
+- 45:13: Taittiriya Upanishad 1.2, six items.
+- 45:14: The Ruin, Exeter Book, probably about Bath.
+- 45:15: Adbhuta Brahmana as the 5th prapathaka of the Shadvimsha Brahmana.
+- 45:16: earth tides of about 20 to 30 cm.
+- 45:17: Plutarch, Vestal fire relit with sun rays (Numa).
+- 45:18: Shanti Parva, Shri leaves Bali for Indra.
+- 45:19: Vidura Niti, 8 chapters of the Udyoga Parva.
+- 45:20: Aristotle called to Mieza around 343 BCE.
+- 45:21: Shukraniti as a late compilation.
+- 45:22: Paul Revere, 18 April 1775, two lanterns.
+- 45:23: Merchant of Venice, "flesh but no blood".
+- 45:24: Krishna eats at Vidura's house (Udyoga Parva).
+- 45:25: Pari's chariot and the jasmine creeper (a folk tale), with Kapilar's poems.
+- 45:26: Hillel's seven rules, qal va-chomer, and kaimutika nyaya.
+- 45:27: Vessantara Jataka as the last and longest.
+- 45:28: Bhartrihari Nitishataka verse on vani as ornament.
+- 45:29: Ashvalayana Grihyasutra 1.24, madhuparka.
+- 45:30: Draupadi's two boons, with the third refused.
+- 45:31: Dido's oxhide.
+- 45:32: Atharvaveda 9.3, the Shalasukta.
+- 45:33: Rahim's doha on the needle and the sword.
+- 45:34: livery of seisin.
+- 45:35: Mae Thorani.
+- 45:36: Aruni stops the field breach with his body (Adi Parva, Dhaumya).
+- 45:37: Sundara Kanda, the crow and the Brahmastra kusha blade, losing one eye.
+- 45:38: Guinness record, about 91 cm in 24 hours for bamboo.
+- 45:39: Alexander's bematists.
+- 45:40: Washington at Annapolis, 23 December 1783.
+- 45:41: Matthew 10:42.
+- 45:42: 71 chaturyugas, about 306.72 million years, set beside the Carboniferous period.
+- 45:43: Arrian, Pattala, 325 BCE.
+
+### 45:44 to 46:35
+
+- `45:44`: Cayley's 1853 flight across Brompton Dale, described as the first successful engineless flight carrying a person.
+- `45:45`: Meditations 2.1, a paraphrase of the morning exercise, with no direct quotation.
+- `46:2`: first Solvay Conference, 30 October to 3 November 1911, Lorentz presiding.
+- `46:3`: Foote's Pallavaram handaxe, 30 May 1863.
+- `46:4`: Barrow resigned the Lucasian chair in 1669; Newton was 26.
+- `46:5`: Pringle's neutral-hospital proposal at Dettingen, 1743.
+- `46:6`: Odyssey 14.56-58.
+- `46:7`: the Royal Society's 1752 committee for the Philosophical Transactions.
+- `46:8`: Cerdà's 1859 plan, with blocks of about 113 m and chamfered corners.
+- `46:9`: Home Insurance Building, 1885, ten storeys.
+- `46:10`: Lyon veterinary school, 1761.
+- `46:11`: Dirichlet, 1834.
+- `46:12`: Priessnitz at Gräfenberg, 1820s.
+- `46:13`: cotton on a silver vessel at Mohenjo-daro, about 2500 BCE.
+- `46:14`: Food Corporation of India, Act of 1964, founded 14 January 1965.
+- `46:15`: Sackett and others, 2010, Psychological Science. I am sure of the main finding but not of the experimental details, so the note states only the finding.
+- `46:16`: The Tempest, Act 4 scene 1, paraphrased.
+- `46:17`: the tea-tasting experiment, eight cups with one-in-seventy odds. The Bristol anecdote is flagged as a tale.
+- `46:18`: Lavoisier in the 1770s, phlogiston, and naming oxygen.
+- `46:19`: great auk, Eldey, 3 June 1844. The detail that collectors paid for specimens is hedged with "बताया जाता है".
+- `46:20`: Relman and the 1984 NEJM conflict-of-interest policy. I am medium-sure it counts among the early such policies, so the note only says "आरम्भिक".
+- `46:21`: Monge's mirage explanation, 1798.
+- `46:22`: Carlowitz, 1713.
+- `46:23`: The Prince, ch. 23.
+- `46:24`: B-59, 27 October 1962, Arkhipov's dissent.
+- `46:25`: turmeric patent granted 1995 and revoked 1997.
+- `46:26`: vitamin B12 isolated in 1948 by Folkers and by E. Lester Smith.
+- `46:27`: Locard's Lyon laboratory, 1910.
+- `46:28`: Festinger's group study, 21 December 1954, book of 1956.
+- `46:29`: Sato, 1990, takotsubo.
+- `46:30`: Seltzer and others, 2010, girls aged 7 to 12, mother's voice by telephone. I am about 85% sure of the details, and the name is now corrected.
+- `46:31`: Auenbrugger, 1761, seven-year autopsy comparison.
+- `46:32`: South African Truth and Reconciliation Commission, Act of 1995, chaired by Tutu.
+- `46:33`: Navdatoli, 1952-53, Sankalia. The link to Mahishmati is stated as tradition only.
+- `46:34`: Takamine, 1901, adrenaline, described as the first hormone isolated in pure form.
+- `46:35`: Paré's egg-yolk, rose-oil and turpentine salve in an Italian campaign. No year is given.
+
+### 46:36 to 47:30
+
+- **46:36:** The inverted gopura image in the Virupaksha temple's dark mandapa at Hampi, formed through a small aperture.
+- **46:37:** Talikota in January 1565, Rama Raya killed, Hampi plundered for several months.
+- **46:38:** Puri Chandan Yatra lasts 42 days, 21 on the Narendra Sarovar and 21 inside the temple.
+- **46:40:** Parshuram Kund on the Lohit river, with the axe-release tradition and the Makar Sankranti gathering.
+- **46:41:** The verse "bahubhir vasudha bhukta rajabhih sagaradibhih…" at the end of copper-plate grants.
+- **46:42:** The Digambara Bhaktamara has 48 verses; the last one plays on "Manatunga" and Lakshmi.
+- **47:1:** Ramakien murals at Wat Phra Kaew with more than a hundred panels, begun under Rama I.
+- **47:2:** Rajendra I's Tiruvalangadu plates, early 11th century, with a genealogy from mythic ancestors.
+- **47:5:** Arthashastra 2.11 on the examination of gems entering the treasury.
+- **47:7:** The Mahavamsa, around the 5th century CE, with Vijaya meeting the yakkhini Kuveni.
+- **47:8:** Cosmas's "Sielediba", with ships from India, Persia and Ethiopia, and silk, cloves and sandalwood among the goods.
+- **47:12:** The Parkham yaksha, found in 1882, about 2.5 m tall, with a Manibhadra inscription dated to the 2nd or 1st century BCE.
+- **47:13:** Jain janma-abhisheka with Kshirasagara water, given as tradition.
+- **47:15:** The Pandya-period Shiva and Vishnu cave temples in one hill at Tirumayam. The writer was about 85% sure of this, and I could not strengthen it.
+- **47:16:** Samudragupta's Garuda-standard gold coin type and the title "paramabhagavata".
+- **47:17:** Nishkalank Mahadev at Koliyak, about 1.5 km offshore, with five lingas.
+- **47:19:** Sushruta Samhita on ear-piercing, and 15 methods of ear-lobe repair.
+- **47:21:** Tibetan sources name three Nalanda library buildings, with Ratnodadhi nine storeys.
+- **47:22:** Ashoka's Rock Edict V on dhamma-mahamatras in his 13th regnal year.
+- **47:23:** Bhattikavya has 22 cantos and dates to the 7th century.
+- **47:24:** Srirangam's Paramapada Vasal opens on Vaikuntha Ekadashi, within a 21-day festival.
+- **47:25:** Nestor's hospitality in Odyssey book 3, the book only.
+- **47:26:** Arthashastra 1.15 on the majority view in the council.
+- **47:27:** Ostracism: ten-year exile with property kept, thousands of ostraka found.
+- **47:29:** Kecak shaped in the 1930s by Wayan Limbak and Walter Spies.
+- **47:30:** The Pali formula "tam sunatha, sadhukam manasi karotha, bhasissami".
+
+Nothing is left unclean, and no verse is too unclear for an honest note.
+
+### 47:31 to 47:68
+
+- 47:31: Djedefre is credited as the first pharaoh to use "Son of Ra", about 2560 BCE.
+- 47:33: Halley's 1716 proposal, his death in 1742, the 1761 and 1769 transits, and Cook at Tahiti in 1769.
+- 47:34: Olympus is 2,917 m; first ascent 2 Aug 1913 by Boissonnas and Baud-Bovy with Kakalos.
+- 47:35: the last male northern white rhino, Sudan, died 19 Mar 2018 aged about 45, with two females left.
+- 47:36: karrikin isolated from smoke in 2004.
+- 47:37: the 2012 *Nature* rice study (about 9,000 years ago, Pearl River).
+- 47:40: Newman and Patterson, 1910.
+- 47:41: Venetia Burney, aged 11, suggested the name Pluto in 1930.
+- 47:42: Chang and Eng Bunker, 21 children, died in January 1874.
+- 47:43: Montbeillard measured his son from 1759 to 1777.
+- 47:44: the Buke Shohatto of 1615, whose first article pairs letters and arms.
+- 47:45: the Skagerrak and Kattegat meet at Grenen.
+- 47:47: the hongi sits within the pōwhiri.
+- 47:48: the *tsukubai* basin.
+- 47:49: the Laguna dolphin-and-fisher study.
+- 47:50: Middle Island penguins down to a few birds by 2005, Maremma dogs from 2006.
+- 47:54: d'Hérelle named bacteriophage in 1917 at the Pasteur Institute.
+- 47:55: Saltstraumen figures (about 400 million m³ per tide, 20 knots).
+- 47:56: California condor down to 22 in 1982, last wild bird taken 1987, first release 1992.
+- 47:57: Tahlequah, 17 days and about 1,600 km, July 2018.
+- 47:58: Kolbe volunteered in late July 1941 and died in August 1941.
+- 47:59: Deinococcus found by Anderson in 1956 in Oregon.
+- 47:60: the Great Lakes sea lamprey (commission 1955, lampricide 1958, about 90 percent fewer).
+- 47:61: Quecreek, July 2002, nine miners, about 77 hours.
+- 47:62: Poulton coined "aposematic" in 1890.
+- 47:64: Shakuntalam Act 4, Sharngarava's line about escorting a loved one to the water's edge, paraphrased.
+- 47:65: Arabian oryx extinct in the wild in 1972, reintroduced in 1982.
+- 47:67: Hayabusa2 launched 2014; about 5 g from Ryugu; capsule landed Dec 2020 at Woomera.
+- 47:68: Cher Ami, October 1918; the distance and the saved count are popular accounts, so I hedged them.
