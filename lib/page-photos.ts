@@ -77,6 +77,7 @@ export const FESTIVAL_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   'shani-jayanti': 'yogi', // Pippalada under the peepal
   'narak-chaturdashi': 'lamp', // the first row of lamps
   'somvati-amavasya': 'forest', // the peepal
+  baisakhi: 'dawn', // the sun entering Mesha
 };
 
 export const CHARACTER_PHOTOS: Readonly<Record<string, CoverPhoto>> = {

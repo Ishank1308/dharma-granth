@@ -70,6 +70,7 @@ const ICONS: Record<string, LucideIcon> = {
   'shani-jayanti': Star, // the slow planet
   'narak-chaturdashi': Droplet, // the oil bath before dawn
   'somvati-amavasya': Leaf, // the peepal leaf
+  baisakhi: Sprout, // the wheat harvest
 };
 
 export function FestivalIcon({ id, className }: { id: string; className?: string }) {
