@@ -149,7 +149,6 @@ for (const [label, loc] of [
   ['scripture page', `${ORIGIN}/scripture/bhagavadgita/`],
   ['chapter page', `${ORIGIN}/scripture/bhagavadgita/chapter/2/`],
   ['verse page', `${ORIGIN}/scripture/bhagavadgita/chapter/2/verse/47/`],
-  ['sources page', `${ORIGIN}/sources/`],
   ['topics hub', `${ORIGIN}/wisdom-for-life/`],
   ['privacy page', `${ORIGIN}/privacy/`],
   ['terms page', `${ORIGIN}/terms/`],

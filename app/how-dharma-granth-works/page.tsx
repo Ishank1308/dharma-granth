@@ -157,12 +157,9 @@ export default function HowDharmaGranthWorksPage() {
 
         <div className="mt-12 flex flex-wrap items-center justify-between gap-4 rounded-card border border-separator bg-surface-raised p-5 sm:p-6">
           <p className="text-subhead text-dharma-muted">
-            For full archival detail, machine-assistance disclosures, and review policy:
+            Ready to read?
           </p>
           <div className="flex flex-wrap gap-3">
-            <Link href="/methodology/" data-vt="open" className="focus-ring inline-flex min-h-tap items-center rounded-pill border border-separator-strong px-4 text-subhead font-semibold text-dharma-text hover:border-dharma-saffron/50">
-              Methodology
-            </Link>
             <Link href="/scriptures/" data-vt="open" className="apple-pill">
               <span>Explore Scriptures</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

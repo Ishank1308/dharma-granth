@@ -407,9 +407,6 @@
   "app/practice/gita-sankalpa/GitaSankalpaClient.tsx": {
     "text size": 5
   },
-  "app/practice/journal/JournalClient.tsx": {
-    "text size": 5
-  },
   "app/rituals/upakarma/UpakarmaClient.tsx": {
     "text size": 6
   },
@@ -423,9 +420,6 @@
     "text size": 1
   },
   "app/scriptures/page.tsx": {
-    "text size": 2
-  },
-  "app/sources/page.tsx": {
     "text size": 2
   },
   "app/timelines/page.tsx": {

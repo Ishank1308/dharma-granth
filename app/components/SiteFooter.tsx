@@ -48,8 +48,6 @@ const COLUMNS: Array<{ en: string; hi: string; links: FooterLink[] }> = [
     en: 'About',
     hi: 'परिचय',
     links: [
-      { href: '/sources/', en: 'Sources and editions', hi: 'स्रोत' },
-      { href: '/methodology/', en: 'How this site is made', hi: 'पद्धति' },
       { href: '/about/funding/', en: 'How it is funded', hi: 'व्यय' },
       { href: '/contribute/', en: 'Contribute', hi: 'सहयोग' },
     ],

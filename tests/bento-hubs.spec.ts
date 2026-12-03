@@ -43,7 +43,7 @@ test('Learn opens with the next step as the large tile, beside the three ways to
   // A first visit: the way in is the starting-point questions.
   await expect(lead(page).getByRole('link', { name: /Find your starting point/ })).toHaveAttribute('href', '/learn/start/');
   await expect(page.locator('[data-learn-lead]')).toHaveAttribute('data-learn-lead', 'start');
-  for (const href of ['/learn/journeys/', '/wisdom-pathways/', '/learn/plans/', '/learn/faq/', '/sources/']) {
+  for (const href of ['/learn/journeys/', '/wisdom-pathways/', '/learn/plans/', '/learn/faq/']) {
     await expect(page.locator(`section[aria-labelledby="learn-start-heading"] a[href="${href}"]`)).toHaveCount(1);
   }
 });
@@ -83,15 +83,15 @@ test('Sadhana opens with today, and each row jumps to its practice', async ({ pa
   const today = lead(page);
   await expect(today.getByRole('heading', { name: /Today.s sadhana/ })).toBeVisible();
   const rows = today.locator('.bento-rows a');
-  await expect(rows).toHaveCount(4);
-  for (const id of ['japa', 'meditation', 'pranayama', 'reflection']) {
+  await expect(rows).toHaveCount(3);
+  for (const id of ['japa', 'meditation', 'pranayama']) {
     await expect(today.locator(`a[href="#practice-${id}"]`)).toHaveCount(1);
     await expect(page.locator(`#practice-${id}`)).toHaveCount(1);
   }
   await expect(today.locator('[data-practice-state="japa"]')).toHaveText(/Not yet/);
 
   // The reader's own spaces are still here, and rows are finger-sized.
-  for (const href of ['/practice/gita-sankalpa/', '/practice/bookmarks/', '/practice/journal/']) {
+  for (const href of ['/practice/gita-sankalpa/', '/practice/bookmarks/']) {
     await expect(page.locator(`nav[aria-label="Today and your practice spaces"] a[href="${href}"]`)).toHaveCount(1);
   }
   const heights = await rows.evaluateAll((els) => els.map((el) => el.getBoundingClientRect().height));
@@ -119,7 +119,7 @@ test('Sadhana shows what was already done today, and the tile keeps its height',
     if (seeded) {
       await expect(today.locator('[data-practice-state="japa"]')).toHaveText(/2 malas/);
       await expect(today.locator('[data-practice-state="meditation"]')).toHaveText(/15 min/);
-      await expect(today.locator('[data-practice-state="reflection"]')).toHaveText(/Not yet/);
+      await expect(today.locator('[data-practice-state="pranayama"]')).toHaveText(/Not yet/);
       await expect(today.locator('.bento-mark[data-done="true"]')).toHaveCount(2);
       await expect(today).toContainText('Well begun');
       await expect(page.locator('[data-saved-count]')).toHaveText('2 saved');
@@ -136,7 +136,7 @@ test('Sadhana lists only the practices the reader keeps active', async ({ page }
   await page.addInitScript(() =>
     localStorage.setItem(
       'dharma.practice.tools',
-      JSON.stringify({ japa: true, meditation: false, pranayama: false, reflection: true, reading: false, verse: false }),
+      JSON.stringify({ japa: true, meditation: false, pranayama: true, reading: false, verse: false }),
     ),
   );
   await page.setViewportSize(PHONE);
@@ -209,7 +209,7 @@ test.describe('without script', () => {
     await page.goto('/learn/');
     await expect(page.locator('[data-learn-lead="start"] a[href="/learn/start/"]')).toHaveCount(1);
     await page.goto('/practice/');
-    await expect(lead(page).locator('.bento-rows a')).toHaveCount(4);
+    await expect(lead(page).locator('.bento-rows a')).toHaveCount(3);
 
     test.info().annotations.push({ type: 'festival lead height without script', description: String(staticHeight) });
   });

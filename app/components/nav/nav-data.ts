@@ -93,7 +93,6 @@ export const discoveryGroups: DiscoveryGroup[] = [
       { label: 'पात्र', labelEn: 'Characters', href: '/characters/', icon: Users },
       { label: 'स्थान व तीर्थ', labelEn: 'Sacred places', href: '/locations/', icon: MapPin },
       { label: 'कालखंड', labelEn: 'Timelines', href: '/timelines/', icon: History },
-      { label: 'स्रोत पारदर्शिता', labelEn: 'Sources', href: '/sources/', icon: BookOpen },
     ],
   },
   {
@@ -114,7 +113,6 @@ export const desktopDiscoveryItems = discoveryGroups.flatMap((group) => group.it
 export const desktopPersonalItems = [
   { label: 'दैनिक साधना', labelEn: 'Daily practice', href: '/practice/' },
   { label: 'सुरक्षित श्लोक', labelEn: 'Saved verses', href: '/practice/bookmarks/' },
-  { label: 'स्वाध्याय डायरी', labelEn: 'Journal', href: '/practice/journal/' },
   { label: 'कथा-दर्शन', labelEn: 'Stories', href: '/story/' },
   { label: 'संग्रह', labelEn: 'Collections', href: '/collections/' },
 ];
