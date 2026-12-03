@@ -37,6 +37,7 @@ import { FolioMotion } from '@/app/components/motion/FolioMotion';
 import { chapterPainting } from '@/lib/chapter-paintings';
 import { jsonLdGraph } from '@/lib/jsonld-graph';
 import { SourcesAndInterpretation } from '@/app/components/SourcesAndInterpretation';
+import { ReaderSideRails } from '@/app/components/reader/ReaderSideRails';
 import { chapterPartHref, chapterParts, INLINE_CHAPTER_MAX_BYTES, type ChapterPart } from '@/lib/chapter-parts';
 import { CONNECTIONS, type Connection } from '@/data/study-content';
 import { getLiteraryVerseMeta, type LiteraryVerseMeta } from '@/lib/literary-commentary';
@@ -307,6 +308,10 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
   const pendingSummary = (chapterSummary?.summaryHi || (seeded ? chapter.summary : undefined) || '').trim() || undefined;
   const pageWithMeaning = pageVerses.filter((_, i) => pageHasMeaning[i]).slice(0, 6).map((v) => String(v.number));
   const hasChapterContext = Boolean(chapterSummary || getChapterOrientation(meta.id, chapter.id));
+  // The wide-screen side rails: key verses that are on this page (a later part has its own).
+  const sideVerseNumbers = new Set(pageVerses.map((v) => String(v.number)));
+  const sideKeyVerses = (getChapterOrientation(meta.id, chapter.id)?.importantVerses ?? chapterSummary?.keyVerses ?? [])
+    .filter((k) => sideVerseNumbers.has(String(k.verse)));
 
   // Only send the current chapter part's existing, approved editorial links
   // to the reader. No recommendations are inferred or generated here.
@@ -477,6 +482,20 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
       </header>
 
       <div className="relative mx-auto w-full max-w-3xl px-4 pb-[calc(11rem+env(safe-area-inset-bottom))] sm:px-6 lg:pb-32">
+        <ReaderSideRails
+          summaryHi={chapterSummary?.summaryHi || pendingSummary}
+          summaryHref={summaryCollection ? `/scripture/${meta.id}/summary/` : undefined}
+          keyVerses={sideKeyVerses}
+          nextHref={stepNextHref}
+          nextLabel={nextPartHref ? 'अगला भाग · Next part' : nextLabel ?? (nextChapterId !== undefined ? `${summaryCollection?.unitHi ?? 'अध्याय'} ${nextChapterId}` : undefined)}
+          unitHi={summaryCollection?.unitHi}
+          book={{
+            nameHi: meta.titleSanskrit || meta.title,
+            href: `/scripture/${meta.id}/`,
+            position: Math.max(1, availableChapterIds.indexOf(chapterId) + 1),
+            total: Math.max(1, availableChapterIds.length),
+          }}
+        />
         <div className="relative">
         {(!part || part.part === 1) && hasChapterContext && (
           <details className="apple-card group mb-3 overflow-hidden sm:mb-5 rounded-card border border-separator/80 bg-surface-raised/80 shadow-xs">
