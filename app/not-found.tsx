@@ -1,5 +1,6 @@
 import { BookOpen, Home, Search } from 'lucide-react';
 import type { Metadata } from 'next';
+import { PartNotFoundRedirect } from '@/app/components/PartNotFoundRedirect';
 
 export const metadata: Metadata = {
   title: 'Page Not Found',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <main className="min-h-screen bg-dharma-bg flex items-center justify-center px-6 py-24">
+      <PartNotFoundRedirect />
       <div className="max-w-2xl w-full text-center">
         <div
           lang="sa"

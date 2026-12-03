@@ -1,3 +1,5 @@
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { readSeededChapter } from '@/lib/read-seeded-chapters';
 
 /**
@@ -12,6 +14,15 @@ import { readSeededChapter } from '@/lib/read-seeded-chapters';
  * Parts follow the chapter's own sections (the "12" in verse 12.45), adding
  * whole sections until a part holds about PART_MAX_BYTES of verse data; a
  * section larger than that on its own is split by verse count.
+ *
+ * Once a chapter is split, its split points are frozen in
+ * data/chapter-part-starts.json (the first verse of each part). The published
+ * verse data changes size whenever the clean-up rules in
+ * scripts/shard-scriptures-full.ts change, and recomputing the split each
+ * build moved verses between parts and dropped part URLs that search engines
+ * had indexed (Shiva Purana 11 went from 47 parts to 16). With the starts
+ * frozen, /part/7/ always begins at the same verse. `npm run freeze:parts`
+ * adds newly split chapters to the file and never changes existing entries.
  */
 
 /**
@@ -49,6 +60,60 @@ type Verse = { number: number | string };
 
 const cache = new Map<string, ChapterPart[] | null>();
 
+const FROZEN_STARTS_FILE = resolve(process.cwd(), 'data/chapter-part-starts.json');
+let frozenStarts: Record<string, string[]> | null = null;
+
+/** Frozen first-verse numbers per split chapter, keyed "scripture/chapter". */
+export function frozenPartStarts(): Record<string, string[]> {
+  if (!frozenStarts) {
+    frozenStarts = existsSync(FROZEN_STARTS_FILE)
+      ? (JSON.parse(readFileSync(FROZEN_STARTS_FILE, 'utf8')) as Record<string, string[]>)
+      : {};
+  }
+  return frozenStarts;
+}
+
+/** "12.45" → [12, 45]; orders verse numbers the way ChapterPartRedirect does. */
+function verseKey(n: number | string): number[] {
+  return String(n).split(/[.-]/).map((x) => Number.parseInt(x, 10) || 0);
+}
+function compareVerse(a: number | string, b: number | string): number {
+  const x = verseKey(a);
+  const y = verseKey(b);
+  for (let i = 0; i < Math.max(x.length, y.length); i++) {
+    const d = (x[i] ?? -1) - (y[i] ?? -1);
+    if (d !== 0) return d;
+  }
+  return 0;
+}
+
+/**
+ * Index ranges for a frozen split. Each start is the verse with that number, or, if that verse was
+ * removed, the next verse after it. A part left with no verses fails the build rather than silently
+ * renumbering the parts after it.
+ */
+function frozenRanges(key: string, verses: Verse[], starts: string[]): Array<{ start: number; end: number }> {
+  const indices = [0];
+  for (const first of starts.slice(1)) {
+    const from = indices[indices.length - 1] + 1;
+    let at = verses.findIndex((v, i) => i >= from && String(v.number) === first);
+    if (at < 0) at = verses.findIndex((v, i) => i >= from && compareVerse(v.number, first) >= 0);
+    if (at < 0) {
+      throw new Error(
+        `data/chapter-part-starts.json: ${key} has a part starting at verse ${first}, but no verse from there on is left. ` +
+          'Merge that part into the one before it by hand; removing an entry renumbers every later part URL.',
+      );
+    }
+    indices.push(at);
+  }
+  return indices.map((start, i) => ({ start, end: indices[i + 1] ?? verses.length }));
+}
+
+/** The split computed from verse sizes, for chapters not yet in data/chapter-part-starts.json. */
+export function computedChapterParts(scriptureId: string, chapterId: number): ChapterPart[] | null {
+  return splitBySize(scriptureId, chapterId);
+}
+
 function section(number: number | string): string {
   return String(number).split('.')[0];
 }
@@ -57,18 +122,41 @@ function verseBytes(verse: unknown): number {
   return Buffer.byteLength(JSON.stringify(verse));
 }
 
+function toParts(verses: Verse[], ranges: Array<{ start: number; end: number }>): ChapterPart[] {
+  return ranges.map((range, i) => ({
+    part: i + 1,
+    start: range.start,
+    end: range.end,
+    first: String(verses[range.start].number),
+    last: String(verses[range.end - 1].number),
+  }));
+}
+
 /** The chapter's parts, or null when it fits on one page. */
 export function chapterParts(scriptureId: string, chapterId: number): ChapterPart[] | null {
   const cacheKey = `${scriptureId}:${chapterId}`;
   const cached = cache.get(cacheKey);
   if (cached !== undefined) return cached;
 
+  const key = `${scriptureId}/${chapterId}`;
+  const starts = frozenPartStarts()[key];
+  let parts: ChapterPart[] | null;
+  if (starts && starts.length > 1) {
+    const verses = (readSeededChapter(scriptureId, chapterId)?.chapter.verses ?? []) as Verse[];
+    parts = verses.length ? toParts(verses, frozenRanges(key, verses, starts)) : null;
+  } else {
+    parts = splitBySize(scriptureId, chapterId);
+  }
+  cache.set(cacheKey, parts);
+  return parts;
+}
+
+function splitBySize(scriptureId: string, chapterId: number): ChapterPart[] | null {
   const seeded = readSeededChapter(scriptureId, chapterId);
   const verses = (seeded?.chapter.verses ?? []) as Verse[];
   const sizes = verses.map(verseBytes);
   const total = sizes.reduce((sum, n) => sum + n, 0);
   if (verses.length === 0 || (total <= INLINE_CHAPTER_MAX_BYTES && verses.length <= INLINE_CHAPTER_MAX_VERSES)) {
-    cache.set(cacheKey, null);
     return null;
   }
 
@@ -115,15 +203,7 @@ export function chapterParts(scriptureId: string, chapterId: number): ChapterPar
   }
   flush();
 
-  const parts = ranges.map((range, i) => ({
-    part: i + 1,
-    start: range.start,
-    end: range.end,
-    first: String(verses[range.start].number),
-    last: String(verses[range.end - 1].number),
-  }));
-  cache.set(cacheKey, parts);
-  return parts;
+  return toParts(verses, ranges);
 }
 
 export function chapterPartHref(scriptureId: string, chapterId: number, part: number): string {
