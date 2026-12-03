@@ -126,6 +126,10 @@
     .fluid-grid-md.fluid-grid-four {
         grid-template-columns: repeat(4, minmax(0, 1fr));
     }
+    /* Six books make two even rows of three, even where a wide screen fits four (4 + 2). */
+    .fluid-grid-md.fluid-grid-six {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 .fluid-grid-lg {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 23.5rem), 1fr));

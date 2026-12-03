@@ -550,7 +550,7 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
     transition: none !important;
 }
 :root[data-theme-vt]::view-transition-new(root) {
-    animation: theme-reveal 0.75s var(--motion-out) both;
+    animation: theme-reveal 0.5s var(--motion-out) both;
 }
 @keyframes theme-reveal {
     from {
@@ -603,6 +603,9 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
 }
 .saying {
     grid-area: 1 / 1;
+    /* The sayings share one cell as tall as the longest, so a short one sits in its middle
+       rather than at the top with a gap under it. */
+    align-self: center;
     text-align: center;
 }
 .saying-link {
@@ -835,10 +838,11 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
     to { transform: scaleX(1); }
 }
 
-/* Page change: a short shimmer runs across the top, and the new page settles out of a soft blur.
+/* Page change: a short shimmer runs across the top, and the new page fades up into place.
    Chapter to chapter, a leaf turns away on its spine instead. Never on the first load, which is
-   the exported HTML at rest. The fill mode is `backwards`, so the filter is gone once it ends and
-   never becomes a containing block for the page's fixed bars. */
+   the exported HTML at rest. Opacity and a small move only: a blur or scale over the whole page
+   re-rasterises every frame and stuttered on phones. The fill mode is `backwards`, so the
+   transform is gone once it ends and never becomes a containing block for the page's fixed bars. */
 @keyframes page-shimmer-fade {
     0%, 70% { opacity: 1; }
     to { opacity: 0; }
@@ -848,10 +852,10 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
     to { transform: translate3d(400%, 0, 0); }
 }
 @keyframes page-settle {
-    from { opacity: 0; transform: translate3d(0, 14px, 0) scale(0.985); filter: blur(8px); }
+    from { opacity: 0; transform: translate3d(0, 10px, 0); }
 }
 @keyframes page-back-settle {
-    from { opacity: 0; transform: translate3d(0, -10px, 0) scale(0.988); filter: blur(4px); }
+    from { opacity: 0; transform: translate3d(0, -8px, 0); }
 }
 @keyframes fluid-panel-in {
     from { opacity: 0; transform: translate3d(0, 10px, 0) scale(0.992); }
@@ -875,10 +879,10 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
     animation: page-shimmer-run 0.8s cubic-bezier(0.45, 0, 0.2, 1) forwards;
 }
 .page-settle {
-    animation: page-settle var(--duration-deliberate) var(--ease-out) backwards;
+    animation: page-settle var(--duration-base) var(--ease-out) backwards;
 }
 .page-back {
-    animation: page-back-settle var(--duration-base) var(--motion-spring) backwards;
+    animation: page-back-settle var(--duration-base) var(--ease-out) backwards;
 }
 .fluid-panel-swap {
     animation: fluid-panel-in var(--duration-base) var(--motion-spring) backwards;
@@ -989,13 +993,42 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
     contain: layout paint;
 }
 
+/* Each blob is a soft pool of colour: its gradient fades out through a radial mask that is
+   painted once, instead of an 80-95px blur filter. A filter on a layer this size is re-run by the
+   compositor whenever anything near it changes (scrolling, a hover, the wave drifting above it),
+   which held the home page near 12 fps on a phone. The scale makes up the glow a blur spread past
+   the box. */
 .prana-blob {
     position: absolute;
     border-radius: 50%;
-    filter: blur(80px);
     opacity: var(--prana-opacity, 0.22);
+    transform: scale(1.25);
+    -webkit-mask-image: radial-gradient(closest-side, #000 18%, rgba(0, 0, 0, 0.55) 55%, transparent 100%);
+    mask-image: radial-gradient(closest-side, #000 18%, rgba(0, 0, 0, 0.55) 55%, transparent 100%);
+}
+/* The pointer's wake moves every frame, so it is a plain radial gradient: the compositor only
+   slides a finished picture, with no mask or filter to redo. */
+.prana-blob.prana-wake {
+    transform: none;
+    border-radius: 0;
+    -webkit-mask-image: none;
+    mask-image: none;
     will-change: transform;
-    transform-origin: center center;
+    background: radial-gradient(
+        closest-side,
+        color-mix(in srgb, var(--dharma-saffron) 30%, transparent),
+        color-mix(in srgb, #fbbf24 16%, transparent) 50%,
+        transparent 100%
+    );
+}
+:root[data-theme='night'] .prana-blob.prana-wake,
+:root[data-theme='dark'] .prana-blob.prana-wake {
+    background: radial-gradient(
+        closest-side,
+        color-mix(in srgb, #22d3ee 26%, transparent),
+        color-mix(in srgb, #6366f1 16%, transparent) 50%,
+        transparent 100%
+    );
 }
 .prana-blob-1 {
     border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
@@ -1009,19 +1042,16 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
 
 :root[data-theme='sunset'] .prana-blob {
     --prana-opacity: 0.28;
-    filter: blur(90px);
 }
 
 :root[data-theme='night'] .prana-blob,
 :root[data-theme='dark'] .prana-blob {
     --prana-opacity: 0.25;
-    filter: blur(95px);
     mix-blend-mode: screen;
 }
 
 :root[data-theme='paper'] .prana-blob {
     --prana-opacity: 0.18;
-    filter: blur(85px);
 }
 
 @keyframes fluid-morph-1 {
@@ -1078,8 +1108,7 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
     }
 }
 
-/* The three blurred home blobs hold still: an 80-95px blur on a layer that moves is re-blurred
-   on every frame, which is what made the home page stutter while scrolling. */
+/* The home blobs hold still; only the thin wave drifts. */
 @media (prefers-reduced-motion: no-preference) {
     .prana-wave-stream {
         animation: fluid-wave-drift 20s ease-in-out infinite;

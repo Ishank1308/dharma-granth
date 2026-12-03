@@ -10,8 +10,9 @@ import { useEffect, useRef } from 'react';
  * 2. Subtle fluid river wave shimmer (Ganga Stream) across the horizon
  * 3. Interactive fluid wake: a soft luminous node that smoothly tracks pointer movement with lerp inertia
  *
- * Fully hardware-accelerated, theme-reactive, zero layout reflows, and strictly quieted
- * under prefers-reduced-motion, low-power mode, and lite-mode.
+ * No filters: the pools of colour are masked gradients painted once, and the pointer's wake is a
+ * plain radial gradient the compositor slides (app/motion.css). Theme-reactive, zero layout
+ * reflows, and quiet under prefers-reduced-motion, low-power mode, and lite-mode.
  */
 export function HomeDynamicBackground() {
   const pointerBlobRef = useRef<HTMLDivElement>(null);
@@ -58,7 +59,7 @@ export function HomeDynamicBackground() {
       currentY += dy * 0.06;
 
       if (pointerBlobRef.current) {
-        pointerBlobRef.current.style.transform = `translate3d(${currentX - 200}px, ${currentY - 200}px, 0)`;
+        pointerBlobRef.current.style.transform = `translate3d(${currentX - 260}px, ${currentY - 260}px, 0)`;
       }
 
       // If still moving, continue RAF loop
@@ -121,11 +122,10 @@ export function HomeDynamicBackground() {
       {/* Interactive Fluid Wake / स्पर्श तेज (Follows pointer smoothly) */}
       <div
         ref={pointerBlobRef}
-        className="prana-blob pointer-events-none hidden h-[420px] w-[420px] bg-gradient-to-r from-dharma-saffron/32 to-amber-400/26 dark:from-cyan-400/28 dark:to-indigo-500/28 sm:block"
+        className="prana-blob prana-wake pointer-events-none hidden h-[520px] w-[520px] sm:block"
         style={{
           transform: 'translate3d(40vw, 280px, 0)',
-          filter: 'blur(65px)',
-          opacity: 0.34,
+          opacity: 0.45,
         }}
       />
 
