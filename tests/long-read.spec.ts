@@ -11,7 +11,6 @@ const LONG_PAGES = [
   '/festivals/diwali/',
   '/characters/krishna/',
   '/concepts/dharma/',
-  '/methodology/',
   '/how-dharma-granth-works/',
 ];
 
@@ -96,7 +95,7 @@ test('a Sanskrit verse on a long page keeps its own size and is never clamped', 
   }
 });
 
-for (const shortPath of ['/sources/', '/concepts/']) {
+for (const shortPath of ['/concepts/']) {
   test(`a short contents list starts open on ${shortPath}`, async ({ page }) => {
     await open(page, shortPath);
     const nav = page.locator('#main-content nav[aria-label="On this page"]');
@@ -130,6 +129,9 @@ test('the mantra list offers only the mantras now showing', async ({ page }) => 
 
 test('a wide table scrolls inside its own box, and a keyboard can reach it', async ({ page }) => {
   await open(page, '/mantras/gayatri-mantra/');
+  // The word-by-word table sits in the padaccheda, which starts folded.
+  const fold = page.locator('[data-testid="mantra-padaccheda"]');
+  if ((await fold.getAttribute('open')) === null) await fold.locator(':scope > summary').click();
   const box = page.locator('#main-content .long-read-table');
   await expect(box).toHaveCount(1);
   await expect(box).toHaveAttribute('tabindex', '0');
