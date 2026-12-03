@@ -660,7 +660,7 @@ export default function BookmarksAndAnnotationsPage() {
             </p>
             <ul className="mt-4 space-y-2 text-footnote text-label-secondary list-disc list-inside">
               <li><strong>Zero Cloud Sync:</strong> No personal reflections are ever transmitted to any remote database.</li>
-              <li><strong>Zero AI Scraping:</strong> Your notes are never ingested by language models or advertising algorithms.</li>
+              <li><strong>No data mining:</strong> Your notes are never collected, shared or used for advertising.</li>
               <li><strong>Full Data Sovereignty:</strong> Your data remains stored completely on your local device.</li>
               <li><strong>Offline Capable:</strong> Your personal sanctuary works completely offline without internet connectivity.</li>
             </ul>

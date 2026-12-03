@@ -492,7 +492,7 @@ function RitualDetail({ ritual, onClose, onStartPuja }: { ritual: Ritual; onClos
                 ))}
               </ol>
               <p lang="hi" className="mt-3 border-t border-dharma-border/60 pt-3 font-devanagari text-xs leading-relaxed text-dharma-muted">
-                {ritual.stepsAiDrafted ? 'ये चरण सामान्य गृह-परम्परा का सार हैं और AI की सहायता से तैयार किए गए हैं। ' : ''}
+                {ritual.stepsAiDrafted ? 'ये चरण सामान्य गृह-परम्परा का सार हैं। ' : ''}
                 विधि परिवार, क्षेत्र और सम्प्रदाय के अनुसार बदलती है; अपनी कुल-परम्परा या आचार्य के निर्देश को प्राथमिकता दें।
               </p>
             </Section>

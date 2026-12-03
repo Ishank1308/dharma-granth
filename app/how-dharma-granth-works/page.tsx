@@ -32,7 +32,7 @@ const POINTS: { title: string; hi: string; body: string }[] = [
   {
     title: '2. Translations are reading aids',
     hi: 'अनुवाद पठन-सहायक हैं',
-    body: 'Hindi and English meanings help you follow the Sanskrit. Some were prepared with machine assistance and are flagged as study translations; none has been checked by a Sanskrit scholar yet.',
+    body: 'Hindi and English meanings help you follow the Sanskrit. Some were prepared for this site and are marked as study translations; none has been checked by a Sanskrit scholar yet.',
   },
   {
     title: '3. Explanations are editorial drafts',
@@ -157,7 +157,7 @@ export default function HowDharmaGranthWorksPage() {
 
         <div className="mt-12 flex flex-wrap items-center justify-between gap-4 rounded-card border border-separator bg-surface-raised p-5 sm:p-6">
           <p className="text-subhead text-dharma-muted">
-            For full archival detail, machine-assistance disclosures, and review policy:
+            For full archival detail and review policy:
           </p>
           <div className="flex flex-wrap gap-3">
             <Link href="/methodology/" data-vt="open" className="focus-ring inline-flex min-h-tap items-center rounded-pill border border-separator-strong px-4 text-subhead font-semibold text-dharma-text hover:border-dharma-saffron/50">

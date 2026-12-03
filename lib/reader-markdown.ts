@@ -11,7 +11,7 @@ const clean = (s?: string): string => (s ?? '').replace(/\s+\n/g, '\n').trim();
 /** Human-readable layer labels used in copied and downloaded text. */
 export function layerNote(p: ReaderProvenance, layer: 'hindi' | 'english'): string {
   const ai = layer === 'hindi' ? p.hindiIsAi : p.englishIsAi;
-  return ai ? ' (study translation, AI-assisted draft — not a scholarly edition)' : '';
+  return ai ? ' (study translation, not a scholarly edition)' : '';
 }
 
 /** Text for "Copy with reference": only the layers the reader currently shows. */

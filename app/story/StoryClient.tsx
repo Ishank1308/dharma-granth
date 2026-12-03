@@ -201,7 +201,7 @@ export function StoryClient() {
       <section aria-labelledby="legend-h" className="mt-8 rounded-xl border border-dharma-border bg-dharma-card/60 p-4 text-sm">
         <h2 id="legend-h" className="font-semibold text-dharma-text">How to read the labels</h2>
         <ul className="mt-2 space-y-1 text-dharma-muted">
-          {(Object.keys(KIND) as Kind[]).map((k) => <li key={k}><Chip kind={k} /> {k === 'scriptural' ? 'A verse or description taken from a text, with its reference.' : k === 'traditional' ? 'How tradition tells or depicts it.' : k === 'editorial' ? 'Arranged or paraphrased by the editors for study; not a historical record.' : 'An image made by AI. None is used on this page yet.'}</li>)}
+          {(Object.keys(KIND) as Kind[]).map((k) => <li key={k}><Chip kind={k} /> {k === 'scriptural' ? 'A verse or description taken from a text, with its reference.' : k === 'traditional' ? 'How tradition tells or depicts it.' : k === 'editorial' ? 'Arranged or paraphrased by the editors for study; not a historical record.' : 'A modern illustration. None is used on this page yet.'}</li>)}
         </ul>
         <p className="mt-2 text-dharma-muted">Maps of places are on the <Link href="/locations" className="underline underline-offset-2">Locations page</Link>.</p>
       </section>

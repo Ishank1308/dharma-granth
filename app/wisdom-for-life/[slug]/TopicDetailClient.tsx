@@ -438,7 +438,7 @@ export function TopicDetailClient({
                     </div>
                   </div>
                   <p className="text-xs text-dharma-muted leading-relaxed">
-                    These renderings were drafted with AI assistance and have not been reviewed by a scholar; they are not taken from a published
+                    These renderings were written for this site and have not been reviewed by a scholar; they are not taken from a published
                     edition. For the library’s own text of this verse, use{' '}
                     <Link href={wisdomVerseHref(verse)} className="font-semibold text-saffron-800 underline underline-offset-4 dark:text-saffron-300">
                       Open in library
@@ -756,7 +756,7 @@ export function TopicDetailClient({
 
           <p className="mb-4 text-sm text-dharma-muted leading-relaxed">
             Every verse on this page is cited to a scripture, and each can be opened in the library. The Sanskrit text is the library’s; the
-            translations, reflections and notes were drafted with AI assistance and have not been reviewed by a scholar.
+            translations, reflections and notes were written for this site and have not been reviewed by a scholar.
           </p>
 
           <div className="overflow-x-auto">

@@ -578,7 +578,7 @@ export function MobileFocusMode({
                       <div className="rounded-2xl border border-stone-800/85 bg-stone-900/70 p-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]">
                         <p className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-saffron-400">
                           <span lang="hi" className="font-devanagari tracking-normal normal-case">हिन्दी भावार्थ</span> · Hindi Meaning
-                          {currentVerse.hindiSource === 'ai' ? ' · AI study draft' : ''}
+                          {currentVerse.hindiSource === 'ai' ? ' · study translation' : ''}
                         </p>
                         <p lang="hi" className={`font-devanagari ${translationSizeClass} text-stone-100`}>
                           {currentVerse.hindi}
@@ -589,7 +589,7 @@ export function MobileFocusMode({
                     {showEnglish && currentVerse.translation && (
                       <div className="rounded-2xl border border-stone-800/85 bg-stone-900/70 p-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]">
                         <p className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-stone-400">
-                          English Meaning{currentVerse.translationSource === 'ai' ? ' · AI study draft' : ''}
+                          English Meaning{currentVerse.translationSource === 'ai' ? ' · study translation' : ''}
                         </p>
                         <p lang="en" className={`font-serif ${translationSizeClass} text-stone-200`}>
                           {currentVerse.translation}
@@ -609,7 +609,7 @@ export function MobileFocusMode({
                           <span lang="hi" className="font-devanagari">व्याख्या</span>
                           <span>· Editorial Explanation</span>
                           <span className="font-normal text-stone-400">
-                            · Not scripture{comment?.ai || comment?.explanationAi ? ' (AI-assisted draft)' : ''}
+                            · Not scripture
                           </span>
                         </p>
                         <p lang="hi" className={`whitespace-pre-line font-devanagari ${translationSizeClass} text-stone-200`}>
