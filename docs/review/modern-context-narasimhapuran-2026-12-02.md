@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 1,824 of 3,337 notes written (5:1 to 47:68; 12 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 1,976 of 3,337 notes written (5:1 to 48:62; 13 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -850,6 +850,81 @@ nmml096
 - **47:63:** The Tipeshwar tiger detail was only medium-certain (I could not vouch for the tiger's sex or the 2019 and 1,000 km figures), so I dropped it. The note now uses the general facts that cubs stay 18 to 24 months and that males disperse farther than females.
 - **47:64:** The crane-migration fact did not speak to a father following behind his departing sons. I replaced it with Shakuntala's farewell in Kalidasa's Abhijnanashakuntalam, Act 4, where the disciple says a loved one should be escorted only to the water's edge.
 - **47:68:** I replaced "194 saved" with "about two hundred, by popular accounts", and "आघात" with "घायल".
+
+### 47:69 to 47:107 (files nmml097 to nmml098)
+
+- 47:97 (publisher check): the Hokule'a voyage of 1976 was already published (Shiva Samhita 4:35). Replaced with J. S. Bach's walk of about 400 km from Arnstadt to Lübeck in late 1705 to hear and learn from Buxtehude, staying about four months on four weeks' leave.
+- 47:75: The writer credited Atwater 1987 with the tree-ring death date. That date came from a later tree-ring study. I reworded it as "आगे चलकर वृक्ष-वलयों के अध्ययन से".
+- 47:77: The title was wrong. I changed it to 'विद अ कैमरा इन टाइगर-लैण्ड' (Champion's book, 1927).
+- 47:79: I softened "इस समस्या से दिखा कि" to a question the problem raises, and tightened the wording.
+- 47:80: "मक्खी" is now "काली मक्खी" (blackfly).
+- 47:81: Trimmed for length only. I did not add PH.
+- 47:82: The jaw description was wrong, since the jaw does not open on release. It now says the jaw is held open, loaded, and snaps shut when the latch lets go. The link now says Rama sees her, as the verse does.
+- 47:87: The link now includes the special instruction and the posting to guard the yajna.
+- 47:88: The closing line presented a ritual outcome as fact. It now says "परम्परा में ... माना जाता है".
+- 47:89: I removed the claim about where the gang names were found, which I could not vouch for. The text now says "निर्माण-स्थलों पर". "खुदाइयों" is now "उत्खननों", and the beer is "जौ-मदिरा".
+- 47:90: I replaced the Luddites fact. It was a repeat of a published theme, and it set machine-breaking workers beside demons. The new fact is Franklin's Union Fire Company, Philadelphia, 1736, with volunteers pledging to bring leather buckets and bags. I dropped HN here because the verse only has the demons arriving, and HN would have pushed the note over length.
+- 47:91: The link wrongly gave Subahu the stream of blood. In the व्याख्या it is Maricha who rains blood. I rewrote the link to the two different arrows. The fact now turns on matching the remedy to the case, which is the point of the व्याख्या.
+- 47:93: I replaced the Japanese pointing-and-calling fact, which is already published in the corpus (the 1994 study). The new fact is the 752 CE eye-opening ceremony of the Todai-ji Buddha at Nara. The Indian monk Bodhisena officiated, and the brush ribbons were held by those present. I hedged the ribbons with "कहा जाता है". I also changed one practice item to match.
+- 47:97: I added PK, because the verse mentions the curse. The link is shortened.
+- 47:99: The year 1881 was not something I could vouch for, so I removed it. "सवारी-गाड़ी" is now "सार्वजनिक घोड़ा-गाड़ी 'ऑम्निबस'".
+- 47:107: I removed HN, because the verse has no killing.
+
+### 47:108 to 47:145 (files nmml099 to nmml100)
+
+- 47:108: the Karnata dynasty fact was only weakly linked to the verse. I replaced it with Tirukkural chapter 9 (hospitality), couplets 81 to 90, and the closing couplet about the anicham flower and the guest who withers at a turned face. I also changed `today` and one practice line.
+- 47:109: the wording "अपने मार्ग में लिया" was inaccurate. I rewrote it to say the three Kassapa brothers came into the Sangha with 500, 300 and 200 disciples.
+- 47:110: Ashoka's Rock Edict XII was already used in `viduraniti` 1:119 and `nmml062` 33:75. I replaced it with Homer's Odyssey Book 1, where Telemachus gives a stranger a seat and water for his hands, and asks his purpose only after the meal. I rewrote `today`, the practices and the question.
+- 47:111: I limited "last of the twelve vows" to the Shvetambara count. I removed the invented claim that the vow ignores rank and kept only its spirit of sharing.
+- 47:112: the Hemachandra and Kumarapala anecdote was a medium-certainty detail. I replaced it with Analects chapter 5, where the master asks Zilu and Yan Yuan their wishes and then gives his own (peace for the old, trust among friends, care for the young).
+- 47:114: I removed the unsourced "so that villagers could understand" and softened it to "the language is regarded as reaching the common reader".
+- 47:116: I changed "मुद्राओं" to "सिक्कों", since coins carry the Chera bow.
+- 47:121: the Agni Purana classification (mukta, amukta, muktamukta) is not safe as I could state it. Kyudo was also taken (`swml06`). I replaced it with US Airways 1549 landing in the Hudson on 15 January 2009 (155 survivors), kept the HN caveat, and trimmed it to fit the length.
+- 47:129: I changed "भारतीय तथा दक्कनी सल्तनत" to "हिन्दू और इस्लामी" style, which is safer.
+- 47:130: I fixed "उमड़ती" to "उमड़ता".
+- 47:134: the Catherine of Braganza dowry fact was a poor fit, and DN does not suit a wedding gift. I replaced it with Manusmriti 9.194 (the six kinds of stridhana), appended WM instead of DN, and changed `today`.
+- 47:135: I softened the unverifiable "before writing" claim about samdaun to "mainly passed on in women's voices".
+- 47:136: the Shatapatha Videgha Mathava fact was a forced link to a verse about bowing and leaving. I replaced it with the Sigalovada Sutta (Digha Nikaya 31): the six directions and the five ways a pupil serves a teacher. I changed `today`, the practices and the question.
+- 47:137: I made the Anasuya and Sita episode safe. The note now says Anasuya teaches, Sita answers politely and tells the story of her svayamvara, and Anasuya gives a garland and clothes. I removed the claim "Sita says she already knew".
+- 47:138: I added a turning sentence linking the ruling to a daughter's lasting tie with her father's family, and condensed the ruling.
+- 47:139: I rewrote the last sentence so it ties the Keralolpathi legend to Parashurama's sudden arrival.
+- 47:141: I replaced "जिन्होंने संकट और निर्णय देखे हैं" with "जो अनुभव और विद्या में प्रवीण हैं", which stays within the Arthashastra's claim.
+- Two practice lines used banned words. 47:129: "तैयार रखिए" became "लिखकर रखिए". 47:139: "सलाह" became "परामर्श".
+- I appended the six replacement facts (108, 110, 112, 121, 134, 136) to `nm_claims_r13.txt`.
+
+### 47:146 to 48:24 (files nmml101 to nmml102)
+
+- 47:152: the date "1888 के आसपास" was wrong, because the scale pest was already damaging the groves in the 1880s. It now says the 1880s, with the beetle released in 1888-89 and the outbreak ending in "कुछ ही वर्षों में". I also cut the length from 216 words, and dropped the "first big success" claim and the English name in brackets.
+- 47:153: "पौने पाँच सहस्र" became "लगभग 4,800 वर्ष", since Schulman's 1957 count was about 4,789. I removed PK because the verse has no miracle.
+- 47:154: the only link was the shared name Mahendragiri, and the verse's Mahendra mountain is not reliably the Tamil Nadu hill, so the link was forced. I replaced it with the Meteora monasteries in Thessaly (built from the 14th century, six still occupied, once reached by ladders and rope-hauled nets). I rewrote the three practices and the question, and removed PK.
+- 47:148, 47:149, 47:151, 47:147: I trimmed the facts for length and cut claims I could not vouch for ("साँप को विष … व्यय नहीं करना पड़ता", "वादक तार कसकर", "पूरी दृष्टि बदल गई", the two river examples).
+- 47:156: "स्वर को दूर तक ले जाती और गम्भीर बनाती" was my own unsupported wording. It now says the narrow stone passages make the trumpet sound strong through echo and resonance.
+- 47:158: "तत्काल" became "शीघ्र". "कुछ ही क्षण में जम सकता है" became "हिम पर खुला अण्डा कुछ ही मिनट में".
+- 48:1: the neem-patent fact was a forced link to the verse. I replaced it with Analects 2.8 (the difficulty in filial piety is the expression on the face), which fits Rama giving joy through his conduct. I rewrote the practices and the question, and changed the link's "इसी श्लोक से" to "यहीं से".
+- 48:2: the Bangkok synchronous-fireflies fact is a repeat of nmml012. I replaced it with the Awa Odori festival in Tokushima, and removed RK.
+- 48:3: "पैतृक" became "पूर्वजों की", because the youngest daughter inherits the clan's ancestral property, not her father's.
+- 48:4: fixed the gender error "पदार्थ … देती" to "देता".
+- 48:5: Cowles's last stage is beech-maple forest, not oak, so I corrected the stage list.
+- 48:10: I could not vouch for Abbe "suggesting probabilities in 1869". It now says Abbe began regular daily weather bulletins from telegraph data in 1869, and that forecasts today are stated as probabilities. I also removed the verse reference ("श्लोक का 'कल'") from the fact.
+- 48:11: removed the unsupported clause "दिशा निश्चित होने पर पूरा झुण्ड एक ही मार्ग पर चलता है".
+- 48:13: the "two to three hours" assembly time was unsure, so I dropped it and added that the roof opening serves as smoke outlet and light.
+- 48:14: the ship was launched, not completed, 4 days 15.5 hours after keel laying. I reworded to say that and "लिबर्टी जलयानों में गति का कीर्तिमान".
+- 48:15: the "30 to 120 years" range was stated too generally. It now says an interval of decades, up to 120 years in some species.
+- 48:17: the paper's first author is Winslow, not Insel. It now reads "जेम्स विन्सलो, थॉमस इन्सेल और सहयोगी". I replaced the unsupported closing sentence and kept RK.
+- 48:20: "रूसी" became "सोवियत".
+- 48:22: the Frisch minnow fact is a repeat of nmml093. I replaced it with the Bowers et al. 1972 aphid alarm pheromone (farnesene), kept RK, and removed WM, since the verse is not a statement about women in general.
+- 48:23: the author name was wrong ("ट्रिस्टन ट्रेगेन्जा"); it is Tom Tregenza, so I corrected it. I also added the species name.
+- 48:24: the peacock-feather months were uncertain, and the link to Kaikeyi removing her ornaments in anger was forced. I replaced it with Queen Victoria in mourning dress after Albert's death on 14 December 1861, and rewrote the today phrase, practices and question.
+- 48:1 (Analects 2.8) is the same theme as the published Analects 2.7 note in 13:43 (the dogs-and-horses passage). I judged it a different passage.
+- 48:11 (pigeon leadership) and 48:21 (speckled wood resident wins) are looser fits to their verses. They work only as resonances. I kept them, and 48:11 carries RK.
+- Several notes have no caveat constant (47:155 to 47:159, 48:3, 48:4, 48:6 to 48:8, 48:12 to 48:16, 48:18, 48:23, 48:24). I left them that way because the verses need none.
+- I did not touch `nm_claims_r13.txt`, so it still lists the writer's old facts for 47:154, 48:1, 48:2, 48:22 and 48:24.
+
+### 48:25 to 48:62 (files nmml103 to nmml104)
+
+- 48:27: the fact called the Icarus painting plainly Bruegel's work. The Brussels picture is often judged a copy after Bruegel, so it now reads "ब्रूगेल के नाम से प्रसिद्ध चित्र 'इकारस का पतन'". The Auden 1938 poem stays.
+- 48:48: the fact said the truth comes out after the son's death. In the *Hippolytus*, Artemis reveals it while he is dying, after the curse has taken effect. It now reads "सत्य तब खुलता है जब शाप फल चुका होता है, और कहा हुआ शब्द लौटता नहीं।"
+- 48:60 and 48:61: "महल" is replaced with "भवन" and "राजभवन", for tatsam diction only.
 
 ## Facts to spot-check
 
@@ -2426,3 +2501,139 @@ Nothing is left unclean, and no verse is too unclear for an honest note.
 - 47:65: Arabian oryx extinct in the wild in 1972, reintroduced in 1982.
 - 47:67: Hayabusa2 launched 2014; about 5 g from Ryugu; capsule landed Dec 2020 at Woomera.
 - 47:68: Cher Ami, October 1918; the distance and the saved count are popular accounts, so I hedged them.
+
+### 47:69 to 47:107
+
+- 47:69: Ramanujan's invitation in 1913, and the Namagiri dream, framed as "कहा जाता है".
+- 47:70: Lyceum about 335 BCE, and the 'peripatos' origin.
+- 47:71: André Briend, Plumpy'Nut, 1996.
+- 47:72: Boerhaave's bedside teaching at the St Caecilia hospital, 1714.
+- 47:73: Bordeaux Itinerary, 333 CE.
+- 47:74: Kos Asklepieion, 4th century BCE, three terraces.
+- 47:75: Atwater 1987. The tree-ring death date, summer 1699 to spring 1700, is from a later study. The tsunami date is 26 January 1700.
+- 47:77: Champion's trip-wire cameras in the 1920s, and the 1927 book.
+- 47:78: Tsavo, 1898. Patterson's 135 deaths against about 28 by the railway count. The work stoppage of "कुछ सप्ताह".
+- 47:79: Foot, 1967.
+- 47:80: Merck's ivermectin donation, 1987.
+- 47:81: Wild poliovirus type 2 declared eradicated in September 2015, and type 3 in October 2019. The note says one wild type remains.
+- 47:82: Odontomachus bauri, 2006 study, 64 m/s and 0.13 ms.
+- 47:84: Zewail, 1999 Nobel Prize.
+- 47:85: Brehmer's 1854 thesis.
+- 47:86: St Gall plan, about 820, with sixteen beds in the medicinal garden.
+- 47:87: Szent-Györgyi, 1937 Nobel Prize.
+- 47:88: Hero's Pneumatica, temple doors opened by altar fire.
+- 47:89: Gang names, the bakery and brewery remains, and Lehner and Hawass in the 1990s.
+- 47:90: Union Fire Company, 1736, with leather buckets and bags.
+- 47:91: Landsteiner, 1901 and the 1930 Nobel Prize.
+- 47:92: Misawa dock, tsunami of 11 March 2011, landing in Oregon on 5 June 2012, about 20 m long.
+- 47:93: Todai-ji eye-opening, 752. Bodhisena officiated, and the brush ribbons are hedged.
+- 47:94: CRediT has 14 roles, and became a standard in 2022.
+- 47:95: De Bary, 1879.
+- 47:96: Pennebaker and Beall, 1986.
+- 47:97: Hokule'a, 1976, about 4,000 km, navigated by Mau Piailug.
+- 47:98: Sacks's L-DOPA trial, 1969.
+- 47:100: Linnaeus's seventeen apostles.
+- 47:101: Salerno school, 11th and 12th centuries.
+- 47:102: Holmegaard bows, 1940s, about 9,000 years old.
+- 47:103: Pantheon dome, about 43.3 m.
+- 47:104: Kremer prize, 1959 to 1977.
+- 47:105: ICMJE announcement in 2004, rule effective 1 July 2005.
+- 47:106: Hooke's anagram, 1676 and 1678.
+- 47:107: French 75 mm gun, 1897, with its hydro-pneumatic recoil system.
+
+### 47:108 to 47:145
+
+- 47:108: Tirukkural chapter 9 covers couplets 81 to 90, and couplet 90 is the anicham flower image.
+- 47:109: Mahavagga counts Uruvela, Nadi and Gaya Kassapa with 500, 300 and 200 disciples, 1000 in all.
+- 47:111: atithi-samvibhaga is the last of the twelve vows in the Shvetambara count.
+- 47:112: Analects chapter 5 (numbered 5.26 or 5.25 depending on edition), with Zilu's and Yan Yuan's wishes and the master's three-part answer.
+- 47:113: the Paumachariya of Vimalasuri names Rama (Padma) as the 8th Baladeva and Lakshmana as the 8th Vasudeva.
+- 47:114: Narahari's Torave Ramayana is 16th century, in Bhamini shatpadi.
+- 47:115: the bull-taming for a bride is in the Kalittokai Mullaikkali section.
+- 47:116: Chera bow emblem on coins.
+- 47:117: Baisakhi 1699 at Anandpur, with five who stood up.
+- 47:118: Rigveda 6.75 describes the bowstring whispering like a woman in the ear.
+- 47:119: Kamban (12th century) has Rama and Sita exchange glances before the bow-breaking.
+- 47:120: Raghuvamsha canto 7, where the rejected kings attack Aja and Aja uses the Sammohana weapon.
+- 47:121: US Airways 1549, 15 January 2009, 155 survivors, Sullenberger and Skiles, Hudson River.
+- 47:122: Naubat Khana (Naqqar Khana) just inside the Lahori Gate at the Red Fort.
+- 47:123: Chola tiger emblem on coins and copper-plate seals.
+- 47:124: Ammangadevi, Rajaraja Narendra, and Kulottunga I's accession in 1070.
+- 47:125: Arthashastra Book 2, elephant forest and elephant superintendent.
+- 47:126: Plassey 23 June 1757.
+- 47:127: Treaty of Purandar 1665, 23 forts ceded and 12 kept.
+- 47:128: Arthashastra's three envoy types.
+- 47:129: Hampi elephant stables have eleven domed chambers.
+- 47:130: Meenakshi Tirukalyanam in the Chithirai month.
+- 47:131: Maithil Panji origin dated "early 14th century by tradition", and the Saurath sabha.
+- 47:132: the four lavan, composed by Guru Ram Das by tradition, and the Anand Marriage Act 1909.
+- 47:133: Mithila Makhana GI tag in 2022.
+- 47:134: Manusmriti 9.194, the six kinds of stridhana (adhyagni, adhyavahanika, pritidatta, and what is received from brother, mother and father).
+- 47:136: Sigalovada Sutta, DN 31, the six directions and the five ways of serving a teacher.
+- 47:137: Valmiki Ayodhyakanda sargas 117-118 (the note says only "last chapters"), including the garland and clothes Anasuya gives.
+- 47:138: Vineeta Sharma v. Rakesh Sharma, 11 August 2020.
+- 47:139: Keralolpathi legend of the axe thrown from Gokarna.
+- 47:140: Timur reached Delhi in December 1398, Sultan Mahmud fled, and the city was sacked for days.
+- 47:141: Arthashastra 1.5, vriddha-samyoga.
+- 47:142: Guru Tegh Bahadur's salok line "भै काहू कउ देत नहि नहि भै मानत आन", quoted exactly.
+- 47:143: Dasaratha Jataka no. 461.
+- 47:144: Samarth Ramdas and the 13-syllable mantra, where "13 crore repetitions" is given only as "tradition says".
+- 47:145: Kabir's pad "दशरथ सुत तिहुँ लोक बखाना, राम नाम का मरम है आना" (paraphrased) and his nirguna Rama.
+
+### 47:146 to 48:24
+
+- 47:146: the Cyclone Preparedness Programme began in 1972 after the 1970 Bhola cyclone. "प्राणहानि बहुत घटी" is stated without a number.
+- 47:149: Helmholtz's 1863 book on partial tones. A tighter string gives a higher pitch.
+- 47:150: the Olympia flame is lit with a parabolic mirror, with a rehearsal-flame backup. The torch relay is from Berlin 1936.
+- 47:151: the Archaeopteryx skeleton from Solnhofen, 1861.
+- 47:152: Koebele and the vedalia beetle against cottony cushion scale. The beetle was released in 1888-89, and "कुछ ही वर्षों में" is my wording.
+- 47:153: Schulman's 1957 count, about 4,800 years.
+- 47:154: Meteora monasteries. Founding in the 14th century and six still occupied.
+- 47:155: Jaipur painted pink in 1876 for the Prince of Wales, under Ram Singh II.
+- 47:156: Chavín de Huántar pututus, Kolar and Rick. Please confirm the "echo and resonance" finding and the "ढाई सहस्र वर्ष से अधिक" age.
+- 47:157: Lewis and Clark, 1804 to 23 September 1806. Only Sergeant Floyd died.
+- 47:158: the emperor penguin egg transfer, about two months of incubation, the egg freezing in minutes on ice.
+- 47:159: Stardust, launched 1999, Wild 2 flyby January 2004, landed in Utah on 15 January 2006.
+- 48:1: Analects 2.8, the passage on "the countenance is difficult".
+- 48:2: Awa Odori, with Obon in mid-August and four days of dancing. Please confirm "about four centuries" and "over a million visitors".
+- 48:4: Cousins 1910 (Jamaica) and Gane 1934 on ethylene.
+- 48:5: Cowles 1899, Lake Michigan dune succession.
+- 48:6: the Thai coronation on 4 May 2019 with water from many places and rivers, no count given.
+- 48:7: the Delhi Durbar, with the capital shift announced on 12 December 1911.
+- 48:9: sandhill cranes on the Platte, about 500,000 in March.
+- 48:10: Abbe's 1869 Cincinnati daily bulletins.
+- 48:11: Nagy et al., Nature 2010.
+- 48:12: Amundsen's depots at 80, 81 and 82 degrees south, February 1911. The pole was reached on 14 December 1911.
+- 48:14: Robert E. Peary, launched 12 November 1942, 4 days 15.5 hours after keel laying.
+- 48:15: Janzen 1976 on bamboo flowering.
+- 48:16: Provine 1992 on contagious laughter.
+- 48:17: Winslow, Insel and others, Nature 1993, on vasopressin in prairie voles.
+- 48:18: 102 cane toads released in Queensland in 1935.
+- 48:19: Eberhard, Science 1977, on the bolas spider.
+- 48:20: Gause 1934, Paramecium aurelia and P. caudatum.
+- 48:21: Davies 1978, speckled wood butterfly.
+- 48:22: Bowers et al., Science 1972, aphid alarm pheromone.
+- 48:23: Finn, Tregenza and Norman, Current Biology 2009.
+- 48:24: Albert died on 14 December 1861. Victoria died on 22 January 1901 and wore black mourning dress for about forty years ("प्रायः" is used as a hedge).
+
+### 48:25 to 48:62
+
+- 48:25: Meghaduta, the yaksha's wife's single braid (ekaveni) tied on the first day of separation. No verse number is given.
+- 48:27: Bruegel's *Icarus* (attribution now hedged) and Auden's poem of 1938.
+- 48:32: Raghuvamsa 6.67, Indumati as a moving lamp-flame.
+- 48:35: Gita 17.15.
+- 48:40: the Arthashastra phrase "कोशपूर्वाः सर्वारम्भाः". I am confident the phrase is genuine. It is cited without a number, which is safe.
+- 48:41: Raghuvamsa 1.18, the sun returning moisture "thousandfold".
+- 48:44: the *corona civica* in Pliny.
+- 48:46: Vienna Convention 1969, Article 26.
+- 48:47: Gita Govinda sarga 10, "देहि पदपल्लवमुदारम्".
+- 48:48: the *Hippolytus* date of 428 BCE.
+- 48:49: Dante's exile in 1302 and Paradiso 17.
+- 48:50: the Dandakaranya Project of 1958, in Bastar and Koraput.
+- 48:54: Herodotus 8.98.
+- 48:57: the claim that the Kaikeyi boons episode takes only a few verses in Raghuvamsa canto 12. This is true but stated without verse numbers.
+- 48:58: Manusmriti 6.2.
+- 48:59: Melville's "Bartleby" (1853).
+- 48:60: kyudo yumi length of about 2.2 m and the eight stages ending in zanshin.
+- 48:61: Aristotle's Nicomachean Ethics 2.9.
+- 48:62: Tao Te Ching chapter 68.
