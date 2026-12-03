@@ -99,15 +99,6 @@ const DAILY_PRACTICES = [
     actionLabel: 'Open Japa Mala →',
   },
   {
-    id: 'practice-reflection',
-    title: 'दैनिक चिंतन · Daily Reflection',
-    subtitle: 'Evening Introspection & Self-Study (Svadhyaya)',
-    description: 'Guided evening inquiry based on Gita and Upanishadic wisdom to align daily choices with Dharma.',
-    href: '/practice#reflection',
-    keywords: ['reflection', 'contemplation', 'svadhyaya', 'evening', 'journal', 'चिंतन', 'आत्मनिरीक्षण', 'स्वाध्याय'],
-    actionLabel: 'Begin Reflection →',
-  },
-  {
     id: 'practice-reading',
     title: 'पठन योजना · Structured Reading Plan',
     subtitle: 'Gita & Upanishad Chapter-by-Chapter Journey',
@@ -115,15 +106,6 @@ const DAILY_PRACTICES = [
     href: '/practice#reading',
     keywords: ['reading', 'plan', 'study plan', 'schedule', 'gita plan', 'पठन योजना', 'अध्ययन', 'नियम'],
     actionLabel: 'View Reading Plan →',
-  },
-  {
-    id: 'practice-gratitude',
-    title: 'कृतज्ञता डायरी · Gratitude Journal',
-    subtitle: 'Cultivating Contentment (Santosha)',
-    description: 'Private, offline journal to record moments of grace and count your blessings each day.',
-    href: '/practice#gratitude',
-    keywords: ['gratitude', 'journal', 'santosha', 'contentment', 'blessings', 'कृतज्ञता', 'संतोष', 'आभार'],
-    actionLabel: 'Write Gratitude Note →',
   },
   {
     id: 'practice-nityakarma',

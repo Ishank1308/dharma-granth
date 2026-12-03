@@ -1,10 +1,10 @@
 import { expect, test } from '@playwright/test';
 
 // The scripture book (app/components/vibe/ScriptureBook.tsx, book-cover.css): a foil-stamped cover that
-// opens on a frontispiece picture facing the title page. The picture is one of the site's illustrations,
-// credited on /sources/; Data Saver fetches no picture and drops the credit.
+// opens on a frontispiece picture facing the title page. The picture is one of the site's own illustrations;
+// Data Saver fetches no picture.
 
-test('the Gita book opens on its frontispiece, with a credit link for the picture', async ({ page }) => {
+test('the Gita book opens on its frontispiece picture', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/scripture/bhagavadgita/');
 
@@ -17,12 +17,9 @@ test('the Gita book opens on its frontispiece, with a credit link for the pictur
   // Reduce Motion shows the book already open: the cover lies back past the spine.
   const cover = await book.locator('.sbook-cover').evaluate((el) => getComputedStyle(el).transform);
   expect(cover).not.toBe('none');
-
-  const credit = book.getByRole('link', { name: /Picture credit/ });
-  await expect(credit).toHaveAttribute('href', '/sources/#picture-credits');
 });
 
-test('Data Saver shows the emblem in place of the picture and no credit', async ({ page }) => {
+test('Data Saver shows the emblem in place of the picture', async ({ page }) => {
   // The saved choice, read by the early script in app/layout.tsx; setting the attribute by hand
   // is undone when the app applies its performance mode.
   await page.addInitScript(() => localStorage.setItem('dharma.perf.dataSaver', 'true'));
@@ -30,5 +27,4 @@ test('Data Saver shows the emblem in place of the picture and no credit', async 
   await expect(page.locator('html')).toHaveAttribute('data-data-saver', 'true');
   const book = page.locator('.sbook-wrap');
   await expect(book.locator('.sbook-frontis-art')).toBeHidden();
-  await expect(book.getByRole('link', { name: /Picture credit/ })).toBeHidden();
 });

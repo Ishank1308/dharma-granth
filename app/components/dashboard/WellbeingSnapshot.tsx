@@ -269,9 +269,6 @@ export function WellbeingSnapshot() {
           <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-700 dark:text-emerald-400" aria-hidden="true" />
           Counts stay in this browser. Timer sessions store only the date and minutes you choose to save.
         </p>
-        <Link href="/practice/journal/" className="min-h-11 shrink-0 self-start rounded-xl border border-dharma-border px-4 py-2.5 text-sm font-semibold text-dharma-text hover:border-saffron-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500 sm:self-auto">
-          Open private reflections
-        </Link>
       </div>
     </section>
   );

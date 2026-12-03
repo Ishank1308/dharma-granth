@@ -52,7 +52,6 @@ const KEY_PAGES = [
   // Personal pages: data is client-side, but the header must still export.
   '/practice/dashboard/',
   '/practice/desk/',
-  '/practice/journal/',
   '/practice/saved/',
   '/collections/',
   '/practice/bookmarks/',

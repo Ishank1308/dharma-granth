@@ -179,20 +179,6 @@ export default function FundingPage() {
               <span lang="en">Contribute</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
-            <Link
-              href="/sources/"
-              data-vt="open"
-              className="focus-ring inline-flex min-h-tap items-center rounded-pill border border-separator-strong bg-surface-raised px-5 text-subhead font-semibold text-dharma-text transition hover:border-dharma-saffron/50"
-            >
-              Sources
-            </Link>
-            <Link
-              href="/methodology/"
-              data-vt="open"
-              className="focus-ring inline-flex min-h-tap items-center rounded-pill border border-separator-strong bg-surface-raised px-5 text-subhead font-semibold text-dharma-text transition hover:border-dharma-saffron/50"
-            >
-              Methodology
-            </Link>
           </div>
         </section>
       </section>

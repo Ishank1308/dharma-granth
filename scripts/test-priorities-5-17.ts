@@ -17,7 +17,6 @@ import { getWisdomTopic, wisdomTopics } from '../data/wisdom-for-life';
 import { learningPaths } from '../data/learning-paths';
 import { VERSE_PAGE_SCRIPTURE_IDS } from '../lib/verse-paths';
 import { buildVerseGraphData } from '../lib/verse-relationship-engine';
-import { entryText, readEntry } from '../app/components/practice/reflection-entry';
 
 const wisdomSlugs = new Set(wisdomTopics.map((topic) => topic.slug));
 const verseScriptures = new Set<string>(VERSE_PAGE_SCRIPTURE_IDS);
@@ -79,14 +78,6 @@ for (const node of sparse.nodes) {
 
 const effort = buildVerseGraphData('bhagavadgita', 2, 47, { number: 47, translation: 'x' });
 assert.ok(effort.nodes.some((node) => node.scriptureId === 'ishavasya' || node.reference.includes('Isha')));
-
-const oldNote = readEntry('पुरानी टिप्पणी');
-assert.equal(oldNote.note, 'पुरानी टिप्पणी');
-assert.equal(oldNote.learned, '');
-assert.equal(entryText(oldNote), 'पुरानी टिप्पणी');
-const tagged = readEntry({ learned: 'सीखा', tag: 'not-a-concept' });
-assert.equal(tagged.tag, '');
-assert.equal(tagged.learned, 'सीखा');
 
 console.log('priority 5-17 tests passed');
 

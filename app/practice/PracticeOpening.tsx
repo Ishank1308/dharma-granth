@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import Link from 'next/link';
-import { Bookmark, NotebookPen, ScrollText } from 'lucide-react';
+import { Bookmark, ScrollText } from 'lucide-react';
 import { Bento, BentoCell, Bi } from '@/app/components/bento/Bento';
 import { PRACTICE_SYNC_EVENT, localISODate } from '@/app/components/practice/shared';
 import { parseStored } from '@/lib/safe-stored';
@@ -16,19 +16,17 @@ import { parseStored } from '@/lib/safe-stored';
  * HTML and a first visit show the same rows without a state, so nothing moves when it fills in.
  */
 
-export type TodayPracticeId = 'japa' | 'meditation' | 'pranayama' | 'reflection';
+export type TodayPracticeId = 'japa' | 'meditation' | 'pranayama';
 
 const PRACTICES: Array<{ id: TodayPracticeId; en: string; hi: string }> = [
   { id: 'japa', en: 'Japa', hi: 'जप' },
   { id: 'meditation', en: 'Meditation', hi: 'ध्यान' },
   { id: 'pranayama', en: 'Pranayama', hi: 'प्राणायाम' },
-  { id: 'reflection', en: 'Reflection', hi: 'चिन्तन' },
 ];
 
 const MY_SPACE = [
   { tile: 'wide', href: '/practice/gita-sankalpa/', hi: 'गीता संकल्प', en: 'Gita Sankalpa', sub: 'A resolve to read the Gita, kept day by day', Icon: ScrollText },
-  { tile: undefined, href: '/practice/bookmarks/', hi: 'सुरक्षित श्लोक', en: 'Saved verses', sub: '', Icon: Bookmark },
-  { tile: undefined, href: '/practice/journal/', hi: 'स्वाध्याय डायरी', en: 'Journal', sub: '', Icon: NotebookPen },
+  { tile: 'wide', href: '/practice/bookmarks/', hi: 'सुरक्षित श्लोक', en: 'Saved verses', sub: '', Icon: Bookmark },
 ] as const;
 
 interface Today {
@@ -38,13 +36,6 @@ interface Today {
 }
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
-
-/** Any text the reader wrote in a reflection entry (a plain string in older saves). */
-function hasText(entry: unknown): boolean {
-  if (typeof entry === 'string') return entry.trim().length > 0;
-  if (entry && typeof entry === 'object') return Object.values(entry).some((v) => typeof v === 'string' && v.trim().length > 0);
-  return false;
-}
 
 function readToday(): Today {
   const day = localISODate();
@@ -58,7 +49,6 @@ function readToday(): Today {
   const japa = parseStored(get('dharma.practice.japa'), { date: '', count: 0, rounds: 0 });
   const meditation = parseStored<{ history?: Record<string, number> }>(get('dharma.practice.meditation'), {});
   const pranayama = parseStored(get('dharma.practice.pranayama'), { date: '', cyclesToday: 0 });
-  const reflections = parseStored<Record<string, unknown>>(get('dharma.practice.reflections'), {});
   const saved = parseStored<unknown[]>(get('dharma.bookmarkedVerses'), []);
 
   const beads = japa.date === day ? Number(japa.count) || 0 : 0;
@@ -71,7 +61,6 @@ function readToday(): Today {
       japa: malas > 0 ? plural(malas, 'mala', 'malas') : beads > 0 ? `${beads} of 108` : '',
       meditation: minutes > 0 ? `${minutes} min` : '',
       pranayama: breaths > 0 ? plural(breaths, 'round', 'rounds') : '',
-      reflection: hasText(reflections[day]) ? 'Written' : '',
     },
     saved: saved.length,
   };
