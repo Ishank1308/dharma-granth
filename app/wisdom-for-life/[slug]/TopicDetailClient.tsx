@@ -389,6 +389,7 @@ export function TopicDetailClient({
 
                     <Link
                       href={wisdomVerseHref(verse)}
+                      prefetch={false}
                       className="inline-flex min-h-[40px] items-center gap-1.5 whitespace-nowrap px-3.5 py-1.5 rounded-xl bg-saffron-700 text-white text-xs font-bold hover:bg-saffron-800 transition shadow-sm"
                     >
                       <span>Open in library</span>
@@ -438,9 +439,10 @@ export function TopicDetailClient({
                     </div>
                   </div>
                   <p className="text-xs text-dharma-muted leading-relaxed">
-                    These renderings were written for this site and have not been reviewed by a scholar; they are not taken from a published
-                    edition. For the library’s own text of this verse, use{' '}
-                    <Link href={wisdomVerseHref(verse)} className="font-semibold text-saffron-800 underline underline-offset-4 dark:text-saffron-300">
+                    {topic.verseText === 'library'
+                      ? 'These lines are the library’s own text and translations for this verse. To read it in its chapter, use '
+                      : 'These renderings were written for this site and have not been reviewed by a scholar; they are not taken from a published edition. For the library’s own text of this verse, use '}
+                    <Link href={wisdomVerseHref(verse)} prefetch={false} className="font-semibold text-saffron-800 underline underline-offset-4 dark:text-saffron-300">
                       Open in library
                     </Link>
                     .
@@ -792,6 +794,7 @@ export function TopicDetailClient({
                   <div className="flex flex-wrap items-baseline gap-x-2">
                     <Link
                       href={wisdomVerseHref(v)}
+                      prefetch={false}
                       className="inline-flex min-h-[36px] items-center text-sm font-semibold text-saffron-800 underline underline-offset-4 hover:text-saffron-900 dark:text-saffron-300 dark:hover:text-saffron-200"
                     >
                       {v.referenceDisplay} · library ch. {loc.chapter}, v. {loc.verse}
