@@ -14244,21 +14244,213 @@
   "kalkipuran": [
     {
       "id": 1,
-      "title": "Kali Yuga — The Age of Darkness",
-      "titleSanskrit": "कलियुगवर्णन",
-      "verseCount": 2
+      "title": "Amsha 1 - Adhyaya 1",
+      "titleSanskrit": "अंश 1 — अध्याय 1",
+      "verseCount": 45
     },
     {
       "id": 2,
-      "title": "Kalki's Advent — The Divine Response",
-      "titleSanskrit": "कल्क्यवतारवर्णन",
-      "verseCount": 2
+      "title": "Amsha 1 - Adhyaya 2",
+      "titleSanskrit": "अंश 1 — अध्याय 2",
+      "verseCount": 47
     },
     {
       "id": 3,
-      "title": "The New Satya Yuga — Restoration of Dharma",
-      "titleSanskrit": "सत्ययुगप्रवर्तन",
-      "verseCount": 6
+      "title": "Amsha 1 - Adhyaya 3",
+      "titleSanskrit": "अंश 1 — अध्याय 3",
+      "verseCount": 46
+    },
+    {
+      "id": 4,
+      "title": "Amsha 1 - Adhyaya 4",
+      "titleSanskrit": "अंश 1 — अध्याय 4",
+      "verseCount": 45
+    },
+    {
+      "id": 5,
+      "title": "Amsha 1 - Adhyaya 5",
+      "titleSanskrit": "अंश 1 — अध्याय 5",
+      "verseCount": 29
+    },
+    {
+      "id": 6,
+      "title": "Amsha 1 - Adhyaya 6",
+      "titleSanskrit": "अंश 1 — अध्याय 6",
+      "verseCount": 41
+    },
+    {
+      "id": 7,
+      "title": "Amsha 1 - Adhyaya 7",
+      "titleSanskrit": "अंश 1 — अध्याय 7",
+      "verseCount": 30
+    },
+    {
+      "id": 8,
+      "title": "Amsha 2 - Adhyaya 1",
+      "titleSanskrit": "अंश 2 — अध्याय 1",
+      "verseCount": 47
+    },
+    {
+      "id": 9,
+      "title": "Amsha 2 - Adhyaya 2",
+      "titleSanskrit": "अंश 2 — अध्याय 2",
+      "verseCount": 33
+    },
+    {
+      "id": 10,
+      "title": "Amsha 2 - Adhyaya 3",
+      "titleSanskrit": "अंश 2 — अध्याय 3",
+      "verseCount": 30
+    },
+    {
+      "id": 11,
+      "title": "Amsha 2 - Adhyaya 4",
+      "titleSanskrit": "अंश 2 — अध्याय 4",
+      "verseCount": 56
+    },
+    {
+      "id": 12,
+      "title": "Amsha 2 - Adhyaya 5",
+      "titleSanskrit": "अंश 2 — अध्याय 5",
+      "verseCount": 44
+    },
+    {
+      "id": 13,
+      "title": "Amsha 2 - Adhyaya 6",
+      "titleSanskrit": "अंश 2 — अध्याय 6",
+      "verseCount": 45
+    },
+    {
+      "id": 14,
+      "title": "Amsha 2 - Adhyaya 7",
+      "titleSanskrit": "अंश 2 — अध्याय 7",
+      "verseCount": 49
+    },
+    {
+      "id": 15,
+      "title": "Amsha 3 - Adhyaya 1",
+      "titleSanskrit": "अंश 3 — अध्याय 1",
+      "verseCount": 43
+    },
+    {
+      "id": 16,
+      "title": "Amsha 3 - Adhyaya 2",
+      "titleSanskrit": "अंश 3 — अध्याय 2",
+      "verseCount": 48
+    },
+    {
+      "id": 17,
+      "title": "Amsha 3 - Adhyaya 3",
+      "titleSanskrit": "अंश 3 — अध्याय 3",
+      "verseCount": 57
+    },
+    {
+      "id": 18,
+      "title": "Amsha 3 - Adhyaya 4",
+      "titleSanskrit": "अंश 3 — अध्याय 4",
+      "verseCount": 38
+    },
+    {
+      "id": 19,
+      "title": "Amsha 3 - Adhyaya 5",
+      "titleSanskrit": "अंश 3 — अध्याय 5",
+      "verseCount": 20
+    },
+    {
+      "id": 20,
+      "title": "Amsha 3 - Adhyaya 6",
+      "titleSanskrit": "अंश 3 — अध्याय 6",
+      "verseCount": 48
+    },
+    {
+      "id": 21,
+      "title": "Amsha 3 - Adhyaya 7",
+      "titleSanskrit": "अंश 3 — अध्याय 7",
+      "verseCount": 36
+    },
+    {
+      "id": 22,
+      "title": "Amsha 3 - Adhyaya 8",
+      "titleSanskrit": "अंश 3 — अध्याय 8",
+      "verseCount": 46
+    },
+    {
+      "id": 23,
+      "title": "Amsha 3 - Adhyaya 9",
+      "titleSanskrit": "अंश 3 — अध्याय 9",
+      "verseCount": 21
+    },
+    {
+      "id": 24,
+      "title": "Amsha 3 - Adhyaya 10",
+      "titleSanskrit": "अंश 3 — अध्याय 10",
+      "verseCount": 34
+    },
+    {
+      "id": 25,
+      "title": "Amsha 3 - Adhyaya 11",
+      "titleSanskrit": "अंश 3 — अध्याय 11",
+      "verseCount": 51
+    },
+    {
+      "id": 26,
+      "title": "Amsha 3 - Adhyaya 12",
+      "titleSanskrit": "अंश 3 — अध्याय 12",
+      "verseCount": 28
+    },
+    {
+      "id": 27,
+      "title": "Amsha 3 - Adhyaya 13",
+      "titleSanskrit": "अंश 3 — अध्याय 13",
+      "verseCount": 37
+    },
+    {
+      "id": 28,
+      "title": "Amsha 3 - Adhyaya 14",
+      "titleSanskrit": "अंश 3 — अध्याय 14",
+      "verseCount": 33
+    },
+    {
+      "id": 29,
+      "title": "Amsha 3 - Adhyaya 15",
+      "titleSanskrit": "अंश 3 — अध्याय 15",
+      "verseCount": 15
+    },
+    {
+      "id": 30,
+      "title": "Amsha 3 - Adhyaya 16",
+      "titleSanskrit": "अंश 3 — अध्याय 16",
+      "verseCount": 53
+    },
+    {
+      "id": 31,
+      "title": "Amsha 3 - Adhyaya 17",
+      "titleSanskrit": "अंश 3 — अध्याय 17",
+      "verseCount": 45
+    },
+    {
+      "id": 32,
+      "title": "Amsha 3 - Adhyaya 18",
+      "titleSanskrit": "अंश 3 — अध्याय 18",
+      "verseCount": 25
+    },
+    {
+      "id": 33,
+      "title": "Amsha 3 - Adhyaya 19",
+      "titleSanskrit": "अंश 3 — अध्याय 19",
+      "verseCount": 38
+    },
+    {
+      "id": 34,
+      "title": "Amsha 3 - Adhyaya 20",
+      "titleSanskrit": "अंश 3 — अध्याय 20",
+      "verseCount": 16
+    },
+    {
+      "id": 35,
+      "title": "Amsha 3 - Adhyaya 21",
+      "titleSanskrit": "अंश 3 — अध्याय 21",
+      "verseCount": 39
     }
   ],
   "naradabhaktisutra": [

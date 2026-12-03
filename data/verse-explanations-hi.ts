@@ -91,7 +91,6 @@ import { brahmapuranHi } from './hi-commentary/brahmapuran';
 import { harivanshpuranHi } from './hi-commentary/harivanshpuran';
 import { jabalaHi } from './hi-commentary/jabala';
 import { kaivalyaHi } from './hi-commentary/kaivalya';
-import { kalkipuranHi } from './hi-commentary/kalkipuran';
 import { kaushitakiHi } from './hi-commentary/kaushitaki';
 import { kurmapuranHi } from './hi-commentary/kurmapuran';
 import { lingapuranHi } from './hi-commentary/lingapuran';
@@ -151,7 +150,6 @@ const fragments: Record<string, HiCommentaryFragment> = {
   harivanshpuran: harivanshpuranHi,
   jabala: jabalaHi,
   kaivalya: kaivalyaHi,
-  kalkipuran: kalkipuranHi,
   kaushitaki: kaushitakiHi,
   kurmapuran: kurmapuranHi,
   lingapuran: lingapuranHi,

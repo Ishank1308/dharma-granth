@@ -145,7 +145,8 @@ const CURATED = {
   naradabhaktisutra: list('lotus'),
   shandilyabhaktisutra: range(1, 3, 'lotus'),
   nityakarmakriya: list('dawn', 'yajna', 'temple', 'temple', 'dawn'),
-  kalkipuran: list('storm', 'storm', 'dawn'),
+  // Hand-chosen for all 35 adhyayas; the photos are set to match in lib/scripture-bhava.ts.
+  kalkipuran: list('dusk', 'lotus', 'kailash', 'palace', 'palace', 'lotus', 'temple', 'temple', 'lotus', 'temple', 'ashram', 'ashram', 'palace', 'kurukshetra', 'kurukshetra', 'forest', 'lanka', 'palace', 'cosmos', 'kurukshetra', 'kurukshetra', 'kurukshetra', 'kurukshetra', 'temple', 'lotus', 'lotus', 'forest', 'palace', 'devi', 'ashram', 'temple', 'lotus', 'dawn', 'ganga', 'dawn'),
   shivpurana: list('kailash', 'cosmos', 'yajna', 'kailash', 'kurukshetra', 'lanka', 'kailash', 'temple', 'devi', 'kailash', 'yogi'),
   vamanpuran: { 1: 'yajna', 2: 'yajna', 3: 'lotus' },
   narasimhapuran: { 1: 'pillar', 2: 'pillar' },
