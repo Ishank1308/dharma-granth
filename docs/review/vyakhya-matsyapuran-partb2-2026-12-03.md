@@ -1,8 +1,8 @@
-# Matsya Purana व्याख्या, part B: review note (cumulative, 03 Dec 2026 00:34 UTC)
+# Matsya Purana व्याख्या, part B: review note (cumulative, 03 Dec 2026 00:53 UTC)
 
 ## Status
 
-- **Main list (all.json): 480 entries, 136:16 to 143:41**, in reading order, covering chapters 100 to 149 (chapters 7 to 99 and 150 to 176 are written in other threads). Confidence: 457 high, 23 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
+- **Main list (all.json): 720 entries, 136:16 to 146:15**, in reading order, covering chapters 100 to 149 (chapters 7 to 99 and 150 to 176 are written in other threads). Confidence: 687 high, 33 low, 0 medium. Low only where the Sanskrit itself is corrupt or too obscure to be certain; each low entry says plainly what is uncertain.
 - **Second list (all-sense.json): 0 entries.** These verses (chapters 7 to 176) carry only an English OCR placeholder `commentary: "Sense: ..."` and no व्याख्या. Confidence: 0 high, 0 low.
 - Only keys with no व्याख्या on current master are included; master's own entries are never overwritten.
 - **Model.** Written by Sonnet writers and checked by a separate Sonnet verifier for every verse (Ishank's choice of 2 Dec, 18:12 UTC, "Continue on Sonnet now"). Every entry carries `"model": "claude-sonnet"`. Published without a later recheck, as chosen.
@@ -18,6 +18,7 @@
 - **Batch 7** (main list, files mbv096-111): 240 entries, 131:37 to 136:15 (Tripura: the gods' appeal, the cosmic chariot, the siege begins). Written by Sonnet, verified by a separate Sonnet verifier; 234 high, 6 low. Handed over 02 Dec 23:49 UTC.
 - **Batch 8** (main list, files mbv112-127): 240 entries, 136:16 to 140:48 (Tripura: the battle, the burning, the aftermath). Written by Sonnet, verified by a separate Sonnet verifier (re-run after a container restart); 234 high, 6 low. Handed over 03 Dec 00:11 UTC.
 - **Batch 9** (main list, files mbv128-143): 240 entries, 140:49 to 143:41 (end of Tripura, pitris and the moon's phases, yugas and manvantaras, the start of King Vasu's story). Written by Sonnet, verified by a separate Sonnet verifier; 223 high, 17 low (technical tithi and calendar verses with obscure Sanskrit). Handed over 03 Dec 00:34 UTC.
+- **Batch 10** (main list, files mbv144-159): 240 entries, 143:42 to 146:15 (Kali yuga and the Pramati prophecy, the new Krita age, body measures, the rishi lineages, the start of the Vajranga story). Written by Sonnet, verified by a separate Sonnet verifier; 230 high, 10 low. Varna-decline and prophecy verses carry VARNA/HINSA caveats with a plain statement that no ranking or violence is endorsed. Handed over 03 Dec 00:53 UTC.
 
 
 ## How checked
@@ -37,12 +38,13 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA**, 181 entries: 136:19, 136:20, 136:26, 136:27, 136:28, 136:30, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:39, 136:40, 136:41, 136:42, 136:43, 136:44, 136:45, 136:46, 136:47, 136:49, 136:50, 136:52, 136:53, 136:54, 136:55, 136:56, 136:57, 136:58, 136:59, 136:60, 136:61, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 137:1, 137:2, 137:3, 137:4, 137:5, 137:6, 137:7, 137:21, 137:27, 137:28, 137:29, 137:30, 137:31, 137:32, 137:33, 137:34, 137:35, 137:36, 138:1, 138:2, 138:3, 138:4, 138:5, 138:6, 138:7, 138:8, 138:9, 138:10, 138:11, 138:12, 138:13, 138:14, 138:15, 138:16, 138:17, 138:18, 138:19, 138:20, 138:21, 138:22, 138:23, 138:24, 138:25, 138:26, 138:27, 138:28, 138:29, 138:30, 138:31, 138:32, 138:33, 138:34, 138:35, 138:36, 138:37, 138:38, 138:39, 138:40, 138:43, 138:44, 138:45, 138:46, 138:54, 138:55, 139:1, 139:4, 139:5, 139:7, 139:11, 139:45, 140:5, 140:6, 140:7, 140:8, 140:9, 140:10, 140:11, 140:12, 140:13, 140:14, 140:15, 140:16, 140:17, 140:18, 140:19, 140:20, 140:21, 140:22, 140:23, 140:24, 140:25, 140:26, 140:27, 140:29, 140:30, 140:31, 140:32, 140:33, 140:34, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:45, 140:46, 140:47, 140:49, 140:50, 140:51, 140:52, 140:53, 140:54, 140:55, 140:56, 140:57, 140:58, 140:59, 140:60, 140:61, 140:62, 140:63, 140:64, 140:65, 140:66, 140:67, 140:68, 140:69, 140:70, 140:71, 140:72, 140:73, 140:74, 140:75, 140:77, 140:78, 140:84
-- **PHAL**, 15 entries: 140:85, 140:86, 140:87, 141:63, 141:64, 141:72, 141:75, 141:76, 141:77, 141:78, 141:80, 141:82, 143:29, 143:31, 143:39
-- **VARNA**, 6 entries: 142:42, 142:50, 142:52, 142:53, 142:55, 142:74
-- **STRI**, 3 entries: 139:37, 140:61, 142:63
+- **HINSA**, 198 entries: 136:19, 136:20, 136:26, 136:27, 136:28, 136:30, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:39, 136:40, 136:41, 136:42, 136:43, 136:44, 136:45, 136:46, 136:47, 136:49, 136:50, 136:52, 136:53, 136:54, 136:55, 136:56, 136:57, 136:58, 136:59, 136:60, 136:61, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 137:1, 137:2, 137:3, 137:4, 137:5, 137:6, 137:7, 137:21, 137:27, 137:28, 137:29, 137:30, 137:31, 137:32, 137:33, 137:34, 137:35, 137:36, 138:1, 138:2, 138:3, 138:4, 138:5, 138:6, 138:7, 138:8, 138:9, 138:10, 138:11, 138:12, 138:13, 138:14, 138:15, 138:16, 138:17, 138:18, 138:19, 138:20, 138:21, 138:22, 138:23, 138:24, 138:25, 138:26, 138:27, 138:28, 138:29, 138:30, 138:31, 138:32, 138:33, 138:34, 138:35, 138:36, 138:37, 138:38, 138:39, 138:40, 138:43, 138:44, 138:45, 138:46, 138:54, 138:55, 139:1, 139:4, 139:5, 139:7, 139:11, 139:45, 140:5, 140:6, 140:7, 140:8, 140:9, 140:10, 140:11, 140:12, 140:13, 140:14, 140:15, 140:16, 140:17, 140:18, 140:19, 140:20, 140:21, 140:22, 140:23, 140:24, 140:25, 140:26, 140:27, 140:29, 140:30, 140:31, 140:32, 140:33, 140:34, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:45, 140:46, 140:47, 140:49, 140:50, 140:51, 140:52, 140:53, 140:54, 140:55, 140:56, 140:57, 140:58, 140:59, 140:60, 140:61, 140:62, 140:63, 140:64, 140:65, 140:66, 140:67, 140:68, 140:69, 140:70, 140:71, 140:72, 140:73, 140:74, 140:75, 140:77, 140:78, 140:84, 144:43, 144:44, 144:53, 144:54, 144:55, 144:56, 144:57, 144:58, 144:59, 144:61, 144:62, 144:63, 144:64, 146:1, 146:7, 146:11, 146:14
+- **PHAL**, 16 entries: 140:85, 140:86, 140:87, 141:63, 141:64, 141:72, 141:75, 141:76, 141:77, 141:78, 141:80, 141:82, 143:29, 143:31, 143:39, 146:12
+- **VARNA**, 36 entries: 142:42, 142:50, 142:52, 142:53, 142:55, 142:74, 144:4, 144:6, 144:26, 144:36, 144:38, 144:39, 144:40, 144:42, 144:43, 144:53, 144:54, 144:56, 144:57, 144:58, 144:73, 144:77, 144:78, 144:94, 144:96, 145:21, 145:22, 145:31, 145:33, 145:36, 145:40, 145:51, 145:56, 145:115, 145:116, 145:117
+- **STRI**, 4 entries: 139:37, 140:61, 142:63, 145:30
 - **NARAK**, 7 entries: 141:68, 141:69, 141:70, 141:71, 141:73, 141:74, 141:83
-- **MAMSA**, 7 entries: 143:9, 143:12, 143:13, 143:16, 143:20, 143:21, 143:29
+- **SPARSH**, 1 entries: 144:39
+- **MAMSA**, 9 entries: 143:9, 143:12, 143:13, 143:16, 143:20, 143:21, 143:29, 145:18, 145:43
 
 ## Low confidence (read these first)
 
@@ -69,6 +71,16 @@
 - 143:10: Sanskrit is compressed; the part about 'kalyadishu' is uncertain, only the general sense is given.
 - 143:14: Last word 'trivargaparimoshitaih' is unclear (possible slip); only the general sense is given and the report says so.
 - 143:22: Middle of the verse ('tarakadinidarshibhih' and what 'that authority' refers to) is unclear; only the general sense is given.
+- 144:28: Sanskrit is garbled ('धर्मस्य द्वापरस्य तु … पादेन अंशस्तस्यां'); sense is tentative.
+- 144:45: Second half of the verse is unclear in the digitised text; sense not certain. Mentions foeticide.
+- 145:3: Sanskrit measure ('न्यूनं तत्स्याद्द्वयेन च') is obscure; sense given only in general terms.
+- 145:8: Obscure Sanskrit about the eight divine classes and the nine-angula unit; sense given only generally.
+- 145:9: Obscure Sanskrit on the measure of devas and asuras at yuga junctions; sense given only generally.
+- 145:13: Numbers in the second half-verse look corrupt (1042 angulas, object missing); sense uncertain.
+- 145:20: Sanskrit of the second half is garbled (terms run together without clear syntax); the sense of the last line is uncertain.
+- 145:26: The phrase 'maunamurtina' is compressed and its sense is uncertain.
+- 145:84: Sanskrit first half is garbled (दृशपरत्वेन सह); the sense of the maharshi etymology is uncertain.
+- 145:116: Second half-line ('मन्त्रायैश्च बहिष्कृताः') is corrupt or obscure in the text; no sense is given for it. VARNA caveat added.
 
 ## All other reviewNotes
 
@@ -336,6 +348,95 @@
 - 143:36: Sages leave after the dispute; the verse does not say whose force took dharma away.
 - 143:38: Name list of tapas-siddha kings.
 - 143:39: Phala-shruti (heaven by tapas); PHAL caveat added. Name list.
+- 144:1: The Sanskrit begins with the digitised chapter heading 'मत्स्य-पुराण १४४'; the verse proper opens the account of Dvapara.
+- 144:3: Sanskrit 'धृतिः' read as 'अधृतिः' (missing avagraha), as the list of faults requires.
+- 144:4: Mentions the ruin of varna order, killing and harsh punishment as features of the age, described not commended; varna caveat added.
+- 144:6: Describes mixing of varna and ashrama duties as a mark of the age; varna caveat added; not an endorsement of ranking by birth.
+- 144:21: Verse text has a digitisation slip 'उत्पस्यन्ति'; read as 'उत्पत्स्यन्ति' (future).
+- 144:26: Lists varna-ashrama ruin among the marks of the age; varna caveat added; description of the age, not an endorsement of ranking by birth.
+- 144:29: Pushya (Tishya) is a traditional name of the Kali age.
+- 144:36: Mentions the karma-doshas of vipras as a cause of social fear; text's view of Kali, VARNA caveat added.
+- 144:38: Varna-based description of decline; caveat added.
+- 144:39: Varna and purity restrictions described as marks of the age; caveats added, text of 'mantrayoni' looks uncertain.
+- 144:40: Mentions pashanda, kashayin and kapalika as signs of the age; read neutrally, caveat for varna added.
+- 144:42: Varna and Vedic-study restriction described as a mark of Kali; caveat added.
+- 144:43: Violence against women, children and cows in the Kali prophecy; VARNA and HINSA caveats added.
+- 144:44: Mutual killing in the Kali prophecy; HINSA caveat added.
+- 144:48: Count of 'three by three quarters' is unclear; verse kept general.
+- 144:49: Very terse technical verse on yuga-sandhya portions; exact sense not certain.
+- 144:50: Prophecy of a punisher in Bhrigu line at yuga's end; violence caveat to be read with following verses.
+- 144:51: Manvantara reference (Svayambhuva) looks inconsistent with Kali sandhya; editor should check.
+- 144:53: Slaying of mlecchas in the prophecy; terms read as historical vocabulary; HINSA and VARNA caveats added.
+- 144:54: Slaying of kings and heterodox sects; HINSA and VARNA caveats added.
+- 144:55: Geographic list in the prophecy of slaughter; HINSA caveat added.
+- 144:56: Ethnic and regional list in a prophecy of slaughter; HINSA and VARNA caveats added.
+- 144:57: List of peoples in a prophecy of slaughter; read as ancient geography; HINSA and VARNA caveats added.
+- 144:58: Names tribes and 'thief castes' and speaks of ending shudras; HINSA and VARNA caveats added; editor should read.
+- 144:59: End of the Pramati prophecy; HINSA caveat to be read with the preceding verses.
+- 144:61: Violence: killing of beings at the end of the Kali yuga; HINSA caveat added.
+- 144:62: Violence: devastation of the earth at the yuga's end; HINSA caveat added.
+- 144:63: Army of Pramati; HINSA caveat added; 'siddhi by samadhi' may also be read as the army's death.
+- 144:64: Slaying of kings at the yuga's end; HINSA caveat added; verse is a syntactically incomplete clause.
+- 144:66: The opening word 'स्वाप्रदानाः' looks corrupt; sense read from context.
+- 144:70: Age/stature description in the yuga-end passage; read as the Purana's conventional imagery.
+- 144:73: Varna/ashrama and 'samkara' language; VARNA caveat added.
+- 144:75: Meat-eating in famine at the yuga's end; described as compulsion, not as a rule.
+- 144:77: Varna language ('ekavarna') in the yuga-end description; VARNA caveat added.
+- 144:78: Varna language ('ekavarna', 'shudrībhūta') used as yuga imagery; VARNA caveat added.
+- 144:80: Killing of animals in famine; described as consequence, not as a rule.
+- 144:83: Last clause 'dhana-shuddhi' is read as a statement of effect.
+- 144:86: Pairing and procreation are mentioned only briefly; no graphic detail.
+- 144:87: The comparison with heaven and hell bodies is passing only; no NARAK caveat used.
+- 144:93: Siddhas living unseen is the Purana's tradition, stated as faith.
+- 144:94: Varna terms; caveat added.
+- 144:96: Varnashrama conduct; caveat added.
+- 145:1: Chapter heading text 'मत्स्य-पुराण १४५' is merged into the Sanskrit; verse proper starts after it.
+- 145:11: List of body measures continues into the next verse; this verse's sentence is unfinished.
+- 145:14: The figure of 50 angulas for trees is kept exactly as the text gives it; it looks small, so an editor may wish to compare editions.
+- 145:18: Animal sacrifice context (yajniya animals as offerings to gods); MAMSA caveat added.
+- 145:21: Varna reference; VARNA caveat added.
+- 145:22: Varna/ashrama and heaven promise; VARNA caveat added.
+- 145:30: Wife's role in the household fire rites mentioned; STRI caveat added.
+- 145:31: Varna/ashrama reference; VARNA caveat added.
+- 145:33: Varna/ashrama division mentioned; VARNA caveat added.
+- 145:36: Varna/ashrama reference; VARNA caveat added.
+- 145:38: The word 'loka' in the list of eight practices is kept as the text gives it; its exact sense in the list is not explained.
+- 145:40: Varna/ashrama reference; VARNA caveat added.
+- 145:43: Animal mentioned as one part of yajna; MAMSA caveat added.
+- 145:47: Sexual theme (brahmacharya as a definition of shama); kept brief and non-graphic.
+- 145:49: Mentions 'eight-featured cause' without explanation; rendered cautiously.
+- 145:51: Varna-ashrama as basis of dharma; VARNA caveat added.
+- 145:54: Sanskrit text has a slip ('इकारे' for 'विकारे'); sense read through it.
+- 145:56: Announces chaturvarnya as a topic; VARNA caveat added.
+- 145:63: Sanskrit syntax of the first half is unclear ('तारका ... यदृच्छया'); sense taken from context.
+- 145:71: Sanskrit has 'विटपा' (probably sparks); simile rendered cautiously.
+- 145:78: Sanskrit word अनभिसंधितः is read here as 'unattached'; the digital text may carry a slip.
+- 145:80: Sanskrit has run-together words (ब्राह्मणस्तुततस् read as ब्राह्मणस् ततस्); sense is clear.
+- 145:86: ऋषिक/ऋषीक spellings vary in the text; sense of the grades is clear.
+- 145:95: Name list; includes ऋषि-नाम and a king (वैश्रवण) in the list.
+- 145:98: Name list; ऊर्षः read as और्व; च्यवन also occurs in an earlier list.
+- 145:99: Names of the three verses total nineteen if Vainya and Prithu are counted separately.
+- 145:102: Name list.
+- 145:103: List of Angirasa mantra-seers; the form 'अपस्यौषः' kept as printed.
+- 145:104: List closes with total of 33 Angirasa rishis.
+- 145:107: Names only; 'सिद्ध' read as an epithet of Karnaka (the six of the Atri line are counted in the next verse).
+- 145:109: Printed 'सत्तमः' read as 'सप्तमः' (seventh) from the ordinal sequence and the count of seven in the next verse.
+- 145:111: The last name printed 'माम्बुधिः' kept as in the text.
+- 145:112: 'देवरात' appears in this verse and in the previous one; text kept as printed.
+- 145:115: Varna-wise list of mantra-seers; VARNA caveat added.
+- 145:117: Announces rishi-sons of the three varnas (sons of the earlier 'ऋषीक'); VARNA caveat added.
+- 146:1: Chapter heading 'मत्स्य-पुराण १४६' is merged at the start of the Sanskrit; sages ask Suta about the slaying of Taraka; HINSA caveat added.
+- 146:3: Quoted question of Manu is relayed inside the sages' question.
+- 146:4: 'ब्रह्मसूनुः' and 'महामतिम्' are not named in the verse; speaker and listener left unresolved.
+- 146:5: Asura Taraka drives the gods from their cities.
+- 146:7: Prophecy of Taraka's slaying; HINSA caveat added.
+- 146:8: Shiva and Parvati; union theme kept short and non-graphic.
+- 146:9: Mythic imagery; to be read symbolically.
+- 146:10: Printed 'सरिद्वराम्' read as 'the best of rivers'.
+- 146:11: Slaying of Taraka by the child Guha; HINSA caveat added.
+- 146:12: Sages praise the story as sin-destroying; PHAL caveat added.
+- 146:14: Question about the birth of Guha and the slaying of Taraka; HINSA caveat added.
+- 146:15: Start of Daksha's genealogy leading to Vajranga.
 
 
 # Second list (all-sense.json)
