@@ -1,7 +1,8 @@
 import { expect, test, type APIRequestContext } from '@playwright/test';
 
 /**
- * Source inventory: 91 Next.js page templates in the 17-Nov-2026 UI audit.
+ * Source inventory: 91 Next.js page templates in the 17-Nov-2026 UI audit, less the four removed on
+ * 3-Dec-2026 (/methodology/, /sources/, /practice/journal/, /embed/verse-of-the-day/).
  * A template may represent hundreds of generated scripture pages. The sitemap
  * supplies a published example; private tools are smoke-tested by their route.
  */
@@ -12,7 +13,7 @@ const ROUTES = [
   '/characters/', '/collections/', '/compare/', '/concepts/[id]/',
   '/concepts/', '/concepts/relationships/', '/concepts/visuals/', '/contact/',
   '/contribute/', '/daily-verse/', '/daily/', '/design-system-preview/',
-  '/dictionary/[id]/', '/dictionary/', '/editorial/', '/embed/verse-of-the-day/',
+  '/dictionary/[id]/', '/dictionary/', '/editorial/',
   '/festivals/[id]/', '/festivals/', '/how-dharma-granth-works/',
   '/knowledge/[slug]/', '/learn/[courseId]/', '/learn/academy/',
   '/learn/faq/', '/learn/journeys/[id]/', '/learn/journeys/gita/',
@@ -64,9 +65,9 @@ async function publishedPaths(request: APIRequestContext) {
   return new Set(all.flat());
 }
 
-test('all 91 audited route templates have a reachable representative page', async ({ request }) => {
+test('all 87 audited route templates have a reachable representative page', async ({ request }) => {
   test.setTimeout(150_000);
-  expect(new Set(ROUTES).size).toBe(91);
+  expect(new Set(ROUTES).size).toBe(87);
   const indexed = await publishedPaths(request);
   const staticPaths = new Set<string>(ROUTES.filter(route => !route.includes('[')));
   const uncovered: string[] = [];

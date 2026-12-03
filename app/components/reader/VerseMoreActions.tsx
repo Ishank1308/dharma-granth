@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { BookOpen, Code2, Download } from 'lucide-react';
+import { BookOpen, Download } from 'lucide-react';
 import { LITE_COMPAT } from './verse-rail-styles';
 
 const actionBtn =
@@ -12,14 +12,12 @@ export function VerseMoreActions({
   chapterHref,
   verseNumber,
   onDownloadImage,
-  onOpenEmbed,
   onDownload,
 }: {
   visible: boolean;
   chapterHref: string;
   verseNumber: number | string;
   onDownloadImage: () => void;
-  onOpenEmbed: () => void;
   onDownload: () => void;
 }) {
   return (
@@ -36,9 +34,6 @@ export function VerseMoreActions({
       </Link>
       <button type="button" onClick={onDownloadImage} className={actionBtn} aria-label="Download Image">
         <Download className="h-4 w-4" aria-hidden="true" /> Download Image
-      </button>
-      <button type="button" onClick={onOpenEmbed} aria-haspopup="dialog" className={actionBtn}>
-        <Code2 className="h-4 w-4" aria-hidden="true" /> Embed
       </button>
       <button type="button" onClick={onDownload} className={actionBtn}>
         <Download className="h-4 w-4" aria-hidden="true" /> Download
