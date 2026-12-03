@@ -12,6 +12,7 @@ import { Copy, MessageCircle, ArrowLeft, ArrowRight, BookOpen, Sparkles, Check, 
 import { MantraDetailClient } from './MantraDetailClient';
 import { NavagrahaMandalam } from '../NavagrahaMandalam';
 import '@/app/styles/long-read.css';
+import { JsonLd } from '@/app/components/JsonLd';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -145,11 +146,7 @@ export default async function MantraDetailPage({ params }: PageProps) {
 
   return (
     <main className="long-read min-h-screen bg-dharma-bg text-dharma-text pb-24">
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
 
       <Breadcrumbs
         items={[

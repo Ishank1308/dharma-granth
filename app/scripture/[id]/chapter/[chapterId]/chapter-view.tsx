@@ -47,6 +47,7 @@ import { commentaryOf, verseHasMeaning } from '@/lib/verse-has-meaning';
 import { commentaryAmbiguities } from '@/lib/commentary-lookup';
 import { budgetPageCommentary, inlineCommentaryBudget } from '@/lib/commentary-budget';
 import { clipDescription, pickTitle } from '@/lib/meta-text';
+import { JsonLd } from '@/app/components/JsonLd';
 
 export interface ChapterParams {
   id: string;
@@ -416,11 +417,7 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
   return (
     <main data-chapter-reading data-vt-pane data-scripture={meta.category} data-scripture-id={meta.id} {...vibeAttrs(vibe)} {...sceneAttrs(meta.id, chapter.id)} {...photoAttrs(meta.id, chapter.id, meta.category)} data-painting={painting} className="min-h-screen bg-dharma-bg">
       <FolioMotion />
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdGraph(chapterJsonLd, breadcrumbJsonLd)) }}
-      />
+      <JsonLd data={jsonLdGraph(chapterJsonLd, breadcrumbJsonLd)} />
       {/* A book's chapter opening, as an Apple large title: the chapter, its Sanskrit name and two quiet actions,
           nothing else between the reader and the first verse. The summary lives in "About this chapter" below. */}
       <header data-vt-hero className="mx-auto max-w-3xl px-4 pb-3 pt-4 sm:px-6 sm:pb-6 sm:pt-8">

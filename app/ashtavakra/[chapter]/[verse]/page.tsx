@@ -6,6 +6,7 @@ import { getChapterData, getChapterMeta, getVerse, publishedChapterNumbers, vers
 import { VerseFull, VerificationBadge } from '../../VerseView';
 import { ReadMark } from '../../VerseBits';
 import { AshtavakraVerseReader } from '../../AshtavakraVerseReader';
+import { JsonLd } from '@/app/components/JsonLd';
 
 export function generateStaticParams() {
   return publishedChapterNumbers().flatMap((c) =>
@@ -140,11 +141,7 @@ export default async function VersePage(props: { params: Promise<{ chapter: stri
       prev={prevItem}
       next={nextItem}
     >
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
       <main id="main" className="mx-auto max-w-3xl px-4 pt-8 sm:px-6">
         <nav aria-label="ब्रेडक्रम्ब" className="text-xs text-dharma-muted">
           <Link href="/ashtavakra/" className="font-semibold text-saffron-800 underline underline-offset-2 dark:text-saffron-300">अष्टावक्र गीता</Link> /{' '}
