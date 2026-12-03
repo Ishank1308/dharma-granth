@@ -794,6 +794,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about harsh words and speech',
     },
   },
+  {
+    slug: 'food-and-overeating',
+    kind: 'practice',
+    labelEn: 'Food and overeating',
+    labelHi: 'भोजन और अधिक खाना',
+    searchTerms: ['overeating', 'diet', 'sattvic food', 'खाने पर संयम', 'सात्त्विक भोजन', 'उपवास'],
+    seo: {
+      titleHi: 'खाने के संयम और सात्त्विक भोजन पर गीता',
+      gitaTitle: 'What the Bhagavad Gita says about food and overeating',
+      libraryTitle: 'What the scriptures say about food and overeating',
+    },
+  },
+  {
+    slug: 'wanting-to-give-up',
+    kind: 'emotion',
+    labelEn: 'Wanting to give up',
+    labelHi: 'बीच में छोड़ देने का मन',
+    searchTerms: ['giving up', 'want to quit', 'no results', 'हार मान लेना', 'मेहनत का फल नहीं मिलता'],
+    seo: {
+      titleHi: 'हार मान लेने का मन हो तो गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says when you want to give up',
+      libraryTitle: 'What the scriptures say about wanting to give up',
+    },
+  },
+  {
+    slug: 'how-to-give',
+    kind: 'practice',
+    labelEn: 'How to give',
+    labelHi: 'दान कैसे करें',
+    searchTerms: ['charity', 'donation', 'daan', 'दान कैसे करें', 'सात्त्विक दान', 'किसे दान दें'],
+    seo: {
+      titleHi: 'दान कैसे करें: गीता के अनुसार दान के तीन प्रकार',
+      gitaTitle: 'What the Bhagavad Gita says about charity and giving',
+      libraryTitle: 'What the scriptures say about how to give',
+    },
+  },
+  {
+    slug: 'i-do-not-know-how-to-pray',
+    kind: 'practice',
+    labelEn: 'I do not know how to pray',
+    labelHi: 'मुझे पूजा करनी नहीं आती',
+    searchTerms: ['how to pray', 'how to do puja', 'simple worship', 'पूजा कैसे करें', 'बिना मंत्र के पूजा', 'सरल पूजा'],
+    seo: {
+      titleHi: 'पूजा कैसे करें: गीता का सरल उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about how to pray',
+      libraryTitle: 'What the scriptures say when you do not know how to pray',
+    },
+  },
+  {
+    slug: 'finding-a-teacher',
+    kind: 'situation',
+    labelEn: 'Finding a teacher',
+    labelHi: 'गुरु की खोज',
+    searchTerms: ['guru', 'spiritual teacher', 'fake guru', 'गुरु कैसे चुनें', 'सच्चा गुरु', 'गुरु की पहचान'],
+    seo: {
+      titleHi: 'सच्चे गुरु की पहचान पर गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about finding a guru',
+      libraryTitle: 'What the scriptures say about finding a teacher you can trust',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
