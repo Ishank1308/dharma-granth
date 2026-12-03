@@ -31,8 +31,10 @@ test('the hero verse and its study card below show one verse and move together',
   const verseLink = page.getByTestId('hero-today-verse');
   const study = page.locator('#today-verse');
   await expect(study).toContainText(/Contemplate today's verse/);
-  // The study card leaves the shloka to the hero card: the verse appears once on the page.
-  await expect(page.getByText('कर्मण्येवाधिकारस्ते', { exact: false })).toHaveCount(1);
+  // The study card leaves the shloka to the hero card: the two together show the verse once.
+  // The Library tabs further down quote the opening of 2.47 on the Gita's book card, so the count
+  // covers only the hero and the study card.
+  await expect(page.locator('[data-testid="hero-today-verse"], #today-verse').getByText('कर्मण्येवाधिकारस्ते', { exact: false })).toHaveCount(1);
   await expect(study.locator('.verse-ref')).toHaveAttribute('href', '/scripture/bhagavadgita/chapter/2/verse/47/');
 
   await study.getByRole('button', { name: 'Next daily verse' }).click();
