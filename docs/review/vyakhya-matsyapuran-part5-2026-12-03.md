@@ -1,0 +1,177 @@
+# Matsya Purana व्याख्या: review note (cumulative)
+
+**Status:** 360 verses not yet on master are ready to publish (44:68 to 48:18), files mpv000 to mpv120, out of 3,431 missing in this part (chapters 7 to 99; chapters 100 to 176 and the Sense verses are in part-b/ from another thread). Confidence: 343 high, 17 low, 0 medium. More parts follow, one run at a time. Keys are plain `chapter:verse` (site chapter = adhyaya; chapters 1 to 6 have no verses). Keys already on master (checked at 48ccc6b6) are left out: 1442 in this rebuild.
+
+**How checked:** every entry was drafted from the Sanskrit by one writer and verified by a separate reader against the Sanskrit and the chapter (speaker, meaning, quoted words, outside quotations, invented detail, theology, caveats, warmth), who set high or low. Every file passed `chkv.sh` and ran cleanly at handover. Because the larger model had hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for Kurma. The e-text has almost no printed Hindi and few speaker labels, so every entry is translated from the Sanskrit. The two model entries (7:1, 7:2) were written by the lead and verified separately.
+
+## Low confidence (Sanskrit corrupt or ambiguous)
+
+- 44:83: Text of the second half is compressed or corrupt; relation between Asamanja and Tamojata is unclear.
+- 45:27: Compressed text: whether the epithets belong to Jayanta, Akrura or his father is unclear.
+- 46:14: Sanskrit terse and ambiguous (वार्षिकी, भविष्यति, पूर्वम्); birth date differs from the common tradition; editor should read.
+- 46:23: Second half ('पण्डितं प्रथमं ... देवश्रवःसमुद्भवम्') is ambiguous: adjective of Uddhava or a separate person; editor should read.
+- 46:24: Syntax of the second half is tangled; relationships of Nidhutasattva, Shatrughna and Shraddha uncertain.
+- 47:37: Text is obscure ('युगाख्यासुर...'); sense uncertain.
+- 47:51: First line is obscure and Vritra's slaying appears twice in the list; sense uncertain; HINSA caveat added.
+- 47:52: Syntax and sense of the verse are tangled; HINSA caveat added.
+- 47:53: Verse text and its words 'संयतान् संयुतान्' and 'वृषा' are unclear; HINSA caveat added.
+- 47:70: Terse verse: sense of samhrtya and who is protected is uncertain; war killing, HINSA added.
+- 47:84: First half of the verse (kundadhara, dhumakrit) is obscure; sense uncertain.
+- 47:118: Second half of the verse is corrupt or obscure ('यक्षेण पात्यमानं च कुण्डधारेण पातितम्', possibly 'पाय्यमानम्', made to drink); the explanation says so plainly.
+- 47:215: Verse is syntactically obscure ('हीति ब्रह्माभ्यभाषत'); explanation kept general.
+- 47:218: Syntax and sense uncertain ('वाचा हृतेषु लोकेषु'); possible allusion to Bali and Vishnu; editor should read.
+- 47:219: Obscure syntax and unclear referents ('अस्य', 'तस्य'); explanation kept to the plain sense.
+- 47:250: Part of the text (tadvapuh) is obscure; shudra kings and brahmadvesha; VARNA and HINSA added.
+- 47:258: Obscure compounds (attasula, sivasula, kesasula); meaning uncertain; STRI caveat added.
+
+## Caveats added
+
+- **HINSA** (56): 45:10, 45:13, 45:15, 45:16, 46:6, 46:13, 46:16, 47:4, 47:6, 47:12, 47:26, 47:27, 47:38, 47:41, 47:42, 47:43, 47:44, 47:45, 47:46, 47:47, 47:48, 47:49, 47:50, 47:51, 47:52, 47:53, 47:55, 47:68, 47:69, 47:70, 47:73, 47:85, 47:93, 47:99, 47:101, 47:102, 47:103, 47:147, 47:149, 47:150, 47:225, 47:226, 47:227, 47:228, 47:230, 47:234, 47:235, 47:238, 47:243, 47:248, 47:249, 47:250, 47:251, 47:252, 47:254, 47:256
+- **PHAL** (4): 44:85, 45:34, 46:29, 48:17
+- **VARNA** (7): 47:243, 47:249, 47:250, 47:251, 47:252, 47:257, 47:260
+- **STRI** (13): 45:21, 46:8, 47:101, 47:102, 47:103, 47:104, 47:105, 47:115, 47:116, 47:119, 47:120, 47:258, 48:16
+- **ATMA** (1): 45:15
+- **NINDA** (2): 47:246, 47:248
+- **BALI** (1): 47:160
+
+## Other entries with a review note
+
+- 44:70: Names of the two sons are in the next verse.
+- 44:79: Compound shakrashatrujit read as two names to reach five sons.
+- 44:80: Similar names Pratikshatra / Pratikshetra.
+- 44:84: The name Krishna here is one of Ajata's sons; the verse itself gives no link to Lord Krishna.
+- 44:85: Phalashruti: promise of lineage and offspring for reciting the Andhaka genealogy.
+- 45:1: First verse of the chapter; the added chapter heading is not part of the shloka.
+- 45:5: First half of the verse is compressed; who requested the jewel is not certain, second half is clear.
+- 45:10: Verse compresses two statements; the referent of 'tena' is implied; killing resolve (HINSA).
+- 45:13: Violence: the clash between Govinda and Jambavan begins; caveat added.
+- 45:15: Jambavan asks for death by the discus; HINSA and ATMA caveats added. The verse breaks off at the jewel clause.
+- 45:16: Slaying of Jambavan by the discus; HINSA caveat added. Details differ from other Puranic tellings; follow this verse only.
+- 45:18: Verse is a fragment; the Yadavas' statement is incomplete in the text.
+- 45:20: Vratavati's own parentage is not stated in the verse.
+- 45:21: Marriage-gift (daan of daughters) language; STRI caveat added. Names and the giver in the verse are not fully clear (see text).
+- 45:25: Yudhajit is a brother of Anamitra in 45:2 but his son here; text followed as it stands.
+- 45:26: Relation of Jayanti to Vrishabha's wife is not explicit in the text.
+- 45:28: Names of Akrura's eleven sons are in the next verses (45:29-30), not in this key.
+- 45:30: Obscure word 'प्रतिहोतारः'; tail of Akrura-Ratna sons list.
+- 45:32: Names list; 'अश्वत्थामा' here is a name in Akrura's line, not the Mahabharata warrior.
+- 45:34: Phala-shruti: freedom from false accusation; Syamantaka alluded only as well-known story.
+- 46:1: Begins ch. 46; heading 'मत्स्य-पुराण ४६' ignored.
+- 46:6: Sunitha: later known as Shishupala in the well-known story; not stated here.
+- 46:7: 'वृद्धे' ambiguous.
+- 46:8: Marriage by gift (dattā) and divine fatherhood of the Pandavas; traditional reading kept neutral, STRI caveat added.
+- 46:9: OCR corruption in 'वृकादेरः'; read as 'वृकोदर' (Bhima), meaning certain.
+- 46:10: Divine paternity of Nakula and Sahadeva given as hearsay ('शुश्रुम'); keep traditional reading neutral.
+- 46:12: 'चित्राक्ष्यौ' could be epithet or name.
+- 46:13: Kamsa slays Devaki's six sons; HINSA caveat added; sensitive (infanticide).
+- 46:15: 'कृष्णा' (name or epithet of Subhadra) uncertain.
+- 46:16: Kamsa kills a daughter; HINSA added; sentence merges several statements.
+- 46:18: Repetition in the Sanskrit; Nandaka's sword alluded only as well-known association.
+- 46:19: Mother of Madana/Gavesana not named in the verse; Devaki's 'seventh son' as in the text.
+- 46:20: Vasudeva's son by a Vaishya woman (brief, non-graphic); identity of Shraddhadevi and sense of 'अग्रज' uncertain.
+- 46:22: Mention of a Nishada archer named Jara; no belittling.
+- 46:25: Karusha (dative masculine 'करूषाय') is the childless recipient, not a wife; draft misread.
+- 46:28: 'भोजत्व' uncertain in meaning; the text does not link Shyama's childlessness to Shamika's retirement.
+- 46:29: Phala-shruti: freedom from all sins; closes ch. 46.
+- 47:1: Starts ch. 47; heading ignored; 'महादेव' here is applied to Krishna; 'जयते' likely misprint for 'जायते'.
+- 47:4: Vasudeva speaks of Kamsa's killing of his sons; HINSA caveat added.
+- 47:5: Subject/object of 'अनयत्' terse; read as Vasudeva carrying the child Shauri (Krishna).
+- 47:6: Prophecy of Kamsa's death; HINSA caveat added.
+- 47:7: Question asked by an unnamed listener.
+- 47:8: Four roles matched to named persons by context only.
+- 47:9: Identification of Vasudeva/Devaki with Kashyapa/Aditi inferred from context.
+- 47:10: Subject 'महाबाहुः' and 'अजातस्य' read in context; both readings noted.
+- 47:12: War and destruction of asuras mentioned; HINSA caveat added.
+- 47:17: Name list; 'भ्रमरतेक्षणः' looks corrupt or merges two names, so reading uncertain.
+- 47:19: Which sons belong to Mitravinda and which to Nagnajiti is only loosely indicated by the Sanskrit.
+- 47:20: Large numbers are traditional Puranic expressions; no census intended.
+- 47:21: Numerals of sons are traditional expressions; arithmetic of the total is not fixed by the verse.
+- 47:23: 'मृगकेतनः' may be an epithet of Aniruddha or a separate name.
+- 47:26: Slain asuras mentioned; HINSA caveat added.
+- 47:27: War and slaying of asuras mentioned; HINSA caveat added.
+- 47:38: War and destruction described; HINSA caveat added.
+- 47:39: Bhrigu's curse is only named here, not narrated.
+- 47:41: Twelve devasura battles introduced; 'शण्डामर्कान्तरे' unclear; HINSA caveat added.
+- 47:42: Names of battles including Narasimha and Vamana; HINSA caveat added.
+- 47:43: Battle names listed; HINSA caveat added.
+- 47:44: 'आडीबक' unidentified; HINSA caveat added.
+- 47:45: Battle names; HINSA caveat added.
+- 47:46: Slaying and binding of asuras; HINSA caveat added.
+- 47:47: Slaying of Hiranyaksha; HINSA caveat added.
+- 47:48: Enmity and intent to kill; HINSA caveat added.
+- 47:49: Slaying of Virochana; HINSA caveat added.
+- 47:50: Slaying by Shiva; HINSA caveat added.
+- 47:55: Closing of the list of twelve battles; HINSA caveat added.
+- 47:68: War between devas and asuras; HINSA caveat added.
+- 47:69: War between devas and asuras; HINSA caveat added.
+- 47:73: Counts of asuras slain in the twelve devasura wars; HINSA added.
+- 47:81: The petition is for the defeat of the devas; presented neutrally.
+- 47:82: Severe austerity (kanadhuma vrata, head downward); textual sense of kanadhuma uncertain; not an instruction for readers.
+- 47:85: Devas attack disarmed asuras; HINSA caveat added.
+- 47:93: Devas attack asuras sheltered by Kavya's mother; HINSA caveat added.
+- 47:99: Goddess threatens to burn Indra and Vishnu by tapas; HINSA caveat added.
+- 47:100: The scene ends mid-episode; Indra's reply and the goddess's fate follow in later verses.
+- 47:101: Indra urges Vishnu to kill the woman; STRI and HINSA caveats added.
+- 47:102: Killing of a woman in the story; STRI and HINSA caveats added.
+- 47:103: Beheading of a woman in the story; STRI and HINSA caveats added.
+- 47:104: Curse follows the killing of a woman; STRI caveat added.
+- 47:105: Reading 'धर्मप्रवध्या' looks corrupt (likely 'धर्मम् अवध्या'); curse of seven births. STRI caveat added.
+- 47:115: Daughter sent to serve; STRI caveat added.
+- 47:116: Daughter given in service to a sage for the gods' benefit; STRI caveat added.
+- 47:119: Daughter's service begins; STRI caveat for context. 'भूतिम्' has two possible readings.
+- 47:120: Long service of Jayanti to the sage; STRI caveat added.
+- 47:132: 'भार्गवाय' as a name of Shiva is unusual; reading uncertain.
+- 47:136: The site's key list skips 47:135 (already covered); numbering continues from 134 to 136.
+- 47:140: 'चतुष्पद' is not explained by the verse; the dharma-four-feet reading is traditional.
+- 47:145: Names read as Shiva's epithets; traditional glosses vary.
+- 47:146: Two names ('व्यावृत्त', 'तरक्षु') are obscure and the text says so; 'पिशिताश' (meat-eater) is an epithet of Shiva's fearsome aspect.
+- 47:147: Names include Tripuraghna (HINSA); the words व्याख्याय and पुलस्तये are obscure and left open.
+- 47:149: Names Asuraghna (HINSA); the word स्वाघ्न is obscure and left open.
+- 47:150: Names Rakshoghna and Pashughna (HINSA); the meaning of पशुघ्न here is not certain.
+- 47:159: The word विषाय is obscure; sense left open.
+- 47:160: Name Pashumantraushadha mentions the sacrificial animal; BALI caveat added.
+- 47:175: Mentions a ten-year conjugal arrangement; kept non-graphic.
+- 47:176: Brief mention of conjugal union; kept non-graphic and neutral.
+- 47:177: Conjugal arrangement mentioned briefly; kept neutral.
+- 47:182: Disguise and deception narrated, not endorsed.
+- 47:185: Mentions the birth of Devayani as received tradition (इति श्रुतिः).
+- 47:194: The speaker is Brihaspati in Kavya's guise; the verse reports it neutrally.
+- 47:201: The Hindi quote of Shukra is the speaker's own words; the curse follows in the next verse.
+- 47:202: A curse is pronounced; the verse is reported neutrally.
+- 47:206: Long composite verse; the sense of 'सोपधानेन स्वे स्वे वस्तुनि' is somewhat obscure.
+- 47:209: The instrumental 'बाष्पसंदिग्धया गिरा' is read with Prahlada's speech.
+- 47:216: The verse calls the periods 'युग' without stating their length.
+- 47:223: The verse leaves the two disciples unnamed; the next verses name them.
+- 47:225: Repetition of 'शुक्रेण भाषितम्' in the verse; war narrative, HINSA caveat added.
+- 47:226: War narrative; HINSA caveat added.
+- 47:227: War narrative; HINSA caveat added.
+- 47:228: War narrative; HINSA caveat added.
+- 47:230: War narrative; HINSA caveat added.
+- 47:233: The sentence continues into the next verse (verb 'जज्ञे' in 47:234); the verse itself does not say whom Bhrigu's curse binds.
+- 47:234: Avatara and destruction of asuras; HINSA caveat added.
+- 47:235: Verse says certain asuras will be slain by humans; HINSA caveat added, traditional reading stated neutrally.
+- 47:236: Marks end of the Prahlada-Shukra episode; the verse places the events in Chakshusha and Vaivasvata manvantaras.
+- 47:237: The 'yugakhya caturthi' dating is unclear in the Sanskrit.
+- 47:238: Narasimha slaying Hiranyakashipu; HINSA caveat added.
+- 47:243: Parashurama as destroyer of all kshatriyas; VARNA and HINSA caveats added.
+- 47:246: Buddha as ninth avatara; different traditions read this differently, editor should check tone; NINDA caveat added.
+- 47:247: Future event told in the future tense.
+- 47:248: Condemnation of pashandas and a future slaying; NINDA and HINSA caveats added; the sentence continues in 47:249.
+- 47:249: Sentence fragment continuing 47:248; armed brahmins around Kalki; VARNA and HINSA added.
+- 47:251: Kalki purifying shudras to the ocean; VARNA and HINSA added; 'pancavimshe' reference unclear.
+- 47:252: Vrishalas / adharmic rulers destroyed; VARNA and HINSA added.
+- 47:254: Mutual destruction in the Kali age; HINSA caveat added.
+- 47:257: Varna-ashrama order described as lost; VARNA caveat added.
+- 47:260: Mention of samkara (mixture of varnas); VARNA caveat added.
+- 47:262: Closes the account of the divine and human avataras; next verse begins the Yadu-line section.
+- 47:263: Closes chapter 47 and announces the lines of Turvasu, Puru, Druhyu and Anu; may carry a colophon-like transition.
+- 48:1: First verse of ch. 48; heading label ignored. Genealogy.
+- 48:2: The Turvasu-line / Paurava-line link is explained only in the next verse.
+- 48:3: Yayati's curse and the transfer of old age; the line link is in this verse.
+- 48:8: 'Vidusha' may be a name or an adjective in the Sanskrit; unclear.
+- 48:9: Mentions mleccha kings; read neutrally; not a statement about any community today.
+- 48:10: 'Caksusa' here may be only a name; no link to Manu Caksusa made in the verse.
+- 48:12: Name Janamejaya here is a different person from the Mahabharata one; the explanation says so as an aside.
+- 48:16: Names of five queens; STRI caveat added since marriage and queens are listed; no practice is prescribed.
+- 48:17: Birth of sons attributed to tapas; PHAL caveat added.
+- 48:18: The Shibi-and-pigeon tale is mentioned as the wider well-known story, not from this verse.
