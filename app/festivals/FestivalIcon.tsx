@@ -65,6 +65,11 @@ const ICONS: Record<string, LucideIcon> = {
   gangaur: Flower2, // the flowers and durva offered to Gauri
   'rishi-panchami': Star, // the seven sages in the night sky
   'akshaya-navami': TreeDeciduous, // the amla tree
+  'ganga-saptami': Droplets, // the river released again
+  'sita-navami': Sprout, // found in the furrow
+  'shani-jayanti': Star, // the slow planet
+  'narak-chaturdashi': Droplet, // the oil bath before dawn
+  'somvati-amavasya': Leaf, // the peepal leaf
 };
 
 export function FestivalIcon({ id, className }: { id: string; className?: string }) {

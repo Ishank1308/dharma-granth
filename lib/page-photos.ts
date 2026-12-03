@@ -72,6 +72,11 @@ export const FESTIVAL_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   gangaur: 'palace', // the processions of Rajasthan
   'rishi-panchami': 'gurukul', // the sages and their students
   'akshaya-navami': 'forest', // the meal under the tree
+  'ganga-saptami': 'ganga',
+  'sita-navami': 'palace', // Janaka's Mithila
+  'shani-jayanti': 'yogi', // Pippalada under the peepal
+  'narak-chaturdashi': 'lamp', // the first row of lamps
+  'somvati-amavasya': 'forest', // the peepal
 };
 
 export const CHARACTER_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
