@@ -128,8 +128,8 @@ test.describe('Notice before a festival or ekadashi', () => {
   });
 
   test('Panchang shows tomorrow\'s ekadashi', async ({ page }) => {
-    // 3 January 2027; Saphala Ekadashi is on the 4th.
-    await page.clock.setFixedTime(new Date('2027-01-03T12:00:00'));
+    // 2 January 2027; Saphala Ekadashi is on the 3rd.
+    await page.clock.setFixedTime(new Date('2027-01-02T12:00:00'));
     await page.goto('/panchang/');
     const notice = page.locator('[data-observance-notice="tomorrow"]');
     await expect(notice).toContainText('Saphala Ekadashi');
