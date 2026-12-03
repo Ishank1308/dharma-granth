@@ -56,6 +56,7 @@ export const FESTIVAL_DATES: FestivalDate[] = [
   { name: 'Sheetala Ashtami (Basoda)', nameHindi: 'शीतला अष्टमी', date: '2027-03-30', note: 'Food is cooked the day before, on Sheetala Saptami.', festivalId: 'sheetala-ashtami' },
   { name: 'Gangaur', nameHindi: 'गणगौर', date: '2027-04-09', festivalId: 'gangaur' },
   { name: 'Ugadi / Gudi Padwa', nameHindi: 'उगादि · गुड़ी पड़वा', date: '2027-04-07', festivalId: 'ugadi-gudi-padwa' },
+  { name: 'Baisakhi (Mesha Sankranti)', nameHindi: 'बैसाखी', date: '2027-04-14', note: 'Solar new year; Vishu and Puthandu are kept on 14 or 15 April by local rule.', festivalId: 'baisakhi' },
   { name: 'Ram Navami', nameHindi: 'राम नवमी', date: '2027-04-15', note: 'Birth of Sri Rama — Ramayana and Ramcharitmanas path.', festivalId: 'ramnavami' },
   { name: 'Hanuman Jayanti', nameHindi: 'हनुमान जयंती', date: '2027-04-20', festivalId: 'hanuman-jayanti' },
   { name: 'Akshaya Tritiya', nameHindi: 'अक्षय तृतीया', date: '2027-05-09', festivalId: 'akshaya-tritiya' },

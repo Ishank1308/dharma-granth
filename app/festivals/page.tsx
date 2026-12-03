@@ -72,6 +72,7 @@ const CATEGORY_EN: Record<string, string> = {
   'शनि देव का जन्म दिवस': 'Birth of Shani',
   'छोटी दीवाली (रूप चौदस)': 'Chhoti Diwali',
   'सोमवार की अमावस्या का व्रत': 'New Moon on a Monday',
+  'सौर नववर्ष और फसल का पर्व': 'Solar New Year and Harvest',
   'श्री राधा का प्राकट्य दिवस': 'The Day Radha Appeared',
   'कार्तिकेय की विजय का पर्व': 'Victory of Kartikeya',
   'वामन अवतार का दिन': 'The Day Vamana Appeared',
