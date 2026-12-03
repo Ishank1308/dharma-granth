@@ -344,14 +344,14 @@ export function StartJourney() {
               key={q.key}
               className="rounded-3xl border border-dharma-border bg-dharma-card p-6 shadow-sm space-y-3"
             >
-              <legend className="px-1 font-serif text-base sm:text-lg font-bold text-dharma-text">
+              <legend className="float-left mb-1 w-full font-serif text-base sm:text-lg font-bold text-dharma-text">
                 {q.en}{' '}
                 <span lang="hi" className="font-devanagari text-sm font-normal text-dharma-muted block sm:inline">
                   · {q.hi}
                 </span>
               </legend>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+              <div className="clear-both grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
                 {q.options.map((o) => {
                   const isChecked = draft[q.key] === o.value;
                   return (

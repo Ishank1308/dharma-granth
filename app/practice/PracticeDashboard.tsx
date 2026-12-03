@@ -72,7 +72,7 @@ export function PracticeDashboard() {
         eyebrow="Sadhana"
         eyebrowHi="साधना"
         title="Daily practice"
-        cover={<PageCover photo="dawn" />}
+        cover={<PageCover photo="dusk" />}
         titleHi="शान्त मन, पवित्र अभ्यास"
         lead={
           <p>

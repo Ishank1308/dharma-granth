@@ -1082,3 +1082,13 @@ html[data-ui-lang='english'] [data-bi='en-only'] {
   .quiet-switch { border: 1px solid CanvasText; }
   .quiet-switch.is-on { background: Highlight; }
 }
+
+/* Breadcrumb links on touch screens: at least 32px tall so a thumb can hit "Home" or the
+   section name (the shared <Breadcrumbs /> already uses 44px). */
+@media (pointer: coarse) {
+  nav[aria-label='Breadcrumb'] a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2rem;
+  }
+}
