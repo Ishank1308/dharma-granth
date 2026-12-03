@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 608 of 3,337 notes written (5:1 to 19:17; 4 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 760 of 3,337 notes written (5:1 to 25:18; 5 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -265,6 +265,46 @@ Replaced or softened because of an accuracy or wording problem:
 - 19:12: removed the odd phrase "किसी हस्तान्तरण के बिना".
 - 19:16: the Petosiris lathe fact was doubtful on date and on whether it is a painting or a relief. I replaced it with the Hubble mirror flaw: about 2.2 µm too flat at the edge, the 1990 launch, the COSTAR fix in December 1993. I screened it first. Cullinan, Michelangelo's David and Maudslay were already used. I appended a claims line for this to `nm_claims_r4.txt`.
 - All the Tapti, SPF and Hubble edits keep the notes within about 190 words.
+
+### 19:18 to 22:7 (files nmml033 to nmml034)
+
+- **19:19:** the old text said Orteig named no route, but the prize was for New York to Paris non-stop. It now says he set only the goal (New York to Paris, non-stop) and left the aircraft and means to the pilots.
+- **20:3:** I removed the claim that people believed the egg too small to ever be seen, which I could not vouch for. It now says no one had identified a mammalian egg before von Baer, because it is very small.
+- **20:4:** the old text said the study "added 456 youths at the start". The Harvard and Boston groups were two separate studies later joined. It now says two groups were followed all their lives: 268 Harvard students and 456 boys from Boston neighbourhoods. I wrote "बालक" rather than "किशोर" because किशोर trips the check on शोर.
+- **20:6:** I reworded the date to "सन् 1939 के आरम्भ में प्रकाशित लेख में" for Meitner and Frisch, since the work was written in late 1938 and published in 1939.
+- **21:3:** the old text said no one had caught the signal before Reber, which is false because Jansky detected it in 1932. It now says no one had made such a radio survey of the sky before.
+- **21:7:** "प्रत्येक गणितज्ञ" overstated the Mathematics Genealogy Project, so it now says "गणितज्ञों को".
+- **22:1:** the Antikythera finds were raised over 1900 to 1901 and the mechanism was noticed in 1902. It now says "सन् 1900-01" and that divers raised many objects, one being the corroded bronze lump.
+- **22:2:** "व्हेल का पर" could be read as a feather, so I changed it to "व्हेल का अग्रपाद".
+- **22:5:** the "first time" claim for the age question was wrong, because Graunt published a mortality table in 1662. It now says the age question "संख्याओं में भी पढ़ा जा सकता है".
+- **21:15:** I added the SR constant for the solar-line genealogy that ends with Shuddhodana and Buddha. The word count stayed at or below 186.
+
+### 22:8 to 23:29 (files nmml035 to nmml036)
+
+- **22:8:** "पुराण-परम्परा... राजा भरत" was too definite, since Vishnu and Bhagavata also have a Bharata, son of Rishabha. I changed it to "परम्पराएँ... जोड़ती हैं". The link was vague, so I made it state the verse's actual sequence.
+- **22:9:** The link said "छह पीढ़ियों... शन्तनु और विचित्रवीर्य तक", but the verse runs from Bharata to Pandu. I corrected it.
+- **22:10:** The fact was not safe. The Mahabharata does not name Baghpat, Sonipat, Panipat and Tilpat as the five villages. Those names are a later tradition. I replaced the whole fact with Udyogaparva 5.31, where Yudhishthira asks for only five villages: Avisthala, Vrikasthala, Makandi, Varanavata and a fifth. Screening showed no earlier use.
+- **22:12:** I toned down the claim about what the Meghaduta shows. It now says the elders of Avanti's villages knew Udayana's tale, and nothing about "चौपाल".
+- **23:1:** The Gita 10.6 rendering "चार पहले के" is ambiguous, because commentators read the four as the four Manus or the four Kumaras. I dropped the four and kept "सात महर्षि और मनुगण". The link also contradicted the व्याख्या, which says Svayambhuva has already been told and Svarochisha is the second Manu. I fixed it to match.
+- **23:5:** I removed "जन्म से नहीं", which the Dhammapada verse does not say.
+- **23:6:** I replaced the whole fact. I could not vouch that Pischel compared all four Shakuntala recensions in 1877. The new fact is the Rigveda 1.1.1 pada-patha, which splits "अग्निमीळे पुरोहितम्" into "अग्निम्, ईळे, पुरः-हितम्", tied to the ambiguity of "वन्द्याः" that the व्याख्या discusses.
+- **23:8:** Rigveda 5.83 says herbs spring up and food is made for all creatures. I reworded the line to match that instead of "प्राणी तृप्त".
+- **23:9:** The Prithu of the Puranic first-king tradition is Vena's son, not the Tamasa Manu's son of the same name. I added "वेन के पुत्र" to keep the two apart.
+- **23:13:** Helmholtz measured about 24.6 to 38.4 m/s, so I changed "25 से 40" to "25 से 38".
+- **23:17:** I tightened the link to say it introduces the eighth, Savarnika manvantara.
+- **23:25:** The label "कसौटी" is a banned word, so I changed it to "निकष".
+- **23:26:** Divaspati means "lord of heaven". It is not a form of dyauṣpitā. I reworded it to say the name shares the root "दिव्" and adds "पति".
+
+### 23:30 to 24:25 (files nmml037 to nmml038)
+
+- 23:30: SR added, since the verse names the sages of the twelfth manvantara. I cut the "oldest ceramic" clause to make room.
+- 23:31: SR added for the same reason. I shortened the fact to fit.
+- 23:34: "चूने" (lime) was wrong for Darwin's chalk, so it is now "खड़िया".
+- 24:5: "बन्दरगाह" is now "पत्तन".
+
+### 24:26 to 25:18 (files nmml039 to nmml040)
+
+(see the verifier report)
 
 ## Facts to spot-check
 
@@ -814,3 +854,85 @@ Files are in `/tmp/claude-0/-home-user-dharma-granth/a773cd55-c569-595c-83a3-d1e
 - 19:15: Quebec blackout of 13 March 1989, about 9 hours and about 6 million people.
 - 19:16: Hubble mirror flaw of about 2.2 µm; COSTAR in December 1993.
 - 19:17: Sagan and Mullen 1972 on the faint young Sun.
+
+### 19:18 to 22:7
+
+- 19:21: the curtains in Parliament were soaked in a chemical solution (chloride of lime).
+- 20:2: Zhang's bound is 70 million; the later reduction to 246 came from the Polymath project together with Maynard's work.
+- 20:4: Harvard study started 1938, with 268 students and 456 Boston boys (the Glueck study, joined to it later).
+- 20:6: "fission" was named by Frisch in the 1939 paper.
+- 21:1: Fermi's estimate of about 10 kt against the measured yield of roughly 18 to 21 kt.
+- 21:3: Reber's dish is about 9 m wide. Sources give 9.4 to 9.6 m, and the note says "लगभग नौ मीटर".
+- 21:10: the Grand Canal north-south section was begun in 605 under Emperor Yang of Sui.
+- 21:13: Badauni's Persian Ramayana completed about 1589.
+- 21:15: Maalin, Merca, 26 October 1977; the WHA declaration is dated 8 May 1980.
+- 21:16: giant squid photographed live in 2004 and filmed in 2012.
+- 22:1: the note says the wreck finds date to "1900-01".
+- 22:5: Halley's table appeared in Philosophical Transactions in 1693.
+
+Nothing is left unclean, and no verse was too unclear for an honest note.
+
+### 22:8 to 23:29
+
+- **22:8:** Article 1 wording "भारत, अर्थात् इण्डिया"; Constituent Assembly debate in September 1949, where some members wanted "Bharat" alone.
+- **22:9:** B. B. Lal's dig at Hastinapur in 1950–52. Layers run ochre-coloured pottery, then painted grey ware, then flood-erosion marks at the end of the painted grey ware layer.
+- **22:10:** Mahabharata 5.31, the five villages named as Avisthala, Vrikasthala, Makandi, Varanavata and a fifth.
+- **22:11:** Aitareya Brahmana 8.21, where Tura Kavasheya consecrates Janamejaya Parikshita.
+- **22:12:** Meghaduta, Purvamegha, the elders skilled in Udayana's tale. No verse number is given.
+- **22:13:** Pargiter, *Purana Text of the Dynasties of the Kali Age*, 1913.
+- **22:14:** Kutiyattam on the UNESCO Representative List in 2008; Chakyar Koothu.
+- **22:15:** The ten Muktad/Farvardigan days with flowers and the fravashi remembrance.
+- **22:16:** William Jones in 1793 identifying Sandrokottos with Chandragupta; the date of about 320 BCE.
+- **23:1:** Gita 10.6.
+- **23:2:** Tusita in the Jataka Nidanakatha.
+- **23:3:** Laukika era epoch of 3076 BCE, with 100 years per nakshatra and a 2700-year cycle.
+- **23:4:** Thucydides 6.54, the altar of the Twelve Gods dedicated by Peisistratus the Younger.
+- **23:5:** Dhammapada 30.
+- **23:6:** Rigveda 1.1.1 and its pada-patha split.
+- **23:7:** Samkhyakarika 13.
+- **23:8:** Rigveda 5.83.
+- **23:9:** Digha Nikaya 27 (Aggañña Sutta), Mahasammata and the share of rice.
+- **23:10:** Kumarajiva's Amitabha Sutra translation in about 402 CE.
+- **23:11:** Tirukkural 428.
+- **23:12:** Arrian on Porus's request to be treated as a king; Hydaspes, 326 BCE.
+- **23:13:** Helmholtz in 1850 and the frog nerve speed; Müller's earlier view that it could not be measured; "about one crore times slower than light" is a rounding.
+- **23:14:** Ambattha Sutta (DN 3) tracing the Shakyas to Okkaka; Rishabha of the Ikshvaku clan on the Jain side.
+- **23:15:** Wheeler's 1946 Harappa dig and 1947 report; Dales's 1964 article.
+- **23:16:** Brihadaranyaka 2.2.4, the mapping of the seven sages to ears, eyes, nostrils and speech.
+- **23:17:** Digha Nikaya 26, Metteyya, 80,000-year lifespan, Ketumati.
+- **23:18:** Svetambara count of 64 Indras.
+- **23:19:** Gurgaon renamed Gurugram in 2016; the Drona link is given only as folk tradition.
+- **23:20:** Mawangdui tomb 3 (168 BCE, opened 1973) and the silk text with about 29 comet drawings.
+- **23:21:** Sudharman as the fifth of Mahavira's ganadharas, with Jambu as his disciple.
+- **23:22:** Rigveda 1.12–23 attributed to Medhatithi Kanva.
+- **23:23:** Shanti Stupa at Leh, inaugurated by the Dalai Lama in 1991.
+- **23:24:** Rigveda 4.57, the Kshetrapati hymn invoking Sita as the furrow.
+- **23:25:** The "धर्मचक्र प्रवर्तनाय" inscription above the Speaker's chair and the "यतो धर्मस्ततो जयः" motto of the Supreme Court.
+- **23:26:** The Indo-European sky-father root (dyauṣpitā, Zeus pater, Jupiter).
+- **23:27:** Gita 15.5.
+- **23:28:** John Marshall's 1931 Pashupati seal identification.
+- **23:29:** Atharvaveda Kanda 13 as the Rohita book.
+
+### 23:30 to 24:25
+
+- 23:32: Cotsworth's calendar proposed about 1902; Kodak used it 1928 to about 1989.
+- 23:35: Messier's catalogue had 103 objects by 1781 and reached 110 later.
+- 23:38: the Long Now clock's yearly tick, century hand and millennial cuckoo. It is in a West Texas mountain.
+- 23:40: Tøien et al., Science 2011. Metabolism fell to about a quarter and body temperature dropped only a few degrees.
+- 23:42: Paine 1966, species falling from 15 to 8. The "keystone" term came from Paine in 1969.
+- 24:1: the Islamic year is about 354 days, with a cycle of about 33 years.
+- 24:7: Guido of Arezzo is credited with the syllable names, about 1025.
+- 24:12: the Eighth Schedule went from 14 to 22 languages, with four added in 2004.
+- 24:13: Shoemaker–Levy 9 was found in March 1993. 21 fragments hit Jupiter in July 1994.
+- 24:14: Herculano-Houzel 2014, 257 billion neurons, over 97 percent in the cerebellum.
+- 24:17: the Narmer Palette was found in 1897-98 by Quibell and Green, and dates to about 3100 BCE.
+- 24:18: Herodotus 1.134 (Persian greetings by rank).
+- 24:19: Pliny's preface figures: 37 books, about 100 authors, about 2,000 volumes, 20,000 facts.
+- 24:21: Giraud, Pedersen and Keller, PNAS 2002, a 6,000 km supercolony.
+- 24:22: the Giving Pledge was launched in 2010 (only the year is stated).
+- 24:23: Giosan et al., PNAS 2012. Rigveda 2.41.16 gives "नदीतमे".
+- 24:25: Darwin's 1862 orchid spur of about 30 cm. The moth was named in 1903.
+
+### 24:26 to 25:18
+
+(see the verifier report)
