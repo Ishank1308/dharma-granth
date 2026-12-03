@@ -95,7 +95,7 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
         role="tabpanel"
         aria-labelledby={`${tabsId}-${activeTab}`}
         data-library-category={activeTab}
-        className={`fluid-grid-md fluid-panel-swap mt-6 ${currentItems.length === 4 ? 'fluid-grid-four' : ''}`}
+        className={`fluid-grid-md fluid-panel-swap mt-6 ${currentItems.length === 4 ? 'fluid-grid-four' : currentItems.length === 6 ? 'fluid-grid-six' : ''}`}
       >
         {currentItems.map((book) => (
           <article
