@@ -25,7 +25,7 @@ interface PageProps {
 }
 
 export function generateStaticParams() {
-  // The old 'yogavasistha' spelling is a 301 in public/_redirects, not a page.
+  // Aliases and removed books are 301s in public/_redirects, not pages.
   return getAllScriptures().map(s => ({ id: s.id }));
 }
 

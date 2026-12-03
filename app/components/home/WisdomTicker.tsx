@@ -58,7 +58,7 @@ export function WisdomTicker() {
       <h2 id="wisdom-band-heading" className="sr-only">
         <span data-bi="en">Sayings of the Upaniṣads</span> <span lang="hi" data-bi="hi">उपनिषद् के महावाक्य</span>
       </h2>
-      <div className="sayings mx-auto max-w-content px-gutter" data-testid="wisdom-ticker" style={{ '--hold': `${HOLD}s` } as React.CSSProperties}>
+      <div className="sayings mx-auto max-w-content px-gutter 2xl:max-w-wide" data-testid="wisdom-ticker" style={{ '--hold': `${HOLD}s` } as React.CSSProperties}>
         <input id="sayings-pause" type="checkbox" className="sayings-pause sr-only" aria-label="Pause the sayings · महावाक्य रोकें" />
         <ul className="sayings-list">
           {SAYINGS.map((s, i) => (

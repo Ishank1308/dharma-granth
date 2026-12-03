@@ -216,7 +216,7 @@ fs.writeFileSync(path.join(outDir, 'core-index.json'), json);
 const catalogCount = scriptureCatalog.length;
 console.log(`search core: ${catalogCount} catalog scriptures, ${chapters.length} chapters, ${pathways.length} pathways, ${topics.length} topics, ${terms.length} panchang terms, ${verses.length} key verses`);
 console.log(`core-index.json ${json.length} bytes, gzip ${gzip} bytes; ${shardCount} shards`);
-if (catalogCount < 65) {
-  console.error(`expected 65 catalog scriptures, found ${catalogCount}`);
+if (catalogCount < 60) {
+  console.error(`expected 60 catalog scriptures, found ${catalogCount}`);
   process.exit(1);
 }

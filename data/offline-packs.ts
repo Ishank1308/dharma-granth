@@ -46,7 +46,6 @@ export const OFFLINE_READING_PACKS: OfflineReadingPack[] = [
     title: 'Yoga & Non-Dual Wisdom',
     titleHi: 'योग एवं अद्वैत दर्शन संग्रह',
     scriptureIds: [
-      'yogavasishtha',
       'shivasamhita',
       'vivekchudamani',
       'yogarasayanam',

@@ -27,18 +27,21 @@ export type TransitionKind =
   | 'nav-prev'
   | 'navigate';
 
-type Router = { push: (href: string, options?: { scroll?: boolean }) => void };
+type Router = { push: (href: string, options?: { scroll?: boolean }) => void; prefetch?: (href: string) => void };
 type ViewTransitionDoc = Document & {
   startViewTransition?: (update: () => Promise<void> | void) => {
     finished: Promise<void>;
     ready: Promise<void>;
+    skipTransition?: () => void;
   };
 };
 
-/** Longest we hold the old screen while the next route loads; then it just appears. The old
- *  screen is frozen (no taps, no scrolling) while it is held, so a slow route must not hold it
- *  long: past this the page simply changes without the animation. */
-const COMMIT_TIMEOUT_MS = 450;
+/** Longest we hold the old screen while the next route loads. The old screen is frozen (no taps,
+ *  no scrolling, no paint) while it is held, so a slow route must not hold it long. If the route
+ *  has not rendered by then, the animation is dropped and the old page stays live until the new
+ *  one is ready, then simply swaps: an animation between two copies of the old page, with the new
+ *  one popping in halfway, is what read as a jolt. */
+const COMMIT_TIMEOUT_MS = 280;
 
 let resolvePending: (() => void) | null = null;
 let running = false;
@@ -175,18 +178,39 @@ export function canTransition(): boolean {
   return typeof (document as ViewTransitionDoc).startViewTransition === 'function';
 }
 
-function waitForCommit(): Promise<void> {
+/** Resolves true when the new route rendered in time, false when the hold timed out. */
+function waitForCommit(): Promise<boolean> {
   return new Promise((resolve) => {
     const timer = window.setTimeout(() => {
       if (resolvePending === done) resolvePending = null;
-      resolve();
+      resolve(false);
     }, COMMIT_TIMEOUT_MS);
     const done = () => {
       window.clearTimeout(timer);
-      resolve();
+      resolve(true);
     };
     resolvePending = done;
   });
+}
+
+const prefetched = new Set<string>();
+
+/**
+ * Warm the route the visitor is about to open (hover, focus, touch start, press), so its data is
+ * usually in hand by the time the click lands and the transition never has to wait for it.
+ */
+export function prefetchRoute(router: { prefetch?: (href: string) => void }, href: string) {
+  if (!router.prefetch || prefetched.has(href)) return;
+  // Dotted verse slugs are full page loads (see navigateWithTransition), so there is nothing to warm.
+  if (/\/[^/?#]+\.[^/?#]+\/?(?:$|[?#])/.test(href)) return;
+  const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+  if (conn?.saveData || document.documentElement.getAttribute('data-data-saver') === 'true') return;
+  prefetched.add(href);
+  try {
+    router.prefetch(href);
+  } catch {
+    prefetched.delete(href);
+  }
 }
 
 /** The hero or verse panel on the destination page that receives a shared-element morph. */
@@ -224,7 +248,12 @@ export function navigateWithTransition(
   const transition = doc.startViewTransition!(async () => {
     const committed = waitForCommit();
     router.push(href);
-    await committed;
+    if (!(await committed)) {
+      // The route was slow: drop the animation so the old page is live again at once, and let the
+      // new page replace it when it is ready (the router keeps the push going and scrolls to top).
+      transition.skipTransition?.();
+      return;
+    }
     // Next's own scroll-to-top can miss while the transition holds rendering, so the new
     // page could open at the old scroll offset. Start it at the top (or at its #anchor).
     if (window.location.hash) {
@@ -238,6 +267,9 @@ export function navigateWithTransition(
       target?.style.setProperty('view-transition-name', 'verse-hero');
     }
   });
+
+  // A skipped transition rejects `ready`; that is expected here, not an error.
+  transition.ready.catch(() => {});
 
   transition.finished.finally(() => {
     running = false;

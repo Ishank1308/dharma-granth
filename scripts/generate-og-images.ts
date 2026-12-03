@@ -1582,6 +1582,15 @@ async function main(): Promise<void> {
     console.log(`[og] section OG images done.`);
     return;
   }
+  // --only=<id>,<id>: just those scriptures' cards (e.g. after a rename).
+  const only = process.argv.find((a) => a.startsWith("--only="))?.slice(7).split(",").filter(Boolean);
+  if (only?.length) {
+    for (const meta of scriptureCatalog.filter((m) => only.includes(m.id))) {
+      await renderOne(meta, fonts);
+      process.stdout.write(`  ✓ ${meta.id}\n`);
+    }
+    return;
+  }
   // --brand-only: just the share image and app icons (e.g. after a logo change).
   if (!process.argv.includes("--brand-only")) {
     console.log(`[og] rendering ${scriptureCatalog.length} OG images + thumbnails to ${OUT_DIR}`);

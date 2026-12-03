@@ -50,7 +50,7 @@ export function HomeInquiryChips() {
                 <Link
                   href={item.href}
                   onClick={() => triggerTactileFeedback('selection', 'softTap')}
-                  className="focus-ring group flex h-full min-h-[58px] sm:min-h-[64px] items-center gap-2.5 rounded-xl border border-dharma-border/70 bg-dharma-card/75 px-3 py-2.5 text-dharma-text shadow-[inset_0_1px_0_var(--glass-specular-top)] backdrop-blur-md motion-safe:transition-[transform,border-color,background-color,box-shadow] motion-safe:duration-standard motion-safe:hover:-translate-y-0.5 hover:border-dharma-saffron/45 hover:bg-dharma-card/95"
+                  className="focus-ring group flex h-full min-h-[58px] sm:min-h-[64px] items-center gap-2.5 rounded-xl border border-dharma-border/70 bg-dharma-card/85 px-3 py-2.5 text-dharma-text shadow-[inset_0_1px_0_var(--glass-specular-top)] motion-safe:transition-[transform,border-color,background-color,box-shadow] motion-safe:duration-standard motion-safe:hover:-translate-y-0.5 hover:border-dharma-saffron/45 hover:bg-dharma-card/95"
                 >
                   <span aria-hidden="true" className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-dharma-saffron/12 text-dharma-saffron shadow-[inset_0_1px_0_var(--glass-specular-top)]">
                     <item.Icon className="h-4 w-4" />
