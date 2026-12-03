@@ -32,8 +32,8 @@ test('Gita chapter highlights use real linked chapters and static local artwork'
   // Cards scroll inside the shelf; the document itself must not overflow at 320px.
   const width = await page.evaluate(() => document.documentElement.scrollWidth);
   expect(width).toBeLessThanOrEqual(321);
-  await expect(page.getByRole('heading', { name: 'Adhyay / Sections' })).toBeVisible();
-  await expect(page.getByRole('link', { name: 'Start reading', exact: true })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /^Chapters/ })).toBeVisible();
+  await expect(page.getByRole('link', { name: /Start reading/ }).first()).toBeVisible();
 });
 
 test('Ramayana artwork follows known kanda scenes, while uncurated books remain text first', async ({ page }) => {
@@ -47,7 +47,7 @@ test('Ramayana artwork follows known kanda scenes, while uncurated books remain 
 
   await page.goto('/scripture/rigveda/');
   await expect(page.getByRole('region', { name: 'Explore a section' })).toHaveCount(0);
-  await expect(page.getByRole('heading', { name: 'Adhyay / Sections' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /^Chapters/ })).toBeVisible();
 });
 
 test('illustrated chapter entry points resolve actual local image assets', async ({ page, request }) => {

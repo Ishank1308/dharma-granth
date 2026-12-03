@@ -110,7 +110,7 @@ export default function AshtavakraHome() {
         {/* 4. Chapter path */}
         <section id="chapters" aria-labelledby="path-h" className="scroll-mt-24">
           <p className="editorial-section-eyebrow">पाठ संरचना · Reading structure</p>
-          <h2 id="path-h" className="editorial-section-title mt-2">Adhyay / Sections · प्रकरण 1–{totals.chapters}</h2>
+          <h2 id="path-h" className="editorial-section-title mt-2">Chapters · प्रकरण 1–{totals.chapters}</h2>
           <p className="ash-meta mt-1 mb-4">
             परंपरा में {totals.allChapters} प्रकरण हैं। इस स्थल पर प्रकरण 1 से {totals.chapters} तक प्रकाशित हैं और खुलते हैं।
             {unpublished.length > 0 ? ` प्रकरण ${unpublished.join(' और ')} अभी स्थल पर नहीं हैं; वे नीचे केवल संकेत के रूप में हैं और किसी पृष्ठ पर नहीं खुलते।` : ''}

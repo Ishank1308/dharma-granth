@@ -32,7 +32,6 @@ import {
   type ReaderVerseText,
 } from '@/lib/reader-actions';
 import { parseWordMeanings } from '@/lib/word-gloss';
-import { parseModernContext } from '@/app/components/ModernContextBlock';
 import type { VerseInsight } from '@/lib/verse-insights';
 import type { SacredShareData, ShareFormat } from '@/app/components/share/SacredShareModal';
 import { VersePageLayout } from './VersePageLayout';
@@ -137,30 +136,12 @@ export function VerseReader(props: VerseReaderProps) {
   const label = verseReference(ref, verse);
   const glosses = useMemo(() => parseWordMeanings(verse.wordMeaning), [verse.wordMeaning]);
 
-  const contemplation: VerseContemplationPrompts = useMemo(() => {
-    const parsed = verse.reflection ? parseModernContext(verse.reflection) : null;
-    const applyText = parsed?.applicationText || parsed?.contextText || insight?.marma || verse.explanation?.slice(0, 220);
-    const applyIsHi = Boolean(applyText && /[\u0900-\u097F]/.test(applyText));
-    const reflectQ = parsed?.reflectionQuestion;
-    const reflectIsHi = Boolean(reflectQ && /[\u0900-\u097F]/.test(reflectQ));
-
-    return {
-      applyHi: applyIsHi
-        ? applyText
-        : 'इस श्लोक के केंद्रीय भाव को आज के एक निर्णय या कर्तव्य के साथ शांत मन से जोड़ें।',
-      applyEn: !applyIsHi && applyText
-        ? applyText
-        : 'Bring the central insight of this shloka into one concrete action or response today.',
-      reflectHi: reflectIsHi
-        ? reflectQ
-        : 'आज मेरे किस विचार या प्रतिक्रिया में इस श्लोक की स्पष्टता सबसे अधिक सहायक हो सकती है?',
-      reflectEn: !reflectIsHi && reflectQ
-        ? reflectQ
-        : 'Where in your current responsibilities can steadiness replace anxious attachment?',
-      practiceHi: 'एक क्षण शांत बैठकर श्लोक का स्मरण करें और आज के कर्तव्य को निस्पृह भाव से निभाने का संकल्प लें।',
-      practiceEn: 'Pause for three calm breaths, recall the verse, and dedicate one action today without attachment to praise.',
-    };
-  }, [verse.reflection, verse.explanation, insight?.marma]);
+  // The practice step of the study rail. The verse's own application and reflection question are
+  // shown once, in the reading column (ReaderLayers); the rail links to them.
+  const contemplation: VerseContemplationPrompts = {
+    practiceHi: 'एक क्षण शांत बैठकर श्लोक का स्मरण करें और आज के कर्तव्य को निस्पृह भाव से निभाने का संकल्प लें।',
+    practiceEn: 'Pause for three calm breaths, recall the verse, and dedicate one action today without attachment to praise.',
+  };
 
   // Once the shloka has scrolled under the header it is offered again beside the commentary.
   const shlokaAway = useScrolledPast('sanskrit-text', `${chapterId}:${verse.number}`);

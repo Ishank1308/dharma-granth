@@ -135,8 +135,8 @@ export default function PanchangCalendarPage() {
 
       <div className="relative z-10">
         <PageHeader
-          eyebrow="Vedic Lunisolar Calendar · 2026–2028"
-          eyebrowHi="वैदिक सौर-चान्द्र पंचांग कैलेंडर"
+          eyebrow="Panchang"
+          eyebrowHi="पंचांग"
           title="Solar & Lunar Festival Calendar"
           titleHi="दैनिक तिथि, नक्षत्र एवं प्रमुख पर्व पंचांग (2026–2028)"
           cover={<PageCover photo="dawn" />}
@@ -170,7 +170,7 @@ export default function PanchangCalendarPage() {
                 <div className="apple-tint-chip mb-4 !h-10 !w-10" style={{ '--chip': 'var(--hue-gold)' } as React.CSSProperties}>
                   <Sun className="h-5 w-5" />
                 </div>
-                <h3 className="text-subhead font-bold text-dharma-text">सौर मास (Solar Month / Sankranti)</h3>
+                <h3 className="text-subhead font-bold text-dharma-text"><span data-bi="en">Solar Month / Sankranti</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">सौर मास</span></h3>
                 <p className="mt-2 text-footnote text-dharma-muted leading-relaxed">
                   Calculated from the Sun’s ingress into one of the 12 sidereal zodiac signs (Rāśi). Governs seasons (Ṛtus), agricultural cycles, and equinoctial shifts (Ayana).
                 </p>
@@ -180,7 +180,7 @@ export default function PanchangCalendarPage() {
                 <div className="apple-tint-chip mb-4 !h-10 !w-10" style={{ '--chip': 'var(--hue-indigo)' } as React.CSSProperties}>
                   <Moon className="h-5 w-5" />
                 </div>
-                <h3 className="text-subhead font-bold text-dharma-text">चान्द्र मास (Lunar Month / Paksha)</h3>
+                <h3 className="text-subhead font-bold text-dharma-text"><span data-bi="en">Lunar Month / Paksha</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">चान्द्र मास</span></h3>
                 <p className="mt-2 text-footnote text-dharma-muted leading-relaxed">
                   Begins either from Amavasya (Amanta tradition in Western and Southern India) or Purnima (Purnimanta in Northern India). Governs religious fasts, vratas, and devotional celebrations.
                 </p>

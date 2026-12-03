@@ -80,7 +80,7 @@ export function SolarVratasClient({ initialSolarTimes }: SolarClientProps) {
           <div className="rounded-2xl border border-dharma-border bg-dharma-card/80 p-4 space-y-1">
             <div className="flex items-center gap-1.5 text-xs text-dharma-muted">
               <Sunrise className="w-4 h-4 text-amber-600" />
-              <span>सूर्योदय (Sunrise)</span>
+              <span><span data-bi="en">Sunrise</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">सूर्योदय</span></span>
             </div>
             <p className="font-serif text-xl sm:text-2xl font-extrabold text-dharma-text">
               {solarTimes.sunrise}
@@ -91,7 +91,7 @@ export function SolarVratasClient({ initialSolarTimes }: SolarClientProps) {
           <div className="rounded-2xl border border-dharma-border bg-dharma-card/80 p-4 space-y-1">
             <div className="flex items-center gap-1.5 text-xs text-dharma-muted">
               <Sunset className="w-4 h-4 text-rose-600" />
-              <span>सूर्यास्त (Sunset)</span>
+              <span><span data-bi="en">Sunset</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">सूर्यास्त</span></span>
             </div>
             <p className="font-serif text-xl sm:text-2xl font-extrabold text-dharma-text">
               {solarTimes.sunset}
@@ -102,7 +102,7 @@ export function SolarVratasClient({ initialSolarTimes }: SolarClientProps) {
           <div className="rounded-2xl border border-dharma-border bg-dharma-card/80 p-4 space-y-1">
             <div className="flex items-center gap-1.5 text-xs text-dharma-muted">
               <Compass className="w-4 h-4 text-indigo-600" />
-              <span>मध्याह्न (Solar Noon)</span>
+              <span><span data-bi="en">Solar Noon</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">मध्याह्न</span></span>
             </div>
             <p className="font-serif text-xl sm:text-2xl font-extrabold text-dharma-text">
               {solarTimes.solarNoon}
@@ -113,7 +113,7 @@ export function SolarVratasClient({ initialSolarTimes }: SolarClientProps) {
           <div className="rounded-2xl border border-dharma-border bg-dharma-card/80 p-4 space-y-1">
             <div className="flex items-center gap-1.5 text-xs text-dharma-muted">
               <Clock className="w-4 h-4 text-emerald-600" />
-              <span>दिनमान (Day Length)</span>
+              <span><span data-bi="en">Day Length</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">दिनमान</span></span>
             </div>
             <p className="font-serif text-xl sm:text-2xl font-extrabold text-dharma-text">
               {solarTimes.dayLength}
@@ -193,7 +193,7 @@ export function SolarVratasClient({ initialSolarTimes }: SolarClientProps) {
               <div className="rounded-2xl border border-dharma-border bg-dharma-bg/60 p-4 sm:p-5 space-y-1.5">
                 <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-300">
                   <Sparkles className="w-3.5 h-3.5" />
-                  <span>धार्मिक व आध्यात्मिक रहस्य (Significance)</span>
+                  <span><span data-bi="en">Significance</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">धार्मिक व आध्यात्मिक रहस्य</span></span>
                 </div>
                 <p lang="hi" className="font-devanagari text-sm text-dharma-text leading-relaxed">
                   {vrata.significanceHi}
@@ -206,7 +206,7 @@ export function SolarVratasClient({ initialSolarTimes }: SolarClientProps) {
               <div className="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-4 sm:p-5 space-y-1.5">
                 <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-900 dark:text-amber-300">
                   <Compass className="w-3.5 h-3.5" />
-                  <span>खगोलीय एवं वैज्ञानिक आधार (Astronomical Basis)</span>
+                  <span><span data-bi="en">Astronomical Basis</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">खगोलीय एवं वैज्ञानिक आधार</span></span>
                 </div>
                 <p lang="hi" className="font-devanagari text-sm text-dharma-text leading-relaxed">
                   {vrata.astronomyHi}

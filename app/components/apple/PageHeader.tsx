@@ -35,15 +35,19 @@ export function PageHeader({
   cover?: ReactNode;
   children?: ReactNode;
   id?: string;
-  /** `wide` lines the header up with a full-width grid below it (the library). */
-  width?: 'content' | 'wide';
+  /**
+   * `wide` lines the header up with a full-width grid below it (the library); `article` with a
+   * narrow reading column below it (a mantra's page).
+   */
+  width?: 'content' | 'wide' | 'article';
 }) {
+  const article = width === 'article';
   const bi = Boolean(titleHi) && titleLang === 'hi';
   const text = (
     <>
       <Eyebrow text={eyebrow} hi={eyebrowHi} lang={eyebrowLang} className="eyebrow-capsule" />
       <h1 id={id} className="title-kinetic mt-3 min-w-0 text-large-title leading-tight font-semibold text-dharma-text [overflow-wrap:anywhere]">
-        <span className="ink-dawn" data-bi={bi ? 'en' : undefined}>{title}</span>
+        <span data-bi={bi ? 'en' : undefined}>{inkLastWord(title)}</span>
         {titleHi && (
           <>
             {' '}
@@ -62,13 +66,14 @@ export function PageHeader({
     </>
   );
   return (
-    <header className={`relative mx-auto min-w-0 ${width === 'wide' ? 'max-w-wide' : 'max-w-content'} px-gutter pb-2 ${cover ? 'pt-6 sm:pt-10' : 'pt-10 sm:pt-16'}`}>
+    <header className={`relative mx-auto min-w-0 ${width === 'wide' ? 'max-w-wide px-gutter' : article ? 'max-w-4xl px-4 sm:px-6' : 'max-w-content px-gutter'} pb-2 ${cover ? 'pt-6 sm:pt-10' : 'pt-10 sm:pt-16'}`}>
       <div className="aura-header pointer-events-none absolute -top-10 left-1/2 -z-10 h-64 w-[90%] -translate-x-1/2 rounded-full opacity-60 blur-3xl transition-opacity duration-deliberate" aria-hidden="true" />
       {cover ? (
-        // With a picture: the picture first on a phone, beside the title from 1024px, so it shows
-        // whole (16:9) without pushing the title down on a wide screen.
-        <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] lg:items-center lg:gap-10 xl:grid-cols-[minmax(0,1fr)_minmax(0,30rem)]">
-          <div className="lg:col-start-2 lg:row-start-1 lg:[&>.page-cover]:mb-0">{cover}</div>
+        // With a picture: it shows whole (16:9) at every width. On a phone it is a small picture
+        // the title and lead wrap around, so the page's own content starts in the first screen;
+        // from 1024px it stands beside the title.
+        <div className={`page-header-with-cover flow-root lg:grid lg:items-center lg:gap-10 ${article ? 'lg:grid-cols-[minmax(0,1fr)_minmax(0,20rem)]' : 'lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] xl:grid-cols-[minmax(0,1fr)_minmax(0,30rem)]'}`}>
+          <div className="page-header-cover lg:col-start-2 lg:row-start-1">{cover}</div>
           <div className="min-w-0 lg:col-start-1 lg:row-start-1">{text}</div>
         </div>
       ) : (
@@ -76,6 +81,27 @@ export function PageHeader({
       )}
       {children}
     </header>
+  );
+}
+
+/**
+ * The dawn colour goes on the title's last word, as on the home hero ("Living wisdom."). A
+ * gradient across the whole title changed colour in the middle of a word ("Lib|rary",
+ * "Kno|wledge"); a whole word in colour reads as one deliberate accent.
+ */
+function inkLastWord(title: ReactNode): ReactNode {
+  if (typeof title !== 'string') return <span className="ink-dawn">{title}</span>;
+  // A trailing bracket such as "(2026–2028)" stays plain; the word before it takes the colour.
+  const m = /^(.*?)(\s*\([^()]*\))?\s*$/.exec(title);
+  const main = m?.[1] ?? title;
+  const tail = m?.[2] ?? '';
+  const cut = main.lastIndexOf(' ');
+  return (
+    <>
+      {cut >= 0 && main.slice(0, cut + 1)}
+      <span className="ink-dawn ink-dawn-full">{main.slice(cut + 1)}</span>
+      {tail}
+    </>
   );
 }
 

@@ -415,6 +415,24 @@ a.apple-row:active,
     line-height: 1.3;
 }
 
+/* Older section headings ──────────────────────────────────────────────────
+   The book pages and the Ashtavakra page used these two classes, which had no rule, so the
+   eyebrow showed as body text and the h2 fell back to the browser's size, larger than the
+   page's own h1. They take the SectionTitle sizes. */
+.editorial-section-eyebrow {
+    font-size: var(--text-footnote);
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--dharma-saffron);
+}
+.editorial-section-title {
+    font-size: var(--text-title-2);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: var(--tracking-headline);
+    color: var(--dharma-text);
+}
+
 /* The smallest text, beyond phones ───────────────────────────────────────────
    Phones already have their floors (globals.css: nothing under 12px, sentences at 14px).
    Wider screens had none, so older pages kept 9px and 10px labels and set whole paragraphs,

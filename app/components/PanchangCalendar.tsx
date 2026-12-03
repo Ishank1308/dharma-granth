@@ -235,7 +235,7 @@ export function PanchangCalendar() {
               <span lang="hi" className="font-devanagari font-medium text-dharma-text-secondary">स्थान:</span>
               <span className="font-bold">{location.name}</span>
               <span className="ml-1 text-caption text-saffron-800 dark:text-saffron-300 underline underline-offset-2">
-                बदलें (Change)
+                <span data-bi="en">Change</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">बदलें</span>
               </span>
             </button>
 
@@ -262,7 +262,7 @@ export function PanchangCalendar() {
               className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-dharma-text/[0.04] px-3.5 py-2 text-xs font-medium text-dharma-text-secondary hover:text-dharma-text transition"
             >
               <Database className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>डेटा स्रोत (Data Sources)</span>
+              <span><span data-bi="en">Data Sources</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">डेटा स्रोत</span></span>
             </button>
           </div>
         </div>
@@ -683,7 +683,7 @@ export function PanchangCalendar() {
               className="apple-pill mt-3 shrink-0 sm:mt-0"
             >
               <Sliders className="h-3.5 w-3.5" />
-              <span>स्थान निर्देशांक सेट करें (Set Coordinates)</span>
+              <span><span data-bi="en">Set Coordinates</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">स्थान निर्देशांक सेट करें</span></span>
             </button>
           </div>
         )}
@@ -969,7 +969,7 @@ export function PanchangCalendar() {
               href={`/scripture/${panchang.studySuggestion.scriptureId}/`}
               className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 shrink-0 text-[14px] font-semibold text-saffron-800 dark:text-saffron-300 hover:underline"
             >
-              <span>ग्रंथालय में अध्ययन करें (Study in Library)</span>
+              <span><span data-bi="en">Study in Library</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">ग्रंथालय में अध्ययन करें</span></span>
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
@@ -997,7 +997,7 @@ export function PanchangCalendar() {
             href="/festivals/"
             className="focus-ring min-h-[44px] text-xs font-bold text-saffron-800 dark:text-saffron-300 hover:underline inline-flex items-center gap-1"
           >
-            <span>सभी पर्व देखें (All Festivals)</span>
+            <span><span data-bi="en">All Festivals</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">सभी पर्व देखें</span></span>
             <ArrowRight className="h-3.5 w-3.5" />
           </Link>
         </div>

@@ -80,7 +80,7 @@ const STAGE_WIDTH = {
 } as const;
 
 const actionBtn =
-  `focus-ring inline-flex min-h-[44px] max-w-full items-center gap-2 rounded-full border border-stone-300/60 dark:border-stone-700/80 bg-dharma-card/90 px-4 text-subhead text-dharma-text transition hover:border-amber-600/50 hover:bg-stone-100/80 dark:hover:bg-stone-800/60 ${LITE_COMPAT}`;
+  `focus-ring inline-flex min-h-[44px] max-w-full shrink-0 items-center gap-2 whitespace-nowrap rounded-full border border-stone-300/60 dark:border-stone-700/80 bg-dharma-card/90 px-4 text-subhead text-dharma-text transition hover:border-amber-600/50 hover:bg-stone-100/80 dark:hover:bg-stone-800/60 ${LITE_COMPAT}`;
 
 function otherChapter(href: string | undefined, currentChapterId: number): number | undefined {
   const match = href ? /\/chapter\/(\d+)(?:\/|$)/.exec(href) : null;
@@ -355,7 +355,7 @@ export function VerseStageCard({
         role="toolbar"
         aria-label="Verse actions"
         data-focus-hide
-        className="-mx-4 mt-6 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0"
+        className="mt-6 flex flex-wrap gap-2"
       >
         <button type="button" onClick={onBookmark} aria-pressed={saved} className={actionBtn}>
           {saved ? <BookmarkCheck className="h-4 w-4" aria-hidden="true" /> : <Bookmark className="h-4 w-4" aria-hidden="true" />}

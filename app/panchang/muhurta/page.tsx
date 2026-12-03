@@ -98,10 +98,10 @@ export default function MuhurtaPage() {
             </Link>
             <ChevronRight className="w-3.5 h-3.5" />
             <Link href="/panchang/" className="hover:text-saffron-600 transition">
-              पञ्चाङ्ग (Panchang)
+              <span data-bi="en">Panchang</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">पञ्चाङ्ग</span>
             </Link>
             <ChevronRight className="w-3.5 h-3.5" />
-            <span className="text-dharma-text font-medium">मुहूर्त निर्णय (Muhurta Matrix)</span>
+            <span className="text-dharma-text font-medium"><span data-bi="en">Muhurta Matrix</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">मुहूर्त निर्णय</span></span>
           </nav>
 
           <div className="max-w-3xl">

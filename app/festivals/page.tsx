@@ -156,9 +156,9 @@ export default function FestivalsPage() {
       <div className="relative z-10">
         <PageHeader
           width="wide"
-          eyebrow="Festivals"
-          eyebrowHi="उत्सव"
-          title="Festival Knowledge Centre"
+          eyebrow="Panchang & festivals"
+          eyebrowHi="पंचांग व पर्व"
+          title="Festivals"
           cover={<PageCover photo="ganga" />}
           titleHi="उत्सव ज्ञान केंद्र"
           lead={

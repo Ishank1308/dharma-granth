@@ -271,7 +271,7 @@ export default function VarasDirectoryPage() {
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 mb-4">
                   <Clock className="h-5 w-5" />
                 </div>
-                <h3 className="text-subhead font-bold text-dharma-text">होरा चक्र (The 24 Horas)</h3>
+                <h3 className="text-subhead font-bold text-dharma-text"><span data-bi="en">The 24 Horas</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">होरा चक्र</span></h3>
                 <p className="mt-2 text-footnote text-dharma-muted leading-relaxed">
                   A solar day is divided into 24 Horas. Planets rule successive hours ordered by orbital speed: Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon. The planet governing the sunrise hour commands the day.
                 </p>
@@ -281,7 +281,7 @@ export default function VarasDirectoryPage() {
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 mb-4">
                   <Sun className="h-5 w-5" />
                 </div>
-                <h3 className="text-subhead font-bold text-dharma-text">सावन दिन (Sunrise to Sunrise)</h3>
+                <h3 className="text-subhead font-bold text-dharma-text"><span data-bi="en">Sunrise to Sunrise</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">सावन दिन</span></h3>
                 <p className="mt-2 text-footnote text-dharma-muted leading-relaxed">
                   Unlike midnight-to-midnight civil dates, a Vedic Vāra endures from one local sunrise to the next. The ruling planet’s vibration permeates all activities throughout that period.
                 </p>
@@ -291,7 +291,7 @@ export default function VarasDirectoryPage() {
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 mb-4">
                   <ShieldCheck className="h-5 w-5" />
                 </div>
-                <h3 className="text-subhead font-bold text-dharma-text">वारादायुरुवाप्नोति (Longevity & Vitality)</h3>
+                <h3 className="text-subhead font-bold text-dharma-text"><span data-bi="en">Longevity & Vitality</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">वारादायुरुवाप्नोति</span></h3>
                 <p className="mt-2 text-footnote text-dharma-muted leading-relaxed">
                   Classical Jyotisha treatises affirm that aligning daily actions with the day’s planetary lord preserves physical vitality, enhances immunity, and grants long life (*Ayush*).
                 </p>

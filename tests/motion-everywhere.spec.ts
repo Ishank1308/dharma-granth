@@ -47,7 +47,7 @@ test('hub cards and detail sections arrive on scroll, and what is on screen is f
 test('pictures move: a cover settles and a hero picture drifts with the scroll', async ({ page }) => {
   await page.goto('/scriptures/');
   expect(await animationOf(page, '.page-cover-art')).toBe('cover-settle');
-  await page.goto('/festivals/diwali/');
+  await page.goto('/characters/hanuman/');
   expect(await animationOf(page, '.hero-photo', '::before')).toBe('hero-photo-drift');
   const shift = () =>
     page.locator('.hero-photo').first().evaluate((el) => new DOMMatrix(getComputedStyle(el, '::before').transform).m42);
@@ -86,14 +86,14 @@ test.describe('with Reduce Motion', () => {
     expect(await animationOf(page, 'h1.title-kinetic > span')).toBe('none');
     await page.goto('/learn/');
     expect(await animationOf(page, '.heading-arrive')).toBe('none');
-    await page.goto('/festivals/diwali/');
+    await page.goto('/characters/hanuman/');
     expect(await animationOf(page, '.hero-photo', '::before')).toBe('none');
   });
 });
 
 test('low-power mode keeps pictures still', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('dharma.perf.lowPower', 'true'));
-  await page.goto('/festivals/diwali/');
+  await page.goto('/characters/hanuman/');
   await expect(page.locator('html')).toHaveAttribute('data-low-power', 'true');
   expect(await animationOf(page, '.hero-photo', '::before')).toBe('none');
 });

@@ -34,11 +34,11 @@ export default function CharactersPage() {
     <main className="apple-scope min-h-screen bg-dharma-bg">
       <PageHeader
         width="wide"
-        eyebrow="Characters"
-        eyebrowHi="पात्र एवं संबंध"
-        title="Character Knowledge Graph"
+        eyebrow="Vedic reference"
+        eyebrowHi="वैदिक संदर्भ"
+        title="Characters"
         cover={<PageCover photo="kurukshetra" />}
-        titleHi="पात्र ज्ञान ग्राफ"
+        titleHi="पात्र एवं संबंध"
         lead={
           <p lang="hi" className="font-devanagari">
               महाभारत, रामायण, पुराण, गुरु-शिष्य परंपरा, राजवंशों, ऋषियों और देवताओं के {characters.length} पात्रों के गहरे अंतरसंबंधों का अन्वेषण करें। किसी भी पात्र पर क्लिक कर उसकी जीवनी, परिवार, प्रमुख घटनाओं, संवादों, नैतिक दुविधाओं, संबंधित श्लोकों और परंपरा-विशिष्ट व्याख्याओं को जानें।

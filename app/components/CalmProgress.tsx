@@ -128,7 +128,7 @@ export function CalmProgress({
         <span>{sublabel || getMeditativeEncouragement()}</span>
         {isFinished && (
           <span className="text-emerald-700 dark:text-emerald-400 font-semibold not-italic">
-            पूर्णम् (Complete)
+            <span data-bi="en">Complete</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">पूर्णम्</span>
           </span>
         )}
       </p>

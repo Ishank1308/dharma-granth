@@ -89,7 +89,7 @@ export function VisualExplorerClient() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 text-xs">
           <div className="p-4 rounded-2xl bg-dharma-bg/70 border border-dharma-border/70 space-y-1">
             <p className="font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
-              ध्येय सूत्र (Core Formula)
+              <span data-bi="en">Core Formula</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">ध्येय सूत्र</span>
             </p>
             <p className="font-devanagari text-sm font-bold text-dharma-text">
               « {selectedConcept.coreMantra} »
@@ -101,7 +101,7 @@ export function VisualExplorerClient() {
 
           <div className="p-4 rounded-2xl bg-dharma-bg/70 border border-dharma-border/70 space-y-1">
             <p className="font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400">
-              ज्यामितीय प्रतिरूप (Visual Archetype)
+              <span data-bi="en">Visual Archetype</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">ज्यामितीय प्रतिरूप</span>
             </p>
             <p className="font-serif text-sm font-semibold text-dharma-text capitalize">
               {selectedConcept.archetype.replace(/-/g, ' ')}
@@ -113,7 +113,7 @@ export function VisualExplorerClient() {
 
           <div className="p-4 rounded-2xl bg-dharma-bg/70 border border-dharma-border/70 space-y-1">
             <p className="font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
-              साधना का परम फल (Realization)
+              <span data-bi="en">Realization</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">साधना का परम फल</span>
             </p>
             <p className="font-devanagari text-xs text-dharma-text font-medium leading-relaxed">
               {selectedConcept.knowledgeMap.ultimateFruit.hi}
