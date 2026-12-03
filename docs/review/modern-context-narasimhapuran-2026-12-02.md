@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 304 of 3,337 notes written (5:1 to 11:10; 2 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 456 of 3,337 notes written (5:1 to 13:57; 3 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -143,6 +143,61 @@
 - **10:40** (Carnot): "इसी चक्र से यह नियम निकला" made it sound as if Carnot himself stated the second law. It now says the rule became clear later, through understanding of this cycle.
 - **10:48** (Plateau): the note said persistence of vision is what made the phenakistoscope work. That explanation is contested, so I dropped it. The note now says only that the device is regarded as an early ancestor of motion pictures. The 1832 date and the invention are certain.
 - **11:7** (Clausius): "प्रत्येक व्यवस्था क्रम से बिखरती है" overstated the law. It now says that in an isolated system useful energy declines progressively. I also appended `RK`, because the note sets a scientific finding beside the verse's "अक्षर" and "काल" names.
+
+### 11:11 to 11:48 (files nmml017 to nmml018)
+
+- 11:17: The link said 'शार्ङ्गिणे', but the verse and व्याख्या have 'शार्ङ्गधारिणे'. I fixed the link. I also changed the Greek name to 'गैलैक्सियास'. The claim that the क्षीरसागर is tied to the Milky Way was unsupported. The note now says India named it आकाशगंगा and that the क्षीरसागर of the story is a milk simile. I removed a stray double space.
+- 11:20: I added RK, because the goslings finding is set beside the "mother/father" names.
+- 11:21: I removed SN, which did not fit a verse that lists friend, guru and witness.
+- 11:25: The Aristotle detail was shaky. Aristotle does not give "purpose of the statue" in the Physics. The note now says "दूसरी पुस्तक" and gives bronze as the material cause and the sculptor as the efficient cause. It gives his own example of walking for health for the final cause.
+- 11:29: I fixed the typo "ऋतु के के" to "सुहावनी ऋतु के". The first rewrite used मौसम, which the check rejects, so I replaced it.
+- 11:31: I fixed the grammar. पृष्ठ is masculine, so it now reads "सोख लेता है... लौटाता है".
+- 11:34: "फोन" in the name is now "वॉन". I also changed "the tick sees no image, hears no sound" to "in Uexküll's example the tick is taken as blind and deaf", which is how he described it.
+- 11:35: I made the link clause read clearly (it now ends "मन से नित्य प्रभु को प्रणाम").
+- 11:37: I added the missing space after "चित्र है।" before the PK text.
+- 11:38: "only they could see it" is now "इसे देखने वाले केवल वे और क्रैबट्री माने जाते हैं".
+- 11:39: I removed "हमारे" (first person). I also corrected the illusion description: the squares look equal with a same-colour bar, and the illusion returns when the bar is removed.
+- 11:41: "had forgotten language" is now "per Rogers's account he could speak only half-words". That is the wording I can stand behind.
+- 11:46: I removed the claim from the 1999 Nature paper that lead salts stimulate immunity. I am not sure the 1999 paper made it. The note now says only that the lead compounds were made artificially, so they show Egyptian chemical craft. The lead warning stays.
+- 11:47: The cave depth is now "in that measurement (2018) the deepest known cave". The garbled sentence about "गह्वर" is rewritten.
+
+### 11:49 to 12:21 (files nmml019 to nmml020)
+
+(see the verifier report)
+
+### 12:22 to 13:19 (files nmml021 to nmml022)
+
+- 12:26: "निष्कर्ष था" became "विचार था". The claim that they concluded a prohibition alone cannot end addiction was an interpretation of their work, not a finding.
+- 12:28: the practice sentence was not addressed to the reader in आप-form. I rewrote it as "नियमित चलिए और पर्याप्त निद्रा लीजिए; इससे शक्ति बनी रहती है।"
+- 12:29: I removed "खोपड़ी पर लगे इलेक्ट्रोडों से". Berger's 1924 recording method is uncertain, so the fact now says only that he first recorded the brain's electrical waves in 1924.
+- 12:30: I replaced "आल्प्स के वन में घूम रहे थे" with "स्विस पर्वतों के वन से लौटे". Sources differ on whether de Mestral's walk was in the Alps or the Jura.
+- 12:32: I dropped the doubtful claim that the Nuremberg council adopted Cordus's Dispensatorium and called it the first official pharmacopoeia.
+  - It now says the book was printed in Nuremberg in 1546, after the author's death in 1544, and counts among Europe's early pharmacopoeias.
+  - It keeps the "संस्कृता" link, and the sentence about older per-city variation is removed.
+- 12:39: the tally-stick sentence wrongly put one half "with the debtor and one in the treasury". Which half the Exchequer kept depended on the transaction, so it now says one half with each party.
+  - I also shortened one practice sentence to cut length.
+- 13:1: I replaced "तूरिन की घेराबन्दी" with "पीडमोण्ट-अभियान". The siege of Turin versus the Piedmont campaign is uncertain, so the year 1537 stays but the place is stated more safely.
+- 13:5: I removed "आठ-आठ कोस". Scholars disagree whether the edict says eight kos or half a kos.
+- 13:7: the Rubin and Ford 1970 measurement was of emission regions, not "किनारे के तारे", so the wording is now "बाहरी भागों के दीप्त क्षेत्र".
+- 13:8: the Domesday survey is now "राज्य के अधिकांश भाग" ordered by the king, not "पूरे राज्य".
+- 13:9: I removed "की रात" and kept the date 10 March 1801.
+- 13:13: I removed the VT constant. The verse is about the first outing and first feeding of an infant, not vows or fasting. The doctor-consultation sentence already sits inside the fact.
+- 13:5: I replaced the Urdu-derived word "खुदवाए" with "बनवाए".
+
+### 13:20 to 13:57 (files nmml023 to nmml024)
+
+- 13:25: dropped the "480 BCE" bridge-storm date, since I could not vouch for it. The note now says the bridge was broken by a storm during the march against Greece.
+- 13:30: the Silappadikaram detail was inexact. Kannaki breaks her anklet to show its rubies, so the note now says that.
+- 13:31: the line "दूरदृष्टि उसी विस्मय का पुराना रूप है" read as an equation. I reworded it to say it points toward the same wonder and added `RK` before `PK`.
+- 13:33: removed "अपना सब कुछ छोड़ा", which I could not vouch for. It now says Xuanzang came from China by a hard route.
+- 13:34: changed "अपने मन की यही भूल लेकर लौटे हैं" to "इसी बोध के साथ लौटे हैं".
+- 13:35: Brihadaranyaka 2.4.5 lists drashtavya first, so "सुनने का क्रम पहला" was wrong. It now says the sequence is श्रवण, मनन, निदिध्यासन.
+- 13:44: replaced the strained "वैसे ही निरपराध पक्षी…" comparison with one that does not equate the extinction with the story.
+- 13:45: two problems. The line "जीना व्यर्थ" as the same principle as the 1956 Act stretched the comparison, so the fact now says only that the verse puts the duty to the mother first. The link also claimed the result that the next verse supplies, so it now defers that to the next verse.
+- 13:48: removed "राजकोट", because I was not sure of the place where Gandhi took the vows.
+- 13:52: now says "श्वेताम्बर जैन परम्परा" for Samvatsari, since Digambara practice differs. I also removed "मेरा" from the gloss of "Michchhami Dukkadam".
+
+I checked every link against the existing व्याख्या. Apart from 13:45, all matched the verse and speaker.
 
 ## Facts to spot-check
 
@@ -374,3 +429,160 @@ Nothing is left unclean. 7:61 gives no dates, and no verse is too unclear for an
 - 11:5: Bowlby's 1951 WHO report; the "permanent intimate relationship" paraphrase is loose.
 
 Nothing is left unclean. Every verse's sense was clear enough for an honest note.
+
+### 11:11 to 11:48
+
+- 11:12: Al-Kindi's perfumery and distillation book, 9th century.
+- 11:13: Langlois and Roggman 1990, composite faces.
+- 11:14: Amazon discharge of about 209,000 m³/s, about one fifth of river water reaching the oceans.
+- 11:16: Mohorovičić 1909, Kupa valley earthquake.
+- 11:17: Galileo 1610, Sidereus Nuncius.
+- 11:18: Rama Setu shoals about 48 km, from Pamban Island to Mannar Island.
+- 11:19: Hanle observatory at about 4,500 m with the 2 m Himalayan Chandra Telescope.
+- 11:20: Lorenz 1935, imprinting in goslings.
+- 11:21: St Christopher's Hospice, Sydenham, 1967; Saunders was nurse, then social worker, then doctor.
+- 11:23: Burntcoat Head tidal range about 16 m; Bay of Fundy natural period about 13 hours.
+- 11:24: Mount St Helens, 18 May 1980; prairie lupine.
+- 11:26: bar-tailed godwit, 2007, 11,680 km in about 8 days. The later flight that exceeded it is the 2022 godwit flight of about 13,560 km.
+- 11:27: Great Banyan at Howrah; main trunk removed 1925.
+- 11:29: LeMone's estimate of about 500 tonnes of water in a 1 km³ fair-weather cumulus.
+- 11:30: refractive index of diamond 2.42, critical angle about 24 degrees; glass about 42 degrees.
+- 11:32: Darwin, Insectivorous Plants, 1875; two touches within about 20 seconds close the flytrap.
+- 11:34: Uexküll coined Umwelt in 1909.
+- 11:35: Kon-Tiki left Peru on 28 April 1947, 101 days, landed at Raroia, six men.
+- 11:36: Lituya Bay, 9 July 1958, runup about 524 m.
+- 11:37: king cobra can exceed 5 m.
+- 11:38: Horrocks, 24 November 1639 (Julian), which is 4 December (Gregorian); Crabtree also saw it.
+- 11:39: Adelson checker-shadow illusion, 1995.
+- 11:40: Khaldoun and colleagues, Nature 2005; the force to pull out a foot is about that needed to lift a medium car.
+- 11:41: Selkirk marooned 1704, rescued February 1709 by Woodes Rogers.
+- 11:42: container spill of January 1992, about 28,800 toys; Ebbesmeyer tracked them.
+- 11:43: Manx shearwater, 1952, Boston to Skomer, about 5,000 km in about 12.5 days.
+- 11:44: Oparin 1924.
+- 11:45: Tham Luang, June 2018, about 2.5 weeks, one former Navy diver died.
+- 11:46: Walter et al., Nature 1999, synthetic lead compounds in Egyptian kohl.
+- 11:47: Veryovkina cave, 2,212 m, 2018.
+- 11:48: Cavendish 1798, density about 5.45.
+
+### 11:49 to 12:21
+
+- 11:49: Panini 8.1.4 "nityavipsayoh"; "ग्रामे ग्रामे" is only an illustrative example.
+- 11:50: Mandakranta has 17 syllables with pauses after the 4th and 10th, and the Meghaduta is in it throughout.
+- 11:51: Gita 11.44 "tasmat pranamya pranidhaya kayam".
+- 11:52: Bhagavata 9.4.18.
+- 11:53: Augustine's Confessions 1.1, dated to the late 4th century.
+- 11:54: Shakuntala opens with a nandi verse, then the sutradhara and nati.
+- 11:55: Gita 11.47 "maya prasannena".
+- 11:56: Grimm "The Fisherman and His Wife" is in the 1812 first volume. The escalation sequence is summarised.
+- 11:57: Bodhicaryavatara 10.55, 8th century.
+- 11:58: Cicero, Pro Plancio 80, 54 BCE.
+- 11:59: Odyssey 9, the lotus-eaters.
+- 11:60: Bhagavata 3.29.13.
+- 11:61: Psalm 91. The claim is vague but true.
+- 11:62: Narada Bhakti Sutra 2 and 3.
+- 11:63: Luke 24:31.
+- 11:64: Panchatantra frame, with six months and the three princes.
+- 11:65: Revelation 1:3.
+- 12:1: Ecclesiastes 1:8.
+- 12:2: Keats's sonnet, 1816, with Cowden Clarke and the astronomer simile.
+- 12:3: Bhagavata 1.1.19.
+- 12:4: Violinschule 1756 and Nannerl's notebook 1759. The notebook has Wolfgang's earliest pieces in Leopold's hand.
+- 12:5: Republic book 2, the ring of Gyges.
+- 12:6: Rigveda 10.10 has 14 verses.
+- 12:7: Theogony 371 to 374.
+- 12:8: Twelfth Night, c.1601 to 1602, with the recognition in act 5 by father's name and Messaline.
+- 12:9: Rigveda 10.95 has 18 verses; Vikramorvashiyam has 5 acts.
+- 12:10: Aristotle Rhetoric 1.2.
+- 12:11: Antigone, c.441 BCE.
+- 12:12: Othello 3.3, a paraphrase of Iago.
+- 12:13: King Lear 1.1, c.1605 to 1606, "bond".
+- 12:14: Kaikeyi in the Ayodhyakanda.
+- 12:15: Sappho fragment 31, preserved by Longinus.
+- 12:16: Ovid Metamorphoses 9, Byblis.
+- 12:17: Analects 2.3.
+- 12:18: Vana Parva, Arjuna and Urvashi, with Indra limiting the curse to one year.
+- 12:19: Wolf 1966, sim-pua marriages in Taiwan, with no numbers given.
+- 12:20: Genesis 25:22 to 26.
+- 12:21: Aristarchus marked suspect Homeric lines with signs instead of deleting them.
+
+### 12:22 to 13:19
+
+- 12:22: Keizer, Lindenberg and Steg, Science 2008, Groningen. Littering rate 69% against 33%.
+- 12:23: T. Duckett Jones's criteria for rheumatic fever, 1944.
+- 12:24: Pronovost, NEJM 2006. Median infection rate 2.7 per 1000 catheter-days falling to 0 at three months, with nurses empowered to stop the doctor.
+- 12:25: Tenerife 1977, 583 deaths, and the crew-resource-management training that followed.
+- 12:26: Dole and Nyswander started methadone in 1964, with results published in 1965 (JAMA).
+- 12:27: Thaler and Benartzi 2004, savings rate 3.5% to 13.6% over 40 months.
+- 12:28: Pascal's essay on conics in 1640 at age 16, and his death at 39.
+- 12:29: Berger's first human EEG in 1924, paper in 1929.
+- 12:30: de Mestral 1941, patent 1955. The place is now stated only as "Swiss mountain forest".
+- 12:31: Gale and Shapley 1962, Shapley's Nobel in 2012.
+- 12:32: Cordus's Dispensatorium printed in Nuremberg in 1546, and Cordus's death in 1544.
+- 12:33: Lachmann's Lucretius edition, 1850.
+- 12:34: Skytree finished 2012, 634 m, central shaft inspired by the shinbashira. The damping description is loose.
+- 12:35: Thames Tunnel begun 1825, floods in 1827 and 1828, resumed 1835, opened 1843.
+- 12:36: Euler's Basel problem solution announced in 1735.
+- 12:37: Chandrasekhar and Eddington at the Royal Astronomical Society in January 1935, Nobel in 1983.
+- 12:38: Dutch Hunger Winter 1944-45, with later higher diabetes and heart-disease risk after exposure in the womb.
+- 12:39: Exchequer tallies burned in 1834.
+- 12:40: Hilbert, Paris, 8 August 1900. 23 problems, ten presented in the lecture.
+- 13:1: Paré, 1537, egg yolk with rose oil and turpentine. The exact site is uncertain, so the note only says the Piedmont campaign.
+- 13:2: Galileo's Dialogue, 1632, speakers Salviati, Sagredo and Simplicio.
+- 13:3: Gilbert White, Natural History of Selborne, 1789.
+- 13:4: Greenwich time ball, 1833, dropped at 1 pm.
+- 13:5: Ashoka's Pillar Edict VII (banyans, mango groves, wells and rest-houses).
+- 13:6: Du Châtelet's Principia translation printed in 1759, and her death in 1749.
+- 13:7: Rubin and Ford 1970, Andromeda rotation.
+- 13:8: Domesday survey of 1086 (ploughs, meadow, mills).
+- 13:9: First British census on 10 March 1801, names recorded from 1841.
+- 13:10: MRC Vitamin Study, Lancet 1991, 72% reduction in recurrence of neural tube defects.
+- 13:11: Guthrie's PKU test, Massachusetts mandate in 1963.
+- 13:12: 1787 chemical nomenclature, with "oil of vitriol" becoming sulphuric acid.
+- 13:13: LEAP trial, NEJM 2015, 640 infants, aged 4 to 11 months at entry, assessed at 5 years.
+- 13:14: Binet and Simon, 1905.
+- 13:15: Cocoanut Grove fire, 28 November 1942, 492 deaths. Lindemann's paper, 1944.
+- 13:16: Berkman and Syme 1979, Alameda County, 4,725 adults, 9 years.
+- 13:17: Upper Ganges Canal opened 1854, planned by Cautley, headworks at Haridwar.
+- 13:18: Golden spike, 10 May 1869, Promontory, Utah.
+- 13:19: Cepeda et al. 2006, Psychological Bulletin. 184 articles, 317 experiments, 839 assessments.
+
+### 13:20 to 13:57
+
+- 13:20: India's 2007 Maintenance and Welfare of Parents and Senior Citizens Act, with the tribunal route.
+- 13:21: Mohenjo-daro Great Bath, about 12 × 7 × 2.4 m, with a bitumen lining.
+- 13:22: Bird and Emery, Current Biology 2009, rooks raising the water level with stones.
+- 13:23: US Guano Islands Act, 1856.
+- 13:24: Dhammapada 222, anger as a runaway chariot (paraphrased).
+- 13:25: Herodotus 7.35, 300 lashes and fetters, no date now.
+- 13:26: Pabbajja Sutta, Bimbisara offers Siddhartha a kingdom.
+- 13:27: Rigveda 10.117.6.
+- 13:28: John 13:1–17, and "Maundy" from the Latin mandatum.
+- 13:29: Ellsworth, Carlsmith and Henson, 1972, the staring study at traffic lights.
+- 13:30: Silappadikaram, the anklet and Madurai (epic account).
+- 13:31: Mariner 4, 1965, about 9,800 km, about 8 bits per second.
+- 13:32: Buddhist Vinaya, no solid food after noon.
+- 13:33: Xuanzang with Shilabhadra at Nalanda.
+- 13:34: Ubhayabharati as judge of the Shankara–Mandana Mishra debate (traditional account).
+- 13:35: Brihadaranyaka 2.4.5.
+- 13:36: Kural 34.
+- 13:37: Dashrath Manjhi, 1960–1982, Gehlaur, about 55 km cut to about 15 km.
+- 13:38: Penzias and Wilson, 1964, Holmdel, Nobel Prize 1978.
+- 13:39: Jaratkaru and the ancestors hanging in the cave (Mahabharata Adi Parva).
+- 13:40: Matuposaka Jataka.
+- 13:41: Kalpasutra, Mahavira's vow in the womb, diksha at 30.
+- 13:42: Anguttara Nikaya, dvika nipata, the parents' debt.
+- 13:43: Analects 2.7.
+- 13:44: Martha, 1 September 1914, Cincinnati Zoo, "billions" of birds.
+- 13:45: Hindu Adoptions and Maintenance Act 1956, section 20.
+- 13:46: Singapore Maintenance of Parents Act, 1995.
+- 13:47: Shivaji's coronation on 6 June 1674, and Jijabai's death in June 1674.
+- 13:48: Gandhi's three vows before Becharji Swami in 1888, administered by his mother Putlibai.
+- 13:49: Tattvarthasutra 9.22, nine kinds of prayaschitta.
+- 13:50: Manu 2.145.
+- 13:51: Kabir's doha about the date palm.
+- 13:52: Samvatsari, "Michchhami Dukkadam".
+- 13:53: Ibn Battuta on the Delhi Sultanate foot post and horse post.
+- 13:54: Aitareya Brahmana 7.15, "charaiveti".
+- 13:55: Guru Amar Das and "pehle pangat, phir sangat".
+- 13:56: Dowry Prohibition Act, 1961.
+- 13:57: Manu 9.138.
