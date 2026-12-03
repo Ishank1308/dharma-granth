@@ -1,4 +1,4 @@
-import { BedDouble, BellRing, Bird, BookOpen, Crown, Droplet, Droplets, Feather, Flame, FlameKindling, Flag, Flower, Flower2, Heart, HeartPulse, Leaf, LifeBuoy, Infinity as InfinityIcon, Moon, MoonStar, Mountain, MountainSnow, Music, Palette, PawPrint, Shell, Shield, Sparkles, Sprout, Sun, SunMedium, Sunrise, Sunset, Swords, TreeDeciduous, Umbrella, Waves, type LucideIcon } from 'lucide-react';
+import { BedDouble, BellRing, Bird, BookOpen, CloudMoon, CookingPot, Crown, DoorOpen, Droplet, Droplets, Feather, Flame, FlameKindling, Flag, Flower, Flower2, Footprints, Heart, HeartPulse, Leaf, LifeBuoy, Infinity as InfinityIcon, Moon, MoonStar, Mountain, MountainSnow, Music, Palette, PawPrint, Shell, Shield, Sparkles, Sprout, Sun, SunMedium, Sunrise, Sunset, Swords, TreeDeciduous, Umbrella, Waves, type LucideIcon } from 'lucide-react';
 
 /**
  * A drawn icon for each festival, in place of the emoji in data/festivals.ts. Emoji are drawn by
@@ -51,6 +51,11 @@ const ICONS: Record<string, LucideIcon> = {
   'radha-ashtami': Heart, // Radha, the joy of Krishna
   'skanda-shashthi': Bird, // the peacock Murugan rides
   'vamana-jayanti': Umbrella, // the young brahmachari's umbrella
+  'dattatreya-jayanti': Footprints, // the padukas worshipped at Datta shrines
+  'masik-shivaratri': CloudMoon, // the dark night before the new moon
+  'vaikuntha-ekadashi': DoorOpen, // the Vaikuntha gate, opened once a year
+  pongal: CookingPot, // the pot of new rice that boils over
+  lohri: FlameKindling, // the bonfire
 };
 
 export function FestivalIcon({ id, className }: { id: string; className?: string }) {
