@@ -75,12 +75,12 @@ const OWN: Record<string, { home: readonly PhotoId[]; fits?: readonly PhotoId[];
   // Every chapter's picture is chosen by hand from what the chapter tells (35 adhyayas in 3 amshas).
   // 'storm' is Indra on Airavata, so it is not used here.
   kalkipuran: {
-    home: ['vishnu', 'lotus', 'dawn'],
+    home: ['kalki', 'vishnu', 'lotus'],
     chapters: {
       1: 'dusk', // the line of Kali and the dark age
       2: 'vishnu', // the gods before Vishnu; Kalki is born at Shambhala
       3: 'shiva', // Kalki praises Shiva and receives the horse, the parrot and the sword
-      4: 'palace', // teaching king Vishakhayupa; news of Padma
+      4: 'kalki', // teaching king Vishakhayupa; news of Padma
       5: 'palace', // Padma's svayamvara at Simhala
       6: 'lotus', // the parrot meets Padma
       7: 'vishnu', // Padma describes the meditation on Vishnu
@@ -90,13 +90,13 @@ const OWN: Record<string, { home: readonly PhotoId[]; fits?: readonly PhotoId[];
       11: 'ashram', // the sage Ananta's story
       12: 'ashram', // Ananta's story, continued
       13: 'palace', // Shambhala rebuilt; the return home
-      14: 'kurukshetra', // the war at Kikata
+      14: 'kalki', // the war at Kikata
       15: 'kurukshetra', // the war, continued
       16: 'forest', // the rakshasi Kuthodari
       17: 'rama', // the solar line and the story of Rama
       18: 'palace', // Maru and Devapi; the royal lines
       19: 'cosmos', // the yugas and manvantaras
-      20: 'kurukshetra', // Dharma arrives; the war against Kali
+      20: 'kalki', // Dharma arrives; the war against Kali
       21: 'kurukshetra', // Koka and Vikoka
       22: 'kurukshetra', // the battle with Shashidhvaja
       23: 'kurukshetra', // the battle, continued
@@ -104,14 +104,14 @@ const OWN: Record<string, { home: readonly PhotoId[]; fits?: readonly PhotoId[];
       25: 'lotus', // Shashidhvaja's former lives of devotion
       26: 'lotus', // the teaching on bhakti
       27: 'forest', // Dvivida and the Syamantaka jewel
-      28: 'palace', // the kings installed; the reign at Shambhala
+      28: 'kalki', // the kings installed; the reign at Shambhala
       29: 'devi', // the hymn to Maya
       30: 'ashram', // Narada teaches Vishnuyasha
       31: 'temple', // the Rukmini vow
       32: 'lotus', // Kalki's life with Padma and Rama
       33: 'vishnu', // Kalki returns to Vaikuntha; Satya Yuga
       34: 'ganga', // the hymn to Ganga
-      35: 'dawn', // the fruit of hearing the Purana
+      35: 'kalki', // the fruit of hearing the Purana
     },
   },
   narasimhapuran: { home: ['pillar', 'vishnu', 'lotus'] },

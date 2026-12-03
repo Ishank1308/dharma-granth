@@ -29,6 +29,7 @@
 [data-photo='shiva'] { --photo: image-set(url('./photos/shiva.avif') type('image/avif'), url('./photos/shiva.webp') type('image/webp')); --photo-focus: 82% 42%; --photo-fx: var(--fx-none); }
 [data-photo='vishnu'] { --photo: image-set(url('./photos/vishnu.avif') type('image/avif'), url('./photos/vishnu.webp') type('image/webp')); --photo-focus: 78% 50%; --photo-fx: var(--fx-none); }
 [data-photo='rama'] { --photo: image-set(url('./photos/rama.avif') type('image/avif'), url('./photos/rama.webp') type('image/webp')); --photo-focus: 62% 48%; --photo-fx: var(--fx-none); }
+[data-photo='kalki'] { --photo: image-set(url('./photos/kalki.avif') type('image/avif'), url('./photos/kalki.webp') type('image/webp')); --photo-focus: 66% 20%; --photo-fx: var(--fx-none); }
 [data-photo='gurukul'] { --photo: image-set(url('./photos/gurukul.avif') type('image/avif'), url('./photos/gurukul.webp') type('image/webp')); --photo-focus: 66% 60%; --photo-fx: var(--fx-none); }
 [data-photo='vyasa'] { --photo: image-set(url('./photos/vyasa.avif') type('image/avif'), url('./photos/vyasa.webp') type('image/webp')); --photo-focus: 58% 50%; --photo-fx: var(--fx-none); }
 [data-photo='palmleaf'] { --photo: image-set(url('./photos/palmleaf.avif') type('image/avif'), url('./photos/palmleaf.webp') type('image/webp')); --photo-focus: 52% 55%; --photo-fx: var(--fx-dust); }
