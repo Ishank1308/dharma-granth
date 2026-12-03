@@ -29,6 +29,12 @@ export const FESTIVAL_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   'akshaya-tritiya': 'yajna', // what is given and offered never wanes
   'raksha-bandhan': 'storm', // Indra in the monsoon, whom Indrani tied the raksha on
   dussehra: 'lanka', // the war for Lanka
+  'sharad-purnima': 'ocean', // the full moon
+  dhanteras: 'lamp', // the lamp set out for Yama
+  'govardhan-puja': 'vrindavan', // Braj, where the hill stands
+  'bhai-dooj': 'dusk', // the river at evening: Yamuna
+  'kartik-purnima': 'ganga', // lamps on the Ganga ghats
+  'rath-yatra': 'temple',
 };
 
 export const CHARACTER_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
