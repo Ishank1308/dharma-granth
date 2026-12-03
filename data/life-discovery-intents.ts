@@ -914,6 +914,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about the happiness that lasts',
     },
   },
+  {
+    slug: 'how-do-i-know-what-is-right',
+    kind: 'situation',
+    labelEn: 'How do I know what is right?',
+    labelHi: 'कैसे जानूँ कि उचित क्या है',
+    searchTerms: ['right and wrong', 'moral confusion', 'clear judgement', 'धर्म अधर्म की पहचान', 'क्या करना चाहिए', 'विवेक'],
+    seo: {
+      titleHi: 'उचित और अनुचित की पहचान पर गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about knowing what is right',
+      libraryTitle: 'What the scriptures say about telling right from wrong',
+    },
+  },
+  {
+    slug: 'fasting-and-vows',
+    kind: 'practice',
+    labelEn: 'Fasts and vows',
+    labelHi: 'व्रत और उपवास',
+    searchTerms: ['fasting', 'vrat rules', 'broken fast', 'व्रत कैसे करें', 'उपवास के नियम', 'व्रत टूट जाए तो'],
+    seo: {
+      titleHi: 'व्रत और उपवास में कितनी कठोरता: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about fasting and austerity',
+      libraryTitle: 'What the scriptures say about how strict a fast should be',
+    },
+  },
+  {
+    slug: 'fear-of-growing-old',
+    kind: 'emotion',
+    labelEn: 'Fear of growing old',
+    labelHi: 'बुढ़ापे का भय',
+    searchTerms: ['fear of ageing', 'growing old', 'old age anxiety', 'बुढ़ापे का डर', 'उम्र बढ़ने की चिंता', 'वृद्धावस्था'],
+    seo: {
+      titleHi: 'बुढ़ापे के भय पर गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about the fear of growing old',
+      libraryTitle: 'What the scriptures say about ageing and the self',
+    },
+  },
+  {
+    slug: 'how-to-read-the-gita',
+    kind: 'practice',
+    labelEn: 'How to read the Gita',
+    labelHi: 'गीता कैसे पढ़ें',
+    searchTerms: ['how to read the gita', 'gita for beginners', 'daily gita reading', 'गीता कैसे पढ़ें', 'गीता पाठ के नियम', 'गीता कहाँ से आरम्भ करें'],
+    seo: {
+      titleHi: 'गीता कैसे पढ़ें: स्वयं गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about how to read it',
+      libraryTitle: 'How to begin reading the Bhagavad Gita',
+    },
+  },
+  {
+    slug: 'chanting-the-name',
+    kind: 'practice',
+    labelEn: 'Does chanting the name help?',
+    labelHi: 'नाम-जप से क्या होता है',
+    searchTerms: ['japa', 'chanting', 'naam jap', 'नाम जप', 'नाम जप के लाभ', 'जप कैसे करें'],
+    seo: {
+      titleHi: 'नाम-जप पर गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about chanting and japa',
+      libraryTitle: 'What the scriptures say about repeating the divine name',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
