@@ -1074,17 +1074,69 @@ niśicarapatisaṅkṣayaṃ viditvā suragaṇamadhyagato vacastvareti || 31 ||
     title: 'Shri Suktam',
     titleHi: 'श्रीसूक्तम्',
     sanskrit: `ॐ हिरण्यवर्णां हरिणीं सुवर्णरजतस्रजाम् ।
-चन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥
+चन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥ 1 ॥
 तां म आवह जातवेदो लक्ष्मीमनपगामिनीम् ।
-यस्यां हिरण्यं विन्देयं गामश्वं पुरुषानहम् ॥
+यस्यां हिरण्यं विन्देयं गामश्वं पुरुषानहम् ॥ 2 ॥
 अश्वपूर्वां रथमध्यां हस्तिनादप्रबोधिनीम् ।
-श्रियं देवीमुपह्वये श्रीर्मा देवी जुषताम् ॥`,
+श्रियं देवीमुपह्वये श्रीर्मा देवी जुषताम् ॥ 3 ॥
+कां सोस्मितां हिरण्यप्राकारामार्द्रां ज्वलन्तीं तृप्तां तर्पयन्तीम् ।
+पद्मेस्थितां पद्मवर्णां तामिहोपह्वये श्रियम् ॥ 4 ॥
+चन्द्रां प्रभासां यशसा ज्वलन्तीं श्रियं लोके देवजुष्टामुदाराम् ।
+तां पद्मिनीमीं शरणमहं प्रपद्येऽलक्ष्मीर्मे नश्यतां त्वां वृणे ॥ 5 ॥
+आदित्यवर्णे तपसोऽधि जातो वनस्पतिस्तव वृक्षोऽथ बिल्वः ।
+तस्य फलानि तपसा नुदन्तु या अन्तरा याश्च बाह्या अलक्ष्मीः ॥ 6 ॥
+उपैतु मां देवसखः कीर्तिश्च मणिना सह ।
+प्रादुर्भूतोऽस्मि राष्ट्रेऽस्मिन् कीर्तिमृद्धिं ददातु मे ॥ 7 ॥
+क्षुत्पिपासामलां ज्येष्ठामलक्ष्मीं नाशयाम्यहम् ।
+अभूतिमसमृद्धिं च सर्वां निर्णुद मे गृहात् ॥ 8 ॥
+गन्धद्वारां दुराधर्षां नित्यपुष्टां करीषिणीम् ।
+ईश्वरीं सर्वभूतानां तामिहोपह्वये श्रियम् ॥ 9 ॥
+मनसः काममाकूतिं वाचः सत्यमशीमहि ।
+पशूनां रूपमन्नस्य मयि श्रीः श्रयतां यशः ॥ 10 ॥
+कर्दमेन प्रजाभूता मयि सम्भव कर्दम ।
+श्रियं वासय मे कुले मातरं पद्ममालिनीम् ॥ 11 ॥
+आपः सृजन्तु स्निग्धानि चिक्लीत वस मे गृहे ।
+नि च देवीं मातरं श्रियं वासय मे कुले ॥ 12 ॥
+आर्द्रां पुष्करिणीं पुष्टिं पिङ्गलां पद्ममालिनीम् ।
+चन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥ 13 ॥
+आर्द्रां यः करिणीं यष्टिं सुवर्णां हेममालिनीम् ।
+सूर्यां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥ 14 ॥
+तां म आवह जातवेदो लक्ष्मीमनपगामिनीम् ।
+यस्यां हिरण्यं प्रभूतं गावो दास्योऽश्वान्विन्देयं पुरुषानहम् ॥ 15 ॥
+यः शुचिः प्रयतो भूत्वा जुहुयादाज्यमन्वहम् ।
+सूक्तं पञ्चदशर्चं च श्रीकामः सततं जपेत् ॥ 16 ॥`,
     transliteration: `oṃ hiraṇyavarṇāṃ hariṇīṃ suvarṇarajatasrajām |
-candrāṃ hiraṇmayīṃ lakṣmīṃ jātavedo ma āvaha ||
+candrāṃ hiraṇmayīṃ lakṣmīṃ jātavedo ma āvaha || 1 ||
 tāṃ ma āvaha jātavedo lakṣmīmanapagāminīm |
-yasyāṃ hiraṇyaṃ vindeyaṃ gāmaśvaṃ puruṣānaham ||
+yasyāṃ hiraṇyaṃ vindeyaṃ gāmaśvaṃ puruṣānaham || 2 ||
 aśvapūrvāṃ rathamadhyāṃ hastinādaprabodhinīm |
-śriyaṃ devīmupahvaye śrīrmā devī juṣatām ||`,
+śriyaṃ devīmupahvaye śrīrmā devī juṣatām || 3 ||
+kāṃ sosmitāṃ hiraṇyaprākārāmārdrāṃ jvalantīṃ tṛptāṃ tarpayantīm |
+padmesthitāṃ padmavarṇāṃ tāmihopahvaye śriyam || 4 ||
+candrāṃ prabhāsāṃ yaśasā jvalantīṃ śriyaṃ loke devajuṣṭāmudārām |
+tāṃ padminīmīṃ śaraṇamahaṃ prapadye'lakṣmīrme naśyatāṃ tvāṃ vṛṇe || 5 ||
+ādityavarṇe tapaso'dhi jāto vanaspatistava vṛkṣo'tha bilvaḥ |
+tasya phalāni tapasā nudantu yā antarā yāśca bāhyā alakṣmīḥ || 6 ||
+upaitu māṃ devasakhaḥ kīrtiśca maṇinā saha |
+prādurbhūto'smi rāṣṭre'smin kīrtimṛddhiṃ dadātu me || 7 ||
+kṣutpipāsāmalāṃ jyeṣṭhāmalakṣmīṃ nāśayāmyaham |
+abhūtimasamṛddhiṃ ca sarvāṃ nirṇuda me gṛhāt || 8 ||
+gandhadvārāṃ durādharṣāṃ nityapuṣṭāṃ karīṣiṇīm |
+īśvarīṃ sarvabhūtānāṃ tāmihopahvaye śriyam || 9 ||
+manasaḥ kāmamākūtiṃ vācaḥ satyamaśīmahi |
+paśūnāṃ rūpamannasya mayi śrīḥ śrayatāṃ yaśaḥ || 10 ||
+kardamena prajābhūtā mayi sambhava kardama |
+śriyaṃ vāsaya me kule mātaraṃ padmamālinīm || 11 ||
+āpaḥ sṛjantu snigdhāni ciklīta vasa me gṛhe |
+ni ca devīṃ mātaraṃ śriyaṃ vāsaya me kule || 12 ||
+ārdrāṃ puṣkariṇīṃ puṣṭiṃ piṅgalāṃ padmamālinīm |
+candrāṃ hiraṇmayīṃ lakṣmīṃ jātavedo ma āvaha || 13 ||
+ārdrāṃ yaḥ kariṇīṃ yaṣṭiṃ suvarṇāṃ hemamālinīm |
+sūryāṃ hiraṇmayīṃ lakṣmīṃ jātavedo ma āvaha || 14 ||
+tāṃ ma āvaha jātavedo lakṣmīmanapagāminīm |
+yasyāṃ hiraṇyaṃ prabhūtaṃ gāvo dāsyo'śvānvindeyaṃ puruṣānaham || 15 ||
+yaḥ śuciḥ prayato bhūtvā juhuyādājyamanvaham |
+sūktaṃ pañcadaśarcaṃ ca śrīkāmaḥ satataṃ japet || 16 ||`,
     category: 'vedic',
     categoryLabel: 'Rigvedic Khila Hymn',
     categoryLabelHi: 'ऋग्वैदिक खिल सूक्त',
@@ -1092,7 +1144,7 @@ aśvapūrvāṃ rathamadhyāṃ hastinādaprabodhinīm |
     devata: 'श्री महालक्ष्मी एवं जातवेदा अग्नि (Devi Mahalakshmi & Agni)',
     chhandas: 'अनुष्टुप् (Anuṣṭubh)',
     source: 'Rigveda Khilani',
-    sourceCoordinates: 'Rigveda Parishishta / Khila Sukta',
+    sourceCoordinates: 'Rigveda Khila Sukta, Verses 1–15 with phala-shruti (complete)',
     sourceHref: '/scripture/rigveda/',
     wordMeanings: [
       { sanskrit: 'हिरण्यवर्णां', iast: 'hiraṇyavarṇāṃ', hindi: 'सुवर्ण जैसे दैदीप्यमान कान्ति वाली', english: 'Of golden, luminous complexion' },
@@ -1104,8 +1156,38 @@ aśvapūrvāṃ rathamadhyāṃ hastinādaprabodhinīm |
       { sanskrit: 'हस्तिनादप्रबोधिनीम्', iast: 'hastinādaprabodhinīm', hindi: 'हाथियों की गर्जना से प्रबोधिता', english: 'Awakened by the trumpeting of royal elephants' },
       { sanskrit: 'श्रियं देवीमुपह्वये', iast: 'śriyaṃ devīmupahvaye', hindi: 'उन परम ऐश्वर्यमयी श्री देवी का मैं आह्वान करता हूँ', english: 'I humbly invoke that Supreme Goddess Sri' },
     ],
-    hindiMeaning: 'हे सर्वज्ञ अग्निदेव! मेरे लिए उन स्वर्ण-वर्ण वाली, मृग के समान मनोहर, स्वर्ण और रजत की मालाओं से विभूषित, चन्द्रमा के समान आनन्दप्रदायिनी और ज्योतिर्मयी महालक्ष्मी का आह्वान कीजिए। हे अग्निदेव! मेरे लिए उस लक्ष्मी का आह्वान कीजिए जो कभी मुझे छोड़कर न जाएं, जिनकी कृपा से मैं सुवर्ण, गौ, अश्व और सत्संगति प्राप्त कर सकूँ। जिनके आगे-आगे अश्व चलते हैं, मध्य में रथ है और हाथियों की गर्जना से जो प्रफुल्लित होती हैं, उन भगवती श्री महालक्ष्मी का मैं आदरपूर्वक आह्वान करता हूँ।',
-    englishMeaning: 'O all-knowing Agni! Invoke for me Goddess Lakshmi of golden hue, gentle like a doe, adorned with garlands of gold and silver, luminous and delightful like the radiant moon. O Agni, summon for me that Lakshmi who never departs, through whose grace I may attain prosperity, cattle, horses, and noble company. Preceded by horses, surrounded by chariots, and awakened by the trumpeting of royal elephants — I humbly invoke that supreme Goddess Sri; may She graciously dwell within my life.',
+    hindiMeaning: `1. हे जातवेदा अग्नि, सोने जैसे वर्ण वाली, हरिणी के समान चंचल-सुन्दर, सोने और चाँदी की मालाओं वाली, चन्द्रमा जैसी आह्लाद देने वाली, स्वर्णमयी लक्ष्मी को मेरे लिए बुलाओ।
+2. हे जातवेदा, उस कभी न छोड़ने वाली लक्ष्मी को मेरे लिए बुलाओ, जिनके आने पर मैं सोना, गायें, घोड़े और अपने लोग पाऊँ।
+3. जिनके आगे घोड़े हैं, बीच में रथ है और जो हाथियों की चिंघाड़ से जगाती हैं, उन श्री देवी को मैं बुलाता हूँ; वे श्री देवी मुझ पर प्रसन्न हों।
+4. जो आनन्द-स्वरूपा हैं, मधुर मुस्कान वाली हैं, सोने के घेरे में रहती हैं, करुणा से भीगी, तेज से दमकती, स्वयं तृप्त और दूसरों को तृप्त करने वाली हैं, कमल पर बैठी, कमल के वर्ण वाली, उन श्री को मैं यहाँ बुलाता हूँ।
+5. चन्द्रमा-सी आभा वाली, यश से दमकती, संसार में देवताओं द्वारा सेवित, उदार, कमलधारिणी उन श्री की मैं शरण लेता हूँ; मेरी दरिद्रता नष्ट हो, मैं आपको वरण करता हूँ।
+6. हे सूर्य के समान वर्ण वाली, आपके तप से बेल का वृक्ष, वनस्पतियों का राजा, उत्पन्न हुआ; उसके फल आपके तप से मेरी भीतरी और बाहरी दरिद्रता को दूर करें।
+7. देवताओं के सखा कुबेर और कीर्ति, मणि के साथ मेरे पास आएँ; मैं इस देश में जन्मा हूँ, वे मुझे कीर्ति और समृद्धि दें।
+8. भूख और प्यास से मलिन, लक्ष्मी की बड़ी बहन अलक्ष्मी को मैं नष्ट करता हूँ; हे देवी, सब अभाव और असमृद्धि को मेरे घर से निकाल दो।
+9. सुगन्ध जिनका द्वार है, जिन्हें कोई हरा नहीं सकता, जो सदा पुष्ट रखती हैं, धन-धान्य से भरी हैं, सब प्राणियों की ईश्वरी हैं, उन श्री को मैं यहाँ बुलाता हूँ।
+10. मन की कामना और संकल्प, और वाणी का सत्य हमें प्राप्त हो; पशुओं का रूप और अन्न का वैभव, श्री और यश मुझमें निवास करें।
+11. हे कर्दम ऋषि, आपसे ही लक्ष्मी सन्तान वाली हुईं; आप मुझमें प्रकट हों और कमल की माला पहनने वाली माता श्री को मेरे कुल में बसाएँ।
+12. जल स्निग्ध और मंगलमय वस्तुएँ उत्पन्न करे; हे चिक्लीत, मेरे घर में बसो, और देवी माता श्री को भी मेरे कुल में बसाओ।
+13. हे जातवेदा, करुणा से भीगी, कमल-सरोवर-सी, पुष्टि देने वाली, पीत वर्ण वाली, कमल की माला पहने, चन्द्रमा-सी, स्वर्णमयी लक्ष्मी को मेरे लिए बुलाओ।
+14. हे जातवेदा, करुणा से भीगी, कर्म करवाने वाली, आश्रय-दण्ड जैसी, सुन्दर वर्ण वाली, सोने की माला पहने, सूर्य-सी तेजस्वी, स्वर्णमयी लक्ष्मी को मेरे लिए बुलाओ।
+15. हे जातवेदा, उस कभी न छोड़ने वाली लक्ष्मी को मेरे लिए बुलाओ, जिनके आने पर मैं प्रचुर सोना, गायें, सेवक, घोड़े और अपने लोग पाऊँ।
+16. जो श्री की कामना करता है, वह पवित्र और संयमी होकर प्रतिदिन घी की आहुति दे और इन पन्द्रह ऋचाओं वाले सूक्त का निरन्तर जप करे।`,
+    englishMeaning: `1. Jatavedas, Agni, bring to me Lakshmi, golden in colour, lovely as a doe, wearing garlands of gold and silver, delightful as the moon, made of gold.
+2. Jatavedas, bring to me that Lakshmi who never departs, through whom I may gain gold, cattle, horses and people of my own.
+3. I call on the goddess Shri, with horses before her and a chariot in the middle, who wakes the world with the trumpeting of elephants: may the goddess Shri delight in me.
+4. I call here on Shri, who is bliss itself, gently smiling, within walls of gold, moist with kindness, blazing, content and giving contentment, seated on a lotus, the colour of a lotus.
+5. I take refuge in Shri, radiant as the moon, blazing with glory, served by the gods in the world, generous, holding the lotus. May my misfortune perish; I choose you.
+6. You who have the colour of the sun: from your austerity was born the bilva, king of trees. May its fruits, by that austerity, drive away misfortune within me and without.
+7. May the friend of the gods (Kubera) come to me, and Fame with the jewel. I am born in this land: may he grant me fame and abundance.
+8. I destroy Alakshmi, the elder sister, foul with hunger and thirst. Drive out from my house all want and poverty.
+9. I call here on Shri, whose doorway is fragrance, who cannot be overcome, ever nourishing, rich in harvest, sovereign of all beings.
+10. May we attain the wish and resolve of the mind and the truth of speech. May the beauty of cattle and the wealth of food, may fortune and fame dwell in me.
+11. Kardama, through you Lakshmi became a mother: be born in me, and settle in my family Shri, the mother who wears a garland of lotuses.
+12. May the waters bring forth all that is gentle and good. Chiklita, dwell in my house, and settle in my family the goddess Shri, the mother.
+13. Jatavedas, bring to me Lakshmi, moist with kindness, like a lotus pool, nourishing, golden-tawny, garlanded with lotuses, moonlike, made of gold.
+14. Jatavedas, bring to me Lakshmi, moist with kindness, who moves us to act, a staff to lean on, fair in colour, garlanded with gold, sunlike, made of gold.
+15. Jatavedas, bring to me that Lakshmi who never departs, through whom I may gain abundant gold, cattle, helpers, horses and people of my own.
+16. Whoever longs for Shri should, pure and self-restrained, offer ghee into the fire every day and recite this hymn of fifteen verses constantly.`,
     significance: 'The Sri Suktam is the oldest Vedic hymn dedicated to the Divine Mother as Sri (auspiciousness, dignity, spiritual light, and abundance). In classical tradition, Sri represents not mere hoardable wealth, but the divine harmony and cosmic grace that sustain all noble existence.',
     significanceHi: 'श्रीसूक्तम् केवल भौतिक धन का आह्वान नहीं है, बल्कि यह ‘श्री’ अर्थात् तेज, शुचिता, सत्य, आत्म-संतोष और ईश्वरीय अनुग्रह की वैदिक प्रार्थना है। यह दरिद्रता (अलक्ष्मी) के निवारण और मन की निर्मलता का प्रतीक है।',
     faqs: [
@@ -1640,20 +1722,90 @@ vṛttataḥ sundaraṃ vedyaviśvambharaṃ tasya vaśyo harirjāyate satvaram 
 त्वं साक्षादात्माऽसि नित्यम् ॥ 1 ॥
 ऋतं वच्मि । सत्यं वच्मि ।
 अव त्वं माम् । अव वक्तारम् । अव श्रोतारम् ।
-अव दातारम् । अव धातारम् । अवाऽनूचानमव शिष्यम् ।
+अव दातारम् । अव धातारम् । अवानूचानमव शिष्यम् ।
 अव पश्चात्तात् । अव पुरस्तात् । अवोत्तरात्तात् ।
-अव दक्षिणात्तात् । अव चोध्र्वात्तात् । अवाधरात्तात् ।
-सर्वतो मां पाहि पाहि समन्तात् ॥ 2 ॥`,
+अव दक्षिणात्तात् । अव चोर्ध्वात्तात् । अवाधरात्तात् ।
+सर्वतो मां पाहि पाहि समन्तात् ॥ 2 ॥
+त्वं वाङ्मयस्त्वं चिन्मयः । त्वमानन्दमयस्त्वं ब्रह्ममयः ।
+त्वं सच्चिदानन्दाद्वितीयोऽसि । त्वं प्रत्यक्षं ब्रह्मासि ।
+त्वं ज्ञानमयो विज्ञानमयोऽसि ॥ 3 ॥
+सर्वं जगदिदं त्वत्तो जायते । सर्वं जगदिदं त्वत्तस्तिष्ठति ।
+सर्वं जगदिदं त्वयि लयमेष्यति । सर्वं जगदिदं त्वयि प्रत्येति ।
+त्वं भूमिरापोऽनलोऽनिलो नभः । त्वं चत्वारि वाक्पदानि ॥ 4 ॥
+त्वं गुणत्रयातीतः । त्वमवस्थात्रयातीतः । त्वं देहत्रयातीतः । त्वं कालत्रयातीतः ।
+त्वं मूलाधारस्थितोऽसि नित्यम् । त्वं शक्तित्रयात्मकः ।
+त्वां योगिनो ध्यायन्ति नित्यम् ।
+त्वं ब्रह्मा त्वं विष्णुस्त्वं रुद्रस्त्वमिन्द्रस्त्वमग्निस्त्वं वायुस्त्वं सूर्यस्त्वं चन्द्रमास्त्वं ब्रह्म भूर्भुवः स्वरोम् ॥ 5 ॥
+गणादिं पूर्वमुच्चार्य वर्णादिं तदनन्तरम् । अनुस्वारः परतरः । अर्धेन्दुलसितम् । तारेण ऋद्धम् ।
+एतत्तव मनुस्वरूपम् । गकारः पूर्वरूपम् । अकारो मध्यमरूपम् । अनुस्वारश्चान्त्यरूपम् । बिन्दुरुत्तररूपम् ।
+नादः सन्धानम् । संहिता सन्धिः । सैषा गणेशविद्या ।
+गणक ऋषिः । निचृद्गायत्री छन्दः । गणपतिर्देवता । ॐ गं गणपतये नमः ॥ 6 ॥
+एकदन्ताय विद्महे वक्रतुण्डाय धीमहि ।
+तन्नो दन्ती प्रचोदयात् ॥ 7 ॥
+एकदन्तं चतुर्हस्तं पाशमङ्कुशधारिणम् । रदं च वरदं हस्तैर्बिभ्राणं मूषकध्वजम् ।
+रक्तं लम्बोदरं शूर्पकर्णकं रक्तवाससम् । रक्तगन्धानुलिप्ताङ्गं रक्तपुष्पैः सुपूजितम् ।
+भक्तानुकम्पिनं देवं जगत्कारणमच्युतम् । आविर्भूतं च सृष्ट्यादौ प्रकृतेः पुरुषात्परम् ।
+एवं ध्यायति यो नित्यं स योगी योगिनां वरः ॥ 8 ॥
+नमो व्रातपतये । नमो गणपतये । नमः प्रमथपतये ।
+नमस्तेऽस्तु लम्बोदरायैकदन्ताय विघ्ननाशिने शिवसुताय वरदमूर्तये नमः ॥ 9 ॥
+एतदथर्वशीर्षं योऽधीते । स ब्रह्मभूयाय कल्पते । स सर्वविघ्नैर्न बाध्यते । स सर्वतः सुखमेधते । स पञ्चमहापापात्प्रमुच्यते ।
+सायमधीयानो दिवसकृतं पापं नाशयति । प्रातरधीयानो रात्रिकृतं पापं नाशयति ।
+सायं प्रातः प्रयुञ्जानोऽपापो भवति । सर्वत्राधीयानोऽपविघ्नो भवति । धर्मार्थकाममोक्षं च विन्दति ॥ 10 ॥
+इदमथर्वशीर्षमशिष्याय न देयम् । यो यदि मोहाद्दास्यति स पापीयान् भवति ।
+सहस्रावर्तनाद्यं यं काममधीते तं तमनेन साधयेत् ॥ 11 ॥
+अनेन गणपतिमभिषिञ्चति स वाग्मी भवति । चतुर्थ्यामनश्नन् जपति स विद्यावान् भवति ।
+इत्यथर्वणवाक्यम् । ब्रह्माद्यावरणं विद्यात् । न बिभेति कदाचनेति ॥ 12 ॥
+यो दूर्वाङ्कुरैर्यजति स वैश्रवणोपमो भवति । यो लाजैर्यजति स यशोवान् भवति । स मेधावान् भवति ।
+यो मोदकसहस्रेण यजति स वाञ्छितफलमवाप्नोति । यः साज्यसमिद्भिर्यजति स सर्वं लभते स सर्वं लभते ॥ 13 ॥
+अष्टौ ब्राह्मणान् सम्यग्ग्राहयित्वा सूर्यवर्चस्वी भवति ।
+सूर्यग्रहे महानद्यां प्रतिमासन्निधौ वा जप्त्वा सिद्धमन्त्रो भवति ।
+महाविघ्नात्प्रमुच्यते । महादोषात्प्रमुच्यते । महापापात्प्रमुच्यते ।
+स सर्वविद्भवति स सर्वविद्भवति । य एवं वेद । इत्युपनिषत् ॥ 14 ॥`,
     transliteration: `oṃ namaste gaṇapataye | tvameva pratyakṣaṃ tattvamasi |
 tvameva kevalaṃ kartā'si | tvameva kevalaṃ dhartā'si |
 tvameva kevalaṃ hartā'si | tvameva sarvaṃ khalvidaṃ brahmāsi |
 tvaṃ sākṣādātmā'si nityam || 1 ||
 ṛtaṃ vacmi | satyaṃ vacmi |
 ava tvaṃ mām | ava vaktāram | ava śrotāram |
-ava dātāram | ava dhātāram | avā'nūcānamava śiṣyam |
+ava dātāram | ava dhātāram | avānūcānamava śiṣyam |
 ava paścāttāt | ava purastāt | avottarāttāt |
-ava dakṣiṇāttāt | ava codhrvāttāt | avādharāttāt |
-sarvato māṃ pāhi pāhi samantāt || 2 ||`,
+ava dakṣiṇāttāt | ava cordhvāttāt | avādharāttāt |
+sarvato māṃ pāhi pāhi samantāt || 2 ||
+tvaṃ vāṅmayastvaṃ cinmayaḥ | tvamānandamayastvaṃ brahmamayaḥ |
+tvaṃ saccidānandādvitīyo'si | tvaṃ pratyakṣaṃ brahmāsi |
+tvaṃ jñānamayo vijñānamayo'si || 3 ||
+sarvaṃ jagadidaṃ tvatto jāyate | sarvaṃ jagadidaṃ tvattastiṣṭhati |
+sarvaṃ jagadidaṃ tvayi layameṣyati | sarvaṃ jagadidaṃ tvayi pratyeti |
+tvaṃ bhūmirāpo'nalo'nilo nabhaḥ | tvaṃ catvāri vākpadāni || 4 ||
+tvaṃ guṇatrayātītaḥ | tvamavasthātrayātītaḥ | tvaṃ dehatrayātītaḥ | tvaṃ kālatrayātītaḥ |
+tvaṃ mūlādhārasthito'si nityam | tvaṃ śaktitrayātmakaḥ |
+tvāṃ yogino dhyāyanti nityam |
+tvaṃ brahmā tvaṃ viṣṇustvaṃ rudrastvamindrastvamagnistvaṃ vāyustvaṃ sūryastvaṃ candramāstvaṃ brahma bhūrbhuvaḥ svarom || 5 ||
+gaṇādiṃ pūrvamuccārya varṇādiṃ tadanantaram | anusvāraḥ parataraḥ | ardhendulasitam | tāreṇa ṛddham |
+etattava manusvarūpam | gakāraḥ pūrvarūpam | akāro madhyamarūpam | anusvāraścāntyarūpam | binduruttararūpam |
+nādaḥ sandhānam | saṃhitā sandhiḥ | saiṣā gaṇeśavidyā |
+gaṇaka ṛṣiḥ | nicṛdgāyatrī chandaḥ | gaṇapatirdevatā | oṃ gaṃ gaṇapataye namaḥ || 6 ||
+ekadantāya vidmahe vakratuṇḍāya dhīmahi |
+tanno dantī pracodayāt || 7 ||
+ekadantaṃ caturhastaṃ pāśamaṅkuśadhāriṇam | radaṃ ca varadaṃ hastairbibhrāṇaṃ mūṣakadhvajam |
+raktaṃ lambodaraṃ śūrpakarṇakaṃ raktavāsasam | raktagandhānuliptāṅgaṃ raktapuṣpaiḥ supūjitam |
+bhaktānukampinaṃ devaṃ jagatkāraṇamacyutam | āvirbhūtaṃ ca sṛṣṭyādau prakṛteḥ puruṣātparam |
+evaṃ dhyāyati yo nityaṃ sa yogī yogināṃ varaḥ || 8 ||
+namo vrātapataye | namo gaṇapataye | namaḥ pramathapataye |
+namaste'stu lambodarāyaikadantāya vighnanāśine śivasutāya varadamūrtaye namaḥ || 9 ||
+etadatharvaśīrṣaṃ yo'dhīte | sa brahmabhūyāya kalpate | sa sarvavighnairna bādhyate | sa sarvataḥ sukhamedhate | sa pañcamahāpāpātpramucyate |
+sāyamadhīyāno divasakṛtaṃ pāpaṃ nāśayati | prātaradhīyāno rātrikṛtaṃ pāpaṃ nāśayati |
+sāyaṃ prātaḥ prayuñjāno'pāpo bhavati | sarvatrādhīyāno'pavighno bhavati | dharmārthakāmamokṣaṃ ca vindati || 10 ||
+idamatharvaśīrṣamaśiṣyāya na deyam | yo yadi mohāddāsyati sa pāpīyān bhavati |
+sahasrāvartanādyaṃ yaṃ kāmamadhīte taṃ tamanena sādhayet || 11 ||
+anena gaṇapatimabhiṣiñcati sa vāgmī bhavati | caturthyāmanaśnan japati sa vidyāvān bhavati |
+ityatharvaṇavākyam | brahmādyāvaraṇaṃ vidyāt | na bibheti kadācaneti || 12 ||
+yo dūrvāṅkurairyajati sa vaiśravaṇopamo bhavati | yo lājairyajati sa yaśovān bhavati | sa medhāvān bhavati |
+yo modakasahasreṇa yajati sa vāñchitaphalamavāpnoti | yaḥ sājyasamidbhiryajati sa sarvaṃ labhate sa sarvaṃ labhate || 13 ||
+aṣṭau brāhmaṇān samyaggrāhayitvā sūryavarcasvī bhavati |
+sūryagrahe mahānadyāṃ pratimāsannidhau vā japtvā siddhamantro bhavati |
+mahāvighnātpramucyate | mahādoṣātpramucyate | mahāpāpātpramucyate |
+sa sarvavidbhavati sa sarvavidbhavati | ya evaṃ veda | ityupaniṣat || 14 ||`,
     category: 'vedic',
     categoryLabel: 'Upanishadic Sukta',
     categoryLabelHi: 'उपनिषद् सूक्त',
@@ -1661,7 +1813,7 @@ sarvato māṃ pāhi pāhi samantāt || 2 ||`,
     devata: 'श्री गणेश / ओंकारस्वरूप परब्रह्म (Sri Ganesha / Pranava Parabrahma)',
     chhandas: 'वैदिक अनुष्टुप् व गायत्री',
     source: 'Atharvaveda',
-    sourceCoordinates: 'Atharvaveda, Ganapati Upanishad 1-14',
+    sourceCoordinates: 'Atharvaveda, Ganapati Upanishad 1–14 (complete)',
     sourceHref: '/scripture/atharvaveda/',
     wordMeanings: [
       { sanskrit: 'नमस्ते गणपतये', iast: 'namaste gaṇapataye', hindi: 'हे गणपति! आपको सादर नमस्कार है', english: 'Salutations unto You, O Ganapati' },
@@ -1674,8 +1826,34 @@ sarvato māṃ pāhi pāhi samantāt || 2 ||`,
       { sanskrit: 'ऋतं वच्मि सत्यं वच्मि', iast: 'ṛtaṃ vacmi satyaṃ vacmi', hindi: 'मैं ऋत (शाश्वत नियम) कहता हूँ, मैं सत्य कहता हूँ', english: 'I speak cosmic order (Rta), I speak absolute Truth (Satya)' },
       { sanskrit: 'सर्वतो मां पाहि पाहि समन्तात्', iast: 'sarvato māṃ pāhi pāhi samantāt', hindi: 'सब ओर से मेरी रक्षा करें, रक्षा करें', english: 'From all directions protect me, protect me completely' },
     ],
-    hindiMeaning: 'हे श्रीगणपति! आपको सादर प्रणाम है। आप ही साक्षात् प्रत्यक्ष परब्रह्म तत्त्व हैं। आप ही सृष्टि के एकमात्र कर्ता, पोषक और संहारक हैं। यह सम्पूर्ण विश्व निश्चय ही आप स्वरूप ब्रह्म है। आप ही नित्य अंतरात्मा हैं। मैं ब्रह्माण्डीय नियम (ऋत) कहता हूँ, मैं परम सत्य कहता हूँ। आप मेरी रक्षा करें, वक्ता की रक्षा करें, श्रोता की रक्षा करें, दाता, धाता और शिष्य की रक्षा करें। सब दिशाओं से मेरी रक्षा करें।',
-    englishMeaning: 'Om, salutations unto You, Lord Ganapati. You alone are the manifest Reality and the ultimate Truth. You alone are the sole creator, sustainer, and dissolver of this entire cosmos. Truly, all this universe is Brahman, and You are the eternal Self within all beings. I speak cosmic order; I speak absolute truth. Protect me, protect the speaker, protect the listener, protect the giver, protect the sustainer, and protect both master and disciple. Guard me from every quarter.',
+    hindiMeaning: `1. हे गणपति, आपको नमस्कार। आप ही प्रत्यक्ष तत्त्व हैं। आप ही अकेले कर्ता, धारण करने वाले और संहार करने वाले हैं। यह सब कुछ आप ही ब्रह्म हैं। आप ही साक्षात् नित्य आत्मा हैं।
+2. मैं ऋत कहता हूँ, सत्य कहता हूँ। आप मेरी रक्षा करें; बोलने वाले, सुनने वाले, देने वाले, धारण करने वाले, विद्या पढ़ाने वाले गुरु और शिष्य की रक्षा करें। पीछे से, आगे से, उत्तर से, दक्षिण से, ऊपर से और नीचे से रक्षा करें; सब ओर से मेरी रक्षा करें।
+3. आप वाणी-स्वरूप और चैतन्य-स्वरूप हैं; आनन्दमय और ब्रह्ममय हैं। आप अद्वितीय सच्चिदानन्द हैं, प्रत्यक्ष ब्रह्म हैं, ज्ञानमय और विज्ञानमय हैं।
+4. यह सारा जगत आपसे उत्पन्न होता है, आपमें स्थित है, आपमें लीन होगा और आपमें ही लौटता है। आप पृथ्वी, जल, अग्नि, वायु और आकाश हैं; वाणी के चारों स्तर भी आप हैं।
+5. आप तीनों गुणों, तीनों अवस्थाओं, तीनों शरीरों और तीनों कालों से परे हैं। आप नित्य मूलाधार में स्थित हैं; तीनों शक्तियाँ आपका स्वरूप हैं; योगी नित्य आपका ध्यान करते हैं। आप ब्रह्मा, विष्णु, रुद्र, इन्द्र, अग्नि, वायु, सूर्य, चन्द्रमा, ब्रह्म और भूः भुवः स्वः ओम् हैं।
+6. गण का पहला अक्षर 'ग्' पहले बोलकर, फिर वर्णों का पहला 'अ', उसके बाद अनुस्वार, जो अर्धचन्द्र से सुशोभित और ओंकार से युक्त हो, यही आपके मन्त्र का स्वरूप है: 'ग' पहला रूप, 'अ' बीच का, अनुस्वार अन्तिम, बिन्दु उत्तर रूप, नाद उन्हें जोड़ने वाला और संहिता सन्धि है। यही गणेश-विद्या है। इसके ऋषि गणक, छन्द निचृद्गायत्री और देवता गणपति हैं। ॐ गं गणपतये नमः।
+7. हम एकदन्त को जानते हैं, वक्रतुण्ड का ध्यान करते हैं; वे दन्ती हमारी बुद्धि को प्रेरित करें।
+8. एक दाँत वाले, चार भुजाओं वाले, पाश और अंकुश धारण करने वाले, हाथों में टूटा दाँत और वरमुद्रा लिए, मूषक-ध्वज वाले, लाल वर्ण, लम्बे उदर और सूप जैसे कानों वाले, लाल वस्त्र पहने, लाल चन्दन से लिपे, लाल फूलों से पूजित, भक्तों पर दया करने वाले, जगत के कारण, अच्युत, सृष्टि के आरम्भ में प्रकट हुए, प्रकृति और पुरुष से परे देव का जो नित्य ऐसा ध्यान करता है, वह योगियों में श्रेष्ठ योगी है।
+9. व्रातों (समूहों) के स्वामी को नमस्कार, गणों के स्वामी को नमस्कार, प्रमथों के स्वामी को नमस्कार। लम्बोदर, एकदन्त, विघ्नों का नाश करने वाले, शिव के पुत्र, वर देने वाले स्वरूप वाले आपको नमस्कार।
+10. जो इस अथर्वशीर्ष का अध्ययन करता है, वह ब्रह्म-भाव के योग्य होता है, विघ्नों से बाधित नहीं होता, सब ओर से सुख पाता है और पाँच महापापों से छूटता है। सन्ध्या को पढ़ने से दिन के और प्रातः पढ़ने से रात के पाप नष्ट होते हैं; दोनों समय पढ़ने वाला निष्पाप और सर्वत्र पढ़ने वाला विघ्न-रहित होता है, और धर्म, अर्थ, काम और मोक्ष पाता है।
+11. यह अथर्वशीर्ष अयोग्य शिष्य को नहीं देना चाहिए; जो मोहवश देता है, वह पाप का भागी होता है। हज़ार आवृत्ति करके जिस कामना से इसे पढ़ा जाए, वह इससे सिद्ध होती है।
+12. जो इससे गणपति का अभिषेक करता है, वह वाग्मी होता है; जो चतुर्थी को उपवास रखकर इसका जप करता है, वह विद्यावान होता है। यह अथर्वण ऋषि का वचन है। ब्रह्मा आदि के आवरण को जानने वाला कभी भय नहीं पाता।
+13. जो दूर्वा के अंकुरों से पूजा करता है, वह कुबेर के समान होता है; जो खील से पूजा करता है, वह यशस्वी और मेधावी होता है; जो हज़ार मोदकों से पूजा करता है, वह मनचाहा फल पाता है; जो घी सहित समिधाओं से हवन करता है, वह सब कुछ पाता है।
+14. आठ ब्राह्मणों को इसे भली-भाँति ग्रहण कराने वाला सूर्य के समान तेजस्वी होता है। सूर्यग्रहण में, महानदी के तट पर या प्रतिमा के सामने इसका जप करने से मन्त्र सिद्ध होता है; वह बड़े विघ्नों, बड़े दोषों और बड़े पापों से छूटता है और सर्वज्ञ होता है, जो ऐसा जानता है। यही उपनिषद् है।`,
+    englishMeaning: `1. Salutations to you, Ganapati. You alone are the visible truth. You alone are the creator, the sustainer and the destroyer. You alone are all this, Brahman. You are the eternal Self itself.
+2. I speak what is right; I speak what is true. Protect me; protect the speaker and the listener, the giver and the holder, the teacher and the student. Protect from behind and from before, from the north and the south, from above and below. Protect me on every side.
+3. You are speech and you are consciousness; you are bliss and you are Brahman. You are being, consciousness and bliss, without a second. You are Brahman made visible. You are knowledge and understanding.
+4. This whole world is born from you, stands in you, will dissolve into you and returns to you. You are earth, water, fire, air and space. You are the four levels of speech.
+5. You are beyond the three gunas, the three states, the three bodies and the three times. You dwell always in the root centre; you are the three powers; yogis meditate on you always. You are Brahma, Vishnu, Rudra, Indra, Agni, Vayu, Surya, the moon, Brahman, and bhuh, bhuvah, svah, Om.
+6. First utter the first letter of 'gana', then the first of the letters (a), then the nasal, graced with the half moon and joined to Om: this is the form of your mantra. 'G' is its first form, 'a' its middle, the nasal its last, the bindu its higher form; the resonance joins them and the joining is their union. This is the knowledge of Ganesha. Its seer is Ganaka, its metre nichrid gayatri, its deity Ganapati. Om gam ganapataye namah.
+7. We know the one-tusked; we meditate on the one with the curved trunk. May that tusked one inspire our minds.
+8. One-tusked, four-armed, holding the noose and the goad, bearing in his hands the tusk and the gesture of blessing, with the mouse on his banner; red, big-bellied, with ears like winnowing fans, in red garments, his body anointed with red sandal, worshipped with red flowers; compassionate to devotees, the cause of the world, imperishable, who appeared at the beginning of creation, beyond nature and spirit: whoever meditates on him so every day is the best of yogis.
+9. Salutations to the lord of the hosts, to the lord of the ganas, to the lord of the pramathas. Salutations to you, big-bellied, one-tusked, destroyer of obstacles, son of Shiva, whose form gives blessings.
+10. Whoever studies this Atharvashirsha becomes fit for Brahman, is not hindered by obstacles, prospers in every way and is freed of the five great sins. Studied in the evening it destroys the sins of the day; studied in the morning, the sins of the night. Studying morning and evening one becomes free of sin; studying everywhere, free of obstacles, and gains dharma, wealth, desire fulfilled and liberation.
+11. This Atharvashirsha should not be given to one who is not a true student; whoever gives it out of delusion incurs sin. Whatever wish one recites it for a thousand times, that wish one accomplishes by it.
+12. Whoever bathes Ganapati with it becomes eloquent. Whoever recites it fasting on Chaturthi becomes learned. This is the word of Atharvan. Knowing the coverings beginning with Brahma, one never fears.
+13. Whoever worships with shoots of durva grass becomes like Kubera; with puffed rice, renowned and wise; with a thousand modakas, gains the fruit desired; with fuel sticks and ghee, gains everything.
+14. Teaching it properly to eight brahmins, one shines like the sun. Reciting it during a solar eclipse, on the bank of a great river or before an image, one masters the mantra, is freed of great obstacles, great faults and great sins, and becomes all-knowing: who knows this. Thus the Upanishad.`,
     significance: 'The Ganapati Atharvashirsha is an Upanishadic hymn from the Atharvaveda revered as the crest-jewel of Ganesha literature. It establishes Lord Ganesha not merely as the remover of obstacles, but as the supreme transcendent Brahman (Para Brahman), the embodiment of the sacred syllable Om (Pranava), and the foundation of all physical and metaphysical realities.',
     significanceHi: 'गणपति अथर्वशीर्ष अथर्ववेद का अत्यंत पवित्र उपनिषद् है। इसमें भगवान् श्रीगणेश को मात्र विघ्नहर्ता ही नहीं, अपितु सम्पूर्ण ब्रह्माण्ड के मूल कारण, ओंकारस्वरूप परब्रह्म और सबके अंतर्यामी आत्मा के रूप में प्रतिष्ठापित किया गया है। इसका नित्य पाठ बुद्धि, विवेक, एकाग्रता और समस्त विघ्नों के निवारण हेतु अमोघ माना गया है।',
     faqs: [
@@ -1760,36 +1938,80 @@ ko nahiṃ jānata hai jaga meṃ kapi, saṃkaṭamocana nāma tihāro || 3 ||`
 निश्चय प्रेम प्रतीति ते, बिनय करैं सनमान ।
 तेहि के कारज सकल शुभ, सिद्ध करैं हनुमान ॥
 चौपाई:
-जय हनुमंत संत हितकारी । सुन लीजै प्रभु अरज हमारी ॥
-जन के काज बिलंब न कीजै । आतुर दौरि महा सुख दीजै ॥
-जैसे कूदि सिंधु महिपारा । सुरसा बदन पैठि बिस्तारा ॥
-आगे जाय लंकिनी रोका । मारेहु लात गई सुर लोका ॥
-जाय विभीषन को सुख दीन्हा । सीता निरखि परमपद लीन्हा ॥
-बाग उजारि सिंधु महँ बोरा । अति आतुर जमकातर तोरा ॥
-अक्षय कुमार मारि संहारा । लूम लपेटि लंक को जारा ॥
-लाह समान लंक जरि गई । जय जय धुनि सुरपुर महँ भई ॥
-उठु उठु चलु तोहिं राम दोहाई । पायँ परौं कर जोरि मनाई ॥
-ॐ चं चं चं चं चपल चलंता । ॐ हं हं हं हनुमंत हसंता ॥
-ॐ हं हं हँक देत कपि चंचल । ॐ सं सं सहमि पराने खल-दल ॥
-अपने जन को तुरत उबारौ । सुमिरत होय आनंद हमारौ ॥
-एहि बजरंग बाण जेहि मारै । ताहि कहौ फिर कौन उबारै ॥`,
-    transliteration: `doha:
+जय हनुमन्त सन्त हितकारी । सुन लीजै प्रभु अरज हमारी ॥ 1 ॥
+जन के काज बिलम्ब न कीजै । आतुर दौरि महा सुख दीजै ॥ 2 ॥
+जैसे कूदि सिन्धु महिपारा । सुरसा बदन पैठि बिस्तारा ॥ 3 ॥
+आगे जाय लंकिनी रोका । मारेहु लात गई सुरलोका ॥ 4 ॥
+जाय बिभीषन को सुख दीन्हा । सीता निरखि परमपद लीन्हा ॥ 5 ॥
+बाग उजारि सिन्धु महँ बोरा । अति आतुर जमकातर तोरा ॥ 6 ॥
+अक्षय कुमार मारि संहारा । लूम लपेटि लंक को जारा ॥ 7 ॥
+लाह समान लंक जरि गई । जय जय धुनि सुरपुर नभ भई ॥ 8 ॥
+अब बिलम्ब केहि कारन स्वामी । कृपा करहु उर अन्तरयामी ॥ 9 ॥
+जय जय लखन प्रान के दाता । आतुर ह्वै दुख करहु निपाता ॥ 10 ॥
+जै हनुमान जयति बल-सागर । सुर-समूह-समरथ भट-नागर ॥ 11 ॥
+ॐ हनु हनु हनु हनुमन्त हठीले । बैरिहि मारु बज्र की कीले ॥ 12 ॥
+ॐ ह्नीं ह्नीं ह्नीं हनुमन्त कपीसा । ॐ हुं हुं हुं हनु अरि उर सीसा ॥ 13 ॥
+जय अंजनि कुमार बलवन्ता । शंकरसुवन बीर हनुमन्ता ॥ 14 ॥
+बदन कराल काल-कुल-घालक । राम सहाय सदा प्रतिपालक ॥ 15 ॥
+भूत, प्रेत, पिसाच निसाचर । अगिन बेताल काल मारी मर ॥ 16 ॥
+इन्हें मारु, तोहि सपथ राम की । राखु नाथ मरजाद नाम की ॥ 17 ॥
+सत्य होहु हरि सपथ पाइ कै । राम दूत धरु मारु धाइ कै ॥ 18 ॥
+जय जय जय हनुमन्त अगाधा । दुख पावत जन केहि अपराधा ॥ 19 ॥
+पूजा जप तप नेम अचारा । नहिं जानत कछु दास तुम्हारा ॥ 20 ॥
+बन उपबन मग गिरि गृह माहीं । तुम्हरे बल हौं डरपत नाहीं ॥ 21 ॥
+जनकसुता हरि दास कहावौ । ताकी सपथ बिलम्ब न लावौ ॥ 22 ॥
+जै जै जै धुनि होत अकासा । सुमिरत होय दुसह दुख नासा ॥ 23 ॥
+चरन पकरि, कर जोरि मनावौं । यहि औसर अब केहि गोहरावौं ॥ 24 ॥
+उठु, उठु, चलु, तोहि राम दुहाई । पायँ परौं, कर जोरि मनाई ॥ 25 ॥
+ॐ चं चं चं चं चपल चलन्ता । ॐ हनु हनु हनु हनु हनुमन्ता ॥ 26 ॥
+ॐ हं हं हाँक देत कपि चंचल । ॐ सं सं सहमि पराने खल-दल ॥ 27 ॥
+अपने जन को तुरत उबारौ । सुमिरत होय आनंद हमारौ ॥ 28 ॥
+यह बजरंग-बाण जेहि मारै । ताहि कहौ फिरि कवन उबारै ॥ 29 ॥
+पाठ करै बजरंग-बाण की । हनुमत रक्षा करै प्रान की ॥ 30 ॥
+यह बजरंग बाण जो जापैं । तासों भूत-प्रेत सब कापैं ॥ 31 ॥
+धूप देय जो जपै हमेसा । ताके तन नहिं रहै कलेसा ॥ 32 ॥
+दोहा:
+उर प्रतीति दृढ़, सरन ह्वै, पाठ करै धरि ध्यान ।
+बाधा सब हर, करैं सब काम सफल हनुमान ॥`,
+    transliteration: `dohā:
 niścaya prema pratīti te, binaya karaiṃ sanamāna |
 tehi ke kāraja sakala śubha, siddha karaiṃ hanumāna ||
 caupāī:
-jaya hanumaṃta saṃta hitakārī | suna lījai prabhu araja hamārī ||
-jana ke kāja bilaṃba na kījai | ātura dauri mahā sukha dījai ||
-jaise kūdi siṃdhu mahipārā | surasā badana paiṭhi bistārā ||
-āge jāya laṃkinī rokā | mārehu lāta gaī sura lokā ||
-jāya vibhīṣana ko sukha dīnhā | sītā nirakhi paramapada līnhā ||
-bāga ujāri siṃdhu maha~ borā | ati ātura jamakātara torā ||
-akṣaya kumāra māri saṃhārā | lūma lapeṭi laṃka ko jārā ||
-lāha samāna laṃka jari gaī | jaya jaya dhuni surapura maha~ bhaī ||
-uṭhu uṭhu calu tohiṃ rāma dohāī | pāya~ parauṃ kara jori manāī ||
-oṃ caṃ caṃ caṃ caṃ capala calaṃtā | oṃ haṃ haṃ haṃ hanumaṃta hasaṃtā ||
-oṃ haṃ haṃ ha~ka deta kapi caṃcala | oṃ saṃ saṃ sahami parāne khala-dala ||
-apane jana ko turata ubārau | sumirata hoya ānaṃda hamārau ||
-ehi bajaraṃga bāṇa jehi mārai | tāhi kahau phira kauna ubārai ||`,
+jaya hanumanta santa hitakārī | suna lījai prabhu araja hamārī || 1 ||
+jana ke kāja bilamba na kījai | ātura dauri mahā sukha dījai || 2 ||
+jaise kūdi sindhu mahipārā | surasā badana paiṭhi bistārā || 3 ||
+āge jāya laṃkinī rokā | mārehu lāta gaī suralokā || 4 ||
+jāya bibhīṣana ko sukha dīnhā | sītā nirakhi paramapada līnhā || 5 ||
+bāga ujāri sindhu maham̐ borā | ati ātura jamakātara torā || 6 ||
+akṣaya kumāra māri saṃhārā | lūma lapeṭi laṃka ko jārā || 7 ||
+lāha samāna laṃka jari gaī | jaya jaya dhuni surapura nabha bhaī || 8 ||
+aba bilamba kehi kārana svāmī | kṛpā karahu ura antarayāmī || 9 ||
+jaya jaya lakhana prāna ke dātā | ātura hvai dukha karahu nipātā || 10 ||
+jai hanumāna jayati bala-sāgara | sura-samūha-samaratha bhaṭa-nāgara || 11 ||
+oṃ hanu hanu hanu hanumanta haṭhīle | bairihi māru bajra kī kīle || 12 ||
+oṃ hnīṃ hnīṃ hnīṃ hanumanta kapīsā | oṃ huṃ huṃ huṃ hanu ari ura sīsā || 13 ||
+jaya aṃjani kumāra balavantā | śaṃkarasuvana bīra hanumantā || 14 ||
+badana karāla kāla-kula-ghālaka | rāma sahāya sadā pratipālaka || 15 ||
+bhūta, preta, pisāca nisācara | agina betāla kāla mārī mara || 16 ||
+inheṃ māru, tohi sapatha rāma kī | rākhu nātha marajāda nāma kī || 17 ||
+satya hohu hari sapatha pāi kai | rāma dūta dharu māru dhāi kai || 18 ||
+jaya jaya jaya hanumanta agādhā | dukha pāvata jana kehi aparādhā || 19 ||
+pūjā japa tapa nema acārā | nahiṃ jānata kachu dāsa tumhārā || 20 ||
+bana upabana maga giri gṛha māhīṃ | tumhare bala hauṃ ḍarapata nāhīṃ || 21 ||
+janakasutā hari dāsa kahāvau | tākī sapatha bilamba na lāvau || 22 ||
+jai jai jai dhuni hota akāsā | sumirata hoya dusaha dukha nāsā || 23 ||
+carana pakari, kara jori manāvauṃ | yahi ausara aba kehi goharāvauṃ || 24 ||
+uṭhu, uṭhu, calu, tohi rāma duhāī | pāyam̐ parauṃ, kara jori manāī || 25 ||
+oṃ caṃ caṃ caṃ caṃ capala calantā | oṃ hanu hanu hanu hanu hanumantā || 26 ||
+oṃ haṃ haṃ hām̐ka deta kapi caṃcala | oṃ saṃ saṃ sahami parāne khala-dala || 27 ||
+apane jana ko turata ubārau | sumirata hoya ānaṃda hamārau || 28 ||
+yaha bajaraṃga-bāṇa jehi mārai | tāhi kahau phiri kavana ubārai || 29 ||
+pāṭha karai bajaraṃga-bāṇa kī | hanumata rakṣā karai prāna kī || 30 ||
+yaha bajaraṃga bāṇa jo jāpaiṃ | tāsoṃ bhūta-preta saba kāpaiṃ || 31 ||
+dhūpa deya jo japai hamesā | tāke tana nahiṃ rahai kalesā || 32 ||
+dohā:
+ura pratīti dṛḍha, sarana hvai, pāṭha karai dhari dhyāna |
+bādhā saba hara, karaiṃ saba kāma saphala hanumāna ||`,
     category: 'stotra',
     categoryLabel: 'Kavacha & Raksha Stotra',
     categoryLabelHi: 'कवच व रक्षा स्तोत्र',
@@ -1797,7 +2019,7 @@ ehi bajaraṃga bāṇa jehi mārai | tāhi kahau phira kauna ubārai ||`,
     devata: 'श्री हनुमान (Lord Hanuman / Bajrang Bali)',
     chhandas: 'चौपाई एवं दोहा (Chaupai & Doha)',
     source: 'Bhakti Sahitya of Goswami Tulsidas',
-    sourceCoordinates: 'Bajrang Baan, Opening Doha & Verses 1-14',
+    sourceCoordinates: 'Opening doha, 32 chaupais and closing doha (complete)',
     sourceHref: '/scripture/ramcharitmanas/',
     wordMeanings: [
       { sanskrit: 'निश्चय प्रेम प्रतीति ते', iast: 'niścaya prema pratīti te', hindi: 'दृढ़ निष्ठा, अनन्य प्रेम और विश्वास के साथ', english: 'With unwavering love, firm faith, and devotion' },
@@ -1809,8 +2031,74 @@ ehi bajaraṃga bāṇa jehi mārai | tāhi kahau phira kauna ubārai ||`,
       { sanskrit: 'महा सुख दीजै', iast: 'mahā sukha dījai', hindi: 'परम शांति व सुख प्रदान करें', english: 'Bestow supreme peace and bliss' },
       { sanskrit: 'एहि बजरंग बाण', iast: 'ehi bajaraṃga bāṇa', hindi: 'यह अमोघ बजरंग बाण', english: 'This unerring arrow of Bajrang Bali' },
     ],
-    hindiMeaning: 'जो भी साधक निष्कपट प्रेम, अटूट श्रद्धा और पूर्ण विश्वास के साथ श्री हनुमान जी की सविनय प्रार्थना करता है, हनुमान जी उसके समस्त शुभ और धर्मसम्मत कार्यों को अवश्य सिद्ध करते हैं। हे संतों का हित करने वाले दयालु हनुमान जी! आपकी जय हो। आप हमारे निवेदन को सुनकर शीघ्र पधारें और हमारे दुःखों का निवारण कर परम सुख प्रदान करें।',
-    englishMeaning: 'Whoever petitions Lord Hanuman with sincere love, unshakeable faith, and deepest reverence will find all their noble and righteous endeavors brought to successful fulfillment by Lord Hanuman. Victory to Lord Hanuman, the compassionate benefactor of devotees and saints! Graciously listen to our earnest prayer, rush swiftly to our aid without delay, and bestow supreme peace, courage, and relief from distress.',
+    hindiMeaning: `दोहा. जो लोग पक्के निश्चय, प्रेम और विश्वास के साथ आदरपूर्वक विनती करते हैं, उनके सब शुभ काम हनुमान जी सिद्ध कर देते हैं।
+1. हे सन्तों का हित करने वाले हनुमान जी, आपकी जय हो। हे प्रभु, हमारी विनती सुन लीजिए।
+2. अपने भक्त के काम में देर न कीजिए; जल्दी दौड़कर आइए और बड़ा सुख दीजिए।
+3. जैसे आप समुद्र लाँघकर उस पार गए और सुरसा के फैले हुए मुँह में घुसकर निकल आए,
+4. आगे जाने पर लंकिनी ने आपको रोका; आपने उसे एक लात मारी और वह देवलोक चली गई।
+5. आपने जाकर विभीषण को सुख दिया और सीता जी के दर्शन करके परम आनन्द पाया।
+6. आपने अशोक वाटिका उजाड़कर (राक्षसों को) समुद्र में डुबो दिया और बड़ी तेज़ी से यम के समान भयानक योद्धाओं को तोड़ डाला।
+7. आपने अक्षयकुमार को मार गिराया और पूँछ में (जलता कपड़ा) लपेटकर लंका को जला दिया।
+8. लंका लाख की तरह जल गई और देवलोक तथा आकाश में जय-जयकार की ध्वनि गूँज उठी।
+9. हे स्वामी, अब किस कारण देर कर रहे हैं? हे हृदय की बात जानने वाले, कृपा कीजिए।
+10. हे लक्ष्मण जी को प्राण देने वाले, आपकी जय हो; शीघ्र आकर मेरे दुख का नाश कीजिए।
+11. हे बल के सागर हनुमान जी, आपकी जय हो; आप देवताओं के समूह में भी समर्थ और श्रेष्ठ योद्धा हैं।
+12. हे हठीले हनुमान जी, (शत्रु को) मारिए, मारिए; वज्र की कील से बैरी को मारिए।
+13. (बीज मन्त्रों सहित) हे वानरराज हनुमान जी, शत्रु के हृदय और सिर पर प्रहार कीजिए।
+14. हे बलवान अंजनीपुत्र, हे शंकर के अंश वीर हनुमान जी, आपकी जय हो।
+15. आपका रूप विकराल है, आप काल के कुल का भी नाश करने वाले हैं; आप राम जी के सहायक और सदा रक्षा करने वाले हैं।
+16. भूत, प्रेत, पिशाच, निशाचर, अग्नि-बेताल और काल रूपी महामारी, ये सब (आपके नाम से) मर जाते हैं।
+17. आपको राम जी की शपथ है, इन्हें मारिए; हे नाथ, अपने नाम की मर्यादा रखिए।
+18. हरि की शपथ पाकर उसे सत्य कीजिए; हे रामदूत, दौड़कर (शत्रु को) पकड़िए और मारिए।
+19. हे अथाह शक्ति वाले हनुमान जी, आपकी जय हो। आपका भक्त किस अपराध से दुख पा रहा है?
+20. आपका यह दास पूजा, जप, तप, नियम और आचार कुछ भी नहीं जानता।
+21. वन, उपवन, रास्ते, पर्वत या घर में कहीं भी, आपके बल के भरोसे मैं नहीं डरता।
+22. आप जनकनन्दिनी सीता जी और श्रीहरि के दास कहलाते हैं; उनकी शपथ है, देर न कीजिए।
+23. आकाश में जय-जयकार की ध्वनि हो रही है; आपका स्मरण करते ही असह्य दुख का नाश हो जाता है।
+24. मैं आपके चरण पकड़कर, हाथ जोड़कर मनाता हूँ; इस घड़ी मैं और किसे पुकारूँ?
+25. उठिए, उठिए, चलिए, आपको राम जी की दुहाई है; मैं पाँव पड़ता हूँ और हाथ जोड़कर मनाता हूँ।
+26. (बीज मन्त्रों सहित) हे तेज़ी से चलने वाले चंचल हनुमान जी, (शत्रु को) मारिए, मारिए।
+27. चंचल कपि के हुंकार भरते ही दुष्टों का दल सहमकर भाग जाता है।
+28. अपने भक्त को तुरन्त उबारिए; आपका स्मरण करते ही हमें आनन्द मिलता है।
+29. यह बजरंग बाण जिसे मारे, उसे फिर कौन बचा सकता है?
+30. जो बजरंग बाण का पाठ करता है, हनुमान जी उसके प्राणों की रक्षा करते हैं।
+31. जो इस बजरंग बाण का जप करते हैं, उनसे सब भूत-प्रेत काँपते हैं।
+32. जो धूप देकर सदा इसका जप करता है, उसके शरीर में कोई कष्ट नहीं रहता।
+अन्तिम दोहा. जो हृदय में दृढ़ विश्वास रखकर, शरण में आकर, ध्यान लगाकर पाठ करता है, हनुमान जी उसकी सब बाधाएँ हरकर सब काम सफल करते हैं।`,
+    englishMeaning: `Doha. Those who pray with firm resolve, love, faith and reverence: Hanuman brings all their good undertakings to success.
+1. Victory to Hanuman, friend of the saints. Lord, hear our plea.
+2. Do not delay your devotee's work; come running and give great comfort.
+3. Just as you leapt across the ocean, and entered Surasa's widening mouth and came out again,
+4. Further on, Lankini barred your way; you struck her and she departed to the heavens.
+5. You went and comforted Vibhishana, and on seeing Sita you attained the highest joy.
+6. You laid waste the grove, drowned the demons in the sea, and swiftly broke warriors as fearsome as Death.
+7. You slew Akshaya Kumara, and with your tail wrapped in flame you set Lanka ablaze.
+8. Lanka burned like lac, and cries of victory rang through heaven and sky.
+9. Why the delay now, Master? Knower of hearts, show your grace.
+10. Victory to you who gave Lakshmana back his life; come quickly and destroy my sorrow.
+11. Victory to Hanuman, ocean of strength, mightiest warrior even among the hosts of the gods.
+12. Om, strike, strike, strike, resolute Hanuman; strike the foe with a thunderbolt spike.
+13. (With seed syllables) O Hanuman, lord of the monkeys, strike the enemy's heart and head.
+14. Victory to Anjani's mighty son, the hero Hanuman, born of Shankara.
+15. Fearsome of face, destroyer even of Death's clan, helper of Rama and ever the protector.
+16. Ghosts, spirits, ghouls, night-roamers, fire-demons and deadly plague all perish (before you).
+17. Strike them down, by your oath to Rama; Lord, keep the honour of your name.
+18. Bound by your oath to Hari, make it true; messenger of Rama, run, seize and strike.
+19. Victory, victory to fathomless Hanuman. For what fault does your devotee suffer?
+20. Your servant knows nothing of worship, chanting, austerity, vows or rites.
+21. In forest, grove, road, mountain or home, I fear nothing, trusting your strength.
+22. You are called the servant of Janaka's daughter and of Hari; by them, do not delay.
+23. Cries of victory fill the sky; remembering you, even unbearable sorrow is destroyed.
+24. Clasping your feet, with folded hands I entreat you: whom else can I call on at this hour?
+25. Rise, rise, come, in Rama's name! I fall at your feet and plead with folded hands.
+26. (With seed syllables) O swift-moving Hanuman, strike, strike.
+27. When the restless monkey roars his challenge, the hosts of the wicked flee in terror.
+28. Rescue your devotee at once; remembering you, we are filled with joy.
+29. Whom this arrow of Bajrang strikes, who then can save?
+30. Whoever recites the Bajrang Baan, Hanuman guards their life.
+31. Those who chant this Bajrang Baan: all ghosts and spirits tremble before them.
+32. Whoever offers incense and always chants it, no affliction remains in their body.
+Closing doha. Whoever, with firm faith in the heart, taking refuge, recites this with attention: Hanuman removes every obstacle and makes all their work succeed.`,
     significance: 'The Bajrang Baan is an intensely protective prayer invoking Lord Hanuman under the sacred pledge of Sri Rama. The word \'Baan\' signifies an arrow—an unerring spiritual force that penetrates darkness, removes negative psychological blockages, dispels existential fear, and shields the sincere aspirant.',
     significanceHi: 'बजरंग बाण का शाब्दिक अर्थ है \'हनुमान जी का अमोघ बाण\'। यह स्तोत्र भय, नकारात्मक विचार, मानसिक अशांति और आकस्मिक संकटों से रक्षा करने वाला आध्यात्मिक कवच माना जाता है। इसमें श्रीराम की पावन शपथ दिलाकर संकटमोचन हनुमान जी का तीव्र आह्वान किया जाता है, जिससे साधक के मन में अदम्य साहस और निर्भयता का संचार होता है।',
     faqs: [
@@ -1829,30 +2117,170 @@ ehi bajaraṃga bāṇa jehi mārai | tāhi kahau phira kauna ubārai ||`,
     slug: 'mahishasura-mardini-stotram',
     title: 'Mahishasura Mardini Stotram',
     titleHi: 'महिषासुरमर्दिनी स्तोत्रम्',
-    sanskrit: `अयि गिरिनन्दिनि नन्दितमेदिनि विश्वविनोदिनि नन्दसुते
+    sanskrit: `अयि गिरिनन्दिनि नन्दितमेदिनि विश्वविनोदिनि नन्दिनुते
 गिरिवरविन्ध्यशिरोऽधिनिवासिनि विष्णुविलासिनि जिष्णुनुते ।
 भगवति हे शितिकण्ठकुटुम्बिनि भूरिकुटुम्बिनि भूरिकृते
 जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 1 ॥
 सुरवरवर्षिणि दुर्धरधर्षिणि दुर्मुखमर्षिणि हर्षरते
-त्रिभुवनपोषिणी शङ्करतोषिणि किल्बिषमोषिणि घोषरते ।
-दनुजकदर्शिणि दितिसुतदर्शिणि दुर्मदशोषिणि सिन्धुसुते
+त्रिभुवनपोषिणि शङ्करतोषिणि किल्बिषमोषिणि घोषरते ।
+दनुजनिरोषिणि दितिसुतरोषिणि दुर्मदशोषिणि सिन्धुसुते
 जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 2 ॥
+अयि जगदम्ब मदम्ब कदम्बवनप्रियवासिनि हासरते
+शिखरिशिरोमणितुङ्गहिमालयशृङ्गनिजालयमध्यगते ।
+मधुमधुरे मधुकैटभगञ्जिनि कैटभभञ्जिनि रासरते
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 3 ॥
 अयि शतखण्डविखण्डितरुण्डवितुण्डितशुण्डगजाधिपते
 रिपुगजगण्डविदारणचण्डपराक्रमशुण्डमृगाधिपते ।
 निजभुजदण्डनिपातितखण्डविपातितमुण्डभटाधिपते
-जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 3 ॥`,
-    transliteration: `ayi girinandini nanditamedini viśvavinodini nandasute
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 4 ॥
+अयि रणदुर्मदशत्रुवधोदितदुर्धरनिर्जरशक्तिभृते
+चतुरविचारधुरीणमहाशिवदूतकृतप्रमथाधिपते ।
+दुरितदुरीहदुराशयदुर्मतिदानवदूतकृतान्तमते
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 5 ॥
+अयि शरणागतवैरिवधूवरवीरवराभयदायकरे
+त्रिभुवनमस्तकशूलविरोधिशिरोऽधिकृतामलशूलकरे ।
+दुमिदुमितामरदुन्दुभिनादमहोमुखरीकृतदिङ्मकरे
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 6 ॥
+अयि निजहुङ्कृतिमात्रनिराकृतधूम्रविलोचनधूम्रशते
+समरविशोषितशोणितबीजसमुद्भवशोणितबीजलते ।
+शिवशिवशुम्भनिशुम्भमहाहवतर्पितभूतपिशाचरते
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 7 ॥
+धनुरनुषङ्गरणक्षणसङ्गपरिस्फुरदङ्गनटत्कटके
+कनकपिशङ्गपृषत्कनिषङ्गरसद्भटशृङ्गहताबटुके ।
+कृतचतुरङ्गबलक्षितिरङ्गघटद्बहुरङ्गरटद्बटुके
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 8 ॥
+जय जय जप्य जये जयशब्दपरस्तुतितत्परविश्वनुते
+झणझणझिञ्झिमिझिङ्कृतनूपुरशिञ्जितमोहितभूतपते ।
+नटितनटार्धनटीनटनायकनाटितनाट्यसुगानरते
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 9 ॥
+अयि सुमनःसुमनःसुमनःसुमनःसुमनोहरकान्तियुते
+श्रितरजनीरजनीरजनीरजनीरजनीकरवक्त्रवृते ।
+सुनयनविभ्रमरभ्रमरभ्रमरभ्रमरभ्रमराधिपते
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 10 ॥
+सहितमहाहवमल्लमतल्लिकमल्लितरल्लकमल्लरते
+विरचितवल्लिकपल्लिकमल्लिकझिल्लिकभिल्लिकवर्गवृते ।
+शितकृतफुल्लसमुल्लसितारुणतल्लजपल्लवसल्ललिते
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 11 ॥
+अविरलगण्डगलन्मदमेदुरमत्तमतङ्गजराजपते
+त्रिभुवनभूषणभूतकलानिधिरूपपयोनिधिराजसुते ।
+अयि सुदतीजनलालसमानसमोहनमन्मथराजसुते
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 12 ॥
+कमलदलामलकोमलकान्तिकलाकलितामलभाललते
+सकलविलासकलानिलयक्रमकेलिचलत्कलहंसकुले ।
+अलिकुलसङ्कुलकुवलयमण्डलमौलिमिलद्बकुलालिकुले
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 13 ॥
+करमुरलीरववीजितकूजितलज्जितकोकिलमञ्जुमते
+मिलितपुलिन्दमनोहरगुञ्जितरञ्जितशैलनिकुञ्जगते ।
+निजगणभूतमहाशबरीगणसद्गुणसम्भृतकेलितले
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 14 ॥
+कटितटपीतदुकूलविचित्रमयूखतिरस्कृतचन्द्ररुचे
+प्रणतसुरासुरमौलिमणिस्फुरदंशुलसन्नखचन्द्ररुचे ।
+जितकनकाचलमौलिमदोर्जितनिर्भरकुञ्जरकुम्भकुचे
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 15 ॥
+विजितसहस्रकरैकसहस्रकरैकसहस्रकरैकनुते
+कृतसुरतारकसङ्गरतारकसङ्गरतारकसूनुसुते ।
+सुरथसमाधिसमानसमाधिसमाधिसमाधिसुजातरते
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 16 ॥
+पदकमलं करुणानिलये वरिवस्यति योऽनुदिनं सुशिवे
+अयि कमले कमलानिलये कमलानिलयः स कथं न भवेत् ।
+तव पदमेव परम्पदमित्यनुशीलयतो मम किं न शिवे
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 17 ॥
+कनकलसत्कलसिन्धुजलैरनुषिञ्चति तेगुणरङ्गभुवम्
+भजति स किं न शचीकुचकुम्भतटीपरिरम्भसुखानुभवम् ।
+तव चरणं शरणं करवाणि नतामरवाणि निवासि शिवम्
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 18 ॥
+तव विमलेन्दुकुलं वदनेन्दुमलं सकलं ननु कूलयते
+किमु पुरुहूतपुरीन्दुमुखी सुमुखीभिरसौ विमुखीक्रियते ।
+मम तु मतं शिवनामधने भवती कृपया किमुत क्रियते
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 19 ॥
+अयि मयि दीनदयालुतया करुणापरया भवितव्यमुमे
+अयि जगतो जननी कृपयासि यथासि तथानुमितासिरते ।
+यदुचितमत्र भवत्युररीकुरुतादुरुतापमपाकुरुते
+जय जय हे महिषासुरमर्दिनि रम्यकपर्दिनि शैलसुते ॥ 20 ॥
+स्तुतिमिमां स्तिमितः सुसमाधिना नियमतो यमतोऽनुदिनं पठेत् ।
+परमया रमया स निषेव्यते परिजनोऽरिजनोऽपि च तं भजेत् ॥ 21 ॥`,
+    transliteration: `ayi girinandini nanditamedini viśvavinodini nandinute
 girivaravindhyaśiro'dhinivāsini viṣṇuvilāsini jiṣṇunute |
 bhagavati he śitikaṇṭhakuṭumbini bhūrikuṭumbini bhūrikṛte
 jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 1 ||
 suravaravarṣiṇi durdharadharṣiṇi durmukhamarṣiṇi harṣarate
-tribhuvanapoṣiṇī śaṅkaratoṣiṇi kilbiṣamoṣiṇi ghoṣarate |
-danujakadarśiṇi ditisutadarśiṇi durmadaśoṣiṇi sindhusute
+tribhuvanapoṣiṇi śaṅkaratoṣiṇi kilbiṣamoṣiṇi ghoṣarate |
+danujaniroṣiṇi ditisutaroṣiṇi durmadaśoṣiṇi sindhusute
 jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 2 ||
+ayi jagadamba madamba kadambavanapriyavāsini hāsarate
+śikhariśiromaṇituṅgahimālayaśṛṅganijālayamadhyagate |
+madhumadhure madhukaiṭabhagañjini kaiṭabhabhañjini rāsarate
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 3 ||
 ayi śatakhaṇḍavikhaṇḍitaruṇḍavituṇḍitaśuṇḍagajādhipate
 ripugajagaṇḍavidāraṇacaṇḍaparākramaśuṇḍamṛgādhipate |
 nijabhujadaṇḍanipātitakhaṇḍavipātitamuṇḍabhaṭādhipate
-jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 3 ||`,
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 4 ||
+ayi raṇadurmadaśatruvadhoditadurdharanirjaraśaktibhṛte
+caturavicāradhurīṇamahāśivadūtakṛtapramathādhipate |
+duritadurīhadurāśayadurmatidānavadūtakṛtāntamate
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 5 ||
+ayi śaraṇāgatavairivadhūvaravīravarābhayadāyakare
+tribhuvanamastakaśūlavirodhiśiro'dhikṛtāmalaśūlakare |
+dumidumitāmaradundubhinādamahomukharīkṛtadiṅmakare
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 6 ||
+ayi nijahuṅkṛtimātranirākṛtadhūmravilocanadhūmraśate
+samaraviśoṣitaśoṇitabījasamudbhavaśoṇitabījalate |
+śivaśivaśumbhaniśumbhamahāhavatarpitabhūtapiśācarate
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 7 ||
+dhanuranuṣaṅgaraṇakṣaṇasaṅgaparisphuradaṅganaṭatkaṭake
+kanakapiśaṅgapṛṣatkaniṣaṅgarasadbhaṭaśṛṅgahatābaṭuke |
+kṛtacaturaṅgabalakṣitiraṅgaghaṭadbahuraṅgaraṭadbaṭuke
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 8 ||
+jaya jaya japya jaye jayaśabdaparastutitatparaviśvanute
+jhaṇajhaṇajhiñjhimijhiṅkṛtanūpuraśiñjitamohitabhūtapate |
+naṭitanaṭārdhanaṭīnaṭanāyakanāṭitanāṭyasugānarate
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 9 ||
+ayi sumanaḥsumanaḥsumanaḥsumanaḥsumanoharakāntiyute
+śritarajanīrajanīrajanīrajanīrajanīkaravaktravṛte |
+sunayanavibhramarabhramarabhramarabhramarabhramarādhipate
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 10 ||
+sahitamahāhavamallamatallikamallitarallakamallarate
+viracitavallikapallikamallikajhillikabhillikavargavṛte |
+śitakṛtaphullasamullasitāruṇatallajapallavasallalite
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 11 ||
+aviralagaṇḍagalanmadameduramattamataṅgajarājapate
+tribhuvanabhūṣaṇabhūtakalānidhirūpapayonidhirājasute |
+ayi sudatījanalālasamānasamohanamanmatharājasute
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 12 ||
+kamaladalāmalakomalakāntikalākalitāmalabhālalate
+sakalavilāsakalānilayakramakelicalatkalahaṃsakule |
+alikulasaṅkulakuvalayamaṇḍalamaulimiladbakulālikule
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 13 ||
+karamuralīravavījitakūjitalajjitakokilamañjumate
+militapulindamanoharaguñjitarañjitaśailanikuñjagate |
+nijagaṇabhūtamahāśabarīgaṇasadguṇasambhṛtakelitale
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 14 ||
+kaṭitaṭapītadukūlavicitramayūkhatiraskṛtacandraruce
+praṇatasurāsuramaulimaṇisphuradaṃśulasannakhacandraruce |
+jitakanakācalamaulimadorjitanirbharakuñjarakumbhakuce
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 15 ||
+vijitasahasrakaraikasahasrakaraikasahasrakaraikanute
+kṛtasuratārakasaṅgaratārakasaṅgaratārakasūnusute |
+surathasamādhisamānasamādhisamādhisamādhisujātarate
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 16 ||
+padakamalaṃ karuṇānilaye varivasyati yo'nudinaṃ suśive
+ayi kamale kamalānilaye kamalānilayaḥ sa kathaṃ na bhavet |
+tava padameva parampadamityanuśīlayato mama kiṃ na śive
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 17 ||
+kanakalasatkalasindhujalairanuṣiñcati teguṇaraṅgabhuvam
+bhajati sa kiṃ na śacīkucakumbhataṭīparirambhasukhānubhavam |
+tava caraṇaṃ śaraṇaṃ karavāṇi natāmaravāṇi nivāsi śivam
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 18 ||
+tava vimalendukulaṃ vadanendumalaṃ sakalaṃ nanu kūlayate
+kimu puruhūtapurīndumukhī sumukhībhirasau vimukhīkriyate |
+mama tu mataṃ śivanāmadhane bhavatī kṛpayā kimuta kriyate
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 19 ||
+ayi mayi dīnadayālutayā karuṇāparayā bhavitavyamume
+ayi jagato jananī kṛpayāsi yathāsi tathānumitāsirate |
+yaducitamatra bhavatyurarīkurutādurutāpamapākurute
+jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 20 ||
+stutimimāṃ stimitaḥ susamādhinā niyamato yamato'nudinaṃ paṭhet |
+paramayā ramayā sa niṣevyate parijano'rijano'pi ca taṃ bhajet || 21 ||`,
     category: 'stotra',
     categoryLabel: 'Devi Stotra',
     categoryLabelHi: 'भगवती स्तोत्र',
@@ -1860,7 +2288,7 @@ jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 3 ||`,
     devata: 'भगवती दुर्गा / महिषासुरमर्दिनी (Goddess Durga / Mahishasura Mardini)',
     chhandas: 'अतिधृति छन्द / पदमञ्जरी लय (Padamanjari Laya)',
     source: 'Devi Mahatmya / Markandeya Purana Tradition',
-    sourceCoordinates: 'Adi Shankara Stotra Sangraha; Devi Mahatmya Framework',
+    sourceCoordinates: 'Verses 1–20 with phala-shruti (complete)',
     sourceHref: '/scripture/durgasaptashati/',
     wordMeanings: [
       { sanskrit: 'अयि गिरिनन्दिनि', iast: 'ayi girinandini', hindi: 'हे पर्वतराज हिमालय की कन्या (पार्वती)', english: 'O daughter of the sacred mountain Himalaya' },
@@ -1872,8 +2300,48 @@ jaya jaya he mahiṣāsuramardini ramyakapardini śailasute || 3 ||`,
       { sanskrit: 'रम्यकपर्दिनि', iast: 'ramyakapardini', hindi: 'सुन्दर जटाजूट धारण करने वाली', english: 'Whose braided hair is exceedingly beautiful' },
       { sanskrit: 'शैलसुते', iast: 'śailasute', hindi: 'हे गिरिराज पुत्री!', english: 'O divine daughter of the mountain' },
     ],
-    hindiMeaning: 'हे पर्वतराज हिमालय की पुत्री! सम्पूर्ण पृथ्वी को आनंद प्रदान करने वाली, विश्व को अपनी लीला से उल्लासित करने वाली, विन्ध्याचल के शिखर पर वास करने वाली, भगवान् विष्णु की भगिनी तथा देवराज इन्द्र द्वारा वंदित भगवती! हे नीलकण्ठ भगवान् शिव की अर्द्धांगिनी, अनन्त कोटि ब्रह्माण्डों की माता! हे महिषासुर का मर्दन करने वाली, मनोहारी जटाओं से शोभित गिरिराज किशोरी! आपकी सदा जय हो, जय हो!',
-    englishMeaning: 'Salutations to You, O divine daughter of the king of mountains! You who bring joy to the entire cosmos, who reside on the lofty peaks of the sacred Vindhya mountains, delighting Vishnu and revered by Indra. O Goddess, consort of the blue-throated Lord Shiva, mother of all worlds whose bounty is boundless! Victory, supreme victory unto You, O conqueror of the demon Mahishasura, with exquisitely beautiful locks of hair, daughter of the mountain!',
+    hindiMeaning: `1. हे पर्वतराज की पुत्री, पृथ्वी को आनन्द देने वाली, सारे विश्व को आनन्दित करने वाली, नन्दी द्वारा वन्दित; श्रेष्ठ विन्ध्य पर्वत के शिखर पर रहने वाली, विष्णु की लीला-शक्ति, इन्द्र द्वारा पूजित; हे भगवती, नीलकण्ठ शिव की गृहिणी, विशाल परिवार वाली, बहुत कुछ करने वाली। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+2. देवताओं पर वरदान बरसाने वाली, दुर्धर (असुर) को परास्त करने वाली, दुर्मुख को सहने और दबाने वाली, आनन्द में रमी रहने वाली; तीनों लोकों का पोषण करने वाली, शंकर को प्रसन्न करने वाली, पाप हरने वाली, जयघोष में प्रसन्न; दानवों पर क्रोध करने वाली, दिति के पुत्रों पर कुपित, अहंकार को सुखा देने वाली, समुद्र की पुत्री (लक्ष्मी रूप)। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+3. हे जगदम्बा, मेरी माँ, कदम्ब वन में रहना जिन्हें प्रिय है, हँसी में रमने वाली; पर्वतों के शिरोमणि ऊँचे हिमालय की चोटी पर अपने घर में रहने वाली; मधु के समान मधुर, मधु और कैटभ का मद चूर करने वाली, कैटभ को नष्ट करने वाली, रास में रमने वाली। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+4. जिन्होंने गजराज (गजासुर) की सूँड और धड़ के सौ-सौ टुकड़े कर दिए; जिनका सिंह शत्रु-हाथियों के गण्डस्थल फाड़ने में प्रचण्ड पराक्रमी है; जिन्होंने अपनी भुजाओं के प्रहार से मुण्ड आदि सेनापतियों को टुकड़े-टुकड़े करके गिरा दिया। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+5. युद्ध में मदमत्त शत्रुओं के वध के लिए प्रकट हुई अजेय दिव्य शक्ति को धारण करने वाली; जिन्होंने चतुर विचार में अग्रणी, प्रमथों के स्वामी महाशिव को दूत बनाया; पाप, बुरी इच्छा, बुरे आशय और दुर्बुद्धि वाले दानवों के दूत के लिए यमराज के समान। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+6. जिनका हाथ शरण में आई शत्रुओं की पत्नियों और वीरों को भी अभय देता है; जिनके हाथ का निर्मल त्रिशूल तीनों लोकों को पीड़ा देने वाले शत्रुओं के सिरों पर उठा है; जिनके लिए बजते देव-दुन्दुभियों का 'दुमि-दुमि' नाद दिशाओं को गुंजा देता है। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+7. जिन्होंने केवल अपनी हुंकार से धूम्रलोचन और सैकड़ों धूम्र (असुरों) को भस्म कर दिया; जिन्होंने युद्ध में रक्तबीज और उसके रक्त से पैदा हुए रक्तबीजों की बेल को सुखा दिया; शुम्भ-निशुम्भ के महायुद्ध से भूत-पिशाचों को तृप्त करने वाली, शिव में रमी रहने वाली। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+8. युद्ध के क्षण धनुष चलाते समय जिनके अंग फड़कते हैं और कंगन नाचते हैं; जिनके सुनहरे-पीले बाणों और तरकश से गरजते योद्धाओं के सिर कट जाते हैं; जो चतुरंगिणी सेना को रणभूमि में अनेक रंगों में गिराकर, गर्जते बटुकों (भैरव-गणों) के साथ रहती हैं। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+9. हे जपने योग्य, विजयिनी, आपकी जय हो; 'जय' शब्द के साथ स्तुति में लगा सारा विश्व आपको नमन करता है; आपके नूपुरों की 'झन-झन' झंकार से भूतपति शिव मोहित हो जाते हैं; अर्धनारीश्वर नट-नायक के नृत्य और सुन्दर गान में आप रमी रहती हैं। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+10. हे सुन्दर मन वाले देवताओं के मन को हरने वाली कान्ति से युक्त; रात्रि के समान, रात को खिलने वाले कमल के समान, चन्द्रमा जैसे मुख वाली; सुन्दर नेत्रों की चंचलता से भौंरों को भी मात देने वाली, भौंरों की स्वामिनी। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+11. जो महायुद्ध में श्रेष्ठ योद्धाओं के साथ मल्ल-युद्ध में रमती हैं; जो लताओं, पल्लवों और मल्लिका से सजी भील-स्त्रियों के समूह से घिरी हैं; जो खिले हुए, चमकते लाल नए पत्तों के समान सुन्दर और कोमल हैं। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+12. जिनके गण्डस्थल से निरन्तर मद बहता है, ऐसे मतवाले गजराज की स्वामिनी; तीनों लोकों के आभूषण चन्द्रमा जैसी रूपवती, सागरराज की पुत्री; सुन्दर दाँतों वाली स्त्रियों के मन को मोहने वाले कामदेव के समान आकर्षक। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+13. जिनका निर्मल ललाट कमल की पंखुड़ी जैसी निर्मल और कोमल कान्ति से सुशोभित है; जिनकी चाल सारी लीलाओं और कलाओं का घर है, जैसे राजहंसों का झुण्ड चलता हो; जिनके केशों में भौंरों से घिरे नीलकमल और बकुल के फूल गुँथे हैं। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+14. जिनके हाथ की मुरली की ध्वनि से कोयल की मधुर कूक भी लज्जित हो जाती है; जो पुलिन्दों (वनवासियों) के मधुर गीतों से गूँजते पर्वत-कुंजों में विचरती हैं; जो अपने गणों और गुणवती शबरी-स्त्रियों के साथ क्रीड़ा-स्थलों में रमती हैं। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+15. जिनकी कमर पर पीले रेशमी वस्त्र की अद्भुत चमक चन्द्रमा की कान्ति को भी फीका कर देती है; झुके हुए देवताओं और असुरों के मुकुट-मणियों की किरणों से जिनके चन्द्रमा जैसे नख चमकते हैं; जिनका वक्षःस्थल सुमेरु के शिखर और गजराज के कुम्भ जैसा उन्नत है। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+16. हजार किरणों वाले सूर्य को भी जीतने वाली (कान्ति वाली), हजारों हाथों से पूजित; देवताओं को तारकासुर से युद्ध में तारने वाले कुमार (कार्तिकेय) की माता; राजा सुरथ और समाधि वैश्य की एकाग्र समाधि से प्रसन्न होने वाली। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+17. हे करुणा की निधि, कल्याणमयी, जो प्रतिदिन आपके चरण-कमलों की सेवा करता है, हे कमला, कमल में रहने वाली, वह लक्ष्मी का निवास क्यों न बने? आपके चरण ही परम पद हैं, ऐसा मनन करने वाले मुझे, हे शिवे, क्या नहीं मिलेगा? हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+18. जो सुनहरे कलश में भरे सागर के जल से आपके आँगन (पूजा-स्थल) को सींचता है, क्या वह स्वर्ग के सुखों का अनुभव नहीं करता? हे देवताओं और सरस्वती द्वारा वन्दित, मैं आपके कल्याणमय चरणों की शरण लेता हूँ। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+19. आपका निर्मल चन्द्रमा जैसा मुख सब मलों को दूर कर देता है; (जिसने उसे देख लिया) क्या उसे इन्द्रपुरी की चन्द्रमुखी अप्सराएँ लुभा सकती हैं? हे शिव-नाम की धनी, मेरा तो यही मत है कि आपकी कृपा से क्या नहीं हो सकता। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+20. हे उमा, दीनों पर दया करने वाली करुणामयी होकर आपको मुझ पर कृपा करनी ही चाहिए। हे जगत की जननी, आप जैसी कृपामयी हैं, वैसी ही जानी जाती हैं। यहाँ जो उचित हो वह स्वीकार करें और मेरे भारी ताप को दूर करें। हे महिषासुर का मर्दन करने वाली, सुन्दर जटाओं वाली पर्वतपुत्री, आपकी जय हो, जय हो।
+21. जो स्थिर मन और अच्छी एकाग्रता से, यम-नियम का पालन करते हुए प्रतिदिन इस स्तुति का पाठ करता है, परम लक्ष्मी उसकी सेवा करती हैं और उसके परिजन ही नहीं, शत्रु भी उसका आदर करते हैं।`,
+    englishMeaning: `1. Daughter of the mountain, who delights the earth and gladdens the universe, praised by Nandi; dweller on the peak of the great Vindhya, Vishnu's own play, honoured by Indra; Blessed One, consort of the blue-throated Shiva, mother of a vast family, doer of many deeds. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+2. You who shower boons on the gods, overpower Durdhara and subdue Durmukha, and rejoice in delight; nourisher of the three worlds, who pleases Shankara, steals away sin and loves the sound of praise; wrathful toward the demons and the sons of Diti, who dries up arrogance, daughter of the ocean. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+3. Mother of the world, my own mother, who loves to dwell in the kadamba grove and delights in laughter; who lives in her home on the lofty peak of Himalaya, crest-jewel of mountains; sweet as honey, who humbled Madhu and Kaitabha and shattered Kaitabha, who delights in the dance. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+4. You who cut the elephant-king's trunk and body into a hundred pieces; whose lion is fierce in valour, tearing open the temples of enemy elephants; who with the blows of your own arms struck down Munda and the demon generals in pieces. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+5. Bearer of the irresistible divine power that rose to slay foes drunk with battle; who made great Shiva, lord of the Pramathas and foremost in wise counsel, your messenger; who are Death itself to the envoys of demons full of sin, ill will, evil intent and folly. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+6. Whose hand grants fearlessness even to the wives of enemies and to warriors who seek refuge; whose hand holds the spotless trident raised over the heads of the foes who torment the three worlds; for whom the 'dumi-dumi' of the gods' kettledrums makes every direction resound. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+7. You who with a mere 'hum' reduced Dhumralochana and hundreds of smoke-demons to nothing; who in battle dried up Raktabija and the creeping vine of Raktabijas born from his blood; who in the great war with Shumbha and Nishumbha sated the spirits and ghouls, ever devoted to Shiva. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+8. Whose limbs quiver and whose bracelets dance as you draw the bow in the moment of battle; whose golden-tawny arrows from the quiver strike off the heads of roaring warriors; who scatter the fourfold army across the field of battle, surrounded by roaring young attendants. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+9. Victory, victory, you who are worthy of chanting, the victorious one, praised by the whole world intent on hymns with the cry of victory; whose anklets jingle 'jhana-jhana' and enchant Shiva, lord of beings; who delight in the dance and song of the dancer-king who is half woman. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+10. You whose radiance captivates the good-hearted gods; whose face is like the moon, maker of night, like the lotus that blooms at night; whose beautiful restless eyes outdo the darting bees, queen of the bees. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+11. You who delight in wrestling with the finest warriors in the great battle; who are surrounded by bands of forest women adorned with vines, sprouts and jasmine; who are lovely as fresh, gleaming red young leaves in full bloom. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+12. Mistress of the mighty, maddened king of elephants whose temples stream with must; daughter of the ocean-king, beautiful as the moon, jewel of the three worlds; enchanting as Kama himself, who stirs the hearts of fair-toothed women. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+13. Whose pure forehead shines with the soft, spotless glow of a lotus petal; whose gait, home of every grace and art, moves like a flock of royal swans; in whose hair blue lilies and bakula flowers crowded with bees are woven. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+14. At the sound of whose flute even the sweet song of the cuckoo is put to shame; who roam the mountain bowers ringing with the charming songs of the forest tribes; who play in your groves with your own attendants and the virtuous women of the Shabara tribe. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+15. The wondrous sheen of the yellow silk at whose waist outshines the moon; whose moon-like toenails glitter with rays from the crown-jewels of gods and demons bowing low; whose bosom is lofty as the golden peak of Meru and the temples of a mighty elephant. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+16. You who outshine the thousand-rayed sun and are praised by thousands of hands; mother of the son who rescued the gods in the war with Taraka; who are pleased by the single-minded meditation of King Suratha and the merchant Samadhi. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+17. Abode of compassion, auspicious one: whoever serves your lotus feet every day, O Kamala who dwells in the lotus, how could they not become a home of fortune? Your feet alone are the highest state: for me who dwells on this, O Shivaa, what will not be mine? Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+18. Whoever sprinkles your courtyard of worship with ocean water from a gleaming golden pot, does such a one not taste the joys of heaven? I take refuge in your auspicious feet, before which the gods and Vani bow. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+19. Your face, pure as the spotless moon, sweeps away every stain; can the moon-faced beauties of Indra's city then turn such a one aside? It is my conviction, you whose wealth is Shiva's name, that by your grace anything can be done. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+20. O Uma, in your compassion for the lowly you must be merciful to me. Mother of the world, as gracious as you are, so are you known. Accept whatever is fitting here, and take away my great suffering. Victory, victory to you, slayer of Mahishasura, daughter of the mountain with beautiful matted locks.
+21. Whoever, with a steady mind and deep focus, keeping discipline, recites this hymn every day, is served by the supreme Lakshmi, and not only kin but even enemies honour them.`,
     significance: 'The Mahishasura Mardini Stotram, attributed to Adi Shankaracharya, is one of the most energetically sublime hymns in Sanskrit literature. Composed in twenty stanzas with dazzling alliteration and rhythmic cadences, it portrays the triumph of Divine Consciousness (Durga) over primal demonic ego, delusion, and inertia (Mahishasura).',
     significanceHi: 'महिषासुरमर्दिनी स्तोत्रम् संस्कृत साहित्य का अत्यंत ओजस्वी, काव्यात्मक एवं शक्तिशाली स्तोत्र है। आदिशंकराचार्य ने इसके बीस पदों में भगवती दुर्गा द्वारा तमोगुण और अहंकाररूपी महिषासुर के विनाश का भव्य वर्णन किया है। इसका सस्वर गान साधक के भीतर सुप्त चेतना, ओज, तेज और निर्भयता को जाग्रत करता है।',
     faqs: [
@@ -2114,26 +2582,106 @@ Closing dohas. Rising each morning, I recite this Chalisa as my daily rule: Lord
     slug: 'argala-stotram',
     title: 'Argala Stotram',
     titleHi: 'अर्गलास्तोत्रम्',
-    sanskrit: `ॐ जयन्ती मङ्गला काली भद्रकाली कपालिनी ।
+    sanskrit: `जयन्ती मङ्गला काली भद्रकाली कपालिनी ।
 दुर्गा क्षमा शिवा धात्री स्वाहा स्वधा नमोऽस्तु ते ॥ 1 ॥
 जय त्वं देवि चामुण्डे जय भूतार्तिहारिणि ।
 जय सर्वगते देवि कालरात्रि नमोऽस्तु ते ॥ 2 ॥
-मधुकैटभविध्वंसि विधातृवरदे नमः ।
+मधुकैटभविद्राविविधातृवरदे नमः ।
 रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 3 ॥
-महिषासुरनिर्णशि भक्तानां सुखदे नमः ।
+महिषासुरनिर्णाशि भक्तानां सुखदे नमः ।
 रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 4 ॥
 रक्तबीजवधे देवि चण्डमुण्डविनाशिनि ।
-रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 5 ॥`,
-    transliteration: `oṃ jayantī maṅgalā kālī bhadrakālī kapālinī |
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 5 ॥
+शुम्भस्यैव निशुम्भस्य धूम्राक्षस्य च मर्दिनि ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 6 ॥
+वन्दिताङ्घ्रियुगे देवि सर्वसौभाग्यदायिनि ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 7 ॥
+अचिन्त्यरूपचरिते सर्वशत्रुविनाशिनि ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 8 ॥
+नतेभ्यः सर्वदा भक्त्या चण्डिके दुरितापहे ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 9 ॥
+स्तुवद्भ्यो भक्तिपूर्वं त्वां चण्डिके व्याधिनाशिनि ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 10 ॥
+चण्डिके सततं ये त्वामर्चयन्तीह भक्तितः ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 11 ॥
+देहि सौभाग्यमारोग्यं देहि मे परमं सुखम् ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 12 ॥
+विधेहि द्विषतां नाशं विधेहि बलमुच्चकैः ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 13 ॥
+विधेहि देवि कल्याणं विधेहि परमां श्रियम् ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 14 ॥
+सुरासुरशिरोरत्ननिघृष्टचरणेऽम्बिके ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 15 ॥
+विद्यावन्तं यशस्वन्तं लक्ष्मीवन्तं जनं कुरु ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 16 ॥
+प्रचण्डदैत्यदर्पघ्ने चण्डिके प्रणताय मे ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 17 ॥
+चतुर्भुजे चतुर्वक्त्रसंस्तुते परमेश्वरि ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 18 ॥
+कृष्णेन संस्तुते देवि शश्वद्भक्त्या सदाम्बिके ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 19 ॥
+हिमाचलसुतानाथसंस्तुते परमेश्वरि ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 20 ॥
+इन्द्राणीपतिसद्भावपूजिते परमेश्वरि ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 21 ॥
+देवि प्रचण्डदोर्दण्डदैत्यदर्पविनाशिनि ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 22 ॥
+देवि भक्तजनोद्दामदत्तानन्दोदयेऽम्बिके ।
+रूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ 23 ॥
+पत्नीं मनोरमां देहि मनोवृत्तानुसारिणीम् ।
+तारिणीं दुर्गसंसारसागरस्य कुलोद्भवाम् ॥ 24 ॥
+इदं स्तोत्रं पठित्वा तु महास्तोत्रं पठेन्नरः ।
+स तु सप्तशतीसंख्यावरमाप्नोति सम्पदाम् ॥ 25 ॥`,
+    transliteration: `jayantī maṅgalā kālī bhadrakālī kapālinī |
 durgā kṣamā śivā dhātrī svāhā svadhā namo'stu te || 1 ||
 jaya tvaṃ devi cāmuṇḍe jaya bhūtārtihāriṇi |
 jaya sarvagate devi kālarātri namo'stu te || 2 ||
-madhukaiṭabhavidhvaṃsi vidhātṛvarade namaḥ |
+madhukaiṭabhavidrāvividhātṛvarade namaḥ |
 rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 3 ||
-mahiṣāsuranirṇaśi bhaktānāṃ sukhade namaḥ |
+mahiṣāsuranirṇāśi bhaktānāṃ sukhade namaḥ |
 rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 4 ||
 raktabījavadhe devi caṇḍamuṇḍavināśini |
-rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 5 ||`,
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 5 ||
+śumbhasyaiva niśumbhasya dhūmrākṣasya ca mardini |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 6 ||
+vanditāṅghriyuge devi sarvasaubhāgyadāyini |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 7 ||
+acintyarūpacarite sarvaśatruvināśini |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 8 ||
+natebhyaḥ sarvadā bhaktyā caṇḍike duritāpahe |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 9 ||
+stuvadbhyo bhaktipūrvaṃ tvāṃ caṇḍike vyādhināśini |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 10 ||
+caṇḍike satataṃ ye tvāmarcayantīha bhaktitaḥ |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 11 ||
+dehi saubhāgyamārogyaṃ dehi me paramaṃ sukham |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 12 ||
+vidhehi dviṣatāṃ nāśaṃ vidhehi balamuccakaiḥ |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 13 ||
+vidhehi devi kalyāṇaṃ vidhehi paramāṃ śriyam |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 14 ||
+surāsuraśiroratnanighṛṣṭacaraṇe'mbike |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 15 ||
+vidyāvantaṃ yaśasvantaṃ lakṣmīvantaṃ janaṃ kuru |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 16 ||
+pracaṇḍadaityadarpaghne caṇḍike praṇatāya me |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 17 ||
+caturbhuje caturvaktrasaṃstute parameśvari |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 18 ||
+kṛṣṇena saṃstute devi śaśvadbhaktyā sadāmbike |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 19 ||
+himācalasutānāthasaṃstute parameśvari |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 20 ||
+indrāṇīpatisadbhāvapūjite parameśvari |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 21 ||
+devi pracaṇḍadordaṇḍadaityadarpavināśini |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 22 ||
+devi bhaktajanoddāmadattānandodaye'mbike |
+rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 23 ||
+patnīṃ manoramāṃ dehi manovṛttānusāriṇīm |
+tāriṇīṃ durgasaṃsārasāgarasya kulodbhavām || 24 ||
+idaṃ stotraṃ paṭhitvā tu mahāstotraṃ paṭhennaraḥ |
+sa tu saptaśatīsaṃkhyāvaramāpnoti sampadām || 25 ||`,
     category: 'stotra',
     categoryLabel: 'Devi Mahatmya Anga',
     categoryLabelHi: 'सप्तशती अङ्ग स्तोत्र',
@@ -2141,7 +2689,7 @@ rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 5 ||`,
     devata: 'भगवती महालक्ष्मी / चण्डिका (Mahalakshmi / Chandika)',
     chhandas: 'अनुष्टुप् (Anushtup)',
     source: 'Markandeya Purana / Durga Saptashati',
-    sourceCoordinates: 'Durga Saptashati Anga, Argala Stotram 1-5',
+    sourceCoordinates: 'Durga Saptashati Anga, Argala Stotram 1–25 (complete)',
     sourceHref: '/scripture/durgasaptashati/',
     wordMeanings: [
       { sanskrit: 'जयन्ती', iast: 'jayantī', hindi: 'सर्वोत्कृष्ट विजयशालिनी', english: 'The Supremely Victorious' },
@@ -2154,8 +2702,56 @@ rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 5 ||`,
       { sanskrit: 'रूपं देहि जयं देहि', iast: 'rūpaṃ dehi jayaṃ dehi', hindi: 'मुझे आत्मस्वरूप का ज्ञान दीजिए, काम-क्रोधादि पर विजय दीजिए', english: 'Grant me spiritual radiance, grant me victory over inner enemies' },
       { sanskrit: 'यशो देहि द्विषो जहि', iast: 'yaśo dehi dviṣo jahi', hindi: 'मुझे दिव्य सुयश दीजिए और काम-क्रोध रूपी आंतरिक शत्रुओं का नाश कीजिए', english: 'Grant me righteous glory, and conquer my negative afflictions' },
     ],
-    hindiMeaning: 'हे जयन्ती, मङ्गला, काली, भद्रकाली, कपालिनी, दुर्गा, क्षमा, शिवा, धात्री, स्वाहा और स्वधा—इन ग्यारह नामों से प्रसिद्ध जगदम्बिके! आपको सादर नमस्कार है। हे देवि चामुण्डे! आपकी जय हो। हे समस्त प्राणियों की पीड़ा हरने वाली! आपकी जय हो। हे सर्वव्यापी देवि! हे कालरात्रि! आपको मेरा प्रणाम है। हे मधु और कैटभ का संहार करने वाली तथा ब्रह्मा जी को वरदान देने वाली भगवती! आप मुझे आत्म-ज्ञानरूपी रूप दीजिए, विजय दीजिए, सुयश दीजिए और मेरे आंतरिक शत्रुओं (काम, क्रोध, लोभ, मोह) का संहार कीजिए।',
-    englishMeaning: 'Salutations unto You, O Goddess, celebrated by eleven sacred names: Jayanti (The Victorious), Mangala (Auspicious Liberator), Kali (Cosmic Dissolver), Bhadrakali (Benevolent Mother), Kapalini, Durga (Reliever of Perils), Kshama (Forgiveness Incarnate), Shiva (Auspiciousness), Dhatri (Cosmic Sustainer), Svaha (Oblation to Gods), and Svadha (Oblation to Ancestors). Victory unto You, O Chamunda! Victory unto You who dispels the affliction of all beings! O all-pervading Goddess Kalaratri, salutations to You. Slayer of Madhu and Kaitabha, Bestower of boons to Brahma: bestow upon us spiritual radiance, bestow inner victory, bestow divine honor, and eradicate our inner adversaries (ego, anger, and delusion).',
+    hindiMeaning: `1. जयन्ती, मंगला, काली, भद्रकाली, कपालिनी, दुर्गा, क्षमा, शिवा, धात्री, स्वाहा और स्वधा, इन नामों वाली देवी, आपको नमस्कार है।
+2. हे देवी चामुण्डा, आपकी जय हो; प्राणियों की पीड़ा हरने वाली, आपकी जय हो; हे सर्वव्यापिनी देवी, आपकी जय हो; हे कालरात्रि, आपको नमस्कार है।
+3. मधु और कैटभ को भगाने वाली, ब्रह्मा को वर देने वाली, आपको नमस्कार है। मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+4. महिषासुर का नाश करने वाली, भक्तों को सुख देने वाली, आपको नमस्कार है। मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+5. हे रक्तबीज का वध करने वाली, चण्ड और मुण्ड का विनाश करने वाली देवी, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+6. हे शुम्भ, निशुम्भ और धूम्रलोचन का मर्दन करने वाली, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+7. हे देवी, जिनके दोनों चरणों की सब वन्दना करते हैं, सब सौभाग्य देने वाली, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+8. हे अचिन्त्य रूप और चरित्र वाली, सब शत्रुओं का नाश करने वाली, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+9. हे चण्डिका, भक्ति से सदा झुकने वालों के पाप हरने वाली, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+10. हे चण्डिका, भक्ति से आपकी स्तुति करने वालों के रोग नष्ट करने वाली, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+11. हे चण्डिका, जो यहाँ भक्ति से निरन्तर आपकी पूजा करते हैं, उन्हें, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+12. मुझे सौभाग्य और आरोग्य दो, मुझे परम सुख दो; मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+13. द्वेष करने वालों का नाश करो और मुझे प्रबल शक्ति दो; मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+14. हे देवी, कल्याण करो और परम सम्पत्ति दो; मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+15. हे अम्बिका, जिनके चरण देवताओं और असुरों के मुकुट-रत्नों से घिसे जाते हैं, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+16. अपने भक्त को विद्यावान, यशस्वी और लक्ष्मीवान बनाओ; मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+17. हे प्रचण्ड दैत्यों का घमण्ड तोड़ने वाली चण्डिका, मुझ शरणागत को, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+18. हे चार भुजाओं वाली, चार मुख वाले ब्रह्मा द्वारा स्तुत परमेश्वरी, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+19. हे देवी अम्बिका, जिनकी श्रीकृष्ण ने निरन्तर भक्ति से स्तुति की है, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+20. हे परमेश्वरी, जिनकी हिमालय-पुत्री के स्वामी शिव ने स्तुति की है, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+21. हे परमेश्वरी, जिनकी इन्द्राणी के पति इन्द्र ने सच्चे भाव से पूजा की है, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+22. हे देवी, प्रचण्ड भुजदण्डों वाले दैत्यों का घमण्ड नष्ट करने वाली, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+23. हे देवी अम्बिका, भक्तों को असीम आनन्द का उदय देने वाली, मुझे रूप दो, विजय दो, यश दो और मेरे शत्रुओं (भीतर के काम-क्रोध आदि भी) का नाश करो।
+24. मुझे मन के अनुकूल चलने वाली, मनोरम, अच्छे कुल में जन्मी और कठिन संसार-सागर से पार कराने वाली जीवनसंगिनी दो।
+25. जो मनुष्य इस स्तोत्र को पढ़कर फिर महास्तोत्र (सप्तशती) का पाठ करता है, वह सप्तशती के पाठ का उत्तम फल और सम्पत्ति पाता है।`,
+    englishMeaning: `1. Jayanti, Mangala, Kali, Bhadrakali, Kapalini, Durga, Kshama, Shiva, Dhatri, Svaha, Svadha: Goddess of these names, salutations to you.
+2. Victory to you, Goddess Chamunda; victory to you who take away the suffering of beings; victory to you, Goddess present everywhere; Kalaratri, salutations to you.
+3. Salutations to you who routed Madhu and Kaitabha and granted Brahma his boon. Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+4. Salutations to you who destroyed Mahishasura and give happiness to your devotees. Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+5. Goddess who slew Raktabija and destroyed Chanda and Munda, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+6. You who crushed Shumbha, Nishumbha and Dhumraksha, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+7. Goddess whose two feet all revere, giver of every good fortune, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+8. You whose form and deeds are beyond thought, destroyer of every enemy, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+9. Chandika, you who always take away the sins of those who bow with devotion, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+10. Chandika, destroyer of illness for those who praise you with devotion, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+11. Chandika, to those who worship you here constantly with devotion, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+12. Grant me good fortune and health, grant me the highest happiness; Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+13. Bring about the end of those who hate me, and give me great strength; Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+14. Goddess, bring about my welfare and grant me the highest prosperity; Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+15. Ambika, whose feet are rubbed by the crown jewels of gods and demons bowing to you, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+16. Make your devotee learned, renowned and prosperous; Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+17. Chandika, breaker of the pride of fierce demons, to me who bow to you, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+18. Four-armed one, praised by the four-faced Brahma, supreme Goddess, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+19. Goddess Ambika, ever praised by Krishna with unceasing devotion, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+20. Supreme Goddess, praised by Shiva, lord of the Himalaya's daughter, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+21. Supreme Goddess, worshipped in sincerity by Indra, husband of Indrani, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+22. Goddess, destroyer of the pride of demons with mighty arms, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+23. Goddess Ambika, who raise up boundless joy in your devotees, Grant me beauty, grant me victory, grant me glory, and destroy my foes.
+24. Grant me a pleasing life-partner, in harmony with my mind, born of a good family, who will help carry me across the hard ocean of worldly life.
+25. Whoever reads this hymn and then recites the great hymn (the Saptashati) gains the full reward of the Saptashati and its blessings.`,
     significance: 'The Argala Stotram is an indispensable preliminary hymn to the Durga Saptashati. \'Argala\' literally means a \'bolt\' or \'latch\' that bars a doorway. Chanting the Argala unlocks the protective spiritual bolts of the heart and mind, dissolving subconscious resistance so that the sublime teachings of the Devi Mahatmya can take root. The refrain \'Rupam dehi, Jayam dehi\' is a prayer not for mere outward vanity, but for the true spiritual form (Svarupa) and triumph over the senses.',
     significanceHi: 'अर्गला का शाब्दिक अर्थ है \'कुंडी\' या \'अवरोधक छड़\'। जिस प्रकार द्वार पर लगी अर्गला को हटाए बिना भवन में प्रवेश संभव नहीं होता, उसी प्रकार अर्गला स्तोत्र के पाठ से साधक के अंतःकरण के संशय, भय और अज्ञान के ताले खुलते हैं। \'रूपं देहि जयं देहि\' प्रार्थना में रूप का अर्थ भौतिक सौंदर्य नहीं, अपितु आत्मस्वरूप का साक्षात्कार तथा जय का अर्थ अंतःशत्रुओं पर विजय है।',
     faqs: [
@@ -2174,7 +2770,8 @@ rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 5 ||`,
     slug: 'devi-kavacham',
     title: 'Devi Kavacham (Chandi Kavach)',
     titleHi: 'देवीकवचम् (चण्डी कवच)',
-    sanskrit: `यद्गुह्यं परमं लोके सर्वरक्षाकरं नृणाम् ।
+    sanskrit: `मार्कण्डेय उवाच ।
+ॐ यद्गुह्यं परमं लोके सर्वरक्षाकरं नृणाम् ।
 यन्न कस्यचिदाख्यातं तन्मे ब्रूहि पितामह ॥ 1 ॥
 ब्रह्मोवाच ।
 अस्ति गुह्यतमं विप्र सर्वभूतोपकारकम् ।
@@ -2184,8 +2781,111 @@ rūpaṃ dehi jayaṃ dehi yaśo dehi dviṣo jahi || 5 ||`,
 पञ्चमं स्कन्दमातेति षष्ठं कात्यायनीति च ।
 सप्तमं कालरात्रीति महागौरीति चाष्टमम् ॥ 4 ॥
 नवमं सिद्धिदात्री च नवदुर्गाः प्रकीर्तिताः ।
-उक्तान्येतानि नामानि ब्रह्मणैव महात्मना ॥ 5 ॥`,
-    transliteration: `yadguhyaṃ paramaṃ loke sarvarakṣākaraṃ nṛṇām |
+उक्तान्येतानि नामानि ब्रह्मणैव महात्मना ॥ 5 ॥
+अग्निना दह्यमानस्तु शत्रुमध्ये गतो रणे ।
+विषमे दुर्गमे चैव भयार्ताः शरणं गताः ॥ 6 ॥
+न तेषां जायते किञ्चिदशुभं रणसङ्कटे ।
+नापदं तस्य पश्यामि शोकदुःखभयं न हि ॥ 7 ॥
+यैस्तु भक्त्या स्मृता नूनं तेषां वृद्धिः प्रजायते ।
+ये त्वां स्मरन्ति देवेशि रक्षसे तान्न संशयः ॥ 8 ॥
+प्रेतसंस्था तु चामुण्डा वाराही महिषासना ।
+ऐन्द्री गजसमारूढा वैष्णवी गरुडासना ॥ 9 ॥
+माहेश्वरी वृषारूढा कौमारी शिखिवाहना ।
+लक्ष्मीः पद्मासना देवी पद्महस्ता हरिप्रिया ॥ 10 ॥
+श्वेतरूपधरा देवी ईश्वरी वृषवाहना ।
+ब्राह्मी हंससमारूढा सर्वाभरणभूषिता ॥ 11 ॥
+इत्येता मातरः सर्वाः सर्वयोगसमन्विताः ।
+नानाभरणशोभाढ्या नानारत्नोपशोभिताः ॥ 12 ॥
+दृश्यन्ते रथमारूढा देव्यः क्रोधसमाकुलाः ।
+शङ्खं चक्रं गदां शक्तिं हलं च मुसलायुधम् ॥ 13 ॥
+खेटकं तोमरं चैव परशुं पाशमेव च ।
+कुन्तायुधं त्रिशूलं च शार्ङ्गमायुधमुत्तमम् ॥ 14 ॥
+दैत्यानां देहनाशाय भक्तानामभयाय च ।
+धारयन्त्यायुधानीत्थं देवानां च हिताय वै ॥ 15 ॥
+नमस्तेऽस्तु महारौद्रे महाघोरपराक्रमे ।
+महाबले महोत्साहे महाभयविनाशिनि ॥ 16 ॥
+त्राहि मां देवि दुष्प्रेक्ष्ये शत्रूणां भयवर्धिनि ।
+प्राच्यां रक्षतु मामैन्द्री आग्नेय्यामग्निदेवता ॥ 17 ॥
+दक्षिणेऽवतु वाराही नैर्ऋत्यां खड्गधारिणी ।
+प्रतीच्यां वारुणी रक्षेद् वायव्यां मृगवाहिनी ॥ 18 ॥
+उदीच्यां पातु कौमारी ऐशान्यां शूलधारिणी ।
+ऊर्ध्वं ब्रह्माणी मे रक्षेदधस्ताद् वैष्णवी तथा ॥ 19 ॥
+एवं दश दिशो रक्षेच्चामुण्डा शववाहना ।
+जया मे चाग्रतः पातु विजया पातु पृष्ठतः ॥ 20 ॥
+अजिता वामपार्श्वे तु दक्षिणे चापराजिता ।
+शिखामुद्योतिनी रक्षेदुमा मूर्ध्नि व्यवस्थिता ॥ 21 ॥
+मालाधरी ललाटे च भ्रुवौ रक्षेद् यशस्विनी ।
+त्रिनेत्रा च भ्रुवोर्मध्ये यमघण्टा च नासिके ॥ 22 ॥
+शङ्खिनी चक्षुषोर्मध्ये श्रोत्रयोर्द्वारवासिनी ।
+कपोलौ कालिका रक्षेत्कर्णमूले तु शाङ्करी ॥ 23 ॥
+नासिकायां सुगन्धा च उत्तरोष्ठे च चर्चिका ।
+अधरे चामृतकला जिह्वायां च सरस्वती ॥ 24 ॥
+दन्तान् रक्षतु कौमारी कण्ठदेशे तु चण्डिका ।
+घण्टिकां चित्रघण्टा च महामाया च तालुके ॥ 25 ॥
+कामाक्षी चिबुकं रक्षेद् वाचं मे सर्वमङ्गला ।
+ग्रीवायां भद्रकाली च पृष्ठवंशे धनुर्धरी ॥ 26 ॥
+नीलग्रीवा बहिःकण्ठे नलिकां नलकूबरी ।
+स्कन्धयोः खड्गिनी रक्षेद् बाहू मे वज्रधारिणी ॥ 27 ॥
+हस्तयोर्दण्डिनी रक्षेदम्बिका चाङ्गुलीषु च ।
+नखाञ्छूलेश्वरी रक्षेत्कुक्षौ रक्षेत्कुलेश्वरी ॥ 28 ॥
+स्तनौ रक्षेन्महादेवी मनःशोकविनाशिनी ।
+हृदये ललिता देवी उदरे शूलधारिणी ॥ 29 ॥
+नाभौ च कामिनी रक्षेद् गुह्यं गुह्येश्वरी तथा ।
+पूतना कामिका मेढ्रं गुदे महिषवाहिनी ॥ 30 ॥
+कट्यां भगवती रक्षेज्जानुनी विन्ध्यवासिनी ।
+जङ्घे महाबला रक्षेत्सर्वकामप्रदायिनी ॥ 31 ॥
+गुल्फयोर्नारसिंही च पादपृष्ठे तु तैजसी ।
+पादाङ्गुलीषु श्री रक्षेत्पादाधस्तलवासिनी ॥ 32 ॥
+नखान् दंष्ट्राकराली च केशांश्चैवोर्ध्वकेशिनी ।
+रोमकूपेषु कौबेरी त्वचं वागीश्वरी तथा ॥ 33 ॥
+रक्तमज्जावसामांसान्यस्थिमेदांसि पार्वती ।
+अन्त्राणि कालरात्रिश्च पित्तं च मुकुटेश्वरी ॥ 34 ॥
+पद्मावती पद्मकोशे कफे चूडामणिस्तथा ।
+ज्वालामुखी नखज्वालामभेद्या सर्वसन्धिषु ॥ 35 ॥
+शुक्रं ब्रह्माणी मे रक्षेच्छायां छत्रेश्वरी तथा ।
+अहङ्कारं मनो बुद्धिं रक्षेन्मे धर्मधारिणी ॥ 36 ॥
+प्राणापानौ तथा व्यानमुदानं च समानकम् ।
+वज्रहस्ता च मे रक्षेत्प्राणं कल्याणशोभना ॥ 37 ॥
+रसे रूपे च गन्धे च शब्दे स्पर्शे च योगिनी ।
+सत्त्वं रजस्तमश्चैव रक्षेन्नारायणी सदा ॥ 38 ॥
+आयू रक्षतु वाराही धर्मं रक्षतु वैष्णवी ।
+यशः कीर्तिं च लक्ष्मीं च धनं विद्यां च चक्रिणी ॥ 39 ॥
+गोत्रमिन्द्राणी मे रक्षेत्पशून्मे रक्ष चण्डिके ।
+पुत्रान् रक्षेन्महालक्ष्मीर्भार्यां रक्षतु भैरवी ॥ 40 ॥
+पन्थानं सुपथा रक्षेन्मार्गं क्षेमकरी तथा ।
+राजद्वारे महालक्ष्मीर्विजया सर्वतः स्थिता ॥ 41 ॥
+रक्षाहीनं तु यत्स्थानं वर्जितं कवचेन तु ।
+तत्सर्वं रक्ष मे देवि जयन्ती पापनाशिनी ॥ 42 ॥
+पदमेकं न गच्छेत्तु यदीच्छेच्छुभमात्मनः ।
+कवचेनावृतो नित्यं यत्र यत्रैव गच्छति ॥ 43 ॥
+तत्र तत्रार्थलाभश्च विजयः सार्वकामिकः ।
+यं यं चिन्तयते कामं तं तं प्राप्नोति निश्चितम् ।
+परमैश्वर्यमतुलं प्राप्स्यते भूतले पुमान् ॥ 44 ॥
+निर्भयो जायते मर्त्यः सङ्ग्रामेष्वपराजितः ।
+त्रैलोक्ये तु भवेत्पूज्यः कवचेनावृतः पुमान् ॥ 45 ॥
+इदं तु देव्याः कवचं देवानामपि दुर्लभम् ।
+यः पठेत्प्रयतो नित्यं त्रिसन्ध्यं श्रद्धयान्वितः ॥ 46 ॥
+दैवी कला भवेत्तस्य त्रैलोक्येष्वपराजितः ।
+जीवेद् वर्षशतं साग्रमपमृत्युविवर्जितः ॥ 47 ॥
+नश्यन्ति व्याधयः सर्वे लूताविस्फोटकादयः ।
+स्थावरं जङ्गमं चैव कृत्रिमं चापि यद्विषम् ॥ 48 ॥
+अभिचाराणि सर्वाणि मन्त्रयन्त्राणि भूतले ।
+भूचराः खेचराश्चैव जलजाश्चोपदेशिकाः ॥ 49 ॥
+सहजा कुलजा माला डाकिनी शाकिनी तथा ।
+अन्तरिक्षचरा घोरा डाकिन्यश्च महाबलाः ॥ 50 ॥
+ग्रहभूतपिशाचाश्च यक्षगन्धर्वराक्षसाः ।
+ब्रह्मराक्षसवेतालाः कूष्माण्डा भैरवादयः ॥ 51 ॥
+नश्यन्ति दर्शनात्तस्य कवचे हृदि संस्थिते ।
+मानोन्नतिर्भवेद् राज्ञस्तेजोवृद्धिकरं परम् ॥ 52 ॥
+यशसा वर्धते सोऽपि कीर्तिमण्डितभूतले ।
+जपेत्सप्तशतीं चण्डीं कृत्वा तु कवचं पुरा ॥ 53 ॥
+यावद्भूमण्डलं धत्ते सशैलवनकाननम् ।
+तावत्तिष्ठति मेदिन्यां सन्ततिः पुत्रपौत्रिकी ॥ 54 ॥
+देहान्ते परमं स्थानं यत्सुरैरपि दुर्लभम् ।
+प्राप्नोति पुरुषो नित्यं महामायाप्रसादतः ॥ 55 ॥
+लभते परमं रूपं शिवेन सह मोदते ॥ 56 ॥`,
+    transliteration: `mārkaṇḍeya uvāca |
+oṃ yadguhyaṃ paramaṃ loke sarvarakṣākaraṃ nṛṇām |
 yanna kasyacidākhyātaṃ tanme brūhi pitāmaha || 1 ||
 brahmovāca |
 asti guhyatamaṃ vipra sarvabhūtopakārakam |
@@ -2195,7 +2895,109 @@ tṛtīyaṃ candraghaṇṭeti kūṣmāṇḍeti caturthakam || 3 ||
 pañcamaṃ skandamāteti ṣaṣṭhaṃ kātyāyanīti ca |
 saptamaṃ kālarātrīti mahāgaurīti cāṣṭamam || 4 ||
 navamaṃ siddhidātrī ca navadurgāḥ prakīrtitāḥ |
-uktānyetāni nāmāni brahmaṇaiva mahātmanā || 5 ||`,
+uktānyetāni nāmāni brahmaṇaiva mahātmanā || 5 ||
+agninā dahyamānastu śatrumadhye gato raṇe |
+viṣame durgame caiva bhayārtāḥ śaraṇaṃ gatāḥ || 6 ||
+na teṣāṃ jāyate kiñcidaśubhaṃ raṇasaṅkaṭe |
+nāpadaṃ tasya paśyāmi śokaduḥkhabhayaṃ na hi || 7 ||
+yaistu bhaktyā smṛtā nūnaṃ teṣāṃ vṛddhiḥ prajāyate |
+ye tvāṃ smaranti deveśi rakṣase tānna saṃśayaḥ || 8 ||
+pretasaṃsthā tu cāmuṇḍā vārāhī mahiṣāsanā |
+aindrī gajasamārūḍhā vaiṣṇavī garuḍāsanā || 9 ||
+māheśvarī vṛṣārūḍhā kaumārī śikhivāhanā |
+lakṣmīḥ padmāsanā devī padmahastā haripriyā || 10 ||
+śvetarūpadharā devī īśvarī vṛṣavāhanā |
+brāhmī haṃsasamārūḍhā sarvābharaṇabhūṣitā || 11 ||
+ityetā mātaraḥ sarvāḥ sarvayogasamanvitāḥ |
+nānābharaṇaśobhāḍhyā nānāratnopaśobhitāḥ || 12 ||
+dṛśyante rathamārūḍhā devyaḥ krodhasamākulāḥ |
+śaṅkhaṃ cakraṃ gadāṃ śaktiṃ halaṃ ca musalāyudham || 13 ||
+kheṭakaṃ tomaraṃ caiva paraśuṃ pāśameva ca |
+kuntāyudhaṃ triśūlaṃ ca śārṅgamāyudhamuttamam || 14 ||
+daityānāṃ dehanāśāya bhaktānāmabhayāya ca |
+dhārayantyāyudhānītthaṃ devānāṃ ca hitāya vai || 15 ||
+namaste'stu mahāraudre mahāghoraparākrame |
+mahābale mahotsāhe mahābhayavināśini || 16 ||
+trāhi māṃ devi duṣprekṣye śatrūṇāṃ bhayavardhini |
+prācyāṃ rakṣatu māmaindrī āgneyyāmagnidevatā || 17 ||
+dakṣiṇe'vatu vārāhī nairṛtyāṃ khaḍgadhāriṇī |
+pratīcyāṃ vāruṇī rakṣed vāyavyāṃ mṛgavāhinī || 18 ||
+udīcyāṃ pātu kaumārī aiśānyāṃ śūladhāriṇī |
+ūrdhvaṃ brahmāṇī me rakṣedadhastād vaiṣṇavī tathā || 19 ||
+evaṃ daśa diśo rakṣeccāmuṇḍā śavavāhanā |
+jayā me cāgrataḥ pātu vijayā pātu pṛṣṭhataḥ || 20 ||
+ajitā vāmapārśve tu dakṣiṇe cāparājitā |
+śikhāmudyotinī rakṣedumā mūrdhni vyavasthitā || 21 ||
+mālādharī lalāṭe ca bhruvau rakṣed yaśasvinī |
+trinetrā ca bhruvormadhye yamaghaṇṭā ca nāsike || 22 ||
+śaṅkhinī cakṣuṣormadhye śrotrayordvāravāsinī |
+kapolau kālikā rakṣetkarṇamūle tu śāṅkarī || 23 ||
+nāsikāyāṃ sugandhā ca uttaroṣṭhe ca carcikā |
+adhare cāmṛtakalā jihvāyāṃ ca sarasvatī || 24 ||
+dantān rakṣatu kaumārī kaṇṭhadeśe tu caṇḍikā |
+ghaṇṭikāṃ citraghaṇṭā ca mahāmāyā ca tāluke || 25 ||
+kāmākṣī cibukaṃ rakṣed vācaṃ me sarvamaṅgalā |
+grīvāyāṃ bhadrakālī ca pṛṣṭhavaṃśe dhanurdharī || 26 ||
+nīlagrīvā bahiḥkaṇṭhe nalikāṃ nalakūbarī |
+skandhayoḥ khaḍginī rakṣed bāhū me vajradhāriṇī || 27 ||
+hastayordaṇḍinī rakṣedambikā cāṅgulīṣu ca |
+nakhāñchūleśvarī rakṣetkukṣau rakṣetkuleśvarī || 28 ||
+stanau rakṣenmahādevī manaḥśokavināśinī |
+hṛdaye lalitā devī udare śūladhāriṇī || 29 ||
+nābhau ca kāminī rakṣed guhyaṃ guhyeśvarī tathā |
+pūtanā kāmikā meḍhraṃ gude mahiṣavāhinī || 30 ||
+kaṭyāṃ bhagavatī rakṣejjānunī vindhyavāsinī |
+jaṅghe mahābalā rakṣetsarvakāmapradāyinī || 31 ||
+gulphayornārasiṃhī ca pādapṛṣṭhe tu taijasī |
+pādāṅgulīṣu śrī rakṣetpādādhastalavāsinī || 32 ||
+nakhān daṃṣṭrākarālī ca keśāṃścaivordhvakeśinī |
+romakūpeṣu kauberī tvacaṃ vāgīśvarī tathā || 33 ||
+raktamajjāvasāmāṃsānyasthimedāṃsi pārvatī |
+antrāṇi kālarātriśca pittaṃ ca mukuṭeśvarī || 34 ||
+padmāvatī padmakośe kaphe cūḍāmaṇistathā |
+jvālāmukhī nakhajvālāmabhedyā sarvasandhiṣu || 35 ||
+śukraṃ brahmāṇī me rakṣecchāyāṃ chatreśvarī tathā |
+ahaṅkāraṃ mano buddhiṃ rakṣenme dharmadhāriṇī || 36 ||
+prāṇāpānau tathā vyānamudānaṃ ca samānakam |
+vajrahastā ca me rakṣetprāṇaṃ kalyāṇaśobhanā || 37 ||
+rase rūpe ca gandhe ca śabde sparśe ca yoginī |
+sattvaṃ rajastamaścaiva rakṣennārāyaṇī sadā || 38 ||
+āyū rakṣatu vārāhī dharmaṃ rakṣatu vaiṣṇavī |
+yaśaḥ kīrtiṃ ca lakṣmīṃ ca dhanaṃ vidyāṃ ca cakriṇī || 39 ||
+gotramindrāṇī me rakṣetpaśūnme rakṣa caṇḍike |
+putrān rakṣenmahālakṣmīrbhāryāṃ rakṣatu bhairavī || 40 ||
+panthānaṃ supathā rakṣenmārgaṃ kṣemakarī tathā |
+rājadvāre mahālakṣmīrvijayā sarvataḥ sthitā || 41 ||
+rakṣāhīnaṃ tu yatsthānaṃ varjitaṃ kavacena tu |
+tatsarvaṃ rakṣa me devi jayantī pāpanāśinī || 42 ||
+padamekaṃ na gacchettu yadīcchecchubhamātmanaḥ |
+kavacenāvṛto nityaṃ yatra yatraiva gacchati || 43 ||
+tatra tatrārthalābhaśca vijayaḥ sārvakāmikaḥ |
+yaṃ yaṃ cintayate kāmaṃ taṃ taṃ prāpnoti niścitam |
+paramaiśvaryamatulaṃ prāpsyate bhūtale pumān || 44 ||
+nirbhayo jāyate martyaḥ saṅgrāmeṣvaparājitaḥ |
+trailokye tu bhavetpūjyaḥ kavacenāvṛtaḥ pumān || 45 ||
+idaṃ tu devyāḥ kavacaṃ devānāmapi durlabham |
+yaḥ paṭhetprayato nityaṃ trisandhyaṃ śraddhayānvitaḥ || 46 ||
+daivī kalā bhavettasya trailokyeṣvaparājitaḥ |
+jīved varṣaśataṃ sāgramapamṛtyuvivarjitaḥ || 47 ||
+naśyanti vyādhayaḥ sarve lūtāvisphoṭakādayaḥ |
+sthāvaraṃ jaṅgamaṃ caiva kṛtrimaṃ cāpi yadviṣam || 48 ||
+abhicārāṇi sarvāṇi mantrayantrāṇi bhūtale |
+bhūcarāḥ khecarāścaiva jalajāścopadeśikāḥ || 49 ||
+sahajā kulajā mālā ḍākinī śākinī tathā |
+antarikṣacarā ghorā ḍākinyaśca mahābalāḥ || 50 ||
+grahabhūtapiśācāśca yakṣagandharvarākṣasāḥ |
+brahmarākṣasavetālāḥ kūṣmāṇḍā bhairavādayaḥ || 51 ||
+naśyanti darśanāttasya kavace hṛdi saṃsthite |
+mānonnatirbhaved rājñastejovṛddhikaraṃ param || 52 ||
+yaśasā vardhate so'pi kīrtimaṇḍitabhūtale |
+japetsaptaśatīṃ caṇḍīṃ kṛtvā tu kavacaṃ purā || 53 ||
+yāvadbhūmaṇḍalaṃ dhatte saśailavanakānanam |
+tāvattiṣṭhati medinyāṃ santatiḥ putrapautrikī || 54 ||
+dehānte paramaṃ sthānaṃ yatsurairapi durlabham |
+prāpnoti puruṣo nityaṃ mahāmāyāprasādataḥ || 55 ||
+labhate paramaṃ rūpaṃ śivena saha modate || 56 ||`,
     category: 'stotra',
     categoryLabel: 'Devi Mahatmya Anga',
     categoryLabelHi: 'सप्तशती अङ्ग स्तोत्र',
@@ -2203,7 +3005,7 @@ uktānyetāni nāmāni brahmaṇaiva mahātmanā || 5 ||`,
     devata: 'नवदुर्गा / चण्डिका (The Nine Durgas / Chandika)',
     chhandas: 'अनुष्टुप् (Anushtup)',
     source: 'Varaha Purana / Durga Saptashati Tradition',
-    sourceCoordinates: 'Durga Saptashati Anga, Devi Kavacham 1-5',
+    sourceCoordinates: 'Durga Saptashati Anga, Devi Kavacham 1–56 (complete)',
     sourceHref: '/scripture/durgasaptashati/',
     wordMeanings: [
       { sanskrit: 'यद्गुह्यं परमं लोके', iast: 'yadguhyaṃ paramaṃ loke', hindi: 'जो संसार में परम गोपनीय है', english: 'That which is supremely hidden in the world' },
@@ -2220,8 +3022,118 @@ uktānyetāni nāmāni brahmaṇaiva mahātmanā || 5 ||`,
       { sanskrit: 'नवमं सिद्धिदात्री', iast: 'navamaṃ siddhidātrī', hindi: 'नवां रूप सिद्धिदात्री है', english: 'The ninth is Siddhidatri' },
       { sanskrit: 'नवदुर्गाः प्रकीर्तिताः', iast: 'navadurgāḥ prakīrtitāḥ', hindi: 'ये नवदुर्गा के नाम से विख्यात हैं', english: 'These are celebrated as the Nine Forms of Durga' },
     ],
-    hindiMeaning: 'मार्कण्डेय जी ने पूछा: हे पितामह! जो साधन इस संसार में परम गोपनीय हो और मनुष्यों की सब संकटों से रक्षा करने वाला हो, वह मुझे बताइए। ब्रह्मा जी ने कहा: हे विप्र! समस्त प्राणियों का उपकार करने वाला देवी का परम पवित्र कवच अत्यंत गोपनीय है, उसे आप ध्यानपूर्वक सुनें। महामना ब्रह्मा जी ने भगवती दुर्गा के नौ पावन रूपों का वर्णन किया है—प्रथम शैलपुत्री, द्वितीय ब्रह्मचारिणी, तृतीय चन्द्रघण्टा, चतुर्थ कूष्माण्डा, पंचम स्कन्दमाता, षष्ठ कात्यायनी, सप्तम कालरात्रि, अष्टम महागौरी तथा नवम सिद्धिदात्री। ये नवदुर्गा नाम से जगत् में विख्यात हैं।',
-    englishMeaning: 'Sage Markandeya asked: O Grandfather Brahma! Graciously reveal to me that which is supremely secret in this universe, yet bestows complete protection against all perils upon human beings. Lord Brahma said: O venerable sage, there exists a supremely sacred Armor (Kavacham) of the Divine Mother that confers boundless protection on all beings. Hear it with devotion. The great Lord Brahma has proclaimed the nine resplendent forms of Goddess Durga: First Shailaputri, second Brahmacharini, third Chandraghanta, fourth Kushmanda, fifth Skandamata, sixth Katyayani, seventh Kalaratri, eighth Mahagauri, and ninth Siddhidatri. These are celebrated as the sacred Nava Durga.',
+    hindiMeaning: `1. मार्कण्डेय जी ने कहा: हे पितामह, जो संसार में परम गुप्त है, मनुष्यों की सब प्रकार से रक्षा करने वाला है और जिसे आपने अब तक किसी को नहीं बताया, वह मुझे बताइए।
+2. ब्रह्मा जी ने कहा: हे ब्राह्मण, सब प्राणियों का उपकार करने वाला एक अत्यन्त गुप्त साधन है, देवी का पवित्र कवच; हे महामुनि, उसे सुनो।
+3. पहली शैलपुत्री, दूसरी ब्रह्मचारिणी, तीसरी चन्द्रघण्टा और चौथी कूष्माण्डा हैं।
+4. पाँचवीं स्कन्दमाता, छठी कात्यायनी, सातवीं कालरात्रि और आठवीं महागौरी हैं।
+5. नौवीं सिद्धिदात्री हैं; ये नौ दुर्गाएँ कही गई हैं। ये नाम स्वयं महात्मा ब्रह्मा (वेद) ने बताए हैं।
+6. जो आग में जल रहा हो, युद्ध में शत्रुओं के बीच घिर गया हो, या कठिन और दुर्गम संकट में भय से पीड़ित हो, ऐसे लोग जो (देवी की) शरण में जाते हैं,
+7. उनका युद्ध के संकट में भी कोई अमंगल नहीं होता; मैं उन पर कोई विपत्ति नहीं देखता, न शोक, न दुख, न भय।
+8. जिन्होंने भक्ति से देवी का स्मरण किया, उनकी निश्चय ही उन्नति होती है। हे देवेश्वरी, जो आपका स्मरण करते हैं, आप निःसन्देह उनकी रक्षा करती हैं।
+9. चामुण्डा प्रेत (शव) पर, वाराही भैंसे पर, ऐन्द्री हाथी पर और वैष्णवी गरुड़ पर विराजमान हैं।
+10. माहेश्वरी बैल पर और कौमारी मोर पर सवार हैं; हरि की प्रिया लक्ष्मी देवी कमल पर बैठी हैं और हाथ में कमल लिए हैं।
+11. श्वेत रूप वाली ईश्वरी देवी बैल पर सवार हैं; सब आभूषणों से सजी ब्राह्मी हंस पर विराजमान हैं।
+12. ये सब माताएँ सब प्रकार की योग-शक्तियों से युक्त हैं, अनेक आभूषणों से शोभित और अनेक रत्नों से सुशोभित हैं।
+13. ये देवियाँ क्रोध से भरी हुई रथों पर सवार दिखाई देती हैं, और शंख, चक्र, गदा, शक्ति, हल और मूसल,
+14. ढाल, तोमर, फरसा, पाश, भाला, त्रिशूल और उत्तम शार्ङ्ग धनुष,
+15. ये अस्त्र वे दैत्यों के शरीर का नाश करने, भक्तों को अभय देने और देवताओं के हित के लिए धारण करती हैं।
+16. हे महारौद्र रूप वाली, अत्यन्त भयंकर पराक्रम वाली, महाबलशालिनी, महान उत्साह वाली और बड़े से बड़े भय का नाश करने वाली, आपको नमस्कार है।
+17. हे देवी, जिनकी ओर देखना भी कठिन है, शत्रुओं का भय बढ़ाने वाली, मेरी रक्षा करो। पूर्व दिशा में ऐन्द्री और अग्निकोण में अग्निदेवता मेरी रक्षा करें।
+18. दक्षिण में वाराही, नैऋत्य कोण में खड्ग धारण करने वाली, पश्चिम में वारुणी और वायव्य कोण में मृग पर सवार देवी रक्षा करें।
+19. उत्तर में कौमारी, ईशान कोण में शूल धारण करने वाली, ऊपर ब्रह्माणी और नीचे वैष्णवी मेरी रक्षा करें।
+20. इसी प्रकार शव पर सवार चामुण्डा दसों दिशाओं में रक्षा करें। जया आगे से और विजया पीछे से मेरी रक्षा करें।
+21. बाईं ओर अजिता और दाईं ओर अपराजिता रक्षा करें। उद्योतिनी शिखा की रक्षा करें और उमा सिर पर स्थित होकर रक्षा करें।
+22. ललाट में मालाधरी, भौंहों की यशस्विनी, भौंहों के बीच त्रिनेत्रा और नासिका की यमघण्टा रक्षा करें।
+23. आँखों के बीच शंखिनी, कानों में द्वारवासिनी, गालों की कालिका और कानों की जड़ की शांकरी रक्षा करें।
+24. नासिका में सुगन्धा, ऊपरी होंठ पर चर्चिका, निचले होंठ पर अमृतकला और जीभ पर सरस्वती रक्षा करें।
+25. दाँतों की कौमारी, कण्ठ की चण्डिका, गले की घण्टी (उपजिह्वा) की चित्रघण्टा और तालु की महामाया रक्षा करें।
+26. ठोड़ी की कामाक्षी, मेरी वाणी की सर्वमंगला, गर्दन की भद्रकाली और मेरुदण्ड की धनुर्धरी रक्षा करें।
+27. कण्ठ के बाहरी भाग की नीलग्रीवा, कण्ठ की नली की नलकूबरी, कन्धों की खड्गिनी और भुजाओं की वज्रधारिणी रक्षा करें।
+28. हाथों की दण्डिनी, अंगुलियों की अम्बिका, नखों की शूलेश्वरी और कोख की कुलेश्वरी रक्षा करें।
+29. मन के शोक का नाश करने वाली महादेवी वक्ष की, ललिता देवी हृदय की और शूलधारिणी उदर की रक्षा करें।
+30. नाभि की कामिनी, गुप्त अंग की गुह्येश्वरी, जननेन्द्रिय की पूतना और कामिका, और गुदा की महिषवाहिनी रक्षा करें।
+31. कमर की भगवती, घुटनों की विन्ध्यवासिनी और सब कामनाएँ पूरी करने वाली महाबला पिंडलियों की रक्षा करें।
+32. टखनों की नारसिंही, पैरों के ऊपरी भाग की तैजसी, पैरों की अंगुलियों की श्री और तलवों की तलवासिनी रक्षा करें।
+33. नखों की दंष्ट्राकराली, केशों की ऊर्ध्वकेशिनी, रोमछिद्रों की कौबेरी और त्वचा की वागीश्वरी रक्षा करें।
+34. रक्त, मज्जा, वसा, मांस, हड्डी और मेद की पार्वती, आँतों की कालरात्रि और पित्त की मुकुटेश्वरी रक्षा करें।
+35. पद्मकोश (हृदय-कमल) की पद्मावती, कफ की चूडामणि, नखों के तेज की ज्वालामुखी और सब जोड़ों की अभेद्या रक्षा करें।
+36. ब्रह्माणी मेरे वीर्य की, छत्रेश्वरी मेरी छाया की, और धर्मधारिणी मेरे अहंकार, मन और बुद्धि की रक्षा करें।
+37. वज्रहस्ता मेरे प्राण, अपान, व्यान, उदान और समान वायु की रक्षा करें, और कल्याणशोभना मेरे जीवन की रक्षा करें।
+38. रस, रूप, गन्ध, शब्द और स्पर्श (के अनुभव) में योगिनी, और सत्त्व, रज और तम गुणों की नारायणी सदा रक्षा करें।
+39. वाराही आयु की, वैष्णवी धर्म की, और चक्रिणी यश, कीर्ति, लक्ष्मी, धन और विद्या की रक्षा करें।
+40. इन्द्राणी मेरे कुल की रक्षा करें; हे चण्डिका, मेरे पशुओं की रक्षा करो। महालक्ष्मी पुत्रों की और भैरवी पत्नी की रक्षा करें।
+41. सुपथा यात्रा की, क्षेमकरी मार्ग की, महालक्ष्मी राजद्वार (सरकारी काम) में, और सब ओर स्थित विजया रक्षा करें।
+42. हे पाप का नाश करने वाली जयन्ती देवी, जो स्थान रक्षा से रहित है और इस कवच में नहीं आया, उस सबकी मेरे लिए रक्षा करो।
+43. जो अपना कल्याण चाहे, वह (कवच के बिना) एक पग भी न चले। कवच से सदा ढका हुआ मनुष्य जहाँ-जहाँ जाता है,
+44. वहाँ-वहाँ उसे धन का लाभ और सब कामनाओं को पूरा करने वाली विजय मिलती है। वह जिस-जिस कामना का चिन्तन करता है, उसे निश्चित रूप से पाता है, और पृथ्वी पर अतुलनीय परम ऐश्वर्य पाता है।
+45. कवच से ढका मनुष्य निर्भय हो जाता है, युद्धों में अपराजित रहता है और तीनों लोकों में पूज्य होता है।
+46. देवी का यह कवच देवताओं के लिए भी दुर्लभ है। जो इसे संयमित होकर, श्रद्धा के साथ प्रतिदिन तीनों सन्ध्याओं में पढ़ता है,
+47. उसे दैवी शक्ति प्राप्त होती है, वह तीनों लोकों में अपराजित रहता है और अकाल मृत्यु से रहित होकर सौ वर्ष से भी अधिक जीता है।
+48. उसके लूता (मकड़ी का विष) और फोड़े आदि सब रोग नष्ट हो जाते हैं; स्थावर, जंगम और बनाया हुआ, सब प्रकार का विष,
+49. पृथ्वी पर के सब अभिचार (मारण आदि प्रयोग), मन्त्र-यन्त्र, पृथ्वी पर, आकाश में और जल में विचरने वाले, और उपदेश से (सिखाकर) भेजे गए उपद्रवी,
+50. जन्म से साथ लगी, कुल में चली आई और माला रूप बाधाएँ, डाकिनी, शाकिनी, आकाश में घूमने वाली भयानक और महाबलशाली डाकिनियाँ,
+51. ग्रह, भूत, पिशाच, यक्ष, गन्धर्व, राक्षस, ब्रह्मराक्षस, बेताल, कूष्माण्ड और भैरव आदि,
+52. हृदय में कवच के स्थित होने पर, उस मनुष्य के दर्शन मात्र से नष्ट हो जाते हैं। (इससे) राजा से सम्मान बढ़ता है; यह तेज को बहुत बढ़ाने वाला है।
+53. वह यश से बढ़ता है और पृथ्वी पर उसकी कीर्ति फैलती है। पहले कवच का पाठ करके फिर सप्तशती चण्डी का पाठ करना चाहिए।
+54. जब तक पृथ्वी पर्वतों, वनों और जंगलों सहित टिकी है, तब तक पृथ्वी पर उसकी पुत्र-पौत्र आदि सन्तति बनी रहती है।
+55. देह छूटने पर वह मनुष्य महामाया की कृपा से उस नित्य परम धाम को पाता है जो देवताओं के लिए भी दुर्लभ है।
+56. वह परम रूप पाता है और शिव के साथ आनन्द करता है।`,
+    englishMeaning: `1. Markandeya said: Grandsire, tell me that supreme secret in this world which protects people in every way, and which you have told no one.
+2. Brahma said: There is, O sage, a most secret thing that benefits all beings, the holy armour of the Goddess; hear it, great seer.
+3. First is Shailaputri, second Brahmacharini, third Chandraghanta, fourth Kushmanda.
+4. Fifth is Skandamata, sixth Katyayani, seventh Kalaratri, eighth Mahagauri.
+5. Ninth is Siddhidatri: these are called the nine Durgas. These names were spoken by the great-souled Brahma himself.
+6. One burning in fire, one surrounded by enemies in battle, those stricken with fear in hard and impassable straits: those who take refuge (in the Goddess),
+7. suffer no harm even in the perils of battle; I see no calamity for them, no grief, sorrow or fear.
+8. Those who remember her with devotion surely prosper. Queen of the gods, you protect those who remember you; there is no doubt.
+9. Chamunda rides a corpse, Varahi a buffalo, Aindri an elephant, Vaishnavi Garuda.
+10. Maheshvari rides a bull, Kaumari a peacock; the goddess Lakshmi, beloved of Hari, sits on a lotus with a lotus in her hand.
+11. The goddess Ishvari, white in form, rides a bull; Brahmi, adorned with every ornament, rides a swan.
+12. All these Mothers are endowed with every yogic power, splendid with many ornaments and adorned with many jewels.
+13. These goddesses are seen mounted on chariots, filled with wrath, holding conch, discus, mace, spear, plough and pestle,
+14. shield, lance, axe and noose, spear, trident and the excellent Sharnga bow:
+15. these weapons they bear to destroy the bodies of demons, to free devotees from fear, and for the good of the gods.
+16. Salutations to you, most fierce, of terrible valour, of great strength and great zeal, destroyer of great fear.
+17. Protect me, Goddess, hard to behold, who increase the fear of enemies. May Aindri guard me in the east and the deity of fire in the south-east.
+18. May Varahi guard the south, the sword-bearer the south-west, Varuni the west, and she who rides the deer the north-west.
+19. May Kaumari guard the north, the trident-bearer the north-east, Brahmani above and Vaishnavi below.
+20. So may Chamunda, who rides a corpse, guard all ten directions. May Jaya guard my front and Vijaya my back.
+21. Ajita on my left and Aparajita on my right. May Udyotini guard my topknot, and Uma, seated on my head, guard it.
+22. Maladhari guard my forehead, Yashasvini my brows, Trinetra the space between the brows, and Yamaghanta my nose.
+23. Shankhini guard the space between my eyes, Dvaravasini my ears, Kalika my cheeks, and Shankari the roots of my ears.
+24. Sugandha guard my nostrils, Charchika my upper lip, Amritakala my lower lip, and Sarasvati my tongue.
+25. Kaumari guard my teeth, Chandika my throat, Chitraghanta my uvula, and Mahamaya my palate.
+26. Kamakshi guard my chin, Sarvamangala my speech, Bhadrakali my neck, and Dhanurdhari my spine.
+27. Nilagriva guard the outside of my throat, Nalakubari my windpipe, Khadgini my shoulders, and Vajradharini my arms.
+28. Dandini guard my hands, Ambika my fingers, Shuleshvari my nails, and Kuleshvari my belly.
+29. May Mahadevi, destroyer of the mind's grief, guard my breast, the goddess Lalita my heart, and Shuladharini my abdomen.
+30. Kamini guard my navel, Guhyeshvari my private parts, Putana and Kamika my organ of generation, and Mahishavahini my anus.
+31. Bhagavati guard my waist, Vindhyavasini my knees, and Mahabala, giver of every desire, my shanks.
+32. Narasimhi guard my ankles, Taijasi the tops of my feet, Shri my toes, and Talavasini the soles of my feet.
+33. Damshtrakarali guard my nails, Urdhvakeshini my hair, Kauberi the pores of my skin, and Vagishvari my skin.
+34. May Parvati guard my blood, marrow, fat, flesh, bones and tissues, Kalaratri my intestines, and Mukuteshvari my bile.
+35. Padmavati guard the lotus of my heart, Chudamani my phlegm, Jvalamukhi the lustre of my nails, and Abhedya all my joints.
+36. Brahmani guard my vital seed, Chhatreshvari my shadow, and Dharmadharini my ego, mind and intellect.
+37. Vajrahasta guard my prana, apana, vyana, udana and samana breaths, and Kalyanashobhana my life.
+38. Yogini guard me in taste, form, smell, sound and touch, and Narayani always guard sattva, rajas and tamas.
+39. Varahi guard my life span, Vaishnavi my dharma, and Chakrini my renown, fame, fortune, wealth and learning.
+40. Indrani guard my lineage; Chandika, protect my cattle. May Mahalakshmi guard my children and Bhairavi my spouse.
+41. Supatha guard my journey and Kshemakari my road; Mahalakshmi at the royal court, and Vijaya everywhere around me.
+42. Whatever place is left unguarded and not covered by this armour, protect all of it for me, Goddess Jayanti, destroyer of sin.
+43. One who wishes their own good should not take a single step (without this armour). Whoever is always covered by it, wherever they go,
+44. there they gain wealth and a victory that fulfils every wish. Whatever desire they think of, they surely obtain, and on earth they gain supreme, unequalled prosperity.
+45. One covered by this armour becomes fearless, unconquered in battles, and honoured in the three worlds.
+46. This armour of the Goddess is hard to obtain even for the gods. Whoever recites it daily at the three junctions of the day, disciplined and full of faith,
+47. gains divine power, is unconquered in the three worlds, and lives a hundred years and more, free from untimely death.
+48. All their diseases, such as spider-bite rashes and boils, perish; and poison of every kind, from plants, from creatures or made by man,
+49. all black rites, spells and charms on earth, beings that move on land, in the sky and in water, and those sent by instruction,
+50. afflictions inborn, inherited or strung together, dakinis and shakinis, and the terrible, mighty dakinis who roam the sky,
+51. planetary afflictions, ghosts, ghouls, yakshas, gandharvas, rakshasas, brahmarakshasas, vetalas, kushmandas, bhairavas and the rest,
+52. all perish at the mere sight of one in whose heart this armour dwells. Their honour rises before the king; it greatly increases one's radiance.
+53. Such a one grows in renown, and their fame adorns the earth. One should first recite the armour and then recite the Saptashati Chandi.
+54. As long as the earth stands with its mountains, woods and forests, so long do their children and grandchildren endure on earth.
+55. At the end of the body, by the grace of Mahamaya, that person attains the eternal supreme abode, hard to reach even for the gods.
+56. They gain the highest form and rejoice with Shiva.`,
     significance: 'The Devi Kavacham (also known as the Chandi Kavach) is an esoteric armor forming the premier preparatory limb of the Durga Saptashati. It systematically invokes different aspects of the Divine Mother to guard every organ, limb, cognitive faculty, and subtle energy channel against physical harm, psychic vulnerability, and fear. The recitation of the nine names of Nava Durga establishes harmonious mental stillness.',
     significanceHi: 'देवीकवचम् दुर्गासप्तशती का प्रथम एवं सर्वाधिक प्रभावशाली रक्षा-कवच है। इसमें साधक के सिर, नेत्र, जिह्वा, हृदय, नाभि से लेकर समस्त प्राणों और इंद्रियों की रक्षा हेतु जगदम्बा के विविध स्वरूपों का आह्वान किया जाता है। नवदुर्गा के नौ नामों का स्मरण जीवन में स्थिरता, तेज, और निर्भयता का संचार करता है।',
     faqs: [
@@ -2240,26 +3152,62 @@ uktānyetāni nāmāni brahmaṇaiva mahātmanā || 5 ||`,
     slug: 'keelaka-stotram',
     title: 'Keelaka Stotram',
     titleHi: 'कीलकस्तोत्रम्',
-    sanskrit: `ॐ विशुद्धज्ञानदेहाय त्रिवेदीदिव्यचक्षुषे ।
+    sanskrit: `विशुद्धज्ञानदेहाय त्रिवेदीदिव्यचक्षुषे ।
 श्रेयःप्राप्तिनिमित्ताय नमः सोमार्धधारिणे ॥ 1 ॥
 सर्वमेतद्विजानीयान्मन्त्राणामभिकीलकम् ।
-सोऽपि क्षेममवाप्नोति स्तुत्यं जप्यमनन्यधीः ॥ 2 ॥
+सोऽपि क्षेममवाप्नोति सततं जाप्यतत्परः ॥ 2 ॥
 सिद्ध्यन्त्युच्चाटनादीनि वस्तूनि सकलान्यपि ।
-एतेन स्तुवतां देवीं स्तोत्रमात्रेण सिद्ध्यति ॥ 3 ॥
+एतेन स्तुवतां देवी स्तोत्रमात्रेण सिद्ध्यति ॥ 3 ॥
 न मन्त्रो नौषधं तत्र न किञ्चिदपि विद्यते ।
-विना जप्येन सिद्ध्येत सर्वमुच्चाटनादिकम् ॥ 4 ॥
-जनेन च समायुक्तं सर्वतो भगवद्वचः ।
-गोपनीयं प्रयत्नेन प्रकाशं जननान्वितम् ॥ 5 ॥`,
-    transliteration: `oṃ viśuddhajnānadehāya trivedīdivyacakṣuṣe |
+विना जाप्येन सिद्ध्येत सर्वमुच्चाटनादिकम् ॥ 4 ॥
+समग्राण्यपि सिद्ध्यन्ति लोकशङ्कामिमां हरः ।
+कृत्वा निमन्त्रयामास सर्वमेवमिदं शुभम् ॥ 5 ॥
+स्तोत्रं वै चण्डिकायास्तु तच्च गुप्तं चकार सः ।
+समाप्तिर्न च पुण्यस्य तां यथावन्नियन्त्रणाम् ॥ 6 ॥
+सोऽपि क्षेममवाप्नोति सर्वमेवं न संशयः ।
+कृष्णायां वा चतुर्दश्यामष्टम्यां वा समाहितः ॥ 7 ॥
+ददाति प्रतिगृह्णाति नान्यथैषा प्रसीदति ।
+इत्थंरूपेण कीलेन महादेवेन कीलितम् ॥ 8 ॥
+यो निष्कीलां विधायैनां नित्यं जपति संस्फुटम् ।
+स सिद्धः स गणः सोऽपि गन्धर्वो जायते नरः ॥ 9 ॥
+न चैवाप्यटतस्तस्य भयं क्वापीह जायते ।
+नापमृत्युवशं याति मृतो मोक्षमवाप्नुयात् ॥ 10 ॥
+ज्ञात्वा प्रारभ्य कुर्वीत न कुर्वाणो विनश्यति ।
+ततो ज्ञात्वैव सम्पन्नमिदं प्रारभ्यते बुधैः ॥ 11 ॥
+सौभाग्यादि च यत्किञ्चिद् दृश्यते ललनाजने ।
+तत्सर्वं तत्प्रसादेन तेन जाप्यमिदं शुभम् ॥ 12 ॥
+शनैस्तु जप्यमानेऽस्मिन् स्तोत्रे सम्पत्तिरुच्चकैः ।
+भवत्येव समग्रापि ततः प्रारभ्यमेव तत् ॥ 13 ॥
+ऐश्वर्यं यत्प्रसादेन सौभाग्यारोग्यसम्पदः ।
+शत्रुहानिः परो मोक्षः स्तूयते सा न किं जनैः ॥ 14 ॥`,
+    transliteration: `viśuddhajñānadehāya trivedīdivyacakṣuṣe |
 śreyaḥprāptinimittāya namaḥ somārdhadhāriṇe || 1 ||
 sarvametadvijānīyānmantrāṇāmabhikīlakam |
-so'pi kṣemamavāpnoti stutyaṃ japyam ananyadhīḥ || 2 ||
+so'pi kṣemamavāpnoti satataṃ jāpyatatparaḥ || 2 ||
 siddhyantyuccāṭanādīni vastūni sakalānyapi |
-etena stuvatāṃ devīṃ stotramātreṇa siddhyati || 3 ||
+etena stuvatāṃ devī stotramātreṇa siddhyati || 3 ||
 na mantro nauṣadhaṃ tatra na kiñcidapi vidyate |
-vinā japyena siddhyeta sarvamuccāṭanādikam || 4 ||
-janena ca samāyuktaṃ sarvato bhagavadvacaḥ |
-gopanīyaṃ prayatnena prakāśaṃ jananānvitam || 5 ||`,
+vinā jāpyena siddhyeta sarvamuccāṭanādikam || 4 ||
+samagrāṇyapi siddhyanti lokaśaṅkāmimāṃ haraḥ |
+kṛtvā nimantrayāmāsa sarvamevamidaṃ śubham || 5 ||
+stotraṃ vai caṇḍikāyāstu tacca guptaṃ cakāra saḥ |
+samāptirna ca puṇyasya tāṃ yathāvanniyantraṇām || 6 ||
+so'pi kṣemamavāpnoti sarvamevaṃ na saṃśayaḥ |
+kṛṣṇāyāṃ vā caturdaśyāmaṣṭamyāṃ vā samāhitaḥ || 7 ||
+dadāti pratigṛhṇāti nānyathaiṣā prasīdati |
+itthaṃrūpeṇa kīlena mahādevena kīlitam || 8 ||
+yo niṣkīlāṃ vidhāyaināṃ nityaṃ japati saṃsphuṭam |
+sa siddhaḥ sa gaṇaḥ so'pi gandharvo jāyate naraḥ || 9 ||
+na caivāpyaṭatastasya bhayaṃ kvāpīha jāyate |
+nāpamṛtyuvaśaṃ yāti mṛto mokṣamavāpnuyāt || 10 ||
+jñātvā prārabhya kurvīta na kurvāṇo vinaśyati |
+tato jñātvaiva sampannamidaṃ prārabhyate budhaiḥ || 11 ||
+saubhāgyādi ca yatkiñcid dṛśyate lalanājane |
+tatsarvaṃ tatprasādena tena jāpyamidaṃ śubham || 12 ||
+śanaistu japyamāne'smin stotre sampattiruccakaiḥ |
+bhavatyeva samagrāpi tataḥ prārabhyameva tat || 13 ||
+aiśvaryaṃ yatprasādena saubhāgyārogyasampadaḥ |
+śatruhāniḥ paro mokṣaḥ stūyate sā na kiṃ janaiḥ || 14 ||`,
     category: 'stotra',
     categoryLabel: 'Devi Mahatmya Anga',
     categoryLabelHi: 'सप्तशती अङ्ग स्तोत्र',
@@ -2267,7 +3215,7 @@ gopanīyaṃ prayatnena prakāśaṃ jananānvitam || 5 ||`,
     devata: 'महासरस्वती / चण्डिका (Mahasaraswati / Chandika)',
     chhandas: 'अनुष्टुप् (Anushtup)',
     source: 'Markandeya Purana / Durga Saptashati Tradition',
-    sourceCoordinates: 'Durga Saptashati Anga, Keelaka Stotram 1-5',
+    sourceCoordinates: 'Durga Saptashati Anga, Keelaka Stotram 1–14 (complete)',
     sourceHref: '/scripture/durgasaptashati/',
     wordMeanings: [
       { sanskrit: 'विशुद्धज्ञानदेहाय', iast: 'viśuddhajnānadehāya', hindi: 'विशुद्ध ज्ञान ही जिनका दिव्य शरीर है', english: 'Whose divine form is pure knowledge' },
@@ -2277,8 +3225,34 @@ gopanīyaṃ prayatnena prakāśaṃ jananānvitam || 5 ||`,
       { sanskrit: 'मन्त्राणामभिकीलकम्', iast: 'mantrāṇāmabhikīlakam', hindi: 'सम्पूर्ण मन्त्रों के कीलक (गोपनीय बीज) को', english: 'The profound spiritual pin (Keelaka) of all mantras' },
       { sanskrit: 'स्तोत्रमात्रेण सिद्ध्यति', iast: 'stotramātreṇa siddhyati', hindi: 'केवल इस स्तोत्र के पाठ से ही सब सिद्ध हो जाता है', english: 'Everything is attained through the pure recitation of this hymn' },
     ],
-    hindiMeaning: 'विशुद्ध ज्ञान ही जिनका दिव्य शरीर है, तीनों वेद (ऋग्, यजुः, साम) ही जिनके दिव्य नेत्र हैं, जो मोक्ष और परम कल्याण की प्राप्ति के एकमात्र कारण हैं तथा जो मस्तक पर अर्धचन्द्र धारण करते हैं—उन भगवान् शिव को सादर नमस्कार है। इस स्तोत्र को मन्त्रों का कीलक (कील / गुप्त कुञ्जी) जानना चाहिए। जो साधक अनन्य चित्त होकर इस सप्तशती का पाठ करता है, वह परम कल्याण को प्राप्त होता है। उसे किसी अन्य साधन, तंत्र या औषधि की आवश्यकता नहीं रहती; केवल भगवती के इस पावन स्तोत्र के निष्काम पाठ से ही आत्म-सिद्धि और समस्त विघ्नों की शांति हो जाती है।',
-    englishMeaning: 'Salutations to Lord Shiva, whose embodiment is pure transcendental knowledge, whose divine eyes are the three sacred Vedas, who is the sole cause of attaining supreme spiritual beatitude (Shreyas), and who wears the graceful crescent moon upon His crown. One should understand this hymn as the Keelaka (the esoteric pin or master-key) of all sacred mantras. Whoever recites the praise of the Goddess with single-minded devotion attains supreme well-being. For that seeker, no complex rites or external devices are needed; through this pure recitation alone, spiritual mastery and the cessation of obstacles are attained.',
+    hindiMeaning: `1. विशुद्ध ज्ञान ही जिनका शरीर है, तीनों वेद जिनके दिव्य नेत्र हैं, जो कल्याण-प्राप्ति के कारण हैं और जो सिर पर अर्धचन्द्र धारण करते हैं, उन भगवान शिव को नमस्कार।
+2. मन्त्रों के इस कीलक (बन्धन और उसे खोलने के रहस्य) को पूरी तरह जानना चाहिए। जो निरन्तर जप में लगा रहता है, वह भी कल्याण पाता है।
+3. इसके द्वारा देवी की स्तुति करने वालों के सब कार्य सिद्ध होते हैं; केवल स्तोत्र से ही देवी प्रसन्न होकर सिद्धि देती हैं।
+4. उनके लिए किसी मन्त्र, औषधि या और किसी साधन की आवश्यकता नहीं रहती; बिना अलग जप के ही सब कार्य सिद्ध हो जाते हैं।
+5. सब कार्य पूर्ण रूप से सिद्ध हो जाते हैं, इस लोक-शंका को देखकर भगवान शंकर ने इस सम्पूर्ण शुभ स्तोत्र को नियन्त्रित (कीलित) कर दिया।
+6. उन्होंने चण्डिका के इस स्तोत्र को गुप्त कर दिया, ताकि इसके पुण्य का कभी अन्त न हो; उस नियन्त्रण को ठीक-ठीक जानना चाहिए।
+7. वह भी निःसन्देह सब प्रकार से कल्याण पाता है, जो कृष्ण पक्ष की चतुर्दशी या अष्टमी को एकाग्र होकर,
+8. देवी को अपना सर्वस्व अर्पित करता है और उसे प्रसाद रूप में ग्रहण करता है; इसके बिना देवी प्रसन्न नहीं होतीं। इसी रूप में महादेव ने इसे कीलित किया है।
+9. जो इसका कीलन हटाकर (विधि जानकर) नित्य स्पष्ट रूप से इसका जप करता है, वह मनुष्य सिद्ध, देवी का गण और गन्धर्व के समान हो जाता है।
+10. संसार में कहीं भी विचरते हुए उसे कोई भय नहीं होता; वह अकाल मृत्यु के वश में नहीं होता और देह छोड़ने पर मोक्ष पाता है।
+11. इसे जानकर ही पाठ आरम्भ करना चाहिए; बिना जाने करने वाला फल नहीं पाता। इसीलिए विद्वान जानकर ही इस पूर्ण स्तोत्र का पाठ आरम्भ करते हैं।
+12. स्त्रियों में जो कुछ भी सौभाग्य आदि दिखाई देता है, वह सब देवी के प्रसाद से है; इसलिए इस शुभ स्तोत्र का जप करना चाहिए।
+13. इस स्तोत्र का धीरे-धीरे जप करने से भी बड़ी सम्पत्ति मिलती है और सब कुछ पूर्ण होता है; इसलिए इसका पाठ अवश्य आरम्भ करना चाहिए।
+14. जिनकी कृपा से ऐश्वर्य, सौभाग्य, आरोग्य, सम्पत्ति, शत्रुओं का नाश और परम मोक्ष मिलता है, उन देवी की स्तुति लोग क्यों न करें?`,
+    englishMeaning: `1. Salutations to Shiva, whose body is pure knowledge, whose divine eyes are the three Vedas, who is the means of attaining the highest good, who wears the half moon.
+2. One should fully understand this keelaka, the lock that binds the mantras and the way to open it. Whoever is constantly devoted to recitation also gains well-being.
+3. For those who praise the Goddess with this, every aim is accomplished; by the hymn alone the Goddess grants success.
+4. For them no mantra, no herb, nothing else at all is needed; every aim is accomplished even without separate recitation.
+5. Seeing the world's doubt that everything would be fulfilled so easily, Hara placed this whole auspicious hymn under a seal.
+6. He made Chandika's hymn secret, so that its merit would never come to an end. One should understand that seal correctly.
+7. That person too gains every kind of well-being, without doubt, who with a collected mind, on the fourteenth or eighth day of the dark fortnight,
+8. offers everything to the Goddess and receives it back as her grace; in no other way is she pleased. In this way Mahadeva sealed it.
+9. One who, knowing how to release the seal, recites it clearly every day becomes perfected, one of the Goddess's attendants, like a gandharva.
+10. Wherever such a person wanders in this world no fear arises; untimely death has no power over them, and at death they gain liberation.
+11. Begin only after understanding this; one who recites without understanding gains nothing. So the wise begin this complete hymn only after understanding it.
+12. Whatever good fortune is seen among women comes from her grace; therefore this auspicious hymn should be recited.
+13. Even when this hymn is recited slowly, great prosperity comes and everything is fulfilled; so it should certainly be begun.
+14. By her grace come sovereignty, good fortune, health and wealth, the end of enemies and the highest liberation: why should people not praise her?`,
     significance: 'The Keelaka Stotram is the third foundational Anga of the Durga Saptashati. \'Keelaka\' signifies a wedge, pin, or lock. In scriptural lore, Lord Shiva sealed the tremendous energy of the Chandi mantras so that they would not be misused for selfish harm. The Keelaka Stotram is the sacred code that \'unpins\' (nishkilana) this seal for the righteous, sincere practitioner, unlocking the boundless compassionate grace of the Divine Mother.',
     significanceHi: 'कीलक का अर्थ है \'कील\' या \'खूंटा\'। भगवान् शिव ने चण्डी मन्त्रों के अपार तेज को कीलित (गोपित) कर दिया था ताकि कोई स्वार्थी वृत्ति से इसका दुरुपयोग न कर सके। कीलक स्तोत्र का पाठ निष्काम साधक के लिए उस कील को हटाकर मन्त्र की आध्यात्मिक चेतना को जाग्रत करता है, जिससे पाठ का पूर्ण फल प्राप्त होता है।',
     faqs: [
@@ -2838,62 +3812,324 @@ siddhyettatpunaraṣṭadhā pariṇataṃ caiśvaryamavyāhatam || 10 ||`,
     titleHi: 'शिवमहिम्नः स्तोत्रम्',
     sanskrit: `महिम्नः पारं ते परमविदुषो यद्यसदृशी
 स्तुतिर्ब्रह्मादीनामपि तदवसन्नास्त्वयि गिरः ।
-अथाऽवाच्यः सर्वः स्वमतिपरिणामावधि गृणन्
+अथावाच्यः सर्वः स्वमतिपरिणामावधि गृणन्
 ममाप्येष स्तोत्रे हर निरपवादः परिकरः ॥ 1 ॥
-
-अतीतं पन्थानं तव च महिमा वाङ्मनसयोः
+अतीतः पन्थानं तव च महिमा वाङ्मनसयोः
 अतद्व्यावृत्त्या यं चकितमभिधत्ते श्रुतिरपि ।
 स कस्य स्तोतव्यः कतिविधगुणः कस्य विषयः
 पदे त्वर्वाचीने पतति न मनः कस्य न वचः ॥ 2 ॥
-
+मधुस्फीता वाचः परमममृतं निर्मितवतः
+तव ब्रह्मन् किं वागपि सुरगुरोर्विस्मयपदम् ।
+मम त्वेतां वाणीं गुणकथनपुण्येन भवतः
+पुनामीत्यर्थेऽस्मिन् पुरमथन बुद्धिर्व्यवसिता ॥ 3 ॥
+तवैश्वर्यं यत्तज्जगदुदयरक्षाप्रलयकृत्
+त्रयीवस्तु व्यस्तं तिसृषु गुणभिन्नासु तनुषु ।
+अभव्यानामस्मिन् वरद रमणीयामरमणीम्
+विहन्तुं व्याक्रोशीं विदधत इहैके जडधियः ॥ 4 ॥
+किमीहः किंकायः स खलु किमुपायस्त्रिभुवनम्
+किमाधारो धाता सृजति किमुपादान इति च ।
+अतर्क्यैश्वर्ये त्वय्यनवसरदुःस्थो हतधियः
+कुतर्कोऽयं कांश्चिन्मुखरयति मोहाय जगतः ॥ 5 ॥
+अजन्मानो लोकाः किमवयववन्तोऽपि जगताम्
+अधिष्ठातारं किं भवविधिरनादृत्य भवति ।
+अनीशो वा कुर्याद्भुवनजनने कः परिकरः
+यतो मन्दास्त्वां प्रत्यमरवर संशेरत इमे ॥ 6 ॥
 त्रयी साङ्ख्यं योगः पशुपतिमतं वैष्णवमिति
 प्रभिन्ने प्रस्थाने परमिदमदः पथ्यमिति च ।
-रुचीनां वैचित्र्यादृजुकुटिलनानापथजुषां
-नृणामेको गम्यस्त्वमसि पयसामर्णव इव ॥ 3 ॥
-
+रुचीनां वैचित्र्यादृजुकुटिलनानापथजुषाम्
+नृणामेको गम्यस्त्वमसि पयसामर्णव इव ॥ 7 ॥
 महोक्षः खट्वाङ्गं परशुरजिनं भस्म फणिनः
 कपालं चेतीयत्तव वरद तन्त्रोपकरणम् ।
-सुरास्तां तामृद्धिं दधति तु भवद्भ्रूप्रणिहितां
-न हि स्वात्मारामं विषयमृगतृष्णा भ्रमयति ॥ 4 ॥
-
-असितगिरिसमं स्यात् कज्जलं सिन्धुपात्रे
+सुरास्तां तामृद्धिं दधति तु भवद्भ्रूप्रणिहिताम्
+न हि स्वात्मारामं विषयमृगतृष्णा भ्रमयति ॥ 8 ॥
+ध्रुवं कश्चित्सर्वं सकलमपरस्त्वध्रुवमिदम्
+परो ध्रौव्याध्रौव्ये जगति गदति व्यस्तविषये ।
+समस्तेऽप्येतस्मिन्पुरमथन तैर्विस्मित इव
+स्तुवञ्जिह्रेमि त्वां न खलु ननु धृष्टा मुखरता ॥ 9 ॥
+तवैश्वर्यं यत्नाद्यदुपरि विरिञ्चिर्हरिरधः
+परिच्छेत्तुं यातावनलमनलस्कन्धवपुषः ।
+ततो भक्तिश्रद्धाभरगुरुगृणद्भ्यां गिरिश यत्
+स्वयं तस्थे ताभ्यां तव किमनुवृत्तिर्न फलति ॥ 10 ॥
+अयत्नादासाद्य त्रिभुवनमवैरव्यतिकरम्
+दशास्यो यद्बाहूनभृत रणकण्डूपरवशान् ।
+शिरःपद्मश्रेणीरचितचरणाम्भोरुहबलेः
+स्थिरायास्त्वद्भक्तेस्त्रिपुरहर विस्फूर्जितमिदम् ॥ 11 ॥
+अमुष्य त्वत्सेवासमधिगतसारं भुजवनम्
+बलात्कैलासेऽपि त्वदधिवसतौ विक्रमयतः ।
+अलभ्या पातालेऽप्यलसचलिताङ्गुष्ठशिरसि
+प्रतिष्ठा त्वय्यासीद्ध्रुवमुपचितो मुह्यति खलः ॥ 12 ॥
+यदृद्धिं सुत्राम्णो वरद परमोच्चैरपि सतीम्
+अधश्चक्रे बाणः परिजनविधेयत्रिभुवनः ।
+न तच्चित्रं तस्मिन्वरिवसितरि त्वच्चरणयोः
+न कस्याप्युन्नत्यै भवति शिरसस्त्वय्यवनतिः ॥ 13 ॥
+अकाण्डब्रह्माण्डक्षयचकितदेवासुरकृपा
+विधेयस्यासीद्यस्त्रिनयन विषं संहृतवतः ।
+स कल्माषः कण्ठे तव न कुरुते न श्रियमहो
+विकारोऽपि श्लाघ्यो भुवनभयभङ्गव्यसनिनः ॥ 14 ॥
+असिद्धार्था नैव क्वचिदपि सदेवासुरनरे
+निवर्तन्ते नित्यं जगति जयिनो यस्य विशिखाः ।
+स पश्यन्नीश त्वामितरसुरसाधारणमभूत्
+स्मरः स्मर्तव्यात्मा न हि वशिषु पथ्यः परिभवः ॥ 15 ॥
+मही पादाघाताद्व्रजति सहसा संशयपदम्
+पदं विष्णोर्भ्राम्यद्भुजपरिघरुग्णग्रहगणम् ।
+मुहुर्द्यौर्दौस्थ्यं यात्यनिभृतजटाताडिततटा
+जगद्रक्षायै त्वं नटसि ननु वामैव विभुता ॥ 16 ॥
+वियद्व्यापी तारागणगुणितफेनोद्गमरुचिः
+प्रवाहो वारां यः पृषतलघुदृष्टः शिरसि ते ।
+जगद्द्वीपाकारं जलधिवलयं तेन कृतमिति
+अनेनैवोन्नेयं धृतमहिम दिव्यं तव वपुः ॥ 17 ॥
+रथः क्षोणी यन्ता शतधृतिरगेन्द्रो धनुरथो
+रथाङ्गे चन्द्रार्कौ रथचरणपाणिः शर इति ।
+दिधक्षोस्ते कोऽयं त्रिपुरतृणमाडम्बरविधिः
+विधेयैः क्रीडन्त्यो न खलु परतन्त्राः प्रभुधियः ॥ 18 ॥
+हरिस्ते साहस्रं कमलबलिमाधाय पदयोः
+यदेकोने तस्मिन्निजमुदहरन्नेत्रकमलम् ।
+गतो भक्त्युद्रेकः परिणतिमसौ चक्रवपुषा
+त्रयाणां रक्षायै त्रिपुरहर जागर्ति जगताम् ॥ 19 ॥
+क्रतौ सुप्ते जाग्रत्त्वमसि फलयोगे क्रतुमताम्
+क्व कर्म प्रध्वस्तं फलति पुरुषाराधनमृते ।
+अतस्त्वां सम्प्रेक्ष्य क्रतुषु फलदानप्रतिभुवम्
+श्रुतौ श्रद्धां बद्ध्वा दृढपरिकरः कर्मसु जनः ॥ 20 ॥
+क्रियादक्षो दक्षः क्रतुपतिरधीशस्तनुभृताम्
+ऋषीणामार्त्विज्यं शरणद सदस्याः सुरगणाः ।
+क्रतुभ्रंशस्त्वत्तः क्रतुफलविधानव्यसनिनः
+ध्रुवं कर्तुः श्रद्धाविधुरमभिचाराय हि मखाः ॥ 21 ॥
+प्रजानाथं नाथ प्रसभमभिकं स्वां दुहितरम्
+गतं रोहिद्भूतां रिरमयिषुमृष्यस्य वपुषा ।
+धनुष्पाणेर्यातं दिवमपि सपत्राकृतममुम्
+त्रसन्तं तेऽद्यापि त्यजति न मृगव्याधरभसः ॥ 22 ॥
+स्वलावण्याशंसाधृतधनुषमह्नाय तृणवत्
+पुरः प्लुष्टं दृष्ट्वा पुरमथन पुष्पायुधमपि ।
+यदि स्त्रैणं देवी यमनिरत देहार्धघटनात्
+अवैति त्वामद्धा बत वरद मुग्धा युवतयः ॥ 23 ॥
+श्मशानेष्वाक्रीडा स्मरहर पिशाचाः सहचराः
+चिताभस्मालेपः स्रगपि नृकरोटीपरिकरः ।
+अमङ्गल्यं शीलं तव भवतु नामैवमखिलम्
+तथापि स्मर्तॄणां वरद परमं मङ्गलमसि ॥ 24 ॥
+मनः प्रत्यक्चित्ते सविधमवधायात्तमरुतः
+प्रहृष्यद्रोमाणः प्रमदसलिलोत्सङ्गितदृशः ।
+यदालोक्याह्लादं ह्रद इव निमज्यामृतमये
+दधत्यन्तस्तत्त्वं किमपि यमिनस्तत्किल भवान् ॥ 25 ॥
+त्वमर्कस्त्वं सोमस्त्वमसि पवनस्त्वं हुतवहः
+त्वमापस्त्वं व्योम त्वमु धरणिरात्मा त्वमिति च ।
+परिच्छिन्नामेवं त्वयि परिणता बिभ्रतु गिरम्
+न विद्मस्तत्तत्त्वं वयमिह तु यत्त्वं न भवसि ॥ 26 ॥
+त्रयीं तिस्रो वृत्तीस्त्रिभुवनमथो त्रीनपि सुरान्
+अकाराद्यैर्वर्णैस्त्रिभिरभिदधत्तीर्णविकृति ।
+तुरीयं ते धाम ध्वनिभिरवरुन्धानमणुभिः
+समस्तं व्यस्तं त्वां शरणद गृणात्योमिति पदम् ॥ 27 ॥
+भवः शर्वो रुद्रः पशुपतिरथोग्रः सहमहान्
+तथा भीमेशानाविति यदभिधानाष्टकमिदम् ।
+अमुष्मिन्प्रत्येकं प्रविचरति देव श्रुतिरपि
+प्रियायास्मै धाम्ने प्रणिहितनमस्योऽस्मि भवते ॥ 28 ॥
+नमो नेदिष्ठाय प्रियदव दविष्ठाय च नमो
+नमः क्षोदिष्ठाय स्मरहर महिष्ठाय च नमः ।
+नमो वर्षिष्ठाय त्रिनयन यविष्ठाय च नमो
+नमः सर्वस्मै ते तदिदमिति शर्वाय च नमः ॥ 29 ॥
+बहलरजसे विश्वोत्पत्तौ भवाय नमो नमः
+प्रबलतमसे तत्संहारे हराय नमो नमः ।
+जनसुखकृते सत्त्वोद्रिक्तौ मृडाय नमो नमः
+प्रमहसि पदे निस्त्रैगुण्ये शिवाय नमो नमः ॥ 30 ॥
+कृशपरिणति चेतः क्लेशवश्यं क्व चेदम्
+क्व च तव गुणसीमोल्लङ्घिनी शश्वदृद्धिः ।
+इति चकितममन्दीकृत्य मां भक्तिराधात्
+वरद चरणयोस्ते वाक्यपुष्पोपहारम् ॥ 31 ॥
+असितगिरिसमं स्यात्कज्जलं सिन्धुपात्रे
 सुरतरुवरशाखा लेखनी पत्रमुर्वी ।
-लिखति यदि गृहीत्वा शारदा सर्वकालं
-तदपि तव गुणानामीश पारं न याति ॥ 5 ॥
-
-असुरसुरमुनीन्द्रैरर्चितस्येन्दुमौलेर्-
+लिखति यदि गृहीत्वा शारदा सर्वकालम्
+तदपि तव गुणानामीश पारं न याति ॥ 32 ॥
+असुरसुरमुनीन्द्रैरर्चितस्येन्दुमौलेः
 ग्रथितगुणमहिम्नो निर्गुणस्येश्वरस्य ।
-सकलगणवरिष्ठः पुष्पदन्ताभिधानो
-रुचिरमलघुवृत्तैः स्तोत्रमेतच्चकार ॥ 6 ॥`,
+सकलगणवरिष्ठः पुष्पदन्ताभिधानः
+रुचिरमलघुवृत्तैः स्तोत्रमेतच्चकार ॥ 33 ॥
+अहरहरनवद्यं धूर्जटेः स्तोत्रमेतत्
+पठति परमभक्त्या शुद्धचित्तः पुमान्यः ।
+स भवति शिवलोके रुद्रतुल्यस्तथाऽत्र
+प्रचुरतरधनायुः पुत्रवान्कीर्तिमांश्च ॥ 34 ॥
+महेशान्नापरो देवो महिम्नो नापरा स्तुतिः ।
+अघोरान्नापरो मन्त्रो नास्ति तत्त्वं गुरोः परम् ॥ 35 ॥
+दीक्षा दानं तपस्तीर्थं ज्ञानं यागादिकाः क्रियाः ।
+महिम्नस्तवपाठस्य कलां नार्हन्ति षोडशीम् ॥ 36 ॥
+कुसुमदशननामा सर्वगन्धर्वराजः
+शशिधरवरमौलेर्देवदेवस्य दासः ।
+स खलु निजमहिम्नो भ्रष्ट एवास्य रोषात्
+स्तवनमिदमकार्षीद्दिव्यदिव्यं महिम्नः ॥ 37 ॥
+सुरगुरुमभिपूज्य स्वर्गमोक्षैकहेतुम्
+पठति यदि मनुष्यः प्राञ्जलिर्नान्यचेताः ।
+व्रजति शिवसमीपं किन्नरैः स्तूयमानः
+स्तवनमिदममोघं पुष्पदन्तप्रणीतम् ॥ 38 ॥
+आसमाप्तमिदं स्तोत्रं पुण्यं गन्धर्वभाषितम् ।
+अनौपम्यं मनोहारि सर्वमीश्वरवर्णनम् ॥ 39 ॥
+इत्येषा वाङ्मयी पूजा श्रीमच्छङ्करपादयोः ।
+अर्पिता तेन देवेशः प्रीयतां मे सदाशिवः ॥ 40 ॥
+तव तत्त्वं न जानामि कीदृशोऽसि महेश्वर ।
+यादृशोऽसि महादेव तादृशाय नमो नमः ॥ 41 ॥
+एककालं द्विकालं वा त्रिकालं यः पठेन्नरः ।
+सर्वपापविनिर्मुक्तः शिवलोके महीयते ॥ 42 ॥
+श्रीपुष्पदन्तमुखपङ्कजनिर्गतेन
+स्तोत्रेण किल्बिषहरेण हरप्रियेण ।
+कण्ठस्थितेन पठितेन समाहितेन
+सुप्रीणितो भवति भूतपतिर्महेशः ॥ 43 ॥`,
     transliteration: `mahimnaḥ pāraṃ te paramaviduṣo yadyasadṛśī
 stutirbrahmādīnāmapi tadavasannāstvayi giraḥ |
-athā'vācyaḥ sarvaḥ svamatipariṇāmāvadhi gṛṇan
+athāvācyaḥ sarvaḥ svamatipariṇāmāvadhi gṛṇan
 mamāpyeṣa stotre hara nirapavādaḥ parikaraḥ || 1 ||
-
-atītaṃ panthānaṃ tava ca mahimā vāṅmanasayoḥ
+atītaḥ panthānaṃ tava ca mahimā vāṅmanasayoḥ
 atadvyāvṛttyā yaṃ cakitamabhidhatte śrutirapi |
 sa kasya stotavyaḥ katividhaguṇaḥ kasya viṣayaḥ
-pade tvarvīcīne patati na manaḥ kasya na vacaḥ || 2 ||
-
+pade tvarvācīne patati na manaḥ kasya na vacaḥ || 2 ||
+madhusphītā vācaḥ paramamamṛtaṃ nirmitavataḥ
+tava brahman kiṃ vāgapi suragurorvismayapadam |
+mama tvetāṃ vāṇīṃ guṇakathanapuṇyena bhavataḥ
+punāmītyarthe'smin puramathana buddhirvyavasitā || 3 ||
+tavaiśvaryaṃ yattajjagadudayarakṣāpralayakṛt
+trayīvastu vyastaṃ tisṛṣu guṇabhinnāsu tanuṣu |
+abhavyānāmasmin varada ramaṇīyāmaramaṇīm
+vihantuṃ vyākrośīṃ vidadhata ihaike jaḍadhiyaḥ || 4 ||
+kimīhaḥ kiṃkāyaḥ sa khalu kimupāyastribhuvanam
+kimādhāro dhātā sṛjati kimupādāna iti ca |
+atarkyaiśvarye tvayyanavasaraduḥstho hatadhiyaḥ
+kutarko'yaṃ kāṃścinmukharayati mohāya jagataḥ || 5 ||
+ajanmāno lokāḥ kimavayavavanto'pi jagatām
+adhiṣṭhātāraṃ kiṃ bhavavidhiranādṛtya bhavati |
+anīśo vā kuryādbhuvanajanane kaḥ parikaraḥ
+yato mandāstvāṃ pratyamaravara saṃśerata ime || 6 ||
 trayī sāṅkhyaṃ yogaḥ paśupatimataṃ vaiṣṇavamiti
 prabhinne prasthāne paramidamadaḥ pathyamiti ca |
-rucīnāṃ vaicitryādṛjukuṭilanānāpathajuṣāṃ
-nṛṇāmeko gamyastvamasi payasāmarnava iva || 3 ||
-
+rucīnāṃ vaicitryādṛjukuṭilanānāpathajuṣām
+nṛṇāmeko gamyastvamasi payasāmarṇava iva || 7 ||
 mahokṣaḥ khaṭvāṅgaṃ paraśurajinaṃ bhasma phaṇinaḥ
 kapālaṃ cetīyattava varada tantropakaraṇam |
-surāstāṃ tāmṛddhiṃ dadhati tu bhavadbhrūpraṇihitāṃ
-na hi svātmārāmaṃ viṣayamṛgatṛṣṇā bhramayati || 4 ||
-
-asitagirisamaṃ syāt kajjalaṃ sindhupātre
+surāstāṃ tāmṛddhiṃ dadhati tu bhavadbhrūpraṇihitām
+na hi svātmārāmaṃ viṣayamṛgatṛṣṇā bhramayati || 8 ||
+dhruvaṃ kaścitsarvaṃ sakalamaparastvadhruvamidam
+paro dhrauvyādhrauvye jagati gadati vyastaviṣaye |
+samaste'pyetasminpuramathana tairvismita iva
+stuvañjihremi tvāṃ na khalu nanu dhṛṣṭā mukharatā || 9 ||
+tavaiśvaryaṃ yatnādyadupari viriñcirhariradhaḥ
+paricchettuṃ yātāvanalamanalaskandhavapuṣaḥ |
+tato bhaktiśraddhābharagurugṛṇadbhyāṃ giriśa yat
+svayaṃ tasthe tābhyāṃ tava kimanuvṛttirna phalati || 10 ||
+ayatnādāsādya tribhuvanamavairavyatikaram
+daśāsyo yadbāhūnabhṛta raṇakaṇḍūparavaśān |
+śiraḥpadmaśreṇīracitacaraṇāmbhoruhabaleḥ
+sthirāyāstvadbhaktestripurahara visphūrjitamidam || 11 ||
+amuṣya tvatsevāsamadhigatasāraṃ bhujavanam
+balātkailāse'pi tvadadhivasatau vikramayataḥ |
+alabhyā pātāle'pyalasacalitāṅguṣṭhaśirasi
+pratiṣṭhā tvayyāsīddhruvamupacito muhyati khalaḥ || 12 ||
+yadṛddhiṃ sutrāmṇo varada paramoccairapi satīm
+adhaścakre bāṇaḥ parijanavidheyatribhuvanaḥ |
+na taccitraṃ tasminvarivasitari tvaccaraṇayoḥ
+na kasyāpyunnatyai bhavati śirasastvayyavanatiḥ || 13 ||
+akāṇḍabrahmāṇḍakṣayacakitadevāsurakṛpā
+vidheyasyāsīdyastrinayana viṣaṃ saṃhṛtavataḥ |
+sa kalmāṣaḥ kaṇṭhe tava na kurute na śriyamaho
+vikāro'pi ślāghyo bhuvanabhayabhaṅgavyasaninaḥ || 14 ||
+asiddhārthā naiva kvacidapi sadevāsuranare
+nivartante nityaṃ jagati jayino yasya viśikhāḥ |
+sa paśyannīśa tvāmitarasurasādhāraṇamabhūt
+smaraḥ smartavyātmā na hi vaśiṣu pathyaḥ paribhavaḥ || 15 ||
+mahī pādāghātādvrajati sahasā saṃśayapadam
+padaṃ viṣṇorbhrāmyadbhujaparigharugṇagrahagaṇam |
+muhurdyaurdausthyaṃ yātyanibhṛtajaṭātāḍitataṭā
+jagadrakṣāyai tvaṃ naṭasi nanu vāmaiva vibhutā || 16 ||
+viyadvyāpī tārāgaṇaguṇitaphenodgamaruciḥ
+pravāho vārāṃ yaḥ pṛṣatalaghudṛṣṭaḥ śirasi te |
+jagaddvīpākāraṃ jaladhivalayaṃ tena kṛtamiti
+anenaivonneyaṃ dhṛtamahima divyaṃ tava vapuḥ || 17 ||
+rathaḥ kṣoṇī yantā śatadhṛtiragendro dhanuratho
+rathāṅge candrārkau rathacaraṇapāṇiḥ śara iti |
+didhakṣoste ko'yaṃ tripuratṛṇamāḍambaravidhiḥ
+vidheyaiḥ krīḍantyo na khalu paratantrāḥ prabhudhiyaḥ || 18 ||
+hariste sāhasraṃ kamalabalimādhāya padayoḥ
+yadekone tasminnijamudaharannetrakamalam |
+gato bhaktyudrekaḥ pariṇatimasau cakravapuṣā
+trayāṇāṃ rakṣāyai tripurahara jāgarti jagatām || 19 ||
+kratau supte jāgrattvamasi phalayoge kratumatām
+kva karma pradhvastaṃ phalati puruṣārādhanamṛte |
+atastvāṃ samprekṣya kratuṣu phaladānapratibhuvam
+śrutau śraddhāṃ baddhvā dṛḍhaparikaraḥ karmasu janaḥ || 20 ||
+kriyādakṣo dakṣaḥ kratupatiradhīśastanubhṛtām
+ṛṣīṇāmārtvijyaṃ śaraṇada sadasyāḥ suragaṇāḥ |
+kratubhraṃśastvattaḥ kratuphalavidhānavyasaninaḥ
+dhruvaṃ kartuḥ śraddhāvidhuramabhicārāya hi makhāḥ || 21 ||
+prajānāthaṃ nātha prasabhamabhikaṃ svāṃ duhitaram
+gataṃ rohidbhūtāṃ riramayiṣumṛṣyasya vapuṣā |
+dhanuṣpāṇeryātaṃ divamapi sapatrākṛtamamum
+trasantaṃ te'dyāpi tyajati na mṛgavyādharabhasaḥ || 22 ||
+svalāvaṇyāśaṃsādhṛtadhanuṣamahnāya tṛṇavat
+puraḥ pluṣṭaṃ dṛṣṭvā puramathana puṣpāyudhamapi |
+yadi straiṇaṃ devī yamanirata dehārdhaghaṭanāt
+avaiti tvāmaddhā bata varada mugdhā yuvatayaḥ || 23 ||
+śmaśāneṣvākrīḍā smarahara piśācāḥ sahacarāḥ
+citābhasmālepaḥ sragapi nṛkaroṭīparikaraḥ |
+amaṅgalyaṃ śīlaṃ tava bhavatu nāmaivamakhilam
+tathāpi smartṝṇāṃ varada paramaṃ maṅgalamasi || 24 ||
+manaḥ pratyakcitte savidhamavadhāyāttamarutaḥ
+prahṛṣyadromāṇaḥ pramadasalilotsaṅgitadṛśaḥ |
+yadālokyāhlādaṃ hrada iva nimajyāmṛtamaye
+dadhatyantastattvaṃ kimapi yaminastatkila bhavān || 25 ||
+tvamarkastvaṃ somastvamasi pavanastvaṃ hutavahaḥ
+tvamāpastvaṃ vyoma tvamu dharaṇirātmā tvamiti ca |
+paricchinnāmevaṃ tvayi pariṇatā bibhratu giram
+na vidmastattattvaṃ vayamiha tu yattvaṃ na bhavasi || 26 ||
+trayīṃ tisro vṛttīstribhuvanamatho trīnapi surān
+akārādyairvarṇaistribhirabhidadhattīrṇavikṛti |
+turīyaṃ te dhāma dhvanibhiravarundhānamaṇubhiḥ
+samastaṃ vyastaṃ tvāṃ śaraṇada gṛṇātyomiti padam || 27 ||
+bhavaḥ śarvo rudraḥ paśupatirathograḥ sahamahān
+tathā bhīmeśānāviti yadabhidhānāṣṭakamidam |
+amuṣminpratyekaṃ pravicarati deva śrutirapi
+priyāyāsmai dhāmne praṇihitanamasyo'smi bhavate || 28 ||
+namo nediṣṭhāya priyadava daviṣṭhāya ca namo
+namaḥ kṣodiṣṭhāya smarahara mahiṣṭhāya ca namaḥ |
+namo varṣiṣṭhāya trinayana yaviṣṭhāya ca namo
+namaḥ sarvasmai te tadidamiti śarvāya ca namaḥ || 29 ||
+bahalarajase viśvotpattau bhavāya namo namaḥ
+prabalatamase tatsaṃhāre harāya namo namaḥ |
+janasukhakṛte sattvodriktau mṛḍāya namo namaḥ
+pramahasi pade nistraiguṇye śivāya namo namaḥ || 30 ||
+kṛśapariṇati cetaḥ kleśavaśyaṃ kva cedam
+kva ca tava guṇasīmollaṅghinī śaśvadṛddhiḥ |
+iti cakitamamandīkṛtya māṃ bhaktirādhāt
+varada caraṇayoste vākyapuṣpopahāram || 31 ||
+asitagirisamaṃ syātkajjalaṃ sindhupātre
 surataruvaraśākhā lekhanī patramurvī |
-likhati yadi gṛhītvā śāradā sarvakālaṃ
-tadapi tava guṇānāmīśa pāraṃ na yāti || 5 ||
-
-asurasuramunīndrairarcitasyendumEuler-
+likhati yadi gṛhītvā śāradā sarvakālam
+tadapi tava guṇānāmīśa pāraṃ na yāti || 32 ||
+asurasuramunīndrairarcitasyendumauleḥ
 grathitaguṇamahimno nirguṇasyeśvarasya |
-sakalagaṇavariṣṭhaḥ puṣpadantābhidhāno
-ruciramalaghuvṛttaiḥ stotrametaccakāra || 6 ||`,
+sakalagaṇavariṣṭhaḥ puṣpadantābhidhānaḥ
+ruciramalaghuvṛttaiḥ stotrametaccakāra || 33 ||
+aharaharanavadyaṃ dhūrjaṭeḥ stotrametat
+paṭhati paramabhaktyā śuddhacittaḥ pumānyaḥ |
+sa bhavati śivaloke rudratulyastathā'tra
+pracurataradhanāyuḥ putravānkīrtimāṃśca || 34 ||
+maheśānnāparo devo mahimno nāparā stutiḥ |
+aghorānnāparo mantro nāsti tattvaṃ guroḥ param || 35 ||
+dīkṣā dānaṃ tapastīrthaṃ jñānaṃ yāgādikāḥ kriyāḥ |
+mahimnastavapāṭhasya kalāṃ nārhanti ṣoḍaśīm || 36 ||
+kusumadaśananāmā sarvagandharvarājaḥ
+śaśidharavaramaulerdevadevasya dāsaḥ |
+sa khalu nijamahimno bhraṣṭa evāsya roṣāt
+stavanamidamakārṣīddivyadivyaṃ mahimnaḥ || 37 ||
+suragurumabhipūjya svargamokṣaikahetum
+paṭhati yadi manuṣyaḥ prāñjalirnānyacetāḥ |
+vrajati śivasamīpaṃ kinnaraiḥ stūyamānaḥ
+stavanamidamamoghaṃ puṣpadantapraṇītam || 38 ||
+āsamāptamidaṃ stotraṃ puṇyaṃ gandharvabhāṣitam |
+anaupamyaṃ manohāri sarvamīśvaravarṇanam || 39 ||
+ityeṣā vāṅmayī pūjā śrīmacchaṅkarapādayoḥ |
+arpitā tena deveśaḥ prīyatāṃ me sadāśivaḥ || 40 ||
+tava tattvaṃ na jānāmi kīdṛśo'si maheśvara |
+yādṛśo'si mahādeva tādṛśāya namo namaḥ || 41 ||
+ekakālaṃ dvikālaṃ vā trikālaṃ yaḥ paṭhennaraḥ |
+sarvapāpavinirmuktaḥ śivaloke mahīyate || 42 ||
+śrīpuṣpadantamukhapaṅkajanirgatena
+stotreṇa kilbiṣahareṇa harapriyeṇa |
+kaṇṭhasthitena paṭhitena samāhitena
+suprīṇito bhavati bhūtapatirmaheśaḥ || 43 ||`,
     category: 'stotra',
     categoryLabel: 'Shaiva Devotional Hymn',
     categoryLabelHi: 'शिवमहिम्नः स्तोत्र पाठ',
@@ -2901,7 +4137,7 @@ ruciramalaghuvṛttaiḥ stotrametaccakāra || 6 ||`,
     devata: 'भगवान् सदाशिव (Lord Shiva)',
     chhandas: 'शिखरिणी (Shikharini)',
     source: 'Shaiva Smriti Tradition',
-    sourceCoordinates: 'Shiva Mahimna Stotram, Verses 1–6 (Pushpadanta Virachitam)',
+    sourceCoordinates: 'Pushpadanta, Verses 1–43 with phala-shruti (complete)',
     sourceHref: '/panchang/varas/somavara/',
     wordMeanings: [
       {
@@ -2953,8 +4189,92 @@ ruciramalaghuvṛttaiḥ stotrametaccakāra || 6 ||`,
         english: 'Even then, O Supreme Lord, the infinite shore of Your divine attributes could never be exhausted',
       },
     ],
-    hindiMeaning: 'गन्धर्वराज पुष्पदन्त द्वारा विरचित शिवमहिम्नः स्तोत्र भगवान् शिव की स्तुति का मुकुटमणि है: 1. हे हर! यदि आपकी असीम महिमा को पूर्णतः न जानकर स्तुति करना अनुचित है, तो ब्रह्मा आदि देवताओं की वाणी भी आपके वर्णन में असमर्थ है। जब सभी अपनी-अपनी बुद्धि की सीमा के अनुसार ही आपकी स्तुति करते हैं, तो मेरा यह स्तोत्र-प्रयास भी सर्वथा निर्दोष है। 2. आपकी महिमा मन और वाणी की पहुँच से परे है; वेद भी जिसका वर्णन करने में चकित होकर केवल ‘नेति-नेति’ कहते हैं, उसकी स्तुति कौन कर सकता है? किन्तु आपके सगुण रूप पर किसका मन और वाणी आकर्षित नहीं होते! 3. वेदत्रयी, सांख्य, योग, पाशुपत और वैष्णव—रुचियों के भेद से लोग सीधे या टेढ़े अलग-अलग मार्गों पर चलते हैं; किन्तु जैसे सीधी और टेढ़ी बहने वाली सभी नदियाँ अंत में समुद्र में ही मिलती हैं, वैसे ही सभी मनुष्यों के एकमात्र प्राप्य आप ही हैं। 4. बैल, खट्वांग, कुल्हाड़ी, मृगचर्म, भस्म, सर्प और नर-कपाल—हे वरदाता! आपके पास बाह्य रूप में केवल इतनी ही सामग्री है; फिर भी आपके भ्रूभंग मात्र से देवता समस्त ऐश्वर्य पाते हैं। वास्तव में जो अपने आत्म-स्वरूप में रमण करते हैं, उन्हें सांसारिक विषयों की मृगतृष्णा कभी मोहित नहीं कर सकती। 5. यदि काले पर्वत के बराबर काजल को समुद्र रूपी दवात में घोल लिया जाए, कल्पवृक्ष की शाखा की कलम हो, सम्पूर्ण पृथ्वी कागज हो और स्वयं सरस्वती देवी अनन्तकाल तक लिखें, तब भी हे ईश्वर! आपके गुणों का पार नहीं पाया जा सकता। 6. असुर, देवता और मुनिजनों द्वारा पूजित चन्द्रमौलि भगवान् शिव की इस स्तुति की रचना गन्धर्वराज पुष्पदन्त ने की है।',
-    englishMeaning: 'Composed by Gandharvaraja Pushpadanta, the Shiva Mahimna Stotram is among the greatest devotional hymns of the Shaiva tradition: 1. O Hara! If praising You without fully knowing Your infinite greatness is improper, then even the words of Brahma and all celestial sages are inadequate. But if everyone praises You according to the limit of their own understanding, then my humble undertaking in this hymn is blameless. 2. Your glory transcends mind and speech; even the sacred Vedas fall awestruck, speaking only through negation (Neti Neti). Who can comprehend all Your virtues? Yet when You manifest, whose heart and voice are not drawn toward You? 3. The three Vedas, Sankhya, Yoga, the Shaiva system, and Vaishnavism—owing to diverse inclinations, people choose varied pathways, straight or winding; yet You alone are the final goal of all humanity, just as the ocean is the destination of all rivers. 4. An old bull, a staff, an axe, a tiger-skin, holy ash, serpents, and a skull—this is Your humble external paraphernalia, O Bestower of boons! Yet by the mere knitting of Your brows, the gods attain immense prosperity. Indeed, the mirage of sensory pleasure can never tempt one who delights solely in the inner Self. 5. If a mass of black ink as vast as the Himalayas were poured into the cosmic ocean as an inkpot, with the branch of the Parijata tree as pen and the vast earth as paper, and if Mother Saraswati Herself were to write continuously throughout eternity, even then, O Lord, She could never reach the end of Your boundless attributes. 6. Thus did Pushpadanta, chief of the Gandharvas, compose this hymn in melodious metres to Lord Shiva, who is worshipped by gods and sages alike.',
+    hindiMeaning: `1. हे हर, यदि आपकी महिमा की सीमा न जानने वाले की स्तुति अनुचित है, तो ब्रह्मा आदि की वाणी भी आपके विषय में थक जाती है। इसलिए अपनी बुद्धि की सीमा तक स्तुति करने वाला कोई दोषी नहीं; तब स्तुति का मेरा यह प्रयास भी निर्दोष है।
+2. आपकी महिमा वाणी और मन की पहुँच से परे है; वेद भी चकित होकर 'यह नहीं, यह नहीं' कहकर ही उसका वर्णन करते हैं। तब वह किसकी स्तुति का विषय हो, उसके कितने गुण हैं, वह किसका विषय है? फिर भी आपके साकार रूप पर किसका मन और वाणी नहीं जाते?
+3. हे ब्रह्मस्वरूप, आपने ही मधु से भरी परम अमृत वेदवाणी रची है; तब देवगुरु बृहस्पति की वाणी भी क्या आपको चकित कर सकती है? हे त्रिपुरारि, मैं तो आपके गुणों के वर्णन के पुण्य से अपनी वाणी को पवित्र करने के लिए ही यह स्तुति कर रहा हूँ।
+4. हे वरदाता, आपका जो ऐश्वर्य जगत की उत्पत्ति, रक्षा और प्रलय करता है, जो तीनों वेदों में वर्णित है और तीन गुणों से भिन्न तीन देहों (ब्रह्मा, विष्णु, महेश) में बँटा है, उसका खण्डन करने के लिए कुछ जड़बुद्धि लोग ऐसा विवाद रचते हैं जो अभागों को अच्छा लगता है पर वास्तव में अशोभन है।
+5. 'वह सृष्टिकर्ता किस इच्छा से, किस शरीर से, किस उपाय से, किस आधार पर और किस सामग्री से तीनों लोकों को रचता है?' आपके अचिन्त्य ऐश्वर्य पर ऐसा कुतर्क टिक ही नहीं सकता, फिर भी यह कुछ भ्रष्टबुद्धि लोगों को संसार को भ्रमित करने के लिए वाचाल बना देता है।
+6. हे देवश्रेष्ठ, क्या अंगों वाले ये लोक बिना जन्म के हैं? क्या जगत की रचना किसी अधिष्ठाता के बिना हो सकती है? यदि ईश्वर नहीं, तो संसार की रचना कौन करे और उसका साधन क्या हो? ये मन्दबुद्धि लोग इसीलिए आपके विषय में संशय करते हैं।
+7. वेद, सांख्य, योग, पाशुपत मत और वैष्णव मत, ये अलग-अलग मार्ग हैं, और लोग कहते हैं 'यह श्रेष्ठ है, वह हितकर है'। रुचियों की भिन्नता से सीधे या टेढ़े अनेक मार्गों पर चलने वाले सब मनुष्यों के एकमात्र गन्तव्य आप ही हैं, जैसे सब जलधाराओं का गन्तव्य समुद्र है।
+8. हे वरदाता, एक बूढ़ा बैल, खट्वांग, फरसा, मृगचर्म, भस्म, साँप और खप्पर, बस इतनी ही आपकी गृहस्थी की सामग्री है; फिर भी देवता वह सारी समृद्धि भोगते हैं जो आपकी भौंह के संकेत से उन्हें मिली है। अपनी आत्मा में रमने वाले को विषयों की मृगतृष्णा भ्रमित नहीं करती।
+9. कोई कहता है यह सारा जगत नित्य है, कोई कहता है अनित्य है, और कोई कहता है इसके कुछ भाग नित्य हैं और कुछ अनित्य। हे त्रिपुरारि, इन सब मतों से मानो चकित होकर भी मैं आपकी स्तुति करने में लज्जित नहीं होता; यह वाचालता ही मेरी धृष्टता है।
+10. जब आपने अग्नि-स्तम्भ का रूप लिया, तब ब्रह्मा ऊपर और विष्णु नीचे आपकी सीमा नापने गए, पर नाप न सके। फिर जब वे भक्ति और श्रद्धा से भरकर आपकी स्तुति करने लगे, हे गिरीश, आप स्वयं उनके सामने प्रकट हो गए। क्या आपकी सेवा कभी निष्फल होती है?
+11. हे त्रिपुरहर, रावण ने बिना प्रयास तीनों लोकों को शत्रुहीन बना लिया और उसकी भुजाएँ युद्ध की खुजली से बेचैन रहती थीं; यह उसकी उस दृढ़ भक्ति का ही फल था जिसमें उसने अपने सिर रूपी कमलों की माला आपके चरण-कमलों पर चढ़ाई थी।
+12. आपकी सेवा से जिसकी भुजाओं के वन ने बल पाया था, उसी रावण ने जब आपके निवास कैलास पर ही बल दिखाया, तब आपके पैर के अँगूठे के हल्के से हिलाने पर उसे पाताल में भी ठिकाना न मिला। सचमुच, दुष्ट समृद्ध होकर मोह में पड़ जाता है।
+13. हे वरदाता, बाणासुर ने, जिसके सेवकों के अधीन तीनों लोक थे, इन्द्र की परम ऊँची समृद्धि को भी नीचा कर दिया। आपके चरणों की सेवा करने वाले के लिए यह कोई आश्चर्य नहीं; आपके सामने सिर झुकाना किसकी उन्नति नहीं करता?
+14. हे त्रिनेत्र, असमय ब्रह्माण्ड के नाश से डरे देवताओं और असुरों पर दया करके आपने जो विष पी लिया, उससे आपके कण्ठ पर पड़ा नीला दाग क्या आपकी शोभा नहीं बढ़ाता? संसार का भय मिटाने में लगे रहने वाले का विकार भी प्रशंसनीय होता है।
+15. जिसके बाण देवताओं, असुरों और मनुष्यों से भरे जगत में कहीं भी असफल नहीं लौटते, वह कामदेव आपको भी साधारण देवता समझकर (आप पर बाण चलाने से) केवल स्मृति रह गया। हे ईश, संयमी पुरुषों का अपमान हितकर नहीं होता।
+16. जब आप जगत की रक्षा के लिए नृत्य करते हैं, तब आपके पैरों के आघात से पृथ्वी अचानक संकट में पड़ जाती है, घूमती गदा जैसी भुजाओं से आकाश के ग्रह-नक्षत्र टूटने लगते हैं, और खुली जटाओं की चोट से स्वर्ग बार-बार डगमगाता है। सचमुच, प्रभुता उलटी ही होती है।
+17. आकाश में फैली, तारों से बढ़ी फेन की चमक वाली जो गंगा की धारा आपके सिर पर एक बूँद जितनी छोटी दिखती है, उसी ने जगत को द्वीपों के आकार का और समुद्र से घिरा बना दिया। इसी से आपके दिव्य, महिमामय शरीर का अनुमान लगाया जा सकता है।
+18. त्रिपुर रूपी तिनके को जलाने के लिए आपने पृथ्वी को रथ, ब्रह्मा को सारथी, पर्वतराज मेरु को धनुष, सूर्य-चन्द्र को रथ के पहिए और चक्रधारी विष्णु को बाण बनाया। यह कैसा आडम्बर था? प्रभु की बुद्धि अपने अधीनों के साथ खेलती है, वह किसी पर निर्भर नहीं होती।
+19. हे त्रिपुरहर, विष्णु ने आपके चरणों में हजार कमल चढ़ाते समय एक कम पड़ने पर अपना नेत्र-कमल निकालकर चढ़ा दिया। उनकी वही भक्ति की अधिकता सुदर्शन चक्र के रूप में बदल गई, जो तीनों लोकों की रक्षा के लिए सदा जागती है।
+20. यज्ञ समाप्त हो जाने पर भी आप यज्ञ करने वालों को फल देने के लिए जागते रहते हैं; नष्ट हो चुका कर्म परम पुरुष की आराधना के बिना कहाँ फल दे सकता है? इसलिए आपको यज्ञों के फल का जमानतदार जानकर लोग वेदों में श्रद्धा रखकर दृढ़ता से कर्म करते हैं।
+21. हे शरण देने वाले, कर्म में कुशल प्रजापति दक्ष यज्ञ के स्वामी थे, ऋषि पुरोहित थे और देवगण सभासद थे; फिर भी यज्ञ के फल देने वाले आपसे ही वह यज्ञ नष्ट हुआ। निश्चय ही श्रद्धा से रहित यज्ञ करने वाले के लिए हानिकारक हो जाते हैं।
+22. हे नाथ, प्रजापति ब्रह्मा जब मृगी बनी अपनी पुत्री के पीछे काम से विवश होकर मृग बनकर दौड़े, तब धनुषधारी आपके बाण से बिंधकर वे आकाश में भाग गए; पर व्याध रूप आपका वेग आज भी उस डरे हुए (मृगशिरा नक्षत्र) का पीछा नहीं छोड़ता।
+23. हे त्रिपुरारि, अपने सौन्दर्य के भरोसे धनुष उठाने वाले कामदेव को अपने सामने क्षण भर में तिनके की तरह जलता देखकर भी, हे संयम में रत वरदाता, यदि देवी पार्वती आपके आधे शरीर में स्थान पाने से आपको स्त्री के वश में मानती हैं, तो सचमुच युवतियाँ भोली होती हैं।
+24. हे कामदेव को भस्म करने वाले, श्मशान आपकी क्रीड़ाभूमि है, पिशाच आपके साथी हैं, चिता की राख आपका लेप है और मनुष्यों की खोपड़ियाँ आपकी माला हैं। आपका यह सारा आचरण अमंगल लगे, फिर भी हे वरदाता, स्मरण करने वालों के लिए आप परम मंगल हैं।
+25. प्राणों को वश में करके, मन को विधिपूर्वक भीतर हृदय में स्थिर करके, रोमांचित शरीर और आनन्द के आँसुओं से भरी आँखों वाले योगी जिस तत्त्व को देखकर अमृत के सरोवर में डूबे हुए जैसा आनन्द पाते हैं, वह अनिर्वचनीय तत्त्व आप ही हैं।
+26. आप सूर्य हैं, आप चन्द्रमा हैं, आप वायु हैं, आप अग्नि हैं, आप जल हैं, आप आकाश हैं, आप पृथ्वी और आत्मा हैं; ज्ञानी लोग इस तरह आपके बारे में सीमित वाणी भले कहें, पर हम तो ऐसा कोई तत्त्व नहीं जानते जो आप न हों।
+27. हे शरण देने वाले, 'ॐ' पद अपने अ, उ, म तीन अक्षरों से तीन वेदों, तीन अवस्थाओं, तीन लोकों और तीन देवताओं को कहता है, और अपनी सूक्ष्म ध्वनि से विकारों से परे आपके तुरीय धाम को सूचित करता है; इस प्रकार वह समग्र और अलग-अलग रूप में आपका ही वर्णन करता है।
+28. भव, शर्व, रुद्र, पशुपति, उग्र, महादेव, भीम और ईशान, आपके ये जो आठ नाम हैं, हे देव, वेद भी इनमें से प्रत्येक का विस्तार से वर्णन करते हैं। इन नामों के प्रिय धाम आपको मैं बार-बार नमस्कार करता हूँ।
+29. हे एकान्त वन-प्रिय, सबसे निकट और सबसे दूर आपको नमस्कार; हे कामारि, सबसे सूक्ष्म और सबसे महान आपको नमस्कार; हे त्रिनेत्र, सबसे वृद्ध और सबसे युवा आपको नमस्कार; 'यह भी और वह भी' जो सब कुछ है, उस शर्व को नमस्कार।
+30. विश्व की उत्पत्ति के लिए रजोगुण से भरे भव को नमस्कार; उसके संहार के लिए प्रबल तमोगुण वाले हर को नमस्कार; लोगों के सुख के लिए सत्त्वगुण से भरे मृड को नमस्कार; तीनों गुणों से परे परम प्रकाशमय पद में स्थित शिव को नमस्कार।
+31. कहाँ मेरा यह दुर्बल और क्लेशों के वश वाला मन, और कहाँ गुणों की सीमा लाँघने वाला आपका शाश्वत ऐश्वर्य! इस विचार से मैं डरा हुआ था, पर भक्ति ने मेरा साहस बढ़ाकर, हे वरदाता, आपके चरणों में यह वाणी के फूलों का उपहार चढ़वा दिया।
+32. यदि नीले पर्वत जितनी स्याही हो, समुद्र दवात हो, कल्पवृक्ष की श्रेष्ठ शाखा कलम हो, पृथ्वी कागज़ हो, और स्वयं सरस्वती इन्हें लेकर सदा लिखती रहें, तब भी, हे ईश, आपके गुणों का अन्त नहीं पा सकतीं।
+33. असुरों, देवताओं और श्रेष्ठ मुनियों द्वारा पूजित, सिर पर चन्द्रमा धारण करने वाले, निर्गुण होकर भी गुणों से गुँथी महिमा वाले ईश्वर की यह स्तुति सब गणों में श्रेष्ठ पुष्पदन्त ने सुन्दर और बड़े छन्दों में रची।
+34. जो मनुष्य शुद्ध मन से परम भक्ति के साथ प्रतिदिन जटाधारी शिव के इस निर्दोष स्तोत्र का पाठ करता है, वह शिवलोक में रुद्र के समान होता है, और यहाँ भी बहुत धन, लम्बी आयु, सन्तान और यश पाता है।
+35. महेश से बढ़कर कोई देवता नहीं, महिम्न से बढ़कर कोई स्तुति नहीं, अघोर से बढ़कर कोई मन्त्र नहीं, और गुरु से बढ़कर कोई तत्त्व नहीं।
+36. दीक्षा, दान, तप, तीर्थ, ज्ञान और यज्ञ आदि कर्म, ये सब महिम्न स्तोत्र के पाठ के सोलहवें अंश के बराबर भी नहीं हैं।
+37. कुसुमदशन (पुष्पदन्त) नाम के सब गन्धर्वों के राजा, चन्द्रमा को सिर पर धारण करने वाले देवाधिदेव के दास थे। उनके क्रोध से अपनी महिमा से गिर जाने पर उन्होंने यह अत्यन्त दिव्य महिम्न स्तोत्र रचा।
+38. स्वर्ग और मोक्ष के एकमात्र कारण देवगुरु शिव की पूजा करके यदि कोई मनुष्य हाथ जोड़कर, एकाग्र मन से पुष्पदन्त के रचे इस अमोघ स्तोत्र का पाठ करता है, तो वह किन्नरों से स्तुति पाता हुआ शिव के समीप जाता है।
+39. गन्धर्व (पुष्पदन्त) का कहा हुआ यह पुण्य स्तोत्र आदि से अन्त तक अनुपम, मनोहर और पूरी तरह ईश्वर का वर्णन है।
+40. इस प्रकार यह वाणी की पूजा श्री शंकर के चरणों में अर्पित है; इससे देवेश सदाशिव मुझ पर प्रसन्न हों।
+41. हे महेश्वर, मैं आपका तत्त्व नहीं जानता कि आप कैसे हैं; हे महादेव, आप जैसे भी हैं, वैसे ही आपको बार-बार नमस्कार है।
+42. जो मनुष्य दिन में एक बार, दो बार या तीन बार इसका पाठ करता है, वह सब पापों से मुक्त होकर शिवलोक में सम्मान पाता है।
+43. श्री पुष्पदन्त के मुख-कमल से निकले, पाप हरने वाले, शिव को प्रिय इस स्तोत्र को कण्ठस्थ करके एकाग्र मन से पढ़ने पर भूतों के स्वामी महेश अत्यन्त प्रसन्न होते हैं।`,
+    englishMeaning: `1. O Hara, if praise from one who does not know the far end of your greatness is unfit, then even the words of Brahma and the gods fall short of you. So no one who praises you to the limit of their understanding is to blame, and my attempt at this hymn is blameless too.
+2. Your greatness lies beyond the reach of speech and mind; even the Veda speaks of it in awe only by saying 'not this'. Who could praise it, how many qualities has it, whose object could it be? And yet, on your manifest form, whose mind and words do not alight?
+3. O Brahman, you composed the honey-rich, supreme nectar of the Veda; how could even the speech of the gods' teacher amaze you? Destroyer of the cities, my mind is set on this alone: to purify my own words by the merit of telling your qualities.
+4. Giver of boons, your sovereignty creates, sustains and dissolves the world; the three Vedas speak of it, divided among three forms distinct by the three qualities. To deny it, some dull minds raise a clamour that pleases the unfortunate but is truly unlovely.
+5. 'With what desire, what body, what means, on what support and from what material does the creator make the three worlds?' Such sophistry has no footing before your unthinkable power, yet it makes some deluded people loud, to lead the world astray.
+6. Best of the gods, are these worlds, made of parts, unborn? Can the world come about without a ruler over it? If not the Lord, who could make the world, and with what means? It is for want of seeing this that the dull doubt you.
+7. The Vedas, Sankhya, Yoga, the Pashupata and Vaishnava teachings: the paths differ, and people say 'this one is highest, that one is best'. For all who walk paths straight or winding, as their tastes differ, you alone are the goal, as the ocean is for all waters.
+8. Giver of boons, a great bull, a skull-staff, an axe, a deerskin, ashes, serpents and a skull-bowl: that is all your household gear. Yet the gods enjoy every splendour that a mere glance of your brow bestowed. The mirage of sense-objects does not lead astray one who rests in the Self.
+9. One says the whole world is eternal, another that it is passing, another that it is partly lasting and partly not. Destroyer of the cities, as if bewildered by them all, I am still not ashamed to praise you: my talkativeness is boldness indeed.
+10. When you took the form of a pillar of fire, Brahma went up and Hari went down to measure your greatness, and could not. Then, when they praised you, heavy with devotion and faith, O Girisha, you yourself stood before them. Does serving you ever fail to bear fruit?
+11. Destroyer of Tripura, that ten-headed Ravana won the three worlds without effort, left without a rival, his arms itching for battle, was the blossoming of his steadfast devotion, in which he offered a garland of his own lotus-heads at your lotus feet.
+12. When he turned the forest of arms, which had gained its strength by serving you, against Kailasa itself, your dwelling, a lazy flick of your great toe left him no footing even in the underworld. Surely the wicked, once prosperous, fall into delusion.
+13. Giver of boons, Bana, whose servants held the three worlds at their command, outdid even Indra's lofty glory. No wonder, in one who served your feet: whose rise does bowing the head before you not bring?
+14. Three-eyed one, moved by pity for gods and demons terrified of the untimely end of the universe, you swallowed the poison. Does the dark stain it left on your throat not adorn you? Even a blemish is admirable in one devoted to breaking the world's fear.
+15. Kama, whose ever-victorious arrows never return unsuccessful anywhere among gods, demons and men, looked on you, Lord, as just another god, and became a mere memory. Insulting the self-mastered does no good.
+16. When you dance to protect the world, the earth is suddenly imperilled by the stamp of your feet, the planets of the sky are battered by your whirling, club-like arms, and heaven reels again and again as your loosened locks lash its shores. Truly, power works in contrary ways.
+17. The stream of waters that spans the sky, its foam made brighter by the hosts of stars, looks on your head as small as a drop; yet it shaped the world into islands ringed by oceans. From this alone one may infer the greatness of your divine form.
+18. To burn the straw of Tripura, the earth was your chariot, Brahma your charioteer, the king of mountains your bow, the sun and moon your wheels, and Vishnu who holds the discus your arrow. Why all this display? A sovereign mind plays with its instruments; it depends on no one.
+19. Destroyer of Tripura, Hari was offering a thousand lotuses at your feet, and when one was missing he plucked out his own lotus eye. That overflowing devotion took the form of the discus, which stays awake to guard the three worlds.
+20. When the sacrifice is over and sleeps, you stay awake to join the sacrificers to its fruit; how could a finished act bear fruit without worship of the Supreme Person? So, seeing you as the guarantor of the fruit of sacrifice, people place faith in the Veda and set firmly to their rites.
+21. Giver of refuge, Daksha, skilled in ritual and lord of creatures, was master of the sacrifice, the sages were its priests and the gods its assembly; yet that sacrifice was destroyed by you, who grant the fruit of all rites. Surely sacrifices without faith only harm the one who performs them.
+22. Lord, when Prajapati in lust pursued his own daughter, who had become a doe, taking the form of a stag, he fled even to the sky, pierced by the arrow of you who hold the bow; and still today the hunter's fury does not let that frightened one (the constellation) go.
+23. Destroyer of the cities, even after seeing Kama, who raised his bow trusting his charm, burned before her in an instant like straw, if the Goddess, because she shares half your body, thinks you are ruled by a woman, O ascetic giver of boons, then young women are surely innocent.
+24. Destroyer of Kama, cremation grounds are your playground, ghouls your companions, pyre-ash your ointment and a string of human skulls your garland. Let all your ways be called inauspicious; still, giver of boons, for those who remember you, you are the highest good.
+25. Yogis who have mastered the breath and duly fixed the mind within the heart, their hair standing on end and their eyes brimming with tears of joy, see a certain inner reality and feel bliss as if plunged in a lake of nectar: that reality is you.
+26. You are the sun, you the moon, you the wind, you the fire, you the waters, you the sky, you the earth and the Self: let the wise speak of you in such limited words. We know of nothing at all that you are not.
+27. Giver of refuge, the word 'Om', through its three letters A, U and M, names the three Vedas, the three states, the three worlds and the three gods, and through its subtle sound points to your fourth state beyond all change; so it declares you, whole and in your parts.
+28. Bhava, Sharva, Rudra, Pashupati, Ugra, Mahadeva, Bhima and Ishana: these are your eight names, O God, and the Veda dwells on each of them. To you, the beloved abode of these names, I bow again and again.
+29. Salutations to you, nearest and farthest, lover of solitude; salutations to you, smallest and greatest, destroyer of Kama; salutations to you, eldest and youngest, three-eyed one; salutations to Sharva, who is all, both 'this' and 'that'.
+30. Salutations to Bhava, full of rajas for the creation of the world; salutations to Hara, strong in tamas for its dissolution; salutations to Mrida, abounding in sattva for the happiness of beings; salutations to Shiva, in the radiant state beyond the three qualities.
+31. Where is this mind of mine, feeble and ruled by afflictions, and where your eternal glory that overflows the bounds of every quality? I was afraid at the thought, but devotion gave me courage and made me lay this offering of word-flowers at your feet, giver of boons.
+32. Were there ink like a black mountain in the ocean for an inkpot, the finest branch of the wish-fulfilling tree for a pen and the earth for paper, and were Sharada herself to take them and write for all time, even so, Lord, she would not reach the end of your qualities.
+33. Pushpadanta, foremost of all the ganas, composed this hymn in beautiful, long metres to the moon-crested Lord, worshipped by demons, gods and great sages, beyond all qualities yet whose greatness is woven of qualities.
+34. Whoever, pure in mind, recites this flawless hymn to the matted-haired Shiva day after day with supreme devotion becomes like Rudra in Shiva's world, and here too gains abundant wealth, long life, children and fame.
+35. There is no god beyond Mahesha, no hymn beyond the Mahimna, no mantra beyond Aghora, and no truth higher than the guru.
+36. Initiation, charity, austerity, pilgrimage, knowledge and rites such as sacrifice are not worth a sixteenth part of reciting the Mahimna hymn.
+37. The king of all the gandharvas, named Kusumadashana (Pushpadanta), was a servant of the God of gods who wears the moon on his crest. Having fallen from his glory through the Lord's anger, he composed this most divine hymn of greatness.
+38. If a person worships Shiva, teacher of the gods and sole cause of heaven and liberation, and with folded hands and undivided mind recites this unfailing hymn composed by Pushpadanta, they go to Shiva's presence, praised by the kinnaras.
+39. This holy hymn spoken by the gandharva is, from beginning to end, peerless, enchanting and wholly a description of the Lord.
+40. Thus this worship made of words is offered at the feet of Shri Shankara; by it may Sadashiva, Lord of the gods, be pleased with me.
+41. I do not know your true nature, O Maheshvara, or what you are like; O Mahadeva, as you are, so to you I bow again and again.
+42. Whoever recites it once, twice or three times a day is freed from all sins and honoured in Shiva's world.
+43. With this hymn that came from the lotus mouth of Shri Pushpadanta, which takes away sin and is dear to Hara, learned by heart and recited with a collected mind, Mahesha, lord of beings, is well pleased.`,
     significance: 'The Shiva Mahimna Stotram is renowned for resolving inter-faith and sectarian conflict through Verse 3 ("Ruceenam vaicitryad... payasam arnava iva"), demonstrating that all genuine spiritual doctrines (Vedic, Sankhya, Yoga, Shaiva, Vaishnava) converge upon the same non-dual Truth, just as all rivers inevitably reach the sea. This verse was famously cited by Swami Vivekananda at the 1893 Parliament of Religions in Chicago to express the universal tolerance of Sanatana Dharma.',
     significanceHi: 'शिवमहिम्नः स्तोत्र का श्लोक 3 (रुचीनां वैचित्र्यादृजुकुटिलनानापथजुषां...) सनातन धर्म की विश्व-बन्धुत्व और सर्वपंथ-समादर की भावना का अमर प्रतीक है। स्वामी विवेकानन्द ने 1893 में शिकागो की विश्व धर्म संसद में अपने ऐतिहासिक भाषण में इसी श्लोक को उद्धृत कर संसार को समझाया था कि जैसे सभी नदियाँ अंत में एक ही महासागर में मिलती हैं, वैसे ही सभी उपासना पद्धतियाँ उसी एक परब्रह्म तक पहुँचती हैं।',
     faqs: [
