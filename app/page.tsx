@@ -67,7 +67,7 @@ export default function HomePage() {
         {/* 5. A slow band of Upaniṣadic sayings, each linked to its passage */}
         <WisdomTicker />
 
-        {/* 6. Sourcing, methodology and the library's numbers */}
+        {/* 6. Sourcing and the library's numbers */}
         <HomeTrustStrip />
       </main>
     </>

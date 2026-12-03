@@ -41,8 +41,8 @@
 /pathways/living-with-wisdom /wisdom-pathways/sanatan-on-grief/ 301
 /pathways/living-with-wisdom/ /wisdom-pathways/sanatan-on-grief/ 301
 /pathways/* /wisdom-pathways/ 301
-/journal /practice/journal/ 301
-/journal/ /practice/journal/ 301
+/journal /practice/ 301
+/journal/ /practice/ 301
 /desk /practice/desk/ 301
 /desk/ /practice/desk/ 301
 /dashboard /practice/dashboard/ 301
@@ -147,3 +147,12 @@
 /gita-18-78/ /scripture/bhagavadgita/chapter/18/verse/78/ 301
 /gita-2-23 /scripture/bhagavadgita/chapter/2/verse/23/ 301
 /gita-2-23/ /scripture/bhagavadgita/chapter/2/verse/23/ 301
+# Removed pages (2026-12-03): "How this site is made" and "Sources and editions". Each verse page still
+# names its edition; old links land on how the library works.
+/methodology /how-dharma-granth-works/ 301
+/methodology/ /how-dharma-granth-works/ 301
+/sources /how-dharma-granth-works/ 301
+/sources/ /how-dharma-granth-works/ 301
+# Removed 2026-12-03: the private journal page. Old links land on the practice page.
+/practice/journal /practice/ 301
+/practice/journal/ /practice/ 301

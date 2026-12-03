@@ -16,8 +16,6 @@ const URLS_TO_TEST = [
   '/wisdom-for-life/discipline/',
   '/practice/shared/',
   '/about/funding/',
-  '/sources/',
-  '/methodology/',
   '/scripture/bhagavadgita/chapter/2/verse/47/',
   '/scripture/chandogya/chapter/3/verse/1.3.10/',
 ];

@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Contact & Feedback · संपर्क',
   description:
-    'How to check edition provenance, methodology, and upcoming feedback channels for textual corrections on the Dharma Granth scripture library.',
+    'How to check edition provenance and upcoming feedback channels for textual corrections on the Dharma Granth scripture library.',
   alternates: { canonical: '/contact/' },
 };
 
@@ -24,9 +24,7 @@ export default function ContactPage() {
       <section className="mt-8 rounded-2xl border border-dharma-border bg-dharma-card/70 p-5 text-sm leading-relaxed text-dharma-muted">
         <h2 className="font-serif text-base font-bold text-dharma-text">Source Editions &amp; Editorial Transparency</h2>
         <p className="mt-2">
-          While a public correction form is being prepared, you can inspect every scripture&apos;s printed edition, translator attribution, and verification status on our{' '}
-          <Link href="/sources/" className="font-semibold text-saffron-700 underline underline-offset-2 dark:text-saffron-300">Sources</Link> and{' '}
-          <Link href="/methodology/" className="font-semibold text-saffron-700 underline underline-offset-2 dark:text-saffron-300">Methodology</Link> pages.
+          While a public correction form is being prepared, every verse page names the printed edition and translator behind its text, and shows its verification status.
         </p>
       </section>
     </main>

@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { Archive, FileWarning, Languages, Lightbulb, Sparkles } from 'lucide-react';
 import type { Badge } from '@/lib/review-badges';
 import { EDITORIAL_DRAFT_LABEL, STUDY_TRANSLATION_LABEL } from '@/lib/editorial-terminology';
@@ -68,11 +67,7 @@ export function TrustBadges({
       <p className="mt-2 flex items-start gap-2 text-sm text-dharma-muted">
         <FileWarning className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
         <span>
-          {anyReview ? 'Reviews recorded for this verse are listed above.' : 'No independent human review is recorded for this verse yet.'}{' '}
-          <Link href="/methodology" className="font-semibold text-saffron-800 underline-offset-2 hover:underline dark:text-saffron-300">
-            How this site is made
-          </Link>
-          .
+          {anyReview ? 'Reviews recorded for this verse are listed above.' : 'No independent human review is recorded for this verse yet.'}
         </span>
       </p>
     </section>

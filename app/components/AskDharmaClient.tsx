@@ -52,13 +52,6 @@ const ASK_COMMANDS: AskSlashCommand[] = [
     detailHi: 'पुस्तकालय के 50 प्रश्नों में से एक प्रेरक जिज्ञासा',
   },
   {
-    id: 'journal',
-    slash: '/journal',
-    labelHi: 'स्वाध्याय डायरी खोलें',
-    labelEn: 'Open Sadhana Journal',
-    detailHi: 'निजी स्वाध्याय नोट्स पृष्ठ पर जाएँ',
-  },
-  {
     id: 'clear',
     slash: '/clear',
     labelHi: 'वर्तमान जिज्ञासा स्वच्छ करें',
@@ -254,10 +247,6 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
       const pool = questionBank.length > 0 ? questionBank.map((q) => q.questionHi) : COPILOT_EXAMPLES.map((e) => e.hi);
       const pick = pool[Math.floor(Math.random() * pool.length)];
       if (pick) ask(pick);
-      return;
-    }
-    if (cmdId === 'journal') {
-      router.push('/practice/journal/');
       return;
     }
     if (cmdId === 'clear') {
