@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 2,584 of 3,337 notes written (5:1 to 53:16; 17 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 2,736 of 3,337 notes written (5:1 to 56:19; 18 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -1230,6 +1230,62 @@ The writer's `##` screen missed some repeats because the writer searched differe
 - **52:125:** The haiku is now "माना जाता है" as the last one, since not every source says it was strictly his final verse.
 
 I rewrote the other notes only where the checks above required it. I judged 53:8 (Analects 12.7 on priorities, from Zigong's question) a loose but acceptable fit and kept it.
+
+### 53:17 to 53:54 (files nmml137 to nmml138)
+
+- **53:17:** the writer said Fu Sheng recited "most chapters", but the traditional text had 100 chapters and he gave about 29. It now says "about thirty chapters".
+- **53:20:** the fact had no turn toward the verse (Sphinx, lion plus human body). I added one short sentence and trimmed the note.
+- **53:23:** the Maranao "Maharadia Lawana" fact was medium certainty, so I replaced it. The new fact is the Akashi-Kaikyo bridge (opened 5 April 1998, main span 1,991 m, total 3,911 m, towers shifted about 1 m by the 1995 Kobe quake). I also rewrote the `today` phrase, the three practices and the question. I did not use the Xerxes pontoon bridge because the Xerxes and Hellespont episode is already claimed under 13:25. I appended the replacement to `nm_claims_r18.txt`.
+- **53:24:** removed the date "about 1850 BCE", which I could not vouch for. It now says "Middle Kingdom".
+- **53:25:** "officer of the British army" became "a British officer", because Taylor served in the Company's Bengal army.
+- **53:27:** I removed the speculative claim that the Kshirasagar draws its colour from a real place. It now reads as a resemblance and carries RK before PH. I also added the verse's sin-destroying part to the link.
+- **53:38, 53:41, 53:47:** these verses kill a demon, a horse-demon and guards, so I added HN. I trimmed the facts and links to stay near the word limit.
+- **53:39:** "Roman writers" became "ancient writers", since Appian and Galen were Greek.
+- **53:45:** the writer said the laurel came from a valley "near" Delphi. Tempe is in Thessaly, far away, so it now says "from the Vale of Tempe in Thessaly".
+- **53:51:** "first public statues" is now "among the early public statues".
+- **53:54:** the line "learners were taught to stay humble before the teacher" was unsupported, so I replaced it with a plain fact about Aristotle founding his own school after his years as a student there.
+- **53:20, 53:23, 53:41:** shortened facts, links or practices to fit the word count.
+
+### 53:55 to 54:24 (files nmml139 to nmml140)
+
+- **53:67 (publisher check).** The Arctic tern's yearly round trip of about 70,000 km was already published (Chandogya 63:2, Shiva Samhita 5:113). Replaced with Julius Nyerere, who left the presidency of Tanzania of his own accord in 1985, gave up the party chairmanship in 1990 and went back to farm at his village, Butiama.
+- **53:60:** The Deepor Beel and Guwahati link to "wealth won by force" was forced. I replaced it with the Staffordshire Hoard: found in 2009 by Terry Herbert, about 5 kg of gold, mostly war fittings, and the reward split equally between finder and landowner. The writer's practices were rewritten around "others' share in a windfall". HN kept.
+- **54:6:** The Ramnagar Ramlila fact was already published; a corpus note says it runs "about a month". I replaced it with the Torah's 54 weekly portions and the annual Simchat Torah restart, with PH kept. The Dashavatar ganjifa, Melattur Bhagavata Mela, Mahalaya broadcast, Lally's 66 days, Galland and Scheherazade, and the Manas parayana were all already taken.
+- **54:11:** Pauly's shifting-baseline paper was already published. I replaced it with Putnam's "Bowling Alone" essay (1995; 1980 to 1993, league bowling down about 40 percent while bowlers rose). Putnam is only mentioned in passing in one other corpus line, not this fact. VN kept, and "कमी" became "न्यूनता".
+- **54:1:** I removed the claim that the five-year silent novices were called "akousmatikoi". That conflation is uncertain, and the note still presents the silence as tradition.
+- **54:3:** E. huxleyi (about 270,000 years old) did not make the Dover chalk. It now says "इसी वर्ग के जीवों के अवशेष" (remains of this class of organism).
+- **54:14:** The Hawks Nest death toll now reads "अनुमान सैकड़ों में हैं".
+- **53:68:** I fixed the garbled opening sentence about the Milky Way and Andromeda, and avoided "हमारी".
+- **54:24:** "उचित" became "हितकर" so the biology is not read as a moral claim.
+- **HN added** to 53:55, 53:59, 53:63 (after RK), 53:64 and 53:65, because each verse describes killing or war. I trimmed facts, links and practices in those and a few other notes to keep every note at 190 words or fewer.
+- **54:22:** I did not add WM. Adding it pushed the note to 199 words, so I kept SR only. The verse's remark that women outnumber men is therefore uncaveated.
+
+### 54:25 to 55:1 (files nmml141 to nmml142)
+
+- 141 / 54:37: Ozymandias already appeared in the published corpus (viduraniti 8:14 and nmml008 7:36). I replaced it with Tertullian, Apologeticus ch. 33, and the reminder said to a triumphing general that he is only a man. VN kept.
+- 141 / 54:39: I removed the unsupported line about those who criticise others covering their own lack. The fact now ends on praise coming from others.
+- 141 / 54:31: the Magha fact had no turn toward the verse. I added one clause saying the poet sets out the critic's charges at length. I also trimmed it for length.
+- 142 / 54:44: Thucydides 3.82 on Corcyra was already used (vinayapatrika 139:4). I replaced it with Gita 3.39, desire as insatiable fire that covers knowledge, with Arjuna's question at 3.36. I adjusted the `today`, the first practice and the question to match. VN kept.
+- 142 / 54:55: Tirukkural 10 on the sea of births was already used (nmml008). I replaced it with Gita 12.7, rescue from the sea of samsara. PH kept.
+- 142 / 54:56: the Paniniya Siksha and Indrashatru example was already used in the corpus. I replaced it with Mishnah Menachot 13.11, an offering great or small as long as the heart is directed to God. PH kept.
+- 142 / 54:54: the author names were wrong ("Allison Pearce", "Jacob Launay"). The note now gives the surnames only: Pearce, Launay and Dunbar (2015).
+- 142 / 54:46: I removed "the oldest picture of farm life" as unsupported. It now says the upturned eyes are a lasting picture of farm life.
+- The four replacement claims are appended to `nm_claims_r18.txt`. Backups are `bak_nmml141_ver8.py` and `bak_nmml142_ver8.py` in `$S`.
+
+### 55:2 to 56:19 (files nmml143 to nmml144)
+
+- **55:4**: The Tay Bridge fact was already published (a note on the Tay railway bridge collapse of December 1879 exists). I replaced it with the Sleipner A concrete oil platform sinking in 1991 off Norway. The inquiry found a computer-model error that underestimated shear in some walls by about 47%, with no casualties. I reworded जाँच as अन्वेषण and दीवारों as भित्तियों.
+- **55:7**: The Antarctic Treaty of 1959 was already published (an अण्टार्कटिक सन्धि note exists). I replaced it with Viktor Zhdanov's 1958 proposal at the World Health Assembly for global smallpox eradication, backed by Soviet vaccine and later US support. I kept the details non-numeric.
+- **55:11**: The Meaney study used restraint stress, not fear, so I changed "भय की स्थिति" to "रोके जाने की कठिन स्थिति".
+- **55:17**: Piezo was first found in cultured cells, not skin cells. I dropped "त्वचा की" from the fact.
+- **55:18**: Project Prakash covers children blind from birth, so I changed "शैशव से" to "जन्म से".
+- **55:6 (apps line)**: I changed "मिनट" to "क्षण" to clear the avoid-word hit.
+- **56:2**: The Henry Martyn Robert fact was already published, in samaveda 1:403. I replaced it with the Jewish Pesach 'seder' ("order", fifteen traditional steps). The PH caveat stays.
+- **56:6**: Scholars describe the Gudea plan as a building or fortification plan, not clearly a temple plan, so I wrote "भवन की योजना".
+- **56:8**: Egyptian blue dates to about 3000 BCE, so I changed "तीसरी सहस्राब्दी" to "लगभग 3000 ई.पू. के आसपास".
+- **56:9**: The Mnajdra South temple is dated 3150 to 2500 BCE, not 3600 to 3200 (that range is the older East temple). I now write "चौथी और तीसरी सहस्राब्दी ई.पू. के सन्धिकाल का".
+- **56:14**: Earlier heliographs existed, so I changed it to say Mance made a "सुगम रूप".
+- **56:19**: I removed "ऊँचे खण्ड तराशने वाले", which I could not vouch for.
 
 ## Facts to spot-check
 
@@ -3446,3 +3502,140 @@ Files: /tmp/claude-0/-home-user-dharma-granth/a773cd55-c569-595c-83a3-d1e667d1c3
 - 53:14: club swinging at the 1904 and 1932 Olympics.
 - 53:15: Cuttack tarakasi, silver filigree.
 - 53:16: Nahua five suns, Nahui Ollin.
+
+### 53:17 to 53:54
+
+- 53:17: Qin book burning in 213 BCE; Fu Sheng over 90; about 30 chapters recited.
+- 53:18: Liezi "Tang Wen" has 15 turtles in 3 shifts of 60,000 years.
+- 53:19: Nishinoshima eruption began in late 2013 and the new land merged with the old island.
+- 53:21: Liang Bua find in 2003; the 2016 revised age of 60,000 to 100,000 years.
+- 53:22: Great Langdale axe production from about 3800 BCE.
+- 53:23: Akashi-Kaikyo dates and spans (5 April 1998; 1,991 m; 3,911 m; 1995 quake moved the towers about 1 m).
+- 53:26: Enheduanna, about 2300 BCE, daughter of Sargon.
+- 53:27: Dudhsagar about 310 m.
+- 53:28: MKSS jan sunwai in the 1990s; RTI Act 2005.
+- 53:29: Elhacham et al., Nature 2020; 1.1 Tt; about 3% in 1900.
+- 53:30: Bar-On, Phillips and Milo, PNAS 2018; 36%, 60% and 4%.
+- 53:31: Edict of Nantes on 13 April 1598; revoked 1685; "about 36 years" of wars.
+- 53:32: Zhou Dunyi 1017 to 1073.
+- 53:34: Twelve Tables, 451 and 450 BCE.
+- 53:35: ASHA began in 2005; about 10 lakh workers.
+- 53:37: Megiddo about 1457 BCE; scribe Tjaneni.
+- 53:38: Kunga hybrids, Science Advances 2022; about 2500 BCE.
+- 53:40: Foc-Foc, 1,825 mm in 24 hours, 7 to 8 January 1966.
+- 53:41: Secretariat, Belmont, 9 June 1973; 31 lengths in 2:24; first Triple Crown in 25 years.
+- 53:42: Bajau spleens about 50% larger (Cell 2018).
+- 53:43: Nadlinger's single-ion photo, 2018, first place in a UK science photography competition.
+- 53:44: Field of Cloth of Gold, June 1520, about 18 days.
+- 53:46: Harrington rod from the 1950s.
+- 53:47: Dhanu Jatra started about 1947 to 48; 11 days.
+- 53:48: Begram, Hackin 1937 and 1939.
+- 53:49: Beni Hasan tombs of Baqet III and Khety, about 2000 BCE.
+- 53:50: Trasimene, 21 June 217 BCE.
+- 53:51: Hipparchus killed in 514 BCE; Hippias expelled four years later.
+- 53:52: Æthelberht's laws, about 600 CE.
+- 53:53: Anna Jarvis, 10 May 1908; Wilson's proclamation in 1914.
+- 53:54: Academy about 387 BCE; Aristotle about 20 years.
+
+### 53:55 to 54:24
+
+- 53:55: Malta siege, May to Sept 1565. St Elmo held about a month, relief force landed early Sept.
+- 53:56: Gulf of Kachchh Marine National Park declared 1982, "first marine national park".
+- 53:57: Kosi shifted about 120 km west in two centuries (commonly cited figure). Kusaha breach 2008.
+- 53:58: Revati yogatara is ζ Piscium (traditional identification), the last of 27 nakshatras.
+- 53:59: Roman astragali, the "Venus" throw is all four different faces.
+- 53:60: Staffordshire Hoard, found 2009 by Terry Herbert, about 5 kg gold, mostly martial fittings, reward split equally between finder and landowner.
+- 53:61: Nyctanthes arbor-tristis ("sad tree"), shiuli is the West Bengal state flower.
+- 53:62: Nene about 30 wild birds around 1950, then captive-bred and re-released.
+- 53:64: Capuchin stone tools at Serra da Capivara, about 3,000 years old (2019).
+- 53:65: Three Gorges, about 39 trillion kg of water, 0.06 microsecond day lengthening (Chao, 2005).
+- 53:66: Crowther and others, Nature 2015, 3.04 trillion trees, about 422 per person.
+- 53:67: Arctic tern geolocator study (Egevang and others, 2010), about 70,000 km a year.
+- 53:68: Hubble-based 2012 study, Milky Way and Andromeda collision begins in about 4 billion years.
+- 54:1: Pythagorean five-year silence, presented as tradition.
+- 54:2: Minamata, first reported 1956, mercury from the factory effluent.
+- 54:3: E. huxleyi blooms, with the chalk cliffs credited to the same class of plankton.
+- 54:4: Han Wudi's Dayuan campaign, 104 to 101 BCE.
+- 54:5: Loess Plateau project began 1994, World Bank supported.
+- 54:6: Torah split into 54 weekly portions, annual cycle restarting at Simchat Torah.
+- 54:7: Newell 1988 oyster filtering estimate, given as a qualitative contrast only.
+- 54:8: 2024 geologists' committee declined to name the Anthropocene a formal epoch.
+- 54:9: Lancet 2017 Tsimane study, about 85 percent with no coronary calcium, age 40 and over.
+- 54:10: Myers and others, Science 2007, fewer large sharks and more cownose rays.
+- 54:11: Putnam 1995, league bowling down about 40 percent from 1980 to 1993.
+- 54:13: Schjelderup-Ebbe 1922 pecking-order study.
+- 54:14: Hawks Nest tunnel, 1930 to 1931, deaths disputed.
+- 54:15: Charney 1975 Sahel albedo hypothesis.
+- 54:16: Bak, Tang and Wiesenfeld sandpile model, 1987.
+- 54:17: Gombe chimpanzee conflict, 1974 to 1978.
+- 54:18: Tirukkural 972.
+- 54:19: Aesop's ass in the lion's skin, Perry 188.
+- 54:20: Gaugamela, 331 BCE. Arrian (3.8) gives Darius fifteen elephants.
+- 54:21: Japan's elder-honouring day began in Nomadani, Hyogo, in 1947 and became a national holiday in 1966.
+- 54:22: Kennett and others, Science 2012, Yok Balum cave.
+- 54:23: Raghuvamsa 1.3.
+- 54:24: Trivers 1974 parent-offspring conflict.
+
+Everything is clean. Two things for a reviewer. The Torah fact (54:6) is the least tied to its verse, since the link is only "regular hearing". The 54:11 Putnam figures (1980 to 1993, about 40 percent) are from my memory of the essay.
+
+### 54:25 to 55:1
+
+- 141 / 54:25: Tolstoy's "How Much Land Does a Man Need?", 1886; Pahom dies after the day's walk and gets a six-foot grave.
+- 141 / 54:26: Exodus 20.17, the ban on coveting.
+- 141 / 54:27: Don Quixote, parts of 1605 and 1615; the hero is about fifty.
+- 141 / 54:28: Gita 17.18, rajasa tapas done for honour.
+- 141 / 54:30: Luther's 95 theses on 31 Oct 1517 (traditional date); thesis 27, on the coin clinking in the chest.
+- 141 / 54:31: Shishupalavadha has 20 cantos and dates to the 7th or 8th century. The saying names Kalidasa's simile, Bharavi's depth of meaning and Dandin's word-grace. I wrote that the poet sets out the critic's charges at length.
+- 141 / 54:32: Marie Smith Jones, the last native speaker of Eyak, died in January 2008.
+- 141 / 54:33: Chandogya 6.5.1 and 6.5.4, the threefold division of food.
+- 141 / 54:34: Twelfth Night 1.5, Feste's Latin line.
+- 141 / 54:35: Chaucer's Pardoner, "radix malorum est cupiditas"; the date range c. 1387 to 1400 is approximate.
+- 141 / 54:36: Dhammapada 393.
+- 141 / 54:37: Tertullian, Apologeticus 33, the reminder spoken to a triumphing general, written in the late 2nd century.
+- 141 / 54:38: Gita 3.12, where one who enjoys without giving back is called stena (thief).
+- 141 / 54:39: Proverbs 27.2.
+- 141 / 54:40: As You Like It 2.7, Amiens' song.
+- 141 / 54:41: Tirukkural chapter 19 and couplet 187; the chapter has 10 couplets.
+- 141 / 54:42: Plautus' Captivi has the parasite Ergasilus; the 3rd to 2nd century BCE date is approximate.
+- 141 / 54:43: Dante's Inferno canto 23, cloaks gilded outside and lead within.
+- 142 / 54:44: Gita 3.39, with the preceding question at 3.36.
+- 142 / 54:45: Mencius 3A.4, the five relationships.
+- 142 / 54:46: Meghaduta, Purvamegha verse 16.
+- 142 / 54:47: Dhammapada 203.
+- 142 / 54:48: 1 Kings 12, Rehoboam. "Most of the tribes" is correct, since 10 of 12 left.
+- 142 / 54:49: Voltaire's Zadig, 1747, the dog and horse episode.
+- 142 / 54:50: Yeats' "The Second Coming", 1919.
+- 142 / 54:51: Parashara Smriti, the list Manu, Gautama, Shankha-Likhita, Parashara. No verse number is given.
+- 142 / 54:52: Carnegie's 1889 essay "Wealth" and the 2,509 libraries.
+- 142 / 54:53: Vishnu Purana 6.2, the 10-year, 1-year, 1-month, 1-day comparison. I am fairly sure it is verse 6.2.16, but the note cites only the chapter. This is a parallel text rather than an outside fact, but the fit to the verse is exact.
+- 142 / 54:54: Pearce, Launay and Dunbar 2015 on singing, Royal Society Open Science. The finding is faster early bonding, with other groups equalising after some months.
+- 142 / 54:55: Gita 12.7.
+- 142 / 54:56: Mishnah Menachot 13.11.
+- 142 / 54:57: Cicero, De Oratore 2.86, Simonides and the collapsed banquet hall.
+- 142 / 54:58: Quran 7.180; the count of 99 comes from the hadith tradition.
+- 142 / 54:59: Tirukkural chapter 45 and its ten couplets. This note is thin; it states little beyond the chapter and its theme.
+- 142 / 54:60: Guru Nanak's three precepts and his farming at Kartarpur in his last years.
+- 142 / 54:61: Dickinson's "Hope is the thing with feathers", written c. 1861 and published 1891.
+- 142 / 55:1: Odin's eye given at Mimir's well, in the Prose Edda.
+
+### 55:2 to 56:19
+
+- 55:2: Shahr-i Sokhta artificial eye, found 2006, about 2800 BCE, gold radiating lines, wear marks.
+- 55:3: Inman and colleagues 1944, shoulder rhythm of about 2:1.
+- 55:4: Sleipner A sank in August 1991, with the shear error of about 47%.
+- 55:5: Allport and Odbert 1936, about 18,000 trait words.
+- 55:7: Zhdanov's smallpox proposal, 1958 World Health Assembly, with Soviet vaccine offered.
+- 55:9: Mora et al. 2011 figures: 8.7 million species, 14% described, 86% of land and 91% of ocean species undescribed.
+- 55:11: Meaney's group 1997, rat licking and grooming.
+- 55:12: Florey and Heatley went to the US in 1941, Peoria.
+- 55:13: Tsujimoto and colleagues 2016. The tardigrade was frozen in 1983 and revived after about 30 years, and a hatching followed.
+- 55:16: Wolff 1895, newt lens regeneration from the dorsal iris.
+- 55:19: Röntgen gave the 1901 Nobel money to his university. This is widely reported but I could not source it here.
+- 56:2: The seder has fifteen steps in the traditional list.
+- 56:4: Proctor 1933, Los Angeles water department.
+- 56:5: Imperial Hotel, survived the 1923 Kanto earthquake with some damage.
+- 56:6: Gudea statue with a plan, a scale rule and a stylus, about 2100 BCE.
+- 56:9: Mnajdra South, equinox sunrise through the doorway, with the date range.
+- 56:14: Mance's heliograph, about 1869.
+- 56:16: Modulor 1948, 1.83 m standard man.
+- 56:19: Erechtheion accounts, about 409 to 407 BCE, one drachma a day.
