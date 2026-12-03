@@ -5,7 +5,7 @@ import React, { forwardRef, useEffect, useLayoutEffect, useRef, useState } from 
 /**
  * The picture people share from a verse: one illustrated manuscript leaf (pothī folio).
  *
- * A painted panel sits above the text the way a miniature sits in an illustrated manuscript,
+ * The page's painting fills the head of the leaf and melts into the paper,
  * the leaf keeps one ruled hairline from a hand-copied page, and the daṇḍas and verse
  * numbers are in red ink (rubrication). The foot of the leaf carries the site's mark and name.
  *
@@ -49,7 +49,7 @@ interface Props {
 
 const TONES = {
   day: {
-    paper: 'radial-gradient(120% 90% at 50% 38%, #fdf6e6 0%, #f8ecd4 58%, #efdcb8 100%)',
+    paper: 'linear-gradient(180deg, #fbf2df 0%, #fbf2df 55%, #f3e2c0 100%)',
     ink: '#2a1709',
     meaning: '#4a321c',
     soft: '#7a5d42',
@@ -58,10 +58,13 @@ const TONES = {
     hair: 'rgba(163, 52, 26, 0.55)',
     quoteBg: 'rgba(185, 138, 60, 0.13)',
     logoRing: '#b98a3c',
-    paintingVeil: 'linear-gradient(180deg, rgba(253, 246, 230, 0) 62%, rgba(253, 246, 230, 0.28) 100%)',
+    paintingVeil: 'none',
+    fade: '#fbf2df',
+    fadeMid: 'rgba(251, 242, 223, 0.78)',
+    fade0: 'rgba(251, 242, 223, 0)',
   },
   night: {
-    paper: 'radial-gradient(120% 90% at 50% 36%, #33211a 0%, #21140f 60%, #150c09 100%)',
+    paper: 'linear-gradient(180deg, #2a1a14 0%, #2a1a14 55%, #170d0a 100%)',
     ink: '#f8e7bf',
     meaning: '#ead9bd',
     soft: '#bfa583',
@@ -70,7 +73,10 @@ const TONES = {
     hair: 'rgba(240, 160, 75, 0.55)',
     quoteBg: 'rgba(201, 151, 74, 0.14)',
     logoRing: '#c9974a',
-    paintingVeil: 'linear-gradient(180deg, rgba(21, 12, 9, 0.12) 0%, rgba(21, 12, 9, 0.42) 100%)',
+    paintingVeil: 'rgba(26, 14, 10, 0.2)',
+    fade: '#2a1a14',
+    fadeMid: 'rgba(42, 26, 20, 0.8)',
+    fade0: 'rgba(42, 26, 20, 0)',
   },
 } as const;
 
@@ -107,7 +113,7 @@ function Rubricated({ text, color }: { text: string; color: string }) {
 }
 
 /** The ruled border of a manuscript leaf, pared down to one gold hairline with notched corners. */
-function LeafBorder({ w, h, gold }: { w: number; h: number; gold: string }) {
+function LeafBorder({ w, h, gold, goldLow }: { w: number; h: number; gold: string; goldLow: string }) {
   const notched = (m: number, r: number) =>
     `M${m + r},${m} H${w - m - r} A${r},${r} 0 0 0 ${w - m},${m + r} V${h - m - r} A${r},${r} 0 0 0 ${w - m - r},${h - m} H${m + r} A${r},${r} 0 0 0 ${m},${h - m - r} V${m + r} A${r},${r} 0 0 0 ${m + r},${m} Z`;
   return (
@@ -118,7 +124,13 @@ function LeafBorder({ w, h, gold }: { w: number; h: number; gold: string }) {
       aria-hidden="true"
       style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}
     >
-      <path d={notched(10, 10)} fill="none" stroke={gold} strokeWidth={0.9} opacity={0.9} />
+      <defs>
+        <linearGradient id="share-leaf-rule" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor={gold} />
+          <stop offset="0.45" stopColor={goldLow} />
+        </linearGradient>
+      </defs>
+      <path d={notched(10, 10)} fill="none" stroke="url(#share-leaf-rule)" strokeWidth={1} opacity={0.92} />
     </svg>
   );
 }
@@ -249,34 +261,45 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
 
   const k = (px: number) => `calc(${px}px * var(--k, 1))`;
   const pad = format === 'story' ? 32 : side ? 24 : 26;
-  const artSize = !art ? 0 : format === 'story' ? 236 : format === 'portrait' ? 128 : format === 'square' ? 92 : 196;
+  const artSize = !art ? 0 : format === 'story' ? 372 : format === 'portrait' ? 232 : format === 'square' ? 168 : 262;
   const base = format === 'story' ? 1.08 : format === 'square' ? 0.92 : side ? 0.9 : 1;
   const refIsDevanagari = DEVANAGARI.test(reference);
 
+  // The painting fills the head of the leaf edge to edge and melts into the paper below it
+  // (beside it on the banner); a spacer in the flow keeps the text clear of the picture.
   const painting = art ? (
     <div
+      aria-hidden="true"
       style={{
-        position: 'relative',
-        flex: 'none',
+        position: 'absolute',
+        top: 0,
+        left: 0,
         width: side ? artSize : '100%',
         height: side ? '100%' : artSize,
-        borderRadius: 10,
         overflow: 'hidden',
-        boxShadow: `0 0 0 1px ${t.hair}`,
+        background: t.fade,
       }}
     >
-      <div style={{ position: 'relative', width: '100%', height: '100%', overflow: 'hidden', background: t.quoteBg }}>
-        {artSrc && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={artSrc}
-            alt=""
-            style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover', objectPosition: art.focus }}
-          />
-        )}
-        <div style={{ position: 'absolute', inset: 0, background: t.paintingVeil }} />
-      </div>
+      {artSrc && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={artSrc}
+          alt=""
+          style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover', objectPosition: art.focus }}
+        />
+      )}
+      <div style={{ position: 'absolute', inset: 0, background: t.paintingVeil }} />
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          background: `linear-gradient(${side ? 90 : 180}deg, ${t.fade0} 0%, ${t.fade0} 52%, ${t.fadeMid} 80%, ${t.fade} 100%)`,
+        }}
+      />
     </div>
+  ) : null;
+  const spacer = art ? (
+    <div aria-hidden="true" style={{ flex: 'none', width: side ? artSize - pad - 34 : 1, height: side ? 1 : artSize - pad - (format === 'story' ? 58 : format === 'square' ? 26 : 46) }} />
   ) : null;
 
   const brand = (
@@ -344,6 +367,7 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
         alignItems: 'center',
         textAlign: 'center',
         gap: format === 'story' ? 14 : 9,
+        position: 'relative',
       }}
     >
       {/* Where the verse is from, in red ink like a manuscript's chapter heading. */}
@@ -493,7 +517,7 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
         overflow: 'hidden',
         display: 'flex',
         flexDirection: side ? 'row' : 'column',
-        gap: side ? 18 : format === 'story' ? 18 : 12,
+        gap: 0,
         padding: pad,
         background: t.paper,
         color: t.ink,
@@ -501,8 +525,9 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
         borderRadius: 0,
       }}
     >
-      <LeafBorder w={width} h={height} gold={t.gold} />
       {painting}
+      <LeafBorder w={width} h={height} gold={tone === 'day' && art ? '#fff3d6' : t.gold} goldLow={t.gold} />
+      {spacer}
       {text}
     </div>
   );
