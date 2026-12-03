@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { festivals, type Festival } from '@/data/festivals';
+import { nextFestivalDate, type FestivalDate } from '@/data/festival-dates';
 import { clipDescription, pickTitle } from '@/lib/meta-text';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { FESTIVAL_PHOTOS } from '@/lib/page-photos';
@@ -36,6 +37,19 @@ interface PageProps {
   params: Promise<{ id: string }>;
 }
 
+/**
+ * The festival's next date as of the build: searches peak in the weeks before a festival and
+ * name the year ("gita jayanti 2026", "गीता जयंती 2026 कब है"), so the title and hero carry it.
+ */
+function upcoming(festival: Festival): (FestivalDate & { year: string; dayHi: string; weekdayHi: string }) | undefined {
+  const next = nextFestivalDate(festival.id);
+  if (!next) return undefined;
+  const [y, m, d] = next.date.split('-').map(Number);
+  const when = new Date(Date.UTC(y, m - 1, d));
+  const fmt = (o: Intl.DateTimeFormatOptions) => when.toLocaleDateString('hi-IN', { ...o, timeZone: 'UTC', numberingSystem: 'latn' });
+  return { ...next, year: String(y), dayHi: fmt({ day: 'numeric', month: 'long' }), weekdayHi: fmt({ weekday: 'long' }) };
+}
+
 export function generateStaticParams() {
   return festivals.map((f) => ({ id: f.id }));
 }
@@ -45,14 +59,24 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
   const festival = festivals.find((f) => f.id === params.id);
   if (!festival) return { title: 'उत्सव नहीं मिला (Festival Not Found)' };
 
-  const ogTitle = `${festival.name} (${festival.sanskrit}) — अर्थ, कथा, शास्त्रीय स्रोत व पूजा विधि`;
+  const next = upcoming(festival);
+  const dated = next && `${next.name} ${next.year} (${festival.sanskrit}, ${next.dayHi})`;
+  const ogTitle = dated
+    ? `${dated} — अर्थ, कथा, शास्त्रीय स्रोत व पूजा विधि`
+    : `${festival.name} (${festival.sanskrit}) — अर्थ, कथा, शास्त्रीय स्रोत व पूजा विधि`;
   const title = pickTitle([
+    dated && `${dated} — अर्थ, कथा व पूजा विधि | Dharma Granth`,
+    dated && `${dated} — अर्थ, कथा व पूजा विधि`,
+    dated && `${dated} — कथा व पूजा विधि`,
     `${festival.name} (${festival.sanskrit}) — अर्थ, कथा व पूजा विधि | Dharma Granth`,
     `${festival.name} (${festival.sanskrit}) — अर्थ, कथा व पूजा विधि`,
     `${festival.name} — अर्थ, कथा व पूजा विधि | Dharma Granth`,
     `${festival.name} (${festival.sanskrit}) — कथा व पूजा विधि`,
   ]);
-  const description = clipDescription(`${festival.shortDesc} ${festival.meaning}`, 158);
+  const description = clipDescription(
+    `${next ? `${festival.sanskrit} ${next.year}: ${next.weekdayHi}, ${next.dayHi}। ` : ''}${festival.shortDesc} ${festival.meaning}`,
+    158,
+  );
   const canonical = `/festivals/${festival.id}/`;
 
   return {
@@ -61,6 +85,7 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
     keywords: [
       festival.name,
       festival.sanskrit,
+      ...(next ? [`${next.name} ${next.year}`, `${festival.sanskrit} ${next.year}`, `${next.name} ${next.year} date`, `${festival.sanskrit} ${next.year} कब है`] : []),
       festival.transliteration,
       `${festival.name} meaning in hindi`,
       `${festival.name} katha`,
@@ -98,6 +123,7 @@ export default async function FestivalDetailPage(props: PageProps) {
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://dharmagranth.dev';
   const pageUrl = `${siteUrl}/festivals/${festival.id}/`;
   const photo = FESTIVAL_PHOTOS[festival.id];
+  const next = upcoming(festival);
 
   const faqItems = [
     {
@@ -126,7 +152,10 @@ export default async function FestivalDetailPage(props: PageProps) {
     {
       '@type': 'Question',
       name: `${festival.name} कब मनाया जाता है (Timing)?`,
-      acceptedAnswer: { '@type': 'Answer', text: festival.timing },
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: next ? `${festival.timing} ${next.year} में यह ${next.weekdayHi}, ${next.dayHi} को है (स्थानीय पंचांग से मिला लें)।` : festival.timing,
+      },
     },
   ];
 
@@ -229,6 +258,12 @@ export default async function FestivalDetailPage(props: PageProps) {
                 <Clock className="h-4 w-4" />
                 <span>पारंपरिक काल गणना (Timing)</span>
               </div>
+              {next && (
+                <p className="text-sm sm:text-base font-bold leading-snug">
+                  {next.year} में: {next.weekdayHi}, {next.dayHi}
+                  <span className="block text-xs font-medium opacity-80">तिथि क्षेत्र के अनुसार बदल सकती है; अपने स्थानीय पंचांग से मिला लें।</span>
+                </p>
+              )}
               <p className="text-xs sm:text-sm font-medium leading-relaxed">{festival.timing}</p>
 
               <div className="pt-2 border-t border-white/15 flex items-center justify-between gap-3">

@@ -38,6 +38,7 @@ import { chapterPainting } from '@/lib/chapter-paintings';
 import { jsonLdGraph } from '@/lib/jsonld-graph';
 import { SourcesAndInterpretation } from '@/app/components/SourcesAndInterpretation';
 import { chapterPartHref, chapterParts, INLINE_CHAPTER_MAX_BYTES, type ChapterPart } from '@/lib/chapter-parts';
+import { preloadShlokaFont } from '@/lib/shloka-font';
 import { CONNECTIONS, type Connection } from '@/data/study-content';
 import { getLiteraryVerseMeta, type LiteraryVerseMeta } from '@/lib/literary-commentary';
 import { MeaningPendingNotice } from '@/app/components/MeaningPending';
@@ -228,6 +229,7 @@ export function chapterMetadata(params: ChapterParams, partNumber = 1): Metadata
 }
 
 export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterParams; part?: number }) {
+  preloadShlokaFont();
   const meta = getScriptureMeta(params.id);
   if (!meta) return notFound();
 
@@ -377,7 +379,7 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
   const chapterJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Chapter',
-    '@id': `${siteUrl}/scripture/${meta.id}/chapter/${chapter.id}`,
+    '@id': `${siteUrl}/scripture/${meta.id}/chapter/${chapter.id}/`,
     name: chapter.title,
     alternateName: chapter.titleSanskrit,
     position: chapter.id,
@@ -387,7 +389,7 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
       '@type': 'Book',
       name: meta.title,
       alternateName: meta.titleSanskrit,
-      url: `${siteUrl}/scripture/${meta.id}`,
+      url: `${siteUrl}/scripture/${meta.id}/`,
     },
   };
   const breadcrumbJsonLd = {

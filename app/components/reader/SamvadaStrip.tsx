@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { useEffect, useState } from 'react';
 import { ChevronDown, Link2 } from 'lucide-react';
 

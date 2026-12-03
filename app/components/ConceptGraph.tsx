@@ -11,7 +11,7 @@ import {
   getConnectedConcepts,
 } from '@/data/concepts';
 import { getConceptVerses, type ConceptVerse } from '@/data/concept-verses';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { BookOpen } from 'lucide-react';
 import { readHref } from '@/lib/verse-paths';
 

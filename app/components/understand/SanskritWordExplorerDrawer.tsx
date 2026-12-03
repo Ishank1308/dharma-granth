@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { AlertCircle, ArrowRight, BookOpen, CheckCircle, ExternalLink, HelpCircle, Layers, Sparkles } from 'lucide-react';
 import { ReaderDialog } from '@/app/components/reader/ReaderDialog';
 import type { SanskritLexiconEntry } from '@/data/sanskrit-lexicon';

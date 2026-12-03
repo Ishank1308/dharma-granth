@@ -1441,9 +1441,15 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
         {state.source?.repo && (
           <p className="mt-6 text-xs text-dharma-muted text-center">
             स्रोत:{' '}
-            <a href={state.source.repo} target="_blank" rel="noopener noreferrer" className="underline" onClick={(e) => e.stopPropagation()}>
-              {state.source.repo.replace('https://github.com/', '')}
-            </a>
+            {/* Some sources are a description ("Gita Press Gorakhpur"), not a URL: as an href that
+                became a relative link to a page that does not exist, which Google reported as 404s. */}
+            {/^https?:\/\//.test(state.source.repo) ? (
+              <a href={state.source.repo} target="_blank" rel="noopener noreferrer" className="underline" onClick={(e) => e.stopPropagation()}>
+                {state.source.repo.replace('https://github.com/', '')}
+              </a>
+            ) : (
+              state.source.repo
+            )}
             {state.source.fetchedAt && ` · प्राप्त ${new Date(state.source.fetchedAt).toLocaleDateString('hi-IN', { numberingSystem: 'latn' })}`}
           </p>
         )}

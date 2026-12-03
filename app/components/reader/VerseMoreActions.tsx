@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { BookOpen, Download } from 'lucide-react';
 import { LITE_COMPAT } from './verse-rail-styles';
 

@@ -8,7 +8,7 @@
  */
 
 import { useEffect, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { X } from 'lucide-react';
 import { devanagariToIast, hasDevanagari } from '@/lib/deva-iast';
 

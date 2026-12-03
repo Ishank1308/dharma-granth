@@ -22,7 +22,7 @@ export const FESTIVAL_DATES: FestivalDate[] = [
   { name: 'Nag Panchami', nameHindi: 'नाग पंचमी', date: '2026-08-17' },
   { name: 'Raksha Bandhan', nameHindi: 'रक्षा बंधन', date: '2026-08-28' },
   { name: 'Krishna Janmashtami', nameHindi: 'कृष्ण जन्माष्टमी', date: '2026-09-04', note: 'A day for the Bhagavad Gita and Bhagavata Purana.', festivalId: 'janmashtami' },
-  { name: 'Ganesh Chaturthi', nameHindi: 'गणेश चतुर्थी', date: '2026-09-14' },
+  { name: 'Ganesh Chaturthi', nameHindi: 'गणेश चतुर्थी', date: '2026-09-14', festivalId: 'ganesh-chaturthi' },
   { name: 'Sharad Navaratri begins', nameHindi: 'शरद नवरात्रि', date: '2026-10-11', note: 'Nine nights of the Devi — Durga Saptashati recitation.', festivalId: 'navaratri' },
   { name: 'Durga Ashtami', nameHindi: 'दुर्गा अष्टमी', date: '2026-10-18' },
   { name: 'Vijayadashami (Dussehra)', nameHindi: 'विजयादशमी', date: '2026-10-20' },
@@ -37,14 +37,14 @@ export const FESTIVAL_DATES: FestivalDate[] = [
   { name: 'Vasant Panchami', nameHindi: 'वसंत पंचमी', date: '2027-02-11', note: 'Saraswati Puja — auspicious for beginning study.' },
   { name: 'Maha Shivaratri', nameHindi: 'महा शिवरात्रि', date: '2027-03-06', note: 'Night vigil and japa of Shiva.', festivalId: 'shivaratri' },
   { name: 'Holi', nameHindi: 'होली', date: '2027-03-22', festivalId: 'holi' },
-  { name: 'Ram Navami', nameHindi: 'राम नवमी', date: '2027-04-15', note: 'Birth of Sri Rama — Ramayana and Ramcharitmanas path.' },
+  { name: 'Ram Navami', nameHindi: 'राम नवमी', date: '2027-04-15', note: 'Birth of Sri Rama — Ramayana and Ramcharitmanas path.', festivalId: 'ramnavami' },
   { name: 'Hanuman Jayanti', nameHindi: 'हनुमान जयंती', date: '2027-04-21' },
   { name: 'Akshaya Tritiya', nameHindi: 'अक्षय तृतीया', date: '2027-05-09' },
   { name: 'Jagannath Ratha Yatra', nameHindi: 'जगन्नाथ रथयात्रा', date: '2027-07-05' },
   { name: 'Guru Purnima', nameHindi: 'गुरु पूर्णिमा', date: '2027-07-18', festivalId: 'guru-purnima' },
   { name: 'Raksha Bandhan', nameHindi: 'रक्षा बंधन', date: '2027-08-17' },
   { name: 'Krishna Janmashtami', nameHindi: 'कृष्ण जन्माष्टमी', date: '2027-08-25', note: 'A day for the Bhagavad Gita and Bhagavata Purana.', festivalId: 'janmashtami' },
-  { name: 'Ganesh Chaturthi', nameHindi: 'गणेश चतुर्थी', date: '2027-09-04' },
+  { name: 'Ganesh Chaturthi', nameHindi: 'गणेश चतुर्थी', date: '2027-09-04', festivalId: 'ganesh-chaturthi' },
   { name: 'Sharad Navaratri begins', nameHindi: 'शारदीय नवरात्रि', date: '2027-09-30', note: 'Nine nights of the Devi — Durga Saptashati recitation.', festivalId: 'navaratri' },
   { name: 'Durga Ashtami', nameHindi: 'दुर्गा अष्टमी', date: '2027-10-07' },
   { name: 'Vijayadashami (Dussehra)', nameHindi: 'विजयादशमी', date: '2027-10-09' },
@@ -66,7 +66,7 @@ export const FESTIVAL_DATES: FestivalDate[] = [
   { name: 'Guru Purnima', nameHindi: 'गुरु पूर्णिमा', date: '2028-07-06', note: 'Honouring the guru — reading Vyasa and one’s own teachers.', festivalId: 'guru-purnima' },
   { name: 'Raksha Bandhan', nameHindi: 'रक्षा बंधन', date: '2028-08-05' },
   { name: 'Krishna Janmashtami', nameHindi: 'कृष्ण जन्माष्टमी', date: '2028-08-13', note: 'A day for the Bhagavad Gita and Bhagavata Purana.', festivalId: 'janmashtami' },
-  { name: 'Ganesh Chaturthi', nameHindi: 'गणेश चतुर्थी', date: '2028-08-23' },
+  { name: 'Ganesh Chaturthi', nameHindi: 'गणेश चतुर्थी', date: '2028-08-23', festivalId: 'ganesh-chaturthi' },
   { name: 'Sharad Navaratri begins', nameHindi: 'शारदीय नवरात्रि', date: '2028-09-19', note: 'Nine nights of the Devi — Durga Saptashati recitation.', festivalId: 'navaratri' },
   { name: 'Durga Ashtami', nameHindi: 'दुर्गा अष्टमी', date: '2028-09-26' },
   { name: 'Vijayadashami (Dussehra)', nameHindi: 'विजयादशमी', date: '2028-09-27' },
@@ -79,16 +79,16 @@ export const FESTIVAL_DATES: FestivalDate[] = [
   { name: 'Ugadi / Gudi Padwa', nameHindi: 'उगादि · गुड़ी पड़वा', date: '2029-04-14' },
   { name: 'Rama Navami', nameHindi: 'राम नवमी', date: '2029-04-23' },
   { name: 'Jagannath Ratha Yatra', nameHindi: 'जगन्नाथ रथयात्रा', date: '2029-07-13' },
-  { name: 'Guru Purnima', nameHindi: 'गुरु पूर्णिमा', date: '2029-07-25' },
+  { name: 'Guru Purnima', nameHindi: 'गुरु पूर्णिमा', date: '2029-07-25', festivalId: 'guru-purnima' },
   { name: 'Raksha Bandhan', nameHindi: 'रक्षा बंधन', date: '2029-08-23' },
   { name: 'Krishna Janmashtami', nameHindi: 'कृष्ण जन्माष्टमी', date: '2029-09-01', note: 'A day for the Bhagavad Gita and Bhagavata Purana.', festivalId: 'janmashtami' },
-  { name: 'Ganesh Chaturthi', nameHindi: 'गणेश चतुर्थी', date: '2029-09-11' },
+  { name: 'Ganesh Chaturthi', nameHindi: 'गणेश चतुर्थी', date: '2029-09-11', festivalId: 'ganesh-chaturthi' },
   { name: 'Sharad Navaratri begins', nameHindi: 'शारदीय नवरात्रि', date: '2029-10-08', note: 'Nine nights of the Devi — Durga Saptashati recitation.', festivalId: 'navaratri' },
   { name: 'Durga Ashtami', nameHindi: 'दुर्गा अष्टमी', date: '2029-10-14' },
   { name: 'Vijayadashami (Dussehra)', nameHindi: 'विजयादशमी', date: '2029-10-16' },
   { name: 'Sharad Purnima', nameHindi: 'शरद पूर्णिमा', date: '2029-10-21' },
   { name: 'Diwali', nameHindi: 'दीपावली', date: '2029-11-05', festivalId: 'diwali' },
-  { name: 'Gita Jayanti', nameHindi: 'गीता जयंती', date: '2029-12-16', note: 'A day to read the Bhagavad Gita.' },
+  { name: 'Gita Jayanti', nameHindi: 'गीता जयंती', date: '2029-12-16', note: 'A day to read the Bhagavad Gita.', festivalId: 'gita-jayanti' },
   { name: 'Makar Sankranti', nameHindi: 'मकर संक्रांति', date: '2030-01-14' },
   { name: 'Vasant Panchami', nameHindi: 'वसंत पंचमी', date: '2030-02-07' },
   { name: 'Maha Shivaratri', nameHindi: 'महा शिवरात्रि', date: '2030-03-02', note: 'Night vigil and japa of Shiva.', festivalId: 'shivaratri' },
@@ -96,16 +96,16 @@ export const FESTIVAL_DATES: FestivalDate[] = [
   { name: 'Ugadi / Gudi Padwa', nameHindi: 'उगादि · गुड़ी पड़वा', date: '2030-04-03' },
   { name: 'Rama Navami', nameHindi: 'राम नवमी', date: '2030-04-12' },
   { name: 'Jagannath Ratha Yatra', nameHindi: 'जगन्नाथ रथयात्रा', date: '2030-07-02' },
-  { name: 'Guru Purnima', nameHindi: 'गुरु पूर्णिमा', date: '2030-07-15' },
+  { name: 'Guru Purnima', nameHindi: 'गुरु पूर्णिमा', date: '2030-07-15', festivalId: 'guru-purnima' },
   { name: 'Raksha Bandhan', nameHindi: 'रक्षा बंधन', date: '2030-08-13' },
   { name: 'Krishna Janmashtami', nameHindi: 'कृष्ण जन्माष्टमी', date: '2030-08-21', note: 'A day for the Bhagavad Gita and Bhagavata Purana.', festivalId: 'janmashtami' },
-  { name: 'Ganesh Chaturthi', nameHindi: 'गणेश चतुर्थी', date: '2030-09-01' },
+  { name: 'Ganesh Chaturthi', nameHindi: 'गणेश चतुर्थी', date: '2030-09-01', festivalId: 'ganesh-chaturthi' },
   { name: 'Sharad Navaratri begins', nameHindi: 'शारदीय नवरात्रि', date: '2030-09-28', note: 'Nine nights of the Devi — Durga Saptashati recitation.', festivalId: 'navaratri' },
   { name: 'Durga Ashtami', nameHindi: 'दुर्गा अष्टमी', date: '2030-10-04' },
   { name: 'Vijayadashami (Dussehra)', nameHindi: 'विजयादशमी', date: '2030-10-06' },
   { name: 'Sharad Purnima', nameHindi: 'शरद पूर्णिमा', date: '2030-10-10' },
   { name: 'Diwali', nameHindi: 'दीपावली', date: '2030-10-26', festivalId: 'diwali' },
-  { name: 'Gita Jayanti', nameHindi: 'गीता जयंती', date: '2030-12-05', note: 'A day to read the Bhagavad Gita.' },
+  { name: 'Gita Jayanti', nameHindi: 'गीता जयंती', date: '2030-12-05', note: 'A day to read the Bhagavad Gita.', festivalId: 'gita-jayanti' },
 ];
 
 /**
@@ -131,4 +131,13 @@ export function upcomingFestivals(count = 4, from: Date = new Date()): UpcomingF
   })
     .sort((a, b) => a.daysAway - b.daysAway)
     .slice(0, count);
+}
+
+/**
+ * The next listed date of a festival page's festival, on or after `from` (build time for the
+ * static pages, so each deploy moves the title and hero to the coming year's date).
+ */
+export function nextFestivalDate(festivalId: string, from: Date = new Date()): FestivalDate | undefined {
+  const today = `${from.getFullYear()}-${String(from.getMonth() + 1).padStart(2, '0')}-${String(from.getDate()).padStart(2, '0')}`;
+  return FESTIVAL_DATES.filter((f) => f.festivalId === festivalId && f.date >= today).sort((a, b) => a.date.localeCompare(b.date))[0];
 }
