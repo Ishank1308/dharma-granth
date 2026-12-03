@@ -61,7 +61,7 @@ export const BHAVAS: Record<BhavaId, Bhava> = {
  * A scripture whose own pictures differ from its bhāva's: the same devotion turns to Vishnu
  * in the Vishnu Purana and to Rama in the Vinaya Patrika. `fits` narrows the bhāva's list.
  */
-const OWN: Record<string, { home: readonly PhotoId[]; fits?: readonly PhotoId[] }> = {
+const OWN: Record<string, { home: readonly PhotoId[]; fits?: readonly PhotoId[]; chapters?: Readonly<Record<number, PhotoId>> }> = {
   // The Gita is one conversation: its chapters keep to Krishna and Arjuna, and to the images Krishna himself names.
   bhagavadgita: { home: ['gita-chariot', 'kurukshetra'], fits: ['gita-chariot', 'kurukshetra', 'vishvarupa', 'cosmos', 'dawn', 'dusk', 'forest', 'kailash', 'lotus', 'ganga', 'stars', 'lamp', 'ocean'] },
   mahabharata: { home: ['kurukshetra', 'vyasa', 'gita-chariot'] },
@@ -72,7 +72,48 @@ const OWN: Record<string, { home: readonly PhotoId[]; fits?: readonly PhotoId[] 
   vamanpuran: { home: ['vishnu', 'lotus', 'temple'] },
   padmapuran: { home: ['vishnu', 'lotus', 'temple'] },
   naradapuran: { home: ['vishnu', 'lotus', 'temple'] },
-  kalkipuran: { home: ['vishnu', 'storm', 'dawn'] },
+  // Every chapter's picture is chosen by hand from what the chapter tells (35 adhyayas in 3 amshas).
+  // 'storm' is Indra on Airavata, so it is not used here.
+  kalkipuran: {
+    home: ['vishnu', 'lotus', 'dawn'],
+    chapters: {
+      1: 'dusk', // the line of Kali and the dark age
+      2: 'vishnu', // the gods before Vishnu; Kalki is born at Shambhala
+      3: 'shiva', // Kalki praises Shiva and receives the horse, the parrot and the sword
+      4: 'palace', // teaching king Vishakhayupa; news of Padma
+      5: 'palace', // Padma's svayamvara at Simhala
+      6: 'lotus', // the parrot meets Padma
+      7: 'vishnu', // Padma describes the meditation on Vishnu
+      8: 'temple', // the worship of Vishnu; Kalki sets out
+      9: 'lotus', // Kalki and Padma meet by the lake
+      10: 'vishnu', // the kings' hymn to the ten avatars; the wedding
+      11: 'ashram', // the sage Ananta's story
+      12: 'ashram', // Ananta's story, continued
+      13: 'palace', // Shambhala rebuilt; the return home
+      14: 'kurukshetra', // the war at Kikata
+      15: 'kurukshetra', // the war, continued
+      16: 'forest', // the rakshasi Kuthodari
+      17: 'rama', // the solar line and the story of Rama
+      18: 'palace', // Maru and Devapi; the royal lines
+      19: 'cosmos', // the yugas and manvantaras
+      20: 'kurukshetra', // Dharma arrives; the war against Kali
+      21: 'kurukshetra', // Koka and Vikoka
+      22: 'kurukshetra', // the battle with Shashidhvaja
+      23: 'kurukshetra', // the battle, continued
+      24: 'temple', // Sushanta's hymn
+      25: 'lotus', // Shashidhvaja's former lives of devotion
+      26: 'lotus', // the teaching on bhakti
+      27: 'forest', // Dvivida and the Syamantaka jewel
+      28: 'palace', // the kings installed; the reign at Shambhala
+      29: 'devi', // the hymn to Maya
+      30: 'ashram', // Narada teaches Vishnuyasha
+      31: 'temple', // the Rukmini vow
+      32: 'lotus', // Kalki's life with Padma and Rama
+      33: 'vishnu', // Kalki returns to Vaikuntha; Satya Yuga
+      34: 'ganga', // the hymn to Ganga
+      35: 'dawn', // the fruit of hearing the Purana
+    },
+  },
   narasimhapuran: { home: ['pillar', 'vishnu', 'lotus'] },
   garudpurana: { home: ['dusk', 'vishnu', 'lamp', 'ganga'] },
   // Tulsidas's petition to Rama: the temple photographs give way to Rama himself.
@@ -154,6 +195,8 @@ export function bhavaPhoto(
   curated = false,
 ): PhotoId | undefined {
   const mine = OWN[scriptureId];
+  const chosen = mine?.chapters?.[Math.trunc(chapterId)];
+  if (chosen && has(chosen)) return chosen;
   const fits = mine?.fits ?? BHAVAS[bhava].fits;
   const home = (mine?.home ?? BHAVAS[bhava].home).filter(has);
   const ownFits = !!own && has(own) && (fits === 'all' || fits.includes(own));
