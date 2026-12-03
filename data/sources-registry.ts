@@ -451,7 +451,7 @@ export function getScriptureSourceMeta(
     archiveUrl: specific?.archiveUrl ?? 'https://sanskritdocuments.org/',
     primaryTranslator:
       specific?.primaryTranslator ??
-      'Not recorded. Some Hindi and English text is AI-assisted and is flagged where it appears.',
+      'Not recorded. Some Hindi and English text is a study translation and is marked where it appears.',
     traditionalCommentaryAuthor:
       specific?.traditionalCommentaryAuthor ?? 'Not recorded for this text',
     // No review is recorded anywhere in the project, so none is claimed. Replace these

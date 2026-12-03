@@ -401,7 +401,7 @@ export function ReaderLayers({
                     titleHi={verse.hindiRange ? MEANING_COPY.hiRange(verse.hindiRange) : 'भावार्थ (हिन्दी)'}
                     badge={
                       p.hindiIsAi ? (
-                        <AiBadge title={EDITORIAL_DRAFT_LABEL.detail}>AI-सहायता प्राप्त प्रारूप</AiBadge>
+                        <AiBadge title={EDITORIAL_DRAFT_LABEL.detail}>संपादकीय प्रारूप</AiBadge>
                       ) : (
                         <span className={literalBadge}>मूलानुवाद · Literal</span>
                       )
@@ -421,7 +421,7 @@ export function ReaderLayers({
                     title={verse.translationRange ? MEANING_COPY.enRange(verse.translationRange) : 'English Translation'}
                     badge={
                       p.englishIsAi ? (
-                        <AiBadge title={EDITORIAL_DRAFT_LABEL.detail}>AI-assisted draft</AiBadge>
+                        <AiBadge title={EDITORIAL_DRAFT_LABEL.detail}>Editorial draft</AiBadge>
                       ) : (
                         <span className={literalBadge}>Literal Text</span>
                       )

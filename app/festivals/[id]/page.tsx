@@ -393,11 +393,11 @@ export default async function FestivalDetailPage(props: PageProps) {
             </ol>
             <p className="text-xs text-dharma-muted leading-relaxed border-t border-dharma-border/60 pt-3">
               <span data-bi="en">
-                A summary of common household practice, drafted with AI help. Practice differs by family, region and sampradaya; follow your own tradition or acharya first.
+                A summary of common household practice. Practice differs by family, region and sampradaya; follow your own tradition or acharya first.
               </span>
               <span data-bi="sep"> </span>
               <span lang="hi" data-bi="hi" className="font-devanagari">
-                ये चरण सामान्य गृह-परम्परा का सार हैं और AI की सहायता से तैयार किए गए हैं। विधि परिवार, क्षेत्र और सम्प्रदाय के अनुसार बदलती है; अपनी कुल-परम्परा या आचार्य के निर्देश को प्राथमिकता दें।
+                ये चरण सामान्य गृह-परम्परा का सार हैं। विधि परिवार, क्षेत्र और सम्प्रदाय के अनुसार बदलती है; अपनी कुल-परम्परा या आचार्य के निर्देश को प्राथमिकता दें।
               </span>
             </p>
           </div>

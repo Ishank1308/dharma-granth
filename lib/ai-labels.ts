@@ -8,8 +8,8 @@
  * "reviewed" would overstate it. Change this wording only when that changes.
  */
 export const AI_COMMENTARY_LABEL = {
-  en: 'AI-drafted · editor-approved',
-  hi: 'AI प्रारूप · संपादक-स्वीकृत',
-  detail: 'Drafted by AI and approved for publishing by an editor. No named scholarly review is recorded.',
-  detailHi: 'AI द्वारा तैयार और संपादक द्वारा प्रकाशन हेतु स्वीकृत। किसी विद्वान की नामित समीक्षा दर्ज नहीं है।',
+  en: 'Dharma Granth explanation · editor-approved',
+  hi: 'धर्म ग्रन्थ व्याख्या · संपादक-स्वीकृत',
+  detail: 'Written for Dharma Granth and approved for publishing by an editor. It explains the verse and is not part of the scripture. No named scholarly review is recorded.',
+  detailHi: 'धर्म ग्रन्थ के लिए लिखी गई और संपादक द्वारा प्रकाशन हेतु स्वीकृत व्याख्या। यह शास्त्र का अंश नहीं है। किसी विद्वान की नामित समीक्षा दर्ज नहीं है।',
 } as const;

@@ -31,9 +31,9 @@ export const STUDY_TRANSLATION_LABEL: VisitorLabel = {
   en: 'Study translation · review pending',
   hi: 'अध्ययन अनुवाद · समीक्षा बाकी',
   detail:
-    'A study translation prepared with AI assistance; not yet reviewed by a person. See Methodology.',
+    'A study translation prepared for Dharma Granth; not yet reviewed by a scholar. It is not a printed edition.',
   detailHi:
-    'AI सहायता से तैयार अध्ययन अनुवाद; किसी व्यक्ति ने अभी इसकी समीक्षा नहीं की। कार्यपद्धति देखें।',
+    'धर्म ग्रन्थ के लिए तैयार अध्ययन अनुवाद; किसी विद्वान ने अभी इसकी समीक्षा नहीं की। यह मुद्रित संस्करण नहीं है।',
 };
 
 /** Short pill form for search results and compare views. */
@@ -54,14 +54,14 @@ export const EDITORIAL_DRAFT_LABEL: VisitorLabel = {
 
 /** Compare-view source line: approved term first, honest note kept. */
 export const COMPARE_STUDY_TRANSLATION_SOURCE =
-  'Study translation (AI-assisted draft) · not a scholarly edition';
+  'Study translation · not a scholarly edition';
 
 /** Footer / methodology-adjacent transparency line. */
 export const TRANSPARENCY_LINE =
-  'Study translations and editorial notes are flagged where they appear; some were prepared with machine assistance and await independent review.';
+  'Study translations and editorial notes are flagged where they appear; some were prepared for this site and await independent review.';
 
 /** Study helper (Ask) framing: function first, model credit kept quiet. */
-export const STUDY_HELPER_NAME = 'AI study helper';
+export const STUDY_HELPER_NAME = 'Study helper';
 export const STUDY_HELPER_NAME_HI = 'सारथी';
 export const STUDY_HELPER_MODEL_CREDIT = 'Meta Muse Spark 1.3';
 export const STUDY_HELPER_CAUTION =

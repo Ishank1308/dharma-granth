@@ -214,7 +214,7 @@ export function ShareCardButton({
         ctx.fillRect(cx - 60, y, 120, 3);
         y += 70;
         if (format === 'translation' && translation) {
-          label(translationIsAi ? 'TRANSLATION · AI, NOT A SCHOLARLY EDITION' : 'TRANSLATION', y);
+          label(translationIsAi ? 'STUDY TRANSLATION · NOT A SCHOLARLY EDITION' : 'TRANSLATION', y);
           fit(translation, y + 62, 42, t.meaning);
         } else {
           label('IN ONE LINE · EXPLANATION, NOT SCRIPTURE', y);

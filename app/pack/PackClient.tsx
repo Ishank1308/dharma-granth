@@ -216,7 +216,7 @@ export function PackClient() {
                   <p lang="sa" className="mt-2 font-devanagari text-xl leading-[2]">{verseLines(l.sanskrit).map((x, i) => <span key={i} className="block">{x}</span>)}</p>
                 )}
                 {opts.translit && l.transliteration && <p className="mt-1 italic">{l.transliteration.split('\n').map((x, i) => <span key={i} className="block">{x}</span>)}</p>}
-                {opts.hindi && l.hindi && <p lang="hi" className="mt-2 font-devanagari leading-[1.9]"><strong>हिन्दी: </strong>{l.hindiAi ? <em>{STUDY_TRANSLATION_SHORT.hi} (AI-सहायता प्राप्त प्रारूप)। </em> : null}{l.hindi}</p>}
+                {opts.hindi && l.hindi && <p lang="hi" className="mt-2 font-devanagari leading-[1.9]"><strong>हिन्दी: </strong>{l.hindiAi ? <em>{STUDY_TRANSLATION_SHORT.hi}। </em> : null}{l.hindi}</p>}
                 {opts.english && l.english && <p lang="en" className="mt-2"><strong>English: </strong>{l.englishAi ? <em>{COMPARE_STUDY_TRANSLATION_SOURCE}. </em> : null}{l.english}</p>}
                 {opts.explain && lesson && <p className="mt-2"><strong>Simple explanation (editorial, not scripture): </strong>{lesson.explanation}</p>}
                 {opts.explain && !lesson && <p className="mt-2 text-sm text-neutral-600">No reviewed simple explanation is available for this verse.</p>}
@@ -234,7 +234,7 @@ export function PackClient() {
             <footer className="mt-8 border-t border-neutral-300 pt-3 text-sm text-neutral-700">
               <p className="font-semibold">Sources</p>
               <ul className="ml-5 list-disc">{sourceList.map((s) => <li key={s}>Sanskrit text: {s}</li>)}</ul>
-              <p className="mt-1">Translations marked “AI” are machine translations. Editorial explanations and reflections are not part of the scripture. Dharma Granth · dharmagranth.dev</p>
+              <p className="mt-1">Translations marked “study translation” were prepared for this site, not taken from a printed edition. Editorial explanations and reflections are not part of the scripture. Dharma Granth · dharmagranth.dev</p>
             </footer>
           )}
         </article>
