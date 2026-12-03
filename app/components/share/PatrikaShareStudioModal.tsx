@@ -20,9 +20,9 @@ import {
 } from 'lucide-react';
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring } from 'framer-motion';
 import { triggerTactileFeedback } from '@/lib/haptics';
+import { SHARE_CARD_SIZE, VerseShareCard, type ShareCardFit, type ShareCardTone } from './VerseShareCard';
 
 export type AspectRatio = 'story' | 'portrait' | 'square';
-export type PatrikaTemplate = 'kashi' | 'tamrapatra' | 'shunya' | 'typographic';
 
 export interface PatrikaShareData {
   scriptureTitle: string;
@@ -53,7 +53,13 @@ interface LayerOptions {
 export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
   // Opens on the 4:5 portrait, which suits WhatsApp and Instagram posts; story and square are a tap away.
   const [aspectRatio, setAspectRatio] = useState<AspectRatio>('portrait');
-  const [template, setTemplate] = useState<PatrikaTemplate>('kashi');
+  // The card opens in the tone of the site theme the reader is using; the other is one tap away.
+  const [tone, setTone] = useState<ShareCardTone>(() =>
+    typeof document !== 'undefined' && document.documentElement.dataset.theme === 'night' ? 'night' : 'day',
+  );
+  const [fit, setFit] = useState<ShareCardFit | null>(null);
+  // The picture of the page the card was opened from (the nearest [data-photo] around the Share button).
+  const [photo, setPhoto] = useState<string | undefined>();
   const [busy, setBusy] = useState(false);
   const [exportError, setExportError] = useState('');
   const dialogRef = useRef<HTMLDivElement>(null);
@@ -102,6 +108,7 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
   useEffect(() => {
     if (!isOpen) return;
     const previous = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    setPhoto(previous?.closest('[data-photo]')?.getAttribute('data-photo') ?? undefined);
     const overflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     const t = window.setTimeout(() => dialogRef.current?.querySelector<HTMLElement>('button')?.focus(), 60);
@@ -164,10 +171,10 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
     try {
       await document.fonts?.ready;
       const { toPng } = await import('html-to-image');
-      const pixelRatio = 2.5; // High-resolution retina capture
+      const pixelRatio = 2.5; // 1100px wide: enough for WhatsApp and Instagram
       // A capture that never finishes would leave the button disabled; give up after 20 seconds.
       const dataUrl = await Promise.race([
-        toPng(cardRef.current, { cacheBust: true, pixelRatio }),
+        toPng(cardRef.current, { pixelRatio }),
         new Promise<never>((_, reject) => window.setTimeout(() => reject(new Error('timeout')), 20000)),
       ]);
 
@@ -192,7 +199,7 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
     try {
       await document.fonts?.ready;
       const { toPng } = await import('html-to-image');
-      const dataUrl = await toPng(cardRef.current, { cacheBust: true, pixelRatio: 2 });
+      const dataUrl = await toPng(cardRef.current, { pixelRatio: 2.5 });
       const blob = await (await fetch(dataUrl)).blob();
       const file = new File([blob], `${data.reference || 'verse'}.png`, { type: 'image/png' });
 
@@ -220,81 +227,10 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
     }
   }
 
-  // Dimension scaling for preview
-  const previewDimensions =
-    aspectRatio === 'story'
-      ? { width: 340, height: 604 } // 9:16
-      : aspectRatio === 'portrait'
-      ? { width: 360, height: 450 } // 4:5
-      : { width: 380, height: 380 }; // 1:1
-
-  // Template styles
-  const templateConfig = {
-    kashi: {
-      name: 'काशी आइवरी (Kāśī Ivory)',
-      bg: 'bg-[#faf7f0]',
-      border: 'border-[#dfd8ca]',
-      headerText: 'text-[#8b5a2b]',
-      sanskritText: 'text-[#1c1917]',
-      translitText: 'text-[#57534e]',
-      hindiText: 'text-[#292524]',
-      englishText: 'text-[#44403c]',
-      quoteBg: 'bg-[#f4eee1]',
-      quoteText: 'text-[#7c2d12]',
-      colophonText: 'text-[#78716c]',
-      accentRule: 'border-[#c29b68]/40',
-      seal: '❁',
-      sealColor: 'text-[#991b1b]',
-    },
-    tamrapatra: {
-      name: 'ताम्रपत्र (Tāmrapatra)',
-      bg: 'bg-gradient-to-br from-[#2a1309] via-[#1f0c05] to-[#120703]',
-      border: 'border-[#92400e]/50',
-      headerText: 'text-[#f59e0b]',
-      sanskritText: 'text-[#fef3c7]',
-      translitText: 'text-[#fcd34d]/80',
-      hindiText: 'text-[#fed7aa]',
-      englishText: 'text-[#fdba74]/90',
-      quoteBg: 'bg-[#7c2d12]/30',
-      quoteText: 'text-[#fde68a]',
-      colophonText: 'text-[#d97706]/80',
-      accentRule: 'border-[#d97706]/30',
-      seal: 'ॐ',
-      sealColor: 'text-[#f59e0b]',
-    },
-    shunya: {
-      name: 'शून्य ब्लैक (Śūnya Obsidian)',
-      bg: 'bg-[#0c0d10]',
-      border: 'border-stone-800',
-      headerText: 'text-stone-400',
-      sanskritText: 'text-[#fafafa]',
-      translitText: 'text-stone-400',
-      hindiText: 'text-stone-200',
-      englishText: 'text-stone-400',
-      quoteBg: 'bg-stone-900/80',
-      quoteText: 'text-amber-300',
-      colophonText: 'text-stone-500',
-      accentRule: 'border-stone-800',
-      seal: '✦',
-      sealColor: 'text-amber-400',
-    },
-    typographic: {
-      name: 'संपादकीय मिनिमल (Minimalist)',
-      bg: 'bg-white',
-      border: 'border-stone-200',
-      headerText: 'text-stone-500',
-      sanskritText: 'text-stone-800',
-      translitText: 'text-stone-600',
-      hindiText: 'text-stone-900 font-bold',
-      englishText: 'text-stone-700',
-      quoteBg: 'bg-amber-50/90',
-      quoteText: 'text-amber-900',
-      colophonText: 'text-stone-500',
-      accentRule: 'border-amber-400/40',
-      seal: '“',
-      sealColor: 'text-amber-600',
-    },
-  }[template];
+  // The card is laid out at its full size and shown at four fifths, so the export is never the scaled copy.
+  const PREVIEW_SCALE = 0.8;
+  const cardSize = SHARE_CARD_SIZE[aspectRatio];
+  const previewDimensions = { width: cardSize.width * PREVIEW_SCALE, height: cardSize.height * PREVIEW_SCALE };
 
   const modal = (
     <AnimatePresence>
@@ -347,103 +283,28 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
               style={{
                 position: 'relative',
                 width: previewDimensions.width,
-                minHeight: previewDimensions.height,
+                height: previewDimensions.height,
+                boxShadow: '0 20px 40px -12px rgba(0,0,0,0.5)',
                 perspective: 1000,
                 rotateX: reduce ? 0 : rotateX,
                 rotateY: reduce ? 0 : rotateY,
                 transformStyle: 'preserve-3d',
               }}
             >
-            <div
-              ref={cardRef}
-              style={{
-                width: previewDimensions.width,
-                minHeight: previewDimensions.height,
-              }}
-              className={`relative flex flex-col justify-between p-6 sm:p-8 rounded-2xl border ${templateConfig.border} ${templateConfig.bg} shadow-2xl transition-all duration-standard overflow-hidden select-none`}
-            >
-              {/* Paper texture overlay */}
-              <div
-                className="absolute inset-0 pointer-events-none opacity-[0.035] bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:16px_16px]"
-                aria-hidden="true"
+            <div style={{ width: cardSize.width, height: cardSize.height, transform: `scale(${PREVIEW_SCALE})`, transformOrigin: 'top left' }}>
+              <VerseShareCard
+                ref={cardRef}
+                format={aspectRatio}
+                tone={tone}
+                photo={photo}
+                reference={data.reference.includes(data.scriptureTitle) ? data.reference : `${data.scriptureTitle} · ${data.reference}`}
+                sanskrit={layers.sanskrit ? data.sanskrit : undefined}
+                transliteration={layers.transliteration ? data.transliteration : undefined}
+                hindi={layers.hindi ? data.hindi : undefined}
+                translation={layers.translation ? data.translation : undefined}
+                quote={layers.coreShift ? data.coreShift : undefined}
+                onFit={setFit}
               />
-
-              {/* Card Header */}
-              <div className="relative z-10 flex items-center justify-between border-b pb-3.5" style={{ borderColor: 'rgba(150, 150, 150, 0.15)' }}>
-                <div>
-                  <p className={`font-mono text-[10px] uppercase tracking-widest font-bold ${templateConfig.headerText}`}>
-                    {data.scriptureTitle}
-                  </p>
-                  <p className={`font-serif text-xs font-semibold ${templateConfig.headerText}`}>
-                    {data.reference}
-                  </p>
-                </div>
-                <span className={`text-xl font-serif ${templateConfig.sealColor}`} aria-hidden="true">
-                  {templateConfig.seal}
-                </span>
-              </div>
-
-              {/* Card Core Content */}
-              <div className="relative z-10 flex-1 flex flex-col justify-center my-4 space-y-3.5 text-center">
-                {/* Sanskrit */}
-                {layers.sanskrit && data.sanskrit && (
-                  <p
-                    lang="sa"
-                    className={`font-sanskrit font-normal leading-[1.9] ${
-                      aspectRatio === 'story'
-                        ? 'text-lg sm:text-xl'
-                        : 'text-base sm:text-lg'
-                    } ${templateConfig.sanskritText}`}
-                  >
-                    {data.sanskrit}
-                  </p>
-                )}
-
-                {/* Transliteration */}
-                {layers.transliteration && data.transliteration && (
-                  <p lang="sa-Latn" className={`font-serif text-xs italic ${templateConfig.translitText}`}>
-                    {data.transliteration}
-                  </p>
-                )}
-
-                {/* Core Shift Aphorism Callout */}
-                {layers.coreShift && data.coreShift && (
-                  <div className={`p-3 rounded-xl ${templateConfig.quoteBg} border border-dashed ${templateConfig.accentRule}`}>
-                    <p className={`font-serif italic text-xs sm:text-sm font-medium leading-relaxed ${templateConfig.quoteText}`}>
-                      &ldquo;{data.coreShift}&rdquo;
-                    </p>
-                  </div>
-                )}
-
-                {/* Hindi Meaning */}
-                {layers.hindi && data.hindi && (
-                  <p
-                    lang="hi"
-                    className={`font-devanagari text-xs sm:text-sm leading-relaxed ${templateConfig.hindiText}`}
-                  >
-                    {data.hindi}
-                  </p>
-                )}
-
-                {/* English Translation */}
-                {layers.translation && data.translation && (
-                  <p
-                    className={`font-serif text-[11px] sm:text-xs leading-relaxed ${templateConfig.englishText}`}
-                  >
-                    {data.translation}
-                  </p>
-                )}
-              </div>
-
-              {/* Card Footer Colophon */}
-              <div className="relative z-10 flex items-center justify-between border-t pt-3" style={{ borderColor: 'rgba(150, 150, 150, 0.15)' }}>
-                <span className={`font-mono text-[9px] uppercase tracking-widest ${templateConfig.colophonText}`}>
-                  dharmagranth.dev · धर्म ग्रंथ
-                </span>
-                <span className={`text-[10px] font-devanagari ${templateConfig.colophonText}`}>
-                  सत्यमेव जयते
-                </span>
-              </div>
             </div>
             {!reduce && (
               <div
@@ -451,7 +312,6 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
                 style={{
                   position: 'absolute',
                   inset: 0,
-                  borderRadius: 16,
                   pointerEvents: 'none',
                   background: 'radial-gradient(ellipse at var(--sheen-x, 50%) var(--sheen-y, 35%), rgba(255, 226, 160, 0.2), transparent 48%)',
                   mixBlendMode: 'screen',
@@ -512,30 +372,30 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
                 </div>
               </div>
 
-              {/* 2. Minimalist Editorial Templates */}
+              {/* 2. Paper: day or night */}
               <div>
                 <span className="text-[11px] font-bold uppercase tracking-wider text-stone-400 block mb-2">
-                  थीम (Minimalist Style):
+                  पत्र (Paper):
                 </span>
                 <div className="grid grid-cols-2 gap-2">
                   {(
                     [
-                      { id: 'kashi', label: 'काशी आइवरी', swatch: 'bg-[#faf7f0] border-[#dfd8ca] text-stone-900' },
-                      { id: 'tamrapatra', label: 'ताम्रपत्र', swatch: 'bg-[#2a1309] border-[#92400e] text-amber-200' },
-                      { id: 'shunya', label: 'शून्य ब्लैक', swatch: 'bg-[#0c0d10] border-stone-700 text-stone-100' },
-                      { id: 'typographic', label: 'संपादकीय', swatch: 'bg-white border-amber-300 text-stone-800' },
+                      { id: 'day', label: 'Day', labelHi: 'दिन', swatch: 'bg-[#f8ecd4] border-[#b98a3c] text-[#2a1709]' },
+                      { id: 'night', label: 'Night', labelHi: 'रात्रि', swatch: 'bg-[#21140f] border-[#c9974a] text-[#f8e7bf]' },
                     ] as const
                   ).map((t) => (
                     <button
                       key={t.id}
                       type="button"
-                      onClick={() => setTemplate(t.id)}
+                      onClick={() => setTone(t.id)}
+                      aria-pressed={tone === t.id}
                       className={`flex items-center gap-2 p-2 rounded-xl text-xs font-medium border transition ${t.swatch} ${
-                        template === t.id ? 'ring-2 ring-saffron-500 font-bold' : 'opacity-85'
+                        tone === t.id ? 'ring-2 ring-saffron-500 font-bold' : 'opacity-85'
                       }`}
                     >
                       <span className="w-2.5 h-2.5 rounded-full bg-current" />
                       <span>{t.label}</span>
+                      <span lang="hi" className="font-devanagari">{t.labelHi}</span>
                     </button>
                   ))}
                 </div>
@@ -596,6 +456,11 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
                   <span>चित्र सहित साझा करें · Share</span>
                 </button>
               </div>
+              {fit && (fit.dropped.length > 0 || fit.scale < 0.62) && aspectRatio !== 'story' ? (
+                <p role="status" className="text-xs text-stone-400">
+                  यह श्लोक लंबा है; 9:16 आकार में अधिक स्थान मिलेगा। (This verse is long; the 9:16 card has more room.)
+                </p>
+              ) : null}
               {exportError ? (
                 <p role="alert" className="text-xs text-amber-300">
                   {exportError}
