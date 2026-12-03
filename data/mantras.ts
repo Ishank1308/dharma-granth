@@ -3162,7 +3162,8 @@ labhate paramaṃ rūpaṃ śivena saha modate || 56 ||`,
     slug: 'keelaka-stotram',
     title: 'Keelaka Stotram',
     titleHi: 'कीलकस्तोत्रम्',
-    sanskrit: `विशुद्धज्ञानदेहाय त्रिवेदीदिव्यचक्षुषे ।
+    sanskrit: `मार्कण्डेय उवाच ।
+ॐ विशुद्धज्ञानदेहाय त्रिवेदीदिव्यचक्षुषे ।
 श्रेयःप्राप्तिनिमित्ताय नमः सोमार्धधारिणे ॥ 1 ॥
 सर्वमेतद्विजानीयान्मन्त्राणामभिकीलकम् ।
 सोऽपि क्षेममवाप्नोति सततं जाप्यतत्परः ॥ 2 ॥
@@ -3190,7 +3191,8 @@ labhate paramaṃ rūpaṃ śivena saha modate || 56 ||`,
 भवत्येव समग्रापि ततः प्रारभ्यमेव तत् ॥ 13 ॥
 ऐश्वर्यं यत्प्रसादेन सौभाग्यारोग्यसम्पदः ।
 शत्रुहानिः परो मोक्षः स्तूयते सा न किं जनैः ॥ 14 ॥`,
-    transliteration: `viśuddhajñānadehāya trivedīdivyacakṣuṣe |
+    transliteration: `mārkaṇḍeya uvāca |
+oṃ viśuddhajñānadehāya trivedīdivyacakṣuṣe |
 śreyaḥprāptinimittāya namaḥ somārdhadhāriṇe || 1 ||
 sarvametadvijānīyānmantrāṇāmabhikīlakam |
 so'pi kṣemamavāpnoti satataṃ jāpyatatparaḥ || 2 ||
