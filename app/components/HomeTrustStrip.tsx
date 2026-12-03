@@ -27,12 +27,6 @@ export function HomeTrustStrip() {
           source is. Machine-assisted material is labelled, and corrections are welcome.
         </p>
         <p className="flex flex-wrap justify-center gap-x-6 text-subhead sm:text-body">
-          <Link href="/sources/" className="chevron-nudge inline-flex min-h-tap items-center text-dharma-saffron hover:underline">
-            Sources <span aria-hidden="true">&nbsp;›</span>
-          </Link>
-          <Link href="/methodology/" className="chevron-nudge inline-flex min-h-tap items-center text-dharma-saffron hover:underline">
-            Methodology <span aria-hidden="true">&nbsp;›</span>
-          </Link>
           <Link href="/how-dharma-granth-works/" className="chevron-nudge inline-flex min-h-tap items-center text-dharma-saffron hover:underline">
             How this library works <span aria-hidden="true">&nbsp;›</span>
           </Link>

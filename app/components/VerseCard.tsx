@@ -121,9 +121,9 @@ const VIJNANA_CATEGORIES: Record<string, string> = {
 
 /** Honest status for AI-assisted editorial drafts: shown wherever the draft text appears. */
 const SOURCE_TAGS = {
-  ai: { en: 'Dharma Granth, checked', hi: 'धर्म ग्रन्थ, जाँची गई', href: '/methodology/' },
-  written: { en: 'Dharma Granth editors', hi: 'धर्म ग्रन्थ सम्पादक', href: '/methodology/' },
-  edition: { en: 'Came with the text’s edition', hi: 'ग्रन्थ के संस्करण के साथ', href: '/sources/' },
+  ai: { en: 'Dharma Granth, checked', hi: 'धर्म ग्रन्थ, जाँची गई', href: '/how-dharma-granth-works/' },
+  written: { en: 'Dharma Granth editors', hi: 'धर्म ग्रन्थ सम्पादक', href: '/how-dharma-granth-works/' },
+  edition: { en: 'Came with the text’s edition', hi: 'ग्रन्थ के संस्करण के साथ', href: '/how-dharma-granth-works/' },
 } as const;
 
 /** Names where a व्याख्या comes from, and links to how that source works. */

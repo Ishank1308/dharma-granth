@@ -10,7 +10,6 @@ import { PracticeSubNav } from '@/app/components/practice/PracticeSubNav';
 import { ObservanceNotice } from '@/app/components/puja/ObservanceNotice';
 
 const TodayVerseCard = dynamic(() => retryImport(() => import('@/app/components/home/TodayVerseCard').then((m) => m.TodayVerseCard)));
-const DailyReflection = dynamic(() => retryImport(() => import('@/app/components/practice/DailyReflection').then((m) => m.DailyReflection)));
 const ReadingPlan = dynamic(() => retryImport(() => import('@/app/components/practice/ReadingPlan').then((m) => m.ReadingPlan)));
 const JapaMala = dynamic(() => retryImport(() => import('@/app/components/practice/JapaMala').then((m) => m.JapaMala)));
 const MeditationTimer = dynamic(() => retryImport(() => import('@/app/components/practice/MeditationTimer').then((m) => m.MeditationTimer)));
@@ -24,7 +23,6 @@ const GuidedSadhanaSessionWidget = dynamic(() =>
  * - Pure 108 Japa Mala counter with bead feedback
  * - Quiet meditation timer
  * - Rhythmic pranayama breath pacer
- * - Daily contemplation & scripture reflection
  * - Private, local-first on this device with zero tracking
  */
 
@@ -32,7 +30,6 @@ const TOOLS = [
   { id: 'japa', label: 'जप माला', sub: '108 Japa counter' },
   { id: 'meditation', label: 'ध्यान साधना', sub: 'Meditation timer' },
   { id: 'pranayama', label: 'प्राणायाम', sub: 'Breath pacer' },
-  { id: 'reflection', label: 'दैनिक चिन्तन', sub: 'Daily reflection' },
   { id: 'reading', label: 'पठन योजना', sub: 'Reading plan' },
   { id: 'verse', label: 'दैनिक श्लोक', sub: 'Daily verse' },
 ] as const;
@@ -43,7 +40,6 @@ const DEFAULT_ENABLED: Record<ToolId, boolean> = {
   japa: true,
   meditation: true,
   pranayama: true,
-  reflection: true,
   reading: false,
   verse: false,
 };
@@ -55,7 +51,7 @@ const TOOL_GROUPS: Array<{
   toolIds: ToolId[];
 }> = [
   { id: 'dhyana', title: 'Japa & Meditation', titleHi: 'जप, ध्यान व प्राण', toolIds: ['japa', 'meditation', 'pranayama'] },
-  { id: 'svadhyaya', title: 'Svadhyaya & Contemplation', titleHi: 'स्वाध्याय व चिन्तन', toolIds: ['reflection', 'reading', 'verse'] },
+  { id: 'svadhyaya', title: 'Svadhyaya & Contemplation', titleHi: 'स्वाध्याय व चिन्तन', toolIds: ['reading', 'verse'] },
 ];
 
 export function PracticeDashboard() {
@@ -80,8 +76,8 @@ export function PracticeDashboard() {
         titleHi="शान्त मन, पवित्र अभ्यास"
         lead={
           <p>
-            <span data-bi="en">108-bead japa counter, quiet meditation, sacred pranayama, and scripture reflection.</span>{' '}
-            <span lang="hi" data-bi="hi" className="font-devanagari">108 मनका जप, शान्त ध्यान, प्राणायाम व दैनिक चिन्तन।</span>
+            <span data-bi="en">108-bead japa counter, quiet meditation and sacred pranayama.</span>{' '}
+            <span lang="hi" data-bi="hi" className="font-devanagari">108 मनका जप, शान्त ध्यान व प्राणायाम।</span>
           </p>
         }
       >
@@ -159,7 +155,6 @@ export function PracticeDashboard() {
               {on('japa') && <div id="practice-japa" className="grid min-w-0 scroll-mt-24"><JapaMala /></div>}
               {on('meditation') && <div id="practice-meditation" className="grid min-w-0 scroll-mt-24"><MeditationTimer /></div>}
               {on('pranayama') && <div id="practice-pranayama" className="grid min-w-0 scroll-mt-24"><PranayamaPacer /></div>}
-              {on('reflection') && <div id="practice-reflection" className="grid min-w-0 scroll-mt-24"><DailyReflection /></div>}
               {on('reading') && <div id="practice-reading" className="grid min-w-0 scroll-mt-24"><ReadingPlan /></div>}
             </div>
       </div>
