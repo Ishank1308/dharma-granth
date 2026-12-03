@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 2,736 of 3,337 notes written (5:1 to 56:19; 18 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 2,888 of 3,337 notes written (5:1 to 58:92; 19 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -1286,6 +1286,94 @@ I rewrote the other notes only where the checks above required it. I judged 53:8
 - **56:9**: The Mnajdra South temple is dated 3150 to 2500 BCE, not 3600 to 3200 (that range is the older East temple). I now write "चौथी और तीसरी सहस्राब्दी ई.पू. के सन्धिकाल का".
 - **56:14**: Earlier heliographs existed, so I changed it to say Mance made a "सुगम रूप".
 - **56:19**: I removed "ऊँचे खण्ड तराशने वाले", which I could not vouch for.
+
+### 56:20 to 57:8 (files nmml145 to nmml146)
+
+*Replaced because the fact was already published (checked against `ml_corpus.txt`, the other nmml files and the claims files):*
+- 56:22: the cow's four-chambered stomach was already in brahmasutra 2:2.2.5. My first replacement, James Lind's 1747 scurvy trial, was also taken (vnml06 3:10). It now uses the ancient Olympic pentathlon, five separate events.
+- 56:26: the Secchi disk was already used. It now uses Blue Lake (Rotomairewhenua) in New Zealand, with 70 to 80 m visibility, and its apps are rewritten.
+- 56:28: the Egyptian blue lotus and sun-god fact was taken. My first replacement, Hampi's Lotus Mahal, was also taken. It now uses the rose windows of Notre-Dame, and I rewrote the link and apps.
+- 56:30: the Guugu Yimithirr directions fact was taken. It now uses the Chinese four guardian symbols for the four directions, with the Kitora tomb as an example.
+- 56:34: the Mont-Saint-Michel tide note was too close to an existing causeway and tide-table note. It now uses Mars launch windows every about 26 months and Hohmann in 1925.
+- 56:38: the Tower of the Winds was taken. It now uses the four Navajo sacred mountains.
+- 56:40: the Böhtlingk and Roth dictionary of 1855 to 1875 was in samaveda 4:1569. It now uses the Siku Quanshu, compiled 1773 to 1782.
+- 56:42: the Arthashastra rain bowl was taken (samaveda 4:916). It now uses the sliding-scale offering in Leviticus 5.7–11. I also changed the link to "अष्टसहस्र या अष्टशत", because the old "एक सौ आठ" contradicted the printed translation.
+- 56:43: the SOFAR channel was taken. It now uses the 65 bronze bells from the tomb in Hubei, dated about 433 BCE.
+- 56:44: the Davy lamp was taken. It now uses Paris street lanterns in 1667, under La Reynie.
+- 56:46: the Blériot Channel crossing had almost no link to the verse. It now uses the Chinese "jibei" generation-name poems, with PH and SN kept.
+- 56:47: Teisserenc de Bort and the stratosphere were already used. It now uses Jacob's ladder, Genesis 28.12, with PH and SN. I dropped RK because it did not fit two scriptures set side by side.
+- 56:49: Augustine and Ambrose reading silently, Confessions 6.3, was taken twice. It now uses the cigar-factory readers (lectores) of Havana in 1865, with PH kept.
+- 57:2: the Marianne North gallery link to "संयम" was forced. It now uses the twice-daily meal offering at Kukai's tomb on Koyasan.
+- 57:3: Ashoka's Rock Edict II was taken twice. It now uses London's first free drinking fountain in 1859, with VN kept.
+- 57:4: the cyclone eye was taken twice. My first replacement, Bushman's 2002 catharsis study, was also taken twice. It now uses Seneca's *De Ira* 2.29 on delay, with RK, and I rewrote the today line, apps and question.
+- 56:50: the Schwarzschild fact stays and is shortened, with RK, PH and SN.
+
+*Edited in place, fact kept:*
+- 56:23: removed the claim of a fixed bathing order and the claim that bathers "adapted" to the temperatures. Changed "completed" to "inaugurated about 216".
+- 56:25: removed PH, because the verse has no phala-shruti.
+- 56:31: replaced "जल्दी/धीरे" with short-period and long-period strains.
+- 56:33: reworded to what the Homeric Hymn actually says (Demeter's kykeon). The initiates' fast is now attributed to tradition. VT kept.
+- 56:35: hedged the phytolith and high-crowned-teeth link as "माना जाता है". The kusha remark now says only that the leaf is sharp and is used in ritual.
+- 56:37: the Jericho tower is now "attached to the settlement wall", and its purpose is noted as debated.
+- 57:6: "इच्छा से नहीं चलाया जा सकता" now reads "सामान्यतः".
+- 57:7: dropped the "75 translated works" figure, which I was not sure of.
+- 57:8: softened the MacArthur claim to "feeding zones were found to divide the tree, read as reducing competition". The note keeps VN.
+- For all changed notes I trimmed word counts and fixed the apps and today lines where they depended on the old fact.
+
+### 57:9 to 58:16 (files nmml147 to nmml148)
+
+- **57:10** — The Viehmann line said she was a tailor's widow, which I could not vouch for. It now says her husband was a tailor. "The collectors did not shape the tales" overstated their role. It now says they put oral tales into writing.
+- **57:11** — Fixed a closing sentence that read as a question but ended with a full stop.
+- **57:12** — Fixed the grammar of "मापदण्ड स्थायित्व की है". "श्लोक" became "गाथा".
+- **57:16** — The link now says "शूद्र की ब्रह्माजी के चरणों से उत्पत्ति", fixing the grammar.
+- **57:19** — Spelling changed to वेलावदर.
+- **57:21** — The seven liberal arts were listed "in order", and I could not vouch for that order. The note now gives them as three word-arts and four number-arts, and calls the list a contribution to medieval syllabi rather than "the" syllabus.
+- **57:22** — The link said the third reason for teaching was "सेवा के भाव से" and that each reason has a different fruit. The verse and printed translation say the pupil serves in return, and say nothing about differing fruits. Corrected. The fact now glosses तोरा.
+- **57:23** — Fixed an awkward phrase. Added VN, since the verse is about whom a brahmin may teach and officiate for.
+- **57:25** — Replaced. Aristotle at Plato's Academy would have made a third Plato-centred note in a file already heavy on Greek and Chinese facts. The new fact is the Kildare flame of St Brigid: Giraldus Cambrensis in the late 12th century, and relit in 1993. The existing 1993 and Giraldus claims are mine, not other writers'.
+- **57:26** — Replaced. Genesis 18 and Abraham's hospitality is already published as nmml057 32:6. The new fact is the Great St Bernard Pass hospice, founded in the 11th century.
+- **57:27** — The claim that the Kural frames restraint "not in the language of fear" was false, because Kural 146 names fear among the four consequences. Rewritten around Kural 146 (enmity, sin, fear, disgrace). WM kept.
+- **57:28** — Fixed a clumsy sentence in the fact. The link now says "तीन गुण और एक चेतावनी", matching the व्याख्या.
+- **57:29** — Removed the unsupported claim that this is the centre of "भारतीय वाणी-नीति".
+- **58:2** — Removed HN, since the verse has no war. The link was mixed in grammar and is rewritten to say the first description is of the king-kshatriya. Dated the book "end of the 11th century" instead of "c. 1092". Added a short sentence to keep the word count up.
+- **58:4** — "Ended by patience, not force" overstated what happened. Reworded to say the war ended through negotiation and treaty.
+- **58:7** — The invented claim that cheating "cuts the root of trade" is removed. It now gives the 1729 lectures and the low rank of merchants, and VN is added.
+- **58:8** — "काम आए" became "उपयोगी रहे".
+- **58:9** — "सफाई" became "घास-फूस हटाकर स्वच्छता".
+- **58:11** — "खटका" became "अखरा".
+- **58:15** — Tightened the fact to bring the word count under about 190.
+
+### 58:17 to 58:54 (files nmml149 to nmml150)
+
+- **58:21**: Descartes' Regulae was printed first in Dutch in 1684, so "छपा 1701" was imprecise. It now says the Latin text was published in 1701 and the book did not appear in his lifetime. I also softened "बार-बार दोहराया गया सूत्र" and the claim about not moving on until the previous step is firm.
+- **58:26**: Frontinus on the Roman aqueducts was already published (vinayapatrika 88:3), so I replaced it with the warabandi canal turn system of Punjab. I also fixed "की अभ्यास" to "का अभ्यास" and replaced the banned word बारी with पारी.
+- **58:27**: "क्योंकि उन्हें अपने अभ्यास पर आधार था" was an unsupported cause. It now says he reportedly could not get shoes that fit and had trained barefoot.
+- **58:30**: the Michigan 2001 disclosure policy was already published (two notes). I replaced it with Analects 19.21 (Zigong: a gentleman's fault is like an eclipse; all see it, all look up when he corrects it). The verse itself is about sun-worship after an unintended lapse, so this fits.
+- **58:35**: Strong's finding was overstated. It now says only that matching interests were taken to make staying in the occupation more likely.
+- **58:40**: wrong first name; "अगस्त हेल्गासन" is now "अग्नार हेल्गासन" (Agnar Helgason).
+- **58:45**: gender slip "सोने की अभ्यास" is now "सोने के अभ्यास".
+- **58:48**: Burckle is a climate scientist, not a tree-ring expert. The note now calls him a climate scientist and Grissino-Mayer the tree-ring specialist.
+- **58:52**: the fluoride story was wrong in two places.
+  - Churchill analysed water from Bauxite, Arkansas, not Colorado Springs.
+  - McKay did not see low decay in 1901; he noticed it later.
+  - I corrected both, trimmed the note to length, and softened the closing line. Its link to the "twelve water rinses" is still loose.
+- **58:53**: the practice now says not to look at the sun directly.
+- **58:54**: the Grímnismál 39 detail (which wolf chases the sun) is not certain, so I replaced it. The new fact is the Assyrian "substitute king" ritual after eclipse omens, from the letters of Esarhaddon's astrologers (7th century BCE). It keeps the PK caveat.
+
+All other notes I judged true, matching the verse and honest in comparison. The caveat constants fit, including WM, PH, DH+SN, VN and PK. I left the writer's caveat assignments as they were.
+
+### 58:55 to 58:92 (files nmml151 to nmml152)
+
+- **58:69 (replaced, repeat):** The Yaska Nirukta 12.19 account of Vishnu's three strides was already published in nmml012 (key 12). I replaced it with Morocco's Atlas "ghassoul" clay used for washing hair and body, which screens to zero hits. I rewrote the `today` line, the three practices and the question to match. I added a line to `nm_claims_r19.txt` under NN 152, although the note itself is in file 151.
+- **58:58:** "नीले धागे और श्वेत धागे" became "नीले और श्वेत रंग". The Mishnah says only blue and white, and the "threads" reading is a later gloss.
+- **58:70:** The Ashoka quotation used first-person "मैंने पुण्य/पाप किया", which the brief forbids even inside quotes. I paraphrased it in the third person.
+- **58:73:** The link said "बिना बुनी पट्टी (दशा)", which does not match the व्याख्या. It now says "बिना झालर (दशा)".
+- **58:68:** The Asperges rite "होती है" became "होती रही है", since the rite is now optional and often changed.
+- **58:77:** "यहाँ भी कुश का आसन" wrongly implied the Tirumandiram describes kusha grass. It now reads "हारीत की विधि में भी".
+- **58:78:** "मौन पाठ भी भीतर से बोला जाता है" became "मौन पाठ में भी भीतर वाणी का सूक्ष्म संचार रहता है", as a softer reading of the finding.
+- **58:83:** I removed the unverifiable "टीकाकार इसे स्तुति का फल कहते हैं". It now says "यहाँ स्तुति का फल कहा गया है".
+- **58:89:** The date "लगभग 2200 ईसा पूर्व" became "लगभग 2200 से 2050 ईसा पूर्व", the span of the First Intermediate Period.
+- **58:92:** Gengen Wer was called "हंस-जाति का". It is now "जलपक्षी कलहंस के रूप में चित्रित". I kept the fit with the hamsa verse, since the water, sun and goose link is acceptable.
 
 ## Facts to spot-check
 
@@ -3639,3 +3727,142 @@ Everything is clean. Two things for a reviewer. The Torah fact (54:6) is the lea
 - 56:14: Mance's heliograph, about 1869.
 - 56:16: Modulor 1948, 1.83 m standard man.
 - 56:19: Erechtheion accounts, about 409 to 407 BCE, one drachma a day.
+
+### 56:20 to 57:8
+
+- 56:20: Pasargadae as the earliest known four-part garden. It is hedged in the note.
+- 56:23: Caracalla baths inaugurated about 216 CE.
+- 56:24: first Lei Day in 1927, Honolulu.
+- 56:25: the Lavatio of Cybele on 27 March at the Almo, in Ovid's Fasti.
+- 56:27: Riace bronzes found in 1972, dated about the 5th century BCE.
+- 56:29: Rösch's age-based task division in honeybees, 1920s. I am moderately sure of the author and decade.
+- 56:31: Bünning 1935, with intermediate rhythm periods in crosses.
+- 56:32: Goseck circle about 4900 BCE, with gates at the winter-solstice sunrise and sunset.
+- 56:33: kykeon in the Homeric Hymn to Demeter. The initiates' fast is attributed to later tradition.
+- 56:36: Çatalhöyük from about 7100 to 5700 BCE, with a hearth and oven in each house.
+- 56:37: Jericho tower about 8.5 m high, 22 steps, about 10,000 years old.
+- 56:39: Kochab and Pherkad as the "Guardians of the Pole".
+- 56:41: Xuanzang's account of about 100 villages supporting Nalanda. This one is hedged as "लगभग" in the note.
+- 56:42: Leviticus 5.7–11, with doves and then one-tenth of an ephah of flour.
+- 56:43: Marquis Yi's tomb, discovered 1978, 65 bells, about 433 BCE, two tones per bell.
+- 56:44: Paris lanterns from 1667 under La Reynie.
+- 56:45: Athenian liturgies (choregia and trierarchy).
+- 56:34: Mars windows about every 26 months, and Hohmann in 1925.
+- 56:30 and 56:38: the Chinese four guardians (azure dragon east, vermilion bird south, white tiger west, black tortoise north), and the Navajo mountains (Blanca Peak east, Mount Taylor south, San Francisco Peaks west, Hesperus north).
+- 56:22: ancient pentathlon, linked to about 708 BCE, the 18th Olympiad.
+- 56:28: Notre-Dame transept rose windows, 13th century, about 13 m across.
+- 56:49: Havana lectores from 1865, with workers paying the reader and choosing the books.
+- 57:2: Kukai died in 835, and meals are offered twice daily at Koyasan.
+- 57:3: the 1859 London drinking-fountain association and first fountain.
+- 57:4: Seneca, *De Ira* 2.29, on delay as the best remedy for anger.
+- 56:50: Schwarzschild solution, 1916.
+- 57:1: Peterson's field guide, 1934.
+- 57:5: caravanserais about a day's journey apart.
+- 57:7: Xuanzang's return in 645 CE with 657 texts.
+- 57:8: MacArthur 1958, five warbler species in spruce.
+
+### 57:9 to 58:16
+
+- 57:9: al-Mawardi, "al-Ahkam al-Sultaniyya", 11th century Baghdad.
+- 57:10: Viehmann, whose husband was a tailor; first Grimm volume dated 1812.
+- 57:12: Dhammapada verse 5.
+- 57:13: Egyptian Nun and the first mound.
+- 57:14: Zhou Dunyi's lotus essay, 11th century.
+- 57:15: Pangu's body becoming the world.
+- 57:16: Analects 17.2.
+- 57:17: Deuteronomy 6:4 (Shema), recited morning and evening.
+- 57:18: Sutta Nipata 3.9, the Vasettha Sutta.
+- 57:19: Velavadar Blackbuck National Park, Bhavnagar, notified 1976.
+- 57:21: Cassiodorus' Institutiones, 6th century, seven liberal arts.
+- 57:22: Pirkei Avot 4:5, Rabbi Zadok's crown and spade. The mishnah numbering varies between editions, so check this one.
+- 57:23: Phaedrus 275e.
+- 57:24: Casals (1876-1973) found Bach's cello suites at 13 in a Barcelona shop.
+- 57:25: Kildare flame, Giraldus c. late 12th century, relit 1993.
+- 57:26: Great St Bernard hospice, founded in the 11th century at about 2,500 m.
+- 57:27: Kural chapter 15 (141-150); Kural 146 lists enmity, sin, fear and disgrace.
+- 57:28: Plutarch's Plato and Speusippus anecdote.
+- 57:29: Samyutta Nikaya 8.5.
+- 57:30: Armenian manuscript colophons.
+- 58:1: the 24-book division of the Iliad and Odyssey, attributed to Alexandrian scholars.
+- 58:2: Siyasatnama, end of the 11th century.
+- 58:3: Hatim al-Tai, 6th century.
+- 58:4: Westphalia 1648, Münster and Osnabrück.
+- 58:5: Tao Te Ching chapter 31.
+- 58:6: Mago's 28 books, translated into Latin after 146 BCE (Pliny).
+- 58:7: Baigan (1685-1744), lectures from 1729.
+- 58:8: Umar's Khaybar land and the waqf hadith.
+- 58:9: Chuseok.
+- 58:10: Arda Viraf Namag.
+- 58:11: Millet's Gleaners, 1857.
+- 58:12: Boro textiles of northern Japan.
+- 58:13: Antiphon, 5th century BCE.
+- 58:14: Xinxin Ming, attributed to Sengcan.
+- 58:15: Humata, Hukhta, Hvarshta.
+- 58:16: As You Like It, Act 2 Scene 7.
+
+### 58:17 to 58:54
+
+- 58:17: Trissino took in Palladio around 1540 and took him to Rome in 1541.
+- 58:18: Telford was born in 1757; the Menai Bridge opened in 1826 with a main span of about 176 m.
+- 58:19: Lavoisier's 101-day sealed-vessel boiling, 1768 to 1769.
+- 58:20: Piper Alpha, 6 July 1988: 226 aboard, 61 survived; the Cullen report led to the safety-case regime.
+- 58:21: Regulae written around 1628, 21 rules, Latin text printed 1701.
+- 58:22: white coat ceremony, Arnold Gold, Columbia, 1993.
+- 58:24: START triage, 1983, Hoag Hospital and Newport Beach Fire Department, four categories.
+- 58:25: Elisabeth Hevelius published in 1690; Johannes Hevelius died in 1687.
+- 58:27: Bikila ran 2:15:16 on 10 September 1960; the Axum obelisk was taken to Rome in 1937; the shoes story is "कहा जाता है".
+- 58:28: Dunbar 1997, about two-thirds of conversation time on social topics.
+- 58:29: Hippocratic Epidemics I.11.
+- 58:30: Analects 19.21, spoken by Zigong.
+- 58:31: Palatine Meteorological Society, 1780, readings at 7, 14 and 21 hours.
+- 58:32: Yang Shi and the snow at Cheng Yi's door, told as a famous tale.
+- 58:33: Katharina Kepler accused 1615, imprisoned 1620, released October 1621.
+- 58:34: Yale's three 1861 doctorates.
+- 58:35: Strong Vocational Interest Blank, 1927.
+- 58:36: Maria Mitchell's comet on 1 October 1847; the Vassar chair in 1865.
+- 58:37: Michelson 1926, Mount Wilson to San Antonio peak, about 35 km, result near 299,796 km/s.
+- 58:38: Morgagni's De Sedibus, 1761, at age 79.
+- 58:39: Constitutions of Melfi, 1231; five years of medicine and one year of practice.
+- 58:40: Helgason et al., Science 2008, couples born 1800 to 1965, third and fourth cousins.
+- 58:41: Sheldon Reed coined "genetic counseling" in 1947.
+- 58:42: Köhler 1929; Ramachandran and Hubbard 2001.
+- 58:43: Polykleitos' Canon, about 450 BCE.
+- 58:44: Hardwicke's Marriage Act, passed 1753, in force 1754.
+- 58:45: Dunster et al., Science Advances 2018: start moved from 7:50 to 8:45, 34 minutes more sleep, about 4.5% higher grades.
+- 58:46: Fauchard, 1728, two volumes.
+- 58:47: Theophrastus, about 500 plants.
+- 58:48: Burckle and Grissino-Mayer, 2003, Stradivari wood.
+- 58:49: Osage orange hedges promoted by J. B. Turner in the 1850s; Glidden's barbed-wire patent in 1874.
+- 58:50: the barleycorn inch statute, traditionally 1324.
+- 58:51: Babylonian hemerology, evil days 7, 14, 19, 21 and 28 of the month.
+- 58:52: McKay at Colorado Springs in 1901; Churchill found fluoride in 1931 in water from Bauxite, Arkansas.
+- 58:53: Apep wax figure burned with the "Book of Overthrowing Apophis".
+- 58:54: Assyrian substitute king under Esarhaddon.
+
+### 58:55 to 58:92
+
+- 58:55: Arasavalli sun rays on the deity's feet in early March and early October.
+- 58:56: Vatasseri Parameshvara, c. 1380 to 1460, Drigganita in 1431.
+- 58:58: Mishnah Berakhot 1.2, blue versus white as the first answer.
+- 58:59: Egyptian decan star-clock lids, c. 2100 BCE, 36 decans.
+- 58:60: Trajan's alimenta, c. AD 100.
+- 58:62: Pliny the Younger Letters 3.5, the order of sun, cold bath, light meal and rest.
+- 58:63: "shampoo" first recorded in English c. 1762.
+- 58:64: Didache chapter 7; found in 1873 in Constantinople.
+- 58:67: Brahma Sarovar over 1 km long.
+- 58:69: Ghassoul clay and its Arabic root "gasala", which I am only fairly sure of.
+- 58:77: Tirumandiram, about 3,000 verses in nine tantras.
+- 58:78: Edfeldt 1960 EMG finding.
+- 58:79: John Climacus, 30 steps, read in Lent.
+- 58:81: Upamshu-graha as the first Soma cup.
+- 58:84: Ratana Sutta and Ananda sprinkling water, hedged as tradition.
+- 58:85: MUL.APIN dated to about 1000 BCE.
+- 58:86: Paul of Pherme's 300 pebbles in Palladius. I am fairly sure but not certain of the exact chapter.
+- 58:87: Rigveda 1.115.1 wording.
+- 58:88: Girivalam about 14 km with eight lingam temples.
+- 58:89: Letters-to-the-dead bowls, 2200 to 2050 BCE.
+- 58:90: Talagunda inscription, c. 450.
+- 58:91: Ritan built in 1530; the spring-equinox rite.
+- 58:92: Gengen Wer. This is the weakest fit but acceptable.
+
+Nothing is left unclean. Every verse allowed an honest note.
