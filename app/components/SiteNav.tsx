@@ -13,7 +13,6 @@ import { useTheme, type Theme } from './ThemeProvider';
 import { useLanguagePreference } from '@/lib/useLanguagePreference';
 import { triggerTactileFeedback } from '@/lib/haptics';
 import { THEME_IDS } from '@/lib/site-theme';
-import { readActiveStreak } from '@/lib/reading-history';
 import { OPEN_SEARCH_EVENT, type OpenSearchDetail } from '@/lib/search-events';
 import {
   buildDrawerSections,
@@ -43,15 +42,11 @@ export function SiteNav({
   libraryVerses,
   gitaChapters,
   gitaVerses,
-  ashtavakraChapters,
-  ashtavakraVerses,
 }: {
   /** Verses counted from the published library. */
   libraryVerses: number;
   gitaChapters: number;
   gitaVerses: number;
-  ashtavakraChapters: number;
-  ashtavakraVerses: number;
 }) {
   const formatCount = useCallback((value: number) => new Intl.NumberFormat('en-IN').format(value), []);
   const pathname = usePathname();
@@ -62,7 +57,6 @@ export function SiteNav({
   const [searchAnchor, setSearchAnchor] = useState<HTMLButtonElement>();
   const [shortcutLabel, setShortcutLabel] = useState('Ctrl K');
   const [bookmarkCount, setBookmarkCount] = useState<number>(0);
-  const [activeStreak, setActiveStreak] = useState<number>(0);
   // The theme icon swaps with a little turn, but only after the reader changes it, never on first paint.
   const [themeTouched, setThemeTouched] = useState(false);
 
@@ -79,7 +73,7 @@ export function SiteNav({
     [pathname],
   );
 
-  // Sync saved bookmarks count & streak
+  // Sync the saved-verses count shown on the phone tab bar
   const refreshStorageMetrics = useCallback(() => {
     try {
       const saved = localStorage.getItem('dharma.bookmarkedVerses');
@@ -92,17 +86,14 @@ export function SiteNav({
     } catch {
       setBookmarkCount(0);
     }
-    setActiveStreak(readActiveStreak());
   }, []);
 
   useEffect(() => {
     refreshStorageMetrics();
     window.addEventListener('storage', refreshStorageMetrics);
-    window.addEventListener('dharma:streak-change', refreshStorageMetrics);
     window.addEventListener('dharma-bookmark-updated', refreshStorageMetrics);
     return () => {
       window.removeEventListener('storage', refreshStorageMetrics);
-      window.removeEventListener('dharma:streak-change', refreshStorageMetrics);
       window.removeEventListener('dharma-bookmark-updated', refreshStorageMetrics);
     };
   }, [refreshStorageMetrics, pathname]);
@@ -197,22 +188,9 @@ export function SiteNav({
         libraryVerses,
         gitaChapters,
         gitaVerses,
-        ashtavakraChapters,
-        ashtavakraVerses,
-        bookmarkCount,
-        activeStreak,
         formatCount,
       }),
-    [
-      libraryVerses,
-      gitaChapters,
-      gitaVerses,
-      ashtavakraChapters,
-      ashtavakraVerses,
-      bookmarkCount,
-      activeStreak,
-      formatCount,
-    ],
+    [libraryVerses, gitaChapters, gitaVerses, formatCount],
   );
 
   return (
@@ -365,8 +343,6 @@ export function SiteNav({
         onOpenSearch={handleOpenSearchModal}
         preference={preference}
         setPreference={setPreference}
-        theme={theme}
-        onSelectTheme={handleSelectTheme}
       />
 
       {/* ── Mobile Bottom Navigation Bar ─────────────────────────────────── */}

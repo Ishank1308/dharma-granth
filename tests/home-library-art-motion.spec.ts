@@ -45,7 +45,7 @@ test('featured passage 3D depth is optional and still keyboard-accessible withou
   await page.setViewportSize({ width: 390, height: 844 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
-  const featured = page.getByRole('complementary', { name: 'Featured paths into the library' });
+  const featured = page.getByRole('complementary', { name: 'Verse of the day' });
   const passage = featured.locator('[data-tilt="subtle"]');
   await expect(passage).toHaveCount(1);
   await expect(passage).toHaveAttribute('href', '/scripture/bhagavadgita/chapter/2/verse/47/');
@@ -69,7 +69,7 @@ test('featured artwork stays decorative and the hero aura honors reduced-motion 
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
 
-  const passage = page.getByRole('complementary', { name: 'Featured paths into the library' }).locator('[data-tilt="subtle"]');
+  const passage = page.getByRole('complementary', { name: 'Verse of the day' }).locator('[data-tilt="subtle"]');
   const artwork = passage.locator('[data-decorative]');
   await expect(artwork).toHaveAttribute('aria-hidden', 'true');
   const image = await artwork.evaluate(el => getComputedStyle(el).backgroundImage);

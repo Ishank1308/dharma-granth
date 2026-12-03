@@ -1,5 +1,4 @@
 import {
-  Bookmark,
   BookOpen,
   Calendar,
   Clock,
@@ -7,7 +6,6 @@ import {
   FileText,
   Flame,
   GraduationCap,
-  Heart,
   HelpCircle,
   History,
   Home,
@@ -76,10 +74,7 @@ export const discoveryGroups: DiscoveryGroup[] = [
     items: [
       { label: 'अष्टावक्र गीता', labelEn: 'Ashtavakra Gita', href: '/ashtavakra/', icon: Flame },
       { label: 'शास्त्रीय जीवन-मार्गदर्शन', labelEn: 'Life questions', href: '/wisdom-for-life/', icon: Compass },
-      { label: 'ज्ञान मार्ग', labelEn: 'Wisdom paths', href: '/wisdom-pathways/', icon: Sparkles },
       { label: 'धर्म सहायक', labelEn: 'Ask the scriptures', href: '/ask/', icon: HelpCircle },
-      { label: 'दैनिक श्लोक', labelEn: 'Verse of the day', href: '/daily-verse/', icon: Sun },
-      { label: 'गीता संकल्प साधना', labelEn: 'Gita reading vow', href: '/practice/gita-sankalpa/', icon: Clock },
     ],
   },
   {
@@ -103,7 +98,6 @@ export const discoveryGroups: DiscoveryGroup[] = [
       { label: 'वैदिक मुहूर्त निर्णय', labelEn: 'Muhurta', href: '/panchang/muhurta/', icon: Clock },
       { label: 'उत्सव ज्ञान केंद्र', labelEn: 'Festivals', href: '/festivals/', icon: Star },
       { label: 'अनुष्ठान व विधियाँ', labelEn: 'Rituals', href: '/rituals/', icon: Flame },
-      { label: 'सहयोग व सेवा', labelEn: 'Support us', href: '/contribute/', icon: Heart },
     ],
   },
 ];
@@ -111,8 +105,6 @@ export const discoveryGroups: DiscoveryGroup[] = [
 export const desktopDiscoveryItems = discoveryGroups.flatMap((group) => group.items);
 
 export const desktopPersonalItems = [
-  { label: 'दैनिक साधना', labelEn: 'Daily practice', href: '/practice/' },
-  { label: 'सुरक्षित श्लोक', labelEn: 'Saved verses', href: '/practice/bookmarks/' },
   { label: 'कथा-दर्शन', labelEn: 'Stories', href: '/story/' },
   { label: 'संग्रह', labelEn: 'Collections', href: '/collections/' },
 ];
@@ -124,27 +116,17 @@ export interface DrawerItem {
   description: string;
   href: string;
   icon: typeof Home;
-  badge?: string;
-  badgeType?: 'streak' | 'count' | 'accent';
 }
 
 export function buildDrawerSections({
   libraryVerses,
   gitaChapters,
   gitaVerses,
-  ashtavakraChapters,
-  ashtavakraVerses,
-  bookmarkCount,
-  activeStreak,
   formatCount,
 }: {
   libraryVerses: number;
   gitaChapters: number;
   gitaVerses: number;
-  ashtavakraChapters: number;
-  ashtavakraVerses: number;
-  bookmarkCount: number;
-  activeStreak: number;
   formatCount: (value: number) => string;
 }): DrawerItem[] {
   return [
@@ -163,8 +145,6 @@ export function buildDrawerSections({
       description: `पुस्तकालय में ${formatCount(libraryVerses)} श्लोक`,
       href: '/scriptures/',
       icon: BookOpen,
-      badge: formatCount(libraryVerses),
-      badgeType: 'accent',
     },
     {
       id: 'gita',
@@ -173,18 +153,6 @@ export function buildDrawerSections({
       description: `${formatCount(gitaChapters)} अध्याय · ${formatCount(gitaVerses)} श्लोक`,
       href: '/scripture/bhagavadgita/',
       icon: Flame,
-      badge: `${formatCount(gitaVerses)} श्लोक`,
-      badgeType: 'accent',
-    },
-    {
-      id: 'ashtavakra',
-      label: 'अष्टावक्र गीता',
-      labelEn: 'Ashtavakra Gita',
-      description: `${formatCount(ashtavakraChapters)} प्रकरण · ${formatCount(ashtavakraVerses)} श्लोक`,
-      href: '/ashtavakra/',
-      icon: BookOpen,
-      badge: `${formatCount(ashtavakraVerses)} श्लोक`,
-      badgeType: 'accent',
     },
     {
       id: 'learn',
@@ -203,78 +171,12 @@ export function buildDrawerSections({
       icon: Sparkles,
     },
     {
-      id: 'mantras',
-      label: 'वैदिक मन्त्र व शान्ति पाठ',
-      labelEn: 'Sacred Mantras',
-      description: 'गायत्री, महामृत्युंजय व उपनिषद् शान्ति पाठ',
-      href: '/mantras/',
-      icon: Sparkles,
-      badge: 'मन्त्र कोश',
-      badgeType: 'accent',
-    },
-    {
-      id: 'wisdom-for-life',
-      label: 'जीवन मार्गदर्शन',
-      labelEn: 'Wisdom for Life',
-      description: '12 जीवन-विषय · उद्वेग, भय, कर्तव्य व आत्मज्ञान',
-      href: '/wisdom-for-life/',
-      icon: Compass,
-      badge: 'जीवन-विषय',
-      badgeType: 'accent',
-    },
-    {
-      id: 'ask-dharma',
-      label: 'धर्म सहायक',
-      labelEn: 'Scripture guide',
-      description: 'पुस्तकालय के श्लोकों से जीवन के प्रश्न',
-      href: '/ask/',
-      icon: BookOpen,
-      badge: 'श्लोक से',
-      badgeType: 'accent',
-    },
-    {
       id: 'panchang',
       label: 'वैदिक पंचांग',
       labelEn: 'Panchang',
       description: 'तिथि, पक्ष, नक्षत्र, योग व ऋतु',
       href: '/panchang/',
       icon: Calendar,
-    },
-    {
-      id: 'festivals',
-      label: 'उत्सव ज्ञान केंद्र',
-      labelEn: 'Festivals',
-      description: 'प्रमुख पर्व, व्रत व शास्त्रीय परंपरा',
-      href: '/festivals/',
-      icon: Star,
-    },
-    {
-      id: 'saved',
-      label: 'सहेजे गए श्लोक',
-      labelEn: 'Saved verses',
-      description: 'निजी संग्रह व पसंदीदा श्लोक',
-      href: '/practice/bookmarks/',
-      icon: Bookmark,
-      badge: bookmarkCount > 0 ? `${bookmarkCount}` : undefined,
-      badgeType: 'count',
-    },
-    {
-      id: 'history',
-      label: 'अध्ययन इतिहास',
-      labelEn: 'Reading history',
-      description: 'पठन प्रगति व अभ्यास डैशबोर्ड',
-      href: '/practice/dashboard/',
-      icon: Clock,
-      badge: activeStreak > 0 ? `🔥 ${activeStreak} दिन` : undefined,
-      badgeType: 'streak',
-    },
-    {
-      id: 'contribute',
-      label: 'ऐच्छिक सहयोग',
-      labelEn: 'Support',
-      description: 'प्रत्यक्ष UPI व QR द्वारा ग्रंथालय सेवा',
-      href: '/contribute/',
-      icon: Heart,
     },
   ];
 }

@@ -298,8 +298,6 @@ export default function RootLayout({
             libraryVerses={shell.libraryVerses}
             gitaChapters={shell.gita.chapters}
             gitaVerses={shell.gita.verses}
-            ashtavakraChapters={shell.ashtavakra.chapters}
-            ashtavakraVerses={shell.ashtavakra.verses}
           />
           <div id="main-content" tabIndex={-1} className="outline-none">
             <ErrorBoundary name="Main Content">

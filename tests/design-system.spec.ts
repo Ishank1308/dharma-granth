@@ -65,16 +65,12 @@ for (const theme of THEMES) {
   });
 }
 
-test('home stats and sayings are in the exported HTML', async ({ request }) => {
+test('home stats are in the exported HTML', async ({ request }) => {
   const html = await (await request.get('/')).text();
   // The library's numbers ship at their true values, not at zero.
   const stats = html.match(/<dd[^>]*>[\s\S]*?<\/dd>/g) ?? [];
   expect(stats.length).toBeGreaterThanOrEqual(4);
   expect(stats[0]).not.toMatch(/>0</);
-  // The sayings band: every saying is in the HTML once, each linked to its passage.
-  expect(html).toContain('data-testid="wisdom-ticker"');
-  expect(html).toContain('तत्त्वमसि');
-  expect(html.match(/class="saying"/g)?.length).toBe(9);
 });
 
 test('Devanagari inside a tracked heading is not letter-spaced', async ({ page }) => {
@@ -83,32 +79,11 @@ test('Devanagari inside a tracked heading is not letter-spaced', async ({ page }
   expect(spacing).toBe('normal');
 });
 
-test('the sayings show one at a time, and Pause holds the one on screen', async ({ page }) => {
-  await page.addInitScript(() => localStorage.setItem('dharma.perf.lowPower', 'false'));
-  await page.goto('/');
-  const band = page.getByTestId('wisdom-ticker');
-  await band.scrollIntoViewIfNeeded();
-  const shown = () => band.locator('.saying').evaluateAll((els) => els.filter((el) => Number(getComputedStyle(el).opacity) > 0.5).length);
-  await expect.poll(shown).toBe(1);
-  await expect(band.locator('.sayings-toggle')).toBeVisible();
-  await page.mouse.move(0, 0);
-  await band.locator('.sayings-toggle').click();
-  await expect(band.locator('#sayings-pause')).toBeChecked();
-  expect(await band.locator('.saying').first().evaluate((el) => getComputedStyle(el).animationPlayState)).toBe('paused');
-});
-
 test.describe('reduced motion', () => {
   test.use({ reducedMotion: 'reduce' });
 
-  test('the sayings are a still list and durations collapse', async ({ page }) => {
+  test('durations collapse', async ({ page }) => {
     await page.goto('/');
-    const band = page.getByTestId('wisdom-ticker');
-    await expect(band).toBeVisible();
-    const sayings = band.locator('.saying');
-    await expect(sayings).toHaveCount(9);
-    expect(await sayings.first().evaluate((el) => getComputedStyle(el).animationName)).toBe('none');
-    for (const i of [0, 4, 8]) await expect(sayings.nth(i)).toBeVisible();
-    await expect(band.locator('.sayings-toggle')).toBeHidden();
     const duration = await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--duration-base').trim());
     expect(duration).toBe('1ms');
   });

@@ -155,10 +155,10 @@ for (const route of KEY_PAGES) {
 
 // The hero search must keep the query and open grouped results; it must not route to a first match.
 {
-  // The home page hero is app/components/home/HeroSearchButton.tsx: a button and example chips that open the palette.
+  // The home page hero is app/components/home/HeroSearchButton.tsx: a button that opens the palette.
   const hero = readFileSync(join(ROOT, 'app/components/home/HeroSearchButton.tsx'), 'utf8');
   const searchTypes = readFileSync(join(ROOT, 'lib/search-types.ts'), 'utf8');
-  if (!/openGlobalSearch\(example\.query\b/.test(hero) || /router\.push|href=/.test(hero)) {
+  if (!/openGlobalSearch\(/.test(hero) || /router\.push|href=/.test(hero)) {
     fail('hero search', 'the home search does not open global search with the chosen query');
   }
   if (!/SEARCH_GROUPS\.map\(\(group\)/.test(readFileSync(join(ROOT, 'app/components/GlobalSearchModal.tsx'), 'utf8'))) {

@@ -13,15 +13,6 @@ async function openSearch(page: import('@playwright/test').Page) {
   return { dialog, input };
 }
 
-test('homepage quick queries open search with the selected bilingual example', async ({ page }) => {
-  await page.setViewportSize({ width: 320, height: 760 });
-  await page.goto('/');
-  await page.getByRole('button', { name: 'Search example: गीता 2.47' }).click();
-  const modal = page.getByRole('dialog', { name: 'Global Search' });
-  await expect(modal.getByRole('combobox')).toHaveValue('Gita 2.47');
-  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(321);
-});
-
 test('Tab leaves the combobox even with an autocomplete suggestion', async ({ page }) => {
   const { dialog, input } = await openSearch(page);
   await input.fill('git');

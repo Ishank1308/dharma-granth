@@ -5,7 +5,6 @@ import Link from '@/app/components/SiteLink';
 import { useEffect, useRef, type RefObject } from 'react';
 import { Check, ChevronRight, Search, Settings2, X } from 'lucide-react';
 import { usePresence } from '@/app/components/motion/usePresence';
-import { THEMES, THEME_NAMES, type Theme } from '../ThemeProvider';
 import {
   LANGUAGE_OPTIONS,
   type LanguagePreference,
@@ -13,7 +12,6 @@ import {
 import { triggerTactileFeedback } from '@/lib/haptics';
 import {
   discoveryGroups,
-  THEME_ICONS,
   type DrawerItem,
 } from './nav-data';
 
@@ -27,8 +25,6 @@ export function MobileNavDrawer({
   onOpenSearch,
   preference,
   setPreference,
-  theme,
-  onSelectTheme,
 }: {
   open: boolean;
   onClose: () => void;
@@ -39,8 +35,6 @@ export function MobileNavDrawer({
   onOpenSearch: () => void;
   preference: LanguagePreference;
   setPreference: (pref: LanguagePreference) => void;
-  theme: Theme;
-  onSelectTheme: (next: Theme) => void;
 }) {
   const drawer = usePresence(open, 200);
   const drawerRef = useRef<HTMLDivElement>(null);
@@ -216,9 +210,6 @@ export function MobileNavDrawer({
                 <span data-bi="sep"> · </span>
                 <span lang="hi" data-bi="hi" className="font-devanagari">मुख्य अनुभाग</span>
               </h3>
-              <span className="text-[10px] text-dharma-muted font-devanagari">
-                {drawerSections.length} पावन विभाग
-              </span>
             </div>
 
             <div className="space-y-0.5 sm:space-y-1">
@@ -271,19 +262,6 @@ export function MobileNavDrawer({
                     </div>
 
                     <div className="flex items-center gap-2 shrink-0 ml-2">
-                      {item.badge && (
-                        <span
-                          className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${item.badgeType === 'streak' ? '' : 'hidden sm:inline'} ${
-                            item.badgeType === 'streak'
-                              ? 'bg-amber-100 text-amber-950 border border-amber-800/40 dark:bg-amber-950 dark:text-amber-100 dark:border-amber-700/50'
-                              : item.badgeType === 'count'
-                              ? 'bg-saffron-100 text-saffron-900 border border-saffron-800/40 dark:bg-saffron-900 dark:text-saffron-100 dark:border-saffron-700/50'
-                              : 'bg-dharma-bg text-dharma-muted border border-dharma-border'
-                          }`}
-                        >
-                          {item.badge}
-                        </span>
-                      )}
                       <ChevronRight
                         className={`h-4 w-4 transition-transform ${
                           active
@@ -299,7 +277,7 @@ export function MobileNavDrawer({
             </div>
           </section>
 
-          {/* ── Language & Theme Settings ─────────────────────── */}
+          {/* ── Language (the theme button sits in the bar itself) ─────────────── */}
           <section
             aria-labelledby="drawer-settings-heading"
             className="rounded-2xl border border-dharma-border/80 bg-dharma-bg p-3.5 space-y-4"
@@ -310,15 +288,12 @@ export function MobileNavDrawer({
                 className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-dharma-muted"
               >
                 <Settings2 className="h-3.5 w-3.5 text-saffron-600" aria-hidden="true" />
-                <span><span data-bi="en">Preferences</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">भाषा व थीम सेटिंग्स</span></span>
+                <span><span data-bi="en">Language</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">भाषा</span></span>
               </h3>
             </div>
 
             {/* Language Selector (≥ 44px touch targets) */}
             <div>
-              <p className="mb-2 block text-xs font-semibold text-dharma-text">
-                <span data-bi="en">Reading Language</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">पठन भाषा</span>
-              </p>
               <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label="भाषा प्राथमिकता">
                 {LANGUAGE_OPTIONS.map((opt) => {
                   const isSelected = opt.id === preference;
@@ -353,54 +328,6 @@ export function MobileNavDrawer({
               </div>
             </div>
 
-            {/* Theme Selector (≥ 44px touch targets) */}
-            <div>
-              <p className="mb-2 block text-xs font-semibold text-dharma-text">
-                <span data-bi="en">Display Theme</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">थीम मोड</span>
-              </p>
-              <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label="थीम मोड">
-                {THEMES.map((opt) => {
-                  const isSelected = opt === theme;
-                  const Icon = THEME_ICONS[opt];
-                  return (
-                    <button
-                      key={opt}
-                      type="button"
-                      role="radio"
-                      aria-checked={isSelected}
-                      onClick={() => {
-                        onSelectTheme(opt);
-                        triggerTactileFeedback('light', 'softTap');
-                      }}
-                      className={`flex min-h-[44px] items-center gap-2 rounded-xl px-2.5 py-2 transition active:scale-95 ${
-                        isSelected
-                          ? 'border border-saffron-500/60 bg-saffron-500/20 text-saffron-800 dark:text-saffron-200 font-bold shadow-xs'
-                          : 'border border-dharma-border/80 bg-dharma-card text-dharma-text hover:border-saffron-300'
-                      }`}
-                      title={THEME_NAMES[opt].description}
-                    >
-                      <span
-                        className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg ${
-                          isSelected
-                            ? 'bg-saffron-600 text-white'
-                            : 'bg-dharma-bg text-dharma-muted'
-                        }`}
-                      >
-                        <Icon className="h-3.5 w-3.5" aria-hidden="true" />
-                      </span>
-                      <div className="flex flex-col text-left min-w-0">
-                        <span className="text-xs font-semibold truncate leading-none">
-                          {THEME_NAMES[opt].name}
-                        </span>
-                        <span lang="hi" className="text-[10px] text-dharma-muted truncate leading-tight mt-0.5">
-                          {THEME_NAMES[opt].hi}
-                        </span>
-                      </div>
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
           </section>
 
           {/* De-duplicated Reference Links */}
