@@ -65,10 +65,8 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
   useEffect(() => {
     if (isOpen) setFormat(initialFormat);
   }, [isOpen, initialFormat]);
-  // The card opens in the tone of the site theme the reader is using; the other is one tap away.
-  const [tone, setTone] = useState<ShareCardTone>(() =>
-    typeof document !== 'undefined' && document.documentElement.dataset.theme === 'night' ? 'night' : 'day',
-  );
+  // The card opens on the day page; the night page is one tap away.
+  const [tone, setTone] = useState<ShareCardTone>('day');
   const [fit, setFit] = useState<ShareCardFit | null>(null);
   const [contentMode, setContentMode] = useState<ContentMode>('full');
   const [busy, setBusy] = useState(false);

@@ -53,10 +53,8 @@ interface LayerOptions {
 export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
   // Opens on the 4:5 portrait, which suits WhatsApp and Instagram posts; story and square are a tap away.
   const [aspectRatio, setAspectRatio] = useState<AspectRatio>('portrait');
-  // The card opens in the tone of the site theme the reader is using; the other is one tap away.
-  const [tone, setTone] = useState<ShareCardTone>(() =>
-    typeof document !== 'undefined' && document.documentElement.dataset.theme === 'night' ? 'night' : 'day',
-  );
+  // The card opens on the day page; the night page is one tap away.
+  const [tone, setTone] = useState<ShareCardTone>('day');
   const [fit, setFit] = useState<ShareCardFit | null>(null);
   // The picture of the page the card was opened from (the nearest [data-photo] around the Share button).
   const [photo, setPhoto] = useState<string | undefined>();
