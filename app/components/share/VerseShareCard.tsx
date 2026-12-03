@@ -63,7 +63,7 @@ const TONES = {
     wash: ['rgba(253, 245, 228, 0)', 'rgba(253, 245, 228, 0.6)', 'rgba(253, 245, 228, 0.82)'],
   },
   night: {
-    paper: '#1d0f22',
+    paper: '#170e29',
     ink: '#f8e7bf',
     meaning: '#ead9bd',
     soft: '#bfa583',
@@ -79,7 +79,7 @@ const TONES = {
 /** How far the painted border reaches in from each edge: [top, sides, bottom], in card pixels. */
 const FOLIO_INSET: Record<ShareCardTone, Record<ShareCardFormat, [number, number, number]>> = {
   day: { story: [68, 68, 72], portrait: [66, 68, 70], square: [56, 60, 60], landscape: [47, 52, 50] },
-  night: { story: [80, 64, 88], portrait: [78, 64, 86], square: [67, 55, 74], landscape: [57, 48, 62] },
+  night: { story: [68, 68, 72], portrait: [66, 68, 70], square: [56, 60, 60], landscape: [47, 52, 50] },
 };
 
 const DEVANAGARI = /[ऀ-ॿ]/;
@@ -389,8 +389,9 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
               style={{
                 margin: hi ? `${k(8)} 0 0` : 0,
                 fontFamily: 'var(--font-serif), Georgia, serif',
-                fontSize: k(13 * base),
-                lineHeight: 1.5,
+                fontStyle: 'italic',
+                fontSize: k(13.5 * base),
+                lineHeight: 1.52,
                 color: t.meaning,
                 opacity: hi ? 0.88 : 1,
               }}
