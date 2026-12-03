@@ -14,6 +14,7 @@ import { collapsePassages, findMeaningTemplates, findTemplateFields, isSanskritC
 import { exemptFields, hideUnalignedMeanings } from "./lib/meaning-alignment";
 import { FOOTNOTE_SCRIPTURES, stripPrintedFootnote } from "./lib/printed-footnotes";
 import { fillerChapters } from "./lib/filler-chapters";
+import { isOcrJunkEnglish, isScannedSenseNote } from "./lib/translation-quality";
 import { loadPilotOverlay, patchPublishedVerse } from "./pilot/overlay";
 import { isHindiSourceReviewRequired, isReviewKept, isUnproofreadShown } from "../lib/ocr-hindi-review";
 import { applySourceCheckedMeanings, verifiedMeaningOverlayBytes } from "./lib/source-checked-meaning-overlays";
@@ -21,7 +22,7 @@ import { applySourceCheckedMeanings, verifiedMeaningOverlayBytes } from "./lib/s
 const PILOT = loadPilotOverlay();
 
 /** Bump when shard output logic changes (stubs, templates, echo rules, alignment exemptions, manifest shape). */
-const SHARD_REV = "10";
+const SHARD_REV = "11";
 
 interface ShardStamp {
   rev: string;
@@ -144,6 +145,13 @@ function main(): void {
     for (const ch of book.chapters ?? []) {
       for (const v of (ch.verses ?? []) as Record<string, unknown>[]) {
         for (const f of ["translation", "hindi", "explanation", "commentary", "science", "lifeLesson", "wordMeaning"]) if (isMeaningStub(v[f])) delete v[f];
+        // "Sense:" lines from a scanned printed translation repeat the English, are OCR noise or bare footnotes.
+        if (isScannedSenseNote(v.commentary)) delete v.commentary;
+        // "English" that is OCR of Hindi type read as Latin letters, or a stray footnote: the reader shows "not yet translated".
+        if (isOcrJunkEnglish(v.translation)) {
+          delete v.translation;
+          delete v.translationSource;
+        }
       }
     }
 
