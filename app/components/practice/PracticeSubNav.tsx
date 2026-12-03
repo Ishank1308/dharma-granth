@@ -7,7 +7,6 @@ import {
   Bookmark,
   FolderOpen,
   HardDriveDownload,
-  NotebookPen,
   ScrollText,
   Sun,
 } from 'lucide-react';
@@ -16,15 +15,14 @@ const PRACTICE_ITEMS = [
   { href: '/practice/', en: 'Today', hi: 'साधना', Icon: Sun },
   { href: '/practice/gita-sankalpa/', en: 'Gita Sankalpa', hi: 'गीता संकल्प', Icon: ScrollText },
   { href: '/practice/bookmarks/', en: 'Saved', hi: 'सुरक्षित', Icon: Bookmark },
-  { href: '/practice/journal/', en: 'Journal', hi: 'डायरी', Icon: NotebookPen },
   { href: '/practice/desk/', en: 'Study Desk', hi: 'अध्ययन-पटल', Icon: FolderOpen },
   { href: '/practice/dashboard/', en: 'Progress', hi: 'प्रगति', Icon: BarChart3 },
   { href: '/practice/saved/', en: 'Offline', hi: 'ऑफ़लाइन', Icon: HardDriveDownload },
 ] as const;
 
 /**
- * Shared sub-navigation strip across all 7 Practice / साधना views so readers can move
- * between daily tools, Gita Sankalpa, saved verses, journal, desk, progress, and offline library.
+ * Shared sub-navigation strip across all 6 Practice / साधना views so readers can move
+ * between daily tools, Gita Sankalpa, saved verses, desk, progress, and offline library.
  */
 export function PracticeSubNav({ className = '' }: { className?: string }) {
   const rawPathname = usePathname() || '/practice/';

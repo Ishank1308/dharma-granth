@@ -27,7 +27,7 @@ export function MobileSwipeIndicator({
     return (
       <aside
         aria-hidden="true"
-        className={`pointer-events-none fixed inset-y-0 z-50 flex items-center px-3 transition-opacity ${
+        className={`pointer-events-none fixed bottom-[calc(5.75rem+env(safe-area-inset-bottom))] z-50 flex items-center px-3 transition-opacity ${
           isNext ? 'right-0' : 'left-0'
         }`}
         style={{ opacity: Math.min(progress, 0.45) }}
@@ -42,18 +42,18 @@ export function MobileSwipeIndicator({
   return (
     <aside
       aria-hidden="true"
-      className={`pointer-events-none fixed inset-y-0 z-50 flex items-center px-4 transition-transform ${
+      className={`pointer-events-none fixed bottom-[calc(5.75rem+env(safe-area-inset-bottom))] z-50 flex items-center px-3 transition-transform ${
         isNext ? 'right-0 justify-end' : 'left-0 justify-start'
       }`}
       style={{
-        transform: `translateX(${isNext ? (1 - progress) * 20 : -(1 - progress) * 20}px)`,
+        transform: `translateX(${isNext ? (1 - progress) * 10 : -(1 - progress) * 10}px)`,
         opacity: Math.max(0.2, progress),
       }}
     >
       <div
-        className={`flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-semibold shadow-2xl backdrop-blur-lg transition-all ${
+        className={`flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold shadow-lg transition-colors ${
           thresholdMet
-            ? 'scale-110 border-saffron-500 bg-gradient-to-r from-saffron-600 to-amber-600 text-white ring-4 ring-saffron-500/20'
+            ? 'border-saffron-500 bg-saffron-600 text-white'
             : 'border-dharma-border/80 bg-dharma-card/95 text-dharma-text'
         }`}
       >

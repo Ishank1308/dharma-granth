@@ -4,7 +4,7 @@
  * Rule: the visible label names the *kind* of help (study translation,
  * editorial draft, research note) and leads with scripture-first language.
  * The honest provenance (AI-assisted, review state) is never removed — it
- * moves to the tooltip, the detail line, the Sources card, and /methodology.
+ * moves to the tooltip, the detail line, and the Sources card.
  *
  * Internal flags and identifiers (translationIsAi, commentaryIsAi, AiBadge,
  * FLAG_EXPLANATION_AI) keep their names; they are not rendered.

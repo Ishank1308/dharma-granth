@@ -2,7 +2,7 @@
 
 import type { CSSProperties } from 'react';
 import Link from 'next/link';
-import { Clock, Compass, Flame, GraduationCap, Library } from 'lucide-react';
+import { Clock, Compass, Flame, GraduationCap } from 'lucide-react';
 import { Bento, BentoCell, Bi } from '@/app/components/bento/Bento';
 import { learningPaths, type LearningPath, type LearningPathLesson } from '@/data/learning-paths';
 import type { PathwayProgress } from '@/lib/useStudyProgress';
@@ -24,7 +24,6 @@ const WAYS = [
 
 const REFERENCE = [
   { href: '/learn/faq/', en: 'Scripture FAQs', hi: 'जिज्ञासा समाधान', sub: 'Canon, schools of thought and ethics', Icon: GraduationCap, chip: '#6b3fa0' },
-  { href: '/sources/', en: 'Sources and editions', hi: 'स्रोत पारदर्शिता', sub: 'Critical editions, recensions and method', Icon: Library, chip: '#57534e' },
 ];
 
 interface NextStep {
@@ -151,7 +150,7 @@ export function LearnOpening({
         ))}
       </Bento>
 
-      <ul className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 md:mt-4 md:gap-4">
+      <ul className="mt-3 grid grid-cols-1 gap-3 md:mt-4 md:gap-4">
         {REFERENCE.map(({ href, en, hi, sub, Icon, chip }) => (
           <li key={href}>
             <Link href={href} style={{ '--chip': chip } as CSSProperties} className="apple-card flex min-h-[60px] items-center gap-3 px-4 py-3">

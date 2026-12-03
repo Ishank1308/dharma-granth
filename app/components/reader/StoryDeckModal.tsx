@@ -7,7 +7,6 @@ import {
   ChevronRight,
   Sparkles,
   BookOpen,
-  Bookmark,
   Check,
   Share2,
   Clock,
@@ -18,8 +17,6 @@ import {
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { triggerTactileFeedback } from '@/lib/haptics';
 import type { VerseEditorialLayer } from '@/lib/literary-commentary';
-import { saveJournalEntry } from '@/lib/study/storage';
-import type { JournalEntry } from '@/lib/study/types';
 import { toAsciiDigits } from '@/lib/verse-format';
 
 const FOCUSABLE =
@@ -55,7 +52,6 @@ export function StoryDeckModal({ isOpen, onClose, data, onOpenShare }: Props) {
   const order = data.meta.isCurated ? CURATED_ORDER : PLAIN_ORDER;
   const TOTAL_CARDS = order.length;
   const logical = order[currentCard] ?? order[0];
-  const [savedToJournal, setSavedToJournal] = useState(false);
   const reduce = useReducedMotion();
   const modalRef = useRef<HTMLDivElement>(null);
   const touchStartX = useRef<number | null>(null);
@@ -65,7 +61,6 @@ export function StoryDeckModal({ isOpen, onClose, data, onOpenShare }: Props) {
   useEffect(() => {
     if (isOpen) {
       setCurrentCard(0);
-      setSavedToJournal(false);
       triggerTactileFeedback('selection', 'softTap');
     }
   }, [isOpen]);
@@ -160,25 +155,6 @@ export function StoryDeckModal({ isOpen, onClose, data, onOpenShare }: Props) {
     }
     touchStartX.current = null;
     touchStartY.current = null;
-  };
-
-  const handleSaveToJournal = () => {
-    triggerTactileFeedback('selection', 'softTap');
-    try {
-      const raw = localStorage.getItem('dharma.userMananaNotes') || '[]';
-      const notes = JSON.parse(raw);
-      notes.push({
-        id: `story-note-${Date.now()}`,
-        reference: data.verseRef,
-        prompt: data.meta.microPracticeHi || data.meta.microPracticeEn,
-        date: new Date().toISOString(),
-      });
-      localStorage.setItem('dharma.userMananaNotes', JSON.stringify(notes));
-      setSavedToJournal(true);
-      setTimeout(() => setSavedToJournal(false), 2500);
-    } catch {
-      setSavedToJournal(true);
-    }
   };
 
   if (!isOpen) return null;
@@ -438,24 +414,6 @@ export function StoryDeckModal({ isOpen, onClose, data, onOpenShare }: Props) {
 
                   {/* Action Buttons */}
                   <div className="flex flex-col sm:flex-row gap-2.5 pt-2">
-                    <button
-                      type="button"
-                      onClick={handleSaveToJournal}
-                      className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-stone-600 bg-stone-800 text-stone-100 hover:bg-stone-700 text-xs font-bold transition shadow"
-                    >
-                      {savedToJournal ? (
-                        <>
-                          <Check className="w-3.5 h-3.5 text-emerald-400" />
-                          <span className="text-emerald-400">चिंतन सहेजा गया!</span>
-                        </>
-                      ) : (
-                        <>
-                          <Bookmark className="w-3.5 h-3.5" />
-                          <span>डायरी में सहेजें (Save)</span>
-                        </>
-                      )}
-                    </button>
-
                     {data.chapterHref && (
                       <a
                         href={data.chapterHref}

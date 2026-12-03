@@ -64,7 +64,7 @@ test.describe('reader', () => {
     const tag = page.getByTestId('commentary-source').first();
     await tag.scrollIntoViewIfNeeded();
     await expect(tag).toBeVisible();
-    await expect(tag.locator('a')).toHaveAttribute('href', /\/(methodology|sources)\/$/);
+    await expect(tag.locator('a')).toHaveAttribute('href', '/how-dharma-granth-works/');
   });
 
   test('Download image opens the card preview on the 4:5 portrait', async ({ page }) => {
