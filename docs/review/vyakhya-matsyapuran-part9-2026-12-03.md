@@ -1,0 +1,197 @@
+# Matsya Purana व्याख्या: review note (cumulative)
+
+**Status:** 360 verses not yet on master are ready to publish (74:12 to 93:88), files mpv000 to mpv216, out of 3,431 missing in this part (chapters 7 to 99; chapters 100 to 176 and the Sense verses are in part-b/ from another thread). Confidence: 358 high, 2 low, 0 medium. More parts follow, one run at a time. Keys are plain `chapter:verse` (site chapter = adhyaya; chapters 1 to 6 have no verses). Keys already on master (checked at 346173b8) are left out: 2882 in this rebuild.
+
+**How checked:** every entry was drafted from the Sanskrit by one writer and verified by a separate reader against the Sanskrit and the chapter (speaker, meaning, quoted words, outside quotations, invented detail, theology, caveats, warmth), who set high or low. Every file passed `chkv.sh` and ran cleanly at handover. Because the larger model had hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for Kurma. The e-text has almost no printed Hindi and few speaker labels, so every entry is translated from the Sanskrit. The two model entries (7:1, 7:2) were written by the lead and verified separately.
+
+## Low confidence (Sanskrit corrupt or ambiguous)
+
+- 82:28: Phala-shruti; the numeral phrase at the start is grammatically unclear, so the duration is left as a vast period.
+- 83:21: The verse is textually obscure (kaamena kaancanamayena, shakti-ghatita); only the general sense is given.
+
+## Caveats added
+
+- **HINSA** (2): 87:4, 92:17
+- **PHAL** (87): 74:18, 74:19, 75:1, 75:10, 75:11, 75:12, 76:1, 76:10, 76:11, 76:12, 76:13, 77:1, 77:15, 77:16, 77:17, 78:9, 78:10, 78:11, 79:1, 79:11, 79:13, 79:14, 79:15, 80:1, 80:10, 80:11, 80:12, 80:13, 80:14, 81:27, 82:2, 82:15, 82:17, 82:22, 82:23, 82:26, 82:27, 82:28, 82:30, 82:31, 83:2, 83:3, 83:44, 83:45, 84:1, 84:9, 85:1, 85:8, 85:9, 86:1, 86:6, 87:1, 87:6, 87:7, 88:1, 88:5, 89:1, 89:9, 89:10, 90:9, 90:10, 90:11, 91:1, 91:9, 91:10, 92:1, 92:13, 92:14, 92:15, 92:23, 92:28, 92:29, 92:30, 92:31, 92:32, 92:33, 92:34, 92:35, 93:6, 93:25, 93:57, 93:67, 93:73, 93:76, 93:78, 93:81, 93:85
+- **VARNA** (9): 78:5, 78:6, 79:3, 80:2, 80:6, 82:16, 83:25, 92:24, 93:80
+- **STRI** (1): 92:20
+- **BALI** (1): 93:72
+
+## Other entries with a review note
+
+- 74:18: Promise of merit and sun-world; PHAL caveat added.
+- 74:19: Closing praise with sweeping merit claims; PHAL caveat added.
+- 75:1: Opens a new vrata with promise of freedom from sorrow; PHAL caveat added. Speaker/addressee unnamed in the text.
+- 75:3: Identification of करवीर is traditional but not certain.
+- 75:5: Mentions gomutra consumption as a traditional purification; presented as description only. Day-sequence (shashthi vs saptami) is slightly unclear in the text.
+- 75:10: Phalashruti: supreme destination promised; PHAL caveat added.
+- 75:11: Hyperbolic merit claims (thousands of births); PHAL caveat added.
+- 75:12: Closing phalashruti distinguishing desire-driven and desireless performance; PHAL caveat added.
+- 76:1: Opens a new vrata; heaven and freedom from sin promised; PHAL caveat added.
+- 76:3: 'द्विकालवेला' and the exact modern equivalent of 'पल' are uncertain.
+- 76:8: 'फलत्याग' admits two readings (giving up fruit / giving up attachment to results).
+- 76:10: Prayer for unending fruit over seven births; PHAL caveat added.
+- 76:11: Promise of purification and sun-world; PHAL caveat added.
+- 76:12: Claims that grave sins such as drinking liquor are destroyed; PHAL caveat added.
+- 76:13: Benefit extended to twenty-one generations and to listeners; PHAL caveat added.
+- 77:1: New vrata opens with promise of long life, health and wealth; PHAL caveat added.
+- 77:6: Mentions panchagavya (including cow urine/dung) as a traditional purifier; description only.
+- 77:10: Gift of a house and cow described as part of the old dana tradition; for capable donors.
+- 77:11: Exact modern equivalent of निष्क is uncertain.
+- 77:15: Phala-shruti: Ashvamedha-equivalent fruit and progeny promised.
+- 77:16: Phala-shruti: heaven for a kalpa, then the supreme state.
+- 77:17: Phala-shruti closing the chapter; the clause 'मतिमपि च ददाति' is unclear, stated as such.
+- 78:1: First verse of the chapter; digitisation heading ignored.
+- 78:4: 'द्विकालवेलायाम्' is interpreted tentatively; sentence continues into 78:5.
+- 78:5: Gift to a brahmin (vipra) and a cow; VARNA caveat added.
+- 78:6: Feeding of dvijas; VARNA caveat added.
+- 78:9: Phala-shruti: endless fortune and honour in the Sun's world.
+- 78:10: Phala-shruti: seven worlds and the supreme state.
+- 78:11: Phala-shruti closing the chapter; 'मतिं ददाति' read tentatively as giving/setting the mind.
+- 79:1: First verse of the chapter; digitisation heading ignored. Phala-shruti: destroys all sins, grants all desires.
+- 79:3: The verb of 79:3's sentence is in 79:4; 'प्राशयेत्' and the mandara part are unclear; mentions vipra/dvija, VARNA caveat added.
+- 79:7: Placement of 'आनन्दाय' is left to the next verse's pericarp; stated cautiously.
+- 79:9: Mentions giving to a Veda-knower; no caste ranking stated, so no VARNA caveat.
+- 79:11: Gift of cows and wealth for prosperity; phala-shruti tone.
+- 79:13: Phala-shruti: freedom from sin, heaven for a kalpa.
+- 79:14: Phala-shruti: all aims attained by carrying and following this account.
+- 79:15: Phala-shruti closing the chapter: freedom from all sins by reading or hearing.
+- 80:1: First verse of the chapter; digitisation heading ignored. Phala-shruti: freedom from disease and grief; not a medical claim.
+- 80:2: Brahmins officiate (vipra); VARNA caveat added.
+- 80:4: 'प्रस्थ' is a measure whose exact quantity is uncertain; stated as such.
+- 80:6: Panchagavya (ritual substance, not a recommendation); mentions dvija, VARNA caveat added.
+- 80:7: Heavy gold gifts; read in the light of the earlier 'according to means' rule.
+- 80:10: Phala-shruti: abundant fortune and fame across births.
+- 80:11: Phala-shruti: very large cosmic rewards; read as faith language.
+- 80:12: Mentions gravest sins (brahmahatya, bhrunahatya); not a licence for harm; sensitive phala-shruti.
+- 80:13: Phala-shruti: merit even from incidentally seeing the gift.
+- 80:14: Phala-shruti: seven lords of worlds, then Murari's supreme abode; the Sun-vrata ends in Vishnu's state.
+- 81:4: The Sanskrit has 'bhokshyami' (first person) in a procedural verse; read as a pledge formula. Fasting is described in the tradition's terms, not as a requirement.
+- 81:7: The verse names a private body part as a ritual placement; treated briefly and non-graphically.
+- 81:19: The night vigil with song and dance is a traditional vrata rule, not a requirement.
+- 81:20: The verse says the devotee 'sleeps and rises'; read as a short rest within the vigil, but the sense is not certain.
+- 81:24: The compound 'sopadhanakavishramam' is read as pillow and rest-arrangement; the exact division is uncertain.
+- 81:27: Promise of prosperity for giving; PHAL caveat added.
+- 81:28: Several flower names (bana, sinduvara, kubjaka, and the split of amlana-kunkuma) are not securely identifiable.
+- 82:2: Promise of freedom from sin; PHAL caveat added.
+- 82:3: The ritual seat uses black-antelope skin as a traditional mat; described neutrally, no endorsement.
+- 82:5: The unit 'bhara' has no fixed modern equivalent; left unconverted.
+- 82:8: The word 'kambala' may mean dewlap or woollen cloth; exact sense uncertain.
+- 82:12: Invokes Rudrani (Shiva's consort) within a Vishnu-linked rite; presented neutrally.
+- 82:15: Prayer calls the cow remover of all sins; PHAL caveat added.
+- 82:16: Gift to a brahmin is the traditional recipient; VARNA caveat added; no claim about birth-based worth is made.
+- 82:17: Promise of destroying sins by the ten cows; PHAL caveat added.
+- 82:19: The tenth cow is not named in this verse; the text only says 'by its nature'.
+- 82:20: The last word 'bhanavah' is unclear in the text; the golden cow is mentioned as an optional view.
+- 82:22: Phala-shruti: bhukti and mukti promised for the gift.
+- 82:23: Phala-shruti: all-yajna merit and sin-removal promised for the ten cow-gifts.
+- 82:26: Phala-shruti: attainment of Vishnu's supreme abode promised for fasting the vrata.
+- 82:27: Phala-shruti: worldly and heavenly rewards promised.
+- 82:30: Phala-shruti: prosperity promised.
+- 82:31: Closing phala-shruti with a textually unclear phrase (matimaapa ca janaanaam); chapter ends here.
+- 83:1: First verse of the chapter (heading ignored); the site Hindi attached to this key is about continent descriptions and does not belong here.
+- 83:2: Phala-shruti: divine worlds promised for the gift; the site Hindi on this key is about island geography and does not belong.
+- 83:3: Comparative phala-shruti ranking the gift above study and rites; site Hindi does not belong.
+- 83:13: Gem names (gomedaka, pushparaga) are uncertain identifications; the verse continues into the next.
+- 83:14: Gem names are uncertain identifications.
+- 83:20: Gem and tree-mark identifications are uncertain; the mountain-list continues in the next verses.
+- 83:22: A few words in the middle (hemena yajnapatina ghrtamanasena) are uncertain; hedged in the text.
+- 83:25: Mentions dvijendra officiants; varna caveat added.
+- 83:31: The verse is the opening of a mantra that continues in the next verse.
+- 83:32: The mantra runs across verses 31 to 35; the sentence here is completed in the next verse.
+- 83:33: Part of a mantra continuing across verses 31 to 35; the sentence completes in the next verse.
+- 83:34: Mantra sentence continues across verses 33 to 35.
+- 83:35: Chapter continues; this verse closes the night's invocation.
+- 83:37: Source reads 'यथवा' (likely 'अथवा').
+- 83:39: The site's Hindi under this verse is misplaced (it describes the cosmos from another chapter).
+- 83:40: The site's Hindi under this verse is misplaced (cosmology from another chapter).
+- 83:41: The site's Hindi under this verse is misplaced (cosmology from another chapter).
+- 83:44: Phala-shruti: merit for a hundred manvantaras.
+- 83:45: Phala-shruti; the Sanskrit text is partly corrupt ('आयाति स्म निषेवित'); the site's Hindi is misplaced.
+- 84:1: Chapter 84 begins here; phala-shruti (Shiva-associated worlds); the digitised chapter heading 'मत्स्य-पुराण ८४' is ignored.
+- 84:6: The mantra speaks in the donor's first person.
+- 84:9: Phala-shruti: Umaloka for a kalpa, then the supreme goal.
+- 85:1: Chapter 85 begins here; phala-shruti; the digitised chapter heading 'मत्स्य-पुराण ८५' is ignored.
+- 85:7: The mantra uses the donor's first person.
+- 85:8: Phala-shruti: Gauriloka.
+- 85:9: Phala-shruti: sovereignty over seven dvipas, health, invincibility.
+- 86:1: Chapter 86 begins here; phala-shruti (Brahmaloka); the digitised heading 'मत्स्य-पुराण ८६' is ignored.
+- 86:4: The mantra is in the donor's voice.
+- 86:5: The mantra is in the donor's voice.
+- 86:6: Phala-shruti: Brahmaloka for a hundred kalpas, then the supreme goal.
+- 87:1: Chapter 87 begins here; phala-shruti (Vishnuloka); the digitised heading 'मत्स्य-पुराण ८७' is ignored.
+- 87:4: Mentions the slaying of Madhu (HINSA caveat added).
+- 87:5: The mantra is in the donor's voice.
+- 87:6: Phala-shruti: Vaishnava pada without return.
+- 87:7: Phala-shruti: long life, descendants, heaven.
+- 88:1: Chapter 88 begins here; phala-shruti; the digitised heading 'मत्स्य-पुराण ८८' is ignored.
+- 88:4: The mantra is in the donor's voice.
+- 88:5: Phala-shruti: stay in Rudra's world and later kingship.
+- 89:1: Claims destruction of mahapataka by the gift (phala-shruti).
+- 89:7: Mantra addressed to Shiva as Vishvatman; reading 'ghritarchih' taken as Agni-like epithet.
+- 89:9: Phala-shruti: even a mahapataka-laden donor attains Shiva's world.
+- 89:10: Phala-shruti: heavenly vimana and lasting life with the pitris.
+- 90:3: Ancient gem names (gomeda, indranila, padmaraga) are not firmly identifiable.
+- 90:4: Gem names (vaidurya, vidruma) only traditionally identified.
+- 90:8: Mantra is Vishnu-directed (Hari); tradition notes other deities are praised elsewhere.
+- 90:9: Phala-shruti: Vishnu's world (salokya); Vaishnava-directed.
+- 90:10: Phala-shruti: long stay, beauty, health, lordship of seven dvipas; 'iha' makes place ambiguous.
+- 90:11: Phala-shruti: destruction of even brahmahatya; note that it does not excuse real wrongdoing.
+- 91:1: Phala-shruti: Soma-world.
+- 91:2: 'Pala' unit measure is not precisely identified.
+- 91:3: Reading 'vimshater urdhvam' is unclear; text states what is uncertain.
+- 91:4: Reading 'lokeshan' as the guardian deities of the directions.
+- 91:5: Syntax of the second half (what is silver elsewhere becomes gold here) is not certain.
+- 91:8: Reading of 'dharindranam' is uncertain; Advaita and devotional readings of samsara-sagara both noted.
+- 91:9: Phala-shruti: fruit equal to giving ten thousand cows.
+- 91:10: Phala-shruti: honour in Soma-world until universal dissolution.
+- 92:1: Phala-shruti: pleasing Vishnu, Surya and Rudra.
+- 92:2: 'Bhara' weight unit not precisely identified.
+- 92:6: Identification of the five divine trees is the general Puranic tradition.
+- 92:8: Identification of Hamsa as Vishnu's swan-form is traditional, the verse names only 'hamsa'.
+- 92:9: Word 'madhyama' here means the central mountain.
+- 92:12: Kamadeva's bow of sugarcane is traditional, not in the verse.
+- 92:13: Phala-shruti: freedom from all sins and the supreme state; Advaita and devotional readings noted.
+- 92:14: Phala-shruti of the sugar-mountain gift.
+- 92:15: Phala-shruti with very large numbers (hundred kalpas, three arbuda births).
+- 92:16: Ritual rule of eating without alkali or salt and sending the mountain-articles to a brahmin's house; explained as tradition only.
+- 92:17: Introduces the exemplary king; slaying of daityas mentioned, HINSA added.
+- 92:18: Panegyric of the king; the clause 'shatravash cha aparajitah' is ambiguous in the e-text, hedged.
+- 92:20: Queen praised among ten thousand women; STRI caveat added for the polygamous court description.
+- 92:21: The clause 'na kadachit sa muchyate' is ambiguous; hedged in the text.
+- 92:22: Speaker is the king, addressing his priest Vasishtha (per 92:21).
+- 92:23: Courtesan devotee of Shiva donates the salt mountain; ritual described as tradition.
+- 92:24: Shudra goldsmith servant introduced; VARNA caveat added. The sentence continues in 92:25.
+- 92:28: Vocative 'nārada' appears in a Vasishtha-to-king narrative, likely a textual slip; phala-shruti of salvation.
+- 92:29: Past-birth identification of the king with the goldsmith; phala-shruti framing.
+- 92:30: Rebirth identification of the queen; phala-shruti framing.
+- 92:31: Cause-and-effect statement of the merit; phala-shruti.
+- 92:32: Priest advises the king to perform the ten mountain-gifts; presented as tradition.
+- 92:33: Phala-shruti: the king reaches Vishnu's world after giving the mountains.
+- 92:34: Phala-shruti for the poor who merely see, touch or hear; heaven promised.
+- 92:35: Phala-shruti ending the chapter: recitation said to calm bad dreams. Not a medical claim.
+- 93:1: Heading label ignored; the Shaunaka-Vaishampayana pairing is from the Sanskrit as given.
+- 93:6: Phala-shruti 'all desires fulfilled' for the koti-homa.
+- 93:7: Ritual measurements (vitasti) described as tradition; the sentence continues in 93:8.
+- 93:8: Altar dimensions described as ritual tradition.
+- 93:9: The numeral 'viṃśatir dvādaśādhikā' (thirty-two) roughly matches the later lists (9+9+9 plus Vinayaka, Durga, Vayu, Akasha, Ashvins) but the counting is uncertain.
+- 93:11: Ritual placement of planets on the altar; explained as tradition.
+- 93:12: Ritual placement of planets and white rice grains; tradition only.
+- 93:17: The colour 'piṅgala' is approximate (tawny/yellow-brown); ritual meditation colours.
+- 93:19: Names of offerings (saṃyāva, kṣīraṣaṣṭika) are approximate; explained as tradition.
+- 93:22: 'Pañcabhaṅga' and the five gems are not identified in the verse; the verse's sentence begins in the preceding line (93:21) which is not in this batch.
+- 93:23: Collecting waters and soils from many sources; sentence continues in 93:24.
+- 93:25: Mantra invoking all waters to destroy the sins of the sponsor; phala-shruti language.
+- 93:27: Identifications of the plants are traditional and may vary by region.
+- 93:33: Mentions 'dvijanman' (twice-born) as the performer; no caveat constant added since no ranking is stated.
+- 93:38: 'Svamin' not named in the verse; read as Skanda from the adhidevata list in verse 13 (ch. 93).
+- 93:57: Merit/fulfilment of wishes (sarvakamartha-siddhaye) stated as the purpose of the ablution; caveat added.
+- 93:67: Promise of endless merit (phala-shruti); PHAL caveat added.
+- 93:72: Animal (goat, inferred from sequence and Agni's vehicle) is a gift here, but the verse alludes to yajna; BALI caveat added. Animal not named in the verse.
+- 93:73: Wish for prosperity here and hereafter (phala); PHAL caveat added.
+- 93:76: Land gift praised as supreme; phala-shruti nature; PHAL caveat added.
+- 93:78: Phala-shruti: all desires and heaven promised; PHAL caveat added.
+- 93:80: Brahmin singled out as especially to be honoured; VARNA caveat added.
+- 93:81: Shanti rites said to ward off divine calamities; PHAL caveat added.
+- 93:85: Phala-shruti: bhukti and mukti promised; PHAL caveat added.
+- 93:88: Sentence continues into the next verse (93:89).
