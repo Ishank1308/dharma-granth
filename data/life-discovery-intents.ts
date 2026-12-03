@@ -854,6 +854,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about finding a teacher you can trust',
     },
   },
+  {
+    slug: 'is-it-too-late-to-start',
+    kind: 'situation',
+    labelEn: 'Is it too late to start?',
+    labelHi: 'क्या अब देर हो गई?',
+    searchTerms: ['too late to start', 'spirituality in old age', 'unfinished practice', 'बुढ़ापे में भक्ति', 'अधूरी साधना', 'देर से आरम्भ'],
+    seo: {
+      titleHi: 'क्या भक्ति आरम्भ करने में देर हो गई: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says when you fear it is too late to start',
+      libraryTitle: 'What the scriptures say about starting the spiritual life late',
+    },
+  },
+  {
+    slug: 'why-help-others',
+    kind: 'practice',
+    labelEn: 'Why help others?',
+    labelHi: 'दूसरों की सहायता क्यों करें',
+    searchTerms: ['helping others', 'seva', 'selfless service', 'सेवा', 'परोपकार', 'निःस्वार्थ सेवा'],
+    seo: {
+      titleHi: 'सेवा और परोपकार पर गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about helping others',
+      libraryTitle: 'What the scriptures say about service and the good of all beings',
+    },
+  },
+  {
+    slug: 'which-god-should-i-worship',
+    kind: 'practice',
+    labelEn: 'Which god should I worship?',
+    labelHi: 'किस देवता की पूजा करूँ',
+    searchTerms: ['which god to worship', 'ishta devata', 'many gods', 'किस भगवान की पूजा करें', 'इष्ट देवता', 'इष्ट देव कैसे चुनें'],
+    seo: {
+      titleHi: 'किस भगवान की पूजा करें: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about which god to worship',
+      libraryTitle: 'What the scriptures say about choosing a deity to worship',
+    },
+  },
+  {
+    slug: 'where-is-god',
+    kind: 'situation',
+    labelEn: 'Where is God?',
+    labelHi: 'भगवान कहाँ हैं',
+    searchTerms: ['where is god', 'how to see god', 'god in the heart', 'भगवान कहाँ हैं', 'ईश्वर कहाँ है', 'भगवान को कैसे देखें'],
+    seo: {
+      titleHi: 'भगवान कहाँ रहते हैं: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about where God is',
+      libraryTitle: 'What the scriptures say when you ask where God is',
+    },
+  },
+  {
+    slug: 'which-happiness-lasts',
+    kind: 'emotion',
+    labelEn: 'Which happiness lasts?',
+    labelHi: 'कौन-सा सुख टिकता है',
+    searchTerms: ['true happiness', 'lasting happiness', 'three kinds of happiness', 'सच्चा सुख', 'सुख क्या है', 'तीन प्रकार के सुख'],
+    seo: {
+      titleHi: 'सच्चा सुख क्या है: गीता के तीन प्रकार के सुख',
+      gitaTitle: 'What the Bhagavad Gita says about lasting happiness',
+      libraryTitle: 'What the scriptures say about the happiness that lasts',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
