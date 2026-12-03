@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 760 of 3,337 notes written (5:1 to 25:18; 5 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 912 of 3,337 notes written (5:1 to 30:15; 6 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -305,6 +305,83 @@ Replaced or softened because of an accuracy or wording problem:
 ### 24:26 to 25:18 (files nmml039 to nmml040)
 
 (see the verifier report)
+
+### 25:19 to 25:56 (files nmml041 to nmml042)
+
+- **25:34:** The Bhaja Cave Surya relief was doubtful, because the cave and its date are not firmly known. I replaced it with Diocletian's voluntary abdication in 305 and the Split palace (UNESCO 1979), screened as new. I also rewrote the link so it states Brahma's question, which is why he gave up kingdom and pleasures for this tapas.
+- **25:35:** The link said only that the king "began to answer with humility". It now says he wants to see Madhusudana through tapas, as the व्याख्या does.
+- **25:36:** The claim that the conch is named first among Vishnu's weapons for this reason was speculative. I replaced it with a plain statement that the conch was a familiar hand-held object from very early times.
+- **25:37:** I added the verse's second half to the link: Keshava is not visible even to Brahma.
+- **25:29:** "Only water and supplements" was inexact for Barbieri's fast, so it now says "mainly water and supplements like vitamins".
+- **25:30:** "Equal worship of the three gods" overstated Prambanan, where the Shiva temple is the largest. It now says the three temples stand side by side in one precinct.
+- **25:24:** औजार became उपकरण, to keep the Hindi tatsam.
+- **25:27, 25:28, 25:29, 25:48, 25:49, 25:55:** Seven facts contained the phrase "इस श्लोक" or "यह श्लोक" inside `fact`, which is forbidden. I changed each to कथा or a neutral wording. In 25:55, अविकार also became निर्विकार.
+- **25:40:** The practice used the first-person words 'मैं' and 'हम'. I replaced it with a sentence about naming others' contributions.
+- **25:41:** "मूर्ति का श्याम रूप" now reads "जगन्नाथ का श्याम रूप", since only Jagannath is dark.
+- **25:44:** I removed the unsure claim that Aja "steadied himself". I also changed "प्रिय के क्षण भर दिखकर लुप्त होने" (the loved one seen for a moment and then vanishing) to "सहसा लुप्त होने" (suddenly vanishing), which fits Aja's grief.
+- **25:50:** I removed "पल्लवों का प्रारम्भिक मन्दिर" (the Pallavas' early temple), because I am not sure of it.
+- **25:51:** "All ten kurals show that great falls start from small laziness" was an overreach. It now says they list the ill effects of laziness, and I removed the quoted word 'अनालस्य'.
+- **25:52:** शहतीर became कड़ी.
+
+### 25:57 to 27:9 (files nmml043 to nmml044)
+
+nmml043
+- **25:62:** Herodotus does not say every station had secure gates. I replaced that with royal lodgings at every stage and a road through inhabited, safe country.
+- **25:63:** The researcher's first name "एमिली" was wrong (the study's author is Emmanuel Virot). I removed the first names and kept "विरो और पोनोमारेंको".
+- **25:68:** "दिखाता है कि सामूहिक अवसर पर…" overstated the conch study. It now says "संकेत देता है कि विशेष अवसरों पर ध्वनि का प्रयोग अत्यन्त प्राचीन है".
+- **25:72:** I removed a double space before the RK sentence.
+
+nmml044
+- **26:5:** The claim that some towns called their town musicians "Bachs" is a detail I could not vouch for. I replaced it with Bach himself writing out the family's full list.
+- **26:6:** The claim that bay and chestnut colours "increased" was imprecise. It now says colour variety rose early in domestication, read as a sign of human selection.
+- **26:11:** I could not vouch for the year 1936 or for "शेषनाग" on the statue. It now says "बीसवीं शताब्दी में" and "शयन-मुद्रा में विष्णु".
+- **27:1:** Libration lets people see about 59% of the Moon, not half. It now says "आधे से कुछ अधिक भाग". I also trimmed the length.
+- **27:3:** I fixed a stray "है,।" and added one turning sentence about the lotus as a symbol of beginnings. I trimmed the length.
+- **27:4:** I reworded "इसीलिए नक्षत्र-कन्याओं की कथा बनी". It now says tradition links the 27 nakshatras to the Moon's cycle. I trimmed the length.
+- **27:5:** "जर्मन जन" now reads "प्राचीन जर्मैनिक जन".
+- **27:6:** I could not vouch for "कुछ ह्वेलों की आयु 200 से अधिक". It now keeps only the one ~211-year whale, adds that the method has a large margin of error, and says the harpoon tips support whales living over 100 years.
+- **27:7:** I was not sure the Swiss president's vote counts the same as the other six (he may have a casting vote). I replaced it with "समकक्षों में प्रथम, विशेष शासन-अधिकार नहीं", and added RK before PK.
+
+No note was replaced with a new fact. Every constant the writer added is still in place.
+
+### 27:10 to 28:31 (files nmml045 to nmml046)
+
+- 28:5: "अस्त्रों का पूरा बल रखने वाला योद्धा" is not accurate for Karna, who loses his weapon-mantras by a curse. I changed it to "महान अस्त्रविद् योद्धा".
+- 28:6: I fixed the clumsy "पहले पहले सर्ग" to "पूर्व प्रथम सर्ग".
+- 28:14: "इत्र" is an Arabic-origin word, so I replaced it with "सुगन्ध-द्रव्य" (two places).
+- 28:15: "सबसे सामान्य पुष्प" overstates the case, so it now reads "सबसे सामान्य पुष्पों में एक". I also fixed the grammar "पहली पाँच मिनट" to "पहले पाँच मिनट".
+- 28:18: Rigveda 1.164.48 speaks of twelve felloes (प्रधि) and 360 pegs. The twelve spokes (अर) are in 1.164.11. I changed "बारह अरे" to "बारह प्रधियाँ".
+- 28:19: "जासूसी" has a Perso-Arabic root, so I replaced it with "रहस्य-अन्वेषण कथा".
+- 28:20: "अकबर के दरबार" became "अकबर की सभा". "दरबारी" stays only as the raga's name.
+- 28:22 and 28:23: "आजमाइए" and "आजमाया" are Persian-origin, so I changed them to "परखिए" and "परखा".
+- 28:24: Puri's rath-yatra is a festival of several days, not one day. I changed "एक ही दिन के लिए बना रथ" to "कुछ ही दिनों के उत्सव के लिए बना रथ".
+- 28:30: "सेवा का निम्नतम और सबसे सच्चा रूप" could demean the work. It now reads "विनम्र रूप है, और कोई सेवा छोटी नहीं".
+- 28:31: Sarasvati's identification is debated, so "जो नदी आज केवल स्मृति में है" became "जिस नदी को आज प्रायः लुप्त माना जाता है".
+
+I changed nothing else. The other facts match the writer's list and my own knowledge. Each link agrees with the existing व्याख्या, and the caveat constants fit. I added no constants and removed none.
+
+### 28:32 to 30:15 (files nmml047 to nmml048)
+
+- 28:33: the link used "हमारे", a first-person word. I rewrote it in the third person.
+- 28:34: I removed "असंख्य", an unsupported claim.
+- 28:35: Apollo 13 was already published at `durgasaptashati 9:33`. The new fact is Henry II's penance at Becket's tomb in 1174. I also changed today, bullets and question to fit.
+- 28:37: I changed "विमान जटिल था" to "परीक्षण में कोई यान्त्रिक दोष नहीं पाया गया; नियन्त्रण-ताला लगा रह गया था".
+- 28:40: I added PH, because the verse speaks of पुण्य.
+- 29:1: I added SR, because the verse opens the genealogy.
+- 29:3: The Nobel 1895 will was already published at `durgasaptashati 11:37`, and Nobel's obituary is also used. The new fact is the 1972 Biological Weapons Convention (kept HN and PK).
+- 29:6: The 1597 date for Bodley's proposal was unsafe, and "Bodley's aim" was an invented motive. The note now uses his retirement from diplomacy, the 1602 opening and the 1610 deposit agreement with the Stationers' Company.
+- 29:8: I removed "एकान्त में" from the death sentence.
+- 29:9: I removed the December date for the patent and kept "सन् 1888".
+- 29:13: The Landnámabók was already published, and its manuscript dating was shaky. The new fact is the Abydos king list of Seti I (PH and SN kept). I also trimmed the length.
+- 30:4: Bunsen and Kirchhoff (caesium and rubidium) was already published. The new fact is Wallace on Bali and Lombok in 1856, and DH is kept.
+- 30:5: I changed "फ्रांस के सेण्ट-दिए" to "लोरेन के सेण्ट-दिए", because Saint-Dié was in Lorraine in 1507.
+- 30:6: Bentley's snowflake photographs were already published at `brahmasutra 2:2.1.25`. The new fact is Charles V dividing his realms in 1555–56 (DH kept). I also made the link follow the व्याख्या on who held the Hima varsha.
+- 30:7: I recast "भारत का नाम पालन के धर्म से बना" as "पुराण की कथा में", so it is not stated as fact.
+- 30:9: I removed "पहली बार", since the earlier Savery engine existed.
+- 30:10: I added RK, because the note sets Whitehall beside karma.
+- 30:11: Oldham's 1906 core is already in `samaveda 4:1233`. The new fact is Inge Lehmann's 1936 inner core. I also fixed the link, which wrongly tied "करोड़ों" to the number of hells.
+- 30:14: "उसने" became "उन्होंने".
+- 30:15: I reworded the Thule sentence.
 
 ## Facts to spot-check
 
@@ -936,3 +1013,128 @@ Nothing is left unclean, and no verse was too unclear for an honest note.
 ### 24:26 to 25:18
 
 (see the verifier report)
+
+### 25:19 to 25:56
+
+- 25:34: Diocletian abdicated in 305 and the Split palace was inscribed by UNESCO in 1979.
+- 25:35: Ashoka's Minor Rock Edict I, Brahmagiri version ("vipule svage", small and great).
+- 25:55: Gandhi's Gujarati "Anasaktiyoga", published 1930. I am fairly sure of the year, but a reviewer should confirm it.
+- 25:22: Chantamula of the Nagarjunakonda Ikshvakus, who performed an Ashvamedha.
+- 25:19: Kumbh Mela on the UNESCO list in 2017.
+- 25:20: ITB founded 1920, with the Ganesha emblem and Jalan Ganesha.
+- 25:29: Barbieri's 382-day fast in Dundee, 1965–66.
+- 25:23: Arthashastra 2.11, kauseya and cinapatta.
+- 25:24: Mackay at Chanhudaro, 1935–36.
+- 25:26: Ashoka Pillar Edict V, regnal year 26, on forest burning.
+- 25:32: Philokalia, Venice 1782.
+- 25:33: William Jones's Manu, Calcutta 1794, using Kulluka's commentary.
+- 25:36: Nageshwar and Balakot shell workshops.
+- 25:38: Timaeus 22b.
+- 25:39: Udayagiri cave 13, Gupta period, about 400 CE.
+- 25:40: Umbilical cord about 50 cm, two arteries and one vein.
+- 25:41: Nabakalebara in 1996 and 2015.
+- 25:44: Raghuvamsa canto 8, Vasishtha's message to Aja.
+- 25:45: Dacey 1980, Science, Nuphar.
+- 25:47: Apology 31d.
+- 25:50: Kailasanatha built by Rajasimha in the early 8th century.
+- 25:51: Kural 601 and chapter 61 of ten couplets.
+- 25:52: Ellora Cave 10, 7th century.
+- 25:56: Livy 3.26–29, sixteen days, about 458 BCE.
+- 25:27, 25:30 and 25:31 hold only a minor date, number or reference. The Gita references 18.62, 18.46 and 10.10 were checked against the verse text.
+
+I found no verse where the sense was too unclear for an honest note.
+
+### 25:57 to 27:9
+
+- **25:57:** Mencius 7B.14 puts the people first, then the altars of soil and grain, then the ruler.
+- **25:58:** Ashoka Pillar Edict 7 lists banyans, mango groves, wells and rest-houses for men and animals.
+- **25:59:** Parnell started the pitch drop in 1927. The first drop fell in December 1938 and the ninth in 2014. Viscosity is about 2.3×10^11 times water.
+- **25:60:** Silver's adhesive is from 1968, Fry's idea came in a choir, and Post-it was sold nationwide in 1980.
+- **25:61:** The 14-bis flew 12 Nov 1906 at Bagatelle, about 220 m in a little over 21 s, recorded by the FAI.
+- **25:62:** Herodotus 5.52–54 gives 111 stations, 450 parasangs, from Sardis to Susa.
+- **25:63:** Virot and Ponomarenko 2015 give about 180 °C and about 9 atm for popping corn.
+- **25:65:** Tapputi, tablet of about 1200 BCE, hedged as "often called the first named chemist".
+- **25:66:** UNESCO 2000; Wadi Dawkah, Khor Rori and Al-Baleed.
+- **25:67:** Konopka and Benzer 1971 found periods of about 19 h, about 28 h and arrhythmic.
+- **25:68:** The Marsoulas conch was reported in Science Advances 2021 at about 18,000 years old.
+- **25:70:** Aravind Eye Hospital, 1976, 11 beds, Madurai, Venkataswamy.
+- **25:72:** Petit et al., Nature 1999, about 420,000 years, core a little over 3 km deep.
+- **26:1:** Elizabeth II's coronation on 2 June 1953, with the anointing not televised.
+- **26:2:** The Weld-Blundell prism is in the Ashmolean, dated about 1800 BCE.
+- **26:3:** Philip II reigned 1556–98 and the Philippines are named after him.
+- **26:4:** Franklin's 1790 will left £1000 each to Boston and Philadelphia for a 200-year fund. The note says the 1990 value was "लाखों डालर" and the money went to education.
+- **26:5:** Bach's Ursprung is dated about 1735 and lists more than 50 musicians.
+- **26:6:** Ludwig et al., Science 2009. The Sanskrit meanings of haryashva and rohitashva are the writer's own, though they match the existing व्याख्या.
+- **26:7:** Sundarbans is the largest mangrove forest, and the Indian part was inscribed in 1987.
+- **26:8:** Plutarch's Artaxerxes 1 calls Artaxerxes I Longimanus, with a longer right hand.
+- **26:9:** Ayutthaya was founded about 1350 by Ramathibodi, and its name is said to come from Ayodhya.
+- **26:10:** Tholpavakoothu uses Kamba Ramayanam verses.
+- **26:11:** The West Mebon reclining Vishnu is an 11th-century bronze now in Phnom Penh (the year of the find is now omitted).
+- **26:12:** The Lumbini pillar was found by Führer in 1896, and its inscription dates to year 20 of the reign.
+- **26:13:** Bayer's Uranometria is dated 1603.
+- **27:1:** Luna 3 photographed the far side on 7 Oct 1959.
+- **27:4:** Aldebaran is about 65 light years away, and the Moon's sidereal period is about 27.3 days.
+- **27:5:** The Wednesday names, with Woden equated to Mercury by the Germanic peoples.
+- **27:6:** The bowhead whale study is George et al. 1999, with one whale at about 211 years.
+- **27:7:** The Swiss Federal Council has 7 members and a one-year rotating presidency.
+- **27:8:** The Kong family genealogy has more than 80 generations. The 2009 edition is reported as the first to include women.
+- **27:9:** Herodotus 1.30–33 (Solon and Croesus).
+
+### 27:10 to 28:31
+
+- 27:10: Qin Shi Huang in 221 BCE standardised script, weights, measures, coinage and cart-axle width.
+- 27:11: the Samarangana Sutradhara is attributed to Bhoja of Dhara, 11th century.
+- 27:12: Article 1 reads "India, that is Bharat, shall be a Union of States". It was adopted in 1949 and came into force on 26 January 1950.
+- 27:13: the Panakala Narasimha temple at Mangalagiri, and the tradition that the deity accepts half of the offering.
+- 27:14: the Dhauli separate Kalinga edict, 3rd century BCE, "all men are my children" and the instruction against arbitrary imprisonment and torture.
+- 27:15: Rigveda Mandala 9 has 114 hymns, all to Soma.
+- 27:16: Pancha Rathas at Mamallapuram, 7th century, carved top-down, linked by tradition to Narasimhavarman I.
+- 28:1: Rigveda Mandala 6 has 75 hymns and is the Bharadvaja family book.
+- 28:2: Chandogya 7.1.2 calls itihasa-purana the fifth Veda.
+- 28:3: Naradasmriti lists 18 titles of law. This is the writer's least certain number and the one most worth checking. I judged it correct and kept it.
+- 28:7: Nicholas of Cusa, De docta ignorantia, 1440.
+- 28:9: Somadeva's Kathasaritsagara, 11th century, with 25 Vetala tales told to Trivikramasena.
+- 28:12: Hadrian's Wall, begun around 122, about 117 km.
+- 28:14: Chanel No. 5, 1921, Ernest Beaux.
+- 28:17: Urvashi's curse on Arjuna in the Vana Parva, later used as the Brihannala disguise.
+- 28:18: Rigveda 1.164 has 52 verses, and verse 48 has twelve felloes and 360 pegs.
+- 28:19: Poe's "The Murders in the Rue Morgue", 1841.
+- 28:20: Darbari Kanada, with the Tansen link given as tradition only.
+- 28:21: Svapnavasavadatta has six acts.
+- 28:23: Rigveda 10.97 (Oshadhi Sukta) has 23 verses.
+- 28:24: Puri chariots have 16, 14 and 12 wheels and are rebuilt every year.
+- 28:25: Aristotle, Poetics chapter 11.
+- 28:26: Dhammapada verses 1 and 2.
+- 28:27: Iliad 23, where Athena breaks a competitor's yoke.
+- 28:28: Bodhicaryavatara chapter 2 (papadeshana), 8th century.
+- 28:29: Dante's Purgatorio has seven terraces, 14th century.
+- 28:30: Manimekalai and the Amudhasurabhi bowl.
+- 28:31: Shalya Parva, Balarama's pilgrimage along the Sarasvati ending at Kurukshetra.
+
+### 28:32 to 30:15
+
+- 28:35: Becket was killed on 29 Dec 1170, and Henry II did penance at Canterbury in July 1174, going barefoot, fasting and accepting scourging by the monks.
+- 28:33: Piazzi found Ceres on 1 Jan 1801 and tracked it for 41 days, and it was found again at the end of 1801.
+- 28:36: Hata tested compound 606 in 1909 and it was sold as Salvarsan in 1910.
+- 28:38: BCG took about 13 years and 230 passages, with the first human use in 1921.
+- 28:40: Maxwell's 1873 treatise had 20 equations, and Heaviside reduced them to four in the 1880s.
+- 29:1: Trevithick's locomotive ran at Penydarren on 21 Feb 1804, hauling 10 tons and 70 men about 10 miles.
+- 29:2: Huntington's 1872 paper was written at age 22.
+- 29:3: The Biological Weapons Convention opened for signature on 10 April 1972 and entered into force in 1975.
+- 29:6: Bodley's library opened in 1602, and the 1610 Stationers' agreement is the one that sends a copy of every printed book.
+- 29:8: Grothendieck left the IHES in 1970 over military funding and died in 2014.
+- 29:9: Dunlop's tyre dates from 1887, for his ten-year-old son's tricycle, with the patent in 1888.
+- 29:10: The Eiffel Tower was finished in 1889, about 300 m, then the tallest structure, built in a little over two years.
+- 29:12: The Maragha observatory was founded in 1259, and the Ilkhanid tables date to about 1272.
+- 29:13: The Abydos list has 76 names and omits Hatshepsut and Akhenaten.
+- 30:2: Al-Idrisi's map is dated 1154, with seven climes and 70 sections.
+- 30:4: Wallace noted the Bali and Lombok difference in 1856, and the name "Wallace Line" came later.
+- 30:5: The Waldseemüller map is dated 1507 and was printed at Saint-Dié.
+- 30:6: Charles V gave up his realms in 1555–56, retired near Yuste and died in 1558.
+- 30:8: Columbus's sailors saw compass variation in Sept 1492.
+- 30:10: The Whitehall study began in 1967, and lower grades had higher mortality.
+- 30:11: Lehmann's 1936 paper proposed the inner core.
+- 30:12: Dick Bass was on Everest in April 1985 as the first Seven Summits climber.
+- 30:13: The Pontcysyllte aqueduct opened in 1805 at about 38 m high.
+- 30:14: Gunter's chain, about 1620, is 66 ft long with 100 links, 80 chains to a mile, and 10 square chains to an acre.
+- 30:15: Pytheas's voyage is dated to about 325 BCE, and the identity of Thule is disputed.
