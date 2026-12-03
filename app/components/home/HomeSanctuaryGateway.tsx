@@ -1,5 +1,5 @@
 import type React from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Compass, Sparkles, Flame } from 'lucide-react';
 import { SectionTitle } from '@/app/components/apple/PageHeader';
 import { HomeLivePanchang } from './HomeLivePanchang';

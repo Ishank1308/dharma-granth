@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import type { WisdomPathway } from '@/data/wisdom-pathways';
 import type { ResolvedPathwayVerse } from '@/lib/wisdom-pathways';
 import { ReflectionBlock } from '@/app/components/pathways/ReflectionBlock';

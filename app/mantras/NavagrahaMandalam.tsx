@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Copy, Check, Sparkles, ExternalLink, Sun, Compass } from 'lucide-react';
 
 interface GrahaDetail {

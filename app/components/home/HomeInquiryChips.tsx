@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Bird, ChevronRight, Compass, Flower2, Scale, Sparkles } from 'lucide-react';
 import { triggerTactileFeedback } from '@/lib/haptics';
 

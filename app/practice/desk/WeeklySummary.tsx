@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { READING_JOURNEYS } from '@/data/reading-journeys';
 import { clearActivity, readActivity, setSummaryEnabled, summaryEnabled, weeklySummary, type WeeklySummary as Summary } from '@/lib/activity-log';
 import { formatDate, plural } from '@/lib/format';

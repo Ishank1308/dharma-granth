@@ -1,5 +1,5 @@
 import type { CSSProperties } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Bento, BentoCell } from '@/app/components/bento/Bento';
 import { SectionTitle } from '@/app/components/apple/PageHeader';
 import { characters, type Character, type CharacterCategory } from '@/data/characters';

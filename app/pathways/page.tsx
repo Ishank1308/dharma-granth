@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react';
 import { useRouter } from 'next/navigation';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 
 export default function PathwaysRedirectPage() {
   const router = useRouter();

@@ -1,7 +1,7 @@
 'use client';
 
 import { useMemo, useRef, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowRight, BookOpen, History, Search, X } from 'lucide-react';
 import { useRecentChapters, type ChapterVisit } from '@/lib/reading-history';
 import type { ChapterPreview } from '@/lib/read-seeded-chapters';

@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { CalendarHeart, X } from 'lucide-react';
 import { FESTIVAL_DATES } from '@/data/festival-dates';
 import { EKADASHI_DATES } from '@/data/ekadashi-dates';

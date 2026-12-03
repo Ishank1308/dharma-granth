@@ -4,7 +4,7 @@ import { CHARACTER_PHOTOS } from '@/lib/page-photos';
 import { HeroPhoto } from '@/app/components/PagePhoto';
 import { JsonLd } from '@/app/components/JsonLd';
 import { pageLd, articleLd, definedTermLd } from '@/lib/jsonld';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { notFound } from 'next/navigation';
 import {
   ArrowLeft,

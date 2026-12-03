@@ -1,4 +1,4 @@
-import { BookOpen, Feather, Flame, Flower2, Moon, MoonStar, Palette, Sparkles, Sun, type LucideIcon } from 'lucide-react';
+import { BookOpen, Feather, Flame, Flower2, Moon, MoonStar, Mountain, Music, Palette, Sparkles, Sun, Sunrise, type LucideIcon } from 'lucide-react';
 
 /**
  * A drawn icon for each festival, in place of the emoji in data/festivals.ts. Emoji are drawn by
@@ -16,6 +16,9 @@ const ICONS: Record<string, LucideIcon> = {
   ramnavami: Sun, // born at noon, of the solar line
   'gita-jayanti': BookOpen,
   'guru-purnima': Moon, // the full moon of Āṣāḍha
+  'makar-sankranti': Sunrise, // the sun turning north
+  'vasant-panchami': Music, // Sarasvatī's vīṇā
+  'hanuman-jayanti': Mountain, // the mountain of herbs he carried
 };
 
 export function FestivalIcon({ id, className }: { id: string; className?: string }) {

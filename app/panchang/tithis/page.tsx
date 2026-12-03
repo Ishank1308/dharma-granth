@@ -1,5 +1,5 @@
 import React from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import type { Metadata } from 'next';
 import { UNIQUE_TITHI_ARCHETYPES } from '@/lib/panchang';
 import { TodayBadge, TodayCard } from '@/app/panchang/components/TodayMarkers';

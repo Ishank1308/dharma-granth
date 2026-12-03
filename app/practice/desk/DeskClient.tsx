@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useState, type ReactNode } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowDown, ArrowUp, Lock, Trash2, Wifi, WifiOff } from 'lucide-react';
 import { RecommendationCards } from '@/app/components/study/RecommendationCards';
 import { BackupRestore } from '@/app/components/BackupRestore';

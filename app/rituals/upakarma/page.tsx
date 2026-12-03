@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Sparkles, ShieldCheck, ChevronRight, Layers, Sun } from 'lucide-react';
 import { UPAKARMA_STEPS, UPAKARMA_FAQS } from '@/data/upakarma-data';
 import { UpakarmaClient } from './UpakarmaClient';

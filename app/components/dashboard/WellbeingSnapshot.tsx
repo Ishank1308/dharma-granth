@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { BookOpen, Check, Clock3, Pause, Play, RotateCcw, ShieldCheck } from 'lucide-react';
 import {

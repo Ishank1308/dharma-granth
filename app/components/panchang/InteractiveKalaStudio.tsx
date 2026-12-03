@@ -1,7 +1,7 @@
 'use client';
 
 import { useRef, useState, type KeyboardEvent } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowRight, Clock, Compass, Layers, Moon, Sparkles, Star, Sun } from 'lucide-react';
 
 const LIMB_ICONS = [Moon, Clock, Star, Sun, Layers] as const;

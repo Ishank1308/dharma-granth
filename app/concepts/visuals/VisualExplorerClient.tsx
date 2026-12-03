@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useCallback } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Sparkles, Compass, Eye, ArrowLeft, BookOpen, Layers } from 'lucide-react';
 import { VISUAL_CONCEPTS, VISUAL_CONCEPT_KEYS, type VisualConceptData } from '@/data/visual-concepts';
 import { InteractiveVisualLayer } from '@/app/components/visuals/InteractiveVisualLayer';

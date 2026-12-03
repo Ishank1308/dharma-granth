@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { useCallback, useEffect, useState } from 'react';
 import { Trash2, WifiOff } from 'lucide-react';
 import { formatBytes, readManifest, removeScripture, totalBytes, type OfflineManifest } from '@/lib/offline-scriptures';

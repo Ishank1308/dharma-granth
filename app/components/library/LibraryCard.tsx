@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { useRouter } from 'next/navigation';
 import { Bookmark, BookOpen, Clock3, ListChecks, FileClock } from 'lucide-react';
 import type { CSSProperties, MouseEvent, ReactNode } from 'react';

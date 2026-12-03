@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowRight, BookOpen, CheckCircle2, Lock, Server, ShieldCheck, Wallet } from 'lucide-react';
 import { PageHeader, SectionTitle } from '@/app/components/apple/PageHeader';
 

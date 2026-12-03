@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowDown, ArrowRight, Clock, HelpCircle, ShieldAlert, Sparkles, UserCheck } from 'lucide-react';
 import { getChapterOrientation } from '@/data/chapter-orientation';
 import { CONCEPT_DETAILS } from '@/data/concept-details';

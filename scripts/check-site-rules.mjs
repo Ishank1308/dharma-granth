@@ -164,8 +164,11 @@ function crawlText(fragment) {
 // ── 6. Trailing slashes ──
 // Files (an extension, or an extensionless file such as /.well-known/api-catalog) and
 // Pages Functions (functions/) are served as-is and take no slash.
+// A known extension only: a dotted verse number (/verse/1.4.10) is a page, not a file, and
+// used to slip past both the slash and the dead-link checks here.
+const FILE_EXTENSION = /\.(?:xml|json|txt|png|jpe?g|webp|avif|gif|svg|ico|pdf|css|js|mjs|map|webmanifest|woff2?|ttf|mp3|mp4|zip|apk|csv|md|html?)$/i;
 const isFile = (path) =>
-  /\.[a-z0-9]+$/i.test(path.split('/').pop() ?? '') ||
+  FILE_EXTENSION.test(path.split('/').pop() ?? '') ||
   (existsSync(join(DIST, path)) && statSync(join(DIST, path)).isFile()) ||
   ['.ts', '.js'].some((ext) => existsSync(join(ROOT, 'functions', `${path}${ext}`)));
 const needsSlash = (path) => !path.endsWith('/') && !isFile(path);
@@ -210,6 +213,20 @@ const needsSlash = (path) => !path.endsWith('/') && !isFile(path);
         badCanonical.push(`${route} → ${canonical} (indexable pages must name themselves)`);
       }
     } else if (!noindex) missingCanonical.push(route);
+    // Structured data URLs on this origin: Google crawls them like links (the scripture
+    // pages' chapter lists sent thousands of slash-less URLs to "Discovered – not indexed").
+    for (const block of html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
+      for (const m of block[1].matchAll(/"(https?:\/\/[^"\s]+)"/g)) {
+        let url;
+        try {
+          url = new URL(m[1]);
+        } catch {
+          continue;
+        }
+        if (url.origin !== ORIGIN || url.search.includes('{')) continue;
+        if (needsSlash(url.pathname) && !badLinks.has(url.pathname)) badLinks.set(url.pathname, `${route} (JSON-LD)`);
+      }
+    }
     for (const m of html.matchAll(/<a\b[^>]*\shref="(\/[^"]*)"/g)) {
       const path = m[1].split(/[?#]/)[0];
       if (path.startsWith('//')) continue;

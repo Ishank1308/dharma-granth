@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import {
   ArrowLeft,
   ArrowRight,
@@ -88,7 +88,7 @@ export function TopicDetailClient({
     const href = whatsappShareUrl({
       heading: verse.referenceDisplay,
       body: [verse.sanskritDevanagari, verse.literalTranslationHi || verse.literalTranslationEn],
-      url: `https://dharmagranth.dev/wisdom-for-life/${topic.slug}#verse-${verse.id}`,
+      url: `https://dharmagranth.dev/wisdom-for-life/${topic.slug}/#verse-${verse.id}`,
     });
     window.open(href, '_blank', 'noopener,noreferrer');
   };

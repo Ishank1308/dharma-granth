@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Check, Copy, MessageCircle } from 'lucide-react';
 import { SITE_URL } from '@/lib/jsonld';
 import { channelMessage, channelUrl, dailyVersePool, dayNumber, verseForDay, type DailyVerse } from '@/lib/daily-verse';

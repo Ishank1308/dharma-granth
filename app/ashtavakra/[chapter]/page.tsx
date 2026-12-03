@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { notFound } from 'next/navigation';
 import { clipDescription, pickTitle } from '@/lib/meta-text';
 import { getChapterData, getChapterMeta, publishedChapterNumbers, verseHref } from '@/lib/ashtavakra';

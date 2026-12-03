@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { useMemo } from 'react';
 import { ArrowRight, BookMarked, X } from 'lucide-react';
 import { scriptureCatalog } from '@/data/scripture-meta';

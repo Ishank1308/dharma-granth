@@ -1,5 +1,5 @@
 import React from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import type { Metadata } from 'next';
 import { VARA_DATA, type VaraMeta } from '@/lib/panchang';
 import { TodayBadge, TodayCard } from '@/app/panchang/components/TodayMarkers';

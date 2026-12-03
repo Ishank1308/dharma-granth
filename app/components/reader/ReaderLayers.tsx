@@ -28,7 +28,7 @@ import { EDITORIAL_DRAFT_LABEL } from '@/lib/editorial-terminology';
 import { VerseTreeStructure, type VerseTreeBranch } from '@/app/components/reader/VerseTreeStructure';
 import { ModernContextBody, ReflectionBody, parseModernContext } from '@/app/components/ModernContextBlock';
 import { SACRED_SECTION_LABEL } from '@/lib/sacred-reading-order';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 
 /* ── Type scale: full class strings so Tailwind keeps them ──────────── */
 

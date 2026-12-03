@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { wisdomPathways } from '@/data/wisdom-pathways';
 import { STARTER_PATHWAYS } from '@/data/wisdom-pathway-starters';
 import { pathwayDiscovery, questionsForStarter, topicsForStarter } from '@/lib/wisdom-pathways';

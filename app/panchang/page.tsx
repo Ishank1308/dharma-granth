@@ -1,5 +1,5 @@
 import React from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { PanchangCalendar } from '@/app/components/PanchangCalendar';
 import { InteractiveKalaStudio } from '@/app/components/panchang/InteractiveKalaStudio';
 import { PanchangCosmos } from '@/app/components/cosmos/PanchangCosmos';

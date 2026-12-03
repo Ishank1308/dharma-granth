@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowRight, BookOpen } from 'lucide-react';
 import type { ChapterSummary } from '@/data/chapter-summaries';
 

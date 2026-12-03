@@ -6,6 +6,7 @@ import { chapterPainting } from '@/lib/chapter-paintings';
 import { clipDescription, pickTitle } from '@/lib/meta-text';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import { preloadShlokaFont } from '@/lib/shloka-font';
 import { ChapterVisitRecorder } from '@/app/components/ChapterVisitRecorder';
 import { ReviewRequiredNotice } from '@/app/components/study/ReviewRequiredNotice';
 import { VerseAnswers } from '@/app/components/VerseAnswers';
@@ -265,6 +266,7 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
 }
 
 export default async function VersePage(props: PageProps) {
+  preloadShlokaFont();
   const params = await props.params;
   const meta = getScriptureMeta(params.id);
   if (!meta) return notFound();
