@@ -67,6 +67,11 @@ export const FESTIVAL_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   'bhishma-ashtami': 'kurukshetra', // where he lay on the bed of arrows
   'magha-purnima': 'ganga', // the bath at the confluence
   'hariyali-teej': 'forest', // the green of the rains
+  'narmada-jayanti': 'ganga', // a river at dawn
+  'sheetala-ashtami': 'devi',
+  gangaur: 'palace', // the processions of Rajasthan
+  'rishi-panchami': 'gurukul', // the sages and their students
+  'akshaya-navami': 'forest', // the meal under the tree
 };
 
 export const CHARACTER_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
