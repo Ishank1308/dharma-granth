@@ -686,6 +686,54 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about feeling worthless',
     },
   },
+  {
+    slug: 'laziness-and-putting-things-off',
+    kind: 'emotion',
+    labelEn: 'Laziness and putting things off',
+    labelHi: 'आलस्य और काम टालना',
+    searchTerms: ['laziness', 'procrastination', 'no motivation', 'आलस्य', 'काम टालना'],
+    seo: {
+      titleHi: 'आलस्य और काम टालने पर गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about laziness and procrastination',
+      libraryTitle: 'What the scriptures say about laziness and putting things off',
+    },
+  },
+  {
+    slug: 'insult-and-criticism',
+    kind: 'emotion',
+    labelEn: 'Insult and criticism',
+    labelHi: 'अपमान और निंदा',
+    searchTerms: ['insult', 'criticism', 'humiliation', 'अपमान', 'निंदा', 'लोग क्या कहेंगे'],
+    seo: {
+      titleHi: 'अपमान और निंदा पर गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about insult and criticism',
+      libraryTitle: 'What the scriptures say about insult and criticism',
+    },
+  },
+  {
+    slug: 'strong-desire-and-craving',
+    kind: 'emotion',
+    labelEn: 'Strong desire and craving',
+    labelHi: 'तीव्र कामना और वासना',
+    searchTerms: ['desire', 'lust', 'craving', 'temptation', 'काम वासना', 'कामना', 'इन्द्रिय संयम'],
+    seo: {
+      titleHi: 'काम वासना और इन्द्रिय संयम पर गीता',
+      gitaTitle: 'What the Bhagavad Gita says about desire and lust',
+      libraryTitle: 'What the scriptures say about strong desire and craving',
+    },
+  },
+  {
+    slug: 'pride-and-ego',
+    kind: 'emotion',
+    labelEn: 'Pride and ego',
+    labelHi: 'अभिमान और अहंकार',
+    searchTerms: ['ego', 'pride', 'arrogance', 'humility', 'अहंकार', 'घमंड', 'अभिमान'],
+    seo: {
+      titleHi: 'अहंकार और घमंड पर गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about ego and pride',
+      libraryTitle: 'What the scriptures say about pride and ego',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
