@@ -41,6 +41,12 @@ export const FESTIVAL_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   'vat-savitri': 'forest', // the forest where Savitri followed Yama
   'ganga-dussehra': 'kailash', // where Shiva caught the falling river
   'nag-panchami': 'shiva', // who wears Vasuki
+  'hartalika-teej': 'kailash', // where Parvati's penance was answered
+  onam: 'palace', // the kingdom of Mahabali
+  'pitru-paksha': 'ganga', // tarpana at the river
+  'karwa-chauth': 'stars', // the night sky before moonrise
+  'chhath-puja': 'dawn', // the offering to the rising sun
+  'dev-uthani-ekadashi': 'ocean', // the ocean of milk where Vishnu sleeps
 };
 
 export const CHARACTER_PHOTOS: Readonly<Record<string, CoverPhoto>> = {

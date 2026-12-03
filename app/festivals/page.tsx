@@ -39,6 +39,12 @@ const CATEGORY_EN: Record<string, string> = {
   'सावित्री का व्रत': 'The Vow of Savitri',
   'गंगावतरण का पर्व': 'Descent of the Ganga',
   'नाग पूजन का पर्व': 'Honouring the Nagas',
+  'गौरी-शंकर का व्रत': 'The Vow for Gauri and Shiva',
+  'महाबलि और वामन का पर्व': 'Mahabali and Vamana',
+  'पितरों के स्मरण का पक्ष': 'Fortnight of the Ancestors',
+  'करक चतुर्थी का व्रत': 'The Karaka Chaturthi Fast',
+  'सूर्य षष्ठी का महापर्व': 'The Great Sun Festival',
+  'भगवान के जागने का दिन': 'The Day Vishnu Wakes',
 };
 
 type LensId = 'all' | 'vasanta' | 'varsha' | 'sharad' | 'vrata';
