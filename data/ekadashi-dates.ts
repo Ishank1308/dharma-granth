@@ -16,7 +16,7 @@ export interface EkadashiDate {
 
 export const EKADASHI_DATES: EkadashiDate[] = [
   // 2026
-  { name: 'उत्पन्ना एकादशी (Utpanna Ekadashi)', paksha: 'कृष्ण पक्ष', month: 'मार्गशीर्ष', date: '05 दिसंबर 2026', dateEn: '2026-12-05' },
+  { name: 'उत्पन्ना एकादशी (Utpanna Ekadashi)', paksha: 'कृष्ण पक्ष', month: 'मार्गशीर्ष', date: '04 दिसंबर 2026', dateEn: '2026-12-04' },
   { name: 'मोक्षदा एकादशी (Mokshada / गीता जयंती)', paksha: 'शुक्ल पक्ष', month: 'मार्गशीर्ष', date: '20 दिसंबर 2026', dateEn: '2026-12-20', highlight: true },
 
   // 2027
@@ -35,23 +35,23 @@ export const EKADASHI_DATES: EkadashiDate[] = [
   { name: 'योगिनी एकादशी (Yogini Ekadashi)', paksha: 'कृष्ण पक्ष', month: 'आषाढ़', date: '30 जून 2027', dateEn: '2027-06-30' },
   { name: 'देवशयनी एकादशी (Devshayani / चातुर्मास आरंभ)', paksha: 'शुक्ल पक्ष', month: 'आषाढ़', date: '14 जुलाई 2027', dateEn: '2027-07-14', highlight: true },
   { name: 'कामिका एकादशी (Kamika Ekadashi)', paksha: 'कृष्ण पक्ष', month: 'श्रावण', date: '29 जुलाई 2027', dateEn: '2027-07-29' },
-  { name: 'श्रावण पुत्रदा एकादशी (Pavitropana)', paksha: 'शुक्ल पक्ष', month: 'श्रावण', date: '13 अगस्त 2027', dateEn: '2027-08-13' },
+  { name: 'श्रावण पुत्रदा एकादशी (Pavitropana)', paksha: 'शुक्ल पक्ष', month: 'श्रावण', date: '12 अगस्त 2027', dateEn: '2027-08-12' },
   { name: 'अजा एकादशी (Aja Ekadashi)', paksha: 'कृष्ण पक्ष', month: 'भाद्रपद', date: '28 अगस्त 2027', dateEn: '2027-08-28' },
   { name: 'परिवर्तिनी एकादशी (Parivartini / वामन जयंती)', paksha: 'शुक्ल पक्ष', month: 'भाद्रपद', date: '11 सितंबर 2027', dateEn: '2027-09-11', highlight: true },
   { name: 'इन्दिरा एकादशी (Indira Ekadashi / पितृ पक्ष)', paksha: 'कृष्ण पक्ष', month: 'अश्विन', date: '26 सितंबर 2027', dateEn: '2027-09-26' },
   { name: 'पापांकुशा एकादशी (Papankusha)', paksha: 'शुक्ल पक्ष', month: 'अश्विन', date: '11 अक्टूबर 2027', dateEn: '2027-10-11' },
-  { name: 'रमा एकादशी (Rama Ekadashi)', paksha: 'कृष्ण पक्ष', month: 'कार्तिक', date: '26 अक्टूबर 2027', dateEn: '2027-10-26' },
+  { name: 'रमा एकादशी (Rama Ekadashi)', paksha: 'कृष्ण पक्ष', month: 'कार्तिक', date: '25 अक्टूबर 2027', dateEn: '2027-10-25' },
   { name: 'देवउठनी एकादशी (Prabodhini / तुलसी विवाह)', paksha: 'शुक्ल पक्ष', month: 'कार्तिक', date: '10 नवंबर 2027', dateEn: '2027-11-10', highlight: true },
   { name: 'उत्पन्ना एकादशी (Utpanna Ekadashi 2027)', paksha: 'कृष्ण पक्ष', month: 'मार्गशीर्ष', date: '24 नवंबर 2027', dateEn: '2027-11-24' },
   { name: 'मोक्षदा एकादशी (Mokshada / गीता जयंती 2027)', paksha: 'शुक्ल पक्ष', month: 'मार्गशीर्ष', date: '09 दिसंबर 2027', dateEn: '2027-12-09', highlight: true },
-  { name: 'सफला एकादशी (Saphala Ekadashi 2027)', paksha: 'कृष्ण पक्ष', month: 'पौष', date: '24 दिसंबर 2027', dateEn: '2027-12-24' },
+  { name: 'सफला एकादशी (Saphala Ekadashi 2027)', paksha: 'कृष्ण पक्ष', month: 'पौष', date: '23 दिसंबर 2027', dateEn: '2027-12-23' },
 
   // 2028
-  { name: 'पौष पुत्रदा एकादशी (Putrada Ekadashi 2028)', paksha: 'शुक्ल पक्ष', month: 'पौष', date: '07 जनवरी 2028', dateEn: '2028-01-07' },
+  { name: 'पौष पुत्रदा एकादशी (Putrada Ekadashi 2028)', paksha: 'शुक्ल पक्ष', month: 'पौष', date: '08 जनवरी 2028', dateEn: '2028-01-08' },
   { name: 'षट्तिला एकादशी (Shattila Ekadashi 2028)', paksha: 'कृष्ण पक्ष', month: 'माघ', date: '22 जनवरी 2028', dateEn: '2028-01-22' },
   { name: 'जया एकादशी (Jaya Ekadashi 2028)', paksha: 'शुक्ल पक्ष', month: 'माघ', date: '06 फरवरी 2028', dateEn: '2028-02-06' },
-  { name: 'विजया एकादशी (Vijaya Ekadashi 2028)', paksha: 'कृष्ण पक्ष', month: 'फाल्गुन', date: '21 फरवरी 2028', dateEn: '2028-02-21' },
-  { name: 'आमलकी एकादशी (Amalaki Ekadashi 2028)', paksha: 'शुक्ल पक्ष', month: 'फाल्गुन', date: '06 मार्च 2028', dateEn: '2028-03-06', highlight: true },
+  { name: 'विजया एकादशी (Vijaya Ekadashi 2028)', paksha: 'कृष्ण पक्ष', month: 'फाल्गुन', date: '20 फरवरी 2028', dateEn: '2028-02-20' },
+  { name: 'आमलकी एकादशी (Amalaki Ekadashi 2028)', paksha: 'शुक्ल पक्ष', month: 'फाल्गुन', date: '07 मार्च 2028', dateEn: '2028-03-07', highlight: true },
   { name: 'पापमोचिनी एकादशी (Papmochini 2028)', paksha: 'कृष्ण पक्ष', month: 'चैत्र', date: '21 मार्च 2028', dateEn: '2028-03-21' },
   { name: 'कामदा एकादशी (Kamada Ekadashi 2028)', paksha: 'शुक्ल पक्ष', month: 'चैत्र', date: '05 अप्रैल 2028', dateEn: '2028-04-05' },
   { name: 'वरूथिनी एकादशी (Varuthini Ekadashi 2028)', paksha: 'कृष्ण पक्ष', month: 'वैशाख', date: '20 अप्रैल 2028', dateEn: '2028-04-20' },
@@ -59,7 +59,7 @@ export const EKADASHI_DATES: EkadashiDate[] = [
   { name: 'अपरा एकादशी (Apara Ekadashi 2028)', paksha: 'कृष्ण पक्ष', month: 'ज्येष्ठ', date: '20 मई 2028', dateEn: '2028-05-20' },
   { name: 'निर्जला एकादशी (Nirjala Ekadashi 2028)', paksha: 'शुक्ल पक्ष', month: 'ज्येष्ठ', date: '03 जून 2028', dateEn: '2028-06-03', highlight: true },
   { name: 'योगिनी एकादशी (Yogini Ekadashi 2028)', paksha: 'कृष्ण पक्ष', month: 'आषाढ़', date: '18 जून 2028', dateEn: '2028-06-18' },
-  { name: 'देवशयनी एकादशी (Devshayani 2028)', paksha: 'शुक्ल पक्ष', month: 'आषाढ़', date: '03 जुलाई 2028', dateEn: '2028-07-03', highlight: true },
+  { name: 'देवशयनी एकादशी (Devshayani 2028)', paksha: 'शुक्ल पक्ष', month: 'आषाढ़', date: '02 जुलाई 2028', dateEn: '2028-07-02', highlight: true },
   { name: 'कामिका एकादशी (Kamika Ekadashi 2028)', paksha: 'कृष्ण पक्ष', month: 'श्रावण', date: '18 जुलाई 2028', dateEn: '2028-07-18' },
   { name: 'श्रावण पुत्रदा एकादशी (Pavitra 2028)', paksha: 'शुक्ल पक्ष', month: 'श्रावण', date: '01 अगस्त 2028', dateEn: '2028-08-01' },
   { name: 'अजा एकादशी (Aja Ekadashi 2028)', paksha: 'कृष्ण पक्ष', month: 'भाद्रपद', date: '16 अगस्त 2028', dateEn: '2028-08-16' },
@@ -70,6 +70,6 @@ export const EKADASHI_DATES: EkadashiDate[] = [
   { name: 'देवउठनी एकादशी (Prabodhini 2028)', paksha: 'शुक्ल पक्ष', month: 'कार्तिक', date: '28 अक्टूबर 2028', dateEn: '2028-10-28', highlight: true },
   { name: 'उत्पन्ना एकादशी (Utpanna 2028)', paksha: 'कृष्ण पक्ष', month: 'मार्गशीर्ष', date: '13 नवंबर 2028', dateEn: '2028-11-13' },
   { name: 'मोक्षदा एकादशी (Mokshada / गीता जयंती 2028)', paksha: 'शुक्ल पक्ष', month: 'मार्गशीर्ष', date: '27 नवंबर 2028', dateEn: '2028-11-27', highlight: true },
-  { name: 'सफला एकादशी (Saphala Ekadashi 2028)', paksha: 'कृष्ण पक्ष', month: 'पौष', date: '13 दिसंबर 2028', dateEn: '2028-12-13' },
+  { name: 'सफला एकादशी (Saphala Ekadashi 2028)', paksha: 'कृष्ण पक्ष', month: 'पौष', date: '12 दिसंबर 2028', dateEn: '2028-12-12' },
   { name: 'पौष पुत्रदा एकादशी (Putrada 2028)', paksha: 'शुक्ल पक्ष', month: 'पौष', date: '27 दिसंबर 2028', dateEn: '2028-12-27' },
 ];

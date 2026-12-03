@@ -51,6 +51,16 @@ const CATEGORY_EN: Record<string, string> = {
   'नृसिंह अवतार का दिन': 'The Day Narasimha Appeared',
   'तुलसी और शालग्राम का विवाह': 'Wedding of Tulsi and Shaligram',
   'करुणा और जागरण का दिन': 'Day of Compassion and Awakening',
+  'गणेश जी का मासिक व्रत': 'Monthly Fast for Ganesha',
+  'शिव जी का पाक्षिक व्रत': 'Twice-monthly Fast for Shiva',
+  'गुरु दत्तात्रेय का प्राकट्य दिवस': 'Appearance Day of Guru Dattatreya',
+  'शिव जी का मासिक व्रत': 'Monthly Fast for Shiva',
+  'वैकुंठ द्वार का उत्सव': 'Festival of the Vaikuntha Gate',
+  'तमिल फसल उत्सव': 'Tamil Harvest Festival',
+  'पंजाब का अलाव उत्सव': 'Bonfire Festival of Punjab',
+  'श्री राधा का प्राकट्य दिवस': 'The Day Radha Appeared',
+  'कार्तिकेय की विजय का पर्व': 'Victory of Kartikeya',
+  'वामन अवतार का दिन': 'The Day Vamana Appeared',
 };
 
 type LensId = 'all' | 'vasanta' | 'varsha' | 'sharad' | 'vrata';
