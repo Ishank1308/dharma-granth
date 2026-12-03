@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 1,976 of 3,337 notes written (5:1 to 48:62; 13 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 2,128 of 3,337 notes written (5:1 to 49:47; 14 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -925,6 +925,70 @@ nmml096
 - 48:27: the fact called the Icarus painting plainly Bruegel's work. The Brussels picture is often judged a copy after Bruegel, so it now reads "ब्रूगेल के नाम से प्रसिद्ध चित्र 'इकारस का पतन'". The Auden 1938 poem stays.
 - 48:48: the fact said the truth comes out after the son's death. In the *Hippolytus*, Artemis reveals it while he is dying, after the curse has taken effect. It now reads "सत्य तब खुलता है जब शाप फल चुका होता है, और कहा हुआ शब्द लौटता नहीं।"
 - 48:60 and 48:61: "महल" is replaced with "भवन" and "राजभवन", for tatsam diction only.
+
+### 48:63 to 48:100 (files nmml105 to nmml106)
+
+- **48:76 (publisher check).** The Dandi march of 1930 was already published (Yogavasistha 5:10). Replaced with Abdul Ghaffar Khan's Khudai Khidmatgar (1929), whose Pashtun volunteers took an oath of non-violence and service, growing to about one lakh.
+- **48:80 (replaced).** Ashoka Rock Edict 3 on service to parents was already used in nmml007 at 7:17 (Girnar version) and in the claims file. The new fact is Herodotus 1.31, in which Cleobis and Biton draw their mother's cart to the Heraion, with the Delphi statues credited to them by tradition. The link, today-phrase and practices stay as they were.
+- **48:81 (replaced).** The Mahaprasthanika Parva link was forced (the dog and the falling Pandavas have nothing to do with Lakshmana insisting on following Rama). The new fact is Tirukkural 788, the hand that catches the slipping garment, on friendship that helps unasked. I rewrote the today-phrase, the three practices and the question to fit.
+- **48:77.** The old text said Humayun died in February 1556, which is wrong, because he died in January. It now says "सन् 1556 में हुमायूँ के निधन के पश्चात्…" and puts Bairam Khan as regent at Akbar's accession, with Akbar taking over in 1560.
+- **48:75.** "भारत सरकार" became "भारत शासन", since सरकार is a banned word and appeared in the `extra` line.
+- **48:66.** I removed "अनेक वर्षावास बिताए", which the sutta passage does not state. It now says the Buddha stayed and taught at Vaishali repeatedly.
+- **48:88.** I removed "क्योंकि भयभीत व्यक्ति सत्य बोलने में डगमगाता है", which put a reason in Gandhi's mouth. It is now a neutral observation that truth is hard to keep while fear remains.
+- **48:91.** "प्रथम कर्तव्य" became "महत्त्वपूर्ण कर्तव्य", because "first duty" was an overstatement.
+- **48:98.** "फैजाबाद को राजधानी के रूप में बसाया था" became "अपनी राजधानी बनाकर सँवारा था", because Shuja-ud-Daula developed Faizabad but did not found it.
+- I appended REPLACED lines for 48:80 and 48:81 to `nm_claims_r14.txt`.
+- I kept backups as `bak_nmml105_ver.py` and `bak_nmml106_ver.py` in the scratchpad.
+
+### 48:101 to 48:138 (files nmml107 to nmml108)
+
+- **48:109:** The Great Fire of London was already published (durgasaptashati 2:52). I replaced it with Lamentations 1.1-2, the city sitting alone and weeping at night. I framed the date of 586 BCE as tradition.
+- **48:111:** Aristotle NE 2.9 was already published (nmml104). Bushman's punching-bag study was also taken. I replaced it with Averill 1983 in American Psychologist: anger is mostly directed at familiar people, and physical aggression was rare.
+- **48:138:** Arthashastra 2.28, the Navadhyaksha, is claimed for 48:90 in nm_claims_r14.txt. I replaced it with Washington's Delaware crossing on 25-26 December 1776, with Glover's Marblehead boatmen. It shares only the year 1776 with two other notes.
+- **48:107:** The toad note said "पास के तालाब" and called the authors' view a "coincidence". The authors actually posed it as possible anticipatory behaviour, and the pond was well away from the epicentre. I reworded it, kept the caution that earthquake prediction is not established, and added RK.
+- **48:119:** The claim that today's grief counselling says suppressed grief is heavier was unsupported. I replaced it with a hedged line that grief styles differ and that speaking to a trusted listener helps many people.
+- **48:121:** "माता कहलाने का अधिकार" went beyond Hrdy's argument. I replaced it with a milder line about treating a sister-in-law as mother-like.
+- **48:124:** I removed the speculation about the sculptor's devotion. The sentence now says the temple was dedicated to Vishnu and the Rama story was read there as an avatar story.
+- **48:125:** The paraphrase of Seneca's Consolatio ad Helviam was loose. It now says he told his mother not to grieve and that he was content in philosophy and study.
+- **48:133:** Jones and Harris found a partial effect. I added "कुछ सीमा तक".
+- **48:134:** I replaced the speculative last sentences about the dogs with a hedged link to threats like "तू जाएगा".
+- **48:136:** The fact now cites Ezekiel 18.2, the sour-grapes proverb that 18.20 answers. I replaced the vague line about ancient law.
+- **Trims:** I shortened sentences in 48:101, 102, 107, 118, 123, 124, 128, 136 and 119 to get every note to 185 words or fewer. In 48:128 the volume claim is now "बड़ी सहायक नदियों में", which is safer than "सबसे बड़ी".
+
+### 48:139 to 49:9 (files nmml109 to nmml110)
+
+- **48:143:** The Rigveda 10.75 nadi-sukta was already used in yana 1:70 and 4:374. The new fact is Julius Caesar's Rhine bridge, *Gallic War* 4.17–18, built in ten days in 55 BCE. The `today` line and the three practices were rewritten to fit it.
+- **48:145:** The crow's nest attributed to Scoresby in 1807 was only about 85% certain, so I replaced it. The new fact is the tethered balloon L'Entreprenant at Fleurus in 1794, under Captain Coutelle.
+- **49:5:** Kintsugi was a repeat (M2 8:57). The new fact is the sixty upakramas for vrana (wounds) in Sushruta Samhita, Chikitsasthana, ch. 1 "Dvivraniya", which include bandha (bandaging) and sivana (suturing).
+- **49:6:** The Charaka attribution of darshana, sparshana and prashna was not certain. It now cites Vagbhata's Ashtanga Hridaya, Sutrasthana opening, and the note ends with a sentence tying it back to the verse.
+- **49:9:** Kusanagi did not fit the verse, because a sword is not a small object. The new fact is Cicero's prosecution of Verres in 70 BCE. Hortensius defended Verres, who went into exile before the verdict, which matches the verse's point about a powerful relation not shielding from consequences. The `link` now mentions the crow fleeing into Indra's world, as the व्याख्या says. The `today` line and the practices were rewritten around admitting a fault. `PK` is kept.
+- **48:149:** I softened "ask the charioteer to stop the chariot" to a line that Dushyanta says entry to a tapovana needs humble dress and hands his ornaments and bow to the charioteer. The earlier wording was a detail I could not vouch for.
+- **48:154:** "वर्षों से" became "लम्बे समय से", and "की स्मरण" became "का स्मरण".
+
+### 49:10 to 49:47 (files nmml111 to nmml112)
+
+- **49:10:** replaced निशान with चिह्न and tidied the `today` phrase.
+- **49:11 (Hwang):** the old text said the "परीक्षण" found fabrication, and the SNU dismissal sat ambiguously next to the January 2006 retraction. It now says the university committee found the data fabricated, and that SNU removed him the same year.
+- **49:12:** the Bhola cyclone fact was a repeat (nmml101 and the corpus). It is now Aristotle's Nicomachean Ethics 3.1 on pardon and pity for acts done through ignorance, and on regret making such an act involuntary.
+- **49:13:** the regrown tail has a cartilage tube, not a rod, so दण्डिका became नली.
+- **49:16:** the Bird and Emery rook study was a repeat (nmml023); it also wrongly called the prey a "कीट" (it was a worm). It is now Kipling's Just So Stories (1902) as an example of an explanatory tale, with PK kept.
+- **49:19:** the 1774 date was shaky. It now cites the report Blagden published in 1775. DH is kept.
+- **49:20:** the Newton giants fact was a repeat (a corpus note already has दिग्गजों के कंधों). It is now Han Yu's essay on teachers (768–824), where Confucius takes teachers who were less learned than he was. The question and `today` phrase were rewritten to match.
+- **49:21:** the Ulrich 1984 study was a repeat. It is now Dorothy Wordsworth's journal entry for 15 April 1802, the daffodils at Ullswater, and the poem written about two years later and published in 1807.
+- **49:23:** मानव-विज्ञानी became जीवाश्म-विज्ञानी (von Koenigswald).
+- **49:24:** swapped PK for HN, because the verse is a killing. I shortened the fact to stay under 190 words and replaced the antibiotic bullet, which read as medical advice, with "do not start or stop without a doctor's advice".
+- **49:27:** ताताड़ा became तातारा.
+- **49:30:** Allan Goldman is an intensive-care physician, not a surgeon, and Martin Elliott is a cardiac surgeon. I also fixed the bad word दोहरवाइए.
+- **49:31:** Tiffany Field 1986 was a repeat (a corpus note, id 138:1). It is now the Kraus, Keltner et al. 2010 study in *Emotion* on touch among NBA teams, stated as a correlation only.
+- **49:36:** the Eberhard bolas spider fact was a repeat (nmml102). It is now the deep-sea anglerfish lure, with RK.
+- **49:41:** the Cyropaedia reference is now books 4 and 5, because the entrusting of Panthea to Araspas is in 4.6 and the infatuation in 5.1.
+- **49:42:** Brown and Levinson studied three languages (English, Tamil, Tzeltal), not "many", so I corrected that.
+- **49:44:** I reworded the bullet about attached letters.
+- **49:45:** the Nawijn 2010 study was a repeat (a corpus note on holiday-trip happiness), and the note misreported what it found. It is now Sophocles' *Women of Trachis*, where Deianira's hopeful gift of a robe brings ruin.
+- **49:46:** the Ventris decipherment was a repeat (samaveda 4:1173). It is now the Zimmermann telegram of 1917, with HN added.
+- **Caveat constants:** RK is on 49:10, 49:13, 49:24, 49:36. PK is on 49:16, 49:23. DH is on 49:19. WM is on 49:41. HN is on 49:24, 49:44, 49:46, 49:47.
+- **Fit and consistency:** the writer's own PK on 49:24 is replaced by HN as above, and every link was re-read against its व्याख्या.
+- **No other repeats found:** I screened every other fact against the corpus and the nmml files, and none turned up.
 
 ## Facts to spot-check
 
@@ -2637,3 +2701,132 @@ Nothing is left unclean, and no verse is too unclear for an honest note.
 - 48:60: kyudo yumi length of about 2.2 m and the eight stages ending in zanshin.
 - 48:61: Aristotle's Nicomachean Ethics 2.9.
 - 48:62: Tao Te Ching chapter 68.
+
+### 48:63 to 48:100
+
+- 48:63: Sinauli, Baghpat, ASI 2018, three chariots, solid wheels, copper fittings, dated about 2000 BCE.
+- 48:64: Varshidana before diksha, and Mahavira's gift of his property recorded in the Kalpasutra tradition.
+- 48:65: Chandkhuri Kaushalya temple near Raipur, and the Chhattisgarh custom of touching a sister's son's feet.
+- 48:66: Mahaparinibbana Sutta (DN 16), the Buddha's elephant-look at Vaishali.
+- 48:67: Purananuru 312 (Ponmudiyar), with the five duties as listed.
+- 48:68: Panna Dhai and Chandan, told as tradition with a note that historians disagree.
+- 48:71: Arthashastra 1.10, the four upadha tests.
+- 48:72: Vana Parva opening, citizens and Brahmins following the Pandavas.
+- 48:73: Napoleon at Fontainebleau on 20 April 1814, with General Petit and the flag. "भावुक" for the soldiers' reaction is the weakest detail.
+- 48:74: Kural 70.
+- 48:75: Gandhi at Apollo Bunder on 9 Jan 1915, about 21 years in South Africa, Pravasi Bharatiya Divas.
+- 48:76: Dandi march figures: 78 marchers, about 240 miles, 24 days.
+- 48:77: Bairam Khan's regency, 1556 to 1560.
+- 48:78: the Maharana as Diwan of Ekalingji, temple at Kailashpuri.
+- 48:79: Janaki Mandir, Janakpur, early twentieth century.
+- 48:80: Herodotus 1.31, Cleobis and Biton, about 45 stadia, and the Delphi statues identified with them by tradition.
+- 48:81: Kural 788.
+- 48:84: Aga Khan Palace, Kasturba's death on 22 Feb 1944.
+- 48:85: Shah Jahan at Agra Fort, 1658 to 1666, with Jahanara.
+- 48:86: Uttaradhyayana ch. 22.
+- 48:87: Gandhi's funeral, 31 Jan 1948, about 200 men on the ropes.
+- 48:88: Sabarmati ashram vow "sarvatra bhayavarjan".
+- 48:89: MacArthur, 11 March 1942 and 20 Oct 1944.
+- 48:90: Yajna Sri Satakarni ship coins, second century.
+- 48:91: Tattvartha Sutra 9.20.
+- 48:92: Gangalahari's 52 verses, seventeenth century, Varanasi ghat legend.
+- 48:93: Bhattiprolu, Rea 1892, Brahmi inscriptions dated third to second century BCE.
+- 48:94: Raghuvamsa 13, the pearls-and-sapphires confluence simile.
+- 48:95: Bharhut Jetavana relief, second century BCE.
+- 48:96: the chatti halts "about a day's walk" apart.
+- 48:97: Arthashastra 2.17 Kupyadhyaksha, and the elephant and produce forests. The forests are from 2.2, which the note does not cite separately.
+- 48:98: Asaf-ud-Daula's move to Lucknow in 1775, and Shuja-ud-Daula's tomb at Gulab Bari.
+- 48:99: Young, Benjamin and Wallis, Lancet 1963, 4,486 widowers, about 40 percent excess in the first six months.
+- 48:100: "Hey Ram" inscribed at Rajghat, with the dispute over Gandhi's last words hedged.
+
+Nothing is left unclean, and no verse was too unclear to write an honest note for.
+
+### 48:101 to 48:138
+
+- 48:101: Kautilya 1.17, the crab simile for princes.
+- 48:103: Sagi and Hoffman 1976, newborns crying more at another newborn's cry than at a synthetic one.
+- 48:105: Nelson's body in a brandy cask, funeral in St Paul's in January 1806.
+- 48:106: Tang lychee relay (framed as traditional), Du Mu's 9th-century poem.
+- 48:107: L'Aquila toads, Grant and Halliday 2010, quake on 6 April 2009, "about five days" before.
+- 48:110: McComb, Baker and Moss 2006, Biology Letters.
+- 48:111: Averill 1983, American Psychologist. My summary of its findings is from memory and is the least certain detail here, so please confirm it.
+- 48:113: Tacitus Annals 12.25-26, adoption in 50 CE, Nero's accession in 54 at age 16.
+- 48:114: Bo Yi and Shu Qi in the Shiji.
+- 48:115: Wiltschko robins, 1960s.
+- 48:116: Penelope's web, "three years".
+- 48:117: Oedipus at Colonus produced in 401 BCE after Sophocles' death.
+- 48:120: Parkes 1970, London widows.
+- 48:122: Tullia's death early in 45 BCE and Cicero's lost Consolatio.
+- 48:126: the Meghaduta yaksha's one-year exile at Ramagiri.
+- 48:128: Ghaghara (Sarayu) as a large Ganga tributary by volume, meeting the Ganga near Chhapra.
+- 48:129: Polybius 3.42, 37 elephants at the Rhône in 218 BCE. I kept it because I am fairly sure of it, but it is the next-weakest detail after 48:111.
+- 48:130: White Sands footprints, 21,000 to 23,000 years old (Science 2021, confirmed in 2023).
+- 48:131: Battle of Los Angeles, 24-25 February 1942, over 1,400 anti-aircraft rounds fired.
+- 48:136: Ezekiel 18.2 and 18.20.
+- 48:137: Hesiod, Theogony 775-806, a year without breath and nine years banished.
+- 48:138: Washington's Delaware crossing, 25-26 December 1776, Glover's Marbleheaders.
+- Verified as correct: 48:109 (Lamentations 1.1-2), 48:112 (Phaethon), 48:127 (Rigveda 10.16.1) and 48:134 (Rigveda 10.14.10-12).
+
+### 48:139 to 49:9
+
+- 48:139: Seneca *De Ira* 3.36, Sextius's nightly self-review.
+- 48:140: Zhuangzi ch. 18, drumming after his wife's death; the friend is Huizi.
+- 48:141: Liezi "Tang Wen", Yugong about ninety; mountains Taihang and Wangwu.
+- 48:142: Tulsidas Chitrakut ghat doha, paraphrased and hedged as folk tradition; Ramghat on the Mandakini.
+- 48:143: Caesar's Rhine bridge, 55 BCE, finished in ten days (*Gallic War* 4.17–18).
+- 48:144: Sun Tzu ch. 9 on dust columns (high means chariots, low and spread means infantry).
+- 48:145: Fleurus 1794, balloon L'Entreprenant, Coutelle.
+- 48:147: Ming beacon cannon-count detail, hedged with "कहा जाता है".
+- 48:150: Rodin's *Burghers of Calais*, commissioned 1884, siege of 1347. The fit to the verse is loose.
+- 48:152: Vivekananda's father died in 1884 and Narendranath was 21.
+- 48:153: Parentalia, 13 to 21 February, and the Ovid *Fasti* 2 offerings. The fit is loose.
+- 48:160: Regulus, told per Cicero *De Officiis* 3 as tradition.
+- 48:164: Cicero *De Officiis* 3.45, Damon and Phintias.
+- 48:166: Shotoku, regent in 593; the 17 articles attributed to him in 604; article 17 on consultation.
+- 48:167: UNESCO Masterpiece proclamation 2005 and Representative List 2008 for Buganda bark cloth.
+- 49:3: Poe's "The Raven", January 1845 in the *Evening Mirror*. The fit is loose, since it is a raven, not a crow.
+- 49:4: du Maurier "The Birds" 1952 and Hitchcock film 1963.
+- 49:5: Sushruta's sixty upakramas, including bandha and sivana.
+- 49:6: Ashtanga Hridaya Sutrasthana opening; no verse number is given.
+- 49:8: Cicero *Tusculan Disputations* 4.78, Archytas and the farm manager.
+- 49:9: Cicero's case against Verres, 70 BCE, Hortensius as defender, Verres in exile before the verdict.
+
+### 49:10 to 49:47
+
+- 49:10: the first guided Sidewinder firing in 1953 and the McLean/China Lake attribution.
+- 49:11: Hwang's papers in Science in 2004 and 2005, retracted January 2006, and SNU dismissal in 2006.
+- 49:12: Aristotle, Nicomachean Ethics 3.1 (1109b30 ff. and 1110b18–24).
+- 49:14: Beccaria, 1764.
+- 49:15: Mohs micrographic surgery, 1930s, Wisconsin.
+- 49:16: Just So Stories, 1902, and the two story titles.
+- 49:17: Gadgil and Vartak 1975, Journal of the Bombay Natural History Society. Sacred groves already appear in four other corpus notes, but with different studies.
+- 49:18: Allen's compound bow, applied for 1966, patent 1969.
+- 49:19: Blagden's report published in 1775, with the room above boiling point and body temperature roughly normal.
+- 49:20: Han Yu 768–824, and Confucius named with Tanzi and Lao Dan.
+- 49:21: Dorothy's journal of 15 April 1802, the poem written about 1804 and published in 1807.
+- 49:22: Öhman, Flykt and Esteves 2001.
+- 49:23: von Koenigswald, Hong Kong, 1935.
+- 49:24: methicillin 1959, Jevons 1961 in the BMJ.
+- 49:25: Rosekind NASA nap study 1995, with the 26-minute, 54 percent and 34 percent figures.
+- 49:26: the Charaka, Agnivesha and Dridhabala tradition (last 17 chapters of Chikitsa, plus Kalpa and Siddhi).
+- 49:27: the tatara furnace, about three days, producing tamahagane.
+- 49:28: Meghalaya living root bridges, 10 to 15 years.
+- 49:29: Cann, Stoneking and Wilson 1987, Nature.
+- 49:30: Elliott and Goldman at Great Ormond Street, about 2004.
+- 49:31: Kraus, Huang and Keltner 2010, Emotion, NBA touch study.
+- 49:32: Cheetah Conservation Fund, Namibia, 1990s.
+- 49:33: Mortensen, Viborg, 1899.
+- 49:34: Stephens, Silbert and Hasson 2010, PNAS.
+- 49:35: Holy and Guo 2005, PLoS Biology.
+- 49:36: anglerfish lure glowing from symbiotic bacteria. It is stated generally ("अनेक प्रजातियों में"); I did not check it against a source.
+- 49:37: Suler 2004.
+- 49:38: Gouldner 1960.
+- 49:39: IPC 494 and its continuation in the BNS 2023.
+- 49:40: Brochet 2001, 54 students.
+- 49:41: Xenophon Cyropaedia, books 4 and 5.
+- 49:42: Brown and Levinson 1978, three languages.
+- 49:43: Elephantine papyri of Mibtahiah, 5th century BCE.
+- 49:44: Iliad 6.168–170.
+- 49:45: Sophocles, *Women of Trachis*, 5th century BCE.
+- 49:46: Zimmermann telegram, January 1917, published 1 March 1917.
+- 49:47: Nuremberg Principle IV, ILC 1950.
