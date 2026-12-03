@@ -183,7 +183,7 @@ export function WisdomClient({ wisdomTopics, wisdomCategories }: { wisdomTopics:
                 <li key={intent.slug} className="max-w-full">
                   <Link href={`/wisdom-for-life/${intent.slug}/`} className={chipLink}>
                     <span data-bi="en">{intent.labelEn}</span>
-                    <span lang="hi" data-bi="hi" className="font-devanagari text-dharma-muted">{intent.seo.titleHi}</span>
+                    <span lang="hi" data-bi="hi" className="font-devanagari text-dharma-muted">{intent.labelHi}</span>
                   </Link>
                 </li>
               ))}
