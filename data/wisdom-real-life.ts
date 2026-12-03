@@ -130,6 +130,7 @@ function topic(d: Draft): WisdomTopic {
       };
     }),
     contextualNote: d.note,
+    verseText: 'library',
   };
 }
 
