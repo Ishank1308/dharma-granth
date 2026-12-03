@@ -5,11 +5,11 @@ import React, { forwardRef, useEffect, useLayoutEffect, useRef, useState } from 
 /**
  * The picture people share from a verse.
  *
- * The page's painting fills the card and dissolves into frosted colour under the verse: one
- * surface, no box. From the
- * manuscript tradition it keeps the red ink of the daṇḍas and verse numbers (rubrication) and
- * a lotus rule between verse and meaning. One quiet line at the foot carries the mark, the name
- * and the address. A page with no painting gets a plain parchment leaf with a ruled hairline.
+ * A manuscript folio: a painted border of lotuses, marigolds and peacocks (lamps at night)
+ * around a clear leaf, with the verse set in clean modern type. From the manuscript tradition
+ * it also keeps the red ink of the daṇḍas and verse numbers (rubrication) and a lotus rule
+ * between verse and meaning. One quiet line at the foot carries the mark, the name and the
+ * address. The border art lives in public/share/, one file per tone and shape.
  *
  * Everything is inline styles and inline SVG so html-to-image copies it exactly. The Sanskrit
  * is never cut (CLAUDE.md rule 4): the text is scaled to fit the leaf, and when a long verse
@@ -44,14 +44,14 @@ interface Props {
   translation?: string;
   /** A short saying shown in a ruled box (the verse's core teaching). */
   quote?: string;
-  /** Picture id (lib/scene-photos). Left out, the card takes the picture of the page it sits in. */
+  /** Kept for callers; the card no longer uses the page's picture. */
   photo?: string;
   onFit?: (fit: ShareCardFit) => void;
 }
 
 const TONES = {
   day: {
-    paper: 'linear-gradient(180deg, #fbf2df 0%, #fbf2df 55%, #f3e2c0 100%)',
+    paper: '#f8e6ba',
     ink: '#2a1709',
     meaning: '#4a321c',
     soft: '#7a5d42',
@@ -63,7 +63,7 @@ const TONES = {
     wash: ['rgba(253, 245, 228, 0)', 'rgba(253, 245, 228, 0.6)', 'rgba(253, 245, 228, 0.82)'],
   },
   night: {
-    paper: 'linear-gradient(180deg, #2a1a14 0%, #2a1a14 55%, #170d0a 100%)',
+    paper: '#1d0f22',
     ink: '#f8e7bf',
     meaning: '#ead9bd',
     soft: '#bfa583',
@@ -75,6 +75,12 @@ const TONES = {
     wash: ['rgba(24, 13, 10, 0.25)', 'rgba(24, 13, 10, 0.68)', 'rgba(24, 13, 10, 0.84)'],
   },
 } as const;
+
+/** How far the painted border reaches in from each edge: [top, sides, bottom], in card pixels. */
+const FOLIO_INSET: Record<ShareCardTone, Record<ShareCardFormat, [number, number, number]>> = {
+  day: { story: [68, 68, 72], portrait: [66, 68, 70], square: [56, 60, 60], landscape: [47, 52, 50] },
+  night: { story: [80, 64, 88], portrait: [78, 64, 86], square: [67, 55, 74], landscape: [57, 48, 62] },
+};
 
 const DEVANAGARI = /[ऀ-ॿ]/;
 /** A daṇḍa run, with the verse number that may sit inside it: `।`, `॥`, `॥ २.४७ ॥`, `।।2.47।।`. */
@@ -108,30 +114,6 @@ function Rubricated({ text, color }: { text: string; color: string }) {
   );
 }
 
-/** The ruled border of a manuscript leaf, pared down to one gold hairline with notched corners. */
-function LeafBorder({ w, h, gold, goldLow }: { w: number; h: number; gold: string; goldLow: string }) {
-  const notched = (m: number, r: number) =>
-    `M${m + r},${m} H${w - m - r} A${r},${r} 0 0 0 ${w - m},${m + r} V${h - m - r} A${r},${r} 0 0 0 ${w - m - r},${h - m} H${m + r} A${r},${r} 0 0 0 ${m},${h - m - r} V${m + r} A${r},${r} 0 0 0 ${m + r},${m} Z`;
-  return (
-    <svg
-      width={w}
-      height={h}
-      viewBox={`0 0 ${w} ${h}`}
-      aria-hidden="true"
-      style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}
-    >
-      <defs>
-        <linearGradient id="share-leaf-rule" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor={gold} />
-          <stop offset="0.45" stopColor={goldLow} />
-        </linearGradient>
-      </defs>
-      <path d={notched(10, 10)} fill="none" stroke="url(#share-leaf-rule)" strokeWidth={1} opacity={0.92} />
-    </svg>
-  );
-}
-
-/** A lotus bud between two rules: the break between the verse and its meaning. */
 function LotusRule({ gold, rubric, width = 132 }: { gold: string; rubric: string; width?: number }) {
   const c = width / 2;
   return (
@@ -172,7 +154,7 @@ function useInlineImage(url: string | undefined): string | undefined {
 }
 
 export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseShareCard(
-  { format, tone, reference, sanskrit, transliteration, hindi, translation, quote, photo, onFit },
+  { format, tone, reference, sanskrit, transliteration, hindi, translation, quote, onFit },
   ref,
 ) {
   const t = TONES[tone];
@@ -185,18 +167,8 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
   const onFitRef = useRef(onFit);
   onFitRef.current = onFit;
 
-  // The page's own picture: [data-photo] (scene-photos.generated.css) sets --photo and its focus.
-  const [art, setArt] = useState<{ url: string; focus: string } | undefined>();
-  useLayoutEffect(() => {
-    const el = rootRef.current;
-    if (!el) return;
-    const style = getComputedStyle(el);
-    const value = style.getPropertyValue('--photo');
-    const url = /url\(\s*["']?([^"')]+\.webp)["']?\s*\)/.exec(value)?.[1];
-    setArt(url ? { url, focus: style.getPropertyValue('--photo-focus').trim() || '70% 50%' } : undefined);
-  }, [photo]);
-  const hasArt = Boolean(art);
-  const artSrc = useInlineImage(art?.url);
+  // The leaf: a painted border of lotuses, marigolds and peacocks, one file per tone and shape.
+  const artSrc = useInlineImage(`/share/folio-${tone}-${format}.webp`);
   const logoSrc = useInlineImage('/logo-mark.webp');
 
   const verse = tidy(sanskrit);
@@ -253,73 +225,13 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
     // A very long passage: smaller still, but whole.
     if (!scale) scale = best(0.2, 0.62) || 0.2;
     onFitRef.current?.({ scale, dropped });
-  }, [format, verse, translit, hi, en, saying, reference, fontsReady, hasArt]);
+  }, [format, verse, translit, hi, en, saying, reference, fontsReady, tone]);
 
   const k = (px: number) => `calc(${px}px * var(--k, 1))`;
-  const edge = format === 'story' ? 18 : 14;
-  const pad = format === 'story' ? 24 : side ? 18 : 20;
-  const artSize = !art ? 0 : format === 'story' ? 380 : format === 'portrait' ? 236 : format === 'square' ? 172 : 268;
+  // Clear of the painted border on every side (the peacocks sit in the top corners).
+  const [padTop, padX, padBottom] = FOLIO_INSET[tone][format];
   const base = format === 'story' ? 1.08 : format === 'square' ? 0.92 : side ? 0.9 : 1;
   const refIsDevanagari = DEVANAGARI.test(reference);
-
-  // Two copies of the page's painting: a blurred one fills the whole card (a real backdrop-filter
-  // does not survive the PNG export), and a sharp one at the head of the card (the side, on the
-  // banner) dissolves into it. A wash over both grows stronger toward the text.
-  const fadeTo = side ? 'right' : 'bottom';
-  const mask = `linear-gradient(to ${fadeTo}, #000 0%, #000 42%, rgba(0,0,0,0.55) 70%, transparent 100%)`;
-  // The paper is the painting itself, blurred and washed with cream (or lamp-black): no panel, no edge.
-  const total = side ? width : height;
-  const pct = (px: number) => `${Math.round((px / total) * 100)}%`;
-  const wash = `linear-gradient(to ${fadeTo}, ${t.wash[0]} 0%, ${t.wash[0]} ${pct(artSize * 0.4)}, ${t.wash[1]} ${pct(artSize * 0.8)}, ${t.wash[2]} ${pct(artSize * 1.05)}, ${t.wash[2]} 100%)`;
-  const painting = art ? (
-    <>
-      <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden' }}>
-        {artSrc && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={artSrc}
-            alt=""
-            style={{
-              position: 'absolute',
-              top: '-12%',
-              left: '-12%',
-              width: '124%',
-              height: '124%',
-              objectFit: 'cover',
-              objectPosition: art.focus,
-              filter: `blur(26px) saturate(${tone === 'day' ? 1.25 : 1.1})`,
-            }}
-          />
-        )}
-      </div>
-      <div
-        aria-hidden="true"
-        style={{
-          position: 'absolute',
-          top: 0,
-          left: 0,
-          width: side ? artSize : '100%',
-          height: side ? '100%' : artSize,
-          overflow: 'hidden',
-          WebkitMaskImage: mask,
-          maskImage: mask,
-        }}
-      >
-        {artSrc && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={artSrc}
-            alt=""
-            style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover', objectPosition: art.focus }}
-          />
-        )}
-      </div>
-      <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: wash }} />
-    </>
-  ) : null;
-  const spacer = art ? (
-    <div aria-hidden="true" style={{ flex: 'none', width: side ? artSize - edge - 40 : 1, height: side ? 1 : artSize - edge - (format === 'story' ? 70 : format === 'square' ? 34 : 50) }} />
-  ) : null;
 
   // One quiet line: the mark, the name, the address.
   const brand = (
@@ -361,7 +273,7 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
         gap: format === 'story' ? 14 : 9,
         position: 'relative',
         boxSizing: 'border-box',
-        padding: `${pad}px ${pad}px ${Math.round(pad * 0.6)}px`,
+        padding: `${padTop}px ${padX}px ${padBottom}px`,
       }}
     >
       {/* Where the verse is from, in red ink like a manuscript's chapter heading. */}
@@ -500,7 +412,6 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
         if (typeof ref === 'function') ref(node);
         else if (ref) ref.current = node;
       }}
-      data-photo={photo || undefined}
       data-share-card={format}
       data-tone={tone}
       style={{
@@ -512,16 +423,16 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
         display: 'flex',
         flexDirection: side ? 'row' : 'column',
         gap: 0,
-        padding: edge,
         background: t.paper,
         color: t.ink,
         // The export is a flat rectangle: WhatsApp and Instagram round or crop it themselves.
         borderRadius: 0,
       }}
     >
-      {painting}
-      {!art && <LeafBorder w={width} h={height} gold={t.gold} goldLow={t.gold} />}
-      {spacer}
+      {artSrc && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={artSrc} alt="" style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', display: 'block' }} />
+      )}
       {text}
     </div>
   );
