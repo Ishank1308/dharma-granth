@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 912 of 3,337 notes written (5:1 to 30:15; 6 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 1,064 of 3,337 notes written (5:1 to 31:115; 7 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -163,7 +163,21 @@
 
 ### 11:49 to 12:21 (files nmml019 to nmml020)
 
-(see the verifier report)
+- **11:55:** The fact said this was Krishna's "first sentence" after the vision, which is not exact. It now says "अर्जुन की प्रार्थना सुनकर कृष्ण कहते हैं".
+- **11:63:** The link said the Lord "अन्तर्धान" (vanished). The व्याख्या says the opposite: he fell silent and Markandeya saw him everywhere. I rewrote the link and the Emmaus sentence of the fact.
+- **11:64:** The link said Markandeya bowed and went to his hermitage, which the verse does not say. The verse has Vyasa closing the tale, saying Markandeya himself once told it. I rewrote the link, `today` and the three practices around naming the source of what you pass on.
+- **12:1:** The Gitagovinda fact was thin, and its claim about structure was speculation. I replaced it with Ecclesiastes 1:8 ("the eye is not satisfied with seeing"). I also added PH, because the verse calls the tale pāpa-nāśinī. I appended a corrected claims line to `nm_claims_r3.txt`.
+- **12:3:** Grammar fix to the link.
+- **12:4:** The link did not match the verse, which is Shuka's question about the merit of the firm-minded. I rewrote it, and also changed "पश्चात् बालक" to "आगे चलकर बालक".
+- **12:6:** Softened "वैदिक काल ने संवाद को ही विचार का माध्यम माना", an overgeneralisation.
+- **12:7:** "अपने जीवन-कथा" became "अपनी जीवन-कथा".
+- **12:8:** The sentence "नाटक का सबसे कोमल भाग बचपन के उसी साझे घर की स्मृति है" was an unsupported claim about Twelfth Night. I replaced it with the final-scene recognition of the twins by their father's name and birthplace, which is true.
+- **12:9:** "श्रोता स्वयं निर्णय करता है" became "श्रोता स्वयं विचार कर सकता है".
+- **12:10:** Removed the unsupported "प्रायः पहले दो ही कार्य करते हैं". Fixed "उसकी आधार" to "उसके आधार को" in two places.
+- **12:11 to 12:15, 12:17 and 12:20:** The links were ungrammatical after "यह श्लोक", for example "यह श्लोक यमी की व्याकुलता खुलकर आती है". I rewrote them. I also fixed "चाहे राजा का आदेश उसे रोकता है" in 12:11.
+- **12:16:** The link quoted a तुम-form ("हो जाओ ... न करो"). I replaced it with a non-graphic third-person sentence.
+- **12:18:** The fact said Urvashi's curse was for "एक वर्ष" outright. In the Vana Parva the curse is general and Indra then limits it to one year. The fact now says that.
+- **12:19:** The RK sentence appeared twice. I kept one copy of the constant and the "शास्त्र का कथन परम्परा पर टिका है" line. I also fixed the link grammar.
 
 ### 12:22 to 13:19 (files nmml021 to nmml022)
 
@@ -382,6 +396,70 @@ I changed nothing else. The other facts match the writer's list and my own knowl
 - 30:11: Oldham's 1906 core is already in `samaveda 4:1233`. The new fact is Inge Lehmann's 1936 inner core. I also fixed the link, which wrongly tied "करोड़ों" to the number of hells.
 - 30:14: "उसने" became "उन्होंने".
 - 30:15: I reworded the Thule sentence.
+
+### 30:16 to 31:1 (files nmml049 to nmml050)
+
+**nmml049**
+- **30:34 (repeat):** the Yellowstone Act, 1 March 1872, was already used in nmml037 23:31. I replaced it with Chuck Feeney's anonymous giving, so the `today` phrase, bullets and question changed with it.
+  - Feeney secretly transferred his duty-free company's ownership stake in 1984 to the foundation that became Atlantic Philanthropies, which closed in 2020 after spending about $8 billion.
+  - The link is unchanged and DN is kept.
+- **30:17:** removed the invented claim that Piccard and Kipfer "saw" the sky was measurable. It now says they are counted among the first people to reach the stratosphere and that the flight aimed to study the upper atmosphere and cosmic rays.
+- **30:22:** the "within 1/15 of a degree" figure was a detail I could not vouch for. It now says the sides deviate only a few arcminutes from true north.
+- **30:19:** the claim that the Zero Mile Stone was the "starting point for measuring distances" is now only "marker of India's geographic centre". I added RK.
+- **30:20:** I corrected a loose "equally deep" claim about mountain roots to "far deeper than the height". I added RK.
+- **30:18:** added SN, since the verse is about the heaven of the virtuous.
+- **30:26:** "देश, नगर, प्रदेश" is now "देश, प्रदेश", because Moscow is an oblast there.
+- **30:27:** the fact had no turn toward the verse, so I added one.
+- **30:32:** removed an unsupported "common property of the whole city" claim.
+- **30:33:** added DN.
+- **Length trims:** 30:16, 30:17, 30:18, 30:20, 30:27 and 30:34 were also trimmed to fit the word limit.
+
+**nmml050**
+- **30:35:** added a turn sentence to the fact.
+- **30:37:** aurochs wording corrected to "wild cattle of Europe and Asia, ancestor of domestic cattle".
+- **30:40:** removed "with his consent" for St Martin, since the consent is historically disputed.
+- **30:43:** added SN, because the verse speaks of rescue from hell.
+- **30:49:** the astronomical unit is not fixed to keep Earth–Sun distance constant. It is now "a fixed number, close to the mean Earth–Sun distance". I added RK.
+- **30:51:** replaced a muddled sentence about noon shifting with a clear one.
+- **Length trims:** 30:35, 30:37, 30:43 and 30:49 were also trimmed.
+
+### 31:2 to 31:39 (files nmml051 to nmml052)
+
+- 31:3: removed `WM`. The verse only names the two queens and makes no statement about women.
+- 31:6: the claim that Perrault ended the tale with a message of generosity and forgiveness was loose. His morals are about grace and godparents, so I replaced it with the plot fact that Cinderella forgives her stepsisters at the end.
+- 31:12: I could not vouch for the "autumn moonlight, night does not diminish it" simile or for sarga 19. I rewrote it as Valmiki saying no change of mind shows in Rama as he leaves the earth for the forest, as if he were above all worlds. The sarga number is gone.
+- 31:24: "the assembly called him foolish" was wrong, because it was Suruchi who said it. I changed it to "Suruchi".
+- 31:29: "in Rama's assembly" is now "before Rama".
+- 31:32: "fingers" is now "fingers and toes". Both climbers had frostbite, and the earlier wording was too narrow.
+- 31:33: removed the section number "1.54" from the Mahavagga reference, since I could not vouch for it. The fact itself, that Suddhodana asked for parental consent before ordination, is solid.
+- 31:34: removed the invented claim that Mozart had "fatigue limits". It now says only that he was an eight-year-old child.
+- 31:35: "when the boy grew up" is now "when the boy stopped nursing". This matches 1 Samuel 1 and avoids the word flagged by the `extra` check.
+- 31:38: "the sentiment is the same" is now "in both, the walker circles the centre with reverence". This avoids claiming the two rites mean the same thing.
+
+### 31:40 to 31:77 (files nmml053 to nmml054)
+
+- 31:40 (053): added RK, because a mother-to-offspring immunity finding is set beside a blessing. I also shortened the last sentence to stay in the word limit.
+- 31:41 (053): "Bohlin patented it in 1959" was imprecise. It now says Volvo fitted Bohlin's three-point belt in its cars in 1959. The open-patent point stays.
+- 31:42 (053): the Periplus claim that the wind was named after Hippalus, and the "mouth of the Red Sea" route, were doubtful. It now says only that, per the Periplus, the pilot Hippalus found how to cross the open sea straight from Arabia to India. I used पत्तनों instead of बन्दरगाहों.
+- 31:46 (053): the boy's age is now "between thirteen and fourteen", as Cheselden gives it, and he is "दृष्टिहीन from childhood" rather than "जन्मान्ध". I trimmed words to keep the length down.
+- 31:52 (053): Bernoulli's "सौ मुद्राओं" detail was not his, so it is now "समान लाभ". I reworded the non sequitur "इसलिए" and added RK.
+- 31:55 (053): "an altitude no one had reached before" was wrong, since Man High II reached about the same height in 1957. It now says no one had jumped from that height before.
+- 31:57 (053): the tongue map is now described as arising from the 1901 German study and becoming widespread later, not as produced by it. The map's spread came through later textbooks.
+- 31:61 (054): the figures 4.9, 26.8 and 68.3 percent are Planck's 2013 results, not 2018. It now says 2013, "प्रथम पूर्ण परिणामों".
+- 31:62 (054): the claim that chemists in different countries immediately used one name was too strong. It now says the Geneva congress opened the way to one name.
+- 31:64 (054): the "found in 1901" date and the "3,500 characters" count were doubtful. It now says found in 1900, in the wreck's remains, with "सहस्रों अक्षरों" of inscription.
+- 31:70 (054): Plutarch's text does not say the diagram was drawn on the ground, nor mention a "कोलाहल". It now says Archimedes, absorbed in a diagram, did not notice the Romans' entry and the city's fall.
+- 31:72 (054): wording now says the route was later restored as the Western Yamuna Canal.
+- 31:77 (054): Tolkowsky is now "एण्टवर्प के हीरा-व्यापारी कुल में जन्मे", not a "hira-shilpi of Antwerp".
+
+### 31:78 to 31:115 (files nmml055 to nmml056)
+
+- **31:96 (055):** The writer's fact was the Aryabhata satellite (19 April 1975, 360 kg). That is a true repeat of nmml016 11:10. I replaced it with John Hadley's 1731 two-mirror angle-measuring instrument shown to the Royal Society, and Polaris altitude being roughly equal to latitude. It keeps the `PK` constant. I trimmed it after a first draft ran to 205 words.
+- **31:89 (055):** I changed "सैकड़ों भारतीय ग्रन्थों" to "बड़ी संख्या में", because the Tengyur alone has thousands of texts.
+- **31:111 (056):** The writer's fact was the discovery of Neptune by Le Verrier and Galle in 1846. That is a repeat of two published notes. I replaced it with the 1931 Kumaon Van Panchayat rules, under which villagers manage their own forests. The constant is now `SN` (the verse says Indra lives in heaven), the closing question is reworded to fit, and I changed "तय" to "निश्चित".
+- **31:106 (056):** "इसका अर्थ है कि" became "इससे प्रतीत होता है कि", so the sun-chariot relief is not over-read.
+- **31:108 (056):** The Chichen Itza equinox alignment now reads "बना माना जाता है", since the intent behind the alignment is debated.
+- **31:113 (056):** I removed the unverified claim that sunlight rarely reaches the Bagh cave interiors. It now says only a few fragments of the paintings survive and their colours are still recognisable.
 
 ## Facts to spot-check
 
@@ -1138,3 +1216,144 @@ I found no verse where the sense was too unclear for an honest note.
 - 30:13: The Pontcysyllte aqueduct opened in 1805 at about 38 m high.
 - 30:14: Gunter's chain, about 1620, is 66 ft long with 100 links, 80 chains to a mile, and 10 square chains to an acre.
 - 30:15: Pytheas's voyage is dated to about 325 BCE, and the identity of Thule is disputed.
+
+### 30:16 to 31:1
+
+- 30:17: Piccard and Kipfer reached about 15,781 m on 27 May 1931, taking off from Augsburg.
+- 30:19: Nagpur Zero Mile Stone, 1907, linked to the Great Trigonometrical Survey as the marker of India's geographic centre.
+- 30:20: INDEPTH found Tibetan crust about 70 km thick.
+- 30:22: Petrie's 1880–82 survey, with the sides a few arcminutes off true north.
+- 30:23: Kashmir sapphires at Padar found around 1881 after a landslide (some sources say 1882).
+- 30:25: Tsangpo hidden falls, about 33 m, found in 1998 by Baker and Storm.
+- 30:27: Abu Simbel built about 1264 BCE. The sun reaches the sanctuary about 22 Feb and 22 Oct. The temple was moved about 65 m up and 200 m back in 1964–68.
+- 30:34: Feeney's 1984 secret transfer to the foundation that became Atlantic Philanthropies. About $8 billion given, closed 2020.
+- 30:39: Shore Temple built about 700–728 CE, World Heritage in 1984, survived the Dec 2004 tsunami.
+- 30:40: St Martin shot in 1822 and Beaumont's book of 1833.
+- 30:42: Tirukkural 221, in the chapter on giving (Īgai).
+- 30:44: ʻOumuamua found on 19 Oct 2017 by Pan-STARRS.
+- 30:45: Brown and Band stopped just below the Kangchenjunga summit on 25 May 1955.
+- 30:46: Meyer and Purtscheller on Kilimanjaro, 6 Oct 1889, at 5,895 m.
+- 30:47: Hess flew to about 5,300 m on 7 Aug 1912 and won the 1936 Nobel Prize.
+- 30:49: IAU Beijing, Aug 2012, 149,597,870,700 m.
+- 30:50: Buffon's needle, 1777.
+- 30:51: Nepal Standard Time UTC+5:45 since 1986.
+- 31:1: Rigveda 7.66.16 and Yajurveda 36.24.
+
+### 31:2 to 31:39
+
+- 31:2: Matthew 1:17, three sets of fourteen generations.
+- 31:3: Genesis 29:31, Leah unloved, Rachel barren.
+- 31:4: Tagore's "Shishu" 1903 and "The Crescent Moon" 1913.
+- 31:5: Shakuntala Act 7, the boy counting the lion cub's teeth.
+- 31:6: Perrault's Cendrillon, 1697, with the stepsisters forgiven.
+- 31:7: Tirukkural 129, in the self-restraint chapter.
+- 31:8: Sieyès, "What Is the Third Estate?", January 1789.
+- 31:9: Adi Parva, Kripa asking Karna's lineage, Duryodhana making him king of Anga.
+- 31:10: As You Like It, 1.1, Orlando's complaint about horses and schooling.
+- 31:11: Coronation Chair, oak, commissioned by Edward I in 1296, holds the Stone of Scone.
+- 31:13: Darley and Latané 1968, about 85% helped when alone and about 31% with four others believed present.
+- 31:14: Tolstoy's "Childhood" in Sovremennik, 1852, sent under initials.
+- 31:15: Meltzoff and Moore, Science 1977, infants aged 12 to 21 days.
+- 31:16: Surdas's "Maiya mohi Dau bahut khijhayo".
+- 31:17: Baluchari silk, Baluchar in Murshidabad, later Bishnupur in Bankura.
+- 31:18: Rogers, "Client-Centered Therapy", 1951.
+- 31:19: Meno 82b to 85b.
+- 31:20: Bourdieu and Passeron, "Les Héritiers", 1964.
+- 31:21: Ecclesiastes 9:11.
+- 31:22: Gray's Elegy, 1751.
+- 31:23: Manu 4.138.
+- 31:24: Kural 66, in the chapter on having children.
+- 31:25: Plutarch's essay on profiting from enemies, described without a section number.
+- 31:26: Brihadaranyaka 4.4.5.
+- 31:27: Honours of Scotland, chest opened in 1818 with Walter Scott present.
+- 31:28: Kural 381, the six limbs.
+- 31:29: Balakanda sarga 4, 24,000 verses taught to Kusha and Lava.
+- 31:30: Proverbs 1:8 and 31:1.
+- 31:31: Numbers 35, six cities of refuge.
+- 31:32: Annapurna I, 3 June 1950, Herzog and Lachenal.
+- 31:34: Mozart K.16, London, 1764-65, age 8.
+- 31:35: 1 Samuel 1.
+- 31:36: Psalm 27:10.
+- 31:38: Tawaf is seven counterclockwise circuits.
+- 31:39: Raghuvamsa canto 6, Indumati garlands Aja.
+
+### 31:40 to 31:77
+
+- 31:40: Ehrlich 1892 ricin and abrin immunity passed to mouse pups through placenta and milk.
+- 31:41: Volvo introduced Bohlin's three-point belt in 1959 and kept the patent open to other makers.
+- 31:42: Periplus of the Erythraean Sea, first century CE, credits the pilot Hippalus with the direct open-sea route.
+- 31:43: Souman et al., Current Biology 2009, from the Max Planck institute in Tübingen. Walkers without a visible sun or moon walked in circles in the Bienwald and the Sahara.
+- 31:44: Médecins Sans Frontières founded in Paris in 1971 by French doctors and journalists, prompted by the Biafra crisis.
+- 31:45: Hubble Deep Field, December 1995, ten days on a patch the size of a tennis ball at 100 m, about 3,000 galaxies.
+- 31:46: Cheselden 1728, a patient aged 13 to 14 couched for cataract, account in Philosophical Transactions. The "objects touching his eye" detail is in the note.
+- 31:47: Galton, Finger Prints, 1892, on permanence of the ridge patterns and the three classes of arch, loop and whorl.
+- 31:48: Tracy and Matsumoto, PNAS 2008, congenitally blind athletes show the shame posture after a loss.
+- 31:49: SBAR originated in US Navy nuclear submarines and was adapted by Kaiser Permanente.
+- 31:50: Snellen chart, 1862, Utrecht.
+- 31:51: Tycho's nova of 11 November 1572, no parallax, De nova stella published 1573.
+- 31:52: Daniel Bernoulli 1738, St Petersburg academy journal, diminishing utility of money.
+- 31:53: Samaritans started 2 November 1953 by Chad Varah at St Stephen Walbrook.
+- 31:54: Steinhaus 1948 "The problem of fair division", with the Banach and Knaster method.
+- 31:55: Kittinger, 16 August 1960, about 31 km. The note's "air pressure about a hundredth of the ground value" and "just over four minutes in free fall" are approximate.
+- 31:56: Redi 1668, meat in open and gauze-covered jars.
+- 31:57: the 1901 German study behind the tongue map, and Collings 1974.
+- 31:58: Hohmann 1925, transfer orbit.
+- 31:59: Yunus 1976, Jobra, 42 villagers, about US$27.
+- 31:60: Chevreul 1823, saponification gives glycerine and fatty acids.
+- 31:61: Planck 2013 composition, 4.9, 26.8 and 68.3 percent.
+- 31:62: Geneva nomenclature congress, April 1892.
+- 31:63: Kistler 1931, aerogel more than 90 percent air.
+- 31:64: Antikythera mechanism, found 1900, dated 2nd or 1st century BCE, with an inscription read as instructions.
+- 31:65: Broselow tape, 1980s.
+- 31:66: Norman Holter, about 1949, ambulatory ECG.
+- 31:67: Jacob Bernoulli's Ars Conjectandi, 1713, eight years after his 1705 death.
+- 31:68: Decimal Day, 15 February 1971, with 12 pence to the shilling and 20 shillings to the pound.
+- 31:69: Euler's Saturday-afternoon lessons with Johann Bernoulli in Basel.
+- 31:70: Plutarch, Marcellus 19, with the note saying the details of Archimedes' death are uncertain.
+- 31:71: Earth–Mars one-way signal time of about 3 to 22 minutes.
+- 31:72: Firoz Shah Tughlaq's Yamuna to Hisar canal, about 1355.
+- 31:73: Kosslyn and colleagues 1978, mental scanning of an island map.
+- 31:74: SnowWorld, Hoffman and colleagues, Seattle, about 2000.
+- 31:75: Simons and Chabris 1999, about half the participants missed the gorilla.
+- 31:76: New Horizons launched 19 January 2006, Pluto flyby 14 July 2015.
+- 31:77: Tolkowsky, Diamond Design, 1919.
+
+### 31:78 to 31:115
+
+- 31:78: Carlleyle found the reclining Buddha at Kushinagar in 1876, about 6 m long, 5th century.
+- 31:79: Kavirajamarga, about 850 CE under Amoghavarsha Nripatunga, places Kannada between the Kaveri and the Godavari.
+- 31:81: Sambor Prei Kuk (Isanapura), UNESCO 2017, "more than 100 temples".
+- 31:82: Ananda temple at Bagan, about 1100 CE under Kyanzittha.
+- 31:83: Gangaikonda Cholapuram, about 1025 CE.
+- 31:84: ICJ award of Preah Vihear in 1962, World Heritage 2008.
+- 31:85: Vijay Stambh, 1440s, 9 storeys, about 37 m, "described as dedicated to Vishnu".
+- 31:86: Burzahom, third millennium BCE, pit dwellings, human and dog burials.
+- 31:87: Ranakpur, 1,444 pillars.
+- 31:88: Bilhana's Vikramankadevacharita, 18 sargas.
+- 31:89: Kangyur and Tengyur preserve works whose Sanskrit originals are lost.
+- 31:90: Yuktibhasha, about 1530.
+- 31:91: Paharpur, each side over 270 m.
+- 31:92: Spooner's Kumhrar excavation from 1912.
+- 31:93: Avantivarman reigned 855 to 883 CE, with the Avantiswami and Avantishvara temples.
+- 31:94: Halmidi inscription, about 450 CE.
+- 31:95: Hathnora calvaria found in 1982 by Arun Sonakia.
+- 31:96: Hadley presented his instrument to the Royal Society in 1731.
+- 31:97: Chandrayaan-3 launched 14 July 2023 and landed 23 August 2023, the fourth country to land on the Moon.
+- 31:98: Virupaksha temple at Pattadakal by Lokamahadevi, mid-8th century; Pattadakal UNESCO 1987.
+- 31:99: Peppé excavated the Piprahwa stupa in 1898; the casket inscription is read as the Shakyas depositing relics.
+- 31:100: present Kamakhya temple, about 1565 under Naranarayana.
+- 31:101: Henderson measured Alpha Centauri in 1832 to 1833, published 1839; distance 4.37 light-years.
+- 31:102: Venera 7 landed 15 December 1970; signal about 23 minutes; about 475 °C.
+- 31:103: Mangalyaan launched 5 November 2013 and entered Mars orbit 24 September 2014 on its first attempt.
+- 31:104: Proctor in 1869 on the Big Dipper's five co-moving stars; about 80 light-years.
+- 31:105: Pyramid Texts, about 2350 BCE, call the circumpolar stars imperishable.
+- 31:106: Bhaja caves, 2nd century BCE, with a sun-chariot relief.
+- 31:107: Phnom Bakheng, about 900 CE, built by Yasovarman I.
+- 31:108: Chichen Itza equinox serpent shadow.
+- 31:109: Vat Phou, Khmer 11th to 13th century, UNESCO 2001.
+- 31:110: Mihintale and the Poson festival (tradition of Mahinda meeting Devanampiya Tissa).
+- 31:111: Van Panchayat Rules of 1931 in Kumaon.
+- 31:112: Pataleshwar, Pune, about 8th century, a monolithic cave temple.
+- 31:113: Bagh caves, 6th century or so, discovered 1818 by Dangerfield.
+- 31:114: Rakhigarhi, a single-skeleton ancient DNA paper in Cell, 2019.
+- 31:115: Parasurameshvara temple, Bhubaneswar, 7th century.
