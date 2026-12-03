@@ -3,11 +3,12 @@
 import React, { forwardRef, useEffect, useLayoutEffect, useRef, useState } from 'react';
 
 /**
- * The picture people share from a verse: one illustrated manuscript leaf (pothī folio).
+ * The picture people share from a verse.
  *
- * The page's painting fills the head of the leaf and melts into the paper,
- * the leaf keeps one ruled hairline from a hand-copied page, and the daṇḍas and verse
- * numbers are in red ink (rubrication). The foot of the leaf carries the site's mark and name.
+ * The page's painting fills the card; the verse sits on a frosted-glass panel over it. From the
+ * manuscript tradition it keeps the red ink of the daṇḍas and verse numbers (rubrication) and
+ * a lotus rule between verse and meaning. One quiet line at the foot carries the mark, the name
+ * and the address. A page with no painting gets a plain parchment leaf with a ruled hairline.
  *
  * Everything is inline styles and inline SVG so html-to-image copies it exactly. The Sanskrit
  * is never cut (CLAUDE.md rule 4): the text is scaled to fit the leaf, and when a long verse
@@ -58,10 +59,10 @@ const TONES = {
     hair: 'rgba(163, 52, 26, 0.55)',
     quoteBg: 'rgba(185, 138, 60, 0.13)',
     logoRing: '#b98a3c',
-    paintingVeil: 'none',
-    fade: '#fbf2df',
-    fadeMid: 'rgba(251, 242, 223, 0.78)',
-    fade0: 'rgba(251, 242, 223, 0)',
+    wash: 'rgba(255, 244, 222, 0.22)',
+    glass: 'linear-gradient(180deg, rgba(255, 250, 238, 0.86) 0%, rgba(253, 244, 226, 0.8) 100%)',
+    glassEdge: 'rgba(255, 255, 255, 0.85)',
+    glassShadow: '0 14px 34px -14px rgba(90, 45, 10, 0.45)',
   },
   night: {
     paper: 'linear-gradient(180deg, #2a1a14 0%, #2a1a14 55%, #170d0a 100%)',
@@ -73,10 +74,10 @@ const TONES = {
     hair: 'rgba(240, 160, 75, 0.55)',
     quoteBg: 'rgba(201, 151, 74, 0.14)',
     logoRing: '#c9974a',
-    paintingVeil: 'rgba(26, 14, 10, 0.2)',
-    fade: '#2a1a14',
-    fadeMid: 'rgba(42, 26, 20, 0.8)',
-    fade0: 'rgba(42, 26, 20, 0)',
+    wash: 'rgba(20, 10, 8, 0.5)',
+    glass: 'linear-gradient(180deg, rgba(38, 23, 18, 0.8) 0%, rgba(24, 14, 11, 0.86) 100%)',
+    glassEdge: 'rgba(255, 226, 170, 0.34)',
+    glassShadow: '0 14px 34px -14px rgba(0, 0, 0, 0.7)',
   },
 } as const;
 
@@ -260,99 +261,92 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
   }, [format, verse, translit, hi, en, saying, reference, fontsReady, hasArt]);
 
   const k = (px: number) => `calc(${px}px * var(--k, 1))`;
-  const pad = format === 'story' ? 32 : side ? 24 : 26;
-  const artSize = !art ? 0 : format === 'story' ? 372 : format === 'portrait' ? 232 : format === 'square' ? 168 : 262;
+  const edge = format === 'story' ? 18 : 14;
+  const pad = format === 'story' ? 24 : side ? 18 : 20;
+  const artSize = !art ? 0 : format === 'story' ? 380 : format === 'portrait' ? 236 : format === 'square' ? 172 : 268;
   const base = format === 'story' ? 1.08 : format === 'square' ? 0.92 : side ? 0.9 : 1;
   const refIsDevanagari = DEVANAGARI.test(reference);
 
-  // The painting fills the head of the leaf edge to edge and melts into the paper below it
-  // (beside it on the banner); a spacer in the flow keeps the text clear of the picture.
+  // Two copies of the page's painting: a blurred one fills the whole card, so the panel over it
+  // reads as frosted glass (a real backdrop-filter does not survive the PNG export), and a sharp
+  // one fills the head of the card (the side, on the banner) and fades out under the panel.
+  const fadeTo = side ? 'right' : 'bottom';
+  const mask = `linear-gradient(to ${fadeTo}, #000 0%, #000 68%, transparent 100%)`;
   const painting = art ? (
-    <div
-      aria-hidden="true"
-      style={{
-        position: 'absolute',
-        top: 0,
-        left: 0,
-        width: side ? artSize : '100%',
-        height: side ? '100%' : artSize,
-        overflow: 'hidden',
-        background: t.fade,
-      }}
-    >
-      {artSrc && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
-          src={artSrc}
-          alt=""
-          style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover', objectPosition: art.focus }}
-        />
-      )}
-      <div style={{ position: 'absolute', inset: 0, background: t.paintingVeil }} />
+    <>
+      <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden' }}>
+        {artSrc && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={artSrc}
+            alt=""
+            style={{
+              position: 'absolute',
+              top: '-12%',
+              left: '-12%',
+              width: '124%',
+              height: '124%',
+              objectFit: 'cover',
+              objectPosition: art.focus,
+              filter: `blur(26px) saturate(${tone === 'day' ? 1.25 : 1.1})`,
+            }}
+          />
+        )}
+        <div style={{ position: 'absolute', inset: 0, background: t.wash }} />
+      </div>
       <div
+        aria-hidden="true"
         style={{
           position: 'absolute',
-          inset: 0,
-          background: `linear-gradient(${side ? 90 : 180}deg, ${t.fade0} 0%, ${t.fade0} 52%, ${t.fadeMid} 80%, ${t.fade} 100%)`,
+          top: 0,
+          left: 0,
+          width: side ? artSize : '100%',
+          height: side ? '100%' : artSize,
+          overflow: 'hidden',
+          WebkitMaskImage: mask,
+          maskImage: mask,
         }}
-      />
-    </div>
+      >
+        {artSrc && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={artSrc}
+            alt=""
+            style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover', objectPosition: art.focus }}
+          />
+        )}
+        {tone === 'night' && <div style={{ position: 'absolute', inset: 0, background: 'rgba(20, 10, 8, 0.18)' }} />}
+      </div>
+    </>
   ) : null;
   const spacer = art ? (
-    <div aria-hidden="true" style={{ flex: 'none', width: side ? artSize - pad - 34 : 1, height: side ? 1 : artSize - pad - (format === 'story' ? 58 : format === 'square' ? 26 : 46) }} />
+    <div aria-hidden="true" style={{ flex: 'none', width: side ? artSize - edge - 44 : 1, height: side ? 1 : artSize - edge - (format === 'story' ? 64 : 44) }} />
   ) : null;
 
+  // One quiet line: the mark, the name, the address.
   const brand = (
-    <div style={{ flex: 'none', display: 'flex', alignItems: 'center', gap: 10, width: '100%' }}>
-      <div style={{ flex: 1, height: 1, background: `linear-gradient(90deg, transparent, ${t.gold})`, opacity: 0.8 }} />
-      <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-        <span
-          style={{
-            display: 'block',
-            width: 30,
-            height: 30,
-            borderRadius: '50%',
-            overflow: 'hidden',
-            background: '#fdf6ea',
-            boxShadow: `0 0 0 1px ${t.logoRing}`,
-            flex: 'none',
-          }}
-        >
-          {logoSrc && (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={logoSrc} alt="" width={30} height={30} style={{ display: 'block', width: 30, height: 30, objectFit: 'cover' }} />
-          )}
-        </span>
-        <span style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', lineHeight: 1 }}>
-          <span
-            style={{
-              fontFamily: 'var(--font-inter), system-ui, sans-serif',
-              fontSize: 14,
-              fontWeight: 600,
-              letterSpacing: '-0.015em',
-              lineHeight: '17px',
-              color: t.ink,
-              whiteSpace: 'nowrap',
-            }}
-          >
-            Dharma Granth
-          </span>
-          <span
-            style={{
-              fontFamily: 'var(--font-inter), system-ui, sans-serif',
-              fontSize: 8.5,
-              fontWeight: 600,
-              letterSpacing: '0.09em',
-              lineHeight: '12px',
-              color: t.soft,
-              whiteSpace: 'nowrap',
-            }}
-          >
-            dharmagranth.dev
-          </span>
-        </span>
-      </div>
-      <div style={{ flex: 1, height: 1, background: `linear-gradient(270deg, transparent, ${t.gold})`, opacity: 0.8 }} />
+    <div
+      style={{
+        flex: 'none',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        gap: 6,
+        fontFamily: 'var(--font-inter), system-ui, sans-serif',
+        fontSize: 9.5,
+        lineHeight: '16px',
+        whiteSpace: 'nowrap',
+      }}
+    >
+      <span style={{ display: 'block', width: 16, height: 16, borderRadius: '50%', overflow: 'hidden', background: '#fdf6ea', flex: 'none' }}>
+        {logoSrc && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={logoSrc} alt="" width={16} height={16} style={{ display: 'block', width: 16, height: 16, objectFit: 'cover' }} />
+        )}
+      </span>
+      <span style={{ fontWeight: 600, letterSpacing: '-0.005em', color: t.ink }}>Dharma Granth</span>
+      <span aria-hidden="true" style={{ color: t.soft, opacity: 0.7 }}>·</span>
+      <span style={{ fontWeight: 500, letterSpacing: '0.02em', color: t.soft }}>dharmagranth.dev</span>
     </div>
   );
 
@@ -368,6 +362,12 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
         textAlign: 'center',
         gap: format === 'story' ? 14 : 9,
         position: 'relative',
+        boxSizing: 'border-box',
+        padding: `${pad}px ${pad}px ${Math.round(pad * 0.6)}px`,
+        borderRadius: 22,
+        background: art ? t.glass : undefined,
+        border: art ? `1px solid ${t.glassEdge}` : undefined,
+        boxShadow: art ? `${t.glassShadow}, inset 0 1px 0 ${t.glassEdge}` : undefined,
       }}
     >
       {/* Where the verse is from, in red ink like a manuscript's chapter heading. */}
@@ -518,7 +518,7 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
         display: 'flex',
         flexDirection: side ? 'row' : 'column',
         gap: 0,
-        padding: pad,
+        padding: edge,
         background: t.paper,
         color: t.ink,
         // The export is a flat rectangle: WhatsApp and Instagram round or crop it themselves.
@@ -526,7 +526,7 @@ export const VerseShareCard = forwardRef<HTMLDivElement, Props>(function VerseSh
       }}
     >
       {painting}
-      <LeafBorder w={width} h={height} gold={tone === 'day' && art ? '#fff3d6' : t.gold} goldLow={t.gold} />
+      {!art && <LeafBorder w={width} h={height} gold={t.gold} goldLow={t.gold} />}
       {spacer}
       {text}
     </div>
