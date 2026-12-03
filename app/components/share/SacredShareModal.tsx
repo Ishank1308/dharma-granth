@@ -17,9 +17,15 @@ import {
   RectangleVertical,
 } from 'lucide-react';
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring } from 'framer-motion';
+import {
+  SHARE_CARD_SIZE,
+  VerseShareCard,
+  type ShareCardFit,
+  type ShareCardFormat,
+  type ShareCardTone,
+} from './VerseShareCard';
 
 export type ShareFormat = 'story' | 'portrait' | 'post' | 'landscape';
-export type ShareTheme = 'swarna' | 'midnight' | 'ashram' | 'himalaya';
 export type ContentMode = 'full' | 'bilingual' | 'hindi' | 'quote';
 
 export interface SacredShareData {
@@ -41,96 +47,16 @@ interface Props {
   initialFormat?: ShareFormat;
 }
 
-const THEMES: Record<
-  ShareTheme,
-  {
-    name: string;
-    nameHi: string;
-    bgGradient: string;
-    cardBorder: string;
-    omColor: string;
-    omBorder: string;
-    omBg: string;
-    textColor: string;
-    sanskritColor: string;
-    accentColor: string;
-    mutedColor: string;
-    frameShadow: string;
-    pillBg: string;
-  }
-> = {
-  swarna: {
-    name: 'Swarna Mandir',
-    nameHi: 'स्वर्ण मंदिर',
-    bgGradient:
-      'radial-gradient(circle at 20% 12%, rgba(245, 158, 11, 0.28) 0%, transparent 50%), ' +
-      'radial-gradient(circle at 80% 88%, rgba(217, 119, 6, 0.24) 0%, transparent 50%), ' +
-      'linear-gradient(150deg, #fffcf2 0%, #fef3c7 45%, #fde68a 100%)',
-    cardBorder: '1.5px solid rgba(180, 83, 9, 0.45)',
-    omColor: '#b45309',
-    omBorder: '1.5px solid rgba(180, 83, 9, 0.5)',
-    omBg: 'rgba(255, 255, 255, 0.95)',
-    textColor: '#361d0d',
-    sanskritColor: '#78350f',
-    accentColor: '#b45309',
-    mutedColor: '#785b46',
-    frameShadow: 'inset 0 0 0 6px rgba(255, 255, 255, 0.75), inset 0 0 0 8px rgba(180, 83, 9, 0.18)',
-    pillBg: 'rgba(180, 83, 9, 0.12)',
-  },
-  midnight: {
-    name: 'Cosmic Krishna',
-    nameHi: 'कृष्ण अनंत',
-    bgGradient:
-      'radial-gradient(circle at 20% 15%, rgba(59, 130, 246, 0.22) 0%, transparent 45%), ' +
-      'radial-gradient(circle at 80% 85%, rgba(139, 92, 246, 0.25) 0%, transparent 45%), ' +
-      'linear-gradient(150deg, #090d16 0%, #0f172a 50%, #1e1b4b 100%)',
-    cardBorder: '1.5px solid rgba(245, 158, 11, 0.4)',
-    omColor: '#f59e0b',
-    omBorder: '1.5px solid rgba(245, 158, 11, 0.6)',
-    omBg: 'rgba(15, 23, 42, 0.95)',
-    textColor: '#f8fafc',
-    sanskritColor: '#fef08a',
-    accentColor: '#f59e0b',
-    mutedColor: '#94a3b8',
-    frameShadow: 'inset 0 0 0 6px rgba(15, 23, 42, 0.8), inset 0 0 0 8px rgba(245, 158, 11, 0.15)',
-    pillBg: 'rgba(245, 158, 11, 0.16)',
-  },
-  ashram: {
-    name: 'Vedic Ashram',
-    nameHi: 'तपोवन',
-    bgGradient:
-      'radial-gradient(circle at 15% 15%, rgba(16, 185, 129, 0.18) 0%, transparent 45%), ' +
-      'radial-gradient(circle at 85% 85%, rgba(180, 83, 9, 0.16) 0%, transparent 45%), ' +
-      'linear-gradient(150deg, #fbfbf8 0%, #f4f2ea 50%, #e8e2d2 100%)',
-    cardBorder: '1.5px solid rgba(5, 150, 105, 0.4)',
-    omColor: '#047857',
-    omBorder: '1.5px solid rgba(5, 150, 105, 0.5)',
-    omBg: 'rgba(255, 255, 255, 0.95)',
-    textColor: '#1c2826',
-    sanskritColor: '#064e3b',
-    accentColor: '#047857',
-    mutedColor: '#4b5563',
-    frameShadow: 'inset 0 0 0 6px rgba(255, 255, 255, 0.75), inset 0 0 0 8px rgba(5, 150, 105, 0.15)',
-    pillBg: 'rgba(5, 150, 105, 0.12)',
-  },
-  himalaya: {
-    name: 'Himalayan Dawn',
-    nameHi: 'कैलाश भोर',
-    bgGradient:
-      'radial-gradient(circle at 20% 10%, rgba(225, 29, 72, 0.14) 0%, transparent 45%), ' +
-      'radial-gradient(circle at 80% 90%, rgba(244, 63, 94, 0.12) 0%, transparent 45%), ' +
-      'linear-gradient(150deg, #ffffff 0%, #fff1f2 50%, #ffe4e6 100%)',
-    cardBorder: '1.5px solid rgba(225, 29, 72, 0.4)',
-    omColor: '#e11d48',
-    omBorder: '1.5px solid rgba(225, 29, 72, 0.5)',
-    omBg: 'rgba(255, 255, 255, 0.95)',
-    textColor: '#1f2937',
-    sanskritColor: '#9f1239',
-    accentColor: '#e11d48',
-    mutedColor: '#6b7280',
-    frameShadow: 'inset 0 0 0 6px rgba(255, 255, 255, 0.75), inset 0 0 0 8px rgba(225, 29, 72, 0.12)',
-    pillBg: 'rgba(225, 29, 72, 0.12)',
-  },
+const TONES: Array<{ id: ShareCardTone; name: string; nameHi: string }> = [
+  { id: 'day', name: 'Day', nameHi: 'दिन' },
+  { id: 'night', name: 'Night', nameHi: 'रात्रि' },
+];
+
+const CARD_FORMAT: Record<ShareFormat, ShareCardFormat> = {
+  story: 'story',
+  portrait: 'portrait',
+  post: 'square',
+  landscape: 'landscape',
 };
 
 export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story' }: Props) {
@@ -139,7 +65,9 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
   useEffect(() => {
     if (isOpen) setFormat(initialFormat);
   }, [isOpen, initialFormat]);
-  const [theme, setTheme] = useState<ShareTheme>('swarna');
+  // The card opens on the day page; the night page is one tap away.
+  const [tone, setTone] = useState<ShareCardTone>('day');
+  const [fit, setFit] = useState<ShareCardFit | null>(null);
   const [contentMode, setContentMode] = useState<ContentMode>('full');
   const [busy, setBusy] = useState(false);
   const [copied, setCopied] = useState(false);
@@ -179,8 +107,6 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
 
   if (!isOpen) return null;
 
-  const currentTheme = THEMES[theme];
-
   // WhatsApp rich formatted text message
   const whatsappText = [
     `🕉️ *${data.title} · ${data.reference}*`,
@@ -218,8 +144,8 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
     try {
       await document.fonts?.ready;
       const { toPng } = await import('html-to-image');
-      const pixelRatio = format === 'story' ? 2.5 : 2;
-      const dataUrl = await toPng(cardRef.current, { cacheBust: true, pixelRatio });
+      // 2.5x of the 440px leaf: 1100px wide, enough for WhatsApp and Instagram.
+      const dataUrl = await toPng(cardRef.current, { pixelRatio: 2.5 });
       const a = document.createElement('a');
       a.href = dataUrl;
       const safeSlug = (data.reference || data.title).toLowerCase().replace(/[^a-z0-9]+/g, '-');
@@ -238,7 +164,7 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
     try {
       await document.fonts?.ready;
       const { toPng } = await import('html-to-image');
-      const dataUrl = await toPng(cardRef.current, { cacheBust: true, pixelRatio: 2 });
+      const dataUrl = await toPng(cardRef.current, { pixelRatio: 2.5 });
       const blob = await (await fetch(dataUrl)).blob();
       const file = new File([blob], `${data.reference || 'verse'}.png`, { type: 'image/png' });
 
@@ -266,9 +192,9 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
     }
   }
 
-  // Dimensions based on format
-  const cardWidth = format === 'landscape' ? 580 : 440;
-  const cardHeight = format === 'story' ? 780 : format === 'portrait' ? 550 : format === 'post' ? 440 : 326;
+  const cardFormat = CARD_FORMAT[format];
+  const { width: cardWidth, height: cardHeight } = SHARE_CARD_SIZE[cardFormat];
+  const showMeaning = contentMode !== 'quote';
 
   return (
     <AnimatePresence>
@@ -297,7 +223,7 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
               </span>
               <div>
                 <h3 className="font-serif text-lg font-bold text-dharma-text">
-                  Sacred Verse Card Generator
+                  Share this verse
                 </h3>
                 <p className="text-2xs text-dharma-muted">
                   साझा करने हेतु सुंदर श्लोक चित्र बनाएं
@@ -385,27 +311,26 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
             <div className="flex flex-wrap items-center justify-between gap-2 border-t border-dharma-border/40 pt-2.5">
               <span className="font-bold text-dharma-muted flex items-center gap-1">
                 <Palette className="h-3.5 w-3.5" />
-                <span>Sacred Theme:</span>
+                <span>Paper:</span>
               </span>
               <div className="flex items-center gap-1.5 flex-wrap">
-                {(Object.keys(THEMES) as ShareTheme[]).map((tKey) => {
-                  const t = THEMES[tKey];
-                  const isSelected = theme === tKey;
-                  return (
-                    <button
-                      key={tKey}
-                      type="button"
-                      onClick={() => setTheme(tKey)}
-                      className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 font-semibold transition ${
-                        isSelected
-                          ? 'border border-saffron-500 bg-saffron-500/15 text-saffron-900 dark:text-saffron-100 font-bold'
-                          : 'border border-dharma-border bg-dharma-card text-dharma-muted hover:text-dharma-text'
-                      }`}
-                    >
-                      <span>{t.name}</span>
-                    </button>
-                  );
-                })}
+                {TONES.map((t) => (
+                  <button
+                    key={t.id}
+                    type="button"
+                    onClick={() => setTone(t.id)}
+                    aria-pressed={tone === t.id}
+                    data-testid={`share-tone-${t.id}`}
+                    className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 font-semibold transition ${
+                      tone === t.id
+                        ? 'border border-saffron-500 bg-saffron-500/15 text-saffron-900 dark:text-saffron-100 font-bold'
+                        : 'border border-dharma-border bg-dharma-card text-dharma-muted hover:text-dharma-text'
+                    }`}
+                  >
+                    <span>{t.name}</span>
+                    <span lang="hi" className="font-devanagari font-medium">{t.nameHi}</span>
+                  </button>
+                ))}
               </div>
             </div>
 
@@ -484,235 +409,31 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
                   width: cardWidth,
                   height: cardHeight,
                   perspective: 1000,
+                  boxShadow: '0 20px 40px -12px rgba(0,0,0,0.35)',
                   rotateX: reduceMotion ? 0 : rotateX,
                   rotateY: reduceMotion ? 0 : rotateY,
                   transformStyle: 'preserve-3d',
                 }}
               >
-              {/* THE RENDERED CARD (ALSO USED BY html-to-image) */}
-              <div
+              {/* The card itself: this node is what html-to-image exports. */}
+              <VerseShareCard
                 ref={cardRef}
-                style={{
-                  width: cardWidth,
-                  height: cardHeight,
-                  boxSizing: 'border-box',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  justifyContent: 'space-between',
-                  padding: format === 'story' ? '38px 28px' : format === 'portrait' ? '32px 28px' : format === 'post' ? '28px' : '28px 36px',
-                  background: currentTheme.bgGradient,
-                  color: currentTheme.textColor,
-                  fontFamily: "'Noto Sans Devanagari', 'Merriweather', 'Inter', serif",
-                  borderRadius: 24,
-                  boxShadow: '0 20px 40px -10px rgba(0,0,0,0.3)',
-                }}
-              >
-                {/* Inner Ornamental Border Frame */}
-                <div
-                  style={{
-                    flex: 1,
-                    display: 'flex',
-                    flexDirection: 'column',
-                    alignItems: 'center',
-                    textAlign: 'center',
-                    border: currentTheme.cardBorder,
-                    borderRadius: 20,
-                    padding: format === 'story' ? '30px 24px 20px' : '20px 20px 16px',
-                    boxShadow: currentTheme.frameShadow,
-                    boxSizing: 'border-box',
-                  }}
-                >
-                  {/* Sacred ॐ Medallion */}
-                  <div
-                    style={{
-                      width: format === 'landscape' ? 44 : 50,
-                      height: format === 'landscape' ? 44 : 50,
-                      borderRadius: '50%',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      fontSize: format === 'landscape' ? 24 : 26,
-                      color: currentTheme.omColor,
-                      background: currentTheme.omBg,
-                      border: currentTheme.omBorder,
-                      boxShadow: '0 4px 12px rgba(0,0,0,0.12)',
-                    }}
-                  >
-                    ॐ
-                  </div>
-
-                  {/* Top Scripture Brand & Reference Pill */}
-                  <div
-                    style={{
-                      marginTop: 12,
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: 6,
-                      padding: '4px 12px',
-                      borderRadius: 99,
-                      background: currentTheme.pillBg,
-                      fontSize: 10,
-                      fontWeight: 800,
-                      letterSpacing: 2,
-                      textTransform: 'uppercase',
-                      color: currentTheme.accentColor,
-                    }}
-                  >
-                    <span>Dharma Granth</span>
-                    <span>·</span>
-                    <span>{data.reference}</span>
-                  </div>
-
-                  {/* Decorative Flourish */}
-                  <div
-                    style={{
-                      margin: format === 'story' ? '18px 0 12px' : '10px 0 6px',
-                      fontSize: 12,
-                      letterSpacing: 4,
-                      color: currentTheme.accentColor,
-                    }}
-                  >
-                    ✦ ❁ ✦
-                  </div>
-
-                  {/* Main Verse Core Body */}
-                  <div
-                    style={{
-                      flex: 1,
-                      display: 'flex',
-                      flexDirection: 'column',
-                      justifyContent: 'center',
-                      alignItems: 'center',
-                      width: '100%',
-                    }}
-                  >
-                    {contentMode !== 'quote' && data.sanskrit && (
-                      <p
-                        style={{
-                          margin: 0,
-                          fontSize: format === 'story' ? 22 : format === 'portrait' ? 21 : format === 'post' ? 20 : 19,
-                          lineHeight: format === 'story' ? '38px' : '34px',
-                          fontWeight: 700,
-                          whiteSpace: 'pre-line',
-                          color: currentTheme.sanskritColor,
-                        }}
-                      >
-                        {data.sanskrit.trim()}
-                      </p>
-                    )}
-
-                    {contentMode !== 'quote' && data.transliteration && format === 'story' && (
-                      <p
-                        style={{
-                          margin: '10px 0 0',
-                          fontSize: 11,
-                          lineHeight: '18px',
-                          fontStyle: 'italic',
-                          color: currentTheme.mutedColor,
-                        }}
-                      >
-                        {data.transliteration.trim()}
-                      </p>
-                    )}
-
-                    {/* Divider */}
-                    <div
-                      style={{
-                        margin: format === 'story' ? '18px 0' : '10px 0',
-                        width: 120,
-                        height: 1,
-                        background: `linear-gradient(90deg, transparent, ${currentTheme.accentColor}, transparent)`,
-                        opacity: 0.6,
-                      }}
-                    />
-
-                    {/* Translations according to ContentMode */}
-                    {(contentMode === 'full' || contentMode === 'hindi') && data.hindi && (
-                      <p
-                        style={{
-                          margin: 0,
-                          fontSize: format === 'story' ? 14 : 12.5,
-                          lineHeight: format === 'story' ? '24px' : '20px',
-                          fontWeight: 600,
-                          color: currentTheme.textColor,
-                        }}
-                      >
-                        {data.hindi}
-                      </p>
-                    )}
-
-                    {(contentMode === 'full' || contentMode === 'bilingual') && data.translation && (
-                      <p
-                        style={{
-                          margin: contentMode === 'full' ? '8px 0 0' : 0,
-                          fontSize: format === 'story' ? 13 : 12,
-                          lineHeight: format === 'story' ? '22px' : '19px',
-                          fontFamily: 'serif',
-                          color: currentTheme.textColor,
-                          opacity: 0.9,
-                        }}
-                      >
-                        “{data.translation}”
-                      </p>
-                    )}
-
-                    {contentMode === 'quote' && data.quote && (
-                      <p
-                        style={{
-                          margin: 0,
-                          fontSize: format === 'story' ? 18 : 16,
-                          lineHeight: format === 'story' ? '30px' : '26px',
-                          fontFamily: 'serif',
-                          fontStyle: 'italic',
-                          color: currentTheme.sanskritColor,
-                          fontWeight: 600,
-                        }}
-                      >
-                        “{data.quote}”
-                      </p>
-                    )}
-                  </div>
-
-                  {/* Bottom Flourish */}
-                  <div
-                    style={{
-                      margin: format === 'story' ? '14px 0 4px' : '6px 0 0',
-                      fontSize: 12,
-                      letterSpacing: 4,
-                      color: currentTheme.accentColor,
-                    }}
-                  >
-                    ✦ ❁ ✦
-                  </div>
-                </div>
-
-                {/* Footer Brand Strip */}
-                <div
-                  style={{
-                    marginTop: 12,
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    gap: 8,
-                    fontSize: 11,
-                    fontWeight: 800,
-                    color: currentTheme.accentColor,
-                  }}
-                >
-                  <span>dharmagranth.dev</span>
-                  <span style={{ opacity: 0.5 }}>·</span>
-                  <span style={{ fontWeight: 500, color: currentTheme.mutedColor }}>
-                    सनातन ज्ञान का जीवित स्रोत
-                  </span>
-                </div>
-              </div>
+                format={cardFormat}
+                tone={tone}
+                reference={data.reference}
+                sanskrit={showMeaning ? data.sanskrit : undefined}
+                transliteration={contentMode === 'full' && format === 'story' ? data.transliteration : undefined}
+                hindi={contentMode === 'full' || contentMode === 'hindi' ? data.hindi : undefined}
+                translation={contentMode === 'full' || contentMode === 'bilingual' ? data.translation : undefined}
+                quote={contentMode === 'quote' ? data.quote : undefined}
+                onFit={setFit}
+              />
               {!reduceMotion && (
                 <div
                   aria-hidden="true"
                   style={{
                     position: 'absolute',
                     inset: 0,
-                    borderRadius: 24,
                     pointerEvents: 'none',
                     background: 'radial-gradient(ellipse at var(--sheen-x, 50%) var(--sheen-y, 35%), rgba(255, 226, 160, 0.22), transparent 48%)',
                     mixBlendMode: 'screen',
@@ -722,6 +443,13 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
               </motion.div>
             </div>
           </div>
+
+          {fit && (fit.dropped.length > 0 || fit.scale < 0.62) && format !== 'story' && (
+            <p className="text-2xs text-dharma-muted" role="status" data-testid="share-fit-hint">
+              <span>This verse is long, so the whole verse is kept and the text is smaller. The 9:16 card has more room.</span>{' '}
+              <span lang="hi" className="font-devanagari">यह श्लोक लंबा है; 9:16 आकार में अधिक स्थान मिलेगा।</span>
+            </p>
+          )}
 
           {/* Primary Action Buttons */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
