@@ -29,6 +29,16 @@ const TAILWIND: Record<string, string> = {
   'blue-600': '#2563eb',
   'purple-500': '#a855f7',
   'violet-600': '#7c3aed',
+  // Festival pages added 2026-12 (Vasant Panchami, Ugadi, Nag Panchami and others).
+  'amber-200': '#fde68a',
+  'amber-400': '#fbbf24',
+  'orange-400': '#fb923c',
+  'yellow-400': '#facc15',
+  'yellow-500': '#eab308',
+  'lime-500': '#84cc16',
+  'pink-500': '#ec4899',
+  'sky-500': '#0ea5e9',
+  'slate-400': '#94a3b8',
   // Two steps deeper, behind white text on a festival's cover (keeps it above 4.5:1).
   'amber-800': '#92400e',
   'amber-900': '#78350f',
@@ -54,6 +64,11 @@ const TAILWIND: Record<string, string> = {
   'blue-800': '#1e40af',
   'purple-700': '#7e22ce',
   'violet-800': '#5b21b6',
+  'lime-700': '#4d7c0f',
+  'pink-700': '#be185d',
+  'sky-700': '#0369a1',
+  'slate-600': '#475569',
+  'yellow-700': '#a16207',
 };
 
 const deeper = (stop: string) => stop.replace(/-(\d)00$/, (_m, d: string) => `-${Math.min(9, Number(d) + 2)}00`);

@@ -249,16 +249,6 @@ export const bookExplanations: Record<string, BookExplanation> = {
       hi: "इसे हिंदू परंपरा के व्यावहारिक और सांस्कृतिक विस्तार को समझने के लिए पढ़ें।",
     },
   },
-  padmapuran: {
-    overview: {
-      en: "The Padma Purana contains narratives on creation, sacred geography, pilgrimage, devotion, and religious practice. It often links spiritual growth with holy places and stories.",
-      hi: "पद्म पुराण में सृष्टि, पवित्र भूगोल, तीर्थ, भक्ति और धार्मिक आचरण से जुड़ी कथाएं हैं। यह आध्यात्मिक विकास को तीर्थों और कथाओं से जोड़ता है।",
-    },
-    focus: {
-      en: "Read it for pilgrimage traditions, devotional stories, and sacred geography.",
-      hi: "इसे तीर्थ-परंपरा, भक्तिपूर्ण कथाओं और पवित्र भूगोल को समझने के लिए पढ़ें।",
-    },
-  },
   brahmandpuran: {
     overview: {
       en: "The Brahmanda Purana discusses the cosmic egg, cycles of creation, sacred history, and goddess traditions. It gives a Puranic view of time and universe.",
@@ -317,16 +307,6 @@ export const bookExplanations: Record<string, BookExplanation> = {
     focus: {
       en: "Read it for devotion to Durga, spiritual courage, and the symbolism of inner victory.",
       hi: "इसे दुर्गा भक्ति, आध्यात्मिक साहस और भीतर की विजय के प्रतीक को समझने के लिए पढ़ें।",
-    },
-  },
-  yogavasishtha: {
-    overview: {
-      en: "Yoga Vasishtha presents a long dialogue between Rama and sage Vasishtha. Through stories and Advaita teaching, it examines mind, illusion, freedom, and the nature of reality.",
-      hi: "योगवासिष्ठ राम और ऋषि वसिष्ठ के विस्तृत संवाद के रूप में है। कथाओं और अद्वैत शिक्षा के माध्यम से यह मन, माया, स्वतंत्रता और वास्तविकता की प्रकृति को समझाता है।",
-    },
-    focus: {
-      en: "Read it for contemplative stories and a deep exploration of mind and liberation.",
-      hi: "इसे मन, मुक्ति और चिंतनपूर्ण कथाओं की गहराई को समझने के लिए पढ़ें।",
     },
   },
   mandukya: {
