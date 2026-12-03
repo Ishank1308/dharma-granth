@@ -57,8 +57,8 @@ Page rhythm:
 | --- | --- | --- |
 | `px-gutter` | `--space-gutter` | 20 → 24px side gutter |
 | `py-section`, `pt-section` | `--space-section` | 56 → 96px between sections |
-| `max-w-content` | `--width-content` | 1040px, the page column for most pages |
-| `max-w-wide` | `--width-wide` | 1280px, catalogue grids only (Library, Festivals, Characters, Concepts) |
+| `max-w-content` | `--width-content` | 1200px, the page column for most pages |
+| `max-w-wide` | `--width-wide` | 1400px, catalogue grids only (Library, Festivals, Characters, Concepts) |
 | `max-w-reading` | `--width-reading` | 760px, the reading column |
 | `max-w-text` | `--width-text` | 680px, a paragraph's measure |
 | `min-h-tap` | `--tap-target` | 44px, the smallest touch target |
