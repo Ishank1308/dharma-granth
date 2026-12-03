@@ -1,4 +1,4 @@
-import { BookOpen, Feather, Flame, FlameKindling, Flag, Flower2, HeartPulse, Infinity as InfinityIcon, Moon, MoonStar, Mountain, MountainSnow, Music, Palette, Shield, Sparkles, Sun, Sunrise, Swords, Waves, type LucideIcon } from 'lucide-react';
+import { BookOpen, Droplets, Feather, Flame, FlameKindling, Flag, Flower2, HeartPulse, Infinity as InfinityIcon, Moon, MoonStar, Mountain, MountainSnow, Music, Palette, Shell, Shield, Sparkles, Sprout, Sun, SunMedium, Sunrise, Swords, TreeDeciduous, Waves, type LucideIcon } from 'lucide-react';
 
 /**
  * A drawn icon for each festival, in place of the emoji in data/festivals.ts. Emoji are drawn by
@@ -28,6 +28,12 @@ const ICONS: Record<string, LucideIcon> = {
   'bhai-dooj': Waves, // Yamuna, who fed her brother Yama
   'kartik-purnima': FlameKindling, // the lamps of Tripurotsava
   'rath-yatra': Flag, // the chariot banners of Puri
+  'mauni-amavasya': Droplets, // the Magha bath at the confluence
+  'ratha-saptami': SunMedium, // the sun on his seven-horsed chariot
+  'ugadi-gudi-padwa': Sprout, // new leaves and neem flowers of the new year
+  'vat-savitri': TreeDeciduous, // the banyan
+  'ganga-dussehra': Waves, // the river come down to earth
+  'nag-panchami': Shell, // the coiled serpent
 };
 
 export function FestivalIcon({ id, className }: { id: string; className?: string }) {

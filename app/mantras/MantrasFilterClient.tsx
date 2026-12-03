@@ -19,6 +19,10 @@ import { NavagrahaMandalam } from './NavagrahaMandalam';
 import { OnThisPage } from '@/app/components/OnThisPage';
 
 type CategoryKey = 'all' | 'vedic' | 'shanti' | 'stotra';
+/** A mantra as the index carries it. A very long hymn arrives as its first whole verses plus its full verse count; its own page has the rest. */
+export type IndexMantra = SacredMantra & { fullVerseCount?: number };
+/** Where a card's share text points: the mantra's own page when the index holds only a preview. */
+const shareUrl = (m: IndexMantra) => (m.fullVerseCount ? `${SITE_URL}/mantras/${m.slug}/` : `${SITE_URL}/mantras/#${m.slug}`);
 function preferredScrollBehavior(): ScrollBehavior {
   return window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
 }
@@ -74,7 +78,7 @@ function versesShownClosed(verses: string[]): number {
 const LONG_MEANING = 280;
 const IAST_KEY = 'dharma.mantras.iast';
 
-export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
+export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
   const [activeCategory, setActiveCategory] = useState<CategoryKey>('all');
   const [query, setQuery] = useState('');
   const [copiedId, setCopiedId] = useState<string | null>(null);
@@ -204,9 +208,9 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
     });
   };
 
-  const onCopy = async (m: SacredMantra) => {
+  const onCopy = async (m: IndexMantra) => {
     try {
-      const text = `${m.titleHi} (${m.title})\n\n${m.sanskrit}\n\nभावार्थ: ${m.hindiMeaning}\n\nEnglish: ${m.englishMeaning}\n\nस्रोत: ${m.sourceCoordinates}\n${SITE_URL}/mantras/#${m.slug}`;
+      const text = `${m.titleHi} (${m.title})\n\n${m.sanskrit}\n\nभावार्थ: ${m.hindiMeaning}\n\nEnglish: ${m.englishMeaning}\n\nस्रोत: ${m.sourceCoordinates}\n${shareUrl(m)}`;
       await navigator.clipboard.writeText(text);
       setCopiedId(m.id);
       setTimeout(() => setCopiedId(null), 2000);
@@ -334,7 +338,7 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
       ) : (
         <div className="grid gap-6 sm:gap-8">
           {filtered.map((m) => {
-            const whatsappText = `${m.titleHi} (${m.title})\n\n${m.sanskrit}\n\nभावार्थ: ${m.hindiMeaning}\n\nEnglish: ${m.englishMeaning}\n\nस्रोत: ${m.sourceCoordinates}\n${SITE_URL}/mantras/#${m.slug}`;
+            const whatsappText = `${m.titleHi} (${m.title})\n\n${m.sanskrit}\n\nभावार्थ: ${m.hindiMeaning}\n\nEnglish: ${m.englishMeaning}\n\nस्रोत: ${m.sourceCoordinates}\n${shareUrl(m)}`;
             const whatsappHref = `https://wa.me/?text=${encodeURIComponent(whatsappText)}`;
             const isCopied = copiedId === m.id;
             const isExpanded = expandedSlugs.has(m.slug);
@@ -344,11 +348,15 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
             const verses = splitVerses(m.sanskrit, /॥\s*[\d०-९.]*\s*॥?$/);
             const iastVerses = splitVerses(m.transliteration, /\|\|\s*[\d.]*\s*(\|\|)?$/);
             const shownClosed = versesShownClosed(verses);
-            const hiddenVerses = verses.length - shownClosed;
+            const previewOnly = Boolean(m.fullVerseCount);
+            const totalVerses = m.fullVerseCount ?? verses.length;
+            const hiddenVerses = totalVerses - shownClosed;
             const meaningsLong = m.hindiMeaning.length > LONG_MEANING || m.englishMeaning.length > LONG_MEANING;
             const canOpenFull = hiddenVerses > 0 || meaningsLong;
             const showAll = isFull || !canOpenFull;
             const sanskritShown = showAll ? m.sanskrit : verses.slice(0, shownClosed).join('\n');
+            // Verses not on screen right now: past the closed cut, or (for a preview) past the preview.
+            const versesNotShown = totalVerses - (showAll ? verses.length : shownClosed);
             // IAST follows the same verses when both texts split alike; otherwise it waits for the full view.
             const iastShown = showAll
               ? m.transliteration
@@ -413,11 +421,11 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                       {iastShown}
                     </p>
                   )}
-                  {hiddenVerses > 0 && !isFull && (
+                  {versesNotShown > 0 && (
                     <p className="mt-3 text-footnote text-dharma-muted">
-                      <span data-bi="en">{hiddenVerses} more {hiddenVerses === 1 ? 'verse' : 'verses'}</span>
+                      <span data-bi="en">{versesNotShown} more {versesNotShown === 1 ? 'verse' : 'verses'}</span>
                       <span data-bi="sep" aria-hidden="true"> · </span>
-                      <span lang="hi" data-bi="hi" className="font-devanagari">{hiddenVerses} और श्लोक</span>
+                      <span lang="hi" data-bi="hi" className="font-devanagari">{versesNotShown} और श्लोक</span>
                     </p>
                   )}
                 </div>
@@ -440,7 +448,17 @@ export function MantrasFilterClient({ mantras }: { mantras: SacredMantra[] }) {
                       {m.englishMeaning}
                     </p>
                   </div>
-                  {canOpenFull && (
+                  {previewOnly && (
+                    <a
+                      href={`/mantras/${m.slug}/`}
+                      className="focus-ring inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-xl border border-dharma-border bg-dharma-bg/60 px-4 py-2 text-xs font-semibold text-dharma-text transition-colors hover:border-saffron-500/50"
+                    >
+                      <span data-bi="en">{`Read all ${totalVerses} verses`}</span>
+                      <span data-bi="sep" aria-hidden="true"> · </span>
+                      <span lang="hi" data-bi="hi" className="font-devanagari">पूरा पढ़ें</span>
+                    </a>
+                  )}
+                  {canOpenFull && !previewOnly && (
                     <button
                       type="button"
                       aria-expanded={isFull}

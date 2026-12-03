@@ -4,7 +4,44 @@ import { SACRED_MANTRAS } from '@/data/mantras';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { PageCover } from '@/app/components/PagePhoto';
 import { Sparkles, BookOpen, Share2, Copy, ArrowRight, ShieldCheck, Heart } from 'lucide-react';
-import { MantrasFilterClient } from './MantrasFilterClient';
+import { MantrasFilterClient, type IndexMantra } from './MantrasFilterClient';
+
+// A very long hymn (Lalita Sahasranama) would put its whole text on this page twice (HTML and
+// payload) and break the page-weight budget. The index carries its first whole verses and links
+// to the mantra's own page, which renders every verse.
+const PREVIEW_ABOVE_CHARS = 40000;
+const PREVIEW_VERSES = 12;
+
+function firstVerses(text: string, end: RegExp, count: number): { text: string; total: number } {
+  const lines = text.split('\n');
+  let seen = 0;
+  let cut = lines.length;
+  lines.forEach((line, i) => {
+    if (end.test(line.trim())) {
+      seen += 1;
+      if (seen === count) cut = Math.min(cut, i + 1);
+    }
+  });
+  return { text: lines.slice(0, cut).join('\n'), total: seen };
+}
+
+function forIndex(m: (typeof SACRED_MANTRAS)[number]): IndexMantra {
+  const size = m.sanskrit.length + m.transliteration.length + m.hindiMeaning.length + m.englishMeaning.length;
+  if (size <= PREVIEW_ABOVE_CHARS) return m;
+  const sa = firstVerses(m.sanskrit, /॥\s*[\d०-९]+\s*॥$/, PREVIEW_VERSES);
+  const iast = firstVerses(m.transliteration, /\|\|\s*\d+\s*\|\|$/, PREVIEW_VERSES);
+  const lines = (t: string) => t.split('\n').slice(0, PREVIEW_VERSES).join('\n');
+  return {
+    ...m,
+    sanskrit: sa.text,
+    transliteration: iast.text,
+    hindiMeaning: lines(m.hindiMeaning),
+    englishMeaning: lines(m.englishMeaning),
+    fullVerseCount: sa.total,
+  };
+}
+
+const INDEX_MANTRAS = SACRED_MANTRAS.map(forIndex);
 
 export const metadata: Metadata = {
   title: { absolute: 'Sacred Mantras & Shanti Suktas (वैदिक मन्त्र) | Dharma Granth' },
@@ -138,7 +175,7 @@ export default function MantrasPage() {
 
       {/* Client Filter & Interactive Cards */}
       <section className="mx-auto max-w-content px-gutter pt-10">
-        <MantrasFilterClient mantras={SACRED_MANTRAS} />
+        <MantrasFilterClient mantras={INDEX_MANTRAS} />
       </section>
     </main>
   );
