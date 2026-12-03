@@ -836,14 +836,6 @@ export function WisdomOperatingSystem() {
             <p className="text-xs text-stone-600 dark:text-stone-300">
               All records are stored strictly on your local browser. No telemetry is transmitted to our servers.
             </p>
-            <div className="mt-3 flex justify-center gap-3">
-              <Link
-                href="/practice/journal/"
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-700 dark:text-amber-400 hover:underline"
-              >
-                <BookOpen className="w-3.5 h-3.5" /> Open Private Journal
-              </Link>
-            </div>
           </div>
         </section>
       )}

@@ -425,7 +425,7 @@ export const SACRED_ACTIONS: SacredActionItem[] = [
     title: 'Open Daily Sadhana (दैनिक साधना)',
     shortTitle: 'Daily Sadhana',
     titleHi: 'दैनिक साधना खोलें',
-    subtitle: '108 Japa Counter, Meditation Timer & Journal',
+    subtitle: '108 Japa Counter, Meditation Timer & Breath Pacer',
     icon: '✨',
     run: (onClose, router) => {
       router.push('/practice/');
