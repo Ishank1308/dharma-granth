@@ -120,16 +120,16 @@ export function TopicDetailClient({
             Home
           </Link>
           <span>/</span>
-          <Link href="/wisdom-for-life" className="hover:text-saffron-600 transition">
+          <Link href="/wisdom-for-life/" className="hover:text-saffron-600 transition">
             Wisdom for Life
           </Link>
-          <span>/</span>
-          <span className="text-dharma-text font-medium">{topic.titleEn}</span>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page" className="text-dharma-text font-medium">{topic.titleEn}</span>
         </div>
 
         <Link
-          href="/wisdom-for-life"
-          className="inline-flex items-center gap-1.5 text-xs font-semibold text-saffron-700 dark:text-saffron-400 hover:underline"
+          href="/wisdom-for-life/"
+          className="inline-flex min-h-11 items-center gap-1.5 text-xs font-semibold text-saffron-700 dark:text-saffron-400 hover:underline"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>All 12 Topics</span>

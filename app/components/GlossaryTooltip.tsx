@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useRef, useEffect, type ReactNode, type CSSProperties } from 'react';
+import { useState, useRef, useEffect, useId, type ReactNode, type CSSProperties } from 'react';
 import Link from 'next/link';
 import { BookOpen, Sparkles, X } from 'lucide-react';
 // The slim generated index, not data/dictionary: the reader only needs these fields for the tooltip.
@@ -171,8 +171,10 @@ export function GlossaryTooltip({ term, children }: GlossaryTooltipProps) {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [open]);
 
-  const dialogId = `glossary-dialog-${term.id}`;
-  const triggerId = `glossary-trigger-${term.id}`;
+  // A term can appear several times on one page, so each tooltip needs its own ids.
+  const uid = useId().replace(/:/g, '');
+  const dialogId = `glossary-dialog-${term.id}-${uid}`;
+  const triggerId = `glossary-trigger-${term.id}-${uid}`;
 
   const dynamicStyle: CSSProperties = coords
     ? {

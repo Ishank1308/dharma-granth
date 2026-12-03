@@ -293,8 +293,8 @@ export function VerseFull({ v }: { v: AshtavakraVerse }) {
                 </p>
               )}
               <dl className="grid gap-1.5 sm:grid-cols-2">
-                {v.wordMeanings.map((w) => (
-                  <div key={w.sanskrit} className="rounded-lg border border-dharma-border/70 bg-dharma-bg/60 p-2 text-xs">
+                {v.wordMeanings.map((w, i) => (
+                  <div key={`${i}-${w.sanskrit}`} className="rounded-lg border border-dharma-border/70 bg-dharma-bg/60 p-2 text-xs">
                     <dt lang="sa" className="font-devanagari font-semibold text-dharma-text">{w.sanskrit}</dt>
                     <dd lang="hi" className="mt-0.5 font-devanagari text-[11px] text-dharma-muted">{w.hindi}</dd>
                   </div>
