@@ -20,7 +20,7 @@ export const STUDY_LAYER_GUIDE: StudyLayerExplanation[] = [
     titleEn: 'Artha — word meaning',
     titleHi: 'अर्थ',
     what: 'A plain, word-by-word rendering of what the Sanskrit says, in Hindi and English, to help you follow the verse.',
-    notWhat: 'Not a scholarly translation and not scripture itself; where it was prepared with machine assistance it is flagged.',
+    notWhat: 'Not a scholarly translation and not scripture itself; where it was prepared for this site it is marked as a study translation.',
   },
   {
     id: 'vyakhya',

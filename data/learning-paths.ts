@@ -394,7 +394,6 @@ export const learningPaths: LearningPath[] = [
         english: 'Speak the Truth. Practice Dharma. Never neglect your sacred self-study.',
         explanation: 'The timeless graduation exhortation from the Taittiriya Upanishad reminding seekers of lifelong inner discipline.',
         keywords: ['Satya', 'Dharma', 'Svadhyaya'],
-        science: 'Cognitive psychology shows that daily deliberate reflective practice reinforces emotional self-regulation by over 35%.',
       },
       {
         id: 'beg-s2',
@@ -404,7 +403,6 @@ export const learningPaths: LearningPath[] = [
         english: 'Your privilege is only to perform your action, never to grasp onto its outcomes.',
         explanation: 'Focus wholly on the craft, integrity, and present-moment execution of duty. Relinquish obsessive outcome anxiety.',
         keywords: ['Karma Yoga', 'Presence', 'Equanimity'],
-        science: 'Carol Dweck’s research on growth mindset confirms that outcome-obsessed individuals experience higher performance paralysis.',
       },
     ],
     mindmap: {
@@ -834,7 +832,6 @@ export const learningPaths: LearningPath[] = [
         english: 'Elevate yourself through your own mind; do not degrade yourself. For the mind alone is your true friend, and the mind alone is your greatest enemy.',
         explanation: 'Bhagavad Gita 6.5 reminds us that self-mastery is the ultimate internal work. A disciplined mind liberates; an unruly mind imprisons.',
         keywords: ['Mind Master', 'Self-Reliance', 'Gita 6.5'],
-        science: 'Neuroplasticity studies show that regular mental self-regulation directly alters prefrontal cortex pathways governing impulse control.',
       },
     ],
     mindmap: {
@@ -1258,7 +1255,6 @@ export const learningPaths: LearningPath[] = [
         english: 'From whence words return back along with the mind without comprehending—knowing the supreme bliss of that Brahman, one fears nothing ever.',
         explanation: 'Taittiriya Upanishad 2.9 declares that the Absolute transcends sensory description; direct experience dispels all existential dread.',
         keywords: ['Brahman', 'Ananda', 'Fearlessness'],
-        science: 'Contemporary neurological studies on non-dual contemplative states show marked down-regulation in amygdala fear-circuitry.',
       },
     ],
     mindmap: {
@@ -1592,7 +1588,6 @@ export const learningPaths: LearningPath[] = [
         english: 'Assemble together, speak with one voice, let your minds be in harmony; as the wise seers of old unanimously served the sacred.',
         explanation: 'The final blessing of the Rigveda (10.191.2), known as the Samjnana Sukta—the anthem of collective unity and consensus.',
         keywords: ['Unity', 'Samjnana', 'Harmonious Society'],
-        science: 'Social psychology confirms collective coherence rituals enhance community resilience and social trust by up to 50%.',
       },
     ],
     mindmap: {
@@ -1838,10 +1833,10 @@ export const learningPaths: LearningPath[] = [
         primaryFormat: 'quizzes',
         scriptureHref: '/scriptures',
         keyVerse: {
-          sanskrit: 'न धर्मो लभते स्थानं कुतो जयः पराक्रमे ।',
-          transliteration: 'na dharmo labhate sthānaṁ kuto jayaḥ parākrame |',
-          translation: 'Where Dharma finds no place, how can victory exist even with mighty prowess?',
-          reference: 'Yuddha Kanda',
+          sanskrit: 'सकृदेव प्रपन्नाय तवास्मीति च याचते । अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ॥',
+          transliteration: 'sakṛdeva prapannāya tavāsmīti ca yācate | abhayaṁ sarvabhūtebhyo dadāmyetad vrataṁ mama ||',
+          translation: 'To anyone who comes to me even once and asks, saying "I am yours", I give freedom from fear of all beings. This is my vow.',
+          reference: 'Valmiki Ramayana, Yuddha Kanda 18.33',
         },
         conceptsCovered: ['Ram Setu', 'Vibhishana Sharanagati', 'Ramrajya'],
       },
@@ -1922,9 +1917,8 @@ export const learningPaths: LearningPath[] = [
         transliteration: 'api svarṇamayī laṅkā na me lakṣmaṇa rocate | jananī janmabhūmiśca svargādapi garīyasī ||',
         hindi: 'हे लक्ष्मण! भले ही यह लंका सोने की है, मुझे नहीं भाती। माता और मातृभूमि स्वर्ग से भी बढ़कर हैं।',
         english: 'Even though this Lanka is made of pure gold, Lakshmana, it delights me not. Mother and motherland are more revered than heaven itself.',
-        explanation: 'Rama’s celebrated words upon conquering Lanka, declining to rule a foreign kingdom and honoring natural belonging.',
+        explanation: 'A well-loved saying that later tradition puts in Rama’s mouth after the victory at Lanka. It is not found in Valmiki’s Ramayana, but it captures his refusal to rule a land that was not his own.',
         keywords: ['Motherland', 'Integrity', 'Detachment'],
-        science: 'Identity psychology reinforces that deep attachment to place and origins anchors emotional well-being and moral clarity.',
       },
     ],
     mindmap: {
@@ -2035,7 +2029,7 @@ export const learningPaths: LearningPath[] = [
           sanskrit: 'अपि स्वर्णमयी लङ्का न मे लक्ष्मण रोचते । जननी जन्मभूमिश्च स्वर्गादपि गरीयसी ॥',
           transliteration: 'api svarṇamayī laṅkā na me lakṣmaṇa rocate | jananī janmabhūmiśca svargādapi garīyasī ||',
           translation: 'Even though this Lanka is made of gold, it does not entice me, Lakshmana. Mother and motherland are greater than heaven.',
-          reference: 'Valmiki Ramayana, Yuddha Kanda',
+          reference: 'Traditional saying (not in Valmiki’s text)',
           philosophicalKey: 'The supreme commitment to unselfish duty and sacred reverence for roots.',
         },
       ],
@@ -2248,7 +2242,6 @@ export const learningPaths: LearningPath[] = [
         english: 'With uplifted arms I cry aloud, yet no one heeds my voice! From Dharma arise both prosperity and legitimate joy—why then is Dharma not followed?',
         explanation: 'The impassioned lament of Sage Vyasa in the concluding chapter of the Mahabharata (Bharata Savitri).',
         keywords: ['Vyasa Lament', 'Bharata Savitri', 'Dharma'],
-        science: 'Longitudinal studies in social sociology consistently demonstrate that societies with high ethical trust outperform corrupt ones in lasting prosperity.',
       },
     ],
     mindmap: {
@@ -2553,7 +2546,6 @@ export const learningPaths: LearningPath[] = [
         english: 'Relinquishing all self-made burdens, surrender yourself into My loving care alone.',
         explanation: 'The ultimate solace of Bhakti Yoga: divine grace effortlessly dissolves karmic bondages when sincere surrender is offered.',
         keywords: ['Grace', 'Surrender', 'Sharanagati'],
-        science: 'Psychological studies on religious surrender show significant decreases in chronic anxiety and cortisol levels compared to control groups.',
       },
     ],
     mindmap: {
@@ -2842,7 +2834,6 @@ export const learningPaths: LearningPath[] = [
         english: 'Unto That whose essential nature is Truth, Pure Consciousness, and Supreme Bliss, the source of creation and dispeller of all threefold sorrow, we bow.',
         explanation: 'The definition of Sat-Chit-Ananda: existence that never ceases, consciousness that never sleeps, bliss that never fades.',
         keywords: ['Sat-Chit-Ananda', 'Vedanta', 'Non-Duality'],
-        science: 'Philosophers of mind describe non-dual consciousness as pure reflexivity devoid of subject-object tension.',
       },
     ],
     mindmap: {

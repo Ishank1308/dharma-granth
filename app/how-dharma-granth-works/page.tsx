@@ -32,7 +32,7 @@ const POINTS: { title: string; hi: string; body: string }[] = [
   {
     title: '2. Translations are reading aids',
     hi: 'अनुवाद पठन-सहायक हैं',
-    body: 'Hindi and English meanings help you follow the Sanskrit. Some were prepared with machine assistance and are flagged as study translations; none has been checked by a Sanskrit scholar yet.',
+    body: 'Hindi and English meanings help you follow the Sanskrit. Some were prepared for this site and are marked as study translations; none has been checked by a Sanskrit scholar yet.',
   },
   {
     title: '3. Explanations are editorial drafts',

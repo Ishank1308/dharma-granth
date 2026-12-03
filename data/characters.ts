@@ -362,7 +362,7 @@ export const characters: Character[] = [
       { title: 'The lie about Ashwatthama', description: 'Krishna suggested Yudhishthira say "Ashwatthama is dead" (with the implication it was the elephant) to break Drona.', resolution: 'Yudhishthira said "Ashwatthama is dead" but added "the elephant" in a whisper — his chariot dropped from the ground because of this half-truth.' },
     ],
     verses: [
-      { sanskrit: 'अहन्यानि भवन्ति ये गच्छन्ति न तु पुनः पुनः', transliteration: 'ahanyāni bhavanti ye gacchanti na tu punaḥ punaḥ', translation: 'Days come and go, never to return — yet people live as though they are immortal. This is the greatest wonder.', reference: 'Mahabharata, Yaksha Prashna' },
+      { sanskrit: 'अहन्यहनि भूतानि गच्छन्ति यममन्दिरम् । शेषाः स्थावरमिच्छन्ति किमाश्चर्यमतः परम् ॥', transliteration: 'ahanyahani bhūtāni gacchanti yamamandiram | śeṣāḥ sthāvaramicchanti kimāścaryamataḥ param ||', translation: 'Day after day beings go to the house of Yama, yet those who remain wish to live forever. What could be more wondrous than this?', reference: 'Mahabharata, Vana Parva (Yaksha Prashna)' },
     ],
     interpretations: [
       { tradition: 'Traditional', view: 'Yudhishthira is Dharmaraja — the embodiment of dharma. His flaws show that even the righteous face moral complexity.' },
@@ -668,7 +668,6 @@ export const characters: Character[] = [
       { title: 'Secret mantra', description: 'His guru gave him a secret mantra but told him not to share it, or he would go to hell.', resolution: 'Ramanuja climbed a temple tower and shouted the mantra to everyone — saying he would gladly go to hell if it meant thousands could be liberated.' },
     ],
     verses: [
-      { sanskrit: 'श्रीयः पतिं सुराणां श्रीमतं श्रीनिवासम्', transliteration: 'śrīyaḥ patiṃ surāṇāṃ śrīmataṃ śrīnivāsam', translation: 'Salutations to the Lord of Lakshmi, the abode of Sri, the supreme refuge of all souls.', reference: 'Ramanuja (Sri Vaishnava prayer)' },
     ],
     interpretations: [
       { tradition: 'Sri Vaishnavism', view: 'Ramanuja is the supreme acharya who correctly interpreted the Upanishads: God (Narayana) is the supreme reality; souls and matter are His body. Liberation is through bhakti and prapatti.' },
@@ -979,7 +978,6 @@ export const characters: Character[] = [
       { title: 'Duty to Brother vs. Duty to King’s Decree', description: 'When the messenger of Kala threatened to curse the entire kingdom if interrupted, whether Lakshmana should break Rama’s private conference to deliver Durvasa’s message.', resolution: 'Lakshmana chose to sacrifice his own life by interrupting the conference rather than allow the kingdom of Ayodhya to suffer a sage’s wrath.' },
     ],
     verses: [
-      { sanskrit: 'न जानन्ति नरा लोके भ्रातृस्नेहं त्वया समम् । लक्ष्मणस्य हि धर्मज्ञ रामपादपरायणः ॥', transliteration: 'na jānanti narā loke bhrātṛsnehaṃ tvayā samam | lakṣmaṇasya hi dharmajña rāmapādaparāyaṇaḥ ||', translation: 'Nowhere in all the worlds is there brotherly love comparable to Lakshmana’s, who is established in righteousness and devoted solely to the lotus feet of Rama.', reference: 'Valmiki Ramayana Yuddha Kanda' },
     ],
     interpretations: [
       { tradition: 'Valmiki Ramayana', view: 'Lakshmana represents the active, fiery, and uncompromising defense of Dharma that complements Rama’s gentle patience.' },

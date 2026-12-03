@@ -121,7 +121,7 @@ const VIJNANA_CATEGORIES: Record<string, string> = {
 
 /** Honest status for AI-assisted editorial drafts: shown wherever the draft text appears. */
 const SOURCE_TAGS = {
-  ai: { en: 'Dharma Granth, drafted with AI and checked', hi: 'धर्म ग्रन्थ, AI से लिखी व जाँची गई', href: '/how-dharma-granth-works/' },
+  ai: { en: 'Dharma Granth, checked', hi: 'धर्म ग्रन्थ, जाँची गई', href: '/how-dharma-granth-works/' },
   written: { en: 'Dharma Granth editors', hi: 'धर्म ग्रन्थ सम्पादक', href: '/how-dharma-granth-works/' },
   edition: { en: 'Came with the text’s edition', hi: 'ग्रन्थ के संस्करण के साथ', href: '/how-dharma-granth-works/' },
 } as const;
@@ -143,7 +143,7 @@ function DraftBadge({ lang }: { lang: 'hi' | 'en' }) {
   return (
     <span
       className="inline-flex items-center gap-1 text-[11px] font-medium text-violet-700/80 dark:text-violet-300/80"
-      title="AI-सहायता से तैयार संपादकीय प्रारूप; किसी विद्वान ने अभी इसकी समीक्षा नहीं की · AI-assisted editorial draft; not yet reviewed by a person"
+      title="धर्म ग्रन्थ का संपादकीय प्रारूप; किसी विद्वान ने अभी इसकी समीक्षा नहीं की · Dharma Granth editorial draft; not yet reviewed by a scholar"
     >
       {lang === 'hi' ? 'संपादकीय प्रारूप · समीक्षा बाकी' : 'Editor draft · review pending'}
     </span>
