@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 2,888 of 3,337 notes written (5:1 to 58:92; 19 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 3,040 of 3,337 notes written (5:1 to 63:60; 20 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -1374,6 +1374,87 @@ All other notes I judged true, matching the verse and honest in comparison. The 
 - **58:83:** I removed the unverifiable "टीकाकार इसे स्तुति का फल कहते हैं". It now says "यहाँ स्तुति का फल कहा गया है".
 - **58:89:** The date "लगभग 2200 ईसा पूर्व" became "लगभग 2200 से 2050 ईसा पूर्व", the span of the First Intermediate Period.
 - **58:92:** Gengen Wer was called "हंस-जाति का". It is now "जलपक्षी कलहंस के रूप में चित्रित". I kept the fit with the hamsa verse, since the water, sun and goose link is acceptable.
+
+### 58:93 to 60:5 (files nmml153 to nmml154)
+
+- 58:97 (publisher check): Abraham's hospitality in Genesis 18 was already published (Narasimha Purana 32:6). Replaced with the Georgian saying that a guest is sent by God and the supra feast, where the tamada leads the toasts and the hosts stay at table with the guest.
+- 58:95: I removed the claim that guests are expected to stay for all three rounds. I replaced it with the meaning of 'बरका' as blessing, and reworded the closing sentence.
+- 58:98: जंजीरें became शृंखलाएँ (Persian-origin word). The coco-de-mer kashkul itself I kept as well attested.
+- 58:99: I limited the challah separation to "परम्परा का पालन करने वाले यहूदी घरों" instead of all Jewish homes.
+- 58:100: I dropped the invented claim of what the rabbis "taught". I replaced it with the actual Talmudic derivation from Abraham leaving the divine presence to run to his guests.
+- 58:101: I dropped the uncertain detail about the grains going to birds or the ground. Only "traditionally offered to hungry beings" remains.
+- 58:106: सूर्यास्त के समय became सायंकाल, since Vespers is not tied to the sunset moment.
+- 58:109: "न्यायालय खुलता" was the wrong sense. It now says that on dies nefasti judges gave no judicial decisions. शिलापट्ट became पंचांग-अभिलेख, because the fasti are not all stone.
+- 58:110: I changed the strigil metal to bronze or iron, fixed the grammar (यूनान की व्यायामशालाओं), and removed an unsupported claim.
+- 58:111: I removed the stated purpose of the seal ("ताकि हेर-फेर न हो"), which was inference. It now says the seal marks authenticity.
+- 58:112: the fact was a repeat. The Naneghat inscription of Naganika is already published as samaveda 4:1184. I replaced it with Strabo 17.1.8 on the Alexandrian Mouseion's common dining hall for scholars. I screened it and found no repeat. DN and SN are kept.
+- 58:115: "प्रत्येक सूत्र एक-एक अक्षर तौलकर" was an overstatement. It is now "संक्षेप का विशेष ध्यान".
+- 59:1: the Pirkei Avot list now shows only ages I vouch for (5, 13, 18, 30, 50, 60) and says the list has more stages. The doubtful "20: आजीविका" is gone.
+- 59:2: I added WM, because the verse speaks of the wife being placed under the son's protection.
+- 59:5: I removed "दिन के उजाले में", which comes from Quran 2.187, not 2.183-185. The link now matches the vyakhya (three baths, a fortnightly meal, the month-end parāka vow).
+- 59:6: तेल became तेल-लेपन, since the text speaks of anointing.
+- 59:9: I limited the Cluny sign list to food items and the book, dropping the "water" and "forgiveness" signs I could not vouch for.
+- 60:1: I removed "वैष्णव" before Yadavaprakasha, because his school affiliation is ambiguous.
+
+### 60:6 to 62:4 (files nmml155 to nmml156)
+
+The writer's screen missed these. Each hit is in `ml_corpus.txt`.
+- **60:7** John Gibb's Paisley sand filter was already used (samaveda 4:1016). Now the Commons mace, with the link kept and the today line, practices and question rewritten.
+- **60:8** Erdős with two suitcases repeated chandogya 84:2, which already uses Erdős moving house to house. Now Shackleton's 1915 order that each man keep about two pounds of personal gear.
+- **61:4** Broadbent's dichotic digits sit in the same family as three published notes: Cherry 1953 twice and Moray 1959 (shivasamhita 5:42, vinayapatrika 255:4 and chandogya 62:2). Now the Merabet and Pascual-Leone 2008 blindfold study, with RK and YG kept.
+- **61:12** Tu Youyou and artemisinin repeated shivasamhita 5:108. Now Walter Cannon, *The Wisdom of the Body* (1932), and homeostasis, with RK added. I also reworded the link to mention the body's dualities, which is what the व्याख्या stresses.
+- **61:13** Pons and Fleischmann's cold fusion repeated vinayapatrika 150:4. Now BICEP2 (March 2014) and its reanalysis with Planck data (January 2015), with SN added for the devayana path. I considered the OPERA neutrino claim and N-rays first, but both were taken.
+- **61:14** Faraday's candle lectures repeated chandogya 101:1. Now Hillel's "on one foot" story (Talmud, Shabbat 31a). VN kept, and I added a sentence turning it toward the verse's idea of a summary.
+- **61:15** The 15, 30 and 45 degree Japanese bows repeated nmml118. Now the Daf Yomi cycle begun in 1923 and its siyum (completion celebration), with PH kept and the today line and one practice adjusted.
+- **61:20** A. B. Frank and mycorrhiza repeated samaveda 4:1449. Now the Bali subak irrigation system, which UNESCO inscribed in 2012. VN kept.
+- **60:10** "पश्चात् में" changed to "आगे चलकर".
+- **60:11** The causal claim that breath indicates energy was softened to say the practice is the same breath being moderated.
+- **60:14** The claim about silence and digestion was dropped. It now says this was Fletcher's view that thorough chewing satisfies on less food. The practice line "बिना पर्दे" was replaced.
+- **60:15** The two-lobed-leaf remark now reads "कहा जाता है" rather than stating Plumier's motive.
+- **61:16** "शुनजी" changed to "श्युन-त्सु".
+- **61:18** "योग्यता का था" changed to "कार्य के स्वरूप के अनुसार", since I could not vouch for how Prony chose people.
+- **61:21** The century now reads "तेरहवीं-चौदहवीं".
+- **61:22** "चेक" changed to "बोहेमिया के", and the chronology was fixed.
+- **62:4** The pre-1979 definition now reads "जमते हुए प्लैटिनम के ताप".
+
+### 62:5 to 63:22 (files nmml157 to nmml158)
+
+- **62:9:** The Onam pookkalam is already in `nmml103` (48:33) and the corpus. The new fact is the Tibetan seven water-offering bowls, filled each morning and emptied each evening. I also changed the `today`, practices and question to fit.
+- **62:13:** The Kumano Kodo fit was forced. The new fact is the Latin "Ite, missa est" that closes the Catholic Mass, with "Mass" taken to derive from "missa", dismissal. It matches udvasana (visarjan) directly. The Kaaba tawaf was already used in `nmml052`, so I did not use it.
+- **63:16:** Lepper, Greene and Nisbett 1973 is already in the corpus. The new fact is Frey and Oberholzer-Gee 1997, a Swiss survey on accepting a nuclear-waste store. Roughly half agreed without compensation, and about a quarter once compensation was offered. I kept RK and gave no exact percentages.
+- **63:22:** Medea (Ovid) would have been the third Ovid note in the file, and its theme duplicated 63:21 (Augustine). The new fact is Ditto and Lopez 1992 on motivated skepticism (the saliva test-strip study).
+- 62:20: added "श्वेताम्बर" before "जैन परम्परा", because the Valabhi council is a Svetambara tradition.
+- 63:3: removed an unverifiable claim about the motive behind the translation. It now says the work reached listeners who did not know Sanskrit.
+- 62:15: shortened to fit the word limit. I dropped the "Phalguna Krishna 8" start date, which was less certain.
+- 63:4: "260 अक्षरों" is now "लगभग 260 अक्षरों".
+- 63:11: dropped "दो से पाँच वर्ष" and "घर के", which I could not vouch for.
+- 63:15: changed "राजसी भोग के लिए बनाया गया" to "राजसत्ता के गढ़ के रूप में बना".
+- 63:18: replaced the exact altitude 4,590 m with "साढ़े चार सहस्र मीटर से अधिक".
+- 63:9: "पुल" to "सेतु".
+
+### 63:23 to 63:60 (files nmml159 to nmml160)
+
+- **63:54 (publisher check).** Hamilton's 1964 rule of kin help was already published (Vidura Niti 7:17). Replaced with Livy 1.6-7: the twins Romulus and Remus could not agree where to found their city, quarrelled over the omen of the vultures, and Remus died in the dispute.
+- 63:23: "भूसे" (husk) changed to "लकड़ी के बुरादे" (sawdust), as in Cowie's experiment.
+- 63:24: Clever Hans repeated 33:38 and 2:134. Now Lord, Ross and Lepper 1979 on biased reading of death-penalty studies.
+- 63:26: Garcia's saccharin and radiation study repeated vinayapatrika 260:3. Now Beukema 1970 on carp that avoid hooks after being caught once.
+- 63:28: Panksepp's tickled rats repeated 37:30. Now the Chicago Tribune's "Dewey defeats Truman" headline of 3 Nov 1948.
+- 63:29: Hertz 1887 repeated an earlier note; Ritter's 1801 ultraviolet experiment repeated another. Now Theremin's passive bug in the Great Seal gift, found in 1952. `RK` kept.
+- 63:33: Kendrick's sheep faces repeated samaveda 1:376, and Marzluff's crows repeated an earlier note. Now Balcombe 1990 on free-tailed bat mothers recognising their pups by call.
+- 63:36: sage grouse leks repeated samaveda 4:1366. Now Chan and Sengupta 2010 on insincere flattery still working on implicit attitudes. `WM` kept.
+- 63:37: Darwin's ballooning spiders repeated samaveda 1:301, and Montgolfier's balloon repeated svml05 1:92. Now Iliad Book 3, Helen and Aphrodite. `WM` added. I also changed the `today` phrase, which referred to flight.
+- 63:38: Plutomurus is a springtail, not a true insect, so "कीट" became "जीव".
+- 63:40: removed the English "(कूकू)" and changed "कृत्रिम संकेत" to "बढ़ा-चढ़ाकर दिया गया संकेत" (exaggerated signal).
+- 63:41: the isoamyl acetate bee-alarm repeated 49:50. Now von Frisch 1938 and the minnow alarm substance.
+- 63:45: reworded to say only that two neuron groups initiate sighs, and that sighs help reopen alveoli. I dropped the doubtful "regular interval" claim.
+- 63:46: Wilkinson's vampire bats repeated samaveda 1:363 and 50:19. Now Fan Zhongyan's clan charitable estate near Suzhou in the mid-11th century.
+- 63:48: Scilly is south-west of England, not west. Fixed.
+- 63:51: the Hiroshima ginkgo repeated chandogya 108:1. Now Beethoven's Heiligenstadt letter of 6 Oct 1802. The note says only that despair was written down and that art held him back; it does not name suicide.
+- 63:53: "शावक" changed to "चूजा", and "बीमा" replaced with "सुरक्षा".
+- 63:54: grammar, "सद्भाव की आश्वासन" changed to "सद्भाव का आश्वासन" in both places.
+- 63:55: the muskox formation repeated 49:55. Now Yudhishthira's "five and a hundred, but a hundred and five against outsiders" in the Vana Parva Ghosha-yatra episode.
+- 63:57: Apollo 13 repeated durgasaptashati 9:33, Gimli glider repeated nmml033 20:5, Brunelleschi's dome repeated vinayapatrika 223:3, and Bertha Benz repeated svml69. Now Joe Simpson on Siula Grande, 1985.
+- 63:59: Langford 2006 repeated 49:54. Now Masserman and colleagues, 1964, rhesus monkeys and a companion's shock.
 
 ## Facts to spot-check
 
@@ -3866,3 +3947,128 @@ Everything is clean. Two things for a reviewer. The Torah fact (54:6) is the lea
 - 58:92: Gengen Wer. This is the weakest fit but acceptable.
 
 Nothing is left unclean. Every verse allowed an honest note.
+
+### 58:93 to 60:5
+
+- 58:93: Cato, De Agri Cultura 143. The vilica sweeps the hearth, garlands it on the kalends, nones and ides, and prays to the Lar.
+- 58:95: the names abol, tona and baraka, and baraka meaning "blessing".
+- 58:98: the coco-de-mer kashkul with chains.
+- 58:100: Shabbat 127a, hospitality greater than receiving the Divine Presence.
+- 58:101: the Zen "saba" grains offered to hungry beings.
+- 58:102: HMS Birkenhead sank in 1852 and women and children were put in the boats first.
+- 58:105: Hipparchus 228b (pseudo-Platonic) on rhapsodes at the Panathenaia.
+- 58:106: Monteverdi's Vespers, 1610.
+- 58:108: Bava Batra 21a, Joshua ben Gamla, first century.
+- 58:111: the Leiden Chola copper plates (Sanskrit and Tamil, ring seal).
+- 58:112: Strabo, Geography 17.1.8, the Mouseion's common dining hall.
+- 58:115: the proverb about saving half a mora, and about 4,000 sutras in the Ashtadhyayi.
+- 59:1: Avot 5.21 ages.
+- 59:2: Celestine V, elected 1294, resigned 13 December 1294.
+- 59:4: Shubayqa 1 bread, about 14,400 years old, published 2018.
+- 59:5: Quran 2.183-185.
+- 59:6: Daniel 10:2-3.
+- 59:7: Kojiki, Izanagi's misogi and Amaterasu from the left eye.
+- 59:8: the order of the Pandavas' fall.
+- 59:9: Cluny sign language in eleventh-century customaries.
+- 59:10: Raghuvamsha 1.8.
+- 60:1: Yatidharmasamuccaya attributed to Yadavaprakasha.
+- 60:3: Ars moriendi, block-book form about 1450.
+- 60:4: Baku Ateshgah. The 17th-18th century dating, the Sanskrit and Punjabi inscriptions and the flame going out in 1969 are all worth a glance.
+
+### 60:6 to 62:4
+
+- 60:6 Galileo, *Two New Sciences* (1638): hollow tube versus solid rod, with bird bones and grain stalks as examples.
+- 60:8 Shackleton, *Endurance*, 1915: about two pounds of personal gear per man, and his own gold watch and coins left on the ice.
+- 60:9 Punch-marked coins, about the 6th century BCE, with sun and six-armed symbols.
+- 60:10 Huldschinsky, Berlin, 1919: ultraviolet lamp healing of rickets.
+- 60:12 Atwater, Wesleyan, 1890s: 4, 4 and 9 kcal per gram.
+- 60:13 Kleiber, 1932: metabolic rate scales as mass to the power 3/4.
+- 60:14 Fletcher, with Chittenden at Yale in 1903.
+- 60:15 Bauhinia named by Plumier for the Bauhin brothers and kept by Linnaeus. The two-lobed-leaf motive is hedged with "कहा जाता है".
+- 60:16 Al-Jazari's book completed in 1206 at Diyarbakır.
+- 60:17 George Baker, 1767: Devonshire colic traced to lead.
+- 61:1 Koplik, 1896.
+- 61:2 Pascal, *Provincial Letters*, letter 16, 1656, paraphrased.
+- 61:3 Trollope: 250 words per quarter hour, three hours from 5:30, "more than 40 novels".
+- 61:4 Merabet and Pascual-Leone 2008: five days blindfolded, visual cortex activated by touch and sound.
+- 61:5 Nirenberg and Matthaei, May 1961.
+- 61:7 Sperry and Gazzaniga split-brain findings, dated only "from the 1960s".
+- 61:8 Oxford Electric Bell, about 1840, "billions of rings".
+- 61:9 Ljubljana wheel, 2002, about 3150 BCE, ash wheel and oak axle.
+- 61:11 Daedalus, 23 April 1988, about 115 km in 3 h 54 min.
+- 61:12 Cannon, *The Wisdom of the Body* (1932), and the term "homeostasis".
+- 61:13 BICEP2, 17 March 2014, and the Planck joint analysis of January 2015.
+- 61:14 Hillel in Talmud Bavli, Shabbat 31a, paraphrased.
+- 61:15 Daf Yomi started 1923, about 7.5 years per cycle.
+- 61:16 Xunzi, 3rd century BCE, paraphrased.
+- 61:17 Seneca, Letter 7 to Lucilius.
+- 61:18 Prony's tables, 1790s, "60 to 80 calculators".
+- 61:19 United 232, 19 July 1989, Haynes and Fitch, Sioux City.
+- 61:20 Bali subak, UNESCO inscription of 2012.
+- 61:21 Gora Kumbhar, Ter, with the century hedged.
+- 61:22 Bolzano: intermediate value proof of 1817, dismissed in 1819, *Paradoxes of the Infinite* published after his death.
+- 62:1 Scottish Book, 1935 to 1941, and Enflo's goose in 1972.
+- 62:2 Luria and Shereshevsky.
+- 62:3 Reznikoff and Dauvois, 1988, cave resonance.
+- 62:4 Candela redefinition, 1979: 540 THz and 1/683 W/sr.
+
+### 62:5 to 63:22
+
+- 62:5: Mexica New Fire every 52 years at Huixachtlan, the last one in 1507.
+- 62:7: the "chak-pur" funnel and the sand being put into flowing water.
+- 62:8: Ghosha (10.39-40), Lopamudra (1.179) and Vishvavara (5.28).
+- 62:9: seven water bowls, filled in the morning and emptied in the evening.
+- 62:11: 108 pots, about 15 days of anavasara, the well inside the temple.
+- 62:12: Exodus 27:20-21.
+- 62:15: Varshitap ending at Akshaya Tritiya, Rishabhadeva's parana at Hastinapur.
+- 62:16: Aurelian, Sol Invictus temple c. 274, the 25 December festival.
+- 62:17: Anaxagoras, sun larger than the Peloponnese, mid-5th century BCE.
+- 62:18: Millet's "The Angelus", 1857-59.
+- 62:20: Valabhi council, 454 or 466 CE, under Devardhigani.
+- 63:2 and 63:3: Sarala Das under Kapilendra; Nannaya, Tikkana and Errana with their centuries.
+- 63:4: the 260 characters of the Heart Sutra in Xuanzang's version.
+- 63:6: Papa Ramdas, mantra from his father in 1922, Anandashram in 1931.
+- 63:8: Lakshmidhara as minister of Govindachandra.
+- 63:9: Second Council of Nicaea, 787.
+- 63:13: Murad II, abdication in 1444 and return to the throne in 1446.
+- 63:15: Tughlaqabad begun about 1321.
+- 63:16: Frey and Oberholzer-Gee, "about half" and "about a quarter".
+- 63:22: Ditto and Lopez 1992. The note's description of the unfavorable group (retested more, listed more reasons the test was flawed) is from memory.
+
+Nothing is left unclean. Every verse allows an honest note.
+
+### 63:23 to 63:60
+
+- 63:23: Cowie 1977, *Nature*, great tits at Wytham Wood foraging in artificial trees.
+- 63:24: Lord, Ross and Lepper 1979 (Stanford students, death-penalty studies, attitudes became more polarised).
+- 63:25: Witherington and Bjorndal 1991.
+- 63:26: Beukema 1970, carp avoid hooks after one catch. I gave no duration.
+- 63:28: Chicago Tribune headline dated 3 Nov 1948, early deadline because of a printers' strike.
+- 63:29: Theremin's bug in the Great Seal plaque. Given to the ambassador in 1945, found in 1952.
+- 63:31: *Current Biology* 2006, Hydra nematocyst discharge under 1 µs, over 5 million g.
+- 63:33: Balcombe 1990, *Animal Behaviour*, pup recognition by call.
+- 63:34: Hsu lab, *Cell* 2020.
+- 63:36: Chan and Sengupta 2010, *Journal of Marketing Research*.
+- 63:37: Iliad 3, Aphrodite compels Helen to go to Paris. No line numbers given.
+- 63:38: Krubera cave 2,197 m in 2012; springtails found at about 2,000 m.
+- 63:40: Kilner, Noble and Davies 1999, *Nature*.
+- 63:41: von Frisch 1938, "Schreckstoff" in minnows.
+- 63:42: Patek et al. 2004, mantis shrimp strike about 23 m/s.
+- 63:43: Swetnam 1993, *Science*, sequoia fire scars covering over a thousand years.
+- 63:44: Fraser and Bugnyar 2010, *PLoS ONE*.
+- 63:45: Li, Feldman et al. 2016, *Nature*, sigh circuit.
+- 63:46: Fan Zhongyan's yizhuang, Suzhou, mid-11th century. Details are only clan grain and cloth allowances plus wedding and funeral help.
+- 63:47: black robin, 1980, five birds, Merton; "more than 200" today.
+- 63:48: Shovell, 22 Oct 1707; four ships and over a thousand men.
+- 63:49: Burkett et al. 2016, *Science*.
+- 63:50: Ada Blackjack, Wrangel Island 1921–23.
+- 63:51: Beethoven, Heiligenstadt letter dated 6 Oct 1802; third symphony begun 1803.
+- 63:52: Komdeur 1992, *Nature*.
+- 63:53: Verreaux's eagle, Gargett's Matobo study.
+- 63:54: Hamilton 1964, two papers in *Journal of Theoretical Biology*.
+- 63:55: Mahabharata, Yudhishthira's "105" saying, Ghosha-yatra episode. No adhyaya number given.
+- 63:56: Koenig and Mumme, acorn woodpeckers at Hastings Reserve.
+- 63:57: Joe Simpson, Siula Grande 1985, rope cut, 20-minute goals, "कई दिनों" crawling to base camp.
+- 63:58: Poole and Moss, Amboseli greeting ceremony. The "longer separation, closer bond, more intense greeting" statement is from memory.
+- 63:59: Masserman, Wechkin and Terris 1964, *American Journal of Psychiatry*.
+- 63:60: Rakus the orangutan, *Scientific Reports* 2024.
