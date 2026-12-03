@@ -1,6 +1,6 @@
 # Narasimha Purana modern context: review note (cumulative)
 
-**Status:** 1,216 of 3,337 notes written (5:1 to 34:41; 8 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
+**Status:** 1,368 of 3,337 notes written (5:1 to 39:17; 9 runs). More runs follow, one at a time. Each note is the `lifeLesson` field (### आधुनिक संदर्भ, ### आज के जीवन में प्रयोग, ### चिंतन प्रश्न) in `data/hi-commentary/narasimhapuran-rest.json`; the व्याख्या is unchanged.
 
 **How made and checked:** four writers drafted the notes in parallel from the existing व्याख्या, each with a different subject lean so facts do not collide. Every note gives one real fact from outside the verse, one sentence on what the verse itself says, a small practice and a question. A separate verifier then read every note against the verse's व्याख्या, checked each fact (names, years, numbers, references), fixed what was wrong and re-ran the checks. Because the larger model has hit its weekly limit (resets 6 Dec), writers and verifiers are Sonnet subagents, as Ishank chose for the books on 2 Dec.
 
@@ -504,6 +504,55 @@ I changed nothing else. The other facts match the writer's list and my own knowl
 - **34:40:** the claim that the Varna gold shows "श्रद्धा" was interpretation. It now reads "सोने को आदर की भेंट बनाने की परम्परा बहुत पुरानी है।".
 
 The other notes passed unchanged. All 38 links match the existing व्याख्या and the speakers, and the caveat constants fit.
+
+### 34:42 to 35:19 (files nmml065 to nmml066)
+
+- 34:45: Villermé's 1826 Paris study had a date I could not vouch for. I replaced it with Amartya Sen, "Poverty and Famines" (1981), on the 1943 Bengal famine and entitlement failure. Constant PH kept.
+- 34:48: Black Sunday and the 1935 soil act were already used in a Chandogya note. I replaced them with the 1666 Great Fire of London and the 1667 brick-or-stone rebuilding law. I rewrote the today phrase, the three practices and the question to match. PH kept.
+- 34:53: Aserinsky and Kleitman 1953 was already used in chandogya 59:3. I replaced it with Hall and Van de Castle, "The Content Analysis of Dreams" (1966): unpleasant dream content outnumbered pleasant. PH kept.
+- 34:49: The Venice lazaretto of 1423 was for plague patients only. Quarantining arriving travellers came later, so I removed "and arriving travellers".
+- 34:51: "Different measurements" was misleading. It now says both teams worked from a shared survey and met with a very small error. There is no centimetre figure.
+- 34:54: The claim that the public came out in curiosity was unsupported. It now says Halley gave advance notice to turn fear into observation. I also shortened it.
+- 34:55: The 17 m drop for the Nîmes aqueduct was uncertain, so it now says "under 20 m". The claim "without any instrument" was false for the Romans, so it now says "without mechanical power, by gravity alone".
+- 34:57: I softened the claim that Chatterjee's work was "the foundation" of oral rehydration therapy to "counted among the early works". I also fixed the grammar of "सबकी पहुँच में".
+- 34:60: The closing line about the table passing from guru to pupil was unsupported. It now says a commentary opening up Pingala's sutra is an example of that tradition.
+- I shortened 34:45, 34:48, 34:53 and 34:54 for length, because the PH constant pushed them to 190 words or more.
+- Also fixed: the word "रसोई-गैस" became "रसोई के ईंधन", and one "तय" became "निश्चित".
+
+### 35:20 to 37:21 (files nmml067 to nmml068)
+
+- 35:24: "प्रयागराज विश्वविद्यालय" is not that university's name, so I changed it to "इलाहाबाद विश्वविद्यालय". I also toned down the vague line about Puranic cities being found underground.
+- 36:1: I removed the "5th–6th century" date for the Bower Manuscript because I could not vouch for it. The note now says only that it is in a Gupta-era script.
+- 36:5: I added the `RK` constant, since a Palaeolithic figure is set beside Narasimha.
+- 36:9: "प्रमाण" overclaimed that the Jataka retelling proves the story's vitality, so it is now "संकेत".
+- 36:10: I replaced the "532 CE" date, which I was not certain of, with "छठी शताब्दी का".
+- 37:1: The link said the avatar list ends and the next story begins. The verse itself says Achyuta's avatars are too varied to tell in detail, so Markandeya will tell them briefly. I rewrote the link to say that.
+- 37:3: The claim that Charaka's sudation methods are used only under a physician's supervision is not what the text says. It now says the text lists the conditions in which sudation is not to be given.
+- 37:4: In the link, "दो उत्पन्न हुए" was left without a noun. It now reads "दो दानव उत्पन्न हुए".
+- 37:5: "1922" read as the year the head was found. It now says the tomb was found in 1922.
+- 37:8: "only in the Kashmir tradition" is doubtful, since Odisha also preserves the Paippalada text. It now says modern scholars long thought the Paippalada text lost.
+- 37:16: The Jaisalmer manuscripts were said to be saved by the desert air. This is now softened to say the dry climate is thought to have helped.
+- 37:20: I dropped the "लगभग … से अधिक" wording and changed "पृथ्वी की मोटाई" to "त्रिज्या" (radius).
+- 37:21: I replaced the overgeneralised bridge sentence with "गहराई में खोई वस्तु भी कौशल और धैर्य से खोजी जा सकती है।"
+
+### 37:22 to 38:23 (files nmml069 to nmml070)
+
+- **37:26:** The fact said evenly matched red-deer rivals back off after roaring. That is backwards. Mismatched rivals withdraw, and matched ones escalate. I also softened "बल सिद्ध होता है" to "सक्षम निकलता है". I rewrote both.
+- **37:29:** The 1878 year for Rayleigh's whispering-gallery explanation was uncertain. I changed it to "उन्नीसवीं शताब्दी में".
+- **37:34:** The stone colour change on the Washington Monument sits at about a quarter of the height, not "आधी ऊँचाई". Fixed.
+- **38:1:** Fixed the grammar slip "विवाद की स्थान" to "विवाद के स्थान पर".
+- **38:9:** The Chelsea garden's trainees were apothecaries' apprentices, not physicians' pupils. Changed to औषधि-निर्माताओं के प्रशिक्षु.
+- **38:12:** I could not vouch for the exact date 22 June 1675 for Flamsteed's appointment. It could be the date of the royal warrant for the observatory instead. The note now gives only the year 1675.
+- **38:16:** The king cobra is not the "most venomous" snake. Changed to "सबसे लम्बा विषैला साँप".
+- **38:17:** The remark that a tortoise's temperament shelters others was unsupported, so I replaced it with the island-identity point. I also fixed the link grammar to "वह क्षण दिखाता है जब…".
+- **38:18:** The 2005 date belongs to the publication, so it now reads "सन् 2005 के अध्ययन में".
+- **Both files:** The three-line practice lists in 37:35 and 37:37 are untouched, but "जाँचिए" appeared in two practice lines and is flagged by the word list. I replaced it with "परखिए" throughout.
+
+### 38:24 to 39:17 (files nmml071 to nmml072)
+
+- 38:34 (`nmml071.py`): The fact said the Shri Sukta calls the goddess one who "delights in elephant trumpeting". That wording depends on a manuscript variant (pramodinim or prabodhinim). I changed it to "in one mantra, the sound of elephants is mentioned with her arrival". That holds under either reading.
+
+I changed nothing else. The link of every note matches its व्याख्या and printed translation.
 
 ## Facts to spot-check
 
@@ -1553,3 +1602,140 @@ Nothing is left unclean. The least certain is 33:63, which I trimmed to the part
 - 34:39: Aquila is one of Ptolemy's 48 constellations, and Altair comes from the Arabic for "the flying eagle".
 - 34:40: the Varna necropolis found in 1972 and dated about 4600 to 4200 BCE.
 - 34:41: one gram of gold beaten to about 0.5 to 1 m² of leaf, about 100 nm thick.
+
+### 34:42 to 35:19
+
+- 34:42: Tishkoff et al., Nature Genetics 2007, convergent lactase-persistence variants in Europe and Africa.
+- 34:43: Jesty inoculated his family in 1774, 22 years before Jenner.
+- 34:44: Millikan's oil-drop work, 1909 to 1913.
+- 34:45: Sen's "Poverty and Famines" is dated 1981, and the 1943 Bengal availability claim comes from it.
+- 34:46: Gossen's book, 1854.
+- 34:48: the Great Fire of London was 2 to 6 September 1666. It destroyed more than 13,000 houses. The rebuilding law came the next year (brick or stone, wider streets).
+- 34:49: the Venice lazaretto on Santa Maria di Nazareth, 1423.
+- 34:50: Yersin at Hong Kong, June 1894.
+- 34:51: the Channel Tunnel service-tunnel breakthrough, 1 December 1990.
+- 34:52: Gorgas in Panama, 1904, with yellow fever halted by 1906.
+- 34:53: Hall and Van de Castle, 1966. The norms rest on 1,000 dreams, and unpleasant content outweighed pleasant.
+- 34:54: Halley's eclipse of 3 May 1715, with an error of a few minutes.
+- 34:55: the Nîmes aqueduct is about 50 km long with a total drop under 20 m. The usual figure is 17 m.
+- 34:56: Hill's address to the Royal Society of Medicine, 1965, with nine considerations.
+- 34:57: Chatterjee in the Lancet, 1953.
+- 34:58: Jaipur Foot, 1968, by Sethi and Ram Chandra Sharma.
+- 34:59: Donders, 1868.
+- 34:60: Halayudha in the 10th century.
+- 35:1: Carson's essay of 1956 and the book of 1965, with her grandnephew Roger in Maine.
+- 35:2: al-Biruni near Nandana, about 1020, within 1% of the modern value.
+- 35:3: Adelard's Euclid translation, c. 1120.
+- 35:4: Jaipur, 1727, planned by Vidyadhar Bhattacharya on a nine-block grid.
+- 35:5: Novum Organum, 1620.
+- 35:6: the 1834 fire destroyed the standards, and the Imperial Standard Yard of 1855 is a bronze bar.
+- 35:7: the Nine Chapters has 246 problems. The chapter topics are the standard list, but a reviewer could glance at them.
+- 35:8: Yingzao Fashi, 1103, with water levelling.
+- 35:9: the royal cubit of about 52.5 cm.
+- 35:10: a groma found at Pompeii in 1912.
+- 35:11: UK Medical Act of 1858.
+- 35:12: Mendelson, 1946. The link from his paper to the pre-operative fasting rule is the usual textbook account.
+- 35:13: manpo-kei in the 1960s, and the 2019 older-women study plateauing at about 7,500 steps.
+- 35:14: Libet, 1983, with readiness potential more than 300 ms before the felt intention.
+- 35:15: Bunsen and Desaga burner, c. 1855, Heidelberg.
+- 35:16: Moscow Papyrus, about 1850 BC, 25 problems.
+- 35:17: Tull's seed drill, about 1701.
+- 35:18: DOI, late 1990s.
+- 35:19: googol, about 1920, Kasner and his nine-year-old nephew Milton Sirotta.
+
+Nothing is left unclean, and every verse had a sense clear enough for an honest note. The two files are `/tmp/claude-0/-home-user-dharma-granth/a773cd55-c569-595c-83a3-d1e667d1c395/scratchpad/nmml065.py` and `/tmp/claude-0/-home-user-dharma-granth/a773cd55-c569-595c-83a3-d1e667d1c395/scratchpad/nmml066.py`.
+
+I did not append my replacement facts to `nm_claims_r*.txt`, because the brief limited me to editing the two batch files. The claims file still lists the writer's old facts: Villermé at 34:45, Black Sunday at 34:48, Aserinsky at 34:53, the Pasch match at 35:15 and the Guntur helium line at 35:1. A later writer could reuse those facts, so the coordinator may want to update the file.
+
+### 35:20 to 37:21
+
+- 35:20: Lalitavistara's largest number name "tallakshana" is taken as 10^53.
+- 35:22: Arthashastra 5.3 sets 48,000 panas a year for the purohita, acharya, minister and commander.
+- 35:23: Arthashastra 4.3 is the chapter on remedies against national calamities (fire, flood, disease, famine, rats, snakes).
+- 35:24: G.R. Sharma of Allahabad University led the mid-20th-century Kosam excavation that found the Ghoshitarama remains.
+- 35:25: The Uttaramerur inscriptions of Parantaka I are dated about 919 and 921 CE, and describe 30 wards and the kudavolai pot draw.
+- 36:1: Hamilton Bower acquired the Bower Manuscript at Kucha in 1890.
+- 36:3: The temple at Srikurmam in Srikakulam has Kurma as its main deity and old inscriptions recording donations.
+- 36:4: The Khajuraho Varaha statue is monolithic, Chandela-period, and covered with hundreds of small figures.
+- 36:5: The Lowenmensch figure from Hohlenstein-Stadel is about 40,000 years old.
+- 36:7: The Hazara Rama temple at Hampi dates to the early 15th century.
+- 36:8: Jinasena's Harivamsha Purana is dated 783 CE and makes Krishna and Balarama the 9th Vasudeva and Baladeva, cousins of Neminatha.
+- 36:9: Ghata Jataka is number 454.
+- 36:11: A 7th-century Cambodian inscription (probably Veal Kantal) records an endowment for reciting the Ramayana, Puranas and the whole Mahabharata. The note gives only "7th century".
+- 37:1: Nepal Samvat begins on 20 October 879 CE.
+- 37:2: The Anantashayana panel in the Mahishamardini cave at Mahabalipuram dates to the 7th century.
+- 37:3: Charaka Sutrasthana chapter 14 gives 13 sudation methods.
+- 37:4: Madhusudana Sarasvati was from Kotalipara. He wrote the Advaitasiddhi in reply to Vyasatirtha's Nyayamrita, and the Gudharthadipika commentary on the Gita. The period given is the 16th–17th century.
+- 37:6: Mahabharata 12.59 has Brahma's one-lakh-chapter treatise abridged to 10,000, 5,000, 3,000 and 1,000 chapters by Shiva, Indra, Brihaspati and Ushanas.
+- 37:8: Buhler obtained the Paippalada manuscript in Kashmir in 1875, and it is now at Tubingen.
+- 37:9: Rawlinson copied the Behistun inscription between 1835 and 1847.
+- 37:11: Mahadevan's Indus script concordance is dated 1977.
+- 37:13: Olcott founded the Adyar Library in December 1886.
+- 37:15: Hertz's waves were produced between 1886 and 1889, and Maxwell predicted them in 1865.
+- 37:16: The Jinabhadrasuri library at Jaisalmer is dated to the 15th century.
+- 37:20: The Kola borehole began in 1970 and passed 12 km in 1989.
+- 37:21: Goddio's team began work on Thonis-Heracleion in 2000. The stele is of Nectanebo I.
+
+### 37:22 to 38:23
+
+- 37:22: Uluburun found 1982 by Mehmet Çakır, about 14th century BCE, about 10 t copper and about 1 t tin.
+- 37:23: Siffre's 1962 cave stay of two months, with a sleep-wake cycle slightly over 24 hours.
+- 37:24: Marler and Tamura 1962, white-crowned sparrow dialects near San Francisco Bay.
+- 37:25: Jaeger's poorwill found torpid in winter 1946 in the Chuckwalla Mountains; his report was published in 1948.
+- 37:26: Clutton-Brock and Albon 1979 on red deer roaring, with the corrected claim about mismatched rivals withdrawing.
+- 37:27: Sputnik 1 launched 4 Oct 1957, with signals near 20 and 40 MHz.
+- 37:28: Fletcher and Munson 1933 at Bell Labs; the ear is most sensitive at about 2 to 5 kHz.
+- 37:29: Whispering gallery of St Paul's, about 34 m across.
+- 37:30: Panksepp 2003, about 50 kHz play calls in juvenile rats.
+- 37:31: Mach and Salcher 1886-87 photograph of a supersonic bullet.
+- 37:32: Isner and Mahut, Wimbledon 22-24 June 2010, 11 h 5 min, final set 70-68.
+- 37:33: Maskelyne 1774 at Schiehallion; Hutton's density of about 4.5.
+- 37:34: Washington Monument begun 1848, halted 1854, resumed about 25 years later, finished 1884; the colour line is at about a quarter of the height and comes from a different quarry.
+- 37:35: Cassini's laws of lunar rotation, 1693.
+- 37:36: Brihatsamhita chapter 54 is Dakargala (underground water). I am fairly sure of the chapter number, but a reviewer should confirm it.
+- 38:1: Mason-Dixon survey 1763-67, with a special stone every 5 miles (crown stones).
+- 38:2: Pelican Island refuge, 14 Mar 1903.
+- 38:3: Kanchenjunga means "five treasures of the great snow"; height 8,586 m.
+- 38:4: Ganges river dolphin has no eye lens; declared national aquatic animal in 2009.
+- 38:5: Hays, Imbrie and Shackleton 1976; the cycles are given as about 23, 41 and 100 thousand years. The paper itself reports about 42 thousand for the obliquity cycle, and the note says "लगभग".
+- 38:6: First Flying Doctor flight from Cloncurry in 1928; Traeger pedal radio in 1929.
+- 38:7: Carpathia's operator Cottam, 705 survivors, less than 100 miles away.
+- 38:8: Great Peace of Montreal, 4 Aug 1701, about 40 nations.
+- 38:9: Chelsea Physic Garden, 1673.
+- 38:10: Honey water content below about a fifth.
+- 38:11: Pogson 1856, factor of 100 over five magnitudes.
+- 38:12: Flamsteed, year 1675 only.
+- 38:13: Green turtles from Brazil nesting on Ascension Island, over 2,000 km away; Archie Carr's tagging.
+- 38:14: De Lesseps's first blow on 25 Apr 1859; canal opened 1869.
+- 38:15: Suess named the Tethys sea in 1893.
+- 38:16: King cobra builds a nest ("प्रायः एकमात्र" hedges the claim), and "नागराज" is its Hindi name.
+- 38:17: Darwin 1835, Galapagos vice-governor Lawson on telling an island from a tortoise shell.
+- 38:18: Miller and colleagues 2005, satellite detection of a milky sea in the Arabian Sea, over 10,000 km².
+- 38:19: Tug of war was an Olympic event from 1900 to 1920, with an anchor man.
+- 38:20: Mexico City subsidence on the old lake bed.
+- 38:21: Archelon, about 70 million years ago, South Dakota, up to about 4 m long.
+- 38:22: Venice's wooden foundation piles.
+- 38:23: Coulomb 1785 torsion balance and the inverse-square law.
+
+### 38:24 to 39:17
+
+- 38:24: Rigveda 3.29 is the arani fire-kindling hymn.
+- 38:25: Charaka Chikitsasthana ch. 23 covers poisons, in sthavara and jangama classes.
+- 38:26: Nilakantha Chaturdhara, 17th century, Kashi, commentary Bharatabhavadipa.
+- 38:27: Erawan Museum, Samut Prakan, builder Lek Viriyaphant, three floors for underworld, earth and heaven.
+- 38:28: Aryabhatiya dated 499 CE; Golapada says the Moon shines by sunlight. I did not confirm the verse number, and the note gives none.
+- 38:30: Apollo 8, 24 Dec 1968, Anders's colour Earthrise photograph.
+- 38:31: Tirukkural ch. 2 "Vaan Sirappu", Kural 12.
+- 38:33: Bharhut "Sirima Devata" pillar, 2nd century BCE, Indian Museum Kolkata. The equation of Sirima with Sri is hedged with "माना जाता है".
+- 38:35: Nala-Damayanti svayamvara, Vana Parva: the four gods show no blinking, sweat or shadow, and their garlands stay fresh.
+- 38:36: National Ayurveda Day first observed 28 Oct 2016.
+- 38:38: Vallathol founded Kerala Kalamandalam in 1930.
+- 38:40: Arthashastra 1.6 on indriyajaya, with six enemies kama, krodha, lobha, mana, mada, harsha.
+- 38:43: Xerxes I (486–465 BCE) daiva inscription.
+- 39:3: Aristotle, Metaphysics 983b, Thales and water.
+- 39:4: Udana 2.1, Mucalinda coils seven times.
+- 39:5: Kashyapa Samhita published in 1938 by Hemaraj Sharma of Nepal.
+- 39:12: Udvada Iranshah fire, installed 1742, with the 8th-century origin stated as tradition.
+- 39:14: Snorri's Prose Edda, about 1220, Ymir.
+- 39:16: Taittiriya Samhita 7.1.5, Prajapati as boar.
+- 39:9: Homeric Hymn to Demeter, about 7th century BCE.
