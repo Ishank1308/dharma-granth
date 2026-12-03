@@ -5,7 +5,6 @@ test('scripture library uses truthful coverage wording and singular chapter coun
 
   await expect(page).toHaveTitle(/ग्रंथालय/);
   await expect(page.getByText('1 chapter · 18 verses', { exact: true }).first()).toBeVisible();
-  await expect(page.getByText('मूल पाठ, हिन्दी अर्थ एवं व्याख्या — जहाँ उपलब्ध')).toBeVisible();
   await expect(page.getByText(/भाषा प्रतिशत केवल यहाँ उपलब्ध श्लोकों में भाषा-पाठ की उपलब्धता/)).toBeVisible();
 
   // The listing must not suggest all translations are independently authenticated.

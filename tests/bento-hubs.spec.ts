@@ -158,8 +158,8 @@ test('Festivals opens with the next festival, counted from the reader\'s own day
   // The two after it, each a link, and the one with its own page goes there.
   const after = tile.locator('.bento-rows a');
   await expect(after).toHaveCount(2);
-  await expect(after.first()).toContainText('Gita Jayanti');
-  await expect(after.first()).toHaveAttribute('href', '/festivals/gita-jayanti/');
+  await expect(after.first()).toContainText('Masik Shivaratri');
+  await expect(after.first()).toHaveAttribute('href', '/festivals/masik-shivaratri/');
 
   const cells = page.locator('#main-content .bento').first().locator('> li');
   await expect(cells).toHaveCount(4);
