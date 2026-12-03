@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { VerseRouteLink } from './VerseRouteLink';
 import dynamic from 'next/dynamic';
 import { useRouter } from 'next/navigation';
-import { motionAllowed, navigateWithTransition } from '@/lib/view-transition';
+import { navigateWithTransition } from '@/lib/view-transition';
 import {
   ArrowLeft,
   ArrowRight,
@@ -300,13 +300,8 @@ export function VerseReader(props: VerseReaderProps) {
   });
   const swipeLoaded = useEverTrue(gestureState.isSwiping);
 
-  const [followThumb, setFollowThumb] = useState(false);
-  useEffect(() => setFollowThumb(motionAllowed()), []);
-  const paneStyle: CSSProperties | undefined = !followThumb
-    ? undefined
-    : gestureState.isSwiping
-      ? { transform: `translate3d(${gestureState.deltaX * 0.6}px, 0, 0)`, opacity: 1 - gestureState.progress * 0.12, transition: 'none' }
-      : { transition: 'transform 0.5s var(--motion-spring), opacity 0.3s var(--ease-out)' };
+  // The page stays where it is during a swipe: only the small cue at the screen edge moves, so the
+  // verse card and its rail never slide past the margins.
 
   useEffect(() => {
     if (prev?.href) router.prefetch(prev.href);
@@ -563,7 +558,6 @@ export function VerseReader(props: VerseReaderProps) {
         padaCount={glosses.length}
         dialogOpen={Boolean(dialog || carouselOpen || showShareModal)}
         swipeHandlers={handlers as unknown as Record<string, unknown>}
-        paneStyle={paneStyle}
         mobileTopBar={
           <MobileChapterNavigatorBar
             chapterId={chapterId}

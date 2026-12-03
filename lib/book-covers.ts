@@ -5,8 +5,7 @@ import { AVAILABLE_PHOTOS } from './scene-photos.generated';
 /**
  * The picture facing each scripture's title page when its book opens on the scripture page
  * (app/components/vibe/ScriptureBook): a frontispiece, as in a printed devotional edition.
- * Only the pictures already in app/styles/photos/ are used (listed on
- * /sources/#picture-credits); a text with no fitting picture, or one whose file is missing,
+ * Only the pictures already in app/styles/photos/ are used (listed on; a text with no fitting picture, or one whose file is missing,
  * shows its emblem on the page instead. Server-only: nothing here ships to the browser.
  */
 const BY_CATEGORY: Record<ScriptureCategory, PhotoId> = {
