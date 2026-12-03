@@ -24,6 +24,9 @@ const CATEGORY_EN: Record<string, string> = {
   'सूर्य का उत्तरायण पर्व': 'The Sun Turns North',
   'सरस्वती पूजा': 'Sarasvati Puja',
   'हनुमान जन्मोत्सव': 'Hanuman Janmotsava',
+  'अक्षय पुण्य की तिथि': 'The Imperishable Day',
+  'रक्षा सूत्र का पर्व': 'The Thread of Protection',
+  'विजय का पर्व': 'Festival of Victory',
 };
 
 type LensId = 'all' | 'vasanta' | 'varsha' | 'sharad' | 'vrata';

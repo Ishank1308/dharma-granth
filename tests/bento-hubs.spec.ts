@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { festivals } from '../data/festivals';
 
 /**
  * The bento openings of Learn, Sadhana, Festivals and Characters (app/styles/bento.css):
@@ -168,8 +169,8 @@ test('Festivals opens with the next festival, counted from the reader\'s own day
   for (const href of ['/panchang/ekadashi/', '/panchang/purnima/', '/panchang/amavasya/']) {
     await expect(page.locator(`section[aria-labelledby="festivals-coming-heading"] a[href="${href}"]`)).toHaveCount(1);
   }
-  // The full list follows, under its own heading.
-  await expect(page.locator('section[aria-labelledby="festivals-all-heading"] a[href^="/festivals/"]')).toHaveCount(9);
+  // The full list follows, under its own heading, one link per festival page.
+  await expect(page.locator('section[aria-labelledby="festivals-all-heading"] a[href^="/festivals/"]')).toHaveCount(festivals.length);
 });
 
 test('a festival that falls today is named as today', async ({ page }) => {
