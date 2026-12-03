@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { motion } from 'framer-motion';
 import { ArrowRight, Flame, X } from 'lucide-react';
 

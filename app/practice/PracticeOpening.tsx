@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Bookmark, ScrollText } from 'lucide-react';
 import { Bento, BentoCell, Bi } from '@/app/components/bento/Bento';
 import { PRACTICE_SYNC_EVENT, localISODate } from '@/app/components/practice/shared';

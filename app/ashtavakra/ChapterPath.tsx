@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { BookOpen, ChevronRight } from 'lucide-react';
 import { STATUS_LABEL, type AshtavakraChapterMeta } from '@/data/ashtavakra/chapters-meta';
 import { useAshRead } from '@/lib/ashtavakra-progress';

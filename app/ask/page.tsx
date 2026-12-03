@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { AskDharmaClient } from '@/app/components/AskDharmaClient';
 import { ANSWER_THEMES, GRANTH_ANSWERS, granthAnswersByTheme } from '@/data/granth-answers';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';

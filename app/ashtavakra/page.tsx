@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { keepDanda, CHAPTERS, getChapterData, getVerse, publishedChapterNumbers, publishedTotals, verseHref } from '@/lib/ashtavakra';
 import { HeroEnvironment, ConceptVisual } from './visuals';
 import { ChapterPath, type PathChapter } from './ChapterPath';

@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { Network } from 'lucide-react';
 
 /** Breadcrumb and heading for /network/. Shared with the Suspense fallback so the exported HTML has the H1 and intro. */

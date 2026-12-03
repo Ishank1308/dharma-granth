@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { VerseRouteLink } from './VerseRouteLink';
 import dynamic from 'next/dynamic';
 import { useRouter } from 'next/navigation';

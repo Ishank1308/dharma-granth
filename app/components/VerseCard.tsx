@@ -18,7 +18,7 @@ import {
   X,
   Zap,
 } from 'lucide-react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import type { ScriptureCategory } from '@/data/types';
 import type { VerseHighlight } from '@/lib/useStudyProgress';
 import { resolveKeywordTarget } from '@/lib/keyword-links';

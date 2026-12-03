@@ -1,7 +1,7 @@
 'use client';
 
 import { useRef, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { FolderOpen, Plus, Trash2, BookOpen, ArrowRight, Highlighter, StickyNote, X, Copy, Check } from 'lucide-react';
 import { useStudyProgress } from '@/lib/useStudyProgress';

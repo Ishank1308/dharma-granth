@@ -9,7 +9,7 @@
  * JavaScript; after load it moves to today's verse.
  */
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import type { CSSProperties } from 'react';
 import { ArrowRight, ArrowUpRight, Sparkles } from 'lucide-react';
 import { DAILY_WISDOM_REGISTRY, type DailyWisdomItem } from '@/data/daily-wisdom-engine';

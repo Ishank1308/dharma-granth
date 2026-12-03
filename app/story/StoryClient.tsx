@@ -1,7 +1,7 @@
 'use client';
 
 import { useMemo, useState, type ReactNode } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { characters, type Character } from '@/data/characters';
 import { timelines } from '@/data/timelines';
 

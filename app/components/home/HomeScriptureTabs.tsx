@@ -1,7 +1,7 @@
 'use client';
 
 import { useId, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import type { ShowcaseScripture, ShowcaseTabId } from './home-showcase';
 import { triggerTactileFeedback } from '@/lib/haptics';
 

@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Search, X, BookOpen, Sparkles } from 'lucide-react';
 import { dictionary, termCategories, type TermCategory } from '@/data/dictionary';

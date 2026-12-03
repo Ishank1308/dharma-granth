@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowRight } from 'lucide-react';
 import { granthAnswersForVerse } from '@/data/granth-answers';
 

@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { MapPin, MoonStar } from 'lucide-react';
 import type { LocationConfig } from '@/lib/panchang';
 

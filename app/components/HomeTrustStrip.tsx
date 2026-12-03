@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { CountUp } from '@/app/components/motion/CountUp';
 import { getLibraryStats } from '@/lib/library-stats';
 

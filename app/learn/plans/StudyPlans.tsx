@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import {
   STUDY_PLANS,

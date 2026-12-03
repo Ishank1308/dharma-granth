@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { UpcomingEvents } from './UpcomingEvents';
 
 export interface ReaderSideRailsProps {

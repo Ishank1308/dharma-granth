@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState, useCallback } from 'react';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { useRouter } from 'next/navigation';
 import { X, ChevronLeft, ChevronRight, Search } from 'lucide-react';
 import { toAsciiDigits } from '@/lib/verse-format';

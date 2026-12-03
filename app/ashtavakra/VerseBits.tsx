@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { useEffect, useMemo, useState } from 'react';
 import { useAshRead } from '@/lib/ashtavakra-progress';
 import { useAsh } from './AshShell';

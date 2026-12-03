@@ -5,7 +5,7 @@ import { HeroPhoto } from '@/app/components/PagePhoto';
 import { WisdomClient } from './WisdomClient';
 import { toTopicCard } from '@/lib/wisdom-topic-card';
 import { wisdomTopics, wisdomCategories } from '@/data/wisdom-for-life';
-import Link from 'next/link';
+import Link from '@/app/components/SiteLink';
 import { SEARCH_INTENTS } from '@/data/search-intent';
 import { Compass, BookOpen, Heart, Sparkles } from 'lucide-react';
 
