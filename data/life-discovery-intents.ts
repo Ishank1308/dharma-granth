@@ -1034,6 +1034,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'How to begin meditation, from the scriptures',
     },
   },
+  {
+    slug: 'why-do-my-moods-change',
+    kind: 'emotion',
+    labelEn: 'Why do my moods keep changing?',
+    labelHi: 'मेरा मन बार-बार क्यों बदलता है',
+    searchTerms: ['three gunas', 'sattva rajas tamas', 'changing moods', 'तीन गुण', 'सत्त्व रज तम', 'मन का बदलना'],
+    seo: {
+      titleHi: 'सत्त्व, रज और तम: गीता में तीन गुणों के लक्षण',
+      gitaTitle: 'What the Bhagavad Gita says about changing moods and the three gunas',
+      libraryTitle: 'What the scriptures say about sattva, rajas and tamas in daily life',
+    },
+  },
+  {
+    slug: 'should-i-renounce-the-world',
+    kind: 'situation',
+    labelEn: 'Should I leave everything?',
+    labelHi: 'क्या सब छोड़कर संन्यास ले लूँ',
+    searchTerms: ['renunciation', 'sannyasa', 'leave everything', 'संन्यास लेना चाहिए', 'घर छोड़ना', 'गृहस्थ या संन्यासी'],
+    seo: {
+      titleHi: 'क्या संन्यास लेना चाहिए: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about renouncing the world',
+      libraryTitle: 'What the scriptures say about leaving everything for the spiritual life',
+    },
+  },
+  {
+    slug: 'is-there-rebirth',
+    kind: 'situation',
+    labelEn: 'Is there rebirth?',
+    labelHi: 'क्या पुनर्जन्म होता है',
+    searchTerms: ['rebirth', 'reincarnation', 'past lives', 'पुनर्जन्म', 'पिछला जन्म', 'मृत्यु के बाद क्या होता है'],
+    seo: {
+      titleHi: 'क्या पुनर्जन्म होता है: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about rebirth',
+      libraryTitle: 'What the scriptures say about rebirth and past lives',
+    },
+  },
+  {
+    slug: 'fate-or-effort',
+    kind: 'situation',
+    labelEn: 'Fate or effort?',
+    labelHi: 'भाग्य या पुरुषार्थ',
+    searchTerms: ['fate or effort', 'destiny', 'free will', 'भाग्य या पुरुषार्थ', 'भाग्य और कर्म', 'क्या सब पहले से लिखा है'],
+    seo: {
+      titleHi: 'भाग्य बड़ा या कर्म: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about fate and effort',
+      libraryTitle: 'What the scriptures say about destiny and free will',
+    },
+  },
+  {
+    slug: 'which-path-is-right-for-me',
+    kind: 'practice',
+    labelEn: 'Which path is right for me?',
+    labelHi: 'मेरे लिए कौन-सा मार्ग उचित है',
+    searchTerms: ['which spiritual path', 'jnana karma bhakti', 'choosing a path', 'ज्ञान कर्म भक्ति', 'कर्मयोग या ज्ञानयोग', 'साधना का मार्ग'],
+    seo: {
+      titleHi: 'ज्ञान, कर्म या भक्ति: कौन-सा मार्ग चुनें',
+      gitaTitle: 'What the Bhagavad Gita says about choosing a spiritual path',
+      libraryTitle: 'What the scriptures say about the paths of knowledge and action',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
