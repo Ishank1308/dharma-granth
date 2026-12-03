@@ -93,6 +93,10 @@ function conceptScore(query: string, concept: Concept): number {
 /** Example questions from the product spec, matched before the general score. */
 function routed(query: string): { topic?: string; concept?: string } | null {
   const q = query.toLowerCase();
+  // Someone who may be thinking of ending their life is sent first to the page that opens with a helpline.
+  if (/suicid|kill (?:my ?self|myself)|end (?:my|this) life|want to die|no reason to live|आत्महत्या|जीवन समाप्त|मर जाना चाहत|जीना नहीं चाहत/.test(q)) return { topic: 'when-hope-runs-out' };
+  if (/\bbribe|corrupt|घूस|रिश्वत|भ्रष्टाचार/.test(q)) return { topic: 'pressure-to-take-a-bribe' };
+  if (/jealous|envy|envious|ईर्ष्या|जलन/.test(q)) return { topic: 'jealousy-and-comparison' };
   if (/self-?control|impulse|आत्मसंयम|निग्रह/.test(q)) return { topic: 'self-control' };
   if (/contentment|santosha|gratitude|कृतज्ञ|संतोष|संतुष्ट/.test(q)) return { topic: 'contentment' };
   if (/detach|vairagya|वैराग्य|अनासक्ति/.test(q)) return { topic: 'detachment' };
