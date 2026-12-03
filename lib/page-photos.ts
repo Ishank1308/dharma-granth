@@ -47,6 +47,12 @@ export const FESTIVAL_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   'karwa-chauth': 'stars', // the night sky before moonrise
   'chhath-puja': 'dawn', // the offering to the rising sun
   'dev-uthani-ekadashi': 'ocean', // the ocean of milk where Vishnu sleeps
+  'nirjala-ekadashi': 'ganga', // water, given and given up
+  'devshayani-ekadashi': 'ocean', // the ocean of milk where Vishnu sleeps
+  'anant-chaturdashi': 'cosmos', // the endless
+  'narasimha-jayanti': 'pillar', // the pillar he came out of
+  'tulsi-vivah': 'vrindavan', // the grove of Vrinda
+  'buddha-purnima': 'yogi', // the one who sat still and woke
 };
 
 export const CHARACTER_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
