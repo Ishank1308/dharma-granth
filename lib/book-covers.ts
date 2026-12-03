@@ -28,6 +28,7 @@ const BY_ID: Record<string, PhotoId> = {
   mahabharata: 'kurukshetra',
   ramayana: 'ashram',
   ramcharitmanas: 'rama',
+  kalkipuran: 'kalki',
   viduraniti: 'palace',
   // Shiva
   shivpurana: 'shiva',

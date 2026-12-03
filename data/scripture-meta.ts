@@ -565,14 +565,11 @@ export const scriptureCatalog: ScriptureMeta[] = [
     titleIast: "Kalki Purāṇa",
     category: "purana",
     description:
-      "An Upapurana prophesying the advent of Kalki — Vishnu's tenth and final avatar — at the end of Kali Yuga. Contains a vivid diagnosis of Kali Yuga's moral decay and the promise of cyclical renewal into a new Satya Yuga. Published in the Gita Press Hindi edition.",
-    totalChapters: 3,
-    totalVerses: 10,
-    canonicalTotalVerses: 6100,
-    isCurated: true,
+      "An Upapurana in 35 chapters and three parts (amshas) on the advent of Kalki — Vishnu's tenth and final avatar — at the end of Kali Yuga: his birth at Shambhala, his marriage to Padma, the wars that end Kali's reign, and the return of Satya Yuga. The complete Sanskrit text is given here; Hindi and English meanings are not yet added.",
+    totalChapters: 35,
+    totalVerses: 1358,
     tags: ["Purana","Kalki","Vishnu","KaliYuga","Avatar","Prophecy","YugaCycle"],
     hasData: true,
-    selectedVerses: true,
   },
   {
     id: "naradabhaktisutra",
