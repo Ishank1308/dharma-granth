@@ -29,6 +29,55 @@ export const FESTIVAL_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   'akshaya-tritiya': 'yajna', // what is given and offered never wanes
   'raksha-bandhan': 'storm', // Indra in the monsoon, whom Indrani tied the raksha on
   dussehra: 'lanka', // the war for Lanka
+  'sharad-purnima': 'ocean', // the full moon
+  dhanteras: 'lamp', // the lamp set out for Yama
+  'govardhan-puja': 'vrindavan', // Braj, where the hill stands
+  'bhai-dooj': 'dusk', // the river at evening: Yamuna
+  'kartik-purnima': 'ganga', // lamps on the Ganga ghats
+  'rath-yatra': 'temple',
+  'mauni-amavasya': 'ganga', // the bath at the confluence
+  'ratha-saptami': 'dawn', // the rising sun
+  'ugadi-gudi-padwa': 'cosmos', // the day Brahma made the world
+  'vat-savitri': 'forest', // the forest where Savitri followed Yama
+  'ganga-dussehra': 'kailash', // where Shiva caught the falling river
+  'nag-panchami': 'shiva', // who wears Vasuki
+  'hartalika-teej': 'kailash', // where Parvati's penance was answered
+  onam: 'palace', // the kingdom of Mahabali
+  'pitru-paksha': 'ganga', // tarpana at the river
+  'karwa-chauth': 'stars', // the night sky before moonrise
+  'chhath-puja': 'dawn', // the offering to the rising sun
+  'dev-uthani-ekadashi': 'ocean', // the ocean of milk where Vishnu sleeps
+  'nirjala-ekadashi': 'ganga', // water, given and given up
+  'devshayani-ekadashi': 'ocean', // the ocean of milk where Vishnu sleeps
+  'anant-chaturdashi': 'cosmos', // the endless
+  'narasimha-jayanti': 'pillar', // the pillar he came out of
+  'tulsi-vivah': 'vrindavan', // the grove of Vrinda
+  'buddha-purnima': 'yogi', // the one who sat still and woke
+  'sankashti-chaturthi': 'stars', // the night sky at moonrise
+  'pradosh-vrat': 'shiva', // worshipped at dusk
+  'radha-ashtami': 'vrindavan', // her home
+  'skanda-shashthi': 'kailash', // the son of Shiva and Parvati
+  'vamana-jayanti': 'yajna', // Bali's sacrifice, where he asked for three steps
+  'dattatreya-jayanti': 'yogi', // the avadhuta who learnt from twenty-four teachers
+  'masik-shivaratri': 'shiva', // worshipped at midnight
+  'vaikuntha-ekadashi': 'vishnu', // whose gate is opened
+  pongal: 'dawn', // the rice is offered to the rising sun
+  lohri: 'yajna', // the fire that everyone gathers round
+  'kalabhairav-jayanti': 'shiva', // the fierce form of Shiva
+  'bhishma-ashtami': 'kurukshetra', // where he lay on the bed of arrows
+  'magha-purnima': 'ganga', // the bath at the confluence
+  'hariyali-teej': 'forest', // the green of the rains
+  'narmada-jayanti': 'ganga', // a river at dawn
+  'sheetala-ashtami': 'devi',
+  gangaur: 'palace', // the processions of Rajasthan
+  'rishi-panchami': 'gurukul', // the sages and their students
+  'akshaya-navami': 'forest', // the meal under the tree
+  'ganga-saptami': 'ganga',
+  'sita-navami': 'palace', // Janaka's Mithila
+  'shani-jayanti': 'yogi', // Pippalada under the peepal
+  'narak-chaturdashi': 'lamp', // the first row of lamps
+  'somvati-amavasya': 'forest', // the peepal
+  baisakhi: 'dawn', // the sun entering Mesha
 };
 
 export const CHARACTER_PHOTOS: Readonly<Record<string, CoverPhoto>> = {

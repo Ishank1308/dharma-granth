@@ -104,7 +104,7 @@ export function GraphConceptPage({ model }: { model: GraphPageModel }) {
         <div className="mx-auto flex max-w-4xl items-center gap-2 px-4 py-3 text-xs sm:text-sm text-dharma-muted sm:px-6">
           <Link href="/concepts/" className="inline-flex min-h-[44px] items-center gap-1.5 font-medium hover:text-saffron-800 dark:hover:text-saffron-300 transition-colors">
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-            <span>ज्ञान ग्राफ (All Concepts)</span>
+            <span><span data-bi="en">All Concepts</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">ज्ञान ग्राफ</span></span>
           </Link>
           <span className="opacity-40" aria-hidden="true">/</span>
           <span className="font-semibold text-dharma-text">{model.label}</span>

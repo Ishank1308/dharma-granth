@@ -39,6 +39,8 @@ import {
   getTodayWisdom,
   type DailyWisdomItem,
 } from '@/data/daily-wisdom-engine';
+import { verseLines } from '@/lib/verse-format';
+import { PadaLine } from '@/app/components/PadaLine';
 import { readHref, shareVerseUrl } from '@/lib/verse-paths';
 import { SITE_URL } from '@/lib/jsonld';
 import { recordSadhanaActivity, useSadhanaStreak } from '@/lib/sadhana-streak';
@@ -232,21 +234,21 @@ export function DailyDharmaJourneySession({
   return (
     <article
       aria-labelledby="daily-session-title"
-      className="w-full max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8 animate-fade-in text-dharma-text"
+      className="w-full max-w-4xl mx-auto px-4 sm:px-6 pt-6 pb-6 sm:pb-10 space-y-8 animate-fade-in text-dharma-text"
     >
       {/* ── 0. DAY & DATE NAVIGATION BAR ─────────────────────────── */}
       <div className="flex flex-wrap items-center justify-between gap-3 bg-dharma-panel/80 p-3 sm:p-4 rounded-2xl border border-dharma-border/70 shadow-2xs">
-        <div className="flex items-center gap-1.5">
+        <div className="flex flex-wrap items-center gap-1.5">
           <button
             type="button"
             onClick={() => {
               setDayIndex((prev) => (prev - 1 + DAILY_WISDOM_REGISTRY.length) % DAILY_WISDOM_REGISTRY.length);
             }}
-            className="focus-ring inline-flex items-center gap-1 px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-400 text-xs font-semibold text-dharma-text transition"
+            className="focus-ring inline-flex min-h-11 items-center gap-1 px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-400 text-xs font-semibold text-dharma-text transition"
             title="Previous Day's Wisdom"
           >
             <ChevronLeft className="w-3.5 h-3.5" />
-            <span>पिछला दिन (Prev)</span>
+            <span><span data-bi="en">Previous</span><span data-bi="sep" aria-hidden="true"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">पिछला दिन</span></span>
           </button>
 
           <button
@@ -256,11 +258,11 @@ export function DailyDharmaJourneySession({
               const idx = DAILY_WISDOM_REGISTRY.findIndex((dw) => dw.id === today.id);
               setDayIndex(idx >= 0 ? idx : 0);
             }}
-            className="focus-ring inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white text-xs font-bold transition shadow-2xs"
+            className="focus-ring inline-flex min-h-11 items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white text-xs font-bold transition shadow-2xs"
             title="Return to Today's Wisdom"
           >
             <Calendar className="w-3.5 h-3.5" />
-            <span>आज (Today)</span>
+            <span><span data-bi="en">Today</span><span data-bi="sep" aria-hidden="true"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">आज</span></span>
           </button>
 
           <button
@@ -268,10 +270,10 @@ export function DailyDharmaJourneySession({
             onClick={() => {
               setDayIndex((prev) => (prev + 1) % DAILY_WISDOM_REGISTRY.length);
             }}
-            className="focus-ring inline-flex items-center gap-1 px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-400 text-xs font-semibold text-dharma-text transition"
+            className="focus-ring inline-flex min-h-11 items-center gap-1 px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-400 text-xs font-semibold text-dharma-text transition"
             title="Next Day's Wisdom"
           >
-            <span>अगला दिन (Next)</span>
+            <span><span data-bi="en">Next</span><span data-bi="sep" aria-hidden="true"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">अगला दिन</span></span>
             <ChevronRight className="w-3.5 h-3.5" />
           </button>
         </div>
@@ -286,11 +288,11 @@ export function DailyDharmaJourneySession({
               const rand = Math.floor(Math.random() * DAILY_WISDOM_REGISTRY.length);
               setDayIndex(rand);
             }}
-            className="focus-ring inline-flex items-center gap-1 px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-400 text-xs font-semibold text-saffron-800 dark:text-saffron-300 transition"
+            className="focus-ring inline-flex min-h-11 items-center gap-1 px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-400 text-xs font-semibold text-saffron-800 dark:text-saffron-300 transition"
             title="Pick a Random Teaching"
           >
             <Sparkles className="w-3.5 h-3.5 text-saffron-600" />
-            <span>अनपेक्षित सूत्र (Random)</span>
+            <span><span data-bi="en">Random</span><span data-bi="sep" aria-hidden="true"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">अनपेक्षित सूत्र</span></span>
           </button>
         </div>
       </div>
@@ -301,12 +303,12 @@ export function DailyDharmaJourneySession({
           <p className="text-xs uppercase tracking-wider font-semibold text-saffron-700 dark:text-saffron-400">
             {greeting}
           </p>
-          <h1
+          <h2
             id="daily-session-title"
-            className="font-serif text-2xl sm:text-3xl font-bold text-dharma-text mt-1"
+            className="mt-1 text-title-2 font-semibold text-dharma-text"
           >
             {session.journeyTitleEn}
-          </h1>
+          </h2>
           <p className="text-xs sm:text-sm text-dharma-muted mt-1 flex items-center gap-2">
             <span>
               Lesson {session.lessonIndex} of {session.totalLessons}
@@ -322,7 +324,7 @@ export function DailyDharmaJourneySession({
         <div className="flex items-center gap-2 self-start md:self-center">
           <Link
             href="/practice/dashboard/"
-            className="focus-ring inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-dharma-border bg-dharma-bg hover:border-saffron-400 text-xs font-semibold text-dharma-muted hover:text-dharma-text transition-colors"
+            className="focus-ring inline-flex min-h-11 items-center gap-1.5 px-3.5 py-2 rounded-xl border border-dharma-border bg-dharma-bg hover:border-saffron-400 text-xs font-semibold text-dharma-muted hover:text-dharma-text transition-colors"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             Finish Later
@@ -333,10 +335,10 @@ export function DailyDharmaJourneySession({
       {/* ── 2. ORIGINAL SCRIPTURE STAGE (Warm Paper Surface) ─────────── */}
       <section
         aria-label="Original Scripture Stage"
-        className="relative rounded-3xl border border-[#E8DFD0] dark:border-[#382E24] bg-[#FAF7EE] dark:bg-[#1A1612] p-6 sm:p-10 shadow-sm space-y-6"
+        className="relative rounded-3xl border border-dharma-border bg-dharma-reading p-6 sm:p-10 shadow-sm space-y-6"
       >
         {/* Subtle Manuscript Header */}
-        <div className="flex items-center justify-between pb-4 border-b border-[#E8DFD0]/80 dark:border-[#382E24]/80 text-xs text-dharma-muted">
+        <div className="flex items-center justify-between pb-4 border-b border-dharma-border/80 text-xs text-dharma-muted">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-saffron-600" />
             <span className="font-semibold text-dharma-text uppercase tracking-wider text-[11px]">
@@ -354,7 +356,13 @@ export function DailyDharmaJourneySession({
             lang="sa"
             className="font-devanagari text-2xl sm:text-3xl md:text-4xl font-semibold text-stone-900 dark:text-stone-100 leading-relaxed sm:leading-[1.9] tracking-wide"
           >
-            {session.sanskritDevanagari}
+            {/* One half-verse per line, as printed, so a line never breaks mid-pada. */}
+            {verseLines(session.sanskritDevanagari).map((line, i, all) => (
+              <span key={i} className="block">
+                <PadaLine line={line} />
+                {i === all.length - 1 && /॥/.test(session.sanskritDevanagari) ? ' ॥' : ''}
+              </span>
+            ))}
           </p>
 
           <p className="font-serif italic text-xs sm:text-sm text-stone-600 dark:text-stone-400 max-w-2xl mx-auto leading-relaxed">
@@ -362,14 +370,14 @@ export function DailyDharmaJourneySession({
           </p>
 
           {session.meter && (
-            <span className="inline-block text-[11px] font-medium text-stone-500 dark:text-stone-400 bg-[#F0E9DA] dark:bg-[#28221B] px-3 py-1 rounded-full">
+            <span className="inline-block text-[11px] font-medium text-stone-600 dark:text-stone-400 bg-dharma-panel px-3 py-1 rounded-full">
               छन्द: {session.meter}
             </span>
           )}
         </div>
 
         {/* Reading & Study Action Tools */}
-        <div className="pt-4 border-t border-[#E8DFD0]/80 dark:border-[#382E24]/80 flex flex-wrap items-center justify-between gap-3 text-xs">
+        <div className="pt-4 border-t border-dharma-border/80 flex flex-wrap items-center justify-between gap-3 text-xs">
           <div className="flex items-center gap-2 text-xs text-dharma-muted">
             <span className="font-medium text-stone-600 dark:text-stone-400">
               मूल शास्त्र पाठ · Original Scripture Study
@@ -381,17 +389,17 @@ export function DailyDharmaJourneySession({
             <button
               type="button"
               onClick={() => setIsShareModalOpen(true)}
-              className="focus-ring inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white font-semibold transition-all text-xs shadow-2xs"
+              className="focus-ring inline-flex min-h-11 items-center gap-1.5 px-3 py-2 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white font-semibold transition-all text-xs shadow-2xs"
               title="Share 9:16 WhatsApp Status Card"
             >
               <Share2 className="w-3.5 h-3.5" />
-              <span>साझा करें (Share)</span>
+              <span><span data-bi="en">Share</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">साझा करें</span></span>
             </button>
 
             <button
               type="button"
               onClick={handleToggleSaveVerse}
-              className="focus-ring inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white dark:bg-[#262019] border border-[#DDD3C1] dark:border-[#42372A] hover:border-saffron-500 text-stone-700 dark:text-stone-300 transition-all text-xs"
+              className="focus-ring inline-flex min-h-11 items-center gap-1.5 px-3 py-2 rounded-xl bg-dharma-card border border-dharma-border hover:border-saffron-500 text-stone-700 dark:text-stone-300 transition-all text-xs"
             >
               <Bookmark
                 className={`w-3.5 h-3.5 ${
@@ -404,7 +412,7 @@ export function DailyDharmaJourneySession({
             <button
               type="button"
               onClick={handleCopyCitation}
-              className="focus-ring inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white dark:bg-[#262019] border border-[#DDD3C1] dark:border-[#42372A] hover:border-saffron-500 text-stone-700 dark:text-stone-300 transition-all text-xs"
+              className="focus-ring inline-flex min-h-11 items-center gap-1.5 px-3 py-2 rounded-xl bg-dharma-card border border-dharma-border hover:border-saffron-500 text-stone-700 dark:text-stone-300 transition-all text-xs"
             >
               {copiedCitation ? (
                 <Check className="w-3.5 h-3.5 text-emerald-600" />
@@ -416,7 +424,7 @@ export function DailyDharmaJourneySession({
 
             <Link
               href={readHref(session.scriptureId, session.chapterNumber, session.verseNumber)}
-              className="focus-ring inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white dark:bg-[#262019] border border-[#DDD3C1] dark:border-[#42372A] hover:border-saffron-500 text-stone-700 dark:text-stone-300 transition-all text-xs"
+              className="focus-ring inline-flex min-h-11 items-center gap-1.5 px-3 py-2 rounded-xl bg-dharma-card border border-dharma-border hover:border-saffron-500 text-stone-700 dark:text-stone-300 transition-all text-xs"
               title="Read complete chapter in reader"
             >
               <BookOpen className="w-3.5 h-3.5 text-stone-500" />
@@ -591,7 +599,7 @@ export function DailyDharmaJourneySession({
             {session.sandhiSplit && (
               <div className="rounded-3xl border border-dharma-border bg-dharma-card p-6 space-y-2">
                 <span className="text-[11px] uppercase tracking-wider font-bold text-dharma-muted">
-                  पदच्छेद एवं सन्धि-विच्छेद (Word Division & Sandhi Analysis)
+                  <span data-bi="en">Word Division & Sandhi Analysis</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">पदच्छेद एवं सन्धि-विच्छेद</span>
                 </span>
                 <p
                   lang="sa"
@@ -718,7 +726,7 @@ export function DailyDharmaJourneySession({
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-          <div className="p-4 rounded-2xl bg-white/80 dark:bg-[#1E1914] border border-amber-200/70 dark:border-amber-900/40 space-y-1">
+          <div className="p-4 rounded-2xl bg-dharma-card border border-amber-200/70 dark:border-amber-900/40 space-y-1">
             <span className="font-bold text-amber-900 dark:text-amber-300">
               The Common Misconception
             </span>
@@ -727,7 +735,7 @@ export function DailyDharmaJourneySession({
             </p>
           </div>
 
-          <div className="p-4 rounded-2xl bg-white/80 dark:bg-[#1E1914] border border-amber-200/70 dark:border-amber-900/40 space-y-1">
+          <div className="p-4 rounded-2xl bg-dharma-card border border-amber-200/70 dark:border-amber-900/40 space-y-1">
             <span className="font-bold text-emerald-800 dark:text-emerald-400">
               The Accurate Scriptural Understanding
             </span>
@@ -768,7 +776,7 @@ export function DailyDharmaJourneySession({
             <button
               type="button"
               onClick={() => setIsWritingReflection(true)}
-              className="focus-ring inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-dharma-bg border border-dharma-border hover:border-saffron-500 font-semibold text-dharma-text transition-colors"
+              className="focus-ring inline-flex min-h-11 items-center gap-1.5 px-4 py-2.5 rounded-xl bg-dharma-bg border border-dharma-border hover:border-saffron-500 font-semibold text-dharma-text transition-colors"
             >
               <PenLine className="w-3.5 h-3.5 text-saffron-600" />
               Write Reflection Privately
@@ -877,8 +885,8 @@ export function DailyDharmaJourneySession({
             disabled={isSadhanaCompleted}
             className={`focus-ring inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold transition shadow-2xs ${
               isSadhanaCompleted
-                ? 'bg-emerald-600 text-white cursor-default'
-                : 'bg-emerald-600 hover:bg-emerald-700 text-white active:scale-95'
+                ? 'bg-emerald-700 text-white cursor-default'
+                : 'bg-emerald-700 hover:bg-emerald-800 text-white active:scale-95'
             }`}
           >
             <CheckCircle2 className="w-4 h-4" />
@@ -929,7 +937,7 @@ export function DailyDharmaJourneySession({
               <div className="mt-4 pt-3 border-t border-dharma-border/60 space-y-2">
                 <Link
                   href={rec.href}
-                  className="focus-ring w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white font-medium text-xs transition-colors shadow-2xs"
+                  className="focus-ring w-full inline-flex min-h-11 items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white font-medium text-xs transition-colors shadow-2xs"
                 >
                   Continue
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -986,7 +994,7 @@ export function DailyDharmaJourneySession({
           <button
             type="button"
             onClick={handleCompleteSession}
-            className="focus-ring inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white font-semibold transition-colors shadow-2xs"
+            className="focus-ring inline-flex min-h-11 items-center gap-2 px-5 py-2.5 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white font-semibold transition-colors shadow-2xs"
           >
             Finish for Today
           </button>
@@ -994,7 +1002,7 @@ export function DailyDharmaJourneySession({
           {nextWisdom && (
             <Link
               href={readHref(nextWisdom.scriptureId, nextWisdom.chapterId, nextWisdom.verseId)}
-              className="focus-ring inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-400 font-semibold text-dharma-text transition-colors"
+              className="focus-ring inline-flex min-h-11 items-center gap-1.5 px-4 py-2.5 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-400 font-semibold text-dharma-text transition-colors"
             >
               Continue to Next Teaching
               <ArrowRight className="w-3.5 h-3.5" />
@@ -1004,7 +1012,7 @@ export function DailyDharmaJourneySession({
           <button
             type="button"
             onClick={handleToggleSaveVerse}
-            className="focus-ring inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-400 font-semibold text-dharma-text transition-colors"
+            className="focus-ring inline-flex min-h-11 items-center gap-1.5 px-4 py-2.5 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-400 font-semibold text-dharma-text transition-colors"
           >
             <Bookmark className={`w-3.5 h-3.5 ${savedVerse ? 'fill-saffron-600 text-saffron-600' : ''}`} />
             {savedVerse ? 'Saved in Study Desk' : 'Save for Later'}

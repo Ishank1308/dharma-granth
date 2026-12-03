@@ -170,7 +170,7 @@ export function AddToCollectionModal({ open, onClose, verse }: AddToCollectionMo
                 className="flex w-full items-center justify-center gap-2 rounded-xl border border-dashed border-dharma-border py-2.5 text-xs font-semibold text-saffron-700 hover:border-saffron-400 hover:bg-saffron-50/50 transition dark:hover:bg-saffron-950/20"
               >
                 <Plus className="h-4 w-4" />
-                <span>नया संग्रह बनाएँ (New Collection)</span>
+                <span><span data-bi="en">New Collection</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">नया संग्रह बनाएँ</span></span>
               </button>
             ) : (
               <form onSubmit={handleCreateCollection} className="rounded-xl border border-dharma-border bg-dharma-bg/50 p-3 space-y-2.5">

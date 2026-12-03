@@ -32,7 +32,7 @@ export function HomeTrustStrip() {
           </Link>
         </p>
       </div>
-      <dl className="reveal-grid mx-auto mt-10 grid max-w-content grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-5">
+      <dl className="reveal-grid mx-auto mt-10 grid max-w-content grid-cols-2 2xl:max-w-wide gap-3 sm:grid-cols-4 sm:gap-5">
         {stats.map((s) => (
           <div key={s.label} className="apple-card flex flex-col-reverse items-center px-4 py-6 text-center">
             <dt className="mt-1 text-footnote text-dharma-muted">

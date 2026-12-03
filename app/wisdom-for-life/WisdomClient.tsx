@@ -2,18 +2,7 @@
 
 import React, { useState, useMemo } from 'react';
 import Link from '@/app/components/SiteLink';
-import {
-  Search,
-  BookOpen,
-  ArrowRight,
-  ShieldAlert,
-  Sparkles,
-  HeartHandshake,
-  Clock,
-  Compass,
-  Filter,
-  X,
-} from 'lucide-react';
+import { Search, BookOpen, ArrowRight, ShieldAlert, Sparkles, Clock, ChevronDown, ChevronRight, X } from 'lucide-react';
 import type { WisdomCategory, WisdomTopicCard } from '@/lib/wisdom-topic-card';
 import {
   LIFE_DISCOVERY_INTENTS,
@@ -21,7 +10,6 @@ import {
   type LifeDiscoveryKind,
 } from '@/data/life-discovery-intents';
 import { TopicIllustration } from './TopicIllustrations';
-import { FadeUp } from '@/app/components/motion/primitives';
 
 const DISCOVERY_KIND_ORDER: LifeDiscoveryKind[] = [
   'emotion',
@@ -37,20 +25,28 @@ const DISCOVERY_KIND_LABELS: Record<LifeDiscoveryKind, { en: string; hi: string 
   practice: { en: 'Practices', hi: 'अभ्यास' },
 };
 
+/** The two best-known study starting points of each kind: eight chips, one row or two. */
+const POPULAR = DISCOVERY_KIND_ORDER.flatMap((kind) =>
+  LIFE_DISCOVERY_QUICK_PICKS.filter((intent) => intent.kind === kind).slice(0, 2),
+);
+
+const chipLink =
+  'focus-ring inline-flex min-h-11 max-w-full items-center gap-1.5 rounded-pill border border-dharma-border bg-dharma-card px-3.5 text-footnote font-medium text-dharma-text transition-colors hover:border-saffron-500/60';
+
 export function WisdomClient({ wisdomTopics, wisdomCategories }: { wisdomTopics: WisdomTopicCard[]; wisdomCategories: readonly WisdomCategory[] }) {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
-  const [activeIntent, setActiveIntent] = useState<string | null>(null);
+
+  const counts = useMemo(() => {
+    const map: Record<string, number> = { all: wisdomTopics.length };
+    for (const topic of wisdomTopics) map[topic.category] = (map[topic.category] ?? 0) + 1;
+    return map;
+  }, [wisdomTopics]);
 
   const filteredTopics = useMemo(() => {
     return wisdomTopics.filter((topic) => {
       // Category filter
       if (selectedCategory !== 'all' && topic.category !== selectedCategory) {
-        return false;
-      }
-
-      // Explicitly selected study topic; never inferred from text or behavior.
-      if (activeIntent && topic.slug !== activeIntent) {
         return false;
       }
 
@@ -82,154 +78,56 @@ export function WisdomClient({ wisdomTopics, wisdomCategories }: { wisdomTopics:
 
       return matchTitle || matchDesc || matchKeywords || matchIntentTerms || matchVerses;
     });
-  }, [wisdomTopics, selectedCategory, searchQuery, activeIntent]);
+  }, [wisdomTopics, selectedCategory, searchQuery]);
 
   const clearFilters = () => {
     setSelectedCategory('all');
     setSearchQuery('');
-    setActiveIntent(null);
   };
 
   return (
     <div className="relative">
-      {/* ── Search & Emotional Compass Bar ────────────────────────── */}
-      <section className="relative mt-2 z-20 max-w-content mx-auto px-4 sm:px-6">
-        <div className="rounded-3xl border border-dharma-border bg-dharma-card/95 backdrop-blur-xl p-5 sm:p-7 shadow-2xl transition-all">
-          <div className="flex flex-col md:flex-row items-stretch md:items-center gap-4">
-            {/* Live Search Input */}
-            <div className="relative flex-1">
-              <label htmlFor="wisdom-search" className="sr-only">
-                Search by life topic, scripture, or passage
-              </label>
-              <Search
-                className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-dharma-muted pointer-events-none"
-                aria-hidden="true"
-              />
-              <input
-                id="wisdom-search"
-                type="text"
-                value={searchQuery}
-                onChange={(e) => {
-                  setSearchQuery(e.target.value);
-                  if (activeIntent) setActiveIntent(null);
-                }}
-                placeholder="Search a question, topic, scripture, or passage..."
-                className="w-full min-h-[44px] rounded-2xl border border-dharma-border bg-dharma-bg/80 pl-12 pr-12 py-3.5 text-sm sm:text-base text-dharma-text placeholder:text-dharma-muted focus:border-saffron-500 focus:outline-none focus:ring-2 focus:ring-saffron-500/20 transition-all shadow-inner"
-              />
-              {searchQuery && (
-                <button
-                  type="button"
-                  onClick={() => setSearchQuery('')}
-                  className="focus-ring absolute right-1.5 top-1/2 -translate-y-1/2 inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-dharma-muted hover:text-dharma-text hover:bg-black/5 dark:hover:bg-white/10 transition"
-                  aria-label="Clear search query"
-                >
-                  <X className="w-4 h-4" aria-hidden="true" />
-                </button>
-              )}
-            </div>
-
-            {/* Quick stats counter */}
-            <div className="flex items-center justify-between md:justify-end gap-3 px-1 text-xs sm:text-sm text-dharma-muted font-medium">
-              <span className="flex items-center gap-1.5 bg-saffron-500/10 text-saffron-700 dark:text-saffron-300 px-3 py-1.5 rounded-full border border-saffron-500/20">
-                <Compass className="w-3.5 h-3.5" />
-                <span>{wisdomTopics.length} जीवन-विषय</span>
-              </span>
-              <span>
-                Showing <strong className="text-dharma-text">{filteredTopics.length}</strong> of {wisdomTopics.length}
-              </span>
-            </div>
-          </div>
-
-          <div className="mt-5 pt-4 border-t border-dharma-border">
-            <div className="flex items-center gap-2 mb-2.5">
-              <HeartHandshake className="w-4 h-4 text-saffron-600" />
-              <p id="life-discovery-heading" className="text-xs font-bold uppercase tracking-wider text-dharma-muted">
-                Choose a study starting point / अध्ययन का विषय चुनें
-              </p>
-            </div>
-            <p className="mb-3 text-xs leading-relaxed text-dharma-muted">
-              Explore a question, situation, or practice through selected passages and sources. These are study pathways, not diagnosis or treatment.
-              <span lang="hi" className="ml-1 font-devanagari">चयनित श्लोकों और स्रोतों के साथ जीवन-विषय का अध्ययन करें। यह निदान या उपचार नहीं है।</span>
-            </p>
-            <div aria-labelledby="life-discovery-heading" className="fluid-grid-xs">
-              {DISCOVERY_KIND_ORDER.map((kind) => {
-                const kindId = `life-discovery-${kind}`;
-                const kindLabel = DISCOVERY_KIND_LABELS[kind];
-                const intents = LIFE_DISCOVERY_QUICK_PICKS.filter((intent) => intent.kind === kind);
-
-                return (
-                  <section
-                    key={kind}
-                    role="group"
-                    aria-labelledby={`${kindId}-heading`}
-                    className="min-w-0 rounded-2xl border border-dharma-border/70 bg-dharma-bg/35 p-3"
-                  >
-                    <h3 id={`${kindId}-heading`} className="mb-2 text-xs font-semibold text-dharma-muted">
-                      <span data-bi="en">{kindLabel.en}</span>
-                      <span data-bi="sep" aria-hidden="true"> · </span>
-                      <span data-bi="hi" className="font-devanagari" lang="hi">{kindLabel.hi}</span>
-                    </h3>
-                    <div className="flex flex-wrap gap-2">
-                      {intents.map((intent) => {
-                        const isSelected = activeIntent === intent.slug;
-                        return (
-                          <button
-                            key={intent.slug}
-                            type="button"
-                            aria-pressed={isSelected}
-                            onClick={() => {
-                              if (isSelected) {
-                                setActiveIntent(null);
-                              } else {
-                                setActiveIntent(intent.slug);
-                                setSearchQuery('');
-                              }
-                            }}
-                            className={`inline-flex min-h-[44px] max-w-full items-center gap-1.5 rounded-xl border px-3 text-left text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500 focus-visible:ring-offset-2 ${
-                              isSelected
-                                ? 'border-saffron-700 bg-saffron-700 text-white'
-                                : 'border-dharma-border bg-dharma-bg/60 text-dharma-text hover:border-saffron-400'
-                            }`}
-                          >
-                            <span data-bi="en">{intent.labelEn}</span>
-                            <span className={`text-[11px] font-devanagari ${isSelected ? 'text-white/95' : 'text-dharma-muted'}`} lang="hi" data-bi="hi">
-                              {intent.labelHi}
-                            </span>
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </section>
-                );
-              })}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── Category Filters ─────────────────────────────────────── */}
-      <section className="max-w-content mx-auto px-4 sm:px-6 pt-10 pb-6">
-        <div className="flex items-center justify-between flex-wrap gap-4 mb-6">
-          <div className="flex items-center gap-2">
-            <Filter className="w-4 h-4 text-saffron-600" />
-            <h2 className="text-sm font-bold uppercase tracking-wider text-dharma-muted">
-              <span data-bi="en">Filter by Life Domain</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">विषय वर्ग</span><span data-bi="sep">)</span>
-            </h2>
-          </div>
-
-          {(selectedCategory !== 'all' || searchQuery || activeIntent) && (
+      {/* ── Search first, then the life areas, then a short row of questions ───────── */}
+      <section aria-label="Find a topic" className="mx-auto max-w-content px-gutter pt-6">
+        <div className="relative">
+          <label htmlFor="wisdom-search" className="sr-only">
+            Search by life topic, scripture, or passage
+          </label>
+          <Search
+            className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-dharma-muted"
+            aria-hidden="true"
+          />
+          <input
+            id="wisdom-search"
+            type="search"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            placeholder="Search a question, topic or scripture"
+            className="min-h-[52px] w-full rounded-field border border-dharma-border bg-dharma-card pl-12 pr-12 text-callout text-dharma-text shadow-xs transition-colors placeholder:text-dharma-muted focus:border-saffron-500 focus:outline-none focus:ring-2 focus:ring-saffron-500/20 [&::-webkit-search-cancel-button]:hidden"
+          />
+          {searchQuery && (
             <button
               type="button"
-              onClick={clearFilters}
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-xl px-2.5 text-xs text-saffron-700 dark:text-saffron-300 hover:underline font-semibold"
+              onClick={() => setSearchQuery('')}
+              className="focus-ring absolute right-1 top-1/2 inline-flex min-h-11 min-w-11 -translate-y-1/2 items-center justify-center rounded-full text-dharma-muted transition hover:bg-black/5 hover:text-dharma-text dark:hover:bg-white/10"
+              aria-label="Clear search query"
             >
-              <X className="w-3.5 h-3.5" aria-hidden="true" />
-              Reset all filters
+              <X className="h-4 w-4" aria-hidden="true" />
             </button>
           )}
         </div>
 
-        <div className="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
+        {/* Life areas: one row that scrolls sideways on a phone and wraps on a wide screen. */}
+        <h2 id="life-areas-heading" className="sr-only">
+          <span data-bi="en">Life areas</span>
+          <span data-bi="sep" aria-hidden="true"> · </span>
+          <span lang="hi" data-bi="hi">जीवन के क्षेत्र</span>
+        </h2>
+        <div
+          role="group"
+          aria-labelledby="life-areas-heading"
+          className="-mx-gutter mt-4 flex items-center gap-2 overflow-x-auto px-gutter pb-1 scrollbar-none md:mx-0 md:flex-wrap md:overflow-visible md:px-0"
+        >
           {wisdomCategories.map((cat) => {
             const isSelected = selectedCategory === cat.key;
             return (
@@ -237,29 +135,88 @@ export function WisdomClient({ wisdomTopics, wisdomCategories }: { wisdomTopics:
                 key={cat.key}
                 type="button"
                 aria-pressed={isSelected}
-                onClick={() => {
-                  setSelectedCategory(cat.key);
-                  setActiveIntent(null);
-                }}
-                className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 whitespace-nowrap px-4 py-2 rounded-2xl text-xs sm:text-sm font-medium border transition-all ${
+                onClick={() => setSelectedCategory(cat.key)}
+                className={`focus-ring inline-flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-pill border px-4 text-footnote font-semibold transition-colors ${
                   isSelected
-                    ? 'border-saffron-700 bg-saffron-700 text-white shadow-md'
-                    : 'border-dharma-border bg-dharma-card text-dharma-text hover:border-saffron-300 hover:bg-dharma-card/80'
+                    ? 'border-saffron-700 bg-saffron-700 text-white'
+                    : 'border-dharma-border bg-dharma-card text-dharma-text hover:border-saffron-500/60'
                 }`}
               >
                 <span data-bi="en">{cat.labelEn}</span>
                 <span data-bi="sep" aria-hidden="true">{' '}</span>
-                <span lang="hi" data-bi="hi" className={`font-devanagari text-xs ${isSelected ? 'text-white/95' : 'text-dharma-muted'}`}>
+                <span lang="hi" data-bi="hi" className={`font-devanagari font-normal ${isSelected ? 'text-white/95' : 'text-dharma-muted'}`}>
                   {cat.labelHi}
                 </span>
+                <span className={`tabular-nums font-normal ${isSelected ? 'text-white' : 'text-dharma-muted'}`}>{counts[cat.key] ?? 0}</span>
               </button>
             );
           })}
         </div>
+
+        {/* Eight well-known questions; the full list opens in place and stays in the page for
+            readers and crawlers alike. */}
+        <div className="mt-6">
+          <h2 id="popular-questions" className="text-footnote font-semibold text-dharma-muted">
+            <span data-bi="en">Popular questions</span>
+            <span data-bi="sep" aria-hidden="true"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">लोकप्रिय प्रश्न</span>
+          </h2>
+          <ul aria-labelledby="popular-questions" className="mt-2 flex flex-wrap gap-2">
+            {POPULAR.map((intent) => (
+              <li key={intent.slug} className="max-w-full">
+                <Link href={`/wisdom-for-life/${intent.slug}/`} className={chipLink}>
+                  <span data-bi="en">{intent.labelEn}</span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari text-dharma-muted">{intent.labelHi}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <details className="group mt-2">
+            <summary className="focus-ring inline-flex min-h-11 cursor-pointer list-none items-center gap-1.5 rounded-pill px-1 text-footnote font-semibold text-saffron-700 dark:text-saffron-300 [&::-webkit-details-marker]:hidden">
+              <span data-bi="en">All {LIFE_DISCOVERY_INTENTS.length} questions</span>
+              <span data-bi="sep" aria-hidden="true"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">सभी प्रश्न</span>
+              <ChevronDown className="h-4 w-4 transition-transform group-open:rotate-180" aria-hidden="true" />
+            </summary>
+            <ul className="mt-2 flex flex-wrap gap-2">
+              {LIFE_DISCOVERY_INTENTS.map((intent) => (
+                <li key={intent.slug} className="max-w-full">
+                  <Link href={`/wisdom-for-life/${intent.slug}/`} className={chipLink}>
+                    <span data-bi="en">{intent.labelEn}</span>
+                    <span lang="hi" data-bi="hi" className="font-devanagari text-dharma-muted">{intent.labelHi}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </details>
+        </div>
       </section>
 
       {/* ── Topic Cards Grid ──────────────────────────────────────── */}
-      <section className="max-w-content mx-auto px-4 sm:px-6 pb-20">
+      <section aria-labelledby="wisdom-topics-heading" className="mx-auto max-w-content px-gutter pb-20 pt-6">
+        <div className="mb-4 flex min-h-11 flex-wrap items-center justify-between gap-x-4 gap-y-1">
+          <h2 id="wisdom-topics-heading" className="text-title-3 font-semibold text-dharma-text">
+            <span data-bi="en">Topics</span>
+            <span data-bi="sep" aria-hidden="true"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari font-normal text-dharma-muted">जीवन-विषय</span>
+          </h2>
+          <p className="flex items-center gap-3 text-footnote text-dharma-muted" aria-live="polite">
+            <span>
+              Showing <strong className="text-dharma-text">{filteredTopics.length}</strong> of {wisdomTopics.length}
+            </span>
+            {(selectedCategory !== 'all' || searchQuery) && (
+              <button
+                type="button"
+                onClick={clearFilters}
+                className="focus-ring inline-flex min-h-11 items-center gap-1 rounded-control px-2 font-semibold text-saffron-700 hover:underline dark:text-saffron-300"
+              >
+                <X className="h-3.5 w-3.5" aria-hidden="true" />
+                Reset
+              </button>
+            )}
+          </p>
+        </div>
+
         {filteredTopics.length === 0 ? (
           <div className="rounded-3xl border border-dashed border-dharma-border bg-dharma-card/60 p-12 text-center max-w-xl mx-auto my-8">
             <Sparkles className="w-10 h-10 text-saffron-500 mx-auto mb-3 opacity-60" aria-hidden="true" />
@@ -278,7 +235,7 @@ export function WisdomClient({ wisdomTopics, wisdomCategories }: { wisdomTopics:
             </button>
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-12 md:gap-6">
             {filteredTopics.map((topic, index) => {
               const isOddTail = filteredTopics.length % 2 === 1 && index === filteredTopics.length - 1;
               const row = Math.floor(index / 2);
@@ -341,65 +298,70 @@ function WisdomTopicCard({
   isFeatured?: boolean;
   className?: string;
 }) {
+  // On a phone the card is one compact row (picture, title, two lines, a count), so the list of
+  // every topic is a few screens long. From 768px it opens out into the full card. The title is
+  // the card's one link and covers the whole card.
   return (
     <article
       id={`topic-card-${topic.slug}`}
-      className={`group relative flex flex-col rounded-3xl hairline-warm-border bg-dharma-card manuscript-surface hover:border-saffron-400/60 dark:hover:border-saffron-500/50 hover:shadow-2xl transition-all duration-standard overflow-hidden ${className}`}
+      className={`group relative flex flex-col overflow-hidden rounded-card hairline-warm-border bg-dharma-card manuscript-surface transition-all duration-standard hover:border-saffron-400/60 hover:shadow-raised dark:hover:border-saffron-500/50 md:rounded-3xl ${className}`}
     >
       {/* Top accent gradient bar */}
-      <div className={`h-1.5 w-full bg-gradient-to-r ${topic.colorGradient}`} />
+      <div className={`hidden h-1.5 w-full bg-gradient-to-r md:block ${topic.colorGradient}`} />
 
       {/* Main card body */}
-      <div className={`p-6 sm:p-7 flex flex-col flex-grow ${isFeatured ? 'md:grid md:grid-cols-12 md:gap-8 md:items-start' : ''}`}>
-        <div className={isFeatured ? 'md:col-span-4 flex flex-col items-start' : ''}>
-          <div className="flex items-start justify-between w-full gap-4 mb-4">
-            <div className="p-3 rounded-2xl bg-stone-100/80 dark:bg-stone-900/80 border border-stone-200/80 dark:border-stone-800/80 shadow-sm flex items-center justify-center group-hover:scale-105 transition-transform">
-              <TopicIllustration topicId={topic.id} size={isFeatured ? 96 : 80} />
+      <div className={`flex flex-grow items-start gap-3.5 p-4 md:p-7 ${isFeatured ? 'md:grid md:grid-cols-12 md:gap-8' : 'md:flex-col md:items-stretch md:gap-0'}`}>
+        <div className={`shrink-0 ${isFeatured ? 'md:col-span-4 md:flex md:flex-col md:items-start' : ''}`}>
+          <div className={`flex w-full items-start justify-between gap-4 ${isFeatured ? 'md:flex-col md:justify-start md:gap-3' : 'md:mb-4'}`}>
+            <div className="flex items-center justify-center rounded-group border border-stone-200/80 bg-stone-100/80 p-2 shadow-sm dark:border-stone-800/80 dark:bg-stone-900/80 md:rounded-2xl md:p-3">
+              <TopicIllustration topicId={topic.id} size={80} className={`h-12 w-12 ${isFeatured ? 'md:h-24 md:w-24' : 'md:h-20 md:w-20'}`} />
             </div>
 
-            <div className="text-right">
+            <div className={`hidden md:block ${isFeatured ? '' : 'text-right'}`}>
               <span className="editorial-meta-pill text-saffron-800 dark:text-saffron-300 bg-saffron-500/10 border-saffron-500/20 mb-1.5">
                 {topic.categoryLabelEn}
               </span>
-              <div className="flex items-center justify-end gap-1 text-[11px] tabular-nums text-dharma-muted">
-                <Clock className="w-3 h-3" />
+              <div className={`flex items-center gap-1 text-[11px] tabular-nums text-dharma-muted ${isFeatured ? '' : 'justify-end'}`}>
+                <Clock className="w-3 h-3" aria-hidden="true" />
                 <span>{topic.readingTimeMinutes} min</span>
               </div>
             </div>
           </div>
-
-          {isFeatured && (
-            <div className="hidden md:flex items-center gap-1.5 text-xs text-saffron-700 dark:text-saffron-400 font-medium pt-2">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>Editorial Spotlight</span>
-            </div>
-          )}
         </div>
 
         {/* Content column */}
-        <div className={`flex flex-col flex-grow ${isFeatured ? 'md:col-span-8' : ''}`}>
+        <div className={`flex min-w-0 flex-grow flex-col ${isFeatured ? 'md:col-span-8' : ''}`}>
           {/* Titles */}
-          <div className="mb-3">
-            <h3 className={`font-serif font-bold text-dharma-text group-hover:text-saffron-700 dark:group-hover:text-saffron-400 transition-colors ${isFeatured ? 'text-2xl sm:text-3xl' : 'text-xl sm:text-2xl'}`}>
-              {topic.titleEn}
+          <div className="md:mb-3">
+            <h3 className={`text-callout font-semibold leading-snug text-dharma-text transition-colors group-hover:text-saffron-700 dark:group-hover:text-saffron-400 md:font-serif md:font-bold ${isFeatured ? 'md:text-3xl' : 'md:text-2xl'}`}>
+              <Link
+                href={`/wisdom-for-life/${topic.slug}/`}
+                data-vt="open"
+                className="rounded-control outline-none after:absolute after:inset-0 after:rounded-card focus-visible:after:ring-2 focus-visible:after:ring-inset focus-visible:after:ring-saffron-500"
+              >
+                {topic.titleEn}
+              </Link>
             </h3>
-            <p lang="hi" className="text-base sm:text-lg font-devanagari font-semibold text-rose-700 dark:text-rose-400 mt-0.5">
+            <p lang="hi" className="mt-0.5 font-devanagari text-subhead font-medium text-rose-700 dark:text-rose-400 md:text-lg md:font-semibold">
               {topic.titleHi}
             </p>
-            <p lang="sa" className="text-xs font-devanagari text-dharma-muted italic mt-1 line-clamp-1">
+            <p lang="sa" className="mt-1 hidden font-devanagari text-xs italic text-dharma-muted line-clamp-1 md:block">
               {topic.sanskritSubtitle}
             </p>
           </div>
 
           {/* Short Premise */}
-          <p className="text-sm text-dharma-muted leading-relaxed line-clamp-3 mb-4">
+          <p className="mt-1 text-footnote leading-snug text-dharma-muted line-clamp-2 md:mb-4 md:mt-0 md:text-sm md:leading-relaxed md:line-clamp-3">
             {topic.shortDescEn}
+          </p>
+          <p className="mt-1.5 text-caption tabular-nums text-dharma-muted md:hidden">
+            {topic.verses.length} verses · {topic.readingTimeMinutes} min
           </p>
 
           {/* Scripture Citation Preview Badges */}
-          <div className="mt-auto pt-3 border-t border-stone-200/70 dark:border-stone-800/70">
+          <div className="mt-auto hidden border-t border-stone-200/70 pt-3 dark:border-stone-800/70 md:block">
             <p className="text-[11px] uppercase tracking-[0.06em] font-semibold text-dharma-muted mb-2 flex items-center gap-1.5">
-              <BookOpen className="w-3.5 h-3.5 text-saffron-600" />
+              <BookOpen className="w-3.5 h-3.5 text-saffron-600" aria-hidden="true" />
               <span>Curated Verses ({topic.verses.length})</span>
             </p>
             <div className="flex flex-wrap gap-1.5">
@@ -418,22 +380,16 @@ function WisdomTopicCard({
             </div>
           </div>
         </div>
+
+        <ChevronRight className="mt-1 h-4 w-4 shrink-0 text-dharma-muted md:hidden" aria-hidden="true" />
       </div>
 
-      {/* Card Footer Action */}
-      <div className="px-6 py-3.5 bg-stone-50/60 dark:bg-stone-900/60 border-t border-stone-200/70 dark:border-stone-800/70 flex items-center justify-between">
-        <span className="text-xs text-dharma-muted font-devanagari font-medium">
-          सम्पूर्ण शास्त्रीय समाधान
-        </span>
-        <Link
-          href={`/wisdom-for-life/${topic.slug}/`}
-          data-vt="open"
-          className="focus-ring tap-target inline-flex min-h-[44px] items-center gap-1.5 text-xs font-bold text-saffron-700 dark:text-saffron-400 hover:text-saffron-800 dark:hover:text-saffron-300 transition-colors group-hover:translate-x-1 duration-fast"
-          aria-label={`Explore scriptural guidance for ${topic.titleEn}`}
-        >
-          <span>Explore Teachings</span>
+      {/* Card footer: a cue, not a second link; the title above is the link. */}
+      <div aria-hidden="true" className="hidden items-center justify-end border-t border-stone-200/70 bg-stone-50/60 px-6 py-3.5 dark:border-stone-800/70 dark:bg-stone-900/60 md:flex">
+        <span className="inline-flex items-center gap-1.5 text-xs font-bold text-saffron-700 transition-transform duration-fast group-hover:translate-x-1 dark:text-saffron-400">
+          <span>Read the passages</span>
           <ArrowRight className="w-3.5 h-3.5" />
-        </Link>
+        </span>
       </div>
     </article>
   );

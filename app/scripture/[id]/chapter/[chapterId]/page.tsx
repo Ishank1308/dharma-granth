@@ -32,7 +32,7 @@ export function generateStaticParams() {
         seen.add(cid);
       }
     }
-    // The old 'yogavasistha' spelling is a 301 in public/_redirects, not a page.
+    // Aliases and removed books are 301s in public/_redirects, not pages.
   }
   return params;
 }

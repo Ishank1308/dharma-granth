@@ -155,10 +155,10 @@ for (const route of KEY_PAGES) {
 
 // The hero search must keep the query and open grouped results; it must not route to a first match.
 {
-  // The home page hero is app/components/home/HeroSearchButton.tsx: a button and example chips that open the palette.
+  // The home page hero is app/components/home/HeroSearchButton.tsx: a button that opens the palette.
   const hero = readFileSync(join(ROOT, 'app/components/home/HeroSearchButton.tsx'), 'utf8');
   const searchTypes = readFileSync(join(ROOT, 'lib/search-types.ts'), 'utf8');
-  if (!/openGlobalSearch\(example\.query\b/.test(hero) || /router\.push|href=/.test(hero)) {
+  if (!/openGlobalSearch\(/.test(hero) || /router\.push|href=/.test(hero)) {
     fail('hero search', 'the home search does not open global search with the chosen query');
   }
   if (!/SEARCH_GROUPS\.map\(\(group\)/.test(readFileSync(join(ROOT, 'app/components/GlobalSearchModal.tsx'), 'utf8'))) {
@@ -169,10 +169,9 @@ for (const route of KEY_PAGES) {
   }
 }
 
-// Redirects and privacy pages are part of the static-host contract as well as the app routes.
+// Redirects and privacy pages are part of the static-host contract (Cloudflare Pages) as well as the app routes.
 {
   const cloudflareRules = readFileSync(join(ROOT, 'public/_redirects'), 'utf8');
-  const netlifyRules = readFileSync(join(ROOT, 'netlify.toml'), 'utf8');
   for (const [label, rules, pattern] of [
     ['Cloudflare', cloudflareRules, /^\/start-here\s+\/learn\/start\//m],
     ['Cloudflare', cloudflareRules, /^\/sadhana\/?\s+\/practice\//m],
@@ -180,9 +179,6 @@ for (const route of KEY_PAGES) {
     ['Cloudflare', cloudflareRules, /^\/learn\/paths\/\s+\/learn\/plans\/\s+301/m],
     ['Cloudflare', cloudflareRules, /^\/learn\/pathways\/\s+\/learn\/#courses\s+301/m],
     ['Cloudflare', cloudflareRules, /^\/pathways\/\s+\/wisdom-pathways\/\s+301/m],
-    ['Netlify', netlifyRules, /from\s*=\s*"\/start-here"[\s\S]*?to\s*=\s*"\/learn\/start\/"/],
-    ['Netlify', netlifyRules, /from\s*=\s*"\/sadhana"[\s\S]*?to\s*=\s*"\/practice\/"/],
-    ['Netlify', netlifyRules, /from\s*=\s*"\/topics"[\s\S]*?to\s*=\s*"\/wisdom-for-life\/"/],
   ]) {
     if (!pattern.test(rules)) fail('routing', `${label} missing required route redirect: ${pattern}`);
   }

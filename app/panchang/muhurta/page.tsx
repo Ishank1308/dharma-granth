@@ -5,6 +5,7 @@ import { calculateEducationalPanchang, PRESET_LOCATIONS, todayForLocation } from
 import { MUHURTA_FAQS } from '@/data/muhurta-data';
 import { PanchangLimbSwitcher } from '@/app/panchang/components/PanchangLimbSwitcher';
 import { MuhurtaMatrixClient } from './MuhurtaMatrixClient';
+import { JsonLd } from '@/app/components/JsonLd';
 
 export const metadata: Metadata = {
   title: 'मुहूर्त कैलेंडर · Muhurta Calendar | Dharma Granth',
@@ -83,10 +84,7 @@ export default function MuhurtaPage() {
         className="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 h-[460px] w-full max-w-5xl rounded-full bg-radial from-amber-400/22 via-saffron-500/12 to-transparent blur-3xl"
       />
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
 
       {/* Hero Header */}
       <section className="relative overflow-hidden border-b border-dharma-border bg-gradient-to-b from-saffron-500/10 via-amber-500/5 to-transparent pt-10 pb-12 z-10">
@@ -98,10 +96,10 @@ export default function MuhurtaPage() {
             </Link>
             <ChevronRight className="w-3.5 h-3.5" />
             <Link href="/panchang/" className="hover:text-saffron-600 transition">
-              पञ्चाङ्ग (Panchang)
+              <span data-bi="en">Panchang</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">पञ्चाङ्ग</span>
             </Link>
             <ChevronRight className="w-3.5 h-3.5" />
-            <span className="text-dharma-text font-medium">मुहूर्त निर्णय (Muhurta Matrix)</span>
+            <span className="text-dharma-text font-medium"><span data-bi="en">Muhurta Matrix</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">मुहूर्त निर्णय</span></span>
           </nav>
 
           <div className="max-w-3xl">

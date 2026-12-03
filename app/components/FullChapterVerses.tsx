@@ -383,11 +383,12 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
   };
 
   // Background hydration into IndexedDB for sub-5ms repeat visits and offline resolution
+  const readyVerses = state.kind === 'ready' ? state.verses : null;
   useEffect(() => {
-    if (state.kind === 'ready' && state.verses.length > 0) {
-      saveChapterVersesToDB(scriptureId, chapterId, state.verses).catch(() => { });
+    if (readyVerses && readyVerses.length > 0) {
+      saveChapterVersesToDB(scriptureId, chapterId, readyVerses).catch(() => { });
     }
-  }, [state.kind, scriptureId, chapterId]);
+  }, [readyVerses, scriptureId, chapterId]);
 
   // Check IndexedDB cache if loading or offline
   useEffect(() => {

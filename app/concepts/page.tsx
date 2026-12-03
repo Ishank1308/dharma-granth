@@ -10,6 +10,8 @@ import { graphConceptLink } from '@/lib/knowledge-graph';
 import { PageHeader } from '@/app/components/apple/PageHeader';
 import { PageCover } from '@/app/components/PagePhoto';
 import { OnThisPage } from '@/app/components/OnThisPage';
+import { SectionTitle } from '@/app/components/apple/PageHeader';
+import { dictionary } from '@/data/dictionary';
 
 export const metadata: Metadata = {
   title: { absolute: 'Dharmic Concepts · अवधारणा ज्ञान ग्राफ | Dharma Granth' },
@@ -67,11 +69,11 @@ export default function ConceptsPage() {
     <main className="long-read min-h-screen bg-dharma-bg">
       <PageHeader
         width="wide"
-        eyebrow="Knowledge graph"
-        eyebrowHi="तत्त्वमीमांसा"
-        title="Concept Knowledge Graph"
+        eyebrow="Vedic reference"
+        eyebrowHi="वैदिक संदर्भ"
+        title="Concepts"
         cover={<PageCover photo="lotus" />}
-        titleHi="अवधारणा ज्ञान ग्राफ"
+        titleHi="अवधारणाएँ"
         lead={
           <p lang="hi" className="font-devanagari">
               ग्राफ में {concepts.length} नाम हैं। चुनने पर संक्षिप्त विवरण और दर्ज संदर्भ खुलते हैं। अलग लेख केवल वहीं खुलता है जहाँ वह लिखा गया है।
@@ -84,8 +86,8 @@ export default function ConceptsPage() {
           items={[
             { id: 'concepts-core', hi: 'पच्चीस मूल अवधारणाएँ', en: 'Core concepts' },
             { id: 'concepts-graph', hi: 'अवधारणा ज्ञान ग्राफ', en: 'Knowledge graph' },
-            { id: 'concepts-visual', hi: 'दृश्य अन्वेषक', en: 'Visual explorer' },
             { id: 'concepts-directory', hi: 'अवधारणा सूची', en: 'Concept directory' },
+            { id: 'concepts-dictionary', hi: 'शब्दकोश', en: 'Dictionary' },
           ]}
         />
       </div>
@@ -212,6 +214,39 @@ export default function ConceptsPage() {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* The Dictionary's terms, here as well: a reader looking for a word finds it on this page
+            and does not have to know that a second list exists. */}
+        <div className="mt-16 scroll-mt-24">
+          <SectionTitle
+            id="concepts-dictionary"
+            eyebrow="Word meanings"
+            eyebrowHi="शब्दार्थ"
+            title="Dictionary"
+            titleHi="शब्दकोश"
+            sub={`${dictionary.length} terms with their Sanskrit, root and meaning across traditions.`}
+            action={
+              <Link href="/dictionary/" className="focus-ring inline-flex min-h-11 items-center gap-1 rounded-control text-footnote font-semibold text-saffron-800 underline-offset-2 hover:underline dark:text-saffron-300">
+                <span data-bi="en">Search the dictionary</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">शब्दकोश खोलें</span>
+                <span aria-hidden="true">→</span>
+              </Link>
+            }
+          />
+          <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {dictionary.map((term) => (
+              <li key={term.id} className="relative rounded-card border border-dharma-border bg-dharma-card p-4 transition-colors hover:border-saffron-500/40">
+                <h3 className="flex flex-wrap items-baseline gap-x-2 text-callout font-semibold text-dharma-text">
+                  <Link href={`/dictionary/${term.id}/`} className="rounded-control outline-none after:absolute after:inset-0 after:rounded-card focus-visible:after:ring-2 focus-visible:after:ring-inset focus-visible:after:ring-saffron-500">
+                    {term.term}
+                  </Link>
+                  <span lang="sa" className="font-devanagari font-normal text-saffron-700 dark:text-saffron-300">{term.sanskrit}</span>
+                </h3>
+                <p className="mt-1 text-footnote leading-snug text-dharma-muted line-clamp-2">{term.shortDef}</p>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <div className="mt-12 rounded-2xl border border-dharma-border bg-dharma-card p-5 text-left">

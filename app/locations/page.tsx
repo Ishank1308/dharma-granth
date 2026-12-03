@@ -852,13 +852,13 @@ function LocationDetail({ location }: { location: SacredLocation }) {
 
         {/* Significance */}
         <div className="mb-4 rounded-xl border border-teal-500/30 bg-teal-500/[0.08] p-3.5">
-          <p className="text-xs font-bold text-teal-800 dark:text-teal-300 uppercase mb-1">महत्व (Significance)</p>
+          <p className="text-xs font-bold text-teal-800 dark:text-teal-300 uppercase mb-1"><span data-bi="en">Significance</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">महत्व</span></p>
           <p className="text-sm text-dharma-text leading-relaxed">{location.significance}</p>
         </div>
 
         {/* Associations */}
         <div className="mb-4">
-          <p className="text-xs font-bold text-dharma-muted uppercase mb-2">संबंध (Associations)</p>
+          <p className="text-xs font-bold text-dharma-muted uppercase mb-2"><span data-bi="en">Associations</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">संबंध</span></p>
           <div className="flex flex-wrap gap-2">
             {location.associations.map((assoc) => (
               <span
@@ -873,28 +873,28 @@ function LocationDetail({ location }: { location: SacredLocation }) {
 
         {/* Identifications */}
         <div className="space-y-3">
-          <p className="text-xs font-bold text-dharma-muted uppercase">स्थान पहचान (Location Identification)</p>
+          <p className="text-xs font-bold text-dharma-muted uppercase"><span data-bi="en">Location Identification</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">स्थान पहचान</span></p>
 
           <div className="rounded-xl border border-dharma-saffron/30 bg-dharma-saffron/[0.08] p-3.5">
-            <p className="text-xs font-bold text-dharma-saffron uppercase mb-1">पारंपरिक (Traditional)</p>
+            <p className="text-xs font-bold text-dharma-saffron uppercase mb-1"><span data-bi="en">Traditional</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">पारंपरिक</span></p>
             <p className="text-sm text-dharma-text leading-relaxed">{location.identifications.traditional}</p>
           </div>
 
           <div className="rounded-xl border border-emerald-500/30 bg-emerald-500/[0.08] p-3.5">
-            <p className="text-xs font-bold text-emerald-800 dark:text-emerald-300 uppercase mb-1">वर्तमान (Present Day)</p>
+            <p className="text-xs font-bold text-emerald-800 dark:text-emerald-300 uppercase mb-1"><span data-bi="en">Present Day</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">वर्तमान</span></p>
             <p className="text-sm text-dharma-text leading-relaxed">{location.identifications.presentDay}</p>
           </div>
 
           {location.identifications.debated && (
             <div className="rounded-xl border border-amber-500/30 bg-amber-500/[0.08] p-3.5">
-              <p className="text-xs font-bold text-amber-800 dark:text-amber-300 uppercase mb-1">विवादित (Debated)</p>
+              <p className="text-xs font-bold text-amber-800 dark:text-amber-300 uppercase mb-1"><span data-bi="en">Debated</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">विवादित</span></p>
               <p className="text-sm text-dharma-text leading-relaxed">{location.identifications.debated}</p>
             </div>
           )}
 
           {location.identifications.symbolic && (
             <div className="rounded-xl border border-violet-500/30 bg-violet-500/[0.08] p-3.5">
-              <p className="text-xs font-bold text-violet-800 dark:text-violet-300 uppercase mb-1">प्रतीकात्मक / ब्रह्मांडीय (Symbolic / Cosmological)</p>
+              <p className="text-xs font-bold text-violet-800 dark:text-violet-300 uppercase mb-1"><span data-bi="en">Symbolic / Cosmological</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">प्रतीकात्मक / ब्रह्मांडीय</span></p>
               <p className="text-sm text-dharma-text leading-relaxed">{location.identifications.symbolic}</p>
             </div>
           )}

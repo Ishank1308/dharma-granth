@@ -1,4 +1,3 @@
-import { FestivalIcon } from '../FestivalIcon';
 import type { Metadata } from 'next';
 import Link from '@/app/components/SiteLink';
 import { notFound } from 'next/navigation';
@@ -7,7 +6,9 @@ import { nextFestivalDate, type FestivalDate } from '@/data/festival-dates';
 import { clipDescription, pickTitle } from '@/lib/meta-text';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { FESTIVAL_PHOTOS } from '@/lib/page-photos';
-import { HeroPhoto } from '@/app/components/PagePhoto';
+import { PageCover } from '@/app/components/PagePhoto';
+import { PageHeader } from '@/app/components/apple/PageHeader';
+import { Breadcrumbs } from '@/app/components/Breadcrumbs';
 import {
   ArrowLeft,
   BookOpen,
@@ -32,6 +33,7 @@ import { ShareCardButton } from '@/app/components/understand/ShareCard';
 import { OnThisPage } from '@/app/components/OnThisPage';
 import { PujaModeLauncher } from '@/app/components/puja/PujaModeLauncher';
 import { splitStep } from '@/app/components/puja/steps';
+import { JsonLd } from '@/app/components/JsonLd';
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -205,92 +207,69 @@ export default async function FestivalDetailPage(props: PageProps) {
         className="pointer-events-none absolute -top-32 left-1/2 -translate-x-1/2 h-[500px] w-full max-w-6xl rounded-full bg-radial from-amber-400/20 via-saffron-500/10 to-transparent blur-3xl"
       />
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
 
-      {/* Hero Header */}
-      <section data-vt-hero className={`relative isolate overflow-hidden bg-gradient-to-br ${festival.gradient} text-white py-14 sm:py-20`}>
-        {photo && <HeroPhoto photo={photo} />}
-        <div className="absolute inset-0 mandala-bg opacity-15 pointer-events-none" />
-        {/* Only the hero's foot fades into the page, so the timing card's white text stays on the hero's colour. */}
-        <div className="absolute inset-x-0 bottom-0 h-12 sm:h-16 bg-gradient-to-t from-dharma-bg to-transparent pointer-events-none" />
+      <Breadcrumbs items={[{ label: 'Festivals', href: '/festivals/' }, { label: festival.name }]} />
 
-        <div className="relative mx-auto max-w-content px-gutter">
-          <Link
-            href="/festivals/"
-            className="inline-flex items-center gap-2 text-white/90 hover:text-white text-xs sm:text-sm font-semibold mb-6 transition px-4 py-2 rounded-full bg-black/20 backdrop-blur-md border border-white/20 hover:bg-black/30 shadow-xs"
-          >
-            <ArrowLeft className="h-4 w-4" />
-            <span>सभी त्यौहार (All Festivals)</span>
-          </Link>
-
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-            <div className="space-y-3 max-w-2xl">
-              <div className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider backdrop-blur-sm">
-                <Sparkles className="h-3.5 w-3.5" />
-                <span>{festival.category}</span>
-              </div>
-
-              <div className="flex items-center gap-4">
-                <div className="flex h-16 w-16 sm:h-20 sm:w-20 items-center justify-center rounded-2xl bg-white/20 backdrop-blur-md shadow-lg border border-white/20">
-                  <FestivalIcon id={festival.id} className="h-8 w-8 sm:h-10 sm:w-10" />
-                </div>
-                <div>
-                  <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">
-                    {festival.name}
-                  </h1>
-                  <p lang="sa" className="font-devanagari text-[clamp(1.125rem,calc(1rem+1vw),1.75rem)] leading-[1.9] [overflow-wrap:anywhere] opacity-90 font-medium">
-                    {festival.sanskrit} <span className="text-sm opacity-75 font-serif">· {festival.transliteration}</span>
-                  </p>
-                </div>
-              </div>
-
-              <p className="text-base sm:text-lg opacity-90 leading-relaxed pt-2">
-                {festival.shortDesc}
+      {/* The same header as the hub pages: title at the left, the festival's picture whole in a
+          frame beside it, on the page's own light ground. */}
+      <section data-vt-hero>
+        <PageHeader
+          eyebrow={festival.category}
+          title={festival.name}
+          titleHi={`${festival.sanskrit} · ${festival.transliteration}`}
+          titleLang="sa"
+          lead={festival.shortDesc}
+          cover={photo ? <PageCover photo={photo} /> : undefined}
+        >
+          {/* When it falls, and the two quick actions */}
+          <div className="mt-6 flex flex-col gap-4 rounded-card border border-dharma-border bg-dharma-card p-5 shadow-xs md:flex-row md:items-center md:justify-between md:gap-8">
+            <div className="min-w-0 space-y-1.5">
+              <p className="flex items-center gap-2 text-footnote font-semibold text-dharma-saffron">
+                <Clock className="h-4 w-4" aria-hidden="true" />
+                <span>
+                  <span data-bi="en">Timing</span>
+                  <span data-bi="sep" aria-hidden="true"> · </span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">पारंपरिक काल गणना</span>
+                </span>
               </p>
-            </div>
-
-            {/* Timing Card & Quick Share */}
-            <div className="rounded-2xl border border-white/20 bg-white/10 p-5 backdrop-blur-md space-y-3.5 md:min-w-[280px] shadow-lg">
-              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-200">
-                <Clock className="h-4 w-4" />
-                <span>पारंपरिक काल गणना (Timing)</span>
-              </div>
               {next && (
-                <p className="text-sm sm:text-base font-bold leading-snug">
+                <p lang="hi" className="font-devanagari text-callout font-semibold leading-snug text-dharma-text">
                   {next.year} में: {next.weekdayHi}, {next.dayHi}
-                  <span className="block text-xs font-medium opacity-80">तिथि क्षेत्र के अनुसार बदल सकती है; अपने स्थानीय पंचांग से मिला लें।</span>
+                  <span className="block text-footnote font-normal text-dharma-muted">तिथि क्षेत्र के अनुसार बदल सकती है; अपने स्थानीय पंचांग से मिला लें।</span>
                 </p>
               )}
-              <p className="text-xs sm:text-sm font-medium leading-relaxed">{festival.timing}</p>
+              <p className="text-subhead leading-relaxed text-dharma-text">{festival.timing}</p>
+            </div>
 
-              <div className="pt-2 border-t border-white/15 flex items-center justify-between gap-3">
-                <a
-                  href={`https://api.whatsapp.com/send?text=${shareText}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 px-3.5 py-1.5 text-xs font-bold text-white transition shadow-sm"
-                >
-                  <Share2 className="h-3.5 w-3.5" />
-                  <span>WhatsApp Share</span>
-                </a>
-                <Link
-                  href="/panchang/"
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-white/90 hover:text-white px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 transition"
-                >
-                  <Calendar className="h-3.5 w-3.5" />
-                  <span>पंचांग देखें</span>
-                </Link>
-              </div>
+            <div className="flex shrink-0 flex-wrap items-center gap-2">
+              <a
+                href={`https://api.whatsapp.com/send?text=${shareText}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="focus-ring inline-flex min-h-11 items-center gap-2 rounded-field bg-emerald-700 px-4 text-footnote font-semibold text-white transition hover:bg-emerald-800"
+              >
+                <Share2 className="h-4 w-4" aria-hidden="true" />
+                <span>Share on WhatsApp</span>
+              </a>
+              <Link
+                href="/panchang/"
+                className="focus-ring inline-flex min-h-11 items-center gap-2 rounded-field border border-dharma-border bg-dharma-bg px-4 text-footnote font-semibold text-dharma-text transition hover:border-saffron-500/60"
+              >
+                <Calendar className="h-4 w-4" aria-hidden="true" />
+                <span>
+                  <span data-bi="en">Panchang</span>
+                  <span data-bi="sep" aria-hidden="true"> · </span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">पंचांग देखें</span>
+                </span>
+              </Link>
             </div>
           </div>
-        </div>
+        </PageHeader>
       </section>
 
       {/* Main Content Layout */}
-      <section className="relative mx-auto max-w-content px-gutter -mt-6 sm:-mt-8 space-y-8 z-10">
+      <section className="relative z-10 mx-auto mt-8 max-w-content space-y-8 px-gutter">
         <OnThisPage
           items={[
             { id: 'fest-meaning', hi: 'दार्शनिक अर्थ व महत्व', en: 'Spiritual Significance' },
@@ -309,7 +288,7 @@ export default async function FestivalDetailPage(props: PageProps) {
         <div className="fade-up-on-view card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
             <Sparkles className="h-4 w-4" />
-            <span>दार्शनिक अर्थ व महत्व (Spiritual Significance)</span>
+            <span><span data-bi="en">Spiritual Significance</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">दार्शनिक अर्थ व महत्व</span></span>
           </div>
           <h2 id="fest-meaning" className="font-serif text-2xl font-bold text-dharma-text">
             {festival.name} क्यों मनाया जाता है?
@@ -323,7 +302,7 @@ export default async function FestivalDetailPage(props: PageProps) {
         <div className="fade-up-on-view card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
             <BookOpen className="h-4 w-4" />
-            <span>शास्त्रीय स्रोत व प्रमाण (Scriptural References)</span>
+            <span><span data-bi="en">Scriptural References</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">शास्त्रीय स्रोत व प्रमाण</span></span>
           </div>
           <h2 id="fest-sources" className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
             किन शास्त्रों में इस पर्व का उल्लेख है?
@@ -345,7 +324,7 @@ export default async function FestivalDetailPage(props: PageProps) {
         <div className="fade-up-on-view card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
             <Heart className="h-4 w-4" />
-            <span>संबंधित देवता व पावन कथा (Deity & Narrative)</span>
+            <span><span data-bi="en">Deity & Narrative</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">संबंधित देवता व पावन कथा</span></span>
           </div>
           <h2 id="fest-deity" className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
             आराध्य देवता: {festival.relatedDeity}
@@ -362,7 +341,7 @@ export default async function FestivalDetailPage(props: PageProps) {
           <div className="fade-up-on-view card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
             <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
               <Music className="h-4 w-4" />
-              <span>जप और प्रार्थना (Chants & Prayers)</span>
+              <span><span data-bi="en">Chants & Prayers</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">जप और प्रार्थना</span></span>
             </div>
             <h2 id="fest-chants" className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
               पवित्र मंत्र और ध्यान
@@ -457,13 +436,13 @@ export default async function FestivalDetailPage(props: PageProps) {
                 <div key={i} className="card-sacred rounded-2xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-md p-4 space-y-3">
                   <div className="rounded-xl border border-emerald-300 dark:border-emerald-900 bg-emerald-50 dark:bg-emerald-950/40 p-3">
                     <p className="text-xs font-bold uppercase text-emerald-800 dark:text-emerald-300 mb-1">
-                       शास्त्रीय मूल (Scriptural)
+                       <span data-bi="en">Scriptural</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">शास्त्रीय मूल</span>
                     </p>
                     <p className="text-xs sm:text-sm text-dharma-text">{item.scriptural}</p>
                   </div>
                   <div className="rounded-xl border border-amber-300 dark:border-amber-900 bg-amber-50 dark:bg-amber-950/40 p-3">
                     <p className="text-xs font-bold uppercase text-amber-800 dark:text-amber-300 mb-1">
-                      सांस्कृतिक / लोक रिवाज़ (Cultural Custom)
+                      <span data-bi="en">Cultural Custom</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">सांस्कृतिक / लोक रिवाज़</span>
                     </p>
                     <p className="text-xs sm:text-sm text-dharma-text">{item.custom}</p>
                   </div>
@@ -478,7 +457,7 @@ export default async function FestivalDetailPage(props: PageProps) {
           <div className="fade-up-on-view card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
             <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
               <MapPin className="h-4 w-4" />
-              <span>क्षेत्रीय विविधता (Regional Traditions Across Bharat)</span>
+              <span><span data-bi="en">Regional Traditions Across Bharat</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">क्षेत्रीय विविधता</span></span>
             </div>
             <h2 id="fest-regions" className="font-serif text-xl sm:text-2xl font-bold text-dharma-text">
               भारत के विभिन्न क्षेत्रों में उत्सव का स्वरूप
@@ -507,7 +486,7 @@ export default async function FestivalDetailPage(props: PageProps) {
             <div className="fade-up-on-view card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
                 <CheckCircle2 className="h-4 w-4" />
-                <span>पारंपरिक अनुष्ठान (Ritual Practices)</span>
+                <span><span data-bi="en">Ritual Practices</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">पारंपरिक अनुष्ठान</span></span>
               </div>
               <h3 id="fest-practices" className="font-serif text-lg font-bold text-dharma-text">साधना व विधि</h3>
               <ul className="space-y-2 text-xs sm:text-sm text-dharma-text">
@@ -525,7 +504,7 @@ export default async function FestivalDetailPage(props: PageProps) {
             <div className="fade-up-on-view card-sacred rounded-3xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl p-6 sm:p-8 shadow-soft space-y-4">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
                 <Utensils className="h-4 w-4" />
-                <span>नैवेद्य व भोजन परंपरा (Sacred Food Offerings)</span>
+                <span><span data-bi="en">Sacred Food Offerings</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">नैवेद्य व भोजन परंपरा</span></span>
               </div>
               <h3 id="fest-food" className="font-serif text-lg font-bold text-dharma-text">पारंपरिक प्रसाद</h3>
               <ul className="space-y-2 text-xs sm:text-sm text-dharma-text">
@@ -545,7 +524,7 @@ export default async function FestivalDetailPage(props: PageProps) {
           <div className="fade-up-on-view card-sacred rounded-3xl border border-emerald-300/80 dark:border-emerald-900/80 bg-emerald-500/5 backdrop-blur-xl p-6 sm:p-8 space-y-3 shadow-soft">
             <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
               <Leaf className="h-4 w-4" />
-              <span>प्रकृति व पर्यावरण संचेतना (Ecological Mindfulness)</span>
+              <span><span data-bi="en">Ecological Mindfulness</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">प्रकृति व पर्यावरण संचेतना</span></span>
             </div>
             <h3 id="fest-nature" className="font-serif text-lg font-bold text-dharma-text">
               उत्सव में प्रकृति संरक्षण
@@ -560,18 +539,18 @@ export default async function FestivalDetailPage(props: PageProps) {
         <div className="flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-dharma-border">
           <Link
             href="/festivals/"
-            className="liquid-pill inline-flex items-center gap-2 text-sm font-semibold text-saffron-700 dark:text-saffron-400 hover:text-saffron-800 transition px-4 py-2 rounded-full border border-dharma-border/80 bg-dharma-card/80 backdrop-blur-md shadow-xs"
+            className="liquid-pill focus-ring inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-saffron-700 dark:text-saffron-400 hover:text-saffron-800 transition px-4 py-2 rounded-full border border-dharma-border/80 bg-dharma-card/80 backdrop-blur-md shadow-xs"
           >
             <ArrowLeft className="h-4 w-4" />
-            <span>सभी त्यौहार सूची (Browse All Festivals)</span>
+            <span><span data-bi="en">Browse All Festivals</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">सभी त्यौहार सूची</span></span>
           </Link>
 
           <Link
             href="/panchang/"
-            className="liquid-pill inline-flex items-center gap-2 rounded-full bg-saffron-600 hover:bg-saffron-700 px-5 py-2.5 text-xs sm:text-sm font-bold text-white transition shadow-sm"
+            className="liquid-pill focus-ring inline-flex min-h-11 items-center gap-2 rounded-full bg-saffron-600 hover:bg-saffron-700 px-5 py-2.5 text-xs sm:text-sm font-bold text-white transition shadow-sm"
           >
             <Calendar className="h-4 w-4" />
-            <span>दैनिक पंचांग देखें (View Daily Panchang) &rarr;</span>
+            <span><span data-bi="en">View daily Panchang</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">दैनिक पंचांग देखें</span> <span aria-hidden="true">&rarr;</span></span>
           </Link>
         </div>
       </section>

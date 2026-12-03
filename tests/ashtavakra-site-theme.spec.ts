@@ -33,7 +33,7 @@ test('Ashtavakra index uses standard scripture breadcrumbs and responsive chapte
   const breadcrumbs = page.getByRole('navigation', { name: 'Breadcrumb' });
   await expect(breadcrumbs.getByRole('link', { name: 'Library' })).toHaveAttribute('href', '/scriptures/');
   const chapters = page.locator('#chapters');
-  await expect(chapters.getByRole('heading', { name: /Adhyay \/ Sections/ })).toBeVisible();
+  await expect(chapters.getByRole('heading', { name: /Chapters · प्रकरण/ })).toBeVisible();
   const cards = chapters.locator('ol > li');
   await expect(cards).toHaveCount(20);
   await expect(chapters.locator('.ash-path')).toHaveCount(0);

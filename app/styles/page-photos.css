@@ -34,6 +34,32 @@
         inset 0 0 0 1px color-mix(in srgb, var(--dharma-gold) 30%, transparent),
         0 22px 48px -28px color-mix(in srgb, var(--tint, var(--dharma-saffron)) 65%, transparent);
 }
+/* Inside a page header (PageHeader). Below 1024px the picture is a small one at the right that the
+   eyebrow, title and lead wrap around; it used to span the phone and push the page's content off
+   the first screen. From 1024px the header is a grid and the picture fills its own column. */
+.page-header-cover > .page-cover {
+    margin-bottom: 0;
+}
+@media (max-width: 1023.98px) {
+    .page-header-cover {
+        float: right;
+        width: min(42%, 14rem);
+        margin: var(--space-1) 0 var(--space-3) var(--space-4);
+    }
+    .page-header-cover .page-cover-art {
+        border-radius: var(--radius-group);
+    }
+    /* The eyebrow capsule is one box, so it cannot wrap around the picture line by line as the
+       title does. Keeping it to the space beside the picture stops it dropping below. */
+    .page-header-with-cover .eyebrow-capsule {
+        max-width: calc(100% - min(42%, 14rem) - var(--space-4));
+    }
+    /* A title word too long for the space beside the picture moves below it whole. With the
+       header's usual overflow-wrap it was cut in two ("Characte | r"). */
+    .page-header-with-cover h1 > span:first-child {
+        overflow-wrap: normal;
+    }
+}
 :root:is([data-theme='night'], [data-theme='dark']) .page-cover-art {
     filter: saturate(1.05) brightness(0.92);
 }

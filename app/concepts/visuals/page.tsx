@@ -66,7 +66,7 @@ export default function VisualConceptsHubPage() {
               className="inline-flex items-center gap-1.5 hover:text-dharma-text transition-colors min-h-[44px]"
             >
               <ArrowLeft className="w-4 h-4" />
-              <span>अवधारणाएँ (Concepts)</span>
+              <span><span data-bi="en">Concepts</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">अवधारणाएँ</span></span>
             </Link>
             <span>/</span>
             <span className="text-dharma-text font-semibold">दृश्य ज्ञान दर्शन</span>

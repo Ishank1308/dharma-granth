@@ -16,6 +16,7 @@ import {
 import { FadeUp, FadeUpOnView } from '@/app/components/motion/primitives';
 import { dictionary, getTerm, termCategories, type DictionaryTerm } from '@/data/dictionary';
 import { ShareChips } from '@/app/components/ShareChips';
+import { hasConceptPage } from '@/lib/concept-page-href';
 
 export function generateStaticParams() {
   return dictionary.map((t) => ({ id: t.id }));
@@ -270,10 +271,10 @@ export default async function TermPage(props: { params: Promise<{ id: string }> 
             All Terms
           </Link>
           <Link
-            href="/concepts/"
+            href={hasConceptPage(term.id) ? `/concepts/${term.id}/` : '/concepts/'}
             className="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-saffron-700 hover:text-saffron-800 dark:text-saffron-300 dark:hover:text-saffron-200 transition"
           >
-            Concept Graph
+            {hasConceptPage(term.id) ? `${term.term}: the full concept page` : 'All concepts'}
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>

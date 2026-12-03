@@ -100,7 +100,7 @@ export default function Error({
             className="inline-flex items-center gap-2 bg-dharma-card border border-dharma-border text-dharma-text px-6 py-3 rounded-full font-semibold hover:bg-dharma-bg transition active:scale-95"
           >
             <Home className="w-4 h-4" />
-            मुख्य पृष्ठ (Home)
+            <span data-bi="en">Home</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">मुख्य पृष्ठ</span>
           </Link>
         </div>
       </div>

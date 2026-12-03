@@ -172,7 +172,7 @@ export default async function ConceptDetailPage({ params }: PageProps) {
               className="inline-flex items-center gap-1.5 hover:text-saffron-700 dark:hover:text-saffron-300 transition-colors font-medium min-h-[44px] items-center"
             >
               <ArrowLeft className="w-4 h-4" />
-              <span>ज्ञान ग्राफ (All Concepts)</span>
+              <span><span data-bi="en">All Concepts</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">ज्ञान ग्राफ</span></span>
             </Link>
             <span className="opacity-40">/</span>
             <span className="text-dharma-text font-semibold">{concept.label}</span>
@@ -457,7 +457,7 @@ export default async function ConceptDetailPage({ params }: PageProps) {
                         href={v.href}
                         className="inline-flex items-center gap-1.5 text-xs font-semibold text-saffron-700 dark:text-saffron-400 hover:underline min-h-[44px]"
                       >
-                        <span>मूल ग्रन्थ में पूरा प्रसंग पढ़ें (Read in context)</span>
+                        <span><span data-bi="en">Read in context</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">मूल ग्रन्थ में पूरा प्रसंग पढ़ें</span></span>
                         <ChevronRight className="w-3.5 h-3.5" />
                       </Link>
                     </div>

@@ -30,18 +30,13 @@ test('Ashtavakra verse follows the shared Sanskrit-first knowledge-tree reading 
   await expect(page.locator(`#${prefix}-sources`)).toContainText('स्रोत');
 });
 
-test('study guide reopens the appropriate branch after a reader folds it', async ({ page }) => {
+test('a reader can fold a study branch', async ({ page }) => {
   await page.goto(url);
   const node = page.locator(`#${prefix}-vyakhya`);
   const details = node.locator('details').first();
   await expect(details).toHaveAttribute('open', '');
   await details.locator('summary').click();
   await expect(details).not.toHaveAttribute('open', '');
-
-  await page.getByRole('navigation', { name: /Verse study guide/ })
-    .getByRole('link', { name: 'व्याख्या · Vyakhya' }).click();
-  await expect(page).toHaveURL(/#ash-1-3-vyakhya$/);
-  await expect(details).toHaveAttribute('open', '');
 });
 
 test('reader font controls resize Ashtavakra Sanskrit and preserve reading width', async ({ page }) => {

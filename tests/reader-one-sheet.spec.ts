@@ -144,12 +144,9 @@ test('search within the chapter opens from the running head and takes the keyboa
   await expect(page.locator('#verse-1')).toBeAttached();
 });
 
-test('the verse page keeps text size in the Aa sheet, not in the study path', async ({ page }) => {
+test('the verse page keeps text size in the Aa sheet', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(gitaVerse);
-  const guide = page.getByRole('navigation', { name: /Verse study guide/ });
-  await expect(guide).toBeVisible();
-  await expect(guide.getByRole('button')).toHaveCount(0);
   await expect(page.getByRole('button', { name: /text size/ })).toHaveCount(0);
 
   const sheet = await openAaSheet(page);

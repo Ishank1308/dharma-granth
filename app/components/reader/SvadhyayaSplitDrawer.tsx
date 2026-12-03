@@ -512,7 +512,7 @@ export function SvadhyayaSplitDrawer({
               {/* Note Editor Textarea */}
               <div className="space-y-2">
                 <label htmlFor="manana-note-editor" className="sr-only">
-                  मनन टिप्पणी (Personal Note)
+                  <span data-bi="en">Personal Note</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">मनन टिप्पणी</span>
                 </label>
                 <textarea
                   id="manana-note-editor"

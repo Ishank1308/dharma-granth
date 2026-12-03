@@ -114,8 +114,9 @@ test.describe('Notice before a festival or ekadashi', () => {
   });
 
   test('Practice shows tomorrow\'s festival once, until it is dismissed', async ({ page }) => {
-    // Midday on 28 October 2027; Diwali is on the 29th.
-    await page.clock.setFixedTime(new Date('2027-10-28T12:00:00'));
+    // Midday on 16 October 2028; Diwali is on the 17th and nothing falls on the 16th.
+    // (In 2027 Narak Chaturdashi is the day before Diwali, so that day shows its own notice.)
+    await page.clock.setFixedTime(new Date('2028-10-16T12:00:00'));
     await page.goto('/practice/');
     const notice = page.locator('[data-observance-notice="tomorrow"]');
     await expect(notice).toContainText('Tomorrow: Diwali');
@@ -128,8 +129,8 @@ test.describe('Notice before a festival or ekadashi', () => {
   });
 
   test('Panchang shows tomorrow\'s ekadashi', async ({ page }) => {
-    // 3 January 2027; Saphala Ekadashi is on the 4th.
-    await page.clock.setFixedTime(new Date('2027-01-03T12:00:00'));
+    // 2 January 2027; Saphala Ekadashi is on the 3rd.
+    await page.clock.setFixedTime(new Date('2027-01-02T12:00:00'));
     await page.goto('/panchang/');
     const notice = page.locator('[data-observance-notice="tomorrow"]');
     await expect(notice).toContainText('Saphala Ekadashi');

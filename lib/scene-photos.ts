@@ -49,6 +49,7 @@ export const PHOTO_IDS = [
   'shiva',
   'vishnu',
   'rama',
+  'kalki',
   'gurukul',
   'vyasa',
   // Architectural and philological anchors for standalone hubs (lib/page-photos.ts).

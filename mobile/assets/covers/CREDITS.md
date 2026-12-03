@@ -12,7 +12,6 @@ cover's arch and saved as small WebP files. Sources are on Wikimedia Commons.
 | vinayapatrika | Hanuman carrying Rama and Lakshmana | Ravi Varma Press | [File:Maruti Skandharudh Rama Laxmana.jpg](https://commons.wikimedia.org/wiki/File:Maruti_Skandharudh_Rama_Laxmana.jpg) |
 | bhagavatapurana | Yashoda and Krishna | Raja Ravi Varma | [File:Yashoda with Krishna, Raja Ravi Varma.jpg](https://commons.wikimedia.org/wiki/File:Yashoda_with_Krishna,_Raja_Ravi_Varma.jpg) |
 | harivanshpuran | Krishna with flute (Murlidhar) | Unknown | [File:Unknown (Indian) - Worship of Krishna and His Flute - 69.411 - Detroit Institute of Arts.jpg](https://commons.wikimedia.org/wiki/File:Unknown_(Indian)_-_Worship_of_Krishna_and_His_Flute_-_69.411_-_Detroit_Institute_of_Arts.jpg) |
-| brahmavaivartapuran | Radha and Krishna | Raja Ravi Varma | [File:Radha Madhavam.jpg](https://commons.wikimedia.org/wiki/File:Radha_Madhavam.jpg) |
 | shivpurana | Shiva, Parvati and Nandi | Raja Ravi Varma | [File:An Oleograph of Shiva, Parvati and Nandi by Raja Ravi Varma.jpg](https://commons.wikimedia.org/wiki/File:An_Oleograph_of_Shiva,_Parvati_and_Nandi_by_Raja_Ravi_Varma.jpg) |
 | lingapuran | Descent of Ganga | Raja Ravi Varma | [File:Ravi Varma-Descent of Ganga.jpg](https://commons.wikimedia.org/wiki/File:Ravi_Varma-Descent_of_Ganga.jpg) |
 | skandapuran | Kartikeya / Shanmukha Subramanya | Raja Ravi Varma | [File:Murugan by Raja Ravi Varma.jpg](https://commons.wikimedia.org/wiki/File:Murugan_by_Raja_Ravi_Varma.jpg) |
@@ -21,11 +20,9 @@ cover's arch and saved as small WebP files. Sources are on Wikimedia Commons.
 | narasimhapuran | Narasimha avatar | Ravi Varma Press | [File:Vishnu's half-man half-tiger avatar, Narasimha, in a bazaar art print by the Ravi Varma.jpg](https://commons.wikimedia.org/wiki/File:Vishnu%27s_half-man_half-tiger_avatar,_Narasimha,_in_a_bazaar_art_print_by_the_Ravi_Varma.jpg) |
 | matsyapuran | Matsya avatar | Raja Ravi Varma | [File:Matsya Raja Ravi Varma Press.jpg](https://commons.wikimedia.org/wiki/File:Matsya_Raja_Ravi_Varma_Press.jpg) |
 | kurmapuran | Kurma avatar | Raja Ravi Varma | [File:Kurma Avatar by Raja Ravi Varma.jpg](https://commons.wikimedia.org/wiki/File:Kurma_Avatar_by_Raja_Ravi_Varma.jpg) |
-| varahapuran | Varaha avatar | Raja Ravi Varma | [File:Varaha Avatar by Raja Ravi Varma.jpg](https://commons.wikimedia.org/wiki/File:Varaha_Avatar_by_Raja_Ravi_Varma.jpg) |
 | vamanpuran | Vamana avatar | Raja Ravi Varma | [File:Vamana — Raja Ravi Varma.jpg](https://commons.wikimedia.org/wiki/File:Vamana_%E2%80%94_Raja_Ravi_Varma.jpg) |
 | kalkipuran | Kalki avatar | Raja Ravi Varma | [File:Kalki Avatar by Ravi Varma.jpg](https://commons.wikimedia.org/wiki/File:Kalki_Avatar_by_Ravi_Varma.jpg) |
 | garudpurana | Vishnu on Garuda (Garuda Vahan) | Ravi Varma studio | [File:"Garuda Vahan Vishnu," from the Ravi Varma studio, c.1910's.jpg](https://commons.wikimedia.org/wiki/File:%22Garuda_Vahan_Vishnu,%22_from_the_Ravi_Varma_studio,_c.1910%27s.jpg) |
-| padmapuran | Lakshmi | Raja Ravi Varma | [File:Raja Ravi Varma, Goddess Lakshmi, 1896.jpg](https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Goddess_Lakshmi,_1896.jpg) |
 | brahmapuran | Surya | Raja Ravi Varma | [File:Surya poster.jpg](https://commons.wikimedia.org/wiki/File:Surya_poster.jpg) |
 | brahmandpuran | Vishvarupa | Unknown | [File:Vishnu Vishvarupa cropped.jpg](https://commons.wikimedia.org/wiki/File:Vishnu_Vishvarupa_cropped.jpg) |
 | markandeypuran | Markandeya | Raja Ravi Varma | [File:Raja Ravi Varma, Markandeya (cropped).jpg](https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Markandeya_(cropped).jpg) |

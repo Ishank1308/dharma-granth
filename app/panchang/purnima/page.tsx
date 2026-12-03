@@ -8,7 +8,7 @@ import { PageCover } from '@/app/components/PagePhoto';
 import { PanchangLimbSwitcher } from '@/app/panchang/components/PanchangLimbSwitcher';
 import { VrataDatesTable, type VrataDateItem } from '@/app/panchang/components/VrataDatesTable';
 import { JsonLd } from '@/app/components/JsonLd';
-import { BookOpen, Moon, Sparkles } from 'lucide-react';
+import { BookOpen, Moon, Sparkles, Flame, Waves } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'पूर्णिमा तिथियाँ 2026–2028 · Purnima Dates & Satyanarayan Vrata',
@@ -136,23 +136,22 @@ export default function PurnimaPage() {
       </div>
 
       <PageHeader
-        eyebrow="Full Moon & Sacred Vrata"
-        eyebrowHi="सत्यनारायण व्रत व चंद्र दर्शन"
+        eyebrow="Panchang"
+        eyebrowHi="पंचांग"
         title="Purnima Calendar (2026–2028)"
         titleHi="पूर्णिमा तिथियाँ व सत्यनारायण व्रत माहात्म्य"
         cover={<PageCover photo="cosmos" />}
         lead="पूर्णिमा वह तिथि है जब चंद्रमा अपनी समस्त सोलह कलाओं से परिपूर्ण होकर आकाश को अमृतमयी चाँदनी से आलोकित करता है। यह श्री सत्यनारायण भगवान की कथा, उपवास, गंगा स्नान और दीपदान का परम पावन दिन है।"
-        width="wide"
       />
 
       <PanchangLimbSwitcher activeLimb="tithis" />
 
       {/* Main Content */}
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 mt-10 space-y-12">
+      <div className="mx-auto max-w-content px-gutter mt-10 space-y-12">
         {/* Core Principles Bento */}
         <section aria-labelledby="purnima-pillars" className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">
-            <span className="text-2xl mb-2 block" aria-hidden="true">🌕</span>
+            <span className="mb-3 grid h-10 w-10 place-items-center rounded-group bg-saffron-500/10 text-saffron-700 dark:text-saffron-300" aria-hidden="true"><Moon className="h-5 w-5" /></span>
             <h3 className="font-serif font-bold text-base text-label-primary">पूर्ण कला व मनःशांति</h3>
             <p className="mt-1.5 text-xs leading-relaxed text-label-secondary">
               चंद्रमा के मनस्-तत्त्व से जुड़े होने के कारण पूर्णिमा पर ध्यान व उपवास अंतःकरण को सात्विक शीतलता प्रदान करता है।
@@ -160,7 +159,7 @@ export default function PurnimaPage() {
           </div>
 
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">
-            <span className="text-2xl mb-2 block" aria-hidden="true">🪔</span>
+            <span className="mb-3 grid h-10 w-10 place-items-center rounded-group bg-saffron-500/10 text-saffron-700 dark:text-saffron-300" aria-hidden="true"><Flame className="h-5 w-5" /></span>
             <h3 className="font-serif font-bold text-base text-label-primary">सत्यनारायण व्रत व कथा</h3>
             <p className="mt-1.5 text-xs leading-relaxed text-label-secondary">
               स्कंद पुराण के अनुसार सत्यनारायण भगवान की कथा व पंचामृत-पंजीरी प्रसाद से सांसारिक क्लेशों का शमन होता है।
@@ -168,7 +167,7 @@ export default function PurnimaPage() {
           </div>
 
           <div className="card-sacred relative rounded-2xl border border-separator/80 bg-surface-elevated/85 p-5 backdrop-blur-xl shadow-xs transition hover:border-tint/40">
-            <span className="text-2xl mb-2 block" aria-hidden="true">🌊</span>
+            <span className="mb-3 grid h-10 w-10 place-items-center rounded-group bg-saffron-500/10 text-saffron-700 dark:text-saffron-300" aria-hidden="true"><Waves className="h-5 w-5" /></span>
             <h3 className="font-serif font-bold text-base text-label-primary">तीर्थ स्नान व दीपदान</h3>
             <p className="mt-1.5 text-xs leading-relaxed text-label-secondary">
               पवित्र नदियों (गंगा, नर्मदा, यमुना) में स्नान और सायंकाल जलाशयों व मंदिरों में दीपदान से असीम पुण्य लाभ।

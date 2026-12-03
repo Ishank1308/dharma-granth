@@ -62,7 +62,7 @@ Included Scriptures:
   - Matsya Purana (`matsyapuran`)
   - Kurma Purana (`kurmapuran`)
   - Linga Purana (`lingapuran`)
-  - Skanda Purana (`skandapuran`)
+  - Skanda Purana: Revakhanda (`skandapuran`)
   - Narada Purana (`naradapuran`)
   - Harivamsa Purana (`harivanshpuran`)
   - Kalki Purana (`kalkipuran`)
@@ -74,7 +74,6 @@ Included Scriptures:
   - Narada Bhakti Sutras (`naradabhaktisutra`)
   - Shandilya Bhakti Sutras (`shandilyabhaktisutra`)
   - Vivekachudamani (`vivekchudamani`)
-  - Yoga Vasistha (`yogavasishtha`)
 
 ---
 

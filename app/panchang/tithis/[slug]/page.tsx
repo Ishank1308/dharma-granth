@@ -8,6 +8,7 @@ import { clipDescription, pickTitle } from '@/lib/meta-text';
 import { Breadcrumbs } from '@/app/components/Breadcrumbs';
 import { PanchangLimbSwitcher } from '@/app/panchang/components/PanchangLimbSwitcher';
 import { Moon, Sun, ArrowLeft, ArrowRight, BookOpen, Sparkles, Calendar, Layers, ShieldCheck, ExternalLink } from 'lucide-react';
+import { JsonLd } from '@/app/components/JsonLd';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -162,10 +163,7 @@ export default async function TithiDetailPage({ params }: PageProps) {
         className="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 h-[460px] w-full max-w-5xl rounded-full bg-radial from-indigo-500/22 via-saffron-500/10 to-transparent blur-3xl"
       />
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
 
       <div className="relative z-10">
         <Breadcrumbs
@@ -207,7 +205,7 @@ export default async function TithiDetailPage({ params }: PageProps) {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <div className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
               <span className="text-xs font-bold uppercase tracking-wider text-dharma-muted block mb-1">
-                अधिष्ठाता देवता (Governing Deity)
+                <span data-bi="en">Governing Deity</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">अधिष्ठाता देवता</span>
               </span>
               <p className="font-serif text-base font-bold text-saffron-900 dark:text-saffron-200">
                 {tithi.deity}
@@ -216,7 +214,7 @@ export default async function TithiDetailPage({ params }: PageProps) {
 
             <div className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
               <span className="text-xs font-bold uppercase tracking-wider text-dharma-muted block mb-1">
-                पंच-तिथि वर्ग (Pancha Tithi Group)
+                <span data-bi="en">Pancha Tithi Group</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">पंच-तिथि वर्ग</span>
               </span>
               <p className="font-serif text-base font-bold text-saffron-900 dark:text-saffron-200">
                 {tithi.categoryType} ({tithi.categoryTypeHi})
@@ -225,7 +223,7 @@ export default async function TithiDetailPage({ params }: PageProps) {
 
             <div className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
               <span className="text-xs font-bold uppercase tracking-wider text-dharma-muted block mb-1">
-                कोणीय विस्तार (Lunar Arc)
+                <span data-bi="en">Lunar Arc</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">कोणीय विस्तार</span>
               </span>
               <p className="font-serif text-base font-bold text-saffron-900 dark:text-saffron-200">
                 {tithi.lunarDegrees}
@@ -234,7 +232,7 @@ export default async function TithiDetailPage({ params }: PageProps) {
 
             <div className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
               <span className="text-xs font-bold uppercase tracking-wider text-dharma-muted block mb-1">
-                पक्ष स्वरूप (Fortnight Manifestations)
+                <span data-bi="en">Fortnight Manifestations</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">पक्ष स्वरूप</span>
               </span>
               <p className="font-serif text-xs font-bold text-saffron-900 dark:text-saffron-200 leading-snug">
                 {tithi.shuklaNumber ? `Shukla #${tithi.shuklaNumber}` : ''}
@@ -260,7 +258,7 @@ export default async function TithiDetailPage({ params }: PageProps) {
             </p>
             <div className="rounded-2xl bg-amber-50/70 dark:bg-amber-950/20 border border-amber-300/40 dark:border-amber-800/40 p-5 sm:p-6">
               <span className="font-devanagari text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400 block mb-1.5">
-                स्वाध्याय एवं साधना संकेत (Spiritual Focus)
+                <span data-bi="en">Spiritual Focus</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">स्वाध्याय एवं साधना संकेत</span>
               </span>
               <p className="font-serif text-sm sm:text-base italic text-amber-950 dark:text-amber-100">
                 &ldquo;{tithi.spiritualFocus}&rdquo;

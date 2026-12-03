@@ -200,7 +200,7 @@ export function GitaSankalpaClient() {
           </li>
           <li>/</li>
           <li>
-            <Link href="/practice/" className="hover:text-saffron-700">साधना (Practice)</Link>
+            <Link href="/practice/" className="hover:text-saffron-700"><span data-bi="en">Practice</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">साधना</span></Link>
           </li>
           <li>/</li>
           <li className="text-saffron-700 dark:text-saffron-400">गीता संकल्प</li>
@@ -274,7 +274,7 @@ export function GitaSankalpaClient() {
                   : 'border-dharma-border bg-dharma-card hover:border-saffron-400/50'
               }`}
             >
-              <span className="text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">अनुशंसित (Recommended)</span>
+              <span className="text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400"><span data-bi="en">Recommended</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">अनुशंसित</span></span>
               <h3 className="mt-1 font-serif text-lg font-bold text-dharma-text">18-दिवसीय पारायण</h3>
               <p className="text-xs text-dharma-muted mt-0.5">18-Day Sequential Parayana</p>
               <p className="mt-3 text-xs leading-relaxed text-dharma-muted">
@@ -295,7 +295,7 @@ export function GitaSankalpaClient() {
                   : 'border-dharma-border bg-dharma-card hover:border-saffron-400/50'
               }`}
             >
-              <span className="text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400">नित्य नियम (Daily Chapter)</span>
+              <span className="text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400"><span data-bi="en">Daily Chapter</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">नित्य नियम</span></span>
               <h3 className="mt-1 font-serif text-lg font-bold text-dharma-text">नित्य प्रिय अध्याय</h3>
               <p className="text-xs text-dharma-muted mt-0.5">Single Chapter Daily</p>
               <p className="mt-3 text-xs leading-relaxed text-dharma-muted">
@@ -316,7 +316,7 @@ export function GitaSankalpaClient() {
                   : 'border-dharma-border bg-dharma-card hover:border-saffron-400/50'
               }`}
             >
-              <span className="text-xs font-bold uppercase tracking-wider text-purple-700 dark:text-purple-400">साप्ताहिक (Weekly)</span>
+              <span className="text-xs font-bold uppercase tracking-wider text-purple-700 dark:text-purple-400"><span data-bi="en">Weekly</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">साप्ताहिक</span></span>
               <h3 className="mt-1 font-serif text-lg font-bold text-dharma-text">साप्ताहिक पारायण</h3>
               <p className="text-xs text-dharma-muted mt-0.5">3 Chapters / Day</p>
               <p className="mt-3 text-xs leading-relaxed text-dharma-muted">
@@ -719,7 +719,7 @@ export function GitaSankalpaClient() {
                     ) : (
                       <>
                         <Download className="h-4 w-4" />
-                        <span>संपूर्ण 18 अध्याय सहेजें (Save Offline)</span>
+                        <span><span data-bi="en">Save Offline</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">संपूर्ण 18 अध्याय सहेजें</span></span>
                       </>
                     )}
                   </button>
@@ -750,7 +750,7 @@ export function GitaSankalpaClient() {
                   className="inline-flex items-center gap-1.5 text-dharma-muted hover:text-rose-600 transition font-medium"
                 >
                   <RotateCcw className="h-3.5 w-3.5" />
-                  <span>नया संकल्प चुनें (Change / Reset)</span>
+                  <span><span data-bi="en">Change / Reset</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">नया संकल्प चुनें</span></span>
                 </button>
               )}
             </div>

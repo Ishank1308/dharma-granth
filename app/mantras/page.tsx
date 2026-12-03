@@ -3,8 +3,47 @@ import Link from '@/app/components/SiteLink';
 import { SACRED_MANTRAS } from '@/data/mantras';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { PageCover } from '@/app/components/PagePhoto';
+import { PageHeader } from '@/app/components/apple/PageHeader';
 import { Sparkles, BookOpen, Share2, Copy, ArrowRight, ShieldCheck, Heart } from 'lucide-react';
-import { MantrasFilterClient } from './MantrasFilterClient';
+import { MantrasFilterClient, type IndexMantra } from './MantrasFilterClient';
+import { JsonLd } from '@/app/components/JsonLd';
+
+// A very long hymn (Lalita Sahasranama) would put its whole text on this page twice (HTML and
+// payload) and break the page-weight budget. The index carries its first whole verses and links
+// to the mantra's own page, which renders every verse.
+const PREVIEW_ABOVE_CHARS = 40000;
+const PREVIEW_VERSES = 12;
+
+function firstVerses(text: string, end: RegExp, count: number): { text: string; total: number } {
+  const lines = text.split('\n');
+  let seen = 0;
+  let cut = lines.length;
+  lines.forEach((line, i) => {
+    if (end.test(line.trim())) {
+      seen += 1;
+      if (seen === count) cut = Math.min(cut, i + 1);
+    }
+  });
+  return { text: lines.slice(0, cut).join('\n'), total: seen };
+}
+
+function forIndex(m: (typeof SACRED_MANTRAS)[number]): IndexMantra {
+  const size = m.sanskrit.length + m.transliteration.length + m.hindiMeaning.length + m.englishMeaning.length;
+  if (size <= PREVIEW_ABOVE_CHARS) return m;
+  const sa = firstVerses(m.sanskrit, /॥\s*[\d०-९]+\s*॥$/, PREVIEW_VERSES);
+  const iast = firstVerses(m.transliteration, /\|\|\s*\d+\s*\|\|$/, PREVIEW_VERSES);
+  const lines = (t: string) => t.split('\n').slice(0, PREVIEW_VERSES).join('\n');
+  return {
+    ...m,
+    sanskrit: sa.text,
+    transliteration: iast.text,
+    hindiMeaning: lines(m.hindiMeaning),
+    englishMeaning: lines(m.englishMeaning),
+    fullVerseCount: sa.total,
+  };
+}
+
+const INDEX_MANTRAS = SACRED_MANTRAS.map(forIndex);
 
 export const metadata: Metadata = {
   title: { absolute: 'Sacred Mantras & Shanti Suktas (वैदिक मन्त्र) | Dharma Granth' },
@@ -110,35 +149,21 @@ const jsonLd = {
 export default function MantrasPage() {
   return (
     <main data-deva-labels className="long-read min-h-screen bg-dharma-bg text-dharma-text pb-24">
-      <script
-        type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      <JsonLd data={jsonLd} />
+
+      {/* The same header as the other hub pages: title at the left, picture beside it. */}
+      <PageHeader
+        eyebrow="Vedic reference"
+        eyebrowHi="वैदिक संदर्भ"
+        title="Sacred Mantras"
+        titleHi="वैदिक मन्त्र व शान्ति पाठ"
+        lead="Every mantra with its original Devanagari, IAST transliteration, word-by-word meaning (पदच्छेद), Hindi and English translation, and where it comes from in the scriptures."
+        cover={<PageCover photo="yajna" />}
       />
 
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-amber-950/25 via-saffron-950/15 to-transparent pt-8 sm:pt-12 pb-14 border-b border-dharma-border">
-        <div className="mx-auto max-w-content px-gutter text-center">
-          <PageCover photo="yajna" className="mx-auto max-w-3xl" />
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-saffron-500/10 text-saffron-700 dark:text-saffron-300 border border-saffron-500/20 mb-4">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span><span lang="hi">शाश्वत मन्त्र कोश</span> · Eternal Vedic Chants</span>
-          </span>
-          <h1 className="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-dharma-text mb-4">
-            Sacred Mantras & Shanti Suktas
-          </h1>
-          <p lang="sa" className="font-devanagari text-lg sm:text-xl text-saffron-800 dark:text-saffron-300 font-semibold mb-4">
-            वैदिक मन्त्र, उपनिषद् शान्ति पाठ एवं स्तोत्र
-          </p>
-          <p className="max-w-2xl mx-auto text-sm sm:text-base text-dharma-muted leading-relaxed">
-            Every mantra presented with original Devanagari, IAST transliteration, word-by-word meaning (पदच्छेद), dignified Hindi, English translation, and scriptural source coordinates.
-          </p>
-        </div>
-      </section>
-
       {/* Client Filter & Interactive Cards */}
-      <section className="mx-auto max-w-content px-gutter pt-10">
-        <MantrasFilterClient mantras={SACRED_MANTRAS} />
+      <section className="mx-auto max-w-content px-gutter pt-8">
+        <MantrasFilterClient mantras={INDEX_MANTRAS} />
       </section>
     </main>
   );

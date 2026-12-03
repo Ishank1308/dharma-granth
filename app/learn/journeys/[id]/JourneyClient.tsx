@@ -172,7 +172,7 @@ export function JourneyClient({ journey, lessons }: { journey: ReadingJourney; l
               {l.sanskrit ? (
                 <figure className="rounded-2xl border-2 border-amber-700/35 bg-amber-50/70 p-5 dark:border-amber-500/30 dark:bg-amber-950/25 space-y-2">
                   <figcaption className="text-2xs font-bold uppercase tracking-wider text-amber-900 dark:text-amber-200">
-                    मूल श्लोक (Original Sanskrit)
+                    <span data-bi="en">Original Sanskrit</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">मूल श्लोक</span>
                   </figcaption>
                   <p
                     lang="sa"

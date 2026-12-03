@@ -1,7 +1,7 @@
 'use client';
 
-import { useId, useRef, useState, type KeyboardEvent } from 'react';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { useEffect, useId, useState } from 'react';
+import { ArrowLeft, ArrowRight, ArrowUp } from 'lucide-react';
 import type { SanskritLexiconEntry } from '@/data/sanskrit-lexicon';
 import type { WordGloss } from '@/lib/word-gloss';
 import { toAsciiDigits } from '@/lib/verse-format';
@@ -18,10 +18,6 @@ export interface ParallelWisdomItem {
 }
 
 export interface VerseContemplationPrompts {
-  applyHi?: string;
-  applyEn?: string;
-  reflectHi?: string;
-  reflectEn?: string;
   practiceHi: string;
   practiceEn: string;
 }
@@ -38,27 +34,13 @@ export interface StudyCompanionRailProps {
   parallelLinks: ParallelWisdomItem[];
 }
 
-type ContemplationStep = 'apply' | 'reflect' | 'practice';
-
 const railCard = RAIL_CARD;
 
 /**
  * Right sticky rail (`lg:col-span-3`, `lg:sticky lg:top-20 space-y-5`).
- * Provides Active Word Breakdown, 3-Step Contemplation (`त्रि-चरणीय स्वाध्याय`),
+ * Provides Active Word Breakdown (desktop), Today's Practice (`आज का संकल्प`),
  * Private Local Notes (`dharmagranth:note:{scriptureId}:{chapter}:{verse}`), and Parallel Wisdom links.
  */
-/** Practical-application notes arrive as "- " lines; show them as a list, not a paragraph with hyphens. */
-function TextOrList({ text, lang, className }: { text: string; lang: string; className: string }) {
-  const lines = text.split(/\n+/).map((line) => line.trim()).filter(Boolean);
-  const bulleted = lines.length > 1 && lines.every((line) => /^[-•–]\s/.test(line));
-  if (!bulleted) return <p lang={lang} className={`whitespace-pre-line ${className}`}>{text}</p>;
-  return (
-    <ul lang={lang} className={`list-disc space-y-1.5 pl-4 marker:text-amber-700 dark:marker:text-amber-400 ${className}`}>
-      {lines.map((line, i) => <li key={i}>{line.replace(/^[-•–]\s+/, '')}</li>)}
-    </ul>
-  );
-}
-
 export function StudyCompanionRail({
   scriptureId,
   chapterId,
@@ -70,25 +52,17 @@ export function StudyCompanionRail({
   contemplation,
   parallelLinks,
 }: StudyCompanionRailProps) {
-  const [step, setStep] = useState<ContemplationStep>('apply');
   const noteId = useId();
   const tabBaseId = useId();
-  const noteTextareaRef = useRef<HTMLTextAreaElement | null>(null);
-  const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
-  const CONTEMPLATION_STEPS: ContemplationStep[] = ['apply', 'reflect', 'practice'];
-
-  const handleTabKeyDown = (event: KeyboardEvent<HTMLButtonElement>, idx: number) => {
-    let next = idx;
-    if (event.key === 'ArrowRight') next = (idx + 1) % CONTEMPLATION_STEPS.length;
-    else if (event.key === 'ArrowLeft') next = (idx - 1 + CONTEMPLATION_STEPS.length) % CONTEMPLATION_STEPS.length;
-    else if (event.key === 'Home') next = 0;
-    else if (event.key === 'End') next = CONTEMPLATION_STEPS.length - 1;
-    else return;
-    event.preventDefault();
-    event.stopPropagation();
-    setStep(CONTEMPLATION_STEPS[next]);
-    tabRefs.current[next]?.focus();
-  };
+  // The verse's own application and reflection question are in the reading column. This card
+  // links up to them when they are on the page, and does not print them a second time.
+  const [inColumn, setInColumn] = useState({ modern: false, reflection: false });
+  useEffect(() => {
+    setInColumn({
+      modern: Boolean(document.getElementById('layer-modern')),
+      reflection: Boolean(document.getElementById('layer-reflection')),
+    });
+  }, [scriptureId, chapterId, verseNumber]);
 
   const { hydrated, note, setNote, saveStatus, practiceDone, togglePractice } = useLocalVerseState({
     scriptureId,
@@ -113,8 +87,11 @@ export function StudyCompanionRail({
 
   return (
     <div className="space-y-5">
-      {/* 1 · Active Word Breakdown (पद-विश्लेषण) */}
-      <section aria-labelledby={`${tabBaseId}-word-h`} className={railCard}>
+      {/* 1 · Active Word Breakdown (पद-विश्लेषण). The word pills that drive it stand under the
+          shloka from 1024px only; on a phone this card sat six screens below the shloka with
+          nothing to choose a word by, so there the "Words" list under the shloka does the job
+          (each word opens its meaning and grammar). */}
+      <section aria-labelledby={`${tabBaseId}-word-h`} className={`hidden lg:block ${railCard}`}>
         <div className="flex items-center justify-between gap-2">
           <h2 id={`${tabBaseId}-word-h`} className="text-xs font-bold uppercase tracking-wider text-dharma-muted">
             <span>Word Grammar</span>{' '}
@@ -209,135 +186,57 @@ export function StudyCompanionRail({
         )}
       </section>
 
-      {/* 2 · Interactive 3-Step Contemplation (त्रि-चरणीय स्वाध्याय) */}
+      {/* 2 · Today's practice (संकल्प): one small step, kept on this device */}
       <section aria-labelledby={`${tabBaseId}-contemplate-h`} className={railCard}>
-        <div className="flex items-center justify-between gap-2">
-          <h2 id={`${tabBaseId}-contemplate-h`} className="text-xs font-bold uppercase tracking-wider text-dharma-muted">
-            <span lang="hi" className="font-devanagari normal-case tracking-normal text-sm font-semibold text-dharma-text">
-              त्रि-चरणीय स्वाध्याय
-            </span>{' '}
-            <span className="block text-[10px] font-semibold uppercase tracking-wider text-dharma-muted">
-              3-Step Contemplation · Not scripture
+        <h2 id={`${tabBaseId}-contemplate-h`} className="text-xs font-bold uppercase tracking-wider text-dharma-muted">
+          <span>Today&rsquo;s Practice</span>{' '}
+          <span aria-hidden="true">·</span>{' '}
+          <span lang="hi" className="font-devanagari normal-case tracking-normal">आज का संकल्प</span>
+          <span className="block text-[11px] font-medium normal-case tracking-normal">A study aid, not scripture</span>
+        </h2>
+
+        <div className="mt-3 space-y-2.5">
+          <p lang="hi" className="font-devanagari text-sm leading-relaxed text-dharma-text">
+            {contemplation.practiceHi}
+          </p>
+          <p lang="en" className="text-xs leading-relaxed text-dharma-muted">
+            {contemplation.practiceEn}
+          </p>
+          <label className="flex min-h-[44px] cursor-pointer items-center gap-2.5 rounded-xl border border-amber-700/30 bg-amber-50/70 dark:border-amber-500/30 dark:bg-amber-950/30 px-3 py-2 text-xs font-semibold text-dharma-text transition hover:border-amber-600/60 [[data-lite-mode=true]_&]:transition-none">
+            <input
+              type="checkbox"
+              checked={practiceDone}
+              onChange={() => {
+                triggerTactileFeedback('selection', 'softTap');
+                togglePractice();
+              }}
+              className="h-4 w-4 shrink-0 rounded accent-amber-700"
+            />
+            <span className="flex-1">
+              Practiced today{' · '}
+              <span lang="hi" className="font-devanagari">आज का संकल्प पूरा किया</span>
             </span>
-          </h2>
+          </label>
         </div>
 
-        <div
-          role="tablist"
-          aria-label="Three-step contemplation"
-          aria-orientation="horizontal"
-          className="mt-3 grid grid-cols-3 gap-1 rounded-xl bg-stone-200/65 dark:bg-stone-900/80 p-1"
-        >
-          {(
-            [
-              { id: 'apply', num: '1', hi: 'प्रयोग', en: 'Apply' },
-              { id: 'reflect', num: '2', hi: 'मनन', en: 'Reflect' },
-              { id: 'practice', num: '3', hi: 'संकल्प', en: 'Practice' },
-            ] as const
-          ).map((item, idx) => {
-            const active = step === item.id;
-            return (
-              <button
-                key={item.id}
-                ref={(el) => {
-                  tabRefs.current[idx] = el;
-                }}
-                id={`${tabBaseId}-tab-${item.id}`}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                aria-controls={`${tabBaseId}-panel-${item.id}`}
-                tabIndex={active ? 0 : -1}
-                onClick={() => {
-                  triggerTactileFeedback('selection', 'softTap');
-                  setStep(item.id);
-                }}
-                onKeyDown={(e) => handleTabKeyDown(e, idx)}
-                className={`focus-ring flex min-h-[44px] flex-col items-center justify-center rounded-lg px-1.5 py-1 text-center text-xs font-semibold transition [[data-lite-mode=true]_&]:transition-none ${
-                  active
-                    ? 'bg-dharma-card text-dharma-text shadow-2xs ring-1 ring-amber-600/35'
-                    : 'text-dharma-muted hover:text-dharma-text'
-                }`}
-              >
-                <span className="tabular-nums">{item.num}. {item.en}</span>
-                <span lang="hi" className="font-devanagari text-[11px] font-normal">
-                  {item.hi}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-
-        <div
-          id={`${tabBaseId}-panel-${step}`}
-          role="tabpanel"
-          aria-labelledby={`${tabBaseId}-tab-${step}`}
-          tabIndex={0}
-          className="focus-ring mt-3 min-h-[112px] rounded-xl border border-stone-300/50 dark:border-stone-800 bg-stone-100/55 dark:bg-stone-900/45 p-3 text-xs leading-relaxed text-dharma-text"
-        >
-          {step === 'apply' && (
-            <div className="space-y-1.5">
-              {contemplation.applyHi && (
-                <TextOrList lang="hi" text={contemplation.applyHi} className="font-devanagari text-sm leading-relaxed text-dharma-text" />
-              )}
-              {contemplation.applyEn && (
-                <p lang="en" className="text-xs leading-relaxed text-dharma-muted">
-                  {contemplation.applyEn}
-                </p>
-              )}
-            </div>
-          )}
-
-          {step === 'reflect' && (
-            <div className="space-y-2">
-              {contemplation.reflectHi && (
-                <p lang="hi" className="font-devanagari text-sm leading-relaxed text-dharma-text">
-                  {contemplation.reflectHi}
-                </p>
-              )}
-              {contemplation.reflectEn && (
-                <p lang="en" className="text-xs leading-relaxed text-dharma-muted">
-                  {contemplation.reflectEn}
-                </p>
-              )}
-              <button
-                type="button"
-                onClick={() => noteTextareaRef.current?.focus()}
-                className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-xl border border-amber-700/35 bg-amber-100/75 dark:border-amber-500/35 dark:bg-amber-900/35 px-3 py-1.5 text-xs font-semibold text-amber-950 dark:text-amber-100 hover:border-amber-700/60 [[data-lite-mode=true]_&]:transition-none"
-              >
-                <span lang="hi" className="font-devanagari">नीचे मनन लिखें</span>
-                <span>· Write note ↓</span>
-              </button>
-            </div>
-          )}
-
-          {step === 'practice' && (
-            <div className="space-y-2.5">
-              <p lang="hi" className="font-devanagari text-sm leading-relaxed text-dharma-text">
-                {contemplation.practiceHi}
-              </p>
-              <p lang="en" className="text-xs leading-relaxed text-dharma-muted">
-                {contemplation.practiceEn}
-              </p>
-              <label className="flex min-h-[44px] cursor-pointer items-center gap-2.5 rounded-xl border border-amber-700/30 bg-amber-50/70 dark:border-amber-500/30 dark:bg-amber-950/30 px-3 py-2 text-xs font-semibold text-dharma-text transition hover:border-amber-600/60 [[data-lite-mode=true]_&]:transition-none">
-                <input
-                  type="checkbox"
-                  checked={practiceDone}
-                  onChange={() => {
-                    triggerTactileFeedback('selection', 'softTap');
-                    togglePractice();
-                  }}
-                  className="h-4 w-4 shrink-0 rounded accent-amber-700"
-                />
-                <span className="flex-1">
-                  <span lang="hi" className="font-devanagari">आज का संकल्प पूरा किया</span>
-                  {' · '}
-                  <span>Practiced today</span>
-                </span>
-              </label>
-            </div>
-          )}
-        </div>
+        {(inColumn.modern || inColumn.reflection) && (
+          <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 border-t border-stone-300/50 pt-2 text-xs font-semibold dark:border-stone-800">
+            {inColumn.modern && (
+              <a href="#layer-modern" className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg text-amber-900 hover:underline dark:text-amber-200">
+                <ArrowUp className="h-3.5 w-3.5" aria-hidden="true" />
+                <span data-bi="en">How to apply it</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">आधुनिक संदर्भ</span>
+              </a>
+            )}
+            {inColumn.reflection && (
+              <a href="#layer-reflection" className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg text-amber-900 hover:underline dark:text-amber-200">
+                <ArrowUp className="h-3.5 w-3.5" aria-hidden="true" />
+                <span data-bi="en">Reflection question</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">चिंतन प्रश्न</span>
+              </a>
+            )}
+          </p>
+        )}
       </section>
 
       {/* 3 · Private Local Notes (निजी मनन) */}
@@ -368,7 +267,6 @@ export function StudyCompanionRail({
         </div>
 
         <textarea
-          ref={noteTextareaRef}
           id={noteId}
           rows={3}
           value={note}

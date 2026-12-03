@@ -110,32 +110,6 @@ export function TopicDetailClient({
 
   return (
     <div className="pb-24">
-      {/* ── Breadcrumb & Top Navigation ─────────────────────────── */}
-      <nav
-        aria-label="Breadcrumb"
-        className="max-w-content mx-auto px-4 sm:px-6 pt-6 pb-4 flex items-center justify-between text-xs sm:text-sm text-dharma-muted"
-      >
-        <div className="flex items-center gap-2 flex-wrap">
-          <Link href="/" className="hover:text-saffron-600 transition">
-            Home
-          </Link>
-          <span>/</span>
-          <Link href="/wisdom-for-life/" className="hover:text-saffron-600 transition">
-            Wisdom for Life
-          </Link>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page" className="text-dharma-text font-medium">{topic.titleEn}</span>
-        </div>
-
-        <Link
-          href="/wisdom-for-life/"
-          className="inline-flex min-h-11 items-center gap-1.5 text-xs font-semibold text-saffron-700 dark:text-saffron-400 hover:underline"
-        >
-          <ArrowLeft className="w-3.5 h-3.5" />
-          <span>All 12 Topics</span>
-        </Link>
-      </nav>
-
       {/* ── Dharma Sanctuary Hero ───────────────────────────────── */}
       <header className="relative bg-dharma-card border-b border-dharma-border text-dharma-text overflow-hidden py-12 sm:py-16">
         <div
@@ -640,7 +614,7 @@ export function TopicDetailClient({
                   </div>
 
                   <div className="p-4 rounded-xl bg-dharma-card border border-dharma-border">
-                    <p className="text-xs font-bold uppercase tracking-wider text-amber-600 mb-1.5 flex items-center gap-1.5">
+                    <p className="text-xs font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300 mb-1.5 flex items-center gap-1.5">
                       <HelpCircle className="w-3.5 h-3.5" />
                       Contemplation & Journaling Prompt
                     </p>
@@ -695,7 +669,7 @@ export function TopicDetailClient({
                     <span className="font-serif font-bold text-sm text-dharma-text group-hover:text-saffron-700 transition">
                       {concept.labelEn}
                     </span>
-                    <span lang="sa" className="font-devanagari text-xs text-saffron-600 font-semibold">
+                    <span lang="sa" className="font-devanagari text-xs text-saffron-700 dark:text-saffron-300 font-semibold">
                       {concept.sanskrit}
                     </span>
                   </div>
@@ -730,7 +704,7 @@ export function TopicDetailClient({
                     <span className="font-serif font-bold text-sm text-dharma-text group-hover:text-saffron-700 transition">
                       {scr.title}
                     </span>
-                    <span lang="sa" className="font-devanagari text-xs text-saffron-600 font-semibold">
+                    <span lang="sa" className="font-devanagari text-xs text-saffron-700 dark:text-saffron-300 font-semibold">
                       {scr.titleSanskrit}
                     </span>
                   </div>

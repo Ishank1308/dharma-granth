@@ -15,7 +15,13 @@ export function HeroHalo() {
     <div className="hero-halo" aria-hidden="true" data-decorative>
       {/* Ambient warm celestial aura behind the kala-chakra */}
       <div
-        className="hero-halo-aura pointer-events-none absolute -inset-20 rounded-full bg-gradient-to-b from-amber-500/15 via-dharma-saffron/10 to-transparent blur-3xl opacity-75"
+        className="hero-halo-aura pointer-events-none absolute -inset-20 rounded-full opacity-75"
+        style={{
+          // A radial pool rather than a 64px blur: the aura pulses, and a blurred layer that
+          // changes is re-blurred on every frame of the pulse.
+          background:
+            'radial-gradient(closest-side, color-mix(in srgb, #f59e0b 14%, transparent), color-mix(in srgb, var(--dharma-saffron) 8%, transparent) 55%, transparent 100%)',
+        }}
       />
       <div className="hero-halo-plane">
         {/* 108 beads on a fine circle; every ninth bead is larger. */}

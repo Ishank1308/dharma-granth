@@ -14,6 +14,8 @@ import { TopicIllustration } from '../TopicIllustrations';
 import { getLiteraryVerseMeta, type VerseEditorialLayer } from '@/lib/literary-commentary';
 import { conceptPageHref } from '@/lib/concept-page-href';
 import { searchHeading } from '@/data/search-intent';
+import Link from '@/app/components/SiteLink';
+import { ArrowLeft } from 'lucide-react';
 
 export function generateStaticParams() {
   return wisdomTopics.map((topic) => ({
@@ -180,10 +182,33 @@ export default async function WisdomTopicPage(
           }),
         )}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
+      <JsonLd data={jsonLdFaq} />
+      {/* Breadcrumb and the way back to the list. Rendered here on the server: it is static, and a
+          link rendered by this page keeps the link code in this page's own script files. */}
+      <nav
+        aria-label="Breadcrumb"
+        className="max-w-content mx-auto px-4 sm:px-6 pt-6 pb-4 flex items-center justify-between text-xs sm:text-sm text-dharma-muted"
+      >
+        <div className="flex items-center gap-2 flex-wrap">
+          <Link href="/" className="hover:text-saffron-600 transition">
+            Home
+          </Link>
+          <span aria-hidden="true">/</span>
+          <Link href="/wisdom-for-life/" className="hover:text-saffron-600 transition">
+            Wisdom for Life
+          </Link>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page" className="text-dharma-text font-medium">{topic.titleEn}</span>
+        </div>
+
+        <Link
+          href="/wisdom-for-life/"
+          className="inline-flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap pl-3 text-xs font-semibold text-saffron-700 dark:text-saffron-400 hover:underline"
+        >
+          <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
+          <span>All {wisdomTopics.length} topics</span>
+        </Link>
+      </nav>
       <TopicDetailClient
         // Concepts without a page of their own link to the concepts index instead of a 404.
         topic={{ ...topic, relatedConcepts: topic.relatedConcepts.map((c) => ({ ...c, href: conceptPageHref(c.id) })) }}

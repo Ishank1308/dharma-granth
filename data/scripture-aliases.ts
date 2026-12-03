@@ -4,8 +4,6 @@
  * (checked by scripts/check-registry.ts).
  */
 export const SCRIPTURE_ALIASES: Record<string, string> = {
-  yogavasistha: 'yogavasishtha',
-  'yoga-vasistha': 'yogavasishtha',
   ishaupanishad: 'ishavasya',
   'isha-upanishad': 'ishavasya',
   isha: 'ishavasya',

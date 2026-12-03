@@ -345,7 +345,7 @@ export function InteractiveVisualLayer({
               {/* Layer Selection Pill Grid */}
               <div className="space-y-2">
                 <p className="text-[11px] font-bold uppercase tracking-wider text-dharma-muted">
-                  आवरण चुनें (Select Layer to Inspect)
+                  <span data-bi="en">Select Layer to Inspect</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">आवरण चुनें</span>
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2">
                   {data.geometry.layers.map((layer) => {

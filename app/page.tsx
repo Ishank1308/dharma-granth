@@ -6,7 +6,6 @@ import { HomeHero } from '@/app/components/home/HomeHero';
 import { ContinueReading } from '@/app/components/ContinueReading';
 import { HomeLibrary } from '@/app/components/home/HomeLibrary';
 import { HomeSanctuaryGateway } from '@/app/components/home/HomeSanctuaryGateway';
-import { WisdomTicker } from '@/app/components/home/WisdomTicker';
 import { HomeTrustStrip } from '@/app/components/HomeTrustStrip';
 
 export const metadata: Metadata = {
@@ -50,11 +49,11 @@ export default function HomePage() {
         <link rel="preload" href="/logo-splash.webp" as="image" type="image/webp" fetchPriority="high" />
         <SplashScreen />
 
-        {/* 1. The promise, today's verse with its contemplation steps, the way in, and search */}
+        {/* 1. The promise, search, the way in, and today's verse */}
         <HomeHero />
 
-        {/* 2. The reader's own place (nothing on a first visit). Today's verse is in the hero. */}
-        <div className="mx-auto flex max-w-content flex-col gap-4 px-gutter">
+        {/* 2. The reader's own place (nothing on a first visit) */}
+        <div className="mx-auto flex max-w-content flex-col gap-4 px-gutter 2xl:max-w-wide">
           <ContinueReading />
         </div>
 
@@ -64,10 +63,7 @@ export default function HomePage() {
         {/* 4. Direct gateway to live Panchang, Wisdom Pathways, Sacred Mantras, and Daily Sadhana */}
         <HomeSanctuaryGateway />
 
-        {/* 5. A slow band of Upaniṣadic sayings, each linked to its passage */}
-        <WisdomTicker />
-
-        {/* 6. Sourcing and the library's numbers */}
+        {/* 5. Sourcing and the library's numbers */}
         <HomeTrustStrip />
       </main>
     </>

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { ContributeClient } from './ContributeClient';
+import { JsonLd } from '@/app/components/JsonLd';
 
 export const metadata: Metadata = {
   title: 'ऐच्छिक सहयोग व सेवा · Voluntary Contribution',
@@ -40,10 +41,7 @@ const contributeJsonLd = {
 export default function ContributePage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(contributeJsonLd) }}
-      />
+      <JsonLd data={contributeJsonLd} />
       <main className="min-h-screen bg-dharma-bg text-dharma-text pb-20 selection:bg-amber-200 selection:text-amber-900 dark:selection:bg-saffron-700 dark:selection:text-amber-50">
         <ContributeClient />
       </main>

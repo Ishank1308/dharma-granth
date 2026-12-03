@@ -1,5 +1,4 @@
 import { expect, test, type Page } from '@playwright/test';
-import { festivals } from '../data/festivals';
 
 /**
  * The bento openings of Learn, Sadhana, Festivals and Characters (app/styles/bento.css):
@@ -159,8 +158,8 @@ test('Festivals opens with the next festival, counted from the reader\'s own day
   // The two after it, each a link, and the one with its own page goes there.
   const after = tile.locator('.bento-rows a');
   await expect(after).toHaveCount(2);
-  await expect(after.first()).toContainText('Gita Jayanti');
-  await expect(after.first()).toHaveAttribute('href', '/festivals/gita-jayanti/');
+  await expect(after.first()).toContainText('Masik Shivaratri');
+  await expect(after.first()).toHaveAttribute('href', '/festivals/masik-shivaratri/');
 
   const cells = page.locator('#main-content .bento').first().locator('> li');
   await expect(cells).toHaveCount(4);
@@ -169,8 +168,12 @@ test('Festivals opens with the next festival, counted from the reader\'s own day
   for (const href of ['/panchang/ekadashi/', '/panchang/purnima/', '/panchang/amavasya/']) {
     await expect(page.locator(`section[aria-labelledby="festivals-coming-heading"] a[href="${href}"]`)).toHaveCount(1);
   }
-  // The full list follows, under its own heading, one link per festival page.
-  await expect(page.locator('section[aria-labelledby="festivals-all-heading"] a[href^="/festivals/"]')).toHaveCount(festivals.length);
+  // The full list follows, under its own heading, one link per festival page. The browser-test job has
+  // no data/ folder, so the expected number is read from the page's own count in the intro.
+  const intro = await page.getByText(/\d+ प्रमुख त्योहारों/).first().textContent();
+  const total = Number(/(\d+) प्रमुख त्योहारों/.exec(intro ?? '')?.[1]);
+  expect(total).toBeGreaterThanOrEqual(9);
+  await expect(page.locator('section[aria-labelledby="festivals-all-heading"] a[href^="/festivals/"]')).toHaveCount(total);
 });
 
 test('a festival that falls today is named as today', async ({ page }) => {

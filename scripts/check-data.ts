@@ -164,7 +164,7 @@ const KNOWN_CROSS_CHAPTER_DUPLICATES: Record<string, number> = {
   atharvaveda: 55, // whole mantras the Saṃhitā repeats across kāṇḍas (2.32.3–5 recur as 5.23.10–12) after the 2026-10 rebuild
   bhagavatapurana: 21,
   brahmandpuran: 5,
-  brahmapuran: 4,
+  brahmapuran: 7, // chapter 1, restored from GRETIL in 2026-12, opens with the stotra the source repeats at 180.8–11
   brihadaranyaka: 5, // genuine repeats in the source (e.g. the Maitreyi dialogue in II.4 and IV.5) after the 2026-10 rebuild
   chandogya: 10,
   devibhagavat: 3,

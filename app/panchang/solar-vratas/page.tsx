@@ -6,6 +6,7 @@ import { SolarVratasClient } from './SolarVratasClient';
 import { SOLAR_VRATAS } from '@/data/solar-vratas-data';
 import { PRESET_LOCATIONS, calculateEducationalPanchang, todayForLocation } from '@/lib/panchang';
 import { Sun, Compass, ExternalLink, BookOpen } from 'lucide-react';
+import { JsonLd } from '@/app/components/JsonLd';
 
 export const metadata: Metadata = {
   title: { absolute: 'सौर व्रत व अर्घ्य विधि · Chhath, Ratha Saptami & Sankranti' },
@@ -101,10 +102,7 @@ export default function SolarVratasPage() {
         className="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 h-[460px] w-full max-w-5xl rounded-full bg-radial from-amber-400/25 via-saffron-500/12 to-transparent blur-3xl"
       />
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
 
       <div className="relative z-10">
         <Breadcrumbs

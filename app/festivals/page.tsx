@@ -27,6 +27,55 @@ const CATEGORY_EN: Record<string, string> = {
   'अक्षय पुण्य की तिथि': 'The Imperishable Day',
   'रक्षा सूत्र का पर्व': 'The Thread of Protection',
   'विजय का पर्व': 'Festival of Victory',
+  'कोजागर पूर्णिमा': 'The Night of Kojagara',
+  'दीपोत्सव का पहला दिन': 'First Day of Deepotsava',
+  'गिरिराज और गोधन का पर्व': 'The Hill and the Herds',
+  'भाई-बहन का पर्व': 'Brothers and Sisters',
+  'दीपदान का पर्व': 'Festival of Lamps',
+  'रथ उत्सव': 'Chariot Festival',
+  'माघ स्नान का पर्व': 'The Magha Bath',
+  'सूर्य उपासना का पर्व': 'Festival of the Sun',
+  'नव संवत्सर का पर्व': 'The New Year',
+  'सावित्री का व्रत': 'The Vow of Savitri',
+  'गंगावतरण का पर्व': 'Descent of the Ganga',
+  'नाग पूजन का पर्व': 'Honouring the Nagas',
+  'गौरी-शंकर का व्रत': 'The Vow for Gauri and Shiva',
+  'महाबलि और वामन का पर्व': 'Mahabali and Vamana',
+  'पितरों के स्मरण का पक्ष': 'Fortnight of the Ancestors',
+  'करक चतुर्थी का व्रत': 'The Karaka Chaturthi Fast',
+  'सूर्य षष्ठी का महापर्व': 'The Great Sun Festival',
+  'भगवान के जागने का दिन': 'The Day Vishnu Wakes',
+  'बिना जल का उपवास': 'The Waterless Fast',
+  'चातुर्मास का आरंभ': 'Start of Chaturmasya',
+  'अनंत व्रत और गणेश विसर्जन': 'Ananta Vrata and Ganesh Visarjan',
+  'नृसिंह अवतार का दिन': 'The Day Narasimha Appeared',
+  'तुलसी और शालग्राम का विवाह': 'Wedding of Tulsi and Shaligram',
+  'करुणा और जागरण का दिन': 'Day of Compassion and Awakening',
+  'गणेश जी का मासिक व्रत': 'Monthly Fast for Ganesha',
+  'शिव जी का पाक्षिक व्रत': 'Twice-monthly Fast for Shiva',
+  'गुरु दत्तात्रेय का प्राकट्य दिवस': 'Appearance Day of Guru Dattatreya',
+  'शिव जी का मासिक व्रत': 'Monthly Fast for Shiva',
+  'वैकुंठ द्वार का उत्सव': 'Festival of the Vaikuntha Gate',
+  'तमिल फसल उत्सव': 'Tamil Harvest Festival',
+  'पंजाब का अलाव उत्सव': 'Bonfire Festival of Punjab',
+  'भैरव अष्टमी': 'Bhairava Ashtami',
+  'पितामह भीष्म का स्मरण दिवस': 'Day of Remembering Bhishma',
+  'माघ स्नान की पूर्णता': 'Completion of the Magha Bath',
+  'सावन का सौभाग्य पर्व': 'Shravana Festival of Good Fortune',
+  'माँ नर्मदा का प्राकट्य दिवस': 'Appearance Day of the Narmada',
+  'शीतला माता का पर्व (बसौड़ा)': 'Festival of Sheetala Mata (Basoda)',
+  'राजस्थान का गौरी पर्व': 'Gauri Festival of Rajasthan',
+  'सप्तर्षियों का पूजन': 'Worship of the Seven Sages',
+  'आँवला नवमी': 'Amla Navami',
+  'गंगा का पुनः प्राकट्य (जह्नु सप्तमी)': 'Ganga Released by Jahnu',
+  'माता सीता का प्राकट्य दिवस (जानकी नवमी)': 'Appearance Day of Sita',
+  'शनि देव का जन्म दिवस': 'Birth of Shani',
+  'छोटी दीवाली (रूप चौदस)': 'Chhoti Diwali',
+  'सोमवार की अमावस्या का व्रत': 'New Moon on a Monday',
+  'सौर नववर्ष और फसल का पर्व': 'Solar New Year and Harvest',
+  'श्री राधा का प्राकट्य दिवस': 'The Day Radha Appeared',
+  'कार्तिकेय की विजय का पर्व': 'Victory of Kartikeya',
+  'वामन अवतार का दिन': 'The Day Vamana Appeared',
 };
 
 type LensId = 'all' | 'vasanta' | 'varsha' | 'sharad' | 'vrata';
@@ -122,9 +171,9 @@ export default function FestivalsPage() {
       <div className="relative z-10">
         <PageHeader
           width="wide"
-          eyebrow="Festivals"
-          eyebrowHi="उत्सव"
-          title="Festival Knowledge Centre"
+          eyebrow="Panchang & festivals"
+          eyebrowHi="पंचांग व पर्व"
+          title="Festivals"
           cover={<PageCover photo="ganga" />}
           titleHi="उत्सव ज्ञान केंद्र"
           lead={

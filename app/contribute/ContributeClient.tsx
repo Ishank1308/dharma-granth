@@ -380,7 +380,7 @@ export function ContributeClient() {
                   ) : (
                     <>
                       <Copy className="h-4 w-4" aria-hidden="true" />
-                      <span>कॉपी करें (Copy)</span>
+                      <span><span data-bi="en">Copy</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">कॉपी करें</span></span>
                     </>
                   )}
                 </button>
@@ -594,7 +594,7 @@ export function ContributeClient() {
       <div className="mt-8 rounded-2xl border border-dharma-border/60 bg-dharma-panel/60 p-5 text-xs text-dharma-muted leading-relaxed space-y-2">
         <div className="font-bold text-dharma-text flex items-center gap-1.5">
           <Info className="h-4 w-4 text-saffron-600" aria-hidden="true" />
-          <span>सांविधिक सूचना व स्पष्टीकरण (Statutory Disclosure)</span>
+          <span><span data-bi="en">Statutory Disclosure</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">सांविधिक सूचना व स्पष्टीकरण</span></span>
         </div>
         <p>
           <strong>ऐच्छिक स्वरूप:</strong> यह सहयोग पूर्णतः ऐच्छिक है। धर्म ग्रंथ पर किसी भी ग्रंथ, श्लोक, अनुवाद, भाष्य अथवा साधन के अध्ययन के लिए कोई शुल्क नहीं लिया जाता और न ही कभी लिया जाएगा।
