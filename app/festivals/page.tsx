@@ -45,6 +45,12 @@ const CATEGORY_EN: Record<string, string> = {
   'करक चतुर्थी का व्रत': 'The Karaka Chaturthi Fast',
   'सूर्य षष्ठी का महापर्व': 'The Great Sun Festival',
   'भगवान के जागने का दिन': 'The Day Vishnu Wakes',
+  'बिना जल का उपवास': 'The Waterless Fast',
+  'चातुर्मास का आरंभ': 'Start of Chaturmasya',
+  'अनंत व्रत और गणेश विसर्जन': 'Ananta Vrata and Ganesh Visarjan',
+  'नृसिंह अवतार का दिन': 'The Day Narasimha Appeared',
+  'तुलसी और शालग्राम का विवाह': 'Wedding of Tulsi and Shaligram',
+  'करुणा और जागरण का दिन': 'Day of Compassion and Awakening',
 };
 
 type LensId = 'all' | 'vasanta' | 'varsha' | 'sharad' | 'vrata';

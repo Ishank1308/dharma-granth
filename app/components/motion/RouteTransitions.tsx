@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
-import { inferRouteTransition, navigateWithTransition, notifyRouteCommitted } from '@/lib/view-transition';
+import { inferRouteTransition, navigateWithTransition, notifyRouteCommitted, prefetchRoute } from '@/lib/view-transition';
 
 /** The verse panel or card container that belongs to the tapped link for shared-element morphs. */
 function heroFor(anchor: HTMLAnchorElement): HTMLElement | null {
@@ -72,7 +72,45 @@ export function RouteTransitions() {
     // Capture phase so this runs before next/link's own handler, which then sees
     // defaultPrevented and leaves the navigation to us.
     document.addEventListener('click', onClick, true);
-    return () => document.removeEventListener('click', onClick, true);
+
+    // Intent prefetch: a touch, a press, keyboard focus, or a mouse resting on a link for a moment
+    // starts loading that page, so by the click its data is usually ready and the page change
+    // animates at once instead of freezing the old screen while it waits.
+    const warm = (target: EventTarget | null) => {
+      const anchor = (target as Element | null)?.closest?.('a[href]') as HTMLAnchorElement | null;
+      if (!anchor || anchor.hasAttribute('download') || (anchor.target && anchor.target !== '_self')) return;
+      let url: URL;
+      try {
+        url = new URL(anchor.href, window.location.href);
+      } catch {
+        return;
+      }
+      if (url.origin !== window.location.origin || url.pathname === window.location.pathname) return;
+      prefetchRoute(router, url.pathname + url.search);
+    };
+    let hoverTimer = 0;
+    const onOver = (e: PointerEvent) => {
+      if (e.pointerType !== 'mouse') return;
+      window.clearTimeout(hoverTimer);
+      const target = e.target;
+      hoverTimer = window.setTimeout(() => warm(target), 80);
+    };
+    const onOut = () => window.clearTimeout(hoverTimer);
+    const onPress = (e: Event) => warm(e.target);
+    document.addEventListener('pointerover', onOver, { passive: true });
+    document.addEventListener('pointerout', onOut, { passive: true });
+    document.addEventListener('touchstart', onPress, { passive: true, capture: true });
+    document.addEventListener('pointerdown', onPress, { passive: true, capture: true });
+    document.addEventListener('focusin', onPress);
+    return () => {
+      window.clearTimeout(hoverTimer);
+      document.removeEventListener('click', onClick, true);
+      document.removeEventListener('pointerover', onOver);
+      document.removeEventListener('pointerout', onOut);
+      document.removeEventListener('touchstart', onPress, true);
+      document.removeEventListener('pointerdown', onPress, true);
+      document.removeEventListener('focusin', onPress);
+    };
   }, [router]);
 
   return null;

@@ -23,7 +23,7 @@ export function HomeLibrary() {
   const libraryTotal = getLibraryStats().texts;
 
   return (
-    <section aria-labelledby="home-library-heading" className="mx-auto max-w-content px-gutter pb-10 sm:pb-12 pt-section">
+    <section aria-labelledby="home-library-heading" className="mx-auto max-w-content px-gutter pb-10 2xl:max-w-wide sm:pb-12 pt-section">
       <SectionTitle
         id="home-library-heading"
         size="title-1"

@@ -1,4 +1,4 @@
-import { BellRing, BookOpen, Crown, Droplets, Feather, Flame, FlameKindling, Flag, Flower, Flower2, HeartPulse, Infinity as InfinityIcon, Moon, MoonStar, Mountain, MountainSnow, Music, Palette, Shell, Shield, Sparkles, Sprout, Sun, SunMedium, Sunrise, Swords, TreeDeciduous, Waves, type LucideIcon } from 'lucide-react';
+import { BedDouble, BellRing, BookOpen, Crown, Droplet, Droplets, Feather, Flame, FlameKindling, Flag, Flower, Flower2, HeartPulse, Leaf, LifeBuoy, Infinity as InfinityIcon, Moon, MoonStar, Mountain, MountainSnow, Music, Palette, PawPrint, Shell, Shield, Sparkles, Sprout, Sun, SunMedium, Sunrise, Swords, TreeDeciduous, Waves, type LucideIcon } from 'lucide-react';
 
 /**
  * A drawn icon for each festival, in place of the emoji in data/festivals.ts. Emoji are drawn by
@@ -40,6 +40,12 @@ const ICONS: Record<string, LucideIcon> = {
   'karwa-chauth': Moon, // the moon the fast waits for
   'chhath-puja': Sunrise, // the offering to the rising sun
   'dev-uthani-ekadashi': BellRing, // the bells that wake Vishnu
+  'nirjala-ekadashi': Droplet, // the one drop of water given up
+  'devshayani-ekadashi': BedDouble, // the bed on which Vishnu is laid to sleep
+  'anant-chaturdashi': InfinityIcon, // ananta, the endless
+  'narasimha-jayanti': PawPrint, // the lion's claw
+  'tulsi-vivah': Leaf, // the tulsi leaf
+  'buddha-purnima': LifeBuoy, // the eight-spoked wheel of dharma
 };
 
 export function FestivalIcon({ id, className }: { id: string; className?: string }) {

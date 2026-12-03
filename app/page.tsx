@@ -54,7 +54,7 @@ export default function HomePage() {
         <HomeHero />
 
         {/* 2. The reader's own place (nothing on a first visit). Today's verse is in the hero. */}
-        <div className="mx-auto flex max-w-content flex-col gap-4 px-gutter">
+        <div className="mx-auto flex max-w-content flex-col gap-4 px-gutter 2xl:max-w-wide">
           <ContinueReading />
         </div>
 

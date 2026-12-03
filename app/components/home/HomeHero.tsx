@@ -25,7 +25,7 @@ export function HomeHero() {
         className="hero-daylight pointer-events-none absolute inset-x-0 top-0 h-[580px] bg-[radial-gradient(ellipse_at_78%_24%,rgba(221,146,68,0.11),transparent_48%)]"
       />
 
-      <div className="relative mx-auto grid w-full max-w-content items-center px-gutter gap-10 lg:grid-cols-2 lg:gap-12 xl:gap-16">
+      <div className="relative mx-auto grid w-full max-w-content items-center 2xl:max-w-wide px-gutter gap-10 lg:grid-cols-2 lg:gap-12 xl:gap-16">
         <div className="max-w-[660px]">
           {/* A greeting for the hour (सुप्रभात, शुभ सन्ध्या…). Its words are CSS content keyed on
               <html data-daypart>, set before first paint, so the HTML is the same at every hour. */}
@@ -92,7 +92,7 @@ export function HomeHero() {
             <Link
               href="/scripture/ishavasya/"
               data-vt="open"
-              className="apple-card focus-ring group flex min-h-[138px] flex-col justify-between rounded-[22px] border border-dharma-border/80 bg-dharma-card/75 p-4 shadow-raised backdrop-blur-xl motion-safe:transition-[transform,border-color,box-shadow] motion-safe:duration-base motion-safe:hover:-translate-y-1 hover:border-dharma-saffron/45 sm:p-5"
+              className="apple-card focus-ring group flex min-h-[138px] flex-col justify-between rounded-[22px] border border-dharma-border/80 bg-dharma-card/75 p-4 shadow-raised motion-safe:transition-[transform,border-color,box-shadow] motion-safe:duration-base motion-safe:hover:-translate-y-1 hover:border-dharma-saffron/45 sm:p-5"
             >
               <span className="flex items-center justify-between text-dharma-saffron">
                 <Compass aria-hidden="true" className="h-5 w-5" />
@@ -105,7 +105,7 @@ export function HomeHero() {
             </Link>
             <a
               href="#today-verse"
-              className="apple-card focus-ring group flex min-h-[138px] flex-col justify-between rounded-[22px] border border-dharma-saffron/25 bg-dharma-saffron/10 p-4 backdrop-blur-xl motion-safe:transition-[transform,border-color,box-shadow] motion-safe:duration-base motion-safe:hover:-translate-y-1 hover:border-dharma-saffron/50 sm:p-5"
+              className="apple-card focus-ring group flex min-h-[138px] flex-col justify-between rounded-[22px] border border-dharma-saffron/25 bg-dharma-saffron/10 p-4 motion-safe:transition-[transform,border-color,box-shadow] motion-safe:duration-base motion-safe:hover:-translate-y-1 hover:border-dharma-saffron/50 sm:p-5"
             >
               <span className="flex items-center justify-between text-dharma-saffron">
                 <ScrollText aria-hidden="true" className="h-5 w-5" />
@@ -121,11 +121,11 @@ export function HomeHero() {
       </div>
 
       {/* Today's verse, continued: its meanings, word chips and three contemplation steps. */}
-      <div className="relative mx-auto mt-6 max-w-content px-gutter sm:mt-10">
+      <div className="relative mx-auto mt-6 max-w-content px-gutter sm:mt-10 2xl:max-w-wide">
         <HomeTodayVerse />
       </div>
 
-      <div className="relative mx-auto mt-8 max-w-content px-gutter sm:mt-10">
+      <div className="relative mx-auto mt-8 max-w-content px-gutter sm:mt-10 2xl:max-w-wide">
         <div className="border-t border-dharma-border/70 pt-6 sm:pt-8">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
