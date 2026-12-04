@@ -1094,6 +1094,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about the paths of knowledge and action',
     },
   },
+  {
+    slug: 'who-is-dear-to-god',
+    kind: 'practice',
+    labelEn: 'Who is dear to God?',
+    labelHi: 'भगवान को कैसा मनुष्य प्रिय है',
+    searchTerms: ['dear to god', 'qualities of a devotee', 'how to please god', 'भगवान को कौन प्रिय है', 'भक्त के लक्षण', 'सच्चा भक्त'],
+    seo: {
+      titleHi: 'भगवान को कौन प्रिय है: गीता में भक्त के लक्षण',
+      gitaTitle: 'What the Bhagavad Gita says about who is dear to God',
+      libraryTitle: 'What the scriptures say about the qualities of a true devotee',
+    },
+  },
+  {
+    slug: 'when-wrong-seems-to-be-winning',
+    kind: 'situation',
+    labelEn: 'When wrong seems to be winning',
+    labelHi: 'जब अधर्म जीतता दिखे',
+    searchTerms: ['yada yada hi dharmasya', 'why do bad people prosper', 'injustice in the world', 'यदा यदा हि धर्मस्य', 'अधर्म की वृद्धि', 'बुरे लोग क्यों फलते हैं'],
+    seo: {
+      titleHi: 'यदा यदा हि धर्मस्य: अर्थ और आज के लिए सीख',
+      gitaTitle: 'What the Bhagavad Gita says when wrong seems to be winning',
+      libraryTitle: 'What the scriptures say when the world seems unjust',
+    },
+  },
+  {
+    slug: 'remembering-god-on-a-busy-day',
+    kind: 'practice',
+    labelEn: 'Remembering God on a busy day',
+    labelHi: 'व्यस्त दिन में भगवान का स्मरण',
+    searchTerms: ['no time to pray', 'remembering god at work', 'work and devotion', 'पूजा का समय नहीं मिलता', 'व्यस्त जीवन में भक्ति', 'गृहस्थ की साधना'],
+    seo: {
+      titleHi: 'पूजा का समय न मिले तो: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says when you have no time to pray',
+      libraryTitle: 'What the scriptures say about remembering God while working',
+    },
+  },
+  {
+    slug: 'prayer-before-meals',
+    kind: 'practice',
+    labelEn: 'A prayer before meals',
+    labelHi: 'भोजन से पहले की प्रार्थना',
+    searchTerms: ['prayer before meals', 'bhojan mantra', 'brahmarpanam', 'भोजन मंत्र', 'भोजन से पहले का मंत्र', 'ब्रह्मार्पणं का अर्थ'],
+    seo: {
+      titleHi: 'भोजन मंत्र: ब्रह्मार्पणं ब्रह्महविः का अर्थ',
+      gitaTitle: 'The Bhagavad Gita verses recited before meals and what they mean',
+      libraryTitle: 'A prayer before meals from the scriptures',
+    },
+  },
+  {
+    slug: 'what-you-trust-shapes-you',
+    kind: 'situation',
+    labelEn: 'Does it matter what I trust?',
+    labelHi: 'मेरी श्रद्धा किसमें है',
+    searchTerms: ['faith', 'shraddha', 'whom to trust', 'श्रद्धा क्या है', 'तीन प्रकार की श्रद्धा', 'जैसी श्रद्धा वैसा मनुष्य'],
+    seo: {
+      titleHi: 'श्रद्धा क्या है: गीता में तीन प्रकार की श्रद्धा',
+      gitaTitle: 'What the Bhagavad Gita says about faith and what it makes of you',
+      libraryTitle: 'What the scriptures say about faith and whom to trust',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
