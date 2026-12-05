@@ -1154,6 +1154,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about faith and whom to trust',
     },
   },
+  {
+    slug: 'what-is-yoga-really',
+    kind: 'question',
+    labelEn: 'What is yoga, really?',
+    labelHi: 'योग वास्तव में क्या है',
+    searchTerms: ['what is yoga', 'meaning of yoga', 'yoga is skill in action', 'योग क्या है', 'योग का अर्थ', 'योगः कर्मसु कौशलम्'],
+    seo: {
+      titleHi: 'योग क्या है: गीता की तीन परिभाषाएँ',
+      gitaTitle: 'What the Bhagavad Gita says yoga really is',
+      libraryTitle: 'What the scriptures say about the meaning of yoga',
+    },
+  },
+  {
+    slug: 'the-last-thought',
+    kind: 'question',
+    labelEn: 'Does the last thought before death matter?',
+    labelHi: 'क्या अंत समय का विचार महत्त्व रखता है',
+    searchTerms: ['last thought at death', 'remembering god at death', 'time of death', 'अंत समय में स्मरण', 'अंत मति सो गति', 'मृत्यु के समय'],
+    seo: {
+      titleHi: 'अंत समय का स्मरण: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about the last thought at death',
+      libraryTitle: 'What the scriptures say about remembering God at the end of life',
+    },
+  },
+  {
+    slug: 'signs-of-a-wise-person',
+    kind: 'question',
+    labelEn: 'How do I recognise a wise person?',
+    labelHi: 'सच्चे ज्ञानी की पहचान क्या है',
+    searchTerms: ['signs of a wise person', 'sthitaprajna', 'steady wisdom', 'स्थितप्रज्ञ के लक्षण', 'ज्ञानी की पहचान', 'स्थिर बुद्धि'],
+    seo: {
+      titleHi: 'स्थितप्रज्ञ के लक्षण: गीता में ज्ञानी की पहचान',
+      gitaTitle: 'What the Bhagavad Gita says about the signs of a wise person',
+      libraryTitle: 'What the scriptures say about recognising steady wisdom',
+    },
+  },
+  {
+    slug: 'how-to-build-willpower',
+    kind: 'practice',
+    labelEn: 'How do I build willpower?',
+    labelHi: 'संकल्प-शक्ति कैसे बढ़ाएँ',
+    searchTerms: ['willpower', 'how to keep a resolution', 'determination', 'संकल्प शक्ति', 'इच्छाशक्ति', 'दृढ़ निश्चय'],
+    seo: {
+      titleHi: 'संकल्प-शक्ति कैसे बढ़ाएँ: गीता में धृति के तीन प्रकार',
+      gitaTitle: 'What the Bhagavad Gita says about building willpower',
+      libraryTitle: 'What the scriptures say about firmness and determination',
+    },
+  },
+  {
+    slug: 'seeing-god-in-everyday-things',
+    kind: 'practice',
+    labelEn: 'Seeing God in everyday things',
+    labelHi: 'साधारण वस्तुओं में ईश्वर को देखना',
+    searchTerms: ['seeing god in everything', 'god in everyday life', 'taste in water', 'हर वस्तु में भगवान', 'जल में रस', 'विभूति योग'],
+    seo: {
+      titleHi: 'हर वस्तु में ईश्वर को कैसे देखें: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about seeing God in everyday things',
+      libraryTitle: 'What the scriptures say about finding God in ordinary life',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
