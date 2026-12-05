@@ -1214,6 +1214,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about finding God in ordinary life',
     },
   },
+  {
+    slug: 'staying-clean-in-a-compromised-world',
+    kind: 'situation',
+    labelEn: 'Staying clean in a compromised world',
+    labelHi: 'मलिन संसार में स्वच्छ कैसे रहें',
+    searchTerms: ['lotus leaf in water', 'staying pure at work', 'living in the world', 'जल में कमल', 'निर्लिप्त कैसे रहें', 'पद्मपत्रमिवाम्भसा'],
+    seo: {
+      titleHi: 'संसार में रहकर निर्लिप्त कैसे रहें: गीता का कमल-पत्र',
+      gitaTitle: 'What the Bhagavad Gita says about staying clean in a compromised world',
+      libraryTitle: 'What the scriptures say about living in the world without being stained',
+    },
+  },
+  {
+    slug: 'does-god-guide-me',
+    kind: 'question',
+    labelEn: 'Will God guide me?',
+    labelHi: 'क्या ईश्वर मार्ग दिखाते हैं',
+    searchTerms: ['does god guide us', 'asking god for direction', 'guidance from god', 'ईश्वर का मार्गदर्शन', 'भगवान मार्ग दिखाते हैं', 'ज्ञान का दीपक'],
+    seo: {
+      titleHi: 'क्या ईश्वर मार्ग दिखाते हैं: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about guidance from God',
+      libraryTitle: 'What the scriptures say about how God guides a seeker',
+    },
+  },
+  {
+    slug: 'when-everything-depends-on-me',
+    kind: 'situation',
+    labelEn: 'When everything seems to depend on me',
+    labelHi: 'जब लगे कि सब कुछ मुझ पर टिका है',
+    searchTerms: ['everything depends on me', 'too much responsibility', 'be an instrument', 'दायित्व का बोझ', 'सब कुछ मुझ पर निर्भर', 'निमित्तमात्रं भव'],
+    seo: {
+      titleHi: 'जब सब कुछ आप पर टिका लगे: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says when everything seems to depend on you',
+      libraryTitle: 'What the scriptures say about carrying heavy responsibility',
+    },
+  },
+  {
+    slug: 'how-the-gita-ends',
+    kind: 'question',
+    labelEn: 'How does the Gita end?',
+    labelHi: 'गीता का समापन कैसे होता है',
+    searchTerms: ['last verse of the gita', 'how does the gita end', 'conclusion of the gita', 'गीता का अंतिम श्लोक', 'गीता का समापन', 'गीता का सार'],
+    seo: {
+      titleHi: 'गीता का अंतिम श्लोक और समापन',
+      gitaTitle: 'How the Bhagavad Gita ends and what its last verses say',
+      libraryTitle: 'What the closing verses of the Gita teach',
+    },
+  },
+  {
+    slug: 'qualities-worth-building',
+    kind: 'practice',
+    labelEn: 'Which qualities should I build?',
+    labelHi: 'कौन-से गुण बढ़ाने चाहिए',
+    searchTerms: ['divine qualities', 'qualities of a good person', 'become a better person', 'दैवी सम्पदा', 'दैवी गुण', 'अच्छे मनुष्य के गुण'],
+    seo: {
+      titleHi: 'दैवी सम्पदा: गीता के छब्बीस गुण',
+      gitaTitle: 'What the Bhagavad Gita says about the qualities worth building',
+      libraryTitle: 'What the scriptures say about the qualities of a good person',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
