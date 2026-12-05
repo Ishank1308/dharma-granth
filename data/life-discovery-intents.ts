@@ -1394,6 +1394,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about the personal and the formless paths',
     },
   },
+  {
+    slug: 'what-do-i-owe-the-world',
+    kind: 'question',
+    labelEn: 'What do I owe the world?',
+    labelHi: 'संसार के प्रति मेरा ऋण क्या है',
+    searchTerms: ['giving back to society', 'yajna meaning', 'taking without giving', 'समाज का ऋण', 'यज्ञ का अर्थ', 'लौटाने का कर्तव्य'],
+    seo: {
+      titleHi: 'संसार को क्या लौटाना है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about what we owe the world',
+      libraryTitle: 'What the scriptures say about giving back what we have received',
+    },
+  },
+  {
+    slug: 'work-i-do-not-enjoy',
+    kind: 'situation',
+    labelEn: 'Work I do not enjoy',
+    labelHi: 'जो काम अच्छा नहीं लगता',
+    searchTerms: ['doing work i hate', 'boring job', 'unpleasant duty', 'अप्रिय काम', 'नीरस कार्य', 'काम में मन नहीं लगता'],
+    seo: {
+      titleHi: 'अप्रिय कर्तव्य कैसे निभाएँ: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about doing work you do not enjoy',
+      libraryTitle: 'What the scriptures say about unpleasant duties',
+    },
+  },
+  {
+    slug: 'why-so-few-seek-god',
+    kind: 'question',
+    labelEn: 'Why do so few seek God?',
+    labelHi: 'इतने कम लोग ईश्वर को क्यों खोजते हैं',
+    searchTerms: ['why so few people are spiritual', 'rare is the great soul', 'vasudevah sarvam iti', 'अध्यात्म में कम लोग', 'स महात्मा सुदुर्लभः', 'द्वन्द्व मोह'],
+    seo: {
+      titleHi: 'साधक इतने दुर्लभ क्यों हैं: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about why so few people seek God',
+      libraryTitle: 'What the scriptures say about the rarity of the seeker',
+    },
+  },
+  {
+    slug: 'what-is-moksha',
+    kind: 'question',
+    labelEn: 'What is moksha?',
+    labelHi: 'मोक्ष क्या है',
+    searchTerms: ['meaning of liberation', 'what is moksha', 'freedom from rebirth', 'मोक्ष क्या है', 'मुक्ति का अर्थ', 'पुनर्जन्म से मुक्ति'],
+    seo: {
+      titleHi: 'मोक्ष क्या है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about moksha, or liberation',
+      libraryTitle: 'What the scriptures say about liberation',
+    },
+  },
+  {
+    slug: 'us-and-them',
+    kind: 'situation',
+    labelEn: 'Dividing people into us and them',
+    labelHi: 'अपने और पराये का भेद',
+    searchTerms: ['us and them', 'judging people by group', 'seeing oneness', 'अपना पराया', 'भेदभाव', 'समदर्शन'],
+    seo: {
+      titleHi: 'अपने-पराये का भेद कैसे छोड़ें: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about dividing people into us and them',
+      libraryTitle: 'What the scriptures say about seeing one reality in all people',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
