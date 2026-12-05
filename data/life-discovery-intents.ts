@@ -1334,6 +1334,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about the seeker among other people',
     },
   },
+  {
+    slug: 'when-i-cannot-keep-my-mind-on-god',
+    kind: 'situation',
+    labelEn: 'When I cannot keep my mind on God',
+    labelHi: 'जब मन ईश्वर में टिक न पाए',
+    searchTerms: ['cannot concentrate on god', 'mind wanders in prayer', 'easier path of devotion', 'मन भगवान में नहीं लगता', 'पूजा में मन नहीं लगता', 'अभ्यासयोग'],
+    seo: {
+      titleHi: 'जब मन भगवान में न लगे: गीता के तीन सरल चरण',
+      gitaTitle: 'What the Bhagavad Gita says when you cannot keep your mind on God',
+      libraryTitle: 'What the scriptures say when the mind will not stay in prayer',
+    },
+  },
+  {
+    slug: 'sharing-the-gita-with-others',
+    kind: 'question',
+    labelEn: 'Should I share these teachings?',
+    labelHi: 'क्या यह उपदेश दूसरों को बताऊँ',
+    searchTerms: ['sharing the gita', 'preaching to family', 'who should hear the gita', 'गीता दूसरों को सुनाना', 'गीता का प्रचार', 'परिवार और अध्यात्म'],
+    seo: {
+      titleHi: 'गीता किसे सुनानी चाहिए और किसे नहीं',
+      gitaTitle: 'What the Bhagavad Gita says about sharing its teaching with others',
+      libraryTitle: 'What the scriptures say about whom to teach',
+    },
+  },
+  {
+    slug: 'what-is-real-austerity',
+    kind: 'question',
+    labelEn: 'What does real austerity look like?',
+    labelHi: 'सच्चा तप कैसा होता है',
+    searchTerms: ['what is tapas', 'austerity of body speech and mind', 'tapas in daily life', 'तप क्या है', 'मानस तप', 'दैनिक जीवन में तपस्या'],
+    seo: {
+      titleHi: 'तप क्या है: गीता में शरीर, वाणी और मन का तप',
+      gitaTitle: 'What the Bhagavad Gita says real austerity looks like',
+      libraryTitle: 'What the scriptures say about austerity in daily life',
+    },
+  },
+  {
+    slug: 'why-not-just-follow-my-heart',
+    kind: 'question',
+    labelEn: 'Why not just follow my heart?',
+    labelHi: 'केवल अपने मन की ही क्यों न करूँ',
+    searchTerms: ['follow your heart', 'why do we need scripture', 'acting on impulse', 'शास्त्र क्यों आवश्यक है', 'मनमानी', 'मन की सुनें या शास्त्र की'],
+    seo: {
+      titleHi: 'मन की सुनें या शास्त्र की: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about following your heart',
+      libraryTitle: 'What the scriptures say about impulse and scriptural guidance',
+    },
+  },
+  {
+    slug: 'god-with-form-or-without',
+    kind: 'question',
+    labelEn: 'God with form or without?',
+    labelHi: 'ईश्वर साकार या निराकार',
+    searchTerms: ['saguna or nirguna', 'god with form or formless', 'image worship', 'साकार या निराकार', 'सगुण निर्गुण', 'मूर्ति पूजा'],
+    seo: {
+      titleHi: 'साकार या निराकार उपासना: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about worshipping God with form or without',
+      libraryTitle: 'What the scriptures say about the personal and the formless paths',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
