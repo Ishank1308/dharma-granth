@@ -1274,6 +1274,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about the qualities of a good person',
     },
   },
+  {
+    slug: 'why-do-i-do-what-i-know-is-wrong',
+    kind: 'question',
+    labelEn: 'Why do I do what I know is wrong?',
+    labelHi: 'जिसे अनुचित जानता हूँ वही क्यों करता हूँ',
+    searchTerms: ['doing wrong knowingly', 'acting against my will', 'what makes a person sin', 'न चाहते हुए भी पाप', 'मनुष्य पाप क्यों करता है', 'जानते हुए भी भूल'],
+    seo: {
+      titleHi: 'मनुष्य न चाहते हुए भी पाप क्यों करता है: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about doing what you know is wrong',
+      libraryTitle: 'What the scriptures say about acting against your own judgement',
+    },
+  },
+  {
+    slug: 'can-i-change-my-nature',
+    kind: 'question',
+    labelEn: 'Can I really change my nature?',
+    labelHi: 'क्या मैं अपना स्वभाव बदल सकता हूँ',
+    searchTerms: ['change my nature', 'cannot change myself', 'temperament', 'क्या स्वभाव बदल सकता है', 'अपने को कैसे बदलें', 'राग द्वेष'],
+    seo: {
+      titleHi: 'क्या स्वभाव बदल सकता है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about changing your nature',
+      libraryTitle: 'What the scriptures say about temperament and self-mastery',
+    },
+  },
+  {
+    slug: 'is-suppressing-desire-enough',
+    kind: 'practice',
+    labelEn: 'Is holding myself back enough?',
+    labelHi: 'क्या अपने को रोक लेना पर्याप्त है',
+    searchTerms: ['suppressing desires', 'mind still thinks about it', 'giving up outwardly', 'इच्छाओं को दबाना', 'मिथ्याचार', 'मन भटकता है'],
+    seo: {
+      titleHi: 'इच्छाओं को दबाना पर्याप्त है या नहीं: गीता का उत्तर',
+      gitaTitle: 'What the Bhagavad Gita says about suppressing desire',
+      libraryTitle: 'What the scriptures say about outer restraint and the inner mind',
+    },
+  },
+  {
+    slug: 'starting-many-things-finishing-none',
+    kind: 'situation',
+    labelEn: 'I start many things and finish none',
+    labelHi: 'बहुत कुछ आरम्भ करता हूँ, पूरा कुछ नहीं',
+    searchTerms: ['too many goals', 'lack of focus', 'finish what i start', 'कार्य पूरा न करना', 'एक लक्ष्य', 'ध्यान भटकना'],
+    seo: {
+      titleHi: 'बहुत कुछ आरम्भ करना और पूरा न करना: गीता का उपाय',
+      gitaTitle: 'What the Bhagavad Gita says when you start many things and finish none',
+      libraryTitle: 'What the scriptures say about single-pointed resolve',
+    },
+  },
+  {
+    slug: 'out-of-step-with-everyone',
+    kind: 'emotion',
+    labelEn: 'Out of step with everyone',
+    labelHi: 'जब मैं सबसे अलग अनुभव करूँ',
+    searchTerms: ['feeling different from everyone', 'nobody shares my interest', 'joy within', 'सबसे अलग अनुभव करना', 'अध्यात्म और परिवार', 'भीतर का आनन्द'],
+    seo: {
+      titleHi: 'जब आप सबसे अलग अनुभव करें: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says when you feel out of step with everyone',
+      libraryTitle: 'What the scriptures say about the seeker among other people',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
