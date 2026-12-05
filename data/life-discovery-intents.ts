@@ -1454,6 +1454,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about seeing one reality in all people',
     },
   },
+  {
+    slug: 'where-does-everything-come-from',
+    kind: 'question',
+    labelEn: 'Where does everything come from?',
+    labelHi: 'यह सब कहाँ से आया',
+    searchTerms: ['who created the world', 'origin of the universe', 'source of all', 'संसार किसने बनाया', 'सृष्टि की उत्पत्ति', 'जगत् का मूल'],
+    seo: {
+      titleHi: 'संसार कहाँ से आया: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about where everything comes from',
+      libraryTitle: 'What the scriptures say about the source of the world',
+    },
+  },
+  {
+    slug: 'why-do-i-need-to-be-noticed',
+    kind: 'emotion',
+    labelEn: 'Needing to be noticed',
+    labelHi: 'दिखाने की चाह',
+    searchTerms: ['need for validation', 'doing good for show', 'seeking praise', 'दिखावा', 'प्रशंसा की चाह', 'मान की इच्छा'],
+    seo: {
+      titleHi: 'दिखावे और प्रशंसा की चाह: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about needing others to notice the good you do',
+      libraryTitle: 'What the scriptures say about doing good for show',
+    },
+  },
+  {
+    slug: 'am-i-damaged-for-good',
+    kind: 'emotion',
+    labelEn: 'Feeling damaged for good',
+    labelHi: 'भीतर से बिगड़ जाने की अनुभूति',
+    searchTerms: ['feeling broken', 'am i damaged', 'the self is untouched', 'भीतर से टूटा हुआ', 'पुराने आघात', 'आत्मा निर्लिप्त है'],
+    seo: {
+      titleHi: 'क्या मैं सदा के लिए बिगड़ गया हूँ: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says when you feel damaged for good',
+      libraryTitle: 'What the scriptures say about the Self that nothing can stain',
+    },
+  },
+  {
+    slug: 'unhappy-with-my-body',
+    kind: 'emotion',
+    labelEn: 'Unhappy with my body',
+    labelHi: 'अपने शरीर से असंतोष',
+    searchTerms: ['body image', 'unhappy with my looks', 'i am not this body', 'रूप की चिंता', 'मैं शरीर नहीं हूँ', 'शरीर को लेकर हीन भावना'],
+    seo: {
+      titleHi: 'अपने शरीर से असंतोष: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says when you are unhappy with your body',
+      libraryTitle: 'What the scriptures say about the body and the one who lives in it',
+    },
+  },
+  {
+    slug: 'is-ambition-wrong',
+    kind: 'question',
+    labelEn: 'Is ambition wrong?',
+    labelHi: 'क्या महत्त्वाकांक्षा अनुचित है',
+    searchTerms: ['is ambition bad', 'ambition and spirituality', 'career goals', 'महत्त्वाकांक्षा', 'जीविका और अध्यात्म', 'आसक्ति रहित कर्म'],
+    seo: {
+      titleHi: 'क्या महत्त्वाकांक्षा अनुचित है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about ambition',
+      libraryTitle: 'What the scriptures say about ambition and working without attachment',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
