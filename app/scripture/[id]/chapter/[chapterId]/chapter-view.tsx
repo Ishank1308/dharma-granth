@@ -73,6 +73,11 @@ function getChapterPreview(scriptureId: string, chapterId: number): ChapterPrevi
   };
 }
 
+/** The first two whole sentences of a summary, never cut mid-sentence. */
+function leadSentences(text: string, boundary: RegExp): string {
+  return text.trim().split(boundary).slice(0, 2).join(' ');
+}
+
 const GENERIC_TITLE = /^(adhyaya|chapter|अध्याय)\s*[\d०-९]+$/i;
 
 /** A neighbouring chapter's name for the prev/next buttons, if it says more than its number. */
@@ -311,6 +316,11 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
   const pendingSummary = (chapterSummary?.summaryHi || (seeded ? chapter.summary : undefined) || '').trim() || undefined;
   const pageWithMeaning = pageVerses.filter((_, i) => pageHasMeaning[i]).slice(0, 6).map((v) => String(v.number));
   const hasChapterContext = Boolean(chapterSummary || getChapterOrientation(meta.id, chapter.id));
+  // What the chapter teaches, in its first two sentences, under the title so a reader knows before verse 1.
+  // Only editorial summaries, only on a chapter's first page; the whole summary stays in "About this chapter".
+  const chapterLead = chapterSummary && (!part || part.part === 1)
+    ? { hi: leadSentences(chapterSummary.summaryHi, /(?<=।)\s+/), en: chapterSummary.summaryEn ? leadSentences(chapterSummary.summaryEn, /(?<=\.)\s+/) : '' }
+    : undefined;
   // The wide-screen side rails: key verses that are on this page (a later part has its own).
   const sideVerseNumbers = new Set(pageVerses.map((v) => String(v.number)));
   const sideKeyVerses = (getChapterOrientation(meta.id, chapter.id)?.importantVerses ?? chapterSummary?.keyVerses ?? [])
@@ -470,6 +480,14 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
             </nav>
           )}
         </div>
+        {chapterLead && (
+          <>
+            <p lang="hi" data-bi="hi" data-chapter-lead className="mt-2.5 font-devanagari text-subhead leading-relaxed text-label-secondary sm:mt-3 sm:text-body">{chapterLead.hi}</p>
+            {chapterLead.en && (
+              <p lang="en" data-bi="en-only" data-chapter-lead className="mt-2.5 text-subhead leading-relaxed text-label-secondary sm:mt-3 sm:text-body">{chapterLead.en}</p>
+            )}
+          </>
+        )}
         <div className="mt-3 flex flex-wrap items-center gap-2 sm:mt-5 sm:gap-2.5">
           {chapter.verseCount === 0 && (
             <span lang="hi" className="text-footnote text-label-tertiary">श्लोक पाठ अभी प्रकाशित नहीं है</span>
@@ -482,7 +500,8 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
 
       <div className="relative mx-auto w-full max-w-3xl px-4 pb-[calc(11rem+env(safe-area-inset-bottom))] sm:px-6 lg:pb-32">
         <ReaderSideRails
-          summaryHi={chapterSummary?.summaryHi || pendingSummary}
+          // The lead under the title already says what the chapter teaches; the rail does not repeat it.
+          summaryHi={chapterLead ? undefined : chapterSummary?.summaryHi || pendingSummary}
           summaryHref={summaryCollection ? `/scripture/${meta.id}/summary/` : undefined}
           keyVerses={sideKeyVerses}
           nextHref={stepNextHref}
