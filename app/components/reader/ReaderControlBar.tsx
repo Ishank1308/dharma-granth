@@ -12,7 +12,7 @@
 
 import { BookOpen, Compass, GraduationCap, Microscope } from 'lucide-react';
 import type { PerspectiveMode, ReaderModeTier, ReaderSettings } from '@/lib/useReaderSettings';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
 /** What the verse page shows at each depth (its readerMode views). */
 export const VERSE_DEPTH_HINTS: Record<ReaderModeTier, { en: string; hi: string }> = {

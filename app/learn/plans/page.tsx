@@ -18,7 +18,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { READING_PLANS } from '@/data/reading-plans';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { ShareLinkButtons } from '@/app/components/ShareLinkButtons';
 import { StudyPlans } from './StudyPlans';
 import { GuidedReadings } from './GuidedReadings';

@@ -36,7 +36,7 @@ import {
   getTraditionalSankalpaInvocation,
 } from '@/lib/gita-sankalpa';
 import { calculateEducationalPanchang, PRESET_LOCATIONS } from '@/lib/panchang';
-import { triggerHaptic } from '@/lib/haptics';
+import { triggerHaptic } from '@/lib/haptics-lazy';
 import {
   formatBytes,
   offlineSupported,

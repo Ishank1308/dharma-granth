@@ -112,3 +112,6 @@ scripts/*cookies*
 *cookies*.json
 temp_*cookies*.db
 temp_history.db
+
+# Python bytecode
+__pycache__/

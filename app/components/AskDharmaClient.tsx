@@ -16,7 +16,8 @@ import {
   Sparkles,
   X,
 } from 'lucide-react';
-import { answerQuestion, COPILOT_EXAMPLES, type CopilotAnswer } from '@/lib/copilot';
+import type { CopilotAnswer } from '@/lib/copilot';
+import { COPILOT_EXAMPLES } from '@/lib/copilot-examples';
 import { matchQuestions, type QuestionMatch, type QuestionBankEntry } from '@/lib/granth-answers-match';
 import { CREDENTIAL_KEYS } from '@/lib/backup';
 
@@ -101,6 +102,10 @@ const STUDIO_STAGES = [
   { num: '03', hi: 'आज का संकल्प', en: 'Daily Resolve' },
 ] as const;
 
+// The answer engine carries the Wisdom for Life texts (about 500 KB gzip), so it loads when the
+// reader first focuses the question box or asks, not with the page.
+const loadCopilot = () => import('@/lib/copilot');
+
 const MANANA_STORAGE_KEY = 'dharma.ask.manana.v1';
 
 interface StoredMananaState {
@@ -122,6 +127,8 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
   const [queryInput, setQueryInput] = useState('');
   const [asked, setAsked] = useState('');
   const [answer, setAnswer] = useState<CopilotAnswer | null>(null);
+  // Only the latest question may fill the answer, even if an earlier one finishes loading later.
+  const askSeq = useRef(0);
   const [matches, setMatches] = useState<QuestionMatch[] | null>(null);
   const [activeLens, setActiveLens] = useState<AskScriptureLens['id']>('all');
   const [popoverIndex, setPopoverIndex] = useState(-1);
@@ -250,6 +257,7 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
       return;
     }
     if (cmdId === 'clear') {
+      askSeq.current++;
       setQueryInput('');
       setAsked('');
       setAnswer(null);
@@ -286,8 +294,13 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
     setQueryInput(effective);
     setAsked(effective);
     setPopoverIndex(-1);
-    setMatches(matchQuestions(effective, questionBank));
-    setAnswer(answerQuestion(effective));
+    const seq = ++askSeq.current;
+    const show = (answerFor?: (q: string) => CopilotAnswer) => {
+      if (seq !== askSeq.current) return;
+      setMatches(matchQuestions(effective, questionBank));
+      setAnswer(answerFor ? answerFor(effective) : null);
+    };
+    loadCopilot().then((m) => show(m.answerQuestion), () => show());
   };
 
   const trimmedInput = queryInput.trim();
@@ -464,6 +477,7 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
             id="ask-dharma-q"
             value={queryInput}
             onChange={(event) => setQueryInput(event.target.value)}
+            onFocus={() => void loadCopilot().catch(() => {})}
             onKeyDown={onInputKeyDown}
             placeholder="उदाहरण: क्रोध कैसे संभालें? · /manana · @gita कर्तव्य"
             lang="hi"

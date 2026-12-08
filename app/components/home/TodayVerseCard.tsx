@@ -22,7 +22,7 @@ import { SITE_URL } from '@/lib/jsonld';
 import { readHref } from '@/lib/verse-paths';
 import type { vibeAttrs } from '@/lib/scripture-vibes';
 import { cleanVerseField, toAsciiDigits, verseLines } from '@/lib/verse-format';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { recordSadhanaActivity } from '@/lib/sadhana-streak';
 
 const PatrikaShareStudioModal = dynamic(

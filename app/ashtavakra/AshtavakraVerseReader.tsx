@@ -4,7 +4,7 @@ import { useState, useCallback, type ReactNode } from 'react';
 import { useRouter } from 'next/navigation';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { toAsciiDigits } from '@/lib/verse-format';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { useSwipeGesture } from '@/lib/useSwipeGesture';
 import { MobileSwipeIndicator } from '@/app/components/reader/MobileSwipeIndicator';
 import { MobileReadingProgress } from '@/app/components/reader/MobileReadingProgress';

@@ -45,13 +45,7 @@ export interface CopilotAnswer {
   pageHref: string;
 }
 
-export const COPILOT_EXAMPLES = [
-  { hi: 'गीता चिंता पर क्या कहती है?', en: 'What does the Gita say about anxiety?' },
-  { hi: 'क्रोध कैसे संभालें?', en: 'How do I work with anger?' },
-  { hi: 'फल की चिंता कैसे छोड़ें?', en: 'How can I stop worrying about outcomes?' },
-  { hi: 'धर्म क्या है?', en: 'What is Dharma?' },
-  { hi: 'कर्मयोग क्या है?', en: 'What is Karma Yoga?' },
-] as const;
+export { COPILOT_EXAMPLES } from '@/lib/copilot-examples';
 
 const withSlash = (path: string) => {
   if (!path) return '/wisdom-for-life/';

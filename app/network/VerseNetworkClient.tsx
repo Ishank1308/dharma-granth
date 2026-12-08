@@ -20,7 +20,7 @@ import {
 import { VerseGraphNetwork } from '@/app/components/study/VerseGraphNetwork';
 import { NetworkHero } from './NetworkHero';
 import { FEATURED_SEEDS, type SeedVerse } from './network-seeds';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { readHref } from '@/lib/verse-paths';
 
 export function VerseNetworkClient() {

@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { FolderPlus, FolderCheck, Plus, X, Check } from 'lucide-react';
 import { useStudyProgress, type VerseRef } from '@/lib/useStudyProgress';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { useAccessibleModal } from '@/lib/useAccessibleModal';
 
 interface AddToCollectionModalProps {

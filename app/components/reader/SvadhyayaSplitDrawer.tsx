@@ -18,7 +18,7 @@ import {
   Share2,
 } from 'lucide-react';
 import { saveMananaItem, type StoredMananaItem } from '@/lib/db/granth-indexeddb';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
 export type SvadhyayaTab = 'concept' | 'parallel' | 'manana';
 

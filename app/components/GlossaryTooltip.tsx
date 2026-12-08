@@ -5,7 +5,7 @@ import Link from '@/app/components/SiteLink';
 import { BookOpen, Sparkles, X } from 'lucide-react';
 // The slim generated index, not data/dictionary: the reader only needs these fields for the tooltip.
 import { READER_GLOSSARY as dictionary, type ReaderGlossaryTerm as DictionaryTerm } from '@/lib/reader-glossary.generated';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
 // Map of Devanagari forms and synonyms to dictionary terms
 const TERM_LOOKUP = new Map<string, DictionaryTerm>();

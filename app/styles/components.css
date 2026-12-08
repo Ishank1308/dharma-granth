@@ -15,29 +15,21 @@
 /* Materials ──────────────────────────────────────────────────────────────
    The canvas made translucent, with the content behind it blurred and its colour lifted.
    Without backdrop-filter the material falls back to the solid canvas. */
-.material-ultrathin,
-.material-thin,
 .material-regular,
 .material-thick {
     -webkit-backdrop-filter: var(--material-filter);
     backdrop-filter: var(--material-filter);
     box-shadow: inset 0 1px 0 var(--glass-specular-top);
 }
-.material-ultrathin { background-color: var(--material-ultrathin); }
-.material-thin { background-color: var(--material-thin); }
 .material-regular { background-color: var(--material-regular); }
 .material-thick { background-color: var(--material-thick); }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-    .material-ultrathin,
-    .material-thin,
     .material-regular,
     .material-thick {
         background-color: var(--surface-canvas);
     }
 }
 @media print {
-    .material-ultrathin,
-    .material-thin,
     .material-regular,
     .material-thick {
         -webkit-backdrop-filter: none;
@@ -61,9 +53,6 @@
 /* A card that can be pressed (.apple-card-link, or an .apple-card that is itself a link): it rises
    under the pointer, its edge catches the light, and it sinks a little under a tap. Transform and
    scale run on the compositor, so a hover or tap never repaints the page. */
-.apple-card-link {
-    display: block;
-}
 :is(.apple-card-link, a.apple-card) {
     -webkit-tap-highlight-color: transparent;
     transition:
@@ -75,9 +64,6 @@
         background-color var(--duration-standard) var(--ease-out);
 }
 @media (hover: hover) {
-    .apple-card-link:hover {
-        transform: translate3d(0, -3px, 0);
-    }
     :is(.apple-card-link, a.apple-card):hover {
         box-shadow: var(--card-edge-lit), var(--shadow-lifted);
     }
@@ -153,12 +139,6 @@
 .fluid-cq {
     container-type: inline-size;
     min-width: 0;
-}
-@container (max-width: 19rem) {
-    .fluid-cq-row {
-        flex-direction: column;
-        align-items: stretch;
-    }
 }
 
 /* High-Fidelity Wireframe Blueprint Inspector ([data-wireframe='true']) ───
@@ -737,8 +717,7 @@ p.verse-folio[lang='sa'] > span {
 :root:is([data-theme='night'], [data-theme='dark']) .verse-card.today-verse {
     --glass-surface: color-mix(in srgb, var(--dharma-card) 94%, rgba(255, 255, 255, 0.08));
 }
-:root[data-theme='night'] :is(.verse-card.book-verse, .verse-card.vt, .verse-card.today-verse, .verse-card.single-verse),
-:root[data-theme='dark'] :is(.verse-card.book-verse, .verse-card.vt, .verse-card.today-verse, .verse-card.single-verse) {
+:root[data-theme='night'] :is(.verse-card.book-verse, .verse-card.vt, .verse-card.today-verse, .verse-card.single-verse) {
     --vc-main: color-mix(in srgb, var(--v2, var(--dharma-saffron)) 55%, var(--color-absolute-white));
     --vc-accent: color-mix(in srgb, var(--v3, var(--scripture-accent-fallback)) 70%, var(--color-absolute-white));
     --vc-edge-a: 50%;
@@ -832,8 +811,7 @@ p.verse-folio[lang='sa'] > span {
     color: var(--scripture-pill-foreground);
     box-shadow: 0 4px 12px -6px color-mix(in srgb, var(--vc-main) 70%, transparent);
 }
-:root[data-theme='night'] :is(.verse-card .verse-ref, .verse-card .vt-title a),
-:root[data-theme='dark'] :is(.verse-card .verse-ref, .verse-card .vt-title a) {
+:root[data-theme='night'] :is(.verse-card .verse-ref, .verse-card .vt-title a) {
     background-image: linear-gradient(
         135deg,
         color-mix(in srgb, var(--v2, var(--dharma-saffron)) var(--vc-night-main-share), var(--color-absolute-black) calc(100% - var(--vc-night-main-share))),
@@ -846,8 +824,7 @@ p.verse-folio[lang='sa'] > span {
     color: color-mix(in srgb, var(--vc-gold) 65%, var(--vc-main));
     opacity: 1;
 }
-:root[data-theme='night'] :is(.verse-card .verse-mark, .verse-card .vt-sa > .vt-num),
-:root[data-theme='dark'] :is(.verse-card .verse-mark, .verse-card .vt-sa > .vt-num) {
+:root[data-theme='night'] :is(.verse-card .verse-mark, .verse-card .vt-sa > .vt-num) {
     color: var(--vc-gold);
 }
 /* The meanings' hairline picks up the colours too. */
@@ -867,8 +844,7 @@ p.verse-folio[lang='sa'] > span {
     background-color: color-mix(in srgb, var(--vc-main) 15%, transparent);
     color: color-mix(in srgb, var(--vc-main) 90%, var(--label-primary));
 }
-:root[data-theme='night'] .verse-card [aria-expanded][aria-controls]:has(> span > [lang='hi']),
-:root[data-theme='dark'] .verse-card [aria-expanded][aria-controls]:has(> span > [lang='hi']) {
+:root[data-theme='night'] .verse-card [aria-expanded][aria-controls]:has(> span > [lang='hi']) {
     color: var(--vc-main);
 }
 

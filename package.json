@@ -166,12 +166,9 @@
     "fetch:pinterest": "tsx scripts/fetch-pinterest-pins.ts"
   },
   "dependencies": {
-    "@fontsource/inter": "^5.2.8",
-    "@fontsource/merriweather": "^5.2.11",
     "@fontsource/noto-sans-devanagari": "^5.2.8",
     "framer-motion": "^12.38.0",
     "html-to-image": "^1.11.13",
-    "idb-keyval": "^6.3.0",
     "lucide-react": "^0.400.0",
     "next": "^15.5.29",
     "qrcode": "^1.5.4",

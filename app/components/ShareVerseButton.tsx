@@ -10,7 +10,7 @@ const PatrikaShareStudioModal = dynamic(
   () => import('@/app/components/share/PatrikaShareStudioModal').then((m) => m.PatrikaShareStudioModal),
   { ssr: false },
 );
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
 interface Props {
   scriptureTitle: string;

@@ -4,7 +4,7 @@ import Link from '@/app/components/SiteLink';
 import { useEffect, useMemo, useState } from 'react';
 import { useAshRead } from '@/lib/ashtavakra-progress';
 import { useAsh } from './AshShell';
-import { keepDanda } from '@/lib/ashtavakra';
+import { keepDanda } from '@/lib/ashtavakra-text';
 
 /** Small marker beside a verse the reader has marked as read. */
 export function ReadFlag({ id }: { id: string }) {

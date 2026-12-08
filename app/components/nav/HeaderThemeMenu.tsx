@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent }
 import { Sun } from 'lucide-react';
 import { THEME_NAMES, type Theme } from '../ThemeProvider';
 import { THEME_IDS } from '@/lib/site-theme';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { THEME_ICONS } from './nav-data';
 
 export function HeaderThemeMenu({
