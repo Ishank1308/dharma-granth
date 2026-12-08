@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react';
+import dynamic from 'next/dynamic';
 import Link from '@/app/components/SiteLink';
 import { ArrowRight, LayoutGrid, LayoutList, Search, SlidersHorizontal, X } from 'lucide-react';
 import type { ScriptureCategory } from '@/data/types';
@@ -31,9 +32,12 @@ import {
 } from '@/lib/library';
 import { LibraryCard } from '@/app/components/library/LibraryCard';
 import { FilterPanel, type FilterGroup, type GroupKey, type ToggleOption } from '@/app/components/library/FilterPanel';
-import { FilterSheet } from '@/app/components/library/FilterSheet';
 import { openGlobalSearch } from '@/lib/search-events';
 import { FilteredEmpty, LoadFailure, NoResults, OfflineBanner, SearchCorrection, type Relaxation } from '@/app/components/library/LibraryStates';
+
+// The phone filter sheet renders nothing until opened; it and its animation library load on the first press.
+const loadFilterSheet = () => import('@/app/components/library/FilterSheet');
+const FilterSheet = dynamic(() => loadFilterSheet().then((m) => m.FilterSheet), { ssr: false });
 
 type CategoryOption = { id: ScriptureCategory; label: string; description: string };
 
@@ -122,6 +126,8 @@ export function ScriptureLibraryClient({
   const [sortMode, setSortMode] = useState<SortMode>('featured');
   const [viewMode, setViewMode] = useState<ViewMode>('compact');
   const [sheetOpen, setSheetOpen] = useState(false);
+  // Stays true after the first open, so the sheet can play its closing animation.
+  const [sheetMounted, setSheetMounted] = useState(false);
   const [hydrated, setHydrated] = useState(false);
   const online = useConnectivity();
   const [saved, setSaved] = useLocalStorage<string[]>(SAVED_KEY, NO_SAVED);
@@ -354,7 +360,13 @@ export function ScriptureLibraryClient({
           </label>
           <button
             type="button"
-            onClick={() => setSheetOpen(true)}
+            onClick={() => {
+              setSheetMounted(true);
+              setSheetOpen(true);
+            }}
+            onPointerEnter={() => void loadFilterSheet()}
+            onPointerDown={() => void loadFilterSheet()}
+            onFocus={() => void loadFilterSheet()}
             aria-haspopup="dialog"
             className="focus-ring relative inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-field bg-dharma-text/[0.06] px-4 text-subhead text-dharma-text transition lg:hidden"
           >
@@ -572,9 +584,11 @@ export function ScriptureLibraryClient({
         </div>
       </div>
 
-      <FilterSheet open={sheetOpen} onClose={() => setSheetOpen(false)} resultCount={results.length} activeCount={activeCount} onClear={clearFilters}>
-        {panel('sheet')}
-      </FilterSheet>
+      {sheetMounted && (
+        <FilterSheet open={sheetOpen} onClose={() => setSheetOpen(false)} resultCount={results.length} activeCount={activeCount} onClear={clearFilters}>
+          {panel('sheet')}
+        </FilterSheet>
+      )}
     </div>
   );
 }

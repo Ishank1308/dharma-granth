@@ -65,7 +65,7 @@ export default async function CoursePage(props: PageProps) {
           }),
         )}
       />
-      <CoursePageClient course={course} />
+      <CoursePageClient course={course} pathOptions={learningPaths.map((p) => ({ id: p.id, title: p.title }))} />
     </>
   );
 }
