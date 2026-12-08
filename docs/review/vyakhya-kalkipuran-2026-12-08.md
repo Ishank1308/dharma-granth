@@ -1,10 +1,10 @@
-# Kalki Purana (kalkipuran) व्याख्या: review note (cumulative, part 2, 2026-12-08)
+# Kalki Purana (kalkipuran) व्याख्या: review note (cumulative, part 3, 2026-12-08)
 
 ## Status
 
-- 721 new व्याख्या entries, keys 1:1 to 17:43 (indexes 0 to 720 of the 1,358-key list built from master 4887024). Every Kalki Purana verse lacked a व्याख्या; master had none for this book, so nothing overlaps master. The publisher should still recheck each key against current master before staging.
-- Confidence after independent verification: 695 high, 26 low, 0 medium.
-- 360 entries carry a reviewNote. Keys are plain `chapter:verse` (no dotted verse numbers in this book).
+- 1081 new व्याख्या entries, keys 1:1 to 27:24 (indexes 0 to 1080 of the 1,358-key list built from master 4887024). Every Kalki Purana verse lacked a व्याख्या; master had none for this book, so nothing overlaps master. The publisher should still recheck each key against current master before staging.
+- Confidence after independent verification: 1035 high, 46 low, 0 medium.
+- 548 entries carry a reviewNote. Keys are plain `chapter:verse` (no dotted verse numbers in this book).
 
 ## How checked
 
@@ -20,15 +20,15 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA** (war and killing), 82 entries: 1:3, 3:3, 3:10, 3:27, 10:21, 10:23, 10:25, 10:26, 10:27, 13:44, 13:45, 14:1, 14:2, 14:3, 14:4, 14:5, 14:6, 14:7, 14:8, 14:9, 14:10, 14:11, 14:12, 14:13, 14:14, 14:15, 14:16, 14:17, 14:18, 14:19, 14:20, 14:22, 14:23, 14:24, 14:25, 14:26, 14:27, 14:28, 14:29, 14:30, 14:31, 14:32, 14:33, 14:34, 14:36, 14:43, 14:49, 15:1, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:10, 15:16, 15:42, 16:6, 16:27, 16:28, 16:30, 16:31, 16:35, 16:36, 16:37, 16:38, 16:39, 16:40, 16:41, 16:43, 16:44, 16:45, 17:25, 17:33, 17:34, 17:38, 17:40, 17:41, 17:42, 17:43
-- **PHAL** (promises of merit (phala-shruti)), 14 entries: 1:15, 3:23, 3:24, 4:20, 4:25, 4:31, 7:5, 7:28, 7:29, 7:30, 8:7, 12:43, 15:43, 17:24
-- **VARNA** (varna duties and Kali-yuga varna laments), 26 entries: 1:24, 1:26, 1:28, 1:30, 1:32, 1:34, 1:38, 2:41, 2:45, 2:46, 3:34, 3:41, 4:8, 4:9, 4:10, 4:11, 4:12, 4:14, 4:15, 4:21, 4:22, 4:23, 4:24, 4:25, 11:1, 13:42
-- **STRI** (statements about women), 31 entries: 1:19, 1:33, 1:34, 4:16, 4:41, 4:42, 5:1, 5:25, 6:33, 6:38, 6:39, 8:28, 8:30, 9:14, 9:23, 9:29, 9:30, 9:31, 10:29, 10:30, 13:42, 14:2, 15:12, 15:14, 15:15, 15:20, 15:21, 15:22, 15:23, 15:24, 15:25
-- **NARAK** (hells and punishments), 1 entries: 1:21
-- **ATMA** (giving up life, fire, self-injury), 3 entries: 6:5, 6:7, 12:28
-- **NINDA** (condemnation of other faiths (Bauddha, Jina)), 17 entries: 3:10, 10:28, 10:29, 13:41, 13:42, 13:43, 13:44, 14:10, 14:16, 14:17, 14:36, 14:41, 14:47, 15:3, 15:42, 15:43, 16:1
-- **BALI** (animal sacrifice), 2 entries: 3:42, 13:39
-- **MLECCHA** (peoples named as enemies or lawless), 9 entries: 10:29, 14:36, 14:43, 15:1, 15:2, 15:10, 15:42, 15:43, 16:1
+- **HINSA** (war and killing), 179 entries: 1:3, 3:3, 3:10, 3:27, 10:21, 10:23, 10:25, 10:26, 10:27, 13:44, 13:45, 14:1, 14:2, 14:3, 14:4, 14:5, 14:6, 14:7, 14:8, 14:9, 14:10, 14:11, 14:12, 14:13, 14:14, 14:15, 14:16, 14:17, 14:18, 14:19, 14:20, 14:22, 14:23, 14:24, 14:25, 14:26, 14:27, 14:28, 14:29, 14:30, 14:31, 14:32, 14:33, 14:34, 14:36, 14:43, 14:49, 15:1, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:10, 15:16, 15:42, 16:6, 16:27, 16:28, 16:30, 16:31, 16:35, 16:36, 16:37, 16:38, 16:39, 16:40, 16:41, 16:43, 16:44, 16:45, 17:25, 17:33, 17:34, 17:38, 17:40, 17:41, 17:42, 17:43, 17:44, 17:45, 17:46, 17:47, 18:24, 18:25, 18:26, 18:27, 19:19, 20:24, 20:31, 20:36, 20:37, 20:38, 20:39, 20:40, 20:41, 20:42, 20:43, 20:44, 20:45, 20:46, 20:47, 20:48, 21:1, 21:2, 21:3, 21:4, 21:5, 21:6, 21:7, 21:8, 21:9, 21:10, 21:11, 21:12, 21:13, 21:14, 21:15, 21:16, 21:17, 21:19, 21:21, 21:24, 21:25, 21:28, 21:29, 21:30, 21:32, 21:33, 21:34, 22:7, 22:18, 22:19, 22:20, 22:21, 22:22, 22:23, 22:27, 22:28, 22:29, 22:30, 22:31, 22:32, 22:33, 22:34, 22:35, 22:36, 22:37, 22:38, 22:39, 22:40, 22:41, 22:42, 22:43, 22:44, 23:7, 23:8, 23:9, 23:10, 23:11, 23:12, 23:13, 23:14, 23:15, 24:4, 25:12, 26:7, 26:8, 26:9, 26:11, 26:12, 26:13, 27:10, 27:19, 27:20, 27:24
+- **PHAL** (promises of merit (phala-shruti)), 25 entries: 1:15, 3:23, 3:24, 4:20, 4:25, 4:31, 7:5, 7:28, 7:29, 7:30, 8:7, 12:43, 15:43, 17:24, 17:57, 18:6, 24:7, 25:13, 25:17, 25:18, 25:30, 26:27, 26:28, 27:17, 27:18
+- **VARNA** (varna duties and Kali-yuga varna laments), 31 entries: 1:24, 1:26, 1:28, 1:30, 1:32, 1:34, 1:38, 2:41, 2:45, 2:46, 3:34, 3:41, 4:8, 4:9, 4:10, 4:11, 4:12, 4:14, 4:15, 4:21, 4:22, 4:23, 4:24, 4:25, 11:1, 13:42, 20:41, 21:12, 21:34, 24:31, 27:11
+- **STRI** (statements about women), 36 entries: 1:19, 1:33, 1:34, 4:16, 4:41, 4:42, 5:1, 5:25, 6:33, 6:38, 6:39, 8:28, 8:30, 9:14, 9:23, 9:29, 9:30, 9:31, 10:29, 10:30, 13:42, 14:2, 15:12, 15:14, 15:15, 15:20, 15:21, 15:22, 15:23, 15:24, 15:25, 17:55, 20:33, 20:34, 21:3, 25:22
+- **NARAK** (hells and punishments), 2 entries: 1:21, 25:45
+- **ATMA** (giving up life, fire, self-injury), 7 entries: 6:5, 6:7, 12:28, 17:55, 27:4, 27:15, 27:23
+- **NINDA** (condemnation of other faiths (Bauddha, Jina)), 21 entries: 3:10, 10:28, 10:29, 13:41, 13:42, 13:43, 13:44, 14:10, 14:16, 14:17, 14:36, 14:41, 14:47, 15:3, 15:42, 15:43, 16:1, 20:15, 20:24, 23:19, 24:11
+- **BALI** (animal sacrifice), 4 entries: 3:42, 13:39, 17:52, 26:12
+- **MLECCHA** (peoples named as enemies or lawless), 20 entries: 10:29, 14:36, 14:43, 15:1, 15:2, 15:10, 15:42, 15:43, 16:1, 18:24, 18:25, 18:26, 20:20, 20:31, 20:40, 20:41, 21:11, 21:12, 21:34, 23:19
 
 ## Low confidence (read these first)
 
@@ -58,6 +58,26 @@
 - 17:23: Half-verse only: first half missing in the text; sense supplied from context (Maru's inability to describe Rama fully).
 - 17:26: Several padas look corrupt ('gayāvativanaprabhaḥ', 'bhavanabhañjane janmanaḥ'); sense inferred from the bow-breaking context.
 - 17:27: Text partly unclear ('yathā vidheḥ śaśivat'); 'tamaḥ pratima' read as 'tam apratima'; object of 'bhartsayan' unstated, taken as his own bow-wager.
+- 17:47: The 'हरि' who hands Sita back and goes to his own city is not named; read as Indra (he returns to his own city; next verse names Purandara), but this chapter also uses 'हरि' for Hanuman, so the referent is uncertain. HINSA caveat added.
+- 18:4: Second half-line unclear ('केऽपीह बुधञ्चापि सुमित्रकम्'); read as other names by which Maru is known; sentence continues into 18:5.
+- 18:18: Compressed lineage; Suratha and Jayasena given without parentage. 'कोपनः' may be an epithet of Yutayu ('irascible') or a separate king's name (other lists have Krodhana here); both readings stated.
+- 19:19: Avahittha and vishasane are uncertain; read as Krita's unspoken wish and Kali's city Vishasana (cf. 20:35). Battle intent; HINSA added.
+- 20:27: Doubtful reading: 'amam' is not a Sanskrit word (perhaps imam/svakam). Sense taken from context; verse runs on into the half-verse 20:28.
+- 21:3: Doubtful reading: 'chachur-gandhaḥ' is not a known word (perhaps chuchundara, musk-rat); only 'foul-smelling' is taken as certain. Also 'house ruled by a woman'; Stri caveat added.
+- 21:16: Ambiguous: 'tatpati' (whose body was crushed and mace fell) taken as Kalki; could be a lord on the demons' side. Uncertainty stated; Hinsa caveat added.
+- 22:9: Text corrupt at 'chāprad'; read as 'ca pradah' (and He is the giver); alternative 'ca apradah' stated.
+- 22:12: Very compressed philosophical verse; meaning reconstructed tentatively.
+- 22:22: Proper names in this verse (Rudhirashva, Rajasyana, Shantana) are unclear; text may be corrupt.
+- 22:31: Middle phrase 'भूते सानन्दसन्दोहाः' is unclear, possibly corrupt; sense guessed. Battle caveat added.
+- 24:2: Last pada 'कुरु विचेष्टितं कामलम्पटम्' is unclear (devotional-erotic vocabulary); sense guessed.
+- 24:8: Only one line (half-verse) survives here; the subject of 'sham tanotu me' is not in the line.
+- 24:11: Sound-play stanza with uncertain compounds (karaharasharana, bhavavaranashana); 'dashabala' may refer to the Buddha; NINDA caveat added.
+- 25:16: The word बद्धसूनुः is unclear (possibly corrupt); sense taken from context as rebirth on earth with memory intact.
+- 25:33: Coded mantra (प्रणव ... अग्निप्रिया ... मवर्ण); exact syllable meant is uncertain, interpretation hedged.
+- 25:38: Second half (अविद्योपाधयो ... प्रभवादयः) is obscure; read as distinctions of origin etc. being adjuncts of ignorance.
+- 26:16: Second half 'जन्म भक्तविमुक्तता' is unclear; sense guessed from context.
+- 26:28: Chapter-closing verse; text is corrupt ('हैयङ्गवीनं' repeated, metre broken) and the subject of the final clause is unclear; promise of becoming equal to Krishna treated as phala-shruti.
+- 27:20: Second line is corrupt ('बलरामास्त्रयुक्तामा'); Lomaharshana's slaying by Balarama presented as his own wish; caveat added.
 
 ## Other entries with a review note
 
@@ -395,6 +415,174 @@
 - 17:41: Battle and slaying of rakshasas; HINSA caveat added.
 - 17:42: Monkeys slay Ravana's followers; HINSA caveat added.
 - 17:43: Lakshmana slays Indrajit and other rakshasas (text credits him with all); HINSA caveat added.
+- 17:44: Battle: Ravana confronts Rama; HINSA caveat added.
+- 17:45: 'जघान' governs both Ravana and Kumbhakarna; since Ravana falls only in 17:47, it is read as 'struck' for him and 'slew' for Kumbhakarna. HINSA caveat added.
+- 17:46: Battle imagery; HINSA caveat added.
+- 17:48: Only two padas, shorter than the surrounding prthvi stanzas; text may be incomplete. Sense of 'पुरन्दरकथादरः' uncertain.
+- 17:52: Mentions three Ashvamedha (horse) sacrifices; BALI caveat added.
+- 17:53: Sensitive: Sita's abandonment; the verse itself calls Rama 'निर्घृणः' (pitiless), kept faithfully. Sense of 'निजमतं स्मरन्' uncertain.
+- 17:55: Sensitive: Rama asks Sita to enter fire again for purification; she bows and enters the earth with her mother. STRI and ATMA caveats added.
+- 17:56: Rama's departure to his own abode, touching the Sarayu; explained as the avatara's return, not as an example of giving up life.
+- 17:57: Phala-shruti closing the Rama story and chapter 17; PHAL caveat added.
+- 18:1: First verse of chapter 18; Maru continues his genealogy from Rama.
+- 18:2: Genealogy list; name 'हीन' kept as in the text.
+- 18:3: Genealogy list; Khagana and Pushpa appear only in the ablative, their parentage implied by sequence. Name 'विधृत' as in the text.
+- 18:5: Sentence runs from 18:4 into 18:6.
+- 18:6: Waiting 'a lakh years' of Kali as stated; destruction of sins of crores of births by the Lord's presence, PHAL caveat added.
+- 18:10: Compressed lineage: Ayu omitted between Pururava and Nahusha; word order of 'ययातिर्नहुषस्ततः' read as Nahusha then Yayati.
+- 18:13: Compressed lineage; Urukshaya and Brihatkshetra given without parentage.
+- 18:16: Syntax of 'ततः सत्यजितः पुत्रः पुष्पवान्' read as Pushpavan son of Satyajit.
+- 18:17: 'यच्छ्रुतश्रवाः' looks corrupt; read as 'then Shrutashrava'.
+- 18:23: Kalki redirects the two kings from seeking liberation to ruling their kingdoms.
+- 18:24: Kalki vows to slay the Mlecchas before crowning Maru; HINSA and MLECCHA caveats added.
+- 18:25: Names the Pukkasas (a jati name in old texts) as foes to be slain in battle; HINSA and MLECCHA caveats added.
+- 18:26: Fabulous peoples (Shayyakarna, Ushtramukha, Ekajangha, Vinodara) named as foes; reading of विनोदर uncertain; HINSA and MLECCHA caveats added.
+- 18:27: Slaying to establish the Krita yuga; HINSA caveat added. Second half begins a sentence completed in 18:28.
+- 18:29: Addressee read as Maru (18:30 names Devapi).
+- 18:30: First half-line may address Maru, second clearly Devapi.
+- 18:34: Text reads यमैवश्रवण; taken as यम-वैश्रवण (Yama and Kubera).
+- 18:37: Shlesha: the breeze is compared to Shiva (Ganga-wet head, ash, Parvati's company).
+- 18:38: Last verse of chapter 18; the mendicant introduces himself as Krita Yuga in 19:4.
+- 19:1: Speaker tag शुक उवाच taken as the frame narrator Shukadeva, not the parrot.
+- 19:8: Text reads चक्षुषः; taken as Chakshusha Manu.
+- 19:10: Thirteenth Manu read as Vedasavarni here; the Bhagavata gives Devasavarni.
+- 19:17: Pada कृतयुगान्ते is unclear in context; sense taken from the verse as a whole.
+- 19:20: Army muster before the war with Kali; no caveat added here as 19:19 carries HINSA.
+- 20:6: Reading रुधिराश्वः (king's name, as in 22:22 and 24:26; cf. रुचिराश्व 18:30) + सहस्राणां पञ्चाशद्भिः; noun with नवलक्षैः unstated.
+- 20:10: Text स्वयम् and प्रतिश्रयम् read as स्मयम् and प्रश्रयम् (cf. Bhagavata 4.1 list and 20:38).
+- 20:12: Personified virtues as Dharma's wives; no caveat needed.
+- 20:15: Simile about Vaishnava sadhus scorned by pashandas; NINDA caveat added.
+- 20:20: Names Shakas, Kambojas and Shabaras as Kali's allies; caveat added. Sense of 'āvāsavāsinā' taken from context.
+- 20:24: Kalki speaks of crushing Bauddhas and slaying 'non-Vaishnavas'; Ninda and Hinsa caveats added. Editor should read first.
+- 20:25: 'mayi satye' read two ways (Kalki as Truth / Satya-yuga present).
+- 20:28: Half-verse only; grammatically continues 20:27 and leads to 20:30.
+- 20:30: 'bhūdeva' (brahmins) as Dharma's charioteer in an allegory.
+- 20:31: Line 1 completes Dharma's march, line 2 begins Kalki's march against named peoples; Mleccha and Hinsa caveats added.
+- 20:33: Kali's abode: stench of cow-flesh and 'women's' gambling and quarrels; Stri caveat added and non-generalising note in text.
+- 20:34: 'kāminīsvāminaṃ gṛham' (house ruled by a lustful woman) as a mark of Kali's abode; Stri caveat added.
+- 20:36: Allegorical battle of virtues and vices begins.
+- 20:37: 'samayāt' uncertain (by rule of combat / at the right time).
+- 20:38: 'praśraya' here vs 'pratiśraya' in 20:10, probably a variant of one name.
+- 20:40: Names Khashas, Kambojas, Chaunas, Barbaras as enemies; Mleccha and Hinsa caveats added.
+- 20:41: Names Pulindas and Shvapachas (an outcaste name) as enemies; Mleccha, Varna and Hinsa caveats added.
+- 20:43: Text reads 'mattau' misprinted as 'मत्तउ'.
+- 20:44: 'śumbhaiḥ' unclear (perhaps a demon troop).
+- 20:46: 'dantaśabda' ambiguous (gnashing of teeth / clash of tusks).
+- 20:48: Graphic battle casualties; chapter ends here (metre changes).
+- 21:2: 'damitra' read as 'amitra' (foes); donkey vehicle here, owl-chariot in 21:3, not reconciled by the text.
+- 21:4: Long compound 'sambhogarahitoddhṛta...' unclear; one division given.
+- 21:7: Grammatical mismatch: 'niraya' masc. with fem. 'pīḍitā'.
+- 21:11: Names Shakas, Kambojas, Shabaras, Cholas, Barbaras as slain enemies; Mleccha and Hinsa caveats added.
+- 21:12: Names Pulindas and Pukkasas (an outcaste name) as enemies; Mleccha, Varna and Hinsa caveats added.
+- 21:17: Violence: Kalki beheads the demon Vikoka; caveat added.
+- 21:19: Violence: Kalki beheads Koka; caveat added.
+- 21:21: Violence: Kalki beheads both demons; caveat added.
+- 21:22: 'visattvatvam' (strengthless state) does not say whose; read as the horse seeing its master's anxiety and the weapons failing.
+- 21:24: Violence: the horse wounds the demons; Hinsa caveat added.
+- 21:25: Violence: the horse wounds the demons; Hinsa caveat added.
+- 21:26: The demons' words are not given in this verse.
+- 21:28: Brahma instructs Kalki to slay both demons together; caveat added. Vocative 'atman' addressed to Kalki.
+- 21:29: Violence: Kalki kills both demons with his fists; caveat added.
+- 21:30: Violence: death of the demons Koka and Vikoka; caveat added.
+- 21:32: Violence: Kavi slays ten thousand chariot-warriors; caveat added.
+- 21:33: Violence: Prajna and Sumantra slay warriors; caveat added. Number 'panchavimshati' (25) kept literally; 'nitye' read as 'ninye'.
+- 21:34: Violence; names Nishadas, Mlecchas and Barbaras as enemies; Hinsa, Mleccha and Varna caveats added.
+- 21:35: Shayyakarnas: a group marching with Kalki; identity not explained in the verse.
+- 21:36: Last verse of the chapter (longer metre).
+- 22:1: First verse of Amsha 3, Adhyaya 8; no colophon in the source line.
+- 22:2: Introduces the king of Bhallata (Shashidhvaja), a devotee who goes to fight Kalki.
+- 22:6: Reading of 'harer iva' (even toward Hari) is uncertain.
+- 22:7: Kshatriya ethic: death in battle brings heaven; caveat added.
+- 22:10: Philosophical dialogue: war as lila and service; 'dvandva' read as both duality and duel.
+- 22:11: Philosophical verse; read as a rhetorical question.
+- 22:13: Philosophical verse on service as maya and dvaita-advaita.
+- 22:18: Sentence runs into 22:19 (gerunds only; subject is Suryaketu, not Shashidhvaja as drafted); Shayyakarnas read as part of Kalki's routed army.
+- 22:23: 'śaktyaṣṭi' read as śakti + ṛṣṭi.
+- 22:24: 'proddhata' read as 'proddhūta' (raised).
+- 22:27: Battle description; caveat added.
+- 22:28: Battle and death toll; caveat added.
+- 22:29: Battle wounds; caveat added.
+- 22:30: Graphic battle description; caveat added.
+- 22:32: Battle-river metaphor with severed limbs; caveat added.
+- 22:33: Battle; caveat added.
+- 22:34: Duel; caveat added.
+- 22:35: Duel; caveat added.
+- 22:36: Duel; caveat added.
+- 22:37: Reading 'रथे नान्येन' taken as 'रथेनान्येन' (on another chariot), since Maru's chariot was crushed in 22:36. Battle caveat added.
+- 22:38: Duel; caveat added.
+- 22:39: Duel; caveat added.
+- 22:40: Duel; caveat added.
+- 22:41: Duel; caveat added.
+- 22:42: Killing of charioteer and horses; caveat added.
+- 22:43: Duel involving a sixteen-year-old; 'निष्क्रान्तम्' unclear. Caveat added.
+- 22:44: Duel; caveat added.
+- 22:46: Last verse of chapter 22; Dharma and Krita (Satya-yuga) appear personified.
+- 23:1: Opening verse of chapter 23.
+- 23:4: Philosophical paradoxes (nirguna/advaita) in a devotee's address; 'बाणभिया' read as playful 'if you fear (my) arrows'.
+- 23:6: Oath formula: 'शिवविष्णोर्भेदकृते लोकं यास्यामि' read as 'may I go to the world of one who divides Shiva and Vishnu'; grammar and context support this reading.
+- 23:7: Battle between Kalki and Shashidhvaja; caveat added.
+- 23:8: Battle; caveat added.
+- 23:9: Battle between Kalki and Shashidhvaja; caveat added.
+- 23:10: List of divine weapons and counters; caveat added.
+- 23:11: Battle; caveat added.
+- 23:12: Battle; caveat added.
+- 23:13: Battle; caveat added.
+- 23:14: 'वराहोद्धृतशब्देन' may allude to the Varaha avatara or be a simple comparison; both readings given. Caveat added.
+- 23:15: Kalki falls unconscious from the devotee's blow; caveat added.
+- 23:16: Dharma and Krita (Satya-yuga) personified, carried off by Shashidhvaja.
+- 23:19: Mentions Kalki's destruction of Mlecchas and pashandas; caveats added.
+- 23:20: 'हृदि समायम्' unclear; taken as 'who dwells in the heart' (alternative 'with his maya' noted); main sense unaffected.
+- 23:21: Last verse of chapter 23.
+- 24:1: Opening of Sushanta's hymn (chapter 24); 'कुरु ममाग्रतः' read with 'पदाम्बुजम्' (place your feet before me). Metre checked: same syllable pattern as the Gopi-gita.
+- 24:4: Sushanta asks Kalki to slay her husband if he has offended; last pada (na ced idrg ishvarah) read as 'otherwise, show mercy'; HINSA caveat added.
+- 24:7: Promise of release from samsara for chanting the name; PHAL caveat added.
+- 24:10: Devotional hyperbole ('let death come here'); explained as longing of viraha, not self-harm.
+- 24:13: Text reads 'vriDi taananah'; taken as 'vriDitaananah' (bashful-faced).
+- 24:19: Syntax of the second line is compressed; read as 'could he have brought you home?'.
+- 24:22: Second line (tvam ishvaro... tejasa) is compressed; rendered as 'your lordship shines through this servant'.
+- 24:24: Reading 'tvaya jito 'smi' (I am conquered by you) chosen over 'tvaya ajito 'smi'.
+- 24:31: Lists all varnas and 'avara-jatayah' (lower-ranked groups) attending; VARNA caveat added.
+- 24:34: Last verse of the chapter (longer metre).
+- 25:2: Half-verse; 'kritena dharmena yutam' may mean personified Krita-yuga and Dharma or 'endowed with good conduct and dharma'.
+- 25:5: Three-line verse.
+- 25:12: Killing of the two birds by the hunter narrated plainly; HINSA caveat added.
+- 25:13: Liberation by merely dying on a Shalagrama stone at the Gandaki; PHAL caveat added.
+- 25:17: Tirtha-mahatmya of the Gandaki presented as traditional faith; PHAL caveat added.
+- 25:18: Fruit of dying on a Shalagrama stone and of service to Vasudeva; phala caveat added.
+- 25:22: Gift of 600 young maidservants as dowry to Kalki; women caveat added. पूर्णस्य read as Kalki.
+- 25:30: Hearing these stories said to destroy sins; phala caveat added.
+- 25:32: Surrender to the guru; note added that it presumes a discerning choice of a true guru.
+- 25:34: देशिकः read as the instructed worshipper rather than the guru.
+- 25:36: Text reads अर्पयोद्, taken as अर्पयेत्.
+- 25:45: Tamasic worship said to lead to hell; naraka caveat added.
+- 25:46: उच्छिष्ट here means prasada (remnant of the offering), explained as such.
+- 25:47: Text links longevity and health to rajasic food, unlike Gita 17.8; followed the text and noted the difference.
+- 25:51: Last verse of chapter 25 (change of metre).
+- 26:1: Opening verse of chapter 26.
+- 26:2: Kings question a devotee's role in violent battle; the answer follows in 26:4ff.
+- 26:6: बलि here means tribute/offering, not animal sacrifice; explained in the text.
+- 26:7: Shashidhvaja justifies killing the would-be killer in battle as Vedic kshatriya duty; violence caveat added.
+- 26:8: Violence: a principle of royal justice quoted to justify fighting; caveat added.
+- 26:9: Violence: Shashidhvaja justifies having slain the kings' army; caveat added.
+- 26:11: Violence: metaphysical argument that killing is not killing if Vishnu is everywhere; caveat added.
+- 26:12: Violence and sacrifice: claims that killing in war and Vedic sacrifice is not killing; HINSA and BALI caveats added.
+- 26:13: Violence: war and sacrifice described as worship of Vishnu; caveat added.
+- 26:15: Refers to the Nimi-Vasishtha mutual curse story, known from other Puranas.
+- 26:18: Text reads 'धिवा', taken as 'धिया'.
+- 26:25: Refers to Nimi dwelling in the blinking of eyes (nimesha), a story known from other Puranas.
+- 26:27: Phala-shruti for the narrative; second line ('सर्वेन्द्रियस्थं देवानाम्...') is obscure and the verse has three lines.
+- 27:4: Shashidhvaja hints at wishing to die at Kalki's hands for liberation (made explicit at 27:35); ATMA caveat added.
+- 27:10: Sentence is incomplete and continues in the next verses; Indrajit's slaying described as liberation; caveat added.
+- 27:11: 'ब्रह्मवीर' taken as Indrajit (of Pulastya's Brahmin line), as the previous verse suggests; 'अग्न्यागारे' is unclear; the fever as consequence of killing a Brahmin reflects a traditional varna notion; VARNA caveat added.
+- 27:12: 'ख्यापयामास लक्ष्मणम्' read as indicating the remedy to Lakshmana.
+- 27:13: 'ऊर्ध्वतिष्ठन्' taken as referring to Dvivida.
+- 27:15: Dvivida asks for death at Lakshmana's hands as liberation; ATMA caveat added.
+- 27:16: Dvivida's release is promised for Lakshmana's later birth as Balarama.
+- 27:17: Half-verse only (first half missing), possibly part of Lakshmana's words; sense of the half is clear; promise of curing fever by seeing the written name treated as phala-shruti.
+- 27:18: Promise that a mantra written on a palm leaf at the door cures fever; treated as phala-shruti.
+- 27:19: Dvivida's death by Balarama's weapon presented as liberation; caveat added.
+- 27:23: Jambavan asks for death by Vishnu's discus as liberation; ATMA caveat added.
+- 27:24: Jambavan's liberation by the discus in Krishna's time; this Purana's account differs from the Bhagavata's fight; caveat added.
 
 ## Printed-Hindi mismatches
 
