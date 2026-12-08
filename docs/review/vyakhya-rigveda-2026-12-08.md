@@ -1,0 +1,32 @@
+# Rigveda (`rigveda`) व्याख्या: hand-over review note
+
+Drafting thread: "Write Rigveda explanations". Publisher: "Complete explanations for all scriptures".
+
+## Status
+- Missing on master e336dd3 (rechecked b4b00ef): 10,517 of 10,531 mantras. Keys are RAW `mandala:sukta.mantra` (e.g. `10:1.3`); every raw key resolves to its own verse through `commentaryFor` (no raw duplicates; 287 normalized keys are ambiguous, which is harmless with raw keys). Stored per sukta like the existing `1-s1.json`.
+- Order: mandala 10 first, down to 1 (suktas ascending), to stay clear of the other tool's in-order sweeps.
+- `all.json` is cumulative, keyed in `batches/rv_miss.json` order, fields explanation, confidence, reviewNote, model. `parts.json` lists keys per part.
+- Part 1: 10:1.1 to 10:35.11, 363 keys (342 high, 21 low).
+
+## How checked
+Three model entries written by the thread (10:1.1-3); each file of 15 mantras drafted by a writer agent from the Sanskrit (batches/BRIEF.md), then a separate verifier agent (batches/VERIFY.md) checked every entry against the Sanskrit and the whole sukta, fixed faults and set high or low. The thread re-ran batches/chkv.sh on every file (keys, 170-290 words, no nukta, no first person, no repeats, `check-hindi-register.mjs` = 0), checked that no caveat text sits in a reviewNote, that no sentence repeats across files, and that no key already exists on master. Verifier corrections are listed in reports.txt.
+
+## Data notes
+- The site Hindi (on every mantra) was made for the site and is often loose. Entries follow the Sanskrit and say so in the reviewNote where it disagrees (e.g. 10:1.2, 10:1.4, 10:3.5, 10:4.6, 10:6.1, 10:6.3, 10:8.9, 10:11.5, 10:14.7, 10:17.4, 10:22.6, 10:27.24, 10:29.1, 10:30.13). The printed site Hindi is never rewritten.
+- Many Rigveda words are genuinely obscure; entries say so and give the main reading.
+
+## Caveats (constants from batches/rv_hdr.txt)
+ABHICHAR, AUSHADH, STRI, KAMA, HINSA, VARNA, BALI, PHAL, and DASYU (Dasa/Dasyu/Pani never read as a race or present community).
+- Part 1: HINSA 21 (10:8.8-9, 10:18.9, 10:22.7-14, 10:23.2-5, 10:25.9, 10:27.1-6/10/22, 10:28.6-7, 10:29.8); DASYU 10:22.8, 10:23.2; KAMA 9 (Yami's verses in 10.10, 10:30.5-6); STRI 10:18.7, 10:18.8, 10:27.10-12, 10:34.4; BALI 10:16.4, 10:16.7, 10:27.2, 10:27.17, 10:28.3; PHAL 7 (10:11.7, 10:14.14, 10:15.7, 10:15.11, 10:18.10, 10:21.6, 10:28.2); AUSHADH 10:9.5-7; ABHICHAR 10:28.11.
+
+## Low confidence (Sanskrit too obscure to construe with certainty; each entry says what is uncertain)
+Part 1: 10:5.5, 10:8.3, 10:11.6, 10:12.3, 10:14.16, 10:18.14, 10:22.14, 10:23.4, 10:27.7, 10:27.11, 10:27.19, 10:27.20, 10:27.23, 10:29.1, 10:29.4, 10:31.4, 10:31.5, 10:31.9, 10:31.10, 10:31.11, 10:32.4.
+
+## Sensitive entries to read first
+Part 1: 10:18.7-8 (widow verses: only wives with living husbands; the agre/agneh misreading named and rejected; 10.18.8 calls the widow back to the living; no sanction of sati); 10:10.1-14 (Yama-Yami dialogue, non-graphic, Yama's refusal on dharma explicit); 10:13.4 (Yama chooses death); 10:22.8, 10:23.2 (Dasyu/Dasa); 10:27.10-12 (women, marriage riddles); 10:28.11 (curse on scoffers); 10:34.4, 10:34.11, 10:34.14 (gambler's wife, vrishala not a caste insult); 10:16.4, 10:16.7 (goat, cow covering at cremation).
+
+## Outside quotations
+Part 1: 10:13.1 notes that the mantra also appears in the Shvetashvatara Upanishad (शृण्वन्तु विश्वे अमृतस्य पुत्राः). No other outside quotation.
+
+## Printed-Hindi mismatches
+See Data notes; reviewNotes name each one.
