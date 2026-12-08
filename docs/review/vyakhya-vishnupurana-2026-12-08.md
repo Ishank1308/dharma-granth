@@ -6,6 +6,8 @@
 - Handed over in parts of about 360 keys. `all.json` is cumulative, keyed `chapter:verse`, in master's missing-list order. `parts.json` lists which keys each part added.
 - Part 1 (354 keys): all of vq (1:1 to 3:28) and vx files 000 to 015 (4:1 to 17:42).
 - Part 2 (360 keys): vx files 016 to 039 (18:1 to 49:13).
+- Part 3 (360 keys): vx files 040 to 063 (49:14 to 77:3).
+- Part 4 (415 keys): vx files 064 to 091 (78:1 to 126:10). This completes the book: 1,489 of 1,489, rechecked against master 6527fed (no Vishnu Purana changes since 4887024).
 
 ## How checked
 
@@ -18,29 +20,41 @@
 
 - Opening chapters 1 to 3 have Sanskrit only (no printed Hindi or English). Some keys carry manuscript insertions after the verse: 1:31 (stanza after "म्० इन्स्."), 2:27 (sigla and a variant), 3:20 ("D7 ins." lines with garbled numerals). Each says so in its reviewNote.
 - Chapter colophons sit at the start of first verses (for example 4:1, 9:1, 10:1, 11:1, 13:1, 14:1); several keys hold one and a half or two verses (5:18, 18:26, 18:29) or half a verse (2:50, 3:4).
-- Printed Hindi misaligned with the Sanskrit: 14:1 to 14:3 in this part; later parts add more (43:1 to 43:8).
+- Printed Hindi misaligned with the Sanskrit: see the list below (14:1 to 14:3, 43:1 to 43:8, 81:1 and others). Printed Hindi cut off mid-sentence: 81:2, 81:5 to 81:7.
+- Verse order: 65:25 belongs before 65:14 and breaks off at 'प्रतिक्षत्रस्'. 74:2 'यस्य पुत्रो दशरथो' looks corrupt (low).
+- Sensitive passages to read first: 51:17 (self-inflicted death), 56:2 to 56:21 (Mayamoha, Jain and Buddhist passage, MATA), 75:3 and 43:6 (deaths of children), 80:15 to 80:20 (Kali-age passages on varnas, mlecchas, women), 118:2 to 118:4 (wives enter the funeral fire), 118:14 (Abhiras), 105:5 to 105:14 (drinking episode).
 
 ## Auto summary (cumulative)
 
-- 714 of 1489 keys handed over. Confidence: 711 high, 3 low.
-- 176 entries carry a reviewNote.
+- 1489 of 1489 keys handed over. Confidence: 1479 high, 10 low.
+- 508 entries carry a reviewNote.
 
 ### Caveats
 
-- **HINSA** (war and killing), 18: 1:13, 1:14, 1:25, 17:31, 17:32, 17:34, 17:37, 17:38, 17:41, 17:42, 18:2, 18:3, 18:4, 18:9, 18:28, 18:31, 18:34, 35:48
-- **PHAL** (promises of merit (phala-shruti)), 3: 18:24, 46:6, 46:7
-- **VARNA** (varna duties), 11: 1:10, 6:2, 6:3, 6:4, 6:5, 6:6, 6:7, 6:11, 46:9, 47:1, 48:5
-- **NARAK** (hells and punishments), 8: 28:1, 28:2, 28:3, 28:4, 28:5, 28:6, 28:7, 45:5
+- **HINSA** (war and killing), 84: 1:13, 1:14, 1:25, 17:31, 17:32, 17:34, 17:37, 17:38, 17:41, 17:42, 18:2, 18:3, 18:4, 18:9, 18:28, 18:31, 18:34, 35:48, 55:9, 58:15, 58:16, 58:17, 58:18, 58:19, 58:21, 58:22, 59:8, 60:16, 62:12, 62:13, 65:2, 65:5, 65:10, 65:13, 69:18, 69:20, 69:25, 69:27, 71:4, 71:11, 80:1, 80:3, 80:8, 80:11, 80:20, 81:9, 81:10, 89:1, 93:4, 95:1, 95:2, 96:1, 98:8, 102:1, 102:2, 103:7, 107:1, 109:4, 109:5, 113:3, 113:7, 113:8, 113:9, 114:3, 114:19, 114:20, 114:21, 114:23, 114:24, 114:25, 114:26, 114:27, 114:28, 115:6, 116:3, 117:1, 117:2, 117:3, 117:18, 117:21, 117:22, 117:23, 117:25, 125:3
+- **PHAL** (promises of merit (phala-shruti)), 17: 18:24, 46:6, 46:7, 49:38, 52:2, 57:4, 57:5, 59:9, 59:11, 60:20, 60:21, 65:13, 67:2, 71:11, 97:4, 118:11, 126:3
+- **VARNA** (varna duties), 26: 1:10, 6:2, 6:3, 6:4, 6:5, 6:6, 6:7, 6:11, 46:9, 47:1, 48:5, 49:23, 49:57, 51:19, 51:21, 51:22, 53:7, 57:18, 80:3, 80:4, 80:15, 80:16, 120:7, 125:3, 125:6, 126:9
+- **STRI** (statements about women), 15: 50:6, 51:32, 53:7, 55:3, 57:16, 62:16, 62:17, 62:21, 69:21, 75:1, 80:17, 115:4, 118:2, 118:3, 120:8
+- **NARAK** (hells and punishments), 9: 28:1, 28:2, 28:3, 28:4, 28:5, 28:6, 28:7, 45:5, 123:9
+- **MATA** (polemic against other traditions), 23: 55:3, 55:4, 55:5, 55:6, 56:2, 56:5, 56:6, 56:7, 56:8, 56:9, 56:10, 56:11, 56:12, 56:13, 56:14, 56:15, 56:16, 56:17, 56:18, 56:19, 56:20, 56:21, 73:2
+- **PASHU** (animal sacrifice or meat offerings), 6: 54:1, 54:2, 54:3, 56:17, 58:10, 58:11
 
 ### Low confidence
 
 - 35:48: Key merges the main half-verse with interpolated lines (attempted sacrifice to Kali, Mahakali slays the offender) and a repeated pada; violence, HINSA added; the insertion does not name who offered him and has garbled words; printed Hindi paraphrases the insertion.
 - 37:3: Sanskrit carries an extra half-verse ('प्रमाणतर्कतः सम्यक् ...') that is an incomplete sentence, probably a commentary gloss merged in; the printed Hindi does not translate it and the explanation gives only its literal words and says its intent is uncertain.
 - 45:1: Colophon of Book 3, chapter 6 merged in; after Maitreya's question a stray, partly lost line (marked xxxx) about the Veda and varna-dharma follows that does not fit here.
+- 49:21: Sanskrit merges several variant lines into this verse, with a lacuna (xxxxxxxx) and an uncertain word ([??]); the explanation follows only the readable parts.
+- 49:42: Half-verse; the sense of 'apurvam' is uncertain and the printed Hindi reads it as 'purvavat', which the Sanskrit does not say; both readings are mentioned.
+- 74:2: The Sanskrit names a son Dasharatha for Romapada yet calls him childless when Shanta is given; the well-known story makes Romapada Dasharatha's friend, so 'पुत्रो' may be a corruption; the relation is explained as worded and left open.
+- 117:3: Several lines are merged under this key and one word ('अन्यमोदछतः') is corrupt; sense of the middle lines is partly inferred; HINSA caveat added for the war and the end of the Yadu clan.
+- 117:9: Extra lines are merged under this key and the last line ('कृत्रिमस् त्रिनाभितलं ...') is corrupt and left unexplained; the sages' curse foretells the destruction of the Yadu clan.
+- 125:4: Sense of अक्रमोज्झिता uncertain: the printed Hindi reads 'obtained out of order', the Sanskrit suggests 'abandoned out of order'; translation disagrees with the Sanskrit.
+- 125:5: Sanskrit is compressed and its construction uncertain; the explanation follows the printed Hindi's general sense.
 
 ### Printed Hindi misaligned with the Sanskrit
 
-11: 14:1, 14:2, 14:3, 43:1, 43:2, 43:3, 43:4, 43:5, 43:6, 43:7, 43:8
+13: 14:1, 14:2, 14:3, 43:1, 43:2, 43:3, 43:4, 43:5, 43:6, 43:7, 43:8, 81:1, 81:10
 
 ### Entries with a reviewNote
 
@@ -220,3 +234,335 @@
 - 49:8: Half-verse; 'maitra' is explained by the traditional gloss (Mitra as deity of the organ of excretion), i.e. the morning evacuation.
 - 49:9: Bodily hygiene rule; kept plain.
 - 49:11: Lists the guru and the twice-born among those to be respected; no caveat added.
+- 49:14: Sanskrit names urine twice (mutram ... mutrotsargam), likely a variant; printed Hindi reads faeces and urine.
+- 49:15: Bodily hygiene rule; kept plain.
+- 49:18: Text is composite: variant half-lines (marked with double dandas) are merged into the verse; counts follow the main reading. Bodily matter kept plain.
+- 49:21: Sanskrit merges several variant lines into this verse, with a lacuna (xxxxxxxx) and an uncertain word ([??]); the explanation follows only the readable parts.
+- 49:23: Mentions earning by one's own varna-dharma; VARNA caveat added.
+- 49:24: Printed Hindi adds 'dharmapurvak' (righteously), which is not in this verse's Sanskrit; the limit comes from verse 5 of the same chapter.
+- 49:26: Second half is terse; read as: bathe on the ground at the well with drawn water, or, if that is not possible, elsewhere with drawn water.
+- 49:35: Beings in hells appear only as recipients of compassion, not in a description of punishments; NARAK caveat not added.
+- 49:38: Phala-shruti: merit promised for the kamya water offering; PHAL caveat added.
+- 49:40: The word 'brahman' in the mantra is taken as a vocative by the printed Hindi; the explanation does not build on it. 'Karmadayine' explained literally, printed sense also mentioned.
+- 49:42: Half-verse; the sense of 'apurvam' is uncertain and the printed Hindi reads it as 'purvavat', which the Sanskrit does not say; both readings are mentioned.
+- 49:43: The reading 'grihebhyah' (house deities) may be a textual variant; the explanation follows this text and the printed Hindi.
+- 49:46: Sanskrit 'dadyad dhutashesha' is the sandhi of dadyat + hutashesha (not a misprint); the printed Hindi reads hutashesha.
+- 49:57: Places chandalas beside dogs and calls some people 'patita' and 'apatra'; VARNA caveat added.
+- 50:1: Sanskrit for this key begins with the colophon of Book 3, chapter 11; the verse proper opens chapter 12 on good conduct.
+- 50:4: Quotes Manusmriti 4.138 (checked: satyam bruyat priyam bruyat ... priyam ca nanrtam bruyat), which has the same phrase as this verse.
+- 50:6: List of persons not to befriend includes 'bandhaki' (unchaste woman) and her husband; STRI caveat added and the list read as conduct, not class. Sense of 'kitaka' is uncertain (printed Hindi: 'nich'). Sentence completes in 50:7.
+- 51:1: Sanskrit for this key begins with the colophon of Book 3, chapter 12; the verse proper opens chapter 13 with the rites at a son's birth.
+- 51:5: Sentence fragment; the verb comes in 51:6.
+- 51:13: Three-line verse: 'dadyat tilodakam' recurs because the third line extends the offering to the wider kin; read as meaningful, not a duplication.
+- 51:16: Rule of marital abstinence during mourning, phrased from the man's side; kept brief and non-graphic.
+- 51:17: Mentions deaths by water, fire and hanging (suicide); 'icchatah' read as 'by one's own will' (self-inflicted death); a compassion note and a gentle pointer to support were added.
+- 51:19: Mourning periods graded by varna; VARNA caveat added.
+- 51:21: Purification by touching objects assigned by varna; VARNA caveat added.
+- 51:22: Return to varna-dharma after mourning; VARNA caveat added.
+- 51:32: Women may perform the rites only when both lineages have died out; STRI caveat added.
+- 51:37: Uttara rites restricted to sons and daughters' sons, reflecting the lineage law of the time.
+- 51:39: Last verse of Book 3, chapter 13; it introduces the next chapter on the times of shraddha.
+- 52:1: Sanskrit for this key begins with the colophon of Book 3, chapter 13; the verse proper opens Aurva's list of beings satisfied by shraddha.
+- 52:2: Phala statement: shraddha done with faith satisfies the whole world; PHAL caveat added.
+- 53:1: Sanskrit for this key begins with the colophon of Book 3, chapter 14; the verse proper introduces the qualities of brahmins to be fed at shraddha.
+- 53:5: Lists physical traits (impotence, discoloured teeth, bad nails) as disqualifications; framed as ritual rules only.
+- 53:6: Occupational disqualifications (paid Vedic teaching, village priest); framed in their historical sense.
+- 53:7: Excludes husbands of remarried women and of shudra women; VARNA and STRI caveats added.
+- 53:8: Devalaka (temple priest living on offerings) excluded; framed as a critique of motive, not of priests.
+- 53:10: Mentions sexual abstinence before shraddha; kept brief and non-graphic.
+- 53:11: Verse states a sexual-abstinence rule with a harsh image; kept brief and non-graphic.
+- 53:26: Printed Hindi renders vyanjana as sour items; the Sanskrit more generally means condiments.
+- 53:27: Printed Hindi has kavyavahanaya where the Sanskrit reads kavyavahaya; meaning unchanged.
+- 54:1: Sanskrit begins with the colophon of Book 3, chapter 15; the verse lists meats for shraddha (continues into the next verse); PASHU caveat added.
+- 54:2: Verse continues the list of meats for shraddha (PASHU caveat); 'gavya' is rendered as dairy in the printed Hindi; the source splits 'वार्ध्रीणसामिषैः' (flesh of the vardhrinasa) wrongly as 'वार्ध्रीणसाम् इषैः'; meaning is certain.
+- 54:3: Verse praises rhinoceros meat for shraddha alongside kalashaka and honey; PASHU caveat added.
+- 55:1: Sanskrit begins with the colophon of Book 3, chapter 16, and carries an extra summary line (nine chapters on trayi-dharma, next two on its abandonment) absent from the printed Hindi.
+- 55:3: Lists ritual-impurity categories (eunuch, outcast, menstruating woman) and opens the 'nagna' passage; STRI and MATA caveats added.
+- 55:4: Maitreya's question introducing the 'nagna' (abandoner of the Vedas) passage; MATA caveat added.
+- 55:5: Defines 'nagna' as one who abandons the three Vedas and calls him a sinner; polemical, MATA caveat added.
+- 55:6: Repeats that abandoning the Vedas makes one 'nagna'; polemical, MATA caveat added.
+- 55:9: War between devas and asuras; HINSA caveat added. Opens the Mayamoha story told to explain 'nagna'.
+- 56:1: Sanskrit for this key begins with the colophon of Book 3, chapter 17; the verse proper opens the Mayamoha episode (3.18). Verse itself is neutral narrative, so no MATA caveat here.
+- 56:2: Mayamoha appears in the guise of a naked, shaven ascetic with peacock feathers (reads as a Digambara Jain monk); MATA caveat added, explanation kept respectful to the Jain tradition.
+- 56:3: Mayamoha's opening question to the asuras; neutral dialogue inside the Mayamoha episode, no caveat added.
+- 56:4: The asuras' reply to Mayamoha; neutral dialogue inside the Mayamoha episode, no caveat added.
+- 56:5: Mayamoha's teaching begins ('arhadhvam', leading to the Arhata etymology in 56:13); MATA caveat added.
+- 56:6: Mayamoha's exclusive claim for his teaching; MATA caveat added.
+- 56:7: Half-verse in the data (refrain of Mayamoha's first speech); MATA caveat added.
+- 56:8: Asuras led away from the Vedic path by Mayamoha's arguments; MATA caveat added.
+- 56:9: Purana's portrayal of the Jain doctrine of anekanta as contradictory speech; MATA caveat added and the doctrine's own standing stated respectfully.
+- 56:10: Half-verse in the data continuing Mayamoha's contradictory statements; MATA caveat added.
+- 56:11: Refers to the 'sky-clad' and the 'many-clothed' orders; printed Hindi renders 'bahuvasasam' as Shvetambara, the literal sense is 'those of many garments'. MATA caveat added.
+- 56:12: The Purana names anekantavada (a Jain doctrine) as the means by which the asuras were made to give up their dharma; MATA caveat added, doctrine described respectfully.
+- 56:13: Narrative etymology of 'Arhata' (the Jain title) from Mayamoha's words; MATA caveat added, the title's standing in the Jain tradition stated respectfully. The Sanskrit here reads 'arhatas' where the usual form of the name is 'Arhata' (long a); the sense is certain.
+- 56:14: Asuras give up the Vedic dharma and teach others; MATA caveat added.
+- 56:15: Spread of the new teaching among the asuras and abandonment of the Vedas; MATA caveat added.
+- 56:16: Mayamoha's second guise in red robes (reads as a Buddhist monk); the exact sense of the epithet 'ajitekshanah' is uncertain; the explanation says so and reports the printed Hindi's reading. The rest of the verse is clear. MATA caveat added, kept respectful to the Buddhist tradition.
+- 56:17: Mayamoha condemns animal sacrifice; the verse is polemic against a non-Vedic teaching while the teaching itself is non-violence. MATA and PASHU caveats added; editor should check the balance.
+- 56:18: 'Vijnanamaya' teaching put in Mayamoha's mouth (reads as Buddhist Vijnanavada); MATA caveat added.
+- 56:19: Mayamoha's teaching that the world is without support; explanation contrasts it with the Purana's own doctrine. MATA caveat added.
+- 56:20: Triple 'budhyata' is commonly read as the Purana's allusion to the name 'Bauddha'; the verse does not state it outright. MATA caveat added.
+- 56:21: Summary of Mayamoha's method of persuasion; MATA caveat added.
+- 57:1: Sanskrit for this key begins with the colophon of Book 3, chapter 18; the verse proper is Maitreya's opening of Book 4.
+- 57:2: Maitreya asks for the royal lineages; varna and ashrama duties are only mentioned as already taught, so no VARNA caveat.
+- 57:3: Prose sentence opening the genealogy of Manu's line.
+- 57:4: Phala-shruti: daily remembrance of Manu's lineage is said to keep one's own line unbroken; PHAL caveat added.
+- 57:5: Phala-shruti: hearing the lineage is said to wash away all sins; PHAL caveat added.
+- 57:6: Long prose sentence on Brahma as Hiranyagarbha; the syntax of 'brahmandato ... prag babhuva' is read as in the printed Hindi (arose first from the cosmic egg); since 'prak' can govern the ablative, 'before the cosmic egg' is also possible, and the explanation notes both.
+- 57:8: List of Manu's ten sons; only the three names with a transparent meaning are glossed.
+- 57:9: Manu's ishti to Mitra and Varuna; the explanation looks ahead to the birth of Ila told in the next sentences (57:10 to 57:13). Desire for a son: a plain sentence says it does not license preferring sons over daughters.
+- 57:12: Sanskrit says only 'ishvara-kopat'; identification with Shiva follows the printed Hindi and tradition.
+- 57:15: Link of Utkala and Gaya to place names is traditional, not stated in this verse.
+- 57:16: Sudyumna denied a share of the kingdom for having been a woman; STRI caveat added.
+- 57:18: Prishadhra 'became a shudra' after the killing of his guru's cow; varna used as a fall in rank, VARNA caveat added.
+- 58:1: Sanskrit for this key begins with the colophon of Book 4, chapter 1; the verse proper is the destruction of Kushasthali by the Punyajana rakshasas.
+- 58:7: Varna identity: a kshatriya-born line counted as Angirasa brahmins; explained neutrally, no caveat added.
+- 58:10: Meat for the Ashtaka shraddha and hunting of animals; PASHU caveat added.
+- 58:11: Vasishtha rejects the shraddha meat and calls Vikukshi 'duratman'; PASHU caveat added.
+- 58:15: Deva-asura war; HINSA caveat added.
+- 58:16: Narayana promises to destroy the asuras through Puranjaya; HINSA caveat added.
+- 58:17: Devas ask Puranjaya's help in slaying their enemies; HINSA caveat added.
+- 58:18: Slaying of all the asuras in battle; HINSA caveat added.
+- 58:19: Name Kakutstha explained by the destruction of the asura army; HINSA caveat added.
+- 58:20: Name of Vishvagashva's son: Sanskrit reads Chandra, printed Hindi gives Ardra (Chandra).
+- 58:21: Slaying of the asura Dhundhu; HINSA caveat added.
+- 58:22: Violence: Kuvalayashva's sons perish in the asura Dhundhu's fiery breath; HINSA caveat added.
+- 59:1: Sanskrit for this key begins with the colophon of Book 4, chapter 2 (its text doubles the amsha: 'चतुर्थे ऽंशे चतुर्थांशे'); the verse proper announces Mandhata's line.
+- 59:3: Printed Hindi adds the gloss 'क्षत्रोपेता द्विज', which is not in this verse's Sanskrit; the varna point is kept neutral, no caveat added.
+- 59:5: Printed Hindi renders 'उपशमं नयिष्यामि' as 'नष्ट कर दूँगा'; the explanation keeps the literal sense 'शान्त करना'.
+- 59:8: Violence: Purukutsa slays the gandharvas in Rasatala; HINSA caveat added.
+- 59:9: Boon promising freedom from fear of snake venom to those who take Narmada's name; PHAL caveat added.
+- 59:10: Protective prayer to Narmada against snakes; presented as a traditional prayer, the promise itself is in 59:9 and 59:11 (PHAL there).
+- 59:11: Phala-shruti: reciting the Narmada verse is said to protect from snakebite and poison; PHAL caveat added and the text states it does not replace caution or treatment.
+- 60:1: Sanskrit for this key begins with the colophon of Book 4, chapter 3; the verse proper names Sagara's two wives.
+- 60:3: Two sentences of the Sanskrit are joined in this key (Aurva's offer and the queens' choice).
+- 60:12: Mentions Sagara's ashvamedha; no sacrifice is described, so no PASHU caveat was added.
+- 60:16: Sagara's sons burnt by Kapila's glance; HINSA added.
+- 60:18: Sanskrit reads 'putrapautras'; taken as 'pautra' (grandson, Bhagiratha) with the printed Hindi and verse 20.
+- 60:20: Mahatmya of Ganga water carrying the dead to heaven; PHAL added.
+- 60:21: Phala of Ganga water even without intention; PHAL added. The Sanskrit syntax is elliptical ('yad bhupatitam'); sense follows the printed Hindi.
+- 61:1: Sanskrit for this key begins with the colophon of Book 4, chapter 4; the verse proper opens the story of Nimi and Vasishtha.
+- 62:1: Sanskrit for this key begins with the colophon of Book 4, chapter 5; the verse proper is Maitreya's request for the lunar dynasty.
+- 62:8: Abduction of Brihaspati's wife Tara by Soma; told without detail.
+- 62:12: War between devas and asuras over Tara begins; HINSA caveat added.
+- 62:13: Taraka-maya war, all weapons loosed; HINSA caveat added.
+- 62:16: Brihaspati calls Tara his 'kshetra' and orders the embryo abandoned; STRI caveat added.
+- 62:17: Tara, called 'atipativrata', abandons the embryo at her husband's word; STRI caveat added.
+- 62:21: Key 62:20 is absent and this entry holds a whole scene, probably two verses merged (the site chapter JSON Sanskrit for 62:21 stops at 'प्राह', while the source line carries the full scene); the boy's threat to curse his mother and his words on women; STRI caveat added.
+- 63:1: Sanskrit for this key begins with the colophon of Book 4, chapter 6; the verse proper lists the six sons of Pururavas.
+- 63:8: Bride-price (kanyashulka) demanded to refuse an old, irascible suitor; framed neutrally.
+- 64:1: Sanskrit for this key begins with the colophon of Book 4, chapter 7; the verse proper is Ayu's marriage to Rahu's daughter.
+- 65:1: Sanskrit for this key begins with the colophon of Book 4, chapter 8; the verse proper introduces Raji's five hundred sons.
+- 65:2: Devas and asuras seeking each other's death at the start of war; HINSA caveat added.
+- 65:5: Raji slays the whole asura army; HINSA caveat added.
+- 65:10: War: Raji's sons defeat Indra and seize his throne; HINSA caveat added.
+- 65:12: Brihaspati performs a hostile rite (abhichara) to delude Raji's sons; several sentences are joined in this key.
+- 65:13: Indra slays Raji's sons, and the verse ends with a phala-shruti for hearing the story; HINSA and PHAL caveats added.
+- 65:14: Order: 'tatputrah' here refers to Pratikshatra, who is named only in 65:25, which this edition places after this verse.
+- 65:25: Out of sequence in this edition: this key belongs before 65:14, and its Sanskrit breaks off at 'प्रतिक्षत्रस्'.
+- 66:1: Sanskrit for this key begins with the colophon of Book 4, chapter 9; the verse proper names Nahusha's six sons.
+- 67:1: Sanskrit for this key begins with the colophon of Book 4, chapter 10; the verse proper opens the Yadu lineage.
+- 67:2: Phala-shruti: hearing the Yadu lineage frees one from all sins; PHAL caveat added.
+- 68:1: Sanskrit for this key begins with the colophon of Book 4, chapter 11; the verse proper is the Kroshtu line down to Shashabindu.
+- 68:4: Jocular verse about a king ruled by his wife; handled without mockery of either spouse, no caveat constant added.
+- 69:1: Sanskrit for this key begins with the colophon of Book 4, chapter 12; the verse proper lists the seven sons of Satvata.
+- 69:4: Claim that 6074 men attained immortality through Babhru and Devavridha is presented as the tradition's faith.
+- 69:6: Long prose passage (genealogy plus the start of the Syamantaka story); the explanation condenses the genealogy.
+- 69:10: Marvel description of the gem (daily gold, protection from calamities) presented as Puranic story idiom.
+- 69:12: Deaths in a hunt (Prasena by a lion, the lion by Jambavan) are narrated plainly; no HINSA caveat since this is not war.
+- 69:15: Sanskrit says Krishna had half entered the cave when he heard the nurse; the printed Hindi renders it loosely.
+- 69:18: Battle: Krishna and Jambavan fight for twenty-one days; HINSA caveat added.
+- 69:19: Efficacy of funeral offerings (they nourish the living Krishna) is presented as the tradition's belief; no caveat constant added.
+- 69:20: Battle blows and Jambavan's defeat; HINSA caveat added. Identification of Jambavan with the bear-king of the Rama story is the common tradition, not stated in this verse.
+- 69:21: A daughter is given 'as the guest-offering'; explained as marriage alliance, STRI caveat added.
+- 69:24: Marriage of Satyabhama given by her father out of fear; framed as the royal custom of the time, no caveat constant added.
+- 69:25: Incitement to kill Satrajit for the gem; explanation states the Purana does not hold it up as a model; HINSA caveat added.
+- 69:27: Murder of the sleeping Satrajit; HINSA caveat added.
+- 70:1: Sanskrit for this key begins with the colophon of Book 4, chapter 13; the verse proper is the Shaineya line.
+- 70:3: Long compound of names: the Sanskrit reads them as Upamadgu's sons, the printed Hindi as Shvaphalka's; name divisions vary, so the explanation does not list them all.
+- 70:6: Identification of Shatadhanu with Shatadhanva of the previous chapter rests on the name; worded as probable.
+- 71:1: Sanskrit for this key begins with the colophon of Book 4, chapter 14; the verse proper is the first half of Maitreya's question about Shishupala.
+- 71:4: Mentions the Narasimha form taken to slay Hiranyakashipu; HINSA caveat added.
+- 71:8: Remembrance through enmity (Shishupala); explanation states the verse does not commend reviling.
+- 71:11: Three units merged in one key: Shishupala's death and absorption, Parashara's conclusion on remembrance even through enmity, and the return to Vasudeva's wives; HINSA and PHAL caveats added.
+- 72:1: Sanskrit for this key begins with the colophon of Book 4, chapter 15; the verse proper closes Yadu's line and opens Turvasu's.
+- 73:1: Sanskrit for this key begins with the colophon of Book 4, chapter 16; the verse proper is a single short sentence on Druhyu's son.
+- 73:2: Calls the northern mlecchas 'adharma-bahula'; presented as the idiom of its own tradition and time, MATA caveat added.
+- 74:1: Colophon of Book 4, chapter 17 merged in; the niyoga reference (Dirghatamas and Bali's wife) is mentioned briefly and neutrally.
+- 74:2: The Sanskrit names a son Dasharatha for Romapada yet calls him childless when Shanta is given; the well-known story makes Romapada Dasharatha's friend, so 'पुत्रो' may be a corruption; the relation is explained as worded and left open.
+- 74:4: Mentions a wife of mixed Brahmin-Kshatriya birth; stated neutrally, no caveat added.
+- 75:1: Colophon of Book 4, chapter 18 merged in; the 'mata bhastra' line (mother as vessel) is presented as an idiom of its time, STRI caveat added.
+- 75:2: Belief that a son delivers the father from Yama's realm is presented as the tradition's faith; the bodily term in the Sanskrit is rendered non-graphically.
+- 75:3: Infanticide and a brief, non-graphic reference to Bharadvaja's conception; the text says the verse does not approve the act. HINSA not appended because its wording (victory of dharma) does not fit.
+- 75:5: Assigning the first half to Brihaspati and the second to Mamata follows the traditional reading; the verse itself does not name the speakers. Harsh vocative मूढे explained in the verse's own terms.
+- 75:7: Sanskrit reads भवन्मन्यु where the printed Hindi has भुवमन्यु. The verse records kshatriya-born lines counted as brahmins; no caveat added.
+- 75:9: Sanskrit एकशतं पुत्राणाम् may mean a hundred or a hundred and one; the printed Hindi has a hundred, and the explanation names both readings.
+- 76:1: Sanskrit for this key begins with the colophon of Book 4, chapter 19; this Parikshit is Kuru's son, not Abhimanyu's son.
+- 76:5: Traditional verse on Shantanu's rejuvenating touch is presented as the tradition's praise of the king, not as fact.
+- 77:1: This key merges the closing passage of Book 4 chapter 20, its colophon (in the middle of the text) and the opening of chapter 21; Ashvatthama's brahmastra is mentioned briefly.
+- 77:2: Sanskrit says only तस्य (his); the printed Hindi supplies Janamejaya as the father, followed here.
+- 77:3: Sanskrit has a damaged form (न्।पंजयस् for नृपंजयस्) and reads निश्चक्नुः; names follow the printed Hindi.
+- 78:1: Sanskrit for this key begins with the colophon of Book 4, chapter 21; the verse proper opens the future Ikshvaku list.
+- 78:3: Long prose list that includes the names Shakya, Shuddhodana and Rahula; no historical identification has been added.
+- 79:1: Sanskrit for this key begins with the colophon of Book 4, chapter 22; the verse proper introduces the Barhadratha kings of Magadha.
+- 80:1: Colophon of Book 4, chapter 23 merged in; the minister Munika kills his king; HINSA caveat added.
+- 80:3: Mahapadma is described as born of a shudra mother and as destroyer of all kshatriyas; VARNA and HINSA caveats added.
+- 80:4: States that shudra kings will rule from Mahapadma onward; VARNA caveat added.
+- 80:8: The general Pushyamitra kills his king; HINSA caveat added.
+- 80:11: Two regicides (Devabhuti, Susharman) are narrated; text states the Purana records them without approving. HINSA caveat added.
+- 80:13: Mentions 'yavana' kings as unconsecrated; explained neutrally as the Purana's term for outside rulers.
+- 80:14: The numbers in the Pushyamitra/Patumitra/Mekala/Andhra clause can be construed in more than one way; the explanation leaves them unassigned.
+- 80:15: Kali-age prophecy naming varnas and jatis (kshatriyas uprooted, vratyas, mlecchas, shudras as rulers) and kings who kill women, children and cows; VARNA caveat added.
+- 80:16: Speaks of 'mleccha' teachers wasting the people; explained as a critique of conduct, VARNA caveat added.
+- 80:17: Kali-age signs include women seen only as objects of enjoyment and the sacred thread as the sole mark of a brahmin; presented as faults the Purana laments. STRI caveat added.
+- 80:19: Kali-age prophecy (rule by the strong among all varnas, flight from taxation, a 23-year lifespan); presented as the Purana's warning. No caveat constant added.
+- 80:20: Kalki prophecy: destruction of mlecchas, dasyus and the wicked; explained as aimed at conduct, HINSA caveat added.
+- 80:22: Astronomical conjunction for the return of Krita-yuga; the symbolic reading of the four lights is offered as a reflection, not as a cited tradition.
+- 80:24: Interval from Parikshit's birth to Nanda's consecration given as 1,015 years, following this text's reading.
+- 81:1: Printed Hindi misaligned with the Sanskrit.
+- 81:2: Printed Hindi is truncated mid-sentence.
+- 81:5: Printed Hindi is truncated mid-sentence.
+- 81:6: Printed Hindi is truncated mid-sentence.
+- 81:7: Printed Hindi is truncated mid-sentence.
+- 81:9: Kamsa raises his sword to kill Devaki; HINSA caveat added.
+- 81:10: Printed Hindi misaligned with the Sanskrit. Violence: Kamsa raises his sword at Devaki; caveat added.
+- 81:11: Printed Hindi is a truncated fragment; the explanation follows the Sanskrit.
+- 81:12: Printed Hindi adds Earth taking the form of a cow, which is not in this Sanskrit.
+- 82:1: Sanskrit for this key begins with the colophon of Book 5, chapter 1; the verse proper is Yoganidra placing the embryos.
+- 83:1: Sanskrit for this key begins with the colophon of Book 5, chapter 2; the verse proper is Devaki bearing the Lord.
+- 84:1: Sanskrit for this key begins with the colophon of Book 5, chapter 3; the verse proper is Kamsa summoning the asuras.
+- 85:1: Sanskrit for this key begins with the colophon of Book 5, chapter 4; the verse proper is Vasudeva visiting Nanda.
+- 86:1: Sanskrit for this key begins with the colophon of Book 5, chapter 5; the verse proper opens the cart episode.
+- 86:13: Three verses merged under one key (the Sanskrit of all three is clear); Yashoda takes a stick to the child, read devotionally.
+- 87:1: Sanskrit for this key begins with the colophon of Book 5, chapter 6; the verse proper opens the Kaliya episode of 5.7.
+- 87:6: Printed Hindi adds '(गरुड़ के)' to explain मया; the Sanskrit says only 'defeated by me'.
+- 89:1: Sanskrit begins with the colophon of Book 5, chapter 8; verse recalls the slaying of Dhenuka; HINSA caveat added.
+- 90:1: Sanskrit begins with the colophon of Book 5, chapter 9; the verse proper opens the autumn description.
+- 91:1: Sanskrit begins with the colophon of Book 5, chapter 10; the verse proper is Indra's anger at the stopped festival.
+- 92:1: Sanskrit begins with the colophon of Book 5, chapter 11; the verse proper is Indra's wish to see Krishna.
+- 93:1: Sanskrit begins with the colophon of Book 5, chapter 12; the verse proper introduces the gopas' question to Krishna.
+- 93:3: Printed Hindi softens जुगुप्सितम् ('despised') to 'साधारण'; explanation follows the Sanskrit and frames the low view of cowherd life as the gopas' own words.
+- 93:4: Verse recalls the slaying of Pralamba; HINSA caveat added.
+- 95:1: Sanskrit begins with the colophon of Book 5, chapter 14; verse lists the slaying of Arishta, Dhenuka and Pralamba; HINSA caveat added.
+- 95:2: Verse continues the list of Krishna's childhood deeds, including the slaying of Putana; HINSA caveat added.
+- 96:1: Sanskrit begins with the colophon of Book 5, chapter 15; Keshi comes to kill Krishna; HINSA caveat added.
+- 97:1: Sanskrit begins with the colophon of Book 5, chapter 16; the verse proper is Akrura setting out for Gokula.
+- 97:3: Two shlokas are merged under this number; the sense is clear and the printed Hindi covers both.
+- 97:4: Removal of sin by remembrance: PHAL added. संकल्पनामयम् can qualify पापम् (as in the printed Hindi) or the remembered face; both readings are given.
+- 98:1: Sanskrit for this key begins with the colophon of Book 5, chapter 17; the verse proper is Akrura bowing to Krishna.
+- 98:5: Kamsa is called danava and duratma in the verse itself; the sentence continues into the next verse.
+- 98:8: Krishna declares Kamsa as good as slain; HINSA caveat added.
+- 99:1: Sanskrit for this key begins with the colophon of Book 5, chapter 18; the verse proper is Akrura's mental worship in the Yamuna.
+- 100:1: Sanskrit for this key begins with the colophon of Book 5, chapter 19; the verse proper is Krishna seeing Kubja on the royal road.
+- 100:3: Affectionate exchange between Krishna and Kubja; explained in devotional, non-sensual terms.
+- 100:4: Kubja names herself by her bodily condition (Naikavakra); explanation avoids belittling it.
+- 100:8: भक्ति in भक्तिच्छेद means decorative streaks or divisions, not devotion; explained accordingly.
+- 100:9: Printed Hindi takes उल्लापनविधानवित् as skill in love-play; the context (next verse) suggests the art of straightening. Physical gesture explained in non-sensual terms.
+- 100:10: Miraculous straightening of Kubja; a note is included that the story does not rank people by bodily form.
+- 100:11: Two shlokas are merged here and the last half-line repeats the previous one as a variant reading. Affectionate scene explained in devotional, non-sensual terms.
+- 100:12: Playful exchange between Krishna and Kubja; explained in devotional, non-sensual terms.
+- 101:1: Sanskrit for this key begins with the colophon of Book 5, chapter 20; the verse proper is Hari spreading his maya again over the Yadus.
+- 102:1: Sanskrit for this key begins with the colophon of Book 5, chapter 21; the verse refers to the slaying of Kamsa, HINSA caveat added. The sentence continues into the next verse.
+- 102:2: War: Jarasandha marches to kill Krishna; HINSA caveat added.
+- 103:1: Sanskrit for this key begins with the colophon of Book 5, chapter 22. The verse reports the insult 'shanda' (impotent); the printed Hindi leaves 'श्याल' untranslated, read here as brother-in-law.
+- 103:3: Extreme austerity (eating iron filings); a line says it is not a prescription.
+- 103:4: Sexual matter (a son begotten on the Yavana king's wife) kept to a short, non-graphic statement.
+- 103:7: War preparation, HINSA caveat added. The word 'mleccha' is explained neutrally as the Purana's term for peoples outside Vedic custom.
+- 104:1: Sanskrit for this key begins with the colophon of Book 5, chapter 23; the verse proper introduces Krishna's reply to Muchukunda.
+- 105:1: Sanskrit for this key begins with the colophon of Book 5, chapter 24; the verse is the first half of a sentence completed in the next verse.
+- 105:2: Wine (Varuni) sent for Balarama's enjoyment; the entry states that this is not a licence for drinking.
+- 105:3: Varuna addresses the goddess Madira (wine); the entry states that this is not an endorsement of drinking.
+- 105:4: Wine episode (Varuni settles in a kadamba hollow); the entry states it is not a prescription for drinking.
+- 105:5: Wine: Balarama's old thirst for madira awakens; the entry states it is not a licence for drinking.
+- 105:6: Wine: a stream of liquor falls from the kadamba; the entry states the tradition does not take it as a licence for drinking.
+- 105:7: Wine: Balarama drinks with gopas and gopis amid song; the entry states it does not endorse drinking.
+- 105:8: Intoxication: Balarama, drunk, summons the Yamuna; the entry states it does not endorse drinking.
+- 105:9: Anger in intoxication: Balarama takes up the plough against the Yamuna; the entry states it does not endorse anger.
+- 105:10: Harsh speech and force while intoxicated (Yamuna, personified as a woman, is dragged and called 'pape'); the entry states plainly that this is no model for conduct.
+- 105:12: The frightened river-goddess pleads for release; the entry states that the verse does not endorse intimidation.
+- 105:13: Threat spoken in anger to the personified river; the entry states it is not a model for conduct.
+- 105:15: Several lines (apparently variant readings, one repeating the release of Yamuna) are merged under this key; the main verse is taken as the first two padas, where Kanti arrives with a lotus ear-ornament and one earring. The printed Hindi blends all the lines. Water-sport with women kept to one brief sentence.
+- 105:19: Several lines are merged under this key: the verse proper (marriage to Revati, sons Nishatha and Ulmuka) plus variant lines on the Vraja episode, one with the vocative 'rajan' that does not fit the Parashara-Maitreya frame and one with an editorial correction in the Sanskrit. Night dalliance with the women of Vraja reported in one neutral clause.
+- 106:1: Sanskrit for this key begins with the colophon of Book 5, chapter 25; the verse proper introduces Bhishmaka, Rukmi and Rukmini.
+- 107:1: Sanskrit begins with the colophon of Book 5, chapter 26; two shlokas of Maitreya's question sit under this one key (sense is clear). HINSA caveat added because the question concerns the slaying of Shambara.
+- 107:2: Abduction of a newborn; described plainly as adharma, no caveat constant fits exactly.
+- 107:3: Infant thrown into the sea; described plainly without approval.
+- 108:1: Sanskrit for this key begins with the colophon of Book 5, chapter 27; the verse proper is the first half of the list of Rukmini's sons.
+- 108:3: Lists Krishna's other wives (royal polygamy); framed as the custom of its time, no caveat constant fits.
+- 108:4: 'सुशीला' may be the Madra princess's name (as the printed Hindi takes it) or an adjective; both readings are noted.
+- 109:1: Sanskrit for this key begins with the colophon of Book 5, chapter 28; the verse proper is Indra's arrival at Dvaraka.
+- 109:4: Violence: Indra lists demons slain by Krishna; caveat added.
+- 109:5: Violence: list of demons and Kamsa slain by Krishna; caveat added.
+- 110:1: Sanskrit for this key begins with the colophon of Book 5, chapter 29; the verse proper is Garuda carrying Krishna, Satyabhama and the recovered treasures.
+- 110:12: Sanskrit conflates two variant readings of the first line (pashu, mriga, patanga, sarisripa appear twice); sense is clear and matches the printed Hindi.
+- 111:1: Sanskrit for this key begins with the colophon of Book 5, chapter 30; the verse proper introduces Krishna's reply to Indra.
+- 112:1: Sanskrit for this key begins with the colophon of Book 5, chapter 31; the verse proper opens the list of Krishna's sons.
+- 113:1: Sanskrit for this key begins with the colophon of Book 5, chapter 32; the verse proper is Bana's complaint to Shiva that he longs for battle.
+- 113:2: Bana longs for war; the explanation states that the Purana does not hold this up as an ideal.
+- 113:3: Violence: Shiva foretells a bloody battle for Bana; caveat added. Speaker (Shiva) is not named in the Sanskrit but is clear from context.
+- 113:6: Aniruddha and Usha together in the inner apartments; kept non-sensual.
+- 113:7: Violence: Aniruddha slays Bana's guards; caveat added.
+- 113:8: Violence: battle of Bana and Aniruddha; the sentence runs on into 113:9; caveat added.
+- 113:9: Violence: Bana fights by deceit and binds Aniruddha; caveat added.
+- 114:1: Sanskrit for this key begins with the colophon of Book 5, chapter 33; the verse proper is Maitreya's summary, including Krishna's victory over Shiva, read through the text's own non-difference teaching.
+- 114:3: Announces the burning of Varanasi by Krishna; caveat added.
+- 114:9: Printed Hindi gives विधीयताम् as Krishna's own resolve; the Sanskrit is an impersonal imperative.
+- 114:18: Printed Hindi takes भावगम्भीरम् as describing Krishna; grammatically it qualifies the laugh or Paundraka (तम्), and the explanation gives both readings.
+- 114:19: Battle verse; HINSA caveat added.
+- 114:20: Slaying of Paundraka's army; HINSA caveat added.
+- 114:21: Destruction of the Kashi king's army; HINSA caveat added.
+- 114:23: Krishna releases his weapons at Paundraka; HINSA caveat added.
+- 114:24: Slaying of Paundraka; HINSA caveat added.
+- 114:25: The Kashi king fights Krishna; HINSA caveat added.
+- 114:26: Beheading of the Kashi king, head thrown into Kashi; HINSA caveat added.
+- 114:27: Summary of the slaying of Paundraka and the Kashi king; HINSA caveat added.
+- 114:28: The severed head falls in Kashi; HINSA caveat added.
+- 115:1: Sanskrit for this key begins with the colophon of Book 5, chapter 34; the verse proper is Maitreya's request to hear more of Balarama's deeds.
+- 115:4: Abduction of Duryodhana's daughter from her svayamvara; the explanation states this does not license force against anyone's will; STRI caveat added.
+- 115:6: The Yadavas resolve to kill the Kauravas; HINSA caveat added.
+- 116:1: Sanskrit for this key begins with the colophon of Book 5, chapter 35; the verse proper opens the Dvivida episode.
+- 116:3: Mentions the slaying of Naraka as the cause of Dvivida's enmity; HINSA caveat added.
+- 117:1: Sanskrit for this key begins with the colophon of Book 5, chapter 36; the verse proper sums up the slaying of daityas and wicked kings; HINSA caveat added.
+- 117:2: Refers to the slaughter of all the akshauhinis in the Kurukshetra war; HINSA caveat added.
+- 117:3: Several lines are merged under this key and one word ('अन्यमोदछतः') is corrupt; sense of the middle lines is partly inferred; HINSA caveat added for the war and the end of the Yadu clan.
+- 117:9: Extra lines are merged under this key and the last line ('कृत्रिमस् त्रिनाभितलं ...') is corrupt and left unexplained; the sages' curse foretells the destruction of the Yadu clan.
+- 117:17: Printed Hindi reads the 'hundred years and more' as the length of the descent; the Sanskrit (with verse 19) more naturally says that span has now elapsed.
+- 117:18: Mentions the slaying of the daityas; HINSA caveat added.
+- 117:21: Krishna states that he has himself begun the destruction of the Yadavas; HINSA caveat added.
+- 117:22: Krishna calls the Yadavas the remaining burden of the earth and sets seven nights for their end; HINSA caveat added.
+- 117:23: Krishna speaks of withdrawing the Yadavas before departing; HINSA caveat added.
+- 117:25: Krishna says even a Yadu boy is no less a burden than the slain Jarasandha and others; HINSA caveat added.
+- 117:29: Extra transition lines are merged under this key; they lead into Uddhava's speech in the next verse.
+- 117:30: Uddhava says he expects the Lord to destroy the whole clan; the verse has three half-lines.
+- 117:31: Half-verse: it completes Uddhava's speech begun in 117:30.
+- 118:1: Sanskrit for this key begins with the colophon of Book 5, chapter 37; the verse proper is Arjuna performing the last rites.
+- 118:2: Sensitive: the eight queens enter the funeral fire (sati); text states it is not a prescription, STRI caveat added.
+- 118:3: Sensitive: Revati enters the funeral fire (sati); text states it is not a prescription, STRI caveat added.
+- 118:4: Sensitive: Ugrasena, Vasudeva, Devaki and Rohini enter the fire out of grief; text states plainly that this is narrative and not a prescription.
+- 118:11: Phala-shruti: seeing the place frees one from sin; PHAL caveat added.
+- 118:13: Narrative of the coming abduction of Krishna's widows by plunderers; kept neutral.
+- 118:14: The verse calls the Abhiras sinful plunderers; the vyakhya limits this to the band in the story, not any community.
+- 119:1: Sanskrit for this key begins with the colophon of Book 5, chapter 38 (end of Book 5); the verse proper is Maitreya's summary.
+- 120:1: Sanskrit for this key begins with the colophon of Book 6, chapter 1; the verse proper is Parashara introducing Vyasa's words.
+- 120:6: Vyasa's 'Kali is good'; the reason is taken from his own explanation later in this chapter (B6.2).
+- 120:7: Varna: Vyasa calls the shudra blessed; reason drawn from Vyasa's later explanation in B6.2 (service to dvijas); VARNA caveat added. Half-verse.
+- 120:8: Women: Vyasa calls women most blessed; reason drawn from Vyasa's later explanation in B6.2 (service to husband); STRI caveat added.
+- 121:1: Sanskrit for this key begins with the colophon of Book 6, chapter 2; the verse proper names the three kinds of dissolution.
+- 122:1: Sanskrit for this key begins with the colophon of Book 6, chapter 3; printed Hindi glosses saptarshi-sthana as Maharloka, which the Sanskrit does not state.
+- 122:3: Verse is the first half of a sentence completed in the next verse.
+- 122:5: Sentence runs on into verse 6.
+- 123:1: Sanskrit for this key begins with the colophon of Book 6, chapter 4; the verse proper opens the teaching on the three kinds of suffering.
+- 123:3: Lists bodily diseases; sentence runs on into verse 4.
+- 123:9: Mentions suffering born of hell (naraka); NARAK caveat added.
+- 123:11: Describes the fetus's pain from the mother's food; worded so as not to blame mothers.
+- 124:1: Sanskrit for this key begins with the colophon of Book 6, chapter 5; the verse proper opens Book 6, chapter 6.
+- 125:1: Sanskrit for this key begins with the colophon of Book 6, chapter 6; the verse proper opens Book 6, chapter 7.
+- 125:3: Sanskrit carries an extra half-line repeating the sense; kshatriya duty including killing enemies in righteous war; HINSA and VARNA caveats added.
+- 125:4: Sense of अक्रमोज्झिता uncertain: the printed Hindi reads 'obtained out of order', the Sanskrit suggests 'abandoned out of order'; translation disagrees with the Sanskrit.
+- 125:5: Sanskrit is compressed and its construction uncertain; the explanation follows the printed Hindi's general sense.
+- 125:6: Several verses merged under one key (begging is not a kshatriya's dharma; request for yoga); kshatriya-duty statement, VARNA caveat added.
+- 125:16: Two verses merged under one key; the second uses stark imagery of the body's contents.
+- 126:1: Sanskrit for this key begins with the colophon of Book 6, chapter 7; the verse proper opens Book 6, chapter 8, the last chapter.
+- 126:3: Phala-shruti (destroys all sins); PHAL caveat added.
+- 126:7: The four-fold राशि is not specified in the verse; the explanation does not guess its meaning.
+- 126:9: Mentions varna-dharma in passing; VARNA caveat added.
