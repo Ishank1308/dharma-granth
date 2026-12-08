@@ -35,3 +35,16 @@ Part 2: Gita 2.63 (8:39), 9.8 (9:5), 17.28 (11:10), 17.2 (11:12), 3.14 (11:79); 
 
 ## Printed-Hindi mismatches
 None possible: the site has no printed Hindi for this book.
+
+## Part 3: 14:48 to 22:4, 360 keys (349 high, 11 low); checked against master b4b00ef
+- Low (corrupt or ambiguous Sanskrit): 15:22, 15:37, 15:38, 16:9, 18:8, 19:4, 20:56, 20:78, 21:37, 21:63, 21:67
+- Colophon entries: 15:1, 16:1, 17:1, 18:1, 19:1, 20:1, 21:1, 22:1
+- HINSA: 15:9, 15:10, 15:11, 17:4
+- PHAL: 16:23, 16:24, 19:60, 19:61, 20:69, 20:82, 21:3, 21:6, 21:9, 21:21, 21:25, 21:30, 21:31, 21:33, 21:34, 21:35, 21:36, 21:37, 21:38, 21:39, 21:40, 21:41, 21:42, 21:43, 21:44, 21:45, 21:46, 21:47, 21:48, 21:49, 21:50, 21:51, 21:54, 21:60, 21:61, 21:62, 21:63, 21:64, 21:65
+- VARNA: 20:49, 20:50, 20:59
+- STRI: 20:46, 21:50, 21:51
+- NARAK: 19:39, 20:63, 20:64, 20:65, 20:67, 20:68
+- ATMA: 21:38, 21:39, 21:40, 21:46, 21:47, 21:49, 21:50, 21:51
+- NINDA: 19:38, 19:39
+- BALI: 20:57
+- Sensitive entries and readings to check first: see the Part 3 writer and verifier reports in reports.txt; every flagged entry also has a reviewNote.
