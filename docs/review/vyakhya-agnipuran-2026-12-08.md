@@ -1,0 +1,247 @@
+# Agni Purana (agnipuran) व्याख्या hand-over
+
+Status: 363 entries in all.json (cumulative, files agv000-agv024, keys 1:1 to 14:23), 359 high, 4 low, 0 medium. Built against master b4b00ef; 0 keys already on master were left out.
+
+Parts handed over so far: 1 (see reports.txt). Keys are plain `chapter:verse` (no dotted numbers), so the reader looks them up directly.
+
+## How it was checked
+
+Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sanskrit (the site has no Hindi for this book; the English on ~6,990 verses is loose and sometimes wrong). Then separate verifier agents (main model), who had not written them, construed every verse from the Sanskrit and the whole chapter, fixed wrong meanings, removed invented details and outside quotations, checked caveats and endings, and set confidence (high, or low only for corrupt or truncated Sanskrit). The lead re-ran chkv.sh on every file (keys, 170-290 words, nukta, first person, repetition, the site register check: 0 sentences to fix) and a loanword scan.
+
+## Data problems in the site text
+
+- The Sanskrit is a digitised printed edition with its apparatus: footnote markers like (१) in ~2,290 verses, and variant-reading blocks ("… इति घ, चिह्नितपुस्तकपाठः") inside ~265 verses. Entries skip them and say so in the reviewNote. Worth stripping from the scripture text in a separate fix.
+- Most chapters' first verse starts with the chapter title word (for example मत्स्यावतारवर्णनं); entries treat it as a title.
+- The site English is wrong in places, e.g. 10:13-14 (who cut whose ears and nose), 12:21 (Arjuna entrusted to Govinda). Entries follow the Sanskrit.
+
+## Low confidence
+
+- 5:10: Terse, ambiguous syntax: something is told to Rama ('रामाय कथितः'), but what is unclear in print (likely Vishvamitra's glory, as in Valmiki); the text says so.
+- 5:14: Last pada is terse and its syntax unclear (the printed English reads Bharata coming to Ayodhya, while the next chapter says Bharata had gone away); sense taken from the next verse. Parashurama's defeat is mentioned in one clause only.
+- 12:37: Half-line only; the lines on Pradyumna's birth and abduction seem missing, so the referent of 'तं' and the giver are supplied from the well-known story.
+- 14:13: 'धृष्टद्युम्नाधिपतिता' does not construe with Duryodhana's army (literally 'having Dhrishtadyumna as lord'); probably corrupt, and the explanation says its exact sense is uncertain. HINSA caveat added.
+
+## Caveats (constant: keys)
+
+- AUSHADH (1): 10:19
+- BALI (1): 10:33
+- HINSA (118): 2:2, 2:11, 2:16, 2:17, 3:1, 3:15, 3:22, 4:2, 4:4, 4:16, 4:17, 4:18, 4:19, 5:4, 5:7, 5:8, 7:5, 7:6, 7:7, 7:8, 7:9, 7:10, 7:12, 7:16, 7:17, 7:22, 8:3, 8:6, 8:9, 8:13, 9:3, 9:12, 9:16, 9:17, 9:19, 9:20, 9:21, 9:25, 10:1, 10:2, 10:3, 10:4, 10:5, 10:6, 10:7, 10:8, 10:9, 10:10, 10:12, 10:13, 10:14, 10:15, 10:16, 10:17, 10:18, 10:19, 10:21, 10:23, 10:24, 10:25, 11:1, 11:5, 11:6, 11:7, 11:8, 11:9, 12:8, 12:9, 12:12, 12:14, 12:18, 12:19, 12:20, 12:23, 12:24, 12:25, 12:26, 12:27, 12:28, 12:29, 12:30, 12:32, 12:34, 12:39, 12:40, 12:47, 12:48, 12:49, 12:50, 12:54, 13:1, 13:13, 13:16, 13:17, 13:23, 13:24, 13:26, 13:27, 13:28, 14:1, 14:4, 14:5, 14:6, 14:7, 14:8, 14:9, 14:11, 14:12, 14:13, 14:14, 14:15, 14:16, 14:17, 14:18, 14:19, 14:20, 14:21, 14:22
+- JYOTISH (1): 12:44
+- KAMA (10): 3:13, 3:18, 3:19, 3:20, 7:4, 7:19, 12:38, 12:43, 12:45, 12:46
+- NARAK (1): 12:52
+- PHAL (9): 1:10, 3:1, 3:16, 3:22, 4:20, 5:1, 11:13, 12:13, 12:55
+- STRI (3): 10:27, 11:10, 13:6
+
+## Review notes (267; 58 of them only about edition footnotes)
+
+- 1:10: Phala-shruti: merit promised for reading and hearing the Purana; caveat added. Speaker not marked in the verse; presumed Vasishtha continuing.
+- 1:11: The subject of 'पृष्टवान्' is unnamed; from 1:8, 1:12 and 1:13 it is Vasishtha asking Agni, who is addressed as Vishnu in Kalagni form.
+- 1:14: Lists the contents of the Purana; the 'five marks' are the well-known tradition, not stated in this verse.
+- 2:1: Sanskrit opens with the chapter title 'मत्स्यावतारवर्णनं', not part of the verse. Speaker: Vasishtha.
+- 2:2: Mention of 'destruction of the wicked' as purpose of avatara; HINSA caveat added. Gita parallel (4.8) is the well-known verse.
+- 2:11: Matsya names the destruction of the wicked as purpose; HINSA caveat added.
+- 2:17: Chapter 2 ends here; 'वेदमत्स्याद्यान्' is compressed and ambiguous. Slaying of Hayagriva mentioned; HINSA caveat added.
+- 3:1: Chapter title 'कूर्मावतारवर्णनं' not part of the verse. Merit of hearing (PHAL) and war of gods and daityas (HINSA); both caveats added.
+- 3:3: Policy of treaty with enemies is presented as story strategy.
+- 3:4: Vishnu's statecraft is a story device; the note in the text says it is not a general licence for deceit.
+- 3:6: The verse names only the tail side for the gods; the head side for the daityas is the implied remainder.
+- 3:8: Gita 2.58 parallel noted as well-known text.
+- 3:12: 'जन्माद्याः' is read as a slip for 'जम्भाद्याः' (Jambha and the other daityas); the verse says the daityas gave the gods half before leaving, which differs from the well-known story. Editor may check.
+- 3:13: Mohini episode: attraction/deception of the daityas; KAMA caveat added.
+- 3:16: Origin of eclipse and the merit of giving at eclipse time; PHAL caveat added. 'मत्तः' read as 'from me'.
+- 3:17: 'हरेणोक्तः' makes clear that Shiva asks Vishnu to show the female form.
+- 3:18: Mohini episode; sensitive, kept non-graphic; KAMA caveat added.
+- 3:19: 'ताङ्गताम्' is 'तां गताम्' (after her who had gone). Sensitive Mohini episode, non-graphic; KAMA caveat added.
+- 3:20: Origin of linga-kshetras and gold; sensitive allusion kept non-graphic; KAMA caveat added.
+- 3:22: Concluding verse: battle of gods and daityas and phala-shruti; HINSA and PHAL caveats added.
+- 4:4: Narasimha slays Hiranyakashipu; HINSA caveat added.
+- 4:12: The verse's wording about 'arrogant Kshatriyas' is explained as a charge on those who abused power, not on a community; listener 'द्विज' is not named in the verse.
+- 4:16: Slaying of Kartavirya by Parashurama; HINSA caveat added.
+- 4:17: Killing of Kartavirya and of Jamadagni; HINSA caveat added.
+- 4:18: The first half completes 4:17 (Jamadagni slain out of enmity while Rama was in the forest). HINSA caveat added.
+- 4:19: Twenty-one-fold destruction of Kshatriyas, told in the Purana's hyperbolic idiom; HINSA caveat added.
+- 4:20: Concluding verse with phala-shruti for hearing the avatara stories; PHAL caveat added.
+- 5:1: Chapter title and opening of the Ramayana summary; bhukti-mukti promise, so PHAL added.
+- 5:2: Speaker Narada, listener Valmiki, from the preceding chapter's frame.
+- 5:4: Purpose of the avatara stated as slaying of Ravana and others; HINSA caveat added.
+- 5:5: Verse is terse: Shatrughna's mention is elliptical and the pāyasa link is completed in the next verse.
+- 5:6: Sentence continues into the next verse.
+- 5:8: Slaying of Subahu and removal of Maricha; HINSA caveat added.
+- 5:10: Terse, ambiguous syntax: something is told to Rama ('रामाय कथितः'), but what is unclear in print (likely Vishvamitra's glory, as in Valmiki); the text says so.
+- 5:13: Verb of the sentence is in the next verse.
+- 5:14: Last pada is terse and its syntax unclear (the printed English reads Bharata coming to Ayodhya, while the next chapter says Bharata had gone away); sense taken from the next verse. Parashurama's defeat is mentioned in one clause only.
+- 6:1: Chapter title is not part of the verse.
+- 6:8: This verse gives a motive for Manthara's enmity that differs from the best-known telling; text followed as printed.
+- 6:11: The first half is read as the end of Kaikeyi's reply in 6:10 (she sees no way for Bharata to rule); Manthara's speech begins in 6:12.
+- 6:13: The verse mentions the war between gods and the asura Shambara; the story is completed in the next verse.
+- 6:22: Mentions a threat of suicide by poison as pressure; presented as a fault of the character, not endorsed, with a line pointing to support.
+- 6:25: The verse is a husband's anguished rebuke including a harsh remark about widowhood; no caveat constant needed, presented as the character's speech.
+- 6:29: The verse describes gifts to Brahmins and the poor; no caveat constant added since it is not phala-shruti.
+- 6:36: The English misreads this verse (it is Rama who strikes out the crow's eye with the reed missile); the crow-Jayanta detail is from the well-known story and marked so.
+- 6:38: Verse is syntactically linked to 6:37 (हतः) and 6:39 (शशाप); the elephant detail is from the well-known story and marked so. Sensitive subject: death of a boy.
+- 6:39: Contains a curse spoken in grief; the verse is syntactically linked to 6:38.
+- 6:40: Death of Dasharatha from grief; no caveat constant needed.
+- 6:48: The verse is a continuation of the Bharata-Rama meeting; the jalam dattva reference to the father's water offering is from the well-known story, not stated in the verse.
+- 7:1: Chapter title 'रामायणवर्णनं' is the edition's heading; 'अतिम्' appears to be a typing slip for 'अत्रिम्'.
+- 7:4: Shurpanakha's proposal to Rama; KAMA caveat added.
+- 7:5: Violent episode (mutilation); HINSA caveat added. 'एतौ' is not identified in the verse.
+- 7:6: Speech continues into the next verse; HINSA caveat added.
+- 7:9: Printed 'रामं रामो ऽपि' looks corrupt; sense (Rama fought) is clear from the rest of the verse. War narrative; HINSA caveat added.
+- 7:10: The first half-verse continues the verb of 7:9 (निन्ये यमक्षयं); HINSA caveat added.
+- 7:11: Shurpanakha's goading speech; the abduction plan begins here.
+- 7:12: Speech spans verses; HINSA caveat added.
+- 7:17: 'विरुद्धं' is read as Lakshmana coming contrary to Rama's instruction (the English takes it as Rama being upset); HINSA caveat added.
+- 7:19: Ravana's demand on Sita; KAMA caveat added.
+- 7:22: Several events (Jatayu's cremation, Kabandha's killing and his advice) are merged in one key; HINSA caveat added.
+- 8:2: Tests of strength (seven palms, Dundubhi's body); the reason for the test is from the well-known story, not stated in the verse.
+- 8:3: Slaying of Vali; HINSA caveat added. The kingdom's transfer to Sugriva is understood from the story; the verse names no subject.
+- 8:6: Lakshmana's warning to Sugriva; HINSA caveat added for the reference to Vali's death.
+- 8:9: Sugriva's deadline carries a threat of death; HINSA caveat added.
+- 8:10: The verse leaves the south unmentioned; 'जग्मुः' is read as 'went and returned', as the English gloss suggests.
+- 8:11: The ring's later role is from the well-known story; the verse only says Hanuman took it.
+- 8:12: Speech spans two verses; 'विन्यस्ता' is read loosely as 'stayed on (beyond the month)'.
+- 8:13: Jatayu's death in battle and Sampati's earlier hunger for monkeys; HINSA caveat added.
+- 8:14: 'अब्भ्रगः' looks like a typing form of 'अभ्रगः' (sky-goer); Sampati shielding Jatayu and his fall are from the well-known story and marked so.
+- 8:15: The restoration of wings by hearing Rama's news is the Purana's own account, presented as the tradition's faith.
+- 9:1: Chapter title 'श्रीरामावतारकथनं' is the edition's heading.
+- 9:3: Simhika is slain; HINSA caveat added. The roles of Mainaka and Simhika are from the well-known story.
+- 9:4: A list of houses; the verb is carried over from the neighbouring verses.
+- 9:6: Hanuman is not named in this verse; the verb 'दृष्टवान्' and the subject carry over from 9:5.
+- 9:10: Minor OCR slip 'मारूतिन्' for 'मारुतिम्' (meaning certain); the question completes in the next verse.
+- 9:12: War and killing of Ravana foretold; HINSA caveat added.
+- 9:15: The reason for Sita's refusal is not given in the verse; the tradition's reading is marked as such.
+- 9:16: War narrative: killing of guards; HINSA caveat added. The vocative-looking 'दशग्रीव' is read as part of 'दशग्रीवदर्शनोपायम्'.
+- 9:17: War narrative: killing of servants and Rakshasa princes; HINSA caveat added. 'कुमार' read as the epithet of Aksha (the well-known Akshakumara).
+- 9:19: Envoy's warning of death in battle; HINSA caveat added.
+- 9:20: The ordinance that envoys are not killed is the well-known story, not stated in the verse; Ravana (not Hanuman) has the tail set alight; HINSA caveat added.
+- 9:21: Burning of Lanka and its Rakshasas; HINSA caveat added.
+- 9:22: 'अङ्गदादीन्' is the object of 'अब्रवीत्' in 9:21 and 'अङ्गदाद्यैः' means 'with Angada and others' (not a duplication); Madhuvana's guards are from the well-known story.
+- 9:24: 'काम' here means the longing of separation from a wife, not sexual desire.
+- 9:25: Foretelling of Ravana's slaying; HINSA caveat added.
+- 9:29: The sentence breaks off at the end of the verse and continues in the next.
+- 9:31: The reference to Sagara's sons is from the well-known tradition, not stated in the verse.
+- 10:1: Chapter 10 begins here: the title 'श्रीरामावतारवर्णनं' is the edition's heading and 'नाराद' a typing slip for 'नारद'; HINSA caveat added.
+- 10:2: Ravana rejects peace and chooses war; the unnamed speaker of 'आह' is read as Angada reporting back (third-person 'मन्यते'); HINSA caveat added.
+- 10:3: List of monkey chiefs begins; HINSA caveat added for the war context.
+- 10:4: List of names; the last word 'बली' is most naturally an adjective of Krathana, possibly a name; HINSA caveat added for the war context.
+- 10:5: End of the list of monkey chiefs; HINSA caveat added for the war context.
+- 10:6: Battle description; HINSA caveat added.
+- 10:7: Battle description; HINSA caveat added.
+- 10:8: Battle description with named Rakshasa generals; here Nila slays both Akampana and Prahasta (the text's own version); HINSA caveat added.
+- 10:9: The Garuda detail beyond the words 'तार्क्षसन्दर्शनात्' is from the well-known story; HINSA caveat added.
+- 10:10: Battle description; HINSA caveat added.
+- 10:11: Mentions liquor and meat eaten by Kumbhakarna as a description of a Rakshasa, not an endorsement.
+- 10:12: Kumbhakarna's speech; he calls the abduction a sin yet goes to war; HINSA caveat added.
+- 10:13: Mutilation in battle; the grammar shows Sugriva cut Kumbhakarna's ears and nose (the English swaps this, making Kumbhakarna the cutter); HINSA caveat added.
+- 10:14: Mutilation and killing in battle; the English wrongly makes Sugriva the one who eats monkeys; HINSA caveat added.
+- 10:15: Killing of Kumbhakarna; HINSA caveat added. The relation of Kumbha and Nikumbha to Kumbhakarna is from the well-known story.
+- 10:16: List of Rakshasa warriors; name meanings are plain readings of the compounds; HINSA caveat added.
+- 10:17: List of Rakshasa warriors slain; HINSA caveat added.
+- 10:18: Battle narrative; printed 'तया' read as 'तथा'; HINSA caveat added.
+- 10:20: The verse breaks off mid-sentence: the verb of Lakshmana's action (slaying Indrajit) is in 10:21. 'धारयामास तत्रागं यत्र संस्थितः' is read as Hanuman setting the mountain back where it had stood.
+- 10:21: War and slaying (Indrajit killed); HINSA caveat added.
+- 10:23: War description (Ravana kills monkeys; Hanuman and others strike Ravana; the English wrongly says they slew him); HINSA caveat added. 'अनन्वय' is named as the poetic figure.
+- 10:24: War description; HINSA caveat added. Printed 'ववर्ध' read as 'ववर्ष' (rained on him), as 'तम्' and the cloud simile require. The shastra/astra distinction is the traditional one, marked as such.
+- 10:25: Slaying of Ravana described; HINSA caveat added. No reason for the regrowing heads is added (the verse gives none).
+- 10:26: The instrumental 'सर्वै राक्षसै' is awkward in the printed text; read as the women weeping together with the Rakshasas.
+- 10:27: Sita's fire-entry (agni-pariksha) is mentioned very briefly; STRI caveat added. Fire-entry here is an ordeal of purity, not self-harm, so ATMA was not added; editor to decide.
+- 10:28: Brahma and Dasharatha praise Rama as Vishnu; 'विष्णू' is a typing slip for 'विष्णुः'. 'इन्द्रोर्चितः' is nominative: Indra, honoured, revives the monkeys (the English makes Rama the reviver). No caveat needed.
+- 10:29: 'अदाल्' is the regular sandhi form of 'अदात्' before 'लङ्काम्'.
+- 10:31: Nandigrama and Bharata's role are supplied from the well-known story and marked as such.
+- 10:33: Ashvamedha named; the old rite included the horse's sacrifice, so BALI caveat added.
+- 10:34: Rama-rajya description of the well-being of land and people, read as an ideal; no merit is promised, so the PHAL caveat was removed. This closes chapter 10.
+- 11:1: Chapter heading 'श्रीरामावतारवर्णनं' noted as not part of the verse; speaker marker 'नारद उवाच'. Mentions the killing of Indrajit; HINSA caveat added.
+- 11:2: Genealogy; 'धनेश्वर' is Kubera in the well-known tradition, marked as such in the text.
+- 11:5: Killing of Indrajit; HINSA caveat added.
+- 11:6: Slaying of Lavana; HINSA caveat added. Lavana as Madhu's son is the well-known tradition, marked as such.
+- 11:7: Mass slaying (three crores, a stock exaggeration); HINSA caveat added. Mathura's founding is the well-known tradition, marked as such.
+- 11:8: Slaying of Shailusha and sons; HINSA caveat added. Takshashila and Pushkaravati are the well-known identification, marked as such.
+- 11:9: Mentions Rama slaying the wicked; HINSA caveat added.
+- 11:10: Abandonment of Sita because of public slander is alluded to without naming her; STRI caveat added. Her name and the recognition of the sons are from the well-known story. The sentence structure is elliptical; editor to check.
+- 11:11: The years are printed in words (ten thousand and ten hundred, i.e. 11,000) and belong to the reign in the next verse.
+- 11:12: Rama's ascent to heaven with citizens, brothers and people (narrative, no phala-shruti, so no caveat). The printed 'सीतापुत्रो' is grammatically unclear; the text says so.
+- 11:13: Speaker changes to Agni; end of the Ramayana summary with a phala-shruti (hearing leads to heaven); PHAL caveat added.
+- 12:2: Genealogy. Devayani as Shukracharya's daughter is the well-known story, marked as such.
+- 12:3: Genealogy; no caveat needed.
+- 12:4: Birth-story preface; the link of the six garbhas to Hiranyakashipu's sons is as stated in this verse (other books differ).
+- 12:6: Birth of Hari on Krishna ashtami at midnight; 'कृष्ण' as a name appears only in the tithi word 'कृष्णाष्टमी'.
+- 12:8: Kamsa's attempt to kill the exchanged baby; HINSA caveat added.
+- 12:9: Kamsa had the earlier infants killed after the heavenly voice; HINSA caveat added. 'मत्तो' may be 'frenzied' or 'by me' (both readings given; sense unchanged); the elliptical syntax is paraphrased; the 'मम' is Kamsa's own words.
+- 12:10: Elliptical syntax: the wedding-time declaration and Devaki's handing over of the infants are paraphrased; Yogamaya identification is the well-known tradition, marked as such.
+- 12:12: The girl is named as Durga and others and said to have slain Shumbha and others; HINSA caveat added. Name meanings are the plain Sanskrit senses.
+- 12:13: Closing names of the goddess with a phala-shruti (reciting the name at three sandhyas fulfils all desires); PHAL caveat added. 'नमामि' is the speaker's own homage, kept in quotes.
+- 12:14: Kamsa sends Putana and others to destroy the children; HINSA caveat added. The two children (Rama and Krishna) are identified from the next verse.
+- 12:16: 'दामोदर' as the later name is the well-known tradition, marked as such.
+- 12:17: Child-Krishna feats (the broken twin arjuna trees, the overturned cart); the curse-liberation background is the well-known story, marked as such.
+- 12:18: Killing of Putana and Kaliya episode; HINSA caveat added. The Putana background is marked as well-known story.
+- 12:19: Continues 12:18 (Kaliya); killing of Dhenuka; HINSA added.
+- 12:20: Killing of Arishta and Keshin; HINSA added. Reason for abandoning Indra's festival is from the well-known story, not stated here.
+- 12:21: 'अथार्जुनोर्पितः' construed: Arjuna (nominative) was entrusted to Govinda, as in the Harivamsha story; the site's English (Govinda presented to Arjuna) has it backwards.
+- 12:22: Gap in cause for the Mathura journey (from the well-known story) not supplied.
+- 12:24: Kubja and garland-maker episodes; killing of the elephant continues in 12:25; HINSA added.
+- 12:25: Killing of Kuvalayapida and start of the wrestling; HINSA added.
+- 12:26: Wrestling; killing of Chanura and Mushtika; HINSA added.
+- 12:27: Death of Kamsa; HINSA added. Name of Kamsa's father is from the well-known story; Asti and Prapti are named wives.
+- 12:28: Siege of Mathura by Jarasandha; HINSA added.
+- 12:29: Jarasandha and Paundraka vasudevaka conquered; HINSA added. Background of Paundraka is from the well-known story.
+- 12:30: Founding of Dvaraka; killing of Bhauma Naraka; HINSA added.
+- 12:31: Terse verse: Janardana's words are not given; the count (16,000 women and the eight led by Rukmini) is Krishna's wives, as 'रुक्मिण्याद्याः' shows; 'षोदश' is a slip for 'षोडश'.
+- 12:32: Slayer of Naraka on Garuda with Satyabhama; 'सरत्रञ्च' is a typing slip for 'सरत्नं च'; HINSA added.
+- 12:37: Half-line only; the lines on Pradyumna's birth and abduction seem missing, so the referent of 'तं' and the giver are supplied from the well-known story.
+- 12:38: Mayavati (Rati) recognises Pradyumna; marital language, KAMA note added; her speech is quoted as hers.
+- 12:39: Construed as 'अहं शम्बरेण हृता, न तस्य पत्नी; त्वं मायाज्ञः शम्बरं जहि' (the earlier draft misread it); HINSA added.
+- 12:40: Death of Shambara; HINSA added. Pradyumna's earlier loss is from the well-known story.
+- 12:42: 'मायूरध्वजपातितः' is loose grammar; read as the fall of Bana's peacock banner (confirmed by 12:47), not Kartikeya felling Bana; the site's English is off.
+- 12:43: Usha's longing for a husband; KAMA note added; dream-sight is implied, not named.
+- 12:45: Chitralekha brings Aniruddha; KAMA note added; sentence continues in 12:46.
+- 12:46: Aniruddha taken to Usha; KAMA note added. Chitralekha is named as Kumbhanda's daughter in the verse.
+- 12:47: 'वाणध्वजस्य सम्पातैः' read as the fall of Bana's banner foretold in 12:42; 'सदारुणम्' likely for 'सुदारुणम्'. HINSA added.
+- 12:48: Narada's report and Krishna's march against Bana; HINSA added. What Narada reported is from the well-known story.
+- 12:49: Battle between Hari and Shankara; HINSA added. Bana-protection motive is from the well-known story.
+- 12:50: Jrimbhana missile; Bana's arms cut; HINSA added. Who asks for abhaya for whom is clear only from 12:51.
+- 12:51: Speaker of the speech is Vishnu (implied agent; 'वाणस्यास्य' and 'मया' rule out Bana), though the line's grammar is loose; the English reads Bana as speaker.
+- 12:52: Famous Hari-Hara non-difference verse; NARAK caveat added; speech continues Vishnu's words to Shiva from 12:51.
+- 12:55: Phala-shruti of the Harivamsha summary; PHAL caveat added. Chapter ends here; the next key begins the Mahabharata summary.
+- 13:1: Chapter title (कुरुपाण्डवोत्पत्त्यादिकथनम्) opens the key; start of the Mahabharata summary; HINSA added for war theme.
+- 13:4: 'सत्यवयाञ्च' is a typing slip for 'सत्यवत्यां च'.
+- 13:5: Chitrangada's death: cause not stated in the verse.
+- 13:6: The opening word 'चित्राङ्गदेन' does not fit (Chitrangada is already dead; Bhishma brings the brides), probably a corrupt reading; sense certain from 13:7. Forcible bringing of the Kashi princesses; STRI added.
+- 13:7: Niyoga context: the verse gives only Satyavati's permission; the son's name (Dhritarashtra) and Vyasa as father come in 13:8.
+- 13:8: 'धृतराष्ट्रः' completes 13:7 (born of Ambika); 'अम्बालिकायां' goes with Pandu. The draft's claimed discrepancy was a misreading and has been removed.
+- 13:13: Mentions the slaying of the demon Baka; HINSA caveat added. The printed 'वकराक्षसम्' is read as Baka.
+- 13:15: The sentence continues into 13:16 (Gandiva and the chariot from Agni).
+- 13:16: Describes weapons and war skills; HINSA caveat added.
+- 13:17: Khandava episode with battle against Indra's rain; HINSA caveat added.
+- 13:19: Sentence runs on into 13:20.
+- 13:20: 'सभास्थो माययाहसत्' is read with Duryodhana (subject of 13:19-20) as 'mocked with guile in the hall'; the line is terse but construable.
+- 13:21: The number 88,000 is as printed; the Akshaya Patra is mentioned only as the well-known story, not as this verse's content.
+- 13:23: Kichaka's killing is mentioned; HINSA caveat added. The sentence follows 13:22 and runs into 13:24 ('तं' there is Kichaka).
+- 13:24: 'द्रौपदीं हर्तुकामं तं' is the object of 'अबधीत्' in 13:23 (Kichaka). HINSA caveat added.
+- 13:25: Parikshit link is a forward pointer to 14:23.
+- 13:26: Preparations for war; HINSA caveat added. The envoy's words continue in 13:27.
+- 13:27: Krishna's envoy proposal; the clause 'युध्यस्व वा' continues in 13:28. HINSA caveat added.
+- 13:28: Duryodhana's refusal and decision for war; HINSA caveat added.
+- 14:1: Chapter title 'कुरुपाण्डवसङ्ग्रामवर्णनम्' named, not part of the verse; the singular subject of 'नायुध्यत' is Arjuna, named in 14:2. HINSA caveat added.
+- 14:2: A compressed version of the Gita's teaching in the second chapter.
+- 14:3: 'अहं ब्रह्मस्मि' (slip for ब्रह्मास्मि) is read as the realisation Arjuna is told to know ('विद्धि तम्'), not as Krishna's self-description.
+- 14:4: Start of the war; HINSA caveat added.
+- 14:5: Elliptical: 'पाण्डवानां शिखण्डी च' takes 'सेनापतिरभूत्' from 14:4, so Shikhandi is named as the Pandava commander facing Bhishma (the epic names Dhrishtadyumna); the text is followed. HINSA caveat added.
+- 14:6: Typing slips in the Sanskrit noted; sentence continues into 14:7. HINSA caveat added.
+- 14:7: Continues 14:6; HINSA caveat added.
+- 14:8: Tenth day of the war; HINSA caveat added.
+- 14:10: Bhishma awaits uttarayana on the bed of arrows; the 'वसूक्तः' reading (told by the Vasus) is taken from the printed word.
+- 14:11: Typing slips (ढृष्टद्युम्न, स्त्वभुत्) noted; HINSA caveat added.
+- 14:12: Heavy casualties in the Drona section; HINSA caveat added.
+- 14:13: 'धृष्टद्युम्नाधिपतिता' does not construe with Duryodhana's army (literally 'having Dhrishtadyumna as lord'); probably corrupt, and the explanation says its exact sense is uncertain. HINSA caveat added.
+- 14:14: The false-report story is only alluded to as the well-known story, not stated in the verse; HINSA caveat added.
+- 14:15: 'दुर्धर्षः ... प्रमथ्य' continues 14:14 (Drona falls on the fifth day of his command); the draft's low rating was withdrawn. HINSA caveat added.
+- 14:16: Karna-Arjuna duel; HINSA caveat added.
+- 14:17: Death of Karna narrated briefly; HINSA caveat added.
+- 14:18: Shalya and Duryodhana narrated briefly; HINSA caveat added.
+- 14:19: Mace duel; the typing 'तन्तु' read as 'तं तु'. HINSA caveat added.
+- 14:20: Night massacre narrated; the actor is read as Ashvatthama from 14:21. HINSA caveat added.
+- 14:21: Slaying of Draupadi's sons; 'अक्षौहिणीप्रमाणं' qualifies the sleeping Pandava force ('बलं', 14:20) that was slain. HINSA caveat added.
+- 14:22: 'द्रौपदीं' has no governing verb (read as 'for Draupadi'); 'ऐषिकास्त्रेण तस्य च' runs into 14:23. HINSA caveat added.
+- 14:23: Revival of Parikshit (the chapter continues to 14:27); the Bhagavata mention is the well-known story, not this verse.
+
+Footnote-only notes: 1:1, 1:6, 1:8, 1:15, 1:16, 1:18, 2:5, 2:6, 2:8, 2:14, 2:15, 2:16, 3:2, 3:5, 3:14, 3:15, 4:1, 4:2, 4:3, 4:6, 4:9, 5:7, 5:11, 5:12, 6:4, 6:16, 6:21, 6:32, 6:37, 6:42, 6:46, 6:49, 7:7, 7:8, 7:13, 7:14, 7:16, 7:21, 8:1, 8:4, 8:7, 9:8, 9:9, 9:13, 10:19, 10:22, 10:30, 11:3, 12:1, 12:11, 12:23, 12:34, 12:44, 12:54, 13:14, 13:22, 13:29, 14:9
