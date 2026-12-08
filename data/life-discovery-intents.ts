@@ -2114,6 +2114,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about those who reached the divine state',
     },
   },
+  {
+    slug: 'the-three-gates-to-hell',
+    kind: 'question',
+    labelEn: 'The three gates to hell',
+    labelHi: 'नरक के तीन द्वार',
+    searchTerms: ['three gates of hell', 'kama krodha lobha', 'desire anger greed', 'gateway to hell', 'नरक के तीन द्वार', 'काम क्रोध लोभ', 'त्रिविधं नरकस्येदं'],
+    seo: {
+      titleHi: 'गीता में नरक के तीन द्वार कौन-से हैं: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about the three gates to hell',
+      libraryTitle: 'What the scriptures say about desire, anger and greed',
+    },
+  },
+  {
+    slug: 'what-is-an-avatar',
+    kind: 'question',
+    labelEn: 'What is an avatar?',
+    labelHi: 'अवतार क्या है',
+    searchTerms: ['what is an avatar', 'why god takes birth', 'yada yada hi dharmasya', 'sambhavami yuge yuge', 'अवतार', 'यदा यदा हि धर्मस्य', 'संभवामि युगे युगे'],
+    seo: {
+      titleHi: 'अवतार क्या है, और भगवान् जन्म क्यों लेते हैं: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about avatars and why God takes birth',
+      libraryTitle: 'What the scriptures say about the divine descent',
+    },
+  },
+  {
+    slug: 'do-i-need-solitude-for-spiritual-life',
+    kind: 'practice',
+    labelEn: 'Do I need solitude?',
+    labelHi: 'क्या एकान्त आवश्यक है',
+    searchTerms: ['solitude for meditation', 'spiritual life with family', 'busy life practice', 'ekanta', 'एकान्त साधना', 'गृहस्थ और साधना', 'सर्वथा वर्तमानोऽपि'],
+    seo: {
+      titleHi: 'क्या आध्यात्मिक जीवन के लिए एकान्त आवश्यक है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about solitude and spiritual life',
+      libraryTitle: 'What the scriptures say about practice amid a busy life',
+    },
+  },
+  {
+    slug: 'should-i-change-what-others-believe',
+    kind: 'situation',
+    labelEn: 'Correcting the faith of others',
+    labelHi: 'दूसरों की श्रद्धा सुधारना',
+    searchTerms: ['change others beliefs', 'arguing about religion', 'correcting faith', 'na buddhibhedam janayet', 'दूसरों की श्रद्धा', 'धर्म पर विवाद', 'न बुद्धिभेदं जनयेत्'],
+    seo: {
+      titleHi: 'क्या दूसरों के विश्वास बदलने का प्रयत्न करें: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about changing what others believe',
+      libraryTitle: 'What the scriptures say about respecting the faith of others',
+    },
+  },
+  {
+    slug: 'acting-without-thinking-of-consequences',
+    kind: 'situation',
+    labelEn: 'I act without thinking',
+    labelHi: 'बिना सोचे कर्म',
+    searchTerms: ['acting without thinking', 'impulsive decisions', 'tamasic action', 'consequences before acting', 'बिना सोचे काम', 'तामस कर्म', 'परिणाम सोचकर कर्म'],
+    seo: {
+      titleHi: 'मैं बिना सोचे कामों में क्यों कूद पड़ता हूँ: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about acting without thinking of consequences',
+      libraryTitle: 'What the scriptures say about three kinds of action',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
