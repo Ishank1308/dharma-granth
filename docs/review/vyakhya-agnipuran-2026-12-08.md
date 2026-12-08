@@ -1,8 +1,8 @@
 # Agni Purana (agnipuran) व्याख्या hand-over
 
-Status: 2160 entries in all.json (files agv000-agv240, keys 52:9 to 117:37, not yet on master), 2075 high, 85 low, 0 medium. Built against master 609cfda; 1443 keys already on master (published from earlier parts) were left out. updates.json holds 7 of those whose text changed since publishing (loanword sweeps): 3:5, 4:7, 4:9, 9:2, 18:13, 27:36, 46:9.
+Status: 2520 entries in all.json (files agv000-agv264, keys 52:9 to 127:6, not yet on master), 2434 high, 86 low, 0 medium. Built against master 609cfda; 1443 keys already on master (published from earlier parts) were left out. updates.json holds 7 of those whose text changed since publishing (loanword sweeps): 3:5, 4:7, 4:9, 9:2, 18:13, 27:36, 46:9.
 
-Parts handed over so far: 10 (see reports.txt). Keys are plain `chapter:verse` (no dotted numbers), so the reader looks them up directly.
+Parts handed over so far: 11 (see reports.txt). Keys are plain `chapter:verse` (no dotted numbers), so the reader looks them up directly.
 
 ## How it was checked
 
@@ -101,20 +101,22 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 105:17: Opening word yatpādyokaḥ is corrupt, so the building described is unknown, and 'dik' as a number may be 4, 8 or 10. Sanskrit carries the edition's variant-reading footnotes; the verse proper is explained.
 - 105:18: Verse is corrupt (names, the meaning of nāha, the last pada); the numbers 11 and 22 are inferred from number-words and flagged in the text.
 - 105:32: First line (word-numerals 2, 3, 4, 6, 7, 8 with 'trayaḥ') cannot be construed: what they count is not stated. Second line states a destructive result; JYOTISH caveat added.
+- 123:9: Measure of the Kurma figure in large number-words; 'अर्वुदं हरेत्' cannot be construed and the total cannot be fixed (the text says so). 'शनिचक्रं' is a caption closing the previous section. Sanskrit carries the edition's variant-reading footnote marker; the verse proper is explained.
 
 ## Caveats (constant: keys)
 
-- ABHICHAR (6): 63:2, 63:3, 81:47, 81:48, 81:49, 81:51
+- ABHICHAR (42): 63:2, 63:3, 81:47, 81:48, 81:49, 81:51, 121:15, 121:16, 121:17, 121:18, 121:19, 123:24, 123:25, 123:26, 123:27, 123:28, 123:29, 123:30, 123:31, 123:32, 123:33, 125:1, 125:3, 125:4, 125:5, 125:6, 125:7, 125:8, 125:9, 125:10, 125:11, 125:12, 125:40, 125:41, 125:42, 125:46, 125:47, 125:48, 125:49, 125:50, 125:51, 125:52
 - ATMA (5): 111:8, 111:13, 112:3, 112:7, 113:6
-- AUSHADH (1): 81:51
-- BALI (7): 93:11, 93:12, 93:13, 93:23, 93:27, 93:28, 93:29
-- HINSA (6): 52:16, 63:2, 63:3, 114:26, 114:27, 114:28
-- JYOTISH (55): 54:24, 54:25, 54:26, 65:5, 65:6, 65:11, 65:12, 82:7, 84:1, 84:2, 91:5, 91:6, 91:7, 91:8, 91:9, 91:10, 91:11, 92:21, 92:22, 92:23, 92:24, 92:25, 92:26, 95:2, 95:3, 95:4, 95:5, 95:6, 95:7, 95:8, 95:9, 95:10, 95:11, 95:12, 95:13, 95:14, 95:15, 95:16, 97:24, 102:8, 103:21, 104:29, 104:31, 104:32, 104:33, 104:34, 105:26, 105:27, 105:32, 105:33, 105:35, 105:36, 105:37, 105:38, 105:39
-- PHAL (155): 53:7, 54:1, 54:2, 54:4, 54:35, 56:2, 60:34, 60:35, 61:17, 61:18, 61:33, 61:34, 61:50, 63:19, 63:20, 63:21, 64:42, 64:43, 64:44, 65:3, 66:27, 66:28, 66:29, 66:30, 67:5, 68:7, 68:13, 68:18, 69:22, 70:1, 70:8, 71:1, 73:17, 79:29, 80:2, 80:3, 80:13, 81:49, 81:50, 81:51, 81:52, 81:86, 90:18, 91:2, 91:3, 91:4, 91:5, 95:1, 96:52, 96:93, 97:66, 97:86, 102:7, 102:27, 102:29, 102:30, 106:17, 109:1, 109:2, 109:3, 109:4, 109:6, 109:7, 109:9, 109:11, 109:12, 109:13, 109:14, 109:15, 109:16, 109:17, 109:18, 109:19, 109:20, 109:24, 110:1, 110:2, 110:3, 110:4, 110:5, 110:6, 111:1, 111:6, 111:7, 111:10, 111:11, 111:12, 111:13, 112:1, 112:2, 112:7, 113:1, 113:5, 113:6, 114:32, 114:40, 115:2, 115:3, 115:4, 115:5, 115:6, 115:7, 115:8, 115:11, 115:16, 115:24, 115:28, 115:29, 115:30, 115:33, 115:37, 115:39, 115:41, 115:43, 115:45, 115:46, 115:47, 115:48, 115:49, 115:50, 115:51, 115:52, 115:53, 115:54, 115:55, 115:59, 115:61, 115:63, 115:70, 115:71, 115:72, 115:73, 115:74, 116:1, 116:3, 116:7, 116:9, 116:11, 116:15, 116:18, 116:19, 116:20, 116:21, 116:22, 116:23, 116:24, 116:25, 116:26, 116:27, 116:29, 116:32, 116:33, 116:34, 116:42, 116:43
+- AUSHADH (6): 81:51, 121:14, 125:43, 125:44, 125:45, 125:46
+- BALI (13): 93:11, 93:12, 93:13, 93:23, 93:27, 93:28, 93:29, 117:44, 117:45, 117:46, 117:47, 117:48, 125:50
+- HINSA (7): 52:16, 63:2, 63:3, 114:26, 114:27, 114:28, 125:51
+- JYOTISH (179): 54:24, 54:25, 54:26, 65:5, 65:6, 65:11, 65:12, 82:7, 84:1, 84:2, 91:5, 91:6, 91:7, 91:8, 91:9, 91:10, 91:11, 92:21, 92:22, 92:23, 92:24, 92:25, 92:26, 95:2, 95:3, 95:4, 95:5, 95:6, 95:7, 95:8, 95:9, 95:10, 95:11, 95:12, 95:13, 95:14, 95:15, 95:16, 97:24, 102:8, 103:21, 104:29, 104:31, 104:32, 104:33, 104:34, 105:26, 105:27, 105:32, 105:33, 105:35, 105:36, 105:37, 105:38, 105:39, 121:2, 121:3, 121:4, 121:5, 121:6, 121:7, 121:8, 121:9, 121:10, 121:11, 121:12, 121:13, 121:14, 121:20, 121:21, 121:22, 121:23, 121:24, 121:25, 121:26, 121:27, 121:28, 121:29, 121:30, 121:31, 121:32, 121:33, 121:34, 121:35, 121:36, 121:37, 121:38, 121:39, 121:40, 121:41, 121:42, 121:43, 121:44, 121:45, 121:46, 121:47, 121:48, 121:49, 121:50, 121:51, 121:52, 121:53, 121:57, 121:58, 121:59, 121:60, 121:67, 121:68, 121:69, 121:70, 121:71, 121:72, 121:73, 121:74, 121:75, 121:76, 121:77, 123:7, 123:8, 123:10, 123:13, 123:14, 123:15, 123:17, 123:18, 123:19, 123:20, 123:21, 123:22, 125:16, 125:20, 125:21, 125:22, 125:23, 125:24, 125:25, 125:26, 125:27, 125:28, 125:29, 125:30, 125:31, 125:32, 125:34, 125:35, 125:36, 125:37, 126:2, 126:3, 126:4, 126:5, 126:8, 126:9, 126:10, 126:12, 126:14, 126:15, 126:16, 126:17, 126:18, 126:19, 126:20, 126:21, 126:22, 126:23, 126:26, 126:28, 126:29, 126:31, 126:32, 126:34, 126:35, 126:36, 127:1, 127:2, 127:3, 127:4, 127:5, 127:6
+- NARAK (1): 120:5
+- PHAL (173): 53:7, 54:1, 54:2, 54:4, 54:35, 56:2, 60:34, 60:35, 61:17, 61:18, 61:33, 61:34, 61:50, 63:19, 63:20, 63:21, 64:42, 64:43, 64:44, 65:3, 66:27, 66:28, 66:29, 66:30, 67:5, 68:7, 68:13, 68:18, 69:22, 70:1, 70:8, 71:1, 73:17, 79:29, 80:2, 80:3, 80:13, 81:49, 81:50, 81:51, 81:52, 81:86, 90:18, 91:2, 91:3, 91:4, 91:5, 95:1, 96:52, 96:93, 97:66, 97:86, 102:7, 102:27, 102:29, 102:30, 106:17, 109:1, 109:2, 109:3, 109:4, 109:6, 109:7, 109:9, 109:11, 109:12, 109:13, 109:14, 109:15, 109:16, 109:17, 109:18, 109:19, 109:20, 109:24, 110:1, 110:2, 110:3, 110:4, 110:5, 110:6, 111:1, 111:6, 111:7, 111:10, 111:11, 111:12, 111:13, 112:1, 112:2, 112:7, 113:1, 113:5, 113:6, 114:32, 114:40, 115:2, 115:3, 115:4, 115:5, 115:6, 115:7, 115:8, 115:11, 115:16, 115:24, 115:28, 115:29, 115:30, 115:33, 115:37, 115:39, 115:41, 115:43, 115:45, 115:46, 115:47, 115:48, 115:49, 115:50, 115:51, 115:52, 115:53, 115:54, 115:55, 115:59, 115:61, 115:63, 115:70, 115:71, 115:72, 115:73, 115:74, 116:1, 116:3, 116:7, 116:9, 116:11, 116:15, 116:18, 116:19, 116:20, 116:21, 116:22, 116:23, 116:24, 116:25, 116:26, 116:27, 116:29, 116:32, 116:33, 116:34, 116:42, 116:43, 117:50, 117:51, 117:52, 117:53, 117:56, 117:58, 117:59, 117:62, 120:30, 120:41, 121:1, 121:20, 121:52, 121:65, 121:77, 124:18, 124:19, 125:45
 - STRI (2): 82:20, 114:15
-- VARNA (9): 72:18, 81:84, 81:88, 92:7, 106:7, 106:9, 106:12, 106:14, 117:3
+- VARNA (11): 72:18, 81:84, 81:88, 92:7, 106:7, 106:9, 106:12, 106:14, 117:3, 119:5, 119:6
 
-## Review notes (1231; 169 of them only about edition footnotes)
+## Review notes (1488; 202 of them only about edition footnotes)
 
 - 52:10: Two pieces of the weapon compounds ('विश्वभय', 'कार्ध') are unclear in print; the text says so and explains only the certain weapons.
 - 52:11: Printed 'प्रेताशनः' may stand for 'प्रेतासनः' (seated on a corpse); the text gives both and says the reading is uncertain.
@@ -1178,5 +1180,229 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 117:30: The dismissal mantra is only indicated by 'वाजे'.
 - 117:32: Ritual detail; the verse does not say for whom or when Ekoddishta is done, so none is stated.
 - 117:33: 'सुखदितम्' read as the Brahmin's answer 'well relished', on the pattern of 'सम्पन्नं सुसम्पन्नं' in 117:39.
+- 117:42: The last word of the maternal list (वृद्धप्रमातृकामहः) is a printing slip for वृद्धप्रमातामहः; sense certain.
+- 117:44: Lists fish and meat offerings in shraddha, so BALI caveat added; the 'four' that belongs to 'शाकुनेन' opens the next verse.
+- 117:45: Lists meat offerings in shraddha, BALI caveat added. Numbers paired in sequence (4 bird, 5 raurava, 6 goat, 7 tortoise, 8 boar, 9 sheep); the site English pairs them differently.
+- 117:46: Lists meat offerings in shraddha, BALI caveat added; 9 months for sheep, 10 for buffalo and spotted deer; 'शिवैः' in that group is unclear.
+- 117:47: Lists meat offerings in shraddha, BALI caveat added; the animal named 'वार्धीनस' is not identified in the text.
+- 117:48: Ends the imperishable-offerings list (includes a fish, so BALI caveat added) and starts the list of qualified Brahmins.
+- 117:49: Several of the named Vedic texts are not identified in the verse.
+- 117:50: Tithi-wise rewards of the desire-rite; PHAL caveat added.
+- 117:51: Tithi-wise rewards of the desire-rite; PHAL caveat added.
+- 117:52: Tithi-wise rewards of the desire-rite; PHAL caveat added.
+- 117:53: Closes the tithi-wise list of rewards; PHAL caveat added.
+- 117:54: Start of a recitation verse about seven beings born in several forms; the reading that the same seven are meant follows the next verse.
+- 117:55: The closing address 'यूयन्तेभ्यो ऽवसीदत' (you lag behind them) has an irregular verb form but a clear sense.
+- 117:56: Phala-shruti of reciting the story (Brahmaloka); PHAL caveat added.
+- 117:57: Compressed line with two printing slips (पितामस्हस्य, प्रपितामात्); read with 117:56 the rule for a living father or great-grandfather is clear.
+- 117:58: Phala-shruti of reciting the shraddha-kalpa; PHAL caveat added.
+- 117:59: Imperishable-merit claim for shraddha at tirthas and on yugadi/manvadi dates; PHAL caveat added.
+- 117:60: 'पौषयैकादशी' is read as a slip for 'पौषस्यैकादशी'.
+- 117:62: Closes the date list with the claim that the first days of the Manvantaras are imperishable; PHAL caveat added.
+- 117:64: 'स्त्रीपुरुषोत्तमादिषु' looks like a slip for 'श्रीपुरुषोत्तमादिषु'; last verse of the chapter (half verse, no verb).
+- 118:1: Chapter title 'भारतवर्षं' prefixes the verse and is not part of it; the unit (yojana) is taken from the next verses.
+- 118:3: Mixes the end of the mountain list with the start of the nine divisions of Bharata.
+- 118:5: 'द्वीपोऽयम्' is the ninth, sea-girt division of 118:4; the verse gives only 'thousands of yojanas'. The sentence runs on into 118:6.
+- 118:6: Peoples such as Kirata and Yavana appear as regional names in the geography; no ranking is intended. The direction of the Yavanas is not printed.
+- 118:9: Last verse of the chapter; the direction 'पश्चिमे' is kept as printed.
+- 119:4: The last half-line ('वैभ्राजास्तज्जनाः शुभाः') is compressed; read as the last mountain and the auspicious people of those lands.
+- 119:5: Mentions a dharma built on varna and ashrama; VARNA caveat added. 'प्लक्षाच्छाकान्तिकेषु' (from Plaksha to Shaka) governs the lifespan and dharma; the unit of the lifespan is not printed.
+- 119:6: The four names are the varnas of Plaksha, who worship Soma; VARNA caveat added. The final word 'अब्धिलक्षकः' (ocean's measure) is compressed and left open.
+- 119:10: The seven names across 119:9-10 are Shalmala's mountains; 'सप्त निम्नगाः' separately states seven rivers (unnamed).
+- 119:12: 'दधिमुख्याः' (the first of the varna-names) is doubtful; the main sense is clear and the doubt is stated.
+- 119:15: The names Andhakaraka and Dundubhi recur in the next verse as mountains.
+- 119:16: Text names six mountains although seven were announced; the count mismatch is stated in the explanation.
+- 119:17: Verb 'yajanti' is in the next key; 'tirtha' in the list of names is as printed.
+- 119:20: Eight mountain names are printed where other dvipas have seven ('श्यामकोद्रकौ' is a dual of two names; 'उद्रक' doubtful); 'सप्त निम्नगाः' states seven rivers separately.
+- 120:1: Sanskrit carries the chapter's title word 'bhuvanakosha' before the speaker label; it is not part of the verse.
+- 120:4: Sanskrit has the typing slip 'anantatah' for 'ananta'.
+- 120:5: Hells mentioned (NARAK caveat); the promise that a Vaishnava does not fall there is faith language, not stated as fact.
+- 120:6: Printed 'vishishtha' is read as the vocative 'Vasishtha' (the listener), as in 120:27.
+- 120:16: Printed 'shandani' read as 'chandani' (ca + andani, the brahmandas).
+- 120:22: Printed ईशादण्ड read as ईषादण्ड (chariot pole); single-line verse.
+- 120:23: First quarter is short; the axle's measure seems to have dropped out of the printed text. The wheel's description is clear.
+- 120:27: Printed 'vashishtho' read as the vocative to Vasishtha (the listener), not a star.
+- 120:28: First line is compressed (object of 'ayati' unstated); read as the region from earth to Dhruva reaching dissolution, with the caution stated.
+- 120:30: Ganga's remembrance said to destroy bonds; PHAL caveat added.
+- 120:35: The phrase 'ekam arashmisamsthitah' is unclear; the text says so. Main sense (devas and pitrs drinking the moon's digits) is clear.
+- 120:41: Phala-shruti for reading the Bhuvanakosha; caveat added.
+- 120:42: Half-line without a finite verb; closes the chapter.
+- 121:1: Chapter title word precedes the speaker label. Introduction only (no prediction), so no JYOTISH; the promise 'sarvavid bhavet' gets PHAL.
+- 121:2: Marriage-compatibility rules by sign distance; JYOTISH caveat.
+- 121:3: Exceptions to the marriage rules; JYOTISH caveat.
+- 121:4: Marriage rule with a death omen (Jupiter/Venus combust), worded gently; 'striya' read respectively (husband/wife). JYOTISH caveat.
+- 121:5: Marriage bar with a widowhood warning, worded gently; the two conditions are separate, not a sign exchange. JYOTISH caveat.
+- 121:6: JYOTISH caveat.
+- 121:7: Verb not printed; marriage and vrata understood from context. JYOTISH caveat.
+- 121:8: Printed 'tule na mithune' is ambiguous (na for ca?); the text says so. The nakshatra list, the main sense, is clear. JYOTISH caveat.
+- 121:9: JYOTISH caveat.
+- 121:10: JYOTISH caveat.
+- 121:11: Which rite 'nishkriti' names is unclear (perhaps nishkramana); the text says so. The timing lists are clear. JYOTISH caveat.
+- 121:12: 'maunake' read as Mina (lagna), stated as probable; second-line list belongs with navanna in 121:13. JYOTISH caveat.
+- 121:13: JYOTISH caveat.
+- 121:15: Bath after recovery completes 121:14; second line starts a yantra for subduing enemies (result in 121:17); caveat ABHICHAR added.
+- 121:16: Yantra for subduing enemies (result in 121:17); 'vasun' read as the number eight, matching 'ashta-hrinkara' in 121:15; caveat ABHICHAR added.
+- 121:17: Promise that enemies come under control; caveat ABHICHAR added.
+- 121:18: 'subhagavrte' and 'gomadhyavagamah' are unclear and the text says so; materials and the turmeric rite leading to stambhana (121:19) are clear. Caveat ABHICHAR added.
+- 121:19: Stambhana (paralysing enemies) rite; second line starts a protective yantra. Caveat ABHICHAR added.
+- 121:20: Protective yantra promises freedom from death; the second group of the 1-5-9 / 3-7-11 / 4-8-12 count is garbled in print and the text says so. Caveats PHAL and JYOTISH added.
+- 121:21: Count of houses 1/5/9, 3/7/11, 4/8/12 and the first six house names; caveat JYOTISH added.
+- 121:23: Ninth tara printed 'mitrapramamitram', a clear slip for parama-mitra. Caveat JYOTISH added.
+- 121:24: 'dhare' read as 'vare' and 'kshiram' as 'kshauram' (first tonsure), supported by 121:26-28; the text states both readings. Caveat JYOTISH added.
+- 121:25: Ear-piercing and study-start timing; caveat JYOTISH added.
+- 121:26: Completes the previous verse's prohibitions; mekhala-bandhana timing. Caveat JYOTISH added.
+- 121:27: Tonsure not praised in the period from Shravana (months, by contrast with 121:24/26); conditions for upanayana complete in 121:28. Caveat JYOTISH added.
+- 121:28: Result clause of the prior verse and the timing of samavartana; caveat JYOTISH added.
+- 121:29: First line completes samavartana timing; the nakshatra list belongs to dhanurveda in 121:30 (draft had tied it to samavartana). Caveat JYOTISH added.
+- 121:30: Completes the dhanurveda list begun in 121:29; the second group of stars is completed in 121:31. JYOTISH caveat added.
+- 121:31: The terse 'vivahadau na bhadikam' is read as an exemption for weddings, with the uncertainty stated. JYOTISH caveat added.
+- 121:32: Muhurta for wearing conch, coral and gems; JYOTISH caveat added. The five stars from Hasta are inferred by counting; the verse does not name them.
+- 121:34: Buy/sell muhurta; JYOTISH caveat added. Shatabhisha (वारुण) is listed in both 121:33 and 121:34 with opposite results; the typo 'द्रवयं' is a slip for द्रव्यं.
+- 121:35: Sentence runs across 121:35 and the first half of 121:36; JYOTISH caveat added.
+- 121:36: First half completes the sentence begun in 121:35; JYOTISH caveat added.
+- 121:37: Months for house-building; JYOTISH caveat added. The six remaining months are named by subtraction, not by the verse.
+- 121:38: Nakshatras for starting a house; JYOTISH caveat added.
+- 121:39: Well and temple muhurta; the sentence continues in 121:40; JYOTISH caveat added.
+- 121:40: Completes the sentence of 121:39; JYOTISH caveat added.
+- 121:41: Muhurta for collecting fuel and for entering a house; the five-star group 'श्रवणपञ्चक' is not listed by the verse. JYOTISH caveat added.
+- 121:42: Tithis for boat-building and stars for visiting a king; the word 'नृपदर्शी' is awkward and read as a visit to the king. JYOTISH caveat added.
+- 121:44: Mixed list of stars and tithis whose verb is in 121:45; 'vaishnavi' may be Dvadashi or Shravana again, stated in the text. JYOTISH caveat added.
+- 121:45: Verb of the list in 121:44 and the start of the agriculture list; JYOTISH caveat added. The sense of 'प्रवेश' (entry into the cattle-pen) is inferred.
+- 121:46: Completes the agriculture list and opens a second list completed in 121:47; JYOTISH caveat added.
+- 121:47: Days and ascendants completing the list of 121:46; the act is not named (farming or sowing), stated in the text. JYOTISH caveat added.
+- 121:48: Tithis 2, 5, 10, 7, 3, 13 and stars for sowing; 'indragni' is Vishakha (draft had split it into Jyeshtha and Krittika and read dvi-pancha as ten). JYOTISH caveat added.
+- 121:49: 'mandara-varjam' = excluding Saturday (manda) and Tuesday (ara); second line begins the reaping list of 121:50. JYOTISH caveat added.
+- 121:50: Nakshatras for reaping grain (list begins in 121:49); 'mrigodaye' is left open in the text; the verb of the second list is in 121:51. JYOTISH caveat added.
+- 121:51: Completes the list of 121:50 with the verb 'प्रवेशयेत्'; its object is not stated and is inferred as harvested grain; JYOTISH caveat added.
+- 121:52: Two wealth mantras with a grain-increase promise and a star list; PHAL and JYOTISH caveats added. The identification of Ila is not given by the verse.
+- 121:53: Completes the grain-taking-out rule from 121:52 and gives a time for consecrating temples, gardens and wells; JYOTISH caveat added.
+- 121:54: Festival calendar rule for Vishnu's sleep; plain ritual calendar, no caveat.
+- 121:55: Festival calendar: Indra's raising and Hari's awakening; plain ritual calendar, no caveat.
+- 121:56: Durga's festival and the opening of the Tripushkara rule; the verse is completed in 121:57. Plain ritual calendar, no caveat.
+- 121:57: Completes 121:56; names the Tripushkara combination and states a general rule on the purity of Moon and stars; the printed 'चन्द्रतरयोः' is read as a slip for 'चन्द्रतारयोः'. JYOTISH caveat added.
+- 121:58: Moon's favourable positions counted from the birth sign; JYOTISH caveat added.
+- 121:59: Favourable Moon positions in the bright fortnight and the names of the favourable taras; JYOTISH caveat added.
+- 121:60: Unfavourable taras with harsh results (death, loss); JYOTISH caveat added; the verse is not a prediction for any person.
+- 121:61: Moon's waning and full halves of the lunar month; a plain calendar definition, so no caveat. 'upari' is read as the remaining half of the cycle.
+- 121:62: Defines a special full-moon day; 'chandrendradaivate' read as Moon (and Jupiter) in Jyeshtha, as in 121:63 (draft had Mrigashira or Jyeshtha). No results stated, so no caveat.
+- 121:63: Second definition of the same special full-moon day; no results are stated, so no caveat.
+- 121:64: Main sense (raise Indra's flag, dismiss after seven days) is clear; 'svatyantare yantranishthe' and whether the star names belong to raising or dismissal are unclear, stated in the text. Link to 121:55 is inferred.
+- 121:65: Phala-shruti for gifts and bathing at a solar eclipse; PHAL caveat added.
+- 121:66: Names of the Sankranti by weekday from Sunday (kramena arkat); only six names for seven days, stated in the text; 'dvijah' is a vocative.
+- 121:67: Result of the Sun's transit in four karanas; JYOTISH caveat added. The 'standing' posture is the sense of 'उत्तिष्ठन्'.
+- 121:68: Result of the Sun's transit in six karanas; JYOTISH caveat added. वणिज and विष्टि recur in 121:69 with a different posture; 'सम्पदा समम्' read tentatively as 'together with wealth'.
+- 121:70: Start of the list of illness durations by the star of onset; 'adhana' read as the 19th star from the birth star. JYOTISH caveat added.
+- 121:71: Durations of illness by star of onset; includes a harsh phrase 'प्राणनाशन'; JYOTISH caveat added.
+- 121:72: Durations of illness by star, including a phrase about death ('shmashanantam'); 'tripanchakam' = 15 (days implied). JYOTISH caveat added.
+- 121:73: No duration is printed for Hasta, stated in the text; Chitra, Svati and Vishakha durations are clear. JYOTISH caveat added.
+- 121:74: Durations list continued; 'mule na jayate mokshah' is harsh and read as no release from the illness; 'tripanchakam' = 15. JYOTISH caveat added.
+- 121:75: Nakshatra-wise duration of affliction (astrological result); caveat added. 'उत्तरा' is read as Uttarashadha from the sequence, and 'वारुणे' as Shatabhisha (Varuna's nakshatra).
+- 121:76: Nakshatra-wise duration of affliction (astrological result); caveat added. 'भाद्रपदे' read as Purva Bhadrapada (no release), 'उत्तरासु' as Uttara Bhadrapada.
+- 121:76-2: Planetary dasha years (a plain definition of the 108-year scheme, no prediction, so no caveat). The printed 'दृशा' beside Jupiter's 19 is probably a slip for 'दशा'; the numbers are clear.
+- 121:77: Bharani: loss of life warned, remedy by Gayatri homa and a cow-gift promised to bring peace; JYOTISH and PHAL caveats added. The oblation materials are taken as belonging to the homa from context.
+- 121:78: Planetary dasha years (a plain definition of the scheme, no prediction, so no caveat).
+- 122:5: Technical arithmetic in coded number-words; 'स्वर' = 7 and 'राम' = 3 (the draft wrongly took 'स्व' as zero); the reason for 28 is not given.
+- 122:9: Technical arithmetic; printed 'भार्गवमाहरेत्' read as the standard 'भागमाहरेत्' (divide by 7), confirmed by 'शेषवाराः' in the next verse.
+- 122:11: Technical table of values for fourteen parts; values for the 1st/13th and 2nd/12th parts are plain; the fourteenth part's value is nowhere stated.
+- 122:12: Technical table of values; sense is plain: 15 for the 3rd and 11th, 19 for the 4th and 10th parts.
+- 122:13: Technical table of values: 22 for the 5th and 9th, 24 (unbroken) for the 6th and 8th parts. The sense of 'अखण्डाः' is inferred from the next verse.
+- 122:17: Technical rule; 'चतुर्गुणा तिथिर्ज्ञेया विकलाश्चेह' construed as 'tithi times four is to be known as vikalas'.
+- 122:18: Technical interpolation rule (difference of tabulated values times elapsed liptas, divided by 60).
+- 122:19: Technical rule; 'tithi doubled less one-sixth' is plain; 'वर्ग' is taken as the second group of the table.
+- 122:20: Technical rule; the sentence about uncleared debit continues in the next key.
+- 122:22: Technical rule for computing the yoga; 'तद्वेदात्' is ambiguous and the text says so.
+- 122:25: Last verse of the chapter on time reckoning; 'किन्तुघ्नं' printed (the fixed karana Kimstughna). The fourth fixed karana (Naga) is not named in these verses.
+- 123:1: Chapter title 'युद्धजयार्णवीयनानायोगाः' precedes the verse; it is named in one clause. Opening of the war-victory (Yuddhajayarnava) teaching.
+- 123:2: Svarodaya scheme: Mars, Sun, Saturn in the right nadi, the others in the left (the draft had this backwards); the pairing of planets with letters is condensed and the text says so.
+- 123:3: Technical arithmetic in coded number-words; steps are clear; only 'खससैः' cannot be construed and the text says so.
+- 123:5: Plain statement: three throbs make one breath, breaths give the pala; the number of breaths in a pala is not given here.
+- 123:6: Time units are clear (60 pala = lipta, 60 lipta = a day and night); the life-stage names are the five avasthas of a rising svara, completed by 'मृत्यु' in the next key; only the word-division of 'पञ्चमार्धोदये' is uncertain.
+- 123:7: Fifth svara state 'मृत्यु' completes the list of 123:6; defeat foretold in the fifth state (the draft wrongly read this as a general death-omen). 'कुलागमे' and the eleven parts are not construable and the text says so. JYOTISH caveat added.
+- 123:8: Shani-chakra: Saturn's portion among fifteen divisions called death-giving; JYOTISH caveat added. 'स्वरोदयञ्चक्रं' at the start is a diagram caption closing the previous section, not verse.
+- 123:11: Rahu cycle: purnima in the south-east, amavasya in the north-west; the first quarter is condensed and the text says so.
+- 123:12: Letters placed in the Rahu cycle by tithi and direction.
+- 123:14: Positions of Vishti by tithi and direction (the tithis are exactly the Bhadra tithis); JYOTISH caveat added.
+- 123:15: Direction to avoid on certain tithis, then the first four of the day's fifteen muhurtas named; the list continues in the next key. JYOTISH caveat added; the direction clause is condensed.
+- 123:17: Muhurta list completed; results for muhurtas are astrological; JYOTISH caveat added.
+- 123:18: Astrological muhurta results; JYOTISH caveat added.
+- 123:19: Astrological muhurta results; JYOTISH caveat added. The exact act meant by 'पटबन्ध' is not given in the verse.
+- 123:20: Astrological muhurta results; JYOTISH caveat added. No act is given for the fifteenth muhurta 'भव'; the last pada about lagna is brief.
+- 123:21: Astrological yogas and the direction cycle of Rahu; JYOTISH caveat added. Directions named by their regents (Indra = east, Vayu = north-west, Yama = south, Shiva = north-east).
+- 123:22: Rahu's direction sequence (W, SE, N after the E, NW, S, NE of the previous key), four ghatikas in each; 'ततस्त्रयम्' and 'सङ्क्रमं हन्ति' are uncertain and the text says so. JYOTISH caveat added.
+- 123:23: Plant names (eleven); their purpose (worn for victory) comes in the next key. 'राहुचक्रं' is a caption closing the previous section.
+- 123:24: Herbs worn for victory in war; ABHICHAR caveat added.
+- 123:25: Victory mantra of Bhairava with war-magic context; ABHICHAR caveat added.
+- 123:26: Powder recipe for the subduing tilak; ABHICHAR caveat added. Mineral ingredients named; no medical or practical advice given.
+- 123:27: Subduing (vashya) tilak recipe; ABHICHAR caveat added.
+- 123:28: Subduing tilak recipes; ABHICHAR caveat added.
+- 123:29: Subduing tilak recipes; ABHICHAR caveat added.
+- 123:30: Subduing tilak recipe completed; ABHICHAR caveat added.
+- 123:31: Subduing recipe with an exaggerated claim; ABHICHAR caveat added.
+- 123:32: Subduing recipes with hyperbole ('भास्करो वशे', the Sun subdued); ABHICHAR caveat added.
+- 123:33: End of chapter 123 (half-verse); subduing recipe; ABHICHAR caveat added.
+- 124:1: First verse of chapter 124: the heading word is the chapter title; 'यथ्योमाम्' read as the slip 'यथा उमाम्'.
+- 124:3: Ishvara begins answering; 'पञ्चादशाक्षरा' read as the slip for 'पञ्चदशाक्षरा'.
+- 124:5: Lists of mantra correspondences; the well-known reading of 'सद्योजातादयः' as Shiva's five-face mantras is marked as tradition.
+- 124:6: Which deity 'सप्तशिखा' names is uncertain and said so; the list itself is clear.
+- 124:10: The five kalas begin here; 'ऐश्वरे' is unclear and said so.
+- 124:11: Two words unclear ('गन्धोनवीजः' bija letter; 'पाल' probably अपान), said so in the text; the scheme is clear.
+- 124:12: 'क्रूरा' closes the इकार group (draft had paired it with fire); the bija letters are unclear and said so.
+- 124:13: Terse text; the kala-element scheme is clear, the tail 'खशब्दयूथपाणिनः' is unclear and said so.
+- 124:16: Vidya-pitha list; Vama, Jyeshtha, Raudri paired in order (क्रमात्) with Brahma, Vishnu, Rudra.
+- 124:17: Meditation verse; what स्थूल, सूक्ष्म, पर, अपर qualify is unclear and said so.
+- 124:18: Promise of ageless-ness and Shiva-hood from meditation; PHAL caveat added.
+- 124:19: Nyasa and worship of Mrityunjaya with a promised victory in battle; PHAL caveat added.
+- 124:24: End of chapter 124. The last phrase 'मन्त्रपीठेऽनिलात्मकं' is terse; the sense given follows the verse's wording.
+- 125:2: 'सर्ववर्णेषु' is ambiguous (varnas of people or letters); no ranking stated.
+- 125:3: Rite to drive away or harm an enemy in battle (subject 'साधकः' is in 125:4); ABHICHAR caveat added.
+- 125:4: War-magic (fever, burning, killing of an enemy); 'पायुकं' unclear and said so; manuscript घ reads ज्वरदाहनिवारणे (removing fever), the printed reading is explained. ABHICHAR caveat added.
+- 125:5: Body-zones paired with rites (shantika, paushtika, stambhana, akarshana); ABHICHAR caveat added.
+- 125:6: War-magic (stambhana, kilana); ABHICHAR caveat added.
+- 125:7: Goddesses of a war-magic wheel; 'प्रथमा' may be an adjective or a name, said so. ABHICHAR caveat added.
+- 125:8: War-magic wheel of goddesses; whether 'उच्चाटकारिका' qualifies the previous group is unclear and said so. ABHICHAR caveat added.
+- 125:9: Goddesses of a war-magic wheel; 'रौद्रया' quoted as printed; group boundary unclear and said so. ABHICHAR caveat added.
+- 125:11: Goddesses of a war-magic wheel; 'हद्रभीमा' looks like a slip for 'भद्रभीमा', quoted as printed. ABHICHAR caveat added.
+- 125:12: The stated count of 32 does not match a plain count of printed names (about 36), said so in the text. ABHICHAR caveat added.
+- 125:15: Cryptic yogic image; which noun the first-half adjectives qualify is unclear and said so.
+- 125:16: Letter-groups for war-divination; 'आस्यो' read as the slip 'आद्यो' (first). JYOTISH caveat added.
+- 125:18: The fourth group's last letter is printed 'सो'; by elimination it is 'ह', said so in the text.
+- 125:21: Tithi-nakshatra-weekday table; pairings settled by the tithi pattern (n, n+5, n+10 per weekday). JYOTISH caveat added.
+- 125:22: Weekday table; the third Wednesday combination lacks the expected 12th tithi and 'श्रवणं' does not fit, said so in the text. JYOTISH caveat added.
+- 125:23: Weekday table; the result word of the Thursday-ashtami combination is unclear ('धनिष्ठार्द्रा'), said so. JYOTISH caveat added.
+- 125:24: Weekday table; 'भूतजा' read as chaturdashi (traditional name भूत), fitting the tithi pattern. JYOTISH caveat added.
+- 125:25: Weekday table (Saturday). JYOTISH caveat added.
+- 125:26: 'भृत्युकरः' read as the slip 'मृत्युकरः' by the table's pattern; the direction list prints seven names. JYOTISH caveat added.
+- 125:27: Tithi-direction scheme (1 and 9 east, and so on); which deities 'ब्रह्माद्याः' means is not stated. JYOTISH caveat added.
+- 125:28: Pot-wheel divination; the distribution of signs into the four pots is not given, said so. JYOTISH caveat added.
+- 125:29: Weekday omens for battle; the sentence about Jupiter runs into the next key. JYOTISH caveat added.
+- 125:30: Completes the weekday sentence; introduces the Pingala wheel. JYOTISH caveat added.
+- 125:31: Pingala wheel; the body-part meant by 'पक्षे' is unclear, said so. JYOTISH caveat added.
+- 125:32: 'भवेत्यौडा' is a typing slip for 'भवेत् पीडा'. JYOTISH caveat added.
+- 125:34: 'वायोश्चन्द्रं' possibly a slip for 'वायोश्चेन्द्रं' (back to the east), said so. JYOTISH caveat added.
+- 125:36: The full mapping of tithis to directions is not spelled out in the Sanskrit; the text says so.
+- 125:40: Mantra-shastra term 'पल्लव' is not defined in the verse; the text says so.
+- 125:42: The verse says six classes but names five particles; 'सुते' is unclear. The text says both.
+- 125:45: Herbs worn as amulets promised to give victory; 'चक्ररूपा' is unclear and the text says so.
+- 125:46: Herbs gathered at an eclipse, then the start of a clay-elephant rite to paralyse an enemy.
+- 125:47: War-magic rite (clay elephant, paralysing an enemy).
+- 125:49: Start of a war-magic fire rite in a cremation ground; the verb continues in the next key.
+- 125:50: Abhichara rite offering human flesh, blood and poison; described briefly and non-instructionally. 'शताष्टकम्' may be 800 or 108; the text says so.
+- 125:51: Long mantra prose asking for an enemy's death and binding; summarised, not reproduced as instructions. The closing words are unclear and the text says so.
+- 126:1: Chapter title 'नक्षत्रनिर्णयः' precedes the speaker label; not part of the verse.
+- 126:2: Only 15 of the 27 stars are placed clearly; 'सुते' is unclear. The text says so.
+- 126:3: 'पिण्डतो वक्त्रयोगतः' is unclear and the text says so.
+- 126:4: 'गतासुरध्वगः' is compressed and its exact sense uncertain; the text says so.
+- 126:6: 28 dots versus 27 stars and the sense of 'चत्वारि' are not explained in the verse; the text says so.
+- 126:14: Mrigashira appears in two lists and the list boundaries are unmarked; the text says so.
+- 126:15: List boundaries are unmarked; Jyeshtha, Chitra and Vishakha are construed with the 'all works' list (instrumental 'विशाखया').
+- 126:19: 'भूपादिविधानम्' is unclear and the text says so.
+- 126:24: 'तृतीयया' is construed as 'with the third (element, the nakshatra)'; the text marks this as a possibility.
+- 126:25: The two Uttaras are not named in the verse; the traditional identification is given as such.
+- 126:28: 'पुण्यगोचरे' is not fully clear; the text says so.
+- 126:29: 'केकराणि' read as the group name (squint-eyed), parallel to 'दृढचक्षूंषि' and 'चिपिटानि'; the count of five needs 'आषाढे' as dual, and 126:32 names Ashadha again. The text says so.
+- 126:32: 'नष्टार्थाः' construed as 'lost things are seen (found)'; the alternative reading is noted in the text.
+- 126:36: Sensitive: gandanta birth omen about the parents' death; stated faithfully with gentle framing.
+- 127:1: Chapter title 'नानाबलानि' precedes the speaker label; not part of the verse.
+- 127:3: 'वर्जितौ' is unclear and the text says so.
 
-Footnote-only notes: 52:9, 53:11, 54:29, 54:32, 54:37, 54:40, 54:43, 54:47, 55:5, 55:8, 56:11, 57:2, 57:3, 57:6, 57:22, 58:18, 59:5, 59:13, 59:16, 59:34, 59:43, 59:45, 60:4, 60:25, 60:29, 60:35, 61:1, 61:7, 61:8, 61:29, 61:36, 62:13, 63:3, 64:27, 64:41, 65:2, 66:6, 66:8, 66:10, 66:19, 66:30, 68:2, 72:5, 72:9, 72:16, 72:27, 72:50, 73:7, 73:15, 73:16, 74:21, 74:23, 74:33, 74:56, 74:66, 74:76, 75:1, 75:27, 75:31, 75:40, 75:59, 76:6, 76:7, 76:9, 77:6, 77:16, 77:24, 78:7, 78:18, 78:28, 78:30, 78:37, 78:57, 78:67, 79:16, 79:25, 79:34, 80:12, 81:7, 81:18, 81:29, 81:36, 81:48, 81:80, 81:84, 81:90, 82:13, 82:24, 83:6, 83:15, 84:32, 84:35, 84:42, 84:51, 84:54, 85:10, 85:17, 85:31, 86:4, 87:10, 88:15, 90:11, 92:24, 92:35, 92:49, 92:56, 93:2, 93:12, 93:21, 93:40, 94:5, 95:2, 95:19, 95:27, 95:44, 95:54, 96:6, 96:12, 96:44, 96:51, 96:52, 96:67, 96:74, 96:82, 96:90, 96:109, 96:115, 97:2, 97:11, 97:18, 97:26, 97:32, 97:40, 97:49, 97:63, 97:64, 97:71, 97:80, 100:8, 101:4, 102:12, 103:2, 103:5, 103:12, 104:29, 105:1, 105:17, 105:25, 105:27, 105:28, 106:11, 107:2, 108:10, 108:20, 108:29, 109:2, 109:11, 109:12, 109:20, 111:11, 111:14, 112:2, 114:4, 114:25, 115:17, 115:44, 116:12, 116:32, 116:41
+Footnote-only notes: 52:9, 53:11, 54:29, 54:32, 54:37, 54:40, 54:43, 54:47, 55:5, 55:8, 56:11, 57:2, 57:3, 57:6, 57:22, 58:18, 59:5, 59:13, 59:16, 59:34, 59:43, 59:45, 60:4, 60:25, 60:29, 60:35, 61:1, 61:7, 61:8, 61:29, 61:36, 62:13, 63:3, 64:27, 64:41, 65:2, 66:6, 66:8, 66:10, 66:19, 66:30, 68:2, 72:5, 72:9, 72:16, 72:27, 72:50, 73:7, 73:15, 73:16, 74:21, 74:23, 74:33, 74:56, 74:66, 74:76, 75:1, 75:27, 75:31, 75:40, 75:59, 76:6, 76:7, 76:9, 77:6, 77:16, 77:24, 78:7, 78:18, 78:28, 78:30, 78:37, 78:57, 78:67, 79:16, 79:25, 79:34, 80:12, 81:7, 81:18, 81:29, 81:36, 81:48, 81:80, 81:84, 81:90, 82:13, 82:24, 83:6, 83:15, 84:32, 84:35, 84:42, 84:51, 84:54, 85:10, 85:17, 85:31, 86:4, 87:10, 88:15, 90:11, 92:24, 92:35, 92:49, 92:56, 93:2, 93:12, 93:21, 93:40, 94:5, 95:2, 95:19, 95:27, 95:44, 95:54, 96:6, 96:12, 96:44, 96:51, 96:52, 96:67, 96:74, 96:82, 96:90, 96:109, 96:115, 97:2, 97:11, 97:18, 97:26, 97:32, 97:40, 97:49, 97:63, 97:64, 97:71, 97:80, 100:8, 101:4, 102:12, 103:2, 103:5, 103:12, 104:29, 105:1, 105:17, 105:25, 105:27, 105:28, 106:11, 107:2, 108:10, 108:20, 108:29, 109:2, 109:11, 109:12, 109:20, 111:11, 111:14, 112:2, 114:4, 114:25, 115:17, 115:44, 116:12, 116:32, 116:41, 118:2, 119:1, 119:9, 119:11, 121:14, 121:22, 121:33, 121:43, 121:69, 122:1, 122:2, 122:3, 122:4, 122:6, 122:7, 122:8, 122:10, 122:14, 122:15, 122:16, 122:21, 122:23, 122:24, 123:4, 123:9, 123:10, 123:13, 125:1, 125:10, 125:20, 125:39, 125:48, 126:8
