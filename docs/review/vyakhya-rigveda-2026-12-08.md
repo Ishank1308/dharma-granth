@@ -11,6 +11,7 @@ Drafting thread: "Write Rigveda explanations". Publisher: "Complete explanations
 - Part 3: 10:68.3 to 10:95.9, 360 keys (352 high, 8 low). Cumulative 1,083 (1,029 high, 54 low), rechecked against master ba0d232.
 - Part 4: 10:95.10 to 10:129.4, 360 keys (341 high, 19 low). Cumulative 1,443 (1,370 high, 73 low), rechecked against master ba0d232. Parts 1-4 are now on master (PR #578, 0c6d4b4).
 - Part 5: 10:129.5 to 9:6.1, 360 keys (352 high, 8 low). Cumulative 1,803 (1,722 high, 81 low), rechecked against master 0c6d4b4. First part entering mandala 9 (9:1.1 onward).
+- Part 6: 9:6.2 to 9:61.14, 360 keys (356 high, 4 low). Cumulative 2,163 (2,078 high, 85 low), rechecked against master 0c6d4b4.
 
 ## How checked
 Three model entries written by the thread (10:1.1-3); each file of 15 mantras drafted by a writer agent from the Sanskrit (batches/BRIEF.md), then a separate verifier agent (batches/VERIFY.md) checked every entry against the Sanskrit and the whole sukta, fixed faults and set high or low. The thread re-ran batches/chkv.sh on every file (keys, 170-290 words, no nukta, no first person, no repeats, `check-hindi-register.mjs` = 0), checked that no caveat text sits in a reviewNote, that no sentence repeats across files, and that no key already exists on master. Verifier corrections are listed in reports.txt.
@@ -21,6 +22,7 @@ Three model entries written by the thread (10:1.1-3); each file of 15 mantras dr
 
 ## Caveats (constants from batches/rv_hdr.txt)
 ABHICHAR, AUSHADH, STRI, KAMA, HINSA, VARNA, BALI, PHAL, and DASYU (Dasa/Dasyu/Pani never read as a race or present community).
+- Part 6: HINSA 27, DASYU 4 (9:22.7 Panis, 9:41.1-2, 9:47.2), PHAL 1 (9:36.5). Simile-only lovers (9:32.5, 38.4, 56.3) carry no KAMA; epithets alone (vritraha, rakshoha) carry no HINSA.
 - Part 5: HINSA 40, ABHICHAR 40, AUSHADH 20, PHAL 12, STRI 11, KAMA 9, DASYU 4.
 - Part 4: HINSA 54, AUSHADH 16, PHAL 15, DASYU 15, ABHICHAR 10, STRI 7, VARNA 2, BALI 1.
 - Part 3: HINSA 38, ABHICHAR 26, STRI 20, DASYU 9, KAMA 9, BALI 6, PHAL 4, VARNA 2 (10:71.9, 10:90.12), AUSHADH 1.
@@ -28,6 +30,7 @@ ABHICHAR, AUSHADH, STRI, KAMA, HINSA, VARNA, BALI, PHAL, and DASYU (Dasa/Dasyu/P
 - Part 1: HINSA 21 (10:8.8-9, 10:18.9, 10:22.7-14, 10:23.2-5, 10:25.9, 10:27.1-6/10/22, 10:28.6-7, 10:29.8); DASYU 10:22.8, 10:23.2; KAMA 9 (Yami's verses in 10.10, 10:30.5-6); STRI 10:18.7, 10:18.8, 10:27.10-12, 10:34.4; BALI 10:16.4, 10:16.7, 10:27.2, 10:27.17, 10:28.3; PHAL 7 (10:11.7, 10:14.14, 10:15.7, 10:15.11, 10:18.10, 10:21.6, 10:28.2); AUSHADH 10:9.5-7; ABHICHAR 10:28.11.
 
 ## Low confidence (Sanskrit too obscure to construe with certainty; each entry says what is uncertain)
+Part 6: 9:10.8, 9:15.6, 9:21.5, 9:52.3.
 Part 5: 10:132.4, 132.5, 132.7, 135.6, 136.7, 139.4, 144.3, 171.3.
 Part 4: 10:99.5, 99.9, 100.12, 101.12, 102.11, 105.1-5, 105.9, 106.5-8, 109.3, 111.7, 115.6, 117.8.
 Part 3: 10:73.2, 10:74.1 (corrupt word), 10:92.3, 10:93.5, 10:93.8, 10:93.9, 10:93.13, 10:95.3.
@@ -35,6 +38,7 @@ Part 2: 10:40.10, 10:46.6, 10:48.10, 10:52.3, 10:55.4, 10:59.10, 10:62.10, and 1
 Part 1: 10:5.5, 10:8.3, 10:11.6, 10:12.3, 10:14.16, 10:18.14, 10:22.14, 10:23.4, 10:27.7, 10:27.11, 10:27.19, 10:27.20, 10:27.23, 10:29.1, 10:29.4, 10:31.4, 10:31.5, 10:31.9, 10:31.10, 10:31.11, 10:32.4.
 
 ## Sensitive entries to read first
+Part 6: 9:41.1-2 (कृष्णा त्वच्, read only as darkness; DASYU), 9:61.2 (Divodasa, Shambara, Turvasha, Yadu: both readings, no present community), 9:22.7 (Panis), 9:58.3-4 (danastuti), 9:52.3; site Hindi departures noted at 9:8.3, 9:9.7, 9:16.1, 9:24.4, 9:32.1, 9:36.6, 9:47.4, 9:51.4, 9:58.2, 9:59.4.
 Part 5: 10:145.1-6 (co-wife charm, ABHICHAR+STRI/KAMA), 10:159.1-6 (Shachi's charm over co-wives, KAMA/ABHICHAR), 10:162.1-6 (charm against a womb-harming demon, non-graphic, ABHICHAR), 10:183-184 (conception and childbirth, kept modest, KAMA), 10:131.4-5 (sura and Namuchi, both Sautramani readings), 10:191.2-4 (concord hymn), 10:166 (rival-slaying, ABHICHAR+HINSA), 10:142.1 (seer named per the Anukramani, from memory), 10:175.3 (site Hindi 'upper stones' corrected to lower stone in the note).
 Part 4: 10:95.14 (wish for self-destruction; gentle line to talk to someone trusted), 10:95.15 (Urvashi's line on women, STRI), 10:99.3 (shishnadeva, HINSA+DASYU), 10:101.12, 102.4-5 (bodily terms, no detail), 10:107.9-10 (bride and maiden among a giver's rewards, STRI+PHAL), 10:109.x (Brahmajaya, VARNA 109.3-4), 10:117.4-6 (generosity; Gita 3.13), 10:121 (Hiranyagarbha, both readings of kasmai), 10:125 (Vak), 10:129.2-4 (Nasadiya, continues the published 129.1/129.6).
 Part 3: 10:90.12 (Purusha varna verse, VARNA; both readings; Gita 4.13 quoted exactly), 10:90.15-16 (Purusha as victim, symbolic, BALI); 10:86.x (Vrishakapi: 86.6, 86.7, 86.16-17 explicit, kept short and non-graphic, KAMA); 10:85.x (Surya's wedding; 85.13 cows driven or slain; 85.28-30 kritya garment, ABHICHAR; STRI on 85.38-46 where status is stated); 10:87.x (rakshas-slaying, ABHICHAR+HINSA, yatudhanas not any people); 10:95.4-9 (Pururavas-Urvashi, KAMA/STRI); 10:71.9 (VARNA); 10:83-84 (Manyu, HINSA/DASYU).
