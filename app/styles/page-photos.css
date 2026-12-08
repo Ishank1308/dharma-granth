@@ -4,8 +4,7 @@
    end of this file) stops under Reduce Motion and the quiet modes. */
 
 .page-cover,
-.hero-photo,
-.hero-photo-credit {
+.hero-photo {
     display: none;
 }
 
@@ -63,35 +62,6 @@
 :root:is([data-theme='night'], [data-theme='dark']) .page-cover-art {
     filter: saturate(1.05) brightness(0.92);
 }
-:root[data-theme='paper'] .page-cover-art {
-    filter: sepia(0.3) saturate(0.85);
-}
-
-/* The credit link: small, still 24px tall to tap (WCAG 2.2). */
-.page-photo-credit {
-    align-items: center;
-    min-height: 1.5rem;
-    border-radius: var(--radius-pill);
-    text-decoration: underline;
-    text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
-    text-underline-offset: 2px;
-}
-/* On the cover it sits inside the picture's lower right corner on a dark chip, so it adds no
-   line between the picture and the title. */
-.page-cover-credit {
-    display: flex;
-    position: absolute;
-    right: var(--space-2);
-    bottom: var(--space-2);
-    padding: 0.125rem 0.5rem;
-    color: #fff;
-    background: rgb(0 0 0 / 0.55);
-    -webkit-backdrop-filter: blur(6px);
-    backdrop-filter: blur(6px);
-}
-.page-cover-credit:hover {
-    background: rgb(0 0 0 / 0.72);
-}
 
 /* ── The hero picture: under the coloured band of a festival or character page ───── */
 :root:not([data-data-saver='true']) .hero-photo {
@@ -115,35 +85,12 @@
 .hero-photo::after {
     background: linear-gradient(180deg, rgb(0 0 0 / 0.56) 0%, rgb(0 0 0 / 0.46) 60%, rgb(0 0 0 / 0.26) 100%);
 }
-:root[data-theme='paper'] .hero-photo::before {
-    filter: sepia(0.3) saturate(0.85);
-}
-
-/* Its credit sits in the hero's top right corner, in the hero's white text. */
-:root:not([data-data-saver='true']) .hero-photo-credit {
-    display: flex;
-    position: absolute;
-    top: var(--space-3);
-    right: var(--space-3);
-    z-index: 1;
-    padding: 0.25rem 0.625rem;
-    color: rgb(255 255 255 / 0.92);
-    background: rgb(0 0 0 / 0.35);
-    -webkit-backdrop-filter: blur(6px);
-    backdrop-filter: blur(6px);
-}
-.hero-photo-credit:hover {
-    background: rgb(0 0 0 / 0.5);
-}
 
 /* ── The illustrated entry cards on a scripture's page ───────────────────────────
    They show the chapter's own photo; Data Saver keeps the drawing (colour.css). */
 :root:not([data-data-saver='true']) .chapter-highlight-art[data-photo] {
     background-image: var(--photo);
     background-position: var(--photo-focus, 50% 50%);
-}
-:root[data-theme='paper'] .chapter-highlight-art[data-photo] {
-    filter: sepia(0.3) saturate(0.85);
 }
 
 /* ── Motion ───────────────────────────────────────────────────────────────────────
@@ -353,8 +300,7 @@
 
 @media (forced-colors: active), print {
     .page-cover,
-    .hero-photo,
-    .hero-photo-credit {
+    .hero-photo {
         display: none !important;
     }
 }

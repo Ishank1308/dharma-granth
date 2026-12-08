@@ -265,15 +265,6 @@ footer[aria-labelledby='footer-heading'] {
         inset 0 0 0 1px color-mix(in srgb, var(--card-hue) calc(var(--tone-edge) * 0.55), var(--glass-specular-rim)),
         0 18px 42px -28px color-mix(in srgb, var(--card-hue) var(--tone-glow), transparent);
 }
-.glass-pill {
-    background-color: var(--glass-surface) !important;
-    background-image: var(--glass-sheen);
-    -webkit-backdrop-filter: blur(14px) saturate(175%);
-    backdrop-filter: blur(14px) saturate(175%);
-    box-shadow:
-        inset 0 1px 0 0 var(--glass-specular-top),
-        0 4px 14px -6px rgba(var(--shadow-ink), 0.12);
-}
 :root:is([data-theme='night'], [data-theme='dark'])
     :is(.glass-card, .apple-card, .card-sacred, .scripture-card, .pillar-card, .granth-card) {
     /* Deep icon colours lift toward light on the dark canvas. */
@@ -307,15 +298,13 @@ footer[aria-labelledby='footer-heading'] {
 .apple-card:nth-child(6n + 6) { --cycle-hue: var(--hue-gold); }
 
 /* Cards that are links lift into their colour under the pointer and give under a tap. */
-a.apple-card,
-.apple-card-link {
+a.apple-card {
     transition:
         transform var(--duration-base) var(--motion-spring),
         box-shadow var(--duration-standard) var(--ease-out);
 }
 @media (hover: hover) {
-    a.apple-card:hover,
-    .apple-card-link:hover {
+    a.apple-card:hover {
         transform: translate3d(0, -4px, 0);
         box-shadow:
             var(--shadow-lifted),
@@ -324,8 +313,7 @@ a.apple-card,
             0 26px 50px -22px color-mix(in srgb, var(--card-hue) calc(var(--tone-glow) + 14%), transparent);
     }
 }
-a.apple-card:active,
-.apple-card-link:active {
+a.apple-card:active {
     transform: translate3d(0, -1px, 0) scale(0.985);
     transition-duration: var(--duration-instant);
 }
@@ -1223,7 +1211,6 @@ nav a[data-limb][aria-current='page'] {
 }
 @media (prefers-reduced-motion: reduce) {
     a.apple-card:hover,
-    .apple-card-link:hover,
     :is(a, .apple-card-link):hover .apple-tint-chip,
     :is(.apple-pill, .cta-primary, :is(a, button).bg-dharma-saffron):hover,
     .verse-tree [data-branch] > div > details > summary:hover > span:first-child,

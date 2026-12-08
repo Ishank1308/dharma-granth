@@ -14,6 +14,8 @@ const config: Config = {
     './components/**/*.{js,ts,jsx,tsx,mdx}',
     './lib/**/*.{js,ts,jsx,tsx,mdx}',
     './data/**/*.{js,ts,jsx,tsx,mdx}',
+    // The scripture texts (311 MB) hold no class names; scanning them cost about 37 s per build and changed nothing.
+    '!./data/scriptures/**',
   ],
   theme: {
     extend: {

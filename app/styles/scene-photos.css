@@ -110,11 +110,6 @@
     background-blend-mode: var(--photo-mood-blend), normal;
 }
 
-:root[data-theme='paper'] [data-photo] :is(.verse-folio, .vt-leaf, .chapter-painting)::before,
-:root[data-theme='paper'] [data-photo] .chapter-painting {
-    filter: sepia(0.3) saturate(0.85);
-}
-
 @keyframes photo-drift {
     from {
         transform: scale(1.06) translate3d(-2.4%, 1.2%, 0);
