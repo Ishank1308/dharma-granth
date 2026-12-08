@@ -1,8 +1,8 @@
 # Agni Purana (agnipuran) व्याख्या hand-over
 
-Status: 1440 entries in all.json (files agv000-agv192, keys 52:9 to 95:37, not yet on master), 1365 high, 75 low, 0 medium. Built against master c1cc2b1; 1443 keys already on master (published from earlier parts) were left out. updates.json holds 7 of those whose text changed since publishing (loanword sweeps): 3:5, 4:7, 4:9, 9:2, 18:13, 27:36, 46:9.
+Status: 1800 entries in all.json (files agv000-agv216, keys 52:9 to 105:8, not yet on master), 1718 high, 82 low, 0 medium. Built against master 6d95be0; 1443 keys already on master (published from earlier parts) were left out. updates.json holds 7 of those whose text changed since publishing (loanword sweeps): 3:5, 4:7, 4:9, 9:2, 18:13, 27:36, 46:9.
 
-Parts handed over so far: 8 (see reports.txt). Keys are plain `chapter:verse` (no dotted numbers), so the reader looks them up directly.
+Parts handed over so far: 9 (see reports.txt). Keys are plain `chapter:verse` (no dotted numbers), so the reader looks them up directly.
 
 ## How it was checked
 
@@ -91,6 +91,13 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 93:11: 'विमांस' (possibly bird's flesh) and 'शुक्तु' (possibly सक्तु) cannot be construed with certainty; the text says so. BALI added because one possible reading is a meat offering.
 - 95:6: Jupiter's houses ('नवर्क्षेषु सप्तस्थानेषु') cannot be recovered from the print and Venus ('विनर्तुं शितः') is probable only; Mercury's list is clear. JYOTISH added.
 - 95:10: Rising-sign durations: Pisces/Aries 3¾ nadis is clear, but the Taurus/Aquarius figure as printed would equal it, so the text looks corrupt there; left open. JYOTISH added.
+- 96:52: Fractions in the first line are corrupt and unlabelled; sense uncertain. Phala-shruti caveat added for the promise of fulfilled desires. Sanskrit carries the edition's variant-reading footnote block (inside this key); the verse proper is explained.
+- 96:53: The fraction named by 'विकारांश' cannot be fixed from the text; the explanation gives the general sense only.
+- 96:58: Corrupt text ('गम्भीरत्वष्टयुवाभ्यां', 'लिङ्गमस्तकमस्तकं'); the depth figure cannot be recovered.
+- 96:59: Corrupt/terse: the parts named (2 + 6 + 2) do not tally with the stated eight; 'षड्भागपरिवर्तन' and 'उक्त्वा/मुक्त्वा' are not construed with certainty.
+- 97:74: Second line appears corrupt ('मायांशदेशशक्त्यनतं शिवा शिवोप्तरोचिषां'): whose pada it is cannot be recovered; the first line is construed with 97:73.
+- 102:2: First line of the Sanskrit ('तडागार्धप्रवेशाद्वा यद्वा सवार्धवेशनात्') is corrupt and its sense cannot be recovered; only the second line (material of the finial-spike) is explained.
+- 102:12: Sanskrit carries the edition's variant-reading footnotes; the verse proper is explained. 'लिङ्गवणन्यासो' is garbled and 'विशेषार्था चतुर्थी' is ambiguous, so the main sense cannot be fixed.
 
 ## Caveats (constant: keys)
 
@@ -98,12 +105,12 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - AUSHADH (1): 81:51
 - BALI (7): 93:11, 93:12, 93:13, 93:23, 93:27, 93:28, 93:29
 - HINSA (3): 52:16, 63:2, 63:3
-- JYOTISH (38): 54:24, 54:25, 54:26, 65:5, 65:6, 65:11, 65:12, 82:7, 84:1, 84:2, 91:5, 91:6, 91:7, 91:8, 91:9, 91:10, 91:11, 92:21, 92:22, 92:23, 92:24, 92:25, 92:26, 95:2, 95:3, 95:4, 95:5, 95:6, 95:7, 95:8, 95:9, 95:10, 95:11, 95:12, 95:13, 95:14, 95:15, 95:16
-- PHAL (48): 53:7, 54:1, 54:2, 54:4, 54:35, 56:2, 60:34, 60:35, 61:17, 61:18, 61:33, 61:34, 61:50, 63:19, 63:20, 63:21, 64:42, 64:43, 64:44, 65:3, 66:27, 66:28, 66:29, 66:30, 67:5, 68:7, 68:13, 68:18, 69:22, 70:1, 70:8, 71:1, 73:17, 79:29, 80:2, 80:3, 80:13, 81:49, 81:50, 81:51, 81:52, 81:86, 90:18, 91:2, 91:3, 91:4, 91:5, 95:1
+- JYOTISH (46): 54:24, 54:25, 54:26, 65:5, 65:6, 65:11, 65:12, 82:7, 84:1, 84:2, 91:5, 91:6, 91:7, 91:8, 91:9, 91:10, 91:11, 92:21, 92:22, 92:23, 92:24, 92:25, 92:26, 95:2, 95:3, 95:4, 95:5, 95:6, 95:7, 95:8, 95:9, 95:10, 95:11, 95:12, 95:13, 95:14, 95:15, 95:16, 97:24, 102:8, 103:21, 104:29, 104:31, 104:32, 104:33, 104:34
+- PHAL (56): 53:7, 54:1, 54:2, 54:4, 54:35, 56:2, 60:34, 60:35, 61:17, 61:18, 61:33, 61:34, 61:50, 63:19, 63:20, 63:21, 64:42, 64:43, 64:44, 65:3, 66:27, 66:28, 66:29, 66:30, 67:5, 68:7, 68:13, 68:18, 69:22, 70:1, 70:8, 71:1, 73:17, 79:29, 80:2, 80:3, 80:13, 81:49, 81:50, 81:51, 81:52, 81:86, 90:18, 91:2, 91:3, 91:4, 91:5, 95:1, 96:52, 96:93, 97:66, 97:86, 102:7, 102:27, 102:29, 102:30
 - STRI (1): 82:20
 - VARNA (4): 72:18, 81:84, 81:88, 92:7
 
-## Review notes (793; 114 of them only about edition footnotes)
+## Review notes (974; 146 of them only about edition footnotes)
 
 - 52:10: Two pieces of the weapon compounds ('विश्वभय', 'कार्ध') are unclear in print; the text says so and explains only the certain weapons.
 - 52:11: Printed 'प्रेताशनः' may stand for 'प्रेतासनः' (seated on a corpse); the text gives both and says the reading is uncertain.
@@ -784,5 +791,154 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 95:35: 'वक्ष्ये' sits oddly inside the list of waters; read as Shiva's word with the list continuing.
 - 95:36: Bath materials; the lone 'पञ्च' (probably pañcāmṛta) and 'पिष्टनिर्मित' are uncertain and said so.
 - 95:37: List of bath materials continues into the next key; the herb names and the use of the thousand-holed pot are not explained in the verse.
+- 95:40: 'कुम्भगण्डकान्' is uncertain (manuscripts read it differently); the rest of the list is clear.
+- 95:47: Printed 'त्रिशता' read as त्रिंशता (thirty); the site English says three hundred.
+- 95:49: 'फलविंशाष्टमानानि' is unclear and the text says so; the rest of the list is plain.
+- 95:55: Graded honorarium: the two quarter-reductions are read as successive; the exact base is slightly open.
+- 95:56: Printed 'वज्रार्कशान्तौ' read as वज्र + अर्ककान्त, which makes the list tally with 'eighth'; the site English reads 'for peace of thunderbolt and sun'.
+- 95:57: 'सारिकङ्कुष्ठं' can be divided two ways; the text says so.
+- 95:60: Only seven grains are named in this verse; eight tallies only with ब्रीहि from 95:59; the text says so.
+- 96:4: Printed 'भूतं' read as part of the name भूतसञ्जीवन (a manuscript reads so); four pairs of pots, one per door.
+- 96:9: The mantras close the weapon-worship of 96:8; the eight names open the banner deities of 96:10.
+- 96:18: First line (साधारं कलसं तस्मिन्) is unclear in context and the text says so; the second line and its continuation in 96:19 are clear.
+- 96:19: Tattva-nyasa: Shiva, Vidya and Atma tattvas on forehead, shoulders and feet with Rudra, Narayana, Brahma as deities; 'निजसञ्चरैः' left open.
+- 96:28: Printed 'स्वरारूढं' (Nairrita's mount) is unclear, perhaps खरारूढं; the rest of the verse is plain.
+- 96:36: Printed 'निनिष्ठा' read as निविष्टाः (seated).
+- 96:38: Printed 'सर्वदिग्भागे' (all quarters) breaks the S/W/N pattern of 96:39-41, which implies east; the text follows the print and says so.
+- 96:48: 'सञ्छाट्य' read as a slip for 'सञ्छाद्य'; 'धर्मजप्त' probably for 'वर्मजप्त' (cf. 96:70, 96:77). The kāraṇa-śodhana rite is not described in the verse.
+- 96:53: The fraction named by 'विकारांश' cannot be fixed from the text; the explanation gives the general sense only.
+- 96:55: Last foot 'गम्भीरात्र च हास्तिके' is garbled; read from the near-duplicate 96:56 ('गम्भीरा नवहास्तिके').
+- 96:56: Near-duplicate of 96:55; this copy has the readable last foot.
+- 96:58: Corrupt text ('गम्भीरत्वष्टयुवाभ्यां', 'लिङ्गमस्तकमस्तकं'); the depth figure cannot be recovered.
+- 96:59: Corrupt/terse: the parts named (2 + 6 + 2) do not tally with the stated eight; 'षड्भागपरिवर्तन' and 'उक्त्वा/मुक्त्वा' are not construed with certainty.
+- 96:60: Read with 96:61: for gem lingas their own form and lustre serve as the mark; gold lingas take two yavas.
+- 96:64: 'प्राच्यं' read as 'प्रार्च्य'; 'भर्तृगाः' = married women (cf. feminine 'ताः' in 96:65); the thread and kusha belong to the nirmañjana of 96:65.
+- 96:75: Compound read as शस्त्रम् अस्त्र-शत-आलब्ध (weapon touched a hundred times with the astra mantra), निद्राकुम्भ and ध्रुवासन.
+- 96:80: Second line clear (Atma/Vidya/Shiva tattvas in the three sections, cf. 96:18); the boundary and measure words of the first line are not fully construable and are not given figures.
+- 96:83: 'सर्वं' read as शर्व and 'भवमखेश्वरं' as भव + ईश्वर; the eight lords pair in order with the eight murtis of 96:82.
+- 96:84: 'त्रिमात्रिकः' may qualify हकार or the following प्रणव; the text says so.
+- 96:88: Read as: the murtipa priests are to be regarded as Vidyeshas (pure), Lokanayakas (impure) or Mantranayakas (for the bhogin, reading 'भोगिनी' as भोगिनः); the referent of 'शुद्धे आत्मनि' is not spelled out and the text says so.
+- 96:89: Three of the four numbers (8, 5, 3) match the alternative schemes of 96:82-87; the 25 does not tally with the 36 tattvas of 96:78 and is left unassigned.
+- 96:93: 'सर्वार्थसाधकः' promises the rite's fulfilment of all aims; PHAL caveat added.
+- 96:96: 'शक्त्यन्तं' (masculine) goes with वृषभं, not शिलां; its exact sense is left open in the text.
+- 96:101: The 'five' alternative names only three (महामोहा, घोरा, त्रितयज्वरा); the text says so.
+- 96:110: The last word of the list, 'करेणुकान्', does not fit; left unexplained, the main sense is clear.
+- 96:113: 'ब्रह्मादि ... विष्ण्वन्त' read as the Brahma and Vishnu portions of the linga, from 96:111-114 and 97:28.
+- 96:116: The word 'पूर्णाछिन्नं' is unclear in print; the text says so, the main sense is clear.
+- 96:120: 'ज्ञानी' read as jnana-shakti in the linga, from the parallel 97:39 ('ज्ञानी लिङ्गे क्रियापीठे').
+- 96:122: Printed half-line reads 'कृतो ऽपि फलप्रदः' (even without adhivasana the rite gives fruit), but the pada is a syllable short; explained as 'कृतोऽपि न फलप्रदः' (it does not). Editor should confirm against a printed edition.
+- 97:1: Key begins with the chapter title (शिवप्रतिष्ठाकथनं) before the speaker label; the verse proper is explained.
+- 97:9: Printed 'शस्त्रांश्' (weapons) read as 'शस्यान्' (crops), a one-letter slip.
+- 97:20: First half-line ('चतुर्भिः सह कर्तव्या देवयज्ञस्य पृष्ठतः') lacks the noun for 'कर्तव्या'; read as the procession with the four murtipas, and the text says what is unclear.
+- 97:21: The half-line 'द्वारेण द्वारबन्धेन द्वारदेशेन तच्छिला' is obscure in construction; the text says so.
+- 97:22: The first half-line ('द्वारबन्धे शिखाशून्ये तदर्धेनाथ तदृते') is obscure; the text says so. The main rule (bring Maheshvara through the door without touching it) is clear.
+- 97:24: Vastu-type omen: entering by a wrong door said to bring loss of lineage (a folk belief, per the verse itself); JYOTISH caveat added.
+- 97:27: The fire-and-burning comparison is traditional, not in the verse, and is marked so.
+- 97:29: The word 'नाभिदीर्घाभिः' is unclear; the text says so, the main sense is clear.
+- 97:33: Printed 'कुञ्चान्येष्वपि' read as 'किञ्चान्येष्वपि' (and in other faults too).
+- 97:34: The phrase 'लक्षणस्यांशलक्षणं' is obscure; the text says so and leaves it open.
+- 97:38: 'षडर्चादि' is not explained in the verse and is left open in the text; the three tattvas are read from 98:2.
+- 97:39: Printed 'ज्ञानी' read with 'क्रियापीठे' as jnana-shakti in the linga and kriya-shakti in the pitha, after 98:5.
+- 97:44: 'सशिवो' is hedged in the text; 'शिवेन' read as oblations with the Shiva mantra.
+- 97:52: The meaning of 'दृष्ट' as one of the seven attributes is not explained in the verse; flagged in the text.
+- 97:55: 'बलि' here is the offering given earlier to the guardians of the directions; no animal sacrifice is stated.
+- 97:57: Printed 'ब्रह्माणी' read as 'ब्रह्माणि' (the five brahma-mantras given in 97:58).
+- 97:58: Contains mantra formulae (bija syllables), named as mantra syllables without meanings.
+- 97:60: 'वाणरोहे' is unclear; read after 'नदीसमुद्ररोहाणां' (97:84) and hedged in the text.
+- 97:61: Second sentence completes in 97:62 (the yajamana is bathed with the pot kept in 97:54).
+- 97:62: Printed 'कुम्भे न' read as 'कुम्भेन' (instrumental): the yajamana is bathed with the pot kept in 97:54; no prohibition.
+- 97:66: Merit of installation presented to the sacrificer; PHAL caveat added.
+- 97:72: The three tattvas of Brahma's pada are not named in the verse; the text says so.
+- 97:74: Second line appears corrupt ('मायांशदेशशक्त्यनतं शिवा शिवोप्तरोचिषां'): whose pada it is cannot be recovered; the first line is construed with 97:73.
+- 97:76: Printed 'भावं' read as 'भागं' (part), which 97:77 confirms (fifth of six, seventh of eight).
+- 97:81: Exact application of the division is not given in the verse; the text says so.
+- 97:85: 'सीक्षण' is not clear and is hedged in the text; 'तक्षणात्' read as 'तत्क्षणात्'.
+- 97:86: Phala-shruti: wish-granting promised after a year; PHAL caveat added.
+- 99:2: The three tattvas are named from the parallel verses 98:2 and 100:2-7; 'खादिपञ्चक' read as the five elements beginning with space.
+- 99:3: The technical term 'सदेशपद' is not explained in the text; the explanation says so.
+- 99:4: 'शक्त्यन्त' is a technical term not explained in the text (also at 97:31); the explanation says so.
+- 99:5: Refers back to earlier Surya mantras without naming them; the name-endings are given without examples.
+- 100:2: Interpretation of 'रूपतः' is tentative; the explanation says so.
+- 100:4: List of substances; the main sense is clear, but the split of one compound ('सर्षपरागेन्द्रमोहनी') is uncertain and the explanation says so.
+- 100:5: 'प्रासादधश्च' is unclear and said so; 'उदुम्बर' read as the door-sill (threshold), not the fig tree, from the door context.
+- 100:7: The grammar of 'सर्वमङ्गले' is unclear and said so; 'आकाशदेश' read as the open space of the doorway.
+- 101:1: The sentence is completed in 101:2-4; 'पूर्ववेद्याः' may mean the eastern altar or the altar named before.
+- 101:2: One word ('कतमोद्द्भतं') is garbled and said so; the sense (a pot of gold etc. with panchagavya on the lotus) is clear from 101:2-4.
+- 101:5: Terse yogic sentence running from 101:4 to 101:6; the main sequence is clear, the compound 'सर्वात्मभिन्नात्मानम्' is ambiguous and said so.
+- 101:6: 'न्यस्ततन्त्रातिवाहिकम्' is read tentatively ('आतिवाहिक' = subtle body) and said so.
+- 101:7: Technical Shaiva terms listed without explanation in the text; the plain sense (body, kalās, the letters up to क्ष with Vāgīśvara placed in the pot) is clear.
+- 101:8: Numbers checked: 10 nāḍīs, 10 prāṇas, 13 indriyas; their names are not given in the verse.
+- 101:9: Dense Shaiva terminology; the list is clear, but 'सुसम्वरैः' and 'मायाकाश' are not explained in the text and the explanation says so.
+- 101:13: Close of the pot rite; 'प्रकृत्यन्ते', the referent of 'तम्' and the three portions are not explained in the text, and the explanation says so; the main sense is clear.
+- 102:2: First line of the Sanskrit ('तडागार्धप्रवेशाद्वा यद्वा सवार्धवेशनात्') is corrupt and its sense cannot be recovered; only the second line (material of the finial-spike) is explained.
+- 102:3: Corrected: 'मूर्तिमानतः' read as 'by the measure of the image', not 'embodied'; 'चक्राढ्यः' taken with the śūla of 102:2.
+- 102:5: Measures checked: jaṅghā, half the jaṅghā, the staff's length, or at will.
+- 102:6: Number words explained by the conventional values (shakra 14, graha 9, rasa 6).
+- 102:7: Phala-shruti ('sarvakamadah'); PHAL caveat added.
+- 102:8: Omen lore (breaking of the flagstaff portends harm to king or patron); JYOTISH caveat added.
+- 102:9: The link of this shanti to the broken staff of 102:8 is inferred from the order of verses and stated as such.
+- 102:11: 'मृदु' read as 'मृद्' (earth) from the parallel 96:46; the role of 'प्रासाद' and of 'रस' is unclear and stated as such. The main sequence (bath, anointing, covering, couch) is clear.
+- 102:13: 'तयार्थतत्त्व' is garbled; read as आत्मतत्त्व from 'द्वितीयकम्' (vidyā second) and the triad in 98:2 and 100:6-7.
+- 102:14: 'सहिताणुभिः' is not clearly construed; stated as unclear in the text.
+- 102:18: 'सर्वतत्त्वमयम्' may qualify the temple or Shiva; both readings are given.
+- 102:19: Sentence continues into the next verse ('वृतम्' agrees with 'ब्रह्माण्दकम्'). Hells appear only as a name in a cosmic list, so no caveat.
+- 102:20: 'पञ्चाष्टक' is not explained in the text and is left unexplained.
+- 102:21: Two printed words are corrupt ('वृद्धयोन्यवृक', 'नाशाविधि') and left unexplained; the main sense (further cosmic layers contemplated on the jaṅghā) is clear from 102:20.
+- 102:22: The tattva ascent (puruṣa, the four from vidyā, then māyā in 102:23) is clear; 'पट', 'सिंह' and 'वाम' are unclear and left unexplained.
+- 102:27: Phala-shruti ('फलमीहितम्'); PHAL caveat added.
+- 102:28: 'युतम्' taken with पाशुपत; the armed 'adhipas' are not named in the verse.
+- 102:29: Phala-shruti (heaven); PHAL caveat added. The yajamāna gives the fee to the guru and is promised heaven.
+- 102:30: Phala-shruti (merit measured in atoms and thousands of yugas); PHAL caveat added.
+- 103:3: 'मध्यस्थं' is not clearly construed and is said so.
+- 103:4: 'संस्थाप्य' is read in the sense 'to be re-established'; the river case continues into 103:5.
+- 103:6: Unit of the numbers 'shata'/'sahasra' (probably oblations) is not stated in the verse; said so.
+- 103:8: Sentence continues into the next verse.
+- 103:9: The petition runs on into 103:10.
+- 103:10: Printed 'rusistavadividhina' is corrupt; its probable sense is given as such. The rest of the verse is clear.
+- 103:11: 'Samsthapya' here is not the new installation (that comes at 103:19); said so.
+- 103:14: Sentence continues into the next verse (the verb 'hutva' is there). 'Pashupatanuna' read as the Pashupata mantra.
+- 103:15: Sentence continues into the next verse.
+- 103:16: Sentence continues into the next verse.
+- 103:17: Object of the binding is not named in the verse; understood as the removed linga. 'Mantri' read as the mantra-performer.
+- 103:18: Sentence continues into the next verse; 'mahapashupata' is truncated in print, read as the Mahapashupata (astra) mantra.
+- 103:19: Sentence continues into 103:20; 'गोत्रस्' tentatively read as 'गोत्रैः', said so in the text.
+- 103:21: 'मन्दिरान्तरं' read as 'another temple' (the rebuilt one); the purpose of the sword is inferred from context and said so. Vastu results (death, loss of wealth) carry the JYOTISH caveat.
+- 104:1: Chapter title 'प्रासादलक्षणं' precedes the speaker label; listener addressed as 'शिखध्वज' (Skanda).
+- 104:2: 'अद्रिभागेन' is corrupt; the arithmetic of the four-part division gives the sanctum half the field, offered as an inference. The five-part division tallies with 104:3.
+- 104:3: First half is clear and tallies with 104:2; the grading of sanctum sizes ('ज्येष्ठभागद्वयेन', two parts for both large and middling, three for small) does not tally and is said plainly to be unclear.
+- 104:4: 'षोढाभक्ये' read as 'षोढाभक्ते' (divided into six). The total from which the small sanctum's three parts are taken is not stated; said so.
+- 104:5: The six-part division tallies if 'गर्भ' here means the space either side of the pedestal (inference, said so). The subject of 'द्विगुणो' is 'उच्छ्रयः' in 104:6.
+- 104:6: 'त्रिदुच्छ्रयः' read as 'क्वचिद् उच्छ्रयः' (height, the subject of 104:5-6); the number in 'अर्धार्धद्विगुणो' is uncertain and said so.
+- 104:7: 'परिधिस्त्रयं शको' is corrupt, tentatively read as 'परिधेस्त्र्यंशको' (a third of the perimeter); 'विएस्तीर्णा' = 'विस्तीर्णा'. The main instruction (nemi around, rathakas in the middle) is clear.
+- 104:8: The noun counted in 'अष्टौ वा चतुरो' is not in the verse; read from context (with 104:9) as subsidiary shrines, said so.
+- 104:9: 'प्रदक्षिणां वहिः कुर्यात्' can mean arranging the subsidiary shrines clockwise or making an outer ambulatory; both given. The pairing in 'स्कन्दोग्निर्वायुगोचरे' is unclear and said so.
+- 104:10: The four-part division of the spire continues into 104:11.
+- 104:11: 'त्वग्नेः ... मलसारकः' read as 'त्वग्रे ... (आ)मलसारकः' (the amalaka atop the spire); the list of five temple classes continues into 104:12.
+- 104:12: Tripishtapa printed as 'त्रिविष्ठपञ्च' (typing slip); first two of the five shapes (square, oblong) given here.
+- 104:14: Names of the first class (Vairaja); list continues into 104:15.
+- 104:15: Names in 104:14-15 count ten against the stated nine kinds (nine if 'नन्दिर्वर्धमानस्' is one name); said plainly.
+- 104:16: Second class (Pushpaka): names continue into 104:17; the names count eleven against the stated nine, said plainly.
+- 104:17: Completes the Pushpaka list (eleven names against the stated nine) and begins the Kailasa list (round).
+- 104:19: 'नृक्षनायकः' read tentatively as 'ऋक्षनायकः', said so; 'पृथवीधरः' = 'पृथ्वीधर'. The nine names tally.
+- 104:20: Closes the round-oblong (Manika) list and opens the last (eight-angled) list.
+- 104:21: Tripishtapa (eight-angled) list of nine; the overall 45 does not tally with the printed Vairaja and Pushpaka lists, said so.
+- 104:22: 'लाटादीनाम्' read as styles of Lata (Gujarat region) etc.; the noun 'प्रासाद' is supplied from context.
+- 104:23: 'प्रचण्डकं' is left unexplained; 5, 3 and 4 tenths are breadths of separate members, not parts of one sum.
+- 104:24: The exact shape meant by 'कोणविस्तीर्णा मध्यमान्ता' is not clear; said so.
+- 104:25: 'महताङ्गर्भपादतः' = 'महतां गर्भपादतः'; the noun (doors) is supplied from 104:24 and 104:26, and the base of the 'fifth part' is not stated; said so.
+- 104:26: 'षष्ट्याधिकात् ... शतात्' = 160 angulas (the site English 'from sixty up to a hundred' is wrong); the four best doors are 160-130 by steps of ten.
+- 104:27: Ten door-heights (4+3+3, from 160 down to 70 angulas by the rule of 104:26) and the rule 'breadth = half the height'; the three increments are in 104:28.
+- 104:28: 'विशाखास्तदुदुंवरे' is slightly garbled; read as the jambs and the threshold, said so.
+- 104:30: 'पादवर्णाभिः' cannot be construed and is left open; the rest is clear.
+- 104:31: Vastu 'piercing' (vedha) results: pillar, tree, well, field. JYOTISH caveat added.
+- 104:32: Vedha results; 'सभाबिद्धे न दारिद्र्यं' (a favourable result in a list of ill ones) and 'वर्णबिद्धे निराकृतिः' are given as printed and flagged as uncertain; JYOTISH caveat added.
+- 104:33: Vedha results: mortar, stone, shade; last quarter begins the remedy sentence finished in 104:34. JYOTISH caveat added.
+- 104:34: Remedies for vedha (cut, uproot, enclose, leave double distance); 'द्विगुणत्यागात्' lacks the measure it doubles. JYOTISH caveat added.
+- 105:3: The second half's count does not tally: printed 'द्वादश' (twelve) against the ten lines an 81-square grid needs and the nine names in 105:4; said plainly. The main sense (cross lines forming the 81-square grid) is clear.
+- 105:4: Nine names against the ten lines needed (and 'twelve' printed in 105:3); the count mismatch is stated plainly.
+- 105:5: East side lists seven names against the stated eight (compare ch. 93: Isha, Parjanya, Jayanta, Mahendra, Ravi, Satya, Bhrisha, Antariksha); said plainly. 'हव्यवाहञ्च' (105:6) heads the south group, as in ch. 93.
+- 105:6: 'पूर्वाणि' is read as a corruption of 'पूषाणं' (Pushan), from the parallel list in ch. 40; with it the south has the stated eight, matching ch. 93. Inference stated in the text.
+- 105:7: Western deities: eight names, tallying ('दैत्यशेषौ' is dual).
+- 105:8: North side lists seven names against eight (ch. 93 has Soma and Rishi here; 'सौभाग्यम्' probably Soma); printed totals come to 30 against 32; said plainly. Brahma in the central nine squares; 'अर्धे' in 'पूज्योर्धे' unclear.
 
-Footnote-only notes: 52:9, 53:11, 54:29, 54:32, 54:37, 54:40, 54:43, 54:47, 55:5, 55:8, 56:11, 57:2, 57:3, 57:6, 57:22, 58:18, 59:5, 59:13, 59:16, 59:34, 59:43, 59:45, 60:4, 60:25, 60:29, 60:35, 61:1, 61:7, 61:8, 61:29, 61:36, 62:13, 63:3, 64:27, 64:41, 65:2, 66:6, 66:8, 66:10, 66:19, 66:30, 68:2, 72:5, 72:9, 72:16, 72:27, 72:50, 73:7, 73:15, 73:16, 74:21, 74:23, 74:33, 74:56, 74:66, 74:76, 75:1, 75:27, 75:31, 75:40, 75:59, 76:6, 76:7, 76:9, 77:6, 77:16, 77:24, 78:7, 78:18, 78:28, 78:30, 78:37, 78:57, 78:67, 79:16, 79:25, 79:34, 80:12, 81:7, 81:18, 81:29, 81:36, 81:48, 81:80, 81:84, 81:90, 82:13, 82:24, 83:6, 83:15, 84:32, 84:35, 84:42, 84:51, 84:54, 85:10, 85:17, 85:31, 86:4, 87:10, 88:15, 90:11, 92:24, 92:35, 92:49, 92:56, 93:2, 93:12, 93:21, 93:40, 94:5, 95:2, 95:19, 95:27
+Footnote-only notes: 52:9, 53:11, 54:29, 54:32, 54:37, 54:40, 54:43, 54:47, 55:5, 55:8, 56:11, 57:2, 57:3, 57:6, 57:22, 58:18, 59:5, 59:13, 59:16, 59:34, 59:43, 59:45, 60:4, 60:25, 60:29, 60:35, 61:1, 61:7, 61:8, 61:29, 61:36, 62:13, 63:3, 64:27, 64:41, 65:2, 66:6, 66:8, 66:10, 66:19, 66:30, 68:2, 72:5, 72:9, 72:16, 72:27, 72:50, 73:7, 73:15, 73:16, 74:21, 74:23, 74:33, 74:56, 74:66, 74:76, 75:1, 75:27, 75:31, 75:40, 75:59, 76:6, 76:7, 76:9, 77:6, 77:16, 77:24, 78:7, 78:18, 78:28, 78:30, 78:37, 78:57, 78:67, 79:16, 79:25, 79:34, 80:12, 81:7, 81:18, 81:29, 81:36, 81:48, 81:80, 81:84, 81:90, 82:13, 82:24, 83:6, 83:15, 84:32, 84:35, 84:42, 84:51, 84:54, 85:10, 85:17, 85:31, 86:4, 87:10, 88:15, 90:11, 92:24, 92:35, 92:49, 92:56, 93:2, 93:12, 93:21, 93:40, 94:5, 95:2, 95:19, 95:27, 95:44, 95:54, 96:6, 96:12, 96:44, 96:51, 96:52, 96:67, 96:74, 96:82, 96:90, 96:109, 96:115, 97:2, 97:11, 97:18, 97:26, 97:32, 97:40, 97:49, 97:63, 97:64, 97:71, 97:80, 100:8, 101:4, 102:12, 103:2, 103:5, 103:12, 104:29, 105:1
