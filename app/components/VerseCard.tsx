@@ -32,7 +32,7 @@ import { ContentLabelBadge } from './ContentLabels';
 import { ModernContextBody, ReflectionBody, parseModernContext } from './ModernContextBlock';
 import { ConnectedFlow, SacredSection } from '@/app/components/reader/SacredReadingFlow';
 import { detectChandas } from '@/lib/chandas-detector';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { SamvadaStrip } from '@/app/components/reader/SamvadaStrip';
 import type { VerseInsight } from '@/lib/verse-insights';
 import { EDITORIAL_DRAFT_LABEL, STUDY_TRANSLATION_SHORT } from '@/lib/editorial-terminology';

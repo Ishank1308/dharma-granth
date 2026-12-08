@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
 import { CheckCircle2 } from 'lucide-react';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import {
   isChapterCompleted,
   markChapterCompleted,

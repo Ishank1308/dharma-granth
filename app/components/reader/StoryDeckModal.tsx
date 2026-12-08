@@ -15,7 +15,7 @@ import {
   Lightbulb,
 } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import type { VerseEditorialLayer } from '@/lib/literary-commentary';
 import { toAsciiDigits } from '@/lib/verse-format';
 

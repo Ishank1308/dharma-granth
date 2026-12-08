@@ -88,11 +88,6 @@ export function isHapticsSupported(): boolean {
   return typeof window !== 'undefined' && ('vibrate' in navigator || isIOS());
 }
 
-/** True for clicks synthesised on the hidden iOS haptic switch (ignore them). */
-export function isHapticSwitchEvent(e: Event): boolean {
-  return e.target instanceof Element && e.target.closest('[data-haptic-switch]') !== null;
-}
-
 // Several handlers often react to one tap (a card, the button inside it, the
 // global tactile layer); only the first within this window vibrates.
 const HAPTIC_DEDUPE_MS = 45;

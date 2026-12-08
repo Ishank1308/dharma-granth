@@ -11,7 +11,7 @@ import { ThemeToggle } from './ThemeToggle';
 import { LanguageToggle } from './LanguageToggle';
 import { useTheme, type Theme } from './ThemeProvider';
 import { useLanguagePreference } from '@/lib/useLanguagePreference';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { THEME_IDS } from '@/lib/site-theme';
 import { OPEN_SEARCH_EVENT, type OpenSearchDetail } from '@/lib/search-events';
 import {
@@ -23,7 +23,6 @@ import {
 import { DesktopExploreMenu } from './nav/DesktopExploreMenu';
 import { HeaderThemeMenu } from './nav/HeaderThemeMenu';
 import { HeaderQuietModes } from './nav/HeaderQuietModes';
-import { MobileNavDrawer } from './nav/MobileNavDrawer';
 import { MobileBottomTabBar } from './nav/MobileBottomTabBar';
 
 // Lazy-load the heavy search modal to avoid bundling search index in the critical path
@@ -38,6 +37,11 @@ const GlobalSearchModal = dynamic(
   { ssr: false },
 );
 
+// The phone menu renders nothing until it is opened, so its code loads on the first press,
+// warmed when a finger or pointer reaches the menu button.
+const loadMobileNavDrawer = () => import('./nav/MobileNavDrawer');
+const MobileNavDrawer = dynamic(() => loadMobileNavDrawer().then((m) => m.MobileNavDrawer), { ssr: false });
+
 export function SiteNav({
   libraryVerses,
   gitaChapters,
@@ -51,6 +55,8 @@ export function SiteNav({
   const formatCount = useCallback((value: number) => new Intl.NumberFormat('en-IN').format(value), []);
   const pathname = usePathname();
   const [drawerOpen, setDrawerOpen] = useState(false);
+  // Stays true after the first open, so the drawer can play its closing animation.
+  const [drawerMounted, setDrawerMounted] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchMounted, setSearchMounted] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
@@ -159,6 +165,7 @@ export function SiteNav({
 
   const handleToggleDrawer = () => {
     triggerTactileFeedback('medium', 'softTap');
+    setDrawerMounted(true);
     setDrawerOpen((prev) => !prev);
   };
 
@@ -311,6 +318,9 @@ export function SiteNav({
                 ref={menuButtonRef}
                 type="button"
                 onClick={handleToggleDrawer}
+                onPointerEnter={() => void loadMobileNavDrawer()}
+                onPointerDown={() => void loadMobileNavDrawer()}
+                onFocus={() => void loadMobileNavDrawer()}
                 className={`apple-icon-button lg:hidden h-11 w-11 min-h-[44px] min-w-[44px] ${
                   drawerOpen ? 'text-dharma-saffron' : ''
                 }`}
@@ -333,17 +343,19 @@ export function SiteNav({
       </nav>
 
       {/* ── Accessible Navigation Drawer ─────────────────────────────────── */}
-      <MobileNavDrawer
-        open={drawerOpen}
-        onClose={handleCloseDrawer}
-        menuButtonRef={menuButtonRef}
-        drawerSections={drawerSections}
-        isActive={isActive}
-        shortcutLabel={shortcutLabel}
-        onOpenSearch={handleOpenSearchModal}
-        preference={preference}
-        setPreference={setPreference}
-      />
+      {drawerMounted && (
+        <MobileNavDrawer
+          open={drawerOpen}
+          onClose={handleCloseDrawer}
+          menuButtonRef={menuButtonRef}
+          drawerSections={drawerSections}
+          isActive={isActive}
+          shortcutLabel={shortcutLabel}
+          onOpenSearch={handleOpenSearchModal}
+          preference={preference}
+          setPreference={setPreference}
+        />
+      )}
 
       {/* ── Mobile Bottom Navigation Bar ─────────────────────────────────── */}
       <MobileBottomTabBar

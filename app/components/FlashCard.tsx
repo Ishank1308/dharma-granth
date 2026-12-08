@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { motion, useReducedMotion, useMotionValue, useTransform, PanInfo } from 'framer-motion';
 import { ChevronRight, ChevronLeft, RotateCcw, Shuffle, Keyboard, BarChart3 } from 'lucide-react';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
 export interface FlashCardData {
   front: {

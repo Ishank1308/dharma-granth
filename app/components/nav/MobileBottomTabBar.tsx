@@ -2,7 +2,7 @@
 
 import Link from '@/app/components/SiteLink';
 import { Bookmark, BookOpen, Home, Search, Sparkles } from 'lucide-react';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
 /**
  * The phone tab bar: a floating glass bar a thumb's reach from the bottom, with the five primary

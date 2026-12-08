@@ -3,7 +3,7 @@
 import React from 'react';
 import Link from '@/app/components/SiteLink';
 import { Calendar, Compass, Sparkles, Moon, Sun, Clock } from 'lucide-react';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
 export type PanchangLimbId = 'tithis' | 'varas' | 'nakshatras' | 'yogas' | 'karanas' | 'muhurta';
 

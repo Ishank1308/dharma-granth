@@ -19,7 +19,7 @@ import type { HiCommentaryFragment } from '@/data/hi-commentary/_types';
 import { lookupCommentary, type CommentaryAmbiguities } from '@/lib/commentary-lookup';
 import { resolveKeywordTarget } from '@/lib/keyword-links';
 import { splitVerseLines, toAsciiDigits } from '@/lib/verse-format';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { useReaderSettings } from '@/lib/useReaderSettings';
 
 export interface FocusVerse {

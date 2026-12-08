@@ -3,7 +3,7 @@
 import { useId, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react';
 import Link from '@/app/components/SiteLink';
 import type { ShowcaseScripture, ShowcaseTabId } from './home-showcase';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
 const CATEGORY_TABS = [
   { id: 'featured', labelHi: 'प्रमुख ग्रन्थ', labelEn: 'Classics' },

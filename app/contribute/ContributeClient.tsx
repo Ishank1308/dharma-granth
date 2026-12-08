@@ -28,7 +28,7 @@ import {
   buildUpiUri,
   type ContributionTier,
 } from '@/lib/contribution';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
 export function ContributeClient() {
   const customInputId = useId();
