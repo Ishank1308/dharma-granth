@@ -1874,6 +1874,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about wonder and the limits of understanding',
     },
   },
+  {
+    slug: 'what-is-gods-supreme-abode',
+    kind: 'question',
+    labelEn: 'What is the supreme abode?',
+    labelHi: 'परमधाम क्या है',
+    searchTerms: ['param dham meaning', 'supreme abode of god', 'after moksha', 'परमधाम का अर्थ', 'भगवान का धाम', 'तद्धाम परमं मम'],
+    seo: {
+      titleHi: 'ईश्वर का परमधाम क्या है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about the supreme abode of God',
+      libraryTitle: 'What the scriptures say about the final home beyond heaven',
+    },
+  },
+  {
+    slug: 'the-light-within',
+    kind: 'question',
+    labelEn: 'Is there a light within me?',
+    labelHi: 'भीतर का प्रकाश',
+    searchTerms: ['inner light', 'light of lights', 'divine light within', 'आन्तरिक प्रकाश', 'ज्योतियों की ज्योति', 'हृदय में ईश्वर'],
+    seo: {
+      titleHi: 'क्या मेरे भीतर प्रकाश है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about the light within',
+      libraryTitle: 'What the scriptures say about the light of all lights in the heart',
+    },
+  },
+  {
+    slug: 'many-ways-to-god',
+    kind: 'question',
+    labelEn: 'Is there more than one way to God?',
+    labelHi: 'ईश्वर तक अनेक मार्ग',
+    searchTerms: ['many paths to god', 'different ways of worship', 'ye yatha mam prapadyante', 'अनेक साधन', 'पूजा के अलग-अलग ढंग', 'ये यथा मां प्रपद्यन्ते'],
+    seo: {
+      titleHi: 'ईश्वर तक पहुँचने के अनेक मार्ग: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about the many ways people come to God',
+      libraryTitle: 'What the scriptures say about different paths of practice',
+    },
+  },
+  {
+    slug: 'is-following-what-i-was-taught-enough',
+    kind: 'situation',
+    labelEn: 'Is simple faith enough?',
+    labelHi: 'क्या सरल श्रद्धा पर्याप्त है',
+    searchTerms: ['simple faith enough', 'do i need to study scriptures', 'faith without knowledge', 'क्या केवल श्रद्धा पर्याप्त है', 'सुनकर उपासना', 'श्रुत्वान्येभ्य उपासते'],
+    seo: {
+      titleHi: 'क्या सिखाई हुई श्रद्धा पर्याप्त है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about simple faith in what you were taught',
+      libraryTitle: 'What the scriptures say about worship by hearing from others',
+    },
+  },
+  {
+    slug: 'what-if-it-takes-many-lifetimes',
+    kind: 'emotion',
+    labelEn: 'Discouraged by how long it takes',
+    labelHi: 'लक्ष्य दूर लगने की निराशा',
+    searchTerms: ['how many lifetimes to moksha', 'is my effort wasted', 'spiritual progress over lifetimes', 'मोक्ष में कितने जन्म', 'प्रयास व्यर्थ नहीं', 'अनेकजन्मसंसिद्धः'],
+    seo: {
+      titleHi: 'यदि लक्ष्य में अनेक जन्म लगें: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says when the goal seems many lifetimes away',
+      libraryTitle: 'What the scriptures say about effort that is never lost',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
