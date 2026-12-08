@@ -1,10 +1,10 @@
-# Kalki Purana (kalkipuran) व्याख्या: review note (cumulative, part 3, 2026-12-08)
+# Kalki Purana (kalkipuran) व्याख्या: review note (cumulative, part 4, 2026-12-08)
 
 ## Status
 
-- 1081 new व्याख्या entries, keys 1:1 to 27:24 (indexes 0 to 1080 of the 1,358-key list built from master 4887024). Every Kalki Purana verse lacked a व्याख्या; master had none for this book, so nothing overlaps master. The publisher should still recheck each key against current master before staging.
-- Confidence after independent verification: 1035 high, 46 low, 0 medium.
-- 548 entries carry a reviewNote. Keys are plain `chapter:verse` (no dotted verse numbers in this book).
+- 1358 new व्याख्या entries, keys 1:1 to 35:39 (indexes 0 to 1357 of the 1,358-key list built from master 4887024). Every Kalki Purana verse lacked a व्याख्या; master had none for this book, so nothing overlaps master. The publisher should still recheck each key against current master before staging.
+- Confidence after independent verification: 1295 high, 63 low, 0 medium.
+- 695 entries carry a reviewNote. Keys are plain `chapter:verse` (no dotted verse numbers in this book).
 
 ## How checked
 
@@ -20,14 +20,14 @@
 
 ## Standing caveats and where they are used
 
-- **HINSA** (war and killing), 179 entries: 1:3, 3:3, 3:10, 3:27, 10:21, 10:23, 10:25, 10:26, 10:27, 13:44, 13:45, 14:1, 14:2, 14:3, 14:4, 14:5, 14:6, 14:7, 14:8, 14:9, 14:10, 14:11, 14:12, 14:13, 14:14, 14:15, 14:16, 14:17, 14:18, 14:19, 14:20, 14:22, 14:23, 14:24, 14:25, 14:26, 14:27, 14:28, 14:29, 14:30, 14:31, 14:32, 14:33, 14:34, 14:36, 14:43, 14:49, 15:1, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:10, 15:16, 15:42, 16:6, 16:27, 16:28, 16:30, 16:31, 16:35, 16:36, 16:37, 16:38, 16:39, 16:40, 16:41, 16:43, 16:44, 16:45, 17:25, 17:33, 17:34, 17:38, 17:40, 17:41, 17:42, 17:43, 17:44, 17:45, 17:46, 17:47, 18:24, 18:25, 18:26, 18:27, 19:19, 20:24, 20:31, 20:36, 20:37, 20:38, 20:39, 20:40, 20:41, 20:42, 20:43, 20:44, 20:45, 20:46, 20:47, 20:48, 21:1, 21:2, 21:3, 21:4, 21:5, 21:6, 21:7, 21:8, 21:9, 21:10, 21:11, 21:12, 21:13, 21:14, 21:15, 21:16, 21:17, 21:19, 21:21, 21:24, 21:25, 21:28, 21:29, 21:30, 21:32, 21:33, 21:34, 22:7, 22:18, 22:19, 22:20, 22:21, 22:22, 22:23, 22:27, 22:28, 22:29, 22:30, 22:31, 22:32, 22:33, 22:34, 22:35, 22:36, 22:37, 22:38, 22:39, 22:40, 22:41, 22:42, 22:43, 22:44, 23:7, 23:8, 23:9, 23:10, 23:11, 23:12, 23:13, 23:14, 23:15, 24:4, 25:12, 26:7, 26:8, 26:9, 26:11, 26:12, 26:13, 27:10, 27:19, 27:20, 27:24
-- **PHAL** (promises of merit (phala-shruti)), 25 entries: 1:15, 3:23, 3:24, 4:20, 4:25, 4:31, 7:5, 7:28, 7:29, 7:30, 8:7, 12:43, 15:43, 17:24, 17:57, 18:6, 24:7, 25:13, 25:17, 25:18, 25:30, 26:27, 26:28, 27:17, 27:18
-- **VARNA** (varna duties and Kali-yuga varna laments), 31 entries: 1:24, 1:26, 1:28, 1:30, 1:32, 1:34, 1:38, 2:41, 2:45, 2:46, 3:34, 3:41, 4:8, 4:9, 4:10, 4:11, 4:12, 4:14, 4:15, 4:21, 4:22, 4:23, 4:24, 4:25, 11:1, 13:42, 20:41, 21:12, 21:34, 24:31, 27:11
-- **STRI** (statements about women), 36 entries: 1:19, 1:33, 1:34, 4:16, 4:41, 4:42, 5:1, 5:25, 6:33, 6:38, 6:39, 8:28, 8:30, 9:14, 9:23, 9:29, 9:30, 9:31, 10:29, 10:30, 13:42, 14:2, 15:12, 15:14, 15:15, 15:20, 15:21, 15:22, 15:23, 15:24, 15:25, 17:55, 20:33, 20:34, 21:3, 25:22
+- **HINSA** (war and killing), 189 entries: 1:3, 3:3, 3:10, 3:27, 10:21, 10:23, 10:25, 10:26, 10:27, 13:44, 13:45, 14:1, 14:2, 14:3, 14:4, 14:5, 14:6, 14:7, 14:8, 14:9, 14:10, 14:11, 14:12, 14:13, 14:14, 14:15, 14:16, 14:17, 14:18, 14:19, 14:20, 14:22, 14:23, 14:24, 14:25, 14:26, 14:27, 14:28, 14:29, 14:30, 14:31, 14:32, 14:33, 14:34, 14:36, 14:43, 14:49, 15:1, 15:2, 15:3, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:10, 15:16, 15:42, 16:6, 16:27, 16:28, 16:30, 16:31, 16:35, 16:36, 16:37, 16:38, 16:39, 16:40, 16:41, 16:43, 16:44, 16:45, 17:25, 17:33, 17:34, 17:38, 17:40, 17:41, 17:42, 17:43, 17:44, 17:45, 17:46, 17:47, 18:24, 18:25, 18:26, 18:27, 19:19, 20:24, 20:31, 20:36, 20:37, 20:38, 20:39, 20:40, 20:41, 20:42, 20:43, 20:44, 20:45, 20:46, 20:47, 20:48, 21:1, 21:2, 21:3, 21:4, 21:5, 21:6, 21:7, 21:8, 21:9, 21:10, 21:11, 21:12, 21:13, 21:14, 21:15, 21:16, 21:17, 21:19, 21:21, 21:24, 21:25, 21:28, 21:29, 21:30, 21:32, 21:33, 21:34, 22:7, 22:18, 22:19, 22:20, 22:21, 22:22, 22:23, 22:27, 22:28, 22:29, 22:30, 22:31, 22:32, 22:33, 22:34, 22:35, 22:36, 22:37, 22:38, 22:39, 22:40, 22:41, 22:42, 22:43, 22:44, 23:7, 23:8, 23:9, 23:10, 23:11, 23:12, 23:13, 23:14, 23:15, 24:4, 25:12, 26:7, 26:8, 26:9, 26:11, 26:12, 26:13, 27:10, 27:19, 27:20, 27:24, 27:26, 27:27, 27:33, 28:4, 29:15, 35:15, 35:16, 35:17, 35:19, 35:20
+- **PHAL** (promises of merit (phala-shruti)), 45 entries: 1:15, 3:23, 3:24, 4:20, 4:25, 4:31, 7:5, 7:28, 7:29, 7:30, 8:7, 12:43, 15:43, 17:24, 17:57, 18:6, 24:7, 25:13, 25:17, 25:18, 25:30, 26:27, 26:28, 27:17, 27:18, 27:37, 29:3, 29:13, 29:14, 31:2, 31:38, 31:39, 31:40, 31:45, 32:4, 33:35, 33:36, 34:2, 34:13, 34:14, 34:15, 34:16, 35:31, 35:32, 35:33
+- **VARNA** (varna duties and Kali-yuga varna laments), 34 entries: 1:24, 1:26, 1:28, 1:30, 1:32, 1:34, 1:38, 2:41, 2:45, 2:46, 3:34, 3:41, 4:8, 4:9, 4:10, 4:11, 4:12, 4:14, 4:15, 4:21, 4:22, 4:23, 4:24, 4:25, 11:1, 13:42, 20:41, 21:12, 21:34, 24:31, 27:11, 28:33, 31:15, 35:32
+- **STRI** (statements about women), 39 entries: 1:19, 1:33, 1:34, 4:16, 4:41, 4:42, 5:1, 5:25, 6:33, 6:38, 6:39, 8:28, 8:30, 9:14, 9:23, 9:29, 9:30, 9:31, 10:29, 10:30, 13:42, 14:2, 15:12, 15:14, 15:15, 15:20, 15:21, 15:22, 15:23, 15:24, 15:25, 17:55, 20:33, 20:34, 21:3, 25:22, 28:33, 30:35, 30:45
 - **NARAK** (hells and punishments), 2 entries: 1:21, 25:45
-- **ATMA** (giving up life, fire, self-injury), 7 entries: 6:5, 6:7, 12:28, 17:55, 27:4, 27:15, 27:23
-- **NINDA** (condemnation of other faiths (Bauddha, Jina)), 21 entries: 3:10, 10:28, 10:29, 13:41, 13:42, 13:43, 13:44, 14:10, 14:16, 14:17, 14:36, 14:41, 14:47, 15:3, 15:42, 15:43, 16:1, 20:15, 20:24, 23:19, 24:11
-- **BALI** (animal sacrifice), 4 entries: 3:42, 13:39, 17:52, 26:12
+- **ATMA** (giving up life, fire, self-injury), 12 entries: 6:5, 6:7, 12:28, 17:55, 27:4, 27:15, 27:23, 27:35, 30:44, 30:45, 33:26, 34:11
+- **NINDA** (condemnation of other faiths (Bauddha, Jina)), 25 entries: 3:10, 10:28, 10:29, 13:41, 13:42, 13:43, 13:44, 14:10, 14:16, 14:17, 14:36, 14:41, 14:47, 15:3, 15:42, 15:43, 16:1, 20:15, 20:24, 23:19, 24:11, 30:3, 30:4, 33:33, 35:15
+- **BALI** (animal sacrifice), 5 entries: 3:42, 13:39, 17:52, 26:12, 30:10
 - **MLECCHA** (peoples named as enemies or lawless), 20 entries: 10:29, 14:36, 14:43, 15:1, 15:2, 15:10, 15:42, 15:43, 16:1, 18:24, 18:25, 18:26, 20:20, 20:31, 20:40, 20:41, 21:11, 21:12, 21:34, 23:19
 
 ## Low confidence (read these first)
@@ -78,6 +78,23 @@
 - 26:16: Second half 'जन्म भक्तविमुक्तता' is unclear; sense guessed from context.
 - 26:28: Chapter-closing verse; text is corrupt ('हैयङ्गवीनं' repeated, metre broken) and the subject of the final clause is unclear; promise of becoming equal to Krishna treated as phala-shruti.
 - 27:20: Second line is corrupt ('बलरामास्त्रयुक्तामा'); Lomaharshana's slaying by Balarama presented as his own wish; caveat added.
+- 27:28: Grammar of the second quarter is loose; 'salakshmanam' (with Lakshmana / with auspicious marks) and the sense of 'mukta' (Jambavan still gives his daughter in 27:29) are uncertain.
+- 27:31: Last quarter 'lavanyaj jagrhe manim' is unclear (who took the jewel and why); read in line with 27:32.
+- 28:20: First line ('prasado ma satam iha') and the link between 'patyuh shapat' and 'rsher mokshat' are unclear; sense reconstructed from context.
+- 28:22: Doubtful reading: antecedent of 'tatsutah' unclear (the king of 28:21 or Maru, read for 'manum', of 28:23); 'vishrutavan asih' and 'sahasra' look corrupt.
+- 28:29: 'krtavarma-puraskrtan' and the land 'Karva' are unclear; Chola placed 'within the Dvaraka region' is odd; 'Barbara' here is only a place name.
+- 30:25: 'विष्णुर्नैव मुञ्चति' is ambiguous (Vishnu never leaves his parents / never releases them from the bond of Maya); both senses given.
+- 30:32: First pada reads 'यथाश्लेषास्', probably corrupt; sense of Maya's argument partly guessed.
+- 30:33: Half verse, elliptic; compound 'प्रकाशविषयस्पृहा' admits two readings.
+- 32:12: Subject of मुमोह is inferred as Padma, and आत्मप्रतिमाभिः कान्ताभिः is ambiguous; love-play section, non-graphic.
+- 32:17: Hypermetric repetition of धूलीपटलम् suggests a corrupt line; love-play section, non-graphic.
+- 32:20: Hypermetric repetition of वैभ्राजकम् suggests a corrupt line; love-play section, non-graphic.
+- 32:21: Explicit erotic verse with five padas (likely interpolated or merged text); kept to a short non-graphic summary; editor should read first.
+- 33:10: Sanskrit visibly corrupt in the long compounds; only the clear vocatives and the fire-and-dry-grass image are explained.
+- 33:37: Text lacks a negation; read idiomatically as 'lamps shine only until the Purana-sun rises', with an alternative reading given.
+- 34:12: The word 'tvadgatapataco' looks corrupt; read tentatively as 'tvadgatapatakah' (one whose sins have gone into the Ganga).
+- 35:4: Index verse; 'putrena saha samvasah' literally 'dwelling with the son', read tentatively as Kalki's stay with Parashurama (Jamadagni's son).
+- 35:28: Index verse; 'sakalka-siddhidam' looks corrupt, read as 'sakala-siddhidam'; verse count 6100 is the text's own claim.
 
 ## Other entries with a review note
 
@@ -583,6 +600,136 @@
 - 27:19: Dvivida's death by Balarama's weapon presented as liberation; caveat added.
 - 27:23: Jambavan asks for death by Vishnu's discus as liberation; ATMA caveat added.
 - 27:24: Jambavan's liberation by the discus in Krishna's time; this Purana's account differs from the Bhagavata's fight; caveat added.
+- 27:25: Shashidhvaja reveals he was Satrajit in the Krishna avatara; the name Syamantaka is from the well-known Bhagavata story, not this verse.
+- 27:26: Narrative of Prasena's and the lion's killing over the jewel; HINSA added.
+- 27:27: Krishna's fight with Jambavan in the cave; HINSA added.
+- 27:33: Satrajit's killing by Shatadhanva; HINSA added.
+- 27:34: Three-line verse; identifies Rama as Satyabhama and Kalki as Krishna; 'yami sadgatim' leads into the wish for death in 27:35.
+- 27:35: Shashidhvaja asks to die by Kalki's Sudarshana in battle; second line terse; ATMA added.
+- 27:37: Chapter-closing verse in long metre with merit language (moksha-prada, yashasya); PHAL added.
+- 28:1: Opening of chapter 28 (no colophon in this key).
+- 28:2: Source of the boon is not stated; 'labdha' is irregular for 'labdhva'.
+- 28:4: Kalki breaks the fort and cuts down the serpent guards; HINSA added.
+- 28:6: Three-line verse.
+- 28:9: The parrot is Shiva's gift to Kalki, not Shukadeva.
+- 28:10: 'rupenalakshya-lakshmisham' can be split as a-lakshya (imperceptible) or aa-lakshya (having recognised); the latter is followed.
+- 28:11: Long-metre verse; the Vishakanya's confession of the deaths her glance caused.
+- 28:12: Last word 'tasa' is corrupt; read as 'tapasa' on the strength of 28:19.
+- 28:15: Brief, non-graphic reference to the couple's love-play; 'pithena sangata' unclear.
+- 28:16: Mockery of a sage's deformed body; the verse presents it as her fault.
+- 28:21: 'mahamatim' may be an epithet or the king's name.
+- 28:23: Reads 'manum' as 'marum' (Maru, see ch 3) and 'brhannalanam' as 'brhadbalanam'; sentence runs into 28:24.
+- 28:24: Sentence continues into 28:25.
+- 28:25: Four place names match the Pandavas' five villages in the Mahabharata (offered as a link, not stated in the verse); sentence continues into 28:26.
+- 28:26: Three-line verse; Kalki's brothers Kavi, Prajna, Sumantra(ka).
+- 28:27: List of regions given to Kalki's kinsmen.
+- 28:28: 'kankakena kalapakan' unclear.
+- 28:32: Three-line verse.
+- 28:33: Closing verse of the chapter: varna duties and women as pativrata in Kalki's ideal kingdom; VARNA and STRI caveats added.
+- 29:1: Printed 'गतः कृतः' read as 'गतः कुतः' (where did he go).
+- 29:3: Phala-shruti for the Maya-stava; singular address makes the speaker ambiguous (Suta or Shukadeva); PHAL added.
+- 29:5: Start of the Maya-stava; Devi bija 'hrim' explained as traditionally called maya-bija.
+- 29:6: Reading of 'लीलापाङ्गक्षिप्तसंसारदुर्गाम्' taken as creating the world-fortress by a playful glance; 'casting it away' is also possible and noted.
+- 29:12: 'कालिका' appears twice in the line, probably a scribal repetition.
+- 29:13: Phala-shruti closing the hymn; PHAL added.
+- 29:14: Transmission order unclear: says Shashidhvaja got the stava 'from Markandeya' though Markandeya is the listener in 29:2; uncertainty stated. PHAL added.
+- 29:15: Shashidhvaja's death by Sudarshana as liberation (as he wished in 27:35); HINSA added and text notes it is not a call to seek death.
+- 30:3: Criticism of priests who turn worship into a conjuror's trade; framed as fraud, not as a judgment on image worship; NINDA added. Reads 'वत्तिकल्पकाः' as 'वृत्तिकल्पकाः'.
+- 30:4: Condemns 'pakhanda' hypocrites with tilaka; framed as outward show without conduct; NINDA added.
+- 30:7: Lists Rajasuya, Vajapeya and Ashvamedha by name only; no sacrificial detail given.
+- 30:8: 'Rama' taken as Parashurama (Kalki's guru, 3:4; cf. 2:24).
+- 30:10: Food list at Kalki's sacrificial feast includes 'madhu-mamsa'; BALI added.
+- 30:14: First line elliptical; feminine 'तालधरा' read with Rambha, Huhu singing; who dances is left open.
+- 30:20: Line is compressed; sense of 'touch destroying sins' taken from context.
+- 30:22: Second line compressed; 'सतो दुष्टविनिग्रहे' read as protecting the good and restraining the wicked.
+- 30:29: Half-verse only; second half may be missing. Maya appears as a woman: allegory, not a statement about women.
+- 30:30: Half verse; the jiva in this dialogue is Narada himself (see 30:39).
+- 30:31: Syntax of the second line is compressed; read (the most natural parse) as 'the I-notion is a misapprehension that cannot exist without the body'.
+- 30:35: Simile of the svairini (wayward wife); STRI caveat added.
+- 30:39: Maya's curse explains Narada's wandering in this book's own terms.
+- 30:41: Three-line verse; 'विणौ' corrected to 'विष्णौ'.
+- 30:44: Vishnuyasha's yogic departure from the body after tapas; ATMA caveat added.
+- 30:45: Sumati's sati (entering the husband's pyre); ATMA and STRI caveats added; editor should read first.
+- 30:53: Chapter-final verse in a longer metre.
+- 31:1: First verse of chapter 31 (no colophon in the source line).
+- 31:2: Phala of the Rukmini-vrata (sons, fortune, lasting youth); PHAL caveat added.
+- 31:4: 'सोमं' read as स-उमम् (Shiva with Uma).
+- 31:15: Six-pada verse; pratiloma marriage and Shukra's warning about Sharmishtha; VARNA caveat added, sexual reference kept brief.
+- 31:38: Promised fruits of the vrata (husband, sons, lasting youth); PHAL added.
+- 31:39: Purana's own claim that Sita performed this vrata; PHAL added.
+- 31:40: Draupadi receiving the vrata from Brihadashva is this Purana's claim; PHAL added.
+- 31:45: Phala-shruti closing the chapter (wealth, fulfilment, highest goal for the woman who keeps the vrata); PHAL added.
+- 32:4: Promise of freedom from death through refuge in Kalki; PHAL added.
+- 32:6: Start of the chapter's love-play (vihara) section; kept non-graphic.
+- 32:7: Love-play (vihara) section; kept non-graphic.
+- 32:8: Text itself calls Kalki स्त्रैण and कामलम्पट; presented faithfully with both traditional readings; non-graphic; reading पद्मारमाद्याभिः followed.
+- 32:9: Love-play section, non-graphic; readings वासोपभोगी and गुहाविशेष are uncertain.
+- 32:10: Love-play section; kept non-graphic.
+- 32:11: Love-play section; kept non-graphic.
+- 32:13: Love-play section (separation); kept non-graphic.
+- 32:14: Love-play section (separation); breast-kumkum mention kept non-graphic; phrase तदग्रमग्रे unclear.
+- 32:15: Love-play section (separation); kept non-graphic.
+- 32:16: Love-play section (separation); kept non-graphic.
+- 32:18: Love-play section (reunion); सुरतोत्सवाय rendered non-graphically.
+- 32:19: Love-play section (reunion); reading विषदानुवृत्ता uncertain; non-graphic.
+- 32:22: Erotic love-play of Kalki with his consorts; kept brief and non-graphic.
+- 32:23: Water-play of Kalki with his consorts in an erotic setting; kept brief and non-graphic.
+- 32:24: Summary verse of Kalki's love-play with his consorts; kept non-graphic.
+- 32:25: Closing verse of the chapter; syntax of the second half is compressed, read as devotees wanting only service of Hari, not even liberation.
+- 33:7: Kumudvati read as a night-lotus pond, i.e. Kalki compared to the moon; sense taken from context.
+- 33:11: Text reads 'sa dArA' and 'sazeSAH'; taken as 'with our wives' and 'all of us'.
+- 33:18: Text has 'jJAtvAM', read as jJAtvA (knowing).
+- 33:26: Kalki's consorts Rama and Padma enter fire to join him (sati-like); read as Lakshmi returning to Vishnu, not as a norm; ATMA caveat added.
+- 33:31: Shuka here is Shukadeva (son of Vyasa), the narrator named in 1:11, not the parrot.
+- 33:33: Lists pashandas and haitukas as absent from Kalki's ideal rule; NINDA caveat added.
+- 33:35: Phala-shruti of the Kalki story; PHAL caveat added.
+- 33:36: Phala-shruti continued; PHAL caveat added.
+- 33:38: Last verse of the chapter; Shaunaka requests the Ganga hymn.
+- 34:1: New chapter begins; refers back to the sages' arrival with Maru and Devapi (ch. 17 on the site).
+- 34:2: Promise of merit for hearing/reciting the Ganga hymn; PHAL caveat added.
+- 34:4: Source reads 'bhavana-varidheh'; explained as the usual 'bhava-varidheh' (ocean of worldly existence).
+- 34:8: First compound 'mahabhidha-suta-angana' is unclear; read tentatively as a reference to Mahabhisha/Shantanu; the literal alternative (daughter of the great-named one, i.e. Himalaya) is also given.
+- 34:11: Devotee's wish to see his own body lying in the Ganga after death; framed as a wish about natural death, not about ending life; ATMA caveat added.
+- 34:13: Phala-shruti of the Ganga hymn; caveat added.
+- 34:14: Phala-shruti (removal of sins, strength, long life); caveat added.
+- 34:15: Phala-shruti for the whole narrative; 'Bhargava-akhyana' reading explained tentatively; Shukadeva here is the sage, not the parrot.
+- 34:16: Closing phala-shruti of chapter 34; caveat added.
+- 35:1: Start of the final chapter: an index (anukramanika) of the whole Purana.
+- 35:2: Index verse; 'gobhuva' read as Earth in the form of a cow.
+- 35:3: Index verse; four brothers = Kalki with his three elder brothers (2:30-31).
+- 35:5: Index verse summarising chapter 3 (Shiva's boons: horse, parrot and sword).
+- 35:6: Index verse summarising chapter 4 (teaching to King Vishakhayupa, greatness of Brahmins, parrot's return).
+- 35:7: Index verse; Shiva's boon to Padma (4:37-42) summarised.
+- 35:8: Index verse; the kings turned into women by Shiva's boon (chs 5-6); handled neutrally.
+- 35:9: Index verse summarising the parrot's embassy and Vishnu-puja (chs 6-7).
+- 35:10: Index verse; feet-to-hair meditation and gifts to the parrot (chs 7-8).
+- 35:11: Index verse summarising Kalki's journey to Simhala and marriage (chs 8-10).
+- 35:12: Index verse; kings restored after seeing Kalki (10:16-17); 'rajna' read as 'rajnam' (the kings' dialogue with Ananta, ch 11).
+- 35:13: Index verse; Ananta's birth without manhood (shandhatva) handled neutrally.
+- 35:14: Index verse summarising chapters 12-13.
+- 35:15: Index verse naming the subjugation of the Bauddhas; HINSA and NINDA caveats added.
+- 35:16: Index verse; battle context, the women's weapons refuse to strike (ch 15); HINSA caveat added.
+- 35:17: Index verse; slaying of the demoness Kuthodari and her son; HINSA caveat added.
+- 35:18: Index verse summarising chapters 17-18 (solar and lunar dynasties, Rama's story).
+- 35:19: Index verse; slaying of the demon brothers Koka and Vikoka; HINSA caveat added.
+- 35:20: Index verse; battle with King Shashidhvaja; HINSA caveat added.
+- 35:21: Index verse; Kalki carried home by Shashidhvaja, Sushanta's hymn, marriage with Rama (chs 23-24).
+- 35:22: Index verse; Shashidhvaja's past life as a vulture and his liberation (chs 25-29).
+- 35:23: Index verse summarising chapters 28-30 (poison-maiden freed, kings installed, Maya hymn, sacrifices).
+- 35:24: Index verse summarising chapters 30-31 (Vishnuyasha's liberation through Narada, Krita dharma, Rukmini-vrata).
+- 35:25: Index verse; Kalki's pastimes kept non-graphic (ch 32 has explicit passages), sons, arrival of the gods.
+- 35:26: Index verse; Kalki's return to Vaikuntha and Shukadeva's departure (ch 33).
+- 35:27: Index verse; describes the Purana as pancha-lakshana.
+- 35:29: Index/praise verse: the Purana grants the four aims and issued from Hari's mouth.
+- 35:30: 'dvija-rupena' read either as Vyasa in Brahmin form or as Vishnu speaking through Vyasa.
+- 35:31: Phala-shruti promising liberation for hearing, reciting and gifts to Brahmins; caveat added.
+- 35:32: Phala-shruti promising varna-specific rewards; PHAL and VARNA caveats added.
+- 35:33: Phala-shruti (son, wealth, learning); caveat added.
+- 35:35: Shaunaka and the sages 'attained Brahman' after meditation; read as spiritual attainment.
+- 35:36: Closing salutation to Suta in the voice of the redactor or reciter.
+- 35:37: Well-known concluding verse placed at the end of the Purana.
+- 35:38: Well-known verse on Hari being sung throughout the Veda, Ramayana, Puranas and Mahabharata.
+- 35:39: Final benediction of the Purana; sword and 'destroyer' imagery read as symbolic of ending adharma.
 
 ## Printed-Hindi mismatches
 
