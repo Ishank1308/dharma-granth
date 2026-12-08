@@ -1,5 +1,7 @@
 # Restored opening chapters, part 1 (8 Dec 2026)
 
+> Amritabindu was completed on master by #574 before this PR merged, so master's 8 entries were kept and the Amritabindu drafts below were not published. They stay here for comparison only.
+
 Amritabindu 8, Linga Purana 119, Narasimha Purana 133: 260 new व्याख्या for verses restored in #538. Drafted and independently verified in the thread "Restored opening chapters"; staged and approved here. Keys rebuilt from master be15606, none previously published.
 
 ## अमृतबिन्दु उपनिषद्: restored opening chapters, review note
