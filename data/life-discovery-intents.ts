@@ -1574,6 +1574,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about the happiness of the spiritual path',
     },
   },
+  {
+    slug: 'does-the-gita-teach-violence',
+    kind: 'question',
+    labelEn: 'Does the Gita teach violence?',
+    labelHi: 'क्या गीता हिंसा सिखाती है',
+    searchTerms: ['gita and war', 'why krishna told arjuna to fight', 'gita and ahimsa', 'गीता और अहिंसा', 'धर्मयुद्ध', 'कृष्ण ने युद्ध के लिए क्यों कहा'],
+    seo: {
+      titleHi: 'क्या गीता हिंसा सिखाती है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about violence and war',
+      libraryTitle: 'What the scriptures say about non-injury and just duty',
+    },
+  },
+  {
+    slug: 'why-do-i-forget-what-i-learned',
+    kind: 'practice',
+    labelEn: 'Forgetting what I learned',
+    labelHi: 'सीखा हुआ भूल जाना',
+    searchTerms: ['losing wisdom in anger', 'remembering spiritual lessons', 'smriti', 'क्रोध में विवेक खोना', 'स्मृतिभ्रंश', 'ज्ञान स्मरण न रहना'],
+    seo: {
+      titleHi: 'सीखा हुआ क्यों भूल जाता हूँ: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about forgetting what you have learned',
+      libraryTitle: 'What the scriptures say about memory and remembrance',
+    },
+  },
+  {
+    slug: 'when-doubt-stops-me-acting',
+    kind: 'situation',
+    labelEn: 'Doubt stops me acting',
+    labelHi: 'संशय से रुका हुआ कर्म',
+    searchTerms: ['overthinking decisions', 'cannot decide', 'sword of knowledge', 'निर्णय नहीं ले पाता', 'संशय', 'ज्ञान की तलवार'],
+    seo: {
+      titleHi: 'संशय में कर्म कैसे करें: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says when doubt keeps you from acting',
+      libraryTitle: 'What the scriptures say about cutting doubt',
+    },
+  },
+  {
+    slug: 'why-work-if-i-have-enough',
+    kind: 'question',
+    labelEn: 'Why work if I have enough?',
+    labelHi: 'पर्याप्त हो तो काम क्यों',
+    searchTerms: ['financial freedom and purpose', 'should i stop working', 'work without need', 'काम छोड़ दूँ क्या', 'लोकसंग्रह', 'आवश्यकता बिना कर्म'],
+    seo: {
+      titleHi: 'पर्याप्त होने पर भी काम क्यों करें: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about working when you already have enough',
+      libraryTitle: 'What the scriptures say about action without personal need',
+    },
+  },
+  {
+    slug: 'should-i-care-what-people-think',
+    kind: 'question',
+    labelEn: 'Should I care what people think?',
+    labelHi: 'लोग क्या कहेंगे',
+    searchTerms: ['reputation', 'fear of what others say', 'log kya kahenge', 'प्रतिष्ठा की चिंता', 'अपकीर्ति', 'मान अपमान'],
+    seo: {
+      titleHi: 'लोग क्या कहेंगे: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about caring what people think',
+      libraryTitle: 'What the scriptures say about reputation and steadiness',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
