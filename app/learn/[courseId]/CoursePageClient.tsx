@@ -3,17 +3,13 @@
 import { useState, useEffect, useCallback, useMemo } from 'react';
 import Link from '@/app/components/SiteLink';
 import { useRouter } from 'next/navigation';
+import dynamic from 'next/dynamic';
 import type { LearningPath, LearningFormat } from '@/data/learning-paths';
-import { learningPaths } from '@/data/learning-paths';
 import { ManuscriptDivider, PalmLeafBorder } from '@/app/components/ManuscriptDivider';
 import { CalmProgress } from '@/app/components/CalmProgress';
 import { ConceptRelationshipGraph } from '@/app/components/ConceptRelationshipGraph';
-import { FlashCard, type FlashCardData } from '@/app/components/FlashCard';
-import { MindMap } from '@/app/components/MindMap';
-import { Timeline } from '@/app/components/Timeline';
-import { QuizRunner } from '@/app/components/QuizRunner';
+import type { FlashCardData } from '@/app/components/FlashCard';
 import { useStudyProgress } from '@/lib/useStudyProgress';
-import { CourseCertificate } from './CourseCertificate';
 import {
   BookOpen,
   Brain,
@@ -37,13 +33,40 @@ import {
   Compass,
 } from 'lucide-react';
 
+// The study tabs and the certificate use the animation library; they load
+// once the page is idle (or when a reader reaches for a tab), not up front.
+const loadFlashCard = () => import('@/app/components/FlashCard');
+const loadMindMap = () => import('@/app/components/MindMap');
+const loadTimeline = () => import('@/app/components/Timeline');
+const loadQuizRunner = () => import('@/app/components/QuizRunner');
+const FlashCard = dynamic(() => loadFlashCard().then((m) => m.FlashCard), { ssr: false });
+const MindMap = dynamic(() => loadMindMap().then((m) => m.MindMap), { ssr: false });
+const Timeline = dynamic(() => loadTimeline().then((m) => m.Timeline), { ssr: false });
+const QuizRunner = dynamic(() => loadQuizRunner().then((m) => m.QuizRunner), { ssr: false });
+const CourseCertificate = dynamic(() => import('./CourseCertificate').then((m) => m.CourseCertificate), {
+  ssr: false,
+});
+const warmStudyTabs = () => {
+  void loadFlashCard();
+  void loadMindMap();
+  void loadTimeline();
+  void loadQuizRunner();
+};
+
 interface CoursePageClientProps {
   course: LearningPath;
+  /** Every path's id and title for the switcher; the full paths stay on the server. */
+  pathOptions: { id: string; title: string }[];
 }
 
-export function CoursePageClient({ course }: CoursePageClientProps) {
+export function CoursePageClient({ course, pathOptions }: CoursePageClientProps) {
   const router = useRouter();
   const progress = useStudyProgress();
+
+  useEffect(() => {
+    const idle = window.requestIdleCallback ?? ((cb: () => void) => window.setTimeout(cb, 1200));
+    idle(warmStudyTabs);
+  }, []);
 
   // Active tab in Course View
   const [activeTab, setActiveTab] = useState<
@@ -154,7 +177,7 @@ export function CoursePageClient({ course }: CoursePageClientProps) {
                 className="min-h-[44px] max-w-[min(13rem,78vw)] bg-stone-800/90 border border-stone-600 text-stone-100 text-xs rounded-xl px-3 py-2 focus-ring font-serif"
                 aria-label="Switch learning path"
               >
-                {learningPaths.map((p) => (
+                {pathOptions.map((p) => (
                   <option key={p.id} value={p.id}>
                     {p.title}
                   </option>
@@ -314,6 +337,9 @@ export function CoursePageClient({ course }: CoursePageClientProps) {
           <div
             role="tablist"
             aria-label="Course Sections"
+            onPointerEnter={warmStudyTabs}
+            onPointerDown={warmStudyTabs}
+            onFocus={warmStudyTabs}
             className="flex items-center gap-1.5 py-2 min-w-max"
           >
             {[
