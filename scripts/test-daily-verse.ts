@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { DAILY_WISDOM_REGISTRY } from '../data/daily-wisdom-engine';
 import { SAMPLE_DAILY_JOURNEYS } from '../data/daily-dharma-data';
-import { channelMessage, channelUrl, dailyVersePool, dayNumber, verseForDay } from '../lib/daily-verse';
+import { channelMessage, channelUrl, dayNumber, verseForDay } from '../lib/daily-verse';
+import { dailyVersePool } from '../lib/daily-verse-pool';
 
 const pool = dailyVersePool();
 assert.ok(pool.length >= 20, `pool has ${pool.length} verses`);

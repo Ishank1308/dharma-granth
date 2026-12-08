@@ -4,7 +4,9 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from '@/app/components/SiteLink';
 import { Check, Copy, MessageCircle } from 'lucide-react';
 import { SITE_URL } from '@/lib/jsonld';
-import { channelMessage, channelUrl, dailyVersePool, dayNumber, verseForDay, type DailyVerse } from '@/lib/daily-verse';
+import { channelMessage, channelUrl, dayNumber, verseForDay, type DailyVerse } from '@/lib/daily-verse';
+
+const BASE_PATH = (process.env.NEXT_PUBLIC_BASE_PATH || '').replace(/\/$/, '');
 
 const UPCOMING_DAYS = 7;
 
@@ -52,11 +54,24 @@ function CopyButton({ text, label, primary = false }: { text: string; label: str
 
 export function DailyVerseFeed() {
   const [today, setToday] = useState<Date | null>(null);
-  useEffect(() => setToday(new Date()), []);
+  // The curated verses come from /daily-verse/pool.json (app/daily-verse/pool.json/route.ts).
+  const [pool, setPool] = useState<DailyVerse[] | null>(null);
+  useEffect(() => {
+    setToday(new Date());
+    let live = true;
+    fetch(`${BASE_PATH}/daily-verse/pool.json`)
+      .then((response) => (response.ok ? response.json() : Promise.reject(new Error(String(response.status)))))
+      .then((verses: DailyVerse[]) => {
+        if (live) setPool(verses);
+      })
+      .catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, []);
 
-  const pool = useMemo(() => dailyVersePool(), []);
   const days = useMemo(() => {
-    if (!today) return [];
+    if (!today || !pool || pool.length === 0) return [];
     const start = dayNumber(today);
     return Array.from({ length: UPCOMING_DAYS + 1 }, (_, i) => {
       const date = new Date(today.getFullYear(), today.getMonth(), today.getDate() + i);
@@ -64,7 +79,7 @@ export function DailyVerseFeed() {
     });
   }, [today, pool]);
 
-  if (!today) {
+  if (days.length === 0) {
     return (
       <p className="mx-auto max-w-3xl px-5 pt-10 text-sm text-dharma-muted sm:px-8">
         Loading today&apos;s verse… (This page needs JavaScript to pick the verse for your date.)
