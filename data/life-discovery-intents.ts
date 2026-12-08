@@ -1754,6 +1754,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about faith and good action',
     },
   },
+  {
+    slug: 'why-krishna-calls-himself-time',
+    kind: 'question',
+    labelEn: 'Why Krishna says I am time',
+    labelHi: 'कृष्ण स्वयं को काल क्यों कहते हैं',
+    searchTerms: ['now i am become death meaning', 'destroyer of worlds', 'kalo asmi', 'कालोऽस्मि का अर्थ', 'मैं काल हूँ', 'निमित्तमात्रं भव'],
+    seo: {
+      titleHi: 'कालोऽस्मि का अर्थ: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita means by I am time, the destroyer of worlds',
+      libraryTitle: 'What the scriptures say about God as time',
+    },
+  },
+  {
+    slug: 'am-i-a-good-person',
+    kind: 'emotion',
+    labelEn: 'Am I a good person?',
+    labelHi: 'क्या मैं अच्छा मनुष्य हूँ',
+    searchTerms: ['am i a bad person', 'divine qualities', 'daivi sampat', 'दैवी सम्पत्ति', 'मैं अच्छा हूँ या बुरा', 'मा शुचः'],
+    seo: {
+      titleHi: 'क्या मैं भीतर से अच्छा हूँ: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says when you wonder if you are a good person',
+      libraryTitle: 'What the scriptures say about divine and demonic nature',
+    },
+  },
+  {
+    slug: 'where-did-the-gita-come-from',
+    kind: 'question',
+    labelEn: 'Where did the Gita come from?',
+    labelHi: 'गीता का उपदेश कहाँ से आया',
+    searchTerms: ['history of the gita', 'guru shishya parampara', 'taught to vivasvan', 'गीता का इतिहास', 'गुरु शिष्य परम्परा', 'एवं परम्पराप्राप्तम्'],
+    seo: {
+      titleHi: 'गीता का उपदेश कहाँ से आया: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about where its teaching came from',
+      libraryTitle: 'What the scriptures say about teaching handed down from teacher to student',
+    },
+  },
+  {
+    slug: 'is-god-indifferent-to-me',
+    kind: 'question',
+    labelEn: 'Is God indifferent to me?',
+    labelHi: 'क्या ईश्वर उदासीन हैं',
+    searchTerms: ['does god care about me', 'is god detached', 'god same to all', 'भगवान उदासीन क्यों', 'समोऽहं सर्वभूतेषु', 'उदासीनवदासीनम्'],
+    seo: {
+      titleHi: 'क्या ईश्वर को मेरी चिन्ता है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about whether God cares',
+      libraryTitle: 'What the scriptures say about God as impartial and near',
+    },
+  },
+  {
+    slug: 'knowing-about-god-or-knowing-god',
+    kind: 'practice',
+    labelEn: 'Knowing about God or knowing God',
+    labelHi: 'ईश्वर को जानना',
+    searchTerms: ['jnana and vijnana', 'how to know god', 'reading but no change', 'ज्ञान और विज्ञान', 'ईश्वर को कैसे जानें', 'भक्त्या मामभिजानाति'],
+    seo: {
+      titleHi: 'ईश्वर के विषय में जानना या ईश्वर को जानना: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about knowing God, not just knowing about God',
+      libraryTitle: 'What the scriptures say about knowledge and realisation',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
