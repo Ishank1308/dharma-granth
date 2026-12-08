@@ -1514,6 +1514,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about ambition and working without attachment',
     },
   },
+  {
+    slug: 'can-i-see-god',
+    kind: 'question',
+    labelEn: 'Can I see God?',
+    labelHi: 'क्या मैं ईश्वर को देख सकता हूँ',
+    searchTerms: ['how to see god', 'darshan of god', 'divine eye', 'भगवान के दर्शन', 'दिव्य चक्षु', 'ईश्वर दर्शन'],
+    seo: {
+      titleHi: 'ईश्वर के दर्शन कैसे हों: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about seeing God',
+      libraryTitle: 'What the scriptures say about the vision of God',
+    },
+  },
+  {
+    slug: 'can-god-be-my-friend',
+    kind: 'question',
+    labelEn: 'Can God be my friend?',
+    labelHi: 'क्या ईश्वर मेरे मित्र हो सकते हैं',
+    searchTerms: ['friendship with god', 'god as friend', 'sakha bhava', 'भगवान से मित्रता', 'सखा भाव', 'ईश्वर से निकटता'],
+    seo: {
+      titleHi: 'ईश्वर से मित्रता: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about friendship with God',
+      libraryTitle: 'What the scriptures say about closeness to God',
+    },
+  },
+  {
+    slug: 'is-heaven-the-goal',
+    kind: 'question',
+    labelEn: 'Is heaven the goal?',
+    labelHi: 'क्या स्वर्ग ही लक्ष्य है',
+    searchTerms: ['heaven in hinduism', 'swarga', 'what happens after heaven', 'स्वर्ग क्या है', 'स्वर्ग या मोक्ष', 'पुण्य और स्वर्ग'],
+    seo: {
+      titleHi: 'क्या स्वर्ग ही लक्ष्य है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about heaven',
+      libraryTitle: 'What the scriptures say about heaven and what lies beyond it',
+    },
+  },
+  {
+    slug: 'will-the-world-end',
+    kind: 'question',
+    labelEn: 'Will the world end?',
+    labelHi: 'क्या संसार का अंत होगा',
+    searchTerms: ['end of the world', 'pralaya', 'cycles of creation', 'प्रलय क्या है', 'सृष्टि और प्रलय', 'संसार का अंत'],
+    seo: {
+      titleHi: 'संसार का अंत और प्रलय: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about the end of the world',
+      libraryTitle: 'What the scriptures say about creation and dissolution',
+    },
+  },
+  {
+    slug: 'is-spiritual-life-joyless',
+    kind: 'question',
+    labelEn: 'Is spiritual life joyless?',
+    labelHi: 'क्या आध्यात्मिक जीवन नीरस है',
+    searchTerms: ['is spirituality boring', 'joy in devotion', 'highest happiness', 'क्या अध्यात्म नीरस है', 'भक्ति में आनंद', 'साधना में सुख'],
+    seo: {
+      titleHi: 'क्या आध्यात्मिक जीवन नीरस है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about joy in spiritual life',
+      libraryTitle: 'What the scriptures say about the happiness of the spiritual path',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
