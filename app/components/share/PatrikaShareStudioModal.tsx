@@ -19,7 +19,7 @@ import {
   Send,
 } from 'lucide-react';
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring } from 'framer-motion';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { SHARE_CARD_SIZE, VerseShareCard, type ShareCardFit, type ShareCardTone } from './VerseShareCard';
 
 export type AspectRatio = 'story' | 'portrait' | 'square';

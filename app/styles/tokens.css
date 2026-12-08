@@ -136,8 +136,7 @@
    on any canvas. Materials are the canvas made translucent, for bars and sheets that
    float over content. Light themes lift cards with soft shadows; Rātri lifts them with
    a lighter surface instead, as Apple's dark mode does. */
-:root,
-:root[data-theme='day'] {
+:root {
     --label-primary: var(--dharma-text);
     --label-secondary: var(--dharma-text-secondary);
     --label-tertiary: var(--dharma-muted);
@@ -217,16 +216,7 @@
     --glass-specular-rim: rgba(255, 252, 244, 0.72);
 }
 
-:root[data-theme='paper'] {
-    --shadow-ink: 74, 52, 28;
-    --glass-surface: color-mix(in srgb, var(--dharma-card) 80%, rgba(255, 255, 255, 0.2));
-    --glass-surface-elevated: color-mix(in srgb, var(--dharma-card) 80%, rgba(255, 255, 255, 0.22));
-    --glass-specular-top: rgba(255, 252, 244, 0.88);
-    --glass-specular-rim: rgba(255, 248, 232, 0.62);
-}
-
-:root[data-theme='night'],
-:root[data-theme='dark'] {
+:root[data-theme='night'] {
     --surface-elevated: var(--dharma-card-soft);
     --material-regular: color-mix(in srgb, var(--dharma-card) 62%, rgba(255, 255, 255, 0.04));
     --material-thick: color-mix(in srgb, var(--dharma-card-soft) 76%, rgba(255, 255, 255, 0.06));
@@ -268,8 +258,7 @@
    ones. Gradients and glows are mixed from them, so a coloured card, a button, the
    page aurora and a section rule all speak the same palette. app/styles/colour.css
    applies them. */
-:root,
-:root[data-theme='day'] {
+:root {
     --hue-saffron: #ea580c;
     --hue-vermilion: #e11d48;
     --hue-gold: #d97706;
@@ -288,19 +277,7 @@
     --tone-wash: 15%;
     --tone-aurora: 34%;
 }
-:root[data-theme='paper'] {
-    --hue-saffron: #c2410c;
-    --hue-vermilion: #be123c;
-    --hue-gold: #b45309;
-    --hue-lotus: #be185d;
-    --hue-indigo: #4338ca;
-    --hue-peacock: #0f766e;
-    --hue-tulsi: #15803d;
-    --tone-wash: 11%;
-    --tone-aurora: 24%;
-}
-:root[data-theme='night'],
-:root[data-theme='dark'] {
+:root[data-theme='night'] {
     --hue-saffron: #fb923c;
     --hue-vermilion: #fb7185;
     --hue-gold: #fbbf24;

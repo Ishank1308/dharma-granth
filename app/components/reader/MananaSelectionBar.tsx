@@ -3,7 +3,7 @@
 import { useEffect, useState, useCallback, useRef } from 'react';
 import { Sparkles, Copy, Check } from 'lucide-react';
 import { triggerPranaToast } from '@/lib/prana-capsule-store';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
 interface SelectionCoords {
   top: number;

@@ -15,7 +15,7 @@ import { useLocalStorage } from '@/lib/useLocalStorage';
 import { useReducedMotionPreference } from '@/lib/useReducedMotionPreference';
 import { ToolCard, localISODate, notifyPracticeSync } from './shared';
 import { DiyaPullCord } from './DiyaPullCord';
-import { triggerHaptic } from '@/lib/haptics';
+import { triggerHaptic } from '@/lib/haptics-lazy';
 import { updateSadhanaSession } from '@/lib/prana-capsule-store';
 
 interface MeditationStats {

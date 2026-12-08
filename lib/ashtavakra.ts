@@ -25,6 +25,7 @@ import chapter19 from '@/data/ashtavakra/chapter-19.json';
 import chapter20 from '@/data/ashtavakra/chapter-20.json';
 import { CHAPTERS, getChapterMeta } from '@/data/ashtavakra/chapters-meta';
 import { toAsciiDigits } from '@/lib/verse-format';
+import { keepDanda, parseVerseId, verseHref } from '@/lib/ashtavakra-text';
 
 function asciiDeep<T>(val: T): T {
   if (typeof val === 'string') return toAsciiDigits(val) as T;
@@ -120,16 +121,6 @@ const DATA: Record<number, AshtavakraChapterData> = {
 export const getChapterData = (n: number): AshtavakraChapterData | undefined => DATA[n];
 export const publishedChapterNumbers = (): number[] => Object.keys(DATA).map(Number).sort((a, b) => a - b);
 
-/** Keeps a danda or verse-number marker on the same line as the word before it. */
-export const keepDanda = (t: string) =>
-  toAsciiDigits(t).replace(/ ॥ ([0-9]+) ॥/g, ' ॥ $1 ॥').replace(/ (॥|।)/g, ' $1');
-
-/** "2.14" to { chapter: 2, verse: 14 }. */
-export function parseVerseId(id: string): { chapter: number; verse: number } | null {
-  const m = /^(\d+)\.(\d+)$/.exec(id);
-  return m ? { chapter: +m[1], verse: +m[2] } : null;
-}
-
 export function getVerse(chapter: number, verse: number): AshtavakraVerse | undefined {
   return DATA[chapter]?.verses.find((v) => v.verseNumber === `${chapter}.${verse}`);
 }
@@ -160,15 +151,10 @@ export function verseNeighbours(chapter: number, verse: number) {
   return { prev, next, prevCrossesChapter, nextCrossesChapter };
 }
 
-export const verseHref = (id: string) => {
-  const p = parseVerseId(id);
-  return p ? `/ashtavakra/${p.chapter}/${p.verse}/` : '/ashtavakra/';
-};
-
 /** Totals from published data only. */
 export function publishedTotals() {
   const nums = publishedChapterNumbers();
   return { chapters: nums.length, verses: nums.reduce((s, n) => s + DATA[n].verses.length, 0), allChapters: CHAPTERS.length };
 }
 
-export { CHAPTERS, getChapterMeta };
+export { CHAPTERS, getChapterMeta, keepDanda, parseVerseId, verseHref };

@@ -8,7 +8,7 @@ import {
   exportDharmaBackupFile,
   importDharmaBackupFile,
 } from '@/lib/db/sadhana-sync';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
 const MAX_BYTES = 10 * 1024 * 1024;
 

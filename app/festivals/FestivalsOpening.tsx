@@ -6,7 +6,6 @@ import Link from '@/app/components/SiteLink';
 import { CalendarDays, Circle, Moon } from 'lucide-react';
 import { Bento, BentoCell, Bi } from '@/app/components/bento/Bento';
 import { upcomingFestivals, type UpcomingFestival } from '@/data/festival-dates';
-import { festivals } from '@/data/festivals';
 
 /**
  * The opening of /festivals/: the next festival, large, beside the recurring vratas.
@@ -41,7 +40,8 @@ function away(days: number): { en: string; hi: string } {
 
 const pageFor = (f: UpcomingFestival) => (f.festivalId ? `/festivals/${f.festivalId}/` : '/panchang/calendar/');
 
-export function FestivalsOpening() {
+/** `festivalIds`: the festivals with their own page, passed from the server so the full festival texts stay out of the browser bundle. */
+export function FestivalsOpening({ festivalIds }: { festivalIds: string[] }) {
   // null in the exported HTML and until the browser has read today's date.
   const [coming, setComing] = useState<UpcomingFestival[] | null>(null);
   useEffect(() => {
@@ -50,7 +50,7 @@ export function FestivalsOpening() {
 
   const next = coming?.[0];
   const later = coming?.slice(1) ?? [];
-  const detail = next?.festivalId ? festivals.find((f) => f.id === next.festivalId) : undefined;
+  const detail = next?.festivalId && festivalIds.includes(next.festivalId) ? { id: next.festivalId } : undefined;
   const when = next ? away(next.daysAway) : null;
 
   return (

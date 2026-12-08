@@ -2,7 +2,7 @@
 
 import { Sun, Moon } from 'lucide-react';
 import type { KeyboardEvent, ReactNode } from 'react';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { THEMES, THEME_NAMES, useTheme, type Theme } from './ThemeProvider';
 
 const ICONS: Record<Theme, ReactNode> = {

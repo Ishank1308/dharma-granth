@@ -28,12 +28,7 @@
 :root[data-theme='sunset'] [data-scene] {
     --scene-alpha: 0.32;
 }
-:root[data-theme='paper'] [data-scene] {
-    --scene-alpha: 0.26;
-    --scene-low: color-mix(in srgb, var(--vc-main, #9a3412) 45%, var(--label-primary, #1c1917));
-}
-:root[data-theme='night'] [data-scene],
-:root[data-theme='dark'] [data-scene] {
+:root[data-theme='night'] [data-scene] {
     --scene-alpha: 0.34;
     --scene-low: color-mix(in srgb, var(--vc-main, #9a3412) 55%, var(--vc-gold, #c8962e));
     --scene-high: var(--vc-gold, #c8962e);

@@ -1,10 +1,11 @@
-import { wisdomTopics } from '@/data/wisdom-for-life';
-
 /**
  * Daily verse for sharing (WhatsApp Channel or friends). The pool is the
  * curated verses already shown on the Wisdom for Life pages (Sanskrit, Hindi and
  * English text and the page each one lives on), one per calendar day in a
  * fixed order, so the same date gives the same verse for everyone.
+ *
+ * The pool itself is built in lib/daily-verse-pool.ts and served as /daily-verse/pool.json,
+ * so the Wisdom for Life texts stay out of the page's scripts.
  */
 export interface DailyVerse {
   id: string;
@@ -17,34 +18,6 @@ export interface DailyVerse {
   topic: string;
   /** Site path of the verse (or chapter) page, without trailing slash. */
   href: string;
-}
-
-let pool: DailyVerse[] | undefined;
-
-/** The curated verses, each once (a verse used by two topics is listed under the first). */
-export function dailyVersePool(): DailyVerse[] {
-  if (pool) return pool;
-  const seen = new Set<string>();
-  const out: DailyVerse[] = [];
-  for (const topic of wisdomTopics) {
-    for (const v of topic.verses) {
-      const key = `${v.scriptureId}|${v.referenceDisplay}`;
-      if (seen.has(key)) continue;
-      seen.add(key);
-      out.push({
-        id: v.id,
-        reference: v.referenceDisplay,
-        referenceHi: v.referenceDisplayHi,
-        sanskrit: v.sanskritDevanagari.trim(),
-        hindi: v.literalTranslationHi.trim(),
-        english: v.literalTranslationEn.trim(),
-        topic: topic.titleEn,
-        href: v.readerHref,
-      });
-    }
-  }
-  pool = out;
-  return out;
 }
 
 const EPOCH_UTC = Date.UTC(2026, 0, 1);

@@ -1,6 +1,6 @@
 import Link from '@/app/components/SiteLink';
 import type { AshtavakraVerse } from '@/lib/ashtavakra';
-import { keepDanda, verseHref } from '@/lib/ashtavakra';
+import { keepDanda, verseHref } from '@/lib/ashtavakra-text';
 import { ConceptVisual } from './visuals';
 import { ReadFlag } from './VerseBits';
 import { SacredSection } from '@/app/components/reader/SacredReadingFlow';

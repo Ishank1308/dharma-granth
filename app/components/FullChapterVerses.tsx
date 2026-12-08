@@ -55,7 +55,6 @@ import {
   saveVerseBookmark,
   deleteSavedVerse,
 } from '@/lib/study/storage';
-import { runStudyDataMigration } from '@/lib/study/migration';
 import type { Connection } from '@/data/study-content';
 
 interface FullVerse {
@@ -219,7 +218,8 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => {
     setHydrated(true);
-    runStudyDataMigration().catch(() => { });
+    // A one-time move of old saved notes into the study store; its code loads after the page is up.
+    import('@/lib/study/migration').then((m) => m.runStudyDataMigration()).catch(() => { });
   }, []);
   // Long chapters: the first RICH_BATCH verses hydrate as full cards; the rest stay as the plain
   // VerseText the server rendered (same id and text) and upgrade as they near the viewport.

@@ -25,7 +25,7 @@ import {
 } from '@/lib/panchang';
 import { FESTIVAL_DATES, type FestivalDate } from '@/data/festival-dates';
 import { panchangDayHref, usePanchangLocation } from '@/lib/usePanchangLocation';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { SharePanchangDay } from '../components/SharePanchangDay';
 import '@/app/styles/festival-calendar.css';
 

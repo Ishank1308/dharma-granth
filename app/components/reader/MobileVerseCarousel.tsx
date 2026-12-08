@@ -5,7 +5,7 @@ import Link from '@/app/components/SiteLink';
 import { useRouter } from 'next/navigation';
 import { X, ChevronLeft, ChevronRight, Search } from 'lucide-react';
 import { toAsciiDigits } from '@/lib/verse-format';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
 export interface CarouselVerseItem {
   number: number | string;
