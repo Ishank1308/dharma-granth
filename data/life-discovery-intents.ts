@@ -1634,6 +1634,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about reputation and steadiness',
     },
   },
+  {
+    slug: 'panic-before-a-big-moment',
+    kind: 'emotion',
+    labelEn: 'Panic before a big moment',
+    labelHi: 'बड़े क्षण से पहले घबराहट',
+    searchTerms: ['panic before exam', 'nervous before interview', 'anxiety symptoms', 'घबराहट', 'परीक्षा से पहले डर', 'मन घबराना'],
+    seo: {
+      titleHi: 'बड़े क्षण से पहले घबराहट: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about panic before a big moment',
+      libraryTitle: 'What the scriptures say about fear in the body and steadiness',
+    },
+  },
+  {
+    slug: 'why-is-no-one-perfect',
+    kind: 'question',
+    labelEn: 'Why is no one perfect?',
+    labelHi: 'कोई पूर्ण क्यों नहीं',
+    searchTerms: ['nobody is perfect', 'disappointed in a teacher', 'perfectionism', 'कोई पूर्ण नहीं', 'गुरु में दोष', 'हर काम में दोष'],
+    seo: {
+      titleHi: 'कोई भी पूर्ण क्यों नहीं: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about why no one is perfect',
+      libraryTitle: 'What the scriptures say about faults and the three qualities',
+    },
+  },
+  {
+    slug: 'the-value-of-silence',
+    kind: 'practice',
+    labelEn: 'The value of silence',
+    labelHi: 'मौन का मूल्य',
+    searchTerms: ['mauna vrat', 'silence as practice', 'talking too much', 'मौन का महत्त्व', 'मौन व्रत', 'कम बोलना'],
+    seo: {
+      titleHi: 'मौन का महत्त्व: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about silence',
+      libraryTitle: 'What the scriptures say about silence and right speech',
+    },
+  },
+  {
+    slug: 'do-i-really-have-a-choice',
+    kind: 'question',
+    labelEn: 'Do I really have a choice?',
+    labelHi: 'क्या मेरे पास चुनाव है',
+    searchTerms: ['free will', 'is everything predetermined', 'nature compels action', 'स्वतंत्र इच्छा', 'सब पहले से तय', 'यथेच्छसि तथा कुरु'],
+    seo: {
+      titleHi: 'क्या मेरी इच्छा स्वतंत्र है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about free will and choice',
+      libraryTitle: 'What the scriptures say about nature and free choice',
+    },
+  },
+  {
+    slug: 'success-will-not-fix-my-sadness',
+    kind: 'emotion',
+    labelEn: 'Successful but still sad',
+    labelHi: 'सफल होकर भी उदास',
+    searchTerms: ['successful but unhappy', 'empty after achieving goals', 'money and happiness', 'सफल होकर भी दुखी', 'उपलब्धि के बाद खालीपन', 'मन की उदासी'],
+    seo: {
+      titleHi: 'सफलता से उदासी क्यों नहीं गई: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says when success has not taken away your sadness',
+      libraryTitle: 'What the scriptures say about outer gain and inner peace',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
