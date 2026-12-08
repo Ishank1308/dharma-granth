@@ -2054,6 +2054,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about the lamp in a windless place',
     },
   },
+  {
+    slug: 'rising-above-the-three-gunas',
+    kind: 'question',
+    labelEn: 'Rising above the gunas',
+    labelHi: 'गुणों से ऊपर उठना',
+    searchTerms: ['beyond the gunas', 'gunatita', 'transcend sattva rajas tamas', 'गुणातीत', 'तीनों गुणों से परे', 'गुणों का अतिक्रमण'],
+    seo: {
+      titleHi: 'क्या तीनों गुणों से ऊपर उठा जा सकता है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about rising above the three gunas',
+      libraryTitle: 'What the scriptures say about crossing the qualities of nature',
+    },
+  },
+  {
+    slug: 'does-practice-change-as-i-grow',
+    kind: 'practice',
+    labelEn: 'Practice changes as I grow',
+    labelHi: 'साधना के सोपान',
+    searchTerms: ['stages of practice', 'yogarudha', 'aruruksha', 'spiritual growth', 'साधना के सोपान', 'योगारूढ़', 'आरुरुक्षु'],
+    seo: {
+      titleHi: 'क्या उन्नति के साथ साधना बदलती है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about how practice changes as you grow',
+      libraryTitle: 'What the scriptures say about the climb to yoga',
+    },
+  },
+  {
+    slug: 'what-counts-as-sacrifice',
+    kind: 'question',
+    labelEn: 'What counts as sacrifice?',
+    labelHi: 'यज्ञ किसे कहते हैं',
+    searchTerms: ['what is yajna', 'types of sacrifice', 'jnana yajna', 'dravya yajna', 'यज्ञ का अर्थ', 'यज्ञ के प्रकार', 'ज्ञानयज्ञ'],
+    seo: {
+      titleHi: 'गीता में यज्ञ किसे कहते हैं: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about what counts as sacrifice',
+      libraryTitle: 'What the scriptures say about the many forms of yajna',
+    },
+  },
+  {
+    slug: 'why-cant-i-see-the-soul',
+    kind: 'question',
+    labelEn: 'Why can I not see the soul?',
+    labelHi: 'आत्मा क्यों नहीं दिखती',
+    searchTerms: ['cannot see the soul', 'experience the self', 'eye of knowledge', 'jnana chakshu', 'आत्मा का अनुभव', 'ज्ञानचक्षु', 'आत्मा क्यों नहीं दिखती'],
+    seo: {
+      titleHi: 'मैं भीतर की आत्मा को क्यों नहीं देख पाता: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about why the soul goes unseen',
+      libraryTitle: 'What the scriptures say about the eye of knowledge',
+    },
+  },
+  {
+    slug: 'has-anyone-really-reached-god',
+    kind: 'question',
+    labelEn: 'Has anyone reached God?',
+    labelHi: 'क्या किसी ने ईश्वर को पाया',
+    searchTerms: ['has anyone reached god', 'god realization possible', 'many have attained', 'ईश्वर प्राप्ति', 'भगवत्प्राप्ति', 'मद्भावमागताः'],
+    seo: {
+      titleHi: 'क्या किसी ने वास्तव में ईश्वर को पाया है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about whether anyone has reached God',
+      libraryTitle: 'What the scriptures say about those who reached the divine state',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
