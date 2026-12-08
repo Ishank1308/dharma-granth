@@ -5,7 +5,7 @@ import Link from '@/app/components/SiteLink';
 import { Sparkles, Compass, Eye, ArrowLeft, BookOpen, Layers } from 'lucide-react';
 import { VISUAL_CONCEPTS, VISUAL_CONCEPT_KEYS, type VisualConceptData } from '@/data/visual-concepts';
 import { InteractiveVisualLayer } from '@/app/components/visuals/InteractiveVisualLayer';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
 export function VisualExplorerClient() {
   const [selectedConceptId, setSelectedConceptId] = useState<string>('dharma');

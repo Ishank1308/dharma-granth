@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from 're
 import { Wind, Play, Pause, RotateCcw, Smartphone, AlertTriangle } from 'lucide-react';
 import { useReducedMotionPreference } from '@/lib/useReducedMotionPreference';
 import { useLocalStorage } from '@/lib/useLocalStorage';
-import { triggerHaptic } from '@/lib/haptics';
+import { triggerHaptic } from '@/lib/haptics-lazy';
 import { ToolCard, localISODate, notifyPracticeSync } from './shared';
 
 type PhaseKey = 'inhale' | 'holdIn' | 'exhale' | 'holdOut';

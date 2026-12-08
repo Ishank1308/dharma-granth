@@ -9,7 +9,7 @@ import {
   LANGUAGE_OPTIONS,
   type LanguagePreference,
 } from '@/lib/useLanguagePreference';
-import { triggerTactileFeedback } from '@/lib/haptics';
+import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import {
   discoveryGroups,
   type DrawerItem,

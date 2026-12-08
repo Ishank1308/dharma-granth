@@ -1934,6 +1934,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about effort that is never lost',
     },
   },
+  {
+    slug: 'what-is-inaction-in-action',
+    kind: 'question',
+    labelEn: 'What is inaction in action?',
+    labelHi: 'कर्म में अकर्म',
+    searchTerms: ['inaction in action', 'karmanyakarma', 'what is akarma', 'gita action and inaction', 'कर्म में अकर्म', 'कर्म अकर्म विकर्म', 'गहना कर्मणो गतिः'],
+    seo: {
+      titleHi: 'कर्म में अकर्म देखने का अर्थ: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about seeing inaction in action',
+      libraryTitle: 'What the scriptures say about the deep way of action',
+    },
+  },
+  {
+    slug: 'why-letting-go-of-results-brings-peace',
+    kind: 'question',
+    labelEn: 'Why does letting go bring peace?',
+    labelHi: 'फल का त्याग और शान्ति',
+    searchTerms: ['letting go of results', 'tyagat shantir anantaram', 'peace from renunciation', 'stop worrying about outcome', 'फल का त्याग', 'त्यागाच्छान्तिरनन्तरम्', 'परिणाम की चिन्ता'],
+    seo: {
+      titleHi: 'फल का त्याग शान्ति क्यों देता है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about why letting go of results brings peace',
+      libraryTitle: 'What the scriptures say about peace through giving up the fruit',
+    },
+  },
+  {
+    slug: 'what-is-the-grace-of-god',
+    kind: 'question',
+    labelEn: 'What is the grace of God?',
+    labelHi: 'ईश्वर की कृपा',
+    searchTerms: ['grace of god', 'god\'s grace gita', 'mat prasadat', 'divine grace meaning', 'ईश्वर की कृपा', 'भगवत्कृपा', 'मत्प्रसादात्'],
+    seo: {
+      titleHi: 'ईश्वर की कृपा क्या है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about the grace of God',
+      libraryTitle: 'What the scriptures say about grace and refuge',
+    },
+  },
+  {
+    slug: 'working-without-being-bound',
+    kind: 'situation',
+    labelEn: 'Work owns me',
+    labelHi: 'काम मन से नहीं उतरता',
+    searchTerms: ['workaholic', 'cannot switch off from work', 'work without attachment', 'work life balance gita', 'काम से बँधना', 'कर्म करते हुए भी न बँधना', 'न निबध्यते'],
+    seo: {
+      titleHi: 'कठोर परिश्रम करते हुए भी उससे बँधे बिना कैसे रहें: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about working hard without being bound',
+      libraryTitle: 'What the scriptures say about acting without bondage',
+    },
+  },
+  {
+    slug: 'what-changes-when-i-see-god-everywhere',
+    kind: 'question',
+    labelEn: 'Seeing God everywhere',
+    labelHi: 'सब जगह ईश्वर को देखना',
+    searchTerms: ['see god everywhere', 'god in everyone', 'samam pashyan hi sarvatra', 'equal vision', 'सब में ईश्वर', 'सम दृष्टि', 'समं पश्यन्हि सर्वत्र'],
+    seo: {
+      titleHi: 'सब जगह ईश्वर को देखने से क्या बदलता है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about seeing God everywhere',
+      libraryTitle: 'What the scriptures say about seeing the One in all beings',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(

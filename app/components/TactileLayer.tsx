@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
-import { isHapticSwitchEvent, triggerHaptic } from '@/lib/haptics';
+import { loadHaptics, triggerHaptic } from '@/lib/haptics-lazy';
 
 const INTERACTIVE =
   'button, a[href], [role="button"], [role="option"], [role="tab"], [role="switch"], summary, label, select, input[type="checkbox"], input[type="radio"]';
@@ -18,13 +18,22 @@ const INTERACTIVE =
 export function TactileLayer() {
   useEffect(() => {
     function onClick(e: MouseEvent) {
-      if (isHapticSwitchEvent(e) || !(e.target instanceof Element)) return;
+      // Clicks synthesised on the hidden iOS haptic switch (lib/haptics.ts) are not taps.
+      if (!(e.target instanceof Element) || e.target.closest('[data-haptic-switch]')) return;
       const el = e.target.closest(INTERACTIVE);
       if (!el || el.matches(':disabled, [aria-disabled="true"]')) return;
       triggerHaptic('light');
     }
     document.addEventListener('click', onClick);
-    return () => document.removeEventListener('click', onClick);
+    // Load the haptics engine once the page is idle, so the first tap is felt at once.
+    const warm = () => void loadHaptics().catch(() => {});
+    const idle = window.requestIdleCallback?.(warm, { timeout: 4000 });
+    const timer = idle === undefined ? window.setTimeout(warm, 2000) : undefined;
+    return () => {
+      document.removeEventListener('click', onClick);
+      if (idle !== undefined) window.cancelIdleCallback(idle);
+      if (timer !== undefined) window.clearTimeout(timer);
+    };
   }, []);
 
   return null;
