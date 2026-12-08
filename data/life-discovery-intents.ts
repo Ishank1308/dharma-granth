@@ -1814,6 +1814,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about knowledge and realisation',
     },
   },
+  {
+    slug: 'when-the-universe-feels-too-big',
+    kind: 'emotion',
+    labelEn: 'Frightened by the vastness',
+    labelHi: 'विशालता से भय',
+    searchTerms: ['afraid of the universe', 'existential dread', 'scared of infinity', 'ब्रह्माण्ड से डर', 'विश्वरूप देखकर भय', 'सौम्य रूप'],
+    seo: {
+      titleHi: 'सृष्टि की विशालता से भय लगे तो: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says when the vastness of the universe frightens you',
+      libraryTitle: 'What the scriptures say about awe, fear and the gentle face of God',
+    },
+  },
+  {
+    slug: 'what-does-purushottama-mean',
+    kind: 'question',
+    labelEn: 'What does Purushottama mean?',
+    labelHi: 'पुरुषोत्तम का अर्थ',
+    searchTerms: ['purushottama meaning', 'supreme person', 'kshara and akshara', 'पुरुषोत्तम का अर्थ', 'क्षर और अक्षर', 'पुरुषोत्तम योग'],
+    seo: {
+      titleHi: 'पुरुषोत्तम का अर्थ: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says Purushottama means',
+      libraryTitle: 'What the scriptures say about the Supreme Person',
+    },
+  },
+  {
+    slug: 'why-the-gita-brings-joy',
+    kind: 'practice',
+    labelEn: 'The joy of remembering the Gita',
+    labelHi: 'गीता के स्मरण का आनन्द',
+    searchTerms: ['joy of reading the gita', 'read the gita again and again', 'sanjaya rejoices', 'गीता पढ़ने का आनन्द', 'गीता बार-बार क्यों पढ़ें', 'हृष्यामि च मुहुर्मुहुः'],
+    seo: {
+      titleHi: 'गीता का स्मरण आनन्द क्यों देता है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about the joy of remembering its teaching',
+      libraryTitle: 'What the scriptures say about returning to holy words',
+    },
+  },
+  {
+    slug: 'how-should-i-picture-god',
+    kind: 'practice',
+    labelEn: 'How to picture God in prayer',
+    labelHi: 'प्रार्थना में ईश्वर का ध्यान',
+    searchTerms: ['how to visualise god', 'what to think of when praying', 'meditate on god', 'भगवान का ध्यान कैसे करें', 'प्रार्थना में क्या सोचें', 'केषु केषु च भावेषु'],
+    seo: {
+      titleHi: 'प्रार्थना में ईश्वर का ध्यान कैसे करें: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about how to picture God when you pray',
+      libraryTitle: 'What the scriptures say about the forms in which God is remembered',
+    },
+  },
+  {
+    slug: 'is-it-all-right-not-to-understand',
+    kind: 'question',
+    labelEn: 'Not understanding everything',
+    labelHi: 'सब कुछ न समझ पाना',
+    searchTerms: ['spiritual teachings confusing', 'not understanding god', 'the soul is a wonder', 'आध्यात्मिक बातें समझ नहीं आतीं', 'आत्मा आश्चर्य है', 'आश्चर्यवत्पश्यति'],
+    seo: {
+      titleHi: 'क्या सब कुछ न समझ पाना ठीक है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says when spiritual teachings are hard to understand',
+      libraryTitle: 'What the scriptures say about wonder and the limits of understanding',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
