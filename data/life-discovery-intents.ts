@@ -1994,6 +1994,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about seeing the One in all beings',
     },
   },
+  {
+    slug: 'can-past-karma-be-erased',
+    kind: 'question',
+    labelEn: 'Can past karma be erased?',
+    labelHi: 'क्या पिछले कर्म मिट सकते हैं',
+    searchTerms: ['erase bad karma', 'clear past karma', 'fire of knowledge', 'karma burned', 'पिछले कर्म मिटाना', 'ज्ञानाग्नि', 'कर्म भस्म'],
+    seo: {
+      titleHi: 'क्या पिछले कर्म मिट सकते हैं: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about whether past karma can be erased',
+      libraryTitle: 'What the scriptures say about the fire of knowledge',
+    },
+  },
+  {
+    slug: 'dropping-a-duty-because-it-is-hard',
+    kind: 'situation',
+    labelEn: 'I want to quit a hard duty',
+    labelHi: 'कठिन कर्तव्य छोड़ने का मन',
+    searchTerms: ['quit hard duty', 'give up responsibility', 'tamasic renunciation', 'rajasic renunciation', 'कर्तव्य छोड़ना', 'तामस त्याग', 'राजस त्याग'],
+    seo: {
+      titleHi: 'क्या कठिन होने के कारण कर्तव्य छोड़ सकते हैं: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about dropping a duty because it is hard',
+      libraryTitle: 'What the scriptures say about true and false renunciation',
+    },
+  },
+  {
+    slug: 'what-are-sattva-rajas-and-tamas',
+    kind: 'question',
+    labelEn: 'What are the three gunas?',
+    labelHi: 'तीन गुण क्या हैं',
+    searchTerms: ['three gunas', 'sattva rajas tamas', 'sattvic rajasic tamasic', 'qualities of nature', 'तीन गुण', 'सत्त्व रज तम', 'त्रिगुण'],
+    seo: {
+      titleHi: 'सत्त्व, रज और तम क्या हैं: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about sattva, rajas and tamas',
+      libraryTitle: 'What the scriptures say about the three qualities of nature',
+    },
+  },
+  {
+    slug: 'am-i-really-the-doer',
+    kind: 'question',
+    labelEn: 'Am I really the doer?',
+    labelHi: 'क्या मैं ही कर्ता हूँ',
+    searchTerms: ['who is the doer', 'sense of doership', 'not the doer', 'gunas act on gunas', 'कर्तापन', 'कर्ता कौन', 'गुणा गुणेषु वर्तन्ते'],
+    seo: {
+      titleHi: 'क्या मैं ही वास्तव में कर्ता हूँ: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about who is really the doer',
+      libraryTitle: 'What the scriptures say about doership and the witness',
+    },
+  },
+  {
+    slug: 'what-does-a-steady-mind-feel-like',
+    kind: 'practice',
+    labelEn: 'What is a steady mind?',
+    labelHi: 'स्थिर मन कैसा होता है',
+    searchTerms: ['steady mind', 'calm mind', 'lamp in windless place', 'stillness in meditation', 'स्थिर मन', 'निवात दीपक', 'शान्त चित्त'],
+    seo: {
+      titleHi: 'स्थिर मन कैसा अनुभव होता है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about what a steady mind feels like',
+      libraryTitle: 'What the scriptures say about the lamp in a windless place',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
