@@ -16,6 +16,7 @@ Drafting thread: "Write Rigveda explanations". Publisher: "Complete explanations
 - Part 8: 9:86.35 to 8:1.24, 360 keys (353 high, 7 low). Completes mandala 9 and opens mandala 8. Cumulative 2,883 (2,789 high, 94 low), rechecked against master c1cc2b1.
 - Part 9: 8:1.25 to 8:14.14, 360 keys (351 high, 9 low). Cumulative 3,243 (3,140 high, 103 low), rechecked against master c1cc2b1.
 - Part 10: 8:14.15 to 8:32.30, 360 keys (353 high, 7 low). Cumulative 3,603 (3,493 high, 110 low), rechecked against master 6d95be0.
+- Part 11: 8:33.1 to 8:57.1, 360 keys (351 high, 9 low). Cumulative 3,963 (3,844 high, 119 low), rechecked against master 9d9dcf0.
 
 ## How checked
 Three model entries written by the thread (10:1.1-3); each file of 15 mantras drafted by a writer agent from the Sanskrit (batches/BRIEF.md), then a separate verifier agent (batches/VERIFY.md) checked every entry against the Sanskrit and the whole sukta, fixed faults and set high or low. The thread re-ran batches/chkv.sh on every file (keys, 170-290 words, no nukta, no first person, no repeats, `check-hindi-register.mjs` = 0), checked that no caveat text sits in a reviewNote, that no sentence repeats across files, and that no key already exists on master. Verifier corrections are listed in reports.txt.
@@ -26,6 +27,7 @@ Three model entries written by the thread (10:1.1-3); each file of 15 mantras dr
 
 ## Caveats (constants from batches/rv_hdr.txt)
 ABHICHAR, AUSHADH, STRI, KAMA, HINSA, VARNA, BALI, PHAL, and DASYU (Dasa/Dasyu/Pani never read as a race or present community).
+- Part 11: HINSA 48 (incl. refrain नभन्तामन्यके समे on 8:39.1-10, 40.1-11, 41.1-10 and 8:42.4-6), DASYU 6 (8:39.8, 40.6, 45.14, 50.8, 51.9, 56.3), STRI 5 (8:33.17-19, 46.33, 56.4), PHAL 2 (8:44.15, 46.24), AUSHADH 2 (8:48.5, 48.11). No DASYU on the patron name दस्यवे वृक (8:51.2, 55.1, 56.1-2) or on Balbutha the dasa donor (8:46.32).
 - Part 10: PHAL 17, HINSA 16, AUSHADH 5 (8:18.8, 20.23, 20.25, 20.26, 22.10), DASYU 3 (8:24.27, 26.10, 32.2), ABHICHAR 2 (8:18.13-14, curses), STRI 1 (8:19.36).
 - Part 9: HINSA 19, PHAL 6 (8:1.32, 2.13, 2.24, 4.6, 6.48, 7.35), DASYU 3 (8:5.31, 6.14, 14.14), AUSHADH 2 (8:9.6, 9.15), KAMA 1 (8:1.34), STRI 1 (8:2.42).
 - Part 8: HINSA 15, DASYU 3 (9:88.4, 92.5, 111.2), PHAL 3 (9:98.4, 100.2, 114.1), KAMA 1 (9:112.4), AUSHADH 1 (8:1.12).
@@ -38,6 +40,7 @@ ABHICHAR, AUSHADH, STRI, KAMA, HINSA, VARNA, BALI, PHAL, and DASYU (Dasa/Dasyu/P
 - Part 1: HINSA 21 (10:8.8-9, 10:18.9, 10:22.7-14, 10:23.2-5, 10:25.9, 10:27.1-6/10/22, 10:28.6-7, 10:29.8); DASYU 10:22.8, 10:23.2; KAMA 9 (Yami's verses in 10.10, 10:30.5-6); STRI 10:18.7, 10:18.8, 10:27.10-12, 10:34.4; BALI 10:16.4, 10:16.7, 10:27.2, 10:27.17, 10:28.3; PHAL 7 (10:11.7, 10:14.14, 10:15.7, 10:15.11, 10:18.10, 10:21.6, 10:28.2); AUSHADH 10:9.5-7; ABHICHAR 10:28.11.
 
 ## Low confidence (Sanskrit too obscure to construe with certainty; each entry says what is uncertain)
+Part 11: 8:33.19, 8:34.3, 8:40.9, 8:45.27, 8:45.38, 8:46.16, 8:46.27, 8:46.28, 8:47.6.
 Part 10: 8:17.13, 8:17.15, 8:19.37, 8:23.3, 8:24.30, 8:25.20, 8:31.9.
 Part 9: 8:2.14, 8:2.42, 8:4.8, 8:5.36, 8:5.38, 8:6.20, 8:6.25, 8:7.26, 8:13.20.
 Part 8: 9:97.8, 9:97.52, 9:97.53, 9:97.54, 9:98.9, 9:102.2, 8:1.11.
@@ -50,6 +53,7 @@ Part 2: 10:40.10, 10:46.6, 10:48.10, 10:52.3, 10:55.4, 10:59.10, 10:62.10, and 1
 Part 1: 10:5.5, 10:8.3, 10:11.6, 10:12.3, 10:14.16, 10:18.14, 10:22.14, 10:23.4, 10:27.7, 10:27.11, 10:27.19, 10:27.20, 10:27.23, 10:29.1, 10:29.4, 10:31.4, 10:31.5, 10:31.9, 10:31.10, 10:31.11, 10:32.4.
 
 ## Sensitive entries to read first
+Part 11: 8:33.17-19 (gender verses, STRI; 33.19 low), 8:46.33 and 8:56.3-4 (danastuti with women/dasas among gifts), 8:51.9 (आर्यो दासः, read as poles not ethnic), 8:39-42 refrain (HINSA), 8:40.10-11 (अण्डानि, non-graphic), 8:45.15 and 8:45.23 (no-licence lines), 8:48 (soma hymn, consistent with published 48.3), 8:43.11 (उक्षान्न/वशान्न, no BALI), 8:37.5 (quotes Gita 9.22), 8:38.6 (cites 3.62.10). Site Hindi departures: 8:34.3, 34.16, 35.1, 37.6, 45.31, 46.31, 53.2, 53.6.
 Part 10: 8:19.36-37 (Trasadasyu's gifts incl. women, STRI), 8:18.13-14 (curses, ABHICHAR), 8:21.14 (surā), 8:21.15 (अमाजुरो simile), 8:16.6 (आर्यन्ति, not ethnic), 8:32.16 (ब्रह्मणाम् = priest-poets), 8:31.5-9 (married couple worshipping together), 8:29 (riddle hymn); site Hindi departures at 8:17.13, 17.15, 18.19, 19.10, 19.37, 22.15, 30.2, 31.7, 32.3.
 Part 9: 8:1.30-34 (danastuti; 8:1.34 Asanga and Shashvati, modest, KAMA), 8:2.12 (surā compared, soma set apart), 8:2.42 (two women given, STRI, low), 8:5.31 (दासीः), 8:5.37-39 (Kashu's gifts; 'दश राज्ञः', 'चर्मम्नाः' say nothing about any group), 8:6.14 and 8:14.14 (DASYU), 8:14.13 (Namuchi, plain), 8:3.21-24, 8:4.19-21, 8:6.46-48 (danastutis); site Hindi departures at 8:4.17, 6.5, 8.13, 8.19, 10.2, 11.4, 12.15, 12.27, 13.11.
 Part 8: 9:112 (the many callings, gentle humour; 112.4 brief bawdy line, KAMA), 9:113.7-11 (deathless world), 9:96.5-6 (ब्रह्मा as the priest of the rite), 9:101.1 and 101.13 (dog driven from the soma, read plainly), 9:88.4, 92.5, 111.2 (DASYU), 9:97.52-54 (names and gifts, low), 8:1.11 (Kutsa, Etasha, low), 8:1.12 (mending a joint, AUSHADH); site Hindi departures at 9:86.36-37, 96.8, 97.1, 97.40, 97.57, 98.9, 101.12-13, 108.4, 8:1.10-11.
