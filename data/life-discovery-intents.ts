@@ -1694,6 +1694,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about outer gain and inner peace',
     },
   },
+  {
+    slug: 'do-rituals-matter',
+    kind: 'question',
+    labelEn: 'Do rituals still matter?',
+    labelHi: 'क्या कर्मकाण्ड का महत्व है',
+    searchTerms: ['are rituals necessary', 'is puja necessary', 'meaning of rituals', 'कर्मकाण्ड का महत्व', 'पूजा क्यों करें', 'सात्त्विक यज्ञ'],
+    seo: {
+      titleHi: 'क्या कर्मकाण्ड का आज भी महत्व है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about rituals and offerings',
+      libraryTitle: 'What the scriptures say about ritual, faith and offering',
+    },
+  },
+  {
+    slug: 'why-do-we-bow-to-god',
+    kind: 'practice',
+    labelEn: 'Why bow before God?',
+    labelHi: 'ईश्वर को प्रणाम क्यों',
+    searchTerms: ['meaning of namaskar', 'why do we bow to god', 'pranam meaning', 'नमस्कार का अर्थ', 'प्रणाम क्यों करते हैं', 'मां नमस्कुरु'],
+    seo: {
+      titleHi: 'हम ईश्वर को प्रणाम क्यों करते हैं: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about bowing before God',
+      libraryTitle: 'What the scriptures say about namaskar and bowing',
+    },
+  },
+  {
+    slug: 'why-is-god-hidden',
+    kind: 'question',
+    labelEn: 'Why is God hidden?',
+    labelHi: 'ईश्वर छिपे क्यों हैं',
+    searchTerms: ['why is god hidden', 'why does god not show himself', 'god is silent', 'भगवान दिखते क्यों नहीं', 'योगमाया का अर्थ', 'नाहं प्रकाशः सर्वस्य'],
+    seo: {
+      titleHi: 'ईश्वर दिखते क्यों नहीं: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about why God is hidden',
+      libraryTitle: 'What the scriptures say about the hidden God',
+    },
+  },
+  {
+    slug: 'am-i-my-own-enemy',
+    kind: 'emotion',
+    labelEn: 'I am my own worst enemy',
+    labelHi: 'मैं ही अपना शत्रु हूँ',
+    searchTerms: ['self sabotage', 'my own worst enemy', 'mind friend and enemy', 'मैं ही अपना शत्रु', 'मन मित्र भी शत्रु भी', 'आत्मैव रिपुरात्मनः'],
+    seo: {
+      titleHi: 'क्या मैं ही अपना शत्रु हूँ: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says when you are your own worst enemy',
+      libraryTitle: 'What the scriptures say about the self as friend and enemy',
+    },
+  },
+  {
+    slug: 'what-makes-an-action-good',
+    kind: 'question',
+    labelEn: 'What makes an action good?',
+    labelHi: 'अच्छा कर्म क्या है',
+    searchTerms: ['what is a good deed', 'sat and asat meaning', 'does intention matter', 'सत् और असत् का अर्थ', 'अच्छा कर्म क्या है', 'श्रद्धा के बिना दान'],
+    seo: {
+      titleHi: 'कोई कर्म अच्छा कैसे बनता है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about what makes an action good',
+      libraryTitle: 'What the scriptures say about faith and good action',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
