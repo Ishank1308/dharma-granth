@@ -508,7 +508,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                       </button>
 
                       {isExpanded && (
-                        <div className="mt-3 pt-3 border-t border-dharma-border/40 space-y-3 text-xs">
+                        <div className="liquid-reveal mt-3 pt-3 border-t border-dharma-border/40 space-y-3 text-xs">
                           <div>
                             <span className="font-semibold text-dharma-text block mb-1">
                               पञ्चाङ्ग अङ्ग विश्लेषण (5 Limbs):

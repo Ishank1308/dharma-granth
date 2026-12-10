@@ -68,7 +68,7 @@ export function AccuracyNotice({
       {isExpanded && (
         <div
           id="accuracy-factors-content"
-          className="mt-4 pt-4 border-t border-amber-500/20 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 animate-fadeIn"
+          className="liquid-reveal mt-4 pt-4 border-t border-amber-500/20 grid gap-3 sm:grid-cols-2 lg:grid-cols-3"
         >
           <div className="rounded-xl border border-dharma-border bg-dharma-card/80 p-3.5">
             <div className="flex items-center gap-2 text-xs font-bold text-dharma-text">

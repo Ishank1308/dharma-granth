@@ -43,14 +43,15 @@ function Row({
 }
 
 /** The header's reading comfort panel (HeaderQuietModes loads it on the first press). */
-export default function QuietModesPanel() {
+export default function QuietModesPanel({ closing = false }: { closing?: boolean }) {
   const { isDataSaver, isLowPower, isReadingLite, setReadingLite, toggleDataSaver, toggleLowPower } = usePerformanceMode();
   return (
     <div
       id="quiet-modes-panel"
       role="group"
       aria-label="Reading comfort · पठन सुविधा"
-      className="absolute right-0 top-full z-50 mt-2 w-[min(20rem,calc(100vw-2rem))] rounded-xl border border-dharma-border/80 bg-surface-elevated p-1 shadow-xl"
+      data-closing={closing || undefined}
+      className="chrome-pop absolute right-0 top-full z-50 mt-2 w-[min(20rem,calc(100vw-2rem))] rounded-xl border border-dharma-border/80 bg-surface-elevated p-1 shadow-xl"
     >
       <Row
         on={isReadingLite}
