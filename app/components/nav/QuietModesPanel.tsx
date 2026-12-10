@@ -51,7 +51,7 @@ export default function QuietModesPanel({ closing = false }: { closing?: boolean
       role="group"
       aria-label="Reading comfort · पठन सुविधा"
       data-closing={closing || undefined}
-      className="chrome-pop absolute right-0 top-full z-50 mt-2 w-[min(20rem,calc(100vw-2rem))] rounded-xl border border-dharma-border/80 bg-surface-elevated p-1 shadow-xl"
+      className="chrome-pop absolute right-0 top-full z-50 mt-2 w-[min(20rem,calc(100vw-2rem))] rounded-xl border border-dharma-border/80 bg-surface-elevated p-1 shadow-xl max-sm:fixed max-sm:inset-x-3 max-sm:top-[4.25rem] max-sm:w-auto"
     >
       <Row
         on={isReadingLite}
