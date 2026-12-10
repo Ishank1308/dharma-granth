@@ -12,6 +12,21 @@
    - .apple-scope      quiets older components placed inside a redesigned page
    docs/design-system.md shows each in use. */
 
+/* Interactive defaults ──────────────────────────────────────────────────
+   Colour changes on controls ease over the fast duration instead of snapping.
+   An element's own transition-* class always wins (higher specificity), and the
+   global reduced-motion rule collapses the duration. Properties beyond colour
+   (transform, shadow, layout) stay opt-in per component. */
+:is(a, button, [role='button'], [role='tab'], summary, select) {
+    transition:
+        color var(--duration-fast) var(--ease-out),
+        background-color var(--duration-fast) var(--ease-out),
+        border-color var(--duration-fast) var(--ease-out),
+        outline-color var(--duration-fast) var(--ease-out),
+        text-decoration-color var(--duration-fast) var(--ease-out),
+        opacity var(--duration-fast) var(--ease-out);
+}
+
 /* Materials ──────────────────────────────────────────────────────────────
    The canvas made translucent, with the content behind it blurred and its colour lifted.
    Without backdrop-filter the material falls back to the solid canvas. */
