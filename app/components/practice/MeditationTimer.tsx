@@ -169,10 +169,11 @@ export function MeditationTimer() {
     };
   }, [running, minutes, setStats, releaseWakeLock]);
 
-  // Clean up wake lock on unmount
+  // Clean up wake lock and capsule session on unmount
   useEffect(() => {
     return () => {
       releaseWakeLock();
+      updateSadhanaSession(null);
     };
   }, [releaseWakeLock]);
 
@@ -184,6 +185,7 @@ export function MeditationTimer() {
     setDone(false);
     setShowCustomInput(false);
     releaseWakeLock();
+    updateSadhanaSession(null);
   }
 
   function applyCustom() {
@@ -204,12 +206,20 @@ export function MeditationTimer() {
   function handlePause() {
     triggerHaptic('light');
     releaseWakeLock();
+    let rem = secondsLeftRef.current;
     if (endTimeRef.current) {
-      const rem = Math.max(0, Math.ceil((endTimeRef.current - Date.now()) / 1000));
+      rem = Math.max(0, Math.ceil((endTimeRef.current - Date.now()) / 1000));
       setSecondsLeft(rem);
     }
     endTimeRef.current = null;
     setRunning(false);
+    updateSadhanaSession({
+      type: 'meditation',
+      title: 'ध्यान विराम',
+      value: rem,
+      total: minutes * 60,
+      running: false,
+    });
     setLiveStatus('ध्यान विराम · Meditation paused');
   }
 
@@ -219,6 +229,7 @@ export function MeditationTimer() {
     endTimeRef.current = null;
     setRunning(false);
     setDone(false);
+    updateSadhanaSession(null);
     setLiveStatus('ध्यान टाइमर रीसेट · Timer reset');
   }
 

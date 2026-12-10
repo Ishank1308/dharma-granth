@@ -7,6 +7,7 @@ import { usePathname } from 'next/navigation';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Menu, Search, X } from 'lucide-react';
 import { useFoldingTitle } from '@/lib/useFoldingTitle';
+import { readBookmarks } from '@/lib/reader-actions';
 import { ThemeToggle } from './ThemeToggle';
 import { LanguageToggle } from './LanguageToggle';
 import { useTheme, type Theme } from './ThemeProvider';
@@ -81,17 +82,7 @@ export function SiteNav({
 
   // Sync the saved-verses count shown on the phone tab bar
   const refreshStorageMetrics = useCallback(() => {
-    try {
-      const saved = localStorage.getItem('dharma.bookmarkedVerses');
-      if (saved) {
-        const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed)) setBookmarkCount(parsed.length);
-      } else {
-        setBookmarkCount(0);
-      }
-    } catch {
-      setBookmarkCount(0);
-    }
+    setBookmarkCount(readBookmarks().length);
   }, []);
 
   useEffect(() => {

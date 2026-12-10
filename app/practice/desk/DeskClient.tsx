@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react';
 import Link from '@/app/components/SiteLink';
 import { ArrowDown, ArrowUp, Lock, Trash2, Wifi, WifiOff } from 'lucide-react';
 import { RecommendationCards } from '@/app/components/study/RecommendationCards';
@@ -21,6 +21,9 @@ import { StorageInfo } from './StorageInfo';
 import { useConnectivity } from '@/lib/useConnectivity';
 import { readHref } from '@/lib/verse-paths';
 import { parseStored } from '@/lib/safe-stored';
+import { useStudyProgress } from '@/lib/useStudyProgress';
+import { BOOKMARKS_CHANGED_EVENT } from '@/lib/reader-actions';
+import { PRACTICE_SYNC_EVENT } from '@/app/components/practice/shared';
 
 const NOTES_KEY = 'dharma.notes';
 const QUEUE_KEY = 'dharma.desk.queue';
@@ -78,6 +81,7 @@ export function DeskClient() {
   const [pinMsg, setPinMsg] = useState('');
   const [newPin, setNewPin] = useState('');
   const [msg, setMsg] = useState('');
+  const { notes: studyNotes, setNote } = useStudyProgress();
 
   const load = useCallback(() => {
     setNotes(getJSON<Note[]>(NOTES_KEY, []).filter((n) => typeof n === 'object'));
@@ -104,8 +108,32 @@ export function DeskClient() {
 
   const flash = (m: string) => setMsg(m);
 
+  const mergedNotes = useMemo<Note[]>(() => {
+    const seen = new Set<string>();
+    const combined: Note[] = [];
+    for (const n of studyNotes) {
+      const k = `${n.scriptureId}:${n.chapterId}:${String(n.verseId)}`;
+      seen.add(k);
+      combined.push({
+        scriptureId: n.scriptureId,
+        chapterId: n.chapterId,
+        verseId: n.verseId,
+        text: n.text,
+        updatedAt: typeof n.updatedAt === 'number' ? new Date(n.updatedAt).toISOString() : String(n.updatedAt),
+      });
+    }
+    for (const n of notes) {
+      const k = `${n.scriptureId}:${n.chapterId}:${String(n.verseId)}`;
+      if (seen.has(k)) continue;
+      seen.add(k);
+      combined.push(n);
+    }
+    return combined;
+  }, [studyNotes, notes]);
+
   /* ── records ── */
   const removeNote = (n: Note) => {
+    setNote(n.scriptureId, n.chapterId, n.verseId, '');
     const next = notes.filter((x) => !(x.scriptureId === n.scriptureId && x.chapterId === n.chapterId && String(x.verseId) === String(n.verseId)));
     setNotes(next);
     setJSON(NOTES_KEY, next);
@@ -172,6 +200,8 @@ export function DeskClient() {
     if (!window.confirm('Delete everything stored by Dharma Granth in this browser (saved verses, notes, journal, queue, journeys, settings, Sadhana)? This cannot be undone.\n\nBack up first if you may want it again.')) return;
     const n = clearOwnData();
     await clearAllPersonalStudyData().catch(() => {});
+    window.dispatchEvent(new Event(BOOKMARKS_CHANGED_EVENT));
+    window.dispatchEvent(new Event(PRACTICE_SYNC_EVENT));
     load();
     flash(`${n} stored items deleted.`);
   };
@@ -241,9 +271,9 @@ export function DeskClient() {
           </Section>
 
           <Section id="notes-h" title="Personal notes" titleHi="निजी टिप्पणियाँ">
-            {notes.length === 0 ? empty('No notes yet. Use Note on any verse; notes stay on this device.') : (
+            {mergedNotes.length === 0 ? empty('No notes yet. Use Note on any verse; notes stay on this device.') : (
               <ul className="space-y-2">
-                {notes.map((n) => (
+                {mergedNotes.map((n) => (
                   <li key={`${n.scriptureId}-${n.chapterId}-${n.verseId}`} className="flex items-start gap-2 rounded-xl border border-dharma-border p-2">
                     <div className="min-w-0 flex-1">
                       <Link href={verseHref(n)} className="font-semibold text-saffron-800 underline underline-offset-2 dark:text-saffron-300">{n.scriptureId} {n.chapterId}.{n.verseId}</Link>

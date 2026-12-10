@@ -1011,6 +1011,9 @@ html[data-ui-lang='bilingual'] :is(a, button, [role='tab'], [role='menuitem'], [
 html[data-ui-lang='english'] [data-bi='en-only'] {
     display: inline !important;
 }
+html[data-ui-lang='english'] [data-bi='en-only'].block {
+    display: block !important;
+}
 
 /* The shloka pinned in the verse page's sidebar (PinnedShloka) opens by height, so the verse
    numbers under it slide down rather than jump. The duration is a token, so reduced motion

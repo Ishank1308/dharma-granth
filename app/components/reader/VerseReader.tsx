@@ -188,7 +188,10 @@ export function VerseReader(props: VerseReaderProps) {
   useEffect(() => setSaved(isBookmarked(ref, verse)), [ref, verse]);
   const [savedInChapter, setSavedInChapter] = useState<ReadonlySet<string>>(() => new Set());
   useEffect(() => {
-    const load = () => setSavedInChapter(savedVerseNumbers(scriptureId, chapterId));
+    const load = () => {
+      setSaved(isBookmarked(ref, verse));
+      setSavedInChapter(savedVerseNumbers(scriptureId, chapterId));
+    };
     load();
     window.addEventListener(BOOKMARKS_CHANGED_EVENT, load);
     window.addEventListener('storage', load);
@@ -196,7 +199,7 @@ export function VerseReader(props: VerseReaderProps) {
       window.removeEventListener(BOOKMARKS_CHANGED_EVENT, load);
       window.removeEventListener('storage', load);
     };
-  }, [scriptureId, chapterId]);
+  }, [ref, verse, scriptureId, chapterId]);
 
   const carouselVerses = useMemo(
     () => verses.map((v) => ({ ...v, isBookmarked: savedInChapter.has(String(v.number)) })),

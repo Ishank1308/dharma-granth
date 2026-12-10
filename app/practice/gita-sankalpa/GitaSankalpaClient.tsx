@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState, useMemo } from 'react';
+import { useEffect, useState } from 'react';
 import Link from '@/app/components/SiteLink';
 import {
   BookOpen,
@@ -64,9 +64,10 @@ export function GitaSankalpaClient() {
   const [offlineError, setOfflineError] = useState('');
   const [canOffline, setCanOffline] = useState(false);
 
-  const todayStr = useMemo(() => getTodayISODate(), []);
+  const [todayStr, setTodayStr] = useState(() => getTodayISODate());
 
   useEffect(() => {
+    setTodayStr(getTodayISODate());
     const loaded = loadSankalpaState();
     setState(loaded);
     setSelectedMode(loaded.mode);
