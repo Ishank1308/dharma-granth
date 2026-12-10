@@ -41,7 +41,7 @@ const clip = (s: string, n = 420) => {
   const t = s.replace(/\s+/g, ' ').trim();
   return t.length > n ? `${t.slice(0, n)}…` : t || '*(none)*';
 };
-const quote = (s: string, n?: number) => clip(s, n).replace(/\|/g, '\\|');
+const quote = (s: string, n?: number) => clip(s, n).replace(/\\/g, '\\\\').replace(/\|/g, '\\|');
 
 const out: string[] = [];
 out.push('# Pilot before and after', '');

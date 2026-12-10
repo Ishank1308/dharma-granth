@@ -174,22 +174,28 @@ export function mantraNumber(
 const UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
 
+const SBE_ENTITIES: Record<string, string> = {
+  nbsp: " ",
+  amp: "&",
+  lt: "<",
+  gt: ">",
+  quot: '"',
+  "#39": "'",
+  icirc: "î",
+  acirc: "â",
+  uuml: "ü",
+  agrave: "à",
+  eacute: "é",
+  ocirc: "ô",
+  mdash: "—",
+  ndash: "–",
+};
+
 function decodeEntities(html: string): string {
-  return html
-    .replace(/&nbsp;/g, " ")
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
-    .replace(/&icirc;/g, "î")
-    .replace(/&acirc;/g, "â")
-    .replace(/&uuml;/g, "ü")
-    .replace(/&agrave;/g, "à")
-    .replace(/&eacute;/g, "é")
-    .replace(/&ocirc;/g, "ô")
-    .replace(/&mdash;/g, "—")
-    .replace(/&ndash;/g, "–");
+  return html.replace(
+    /&(nbsp|amp|lt|gt|quot|#39|icirc|acirc|uuml|agrave|eacute|ocirc|mdash|ndash);/gi,
+    (m, key: string) => SBE_ENTITIES[key.toLowerCase()] ?? m,
+  );
 }
 
 export function stripSbeHtml(html: string): string {

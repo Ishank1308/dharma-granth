@@ -44,6 +44,15 @@ async function fetchText(url: string): Promise<string> {
   return res.text();
 }
 
+const GRETIL_ENTITIES: Record<string, string> = {
+  nbsp: " ",
+  amp: "&",
+  lt: "<",
+  gt: ">",
+  quot: '"',
+  "#39": "'",
+};
+
 function normalizeGretilText(text: string): string {
   if (!/<html[\s>]/i.test(text) && !/<!DOCTYPE html/i.test(text)) {
     return text;
@@ -53,12 +62,7 @@ function normalizeGretilText(text: string): string {
     .replace(/<br\s*\/?>/gi, "\n")
     .replace(/<\/(p|div|tr|h[1-6])>/gi, "\n")
     .replace(/<[^>]+>/g, " ")
-    .replace(/&nbsp;/g, " ")
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'");
+    .replace(/&(nbsp|amp|lt|gt|quot|#39);/gi, (m, key: string) => GRETIL_ENTITIES[key.toLowerCase()] ?? m);
 }
 
 function escapeRegExp(value: string): string {

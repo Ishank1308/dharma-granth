@@ -103,8 +103,22 @@ export function firstOccurrence(days: Weekday[], from: Date): Date {
   return from;
 }
 
+function defaultReminderUid(now: Date): string {
+  const c = globalThis.crypto;
+  if (c?.randomUUID) {
+    return `${now.getTime().toString(36)}-${c.randomUUID()}@dharmagranth`;
+  }
+  if (c?.getRandomValues) {
+    const bytes = new Uint8Array(8);
+    c.getRandomValues(bytes);
+    const hex = Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('');
+    return `${now.getTime().toString(36)}-${hex}@dharmagranth`;
+  }
+  throw new Error('Secure random generator unavailable');
+}
+
 /** A recurring event in the reader's own local time zone. Throws a readable message on invalid options. */
-export function buildReminderIcs(o: ReminderOptions, baseUrl: string, now: Date = new Date(), uid: string = `${now.getTime().toString(36)}-${Math.random().toString(36).slice(2, 10)}@dharmagranth`): string {
+export function buildReminderIcs(o: ReminderOptions, baseUrl: string, now: Date = new Date(), uid: string = defaultReminderUid(now)): string {
   const problem = validateReminder(o);
   if (problem) throw new Error(problem);
   const copy = REMINDER_COPY[o.type][o.language];

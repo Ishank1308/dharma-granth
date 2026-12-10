@@ -3,9 +3,10 @@
 //   npm run build && node scripts/serve-dist.mjs   → http://localhost:4173
 import { createServer } from 'node:http';
 import { createReadStream, existsSync, readFileSync, statSync } from 'node:fs';
-import { extname, join, normalize, resolve } from 'node:path';
+import { extname, join, resolve, sep } from 'node:path';
 
 const ROOT = resolve(process.cwd(), process.env.NEXT_DIST_DIR || 'dist');
+const ROOT_RESOLVED = resolve(ROOT);
 const PORT = Number(process.env.PORT) || 4173;
 const TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -26,14 +27,26 @@ const TYPES = {
   '.mp3': 'audio/mpeg',
 };
 
+function resolveUnderRoot(...segments) {
+  const candidate = resolve(ROOT_RESOLVED, ...segments);
+  return candidate === ROOT_RESOLVED || candidate.startsWith(ROOT_RESOLVED + sep) ? candidate : null;
+}
+
 function resolveFile(urlPath) {
-  const clean = normalize(decodeURIComponent(urlPath.split('?')[0])).replace(/^(\.\.[/\\])+/, '');
-  const file = join(ROOT, clean);
-  if (!file.startsWith(ROOT)) return null;
+  let decodedPath;
+  try {
+    decodedPath = decodeURIComponent(urlPath.split('?')[0]);
+  } catch {
+    return null;
+  }
+  const rel = decodedPath.replace(/^[/\\]+/, '');
+  const file = resolveUnderRoot(rel);
+  if (!file) return null;
   if (existsSync(file) && statSync(file).isFile()) return file;
-  const index = join(file, 'index.html');
-  if (existsSync(index)) return index;
-  if (existsSync(`${file}.html`)) return `${file}.html`;
+  const index = resolveUnderRoot(rel, 'index.html');
+  if (index && existsSync(index)) return index;
+  const htmlFile = resolveUnderRoot(`${rel}.html`);
+  if (htmlFile && existsSync(htmlFile)) return htmlFile;
   return null;
 }
 
@@ -78,9 +91,28 @@ createServer((req, res) => {
   const url = req.url ?? '/';
   // Directory URLs without a slash redirect, as GitHub Pages does.
   const pathOnly = url.split('?')[0];
+  let parsed = null;
+  try {
+    parsed = new URL(url, 'http://localhost');
+  } catch {
+    res.writeHead(400, { 'Content-Type': 'text/plain; charset=utf-8' });
+    res.end('Bad Request');
+    return;
+  }
+  const isSafeRedirectPath =
+    !pathOnly.startsWith('//') &&
+    !pathOnly.includes('\\') &&
+    parsed.origin === 'http://localhost' &&
+    /^\/[A-Za-z0-9._~/-]*$/.test(parsed.pathname) &&
+    !parsed.pathname.startsWith('//');
   const hasKnownAssetExt = /\.(html|js|css|json|svg|png|avif|webp|jpg|jpeg|ico|woff2|woff|txt|xml|webmanifest|mp3)$/i.test(pathOnly);
-  if (!pathOnly.endsWith('/') && (!extname(pathOnly) || !hasKnownAssetExt) && existsSync(join(ROOT, pathOnly, 'index.html'))) {
-    res.writeHead(301, { Location: `${pathOnly}/` });
+  let dirIndex = null;
+  if (isSafeRedirectPath) {
+    const relDir = parsed.pathname.replace(/^[/\\]+/, '');
+    dirIndex = resolveUnderRoot(relDir, 'index.html');
+  }
+  if (isSafeRedirectPath && !parsed.pathname.endsWith('/') && (!extname(parsed.pathname) || !hasKnownAssetExt) && dirIndex && existsSync(dirIndex)) {
+    res.writeHead(301, { Location: `${parsed.pathname}/` });
     res.end();
     return;
   }
