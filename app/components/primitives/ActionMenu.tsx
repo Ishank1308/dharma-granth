@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { MoreHorizontal } from 'lucide-react';
+import { usePresence } from '@/app/components/motion/usePresence';
 
 export interface ActionMenuItem {
   key: string;
@@ -23,6 +24,7 @@ export interface ActionMenuItem {
  */
 export function ActionMenu({ label, triggerClassName = '', items }: { label: string; triggerClassName?: string; items: ActionMenuItem[] }) {
   const [open, setOpen] = useState(false);
+  const { mounted, closing } = usePresence(open);
   const [isMobileSheet, setIsMobileSheet] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
@@ -84,9 +86,14 @@ export function ActionMenu({ label, triggerClassName = '', items }: { label: str
 
   if (visible.length === 0) return null;
 
-  const menuLayer = open ? (
+  const menuLayer = mounted ? (
     <>
-      <div className="fixed inset-0 z-[60] bg-black/30 sm:hidden" aria-hidden="true" onClick={() => close(false)} />
+      <div
+        className="chrome-fade fixed inset-0 z-[60] bg-black/30 sm:hidden"
+        aria-hidden="true"
+        data-closing={closing || undefined}
+        onClick={() => close(false)}
+      />
       <div
         ref={menuRef}
         id={menuId}
@@ -94,7 +101,8 @@ export function ActionMenu({ label, triggerClassName = '', items }: { label: str
         aria-label={label}
         tabIndex={-1}
         onKeyDown={onMenuKey}
-        className="z-[65] rounded-2xl border border-dharma-border bg-dharma-card p-1.5 shadow-xl max-sm:fixed max-sm:inset-x-3 max-sm:bottom-[max(1rem,env(safe-area-inset-bottom))] sm:absolute sm:right-0 sm:top-full sm:mt-2 sm:w-64"
+        data-closing={closing || undefined}
+        className="chrome-pop menu-sheet z-[65] rounded-2xl border border-dharma-border bg-dharma-card p-1.5 shadow-xl max-sm:fixed max-sm:inset-x-3 max-sm:bottom-[max(1rem,env(safe-area-inset-bottom))] sm:absolute sm:right-0 sm:top-full sm:mt-2 sm:w-64"
       >
         {visible.map((item) => (
           <button

@@ -2,6 +2,7 @@
 
 import React, { useEffect, useRef } from 'react';
 import { BookOpen, Compass, Globe2, HelpCircle, ShieldAlert, Sparkles, X } from 'lucide-react';
+import { usePresence } from '@/app/components/motion/usePresence';
 
 interface DataSourceModalProps {
   isOpen: boolean;
@@ -9,6 +10,7 @@ interface DataSourceModalProps {
 }
 
 export function DataSourceModal({ isOpen, onClose }: DataSourceModalProps) {
+  const { mounted, closing } = usePresence(isOpen);
   const dialogRef = useRef<HTMLDivElement>(null);
   const closeBtnRef = useRef<HTMLButtonElement>(null);
 
@@ -46,25 +48,27 @@ export function DataSourceModal({ isOpen, onClose }: DataSourceModalProps) {
     };
   }, [isOpen, onClose]);
 
-  if (!isOpen) return null;
+  if (!mounted) return null;
 
   return (
     <div
       role="dialog"
       aria-modal="true"
       aria-labelledby="datasource-modal-title"
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 animate-fadeIn"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4"
     >
       <button
         type="button"
         tabIndex={-1}
         aria-label="Close dialog backdrop"
-        className="fixed inset-0 bg-black/60 backdrop-blur-sm -z-10 cursor-default"
+        data-closing={closing || undefined}
+        className="chrome-fade fixed inset-0 bg-black/60 backdrop-blur-sm cursor-default"
         onClick={onClose}
       />
       <div
         ref={dialogRef}
-        className="w-full max-w-2xl max-h-[90vh] flex flex-col rounded-3xl border border-dharma-border bg-dharma-card shadow-2xl overflow-hidden"
+        data-closing={closing || undefined}
+        className="chrome-rise relative w-full max-w-2xl max-h-[90vh] flex flex-col rounded-3xl border border-dharma-border bg-dharma-card shadow-2xl overflow-hidden"
       >
         {/* Header */}
         <div className="flex items-center justify-between border-b border-dharma-border px-6 py-4 bg-dharma-panel">
