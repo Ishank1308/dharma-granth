@@ -32,17 +32,25 @@ function bookLines(html) {
   if (start < 0) throw new Error('no BOOK heading');
   const rest = html.slice(start);
   const end = rest.search(/<HR|<nav|Next:/i);
-  return decode(
-    rest
-      .slice(0, end > 0 ? end : undefined)
-      .replace(/<h3[^>]*>.*?<\/h3>/gis, '')
-      .replace(/<A NAME="page_\d+">.*?<\/A>/gis, '')
-      .replace(/<br\s*\/?>/gi, '\n')
-      .replace(/<\/?p[^>]*>/gi, '\n')
-      .replace(/<[^>]+>/g, '')
-      // Griffith leaves out some passages, marked with a row of dots; the next verse follows on the same line.
-      .replace(/(?:\. ){3,}\.?\s*(?=\d)/g, '. . .\n'),
-  )
+  let body = rest
+    .slice(0, end > 0 ? end : undefined)
+    .replace(/<h3\b[^>]*>.*?<\/h3\b[^>]*>/gis, '')
+    .replace(/<A\b[^>]*NAME="page_\d+"[^>]*>.*?<\/A\b[^>]*>/gis, '')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<\/?p\b[^>]*>/gi, '\n');
+  let prev;
+  do {
+    prev = body;
+    body = body
+      .replace(/<h3\b[^>]*>.*?<\/h3\b[^>]*>/gis, '')
+      .replace(/<A\b[^>]*NAME="page_\d+"[^>]*>.*?<\/A\b[^>]*>/gis, '')
+      .replace(/<[^>]+>/g, '');
+  } while (body !== prev);
+  body = body
+    .replace(/[<>]/g, '')
+    // Griffith leaves out some passages, marked with a row of dots; the next verse follows on the same line.
+    .replace(/(?:\. ){3,}\.?\s*(?=\d)/g, '. . .\n');
+  return decode(body)
     .split('\n')
     .map((l) => l.replace(/\s+/g, ' ').trim())
     .filter(Boolean);

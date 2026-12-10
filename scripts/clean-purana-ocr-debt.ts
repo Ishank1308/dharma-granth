@@ -111,7 +111,12 @@ export function cleanOcrTranslation(text?: string): string | undefined {
   const words = (raw.toLowerCase().match(/[a-z]{2,}/g) || []).filter(isRecognizedWord);
   if (words.length < 4) return undefined;
 
-  let s = raw.replace(/<\/?[a-z][^>]*>/gi, "");
+  let s = raw;
+  let prev: string;
+  do {
+    prev = s;
+    s = s.replace(/<\/?[a-z][^>]*>/gi, "");
+  } while (s !== prev);
   const tokens = s.split(/\s+/);
 
   // 2. Find start of actual English text

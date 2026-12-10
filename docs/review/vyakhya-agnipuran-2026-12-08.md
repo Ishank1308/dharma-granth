@@ -1,8 +1,8 @@
 # Agni Purana (agnipuran) व्याख्या hand-over
 
-Status: 1443 entries in all.json (cumulative, files agv000-agv096, keys 1:1 to 52:8), 1341 high, 102 low, 0 medium. Built against master ba0d232; 0 keys already on master were left out.
+Status: 3240 entries in all.json (files agv000-agv312, keys 52:9 to 163:10, not yet on master), 3151 high, 89 low, 0 medium. Built against master 615a36d; 1443 keys already on master (published from earlier parts) were left out. updates.json holds 7 of those whose text changed since publishing (loanword sweeps): 3:5, 4:7, 4:9, 9:2, 18:13, 27:36, 46:9.
 
-Parts handed over so far: 4 (see reports.txt). Keys are plain `chapter:verse` (no dotted numbers), so the reader looks them up directly.
+Parts handed over so far: 13 (see reports.txt). Keys are plain `chapter:verse` (no dotted numbers), so the reader looks them up directly.
 
 ## How it was checked
 
@@ -16,974 +16,1898 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 
 ## Low confidence
 
-- 5:10: Terse, ambiguous syntax: something is told to Rama ('रामाय कथितः'), but what is unclear in print (likely Vishvamitra's glory, as in Valmiki); the text says so.
-- 5:14: Last pada is terse and its syntax unclear (the printed English reads Bharata coming to Ayodhya, while the next chapter says Bharata had gone away); sense taken from the next verse. Parashurama's defeat is mentioned in one clause only.
-- 12:37: Half-line only; the lines on Pradyumna's birth and abduction seem missing, so the referent of 'तं' and the giver are supplied from the well-known story.
-- 14:13: 'धृष्टद्युम्नाधिपतिता' does not construe with Duryodhana's army (literally 'having Dhrishtadyumna as lord'); probably corrupt, and the explanation says its exact sense is uncertain. HINSA caveat added.
-- 15:4: Sentence continues into 15:5; the subject of 'अभ्यषेचयत्' is not named (syntax suggests Hari; the epic has Arjuna install Vajra); 'देवदेशात्' unclear in this reading (perhaps 'देवादेशात्').
-- 18:1: Chapter title word 'स्वायम्भुववंशवर्णनम्' and the speaker label precede the verse; the verse has a footnote marker. Second half is ambiguous (accusative 'शतरूपां': Manu begot the sons in Shatarupa, or Shatarupa also bore a daughter); both readings given.
-- 18:2: Sanskrit carries the edition's variant-reading footnotes in neighbouring keys; the first line (Kamya, Kardama's wife, the father of Samrat etc.) is too condensed to construe with certainty, and the explanation says so.
-- 18:6: Sanskrit carries the edition's variant-reading footnotes; the verse proper is explained. First half is ambiguous: accusative 'शिष्टिं, भव्यं' with nominative 'शम्भुः' suggests Shambhu (Dhruva's wife) bore them, but the drafter's reading of three sons is also given.
-- 20:8: First half-line ('प्राकृता दैनन्दिनी स्यात्') is terse and can be read two ways; the uncertainty is stated. 'मित्यसर्गो' read as a slip for 'नित्यसर्गो'.
-- 21:14: Second half-line is corrupt: 'साराध्योपरमसुखं' read as Sara, Aradhya, Paramasukha (parts of the Sun's seat), but 'स्कन्दाद्यं मध्यतो यजेत्' is unclear; stated in the text.
-- 21:16: Mantra text is garbled ('हि हं खं ख सोल्कायेति', 'स सूर्याय'); which mantra belongs to the seat and which to the image is uncertain, as the text says. Syllables named only as syllables.
-- 21:23: 'दधी' (printed) is unclear in the verse; the Sarasvati mantra is only partly legible.
-- 22:8: The verb of the first clause is printed unclearly ('यथावसेत्'), so the sense is reconstructed from the previous verse; chapter ends here.
-- 23:10: Sanskrit carries the edition's footnote marker (a variant of the last words); the verse proper is explained. The last word 'परे' is cryptic and the object of the sprinkling is unstated; the first half is read as the object of 'न्यसेत्' in 23:9.
-- 24:3: Numbers of angulas (12, 8, 2, 4) are listed in one line; their assignment to the three girdles, and height versus width, is uncertain. 'पूर्वाशा' may mean the first girdle or the east side.
-- 24:5: Measurement verse: 'तुर्याङ्गुलायता' may mean four angulas or a quarter angula, and which dimension it gives is unclear; the 15-angula nala is certain.
-- 24:8: The circle construction (first half) is clear; the half-moon construction in the second half is compressed and the printed 'दिशिश्चोत्तरतो' is irregular, so its exact geometry is uncertain. Continues in the next key.
-- 24:12: The fractional measurements (a quarter angula, then half of the half) are compressed and their exact object is uncertain; only the outline is given.
-- 24:15: The measure 'त्रिकं द्व्यङ्गुलकं' has no clear object; the sense is uncertain and only the outline is given.
-- 24:57: Half-verse; 'तज्जपन्तञ्च तर्जन्या' is ambiguous (accusative, possibly describing Vishvaksena); only the dismissal of the deity in the mandala is certain, and the text says so.
-- 25:8: Verse is highly compressed Tantric terminology and the Sanskrit has footnote markers (२)(३); the sense is partly inferred and marked uncertain.
-- 25:12: Sanskrit is corrupt or elliptical (अन्तयोदरं, प्रष्ट); the list of the twelve limbs yields thirteen names, so the grouping is uncertain and the text says so.
-- 25:14: Seed-letter list printed with footnote markers and an irregular last group; letter-to-deity grouping is probable, not certain.
-- 25:17: Assignment of the five mantra-parts to the five limbs is ambiguous (शिखा with पराय or with the name; meaning of नामान्तकं); the text gives the likeliest reading and says so. Footnote marker (७) ignored.
-- 25:19: (see text)
-- 25:20: Mantra fragment 'ॐ परयाम्न्यात्मने' is garbled in the printed text; the surrounding sense (Vayu, Arka, Agni in the three-form array) is probable.
-- 25:40: Placement words are elliptical and partly repeated; exact assignment of the twelve names to limbs is not certain.
-- 25:44: The closing word 'करणोद्गतौ' is obscure in the printed text, so which tattva goes to which body-place is uncertain; sense given as probable.
-- 25:45: The first line lists body-places without saying which tattvas go there; 'परश् च पुरुषात्मादौ' is elliptical and read with 25:41.
-- 25:48: Garbled Sanskrit in the first half (दिग्बलावसो…); sense of that line is not given and the editor should check against a manuscript reading.
-- 27:27: Sanskrit carries the edition's variant-reading footnotes; the verse proper is explained. The subject of the first line is unclear and the footnote gives two other readings of it; the numbers refer to unspecified divisions.
-- 27:36: Reading of 'सम्मोक्ष्य' and its link with 'विष्णुं हस्तेन' uncertain (perhaps सम्प्रोक्ष्य, or Vishnu installed in the guru's hand); the sentence continues in 27:37.
-- 27:39: Meaning of 'उदासीन' and whom it qualifies (the Lord of creation or the disciple) is uncertain; the sentence runs into 27:40.
-- 27:44: Only half a verse is printed, with no verb; probably continued by 27:45; the link to the initiation rite is inferred.
-- 27:49: Sanskrit carries the edition's variant-reading footnotes (and a page marker); the verse proper is explained. The mantra texts (especially the joining mantra) are garbled; only the order of steps is certain.
-- 27:65: Verse is technical and the first half is compressed ('शुद्धं तत्त्वमशुद्धेन'); its sense is left open and only a hedged reading is offered. Sentence continues into the next key.
-- 29:7-2: Sanskrit carries the edition's variant-reading footnotes; the verse proper is explained. The words 'मनोधिपञ्चाहं' are corrupt or unclear, so the sense there is uncertain.
-- 29:11-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. The alternative counts of prakritis are not explained in the verse.
-- 29:22-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. The second line ('पूर्वमेवासमो होमो') is unclear: the kind and count of the homa cannot be fixed; the text says so.
-- 29:23: Sanskrit carries the edition's footnote markers; the verse proper is explained. 'पञ्चान्तस्वरसिद्ध्यर्थं' is corrupt or unclear, so the purpose and number of the spokes are uncertain. Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:42: Sanskrit corrupt: 'सत्पन्तु' (apparently a second teacher's name, set against Prachetas) and 'उत्तरं' (field size) cannot be fixed; both flagged in the text. Footnote marker present. Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:49: Half-verse with a missing syllable and a typing slip ('प्रिसङ्ख्यया'); what the four are (perhaps shobhas) is not stated.
-- 32:7: The six names are certain; the closing phrase 'सहस्रेशाः सवा इमे' is not clearly construable and the text says so.
-- 32:8: The list of 'हिरण्य/हेम' names is not identified in the verse; sense of the group uncertain. Sanskrit carries the edition's variant-reading footnote; the verse proper is explained.
-- 32:9: Mentions the Ashvamedha (animal rite) only as 'lord of all'; no caveat needed. Names of the 'हिरण्य' group are not identified in the verse.
-- 33:10: Sanskrit carries the edition's footnote markers; the verse proper is explained. The second half (माला ... कल्पसाध्यं ... द्विगुणं षोडशाङ्गुलात्) cannot be construed with certainty and is left unexplained.
-- 33:11: Sanskrit carries the edition's footnote markers; 'मन्त्राद्यं' and the measure in the second half are obscure; only the lotus parts are explained with certainty.
-- 33:13: Technical measurement verse; the second half (two angulas, double garland, 108) cannot be construed with certainty and is left unexplained.
-- 33:14: Terse counting verse; what the 12/24/36 count, the role of the three fingers, 'मन्दाद्यैः', and whether 'द्विजः' is the performer or a vocative to Vasishtha are all uncertain.
-- 33:30: Elliptical mantra-meditation verse; the burning of the body is certain from 33:29 and 33:31, but which seed does what and what issues from the brahmarandhra is unclear.
-- 34:10: Text uncertain: 'तज्जात्' may hide the name of the mantra for curd, and the verse does not say which ingredient takes which share; neither is supplied.
-- 34:13: Closing clause 'कुशकूर्चान् हरेश् च तान्' is terse with no verb of its own; what the kusha brushes are for, and whether the 108-fold japa applies to them or to the scattered grains, is left open.
-- 34:39: Technical and elliptical: 'ईशान्तं' read as the end-point of the second aghara (pairing with 'वाय्वग्न्यन्तं' in 34:38), and the sense of 'द्वादशान्त' and the mantra for the southern ajyabhaga are uncertain.
-- 34:41: Number phrase 'तदर्धं चाष्ट मूलेन' is ambiguous (alternatives to 108, or separate oblations); stated plainly, not resolved.
-- 37:1: Chapter title सर्वदेवपवित्रारोहणविधिः precedes the verse; second half is obscure ('स्वरसानलगम्'), sense uncertain; footnote marker ignored.
-- 38:14: 'सद्धक्षेत्रे' (सिद्धक्षेत्र?) and 'अष्टमे' are unclear in the printed text; sentence continues into 38:15. Merit promised; caveat added.
-- 39:5: Last words 'viśvoktaṃ tasya sārataḥ' are ambiguous (a 26th title, or 'from its essence'); both readings stated. List of tantra names ends here.
-- 39:10: Placement of temples by direction begins; the verbless first quarter (Kurukshetra, Gaya, near rivers) has an uncertain function, stated in the text.
-- 39:11: Direction list: the split of bhutas and Yama between the Agni corner and the south (and of pitṛs/daityas between south and south-west) is not marked; stated in the text. Deities described neutrally.
-- 39:12: Direction list continues (SW, W, NW, N). The deity of the SW clause is not named in the verse; possibly the pitṛs/daityas of 39:11.
-- 40:3: Pairing of offerings with deities (Mahendra or Ravi with 'all red things') is ambiguous; both readings stated. Sentence started in the previous key.
-- 40:4: Ritual list from the Vastu-mandala; which deity gets the canopy (Satya or Ravi of 40:3) and which gets ghee is ambiguous, both readings stated. Bird-meat offering, BALI caveat added.
-- 40:31: Omen-reading of a bone found in the foundation; the clause about 'भित्ति' is unclear. JYOTISH caveat added.
-- 41:10: Technical hawan terms; 'अष्टान्तैः' is unclear in this verse. The footnote marker (2) is not part of the verse.
-- 41:11: The footnote marker (3) is not part of the verse; 'अवग्रहेषु' is unclear and the sequence of oblations cannot be fixed with certainty.
-- 41:12: Sanskrit is doubtful ('मूर्तिमांसघृतांस्तिलान्'); the sense of the offered items is uncertain. The footnote marker (4) is not part of the verse.
-- 42:8: Word 'शुकान्' is unclear in the text; the count 32 and the vastu-grid link are plain-tradition notes, not stated in the verse.
-- 42:10: Sense of 'गर्भस्तु पिण्डिकार्धेन' is not fully clear from the verse; given as printed.
-- 42:14: Terms 'वामत्रयं' and the antecedent of 'तत्' are unclear; footnote marker present.
-- 42:17: 'सकण्टा मनसारकं' looks corrupt (perhaps 'सकण्ठामलसारकम्'); the emendation is flagged in the text as conjecture.
-- 42:23: 'एकं भौमादिधाम' and 'चोपरि' are unclear as printed ('भौम' as storey is offered as a possibility); read together with 42:24-25.
-- 42:25: 'वस्वर्ककादिभिः' is ambiguous (numbers 8 and 12, or the Vasus and Adityas), said in the text; 'वासुदेवकं' goes with 'ईशे' (north-east); the site English wrongly puts Vamana in the west.
-- 43:4: 'वामवामकान्' is unclear or corrupt in the printed text, said in the text; 'अथवा रुद्ररूपन्तु' read with 43:3 (Rudra image instead of the linga in the north-east).
-- 43:5: First half completes the nine-shrine option of 43:4; how 'पञ्चायतनकं' fits 'नवधामसु' is unclear, said in the text.
-- 43:14: First half ('शुक्लरेखाग्र्या कृष्णाग्र्या सिंहहोमतः') is compressed; the reading 'white line best, dark line remedied by the Simha homa' is offered and flagged as uncertain; the stone's gender classification explained as a craft term.
-- 44:15: 'कर्णापाङ्गार्धपञ्चमे' (4.5 angulas) is unclear and seems to clash with the 4-angula ear-eye interval of 44:14; said in the text.
-- 44:16: Second half of the verse is unclear in the printed text; read cautiously.
-- 44:18: First quarter 'अर्धाङ्गुलं तथा नेत्रं' is doubtful (44:22 gives the eye as 3 angulas; MS ख reads 'गोजी'); said in the text. The mouth measures are clear. Sanskrit carries the edition's variant-reading footnote marker.
-- 44:21: Referent of 'तयोः' is unclear, and the verse does not say whether 'दृक्तारा' is a fifth of the eye or of the pupil; the explanation states both uncertainties.
-- 44:25: Construction of 'ग्रीवात्रिगुणमायामं' is unclear (which neck measure is tripled; where 'ऊर्ध्वं' belongs); only the literal sense is given.
-- 44:35: Printed 'चिवुकौ' is read as चूचुक and the unit 'पद' is undefined; sense partly inferred.
-- 44:36: 'चतुर्मुखं' is obscure (site English renders 'four-faced'); no measure is drawn from it, and the text says so.
-- 44:41: 'गुह्यक' is obscure here (site English: heel); from 44:42-43 it may be a corruption of अङ्गुष्ठक (big toe), which the text offers only as a guess. 'कला' = 2 angulas per 44:3.
-- 44:42: 'अष्टमाष्टांशतो न्यूनाः' is ambiguous and 'अस्य' depends on the doubtful 'गुह्यक' of 44:41; no figures are drawn.
-- 45:4: Verb of the sentence sits in 45:5; the grid operation is only partly clear.
-- 45:8: Last pada 'ऊर्ध्वं तिर्यग्विवर्जितं' is obscure; 'गोलक' taken from 44:3 (two fingers) as an inference.
-- 45:9: The verse does not say whether 'three barleys less a third' is the eye's whole length or an increase over the male measure of ch. 44; no total is computed.
-- 45:11: Scope of 'नेत्रं विना' and the dual 'विस्तारौ' are unclear; the sentence completes in 45:12. Both readings are stated.
-- 45:12: Last phrase 'दीर्घं विष्कम्भनाहतम्' is ambiguous (length, breadth and girth, or length multiplied by breadth; site English takes the latter); no computation given. Sentence continues from 45:11.
-- 46:5: Printed 'कपिकः स्थूलवक्रः' is doubtful (कपिल? स्थूलचक्र, cf. 'षट्वक्रः' in 46:12); alternatives stated in the text.
-- 46:7: Corrupt printed words ('मणिभिः', the Hayagriva compound); sense uncertain. Edition footnote marker ignored.
-- 48:5: Shridhara's attributes are uncertain: printed 'शार्ङ्गी' (bow) where standard iconography has the mace, and 'गदितः' may hide 'गदी'; Hrishikesha's line repeats 'चक्र'. Footnote marker ignored.
-- 49:13: First half ('गदानाभ्यावृतः पीत्या') is corrupt; the edition's variant 'गदी रत्यावृतः' (printed in the 49:22 footnote block) is mentioned as a tentative reading. Footnote marker ignored.
-- 49:18: Corrupt text: 'अचतुर्बाहुः', Shesha 'on the palm', 'वाम्नेन' and 'कमलाधरः' (variant 'कमलामधः' in the 49:22 footnote block) are uncertain; sense given tentatively. Footnote marker ignored.
-- 49:23: Middle of the verse ('दक्षिणस्थोथ वामके त्रिनेत्रे') is unclear. 'वामपार्श्वे न शयितो' is read as 'वामपार्श्वेन शयितः' (reclining on the left side), which 49:24 supports; the site English ('not lying') follows the split.
-- 50:13: Second half (from 'कुण्ड्यक्षर…') too compressed to read with certainty ('रद' unclear); PHAL caveat added for 'पुत्रादिवृद्धये'.
-- 50:14: Compressed text; 'सिद्धाग्निहीना' (Siddha = the same form without fire?) and 'स्कन्धमूर्धकरा' are uncertain; editor must read.
-- 50:15: (see text)
-- 50:18: 'अक्षमालासुरान्विता' and 'कुण्डक्षपात्रिणी' are uncertain readings (possibly sruva and ajya-vessel, cf. 49:15); 'गौरी' read as the colour 'fair'.
-- 50:25: Measurement list; the part measured by 'नाडी' is not clear from the text.
-- 51:3: (see text)
-- 51:4: (see text)
+- 52:12: Cryptic mantra-code (tantric symbol words); the exact sense of 'अग्नि', 'दीर्घाष्टक' and 'जाति' here is uncertain. Presented as the Purana's description of a rite, not a prescription.
+- 52:13: Cryptic mantra-code; 'मन्दिर', 'अग्नि', 'सुवर्ण', 'रसक' are tantric symbol words whose letters are not fixed by this verse. Sense uncertain.
+- 53:2: The number meant by 'मूर्तिभिः' (three or eight) and so the division of the length are uncertain; the text says so.
+- 53:9: 53:9-12 describe the marking lines (लक्षण) on the linga in very compressed technical Sanskrit; the exact placement of the lines is uncertain and the text says so.
+- 53:10: 'वैयमन' is obscure and 'उत्तरे' ambiguous (largest linga or upper part); the text says so.
+- 53:11: Sanskrit carries the edition's variant-reading footnotes; the verse proper is explained. Which part is meant and what line results are not stated; the text says so.
+- 53:12: Which two lines are joined ('तयोः') is not stated; the text says so.
+- 54:14: Cutting rule in numeral code; which parts are removed from which measure is uncertain, and the text says so.
+- 54:15: The numbers 'विंशति' and 'त्रियुग' are not tied to a stated part; the text says so.
+- 54:20: The phrase 'षट्सु चाष्टोत्तरेषु च' cannot be construed with certainty; sense given is tentative.
+- 54:21: The four type names in the second half ('भागेश', 'अमीश', 'देवेज्य', 'तुल्य') are not explained and 'अमीश' looks corrupt; the text says so.
+- 54:23: The compressed opening phrase and the 'three tattvas' are not spelled out in the verse; the tattva names are from Shaiva tradition, flagged as such in the text.
+- 54:27: Compressed numerals; exact proportions and even the split of the four type names cannot be derived with certainty; the text says so.
+- 54:29: Sanskrit carries the edition's variant-reading footnotes; the verse proper is explained. 'स्थौल्याद्यवधूतं' is unclear (a variant reading is used to explain it) and 'जिन' is read tentatively as the numeral 24.
+- 54:30: Very compressed counting verse; 'भक्तैः' is read as 'divided' (not 'devotees', as the site English has) and 'जिन' as the numeral 24, both tentatively; a manuscript reading is used for 'नाद्ये'.
+- 54:31: Compressed numbers and the referent of '14,000 and 1,400' are not given; sense tentative.
+- 54:32: Compressed geometry; printed 'चिन्त्यात्' read with the variant 'छिन्द्यात्' (cut); the referent of 'three set in the middle' is not stated.
+- 54:40: Compressed numerals and variant readings; the exact ratios cannot be derived from the verse.
+- 54:41: Compressed terms 'मूर्ति', 'अग्नि', 'पद' used as number-words; the resulting division is not clear.
+- 54:43: 'भुजाक्षिभिः' may be number-words (2, 2) or arms and eyes; 'कराभ्यां मुकुलीकृत्य' has a variant 'कर्णाभ्यां कुण्डलीकृत्य'; both stated as uncertain.
+- 54:45: 'कर्णपादाधिकाः' and 'पश्चिमोर्जितम्' are obscure (the latter possibly a corruption of 'west left out'); stated as uncertain.
+- 54:47: Sanskrit carries the edition's variant-reading footnotes mid-key; the verse proper is explained. Sense of 'भुजहीनं' and the fifth part of the arm is uncertain.
+- 55:2: Compressed ratios; which measure is taken as base is not clear.
+- 55:5: Referent of 'ईश' is unclear (possibly the spout's shaft, ईषा, not the linga); variant readings marked on it.
+- 56:3: Compressed numbers and divisions for the pavilion; sentence continues in the next key.
+- 57:6: 'दिक्षु वाय्वादौ' (marked with a variant footnote) does not fit the eight-direction sequence that ends with Damodara in the northeast; the direction of each name is left open in the text.
+- 57:26: Last verse of ch. 57 ends on the gerund 'कृत्वा' with no main verb; whether the emblems are fashioned of gold or placed in a gold vessel, and what follows, is not stated.
+- 58:18: 'के ददेत्' carries a variant footnote and is unclear ('on the head'?); the verse also gives no object or act for the 'मा नस्तोके' mantra. Uncertainty stated in the text.
+- 58:30: 'शकलीकृतिः' is unclear (possibly सकलीकरण, nyasa, but unconfirmed) and the first half-line has no verb; both points are stated in the text.
+- 59:39: The phrase 'मूलञ्च दशमाक्षरम्' is ambiguous (ten-syllable mula, or the tenth syllable), and how twelve vowels yield the anga-mantras is not stated; said in the text.
+- 59:44: 'सबलं त्रितयम्' (the triad in the nave) is not explained in the verse; its content is uncertain, as the text says.
+- 59:57: Reading of 'सामाधिपानां' and the syntax of the closing phrase are uncertain, as the text says; 'हेमगाम्' may be a golden cow or gold and a cow.
+- 60:29: First line 'यात्रावर्षादिकं दृष्ट्वा' is obscure (variant 'कृत्वा'); the uncertainty is stated in the text.
+- 61:6: Reference of 'चतुर्मुखं' (Brahma, or 'on four sides') is ambiguous; stated in the text.
+- 61:11: Meaning of 'वैराजभूतान्तं' is uncertain; the sense is given with that caution.
+- 61:14: The words 'वृकल' and 'ग्रहगुप्तां' are unclear in the printed text; sense given with caution.
+- 61:16: Whether 'गरुत्मतः' names the four figures (Garudas) or adds Garudas to the four Vighneshvaras is unclear; stated in the text.
+- 61:21: The first half of the verse is obscure in the printed text (especially 'पाषाणादिष्वेव जलं'); sense given with caution.
+- 61:29: Second line ('विम्बार्धमानं दण्डस्य त्रिभागेनाथ', variant 'चक्रन्तु') does not say clearly what is measured; the uncertainty is stated in the text.
+- 61:31: The third measure ('तृतीयार्धेन') is unclear in the printed text; sense given with caution.
+- 61:35: The first half ('ध्वजे चार्धेन विज्ञेया पताका मानवर्जिता') is obscure: the pataka is both 'by half' and 'without measure'; sense given with caution.
+- 61:42: The epithet 'बलाबलां' is doubtful in the printed text (the same word recurs at 63:9); left unexplained, the rest of the verse is clear.
+- 62:7: Text is compressed and partly unclear ('सौवर्णकर्दमात्', 'मन्त्रेणापः सृजन् क्षितिम्'); the Ishana head-bath and the 81 pots are clear, the rest is tentative.
+- 62:13: 'मालात्' (probably 'मूलात्') and 'स्वर्गादि भावयेत्' are unclear; the closing rite and gifts are clear. Sanskrit carries the edition's variant-reading footnotes; the verse proper is explained.
+- 63:9: 'बलाबलां' is doubtful (perhaps 'चलाचलां', movable and fixed images; same word at 61:42) and 'इन्द्रादिकां' is oddly feminine; the announcement of book consecration is clear.
+- 63:10: Terse syntax ('लेख्यञ्च लिखितं पुस्तं गुरुर्विद्यां हरिं यजेत्'); sense of the guru worshipping Vidyā and Hari with the book on a reed-leaf seat is tentative.
+- 63:20: Syntax runs across 63:20-21 and the first line is compressed; sense of 'as many leaves and letters as there are' is tentative. Phala-shruti caveat added.
+- 64:5: 'भद्रके … स्वस्तिके' (shapes of what?) and 'चाप्यकुण्डे' are unclear; pots at the door, fire-installation and full oblation are clear.
+- 64:14: Sanskrit is visibly unclear in the last words (वरुणाद्भिस्तु वश्यतः); the sense of वश्यतः is uncertain and the text says so.
+- 65:7: The divisor 'सप्तार्चिषा' is ambiguous (fire: seven flames, or numeric code 3); the English hint says seven; the sense is uncertain and stated as such.
+- 65:8: Multiplier सप्तार्चिषा is ambiguous (7 by the literal sense, 3 by the numeric code for fire); पृथ्व्यादि is not explained in the verse. The explanation says so.
+- 65:10: Very compressed wording; the sense of the first line (three-hall types, north and east omitted) is uncertain.
+- 65:13: Compressed and ambiguous first line (द्वारवेद्यादिरहितं, पूरणेन विवर्जितं); the sentence runs into 65:14.
+- 68:6: Referent of 'ते' and sense of 'प्रतिरूपधराः पुनः' uncertain (deities following in assumed forms, or people bearing the image); both readings given.
+- 74:9: What is taken 'from the body' with the saṃhāra-mudrā and held on the head is not named in the verse; the text says so.
+- 74:11: Second half is corrupt ('युग्मान्' does not construe); a probable reading is given and marked as such in the text.
+- 74:21: First half is corrupt ('राममन्त्रेण', probably the variant 'वाम'; 'पुरुषान्तमकारणं' unclear; 'अर्घ्यं' probably for 'आप्यं'); only the second half is explained with certainty.
+- 74:58: Corrupt text: 'सन्नेधेयोपरिक्षयः' (probably सन्निधेरपरिक्षयः, defining nirodha) and 'स्वभक्तेश् च प्रकाशोयस्' (definition of avagunthana, unclear whom the deity is revealed to).
+- 74:74: Mantra string is garbled in print ('ह्ॐ', 'हृं'); which bija belongs to which limb cannot be fixed, and the entry says so.
+- 75:34: Printed text obscure ('हृदालब्धदग्धदर्भं', 'पवितयेत्', 'निवाह्यानेन'); the object of 'दीपयेत्' is uncertain, and the explanation says so.
+- 78:39: The item for the south is lost: printed 'तस्माद्' gives no sense. The direction-mantra pairs (शर/चर्म east, घोर/शिखा south, सद्योजात/हृद् west, वाम/शिरस् north) are read with 78:40; the draft had put earth in both south and west.
+- 81:10: Second line corrupt: 'यदास मम पुत्रयोः' possibly 'यथा समयिपुत्रयोः', and printed 'निर्वीजा' clashes with 81:11's 'निरधिकारिका'; first line (sadhikara diksha for sadhaka and acharya) is certain.
+- 81:45: Cipher-like description of the seed syllables; which letters are meant (and how two give seven seeds) cannot be decoded from the printed text.
+- 81:73: 'शिवमध्ये ऽप्यलब्धाज्ञः' looks corrupt (whose permission, and why 'not received', is unclear); stated as uncertain; sentence continues in 81:74.
+- 82:1: New chapter begins (title 'संस्कारदीक्षाकथन' is the edition's heading, not the verse); 'शिरो हृदि' looks corrupt: which two are invoked (82:2 'तौ') is uncertain.
+- 82:7: Second half-line praises ('प्रशस्यते') signs opposite to the auspicious ones; probably corrupt (perhaps 'न शस्यते'), stated as uncertain. Fire omens; caveat JYOTISH added.
+- 82:13: Sanskrit carries the edition's variant-reading footnotes; the verse proper is explained. Second half ending 'नो मतम्' ('not held') does not fit the series (naming expected) and looks corrupt; stated as uncertain.
+- 82:15: Second half 'समवशीभावं ... शिवयोर्हृदि' is unclear ('समवशीभाव' is not a known term; dual 'शिवयोः' probably Shiva and Shakti); stated as uncertain.
+- 83:43: 'अर्चितानन्तरान्तरं' cannot be construed with certainty and the second mandala's step is missing from the printed text; both stated. Sentence continues into 83:44.
+- 83:51: Corrupt compound in the first line ('शिखाबद्धसिखानस्त्रसप्तमाणवकान्वितान्'); 'स्नापयेत्' probably 'स्वापयेत्' (make the disciples lie down) in this bedding context. Both are stated as conjectures. Sentence begins in 83:50.
+- 88:41: Text corrupt: makara is placed here and again at the palate in 88:42, and the whole omkara is named as Vishnu's denoter; which syllable sits where is uncertain.
+- 91:7: Very terse divination rule; the first line ('एकत्रिकातित्रिकान्ते पदे द्विपमकान्तके') cannot be construed and the role of 'इन्द्र' and 'नृप' is unclear. JYOTISH caveat added.
+- 93:11: 'विमांस' (possibly bird's flesh) and 'शुक्तु' (possibly सक्तु) cannot be construed with certainty; the text says so. BALI added because one possible reading is a meat offering.
+- 95:6: Jupiter's houses ('नवर्क्षेषु सप्तस्थानेषु') cannot be recovered from the print and Venus ('विनर्तुं शितः') is probable only; Mercury's list is clear. JYOTISH added.
+- 95:10: Rising-sign durations: Pisces/Aries 3¾ nadis is clear, but the Taurus/Aquarius figure as printed would equal it, so the text looks corrupt there; left open. JYOTISH added.
+- 96:52: Fractions in the first line are corrupt and unlabelled; sense uncertain. Phala-shruti caveat added for the promise of fulfilled desires. Sanskrit carries the edition's variant-reading footnote block (inside this key); the verse proper is explained.
+- 96:53: The fraction named by 'विकारांश' cannot be fixed from the text; the explanation gives the general sense only.
+- 96:58: Corrupt text ('गम्भीरत्वष्टयुवाभ्यां', 'लिङ्गमस्तकमस्तकं'); the depth figure cannot be recovered.
+- 96:59: Corrupt/terse: the parts named (2 + 6 + 2) do not tally with the stated eight; 'षड्भागपरिवर्तन' and 'उक्त्वा/मुक्त्वा' are not construed with certainty.
+- 97:74: Second line appears corrupt ('मायांशदेशशक्त्यनतं शिवा शिवोप्तरोचिषां'): whose pada it is cannot be recovered; the first line is construed with 97:73.
+- 102:2: First line of the Sanskrit ('तडागार्धप्रवेशाद्वा यद्वा सवार्धवेशनात्') is corrupt and its sense cannot be recovered; only the second line (material of the finial-spike) is explained.
+- 102:12: Sanskrit carries the edition's variant-reading footnotes; the verse proper is explained. 'लिङ्गवणन्यासो' is garbled and 'विशेषार्था चतुर्थी' is ambiguous, so the main sense cannot be fixed.
+- 105:17: Opening word yatpādyokaḥ is corrupt, so the building described is unknown, and 'dik' as a number may be 4, 8 or 10. Sanskrit carries the edition's variant-reading footnotes; the verse proper is explained.
+- 105:18: Verse is corrupt (names, the meaning of nāha, the last pada); the numbers 11 and 22 are inferred from number-words and flagged in the text.
+- 105:32: First line (word-numerals 2, 3, 4, 6, 7, 8 with 'trayaḥ') cannot be construed: what they count is not stated. Second line states a destructive result; JYOTISH caveat added.
+- 123:9: Measure of the Kurma figure in large number-words; 'अर्वुदं हरेत्' cannot be construed and the total cannot be fixed (the text says so). 'शनिचक्रं' is a caption closing the previous section. Sanskrit carries the edition's variant-reading footnote marker; the verse proper is explained.
+- 131:2: Corrupt or compressed text: the stated count 'twelve' does not match pratipad-to-trayodashi (thirteen), 'एका' is unclear, and the placement of the tithis on the wheel is not given.
+- 131:6: Very compressed rule on long-vowel positions in a name: 'अन्तकः' may mean 'at the end' or 'deadly', and the combinations and their results cannot be recovered. Caveat JYOTISH.
+- 143:7: Corrupt: 'अद्निपे', 'कुसुममालाम्' and 'अद्रिकाणां च पञ्चकं' cannot be construed with certainty; only the six letters and the four named quarters are plain. 'इन्द' read as Indra (east), not Indu.
 
 ## Caveats (constant: keys)
 
-- ABHICHAR (1): 31:9
-- AUSHADH (17): 10:19, 31:18, 31:19, 31:20, 31:21, 31:22, 31:23, 31:24, 31:25, 31:26, 31:27, 31:28, 31:30, 31:31, 31:35, 31:36, 31:48
-- BALI (9): 10:33, 32:6, 40:4, 40:6, 40:16, 40:17, 40:18, 40:19, 40:20
-- HINSA (135): 2:2, 2:11, 2:16, 2:17, 3:1, 3:15, 3:22, 4:2, 4:4, 4:16, 4:17, 4:18, 4:19, 5:4, 5:7, 5:8, 7:5, 7:6, 7:7, 7:8, 7:9, 7:10, 7:12, 7:16, 7:17, 7:22, 8:3, 8:6, 8:9, 8:13, 9:3, 9:12, 9:16, 9:17, 9:19, 9:20, 9:21, 9:25, 10:1, 10:2, 10:3, 10:4, 10:5, 10:6, 10:7, 10:8, 10:9, 10:10, 10:12, 10:13, 10:14, 10:15, 10:16, 10:17, 10:18, 10:19, 10:21, 10:23, 10:24, 10:25, 11:1, 11:5, 11:6, 11:7, 11:8, 11:9, 12:8, 12:9, 12:12, 12:14, 12:18, 12:19, 12:20, 12:23, 12:24, 12:25, 12:26, 12:27, 12:28, 12:29, 12:30, 12:32, 12:34, 12:39, 12:40, 12:47, 12:48, 12:49, 12:50, 12:54, 13:1, 13:13, 13:16, 13:17, 13:23, 13:24, 13:26, 13:27, 13:28, 14:1, 14:4, 14:5, 14:6, 14:7, 14:8, 14:9, 14:11, 14:12, 14:13, 14:14, 14:15, 14:16, 14:17, 14:18, 14:19, 14:20, 14:21, 14:22, 14:24, 15:3, 16:8, 18:11, 19:20, 19:21, 31:34, 31:39, 38:7, 49:4, 49:9, 49:17, 50:3, 50:4, 50:5, 50:6, 50:12
-- JYOTISH (5): 12:44, 27:16, 31:35, 40:31, 43:25
-- KAMA (10): 3:13, 3:18, 3:19, 3:20, 7:4, 7:19, 12:38, 12:43, 12:45, 12:46
-- NARAK (3): 12:52, 16:5, 38:36
-- NINDA (4): 16:2, 16:3, 16:4, 16:5
-- PHAL (96): 1:10, 3:1, 3:16, 3:22, 4:20, 5:1, 11:13, 12:13, 12:55, 15:14, 16:1, 16:12, 16:13, 20:23, 21:8, 21:21, 21:26, 21:27, 23:1, 23:20, 24:1, 24:59, 25:50, 28:1, 28:2, 29:24-2, 31:1, 31:26, 31:43, 31:48, 32:12, 35:8, 35:9, 35:10, 36:6, 36:21, 36:22, 37:3, 37:7, 37:8, 37:9, 37:10, 37:11, 37:12, 37:13, 37:14, 38:1, 38:2, 38:3, 38:4, 38:5, 38:6, 38:7, 38:8, 38:9, 38:10, 38:11, 38:12, 38:13, 38:14, 38:15, 38:16, 38:17, 38:18, 38:19, 38:20, 38:30, 38:31, 38:32, 38:33, 38:34, 38:35, 38:37, 38:38, 38:39, 38:40, 38:41, 38:42, 38:43, 38:44, 38:45, 38:46, 38:47, 38:48, 38:49, 38:50, 41:32, 41:33, 41:34, 41:35, 43:11, 46:1, 48:14, 49:3, 50:13, 50:21
-- STRI (5): 10:27, 11:10, 13:6, 18:27, 35:18
-- VARNA (7): 16:5, 16:9, 16:11, 33:5, 39:6, 43:12, 43:13
+- ABHICHAR (128): 63:2, 63:3, 81:47, 81:48, 81:49, 81:51, 121:15, 121:16, 121:17, 121:18, 121:19, 123:24, 123:25, 123:26, 123:27, 123:28, 123:29, 123:30, 123:31, 123:32, 123:33, 125:1, 125:3, 125:4, 125:5, 125:6, 125:7, 125:8, 125:9, 125:10, 125:11, 125:12, 125:40, 125:41, 125:42, 125:46, 125:47, 125:48, 125:49, 125:50, 125:51, 125:52, 133:12, 133:13, 133:14, 133:15, 133:16, 133:17, 133:18, 133:19, 133:23, 133:24, 133:25, 133:26, 133:27, 133:28, 133:29, 133:30, 133:41, 134:1, 134:2, 134:3, 135:1, 135:2, 135:3, 135:4, 135:5, 135:6, 137:1, 137:2, 137:3, 137:4, 137:5, 137:6, 137:7, 137:8, 137:9, 137:10, 137:11, 137:12, 137:13, 137:14, 137:15, 137:16, 137:17, 137:18, 137:19, 138:1, 138:2, 138:3, 138:4, 138:5, 138:6, 138:7, 138:8, 138:9, 138:10, 138:11, 138:12, 138:13, 138:14, 138:15, 140:1, 140:2, 140:3, 140:4, 140:5, 140:6, 140:7, 140:8, 140:9, 140:10, 140:11, 140:12, 140:13, 140:17, 141:14, 142:10, 142:11, 142:16, 142:17, 142:18, 142:19, 142:20, 146:1, 146:2, 147:1, 147:2
+- ATMA (18): 111:8, 111:13, 112:3, 112:7, 113:6, 151:17, 151:18, 157:32, 158:26, 158:37, 158:38, 158:39, 158:40, 158:41, 159:2, 159:3, 159:7, 160:5
+- AUSHADH (56): 81:51, 121:14, 123:24, 123:26, 123:27, 123:28, 123:29, 123:30, 123:31, 123:32, 123:33, 125:43, 125:44, 125:45, 125:46, 133:19, 133:20, 133:21, 133:28, 133:29, 137:7, 137:11, 140:1, 140:2, 140:3, 140:4, 140:5, 140:6, 140:7, 140:8, 140:9, 140:10, 140:12, 140:13, 140:14, 140:15, 140:16, 140:17, 141:1, 141:2, 141:3, 141:4, 141:5, 141:6, 141:7, 141:8, 141:9, 141:10, 141:11, 141:12, 141:13, 141:14, 141:15, 141:16, 142:19, 159:12
+- BALI (18): 93:11, 93:12, 93:13, 93:23, 93:27, 93:28, 93:29, 117:44, 117:45, 117:46, 117:47, 117:48, 125:50, 137:8, 137:12, 137:13, 146:2, 157:22
+- DANDA (2): 151:14, 154:3
+- HINSA (46): 52:16, 63:2, 63:3, 114:26, 114:27, 114:28, 125:1, 125:4, 125:42, 125:50, 125:51, 128:10, 128:11, 128:12, 128:13, 128:14, 131:5, 131:7, 131:15, 133:10, 133:11, 133:12, 133:13, 133:14, 133:15, 133:16, 133:17, 133:18, 133:23, 133:24, 133:25, 133:26, 133:32, 137:1, 137:8, 137:9, 137:10, 137:11, 137:13, 138:3, 138:10, 138:11, 138:12, 138:13, 138:15, 154:11
+- JYOTISH (292): 54:24, 54:25, 54:26, 65:5, 65:6, 65:11, 65:12, 82:7, 84:1, 84:2, 91:5, 91:6, 91:7, 91:8, 91:9, 91:10, 91:11, 92:21, 92:22, 92:23, 92:24, 92:25, 92:26, 95:2, 95:3, 95:4, 95:5, 95:6, 95:7, 95:8, 95:9, 95:10, 95:11, 95:12, 95:13, 95:14, 95:15, 95:16, 97:24, 102:8, 103:21, 104:29, 104:31, 104:32, 104:33, 104:34, 105:26, 105:27, 105:32, 105:33, 105:35, 105:36, 105:37, 105:38, 105:39, 121:2, 121:3, 121:4, 121:5, 121:6, 121:7, 121:8, 121:9, 121:10, 121:11, 121:12, 121:13, 121:14, 121:20, 121:21, 121:22, 121:23, 121:24, 121:25, 121:26, 121:27, 121:28, 121:29, 121:30, 121:31, 121:32, 121:33, 121:34, 121:35, 121:36, 121:37, 121:38, 121:39, 121:40, 121:41, 121:42, 121:43, 121:44, 121:45, 121:46, 121:47, 121:48, 121:49, 121:50, 121:51, 121:52, 121:53, 121:57, 121:58, 121:59, 121:60, 121:67, 121:68, 121:69, 121:70, 121:71, 121:72, 121:73, 121:74, 121:75, 121:76, 121:77, 123:7, 123:8, 123:10, 123:13, 123:14, 123:15, 123:17, 123:18, 123:19, 123:20, 123:21, 123:22, 125:16, 125:20, 125:21, 125:22, 125:23, 125:24, 125:25, 125:26, 125:27, 125:28, 125:29, 125:30, 125:31, 125:32, 125:34, 125:35, 125:36, 125:37, 126:2, 126:3, 126:4, 126:5, 126:8, 126:9, 126:10, 126:12, 126:14, 126:15, 126:16, 126:17, 126:18, 126:19, 126:20, 126:21, 126:22, 126:23, 126:26, 126:28, 126:29, 126:31, 126:32, 126:34, 126:35, 126:36, 127:1, 127:2, 127:3, 127:4, 127:5, 127:6, 127:7, 127:8, 127:9, 127:10, 127:11, 127:12, 127:15, 127:16, 127:17, 127:18, 127:19, 127:20, 128:10, 128:11, 128:12, 128:13, 128:14, 129:1, 129:2, 129:3, 129:4, 129:5, 130:3, 130:4, 130:5, 130:6, 130:7, 130:8, 130:9, 130:10, 130:11, 130:12, 130:13, 130:14, 130:16, 130:17, 131:3, 131:4, 131:5, 131:6, 131:7, 131:12, 131:15, 131:19, 131:20, 132:1, 132:5, 132:6, 132:7, 132:8, 132:12, 132:13, 132:16, 132:17, 132:18, 132:21, 132:22, 132:23, 132:24, 132:25, 132:26, 133:1, 133:2, 133:3, 133:4, 133:5, 133:6, 133:7, 133:8, 133:9, 133:10, 133:11, 136:1, 136:5, 136:6, 139:1, 139:2, 139:3, 139:4, 139:5, 139:6, 139:7, 139:8, 139:9, 139:10, 139:11, 139:12, 139:13, 142:1, 142:2, 142:3, 142:4, 142:5, 142:6, 142:7, 142:8, 142:9, 142:10, 142:11, 142:12, 142:13, 142:14, 142:15, 142:16, 153:3, 154:7, 154:13, 154:14, 154:15, 154:16, 154:17, 154:18, 154:19
+- KAMA (7): 81:49, 140:11, 140:16, 153:1, 153:2, 154:11, 154:19
+- LAKSHAN (2): 133:1, 133:2
+- NARAK (2): 120:5, 158:40
+- NINDA (1): 158:42
+- PHAL (212): 53:7, 54:1, 54:2, 54:4, 54:35, 56:2, 60:34, 60:35, 61:17, 61:18, 61:33, 61:34, 61:50, 63:19, 63:20, 63:21, 64:42, 64:43, 64:44, 65:3, 66:27, 66:28, 66:29, 66:30, 67:5, 68:7, 68:13, 68:18, 69:22, 70:1, 70:8, 71:1, 73:17, 79:29, 80:2, 80:3, 80:13, 81:49, 81:50, 81:51, 81:52, 81:86, 90:18, 91:2, 91:3, 91:4, 91:5, 95:1, 96:52, 96:93, 97:66, 97:86, 102:7, 102:27, 102:29, 102:30, 106:17, 109:1, 109:2, 109:3, 109:4, 109:6, 109:7, 109:9, 109:11, 109:12, 109:13, 109:14, 109:15, 109:16, 109:17, 109:18, 109:19, 109:20, 109:24, 110:1, 110:2, 110:3, 110:4, 110:5, 110:6, 111:1, 111:6, 111:7, 111:10, 111:11, 111:12, 111:13, 112:1, 112:2, 112:7, 113:1, 113:5, 113:6, 114:32, 114:40, 115:2, 115:3, 115:4, 115:5, 115:6, 115:7, 115:8, 115:11, 115:16, 115:24, 115:28, 115:29, 115:30, 115:33, 115:37, 115:39, 115:41, 115:43, 115:45, 115:46, 115:47, 115:48, 115:49, 115:50, 115:51, 115:52, 115:53, 115:54, 115:55, 115:59, 115:61, 115:63, 115:70, 115:71, 115:72, 115:73, 115:74, 116:1, 116:3, 116:7, 116:9, 116:11, 116:15, 116:18, 116:19, 116:20, 116:21, 116:22, 116:23, 116:24, 116:25, 116:26, 116:27, 116:29, 116:32, 116:33, 116:34, 116:42, 116:43, 117:50, 117:51, 117:52, 117:53, 117:56, 117:58, 117:59, 117:62, 120:30, 120:41, 121:1, 121:20, 121:52, 121:65, 121:77, 124:18, 124:19, 125:45, 133:24, 133:30, 133:40, 133:41, 134:2, 135:2, 135:6, 137:7, 140:8, 143:1, 144:1, 145:31, 146:15, 146:18, 146:20, 148:7, 149:1, 149:5, 149:6, 149:7, 149:8, 149:9, 149:10, 149:12, 149:13, 151:18, 152:3, 153:14, 154:9, 157:31, 157:35, 157:36, 158:46, 159:1, 159:2, 159:3, 159:4, 159:5, 159:6
+- STRI (42): 82:20, 114:15, 133:7, 140:11, 140:14, 153:1, 153:12, 154:1, 154:2, 154:3, 154:5, 154:6, 154:9, 154:10, 154:11, 155:13, 155:14, 155:24, 155:25, 155:29, 156:10, 156:12, 156:13, 157:8, 157:9, 157:10, 157:11, 157:15, 157:28, 158:1, 158:2, 158:3, 158:19, 158:20, 158:22, 158:24, 158:25, 158:42, 158:48, 158:49, 158:61, 159:7
+- VARNA (74): 72:18, 81:84, 81:88, 92:7, 106:7, 106:9, 106:12, 106:14, 117:3, 119:5, 119:6, 149:10, 151:6, 151:7, 151:8, 151:9, 151:10, 151:11, 151:12, 151:13, 151:14, 151:15, 151:16, 151:17, 151:18, 152:1, 152:2, 152:5, 153:4, 153:5, 153:6, 153:7, 153:8, 153:9, 153:10, 153:11, 154:1, 154:2, 154:3, 155:24, 155:25, 157:2, 157:3, 157:4, 157:5, 157:6, 157:7, 157:15, 157:16, 157:28, 157:34, 157:35, 158:1, 158:2, 158:3, 158:7, 158:8, 158:10, 158:11, 158:12, 158:13, 158:17, 158:18, 158:23, 158:25, 158:46, 158:47, 158:48, 158:49, 158:55, 158:56, 161:3, 162:8, 162:16
 
-## Review notes (1126; 276 of them only about edition footnotes)
+## Review notes (2034; 250 of them only about edition footnotes)
 
-- 1:10: Phala-shruti: merit promised for reading and hearing the Purana; caveat added. Speaker not marked in the verse; presumed Vasishtha continuing.
-- 1:11: The subject of 'पृष्टवान्' is unnamed; from 1:8, 1:12 and 1:13 it is Vasishtha asking Agni, who is addressed as Vishnu in Kalagni form.
-- 1:14: Lists the contents of the Purana; the 'five marks' are the well-known tradition, not stated in this verse.
-- 2:1: Sanskrit opens with the chapter title 'मत्स्यावतारवर्णनं', not part of the verse. Speaker: Vasishtha.
-- 2:2: Mention of 'destruction of the wicked' as purpose of avatara; HINSA caveat added. Gita parallel (4.8) is the well-known verse.
-- 2:11: Matsya names the destruction of the wicked as purpose; HINSA caveat added.
-- 2:17: Chapter 2 ends here; 'वेदमत्स्याद्यान्' is compressed and ambiguous. Slaying of Hayagriva mentioned; HINSA caveat added.
-- 3:1: Chapter title 'कूर्मावतारवर्णनं' not part of the verse. Merit of hearing (PHAL) and war of gods and daityas (HINSA); both caveats added.
-- 3:3: Policy of treaty with enemies is presented as story strategy.
-- 3:4: Vishnu's statecraft is a story device; the note in the text says it is not a general licence for deceit.
-- 3:6: The verse names only the tail side for the gods; the head side for the daityas is the implied remainder.
-- 3:8: Gita 2.58 parallel noted as well-known text.
-- 3:12: 'जन्माद्याः' is read as a slip for 'जम्भाद्याः' (Jambha and the other daityas); the verse says the daityas gave the gods half before leaving, which differs from the well-known story. Editor may check.
-- 3:13: Mohini episode: attraction/deception of the daityas; KAMA caveat added.
-- 3:16: Origin of eclipse and the merit of giving at eclipse time; PHAL caveat added. 'मत्तः' read as 'from me'.
-- 3:17: 'हरेणोक्तः' makes clear that Shiva asks Vishnu to show the female form.
-- 3:18: Mohini episode; sensitive, kept non-graphic; KAMA caveat added.
-- 3:19: 'ताङ्गताम्' is 'तां गताम्' (after her who had gone). Sensitive Mohini episode, non-graphic; KAMA caveat added.
-- 3:20: Origin of linga-kshetras and gold; sensitive allusion kept non-graphic; KAMA caveat added.
-- 3:22: Concluding verse: battle of gods and daityas and phala-shruti; HINSA and PHAL caveats added.
-- 4:4: Narasimha slays Hiranyakashipu; HINSA caveat added.
-- 4:12: The verse's wording about 'arrogant Kshatriyas' is explained as a charge on those who abused power, not on a community; listener 'द्विज' is not named in the verse.
-- 4:16: Slaying of Kartavirya by Parashurama; HINSA caveat added.
-- 4:17: Killing of Kartavirya and of Jamadagni; HINSA caveat added.
-- 4:18: The first half completes 4:17 (Jamadagni slain out of enmity while Rama was in the forest). HINSA caveat added.
-- 4:19: Twenty-one-fold destruction of Kshatriyas, told in the Purana's hyperbolic idiom; HINSA caveat added.
-- 4:20: Concluding verse with phala-shruti for hearing the avatara stories; PHAL caveat added.
-- 5:1: Chapter title and opening of the Ramayana summary; bhukti-mukti promise, so PHAL added.
-- 5:2: Speaker Narada, listener Valmiki, from the preceding chapter's frame.
-- 5:4: Purpose of the avatara stated as slaying of Ravana and others; HINSA caveat added.
-- 5:5: Verse is terse: Shatrughna's mention is elliptical and the pāyasa link is completed in the next verse.
-- 5:6: Sentence continues into the next verse.
-- 5:8: Slaying of Subahu and removal of Maricha; HINSA caveat added.
-- 5:10: Terse, ambiguous syntax: something is told to Rama ('रामाय कथितः'), but what is unclear in print (likely Vishvamitra's glory, as in Valmiki); the text says so.
-- 5:13: Verb of the sentence is in the next verse.
-- 5:14: Last pada is terse and its syntax unclear (the printed English reads Bharata coming to Ayodhya, while the next chapter says Bharata had gone away); sense taken from the next verse. Parashurama's defeat is mentioned in one clause only.
-- 6:1: Chapter title is not part of the verse.
-- 6:8: This verse gives a motive for Manthara's enmity that differs from the best-known telling; text followed as printed.
-- 6:11: The first half is read as the end of Kaikeyi's reply in 6:10 (she sees no way for Bharata to rule); Manthara's speech begins in 6:12.
-- 6:13: The verse mentions the war between gods and the asura Shambara; the story is completed in the next verse.
-- 6:22: Mentions a threat of suicide by poison as pressure; presented as a fault of the character, not endorsed, with a line pointing to support.
-- 6:25: The verse is a husband's anguished rebuke including a harsh remark about widowhood; no caveat constant needed, presented as the character's speech.
-- 6:29: The verse describes gifts to Brahmins and the poor; no caveat constant added since it is not phala-shruti.
-- 6:36: The English misreads this verse (it is Rama who strikes out the crow's eye with the reed missile); the crow-Jayanta detail is from the well-known story and marked so.
-- 6:38: Verse is syntactically linked to 6:37 (हतः) and 6:39 (शशाप); the elephant detail is from the well-known story and marked so. Sensitive subject: death of a boy.
-- 6:39: Contains a curse spoken in grief; the verse is syntactically linked to 6:38.
-- 6:40: Death of Dasharatha from grief; no caveat constant needed.
-- 6:48: The verse is a continuation of the Bharata-Rama meeting; the jalam dattva reference to the father's water offering is from the well-known story, not stated in the verse.
-- 7:1: Chapter title 'रामायणवर्णनं' is the edition's heading; 'अतिम्' appears to be a typing slip for 'अत्रिम्'.
-- 7:4: Shurpanakha's proposal to Rama; KAMA caveat added.
-- 7:5: Violent episode (mutilation); HINSA caveat added. 'एतौ' is not identified in the verse.
-- 7:6: Speech continues into the next verse; HINSA caveat added.
-- 7:9: Printed 'रामं रामो ऽपि' looks corrupt; sense (Rama fought) is clear from the rest of the verse. War narrative; HINSA caveat added.
-- 7:10: The first half-verse continues the verb of 7:9 (निन्ये यमक्षयं); HINSA caveat added.
-- 7:11: Shurpanakha's goading speech; the abduction plan begins here.
-- 7:12: Speech spans verses; HINSA caveat added.
-- 7:17: 'विरुद्धं' is read as Lakshmana coming contrary to Rama's instruction (the English takes it as Rama being upset); HINSA caveat added.
-- 7:19: Ravana's demand on Sita; KAMA caveat added.
-- 7:22: Several events (Jatayu's cremation, Kabandha's killing and his advice) are merged in one key; HINSA caveat added.
-- 8:2: Tests of strength (seven palms, Dundubhi's body); the reason for the test is from the well-known story, not stated in the verse.
-- 8:3: Slaying of Vali; HINSA caveat added. The kingdom's transfer to Sugriva is understood from the story; the verse names no subject.
-- 8:6: Lakshmana's warning to Sugriva; HINSA caveat added for the reference to Vali's death.
-- 8:9: Sugriva's deadline carries a threat of death; HINSA caveat added.
-- 8:10: The verse leaves the south unmentioned; 'जग्मुः' is read as 'went and returned', as the English gloss suggests.
-- 8:11: The ring's later role is from the well-known story; the verse only says Hanuman took it.
-- 8:12: Speech spans two verses; 'विन्यस्ता' is read loosely as 'stayed on (beyond the month)'.
-- 8:13: Jatayu's death in battle and Sampati's earlier hunger for monkeys; HINSA caveat added.
-- 8:14: 'अब्भ्रगः' looks like a typing form of 'अभ्रगः' (sky-goer); Sampati shielding Jatayu and his fall are from the well-known story and marked so.
-- 8:15: The restoration of wings by hearing Rama's news is the Purana's own account, presented as the tradition's faith.
-- 9:1: Chapter title 'श्रीरामावतारकथनं' is the edition's heading.
-- 9:3: Simhika is slain; HINSA caveat added. The roles of Mainaka and Simhika are from the well-known story.
-- 9:4: A list of houses; the verb is carried over from the neighbouring verses.
-- 9:6: Hanuman is not named in this verse; the verb 'दृष्टवान्' and the subject carry over from 9:5.
-- 9:10: Minor OCR slip 'मारूतिन्' for 'मारुतिम्' (meaning certain); the question completes in the next verse.
-- 9:12: War and killing of Ravana foretold; HINSA caveat added.
-- 9:15: The reason for Sita's refusal is not given in the verse; the tradition's reading is marked as such.
-- 9:16: War narrative: killing of guards; HINSA caveat added. The vocative-looking 'दशग्रीव' is read as part of 'दशग्रीवदर्शनोपायम्'.
-- 9:17: War narrative: killing of servants and Rakshasa princes; HINSA caveat added. 'कुमार' read as the epithet of Aksha (the well-known Akshakumara).
-- 9:19: Envoy's warning of death in battle; HINSA caveat added.
-- 9:20: The ordinance that envoys are not killed is the well-known story, not stated in the verse; Ravana (not Hanuman) has the tail set alight; HINSA caveat added.
-- 9:21: Burning of Lanka and its Rakshasas; HINSA caveat added.
-- 9:22: 'अङ्गदादीन्' is the object of 'अब्रवीत्' in 9:21 and 'अङ्गदाद्यैः' means 'with Angada and others' (not a duplication); Madhuvana's guards are from the well-known story.
-- 9:24: 'काम' here means the longing of separation from a wife, not sexual desire.
-- 9:25: Foretelling of Ravana's slaying; HINSA caveat added.
-- 9:29: The sentence breaks off at the end of the verse and continues in the next.
-- 9:31: The reference to Sagara's sons is from the well-known tradition, not stated in the verse.
-- 10:1: Chapter 10 begins here: the title 'श्रीरामावतारवर्णनं' is the edition's heading and 'नाराद' a typing slip for 'नारद'; HINSA caveat added.
-- 10:2: Ravana rejects peace and chooses war; the unnamed speaker of 'आह' is read as Angada reporting back (third-person 'मन्यते'); HINSA caveat added.
-- 10:3: List of monkey chiefs begins; HINSA caveat added for the war context.
-- 10:4: List of names; the last word 'बली' is most naturally an adjective of Krathana, possibly a name; HINSA caveat added for the war context.
-- 10:5: End of the list of monkey chiefs; HINSA caveat added for the war context.
-- 10:6: Battle description; HINSA caveat added.
-- 10:7: Battle description; HINSA caveat added.
-- 10:8: Battle description with named Rakshasa generals; here Nila slays both Akampana and Prahasta (the text's own version); HINSA caveat added.
-- 10:9: The Garuda detail beyond the words 'तार्क्षसन्दर्शनात्' is from the well-known story; HINSA caveat added.
-- 10:10: Battle description; HINSA caveat added.
-- 10:11: Mentions liquor and meat eaten by Kumbhakarna as a description of a Rakshasa, not an endorsement.
-- 10:12: Kumbhakarna's speech; he calls the abduction a sin yet goes to war; HINSA caveat added.
-- 10:13: Mutilation in battle; the grammar shows Sugriva cut Kumbhakarna's ears and nose (the English swaps this, making Kumbhakarna the cutter); HINSA caveat added.
-- 10:14: Mutilation and killing in battle; the English wrongly makes Sugriva the one who eats monkeys; HINSA caveat added.
-- 10:15: Killing of Kumbhakarna; HINSA caveat added. The relation of Kumbha and Nikumbha to Kumbhakarna is from the well-known story.
-- 10:16: List of Rakshasa warriors; name meanings are plain readings of the compounds; HINSA caveat added.
-- 10:17: List of Rakshasa warriors slain; HINSA caveat added.
-- 10:18: Battle narrative; printed 'तया' read as 'तथा'; HINSA caveat added.
-- 10:20: The verse breaks off mid-sentence: the verb of Lakshmana's action (slaying Indrajit) is in 10:21. 'धारयामास तत्रागं यत्र संस्थितः' is read as Hanuman setting the mountain back where it had stood.
-- 10:21: War and slaying (Indrajit killed); HINSA caveat added.
-- 10:23: War description (Ravana kills monkeys; Hanuman and others strike Ravana; the English wrongly says they slew him); HINSA caveat added. 'अनन्वय' is named as the poetic figure.
-- 10:24: War description; HINSA caveat added. Printed 'ववर्ध' read as 'ववर्ष' (rained on him), as 'तम्' and the cloud simile require. The shastra/astra distinction is the traditional one, marked as such.
-- 10:25: Slaying of Ravana described; HINSA caveat added. No reason for the regrowing heads is added (the verse gives none).
-- 10:26: The instrumental 'सर्वै राक्षसै' is awkward in the printed text; read as the women weeping together with the Rakshasas.
-- 10:27: Sita's fire-entry (agni-pariksha) is mentioned very briefly; STRI caveat added. Fire-entry here is an ordeal of purity, not self-harm, so ATMA was not added; editor to decide.
-- 10:28: Brahma and Dasharatha praise Rama as Vishnu; 'विष्णू' is a typing slip for 'विष्णुः'. 'इन्द्रोर्चितः' is nominative: Indra, honoured, revives the monkeys (the English makes Rama the reviver). No caveat needed.
-- 10:29: 'अदाल्' is the regular sandhi form of 'अदात्' before 'लङ्काम्'.
-- 10:31: Nandigrama and Bharata's role are supplied from the well-known story and marked as such.
-- 10:33: Ashvamedha named; the old rite included the horse's sacrifice, so BALI caveat added.
-- 10:34: Rama-rajya description of the well-being of land and people, read as an ideal; no merit is promised, so the PHAL caveat was removed. This closes chapter 10.
-- 11:1: Chapter heading 'श्रीरामावतारवर्णनं' noted as not part of the verse; speaker marker 'नारद उवाच'. Mentions the killing of Indrajit; HINSA caveat added.
-- 11:2: Genealogy; 'धनेश्वर' is Kubera in the well-known tradition, marked as such in the text.
-- 11:5: Killing of Indrajit; HINSA caveat added.
-- 11:6: Slaying of Lavana; HINSA caveat added. Lavana as Madhu's son is the well-known tradition, marked as such.
-- 11:7: Mass slaying (three crores, a stock exaggeration); HINSA caveat added. Mathura's founding is the well-known tradition, marked as such.
-- 11:8: Slaying of Shailusha and sons; HINSA caveat added. Takshashila and Pushkaravati are the well-known identification, marked as such.
-- 11:9: Mentions Rama slaying the wicked; HINSA caveat added.
-- 11:10: Abandonment of Sita because of public slander is alluded to without naming her; STRI caveat added. Her name and the recognition of the sons are from the well-known story. The sentence structure is elliptical; editor to check.
-- 11:11: The years are printed in words (ten thousand and ten hundred, i.e. 11,000) and belong to the reign in the next verse.
-- 11:12: Rama's ascent to heaven with citizens, brothers and people (narrative, no phala-shruti, so no caveat). The printed 'सीतापुत्रो' is grammatically unclear; the text says so.
-- 11:13: Speaker changes to Agni; end of the Ramayana summary with a phala-shruti (hearing leads to heaven); PHAL caveat added.
-- 12:2: Genealogy. Devayani as Shukracharya's daughter is the well-known story, marked as such.
-- 12:3: Genealogy; no caveat needed.
-- 12:4: Birth-story preface; the link of the six garbhas to Hiranyakashipu's sons is as stated in this verse (other books differ).
-- 12:6: Birth of Hari on Krishna ashtami at midnight; 'कृष्ण' as a name appears only in the tithi word 'कृष्णाष्टमी'.
-- 12:8: Kamsa's attempt to kill the exchanged baby; HINSA caveat added.
-- 12:9: Kamsa had the earlier infants killed after the heavenly voice; HINSA caveat added. 'मत्तो' may be 'frenzied' or 'by me' (both readings given; sense unchanged); the elliptical syntax is paraphrased; the 'मम' is Kamsa's own words.
-- 12:10: Elliptical syntax: the wedding-time declaration and Devaki's handing over of the infants are paraphrased; Yogamaya identification is the well-known tradition, marked as such.
-- 12:12: The girl is named as Durga and others and said to have slain Shumbha and others; HINSA caveat added. Name meanings are the plain Sanskrit senses.
-- 12:13: Closing names of the goddess with a phala-shruti (reciting the name at three sandhyas fulfils all desires); PHAL caveat added. 'नमामि' is the speaker's own homage, kept in quotes.
-- 12:14: Kamsa sends Putana and others to destroy the children; HINSA caveat added. The two children (Rama and Krishna) are identified from the next verse.
-- 12:16: 'दामोदर' as the later name is the well-known tradition, marked as such.
-- 12:17: Child-Krishna feats (the broken twin arjuna trees, the overturned cart); the curse-liberation background is the well-known story, marked as such.
-- 12:18: Killing of Putana and Kaliya episode; HINSA caveat added. The Putana background is marked as well-known story.
-- 12:19: Continues 12:18 (Kaliya); killing of Dhenuka; HINSA added.
-- 12:20: Killing of Arishta and Keshin; HINSA added. Reason for abandoning Indra's festival is from the well-known story, not stated here.
-- 12:21: 'अथार्जुनोर्पितः' construed: Arjuna (nominative) was entrusted to Govinda, as in the Harivamsha story; the site's English (Govinda presented to Arjuna) has it backwards.
-- 12:22: Gap in cause for the Mathura journey (from the well-known story) not supplied.
-- 12:24: Kubja and garland-maker episodes; killing of the elephant continues in 12:25; HINSA added.
-- 12:25: Killing of Kuvalayapida and start of the wrestling; HINSA added.
-- 12:26: Wrestling; killing of Chanura and Mushtika; HINSA added.
-- 12:27: Death of Kamsa; HINSA added. Name of Kamsa's father is from the well-known story; Asti and Prapti are named wives.
-- 12:28: Siege of Mathura by Jarasandha; HINSA added.
-- 12:29: Jarasandha and Paundraka vasudevaka conquered; HINSA added. Background of Paundraka is from the well-known story.
-- 12:30: Founding of Dvaraka; killing of Bhauma Naraka; HINSA added.
-- 12:31: Terse verse: Janardana's words are not given; the count (16,000 women and the eight led by Rukmini) is Krishna's wives, as 'रुक्मिण्याद्याः' shows; 'षोदश' is a slip for 'षोडश'.
-- 12:32: Slayer of Naraka on Garuda with Satyabhama; 'सरत्रञ्च' is a typing slip for 'सरत्नं च'; HINSA added.
-- 12:37: Half-line only; the lines on Pradyumna's birth and abduction seem missing, so the referent of 'तं' and the giver are supplied from the well-known story.
-- 12:38: Mayavati (Rati) recognises Pradyumna; marital language, KAMA note added; her speech is quoted as hers.
-- 12:39: Construed as 'अहं शम्बरेण हृता, न तस्य पत्नी; त्वं मायाज्ञः शम्बरं जहि' (the earlier draft misread it); HINSA added.
-- 12:40: Death of Shambara; HINSA added. Pradyumna's earlier loss is from the well-known story.
-- 12:42: 'मायूरध्वजपातितः' is loose grammar; read as the fall of Bana's peacock banner (confirmed by 12:47), not Kartikeya felling Bana; the site's English is off.
-- 12:43: Usha's longing for a husband; KAMA note added; dream-sight is implied, not named.
-- 12:45: Chitralekha brings Aniruddha; KAMA note added; sentence continues in 12:46.
-- 12:46: Aniruddha taken to Usha; KAMA note added. Chitralekha is named as Kumbhanda's daughter in the verse.
-- 12:47: 'वाणध्वजस्य सम्पातैः' read as the fall of Bana's banner foretold in 12:42; 'सदारुणम्' likely for 'सुदारुणम्'. HINSA added.
-- 12:48: Narada's report and Krishna's march against Bana; HINSA added. What Narada reported is from the well-known story.
-- 12:49: Battle between Hari and Shankara; HINSA added. Bana-protection motive is from the well-known story.
-- 12:50: Jrimbhana missile; Bana's arms cut; HINSA added. Who asks for abhaya for whom is clear only from 12:51.
-- 12:51: Speaker of the speech is Vishnu (implied agent; 'वाणस्यास्य' and 'मया' rule out Bana), though the line's grammar is loose; the English reads Bana as speaker.
-- 12:52: Famous Hari-Hara non-difference verse; NARAK caveat added; speech continues Vishnu's words to Shiva from 12:51.
-- 12:55: Phala-shruti of the Harivamsha summary; PHAL caveat added. Chapter ends here; the next key begins the Mahabharata summary.
-- 13:1: Chapter title (कुरुपाण्डवोत्पत्त्यादिकथनम्) opens the key; start of the Mahabharata summary; HINSA added for war theme.
-- 13:4: 'सत्यवयाञ्च' is a typing slip for 'सत्यवत्यां च'.
-- 13:5: Chitrangada's death: cause not stated in the verse.
-- 13:6: The opening word 'चित्राङ्गदेन' does not fit (Chitrangada is already dead; Bhishma brings the brides), probably a corrupt reading; sense certain from 13:7. Forcible bringing of the Kashi princesses; STRI added.
-- 13:7: Niyoga context: the verse gives only Satyavati's permission; the son's name (Dhritarashtra) and Vyasa as father come in 13:8.
-- 13:8: 'धृतराष्ट्रः' completes 13:7 (born of Ambika); 'अम्बालिकायां' goes with Pandu. The draft's claimed discrepancy was a misreading and has been removed.
-- 13:13: Mentions the slaying of the demon Baka; HINSA caveat added. The printed 'वकराक्षसम्' is read as Baka.
-- 13:15: The sentence continues into 13:16 (Gandiva and the chariot from Agni).
-- 13:16: Describes weapons and war skills; HINSA caveat added.
-- 13:17: Khandava episode with battle against Indra's rain; HINSA caveat added.
-- 13:19: Sentence runs on into 13:20.
-- 13:20: 'सभास्थो माययाहसत्' is read with Duryodhana (subject of 13:19-20) as 'mocked with guile in the hall'; the line is terse but construable.
-- 13:21: The number 88,000 is as printed; the Akshaya Patra is mentioned only as the well-known story, not as this verse's content.
-- 13:23: Kichaka's killing is mentioned; HINSA caveat added. The sentence follows 13:22 and runs into 13:24 ('तं' there is Kichaka).
-- 13:24: 'द्रौपदीं हर्तुकामं तं' is the object of 'अबधीत्' in 13:23 (Kichaka). HINSA caveat added.
-- 13:25: Parikshit link is a forward pointer to 14:23.
-- 13:26: Preparations for war; HINSA caveat added. The envoy's words continue in 13:27.
-- 13:27: Krishna's envoy proposal; the clause 'युध्यस्व वा' continues in 13:28. HINSA caveat added.
-- 13:28: Duryodhana's refusal and decision for war; HINSA caveat added.
-- 14:1: Chapter title 'कुरुपाण्डवसङ्ग्रामवर्णनम्' named, not part of the verse; the singular subject of 'नायुध्यत' is Arjuna, named in 14:2. HINSA caveat added.
-- 14:2: A compressed version of the Gita's teaching in the second chapter.
-- 14:3: 'अहं ब्रह्मस्मि' (slip for ब्रह्मास्मि) is read as the realisation Arjuna is told to know ('विद्धि तम्'), not as Krishna's self-description.
-- 14:4: Start of the war; HINSA caveat added.
-- 14:5: Elliptical: 'पाण्डवानां शिखण्डी च' takes 'सेनापतिरभूत्' from 14:4, so Shikhandi is named as the Pandava commander facing Bhishma (the epic names Dhrishtadyumna); the text is followed. HINSA caveat added.
-- 14:6: Typing slips in the Sanskrit noted; sentence continues into 14:7. HINSA caveat added.
-- 14:7: Continues 14:6; HINSA caveat added.
-- 14:8: Tenth day of the war; HINSA caveat added.
-- 14:10: Bhishma awaits uttarayana on the bed of arrows; the 'वसूक्तः' reading (told by the Vasus) is taken from the printed word.
-- 14:11: Typing slips (ढृष्टद्युम्न, स्त्वभुत्) noted; HINSA caveat added.
-- 14:12: Heavy casualties in the Drona section; HINSA caveat added.
-- 14:13: 'धृष्टद्युम्नाधिपतिता' does not construe with Duryodhana's army (literally 'having Dhrishtadyumna as lord'); probably corrupt, and the explanation says its exact sense is uncertain. HINSA caveat added.
-- 14:14: The false-report story is only alluded to as the well-known story, not stated in the verse; HINSA caveat added.
-- 14:15: 'दुर्धर्षः ... प्रमथ्य' continues 14:14 (Drona falls on the fifth day of his command); the draft's low rating was withdrawn. HINSA caveat added.
-- 14:16: Karna-Arjuna duel; HINSA caveat added.
-- 14:17: Death of Karna narrated briefly; HINSA caveat added.
-- 14:18: Shalya and Duryodhana narrated briefly; HINSA caveat added.
-- 14:19: Mace duel; the typing 'तन्तु' read as 'तं तु'. HINSA caveat added.
-- 14:20: Night massacre narrated; the actor is read as Ashvatthama from 14:21. HINSA caveat added.
-- 14:21: Slaying of Draupadi's sons; 'अक्षौहिणीप्रमाणं' qualifies the sleeping Pandava force ('बलं', 14:20) that was slain. HINSA caveat added.
-- 14:22: 'द्रौपदीं' has no governing verb (read as 'for Draupadi'); 'ऐषिकास्त्रेण तस्य च' runs into 14:23. HINSA caveat added.
-- 14:23: Revival of Parikshit (the chapter continues to 14:27); the Bhagavata mention is the well-known story, not this verse.
-- 14:24: Mahabharata summary of the war's survivors; HINSA caveat added.
-- 15:1: Chapter title 'पाण्डवचरितवर्णनम्' (edition heading) named in one clause.
-- 15:3: Krishna's removal of the earth's burden and the destruction of his own clan, in the epic's mythic language; HINSA caveat added. The sentence continues from 15:2.
-- 15:4: Sentence continues into 15:5; the subject of 'अभ्यषेचयत्' is not named (syntax suggests Hari; the epic has Arjuna install Vajra); 'देवदेशात्' unclear in this reading (perhaps 'देवादेशात्').
-- 15:5: Subject continues from 15:4; Balabhadra's identification with Shesha is from tradition, not stated in the verse.
-- 15:7: Sentence continues into 15:8; Ashtavakra's curse is only named in the verse.
-- 15:8: Sentence continues from 15:7.
-- 15:10: Sentence continues into 15:11.
-- 15:11: Simile of a gift to an 'अश्रोत्रिय' is explained as the tradition's view of gifts to an unfit recipient.
-- 15:14: Phala-shruti for reciting the Mahabharata summary; PHAL caveat added. Quoted 'यह भारत मैंने तुम्हें कहा है' is inside quotation marks as Agni's own speech.
-- 16:1: Chapter heading named in one clause; 'अर्थदम्' promise of benefit for reciting/hearing (PHAL).
-- 16:2: Purana's own Buddha-avatara narrative; the verse does not name the Buddha, only 'शुद्धोदनसुतो'; NINDA caveat added (the Buddha as a form of delusion).
-- 16:3: Purana's account of the Buddha avatara and the daityas; NINDA caveat added. Sensitive: editor should read.
-- 16:4: Purana's account of the Arhata and 'पाषण्डी' branches; NINDA caveat added. Sensitive: editor should read.
-- 16:5: Condemns 'पाषण्डी' conduct as fit for hell and predicts 'सङ्कर' at the end of Kali; NARAK, VARNA, NINDA caveats added. 'ग्रहीष्यन्ति' has no object in the verse.
-- 16:6: Compressed verse; 'प्रमाणेन' read as 'in number' (fifteen Vajasaneyi shakhas), with the 'authoritative' reading noted.
-- 16:7: Sensitive wording ('म्लेच्छ', 'eat men'); explained as a conduct-type and rulers who exploit, not as a human group. Editor should read.
-- 16:8: Prophecy of Kalki destroying 'म्लेच्छ'; HINSA caveat added. Sensitive: editor should read.
-- 16:9: Kalki re-establishing order among the four varnas and ashramas; VARNA caveat added.
-- 16:11: Varnashrama order restored in the Krita age; VARNA caveat added. Sentence continues into 16:12.
-- 16:12: Countless avatars; start of phala-shruti for hearing the ten avatars (continues in 16:13); PHAL caveat added.
-- 16:13: Phala-shruti for the ten avataras; PHAL caveat added. Closing sentence summarises the avatara chapter.
-- 17:1: Chapter title named in one clause.
-- 17:3: Compact Samkhya-like creation sequence; the verse names the three forms of ahamkara only.
-- 17:11: Sentence continues into 17:12 where the verb 'ससर्ज' appears.
-- 17:12: Sentence continues from 17:11; 'रोहित' explained as a red sky-phenomenon paired with the rainbow.
-- 17:13: 'वक्त्रतः' can go with Parjanya or with the Vedas; both readings are stated.
-- 18:7: Name-meaning remarks are the editor's glosses of Sanskrit roots, not stated in the verse.
-- 18:8: Pushkarini and Virini are read as one person (apposition); 'Chakshusha begot Manu' construed from the Sanskrit.
-- 18:10: Names are listed as printed; Agneyi is taken as Uru's wife from 'ऊरोरजनयत्'.
-- 18:12: The verse says only that the right hand was churned and Prithu was born; the remark on the right hand is marked as the tradition's view.
-- 18:14: Epithet 'क्षेत्रपूर्वजः' is read as a slip for 'क्षत्रपूर्वजः' (first-born of the kshatra).
-- 18:17: The list hangs on 'दुग्धा गौस्तेन' in 18:16 and 'दुह्यमाना' in 18:18; rendered with them.
-- 18:19: The compound 'अन्तर्द्विपालिनौ' is read as two names (Antardhana, and Palin or Palita); the editor should check.
-- 18:20: 'षडाग्नेयी' parallels 18:10 (Agni's daughter bearing six sons).
-- 18:23: No deity is named in this verse; Vishnu appears in the next verse.
-- 18:24: The verse describes the burning of trees by the Pracetas; no caveat needed, but the episode is resolved in the next verses.
-- 18:26: Subject of 'दास्यन्ति' is implicit (the trees, per the well-known story); 'ममैव च' read as Soma's own claim.
-- 18:27: Subject of 'भविष्यं जानता सृष्टा' is not named in the verse and is left open; STRI caveat added for the wife-as-'कुलङ्करी' phrase.
-- 18:28: The verse's accusatives depend on the verb in the next verse (18:29); explained with it.
-- 18:30: The nakshatra link to Soma's 27 wives is the well-known tradition, not stated in the verse.
-- 18:31: Mentions procreation by union ('मैथुनात्') as against earlier mind-born creation; a cosmogonic statement, so no KAMA caveat.
-- 18:34: The second line is condensed (Moon's sons by the nakshatras).
-- 18:36: 'मुनिस्तथा' is read as the name of Apa's fourth son.
-- 18:38: Construed literally: Purojava son of Anila, Avijnata son of Anala (other Puranas assign both to Anila). Karttikeya identification is the well-known tradition.
-- 18:43: Names of Rudras are explained from the Sanskrit; the verse is a list and continues in the next verse.
-- 18:44: The names across 18:42-44 exceed the stated eleven; the entry says so rather than forcing a count.
-- 19:1: Chapter title 'कश्यपवंशवर्णनम्' is the edition's heading, not part of the verse; the word 'वेदे' reads oddly (probably a slip for 'वक्ष्ये', I shall tell) and the verb arrives in the next verse.
-- 19:4: Terse genealogy: the noun qualified by 'श्रेष्ठाः' (Pratyangiras' offspring) is not stated in this text, and the entry says so; Krishashva's sons as divine weapons is cited as the well-known Ramayana story.
-- 19:16: Opening 'विनतायाः' completes 19:15 (Aruna and Garuda, sons of Vinata).
-- 19:17: 'धरोत्थाः पक्षिणो जले' is terse (land and water birds; mother not restated) and the entry says so.
-- 19:18: Printed 'अश्वरसः' is emended to 'अप्सरसः' (from Muni, the Apsarases, as in the parallel Puranic lists); the entry marks this one word as conjecture.
-- 19:20: Verse describes a strike on the womb (subject, Indra, is in the next verse); HINSA caveat added; the purity rule behind the unwashed feet is not stated in the verse.
-- 19:21: Verse concludes the Diti story (womb struck by Indra, the Maruts arise); HINSA caveat added.
-- 19:22: 'हरिर्ब्रह्मा' is read as one agent (Hari as Brahma) because the verb 'ददौ' is singular; the editor may check.
-- 19:28: Verse closes the chapter's lists with the directional guardians; the western direction is the tradition's reading of 'जले'.
-- 20:1: Chapter title 'सर्गविषयकवर्णनम्' is the edition's heading, not part of the verse; Sankhya terms explained briefly.
-- 20:5: 'सर्गैः' read as a slip for 'सर्गः'.
-- 20:7: Verse joins the marriages of Daksha's daughters with the classification of creation into nitya/naimittika; the third kind is named in the neighbouring verse.
-- 20:8: First half-line ('प्राकृता दैनन्दिनी स्यात्') is terse and can be read two ways; the uncertainty is stated. 'मित्यसर्गो' read as a slip for 'नित्यसर्गो'.
-- 20:11: 'पुत्राः' is used loosely for offspring (the named Sinivali and Kuhu are daughters).
-- 20:18: Genealogy of personified vices; 'नरक' here is a descendant's name, not the hell.
-- 20:19: Personified genealogy; 'मायां' is printed in the accusative but Maya is the mother of Mrityu (draft had her as born; corrected); 'रौरव' stands for Naraka, Vedana's consort.
-- 20:22: Well-known story of Sati and Parvati is mentioned and marked as outside the verse.
-- 20:23: Closing/transition verse of ch.20; merit promised, so PHAL added; the speaker continues to be Agni.
-- 21:1: Chapter title 'सामान्यपूजाकथनम्' and 'नारद उवाच' are not verse; listeners are the sages (विप्र, per 23:1).
-- 21:2: List of names with no verb; reading of 'वस्तुनवम्' unclear; 'निधी' and Kurma/Ananta explained from tradition and marked as such.
-- 21:3: List of seat-parts of a Vishnu worship; the four-legs symbolism is tradition, not in the verse.
-- 21:6: 'शूल' is the printed word where the standard six-limb order suggests 'शिखा'; flagged as uncertain.
-- 21:7: Names of attendants and direction-guardians; the mapping of guardians to directions is the tradition's, not in the verse.
-- 21:8: Name list ends the Vishnu mandala worship; the name split of 'ईशानन्तमजं' and Kumuda etc. as Vishnu's attendants are from tradition; merit promised so PHAL added.
-- 21:9: Start of Shiva worship list; Nandi as vahana and gate-guardian is from tradition; 'अथ' marks the shift from Vishnu to Shiva.
-- 21:12: Mantras contain bija syllables, named only as syllables; the five faces are mentioned as tradition, not in the verse.
-- 21:13: Transition from Shiva worship to Sun worship; Dandi and Pingala as attendants is tradition, not stated in the verse; 'चण्डीहृतादिकाः' is unclear (stated); bija syllables named only as syllables.
-- 21:14: Second half-line is corrupt: 'साराध्योपरमसुखं' read as Sara, Aradhya, Paramasukha (parts of the Sun's seat), but 'स्कन्दाद्यं मध्यतो यजेत्' is unclear; stated in the text.
-- 21:15: The nine names are the power-names for the Sun's seat; the verse gives only the names.
-- 21:16: Mantra text is garbled ('हि हं खं ख सोल्कायेति', 'स सूर्याय'); which mantra belongs to the seat and which to the image is uncertain, as the text says. Syllables named only as syllables.
-- 21:18: List of Sun's limbs and planets; no astrological results given; Sun's consorts Rajni/Nikshubha are from tradition; the printed 'वस्' is explained as the printed syllable.
-- 21:19: End of Sun worship; 'तेजश्चण्डः' read as one name (Tejashchanda, as in Saura worship); the second half gives the brief general order of worship.
-- 21:20: Mantra name 'त्रैलोक्यमोहन' (enchanter of three worlds) is a name of the mantra/form, not a subjugation rite; bija syllables named only as syllables.
-- 21:21: Mantras with bija syllables named only as syllables; 'पञ्चमी पूजा' is not explained by the verse (stated); it promises victory in battle, so PHAL added.
-- 21:22: List of Vishnu's weapons and emblems worshipped as sacred objects; the verse gives names only.
-- 21:23: 'दधी' (printed) is unclear in the verse; the Sarasvati mantra is only partly legible.
-- 21:24: List of attendant powers for Sarasvati and Gauri worship; the verb carries over from earlier verses.
-- 21:26: Rule for forming bija-mantras; 'जपतः' is ablative (from japa), and the sentence runs into 21:27's promise of the four purusharthas, so PHAL added. Draft's 'for the reciter' construal corrected.
-- 21:27: Phala-shruti for the worship mantras of ch.21; merit promised, so PHAL added.
-- 22:1: Chapter title 'स्नानविधिकथनम्' and the speaker label are not verse; printed 'मनःस्नानम्' read as probably 'मलस्नानम्' (cleansing bath before the 'विधिस्नान' of 22:2); stated as probable in the text.
-- 22:3: Mention of the eight-syllable mantra's wording is from tradition; the verse gives only the count. 'त्रिधा' corrected to three portions (draft had 'three times').
-- 22:4: Read with 22:3's three portions of earth; 'वेदादि' is the pranava (draft had taken it as Vedic mantras); 'वासदेव' is a slip for 'वासुदेव'.
-- 22:5: 'अघमर्षण' is treated as the well-known Vedic sin-removing hymn-recitation; the verse names only the act.
-- 22:6: The wording of the twelve-syllable mantra comes from tradition; verse gives only the count. The object of 'उत्सृजेत्' is read as the hand-held water of 22:5 (aghamarshana custom), stated as such.
-- 22:7: Sentence continues in 22:8, whose verb is unclear; the tarpana (water-offering) reading is from the tradition and marked as probable; the verse itself is a clear list.
-- 22:8: The verb of the first clause is printed unclearly ('यथावसेत्'), so the sense is reconstructed from the previous verse; chapter ends here.
-- 23:1: Chapter title 'पूजाविधिकथनम्' and the speaker label are not verse; 'सर्वमाप्नुयात्' promises every attainment, so PHAL added.
-- 23:2: Meditation on the bija 'यं'; the bija is named only as a syllable; posture details follow the verse.
-- 23:6: Ritual list of nyasa steps; the verse names the steps without giving the mantra words.
-- 23:9: The verse is elliptical: the object of 'न्यसेत्' is read from the next verse (the all-pervading light of consciousness placed in the arghya).
-- 23:11: Read with the standard pitha scheme: dharma etc. at the corners from the south-east, adharma etc. as the frame in the cardinal directions; 'legs' is the tradition's term, not the verse's.
-- 23:15: Sanskrit 'अण्डज' read as Garuda from tradition; the verse itself says only 'egg-born'. The corner is not named.
-- 23:19: The verse completes the sentence begun in the previous key; the mantra words are quoted as printed.
-- 23:20: Promise of liberation (phala-shruti), caveat added; the verse's singular 'शृणु' contrasts with the plural address at the chapter's opening.
-- 23:21: The ritual list of vyuha placement continues in the next key; 'बलादिकान्' is read as Balabhadra and the other vyuhas from tradition.
-- 23:22: Ritual verse: the arrangement of 'एकपीठ' and 'नवपीठ' is read from the wording; details come from the earlier description.
-- 23:23: The phrase 'इष्टं मध्ये ततः स्थाने' is elliptical; the sense (chosen deity in the centre, then Vasudeva at his place) is read from context. The chapter's last verse.
-- 24:1: Chapter title word 'कुण्डनिर्माणादिविधिः' precedes the verse; promise of all desires (phala-shruti), caveat added; hasta of 24 angulas is added from tradition.
-- 24:2: Ritual measurement verse; exact reading of 'तावत्' (equal depth) follows the plain sense.
-- 24:3: Numbers of angulas (12, 8, 2, 4) are listed in one line; their assignment to the three girdles, and height versus width, is uncertain. 'पूर्वाशा' may mean the first girdle or the east side.
-- 24:4: Measurement verse; the numbers 6, 4, 2 are read with 'क्रमान्निम्ना' as successively lower steps towards the front.
-- 24:5: Measurement verse: 'तुर्याङ्गुलायता' may mean four angulas or a quarter angula, and which dimension it gives is unclear; the 15-angula nala is certain.
-- 24:8: The circle construction (first half) is clear; the half-moon construction in the second half is compressed and the printed 'दिशिश्चोत्तरतो' is irregular, so its exact geometry is uncertain. Continues in the next key.
-- 24:9: Completes the half-moon construction begun in 24:8 (whose geometry is uncertain); this verse's own steps are clear.
-- 24:10: Measurement verse; the sruch measure is continued in the next key.
-- 24:11: Measurement verse for the sruch; the square part of 7 or 5 angulas is read as the ladle's head; whether the one-third gives depth or width is not stated.
-- 24:12: The fractional measurements (a quarter angula, then half of the half) are compressed and their exact object is uncertain; only the outline is given.
-- 24:13: Measurement verse for the sruch; the parts 'मेखलां' and 'कण्ठं' are read as the rim and the neck of the ladle; 'शेषार्धेन' depends on the obscure 24:12.
-- 24:14: Measurement verse for the sruch; the options are read as alternatives.
-- 24:15: The measure 'त्रिकं द्व्यङ्गुलकं' has no clear object; the sense is uncertain and only the outline is given.
-- 24:16: Measurement verse; 'शेषकुण्ड' is read as the rest of the ladle from context.
-- 24:18: The first half closes the description of the ladle; the second half starts a new topic (vajranasika line). The printed 'अङ्गुलां' agrees with 'रेखाम्' (a line one angula wide); 'वज्रनासिकां' is not explained by the verse.
-- 24:19: Ritual line-drawing verse; the total of six lines (1 + 2 + 3) is added up from the wording and is not stated; the draft's earlier count of five was corrected.
-- 24:20: Ritual verse; the sentence continues in the next key.
-- 24:21: Ritual verse; 'अलं कृत्वा मूर्तिमतीम्' read as adorning the embodied shakti before the fire is placed.
-- 24:22: Ritual verse; printed 'इध्मवह्नी' (fuel and fire) is odd after the fire is installed and may be a misprint for fuel and barhis; the text says so.
-- 24:23: Ritual verse; the sentence continues in the next key.
-- 24:24: Ritual verse; 'ज्योतिरग्रे' read as 'in front of the fire', where the prokshani vessel is set.
-- 24:25: Ritual verse; the sentence continues in the next key.
-- 24:38: The finite verb of this sentence sits in the next key (24:39).
-- 24:42: 'पशून्' here is the Agamic term for bound souls (the disciples), not animals; no animal sacrifice is described.
-- 24:44: Sentence continues into 24:45; fire and burning are meditative imagery.
-- 24:50: Sentence completes 24:49; the body 'made of mantra' is meditative imagery.
-- 24:51: Printed 'विष्णुर्हस्तं' read as विष्णुहस्तं (the guru's hand regarded as Vishnu's hand); the sentence continues in 24:52.
-- 24:52: Last pada 'सदनेनाहतेन' read as 'सदशेनाहतेन' (with a new, fringed cloth), a likely misprint; the main sense (binding the eyes with a new cloth) is certain either way.
-- 24:54: The sentence completes in 24:55.
-- 24:57: Half-verse; 'तज्जपन्तञ्च तर्जन्या' is ambiguous (accusative, possibly describing Vishvaksena); only the dismissal of the deity in the mandala is certain, and the text says so.
-- 24:58: The sentence completes in 24:59.
-- 24:59: Phala-shruti: enjoyment or liberation promised; caveat added. The sentence continues from 24:58 and ends the chapter's rite.
-- 25:1: Chapter title 'वासुदेवादिमन्त्रनिरूपणं' (and the speaker label) precede the verse; previous chapter ends here. The quoted first-person phrase is Narada's.
-- 25:4: 'नराधिपाः' reads as a vocative whose referent is unclear; the colour list continues in 25:5. The Varaha lift of the earth is marked as the well-known story.
-- 25:5: The nine 'nayakas' are not named in this verse; they are identified, by count, with the nine mantra-deities of 25:1-4 and the text says so.
-- 25:6: Technical Tantric terminology; the sense is rendered cautiously.
-- 25:7: Technical Tantric terminology; rendered cautiously.
-- 25:9: Technical Tantric terminology; rendered cautiously.
-- 25:12: Sanskrit is corrupt or elliptical (अन्तयोदरं, प्रष्ट); the list of the twelve limbs yields thirteen names, so the grouping is uncertain and the text says so.
-- 25:13: Mantra-letter list; printed 'घं' in the second group is read as 'षं' from the clear four-row pattern, and 'पुष्ठिमन्तो' as पुष्टिमन्त्रः.
-- 25:16: The mapping of the jati-endings to the five limbs is technical; the verse itself is brief and the explanation leans on the next verse.
-- 25:20: Mantra fragment 'ॐ परयाम्न्यात्मने' is garbled in the printed text; the surrounding sense (Vayu, Arka, Agni in the three-form array) is probable.
-- 25:22: Only Rig, Yajus and Atharva are named in this verse; the omission of Sama may reflect a textual loss.
-- 25:28: The sentence runs into the next key; the seven sacrifices are completed in 25:29.
-- 25:29: Sentence continues from 25:28; seventh sacrifice name not clearly printed.
-- 25:30: Printed 'अन्त्यै' probably stands for 'अन्त्यौ' (the last two); buddhi as the pervader repeats the list's first item, as elsewhere in the chapter.
-- 25:33: The first half completes the nine-form; the ten-form begins with Indra as pervader. Identifying the ten with the dikpalas is offered as probable only.
-- 25:35: 'पादयोः' completes the ten-form of 25:33-34; the eleven-form list begins here and its eleventh item (उपस्थ) is in 25:36.
-- 25:40: Placement words are elliptical and partly repeated; exact assignment of the twelve names to limbs is not certain.
-- 25:41: Printed list of tattvas continues in 25:42; sentence runs across keys.
-- 25:44: The closing word 'करणोद्गतौ' is obscure in the printed text, so which tattva goes to which body-place is uncertain; sense given as probable.
-- 25:45: The first line lists body-places without saying which tattvas go there; 'परश् च पुरुषात्मादौ' is elliptical and read with 25:41.
-- 25:48: Garbled Sanskrit in the first half (दिग्बलावसो…); sense of that line is not given and the editor should check against a manuscript reading.
-- 25:49: The 'victory of the kingdom' aim is stated in the verse; presented as the verse's stated purpose.
-- 25:50: Phala-shruti: all desires promised for the worship; caveat added. Vishvaksena's role as Vishnu's commander is the well-known tradition, not stated in the verse; the bija 'व्योमसंस्थितं' is not identified.
-- 26:1: New chapter begins; chapter title 'मुद्रालक्षणकथनं' named. Narada speaks. 'वन्दनी' read as the second of the three common mudras counted in 26:3.
-- 26:2: Words run together in the printed text; read as left fist with raised thumb holding the right thumb, as 26:7 repeats.
-- 26:3: 'साधरणा' and 'अष्टो' in the printed text are typing slips for 'साधारणा' and 'अष्टौ'.
-- 26:4: Printed 'कनिष्टान्तं' is a slip for 'कनिष्ठान्तं'. The eight mudras are read as those of the first eight of the nine mantras of ch 25, the ninth being Varaha's (26:6).
-- 26:5: What is raised in 'ऊर्ध्वं कृत्वा' is not named; read with 26:4 and 26:6 as one Varaha mudra for the ninth mantra.
-- 26:6: Printed 'अङ्गनाञ्च' is a slip for 'अङ्गानां च' and 'वाममुष्टो' for 'वाममुष्टौ'; the sentence runs into 26:7. Varaha's story is the well-known tradition, not in the verse.
-- 26:7: Closing verse of the mudra chapter; read with 26:6 (release and refold one finger at a time, both hands).
-- 27:1: Chapter title 'दीक्षाविधिकथनं' is the edition's heading; the sentence continues in 27:2.
-- 27:3: Ritual verse; 'विकिर' (scattered materials) is not specified in the verse; 'प्रासादरूपिणी' may also allude to a mantra name.
-- 27:4: Ritual verse; the first line completes 27:3 and the panchagavya sentence continues in 27:5. The typo 'पण्जगव्यन्तु' is read as पञ्चगव्यं तु.
-- 27:6: Ritual verse; 'त्रिधा' may go with the scattering of 27:5 or with the meditation; वर्धनी is understood from 27:7.
-- 27:7: Ritual verse; 'तं' (masculine) is read as the kumbha of 27:6, not the vardhani, as 27:8 confirms.
-- 27:8: Ritual verse; 'कर्करी' (spouted water-pot) is probably the vardhani of 27:6-7; 'पृष्ठतो' read as 'following behind'.
-- 27:9: Ritual verse; the five gems are not named; 'सवस्त्रं पञ्चरत्नाढ्यं' may qualify Hari or the kumbha.
-- 27:12: Ritual verse; printed 'स्मालोड्य' is a slip for 'समालोड्य'.
-- 27:13: Ritual verse; the object 'तत्' is read as the pot of the cooked charu from context.
-- 27:14: Ritual verse; the fourth portion follows in 27:15.
-- 27:16: Toothstick-fall omen (JYOTISH caveat added). 'ज्ञात्वास्वपातकं' read as ज्ञात्वा स्वपातकं; the 100 Narasimha oblations of 27:17 are read as the remedy, which the text does not state as a condition.
-- 27:18: Prayer of the guru; 'पशु' is the technical term for the bound soul, not an animal.
-- 27:19: Guru's prayer; first person appears only inside the quotation.
-- 27:20: Ritual verse; sentence continues in 27:21. 'सम्प्रविश्य' is read as entering the place of worship, not entering the disciples.
-- 27:22: Ritual verse completing 27:21; the reason given for 'अमन्त्रम्' (no mantra before initiation) is an inference, phrased as such.
-- 27:24: Ritual and Samkhya teaching verse.
-- 27:26: Ritual and tattva-nyasa verse.
-- 27:29: List of tattvas; 'लिङ्ग' and 'शक्ति' are read by context; how the twelve of 27:30 are counted is not stated.
-- 27:30: Ritual verse; the twelve and the 'sampata' homa are not explained in the verse itself.
-- 27:31: Ritual verse; the object wrapped in the dish (the thread) is inferred from context.
-- 27:33: Ritual verse; 'वायुगोचरे' read as the north-west (Vayu's) quarter; 'अधि' is printed twice in the last word.
-- 27:35: Ritual verse.
-- 27:36: Reading of 'सम्मोक्ष्य' and its link with 'विष्णुं हस्तेन' uncertain (perhaps सम्प्रोक्ष्य, or Vishnu installed in the guru's hand); the sentence continues in 27:37.
-- 27:37: Ritual and tattva verse; continues 27:36.
-- 27:39: Meaning of 'उदासीन' and whom it qualifies (the Lord of creation or the disciple) is uncertain; the sentence runs into 27:40.
-- 27:40: Ritual verse; 'ताडन' here is a symbolic touch of the disciple's heart with consecrated powder, not violence on a person; printed 'हृदयन्तेन' read as हृदयं तेन.
-- 27:41: Ritual verse; the details of the 'वियोग' bija are not given in the verse; 27:52 is cited for an example.
-- 27:42: Ritual verse; the comparison with returning home is the commentator's own, marked as such.
-- 27:44: Only half a verse is printed, with no verb; probably continued by 27:45; the link to the initiation rite is inferred.
-- 27:45: Sanskrit carries ritual technical terms; 'dvipare tattve' read as a slip for 'hi pare tattve', the next higher principle.
-- 27:48: Mantra syllables are named, not interpreted; ritual instruction described as the Purana's text.
-- 27:51: Printed 'वर्मेन्द्रियाणि' read as a typing slip for कर्मेन्द्रियाणि; the sense is certain from the paired बुद्धीन्द्रियाणि.
-- 27:52: Several bija syllables are visibly corrupt; they are not interpreted, and the structure of the rite is explained.
-- 27:53: Printed 'प्रकृतिन्नरः' construed as प्रकृतिं (object) नरः (the performer); the site English reads 'Prakriti and the person'.
-- 27:58: The sentence runs from the previous key; the second line opens a new condition completed in the next key.
-- 27:61: The sentence runs into the next key, which carries the verb.
-- 27:65: Verse is technical and the first half is compressed ('शुद्धं तत्त्वमशुद्धेन'); its sense is left open and only a hedged reading is offered. Sentence continues into the next key.
-- 27:66: Printed 'शिशून्' read as the disciples being initiated; 'शक्तिदीक्षा' is not defined in the verse.
-- 27:68: The draft had the disciple facing sideways; 'स्वयं' with 'तिर्यगास्यः' refers to the guru.
-- 27:69: The compound 'आधिदैविकयाचनं' is unclear (possibly a slip for याजनं); the explanation does not build on it.
-- 27:71: The sentence runs into the next key.
-- 27:72: The sentence runs from the previous keys into the next.
-- 27:76: Renunciant awaiting the natural fall of the body; the text says plainly this is no self-harm. ATMA caveat removed since the verse prescribes no death. The sentence runs from the previous key.
-- 28:1: Chapter title 'अभिषेकविधानं' precedes the speaker label; phala-shruti (freedom from disease and attainment of siddhi), PHAL caveat added.
-- 28:2: Phala-shruti (kingdom, son, wife, removal of impurity); PHAL caveat added. Printed 'स्त्रीञ्च' (accusative) is followed; 'स्त्री च' (a woman gains a son) is noted as an alternative.
-- 28:3: 'सहस्रावर्तितान्' read as kalashas consecrated by a thousand (or a hundred) mantra repetitions; the pitha in the east/northeast seats those being anointed (next key). The sentence continues into the next key.
-- 28:4: Printed 'शकलीकृत्य' read as सकलीकृत्य (the nyasa rite sakalikarana), not 'cutting into pieces'. The sentence runs from the previous key.
-- 28:5: 'अनुग्राह्यास्त्वया नराः' read as the guru's charge to the newly anointed acharya; 'गुप्तः' read as the disciple guarding the vows.
-- 29:1: Chapter title precedes the speaker label. Site interleaves two passages in this chapter; this key belongs to the plain-number sequence.
-- 29:1-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:2: Number words 'रस, बाण, अक्षि' read with the right-to-left numeral convention as 256 cells; the bands of the next verse fit this field.
-- 29:2-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. 'वारुणे' and 'ऐन्दवे' are directions (west, north), not deities; no north-west lotus is named in the printed text.
-- 29:3: Technical drawing instructions; the measurements are given as printed, with no added arithmetic.
-- 29:3-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. List continues into the next N-2 key.
-- 29:4: Geometric instructions are compressed but construable with the next two plain-number keys. The sentence continues into the next key.
-- 29:4-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. 'षोडशं' read, with a hedge, as closing the sixteen-lotus list begun in 29:3-2.
-- 29:5: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence. Verse construes with 29:6.
-- 29:6: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence. Verse construes with 29:5 and 29:7.
-- 29:6-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. Continues in 29:7-2.
-- 29:7: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence. 'निधाय' construed with the corner threads of 29:6.
-- 29:8: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:8-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. The 'दशत्मकं' group is not named; read, with a hedge, as the ten indriyas listed next.
-- 29:9: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:9-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:10: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:10-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. The month-lords and the 26 beginning with Purushottama are not itemised in the verse.
-- 29:11: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:11-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. The alternative counts of prakritis are not explained in the verse.
-- 29:12: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:12-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:13: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:13-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:14-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:15-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. The colour assignment in the last line ('पीततः') is unclear.
-- 29:16-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:17: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence. Printed 'लुम्पद्दलस्य' is read as containing 'लुम्पेत्' (erase); the instruction is clear.
-- 29:17-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:18: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence. The object of 'द्विर्विभेदतः' is not fully clear.
-- 29:18-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:19: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:19-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:20: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence. The word 'प्राभ्यां' is unclear in the printed text.
-- 29:20-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. The passage turns here from colours to japa counts; the verse states counts, not a promised reward, so no caveat.
-- 29:21: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence. The word 'विकरम्' is unclear; the main instruction is not affected.
-- 29:21-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. Japa counts and purification only; no promised reward, so no caveat.
-- 29:22: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:22-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. The second line ('पूर्वमेवासमो होमो') is unclear: the kind and count of the homa cannot be fixed; the text says so.
-- 29:23-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. Printed 'परश् चर्ये' read as पुरश्चर्या; the monthly vow's rules are not given in the verse.
-- 29:24: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:24-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. Promise of middle and highest siddhis; PHAL caveat added.
-- 29:25: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence. 'स्थितः' is read as the position of the cord's centre while drawing arcs.
-- 29:25-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. Begins the three-level meditation on mantra (gross, subtle, supreme).
-- 29:26: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence. Printed 'सिद्ध्यन्तराः' read as 'सिद्ध्यन्ति अराः' (the spokes are completed); 'मधमरणिं' is corrupt, but the drawing instruction is clear from context.
-- 29:26-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. Continues the three-level meditation from 29:25-2.
-- 29:27: Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence. The total 196 is stated in the verse; the draft's derived multiplication was removed.
-- 29:27-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:28: Technical drawing instructions; counts of compartments depend on the preceding verses. Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:28-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:29: Technical drawing instructions. 'कमलानि' completes the previous verse's 'draw in the directions': the lotuses are drawn, not erased. Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:29-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:30: Technical drawing instructions. Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:30-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:31: Technical drawing instructions; ritual diagram as described by the Purana.
-- 29:31-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:32: Technical measurements of a large mandala; numbers are as printed. Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:32-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence.
-- 29:33: Numbers as printed; the total 1024 is stated in the verse. Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:33-2: Yogic anatomy as described by the Purana; the link of the two channels to the two breaths is the tradition's reading, not stated in the verse.
-- 29:34-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. Yoga/prana technique is only named, not described.
-- 29:35: Technical drawing instructions. Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:35-2: Site interleaves two passages in this chapter; this key belongs to the N-2 sequence. Siddhis are described as the text's claim.
-- 29:36: Technical drawing instructions; the exact erasure pattern is as printed and not further specified.
-- 29:37: Technical drawing instructions; the verse gives counts only.
-- 29:38: Technical drawing instructions; counts refer back to earlier verses.
-- 29:40: Technical ritual order; the identity of the 'twenty-sixth' is not given in this verse.
-- 29:43: Numbers as printed; the total 1764 is stated in the verse. Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:44: Technical drawing instructions, in the order centre to outer rings.
-- 29:45: Technical drawing instructions; the last phrase is compressed.
-- 29:46: Technical drawing instructions.
-- 29:47: Technical drawing instructions. The compound 'द्विचतुःषड्द्वारसिद्ध्यै' is read, by the parallel second line, as counts of compartments erased for the doors (2, 4, 6), not as optional numbers of doors; the text notes the other reading. Site interleaves two passages in this chapter; this key belongs to the plain-numbered sequence.
-- 29:48: Technical drawing instructions.
-- 29:49: Half-verse with a missing syllable and a typing slip ('प्रिसङ्ख्यया'); what the four are (perhaps shobhas) is not stated.
-- 30:1: Chapter title 'मण्डलविधिः' precedes the speaker label; half-verse whose continuation sits in the N-2 sequence of ch. 29 (29:1-2 onward).
-- 31:4: Brief reference to the well-known avatara stories is marked as the tradition's story, not as content of this verse. 'महामुने' read as Agni's address to Vasishtha.
-- 31:5: 'राम' is ambiguous in the verse itself (Sri Rama or Parashurama); not decided in the text.
-- 31:6: 'हरग्रीवेश' as printed; likely Hayagriva but flagged as uncertain in the text.
-- 31:9: Protective prayer against hostile sorcery (abhichara) and disease; ABHICHAR caveat added. 'गद' and 'स्पर्श' readings are tentative.
-- 31:10: 'आदिचक्रिणे' rendered literally as 'primal discus-bearer'; no story added.
-- 31:11: 'महाहर' in the compound is probably a slip for 'महाहव' (great battle); the explanation says so, and the core sense (discus hurled at enemies' shoulders) is the same either way.
-- 31:18: Disease list inside a protective mantra; AUSHADH caveat added. Verb comes in 31:19.
-- 31:22: Disease list inside a protective mantra; AUSHADH caveat added. The disease name 'वल्गुली' is not glossed because its identification is uncertain.
-- 31:23: Disease classification by the three doshas inside a protective mantra; AUSHADH caveat added. The sentence is completed in 31:24.
-- 31:25: Prayer that diseases dissolve by Vishnu's name and discus; AUSHADH caveat added (a prayer, not a promised reward, so no PHAL).
-- 31:26: Promise that diseases perish at the utterance of Vishnu's names; AUSHADH and PHAL caveats added.
-- 31:27: Start of a list of poisons inside a protective mantra; AUSHADH caveat added. The sentence is completed in 31:28.
-- 31:28: Completes the poison list of 31:27; AUSHADH caveat added.
-- 31:29: Names classes of seizing spirits; 'ग्रह' is explained as the tradition's term for beings that seize, not planets.
-- 31:30: Names of seizing spirits of children, including Putana and Revati; tradition's way of naming infant ailments; AUSHADH caveat added.
-- 31:31: Child-seizer pacification through the childhood deeds of Vishnu; AUSHADH caveat added.
-- 31:34: Fierce invocation of Narasimha ('devour the seizers'); HINSA caveat added.
-- 31:35: List of diseases, portents, poison and seizers; sentence completes in 31:37. AUSHADH and JYOTISH caveats added.
-- 31:36: 'ज्वालागर्दभक' left unexplained as its identification is uncertain; AUSHADH caveat added. Sentence completes in 31:37.
-- 31:37: Sentence-ending verse for 31:35-36; the edition's '॥३७' numeral is printed in the Sanskrit, ignored.
-- 31:38: Invocation of the Sudarshana discus to pacify evils; no killing is described, so no HINSA caveat.
-- 31:43: Promise that sins vanish at remembrance of Vishnu; PHAL caveat added.
-- 31:47: Prayer that Govinda, Nara and Narayana wipe away the affliction; a wish, not a promised reward, so no PHAL. Continues the rite of 31:46.
-- 31:48: Closing verse of the rite, spoken to the patient ('तव'); AUSHADH and PHAL caveats added.
-- 32:1: Chapter title 'संस्कारकथनं' printed with the verse; last phrase 'शृणुतान्यैः' is joined in the edition and is split as 'शृणु तान् यैः'.
-- 32:3: The four brahmacharya vows are named in the verse itself (वैष्णवी, पार्थी, भौतिकी, श्रोत्रिकी); their contents are not given and are left unexplained.
-- 32:6: Lists yajnas including 'पशुबन्ध'; BALI caveat added. Verse says only seven सोमसंस्था follow.
-- 32:7: The six names are certain; the closing phrase 'सहस्रेशाः सवा इमे' is not clearly construable and the text says so.
-- 32:9: Mentions the Ashvamedha (animal rite) only as 'lord of all'; no caveat needed. Names of the 'हिरण्य' group are not identified in the verse.
-- 32:12: Closing of the samskara chapter; merit promised for rites and worship, so PHAL caveat added.
-- 33:2: List of deities; no verb in this key, sense completed by 33:3.
-- 33:5: Spinning by a Brahmin woman is a varna-linked rule; VARNA caveat added.
-- 33:6: Sentence continues in 33:7; what the 108 counts (threads) is implied from 33:5, not stated.
-- 33:8: Contains the Narayana gayatri mantra, first two padas; third pada in 33:9.
-- 33:9: Completes the Narayana gayatri; the syllables 'नाम' in 'नाभिनामान्तं' are unclear, but the knee/thigh/navel lengths are clear.
-- 33:12: Terse list of further pavitras (sthandila, self, teachers, parents, the book); that the 27 counts threads is inferred from 'सूत्राणि'.
-- 33:13: Technical measurement verse; the second half (two angulas, double garland, 108) cannot be construed with certainty and is left unexplained.
-- 33:14: Terse counting verse; what the 12/24/36 count, the role of the three fingers, 'मन्दाद्यैः', and whether 'द्विजः' is the performer or a vocative to Vasishtha are all uncertain.
-- 33:15: Technical verse; 'कनिष्टादौ' may mean the lowest grade or the little finger; the twelve-knot rule and the Vishnu-like rite for Sun, pot and fire are clear.
-- 33:18: Printed verb 'जयेत्' is probably a slip for 'यजेत्'; sense given accordingly.
-- 33:19: The word 'बलि' here means a food-offering to the retinue (no animal is named in this verse).
-- 33:20: Terse list of door deities; 'सारङ्गायेति' read as the mantra-word used to drive away the bhutas.
-- 33:28: Mantra syllables are named, not interpreted.
-- 33:30: Elliptical mantra-meditation verse; the burning of the body is certain from 33:29 and 33:31, but which seed does what and what issues from the brahmarandhra is unclear.
-- 33:37: Sanskrit list of teachers and attendants; names only, sense of purpose given in outline.
-- 33:41: Aggressive-sounding limb-mantra words ('frighten', 'crush') are addressed to obstacles in the rite; read as protective.
-- 33:42: Mantra syllables are named, not interpreted; the words 'destroy' and 'protect' are addressed to obstacles in the rite.
-- 33:44: Placement of the four weapons (conch, discus, mace, lotus) is not fully clear from the verse alone.
-- 33:46: Mounts are not named as such in the verse; the list is continued in the next key.
-- 33:48: 'Bali' here is the offering portion placed at the offering-seat; the verse mentions no animal.
-- 33:50: Printed 'संवत्सरकृताचार्याः' read as 'संवत्सरकृतार्चायाः' (of the worship done through the year), which fits 33:1 'वर्षपूजा'.
-- 34:1: Starts a new chapter (title 'होमादिविधिः'); the mantra continues in the next key.
-- 34:7: Direction of the second pair of door-guards is not stated in the verse; west is inferred from the order.
-- 34:8: Last word of the verse ('कृतमुद्रवः') is read as a print slip for 'कृतमुद्रकः'.
-- 34:10: Text uncertain: 'तज्जात्' may hide the name of the mantra for curd, and the verse does not say which ingredient takes which share; neither is supplied.
-- 34:13: Closing clause 'कुशकूर्चान् हरेश् च तान्' is terse with no verb of its own; what the kusha brushes are for, and whether the 108-fold japa applies to them or to the scattered grains, is left open.
-- 34:18: The verse is a single short clause; the nine places are not enumerated.
-- 34:19: Word 'मधूष्णीदं' is a print slip for मधु + उष्णोदं (honey, hot water).
-- 34:28: The 'prastha' measure is not defined in the verse.
-- 34:32: The samskaras are performed symbolically on the fire; sensitive terms are treated non-graphically.
-- 34:34: Fire-pit as Lakshmi in season: symbolic womb imagery; kept non-graphic.
-- 34:35: Ritual meditation on the fire-pit as womb; last pada can be read as fire and Paramatman separately or the fire as Paramatman; both noted.
-- 34:36: Placement of arms and shanks at the corners is compressed in the Sanskrit; read as arms at NE/SE and shanks at NW/SW. English differs.
-- 34:37: Ritual meditation on the fire-pit as a body; sense of 'yoni' kept to the pit's shape-part.
-- 34:38: Ritual sequence (ten plus five fuel-sticks with Om, two Aghara, cooking); 'ततः श्रपेत्' taken literally as cooking the charu.
-- 34:39: Technical and elliptical: 'ईशान्तं' read as the end-point of the second aghara (pairing with 'वाय्वग्न्यन्तं' in 34:38), and the sense of 'द्वादशान्त' and the mantra for the southern ajyabhaga are uncertain.
-- 34:40: Meditation on the Vaishnava fire; the sentence continues into the next verse.
-- 34:41: Number phrase 'तदर्धं चाष्ट मूलेन' is ambiguous (alternatives to 108, or separate oblations); stated plainly, not resolved.
-- 35:3: 'आमरक' read as आँवला; verse continues into 35:4.
-- 35:5: Draft had given the south-west corner incense; its item is 'मूलपुष्पाणि' at the start of 35:6, and 'दर्भोदकं' belongs to the north (35:4).
-- 35:6: Draft read 'मूलपुष्पाणि' as offered with the mula-mantra; corrected to roots and flowers for the south-west corner with the shikha mantra. 'पुटिकास्थिताः' read as kept in leaf-cups or packets.
-- 35:7: Ritual of enclosing the shrine with threefold thread and mustard seeds; 'गृहं' read as the worship-house.
-- 35:8: Mantra for offering the sacred thread; promise of destroying all sins is tradition's faith; caveat added.
-- 35:9: Mantra continues from 35:8; printed 'देवं' read as vocative 'देव', 'सर्वकामप्रदं' qualifying the pavitraka; promise of granting all desires is tradition's faith, caveat added.
-- 35:10: Offering with scent, flowers and rice; 'अखिले' read as 'to all'; the claim of destroying great sins is tradition's faith; caveat added.
-- 35:11: Mantra completes from 35:10; verse mentions the three goals dharma, kama, artha only.
-- 35:12: Offering to Hari with the root mantra beginning 'विष्णुतेजोभव'.
-- 35:13: Prayer begins; the sentence continues into 35:14.
-- 35:14: Closes the prayer of 35:13; 'बलि' here read as the share offered to lokapalas and attendants, not animal sacrifice.
-- 35:15: 'चन्द्र' in the list read as camphor (a standard lexical synonym); 'काश्मीर' read as saffron.
-- 35:17: Ritual items listed per the verse; whether they are placed or taken by the worshipper is not stated (taking is suggested from 34:11). Sentence continues into 35:18.
-- 35:18: Rule for servants, children, women and pleasure-enjoyers: shortened immediate adhivasana without scented thread; sentence continues from 35:17. Caveat added.
-- 36:2: Ritual clearing of old offerings (निर्माल्य) before the new thread offering.
-- 36:3: Bathing substances and offerings listed; the bathing verb is understood from usage. Contents of पञ्चामृत given per tradition.
-- 36:5: Mantra named only by its opening words ('अतो देव…'); identified tentatively with Rigveda 1.22.16, marked as probable.
-- 36:7: Confession part of the offering mantra; first-person words are the worshipper's, quoted.
-- 36:8: Self-sprinkling and sprinkling of the Vishnu-pot with limb-mantras.
-- 36:10: Completes the mantra begun in 36:9; offerings to door-guards, seat and guru listed.
-- 36:11: 'कनिष्टादि' read as the grades of pavitraka beginning with the smallest (confirmed by 37:14), not the little finger as the English has it.
-- 36:12: 'अग्निवर्तिभ्यः' read with 'विष्ण्वादिभ्यः' as Vishnu and the other deities present in the fire.
-- 36:13: Alternative number of oblations and offerings of jewels, coral and mandara; 'पञ्चोपनिषद्' named only briefly.
-- 36:14: Mantra addressed to Garuda-bannered Vishnu; the sentence completes in 36:15.
-- 36:16: Closes the prayer of 36:14-15; placing the thread on the head.
-- 36:18: Removing the thread at bathing time; open-handed food-giving and then eating oneself.
-- 36:19: Day of dismissal of the threads; mantra continues in 36:20.
-- 36:20: Dismissal mantra addressed to the sacred thread; the next sentence (worship of Vishvaksena) continues in 36:21.
-- 36:21: Sentence continues into 36:22; merit promised, caveat added.
-- 36:22: Phala-shruti: merit and liberation promised; caveat added.
-- 37:2: Invocation mantra; the verse's speaker is the worshipper, quoted in first person inside quotes.
-- 37:4: Mantra formula for Shiva; verse continues into 37:5.
-- 37:5: Mantra formula; sentence runs into 37:6.
-- 37:6: Mantra formula: dismissal of the pavitra, then the Surya invocation begins.
-- 37:7: Repeated mantra formula; merit ('वर्षपूजाफल') mentioned, caveat added.
-- 37:9: Repeated formula for Shakti; merit mentioned, caveat added.
-- 37:11: Merit (wealth, grain, life, health) promised; caveat added. The sentence on Kamadeva/Sankarshana continues into 37:12.
-- 37:12: Merit promised (knowledge, offspring, good fortune; four purusharthas); caveat added.
-- 37:13: Merit/liberation promised; caveat added. Sentence on विश्वरूपमय continues into 37:14.
-- 37:14: 'कनिष्ठादीनि चत्वारि' (neuter) are the four graded pavitrakas, not fingers as the English has it; merit promised, caveat added.
-- 38:1: Chapter title देवालयनिर्माणफलं precedes the speaker label (not part of the verse). Merit promised; caveat added.
-- 38:3: Merit promised (families raised to Vishnuloka); caveat added.
-- 38:5: Ancestors freed from hell-sufferings and sin-removal merit promised; PHAL caveat added (hell only named, so no NARAK).
-- 38:6: Merit promised (better than sacrifices, equals bathing at all tirthas); caveat added.
-- 38:7: War-death merit compared (HINSA) and heaven promised (PHAL); caveats added. Link of 'पांशुना' to the children's dust-temples of 38:13 is marked as likely.
-- 38:8: Gradation of heavenly worlds by number of temples built; merit claim, caveat added.
-- 38:10: Merit promised (heaven, Vaishnava world, liberation, respectively for small, middling and best temples); caveat added. Sentence on the wealthy man continues into 38:11.
-- 38:12: Printed 'लक्षणाथ' is a slip for लक्षेणाथ (a lakh); sense certain from the series. Merit promised; caveat added. Sentence continues into 38:13.
-- 38:13: Merit promised, including for children's play-temples; caveat added. Sentence continues into 38:14.
-- 38:14: 'सद्धक्षेत्रे' (सिद्धक्षेत्र?) and 'अष्टमे' are unclear in the printed text; sentence continues into 38:15. Merit promised; caveat added.
-- 38:15: Merit promised (threefold fruit; going to the Lord's city); caveat added. Sentence continues into 38:16.
-- 38:16: Merit promised; caveat added. Sentence on the fallen temple continues into 38:17.
-- 38:17: Merit promised for restoring ruined temples; caveat added. Sentence continues into 38:18.
-- 38:18: Merit promised; caveat added. Sentence continues into 38:19.
-- 38:20: 'केतनं' here means the temple (with कारयति, as in 38:46), not a banner as the English has it. Merit promised (family purified); caveat added.
-- 38:21: Mild censure of the miser ('मूढ') is the verse's own terms; sentence continues into 38:22.
-- 38:24: Printed 'घने' read as a slip for धने (wealth), as the context requires; the English 'hollow' is not followed. Sentence continues into 38:25.
-- 38:25: Sentence continues into 38:26.
-- 38:26: 'अधिकं' and 'वरं' refer to temple-building (the 'तत्' of 38:27), not to the kirtanas; the draft had this reversed. Comparative merit statement only.
-- 38:27: Sentence continues into 38:28.
-- 38:29: Sentence continues into the next key (the apposition for 'तस्य' belongs to 38:30).
-- 38:30: Phala-shruti: freedom from rebirth promised for building a temple; caveat added.
-- 38:31: Phala-shruti: image-making ranked above temple-building; caveat added. Site English reverses the comparison; the Sanskrit (ablative devālayakṛteḥ with adhikam) is followed.
-- 38:32: Phala-shruti: merit ladder by material (clay, wood, brick); caveat added. Sentence continues in next key.
-- 38:33: Phala-shruti: sin of seven births destroyed from the start; caveat added.
-- 38:34: Phala-shruti: temple-builder escapes hell and lifts a hundred generations; caveat added.
-- 38:35: Yama speaks to his attendants; worshippers spared hell; caveat added.
-- 38:36: Non-builders to be brought to Yama; 'visāradhvam' read as a misprint for a verb of moving about; hell caveat added.
-- 38:37: Yama's speech continues; protection promised to those who took refuge in Vishnu; caveat added. Sentence continues in next key.
-- 38:38: Yama's speech; devotees exempt from his servants; caveat added. Sentence continues in next key.
-- 38:39: Yama's speech continues; devotees exempt; caveat added. Sentence continues in next key.
-- 38:40: Yama's speech; worship by daily and occasional rites; caveat added. Sentence continues in next key.
-- 38:42: Yama's speech; temple sweeping and plastering as worship; caveat added.
-- 38:43: Yama's speech; merit extended to sons and lineage; caveat added.
-- 38:44: Phala-shruti: lineage of a temple-builder spared; caveat added. Sentence continues in next key.
-- 38:45: Phala-shruti: freedom from all sins for building a temple even of clay; caveat added. Sentence continues in next key.
-- 38:46: Phala-shruti: fruit of daily sacrifice for making Vishnu's temple; caveat added. 'Ketana' read as abode/temple.
-- 38:47: Phala-shruti: builder leads two hundred families to Achyuta's world; caveat added. Sentence continues in next key.
-- 38:48: Phala-shruti: imperishable worlds; caveat added. Sentence continues in next key.
-- 38:49: Last quarter runs into 38:50 ('gocare' with 'nānayan'); site English misreads pratikṛti as a temple model. Phala-shruti caveat added.
-- 38:50: Verse ends the temple-merit chapter; Agni speaks, introducing Hayagriva's teaching to Brahma. Merit caveat added.
-- 39:1: Sanskrit carries the chapter title 'bhuparigrahavidhanam' before the speaker label; the verse proper is explained. Introduction of consecration teaching.
-- 39:2: List of tantra titles begins; names kept as printed.
-- 39:3: List of tantra names; whether 'gārgyagālavam' is one title or two is not certain, so no count is given.
-- 39:4: List of tantra names continues; identifications of names are the well-known associations, not stated in the verse.
-- 39:5: Last words 'viśvoktaṃ tasya sārataḥ' are ambiguous (a 26th title, or 'from its essence'); both readings stated. List of tantra names ends here.
-- 39:6: Officiant must be a dvija from Madhyadesha etc., NOT one born in the listed regions ('na kaccha...'); plain statement against judging by birthplace and varna caveat added. Earlier draft had read the list as regions to invite priests from.
-- 39:7: Continues the list of regions whose dvijas should not officiate; 'bhūr etāḥ' (earth, these) gives the five elements as the 'five nights' of Pancharatra. 'kaliṅgoptyaḥ' read as Kalinga and Odra.
-- 39:8: Pancharatra explained: the five elements are the 'five nights', insentient and tamasic; the teacher knows 'I am Brahman, the pure Vishnu' ('brahmāham' read as brahma + aham; site English reads 'Brahma').
-- 39:10: Placement of temples by direction begins; the verbless first quarter (Kurukshetra, Gaya, near rivers) has an uncertain function, stated in the text.
-- 39:11: Direction list: the split of bhutas and Yama between the Agni corner and the south (and of pitṛs/daityas between south and south-west) is not marked; stated in the text. Deities described neutrally.
-- 39:12: Direction list continues (SW, W, NW, N). The deity of the SW clause is not named in the verse; possibly the pitṛs/daityas of 39:11.
-- 39:13: Direction list ends (NE and Vishnu); a rule about not crowding an older temple begins and continues in the next key.
-- 39:14: Gap between old and new temple: twice the height; the verse does not say whose height. Sentence continues from previous key.
-- 39:15: Land-purification then taking possession (chapter title). Sentence begins in previous key.
-- 39:16: Preparatory offering of beans, turmeric, parched grain, curds and barley meal (no animal offering).
-- 39:17: Mantra named only as 'eight-syllable'; the tradition's identification with Narayana is not stated in the verse. Sentence continues in the next key.
-- 39:18: Plowing step; the next key begins an abrupt shift to measures, so lines seem missing in the text.
-- 39:19: Typing slip in the printed first word ('paramanu'); sudden shift to a table of measures; verse number mark printed in the text.
-- 39:20: Table of measures: eight of each unit make the next.
-- 40:1: Sanskrit carries the chapter title 'arghyadanavidhanam' before the speaker label; the verse proper is explained. Origin of Vastu-purusha.
-- 40:2: Vastu-mandala worship begins; sentence continues in the next key.
-- 40:3: Pairing of offerings with deities (Mahendra or Ravi with 'all red things') is ambiguous; both readings stated. Sentence started in the previous key.
-- 40:4: Ritual list from the Vastu-mandala; which deity gets the canopy (Satya or Ravi of 40:3) and which gets ghee is ambiguous, both readings stated. Bird-meat offering, BALI caveat added.
-- 40:5: Compressed ritual list of the Vastu-mandala; 'मथनेन' (something churned) is not specified further.
-- 40:6: Ritual list; Dharmesha read as Yama; 'Bhṛśa' repeats the name of 40:4 and may be a corrupt name. Meat-rice and bird's tongue offered; BALI caveat added.
-- 40:7: Compressed ritual list; the recipient of the toothsticks, the Dauvarika, is named at the start of the next verse.
-- 40:8: Compressed ritual list; 'dvisaṃstham' read with Sugriva, so the Dauvarika has one pada; the sense of 'यावक' is left open.
-- 40:9: Compressed ritual list of the Vastu-mandala; names such as Papa and Roga appear as mandala deities and no further account is given in the verse.
-- 40:10: Compressed ritual list; the verse continues into 40:11 with Soma's offering (inferred from the neighbouring verse).
-- 40:11: 'pade ditiṃ' read as pade 'ditiṃ = Aditi (avagraha lost), so the verse names Aditi and then Diti, whose offering is the first word of 40:12.
-- 40:12: First word 'pūrikābhiḥ' completes Diti's offering from 40:11; then Apa and Apavatsa below Isha.
-- 40:14: Compressed list; 'विवस्ते' is read as a slip for 'विवस्वते' (Vivasvan).
-- 40:15: 'niśānvita' read as mixed with turmeric (niśā = haridrā in the lexicons); Indra and Indrajaya in the inner south-west.
-- 40:16: Ritual list including cooked meat for Rudra; BALI caveat added.
-- 40:17: Ritual list; 'māgham' read as a misprint for 'māṣam' (urad). Meat-rice offering; BALI caveat added.
-- 40:18: Ritual list including blood (asrj) for Skanda; BALI caveat added. The list continues into 40:19.
-- 40:19: Ritual list of fierce names in the outer Vastu-mandala; meat, bile and blood offerings so BALI caveat added.
-- 40:22: 'गणम्' may mean Ganesha but is not named; ritual order only.
-- 40:24: Ritual sequence; the sentence about the water-stream round the mandala runs on into the next verse.
-- 40:25: 'सूत्रमार्देण' is a misprint for 'सूत्रमार्गेण'; the seven seeds are not named in the verse. Speaker Hayagriva, listener Brahma by the vocative.
-- 40:29: Honouring guru, astrologer, builder and Vaishnavas with gifts; no caveat needed beyond ordinary donation.
-- 40:31: Omen-reading of a bone found in the foundation; the clause about 'भित्ति' is unclear. JYOTISH caveat added.
-- 41:1: New chapter begins (title 'शिलाविन्यासविधानं' is the edition's heading). 'कुण्डलानां' is read as 'कुण्डानां' (fire-pits); sense inferred.
-- 41:2: Compressed outline of the chapter's topics; the exact sense of 'पादोनं पूरयेत् खातं' (fill the pit short by a quarter) is read plainly.
-- 41:6: Mantra list continues into 41:7.
-- 41:14: Names of the nine treasures (nidhis) as printed; 'पद्म' appears twice, possibly a scribal repetition.
-- 41:16: Names of the brick-goddesses are given only as 'Vimala and others'; the rest are not listed in the verse.
-- 41:17: A mantra spoken when laying the brick; first person inside the quoted mantra only.
-- 41:20: Sentence continues from 41:19; ritual measurements and items follow the Sanskrit only.
-- 41:22: Mantra addressed to the Earth goddess and her attendant shaktis; the speaker of the mantra is the officiant.
-- 41:23: Mantra text; the verse names the clans only as epithets. Check 'दायादे' rendering.
-- 41:24: Mantra text; first-person words belong to the officiant quoted in the mantra.
-- 41:25: Mantra text addressing the Earth goddess; 'सुरुचिरे' read as a name.
-- 41:26: Mantra text addressing the Earth goddess.
-- 41:27: Mantra text; verse continues into 41:28.
-- 41:28: Ritual of cow-urine sprinkling is described as the Purana's rite, not as a prescription.
-- 41:29: Ritual and dakshina prescription described as the Purana's rite.
-- 41:31: Measurement verse; 'पदहीन' read as one quarter less, per the English hint and standard usage.
-- 41:32: Phala-shruti: freedom from sin and heaven promised to the maker of the foundation; caveat added.
-- 41:33: Phala-shruti: sin said to perish the same day on merely resolving to build a temple; caveat added.
-- 41:34: Phala-shruti about building a shrine by rule; sentence continues into 41:35; caveat added.
-- 41:35: Phala-shruti; the proportional 'fruit by extent' is the Purana's faith statement; caveat added.
-- 41:36: Three-line verse on door orientation; the Sanskrit is clear and the rule is given as stated, without reasons the verse does not give.
-- 42:1: Chapter title 'प्रासादलक्षणकथनं' and speaker label are not part of the verse.
-- 42:5: Technical measure; 'जगती' read as the platform.
-- 42:6: Technical measure of the mandapa; second line read as length one quarter more than width.
-- 42:7: Technical verse; the mention of 81 padas refers to the standard vastu grid, a plain-tradition note.
-- 42:8: Word 'शुकान्' is unclear in the text; the count 32 and the vastu-grid link are plain-tradition notes, not stated in the verse.
-- 42:10: Sense of 'गर्भस्तु पिण्डिकार्धेन' is not fully clear from the verse; given as printed.
-- 42:12: Measurements only; 'भ्रमण' read as the circumambulatory passage.
-- 42:13: Technical measure; 'गुण' read as the number three (standard word-numeral).
-- 42:15: Technical verse; 'शुकनास' gloss is plain-tradition, not stated in the verse.
-- 42:16: Technical verse; the exact position of 'मध्यसन्धि' is not measured in the verse.
-- 42:17: 'सकण्टा मनसारकं' looks corrupt (perhaps 'सकण्ठामलसारकम्'); the emendation is flagged in the text as conjecture.
-- 42:19: 'उदुम्बरौ' read as the lower and upper door-beams (confirmed by 'ऊर्ध्वोडुम्बरे' in 42:20), 'शाखा' as door-jamb; the 'सुमङ्गल' items are not specified.
-- 42:20: The second name in 'विश्वक्सेनवत्सदण्डौ' is uncertain as printed (said in the text); 'श्रियं' continues into 42:21.
-- 42:21: Continues 42:20; the gaja-lakshmi association is plain tradition.
-- 42:22: Two measures; 'हस्त' as the cubit is plain tradition.
-- 42:23: 'एकं भौमादिधाम' and 'चोपरि' are unclear as printed ('भौम' as storey is offered as a possibility); read together with 42:24-25.
-- 42:24: 'जले' is the west (Varuna's quarter), not 'in the water' as the site English has it; avatar identities are the well-known story.
-- 42:25: 'वस्वर्ककादिभिः' is ambiguous (numbers 8 and 12, or the Vasus and Adityas), said in the text; 'वासुदेवकं' goes with 'ईशे' (north-east); the site English wrongly puts Vamana in the west.
-- 43:1: Chapter title 'प्रासाददेवतास्थापनं' and speaker label are not part of the verse; sentence continues into 43:2.
-- 43:4: 'वामवामकान्' is unclear or corrupt in the printed text, said in the text; 'अथवा रुद्ररूपन्तु' read with 43:3 (Rudra image instead of the linga in the north-east).
-- 43:5: First half completes the nine-shrine option of 43:4; how 'पञ्चायतनकं' fits 'नवधामसु' is unclear, said in the text.
-- 43:11: Merit promised for worship (sarva-kāma-phala); PHAL caveat added.
-- 43:12: Stone colours tied to varna; VARNA caveat added.
-- 43:13: 'वर्णाद्यापादानं' read as producing the lacking colour by the Simha (Narasimha) oblation. VARNA caveat added.
-- 43:14: First half ('शुक्लरेखाग्र्या कृष्णाग्र्या सिंहहोमतः') is compressed; the reading 'white line best, dark line remedied by the Simha homa' is offered and flagged as uncertain; the stone's gender classification explained as a craft term.
-- 43:15: Craft terms (stone classed as male, female, neuter; 'सगर्भा' = with a circle inside, to be rejected); explained as stone classes, not statements about people.
-- 43:27: Compressed syntax; the giver of the tool (the officiating guru) read from context; the sentence runs on into 43:28.
-- 44:1: Chapter heading 'वासुदेवादिप्रतिमालक्षणविधिः' carried in the Sanskrit; marks the start of a new chapter.
-- 44:3: Printed 'सूर्पभक्तैः' read as the slip for 'सूर्यभक्ते' (divided by twelve), which fits the tala measures from 44:5; 'गोलक' and 'कालनेत्र' are technical names for two angulas.
-- 44:4: 'भाग' read as one of the nine parts of 44:2, divided into three for heel, knee and neck; consistent with the 4-angula neck of 44:12.
-- 44:11: Printed 'घट्' is the slip for 'षट्'; six lines plus the central line make the seven of 44:10; their exact course is not detailed.
-- 44:15: 'कर्णापाङ्गार्धपञ्चमे' (4.5 angulas) is unclear and seems to clash with the 4-angula ear-eye interval of 44:14; said in the text.
-- 44:16: Second half of the verse is unclear in the printed text; read cautiously.
-- 44:17: 'गन्धपात्र' is an unidentified part of the ear (said in the text); the lip measures are clear.
-- 44:19: Sculptural measurement text; 'अङ्गुल' unit explained from 44:3.
-- 44:21: Referent of 'तयोः' is unclear, and the verse does not say whether 'दृक्तारा' is a fifth of the eye or of the pupil; the explanation states both uncertainties.
-- 44:22: Meaning of 'द्रोणी' inferred from context; the verse does not define it.
-- 44:24: Units: 'नेत्र'/'कला'/'गोलक' = 2 angulas per 44:3 ('कालनेत्रं' read as कला-नेत्र). The verse does not explain why 32 here against 36 in 44:23.
-- 44:25: Construction of 'ग्रीवात्रिगुणमायामं' is unclear (which neck measure is tripled; where 'ऊर्ध्वं' belongs); only the literal sense is given.
-- 44:26: Units 'कला'/'नेत्र' = 2 angulas per 44:3; 'त्रिकलावंशकौ' is unclear in print (perhaps 'त्रिकलौ अंसकौ') and is flagged in the text.
-- 44:27: Unit 'कला' = 2 angulas per 44:3.
-- 44:28: 'कूर्पारोर्धे' read as कूर्परोर्ध्वे (just above the elbow); the verse does not name the base of 'त्रिगुणः', which the text says.
-- 44:34: Anatomical measures for image-making; the genital terms are kept to a short, non-graphic note.
-- 44:35: Printed 'चिवुकौ' is read as चूचुक and the unit 'पद' is undefined; sense partly inferred.
-- 44:36: 'चतुर्मुखं' is obscure (site English renders 'four-faced'); no measure is drawn from it, and the text says so.
-- 44:41: 'गुह्यक' is obscure here (site English: heel); from 44:42-43 it may be a corruption of अङ्गुष्ठक (big toe), which the text offers only as a guess. 'कला' = 2 angulas per 44:3.
-- 44:42: 'अष्टमाष्टांशतो न्यूनाः' is ambiguous and 'अस्य' depends on the doubtful 'गुह्यक' of 44:41; no figures are drawn.
-- 44:44: Includes genital measures; kept to a non-graphic note.
-- 44:45: Includes genital measures; kept to a non-graphic note.
-- 45:3: Terse grid instruction, mirror of 45:2; only its literal steps are explained.
-- 45:4: Verb of the sentence sits in 45:5; the grid operation is only partly clear.
-- 45:5: 'खात' not explained in the verse; its identification with the water channel is an inference from 45:6.
-- 45:8: Last pada 'ऊर्ध्वं तिर्यग्विवर्जितं' is obscure; 'गोलक' taken from 44:3 (two fingers) as an inference.
-- 45:9: The verse does not say whether 'three barleys less a third' is the eye's whole length or an increase over the male measure of ch. 44; no total is computed.
-- 45:10: Printed 'अंशद्वयं' read as अंसद्वयं (the two shoulders), a श/स slip; 'कला' = 2 angulas per 44:3.
-- 45:11: Scope of 'नेत्रं विना' and the dual 'विस्तारौ' are unclear; the sentence completes in 45:12. Both readings are stated.
-- 45:12: Last phrase 'दीर्घं विष्कम्भनाहतम्' is ambiguous (length, breadth and girth, or length multiplied by breadth; site English takes the latter); no computation given. Sentence continues from 45:11.
-- 45:13: Anatomical measure of a goddess image; kept non-graphic. 'नेत्र' = 2 angulas per 44:3.
-- 45:16: Printed 'वित्त्वं' read as बिल्वं (bilva fruit), the standard attribute of Lakshmi.
-- 46:1: Chapter title merged into the key text; phala-shruti (bhukti-mukti) caveat added.
-- 46:2: Printed 'नीलदीघवः' looks corrupt; sense 'long' inferred.
-- 46:5: Printed 'कपिकः स्थूलवक्रः' is doubtful (कपिल? स्थूलचक्र, cf. 'षट्वक्रः' in 46:12); alternatives stated in the text.
-- 46:6: Subject of the first half is not repeated; read as continuing Varaha from the previous key.
-- 46:8: 'पञ्जरेखः' looks like a slip for 'पञ्चरेखः'; read as five lines.
-- 46:9: Short reference to the well-known Vamana story marked as such.
-- 46:12: Printed 'षट्वक्रः' read as 'षट्चक्रः'; counts differ from earlier keys (e.g. Vasudeva), as printed.
-- 46:13: Long counted list; interpretation of 'नवव्यूह' and 'दशावतार' as names of forms kept literal.
-- 47:1: New chapter; title merged into key text.
-- 47:4: 'षडङ्ग' enumeration is tradition's, flagged as such in the text. The chakra-lotus procedure from 47:4b is read as the first (nishphala) Shalagrama worship named in 47:10, not the madhyama image worship.
-- 47:5: Syntax runs across 47:5-6; Vidhata is read with नैर्ऋत (eight deities in eight directions), whereas the site English of 47:6 groups him with south and north.
-- 47:7: 'अनन्त' as Shesha is the tradition's gloss, flagged in the text.
-- 47:8: Printed 'अस्तेन' read as a slip for 'व्यस्तेन' (separate), paired with 'समस्तेन'; the site English agrees.
-- 47:9: Mantra names ('जित', two Gayatris) are unexplained in the verse and left unexplained.
-- 47:10: Printed 'पूजार्थो' read as 'पूजा अथो'; the site English ('for purposes that are fruitless') is loose, but the sense (the first worship is nishphala) is the same.
-- 48:1: New chapter; title merged into the key text.
-- 48:2: Printed 'गदो' read as 'गदी' and 'माधवोरिशङ्खपद्मी' as Madhava with mace, discus (अरि), conch and lotus, the standard Madhava order.
-- 48:3: 'भोक्षदः' read as a slip for 'मोक्षदः'.
-- 48:7: 'तेने ... जगत्' construed as 'Vasudeva spread out the world' (perfect of तन्).
-- 48:9: Printed compound 'सुरेशोर्यब्जशङ्खाढ्यः' read as lord of gods, with discus, lotus and conch.
-- 48:11: 'बालरूपी' read as an epithet of Upendra (shankha, gada, chakra, padma), which keeps the count at 24 forms.
-- 48:12: The verb in the last pada is implicit; 'भुक्तिमुक्तिदः' is an epithet in a prayer, not a phala-shruti, so no caveat.
-- 48:13: 'आदिमूत्ति' read as a slip for 'आदिमूर्ति'.
-- 48:14: Phala-shruti for reciting or hearing the stotra; caveat added. The 'threefold' division is not explained in the verse.
-- 49:1: New chapter; title merged into key text. Printed 'कार्माकृलिः' read as 'कूर्माकृतिः'.
-- 49:2: 'नराङ्गः' construed with 'भूवराहः' (same clause with 'कर्तव्यः'), not with Kurma; the right-hand item is not named and is left open in the text.
-- 49:3: Phala-shruti (kingdom, crossing worldly existence) caveat added.
-- 49:5: 'कड्गी' is a typing slip for 'खड्गी'. Identification of 'राम' with Parashurama is from the well-known story (axe), not stated in the verse.
-- 49:6: Identification of the two Ramas as Shri Rama and Balarama is from tradition; the verse only says 'राम'.
-- 49:9: Kalki iconography; 'म्लेच्छोत्सादकर' is sensitive wording, explained as the Purana's story-term and not applied to any present community; HINSA caveat added.
-- 49:10: Hand-list is split across two keys (continues in 49:11).
-- 49:14: The speaker (भगवान) addresses Brahma, so the verse describes the listener's own image.
-- 49:15: Draft had put the sruva in the left hand; the verse places it with the rosary on the right.
-- 49:16: Eight-armed Vishnu on Garuda; hand-list continues in next key.
-- 49:17: Narasimha iconography; HINSA caveat added for the slaying of the great asura (story from the well-known Hiranyakashipu account, not named in the verse).
-- 49:19: 'त्रैलोक्यमोहन' hand-list continues in 49:20.
-- 49:20: Hand-list spans keys: 'दक्षिणे' ending 49:19 governs चक्र…अङ्कुश, 'वामके करे' introduces शङ्ख…पाश; 'पद्मवीणासमन्विते' (fem. dual) qualifies Lakshmi and Sarasvati of 49:21. Site English misassigns the sides.
-- 49:21: 'विश्वरूप' is the name of a multi-armed image form here; the Gita link is only the well-known story.
-- 49:23: Middle of the verse ('दक्षिणस्थोथ वामके त्रिनेत्रे') is unclear. 'वामपार्श्वे न शयितो' is read as 'वामपार्श्वेन शयितः' (reclining on the left side), which 49:24 supports; the site English ('not lying') follows the split.
-- 49:24: Draft tied these lines to Vishvarupa; they complete the reclining Jalashayi image begun in 49:23, then name Hari-Shankara.
-- 49:25: Printed 'पदे' read as 'अपरे' (on the other side), matching the Shiva-right / Vishnu-left division of the verse; the site English ('in the foot') is literal and unlikely.
-- 49:26: The identification of 'अश्वशिरा' with Hayagriva, the speaker of this passage, is from the tradition, not from this verse; a doubtful Madhu-Kaitabha story line was removed.
-- 50:1: New chapter: title 'देवीप्रतिमालक्षणकथनं' and the speaker line are the edition's apparatus, not the verse.
-- 50:2: Draft put डमरु and शक्तिका in the left hands; 'वामैः' introduces the left list as 'दक्षिणैः करैः' does in 50:1, which also gives ten items on each side of the twenty arms.
-- 50:3: Mahishasura-slaying image; HINSA caveat added. The mirror as a symbol of self-reflection is traditional, not stated in the verse.
-- 50:4: Mahishasura image; HINSA caveat added; the story link is the well-known tradition.
-- 50:5: Mahishasura-mardini image; HINSA caveat added. Subject of 'चरण' placement is the Devi of the previous verses.
-- 50:6: HINSA caveat added for 'रिपुमर्दनी'. Etymology of 'दुर्गा' is the common traditional one, not stated in the verse.
-- 50:8: Hand-list continues from 50:7.
-- 50:9: The exact form of the 'शलाका' (rod) is not specified by the verse.
-- 50:11: Last half-line ('रोचनाभारुणासिता') begins the colour list completed in 50:12 (3 + 5 = 8 colours).
-- 50:12: Last pada is compressed; construed with 50:3-5 (buffalo and the asura emerging from its neck); HINSA caveat added for the Mahisha scene.
-- 50:13: Second half (from 'कुण्ड्यक्षर…') too compressed to read with certainty ('रद' unclear); PHAL caveat added for 'पुत्रादिवृद्धये'.
-- 50:14: Compressed text; 'सिद्धाग्निहीना' (Siddha = the same form without fire?) and 'स्कन्धमूर्धकरा' are uncertain; editor must read.
-- 50:18: 'अक्षमालासुरान्विता' and 'कुण्डक्षपात्रिणी' are uncertain readings (possibly sruva and ajya-vessel, cf. 49:15); 'गौरी' read as the colour 'fair'.
-- 50:20: 'लक्ष्मी' read as the Vaishnavi matrika in the sequence; 'वाराहो' read as 'वाराही' (feminine 'महिषस्थिता').
-- 50:21: PHAL caveat added for 'सिद्धये'; 'कोटराघ्नी' read as a slip for 'कोटराक्षी' (hollow-eyed).
-- 50:23: Iconographic verse; Chamunda continues from 50:22, then Vinayaka. The word 'शवारूढास्थितभूषणा' is read as 'mounted on a corpse, adorned with bones'.
-- 50:24: Technical measurement verse; the measuring units 'कला' and 'अङ्गुल' are not defined in the verse. Which measure is breadth and which length is not stated explicitly; the draft's '36 angulas in both breadth and length of the trunk' was removed.
-- 50:25: Measurement list; the part measured by 'नाडी' is not clear from the text.
-- 50:26: Hands construed with the standard Ganesha iconography the verse states: right tusk and axe, left laddu and lotus; 'शये' = 'in the hand' (शय = hand). The draft had all four in the left hand.
-- 50:27: Feminine 'सुमुखी' and 'विडालाक्षी' are read as two female figures at Ganesha's side (the draft had taken them as a slip for Ganesha's face and eyes, following the site English); the verse gives no more about them.
-- 50:29: Iconographic list of Skanda's weapons; the six named here are the six right hands, the left six follow in 50:30 (the draft had 'shakti in all six right hands').
-- 50:30: Left-hand list of Skanda; the second half (skull, knife, trident, noose in the right and left hands) begins Rudracharchika, named in 50:31, not Skanda as the draft had it.
-- 50:31: Iconography of Rudracharchika; the elephant-hide story is mentioned only as the well-known association, not as part of the verse.
-- 50:32: One goddess given three names by posture; no caveat needed.
-- 50:33: Fierce iconographic form of Mahalakshmi; the devouring is a feature of the image, read here without added interpretation beyond the tradition's hedged reading. The ten-armed form in the second line is read as the start of Siddhachamunda (named in 50:34).
-- 50:40: The Sanskrit reads 'भङ्गी'; probably Bhringi, the Shaiva attendant, but the text does not say so. Edition marker not shown.
-- 50:41: Ghantakarna iconography; the weapon list is completed in the next verse (8 right + 8 left + trident in two hands = 18). The healing role is given by the verse only as an image, not as treatment.
-- 51:1: Starts with the chapter title 'सूर्यादिप्रतिमालक्षणं'; the word 'कुण्डी' for the right-hand attendant is uncertain.
-- 51:5: Names of the twelve Adityas (first seven); the eighth to twelfth continue in 51:6.
-- 51:6: Names of the remaining Adityas and their link to signs and months; the exact month-to-name matching is not spelled out in the verse.
-- 51:7: List of colours; 51:8 'क्रमाद्वर्णाः' assigns them in order to the Adityas of 51:5-6 (the draft had said the matching was not given).
-- 51:9: Remaining names of the twelve Shaktis; read as plain names.
-- 51:11: Navagraha iconography; no astrological results are stated, so no caveat needed.
-- 51:13: Names of serpent kings in an image list; seven names are printed.
-- 51:14: Directional guardians with weapons and mounts; no caveat needed.
-- 52:3: List of Yogini names; names of fierce form are only glossed by word meaning.
-- 52:5: List of Yogini names; edition marker present after 'कालकर्णी'.
-- 52:7: List of Yogini names; edition marker present after 'रागिणी'.
-- 52:8: List of Yogini names; the next verse (52:9) is not explained here. The mentions of Putana and Revati are the well-known associations, not part of this verse.
+- 52:10: Two pieces of the weapon compounds ('विश्वभय', 'कार्ध') are unclear in print; the text says so and explains only the certain weapons.
+- 52:11: Printed 'प्रेताशनः' may stand for 'प्रेतासनः' (seated on a corpse); the text gives both and says the reading is uncertain.
+- 52:12: Cryptic mantra-code (tantric symbol words); the exact sense of 'अग्नि', 'दीर्घाष्टक' and 'जाति' here is uncertain. Presented as the Purana's description of a rite, not a prescription.
+- 52:13: Cryptic mantra-code; 'मन्दिर', 'अग्नि', 'सुवर्ण', 'रसक' are tantric symbol words whose letters are not fixed by this verse. Sense uncertain.
+- 52:15: The closing phrase 'स्कन्दगणादर्शशलाकया' (Lalita's attributes) has an unclear construction; the text says so. Gauri's two- and four-armed forms read as alternatives.
+- 52:16: 'सशहस्ता' is probably a slip for 'दशहस्ता'. Slaying of the buffalo (Mahisha) in the iconography; caveat added.
+- 53:2: The number meant by 'मूर्तिभिः' (three or eight) and so the division of the length are uncertain; the text says so.
+- 53:3: 'वर्णार्धम्' is read as a slip for 'कर्णार्धम्' (half the diagonal), the standard way to cut an octagon from a square; the next verse confirms the octagon.
+- 53:7: Printed 'चिस्तरः' is read as a slip for 'विस्तरः'. Promise of fruit; caveat added.
+- 53:9: 53:9-12 describe the marking lines (लक्षण) on the linga in very compressed technical Sanskrit; the exact placement of the lines is uncertain and the text says so.
+- 53:10: 'वैयमन' is obscure and 'उत्तरे' ambiguous (largest linga or upper part); the text says so.
+- 53:12: Which two lines are joined ('तयोः') is not stated; the text says so.
+- 53:16: The purpose of the central hollow is not stated; the text says so.
+- 53:17: The drainage purpose is the tradition's reading of the 'खात' and its downward slope; the verse itself does not mention water.
+- 53:18: 'विकाराङ्गं' is read as the numeral word for sixteen (vikara = 16), supported by 55:6.
+- 53:21: The second half-verse is compressed (what the first third measures is unclear); the text says so.
+- 53:22: The opening measure of the spout ('मूलेङ्गुल्यग्रविस्तारम्') is compressed; the text says so.
+- 54:1: Promise of increased intellect; caveat added.
+- 54:2: 'भूतये' promises prosperity from a cloth linga; caveat added.
+- 54:3: The ranking of materials is the Purana's; it does not make worship of humbler materials invalid (see 54:1-2).
+- 54:4: Promise of worldly enjoyment and liberation; caveat added.
+- 54:5: The sense of 'वर्धयेत्' in the first half is uncertain; the text says so.
+- 54:6: The sense of 'वामे' at the start is unclear; the text says so.
+- 54:8: Printed 'पञ्चशाङ्गुलं' is read as a slip for 'पञ्चदशाङ्गुलं' (15 angulas), confirmed by 54:11-12.
+- 54:12: 'षद्वादि' is read as a slip for 'षडादि'.
+- 54:14: Cutting rule in numeral code; which parts are removed from which measure is uncertain, and the text says so.
+- 54:15: The numbers 'विंशति' and 'त्रियुग' are not tied to a stated part; the text says so.
+- 54:16: The second half (what is reduced by a quarter) is not clear from the Sanskrit; the text says so.
+- 54:18: The middle phrase 'द्व्यन्तरो वामवामञ्च' is unclear; the text says so and explains the certain parts.
+- 54:20: The phrase 'षट्सु चाष्टोत्तरेषु च' cannot be construed with certainty; sense given is tentative.
+- 54:21: The four type names in the second half ('भागेश', 'अमीश', 'देवेज्य', 'तुल्य') are not explained and 'अमीश' looks corrupt; the text says so.
+- 54:23: The compressed opening phrase and the 'three tattvas' are not spelled out in the verse; the tattva names are from Shaiva tradition, flagged as such in the text.
+- 54:24: Auspiciousness by remainders; caveat added. Printed 'सुरैः' is probably 'स्वरैः' (seven notes), since 54:25 gives the results by note; 'कृतिं' may mean the square or just the count.
+- 54:25: Printed 'परे शुभाः' (others auspicious) conflicts with the usual aya scheme; the text suggests 'परेऽशुभाः'. Caveat added.
+- 54:26: Continues the auspicious list; caveat added.
+- 54:27: Compressed numerals; exact proportions and even the split of the four type names cannot be derived with certainty; the text says so.
+- 54:30: Very compressed counting verse; 'भक्तैः' is read as 'divided' (not 'devotees', as the site English has) and 'जिन' as the numeral 24, both tentatively; a manuscript reading is used for 'नाद्ये'.
+- 54:31: Compressed numbers and the referent of '14,000 and 1,400' are not given; sense tentative.
+- 54:35: Verse announces fruits that differ by the worshipper's desire; PHAL caveat added.
+- 54:39: Printed 'अनाद्य' is probably 'अनाढ्य' (the wealthy-type linga named earlier); marked as a probable slip.
+- 54:41: Compressed terms 'मूर्ति', 'अग्नि', 'पद' used as number-words; the resulting division is not clear.
+- 54:42: Face-carving measure; 'अर्कांश' read as one-twelfth (sun = 12), from tradition.
+- 54:45: 'कर्णपादाधिकाः' and 'पश्चिमोर्जितम्' are obscure (the latter possibly a corruption of 'west left out'); stated as uncertain.
+- 55:2: Compressed ratios; which measure is taken as base is not clear.
+- 55:9: Printed 'शिष्णूक्तं' read as a slip for 'विष्णूक्तं' (the measure given for Vishnu's image).
+- 56:2: Verse says consecration is done by those seeking desired fruits; PHAL caveat added.
+- 56:3: Compressed numbers and divisions for the pavilion; sentence continues in the next key.
+- 56:8: Four arch names (Sushobhana E, Subhadra S, Sukarma W, Suhotra N); 'आप्ये' read as west, 'सौम्ये' as north.
+- 56:10: Printed 'कुर्याद्द्विचक्षणः' read as 'कुर्यात् विचक्षणः' (skilled person).
+- 56:12: Colours read as those of the direction flags from context; the closing 'श्वेतवर्णादिकक्रमात्' is unclear.
+- 56:15: 'कालमण्डनवर्जिताः' read tentatively as 'without dark patches'; the rest (128 pots) is clear.
+- 56:19: Printed 'आगच्छाग्रे' read as 'आगच्छ अग्ने' (vocative of Agni).
+- 56:26: Printed 'चार्वेदोन्' looks garbled (probably 'च अर्चयेत्'); the sense is clear from context.
+- 57:1: Printed 'प्रोक्षोघ्नान्' read as a stray repetition of 'रक्षोघ्नान्'.
+- 57:10: Second half-line has no verb of its own; it is construed with 57:11 'दक्षिणे न्यसेत्' (south pot), not with the east pot.
+- 57:12: Verse has no verb; the list is completed and placed by 57:13 'अपरे न्यसेत्'.
+- 57:26: Last verse of ch. 57 ends on the gerund 'कृत्वा' with no main verb; whether the emblems are fashioned of gold or placed in a gold vessel, and what follows, is not stated.
+- 58:2: Kautuka in this verse is tied on the image's right hand (58:3 adds the preceptor's), not the preceptor's.
+- 58:16: 'सौम्य' is read as the northern pot (Soma's quarter), giving the four directional pots of 57:8 across 58:16-17; the draft had read it as a 'gentle' eastern pot.
+- 58:17: 'कुर्यादुद्वर्तनं हरेः' is read as opening the next step (unguent-rubbing with the herbs of 58:18), not as a bath from the western pot.
+- 58:21: 'हिरण्मयेन' may be a golden vessel or, more likely in this mantra-by-mantra list, a mantra name; both readings are given.
+- 58:24: Exact sense of 'सकलीपुष्पं' is unclear; explained only as a flower offering.
+- 58:29: Draft had the image carried 'from the bed'; 'शय्याया मण्डपे' is read as 'to the bed pavilion', since the bath was on the bhadrapitha and the bed rites follow in 58:30 and 58:34.
+- 58:30: 'शकलीकृतिः' is unclear (possibly सकलीकरण, nyasa, but unconfirmed) and the first half-line has no verb; both points are stated in the text.
+- 58:32: 'पाददेशे त्रिपादिति' is construed with the utensils that follow (feet of the bed, matching 'शिरोदेशे' in 58:34); 'अम्बिका' as a utensil is unidentified.
+- 59:2: Verse has only gerunds; the sentence runs on into 59:3 ('योजयेत्'), which begins the dissolution of the elements.
+- 59:3: Ritual meditation on dissolving the elements; the fire seed-syllable is not named in the verse.
+- 59:4: Ritual meditation dissolving the elements into their tanmatras; the 'साध्य' powers are named but not explained in the verse.
+- 59:6: The verb 'अभ्यष्ट' is rare; its sense (the Lord turns to and pervades maya to create) is fixed by the next verse.
+- 59:7: Pancharatra vyuha creation scheme; wording of the first half is slightly unclear in the printed text.
+- 59:8: Pancharatra creation scheme; Aniruddha (rasa) and Brahma (gandha) are created separately, yet the second line treats them as one creator with a singular verb.
+- 59:9: Cosmic egg passage; the half-line 'शक्तिरात्मोपसंहृता' is rendered literally, without elaboration.
+- 59:10: Technical Pancharatra-Samkhya terms; the jiva's name can be split as 'व्याहृति' or 'अव्याहृति'; both noted in the text.
+- 59:11: 'अष्टमूर्तिकी' is left unexplained as the verse does not say (one manuscript reads 'अष्टवृत्तिकी').
+- 59:17: Nyasa of letters on body sites; presented as the Purana's procedure.
+- 59:18: Nyasa of letters on body sites; presented as the Purana's procedure.
+- 59:19: Nyasa of letters on body sites; the reasons for the placements are the commentary's reading, not stated in the verse.
+- 59:20: Nyasa of letters on body sites; presented as the Purana's procedure.
+- 59:21: Nyasa of letters on body sites; smell's tanmatra is placed on the shanks, not the nose, as printed.
+- 59:22: Nyasa of letters on body sites; presented as the Purana's procedure.
+- 59:23: Nyasa of letters on body sites; the finite verb sits in the next key.
+- 59:24: Nyasa of letters; the tattva of 'घ' (water) is not named but is fixed by the sequence.
+- 59:25: End of the 25-letter nyasa; the count of 25 comes from the whole sequence (verses 16-25), not from this verse alone.
+- 59:26: Ritual meditation; the second half omits its noun (nadis, implied by the feminine plural); the main verb is in the next key.
+- 59:27: Ritual meditation; the sixteen kalas are read as the moon's, as verse 43 of this chapter confirms.
+- 59:28: Mantra text; the bija syllable is only named as a syllable; one manuscript reads 'क्रूंकार' for 'हकार'.
+- 59:29: Mantra text; the bija syllables vary across manuscripts ('नाञ्च' read as 'नां च'); the five names are clear.
+- 59:30: Ritual assignment of five shaktis to attendances; the fifth is in the next key.
+- 59:31: Ritual meditation; 'प्रत्यर्चा' is read as the image or its worship, and the seed syllable is not glossed.
+- 59:32: Ritual instruction; the mula mantra is quoted from the verse.
+- 59:33: Nyasa on the image: the first half lists the sites for the mula mantra of 59:32, the second half begins the twelve names (Keshava to Damodara, 59:33-36).
+- 59:35: Nyasa of Vishnu's names on the image; 'कक्ष्या' read as the girdle region. Name meanings are the general tradition.
+- 59:36: Nyasa of Vishnu's names; 'दक्षिणायाम्' read with 'जङ्घायाम्' of 59:35 (the right shank). The list of six limbs is the traditional one, not in the verse.
+- 59:37: Ritual instruction; 'आदिर्मूर्तेः' read as the primal (Vasudeva) image; the alternative continues in the next key.
+- 59:38: Ritual instruction; the sentence runs into the next key.
+- 59:39: The phrase 'मूलञ्च दशमाक्षरम्' is ambiguous (ten-syllable mula, or the tenth syllable), and how twelve vowels yield the anga-mantras is not stated; said in the text.
+- 59:40: Ritual instruction; 'आदि' in 'गन्धादिना' is not itemised in the verse.
+- 59:41: Ritual meditation; 'सगात्रम्' qualifies the seat (its limbs), not the deity.
+- 59:42: Ritual meditation; the wheel is joined with the vowels; whose 'back' is meant is not stated.
+- 59:44: 'सबलं त्रितयम्' (the triad in the nave) is not explained in the verse; its content is uncertain, as the text says.
+- 59:46: Ritual instruction; the seeds of the twelve-syllable mantra are not listed in the verse.
+- 59:47: Ritual instruction; the word 'द्विज' names the performer, and no claim about eligibility is made.
+- 59:48: The verb 'अर्चयेत्' comes from 59:47: Purusha-sukta for the image, Shri-sukta for the pedestal.
+- 59:54: Whose limbs are touched is not stated; the image is inferred from context. Sentence continues in the next key.
+- 59:55: Three manuscripts read 'चतस्रः स्थापयेच्च गाः' (four cows) for the four rivers; the printed reading is explained.
+- 59:57: Reading of 'सामाधिपानां' and the syntax of the closing phrase are uncertain, as the text says; 'हेमगाम्' may be a golden cow or gold and a cow.
+- 60:1: First key of a new chapter; chapter title named in one clause.
+- 60:2: 'चाण्डज' read as 'च अण्डज' (vocative to Brahma); the half-line construes with 60:3 (placement of the pedestal).
+- 60:3: 'नपुंसकशिला' is a technical term for a class of stone, explained as such.
+- 60:9: Eight-syllable mantra identified from tradition, not named in the verse.
+- 60:10: Reads 'त्वमग्ने द्युभिः' and 'गायत्र्या' as two mantras for the samidh offering.
+- 60:12: Exact form of the carrier 'ब्रह्मयान' is not described; the text says so.
+- 60:16: Vamana story is referred to as the well-known background, not as content of the verse.
+- 60:18: Reference of 'स्वं' in the half-verse is ambiguous; reading follows context.
+- 60:19: 'पञ्चविंशतितत्त्वगं' admits two readings (in the 25 tattvas / as the 25th); both noted.
+- 60:24: Whose heart is touched (image or officiant) is not stated; image read from context.
+- 60:28: Subject of the first half taken as the main deity; context-based reading.
+- 60:34: 'अवारितान् फलान्' read as the guru's blessing of unhindered results of the rite; PHAL caveat added.
+- 61:6: Reference of 'चतुर्मुखं' (Brahma, or 'on four sides') is ambiguous; stated in the text.
+- 61:10: 'सम्पातसञ्चितं' read as sprinkled with the ghee residue (sampata) of the homa, the usual sense of the ritual term.
+- 61:11: Meaning of 'वैराजभूतान्तं' is uncertain; the sense is given with that caution.
+- 61:12: 'तद्ववद् भूतं घटं' is garbled; read as 'likewise the pot thus prepared', alternative noted.
+- 61:14: The words 'वृकल' and 'ग्रहगुप्तां' are unclear in the printed text; sense given with caution.
+- 61:16: Whether 'गरुत्मतः' names the four figures (Garudas) or adds Garudas to the four Vighneshvaras is unclear; stated in the text.
+- 61:17: Phala-shruti: merit of a temple-maker promised in terms of atoms and years; caveat added.
+- 61:18: Phala-shruti: crore-fold merit from the banner promised; caveat added.
+- 61:21: The first half of the verse is obscure in the printed text (especially 'पाषाणादिष्वेव जलं'); sense given with caution.
+- 61:30: Reads 'नारसिंहेन तार्क्ष्येण' with 'मूर्तिमता' (figure of Narasimha and Garuda at the chakra's centre), not as mantras; the subject 'चक्र' comes from 61:29.
+- 61:31: The third measure ('तृतीयार्धेन') is unclear in the printed text; sense given with caution.
+- 61:33: Phala claim ('पापनाशनं', destroys sin); caveat added.
+- 61:34: Phala claim ('सर्वदः', the great flag gives all); caveat added. 'हीनतोर्चितः' is read as 'हीनतोऽर्चितः': a flag a quarter smaller is also approved.
+- 61:35: The first half ('ध्वजे चार्धेन विज्ञेया पताका मानवर्जिता') is obscure: the pataka is both 'by half' and 'without measure'; sense given with caution.
+- 61:42: The epithet 'बलाबलां' is doubtful in the printed text (the same word recurs at 63:9); left unexplained, the rest of the verse is clear.
+- 61:50: Phala-shruti: heaven and then mighty kingship promised for the gift of a banner; caveat added.
+- 62:7: Text is compressed and partly unclear ('सौवर्णकर्दमात्', 'मन्त्रेणापः सृजन् क्षितिम्'); the Ishana head-bath and the 81 pots are clear, the rest is tentative.
+- 63:2: Mantra for tearing enemies apart in battle and against hostile mantras; described, not quoted or translated in full; HINSA and ABHICHAR caveats added.
+- 63:4: 'शान्तिकरः' (masculine) cannot qualify the mace; the two possible readings are stated.
+- 63:9: 'बलाबलां' is doubtful (perhaps 'चलाचलां', movable and fixed images; same word at 61:42) and 'इन्द्रादिकां' is oddly feminine; the announcement of book consecration is clear.
+- 63:10: Terse syntax ('लेख्यञ्च लिखितं पुस्तं गुरुर्विद्यां हरिं यजेत्'); sense of the guru worshipping Vidyā and Hari with the book on a reed-leaf seat is tentative.
+- 63:15: 'देवाद्यं' is ambiguous and left open in the text; the rest of the verse is clear.
+- 63:19: Phala-shruti: unending fruit promised for giving a book; caveat added.
+- 63:20: Syntax runs across 63:20-21 and the first line is compressed; sense of 'as many leaves and letters as there are' is tentative. Phala-shruti caveat added.
+- 63:21: Phala-shruti: years in Viṣṇu's world, uplift of 21 generations and absorption in the Supreme promised for giving scriptures; caveat added.
+- 64:5: 'भद्रके … स्वस्तिके' (shapes of what?) and 'चाप्यकुण्डे' are unclear; pots at the door, fire-installation and full oblation are clear.
+- 64:10: The three sweets are the tradition's gloss, not named in the verse.
+- 64:12: Mantras are given by their first words only; 'पञ्चनद्यतः' is read as the 'पञ्च नद्यः' mantra used with the nada-water.
+- 64:14: Sanskrit is visibly unclear in the last words (वरुणाद्भिस्तु वश्यतः); the sense of वश्यतः is uncertain and the text says so.
+- 64:20: The phrase गन्धाद्याश् चतस्रो धेनवो is not fully clear; the explanation says so.
+- 64:37: The opening words यागमण्डपाङ्गेण वा are unclear; the explanation says so.
+- 64:42: Phala-shruti comparison with Ashvamedha sacrifices; caveat added; the verse's sentence continues in the next key.
+- 64:43: Phala-shruti: merit promised for providing water; caveat added.
+- 64:44: Phala-shruti on water gifts; caveat added. Printed यजेत् read as व्रजेत् (goes to heaven).
+- 65:3: Phala-shruti: merit promised for building the hall; caveat added.
+- 65:5: Vastu aya-vyaya results (dosha) stated; JYOTISH caveat added. Aya and vyaya are computed vastu figures, not household income and expense.
+- 65:6: Vastu calculation (aya-vyaya) with results (पीडा); JYOTISH caveat added.
+- 65:7: The divisor 'सप्तार्चिषा' is ambiguous (fire: seven flames, or numeric code 3); the English hint says seven; the sense is uncertain and stated as such.
+- 65:8: Multiplier सप्तार्चिषा is ambiguous (7 by the literal sense, 3 by the numeric code for fire); पृथ्व्यादि is not explained in the verse. The explanation says so.
+- 65:9: List of eight names; the verse does not say which are auspicious.
+- 65:10: Very compressed wording; the sense of the first line (three-hall types, north and east omitted) is uncertain.
+- 65:11: Vastu classification of halls; 'fearful' outcomes are the tradition's belief; JYOTISH caveat added.
+- 65:12: Vastu classification; praise of the four-hall house is the tradition's belief; JYOTISH caveat added.
+- 65:13: Compressed and ambiguous first line (द्वारवेद्यादिरहितं, पूरणेन विवर्जितं); the sentence runs into 65:14.
+- 65:15: Last word of the verse (गोष्ठहस्तकः) is unclear and left unexplained.
+- 65:17: Mantra addressed to the consecrated brick as goddess (Nanda, Jaya); continues to 65:22.
+- 65:18: Mantra continuing from 65:17; first-person words occur only inside the quoted mantra.
+- 65:22: Mantra addressed to the brick (इष्टका); first-person words are inside the quoted mantra.
+- 66:1: New chapter begins; chapter title 'साधारणप्रतिष्ठाविधानं' is not part of the verse. Verse continues into 66:2.
+- 66:4: Second line (vows, math, bridge, house) is governed by 'स्थापनं वदे' in 66:5.
+- 66:9: Last word 'महाराजकः' unclear in the printed text (perhaps referred to by 'तस्मै' in 66:10); the rest of the list is clear.
+- 66:16: Alternative rite for establishing the month-long fast and similar vows.
+- 66:18: Sense of the epithet 'निभूयप' uncertain; mantras quoted as printed.
+- 66:21: Second line is compressed ('स्वशब्दान्ते' unclear); the main instruction is clear.
+- 66:23: Half-verse; its verb 'दद्यात्' is in 66:22.
+- 66:25: Printed 'प्रपा।आराम' contains a punctuation slip; verse describes the post (yupa) at public works.
+- 66:27: Phala-shruti: heaven promised for making a garden; caveat added.
+- 66:28: Phala-shruti for gifts of a math, a water-hut and a bridge; 'वारुणेन' is read loosely as relating to Varuna; caveat added.
+- 66:29: Phala-shruti for bridge, cow-path, vows and kṛcchra; the second pair of clauses is compressed; caveat added.
+- 67:1: Chapter title 'जीर्णोद्धारविधानं' precedes the verse.
+- 67:2: Printed 'शैलाढ्यां' read as 'शैलाद्यां' (of stone etc.). The sentence's verb continues in 67:3.
+- 67:3: Disposal of worn images by material (wood to fire, stone to water); the verse's verb for fire is 'दारयेत्', read as consigning to fire.
+- 67:5: Phala-shruti ('महाफल' for restoring wells, tanks); caveat added. Chapter 67 ends here.
+- 68:1: Chapter title 'यात्रोत्सवविधिकथनं' and speaker label precede the verse.
+- 68:4: List of seeds for the ritual sprouting; the governing verb 'वापयेत्' is in 68:5.
+- 68:5: 'बलि' here is an offering to the quarters and beings (material not stated); no animal sacrifice in context, so no BALI caveat.
+- 68:6: Referent of 'ते' and sense of 'प्रतिरूपधराः पुनः' uncertain (deities following in assumed forms, or people bearing the image); both readings given.
+- 68:7: Phala-shruti: Ashvamedha fruit at every step of the procession; caveat added.
+- 68:8: The guru's petition is quoted in the verse; the reading of 'तीर्थयात्रा' as the procession to the water is from context.
+- 68:10: Rite of seating and 'adhivasa' of the image; the half-verse on 'लेख्यचित्रेषु' is compressed and the construction is hedged.
+- 68:13: Phala-shruti ('सर्वतीर्थफल'); caveat added.
+- 68:14: Printed 'नदीर्नादैः' read as 'नदीः नादैः' (to the river, with sounds); 'राष्ट्रपालिकाः' unclear and hedged.
+- 68:16: Printed 'अब्लिङ्गैः' is read as the water-hymns of the next verse; hedged.
+- 68:18: Phala-shruti ('भुक्तिमुक्तिकृत्'); caveat added. Chapter 68 ends here.
+- 69:1: Chapter title 'स्नानविधानं' and speaker label 'अग्निर् उवाच' precede the verse. Listener only 'ब्रह्मन्' (Vasishtha in the book's frame, but Hayagriva was addressing Brahma in the preceding chapters); left unnamed.
+- 69:4: 'रुद्रैः' may be the number-word for eleven (eleven dividing lines); the verse does not say so, and the text hedges.
+- 69:7: List of eight grains for the pots of the bathing mandala; the printed 'तच्छुक्तान्' is read as a slip for 'शुक्लान्' (white).
+- 69:8: List of trees for the bathing pots; the grammar runs on into 69:9. The final 'शीर्षां' is unclear (possibly शिरीष) and is hedged.
+- 69:9: The remark on the shami as holding fire within is the well-known tradition, not the verse's content.
+- 69:10: The printed 'गोशृङ्गनश्वगङ्गा…' is not cleanly segmentable ('नश्व' unclear); the eight clays are stated, but not every source is named.
+- 69:11: List of fruits begins here and continues in 69:12; ritual significance of sesame and Yama is the well-known tradition, not stated in the verse.
+- 69:14: List of waters begins here; printed 'नादयेमथ' read as a corrupt form of 'नादेय'.
+- 69:15: Completes the eight waters; the banana's use at doors is the well-known custom, not the verse's content.
+- 69:16: List of eight herbs placed in the bathing pots; no identification of plants is guessed. Not given as medicine, so no AUSHADH caveat.
+- 69:17: List of aromatics for the north pots continues in 69:18.
+- 69:18: Continues the aromatic list; 'सिद्धद्रव्य' is hedged, as its sense is uncertain.
+- 69:19: Several terms in this list are unclear in the printed text (e.g. 'चन्द्रतार', 'शुक्ल', 'शीर्ष'); identifications are hedged.
+- 69:21: 'बलि' here is the bhuta-bali to all beings, not animal sacrifice; the sentence continues in 69:22.
+- 69:22: Merit (sarvabhak) promised for the 1008-pot bathing; PHAL caveat added. Sentence continues from 69:21.
+- 69:23: Closes the chapter; mentions the marriage festival of Gauri and Lakshmi only as an example of festivals preceded by bathing.
+- 70:1: Speaker is only 'bhagavan' in the text (Hayagriva of the ch. 39 frame or Agni of 69:1; left open); chapter opens with the edition's title word. Promise of bhukti and mukti; PHAL caveat added.
+- 70:2: Ritual is described as the Purana's rite for trees; the verse does not say where on the tree the piercing is done.
+- 70:3: Bali here is a food offering, not an animal; the verse names no kinds of fruit.
+- 70:4: The phrase 'vrikshamadhyadutsrjed gam' is terse; rendered cautiously as releasing a cow from the middle of the trees.
+- 70:5: 'द्विजपुङ्गवाः' is the nominative subject of 'कुर्युः' in 70:6, not a vocative (the draft had misread it); the sentence runs into 70:6.
+- 70:6: Construed with 70:5: the best dvijas bathe the trees and the patron; the patron ('यजमानकः'), adorned, gives the fee. Gifts described are the Purana's rite fee.
+- 70:8: Promise of destruction of sin and supreme siddhi; PHAL caveat added.
+- 70:9: Listener of the singular 'shrinu' is not named in the verse. Verse is a transition to the Isha-to-Skanda teaching.
+- 71:1: Chapter title and the speaker label ('ऐश्वर', a slip for ईश्वर) are not part of the verse; no vocative here, Skanda as listener comes from 70:9. PHAL caveat added.
+- 71:2: The pairing of 'mahodaraya' with the eye and 'svadantahastaya' with the weapon follows the usual order of the six limbs; the verse does not state it plainly.
+- 71:3: Phrase 'mukhyasthimandalam' is corrupt in the printed text and is left unexplained; the rest of the pitha list is clear.
+- 71:4: Names are listed without explanation; their role as seat-powers is inferred from the next verse. The list continues into 71:5.
+- 71:5: Bija syllables explained only by the actions the verse names; the element-correspondence is the traditional bhuta-shuddhi pattern, not stated in the verse.
+- 71:6: Ganesha gayatri and a list of epithets; speaker is Ishvara (Skanda as listener per 70:9). A first-person line appears only inside the quoted mantra.
+- 71:7: Printed 'लम्बुक क्षिर्' read as 'lambakukshi'; role of 'dhumravarna' and 'mahendradyah' is not stated in the verse.
+- 72:1: Chapter title and the speaker label are not part of the verse; ritual described as the Purana's rite. The verse says 'असिना' (with a blade).
+- 72:2: 'तेनैव' (masc./neut.) cannot refer directly to the feminine 'मृद्'; what the pit is refilled with is left open. Ritual described as the Purana's rite.
+- 72:3: Sentence runs across 72:3 and 72:4; 'anyaya' marks the second portion.
+- 72:4: Construed with 72:3 and 72:5 (verb 'निमज्यासीत' in 72:5); ritual described as the Purana's rite. The draft's 'दीप्निश्चिता' is not in the verse and was replaced by the printed 'दीप्तया'.
+- 72:6: Sentence runs into 72:7. Ritual described as the Purana's rite.
+- 72:7: Sentence continues from 72:6. Ritual described as the Purana's rite.
+- 72:8: 'पूर्वम्' is read as the eastern portion (with 'दक्षिणम्' and 'सौम्यम्'), not 'first' as the draft had it; 'एकाद्यं' is unclear and hedged. Sentence runs into 72:9.
+- 72:10: 'सौम्येन' is the northern portion charged with the Shiva mantra and 'अङ्गजप्तेन' the southern portion (see 72:8, 72:11); 'भुजक्रमात्' is left unexplained. Sentence runs into 72:11.
+- 72:11: 'दक्षिणेन' is the southern clay portion charged with the anga mantras (72:8); which four angas are meant is not stated. Sentence continues from 72:10.
+- 72:12: 'के' is read as 'on the head' (क = head or water); hedged. Shiva, Hari or Ganga are given as alternatives for remembrance.
+- 72:13: Printed 'रजोपचारेण' is read as a probable slip for 'राजोपचारेण' (royal amenities); the sense of the verse is clear.
+- 72:14: Sentence runs into 72:15. Ritual described as the Purana's rite.
+- 72:15: Bija syllables named only as the mantra's syllables.
+- 72:17: The five mantras are carried over from 72:16; 'वर्षापूर्वावसानयोः' (rains or year) is hedged. Ritual described as the Purana's rite.
+- 72:18: Rule of an ash-bath after touching people (woman, man, napumsaka, shudra) and animals reflects an old purity code; VARNA caveat added (STRI removed: all three genders are listed alike). Sentence runs into 72:19.
+- 72:19: Printed 'वुद्धूलकं' is read as 'उद्धूलनम्' (ash-dusting) and 'शुचा' as a slip; the ash-bath is named āgneya. The second line begins the māhendra bath named in 72:20.
+- 72:21: 'Navamantra' is rendered as printed and not explained; 'पावनं' names the cow-dust bath of 72:20. Sentence continues into 72:22.
+- 72:22: Sentence continues from 72:21 and runs into 72:23; 'वारुणाग्नेययोरपि' is construed as the water and ash baths (hedged).
+- 72:23: Verse allows other traditions (Vaishnava etc.) to use their own mantras in the same pattern. Sentence continues from 72:22.
+- 72:24: Brahma-tirtha is located at the thumb's root as 72:32 of this chapter says. The first person appears only inside the quoted speech.
+- 72:25: The svadha-ending mantras belong to the three sips of 72:24, not to touching the openings ('ततः' separates them). 'Shakalikarana' is a technical term the verse does not unpack; sentence continues from 72:24 and into 72:26.
+- 72:26: Sentence continues from 72:25 and into 72:27.
+- 72:29: Time of day is not named in this verse; inferred from the sequence of verses 27-30 and said so in the text.
+- 72:30: First line has no verb; 'ध्यायेत्' carried over from 72:27-29.
+- 72:31: Likely typo 'मरमोच्यते' for 'परमोच्यते'; yogic locations (bindu, Brahma-randhra) described briefly.
+- 72:33: 'सव्य' read as right hand because it is set against 'वामतः' (and against 'वामपाणि' in 72:35).
+- 72:40: The verse says eight deva groups; only seven are named across 72:40-41 in the printed text.
+- 72:43: 'मनुष्यान्' read as the heading of the manuṣya class (Sanaka etc.), following the order of the list.
+- 72:44: 'द्युभवे' is not a known name in tarpana lists; probably a corrupt reading, said so in the text.
+- 72:47: 'विशेषसुरवत्' is terse; its sense is given cautiously in the text.
+- 72:48: 'तथाप्रेतपितॄंस्' can be split as प्रेत- or अप्रेत-; 'शान्त' parallels 'ईशान' given to the father in 72:47.
+- 73:13: Plain worship of the planets as deities; no astrological result is promised in the verse.
+- 73:14: Plain worship of the nine planets (with the Sun) as deities; no astrological claim made.
+- 73:17: 'सर्वं रवेर्भवेत्' can promise attainment from the Sun; PHAL caveat added. Nirmālya goes to Caṇḍa (dative 'चण्डाय').
+- 74:1: 'होमादि' before 'द्वारपान्' is unclear; it does not change the sense of the verse.
+- 74:9: What is taken 'from the body' with the saṃhāra-mudrā and held on the head is not named in the verse; the text says so.
+- 74:10: Verses 10 and 11 form one sentence; 'शोधयेत्' (74:11) governs 'पञ्चभूतानि', not the self.
+- 74:11: Second half is corrupt ('युग्मान्' does not construe); a probable reading is given and marked as such in the text.
+- 74:16: Terse second half ('विन्द्वन्तं तत्र विन्दुकं') read with 'लयं नीत्वा' at the start of 74:17.
+- 74:28: Second half has no finite verb; 'invoke and install' is supplied from context.
+- 74:37: The sense of 'पिण्डैः' is uncertain; the rest of the verse is clear.
+- 74:43: 'शिवे' read as the north-east (Isha's) quarter from context.
+- 74:45: Construed with 74:46; 'केश' read as केसर (mane), 'पृष्ट' as पृष्ठ.
+- 74:46: 'कूर्पार' read as कर्पूर (camphor-white), the only reading that fits the colour list.
+- 74:54: 'लक्ष्मीमूर्तौ' is unclear; taken from context as the murti visualised on the seat in 74:52.
+- 74:58: Corrupt text: 'सन्नेधेयोपरिक्षयः' (probably सन्निधेरपरिक्षयः, defining nirodha) and 'स्वभक्तेश् च प्रकाशोयस्' (definition of avagunthana, unclear whom the deity is revealed to).
+- 74:60: Printed 'शिव ऐश्वर्यमष्टधा' read as शिर (the head-limb), which the list of limbs requires.
+- 74:61: The four endings are matched to the offerings of 74:62-63 from context (supported by 74:70).
+- 74:64: Printed 'निर्म्भञ्ज्य' is uncertain (probably निर्मञ्छ्य, waving salt and mustard); not expanded.
+- 74:72: Printed 'शिवं' in the Isha corner read as शिरः (the head-limb).
+- 74:74: Mantra string is garbled in print ('ह्ॐ', 'हृं'); which bija belongs to which limb cannot be fixed, and the entry says so.
+- 74:77: Sword passage: 'चर्म' (shield) and 'खड्ग' (sword) read as the kavacha and astra mantras guarding the japa, by the parallel of 74:35; printed 'खड्गं' is slightly corrupt. No weapon or violence is prescribed.
+- 74:83: The eight forms of Shiva are from tradition, not stated in the verse, and the explanation says so.
+- 75:15: Printed 'यासि' is a slip for 'मासि' (third month), certain from 'षष्ठे मासि' in 75:16.
+- 75:16: 'रूपिणा' read as the Aghora (Bahurupa) mantra from the sequence of the five faces; the verse does not name it.
+- 75:17: 'निष्कृती' is not explained in the verse; the explanation says so.
+- 75:18: Printed 'नृकर्मभ्यां' read as a probable slip for 'नृवर्मभ्यां' (Tatpurusha and kavacha), from the pattern of 75:14-17; the explanation marks this as an inference.
+- 75:20: Printed 'वहिः' read as 'बहिः' (outside), the edition's usual व/ब confusion.
+- 75:21: Printed 'वक्ताणाम्' read as 'वक्त्राणाम्' and 'नालापन्नुत्तये' as 'नाल-अपनुत्तये' (to remove the navel-cord); the sentence runs into 75:22.
+- 75:25: The pairing of the two ladles with Shakti and Shiva is stated in 75:27, not in this verse.
+- 75:30: Directions 'अग्निगोचर' (south-east) and 'ईशानगोचर' (north-east) are the regions of Agni and Ishana.
+- 75:32: 'आप्लव' read as the purifying of the ghee with two darbhas, as in the grihya ajya-samskara.
+- 75:33: 'आप्लव' and 'सम्प्लवन' read as the purification of the ghee with two darbhas (as in the grihya utpavana); the verse itself does not define them.
+- 75:34: Printed text obscure ('हृदालब्धदग्धदर्भं', 'पवितयेत्', 'निवाह्यानेन'); the object of 'दीपयेत्' is uncertain, and the explanation says so.
+- 75:36: 'पक्षद्वय' read as the two fortnights and 'इडादीनां त्रयं' as Ida, Pingala, Sushumna; the verse names only Ida.
+- 75:37: Mantras quoted as printed.
+- 75:38: Six limbs enumerated from common Shaiva practice, not from this verse.
+- 75:41: Final clause (the ghee stream from Agni to Vayu and Nirriti to Ishana) belongs with 75:42; 'अग्रितो' read as 'अग्नितो'.
+- 75:42: Mantra quoted as printed; 'इष्ट मुख' read as the face chosen for worship.
+- 75:44: 'पितरौ' read as the fire's parents Vagishvari and Vagishvara (75:7, 75:11), worshipped and dismissed before the purnahuti; 'विसृष्टाग्नौ' is elliptical.
+- 75:47: 'शक्तिमात्र' for curds may be a slip for 'शुक्तिमात्र' (a shell measure); the explanation gives both readings.
+- 75:48: Printed 'कलानां' read as 'फलानां' (fruits), which alone fits the list.
+- 75:55: 'तयोः' read as the two ladles of 75:53-54; 'कारण' as the Shaiva causal deities beginning with Brahma.
+- 75:58: Sanskrit 'संवरान्' read as the coverings around the fire; the verse does not define it.
+- 75:66: The key ends without its verb (the chapter ends here); 'unite into oneself' is understood from 75:58 and 76:13-14.
+- 76:1: Chapter title 'चण्दपूजाकथनं' (typing slip for चण्डपूजा-) is the heading, not the verse.
+- 76:3: 'पराङ्मुखम्' is understood as 'with face turned away'; the verse does not explain the posture.
+- 76:4: Compressed text: 'आत्मसञ्चय' is read as the collected mantras; 'दिव्यया' (fem.) is taken with an understood mudra.
+- 76:8: Sanskrit has a typing slip 'चण्डस्त्राय' for 'चण्डास्त्राय'. 'टङ्क' left as printed; its exact shape is not given.
+- 76:10: Sanskrit has the slip 'शेसनिर्माल्यं' for 'शेषनिर्माल्यम्'. The verse does not say what becomes of the excluded valuables.
+- 77:1: Chapter title 'कपिलादिपूजाविधनं' is the heading, not the verse.
+- 77:11: Compressed yogic procedure; 'कादिस्थानगतिक्रमात्' is not explained in the verse, and the text says so.
+- 77:18: 'देवतोक्ते' names no deity in the verse; left unresolved in the text.
+- 77:19: 'पुत्र' is the Shaiva initiate grade (पुत्रक), not a son; the four grades are named.
+- 77:20: 'वाताविसर्ज' is garbled (probably वातारि + सर्ज); the leaf-plate reading comes from 77:19.
+- 77:21: The functions of the five sub-winds are from the general tradition, not the verse.
+- 78:3: The fifteen names (78:3-4) are read as the lords of the fifteen tithis from pratipad, as 'तिथौ प्रतिपादिके' indicates.
+- 78:8: Verbless list of measures; the sense is taken from 78:6-7.
+- 78:9: 'चतुर्थं सर्वदैवतं' and the exact form of the 'गङ्गावतारक' are not explained in the verse; the text says so.
+- 78:11: Printed word-split 'हरिद्रागैर् इकादिभिः' read as हरिद्रा, गैरिक; 'चन्द्र' read as camphor.
+- 78:14: 'शिववद्धृदि' is elliptical: read as 'like Shiva's pavitra', with 'हृदि' probably the heart-mantra; 'पुप्तके' is a slip for 'पुस्तके'.
+- 78:16: Printed 'युद्धं' read as 'वृद्धं' (28 rising by tens gives 108 for the ninth size, matching 78:6); the knot-spacing clause is stated as not fully clear.
+- 78:17: Printed 'लिङ्गविस्तारसस्मितं' read as 'सम्मितम्'. The 7th/13th is the eve of the 8th/14th of 78:2 (the draft had called it the day of offering).
+- 78:22: The pairing of the eight guardians with the four doors follows the verse's 'क्रमात्'; the verse itself only lists them in order.
+- 78:23: Ritual verse; the verse's last word 'शिवः' is read as the officiant standing in Shiva's form, which the next verses confirm.
+- 78:24: The object of 'मन्त्रयेत्' is unnamed; read from 78:25 as the hand made into the Shiva-hand (the draft had taken the instrumentals as the object).
+- 78:25: The self-identification as Shiva is the rite's own formula, explained neutrally.
+- 78:27: 'चतुष्पथान्तसंस्कारैः वीक्षणाद्यैः' = the pavilion rites from vīkṣaṇa to catuṣpatha (cf. 81:27, 96:23); the draft had guessed crossroads deities.
+- 78:29: Printed 'वास्तुगीर्वाणा' has a garbled case ending; read as the Vastu deity.
+- 78:31: The subject is the officiant ('मन्त्री') named in the next verse.
+- 78:33: The image of the weapon is a ritual visualisation for protection, not an act of violence.
+- 78:35: Contains the rite's linga-yoni symbolism of Shiva and Shakti; explained non-graphically as ritual symbol, no caveat applied.
+- 78:38: Printed 'अग्र्य' is read as Agni (from 'शिवाग्निभ्याम्') and 'दर्ष्या' as 'दर्व्या'.
+- 78:39: The item for the south is lost: printed 'तस्माद्' gives no sense. The direction-mantra pairs (शर/चर्म east, घोर/शिखा south, सद्योजात/हृद् west, वाम/शिरस् north) are read with 78:40; the draft had put earth in both south and west.
+- 78:40: 'सद्योजातेन च हृदा' belongs to the west's earth of 78:39 (the draft had put it in the north); the qualifier 'वामनीकृतं' of the northern water is unclear and left unexplained.
+- 78:42: The contents of 'चतुःसम' are not given by the verse; 'सद्योजातैः कुशैः' is read as freshly grown kusha (plural adjective), not as the Sadyojata mantra.
+- 78:43: 'रूपिणे' (to the embodied one) is not explained by the verse; read tentatively as the deity in embodied form.
+- 78:46: The first word 'पूर्वित्राणि' is a typing slip for 'पवित्राणि'; the sentence's verb sits in 78:48.
+- 78:48: The technical phrase 'स्वेति हेति प्रयोगेण' is not clearly construable; the text says so. The rest (21-fold purification with the mantra-samhita) is clear.
+- 78:53: Printed 'प्रभवमन्त्रयामि' read as 'प्रभो, आमन्त्रयामि'; the feminine 'त्वदिच्छावाप्तिकारिकां' has no noun in the verse and is left open (the draft had made it address the neuter pavitra).
+- 78:56: 'अमृतीकृतं' (neuter) is read with 'पवित्रं तत्' of 78:52, the pavitra held in the joined palms.
+- 78:58: The bali named in the next verse is not specified; in this charu context it reads as a food offering. The sentence runs into the next verse.
+- 78:59: 'बलि' here is an offered portion of food, not an animal offering.
+- 78:60: The meaning of 'रुन्धीत' (enclosing the fire) is not explained in the verse.
+- 78:64: The six limbs are given from the well-known Shaiva scheme; printed 'हृद्धर्मास्त्रं' is read as a probable slip for 'हृद्वर्मास्त्रं' (heart, armour, weapon).
+- 79:1: The key begins with the chapter heading 'पवित्रारोहणविधिः' and the speaker label, which are not verse; sentence continues into the next verse.
+- 79:3: The word 'द्वयं' in this verse cannot be construed with certainty; the text says so.
+- 79:4: The printed dual 'कुम्भेशानौ' does not fit the list grammatically; read as the pot and the Lord worshipped in it.
+- 79:8: Elliptical mantra running into 79:9-10; the sense (a prayer that the rite's defects be made good) is clear.
+- 79:11: The term 'लयान्त' is technical and not explained in the verse; only its literal sense is given.
+- 79:14: Cross-reference to the Gangavataraka is ch.78 verse 9.
+- 79:15: 'शिवतत्त्वात्मभिः' read as the reverse of 14's 'आत्मविद्याशिवैः' (Shiva, vidya-tattva, atma) for bubhukshus.
+- 79:24: 'अन्तर्बलि' is a food-offering portion, not animal sacrifice; the sentence completes 79:23.
+- 79:26: 'निष्ठुरया' read as a mudra by comparison with 74:56; its form is not described.
+- 79:27: 'वहिर्बलि' is a food-offering portion, not animal sacrifice.
+- 79:29: The promise that the yearly rite becomes complete and fruitful is the tradition's claim; PHAL caveat added.
+- 79:30: 'यस्य तुष्टो गुरुः सम्यक्' completes the statement begun in 79:29.
+- 79:33: The sequence of placing and removing the pavitras across verses is not fully clear; only what the verse states is given.
+- 79:35: First-half 'मास्तु' read as a slip for 'ममास्तु' (the bhukti-seeker asks for fruit); the contrast with the mumukshu's 'मास्तु मे बन्धकम्' makes the sense certain.
+- 79:37: 'संवरान्' (a technical term) is read from context as the mantra-deities installed with the kumbha; 'साक्षेपम्' as 'with withdrawal'.
+- 79:38: Chandeshvara's role as holder of offered remnants is the well-known Shaiva tradition, not stated in the verse.
+- 79:41: The chapter's last half-line ('पञ्चयोजनसंस्थो ऽपि पवित्रं गुरुसन्निधौ') has no verb; the natural sense is given and marked as such.
+- 80:2: Bhairava is cursed by Shiva ('तेन' agrees with 'त्रिपुरारिणा'); the promise to worshippers is phala-shruti; PHAL caveat added.
+- 80:3: Phala-shruti: 'complete fruit' promised for worshipping damanaka; PHAL caveat added.
+- 80:7: 'वामेन शिरसा' read as mantra names (cf. 78:10); 'धात्रीं' is unclear and said so; the directional pairing is as the verse states.
+- 80:8: 'मूलम्' here read as the mula-mantra, since the root was placed in the west in 80:6; 'पञ्चाङ्ग' = the five plant parts listed in 80:6-8.
+- 80:10: The role of 'पवित्रकम्' in the first line is not clear from the verse; the text says so.
+- 80:13: Phala-shruti (heaven, fruit of Chaitra) is the tradition's claim; PHAL caveat added.
+- 81:2: 'विज्ञातकल' is the standard Shaiva Siddhanta 'विज्ञानाकल'; the three-fold classification of souls is that doctrine.
+- 81:3: Printed 'मुक्तः' read with the standard Shaiva Siddhanta doctrine (vijnanakala bound by mala alone, pralayakala by mala and karma); the sense is the same if it stands for 'युक्तः'.
+- 81:4: Printed 'स्तवैः' read as 'तत्त्वैः' (the sakala soul bound by the tattvas from kala to earth), as the doctrine and context require.
+- 81:5: The 'आधार' is the acharya's form, as 81:6-7 state.
+- 81:6: The 'माया' part of 'मायातीव्रादिभेदया' is unclear and said so.
+- 81:8: 'समयाचार' is explained in the general Shaiva sense; the verse does not list the rules.
+- 81:9: 'असमर्थानाम्' is rendered literally; the verse does not say what incapacity is meant.
+- 81:10: Second line corrupt: 'यदास मम पुत्रयोः' possibly 'यथा समयिपुत्रयोः', and printed 'निर्वीजा' clashes with 81:11's 'निरधिकारिका'; first line (sadhikara diksha for sadhaka and acharya) is certain.
+- 81:11: Terse technical verse; sense of 'निरधिकारिका' and the 'two forms' taken from the neighbouring verses.
+- 81:13: Printed 'स्कन्ददीक्षां' is read as vocative स्कन्द + दीक्षां (no separate 'Skanda-diksha').
+- 81:15: Sentence continues into the next verse.
+- 81:17: Sentence continues into the next verse.
+- 81:19: First quarter completes 81:18 (the vikiras); the darbha braid is named in 81:20. The length of a 'tala' is not given; 'नानाग्रहणाकारान्' is only roughly construed.
+- 81:21: Sacred self-identification 'शिवो ऽहम्' is a meditative visualisation in the rite, not a claim for the reader.
+- 81:22: Printed 'शिवमस्तकं' is read in context as the Shiva-hand (शिवहस्त, cf. 81:86); editor may wish to confirm.
+- 81:23: Context (81:22, 81:86) reads 'भास्वरं' as the Shiva-hand placed on the guru's own head.
+- 81:25: Only five of the 'six supports' (षडाधार) are named in 81:24-25; the sixth is not identified.
+- 81:26: Identification of 'ज्ञानखड्ग' with the earlier 'बोधासि' is from context.
+- 81:27: Sense of 'चतुष्पथान्तसंस्कारैः' is not spelled out in the verse.
+- 81:35: Mantra-syllables only named, not interpreted.
+- 81:38: The reason for the counts is not given in the verse.
+- 81:40: The gana is not named in the verse.
+- 81:41: Sentence runs on into the next verse.
+- 81:42: 'ऊर्ध्ववक्त्र' read as Shiva's upward (Ishana) face; 'हृदि वह्नौ' as two locatives (in the heart and in the fire).
+- 81:45: Cipher-like description of the seed syllables; which letters are meant (and how two give seven seeds) cannot be decoded from the printed text.
+- 81:46: Printed 'वनका' and 'अतिरिक्ता' are taken as probable slips for कनका and अतिरक्ता (said so with hedge in the text); the distribution of the seven tongues over the four named directions is not given.
+- 81:47: Abhichara (malevolent-rite) substances named in the verse are not listed; caveat ABHICHAR added. Sentence continues into the next verse.
+- 81:49: Caveats PHAL, ABHICHAR and KAMA added: promised accomplishments and attraction/subjugation rites; the flowers named for the vashya rite are not reproduced.
+- 81:50: Promised results of oblations; caveat PHAL added.
+- 81:51: Caveats PHAL, AUSHADH and ABHICHAR added (promised results, fever remedy, subjugation); the flowers named for the subjugation rite are not reproduced.
+- 81:52: Promised results; caveat PHAL added.
+- 81:54: Omens appear only as the aim of a rite, not as predictions; sense continues into the next verse.
+- 81:56: Tantric mantra syllables named only as syllables.
+- 81:57: 'शिवाम्भसा' is read as water consecrated with a Shiva mantra.
+- 81:58: The link between the darbha leaves and the bracelet follows the sentence flow from the previous verse; the verse does not state it separately.
+- 81:60: Sentence continues across several keys; the verb comes in 81:62. The meaning of 'मानुषात्मना' is not explained in this verse.
+- 81:61: The symbolic purpose of treating the hearth as a person is not stated in the verse; sentence completes in 81:62.
+- 81:62: 'गव्याम्बु' read as water mixed with cow products; 'तत्र' in 81:63 places the milk as the cooking medium.
+- 81:63: Printed 'श्यामक' is read as the millet श्यामाक and 'तुण्डलान्' as तण्डुलान्.
+- 81:70: Sentence about the three portions is read together with 81:71.
+- 81:71: Compressed syntax: the sense of 'स्तोकपालादेः' is uncertain and stated as such; read together with 81:70.
+- 81:72: Identification of 'शम्भु' and 'कुम्भ' is inferred from context.
+- 81:73: 'शिवमध्ये ऽप्यलब्धाज्ञः' looks corrupt (whose permission, and why 'not received', is unclear); stated as uncertain; sentence continues in 81:74.
+- 81:74: Ritual self-identification ('I am Shiva') is a contemplative formula, not a personal claim; 'योजनास्थान' left unexplained as in the verse.
+- 81:75: Printed 'सन्धर्भे' read as a typing slip for 'सद्दर्भे'.
+- 81:77: The accusative 'पूर्वास्यं' may describe the guru rather than the disciple (the disciple faces north for mukti per 81:76); noted in text.
+- 81:78: Printed 'सम्मोक्ष्य' read as a slip for 'सम्प्रोक्ष्य' (sprinkle).
+- 81:86: Promise of the rank of Rudra's lordship is tradition's phala language; caveat PHAL added.
+- 81:87: Printed 'अपनीयार्चकन्तारं' is unclear (read cautiously as removing the eye-cloth); the second half qualifies 'नाम' in 81:88; 'पात्र' read as 'पात' (fall).
+- 81:88: Naming 'in order for Brahmins and others' touches varna; caveat VARNA added.
+- 81:89: Printed 'निजग्रहलीनां' (81:90) read as 'निजविग्रहलीनां' (merged in the guru's own body); stated as probable.
+- 81:91: Printed 'शिखिध्वजे' read as the vocative 'शिखिध्वज' (Skanda, the listener).
+- 81:93: Closes the samaya-diksha section; 'भवार्चन' read as worship of Bhava (Shiva). The site English 'worship of becoming' is not followed.
+- 82:1: New chapter begins (title 'संस्कारदीक्षाकथन' is the edition's heading, not the verse); 'शिरो हृदि' looks corrupt: which two are invoked (82:2 'तौ') is uncertain.
+- 82:2: The pair 'तौ' depends on the uncertain reading of 82:1; the verse itself is clear.
+- 82:5: Tantric 'womb' symbolism is non-graphic; explained as a symbol of new birth.
+- 82:7: Second half-line praises ('प्रशस्यते') signs opposite to the auspicious ones; probably corrupt (perhaps 'न शस्यते'), stated as uncertain. Fire omens; caveat JYOTISH added.
+- 82:8: Masculine 'तं' refers to the disciple (not neuter 'कल्मष'); 'burning' him is explained as burning his impurity, not his body.
+- 82:9: Sentence continues into 82:10; 'द्विजत्व' is read as the rite's symbolic second birth.
+- 82:10: Ritual numbers (five hundred; a tenth) are as printed in the verse; sentence runs on from 82:9.
+- 82:11: 'शक्तौ' read as 'into the Shakti' (Vagishvari of 82:5), not the self's own power; garbhadhana here is the verse's inner, non-bodily sense.
+- 82:12: Printed 'स्वान्तत्र्य' read as 'स्वातन्त्र्य' (autonomy), not 'three selves'.
+- 82:14: 'आत्मानम्' read as the disciple's consciousness introduced in 82:3.
+- 82:15: Second half 'समवशीभावं ... शिवयोर्हृदि' is unclear ('समवशीभाव' is not a known term; dual 'शिवयोः' probably Shiva and Shakti); stated as uncertain.
+- 82:18: 'आत्मने' read as the guru himself (the disciple bows to him), not 'the Self'.
+- 82:19: Rules of the initiation vow; the prohibition on blaming gods and scriptures is a rule for the disciple, not a condemnation of other traditions.
+- 82:20: Read with the 'समय' context: 'समग्रकान्' agrees with 'समयान्', so the verse scales the vows to capacity (printed 'ददीतार्थं' does not fit and may be a slip); the draft's reading as gifts to the needy was dropped. Women listed among those of lesser capacity; caveat STRI added.
+- 82:21: 'भूताङ्गानि' is unclear and is left unexplained in the text.
+- 82:22: 'सम्पादितद्रुतं' is odd (possibly the 'सम्पात' oblation); stated as uncertain. Sentence runs on from 82:21 into 82:23.
+- 82:23: The items given are those listed in 82:21.
+- 83:1: Chapter 83 opens here; the title 'निर्वाणदीक्षाकथनं' is the edition's heading, not the verse.
+- 83:2: 'शिखार्धम्' is unclear; read cautiously in the light of 83:3 and 81:56 ('शिखासम्पुटित').
+- 83:3: Mantra syllables quoted as printed; no meaning claimed for them. 'शिरोमुखे' read as 'head and the other limbs'.
+- 83:4: 'क्रूरकर्म' is only named; no fierce rite is described.
+- 83:5: 'संवर' and 'सर्वकाम्योपरि स्थित' are unclear and stated as such; the injunction itself (homa with vashat/vaushat mantras in apyayana rites) is clear.
+- 83:8: Placement of the thread differs for a man (right side) and a woman (left side); stated neutrally. 'पूजितान्तस्य' read as 'पूजितां तस्य' (the Shakti worshipped on his head), not a second thread.
+- 83:9: The object taken with the samhara mudra is the Shakti of 83:8, joined to the thread.
+- 83:11: Mantras quoted as printed; 'भवनाध्वने' read as 'भुवनाध्वने' and 'कालाध्वने' as a probable slip for 'कलाध्वने' (the six adhvans include kalā, and 83:16 onward treats the kalās).
+- 83:12: 'ताडन' with a flower is a symbolic rite, not violence. Sentence continues into 83:13.
+- 83:13: Sentence runs on from 83:12; 'हंसवीज' is named without its letters, as in the verse.
+- 83:14: Ritual mantra description; mantra syllables quoted as printed; object of 'आछिद्य' is understood from 83:13.
+- 83:16: Technical description of the kala (shantyatita); 'विद्यादेह' is not explained in the verse.
+- 83:17: 'वीजनाडीकथद्वयं' is partly obscure ('कथ'); the text says so. 'हे तत्त्वे' read as 'द्वे तत्त्वे'.
+- 83:18: 'प्रपीडयेत्' read as the striking (ताडन) step, by the parallels in 83:22, 83:26 and 83:29.
+- 83:20: List of the Shanti kala (named in 83:21), not of Shantyatita; 'कथ' in 'वीजनाडीकथद्वयं' is obscure and the text says so.
+- 83:21: 'भानुसङ्ख्यानि' = twelve (symbolic numeral). 'अच्युतं' read as 'unwaveringly' or an epithet, since this kala's cause is Ishvara (83:20) and Hari belongs to Pratishtha (83:26).
+- 83:22: The kala struck and placed is Shanti, from 83:20-21.
+- 83:23: 'सञ्चरं' is uncertain (possibly a slip for संवर, mantra, as in 83:5 and 83:29); the text marks this as a guess.
+- 83:24: 'अतिरिक्तायां' read as a slip for 'अतिरक्तायां' (the kala's colour, like सिता/कृष्णा/शुक्ला/पीता); 'जीवनाडी' as a slip for 'वीजनाडी'. Both stated as readings in the text.
+- 83:25: Verse ends the Vidya placement and begins the Pratishtha list; placement site is not stated and 'कलानाञ्च' in the count of sixty is unclear, both said in the text.
+- 83:26: 'शुक्लया' read as Pratishtha's colour (white), not a separate kala; the sentence runs into 83:27.
+- 83:27: Stray 'ह्रीं' before the Nivritti list is noted as uncertain; 'साग्रं शतं' is 108 per 84:11.
+- 83:28: Names of the pairs and the five gunas are taken from 84:28-29, where the text gives them.
+- 83:29: 'शम्बर' read as mantra (four, as listed in 84:27); 'ब्रह्माण्डमन्त्रस्थं' is unclear and the text says so.
+- 83:30: Ritual detail of placing a kala on the thread; the phrase 'यत्तत्त्वभागान्ते' is compressed and its construction is not certain.
+- 83:31: Second half begins a new sentence that runs through 83:32-33 (the separate subtle binder in sabija diksha); 'यागतः' read in the sense of connection.
+- 83:32: Compressed sentence running 83:31-33: in sabija diksha a separate subtle binder is kept to sustain the body-starting karma, mantra practice and dharma; 'देहारम्भक' glossed by the Shaiva tradition.
+- 83:33: Completes the sentence of 83:31-32: the subtle binder is contemplated within the kalas.
+- 83:34: The Sanskrit key contains printed mantras and an explanatory phrase merged with the verse; the sentence continues into 83:35.
+- 83:35: Sentence continues from 83:34 into 83:36.
+- 83:36: The Sanskrit key carries a printed mantra and an explanatory gloss in the same key; the gloss of 'बन्धन' runs into 83:37.
+- 83:37: First half completes the definition of 'बन्धन' from 83:36; 'निःशेष' admits two readings, both stated.
+- 83:38: Different vessel for the thread of a male and a female disciple; 'प्रणितोदरे' read as 'प्रणीतोदरे' (inside the pranita vessel), not the woman's belly. Sentence continues into 83:39.
+- 83:39: Sentence begins in 83:38; 'सम्पात' is named but not explained in the verse.
+- 83:41: 'मुमुक्ष्वनुत्तराननान्' = मुमुक्षून् उत्तराननान् (north-facing seekers of liberation), matching east-facing in 83:42. Sentence continues into 83:42.
+- 83:42: Sentence begins in 83:41.
+- 83:43: 'अर्चितानन्तरान्तरं' cannot be construed with certainty and the second mandala's step is missing from the printed text; both stated. Sentence continues into 83:44.
+- 83:46: Sentence continues into 83:47.
+- 83:47: Sentence begins in 83:46.
+- 83:48: The clause 'रक्षितं यदि वाह्यतः' is compressed; its construction is not certain. Sentence continues into 83:49.
+- 83:49: 'बलि' here is a food/offering gift to the guardians, no animal is mentioned; 'या गालयं' read as 'यागालयं'. Sentence begins in 83:48.
+- 83:50: Rules differ by ashrama (householder / ascetic) for the bedding; it is a difference of practice, not a ranking. Verb in 83:51 printed 'स्नापयेत्', read as probably 'स्वापयेत्' (make lie down).
+- 83:51: Corrupt compound in the first line ('शिखाबद्धसिखानस्त्रसप्तमाणवकान्वितान्'); 'स्नापयेत्' probably 'स्वापयेत्' (make the disciples lie down) in this bedding context. Both are stated as conjectures. Sentence begins in 83:50.
+- 83:52: Printed mantra merged into the verse key; the sentence continues into 83:53.
+- 83:53: Closes the preliminary-dwelling (adhivasa) section; sentence begins in 83:52.
+- 84:1: Chapter title 'निर्वाणदीक्षाविधानं' merged into the key; the dream-sign list (including meat and liquor) is tradition's reading of dreams, not a rule of diet; JYOTISH caveat added.
+- 84:2: Dream-omen lists; JYOTISH caveat added. Sentence begins in 84:1.
+- 84:4: The construction of the second line is compressed; 'इन्द्रादीनाम्' read as the world-guardians.
+- 84:7: 'बलि' here is a ritual offering; no animal is mentioned.
+- 84:8: Last phrase 'तन्नाडीरूपदर्भकरानुगम्' is compressed; the reading is probable, not certain.
+- 84:10: The phrase 'स्वदक्षिणोर्ध्वकायस्य' is compressed; read as the disciple standing upright on the teacher's right, stated as probable.
+- 84:12: List of Rudra/bhuvana names of the Nivritti kala; 'बुद्ध' is a name in the list, not the Buddha avatara. Direction of the group (east) is inferred and marked so.
+- 84:13: List of names; 'अग्नी रुद्रो' read as one name to make the group of ten; direction inferred and marked so.
+- 84:14: List of names; 'याम्य' and 'मृत्युहर' counted separately to make ten; direction inferred and marked so.
+- 84:15: List of fierce names of the kala's Rudras/bhuvanas, not instructions; last compound probably three names (to make ten).
+- 84:16: List of names; counted with 84:17 as the ten 'Varuna' names.
+- 84:17: List of names; 'वडवास्य' glossed with the well-known image, not from the verse.
+- 84:18: List of names; the grouping of names into ten-sets is inferred from 84:17 and 84:19.
+- 84:19: List of names completing the ten 'north' names; the mapping to the previous verse is read from 'दशोत्तरे'.
+- 84:20: List of names; 'मातृवृत्त' left unexplained; 'बलिप्रिय' means fond of offerings, no animal is mentioned.
+- 84:21: 'सर्वविद्याविधता' is printed so (perhaps a slip for 'विधाता').
+- 84:24: Count resolved by starting the eight at 'कुहक' (Vishnu seventh, Rudra eighth); whether 'अत्ता' closes the previous group of ten is left open.
+- 84:26: Padas of the Vyomavyapi mantra (named in 84:27); the 'शर' syllables in the last compound are unclear in the print.
+- 84:27: Ends the Vyomavyapi mantra padas (said to be 28) for the Nivritti kala; 'मन्त्रवर्णाष्टको' is not explained by the verse. Site English reads 'गुह' as 'cave' but it is the vocative for Skanda.
+- 84:28: 'वीजाकारो मकारश्च' read as the bija letters अ and म; the phrase is terse.
+- 84:31: 'चतुर्धा' read with 84:32 'पञ्चमम्': the four animal classes are counted first to fourth.
+- 84:34: Sentence runs into the next key (verb 'ध्यात्वा'); reading of laya/bhoga/karana follows the word order.
+- 84:36: Sentence begins mid-clause (continues 84:35); the link of 'रक्षां' in the sentence is unclear.
+- 84:38: First line is the object of 84:37's verbs; the second line's verb is in 84:39 ('ताडयेत्').
+- 84:39: Completes the sentence begun in 84:38; the object of 'प्रविशेत्' is not stated in the verse.
+- 84:40: 'ज्येष्ठया' is left unexplained because the verse does not say which Shakti or mantra is meant.
+- 84:41: Verse continues into 84:42; the identity of the 'parents' is not given.
+- 84:43: Verse describes a symbolic rebirth in the rite.
+- 84:44: Mentions women's bodies only to explain why the pumsavana rite is omitted; no caveat added.
+- 84:45: 'दैवान्यङ्गानि देहवत्' is terse and its sense uncertain; the rest (no pumsavana or simantonnayana, birth with the शिरस् mantra) is clear.
+- 84:46: Sentence continues into 84:47; read as the triad अधिकार-भोग-लय (cf. 84:33-34) with the Shiva, Kavacha and Astra mantras; the link of 'विषयात्मना' is unclear.
+- 84:47: Completes the sentence of 84:46; which 'srotas' are meant is not specified.
+- 84:48: The purpose clause (second line) may belong with the hundred oblations of 84:49.
+- 84:49: Sentence continues in 84:50.
+- 84:50: 'सप्तवारास्त्रजप्तया' read as agreeing with 'कर्तर्या' in the next key; the thread link to 84:9-10 is from the earlier verses.
+- 84:52: Sentence continues into 84:53 ('भस्मसात् कुर्यात्'); 'अनुकलास्त्र' not explained by the verse.
+- 84:53: 'पाशाङ्कुश' read with the parallel 'पाशाङ्कुरनिवृत्तये' of 85:26 (the sprout of the burnt bonds).
+- 84:55: Completes the sentence of 84:54; 'धाता' = Brahma as creator.
+- 84:56: Sentence continues in 84:57; Rahu mentioned as the well-known eclipse image, not stated by the verse.
+- 84:57: Completes the sentence of 84:56; 'सूत्र' linked (tentatively) to the thread of 84:9-10; the drop of arghya water read with the parallel 85:31.
+- 85:1: New chapter begins (chapter title is not part of the verse); the two tattvas joined are not named, read from context as the purified Nivritti level and the next.
+- 85:2: Purusha is the 24th tattva; the '25' of 85:3 counts the letters ख to य, not the tattvas.
+- 85:3: 'पञ्चविंशतिसङ्ख्यानि' read with the letters: ख to य are exactly 25.
+- 85:4: Printed number 'पञ्चाशदधिका षष्टिः' reads as 110, but 85:5-12 list about sixty names; the number looks corrupt, the sense (as many Rudras as worlds, same names) is clear. Editor to check.
+- 85:5: Connections to tirtha names are from the well-known tradition, not stated in the verse.
+- 85:7: The compound 'गयाकुरुक्षेत्रखलानादिकनादिके' cannot be split with certainty (two names after Gaya and Kurukshetra, perhaps Nakhala and Kanakhala).
+- 85:8: List of Rudra names; two names ('भाम', 'महावन्तः') are not construable with certainty.
+- 85:9: List of Rudra names; the last name 'सूदनान्तर' cannot be analysed with certainty.
+- 85:12: 'शङ्कुकर्ण' meaning offered tentatively; 'धातृसज्ञक' may be an epithet of Hara or a separate name.
+- 85:13: Long prose mantra key (32 padas); only representative words opened.
+- 85:16: The verb of the sentence sits in the next key.
+- 85:18: Continuation of the invocation of the previous key; 'पूर्ववत्' refers to earlier steps.
+- 85:19: The 'striking' is a mantra-ritual act of the diksha; the text states no hurt.
+- 85:20: The sentence continues into the next key; 'ज्येष्टया' not explained in the verse; the hum-phat mantra is read as the separating one and the svaha-ending heart mantra as the drawing one.
+- 85:21: 'पितृसंयोग' read as the imagined union of the parents, as the next verse's 'goddess's womb' suggests.
+- 85:22: 'वामया' agrees with 'उद्भवाख्यया' of 85:21 (the left udbhava mudra, as in 84:43).
+- 85:30: 'बाहुमुक्त' may be a misprint for 'राहुमुक्त' (the moon emerging from eclipse); given in the text as an inference only.
+- 86:2: 'तथाविद्या' read as 'तथा विद्या' (vidya tattva), not avidya; 'मया' is a slip for 'माया'.
+- 86:5: The compound 'क्रविक्रमसुप्रभाः' is partly unclear; said so in the text.
+- 86:8: Which of 'घोरामरौ' is the mantra and which the bija is not clear from the printed text; said so.
+- 86:18: 'तदक्षराभावं' (possibly 'अङ्कुराभाव', cf. 85:26) and 'रुद्राण्यावाहनं' (Rudra or Rudrani) are uncertain; both stated as inferences.
+- 87:1: Printed 'भावेश्वरसदाशिवौ': the two tattvas are Ishvara and Sadashiva; the 'भावे' part is unclear.
+- 87:3: How the dual forms (घनौ, निरञ्जनाकारौ, स्वशिवौ, दीप्तिकारणौ) split into names is uncertain; the text says so.
+- 87:5: Long key: the twelve-pada mantra plus the kala's mantras, bijas, nadis and vayus; 'विन्दूपकारकौ' is unclear, 'यसा' read as Yashasvini and 'कर्मक' as Kurma (inferences, stated as such).
+- 87:17: Printed 'पाशाङ्कुश' read as 'पाशाङ्कुर' (sprouts of the bonds), as in 85:26.
+- 87:20: 'रौद्रात्मानं नियोजयेत्' is not fully clear (cf. 'विद्यात्मानं नियोज्य' at 85:29); said so in the text.
+- 88:2: 'भुवनाष्टकसिद्धिकं' seems to hide the first bhuvana's name (form uncertain); said so.
+- 88:3: Printed 'अनाश्रितनष्टमं' read as 'अनाश्रितम् अष्टमम्' (Anashrita, the eighth bhuvana).
+- 88:4: 'वीजेन देहकारकौ' (the bijas) is not clearly construed; said so.
+- 88:8: Ritual verse; its sentence continues in 88:9. Pranayama steps are part of the rite's description.
+- 88:9: Ritual verse; completes the sentence begun in 88:8. Printed 'vahnim' read as the kala placed in the kunda fire, as in 87:8.
+- 88:11: Printed 'sada khyate' stands where 87:9 has an address to the lord; the request is to Sadashiva, clear from context.
+- 88:12: Ritual verse; 'tadana' is a mantra-based symbolic act, not physical harm.
+- 88:13: Mantra at the head of this key belongs to the tadana of 88:12; the verse does not say what 'jyeshthaya' with the ankusha mudra denotes.
+- 88:14: Mantra printed at the head of this key belongs to the separation step of 88:13; the svaha-ending mantra itself is not printed.
+- 88:16: 'Nishkriti' rendered as expiatory purification; parallel 87:14 uses the kavacha mantra instead of the mula.
+- 88:18: Printed 'sapravarabhijaptaya' read as 'saptavara-' (consecrated seven times), as the parallel 87:15 shows.
+- 88:20: 'Pashankusha' kept literal; the verse does not open its sense.
+- 88:21: Ritual verse; 'adhikarasamarpana' read with the 'fee' mantra of 88:22.
+- 88:22: Mantra offers 'manovindu' (mind and bindu, printed with v for b) as the fee, parallel to 87:19.
+- 88:23: Sentence continues into 88:24; the object of the second half is shared across two verses.
+- 88:24: Object (the purified self) carries over from 88:23; parallel 87:20-21.
+- 88:26: Printed 'karunyanan moksayitva' is corrupt, read as 'karunyena'; who is freed is not stated (the disciple by context).
+- 88:28: The two mantras at the head of this key belong to the cutting in 88:27.
+- 88:29: Mantra at the head of this key belongs to the shikha homa of 88:28; the self struck is the disciple's by context.
+- 88:30: The object of the verbs (the disciple's self) carries over from 88:29.
+- 88:33: The 'sixfold' items taken from the five sources are not enumerated in the verse.
+- 88:34: Start of a seven-stage technical meditation list that continues over several verses.
+- 88:35: The half-line on puraka and kumbhaka recurs at 88:39, where its action continues.
+- 88:36: Third and fourth of the seven stages; the 'seventh cause' and the term 'vikhara' are not explained in the verse.
+- 88:37: Fifth stage and the first half of the sixth; the description is condensed but its place in the list is fixed by 88:38.
+- 88:38: Completes the seven-stage list (prana, mantra, nada, prashanta, shakti, kala, tattva); the term 'vikhara' is not defined in the text.
+- 88:40: Uses the six adhvans as general Shaiva background; the verse does not list them.
+- 88:41: Text corrupt: makara is placed here and again at the palate in 88:42, and the whole omkara is named as Vishnu's denoter; which syllable sits where is uncertain.
+- 88:42: This verse is clear (makara at the palate for Rudra, bindu at the forehead for Ishvara); the confusion with makara lies in 88:41.
+- 88:47: The sentence continues into 88:48.
+- 88:49: 'Dakshina' here is the southern direction, paired with 'saumyavaktra' (facing north) in 88:50.
+- 88:50: 'Saumyavaktra' read as facing north (saumya = northern), not 'gentle-faced'.
+- 88:52: The chapter's concluding verse of the Nirvana initiation; it contains four actions in one sentence.
+- 89:4: Printed 'tattvavata' read as 'tattvavrata' (the whole group of tattvas); the main sense is clear.
+- 90:4: Printed 'ekarudraksham' read as the name Ekarudra, which the count of eight requires.
+- 90:5: Loose form 'yagalayan' leaves the direction of the bath-pavilion uncertain; the main sense is clear.
+- 90:6: 'Anantamanasam' read as 'anantam manasam vinyasya' (mentally installing Ananta on the seat).
+- 90:8: 'Shambara' read in its lexical sense 'water': the pots holding the Vidyeshvaras and the ocean-waters.
+- 90:9: 'Svadhadharana' is not explained in the verse; the reading may be loose.
+- 90:10: The list of insignia continues into 90:11; the sense of 'ghati' is not certain.
+- 90:16: 'उपबद्धाय' does not construe and 'शम्बरैः' is read as 'with mantras' only tentatively; both are stated as uncertain. The main instruction is clear.
+- 90:17: Sanskrit has a typing corruption ('स्वस्मिसंस्ततस्कृत्यमाविशेत्'), read as स्वस्मिंस्ततः स्वकृत्यमाविशेत् and stated as such. Draft had made the last line a prayer to Shiva; it is the guru's instruction to the new acharya.
+- 90:18: Promise of desired results from anointing; PHAL caveat added. Mantra syllables named only as syllables.
+- 91:2: Phala-shruti: merit and freedom from sin promised for bathing the deities; PHAL caveat added.
+- 91:3: Phala-shruti: promised burning of sin and becoming a god; PHAL caveat added.
+- 91:4: Promised benefits of praising the gods; PHAL caveat added. Typing slip 'अल्पायासनं' read as अल्पायासेन.
+- 91:5: First half is merit promised (PHAL); second half begins a terse prashna-divination method (JYOTISH); its details are not given and the text says so.
+- 91:6: Terse prashna-divination rules; 'यञ्चादौ' is read tentatively as पञ्चादौ and the text says so. JYOTISH caveat added.
+- 91:7: Very terse divination rule; the first line ('एकत्रिकातित्रिकान्ते पदे द्विपमकान्तके') cannot be construed and the role of 'इन्द्र' and 'नृप' is unclear. JYOTISH caveat added.
+- 91:8: Terse longevity-computation rule; the words construe but the counting method is not given, and the text says so. JYOTISH caveat added.
+- 91:9: Terse divination procedure (chalk-drawn zigzag lines, a touched square); the counting sequence is not explained and the text says so. JYOTISH caveat added.
+- 91:10: Terse divination board and dice rule; the layout of the 64-square is not described and the text says so. JYOTISH caveat added.
+- 91:11: Aya rule: 'समा हीना विषमाः शोभनादिदाः' construed as even ayas inferior, odd ayas auspicious (the draft had misread it). The first line's sequence is unclear and stated as such. JYOTISH caveat added.
+- 91:12: Terse description of how Tripura name-mantras are built from letters; the exact sequence is not given and the text says so.
+- 91:16: Second line is garbled in print ('सस्वरैसाद्यैः कान्तैर्'); its detail is stated as uncertain, the main sense (all mantras from the 51 letters and 16 vowels) is clear. 'खरैः' read as स्वरैः.
+- 91:17: Last verse of the chapter (no colophon). The derivation 'स्वाब्धिदेवेन्द्रवर्तनात्' is unclear and stated as such; the rest is clear.
+- 92:1: Draft had left 'शिवाणुभिः' open and listed four parts; construed as 'the pedestal is Shakti, the linga Shiva; their union by Shiva-mantras (अणु = mantra) is pratishtha'.
+- 92:3: Definitions of the second and third kinds (स्थापन, स्थितस्थापन); 'प्रतिष्ठाभिन्नपीठस्य' can be split two ways and both are given.
+- 92:4: Draft had read the second line as part of उत्थापन; it begins the definition of आस्थापन, named in the next verse.
+- 92:5: 'द्विधा विष्ण्वादिकस्य च' is terse and its sense is stated as probable.
+- 92:7: Soil colours and smells are assigned to the four varnas; VARNA caveat added. The pairing is clear in the Sanskrit (the draft had called it jumbled).
+- 92:8: 'पूर्वा' is the east (paired with ईश and उत्तर), not 'first' as the draft had it; what is oriented to these directions is not stated.
+- 92:9: 'उत्तमान्तां' read as उत्तमां तां; the water test is only hinted at and the text says so.
+- 92:11: Whether the thousand are recitations or oblations is not stated; left open.
+- 92:14: 'दिग्बलं' is read as दिग्बलि, an offering to the directions; no animal or meat is mentioned in the verse.
+- 92:15: Typing slips 'वस्त्रयुगच्छज्ञं' and 'ब्रह्मगोष' read as वस्त्रयुगच्छन्नम् and ब्रह्मघोष. VARNA caveat removed: the verse only names a dvija as the pot-bearer and ranks no one.
+- 92:17: Object of 'नयेत्' is not stated; the draft had supplied a water-line, but the context (92:15 and 92:18) points to the pot carried by the dvija, and the text says so.
+- 92:20: 'भूः कुमारीं चेद्' is unclear: with causative खानयेद् it may mean 'have a maiden dig' (as the site English takes it) or refer to a maiden asked the question; both are stated as possible. The main instruction (dig to gravel or water, remove the शल्य) is clear.
+- 92:21: 'अग्नेर्ध्वजादिपातिताः' does not construe with certainty and the text says so; the rule (question-letters of the nine groups reveal a buried object) is clear. JYOTISH added.
+- 92:22: Omen-reading (bodily change, animals, cries) for locating a foreign object; JYOTISH added.
+- 92:23: Letter-group divination chart for locating foreign matter; JYOTISH added.
+- 92:25: 'शवकीतादि' is unclear as printed and 'कपाल' may be skull or potsherd; both stated as uncertain, the rest of the table is clear. JYOTISH added.
+- 92:26: 'तद्वदवर्गाच्चानर्थकरानपि' and the garbled 'प्रीक्ष्यात्मभिः' are stated as uncertain; the second line is read as filling the pit in handfuls, in layers of eight finger-breadths, continuing into 92:27. JYOTISH added for the table.
+- 92:27: Ground preparation after removing the शल्य. JYOTISH removed: the verse has no omen or prediction.
+- 92:31: 'पादधर्मादिसञ्ज्ञकाः' is read tentatively (stones as 'feet', named Dharma etc.) and stated as such; the measurements are clear.
+- 92:32: Draft had misread 'शैले' as a separate place getting bricks; 'शैले' and 'इष्टकामये' both qualify 'प्रासादे' (stone temple: stone slabs; brick temple: bricks).
+- 92:33: The mark 'नववक्त्र' is not explained in the verse and is left unexplained.
+- 92:34: 'क्रमाधः' read as क्रमात् अधः: the five pots go beneath the five stones in order (the draft had called the relation unclear). Nidhi names flagged as tradition.
+- 92:37: The repeated names 'पूर्ण/उत्तर' in this key look like a scribal repetition of the previous line.
+- 92:43: 'चिन्ता' in the second section is read as a slip for 'चित्त'; the sentence continues in the next key.
+- 92:47: The sentence about the lokapalas continues into the next key ('विन्यस्य').
+- 92:59: The sense of 'मूर्धान्तम्' is not certain; the text says so.
+- 93:1: Chapter heading 'वास्तुपूजादिविधानम्' and speaker label 'ईश्वर उवाच' are merged into the key.
+- 93:3: The sense of 'उत्तराननम्' (pose during wall-building) is uncertain; the text says so.
+- 93:7: The phrase 'अनुजं फलं' after 'महामर्म' is not construable and is left unexplained in the text.
+- 93:8: The names printed in 93:7-8 do not clearly add up to the stated twelve; the text says so.
+- 93:11: 'विमांस' (possibly bird's flesh) and 'शुक्तु' (possibly सक्तु) cannot be construed with certainty; the text says so. BALI added because one possible reading is a meat offering.
+- 93:13: Bhṛṅga receives a bird's tongue ('जिह्वां पक्षिणः'); BALI added.
+- 93:14: 'क्षीरं वृक्षजं' can be read as milk plus a twig or as a twig of a milky tree; both are stated.
+- 93:15: Includes an offering of liquor (सुरासव) to the Asura pada; text states it is described, not commended. No caveat constant fits liquor; editor may wish to check.
+- 93:18: The deity name printed 'मूषये' (perhaps ऋषये) and the food 'लोपी' are unclear; the text says so.
+- 93:23: 'मासं मार्गम्' is read as 'मांसं मार्गम्' (deer's flesh) offered to Rudradāsa; BALI added.
+- 93:27: Meat, bile and blood offered to the outer deities; BALI appended.
+- 93:28: Bones, blood, bile and meat offered to an outer deity; BALI appended.
+- 93:29: Meat with blood offered to Jambhaka; BALI appended.
+- 93:33: Whether 'दुर्जय/दुर्धर' are names or epithets of the two diagonals is not stated; the text says so.
+- 93:35: 'भूतपदा' is read as the word-numeral five (भूत = 5), matching 'षट्पदाः' in 93:34. 'चतुस्त्रिंशच्छतम्' may be 134 or 3400; the text says so. Many manuscripts read 'दशमं स्थापने' for 'देशसंस्थापने'.
+- 93:36: 'रसाग्निभिः' read by the usual word-numeral rule as 36 (रस 6, अग्नि 3).
+- 93:37: 'शक्तिकाः' (pada count of Skanda and the others) is unclear and is said so; the rest is plain.
+- 93:39: 'पञ्चचिंशत्' read as an OCR slip for 'पञ्चविंशत्' (25, as the English has); 'चितौ' left open.
+- 93:41: 'शाषाकस्य' cannot be identified and is said so; the sentence runs on from 93:40.
+- 94:2: New chapter begins here (title and speaker label are the edition's, not the verse); previous chapter ends before it.
+- 94:4: Sentence runs into 94:5 (verb 'न्यस्य'); the 'नकार' mantra is not spelled out.
+- 94:6: 'शम्बरैः' and 'मूर्तिनाथानाम्' are unclear and said so; the eight 'धर्मादि' are not named in the verse.
+- 94:8: 'मस्य' is a printing slip (probably 'न्यस्य'); 'आधान' left open in the text.
+- 94:9: 'बलि' read as the food-offering (भूतबलि) as in the preceding verses, not animal sacrifice.
+- 94:10: 'ऽर्धतः' with the Subhadra pot is unclear and said so; the five-stone scheme is plain.
+- 94:11: 'मध्यभावे' (often taken as 'in the absence of the middle stone', as the English has) is grammatically uncertain and said so.
+- 94:15: First half ends the Bhadra mantra, second half begins the Jaya mantra, whose address is repeated at the start of 94:16.
+- 94:18: The three tattvas are not named in the verse.
+- 95:1: New chapter (title is the edition's); 'भुक्तिमुक्तिदाम्' is a promise of fruit, PHAL added; 'ताश्' read as 'ताम्'.
+- 95:3: Tithi rules for consecration, JYOTISH added; whether 'पञ्चमं दिनम्' means only the fifth or up to the fifth is left open.
+- 95:4: Auspicious nakshatras and weekdays for consecration; 'शषाः' read as a typing slip for 'शेषाः'; JYOTISH added.
+- 95:5: Auspicious nakshatras and lagna signs for consecration; sign names 'अलि', 'स्त्री', 'धन्वी' read as Scorpio, Virgo, Sagittarius; JYOTISH added.
+- 95:6: Jupiter's houses ('नवर्क्षेषु सप्तस्थानेषु') cannot be recovered from the print and Venus ('विनर्तुं शितः') is probable only; Mercury's list is clear. JYOTISH added.
+- 95:7: Planetary houses for consecration, continued; JYOTISH added.
+- 95:8: Planetary houses for consecration, continued; JYOTISH added.
+- 95:9: Aspect strengths in astrology expressed with number-words (मुनि, राम, दिक्, भूत, ग्रह); JYOTISH added.
+- 95:10: Rising-sign durations: Pisces/Aries 3¾ nadis is clear, but the Taurus/Aquarius figure as printed would equal it, so the text looks corrupt there; left open. JYOTISH added.
+- 95:11: Duration of rising signs in ghatikas; sign synonyms (चाप, अलि, हरि, कर्कट) explained; JYOTISH added.
+- 95:12: Classification of signs (sthira, chara, dvisvabhava); JYOTISH added.
+- 95:13: Auspicious lagna; 'बलायुधी' read as a print slip for 'बलायुषी' (strength and life). JYOTISH added.
+- 95:14: Results of a well-placed lagna and the definition of kendra; JYOTISH added.
+- 95:15: Planets in kendra and malefics in the 3rd, 11th and 4th place as printed; JYOTISH added.
+- 95:16: Muhurta rule extended to other works (JYOTISH added); the alternative measure 'धानसम्मिताम्' is unclear and left open; sentence runs into 95:17.
+- 95:17: Mandapa before the temple; the distance 'हस्ताद् द्वादशसोपानात्' is unclear and left open.
+- 95:20: 'तद्गुरोः परम्' (probably the acharya's principal kunda) is uncertain and said so.
+- 95:21: 'चारत्रिमात्रकम्' read as 'च अरत्निमात्रकम्' (one aratni for 100 oblations).
+- 95:23: Fire-pit shapes are clear; the second half ('तिर्यक्पातशिवं', pit depth) is unclear and said so.
+- 95:28: Tree-name-direction pairing follows the verse's 'क्रमात्' with east, south, west, north order.
+- 95:31: The eight colours of 95:30 are assigned by order from the east; Brahma's flag has no stated place.
+- 95:32: 'हस्तप्रदेशिताः' (probably 'हस्तप्रवेशिताः') is uncertain and said so.
+- 95:33: Draft misread 'वैकुण्ठेष्टौ पिनाकिनि'; corrected to twelve clays for Vishnu, eight for Shiva. Only seven sources are named across 95:32-33.
+- 95:34: Five bark-decoctions and eight seasonal fruits for the consecration bath; the eight fruits are not named in the verse.
+- 95:35: 'वक्ष्ये' sits oddly inside the list of waters; read as Shiva's word with the list continuing.
+- 95:36: Bath materials; the lone 'पञ्च' (probably pañcāmṛta) and 'पिष्टनिर्मित' are uncertain and said so.
+- 95:37: List of bath materials continues into the next key; the herb names and the use of the thousand-holed pot are not explained in the verse.
+- 95:40: 'कुम्भगण्डकान्' is uncertain (manuscripts read it differently); the rest of the list is clear.
+- 95:47: Printed 'त्रिशता' read as त्रिंशता (thirty); the site English says three hundred.
+- 95:49: 'फलविंशाष्टमानानि' is unclear and the text says so; the rest of the list is plain.
+- 95:55: Graded honorarium: the two quarter-reductions are read as successive; the exact base is slightly open.
+- 95:56: Printed 'वज्रार्कशान्तौ' read as वज्र + अर्ककान्त, which makes the list tally with 'eighth'; the site English reads 'for peace of thunderbolt and sun'.
+- 95:57: 'सारिकङ्कुष्ठं' can be divided two ways; the text says so.
+- 95:60: Only seven grains are named in this verse; eight tallies only with ब्रीहि from 95:59; the text says so.
+- 96:4: Printed 'भूतं' read as part of the name भूतसञ्जीवन (a manuscript reads so); four pairs of pots, one per door.
+- 96:9: The mantras close the weapon-worship of 96:8; the eight names open the banner deities of 96:10.
+- 96:18: First line (साधारं कलसं तस्मिन्) is unclear in context and the text says so; the second line and its continuation in 96:19 are clear.
+- 96:19: Tattva-nyasa: Shiva, Vidya and Atma tattvas on forehead, shoulders and feet with Rudra, Narayana, Brahma as deities; 'निजसञ्चरैः' left open.
+- 96:28: Printed 'स्वरारूढं' (Nairrita's mount) is unclear, perhaps खरारूढं; the rest of the verse is plain.
+- 96:36: Printed 'निनिष्ठा' read as निविष्टाः (seated).
+- 96:38: Printed 'सर्वदिग्भागे' (all quarters) breaks the S/W/N pattern of 96:39-41, which implies east; the text follows the print and says so.
+- 96:48: 'सञ्छाट्य' read as a slip for 'सञ्छाद्य'; 'धर्मजप्त' probably for 'वर्मजप्त' (cf. 96:70, 96:77). The kāraṇa-śodhana rite is not described in the verse.
+- 96:53: The fraction named by 'विकारांश' cannot be fixed from the text; the explanation gives the general sense only.
+- 96:55: Last foot 'गम्भीरात्र च हास्तिके' is garbled; read from the near-duplicate 96:56 ('गम्भीरा नवहास्तिके').
+- 96:56: Near-duplicate of 96:55; this copy has the readable last foot.
+- 96:58: Corrupt text ('गम्भीरत्वष्टयुवाभ्यां', 'लिङ्गमस्तकमस्तकं'); the depth figure cannot be recovered.
+- 96:59: Corrupt/terse: the parts named (2 + 6 + 2) do not tally with the stated eight; 'षड्भागपरिवर्तन' and 'उक्त्वा/मुक्त्वा' are not construed with certainty.
+- 96:60: Read with 96:61: for gem lingas their own form and lustre serve as the mark; gold lingas take two yavas.
+- 96:64: 'प्राच्यं' read as 'प्रार्च्य'; 'भर्तृगाः' = married women (cf. feminine 'ताः' in 96:65); the thread and kusha belong to the nirmañjana of 96:65.
+- 96:75: Compound read as शस्त्रम् अस्त्र-शत-आलब्ध (weapon touched a hundred times with the astra mantra), निद्राकुम्भ and ध्रुवासन.
+- 96:80: Second line clear (Atma/Vidya/Shiva tattvas in the three sections, cf. 96:18); the boundary and measure words of the first line are not fully construable and are not given figures.
+- 96:83: 'सर्वं' read as शर्व and 'भवमखेश्वरं' as भव + ईश्वर; the eight lords pair in order with the eight murtis of 96:82.
+- 96:84: 'त्रिमात्रिकः' may qualify हकार or the following प्रणव; the text says so.
+- 96:88: Read as: the murtipa priests are to be regarded as Vidyeshas (pure), Lokanayakas (impure) or Mantranayakas (for the bhogin, reading 'भोगिनी' as भोगिनः); the referent of 'शुद्धे आत्मनि' is not spelled out and the text says so.
+- 96:89: Three of the four numbers (8, 5, 3) match the alternative schemes of 96:82-87; the 25 does not tally with the 36 tattvas of 96:78 and is left unassigned.
+- 96:93: 'सर्वार्थसाधकः' promises the rite's fulfilment of all aims; PHAL caveat added.
+- 96:96: 'शक्त्यन्तं' (masculine) goes with वृषभं, not शिलां; its exact sense is left open in the text.
+- 96:101: The 'five' alternative names only three (महामोहा, घोरा, त्रितयज्वरा); the text says so.
+- 96:110: The last word of the list, 'करेणुकान्', does not fit; left unexplained, the main sense is clear.
+- 96:113: 'ब्रह्मादि ... विष्ण्वन्त' read as the Brahma and Vishnu portions of the linga, from 96:111-114 and 97:28.
+- 96:116: The word 'पूर्णाछिन्नं' is unclear in print; the text says so, the main sense is clear.
+- 96:120: 'ज्ञानी' read as jnana-shakti in the linga, from the parallel 97:39 ('ज्ञानी लिङ्गे क्रियापीठे').
+- 96:122: Printed half-line reads 'कृतो ऽपि फलप्रदः' (even without adhivasana the rite gives fruit), but the pada is a syllable short; explained as 'कृतोऽपि न फलप्रदः' (it does not). Editor should confirm against a printed edition.
+- 97:1: Key begins with the chapter title (शिवप्रतिष्ठाकथनं) before the speaker label; the verse proper is explained.
+- 97:9: Printed 'शस्त्रांश्' (weapons) read as 'शस्यान्' (crops), a one-letter slip.
+- 97:20: First half-line ('चतुर्भिः सह कर्तव्या देवयज्ञस्य पृष्ठतः') lacks the noun for 'कर्तव्या'; read as the procession with the four murtipas, and the text says what is unclear.
+- 97:21: The half-line 'द्वारेण द्वारबन्धेन द्वारदेशेन तच्छिला' is obscure in construction; the text says so.
+- 97:22: The first half-line ('द्वारबन्धे शिखाशून्ये तदर्धेनाथ तदृते') is obscure; the text says so. The main rule (bring Maheshvara through the door without touching it) is clear.
+- 97:24: Vastu-type omen: entering by a wrong door said to bring loss of lineage (a folk belief, per the verse itself); JYOTISH caveat added.
+- 97:27: The fire-and-burning comparison is traditional, not in the verse, and is marked so.
+- 97:29: The word 'नाभिदीर्घाभिः' is unclear; the text says so, the main sense is clear.
+- 97:33: Printed 'कुञ्चान्येष्वपि' read as 'किञ्चान्येष्वपि' (and in other faults too).
+- 97:34: The phrase 'लक्षणस्यांशलक्षणं' is obscure; the text says so and leaves it open.
+- 97:38: 'षडर्चादि' is not explained in the verse and is left open in the text; the three tattvas are read from 98:2.
+- 97:39: Printed 'ज्ञानी' read with 'क्रियापीठे' as jnana-shakti in the linga and kriya-shakti in the pitha, after 98:5.
+- 97:44: 'सशिवो' is hedged in the text; 'शिवेन' read as oblations with the Shiva mantra.
+- 97:52: The meaning of 'दृष्ट' as one of the seven attributes is not explained in the verse; flagged in the text.
+- 97:55: 'बलि' here is the offering given earlier to the guardians of the directions; no animal sacrifice is stated.
+- 97:57: Printed 'ब्रह्माणी' read as 'ब्रह्माणि' (the five brahma-mantras given in 97:58).
+- 97:58: Contains mantra formulae (bija syllables), named as mantra syllables without meanings.
+- 97:60: 'वाणरोहे' is unclear; read after 'नदीसमुद्ररोहाणां' (97:84) and hedged in the text.
+- 97:61: Second sentence completes in 97:62 (the yajamana is bathed with the pot kept in 97:54).
+- 97:62: Printed 'कुम्भे न' read as 'कुम्भेन' (instrumental): the yajamana is bathed with the pot kept in 97:54; no prohibition.
+- 97:66: Merit of installation presented to the sacrificer; PHAL caveat added.
+- 97:72: The three tattvas of Brahma's pada are not named in the verse; the text says so.
+- 97:74: Second line appears corrupt ('मायांशदेशशक्त्यनतं शिवा शिवोप्तरोचिषां'): whose pada it is cannot be recovered; the first line is construed with 97:73.
+- 97:76: Printed 'भावं' read as 'भागं' (part), which 97:77 confirms (fifth of six, seventh of eight).
+- 97:81: Exact application of the division is not given in the verse; the text says so.
+- 97:85: 'सीक्षण' is not clear and is hedged in the text; 'तक्षणात्' read as 'तत्क्षणात्'.
+- 97:86: Phala-shruti: wish-granting promised after a year; PHAL caveat added.
+- 99:2: The three tattvas are named from the parallel verses 98:2 and 100:2-7; 'खादिपञ्चक' read as the five elements beginning with space.
+- 99:3: The technical term 'सदेशपद' is not explained in the text; the explanation says so.
+- 99:4: 'शक्त्यन्त' is a technical term not explained in the text (also at 97:31); the explanation says so.
+- 99:5: Refers back to earlier Surya mantras without naming them; the name-endings are given without examples.
+- 100:2: Interpretation of 'रूपतः' is tentative; the explanation says so.
+- 100:4: List of substances; the main sense is clear, but the split of one compound ('सर्षपरागेन्द्रमोहनी') is uncertain and the explanation says so.
+- 100:5: 'प्रासादधश्च' is unclear and said so; 'उदुम्बर' read as the door-sill (threshold), not the fig tree, from the door context.
+- 100:7: The grammar of 'सर्वमङ्गले' is unclear and said so; 'आकाशदेश' read as the open space of the doorway.
+- 101:1: The sentence is completed in 101:2-4; 'पूर्ववेद्याः' may mean the eastern altar or the altar named before.
+- 101:2: One word ('कतमोद्द्भतं') is garbled and said so; the sense (a pot of gold etc. with panchagavya on the lotus) is clear from 101:2-4.
+- 101:5: Terse yogic sentence running from 101:4 to 101:6; the main sequence is clear, the compound 'सर्वात्मभिन्नात्मानम्' is ambiguous and said so.
+- 101:6: 'न्यस्ततन्त्रातिवाहिकम्' is read tentatively ('आतिवाहिक' = subtle body) and said so.
+- 101:7: Technical Shaiva terms listed without explanation in the text; the plain sense (body, kalās, the letters up to क्ष with Vāgīśvara placed in the pot) is clear.
+- 101:8: Numbers checked: 10 nāḍīs, 10 prāṇas, 13 indriyas; their names are not given in the verse.
+- 101:9: Dense Shaiva terminology; the list is clear, but 'सुसम्वरैः' and 'मायाकाश' are not explained in the text and the explanation says so.
+- 101:13: Close of the pot rite; 'प्रकृत्यन्ते', the referent of 'तम्' and the three portions are not explained in the text, and the explanation says so; the main sense is clear.
+- 102:2: First line of the Sanskrit ('तडागार्धप्रवेशाद्वा यद्वा सवार्धवेशनात्') is corrupt and its sense cannot be recovered; only the second line (material of the finial-spike) is explained.
+- 102:3: Corrected: 'मूर्तिमानतः' read as 'by the measure of the image', not 'embodied'; 'चक्राढ्यः' taken with the śūla of 102:2.
+- 102:5: Measures checked: jaṅghā, half the jaṅghā, the staff's length, or at will.
+- 102:6: Number words explained by the conventional values (shakra 14, graha 9, rasa 6).
+- 102:7: Phala-shruti ('sarvakamadah'); PHAL caveat added.
+- 102:8: Omen lore (breaking of the flagstaff portends harm to king or patron); JYOTISH caveat added.
+- 102:9: The link of this shanti to the broken staff of 102:8 is inferred from the order of verses and stated as such.
+- 102:11: 'मृदु' read as 'मृद्' (earth) from the parallel 96:46; the role of 'प्रासाद' and of 'रस' is unclear and stated as such. The main sequence (bath, anointing, covering, couch) is clear.
+- 102:13: 'तयार्थतत्त्व' is garbled; read as आत्मतत्त्व from 'द्वितीयकम्' (vidyā second) and the triad in 98:2 and 100:6-7.
+- 102:14: 'सहिताणुभिः' is not clearly construed; stated as unclear in the text.
+- 102:18: 'सर्वतत्त्वमयम्' may qualify the temple or Shiva; both readings are given.
+- 102:19: Sentence continues into the next verse ('वृतम्' agrees with 'ब्रह्माण्दकम्'). Hells appear only as a name in a cosmic list, so no caveat.
+- 102:20: 'पञ्चाष्टक' is not explained in the text and is left unexplained.
+- 102:21: Two printed words are corrupt ('वृद्धयोन्यवृक', 'नाशाविधि') and left unexplained; the main sense (further cosmic layers contemplated on the jaṅghā) is clear from 102:20.
+- 102:22: The tattva ascent (puruṣa, the four from vidyā, then māyā in 102:23) is clear; 'पट', 'सिंह' and 'वाम' are unclear and left unexplained.
+- 102:27: Phala-shruti ('फलमीहितम्'); PHAL caveat added.
+- 102:28: 'युतम्' taken with पाशुपत; the armed 'adhipas' are not named in the verse.
+- 102:29: Phala-shruti (heaven); PHAL caveat added. The yajamāna gives the fee to the guru and is promised heaven.
+- 102:30: Phala-shruti (merit measured in atoms and thousands of yugas); PHAL caveat added.
+- 103:3: 'मध्यस्थं' is not clearly construed and is said so.
+- 103:4: 'संस्थाप्य' is read in the sense 'to be re-established'; the river case continues into 103:5.
+- 103:6: Unit of the numbers 'shata'/'sahasra' (probably oblations) is not stated in the verse; said so.
+- 103:8: Sentence continues into the next verse.
+- 103:9: The petition runs on into 103:10.
+- 103:10: Printed 'rusistavadividhina' is corrupt; its probable sense is given as such. The rest of the verse is clear.
+- 103:11: 'Samsthapya' here is not the new installation (that comes at 103:19); said so.
+- 103:14: Sentence continues into the next verse (the verb 'hutva' is there). 'Pashupatanuna' read as the Pashupata mantra.
+- 103:15: Sentence continues into the next verse.
+- 103:16: Sentence continues into the next verse.
+- 103:17: Object of the binding is not named in the verse; understood as the removed linga. 'Mantri' read as the mantra-performer.
+- 103:18: Sentence continues into the next verse; 'mahapashupata' is truncated in print, read as the Mahapashupata (astra) mantra.
+- 103:19: Sentence continues into 103:20; 'गोत्रस्' tentatively read as 'गोत्रैः', said so in the text.
+- 103:21: 'मन्दिरान्तरं' read as 'another temple' (the rebuilt one); the purpose of the sword is inferred from context and said so. Vastu results (death, loss of wealth) carry the JYOTISH caveat.
+- 104:1: Chapter title 'प्रासादलक्षणं' precedes the speaker label; listener addressed as 'शिखध्वज' (Skanda).
+- 104:2: 'अद्रिभागेन' is corrupt; the arithmetic of the four-part division gives the sanctum half the field, offered as an inference. The five-part division tallies with 104:3.
+- 104:3: First half is clear and tallies with 104:2; the grading of sanctum sizes ('ज्येष्ठभागद्वयेन', two parts for both large and middling, three for small) does not tally and is said plainly to be unclear.
+- 104:4: 'षोढाभक्ये' read as 'षोढाभक्ते' (divided into six). The total from which the small sanctum's three parts are taken is not stated; said so.
+- 104:5: The six-part division tallies if 'गर्भ' here means the space either side of the pedestal (inference, said so). The subject of 'द्विगुणो' is 'उच्छ्रयः' in 104:6.
+- 104:6: 'त्रिदुच्छ्रयः' read as 'क्वचिद् उच्छ्रयः' (height, the subject of 104:5-6); the number in 'अर्धार्धद्विगुणो' is uncertain and said so.
+- 104:7: 'परिधिस्त्रयं शको' is corrupt, tentatively read as 'परिधेस्त्र्यंशको' (a third of the perimeter); 'विएस्तीर्णा' = 'विस्तीर्णा'. The main instruction (nemi around, rathakas in the middle) is clear.
+- 104:8: The noun counted in 'अष्टौ वा चतुरो' is not in the verse; read from context (with 104:9) as subsidiary shrines, said so.
+- 104:9: 'प्रदक्षिणां वहिः कुर्यात्' can mean arranging the subsidiary shrines clockwise or making an outer ambulatory; both given. The pairing in 'स्कन्दोग्निर्वायुगोचरे' is unclear and said so.
+- 104:10: The four-part division of the spire continues into 104:11.
+- 104:11: 'त्वग्नेः ... मलसारकः' read as 'त्वग्रे ... (आ)मलसारकः' (the amalaka atop the spire); the list of five temple classes continues into 104:12.
+- 104:12: Tripishtapa printed as 'त्रिविष्ठपञ्च' (typing slip); first two of the five shapes (square, oblong) given here.
+- 104:14: Names of the first class (Vairaja); list continues into 104:15.
+- 104:15: Names in 104:14-15 count ten against the stated nine kinds (nine if 'नन्दिर्वर्धमानस्' is one name); said plainly.
+- 104:16: Second class (Pushpaka): names continue into 104:17; the names count eleven against the stated nine, said plainly.
+- 104:17: Completes the Pushpaka list (eleven names against the stated nine) and begins the Kailasa list (round).
+- 104:19: 'नृक्षनायकः' read tentatively as 'ऋक्षनायकः', said so; 'पृथवीधरः' = 'पृथ्वीधर'. The nine names tally.
+- 104:20: Closes the round-oblong (Manika) list and opens the last (eight-angled) list.
+- 104:21: Tripishtapa (eight-angled) list of nine; the overall 45 does not tally with the printed Vairaja and Pushpaka lists, said so.
+- 104:22: 'लाटादीनाम्' read as styles of Lata (Gujarat region) etc.; the noun 'प्रासाद' is supplied from context.
+- 104:23: 'प्रचण्डकं' is left unexplained; 5, 3 and 4 tenths are breadths of separate members, not parts of one sum.
+- 104:24: The exact shape meant by 'कोणविस्तीर्णा मध्यमान्ता' is not clear; said so.
+- 104:25: 'महताङ्गर्भपादतः' = 'महतां गर्भपादतः'; the noun (doors) is supplied from 104:24 and 104:26, and the base of the 'fifth part' is not stated; said so.
+- 104:26: 'षष्ट्याधिकात् ... शतात्' = 160 angulas (the site English 'from sixty up to a hundred' is wrong); the four best doors are 160-130 by steps of ten.
+- 104:27: Ten door-heights (4+3+3, from 160 down to 70 angulas by the rule of 104:26) and the rule 'breadth = half the height'; the three increments are in 104:28.
+- 104:28: 'विशाखास्तदुदुंवरे' is slightly garbled; read as the jambs and the threshold, said so.
+- 104:30: 'पादवर्णाभिः' cannot be construed and is left open; the rest is clear.
+- 104:31: Vastu 'piercing' (vedha) results: pillar, tree, well, field. JYOTISH caveat added.
+- 104:32: Vedha results; 'सभाबिद्धे न दारिद्र्यं' (a favourable result in a list of ill ones) and 'वर्णबिद्धे निराकृतिः' are given as printed and flagged as uncertain; JYOTISH caveat added.
+- 104:33: Vedha results: mortar, stone, shade; last quarter begins the remedy sentence finished in 104:34. JYOTISH caveat added.
+- 104:34: Remedies for vedha (cut, uproot, enclose, leave double distance); 'द्विगुणत्यागात्' lacks the measure it doubles. JYOTISH caveat added.
+- 105:3: The second half's count does not tally: printed 'द्वादश' (twelve) against the ten lines an 81-square grid needs and the nine names in 105:4; said plainly. The main sense (cross lines forming the 81-square grid) is clear.
+- 105:4: Nine names against the ten lines needed (and 'twelve' printed in 105:3); the count mismatch is stated plainly.
+- 105:5: East side lists seven names against the stated eight (compare ch. 93: Isha, Parjanya, Jayanta, Mahendra, Ravi, Satya, Bhrisha, Antariksha); said plainly. 'हव्यवाहञ्च' (105:6) heads the south group, as in ch. 93.
+- 105:6: 'पूर्वाणि' is read as a corruption of 'पूषाणं' (Pushan), from the parallel list in ch. 40; with it the south has the stated eight, matching ch. 93. Inference stated in the text.
+- 105:7: Western deities: eight names, tallying ('दैत्यशेषौ' is dual).
+- 105:8: North side lists seven names against eight (ch. 93 has Soma and Rishi here; 'सौभाग्यम्' probably Soma); printed totals come to 30 against 32; said plainly. Brahma in the central nine squares; 'अर्धे' in 'पूज्योर्धे' unclear.
+- 105:9: Printed māyākhyaṃ read as āpākhyaṃ (Āpa, paired with Āpavatsa) on the parallel of ch. 93:24.
+- 105:11: Printed text adds Viṣṇu and Indu beside Indra and Jaya, which the parallels in ch. 93 and 245 do not have.
+- 105:12: The word dvipañca is unclear; the placement (Rudradāsa, Yakṣma, Dharādhara) agrees with ch. 93:22-23.
+- 105:18: Verse is corrupt (names, the meaning of nāha, the last pada); the numbers 11 and 22 are inferred from number-words and flagged in the text.
+- 105:19: Graha and tithi read as the number-words 9 and 15; sālayaḥ and the base of the thirtieth part are unclear and said so.
+- 105:24: The last pada (tayor indrendramuktayoḥ) is unclear and is said so in the text.
+- 105:26: Results (increase, no increase) are attributed to house forms; JYOTISH caveat added. The phrase triśūlaṃ tadvinardhikṛt is read tentatively.
+- 105:29: West and north-west items (dhanamukti, samyagandhau) are unclear; the parallel in 106:18-19 is cited and the uncertainty is stated.
+- 105:31: Āya rule: the verse names only the first and last of the eight; the full list is given as the well-known vāstu tradition.
+- 105:32: First line (word-numerals 2, 3, 4, 6, 7, 8 with 'trayaḥ') cannot be construed: what they count is not stated. Second line states a destructive result; JYOTISH caveat added.
+- 105:33: The house in the ninth part is called auspicious; JYOTISH caveat added.
+- 105:34: First line read as west (pratyak, āpya), north (indu) and south (yama); why the west is named twice is unclear.
+- 105:35: Fruit list of the east doors: nine words against eight doors, said plainly in the text; JYOTISH caveat added.
+- 105:36: Door-fruit list (east and south); includes death and losses; JYOTISH caveat added.
+- 105:37: Door-fruit list (south end, west); JYOTISH caveat added.
+- 105:38: Door-fruit list (west end, north); nine fruits for the west against eight places, said in the text; JYOTISH caveat added.
+- 105:39: Door-fruit list ends (north); JYOTISH caveat added.
+- 106:5: Two shape-terms (sakṛd-dvitri-samāgama, vajranāga) are unclear and said so; the main sense (needle/vajra shapes rejected, bow shape praised) is clear.
+- 106:7: Placement of occupational and jati groups by quarter, including performers, courtesans and fisherfolk; VARNA caveat added.
+- 106:9: Placement of varna and occupational groups by quarter; VARNA caveat added.
+- 106:10: Two terms (strīṇām ādeśinaḥ, kāṇḍāra) are read tentatively and said so; the placement of army chiefs and troops is clear.
+- 106:12: Placement of the four varnas and others by quarter; VARNA caveat added.
+- 106:13: The term caraliṅgin is read tentatively (wandering bearers of a sectarian mark) and said so.
+- 106:14: Mleccha groups are placed at the corners of the town; VARNA caveat added. The last pada (tau paśyatāṃ śriyam) has two possible readings, both given.
+- 106:17: Promise of victory, enjoyment and liberation for a town with a shrine; PHAL caveat added. The sentence begun in 106:16 ends here.
+- 106:21: Whether 'pañcāśat pañca teṣv api' means 255 in all or 55 among the 200 is unclear; both readings are given.
+- 106:22: The scope of the figure 28 (one-alinda houses only or all alinda houses) is not clear and is said so.
+- 106:23: Printed saprabhiḥ read as saptabhiḥ; whether 55 covers four- and seven-alinda houses together or each, and why other counts are missing, is unclear and said so.
+- 107:1: Chapter title 'svāyambhuvasargaḥ' precedes the speaker label (Agni); the list of names continues in the next key.
+- 107:5: The phrase agnīdhre 'dāt sute śataṃ is unclear and said so; 'pitā' is Agnīdhra, as 107:6-7 (his other sons' shares) confirm.
+- 107:6: The giving verb comes from 107:5.
+- 107:8: 'मेरोः' completes 107:7 (west of Meru for Ketumala); the subject is Priyavrata, who divided the seven dvipas (107:3-5).
+- 107:10: Last phrase 'हिमाद्देशात्तु नाभितः' is garbled; read from 107:5 and the parallel Vishnu Purana line as 'the Hima land was Nabhi's', which leads into 107:11.
+- 107:13: 'सुमतेस्तेजसस्तस्मात्' construed as Sumati, then Tejas, then Indradyumna; the site English reads 'from Sumati's radiance'.
+- 107:19: Closing line of the chapter; tells where the next chapter starts. The link between the creation of the ages and the genealogy is stated only as a juxtaposition.
+- 108:1: Chapter title 'भुवनकोषः' precedes the speaker label.
+- 108:3: Second half-line 'भूयिष्ठः षोडशाद्विराट्' is garbled; read, with the parallel Vishnu Purana description, as 16 thousand below ground. The unit (yojana) is not printed.
+- 108:4: 'भूयस्तस्यास्य' is garbled; read as 'भूपद्मस्यास्य' (of this earth-lotus), as context and the Vishnu Purana parallel indicate.
+- 108:6: The unit and the base of 'दशहीन' are not stated; the middle two are read as Nishadha and Nila, the ranges nearest Meru in 108:5.
+- 108:7: 'हरिवर्सम्' is a typing slip for 'हरिवर्षम्'.
+- 108:8: 'यथा वै भारतं तथा' is read as Uttarakuru lying at the northern end as Bharata does at the southern.
+- 108:12: The pairing of trees with mountains is not stated in this verse and is left open.
+- 108:14: Printed 'सुपार्श्वः' east of Meru conflicts with 108:12 (Suparshva north); read as the eastern varsha (Bhadrashva, cf. 108:29 and the Vishnu Purana parallel), and the text says the printed name is doubtful.
+- 108:16: 'संशितोदम्' is a garbled form of the lake Shitoda/Asitoda; 'समानसम्' read as 'with Manasa'.
+- 108:17: Printed 'दक्षिणेन्द्रेः' and 'शिशिवासमुखा जले' are garbled; the second is read, from the order of directions, as the western filament-mountains, and the text marks it as probable.
+- 108:19: Subject (Ganga) is not named in this verse; supplied from context and the well-known account.
+- 108:21: Compressed verse: the river-stream sense of 'चक्षुः' and 'भद्र' is taken from the preceding verses and the well-known account; the word order is terse.
+- 108:22: Sentence continues into 108:23 ('पत्राणि').
+- 108:24: Printed 'पूर्ववचायतौ' is read as 'पूर्वपश्चायतौ' (extending east-west), as in 108:27 and the Vishnu Purana parallel.
+- 108:25: The length 'अशीति' (80 yojanas) is reported as printed.
+- 108:27: 'पूर्वपञ्चायतौ' is a typing slip for 'पूर्वपश्चायतौ' (extending east-west).
+- 109:1: Chapter title 'तीर्थमाहात्म्य' is the edition's heading, not the verse. Bhakti-mukti (printed; perhaps bhukti-mukti, cf. 109:24) promised for tirtha; PHAL caveat added.
+- 109:3: Tirtha-pilgrimage merit (fruit of all yajnas) stated; PHAL caveat added. The sentence of the second line continues into 109:4.
+- 109:4: Warning that those who skip fasting, tirtha-going and gifts are born poor, and tirtha equal to yajna: tradition's merit language; PHAL caveat added. Typing slip 'तीर्थाभिओगमने' read as 'तीर्थाभिगमने'; the sentence begins in 109:3.
+- 109:5: The presence at the three sandhyas is of the 'दशकोटिसहस्राणि' tirthas named in the same verse.
+- 109:6: 'सर्वमिच्छवः' is unclear; only the general sense is given. Attainment of siddhi at the tirtha is faith language; PHAL caveat added.
+- 109:7: Merit promised (fruit of asvamedha, Brahmaloka); PHAL caveat added. 'कार्त्तिकी' glossed as Kartik Purnima per tradition.
+- 109:9: Merit promised (uplift of a hundred lineages); PHAL caveat added. Shraddha is plain ritual.
+- 109:10: A list of tirtha names; identifications given only where well known. 'कर्णाश्रम' given as printed.
+- 109:13: 'सर्वदानीरितानि' can be split two ways; both are given. 'पुण्य' and 'अघार्दन' are merit language; PHAL caveat added.
+- 109:14: Merit (purity and heaven) promised for repeating the formula; PHAL caveat added.
+- 109:15: Merit (reaching Hari, Brahmaloka) promised; PHAL caveat added.
+- 109:16: Highest goal (परमा गति) said to come from the dust of Kurukshetra; PHAL caveat added. The Gita line 'धर्मक्षेत्रे कुरुक्षेत्रे' is cited from the Gita, not this verse.
+- 109:17: Tirtha list; 'पुण्य' and 'अघार्दन' are merit language; PHAL caveat added. Typing slips 'कणखल' and 'गङ्गासस्वती' read as 'कनखल' and 'गङ्गासरस्वती'. The Manusmriti remark is marked as from that book.
+- 109:18: Tirtha list with merit words ('अघान्तक'); PHAL caveat added. Etymologies of Varanasi and Avimukta are marked as tradition, not from this verse.
+- 109:19: Prayaga as 'तीर्थराज' and Ganga giving heaven: merit language; PHAL caveat added. The Ganga-Yamuna link of Prayaga is from the well-known account, not this verse.
+- 109:21: A list of rivers and mountains; identifications (Lauhitya, Shona, Sahyadri, Malaya) given only where well known; 'ऋषभ' not interpreted.
+- 109:22: Tirtha list of rivers and a forest; 'वरदा नदी' read both as a river name and as an epithet (uncertain). The Ramayana link of Dandakaranya is from the well-known story.
+- 109:23: Tirtha list; Ramayana associations of Chitrakuta and Shringaverapura are marked as the well-known story, not this verse.
+- 109:24: Tirtha merit language ('पापनाशनी', 'भुक्तिमुक्तिप्रदायकम्'); PHAL caveat added.
+- 110:1: Chapter title 'गङ्गामाहात्म्य' (printed 'गङा...') is the edition's heading. Bhukti-mukti promised; PHAL caveat added.
+- 110:2: Merit (crossing over of both lineages) promised; PHAL caveat added. 'दोनों वंश' read as paternal and maternal per tradition.
+- 110:3: Merit (more than a thousand Chandrayana vows; fruit of all yajnas) promised; PHAL caveat added. Chandrayana described as the traditional lunar-phase penance; no vow is prescribed.
+- 110:4: Promise of heaven for as long as bones remain in the Ganga: faith language about the departed (not an endorsement of any self-harm); PHAL caveat added.
+- 110:5: Phala-shruti: equality with gods and sin-removal promised; caveat added.
+- 110:6: Phala-shruti: purification by sight, touch, drink and name; caveat added. The printed word शतशीथ is a slip for शतशोऽथ.
+- 111:1: Chapter title (Prayaga-mahatmya) named in one clause; phala-shruti (bhukti and mukti) so caveat added.
+- 111:2: The verse does not locate the three fire-pits; 'सराप्सस्' read as 'साप्सरसः' (with the apsarases).
+- 111:3: Yamuna as the Sun's daughter is the well-known identification, marked as such in the text. Sense of the word तिरस्कृता (here: surpassing) taken from context.
+- 111:4: Body metaphor for the earth (जघन, उपस्थ) kept non-graphic.
+- 111:5: List of place names at Prayaga; the identification of Kambala and Ashvatara as nagas is marked as the traditional one.
+- 111:6: Phala-shruti: freedom from all sins by praising or naming the tirtha; verb प्रमुच्यते sits in the next key. The site English is loose.
+- 111:7: Phala-shruti: freedom from sins and imperishable fruit of gifts, shraddha and japa at the confluence; caveat added.
+- 111:8: Dying at a tirtha: ATMA caveat added. Construed from the Sanskrit (the resolve is not to be turned aside by words of gods or people); the site English reads it differently.
+- 111:10: Phala-shruti: fruit of a crore cows promised for three days of bathing at Prayaga in Magha (sentence completes in the next key); caveat added.
+- 111:12: Phala-shruti: heaven and birth as a king promised for giving at the three places; caveat added.
+- 111:13: Dying at the banyan or confluence promised Vishnu's abode: PHAL and ATMA caveats added. The identification with Akshayavata is the well-known one, not stated in the verse.
+- 112:1: Chapter title (Varanasi-mahatmya) named; Agni retells what Mahesvara told Gauri; phala-shruti so caveat added.
+- 112:3: Hyperbole about staying in Kashi even after striking one's own feet with a stone: ATMA caveat added (not a licence for self-injury); no merit is promised, so no PHAL. The name आम्नातकेश्वर is kept as printed and may be a misprint.
+- 112:4: List of names of secret places within Avimukta; the grouping that makes eight (with the next key) is noted in the text.
+- 112:5: Rudra (Shiva) speaking of Avimukta as his own supreme place; the count of eight is checked against the names in the two previous keys.
+- 112:6: Measures (two yojanas one way, half a yojana otherwise) are rendered as printed without saying from where they are taken; the reading of the printed चासीत् as च असी is required by the dual तयोः.
+- 112:7: Merit promised for bathing, japa, homa, death, worship, shraddha, gift and residence in Kashi: PHAL and ATMA caveats added.
+- 113:1: Chapter title (Narmada and other rivers) named; the compact second half is read as Ganga's water purifying at once and Narmada's by mere sight; phala-shruti caveat added.
+- 113:2: The two measures (100 yojanas, 2 yojanas) are read as the river's length and breadth, the natural sense of the compact wording. The sentence continues in the next key.
+- 113:3: Completes the sentence begun in the previous key. The speaker addresses one listener (singular शृणु), Vasishtha.
+- 113:4: Gauri in the form of Shri performs tapas; Hari speaks to her. The printed अध्यात्म्यं is odd; its sense is taken generally and the text says so.
+- 113:5: Phala-shruti: all gifts, tapas, japa and shraddha imperishable at Shriparvata; caveat added.
+- 113:6: Death at Shriparvata leading to Shiva's world: PHAL and ATMA caveats added. Hiranyakashipu's tapas, not his story, is mentioned; the sentence completes in the next key.
+- 113:7: Completes the sentence of the previous key (Hiranyakashipu gained strength by tapas; sages attained siddhi). A narrative of past tapas, no merit promised, so no PHAL.
+- 114:1: Chapter title (Gaya-mahatmya) named; sentence continues into the next key (the gods afflicted by his tapas speak to Vishnu).
+- 114:2: Continues from the previous key: the gods ask Vishnu for protection from Gayasura; Hari then asks the daitya to name a boon.
+- 114:3: In दैत्यं दृष्ट्वा न वा हरिं the words न वा do not construe (probably a misprint); the sentence completes in 114:4 and the sense (those who saw the daitya went to Hari; the earth became empty) is confirmed by 114:5 दैत्यस्य दर्शनादेव.
+- 114:5: Hari advises Brahma to request the daitya's body for a yajna; sentence completes the previous key.
+- 114:6: Brahma, with the gods, asks Gayasura as a guest for his pure body for a yajna.
+- 114:7: The wording चलिते देहि is compressed; the sense (yajna on the daitya's head; the body moved at the final oblation) is certain from 114:8, where Brahma says so plainly.
+- 114:8: Brahma reports the asura moved at the time of completion; Vishnu (printed शिष्णुः, a slip) calls Dharma and speaks of the divine rock, with the words in the next key.
+- 114:9: Vishnu's instruction to Dharma (who bears the rock in the next key); the plural धारयध्वं is read as honorific, and सुराः सर्वे is the subject of the relative clause, not a vocative (the draft had misread this).
+- 114:10: Dharma bears the rock; Dharmavrata, daughter of Dharma and Dharmavati, is introduced (she later becomes the rock, 114:16-20).
+- 114:11: Marriage of Marichi (son of Brahma) and Dharmavrata; the conjugal simile (Hari with Shri, Shambhu with Gauri) is kept non-graphic.
+- 114:12: Marichi asks his wife to massage his feet; a narrative of the story, not a statement about women's duties, so no STRI caveat here (it stands at 114:15, where the curse follows).
+- 114:13: Dharmavrata begins the foot-service; Brahma arrives while Marichi sleeps.
+- 114:14: Dharmavrata's dilemma between honouring Brahma and continuing the foot-service; the reasoning (Brahma is the guru of her guru) is her own thought as in the verse.
+- 114:15: Marichi curses Dharmavrata for disobeying his word (the curse itself is in the next key): STRI caveat added.
+- 114:17: Typing slip 'अग्रिमध्यगात्' for 'अग्निमध्यगात्'; going into the fire is the setting of her tapas (next verse), not self-harm, so no ATMA caveat.
+- 114:20: From here the text calls धर्मव्रता by her new name 'देवव्रता'.
+- 114:21: Printed 'निश्चलायारसुस्य हि' is a transposition slip for 'निश्चला असुरस्य हि'; sentence continues into the next verse.
+- 114:24: Site English takes 'प्रसादितः' with the demon; the syntax ('देवैः प्रसादितः … हरिः प्रादात्') takes it with Hari, as explained.
+- 114:26: Slaying of the Daitya Gada: HINSA caveat added; sentence continues into the next verse.
+- 114:27: Killing of Gada and of Heti and the Rakshasas: HINSA caveat added.
+- 114:28: Typing slip 'आदिगधाधरः'; killing of Rakshasas by the mace: HINSA caveat added; sentence continues into the next verse.
+- 114:30: Gayasura's question is read as rhetorical ('could Vishnu's word alone not have stilled me?'); the site English reads it slightly differently.
+- 114:32: Merit promised to ancestors (Brahmaloka): PHAL caveat added.
+- 114:35: 'न याचयन्तु … अल्पानुक्त्वा' read as Brahma forbidding the Brahmins to beg; the next verse's curse follows from their breaking it. 'अल्पान्' is terse.
+- 114:37: The curse is on a group of priests in this episode, not a statement about any community.
+- 114:38: Printed 'शाखिलं' read as '(च) अखिलम्', 'everything'; site English 'make us Brahmins' misreads 'विप्रांश् च सो ऽब्रवीत्'.
+- 114:39: Livelihood granted to the cursed Brahmins of Gaya; the merit for honouring them is stated in the next key (PHAL there).
+- 114:40: Promised merit (a hundred families from hell to heaven to the supreme goal): PHAL caveat added.
+- 114:41: The 'Gaya' who performs the sacrifice is named only as 'गय'; tradition knows a king Gaya, but the verse does not say so.
+- 115:1: Chapter title 'गयायात्राविधिः' is the edition's heading; sentence continues into the next verse; 'कार्पटी' read as a simple pilgrim's garb.
+- 115:2: Merit for ancestors at every step of the journey: PHAL caveat added; the sentence runs across the neighbouring keys.
+- 115:3: Gaya pilgrimage praised above other routes to liberation: PHAL caveat added.
+- 115:4: Gaya praised above Kurukshetra residence; ancestors' joy at the son's arrival: PHAL caveat added.
+- 115:5: Tirtha merit (benefit to ancestors): PHAL caveat added.
+- 115:6: Four forms of liberation and the son's role for the ancestors: PHAL caveat added (hell is only named, so no NARAK).
+- 115:7: Ancestors name the pilgrim son as their saviour (PHAL caveat); the second sentence gives a general rule for all tirthas.
+- 115:8: Merit of residing at Gaya (family purified up to the seventh generation; 'आसप्ततमम्' is 'up to the seventh', not seventy): PHAL caveat added.
+- 115:9: 'अत्र' covers all four occasions (Ashtaka, vriddhi, Gaya, death-day), not Gaya alone; the separate-shraddha rule for the mother concerns ritual order only.
+- 115:10: Printed 'पित्रादिनवदैत्यं' read as 'पित्रादिनवदैवत्यं'; the nine are the names listed in 115:13-14.
+- 115:11: Bathing at Uttara Manasa for long life, health, removal of sins and liberation: PHAL caveat added.
+- 115:15: The Surya mantra begins here and continues in the next verse.
+- 115:16: Mantra naming the grahas; merit of bathing at Uttara Manasa (whole family uplifted): PHAL caveat added. Sentence continues from the previous verse.
+- 115:19: The last word 'भवभावितः' is unclear and is flagged as uncertain in the text; the rest of the mantra is clear.
+- 115:20: List of pitr-devatas; 'कव्यवाल' is the fire that carries kavya to the ancestors (कव्यवाहन).
+- 115:24: Tirtha-phala (heaven and enjoyment on earth promised for bathing); PHAL caveat added.
+- 115:25: Boundary markers listed in the ablative; the verse does not say which place each denotes.
+- 115:26: Second half of the verse is terse; the sense 'essence, then inner essence' is read from 'सारात्सारम् अथान्तरम्'.
+- 115:27: Second half is terse; 'दृष्टिरम्यादिकं' is read as sight, loveliness and similar fruits. Name-etymology play on 'फलति' and 'फल्गु'.
+- 115:28: Phala-shruti for bathing at Phalgu and seeing Gadadhara; PHAL caveat added. 'सुकृटकारिणां' is a typing slip.
+- 115:29: Tirtha-mahatmya hyperbole (all sacred waters visit Phalgu daily); PHAL caveat added.
+- 115:30: Phala-shruti (Brahmaloka for ancestors, bhukti and mukti for the bather); PHAL caveat added.
+- 115:31: 'अत्र देवी गदाधरः' is ambiguous ('देवी' or 'देवो'); both readings are given. The mantra runs into the next verse.
+- 115:32: Name-list in a mantra; identification of 'बल', 'काम' with Vaishnava vyuha names is from the wider tradition, not stated in the verse.
+- 115:33: Promise of lifting a hundred families by seeing Gadadhara; PHAL caveat added.
+- 115:37: Phala-shruti (hundred families, heaven); PHAL caveat added. 'कूर्प' read as a slip for 'कूप' (the well of 115:36); 'महाबोधतुरुं' read as 'महाबोधितरुं'.
+- 115:39: Merit sought (Brahmaloka for ancestors, Vajapeya fruit); PHAL caveat added.
+- 115:40: Third quarter printed 'आम्नाय सिक्ताः'; read as 'आम्राश्च सिक्ताः' (the mango tree watered).
+- 115:41: Phala-shruti (hundred families); PHAL caveat added. Sentence continues into the next key.
+- 115:43: Phala-shruti (hundred families); PHAL caveat added. Typing slips 'उधरेत्', 'न्न्यास्तं'.
+- 115:45: Tirtha-phala (nectar, imperishable gifts); PHAL caveat added. Sentence continues into the next key.
+- 115:46: Promise of freedom from rebirth; PHAL caveat added. Sentence continues from the previous key into the next.
+- 115:47: Promise that ancestors rise from hell to heaven and from heaven to liberation; PHAL caveat added.
+- 115:48: Pinda materials listed; merit of lifting a hundred families; PHAL caveat added.
+- 115:49: Phala-shruti (freedom from debt, saving a hundred families and oneself); PHAL caveat added.
+- 115:50: Pada-shrines named after the household fires; merit promised (ancestors to Brahmaloka); PHAL caveat added.
+- 115:51: Merit promised (fruit of sacrifice); PHAL caveat added. 'गणस्य' read as Ganapati's pada.
+- 115:52: Merit promised (saving the family); PHAL caveat added. 'नमीन्नरः' is a typing slip; 'कर्णादित्य' is a name not explained in the verse.
+- 115:53: Promise of freedom from all sins and leading ancestors to Brahmapura; PHAL caveat added.
+- 115:54: Start of the Vishala story; son obtained by pinda-giving at Gaya (merit promise); PHAL caveat added.
+- 115:55: Brahmins promise 'all' will be his through pinda-dana at Gaya; PHAL caveat added.
+- 115:57: 'के युयन्तेषु' read as 'के यूयं? तेषु'; 'शुभान्' read as 'शुभात्' (by merit).
+- 115:58: Red = the white one's father, black = his grandfather (per 'मम'); hell only mentioned, not described.
+- 115:59: Close of the Vishala story; merit of pinda-giving (sons, kingdom, going to Hari) is promised; PHAL caveat added.
+- 115:61: Gift of a pot of food and water on Shravana-dvadashi and its merit; PHAL caveat added.
+- 115:63: Release of the preta-king and his company (merit of pinda at Gaya); PHAL caveat added. The second line opens the list completed in 115:64-66.
+- 115:64: Printed 'सुता' read as 'मृता' (the deceased), as the second line's 'मृताः' shows.
+- 115:65: Printed 'पुङ्गवस्' read as 'पङ्गवः' (the lame).
+- 115:67: Pinda-offering formula; belief about the preta state is stated as the tradition's belief.
+- 115:68: Pinda for oneself is the living person's offering, not a death rite; no ATMA caveat needed.
+- 115:70: Bathing mantra; Akshayavata called giver of imperishable heaven: PHAL added. 'करामि' read as 'करोमि'.
+- 115:71: Closing of the bathing mantra and the Akshayavata shraddha rule; merit for ancestors and sins' removal: PHAL added.
+- 115:72: Merit of feeding a Brahmin at Gaya ('crore fed'): PHAL added; presented as the tradition's praise of giving.
+- 115:73: Gaya food-gift merit; PHAL added. 'प्रपितामह' is a deity-form at Gaya (cf. 116:23), not identified further.
+- 115:74: Closing merit statement of ch. 115 (lifting a hundred families); PHAL added.
+- 116:1: Chapter title 'गयायात्राविधिः' and speaker label precede the verse. PHAL added for the 'imperishable' merit.
+- 116:2: Printed 'चोद्यति' is unclear; the main sense of the verse is certain.
+- 116:3: Gaya 'yonidvara' and promise of freedom from rebirth: PHAL added.
+- 116:4: List of Gaya sites; 'बलि' here is an offering, not stated as animal sacrifice.
+- 116:5: 'आकशगङ्गा' printed for 'आकाशगङ्गा'; 'रुक्मिकुण्ड' left as a name only.
+- 116:7: Gaya site list; 'twenty-one families' promise: PHAL added.
+- 116:8: Verse construes with 116:9 ('भस्मना स्नानकृत्'); 'तृतीयायां' may be a site or the third tithi.
+- 116:9: Finishes the sentence of 116:8 and begins the offerer's own pinda formula. PHAL added for release from sin.
+- 116:10: Pinda formula for the offerer himself ('मह्यम्'); a prayer, not a merit promise, so no PHAL.
+- 116:11: Promise of release from the three debts by darshan: PHAL added.
+- 116:14: Pinda-offering formula (a prayer for release of ancestors in all realms).
+- 116:15: Preta-shila sites; kula-saving promise: PHAL added.
+- 116:17: 'मुण्दपृष्ठ' is a typing slip for 'मुण्डपृष्ठ'.
+- 116:18: Promises relief from fear, poison and disease and Brahmaloka for the family: PHAL added; the text says this is no substitute for medical care.
+- 116:19: Promise of all desires and heaven; PHAL added. Placement of these deities at Gaya is not stated in the verse.
+- 116:20: 'वैमानिक' (heavenly) promise: PHAL added.
+- 116:21: Goddesses at Gaya; promise of heaven and enjoyments: PHAL added.
+- 116:22: Gaya deity list; 'रेवन्त' and 'इन्द्रक' are named without explanation in the verse. Promise of freedom from disease and heaven: PHAL added.
+- 116:23: Closes the sentence of 116:22 and begins the list of eight lingas (continued in 116:24). PHAL added for siddhi.
+- 116:24: Completes the eight secret lingas begun in 116:23; promise 'सर्वभाक्': PHAL added.
+- 116:25: Avatara and Tripura references are only names here; promise of prosperity: PHAL added.
+- 116:26: Gaya deity list; Rama, Garuda and Vamana background is the well-known story, not this verse. PHAL added for desires and Brahmaloka.
+- 116:27: Adi-Gadadhara worship; release from the three debts and saving of the family: PHAL added. The tradition of the three debts is stated as tradition, not as the verse's words.
+- 116:29: Pinda dropped in a name leads to eternal Brahman: PHAL added. 'फल्ग्वीश', 'फल्गुचण्डी' linked to the Phalgu only as a likely association.
+- 116:30: Gaya site list; identities of 'मतङ्ग', 'भरत' and 'पाण्डुशिला' are not given in the verse.
+- 116:33: Promise of becoming a vipra versed in Vedas and Vedangas: PHAL added.
+- 116:34: Closing rite of the Gaya pilgrimage (circumambulation and honouring local priests); PHAL added.
+- 116:42: Phala-shruti of Gaya-mahatmya recitation (caveat PHAL added); the verse joins the end of the pilgrim's prayer with Agni's promise.
+- 116:43: Closing phala-shruti of the Gaya section (PHAL added).
+- 117:1: Chapter heading 'श्राद्धकल्पः' precedes the verse; printed 'कात्यायनी' is read as the sage Katyayana (subject of 'आह').
+- 117:2: Middle phrase 'सम्याद्य च पदर्क्षे च' is corrupt; the text says so, the rest of the verse is clear.
+- 117:3: Invitees at shraddha are listed as dvijas (yatis, snatakas, shrotriyas): VARNA added.
+- 117:4: Sensitive: exclusion of people with skin diseases from shraddha (not a varna rule, so no VARNA caveat; the text itself says it is not to be read as contempt). The clause 'न गृह्णीयान्निमन्त्रितान्' is terse and its sense is left open.
+- 117:5: Ritual detail; the identification of 'पित्र्यादीन्' as father, grandfather and great-grandfather is the standard tradition, not stated in the verse.
+- 117:8: Ritual detail; the Vishvedeva invocation mantra is only indicated by its opening.
+- 117:9: Ritual detail: only the opening words of the Vedic mantras are printed; nothing else is reconstructed.
+- 117:10: 'सपित्रित्रे' is read as a slip for 'सपवित्रे' (cf. 'सपवित्रकरेषु' in 117:13).
+- 117:11: Ritual detail; only the mantra words printed in the verse are rendered; 'गोसवः' is left unexplained.
+- 117:12: 'अपसव्य' for gods and 'सव्य' for ancestors read as directions of movement (with 'प्रदक्षिणम्'), not the sacred-thread sense, where the usage is the reverse.
+- 117:14: 'अवधैवं' is corrupt; the text says so, and the sense (arghya likewise to the grandfather and others, residue into the first vessel, vessel inverted) is clear from context.
+- 117:16: The priest standing for the ancestor is the standard reading of 'पितृहस्ते'.
+- 117:17: 'परे' read as 'further' or 'other authorities' (cf. 'परे जगुः' in 117:23); Yama and the Angirasas among the ancestors is the well-known tradition.
+- 117:18: Ritual detail with Vedic mantras printed in the verse; the reason for the thumb-in-food act is not stated and none is given.
+- 117:19: Ritual detail; the mantra opening 'अपहता' is expanded to 'अपहता असुरा रक्षांसि' from the well-known Vedic formula, not from this verse.
+- 117:21: Ritual detail; 'मधु वाता ऋतायते' is mentioned as the well-known mantra, not printed in the verse.
+- 117:23: The three pindas as three generations is the standard reading, not stated here.
+- 117:28: 'प्रपितामहमुख्यके' is a garbled form; the sequence makes the sense (great-grandfathers) clear.
+- 117:30: The dismissal mantra is only indicated by 'वाजे'.
+- 117:32: Ritual detail; the verse does not say for whom or when Ekoddishta is done, so none is stated.
+- 117:33: 'सुखदितम्' read as the Brahmin's answer 'well relished', on the pattern of 'सम्पन्नं सुसम्पन्नं' in 117:39.
+- 117:42: The last word of the maternal list (वृद्धप्रमातृकामहः) is a printing slip for वृद्धप्रमातामहः; sense certain.
+- 117:44: Lists fish and meat offerings in shraddha, so BALI caveat added; the 'four' that belongs to 'शाकुनेन' opens the next verse.
+- 117:45: Lists meat offerings in shraddha, BALI caveat added. Numbers paired in sequence (4 bird, 5 raurava, 6 goat, 7 tortoise, 8 boar, 9 sheep); the site English pairs them differently.
+- 117:46: Lists meat offerings in shraddha, BALI caveat added; 9 months for sheep, 10 for buffalo and spotted deer; 'शिवैः' in that group is unclear.
+- 117:47: Lists meat offerings in shraddha, BALI caveat added; the animal named 'वार्धीनस' is not identified in the text.
+- 117:48: Ends the imperishable-offerings list (includes a fish, so BALI caveat added) and starts the list of qualified Brahmins.
+- 117:49: Several of the named Vedic texts are not identified in the verse.
+- 117:50: Tithi-wise rewards of the desire-rite; PHAL caveat added.
+- 117:51: Tithi-wise rewards of the desire-rite; PHAL caveat added.
+- 117:52: Tithi-wise rewards of the desire-rite; PHAL caveat added.
+- 117:53: Closes the tithi-wise list of rewards; PHAL caveat added.
+- 117:54: Start of a recitation verse about seven beings born in several forms; the reading that the same seven are meant follows the next verse.
+- 117:55: The closing address 'यूयन्तेभ्यो ऽवसीदत' (you lag behind them) has an irregular verb form but a clear sense.
+- 117:56: Phala-shruti of reciting the story (Brahmaloka); PHAL caveat added.
+- 117:57: Compressed line with two printing slips (पितामस्हस्य, प्रपितामात्); read with 117:56 the rule for a living father or great-grandfather is clear.
+- 117:58: Phala-shruti of reciting the shraddha-kalpa; PHAL caveat added.
+- 117:59: Imperishable-merit claim for shraddha at tirthas and on yugadi/manvadi dates; PHAL caveat added.
+- 117:60: 'पौषयैकादशी' is read as a slip for 'पौषस्यैकादशी'.
+- 117:62: Closes the date list with the claim that the first days of the Manvantaras are imperishable; PHAL caveat added.
+- 117:64: 'स्त्रीपुरुषोत्तमादिषु' looks like a slip for 'श्रीपुरुषोत्तमादिषु'; last verse of the chapter (half verse, no verb).
+- 118:1: Chapter title 'भारतवर्षं' prefixes the verse and is not part of it; the unit (yojana) is taken from the next verses.
+- 118:3: Mixes the end of the mountain list with the start of the nine divisions of Bharata.
+- 118:5: 'द्वीपोऽयम्' is the ninth, sea-girt division of 118:4; the verse gives only 'thousands of yojanas'. The sentence runs on into 118:6.
+- 118:6: Peoples such as Kirata and Yavana appear as regional names in the geography; no ranking is intended. The direction of the Yavanas is not printed.
+- 118:9: Last verse of the chapter; the direction 'पश्चिमे' is kept as printed.
+- 119:4: The last half-line ('वैभ्राजास्तज्जनाः शुभाः') is compressed; read as the last mountain and the auspicious people of those lands.
+- 119:5: Mentions a dharma built on varna and ashrama; VARNA caveat added. 'प्लक्षाच्छाकान्तिकेषु' (from Plaksha to Shaka) governs the lifespan and dharma; the unit of the lifespan is not printed.
+- 119:6: The four names are the varnas of Plaksha, who worship Soma; VARNA caveat added. The final word 'अब्धिलक्षकः' (ocean's measure) is compressed and left open.
+- 119:10: The seven names across 119:9-10 are Shalmala's mountains; 'सप्त निम्नगाः' separately states seven rivers (unnamed).
+- 119:12: 'दधिमुख्याः' (the first of the varna-names) is doubtful; the main sense is clear and the doubt is stated.
+- 119:15: The names Andhakaraka and Dundubhi recur in the next verse as mountains.
+- 119:16: Text names six mountains although seven were announced; the count mismatch is stated in the explanation.
+- 119:17: Verb 'yajanti' is in the next key; 'tirtha' in the list of names is as printed.
+- 119:20: Eight mountain names are printed where other dvipas have seven ('श्यामकोद्रकौ' is a dual of two names; 'उद्रक' doubtful); 'सप्त निम्नगाः' states seven rivers separately.
+- 120:1: Sanskrit carries the chapter's title word 'bhuvanakosha' before the speaker label; it is not part of the verse.
+- 120:4: Sanskrit has the typing slip 'anantatah' for 'ananta'.
+- 120:5: Hells mentioned (NARAK caveat); the promise that a Vaishnava does not fall there is faith language, not stated as fact.
+- 120:6: Printed 'vishishtha' is read as the vocative 'Vasishtha' (the listener), as in 120:27.
+- 120:16: Printed 'shandani' read as 'chandani' (ca + andani, the brahmandas).
+- 120:22: Printed ईशादण्ड read as ईषादण्ड (chariot pole); single-line verse.
+- 120:23: First quarter is short; the axle's measure seems to have dropped out of the printed text. The wheel's description is clear.
+- 120:27: Printed 'vashishtho' read as the vocative to Vasishtha (the listener), not a star.
+- 120:28: First line is compressed (object of 'ayati' unstated); read as the region from earth to Dhruva reaching dissolution, with the caution stated.
+- 120:30: Ganga's remembrance said to destroy bonds; PHAL caveat added.
+- 120:35: The phrase 'ekam arashmisamsthitah' is unclear; the text says so. Main sense (devas and pitrs drinking the moon's digits) is clear.
+- 120:41: Phala-shruti for reading the Bhuvanakosha; caveat added.
+- 120:42: Half-line without a finite verb; closes the chapter.
+- 121:1: Chapter title word precedes the speaker label. Introduction only (no prediction), so no JYOTISH; the promise 'sarvavid bhavet' gets PHAL.
+- 121:2: Marriage-compatibility rules by sign distance; JYOTISH caveat.
+- 121:3: Exceptions to the marriage rules; JYOTISH caveat.
+- 121:4: Marriage rule with a death omen (Jupiter/Venus combust), worded gently; 'striya' read respectively (husband/wife). JYOTISH caveat.
+- 121:5: Marriage bar with a widowhood warning, worded gently; the two conditions are separate, not a sign exchange. JYOTISH caveat.
+- 121:6: JYOTISH caveat.
+- 121:7: Verb not printed; marriage and vrata understood from context. JYOTISH caveat.
+- 121:8: Printed 'tule na mithune' is ambiguous (na for ca?); the text says so. The nakshatra list, the main sense, is clear. JYOTISH caveat.
+- 121:9: JYOTISH caveat.
+- 121:10: JYOTISH caveat.
+- 121:11: Which rite 'nishkriti' names is unclear (perhaps nishkramana); the text says so. The timing lists are clear. JYOTISH caveat.
+- 121:12: 'maunake' read as Mina (lagna), stated as probable; second-line list belongs with navanna in 121:13. JYOTISH caveat.
+- 121:13: JYOTISH caveat.
+- 121:15: Bath after recovery completes 121:14; second line starts a yantra for subduing enemies (result in 121:17), its layout not reproduced; caveat ABHICHAR added.
+- 121:16: Yantra for subduing enemies (result in 121:17); syllable count, writing materials and the way it is worn are not reproduced; caveat ABHICHAR added.
+- 121:17: Promise that enemies come under control; layout of the second yantra not reproduced; caveat ABHICHAR added.
+- 121:18: 'subhagavrte' and 'gomadhyavagamah' are unclear and the text says so; writing materials of both rites (the second leads to stambhana in 121:19) are not reproduced. Caveat ABHICHAR added.
+- 121:19: Stambhana (paralysing enemies) rite, its placement steps not reproduced; second line starts a protective yantra. Caveat ABHICHAR added.
+- 121:20: Protective yantra promises freedom from death; the second group of the 1-5-9 / 3-7-11 / 4-8-12 count is garbled in print and the text says so. Caveats PHAL and JYOTISH added.
+- 121:21: Count of houses 1/5/9, 3/7/11, 4/8/12 and the first six house names; caveat JYOTISH added.
+- 121:23: Ninth tara printed 'mitrapramamitram', a clear slip for parama-mitra. Caveat JYOTISH added.
+- 121:24: 'dhare' read as 'vare' and 'kshiram' as 'kshauram' (first tonsure), supported by 121:26-28; the text states both readings. Caveat JYOTISH added.
+- 121:25: Ear-piercing and study-start timing; caveat JYOTISH added.
+- 121:26: Completes the previous verse's prohibitions; mekhala-bandhana timing. Caveat JYOTISH added.
+- 121:27: Tonsure not praised in the period from Shravana (months, by contrast with 121:24/26); conditions for upanayana complete in 121:28. Caveat JYOTISH added.
+- 121:28: Result clause of the prior verse and the timing of samavartana; caveat JYOTISH added.
+- 121:29: First line completes samavartana timing; the nakshatra list belongs to dhanurveda in 121:30 (draft had tied it to samavartana). Caveat JYOTISH added.
+- 121:30: Completes the dhanurveda list begun in 121:29; the second group of stars is completed in 121:31. JYOTISH caveat added.
+- 121:31: The terse 'vivahadau na bhadikam' is read as an exemption for weddings, with the uncertainty stated. JYOTISH caveat added.
+- 121:32: Muhurta for wearing conch, coral and gems; JYOTISH caveat added. The five stars from Hasta are inferred by counting; the verse does not name them.
+- 121:34: Buy/sell muhurta; JYOTISH caveat added. Shatabhisha (वारुण) is listed in both 121:33 and 121:34 with opposite results; the typo 'द्रवयं' is a slip for द्रव्यं.
+- 121:35: Sentence runs across 121:35 and the first half of 121:36; JYOTISH caveat added.
+- 121:36: First half completes the sentence begun in 121:35; JYOTISH caveat added.
+- 121:37: Months for house-building; JYOTISH caveat added. The six remaining months are named by subtraction, not by the verse.
+- 121:38: Nakshatras for starting a house; JYOTISH caveat added.
+- 121:39: Well and temple muhurta; the sentence continues in 121:40; JYOTISH caveat added.
+- 121:40: Completes the sentence of 121:39; JYOTISH caveat added.
+- 121:41: Muhurta for collecting fuel and for entering a house; the five-star group 'श्रवणपञ्चक' is not listed by the verse. JYOTISH caveat added.
+- 121:42: Tithis for boat-building and stars for visiting a king; the word 'नृपदर्शी' is awkward and read as a visit to the king. JYOTISH caveat added.
+- 121:44: Mixed list of stars and tithis whose verb is in 121:45; 'vaishnavi' may be Dvadashi or Shravana again, stated in the text. JYOTISH caveat added.
+- 121:45: Verb of the list in 121:44 and the start of the agriculture list; JYOTISH caveat added. The sense of 'प्रवेश' (entry into the cattle-pen) is inferred.
+- 121:46: Completes the agriculture list and opens a second list completed in 121:47; JYOTISH caveat added.
+- 121:47: Days and ascendants completing the list of 121:46; the act is not named (farming or sowing), stated in the text. JYOTISH caveat added.
+- 121:48: Tithis 2, 5, 10, 7, 3, 13 and stars for sowing; 'indragni' is Vishakha (draft had split it into Jyeshtha and Krittika and read dvi-pancha as ten). JYOTISH caveat added.
+- 121:49: 'mandara-varjam' = excluding Saturday (manda) and Tuesday (ara); second line begins the reaping list of 121:50. JYOTISH caveat added.
+- 121:50: Nakshatras for reaping grain (list begins in 121:49); 'mrigodaye' is left open in the text; the verb of the second list is in 121:51. JYOTISH caveat added.
+- 121:51: Completes the list of 121:50 with the verb 'प्रवेशयेत्'; its object is not stated and is inferred as harvested grain; JYOTISH caveat added.
+- 121:52: Two wealth mantras with a grain-increase promise and a star list; PHAL and JYOTISH caveats added. The identification of Ila is not given by the verse.
+- 121:53: Completes the grain-taking-out rule from 121:52 and gives a time for consecrating temples, gardens and wells; JYOTISH caveat added.
+- 121:54: Festival calendar rule for Vishnu's sleep; plain ritual calendar, no caveat.
+- 121:55: Festival calendar: Indra's raising and Hari's awakening; plain ritual calendar, no caveat.
+- 121:56: Durga's festival and the opening of the Tripushkara rule; the verse is completed in 121:57. Plain ritual calendar, no caveat.
+- 121:57: Completes 121:56; names the Tripushkara combination and states a general rule on the purity of Moon and stars; the printed 'चन्द्रतरयोः' is read as a slip for 'चन्द्रतारयोः'. JYOTISH caveat added.
+- 121:58: Moon's favourable positions counted from the birth sign; JYOTISH caveat added.
+- 121:59: Favourable Moon positions in the bright fortnight and the names of the favourable taras; JYOTISH caveat added.
+- 121:60: Unfavourable taras with harsh results (death, loss); JYOTISH caveat added; the verse is not a prediction for any person.
+- 121:61: Moon's waning and full halves of the lunar month; a plain calendar definition, so no caveat. 'upari' is read as the remaining half of the cycle.
+- 121:62: Defines a special full-moon day; 'chandrendradaivate' read as Moon (and Jupiter) in Jyeshtha, as in 121:63 (draft had Mrigashira or Jyeshtha). No results stated, so no caveat.
+- 121:63: Second definition of the same special full-moon day; no results are stated, so no caveat.
+- 121:64: Main sense (raise Indra's flag, dismiss after seven days) is clear; 'svatyantare yantranishthe' and whether the star names belong to raising or dismissal are unclear, stated in the text. Link to 121:55 is inferred.
+- 121:65: Phala-shruti for gifts and bathing at a solar eclipse; PHAL caveat added.
+- 121:66: Names of the Sankranti by weekday from Sunday (kramena arkat); only six names for seven days, stated in the text; 'dvijah' is a vocative.
+- 121:67: Result of the Sun's transit in four karanas; JYOTISH caveat added. The 'standing' posture is the sense of 'उत्तिष्ठन्'.
+- 121:68: Result of the Sun's transit in six karanas; JYOTISH caveat added. वणिज and विष्टि recur in 121:69 with a different posture; 'सम्पदा समम्' read tentatively as 'together with wealth'.
+- 121:70: Start of the list of illness durations by the star of onset; 'adhana' read as the 19th star from the birth star. JYOTISH caveat added.
+- 121:71: Durations of illness by star of onset; includes a harsh phrase 'प्राणनाशन'; JYOTISH caveat added.
+- 121:72: Durations of illness by star, including a phrase about death ('shmashanantam'); 'tripanchakam' = 15 (days implied). JYOTISH caveat added.
+- 121:73: No duration is printed for Hasta, stated in the text; Chitra, Svati and Vishakha durations are clear. JYOTISH caveat added.
+- 121:74: Durations list continued; 'mule na jayate mokshah' is harsh and read as no release from the illness; 'tripanchakam' = 15. JYOTISH caveat added.
+- 121:75: Nakshatra-wise duration of affliction (astrological result); caveat added. 'उत्तरा' is read as Uttarashadha from the sequence, and 'वारुणे' as Shatabhisha (Varuna's nakshatra).
+- 121:76: Nakshatra-wise duration of affliction (astrological result); caveat added. 'भाद्रपदे' read as Purva Bhadrapada (no release), 'उत्तरासु' as Uttara Bhadrapada.
+- 121:76-2: Planetary dasha years (a plain definition of the 108-year scheme, no prediction, so no caveat). The printed 'दृशा' beside Jupiter's 19 is probably a slip for 'दशा'; the numbers are clear.
+- 121:77: Bharani: loss of life warned, remedy by Gayatri homa and a cow-gift promised to bring peace; JYOTISH and PHAL caveats added. The oblation materials are taken as belonging to the homa from context.
+- 121:78: Planetary dasha years (a plain definition of the scheme, no prediction, so no caveat).
+- 122:5: Technical arithmetic in coded number-words; 'स्वर' = 7 and 'राम' = 3 (the draft wrongly took 'स्व' as zero); the reason for 28 is not given.
+- 122:9: Technical arithmetic; printed 'भार्गवमाहरेत्' read as the standard 'भागमाहरेत्' (divide by 7), confirmed by 'शेषवाराः' in the next verse.
+- 122:11: Technical table of values for fourteen parts; values for the 1st/13th and 2nd/12th parts are plain; the fourteenth part's value is nowhere stated.
+- 122:12: Technical table of values; sense is plain: 15 for the 3rd and 11th, 19 for the 4th and 10th parts.
+- 122:13: Technical table of values: 22 for the 5th and 9th, 24 (unbroken) for the 6th and 8th parts. The sense of 'अखण्डाः' is inferred from the next verse.
+- 122:17: Technical rule; 'चतुर्गुणा तिथिर्ज्ञेया विकलाश्चेह' construed as 'tithi times four is to be known as vikalas'.
+- 122:18: Technical interpolation rule (difference of tabulated values times elapsed liptas, divided by 60).
+- 122:19: Technical rule; 'tithi doubled less one-sixth' is plain; 'वर्ग' is taken as the second group of the table.
+- 122:20: Technical rule; the sentence about uncleared debit continues in the next key.
+- 122:22: Technical rule for computing the yoga; 'तद्वेदात्' is ambiguous and the text says so.
+- 122:25: Last verse of the chapter on time reckoning; 'किन्तुघ्नं' printed (the fixed karana Kimstughna). The fourth fixed karana (Naga) is not named in these verses.
+- 123:1: Chapter title 'युद्धजयार्णवीयनानायोगाः' precedes the verse; it is named in one clause. Opening of the war-victory (Yuddhajayarnava) teaching.
+- 123:2: Svarodaya scheme: Mars, Sun, Saturn in the right nadi, the others in the left (the draft had this backwards); the pairing of planets with letters is condensed and the text says so.
+- 123:3: Technical arithmetic in coded number-words; steps are clear; only 'खससैः' cannot be construed and the text says so.
+- 123:5: Plain statement: three throbs make one breath, breaths give the pala; the number of breaths in a pala is not given here.
+- 123:6: Time units are clear (60 pala = lipta, 60 lipta = a day and night); the life-stage names are the five avasthas of a rising svara, completed by 'मृत्यु' in the next key; only the word-division of 'पञ्चमार्धोदये' is uncertain.
+- 123:7: Fifth svara state 'मृत्यु' completes the list of 123:6; defeat foretold in the fifth state (the draft wrongly read this as a general death-omen). 'कुलागमे' and the eleven parts are not construable and the text says so. JYOTISH caveat added.
+- 123:8: Shani-chakra: Saturn's portion among fifteen divisions called death-giving; JYOTISH caveat added. 'स्वरोदयञ्चक्रं' at the start is a diagram caption closing the previous section, not verse.
+- 123:11: Rahu cycle: purnima in the south-east, amavasya in the north-west; the first quarter is condensed and the text says so.
+- 123:12: Letters placed in the Rahu cycle by tithi and direction.
+- 123:14: Positions of Vishti by tithi and direction (the tithis are exactly the Bhadra tithis); JYOTISH caveat added.
+- 123:15: Direction to avoid on certain tithis, then the first four of the day's fifteen muhurtas named; the list continues in the next key. JYOTISH caveat added; the direction clause is condensed.
+- 123:17: Muhurta list completed; results for muhurtas are astrological; JYOTISH caveat added.
+- 123:18: Astrological muhurta results; JYOTISH caveat added.
+- 123:19: Astrological muhurta results; JYOTISH caveat added. The exact act meant by 'पटबन्ध' is not given in the verse.
+- 123:20: Astrological muhurta results; JYOTISH caveat added. No act is given for the fifteenth muhurta 'भव'; the last pada about lagna is brief.
+- 123:21: Astrological yogas and the direction cycle of Rahu; JYOTISH caveat added. Directions named by their regents (Indra = east, Vayu = north-west, Yama = south, Shiva = north-east).
+- 123:22: Rahu's direction sequence (W, SE, N after the E, NW, S, NE of the previous key), four ghatikas in each; 'ततस्त्रयम्' and 'सङ्क्रमं हन्ति' are uncertain and the text says so. JYOTISH caveat added.
+- 123:23: Plant names (eleven); their purpose (worn for victory) comes in the next key. 'राहुचक्रं' is a caption closing the previous section.
+- 123:24: Herbs worn for victory in war, names kept general; ABHICHAR and AUSHADH caveats added.
+- 123:25: Victory mantra of Bhairava with war-magic context, described rather than quoted in full; ABHICHAR caveat added.
+- 123:26: Powder recipe for the subduing tilak; ingredients (including toxic minerals) not reproduced; ABHICHAR and AUSHADH caveats added.
+- 123:27: Subduing (vashya) tilak recipe; ingredients not reproduced; ABHICHAR and AUSHADH caveats added.
+- 123:28: Subduing tilak recipes; ingredients not reproduced; ABHICHAR and AUSHADH caveats added.
+- 123:29: Subduing tilak recipes; ingredients (including toxic minerals) not reproduced; ABHICHAR and AUSHADH caveats added.
+- 123:30: Subduing tilak recipe completed; ingredients and preparation not reproduced; ABHICHAR and AUSHADH caveats added.
+- 123:31: Subduing recipe with an exaggerated claim; herb names not reproduced; ABHICHAR and AUSHADH caveats added.
+- 123:32: Subduing recipes with hyperbole ('भास्करो वशे', the Sun subdued); ingredients not reproduced; ABHICHAR and AUSHADH caveats added.
+- 123:33: End of chapter 123 (half-verse); subduing recipe, ingredients not reproduced; ABHICHAR and AUSHADH caveats added.
+- 124:1: First verse of chapter 124: the heading word is the chapter title; 'यथ्योमाम्' read as the slip 'यथा उमाम्'.
+- 124:3: Ishvara begins answering; 'पञ्चादशाक्षरा' read as the slip for 'पञ्चदशाक्षरा'.
+- 124:5: Lists of mantra correspondences; the well-known reading of 'सद्योजातादयः' as Shiva's five-face mantras is marked as tradition.
+- 124:6: Which deity 'सप्तशिखा' names is uncertain and said so; the list itself is clear.
+- 124:10: The five kalas begin here; 'ऐश्वरे' is unclear and said so.
+- 124:11: Two words unclear ('गन्धोनवीजः' bija letter; 'पाल' probably अपान), said so in the text; the scheme is clear.
+- 124:12: 'क्रूरा' closes the इकार group (draft had paired it with fire); the bija letters are unclear and said so.
+- 124:13: Terse text; the kala-element scheme is clear, the tail 'खशब्दयूथपाणिनः' is unclear and said so.
+- 124:16: Vidya-pitha list; Vama, Jyeshtha, Raudri paired in order (क्रमात्) with Brahma, Vishnu, Rudra.
+- 124:17: Meditation verse; what स्थूल, सूक्ष्म, पर, अपर qualify is unclear and said so.
+- 124:18: Promise of ageless-ness and Shiva-hood from meditation; PHAL caveat added.
+- 124:19: Nyasa and worship of Mrityunjaya with a promised victory in battle; PHAL caveat added.
+- 124:24: End of chapter 124. The last phrase 'मन्त्रपीठेऽनिलात्मकं' is terse; the sense given follows the verse's wording.
+- 125:2: 'सर्ववर्णेषु' is ambiguous (varnas of people or letters); no ranking stated.
+- 125:3: Rite to drive away or harm an enemy in battle (subject 'साधकः' is in 125:4); ABHICHAR caveat added.
+- 125:4: War-magic (fever, burning, killing of an enemy); HINSA added; 'पायुकं' unclear and said so; manuscript घ reads ज्वरदाहनिवारणे (removing fever), the printed reading is explained. ABHICHAR caveat added.
+- 125:5: Body-zones paired with rites (shantika, paushtika, stambhana, akarshana); ABHICHAR caveat added.
+- 125:6: War-magic (stambhana, kilana); ABHICHAR caveat added.
+- 125:7: Goddesses of a war-magic wheel; 'प्रथमा' may be an adjective or a name, said so. ABHICHAR caveat added.
+- 125:8: War-magic wheel of goddesses; whether 'उच्चाटकारिका' qualifies the previous group is unclear and said so. ABHICHAR caveat added.
+- 125:9: Goddesses of a war-magic wheel; 'रौद्रया' quoted as printed; group boundary unclear and said so. ABHICHAR caveat added.
+- 125:11: Goddesses of a war-magic wheel; 'हद्रभीमा' looks like a slip for 'भद्रभीमा', quoted as printed. ABHICHAR caveat added.
+- 125:12: The stated count of 32 does not match a plain count of printed names (about 36), said so in the text. ABHICHAR caveat added.
+- 125:15: Cryptic yogic image; which noun the first-half adjectives qualify is unclear and said so.
+- 125:16: Letter-groups for war-divination; 'आस्यो' read as the slip 'आद्यो' (first). JYOTISH caveat added.
+- 125:18: The fourth group's last letter is printed 'सो'; by elimination it is 'ह', said so in the text.
+- 125:21: Tithi-nakshatra-weekday table; pairings settled by the tithi pattern (n, n+5, n+10 per weekday). JYOTISH caveat added.
+- 125:22: Weekday table; the third Wednesday combination lacks the expected 12th tithi and 'श्रवणं' does not fit, said so in the text. JYOTISH caveat added.
+- 125:23: Weekday table; the result word of the Thursday-ashtami combination is unclear ('धनिष्ठार्द्रा'), said so. JYOTISH caveat added.
+- 125:24: Weekday table; 'भूतजा' read as chaturdashi (traditional name भूत), fitting the tithi pattern. JYOTISH caveat added.
+- 125:25: Weekday table (Saturday). JYOTISH caveat added.
+- 125:26: 'भृत्युकरः' read as the slip 'मृत्युकरः' by the table's pattern; the direction list prints seven names. JYOTISH caveat added.
+- 125:27: Tithi-direction scheme (1 and 9 east, and so on); which deities 'ब्रह्माद्याः' means is not stated. JYOTISH caveat added.
+- 125:28: Pot-wheel divination; the distribution of signs into the four pots is not given, said so. JYOTISH caveat added.
+- 125:29: Weekday omens for battle; the sentence about Jupiter runs into the next key. JYOTISH caveat added.
+- 125:30: Completes the weekday sentence; introduces the Pingala wheel. JYOTISH caveat added.
+- 125:31: Pingala wheel; the body-part meant by 'पक्षे' is unclear, said so. JYOTISH caveat added.
+- 125:32: 'भवेत्यौडा' is a typing slip for 'भवेत् पीडा'. JYOTISH caveat added.
+- 125:34: 'वायोश्चन्द्रं' possibly a slip for 'वायोश्चेन्द्रं' (back to the east), said so. JYOTISH caveat added.
+- 125:36: The full mapping of tithis to directions is not spelled out in the Sanskrit; the text says so.
+- 125:40: Mantra-shastra term 'पल्लव' is not defined in the verse; the text says so. Uchchatana rule; consent sentence added.
+- 125:41: Mantra endings assigned to vashya and akarshana rites; consent sentence added.
+- 125:42: The verse says six classes but names five particles; 'सुते' is unclear. The text says both. Rites of death, breaking love and enmity named; HINSA added.
+- 125:45: Herbs worn as amulets promised to give victory; 'चक्ररूपा' is unclear and the text says so.
+- 125:46: Herbs gathered at an eclipse, then the start of a clay-elephant rite to paralyse an enemy; the making of the figure is not described; consent sentence added.
+- 125:47: War-magic rite (clay elephant, paralysing an enemy); procedure and the places for gathering material are not reproduced; consent sentence added.
+- 125:49: Start of a war-magic fire rite in a cremation ground; place, time and the performer's state are not reproduced; consent sentence added; the verb continues in the next key.
+- 125:50: Abhichara rite offering human flesh, blood and poison; described briefly and non-instructionally; direction, full ingredient list and oblation count are not reproduced. HINSA added.
+- 125:51: Long mantra prose asking for an enemy's death and binding; summarised, not reproduced or translated; the japa count is not given. The closing words are unclear and the text says so.
+- 125:52: War-magic result (enemies broken by showing a Hanuman image); consent sentence added.
+- 126:1: Chapter title 'नक्षत्रनिर्णयः' precedes the speaker label; not part of the verse.
+- 126:2: Only 15 of the 27 stars are placed clearly; 'सुते' is unclear. The text says so.
+- 126:3: 'पिण्डतो वक्त्रयोगतः' is unclear and the text says so.
+- 126:4: 'गतासुरध्वगः' is compressed and its exact sense uncertain; the text says so.
+- 126:6: 28 dots versus 27 stars and the sense of 'चत्वारि' are not explained in the verse; the text says so.
+- 126:14: Mrigashira appears in two lists and the list boundaries are unmarked; the text says so.
+- 126:15: List boundaries are unmarked; Jyeshtha, Chitra and Vishakha are construed with the 'all works' list (instrumental 'विशाखया').
+- 126:19: 'भूपादिविधानम्' is unclear and the text says so.
+- 126:24: 'तृतीयया' is construed as 'with the third (element, the nakshatra)'; the text marks this as a possibility.
+- 126:25: The two Uttaras are not named in the verse; the traditional identification is given as such.
+- 126:28: 'पुण्यगोचरे' is not fully clear; the text says so.
+- 126:29: 'केकराणि' read as the group name (squint-eyed), parallel to 'दृढचक्षूंषि' and 'चिपिटानि'; the count of five needs 'आषाढे' as dual, and 126:32 names Ashadha again. The text says so.
+- 126:32: 'नष्टार्थाः' construed as 'lost things are seen (found)'; the alternative reading is noted in the text.
+- 126:36: Sensitive: gandanta birth omen about the parents' death; stated faithfully with gentle framing.
+- 127:1: Chapter title 'नानाबलानि' precedes the speaker label; not part of the verse.
+- 127:3: 'वर्जितौ' is unclear and the text says so.
+- 127:7: Planet-by-house results counted from the birth sign; caveat JYOTISH.
+- 127:8: Sixth-house results; caveat JYOTISH.
+- 127:9: Seventh and eighth house results; caveat JYOTISH.
+- 127:10: Eighth to tenth house results; caveat JYOTISH.
+- 127:11: Tenth and eleventh house results; caveat JYOTISH.
+- 127:12: Twelfth-house results, then a bridge to the rising periods of the signs; caveat JYOTISH.
+- 127:13: Rising periods of the signs in nadis; Taurus read with the four-nadi group, as it closes that half-line.
+- 127:15: Movable signs; the last word 'शुभशुभम्' is ambiguous and the text says so. Caveat JYOTISH.
+- 127:16: Fixed signs; 'नौव' is a typing slip for 'नैव'. Caveat JYOTISH.
+- 127:17: Dual signs; caveat JYOTISH.
+- 127:18: Results of the dual signs in travel, trade, battle, marriage and royal audience; caveat JYOTISH.
+- 127:19: The printed 'विंशताराः' (twenty stars) looks doubtful for Ashvini and the text says so; the omen itself is clear. Caveat JYOTISH.
+- 127:20: Rain omen for Yama's star (Bharani); caveat JYOTISH.
+- 128:1: Chapter heading 'कोटचक्रम्' merged in; 'ईअवर' is a typing slip for 'ईश्वर'.
+- 128:4: 'धन्बिष्ठा' is a typing slip for 'धनिष्ठा'.
+- 128:5: Unqualified 'फल्गुनी' read as Purva Phalguni, since Uttara Phalguni is placed in the inner ring.
+- 128:8: Revati is placed in both the outer ring (verse 4) and the inner ring here, a likely textual slip; the text says so.
+- 128:9: The word 'चोत्तरात्रिकम्' is unclear, so the fourth central star is uncertain; the text says so, and the main sense is clear.
+- 128:10: The verse closes the diagram and begins its use in a siege; caveats JYOTISH and HINSA.
+- 128:11: Fort omen: benefic planets with the inner stars favour those inside; caveats JYOTISH and HINSA.
+- 128:12: Entry and exit stars and a planetary condition whose result is in the next key; caveats JYOTISH and HINSA.
+- 128:13: Result of the planetary condition from the previous key; caveats JYOTISH and HINSA.
+- 128:14: Chapter-closing verse: the fort falls to an attack begun in the entry stars; caveats JYOTISH and HINSA.
+- 129:1: Chapter heading 'अर्घकाण्डम्' merged in; 'वेश' is read as a halo (परिवेष), marked as probable in the text. Caveat JYOTISH.
+- 129:2: Month-by-month price omens begin with Chaitra; caveat JYOTISH.
+- 129:3: Month-wise price omens; 'अष्टमे मासि' read as the period (in the eighth month), parallel to 'six months' for Chaitra in 129:2. Caveat JYOTISH.
+- 129:4: Price omens by month; read as grain bought in Kartika giving its gain in Margashirsha. Caveat JYOTISH.
+- 129:5: Closes the Arghakanda (Pausha, Magha, Phalguna); Bhadrapada is not named in the list. Caveat JYOTISH.
+- 130:1: Chapter heading 'घातचक्रम्' merged in; 'पुष्पं' is the printed form for Pushya.
+- 130:3: Omens of the Agneya group; caveat JYOTISH.
+- 130:4: Omens of the Agneya group continue; caveat JYOTISH.
+- 130:5: Consequences of the Agneya omens; diseases named only as results, no remedy. Caveat JYOTISH.
+- 130:6: Last consequences of the Agneya omens; caveat JYOTISH.
+- 130:7: Regions affected by the Agneya omen, named neutrally; the count of seven holds with 'भोजवाह्णिकाः' as one entry. Caveat JYOTISH.
+- 130:8: Magha is repeated from the Agneya group, a likely textual slip; the text says so. Caveat JYOTISH.
+- 130:9: Completes the Vayavya group and gives its naming rule; caveat JYOTISH.
+- 130:10: Consequences of the Vayavya omens; regions named neutrally. Caveat JYOTISH.
+- 130:11: Ends the Vayavya regions and starts the Varuna star group; caveat JYOTISH.
+- 130:12: Completes the Varuna group (six stars as printed) and gives its naming rule; caveat JYOTISH.
+- 130:13: Results of the Varuna group; caveat JYOTISH.
+- 130:14: Typing slips 'सुखिक्षं' and 'प्परस्परं'; 'पार्थिव' read with 130:17, not as 'O king' (the listener is the Goddess). Caveat JYOTISH.
+- 130:15: Star list of the fourth (Mahendra) group; 'वैष्णवम्' is Shravana by tradition.
+- 130:16: Printed 'शलते' read as 'चलते' by parallel with 130:12. Caveat JYOTISH.
+- 130:17: 'ग्राम' is a technical astrological term, explained in 130:18. Caveat JYOTISH.
+- 130:18: 'यामित्र' is जामित्र, the seventh place.
+- 130:19: Definition of the Soma-grama; the verse gives no result.
+- 131:1: Chapter heading 'घातचक्रादिः' merged into the key.
+- 131:2: Corrupt or compressed text: the stated count 'twelve' does not match pratipad-to-trayodashi (thirteen), 'एका' is unclear, and the placement of the tithis on the wheel is not given.
+- 131:3: Odd/even rule in the Chaitra wheel; what is counted is not stated and the text says so. 'चिषमे' read as 'विषमे'. Caveat JYOTISH.
+- 131:4: Sentence completes in 131:5; only the phrase 'आदित्यो गुरुरेव च' is uncertain, and the text says so. Caveat JYOTISH.
+- 131:5: War omen from vowel length in a name; caveats JYOTISH and HINSA.
+- 131:6: Very compressed rule on long-vowel positions in a name: 'अन्तकः' may mean 'at the end' or 'deadly', and the combinations and their results cannot be recovered. Caveat JYOTISH.
+- 131:7: War omen from vowel length; caveats JYOTISH and HINSA.
+- 131:8: Opening of the nara-chakra; printed 'पद्यात्' read as 'पश्चात्' (paired with 'पूर्वं', and 131:9 starts from the head), against the site English 'from the foot'.
+- 131:12: JYOTISH caveat (omen of injury).
+- 131:14: Number-words read with their usual values (ऋत्विक् 16, मूर्छना 21, स्मृति 18); the use of अ क ड म is not stated.
+- 131:15: JYOTISH and HINSA caveats (planets favouring victory in war).
+- 131:16: Printed 'यास्याः' read as 'याम्याः'; 'रविमण्डलं' taken as 12 (uncertain item named in the text).
+- 131:19: 'मण्डल' read as dog (श्वान), matching the eight āyas. JYOTISH caveat.
+- 131:20: 'खरु' is uncertain (possibly a corruption where the āya list has ध्वज); the text says so. JYOTISH caveat.
+- 132:1: Chapter heading 'सेवाचक्रं' precedes the verse. JYOTISH caveat (chakra said to foretell gain and loss).
+- 132:5: JYOTISH caveat (avoidance rule from the name-class).
+- 132:6: JYOTISH caveat (results of the classes).
+- 132:7: The sense of 'स्थानमेवार्थलाभाय' is not fully clear (said in the text). JYOTISH caveat.
+- 132:8: Printed 'अरिर्भृत्यश्' read as 'अरिर्मृत्युश्' as in 132:5. JYOTISH caveat.
+- 132:12: JYOTISH caveat (strength ranking used to judge pairings).
+- 132:13: The rule 'the strong should avoid the weak' is a divinatory pairing rule, not moral teaching. JYOTISH caveat.
+- 132:14: 'पर्वतः' at the end is probably a slip for 'पूर्वतः'; the text says so.
+- 132:16: JYOTISH caveat (Janma tara called inauspicious).
+- 132:17: JYOTISH caveat (results of the taras).
+- 132:18: JYOTISH caveat (results of the taras).
+- 132:19: The word 'ताराचक्रं' closes the previous section.
+- 132:20: Printed 'उभयोर्त्रासमध्ये' read as 'उभयोर्मात्रामध्ये'; the text says so.
+- 132:21: JYOTISH caveat (friendship or indifference foretold).
+- 132:22: JYOTISH caveat (compatibility of signs).
+- 132:23: The first quarter 'मित्रसेवां न कुर्वीत' is obscure in context and is read literally; the text says so. JYOTISH caveat.
+- 132:24: 'कीट' read as Vrishchika (fits the 3rd/11th rule). JYOTISH caveat.
+- 132:25: JYOTISH caveat (compatibility of signs).
+- 132:26: 'कना' in 'कनामीनौ' read as 'कन्या'. JYOTISH caveat.
+- 133:1: Chapter title 'नानाबलानि' precedes the verse; the sentence continues in 133:2. JYOTISH and LAKSHAN caveats.
+- 133:2: JYOTISH and LAKSHAN caveats (appearance and nature by birth sign).
+- 133:3: JYOTISH caveat.
+- 133:4: Verse itself pairs Jupiter's house with great anger. JYOTISH caveat.
+- 133:5: JYOTISH caveat.
+- 133:6: The planet of these results (the Sun) is named in 133:7. JYOTISH caveat.
+- 133:7: JYOTISH and STRI caveats: the verse lists 'दिव्यस्त्रीदा' (gift of an excellent woman) among fortunes.
+- 133:8: JYOTISH caveat (dasha results).
+- 133:9: 'दर्शने' probably a corruption of the dasha word; the rule is completed in 133:10. JYOTISH caveat.
+- 133:10: The role of 'शनिभौमससैंहिकाः' is uncertain (said in the text); main sense clear. JYOTISH and HINSA caveats (victory in battle).
+- 133:11: What moves up or down is not stated (said in the text). JYOTISH and HINSA caveats (victory or death in battle).
+- 133:13: Meditation image of Bhairava in a war-magic rite; 'आत्मसैन्यपराङ्मुखं' read literally (face turned away from one's own army). ABHICHAR and HINSA caveats.
+- 133:14: War-magic japa before an enemy army; the japa count is deliberately not repeated. ABHICHAR and HINSA caveats.
+- 133:15: Materials of a war-magic rite named only in general terms; ABHICHAR and HINSA caveats.
+- 133:16: Enemy-effigy rite described briefly, without count or steps; ABHICHAR and HINSA caveats.
+- 133:17: Positions on the enemy effigy summarised, not listed; ABHICHAR and HINSA caveats.
+- 133:18: The object of 'मोटयेत्' is not stated; 'त्रिमुखाक्षरं' is unclear (said in the text). ABHICHAR and HINSA caveats.
+- 133:19: Garuda (Tarkshya) mantra against enemies, disease, poison and afflicting beings; ABHICHAR and AUSHADH caveats.
+- 133:20: Kinds of poison in the Garuda mantra passage; the sentence ends in 133:21. AUSHADH caveat.
+- 133:22: 'असङ्ख्योरगपादस्थम्' read as serpents at his feet; the elephant-and-tortoise story is marked as the well-known story.
+- 133:23: Visualised battle scene in a Garuda meditation for victory; ABHICHAR and HINSA caveats added.
+- 133:24: Garuda meditation scene continues, followed by a promise of being unconquered; ABHICHAR, HINSA and PHAL caveats added.
+- 133:25: War-magic rite with a feather bundle; the harm-mantra is described in outline only, not translated. Caveats added.
+- 133:26: War-magic rite continues; the construction of 'सम्मुखं गजसिंहयोः' is uncertain and stated so in the text. Caveats added.
+- 133:27: Start of a 'defeat by sound' rite with an offering of cooked grain to the Mothers; the object of 'बोधयेत्' is not stated. Caveat added.
+- 133:28: Ingredients of a rite for 'defeat by sound'; the identity of 'चामरी' is not certain and the name is kept as printed. ABHICHAR and AUSHADH caveats added.
+- 133:30: Long mantra string and writing instruction in one key; only representative names are opened, the mantra is not translated in full. 'दण्दहस्ते' is a typing slip for 'दण्डहस्ते'. ABHICHAR and PHAL caveats added.
+- 133:31: The verse is one sentence with 133:32; 'हस्ताद्यैः' is read as 'with hands and the rest'.
+- 133:32: Names of protecting powers in the war of gods and asuras; the grammar allows separate powers or forms of one vidya. HINSA caveat added.
+- 133:33: Description of a protection-yantra diagram; whose name is written is not stated.
+- 133:34: Description of a Mrityunjaya yantra; the sense of 'नामसंस्कारमध्यग' and of 'कला' is not made clear by the verse and is stated so.
+- 133:35: Letter-by-letter description of a yantra; bija meanings are not invented.
+- 133:36: Yantra description continues; the sense of 'कारण' is read as purpose and flagged as uncertain in the text.
+- 133:37: Placement of letters in the petals of a yantra, continuing into 133:38.
+- 133:38: Yantra-drawing instruction in the Mrityunjaya yantra passage; 'वाह्ये' is the printed form of बाह्ये.
+- 133:39: Sanskrit has the typing form 'श्वेतसूतेण'; sense is white thread.
+- 133:40: 'रागाः' is printed; it may be a slip for रोगाः (diseases), and the text says so. Results promised for wearing the yantra; PHAL caveat added.
+- 133:41: Mantra text is corrupt in the middle (not translated); the results (silencing an opponent, victory in sword fight) are clear, while 'मुखस्थितात्' and the object of 'गृहीत्वा' are stated as uncertain. ABHICHAR and PHAL caveats added.
+- 134:2: War-victory rite (ABHICHAR caveat; PHAL for the promised rout). The edition's printed form 'त्रैलोक्यत्रिजया' is kept as a slip for त्रैलोक्यविजया; the verse does not say whose army is broken.
+- 134:3: Mantra of Bahurupa with war-magic aims (ABHICHAR caveat); the closing phrase 'भुजङ्गन्नाममृन्मूर्तिसंस्थं' is obscure, and the text says its sense is only a likely reading.
+- 135:2: War-victory rite and meditation image (ABHICHAR caveat; PHAL for the promised victory).
+- 135:4: War-victory meditation image (ABHICHAR caveat); the purpose of the mirror is not stated in the verse.
+- 135:6: Closing verse of the chapter; war-victory rite with sesame oblation (ABHICHAR caveat; PHAL for the promised conquest of enemies). 'त्रिमधु' explained as the usual traditional triad, flagged as such.
+- 136:1: Chapter heading 'नक्षत्रचक्रं' is printed before the speaker label; the chakra's use is astrological (JYOTISH caveat).
+- 136:2: Reading of 'पूर्वा' as 'first (channel)' and the missing ninth name (Punarvasu) are inferred from the standard nine-per-channel scheme, as the text says.
+- 136:3: List of the second channel's nakshatras by deity-names; identifications and the ninth name 'अहिर्व्रध्रम्' (carried into the next verse) are from the traditional scheme.
+- 136:4: Third channel's list as printed repeats 'चित्रा' and lacks Magha and Uttarashadha of the standard scheme; the text may be corrupt, noted in the explanation.
+- 136:6: The planet list 'रविभौमार्क…' names the Sun twice; 'अर्क' is read as a slip for आर्कि (Saturn), as the text says. The clause about brothers, wives and places is only loosely connected and is marked as uncertain.
+- 137:2: Picture-making instruction within the Mahamari killing rite (ABHICHAR caveat); the cloth's measure is omitted on purpose.
+- 137:3: Picture description within the Mahamari rite (ABHICHAR caveat); linking the four implements to the four arms is the editor's reading, not stated in the verse.
+- 137:4: Picture description within the Mahamari rite (ABHICHAR caveat); 'devouring by glance' is read as part of what the cloth depicts.
+- 137:5: Picture description within the Mahamari rite (ABHICHAR caveat); the man-horse-elephant pattern across the three faces is read from the verses' structure.
+- 137:6: 'सुखं' is a typing slip for 'मुखं' (face). Picture description and worship within the Mahamari rite (ABHICHAR caveat).
+- 137:7: Fruit-statement of the Mahamari mantra: cures of eye and head disease, control of spirits, destruction of enemies (ABHICHAR, AUSHADH and PHAL caveats).
+- 137:8: Killing rite by oblation with neem sticks and goat's blood, described without procedure (ABHICHAR, HINSA and BALI caveats); the target is understood from the preceding mantra's 'अमुकं'.
+- 137:9: Rite to bring disease on an enemy army, described without procedure (ABHICHAR and HINSA caveats); the oblation material is not stated in the verse.
+- 137:10: Killing rite by oblation in a target's name, described without the number of sticks (ABHICHAR and HINSA caveats); 'ब्रह्मणा' may mean Brahma or a brahmin.
+- 137:11: Killing rite with datura sticks and 'रक्तविष' (red poison, or blood and poison: uncertain), described without quantities (ABHICHAR, AUSHADH and HINSA caveats).
+- 137:12: Rites of defeat and expulsion with mustard, salt and donkey's blood (ABHICHAR and BALI caveats); 'राजिकालवर्णैः' read as राजिका-लवण.
+- 137:13: Rite with crow's blood aimed at killing (ABHICHAR, BALI and HINSA caveats); 'बधाय' is a spelling of वधाय.
+- 137:14: Battle rite of the Mahamari vidya (ABHICHAR caveat); the sentence continues in the next verse.
+- 137:15: Battle rite (ABHICHAR caveat); the printed 'उच्छेत्तव्यं' is unclear and read as 'to be raised', from context.
+- 137:16: Battle rite (ABHICHAR caveat); the material of the 'पिण्डी' and the purpose of feeding the girls are not stated in the verse.
+- 137:17: Mental part of the war rite (ABHICHAR caveat): the seeker imagines the enemy army as stone-like and bewildered.
+- 137:18: Closing of the Mahamari paralysis rite and start of a list of deity names whose sentence continues in the next verse (ABHICHAR caveat).
+- 137:19: Last verse of the chapter: tail of a list of deity-forms with no verb; the link to the paralysis rite is inferred from the previous verse (ABHICHAR caveat).
+- 138:1: Chapter on the six acts (षट्कर्म) and how the target's name and the mantra are arranged (ABHICHAR caveat); the six acts are named from tradition, not from this verse.
+- 138:2: Naming of an arrangement of mantra and target ('पल्लव') for uprooting rites (ABHICHAR caveat); the second arrangement's sense is completed in the next verses.
+- 138:3: Names the 'योग' arrangement and applies it to rites against a clan (ABHICHAR and HINSA caveats); 'अयङ्कुलोत्सादेषु' is a joined printing of 'अयं कुलोत्सादेषु'. Read as a description of tantric technique, not an endorsement.
+- 138:4: Describes the 'रोधक' arrangement used in paralysing rites (ABHICHAR caveat); the bridging image of a dam is the explanation's, not the verse's.
+- 138:6: Describes the letter-by-letter interlacing arrangement for attraction and subjugation rites (ABHICHAR caveat); 'प्रथितं' read as 'ग्रथितं'; 'प्रथमः' may be a slip for the name 'ग्रथन', stated as uncertain.
+- 138:7: Describes the 'विदर्भ' arrangement (two mantra letters, one target letter) for subjugation and attraction rites (ABHICHAR caveat); 'वश्याकाकर्षेषु' is a typing slip for वश्याकर्षेषु.
+- 138:8: Abhichara rules (attraction, subjugation, fever-rite); caveat added. Sanskrit is terse; 'tapajvara' is not explained by the verse.
+- 138:9: Mantra-ending words for shanti, paushtika, akarshana and vashya rites; abhichara caveat added.
+- 138:10: Mantra-ending word 'phat' for vidvesha, uchchatana and marana rites; 'shubhe' may go with 'khandikritau' or with 'labhadau', the main rule is clear; abhichara and hinsa caveats added.
+- 138:11: Marana mantra addressed to Yama, summarised, not translated in full; abhichara and hinsa caveats added.
+- 138:12: Teacher's closing words in a marana rite, summarised; probably Yama's reply voiced by the deshika; abhichara and hinsa caveats added.
+- 138:13: Yama worship and meditation on oneself as Bhairava; sentence is completed in 138:14; abhichara and hinsa caveats added.
+- 138:15: Bhairavi bija-mantra and a rite to kill an enemy; syllables not repeated; abhichara and hinsa caveats added.
+- 139:1: Opening of the sixty-year (samvatsara) results; the goddess is the listener by the vocative in 139:9; jyotisha caveat added.
+- 139:3: Years Shrimukha, Bhava, Purana (as printed), Dhata; the clause 'purano purate shakro' is terse and its object is not stated; jyotisha caveat added.
+- 139:4: Years Ishvara, (Bahudhanya within the compound), Pramathi, Vikrama; jyotisha caveat added.
+- 139:6: Years Parthiva, Sarvajit, Sarvadhari; atirishti (excess rain) appears among the results without being called good or bad; jyotisha caveat added.
+- 139:8: Years Vijaya (printed 'vishayah', probably a slip), Manmatha, Dushkara; jyotisha caveat added.
+- 139:10: Years Vikari, Vijaya, Plava, Shobhana; the phrase 'sarvada kvachit' under Vijaya is unclear; jyotisha caveat added.
+- 139:11: One year-name in 'vividhandhanyamanane' is garbled (probably Anala); its result 'varied grain' is clear; jyotisha caveat added.
+- 139:13: End of the year list (several of the sixty names are not given); the clause about 'rudhirodgari' (what flows) is terse; jyotisha caveat added.
+- 140:1: New chapter title (vashyadiyogah) is not part of the verse; vashya (subjugation) yogas with herbs; abhichara and aushadha caveats added.
+- 140:2: List of herb names for the vashya yoga; identification of several names is uncertain; abhichara and aushadha caveats added.
+- 140:3: Further herb names; the names counted separately exceed the sixteen places; krishnadhustura (black datura) is poisonous; abhichara and aushadha caveats added.
+- 140:4: Number-words (bhutasankhya) for the portions of the sixteen herbs, summarised without the full table; printed figure for 'muni' is 3 while the usual value is 7; abhichara and aushadha caveats added.
+- 140:5: Order and uses of the first and second groups of four herbs; abhichara and aushadha caveats added.
+- 140:6: Uses of the third and fourth groups: anjana, bathing; fourfold lepana; abhichara and aushadha caveats added.
+- 140:7: Position of herb places in the grid described like a body; abhichara and aushadha caveats added.
+- 140:8: Middle portion and the promised honour even among gods; abhichara, aushadha and phala caveats added.
+- 140:9: Assignment of herb groups to uses by number-words; printed 'grihadyu' read as 'grahadya' (nine); abhichara and aushadha caveats added.
+- 140:10: Herb groups for food and drink and the 'world-bewildering' tilaka, without the number formula; abhichara and aushadha caveats added.
+- 140:11: Love-charm (vashya) anointing rites aimed at women; formula not repeated; consent statement added; kama, stri and abhichara caveats added. Sexual detail kept to a short non-graphic note.
+- 140:12: Subduing pill to be given in food and drink without the person's knowledge; formula not repeated; consent statement added; abhichara and aushadha caveats added.
+- 140:13: Pill said to arrest weapons and ointment said to let one stay in water; formula not repeated; not safety advice; abhichara and aushadha caveats added.
+- 140:14: Pill said to remove hunger and thirst, and an ointment for an 'unfortunate' woman; formula not repeated; aushadha and stri caveats added.
+- 140:15: Printed 'patragaih' read as 'pannagaih' (serpents); ointment for playing with snakes and for easy childbirth; formula not repeated; aushadha caveat added.
+- 140:16: First half garbled; read as 'dyutajid vastralepatah' (winning at dice by anointing a cloth), stated as probable; second half concerns conjugal union and a son; kama and aushadha caveats added; non-graphic.
+- 140:17: End of the vashya-yoga chapter; 'ritvik' here is the number sixteen (the 16-place grid), not a named place; 'sarpya' probably 'sarpa' (eight); abhichara and aushadha caveats added.
+- 141:1: New chapter title 'shattrimshatpadakajnanam' is not part of the verse; promise of 'making immortal' is traditional rasayana language; aushadha caveat added.
+- 141:5: End of the herb list; the names add up to thirty-six if 'pippalishipha' is one name; vacha appears twice; aushadha caveat added.
+- 141:6: Numbered herbs said to remove all diseases and make one deathless; aushadha caveat added.
+- 141:9: Medicine and dose; the 'revival of the dead' claim is the text's praise-language; AUSHADH caveat added.
+- 141:11: Medicine groups; AUSHADH caveat added. The reading of four groups of nine rests on 36 = 4 x 9; the verse does not list the members.
+- 141:12: Medicine groups; verse has no verb of its own, 'मुच्यते' is carried over from the previous verse; 'नवचतुष्कतः' read as nine groups of four, which is natural for 36 but not stated. AUSHADH caveat added.
+- 141:13: Medicine numbers; number-words (agni 3, bhaskara 12) are conventional; AUSHADH caveat added. The verb 'मुच्यते' comes from the next verse.
+- 141:14: Kapha remedy by number-words; second half ('syad vashe dhrite') is a vashya rite by wearing herbs, numbers not opened; printed 'षद्गुणैः' read as 'षड्गुणैः'; abhichara and aushadha caveats added.
+- 141:15: All the herbs together said to free one from graha-seizure; 'grahadigrahanantaih' read as instrumental (herbs ending seizure); numbers continue into 141:16; AUSHADH caveat added.
+- 141:16: Medicine numbers and the closing restriction on sharing the knowledge; the result for the last numbers is not stated separately; AUSHADH caveat added.
+- 142:2: Divination by remainder and odd/even letters (JYOTISH caveat added); printed 'शेषद्यौरः' read as a typing slip for 'चौर'; the verse is not a basis for any claim about a child.
+- 142:3: Name-letter divination of a one-eyed mark (JYOTISH caveat added); whether it concerns the thief or the child of the birth-question is not stated.
+- 142:5: Arithmetical prediction that the man dies first; 'rupashunye' (one or zero) and the method clause of the second half are read plainly, with the uncertainty stated (JYOTISH caveat added).
+- 142:6: Saturn's aspect on the seventh; the garbled 'chaturdashashatedhika' is tentatively read as half aspect on the 4th and 10th, stated as a guess; war context from 142:8 (JYOTISH caveat added).
+- 142:7: Saturn's quarter-aspect and the division of the day among planets (JYOTISH caveat added).
+- 142:8: Weekday-Rahu directions (JYOTISH caveat added); only four weekdays are given in this verse, the rest are in the next.
+- 142:9: Weekday table: the south-east is given for both Tuesday and Friday and Monday is not named; the text says so. JYOTISH caveat added.
+- 142:10: Phani-Rahu in the north-west 'kills the enemy facing the north-east' and the start of tithi-Rahu (JYOTISH and ABHICHAR caveats added); subject of 'हन्ति' is Rahu from the previous verse.
+- 142:11: Tithi-Rahu on new moon and a letter-to-direction table (JYOTISH and ABHICHAR caveats added); 'साद्याः' is read as a likely typing slip for 'झाद्याः', stated as a guess in the text.
+- 142:12: Letter-to-direction table continues (JYOTISH caveat added); the opening phrase 'अक्ले त्यजेत् कुजगणान्' could not be construed with certainty and is said so in the text.
+- 142:13: 'मूलभेदक' is not identified and whose aspect is meant is not stated; the text says so (JYOTISH caveat added).
+- 142:14: Vishti-Rahu diagram of eight lines between directions (JYOTISH caveat added); the other four lines are in the next verse.
+- 142:15: Completes the eight lines of Vishti-Rahu (JYOTISH caveat added); whether 'विष्टि' means the karana or a goddess is not decided by the verse.
+- 142:16: Vishti-Rahu by tithi and fortnight, ending with Rahu killing foes in the north-west (JYOTISH and ABHICHAR caveats added); the verse does not say whether the tithis named start or define the position.
+- 142:17: Groups of deities and the eight octads placed in the directions for the war-rite; no verb in the verse (ABHICHAR caveat added).
+- 142:18: War-rite instructions: standing where the wind blows, and a worn protective item announced for the next verse (ABHICHAR caveat added).
+- 142:19: Protective plant charms worn against arrow and sword, uprooted in Pushya (war-magic with herbs: ABHICHAR and AUSHADH caveats; JYOTISH removed); plant names are not identified botanically.
+- 142:20: Long mantra of Vajrashrinkhala with 'हन', 'भक्ष' and binding calls; only representative phrases opened, not translated in full; ABHICHAR caveat added.
+- 143:1: Printed 'सुरा' is read as a likely 'असुराः' (stated as a guess in the text); promise 'सर्वार्थसाधनीं' gets PHAL.
+- 143:3: Draft paired 'दूती' with the eye and guessed Raktachandika as the weapon; corrected: kavacha 'भेलखी दूती', netra Raktachandika, astra Guhyakubjika in the next verse.
+- 143:4: Draft read 'शिखानिले' as the crest in the north-west; corrected: crest in the south-west, armour (next verse) in the north-west; 'कूर्च' taken as the heart-limb by order.
+- 143:5: Draft put the armour in the centre and said the eye's place was not given; corrected (eye in the centre). The seed-letter string is garbled and is not reproduced.
+- 143:7: Corrupt: 'अद्निपे', 'कुसुममालाम्' and 'अद्रिकाणां च पञ्चकं' cannot be construed with certainty; only the six letters and the four named quarters are plain. 'इन्द' read as Indra (east), not Indu.
+- 143:8: Three named pithas (Jalandhara, Purnagiri, Kamarupa) against four quarters; the fourth is not printed, and the text says so.
+- 143:9: 'स्तुतः' read as a slip for 'ततः' on the parallel 144:24; the English 'praised by' is not followed.
+- 143:10: Fifth Vimala and the five places for the five names; the pairing of names to places is not stated in the verse.
+- 143:11: A list of goddess names; whether 'षष्ठा' is a name, the seats of most names and the count in 'अष्टादिनाथकाः' are uncertain, and the text says so.
+- 143:12: Names (Mitra, Odisha, Shashthi, Varsha) and three quarters cannot be paired with certainty; the text says so.
+- 143:13: 'ब्रुं मर्त्यः पञ्चनामाख्यः' is not construed with certainty and the text says so; the rest is clear.
+- 143:14: Three goddesses called 'great elders' with five pranavas, and the two forms of worship (27 and 28); what 27 and 28 count is not stated.
+- 143:15: Beginning of the worship order in the square mandala with Kramaganapati, Pranava and Vatuka; bija syllables are not interpreted; 'दक्षिणे' may mean right or south.
+- 143:16: Vatuka on the left and sixteen guru-nathas in the corner; count of 'अष्ट दश' is uncertain (eight and ten, or eighteen); printed 'सोडश' is a typing slip for 'षोडश'.
+- 143:17: The word 'कुलटा' is read as the name of a Shakti in the mandala; its sense here is uncertain, and the text says so.
+- 144:1: Promise of success in dharma, artha etc. is phala-shruti language; caveat added.
+- 144:6: The long compound name 'भगात्मपुङ्गणदेवमोहनीं' is left uninterpreted because its parts cannot be separated with certainty.
+- 144:7: 'ब्रह्मज्ञानाथ' may be one name or 'ब्रह्मज्ञा, अथ'; the text gives both.
+- 144:8: Draft read 'विद्यादेवी' and 'गुरुशुद्धि' as two of the three purities and as vocatives; corrected: Vidyadevi closes the previous list, 'त्रिशुद्धि' introduces the names that follow; listener is Devi.
+- 144:10: Who the 'nine siddhas' are is not settled by the verse; the text says so.
+- 144:11: 'धातासिरेव' is split as धाता + असि, which is not certain.
+- 144:12: The names listed do not count to exactly sixteen and 'समयान्यः' is unclear; the text says both. The main sense (end of the list; body secured by sixfold nyasa) is clear.
+- 144:18: Print has 'हग्रे' (read as अग्रे); 'याम्ये' does not fit the left-right-front scheme and is noted as uncertain.
+- 144:19: The identification of the four sites is the well-known tantric tradition, not stated in the verse.
+- 144:20: The five ananda-names of 144:19-20 are read as the 'रत्नपञ्चकं' (marked as likely in the text).
+- 144:21: 'शिवे' read as the north-east; the six are Suranatha and the five Kotisha names of 144:21-22.
+- 144:22: The 'four siddhas' of the south-east are followed by five names (अमरीशेश्वर and four in 144:23); the text says the count does not fit.
+- 144:23: 'वृत्रेश', 'कुरुङ्गेश' are taken as names only; five names against 'सिद्धचतुष्क' is noted.
+- 144:24: This list of five vimalas differs from the one in 143:9-10 (योगीश and सिद्ध here in place of प्रसिद्ध and संयोग).
+- 144:25: 'जयेत्' (conquer) is taken as a slip for 'यजेत्' (worship) from context.
+- 144:26: 'सहस्राक्षम्' is usually Indra's epithet; here it is read as an epithet of Vishnu and Shiva.
+- 144:27: The Mothers (मातृका) list begins; the verse lists six of the eight, continuing in 144:28.
+- 144:28: Name-list verse of the eight Matrikas and four named Shaktis; the Chamunda story is the well-known tradition, not stated in the verse.
+- 144:29: 'वायव्यादुग्रषट्षु' is read as the six fierce places starting from the north-west.
+- 144:31: 'अष्टादशाख्या' is left open: the verse does not say what the eighteen counts.
+- 144:33: Print has 'मण्डलह्ः' for 'मण्डलः'; the left-hand items are read with 144:34 to make the twelve hands of 144:31.
+- 144:34: The verse places four items on the right; the side of the other six is not stated.
+- 144:35: Only five of the six faces can be placed (with 144:36); 'ऊर्ध्वश्वेतं तथापरं' is ambiguous and stated as such.
+- 144:36: 'सौम्य' is read as the northern face, since 144:35 names the faces by direction.
+- 145:1: New chapter; heading 'मालिनीनानामन्त्राः' merged in the Sanskrit and not part of the verse.
+- 145:2: The order of the first three Shambhava nyasas is clear; 'षट्षोडशग्रन्थि', 'तद्ग्रहः' and the three tattvas are left open in the text.
+- 145:5: The five Shakta nyasas and the sixth Shakti are clear; what 'त्रयं' (the triad called 'तुर्य') refers to is uncertain and stated as such.
+- 145:6: Malini nyasa; 'नादिकान्तं' conflicts with 145:18 (the sequence ends with 'फ'), and the placing of 'श'/निवृत्ति is unclear; both are stated in the text.
+- 145:7: 'त्रिनेत्रगा' read as a place (like 'नासागा'), not as 'three-eyed'.
+- 145:8: 'मोहनौ' is probably 'मोहनी'; 'द्विकर्णे' sits oddly beside separate right and left ears, and Vajrini's letter is not printed.
+- 145:9: 'वामांसा' (left shoulder) sits oddly in a run of tooth placements; stated as uncertain.
+- 145:11: The name 'डनामा' (right arm) is incomplete in the Sanskrit; explained as printed.
+- 145:13: The last pada's placing of Vriddhi and Sadhani is unclear and stated as such.
+- 145:15: Mahakali's letter and the places of Stanakshira and 'मोटो' are not printed; 'नितम्बम' is a slip for 'नितम्बे'.
+- 145:16: Sensitive body parts are named in the verse; kept brief and non-graphic. 'तारास्याह' read as 'तारा स्यात्'; Jnana's letter is unclear.
+- 145:17: 'ओ' is printed twice (Gayatri and Savitri); the sides are inferred from the order and stated as such.
+- 145:18: Meaning of 'नवात्मा मालिनी मनुः' is uncertain and stated as such.
+- 145:20: 'भाषभूति' is probably 'भारभूति' of the Shrikantha-adi Rudra list.
+- 145:23: 'तामस्कन्धे' read as 'वामस्कन्धे'; 'च' read as Kurmaka's letter from the letter order.
+- 145:25: 'स्प्मेश' and 'अर्धजलेश्वर' look like misprints (Somesha, Ardhanarishvara in the usual Shrikantha-adi list); stated as such.
+- 145:29: 'स्वात्मनि' (Khadgisha's place) is unclear; 'चाथिनि' read as 'च अस्थिनि'.
+- 145:31: Phala-shruti: the verse promises attainment of everything; caveat added.
+- 146:4: Coded mantroddhara: the verse's purpose (the pinda of the Shikha mantra, given in 146:5) is clear; the individual codes ('अकुन्तादि' etc.) cannot be resolved and the text says so.
+- 146:6: 'अकुला च कुलक्रमात्' and the letter for each name are unclear; stated as such.
+- 146:7: Some letter-to-name pairings are unclear in the Sanskrit; stated as such.
+- 146:8: 'कुमारो' read as Kumari.
+- 146:11: 'ॡ तथा यदि' has no name and 'वेदनादिन्या' is unclear; stated as such.
+- 146:13: Count: seven names for the Brahmani octad unless 'क्षपणक्षया' (146:12) is two names; stated in the text.
+- 146:15: Promise of 'all siddhis' on worship (PHAL). The verses name nine goddesses for what is called an octad.
+- 146:16: Seven names for the Vaishnavi octad unless 'सारासारस्वयङ्ग्राहा' is two names; stated as uncertain.
+- 146:18: The Varahi group is to be worshipped by one seeking victory (PHAL).
+- 146:20: Worshipped in the mandala for victory (PHAL).
+- 147:1: Protective mantra asking the goddess to destroy those who worked spells on the worshipper, then names of subjugating powers; summarised, not translated; ABHICHAR caveat added. 'द्वाहा' is a slip for स्वाहा.
+- 147:3: The phrase 'त्वरितायाः शिवः स्मृतः' is not explained in the verse.
+- 147:4: The last limb (weapon) is inferred; the verse does not name it.
+- 147:5: List of nine powers; 'ह्रींकारी' is printed twice so the count of nine depends on the repetition.
+- 147:6: Printed 'दूरीः' is probably a slip for 'दूतीः' (attendant messengers); the long mantra of vocatives is not translated name by name.
+- 147:8: Mantra string pairing seed-syllables with deities in the directions from the east; the construction of the central mantra clause is uncertain and said so.
+- 147:9: Whether 'दारुणं' names an eighth deity or qualifies फट् is unclear and said so.
+- 148:1: Mantra string with uncertain forms ('खशोक्लाय', 'मुखं'), said so in the text. Worship of Surya for victory in battle; no killing described.
+- 148:2: Only four of the eight seat-qualities ('ऐश्वर्याद्यष्टक') are named in this verse.
+- 148:5: 'मायानिलसमन्विताः' is only tentatively explained, and said so.
+- 148:6: Usha and the others read as powers on the seat; the eight door-guards are mentioned but not named here.
+- 148:7: Promise of victory attached to worship, japa and homa; PHAL caveat added.
+- 149:1: Promise of victory, kingdom and removal of obstacles; PHAL caveat added.
+- 149:3: The last phrase 'एकमाहारमाश्रयेत्' has two possible readings (one of these foods / one meal).
+- 149:4: Listener named here: Parvati.
+- 149:5: Claim that no portent escapes this rite's pacification; PHAL caveat added.
+- 149:6: Praise of the crore-homa as the highest auspicious rite; PHAL caveat added.
+- 149:7: Promise of victory and freedom from epidemic for a king who performs the rite; PHAL caveat added.
+- 149:8: List of calamities calmed by the crore-homa; the word 'ईति' is background tradition, not in the verse. PHAL caveat added.
+- 149:9: Number of officiants in the crore-homa and the promised prosperity; PHAL caveat added.
+- 149:10: Names three varnas as performers and promises heaven bodily; PHAL and VARNA caveats added.
+- 149:12: Scale of rite compared with its fruit; PHAL caveat added.
+- 149:13: Printed 'प्रमातिका' is read as a slip for प्रसातिका (a kind of rice); PHAL caveat added for the claim that the crore-homa grants all aims.
+- 150:3: Typing slip 'उत्तोतम' for 'उत्तम'; list of Manvantara data.
+- 150:4: 'तामसी' looks like a slip for 'तामसः'; list of Manvantara data.
+- 150:5: List of Manvantara data; the nine sons are not named in full.
+- 150:7: List of Manvantara data.
+- 150:8: 'विप्रः' is read as a vocative to Vasishtha (or an epithet); flagged as uncertain in the text.
+- 150:12: 'सवर्ण/सावर्णि' means 'of like appearance' here, not the caste term.
+- 150:13: The identification of Bali with the well-known daitya-king is background tradition, not stated in the verse.
+- 150:16: Main sense (11th Manu Dharmasavarni, his gods, Indra and sages) is clear; the tail 'पुत्रकामयोः' and the Indra name 'गणेश' look corrupt, said so in the text.
+- 150:17: Sons 'सर्वत्रगाद्याः' read with the 11th Manu, following the list's pattern.
+- 150:18: 'वैदेववन्मुखाः' read as वै + देववन्मुखाः (sons headed by Devavat).
+- 150:20: Printed 'अग्निबाह्ण' is a typing slip for the name Agnibahu; the name is written in the corrected form.
+- 150:21: 'प्रयर्तयन्ति' read as प्रवर्तयन्ति; 'देवांश् च' may be a corruption of वेदांश् च (the usual Puranic parallel), said so in the text.
+- 150:24: Printed text says the Yajurveda was one and divided fourfold; the four priestly offices that follow suggest the four Vedas are meant.
+- 150:26: Printed 'इन्द्रः प्रमतये' read as the one name Indrapramati; giver (Paila) taken from the previous verse.
+- 151:3: Printed 'ब्रह्मचर्यम्मत्सरः' appears to have lost an avagraha (ब्रह्मचर्यम् अमत्सरः).
+- 151:7: Varna duties; VARNA caveat added.
+- 151:8: Varna duties; VARNA caveat added.
+- 151:9: Varna duties; VARNA caveat added.
+- 151:10: Varna and mixed-caste classification; VARNA caveat added.
+- 151:11: Sensitive classification of mixed-origin castes (including Chandala); VARNA caveat added. Printed 'देवल' is probably a corruption of वैदेहक (named in 151:14).
+- 151:12: Mother's varna for Ayogava not stated in this verse; the usual Smriti pairing (Vaishya mother) is given. VARNA caveat added.
+- 151:14: Occupations of mixed castes including Chandala executing condemned persons; VARNA and DANDA caveats added.
+- 151:15: Occupations by caste; VARNA caveat added. Printed 'आयोगशस्य' is a slip for आयोगवस्य, whose work is named in 151:16 (the site English gives him 'praise' instead).
+- 151:16: Occupations and social exclusion by caste (Ayogava; residence outside the village for the Chandala, construed with 151:17); VARNA caveat added.
+- 151:17: Untouchability and death in defence of a Brahmin or cow; VARNA and ATMA caveats added; the sentence is completed in the next verse.
+- 151:18: Siddhi promised to the excluded castes for giving up life in defence of others (cf. Manusmriti ch. 10); VARNA, ATMA and PHAL caveats added. Printed 'वाह्याणां' read as बाह्यानां.
+- 152:1: Livelihood in distress for a Brahmin (printed आजीवन् = अजीवन्, as in Manusmriti ch. 10); scope of 'शूद्रजात्' not spelled out; VARNA caveat added.
+- 152:2: Livelihoods and goods a dvija must not sell; VARNA caveat added.
+- 152:3: Printed 'हुत्वा' is read as हत्वा from context; purification by sacrifice promised; PHAL caveat added.
+- 152:5: Text has a slip (स्ववृत्त्या for श्ववृत्त्या); definitions of the livelihood terms from the Manusmriti; VARNA caveat added.
+- 153:1: Marital timing of conception, kept non-graphic; STRI and KAMA caveats added.
+- 153:2: Conception and Pumsavana rites for one wishing a son, kept non-graphic; KAMA caveat added.
+- 153:3: Phrase 'पुत्रीयं नामभं' unclear (perhaps a star with a masculine name) and said so in the text; main rule clear; JYOTISH caveat added.
+- 153:4: Name-endings by varna; VARNA caveat added.
+- 153:5: Naming suffixes by varna; VARNA caveat added. The second half repeats 153:4 and the first half recurs in 153:6, as printed.
+- 153:6: First half repeats 153:5 (Gupta/Dasa names); the subject who presents the child is not stated. VARNA caveat added.
+- 153:7: Tonsure by family custom and initiation ages by varna; VARNA caveat added. Counted from conception, as printed.
+- 153:8: Vaishya initiation year and girdle materials in order of varna; the third material is not named in the verse. VARNA caveat added.
+- 153:9: VARNA caveat added. 'वास्त' = goat skin, as in the parallel list of Manusmriti ch. 2.
+- 153:10: Staff length measured against hair, forehead and face by varna order; straight, with bark, unscorched. VARNA caveat added.
+- 153:11: Cloth and thread by varna; the 'bhavat' position rule follows the order of varnas as in Manusmriti ch. 2. VARNA caveat added.
+- 153:12: Women's samskaras without mantra, marriage with mantra; STRI caveat added.
+- 153:14: Eating facing each direction gives long life, fame, wealth or truth; PHAL caveat added.
+- 153:15: Brahmacharin rules; the one word 'व्यस्तहस्तकम्' is unclear and said so in the text.
+- 154:1: Number of wives by varna; VARNA and STRI caveats added.
+- 154:2: Rules on rites with a wife of another varna and the hand-taking substitutes (as in Manusmriti ch. 3); VARNA and STRI caveats added.
+- 154:3: Hand-taking symbols for Vaishya and Antyaja (here Shudra) brides; a maiden is given once; abduction after the gift incurs a thief's penalty. VARNA, STRI and DANDA caveats added.
+- 154:4: Condemnation of selling one's child; the four named parts of marriage ('शचीयोग' read with the Shachi rite of 154:12).
+- 154:5: Five calamities in which a woman may take another husband (continued in 154:6); STRI caveat added.
+- 154:6: Continuation of five calamities: the brother-in-law first, then 'यथेच्छया' (whose wish is not stated); STRI caveat added.
+- 154:7: Auspicious star list; printed 'चरणे' is read as वरणे (betrothal), as stated in the text. JYOTISH caveat added.
+- 154:9: Brahma marriage and the merit promised to the son born of it; PHAL and STRI caveats added.
+- 154:10: Arsha and Prajapatya marriage types; STRI caveat added.
+- 154:11: The last four marriage types (Asura, Gandharva, Rakshasa, Paishacha) named by their means. STRI, KAMA and HINSA caveats added.
+- 154:12: Printed 'शुचीं' read as शचीम् (the Shachi image; cf. 'शचीयोग' in 154:4) and 'गृहत्रयेत्' as गृहं नयेत्; the site English reads it differently.
+- 154:13: Times to avoid for marriage (Vishnu's sleep, months, weekday, tithis); the identification of rikta tithis comes from wider tradition. JYOTISH caveat added.
+- 154:14: More times to avoid for marriage (Venus or Jupiter set, afflicted Moon, star joined to Sun, Saturn, Mars, Vyatipata). JYOTISH caveat added.
+- 154:16: Auspicious ascendant and navamsha, with house numbers whose sentence is completed in 154:17. JYOTISH caveat added.
+- 154:17: Planets praised in the houses named in 154:16; 'चन्दतनय' = Mercury; 'वर्गेषु' read as वर्ज्येषु (benefics good except in 7th, 12th, 8th), confirmed by 154:18. JYOTISH caveat added.
+- 154:18: Electional astrology for marriage; JYOTISH caveat added.
+- 154:19: Final line of the marriage chapter; the closing phrase 'सत्या दत्ता सदा रतिः' is tangled and its rendering is marked tentative. JYOTISH and KAMA caveats added.
+- 155:2: Night rule and the places where relieving oneself is forbidden; 'वीप्याम्' is unclear (probably street or lane).
+- 155:9: Hymns recited under water: Aghamarshana, Drupada, 'Yunjate manah' and the Purusha hymn; some identifications come from the wider Vedic tradition.
+- 155:13: Ishvara here read as a patron or king approached for livelihood (155:23 repeats the line); wife and children listed among personal possessions. STRI caveat added.
+- 155:14: 'etani' refers back to the list in 155:13, which includes wife and children; STRI caveat added.
+- 155:16: Printed 'कार्पासाथि तया' read as 'कार्पासास्थि तथा'; 'vittigriha' read as treasury.
+- 155:17: Second half has no negative and is read as a positive injunction (be eager to learn the shastras); the compound 'arthayatana' is read by plain sense.
+- 155:19: 'viragayet' read as making the face sour or displeased.
+- 155:20: Last pada 'देवादिच्छायया व्रजेत्' is printed without a negative; its tentative reading is flagged in the text.
+- 155:23: First pada repeats 155:13 (Ishvara read as a patron for livelihood); no reason is given for the garland and dust rules.
+- 155:24: Lists lands ruled by mlecchas, women or many leaders as unfit to live in (period view); VARNA and STRI caveats added; 'niyaset' read as 'na vaset'.
+- 155:25: Forbids conversing with a menstruating woman and with 'patita' persons (period view); VARNA and STRI caveats added.
+- 155:26: Printed 'खद्गोपयेद्' read as 'स्वं गोपयेत्'. 'वेदरोधं' might be a slip for 'वेगरोधं' (suppressing natural urges), which would pair with the senses clause; the printed reading is explained.
+- 155:28: 'shivam pujyam' can mean the deity Shiva or a worthy, auspicious person; both noted.
+- 155:29: Verse tells one not to trust women (period view); STRI caveat added. 'trishvasantasu' is a misprint for 'vishvasam tasu'.
+- 155:30: The Rigveda cross-reference (Purusha Sukta 10.90.13) is offered as tradition, not as the verse's own reasoning.
+- 156:1: Chapter title merged into the Sanskrit (misspelled 'द्रव्यचुद्धिः'); 'स्पृष्टाम्रं' read as 'स्पृष्टं ताम्रं'.
+- 156:2: 'आवर्तितम्' read as re-melting of metals defiled by gross impurity (continuing 156:1).
+- 156:3: Instrumental 'kshalanena' is carried over from 156:2; 'abjanam' read as water-born things.
+- 156:6: Sentence continues in 156:7; 'utplavat' (for liquids) glossed by the ritual practice of utpavana.
+- 156:7: Printed 'शुद्धार्थकानां' read as 'सिद्धार्थकानां' (white mustard paste for horn and ivory); the parallel dharmashastra rule supports this.
+- 156:8: 'पलपात्र' read as probably 'फलपात्र' (vessels of fruit shells), with 'vessels for flesh' noted as the literal alternative.
+- 156:9: Last pada 'पुण्यन्तद्वत् प्रसारितं' may be a misprint for 'पण्यं' (goods spread for sale); flagged as tentative in the text.
+- 156:10: Sentence runs into 156:11; the pairing of mouths with occasions follows the parallel rule in Manusmriti (5.130). STRI caveat because women are named in a purity list.
+- 156:11: Sentence runs from 156:10 into 156:12; pairing follows the parallel dharmashastra rule; the printed 'मुखैः' is unclear.
+- 156:12: Menstruation purity rule (period view); STRI caveat added. Sentence continues from 156:11; the fifth-day rule is in 156:13.
+- 156:13: Menstruation purity rule (period view); STRI caveat. Sentence begins in 156:12; clay counts are as printed, reasons not given.
+- 156:16: Half-verse closing the chapter; 'अखिलं' may mean all flowers and fruits or everything else not named.
+- 157:1: Chapter title merged into the Sanskrit ('शावाशौचादिः'); first key on impurity after death and birth.
+- 157:2: Different impurity periods by varna (10, 12, 15 days, a month); VARNA caveat added. The sentence ends with 'शूद्रः' in 157:3.
+- 157:3: Anuloma rule: a brahmin is purified in 6, 3 and 1 days for sapindas born of kshatriya, vaishya and shudra mothers (continues to 157:5; matches the parallel dharmashastra rule); servant's impurity equals the master's. VARNA caveat added.
+- 157:4: Anuloma rule continued: kshatriya purified in 6 and 3 nights for vaishya- and shudra-born sapindas (numbers in 157:5); VARNA caveat added.
+- 157:5: First half completes the anuloma rule (kshatriya 6 and 3 nights, vaishya 6 days); second half on the death of infants, worded gently. VARNA caveat for varna-graded periods.
+- 157:6: Impurity on the death of children, graded by age and varna; VARNA caveat added.
+- 157:7: Continues the Shudra age-graded periods from 157:6 (5 days, 12 days, a month); VARNA caveat added.
+- 157:8: Impurity on the death of girls before and after tonsure, worded gently; STRI caveat added.
+- 157:9: Rule on impurity for married daughters and births in the father's house (period view); STRI caveat added.
+- 157:10: Impurity period for a woman after childbirth, and a married daughter's death (period view); sentence continues in 157:11; STRI caveat added.
+- 157:11: Married daughter dying in her father's house: three nights; overlap rule completed in 157:12. STRI caveat for the daughter's rule.
+- 157:13: Printed 'तावदेवशुचिर्भवेत्' is read as 'तावदेवाशुचिर्भवेत्' (as in the parallel 158:32).
+- 157:14: Second half names the maternal grandfather and the teacher but gives no period; the parallel 158:35 (three days) is cited.
+- 157:15: Miscarriage period and varna rule; VARNA and STRI added.
+- 157:20: Which fire belongs to which deity is not stated in the verse; left unpaired.
+- 157:21: The number 'चतुस्त्रयः' ('four and three') is not clearly fixed by the verse; stated so in the text.
+- 157:22: Meat among the listed materials; BALI added.
+- 157:27: Sense of the final word 'कर्मपात्रके' is only inferred from context.
+- 157:28: Rite without mantra for a Shudra and for women; VARNA and STRI added. Whether 'एवम्' also means mantra-less for women is not clear from the verse.
+- 157:31: Claim that the departed receives the rite in any state; PHAL added.
+- 157:32: No impurity for suicides and those killed by lightning or weapons; ATMA added. The English adds 'poison', which the Sanskrit does not have.
+- 157:34: Rule about carrying corpses across varnas; VARNA added.
+- 157:35: Varna-based restriction on carrying corpses and heaven promised for carrying a helpless Brahmin's body; VARNA and PHAL added.
+- 157:36: Merit promise (victory in battle) for helping cremate a helpless dead person; PHAL added.
+- 157:39: 'एकः पिण्डो दशाहे' read as one pinda a day through the ten days (cf. 158:55), not one pinda on the tenth day.
+- 157:41: Sensitive: rites for infants (no cremation or water-rite); worded gently.
+- 157:42: Single half-verse ending the chapter; whose limbs may be touched (the impure kinsmen) is read from context.
+- 158:2: Miscarriage periods by month and varna; VARNA and STRI added.
+- 158:3: Shudra period; the periods are the mother's, the father is pure by bathing; VARNA and STRI added. Whether 'द्वादशाहादतः परम्' is for the Shudra only is not stated.
+- 158:4: 'सप्तमाष्टयोः' is read as the seventh and eighth month of pregnancy, from the context of 158:1-3 (the verse does not say 'month').
+- 158:5: The occasion for the parents' 'त्रिरात्रकम्' is not stated in the verse; left open in the text.
+- 158:6: Printed 'नैशिल्की' is a slip for 'नैशिकी'. Sensitive: death of young children, worded gently.
+- 158:7: Varna-wise periods for the death of a young child; VARNA added. 'प्राग्विवाहाद् द्विषट्त्वहः' (twelve days, before marriage) is assigned to the Shudra by the parallel 157:6-7.
+- 158:8: Fixed-ratio rule (3, 6, 9, 12 days) by varna; VARNA added.
+- 158:9: Sensitive: burial of a child who dies within two years. 'नाम्नि चापि कृते सति' is construed with 158:10 (water-rite optional once named or teething), not as 'even if named'.
+- 158:10: Brahmin purified in one day if he keeps the sacred fires and Veda; VARNA added.
+- 158:11: Period graded by ritual qualification within the Brahmin class; VARNA added.
+- 158:12: Reduced periods for qualified Kshatriya (9 or 7), Vaishya (10), Shudra (20); how 'विप्रो गुणैर् युतः' joins and when nine vs seven applies are not stated. VARNA added.
+- 158:13: Repeats the standard varna-wise periods; VARNA added.
+- 158:17: Touchability after a third of the impurity period, by varna; VARNA added.
+- 158:18: Varna-ordered days for collecting bones; VARNA added.
+- 158:19: Periods for the death of unbetrothed, betrothed and married daughters/sisters; STRI added.
+- 158:20: Women's gotra before and after marriage; the terse second half (जलप्रदानं ... उभयत्र) is read as water-offering in the father's line, and after marriage in both lines. STRI added.
+- 158:21: The 'late news' reading of the first half rests on 157:13. Verse 158:5 gives one night until tonsure while this verse prints 'सद्यः'; the difference is noted, not resolved.
+- 158:22: Printed 'आविविहात्' read as 'आविवाहात्'; first half (a girl's death: one day until betrothal, three after the hand-water gift) construed with 158:19 and 158:21. The occasion of the second half is not stated. STRI added.
+- 158:23: Varna-graded periods for kin born of mothers of other varnas; VARNA added.
+- 158:24: Wives who have gone to another man; STRI added.
+- 158:25: Remarried women, those of 'mixed' birth and renouncers; VARNA and STRI added.
+- 158:26: No water-rite for those who took their own lives (ATMA added); sentence continues in 158:27.
+- 158:31: Sentence continues into 158:32; 'विगतं' read as the departed kinsman. Text is terse in the first half.
+- 158:36: Corrupt word 'ब्रह्मत्तारि' read as 'ब्रह्मचारी' (sattri, vrati, brahmachari is the standard smriti list).
+- 158:37: Mentions suicide and killers of Brahmins, cows and kings (ATMA caveat added); completes the list begun in 158:35-36; 'अनुक्तम्' means no rule is stated.
+- 158:38: Verse permits fire or water entry as expiation for the incurably ill (ATMA caveat added); sensitive; editor should read.
+- 158:39: Describes suicide by hanging and its causes (ATMA caveat added); sentence completes in 158:40.
+- 158:40: Describes hell for suicide (NARAK, ATMA caveats added); sentence about the old man continues in 158:41. 'एकलक्षं' unit not stated.
+- 158:41: Funeral sequence for an old man who gives up his life (ATMA caveat added); sensitive; editor should read.
+- 158:42: Excludes women who follow 'पाषण्ड' and husband-slayers from impurity and water-rites (NINDA and STRI caveats added); sensitive; editor should read.
+- 158:45: Subject of the verse (the non-sapinda corpse-bearer of the previous verse) is inferred from context.
+- 158:46: Merit of carrying an unclaimed Brahmin's body, a rule framed for the twice-born (PHAL and VARNA caveats added).
+- 158:47: Three-day impurity for a twice-born who follows a Shudra's corpse (VARNA caveat added).
+- 158:49: Rules tied to Shudra status (VARNA) and a Shudra woman's childbirth (STRI); caveats added; editor should read.
+- 158:50: Last quarter 'किञ्चिद्देहं परित्यजेत्' is ambiguous (negation carried over or not); both readings are given in the text.
+- 158:52: Construed as three grades of cremation fire (three srauta fires, one domestic fire, ordinary fire); the mantra is the standard pyre-lighting formula addressed to Agni, completed in 158:53.
+- 158:53: Printed 'सुखाग्निं' read as 'मुखाग्निं' (the son lighting the pyre at the face), a स/म slip.
+- 158:55: Mantra words printed corrupt ('अपो नः शोशुचिदयं'); resemblance to the known Vedic verse is noted, not claimed. Varna-graded pinda counts (VARNA caveat added).
+- 158:56: Varna-graded pinda counts (VARNA caveat added); 'पुत्रिकान्यो' = पुत्रिका + अन्यः (appointed daughter, or another).
+- 158:57: Printed 'विदिश्य' read as 'विदश्य' (having bitten neem leaves), as in the parallel smriti verse on returning home after the funeral.
+- 158:58: 'अक्षरलवण' is printed for 'अक्षारलवण' (without alkali and salt); read so in the text.
+- 158:61: Birth-impurity assigned to the mother, father purified by water; STRI caveat added.
+- 158:65: Rule is terse; the verse does not state durations, so the explanation stays at the rule level.
+- 158:67: 'रात्रिमध्ये / रात्रिशेषे / प्रभाते' construed as the standard smriti rule on a second impurity falling within, on the last night of, or at the end of the first (remainder; two days more; three days).
+- 159:1: Chapter title 'असंस्कृतादिशौचं' precedes the speaker label; 'हरिम्मृतेः' printed, read as हरिस्मृतेः; merit promise, PHAL added.
+- 159:2: Mentions those who take their own life and the fallen; ATMA and PHAL (heaven promised for bones in the Ganga) added.
+- 159:3: Continues the previous verse on those without ordinary rites; offerings said to dissolve in the sky; ATMA and PHAL added.
+- 159:4: Names Narayana-bali without giving its procedure; grace promised to the departed and the fallen (PHAL added).
+- 159:5: Merit promised for what is given to Vishnu; PHAL added.
+- 159:6: Promise of enjoyment and liberation through Hari; PHAL added.
+- 159:7: 'जायावर्जं' excepts the wife from the separate road of Yama, traditionally linked to the wife following the husband in death; stated plainly with STRI and ATMA caveats; the verse gives no rule for it.
+- 159:10: Printed 'वृकीवीरणम्' read as 'वृकी इव उरणम्' (a she-wolf seizing a sheep), the familiar simile.
+- 159:13: The second line closely echoes Bhagavad Gita 2.28; printed 'प्राकृतं' read as 'प्राक्कृतं' (previously done).
+- 159:14: First half echoes Gita 2.13, second half Gita 2.22, in thought.
+- 159:15: Closing verse of the chapter; its last words resemble Gita 2.30.
+- 160:1: Chapter title 'वानप्रस्थाश्रमः' precedes the speaker label.
+- 161:1: Chapter title 'यतिधर्मः' precedes the speaker label; 'चतुर्धम्' printed, read as चतुर्थम्.
+- 161:2: 'सर्वदेवसदक्षिणां' read as सर्ववेदसदक्षिणां (all one's property as the fee), as in the parallel smriti verse.
+- 161:7: 'वैष्णवं' read as वैणवं (of bamboo) and 'दारुपत्राणि' as दारुपात्राणि, as the list of vessel materials requires.
+- 161:9: Six words for 'five kinds': असङ्क्लिप्त read as the qualifier of मधूकर.
+- 161:13: Second half partly corrupt: 'सद्भिः' read as षड्भिः, 'मद्भिः' left unconstrued; the main sense (restraint of senses frees) is clear. Disability terms are used as similes.
+- 161:15: Sentence continues into the following verses; the point of this body-description is detachment.
+- 161:16: Body-description verse; 'रजस्वलम्' is ambiguous (dust or rajas; the English reads it as menstrual) and is left open in the text. 'त्यजेत्' read as giving up attachment to the body, not harming it.
+- 161:18: Printed 'कुटीरकवहूदके' read as the names कुटीचक and बहूदक; their descriptions are marked in the text as general tradition, not the verse.
+- 161:28: Printed 'युक्त' in the compound read as मुक्त (stock phrase नित्यशुद्धबुद्धमुक्त).
+- 161:29: Sentence runs on into the next verse; the Isha Upanishad and Gita 12 parallels are noted as resemblances only.
+- 161:31: 'ज्रजेत्' read as व्रजेत्; which navami 'नवम्यादौ' means is not specified, and the text says so.
+- 162:1: Chapter title 'धर्मशास्त्रकथनं' is the edition's heading; the sentence continues into the next verse.
+- 162:6: Sentence runs into the next verse; the Gita 6 comparison is noted as resemblance only.
+- 162:7: Printed 'समे' read as शमे, as in the parallel smriti verse.
+- 162:10: 'औषधिवारे' tentatively read as औषधिभावे (season of herbs); the Pausha group goes with the closing rite of the next verse.
+- 162:13: Printed 'ह्य् अनिशम्' tentatively read as द्युनिशम् (a day and night); 'राहुसूतके' glossed as the traditional eclipse period.
+- 162:14: The animals clause is completed by 'कृतेऽन्तरे त्वहोरात्रम्' in the next verse; the list of non-study occasions continues.
+- 162:15: Printed 'मासवाणर्तुनिस्वने' is corrupt; tentatively read as सामबाणार्तनिःस्वने, and the text says so. The rest of the verse is clear.
+- 162:16: List of non-study occasions that names शूद्र and अन्त्य next to corpse and cremation ground; caveat VARNA added.
+- 162:19: Closing verse of the non-study list; which items make up the stated 37 is not reconciled, and the text says so.
+- 163:1: Chapter title 'श्राद्धकल्पकथनं' is the edition's heading; the sentence runs into the next verse.
+- 163:2: Ritual verse; the printed order of 'युग्मान्/अयुग्मान्' is construed with देव and पितृ as the text pairs them.
+- 163:3: 'तन्त्रं वा वैश्वदेविकं' read as the Vaishvadeva done once jointly for both sides; printed 'प्राणि' read as पाणि, 'वैश्यदेविकं' as वैश्वदेविकं.
+- 163:4: Printed '(?)' is an editor's doubt-marker, not part of the verse. Ritual verse; mantra named only by the words printed.
 
-Footnote-only notes: 1:1, 1:6, 1:8, 1:15, 1:16, 1:18, 2:5, 2:6, 2:8, 2:14, 2:15, 2:16, 3:2, 3:5, 3:14, 3:15, 4:1, 4:2, 4:3, 4:6, 4:9, 5:7, 5:11, 5:12, 6:4, 6:16, 6:21, 6:32, 6:37, 6:42, 6:46, 6:49, 7:7, 7:8, 7:13, 7:14, 7:16, 7:21, 8:1, 8:4, 8:7, 9:8, 9:9, 9:13, 10:19, 10:22, 10:30, 11:3, 12:1, 12:11, 12:23, 12:34, 12:44, 12:54, 13:14, 13:22, 13:29, 14:9, 14:27, 15:9, 17:2, 17:5, 17:6, 17:7, 17:8, 17:9, 17:14, 18:1, 18:2, 18:3, 18:4, 18:5, 18:6, 18:9, 18:11, 18:15, 18:16, 18:22, 18:29, 18:33, 18:37, 18:39, 18:41, 18:42, 19:8, 19:9, 19:10, 19:11, 19:15, 19:19, 20:13, 20:15, 20:16, 20:17, 21:5, 21:10, 21:11, 21:17, 21:25, 22:2, 23:3, 23:5, 23:10, 23:12, 23:16, 23:17, 24:6, 24:7, 24:17, 24:28, 24:29, 24:34, 24:37, 24:39, 24:41, 24:43, 24:45, 24:48, 24:49, 24:55, 25:2, 25:8, 25:10, 25:14, 25:17, 25:18, 25:27, 25:31, 25:47, 27:2, 27:5, 27:10, 27:11, 27:15, 27:17, 27:21, 27:23, 27:25, 27:27, 27:28, 27:32, 27:34, 27:38, 27:43, 27:49, 27:50, 27:54, 27:55, 27:62, 27:70, 29:5-2, 29:7-2, 29:14, 29:15, 29:16, 29:23, 29:34, 29:39, 29:41, 29:42, 29:50, 31:1, 31:3, 31:7, 31:8, 31:12, 31:19, 31:20, 31:21, 31:24, 31:33, 31:39, 31:42, 31:46, 32:4, 32:8, 33:1, 33:4, 33:10, 33:11, 33:17, 33:21, 33:23, 33:26, 33:35, 33:53, 34:21, 34:23, 34:25, 35:1, 35:2, 35:4, 35:16, 36:1, 36:4, 36:6, 36:9, 36:15, 36:17, 37:1, 37:3, 37:8, 37:10, 38:2, 38:4, 38:9, 38:11, 38:19, 38:28, 38:41, 39:9, 39:21, 40:13, 40:20, 40:23, 40:30, 41:3, 41:4, 41:7, 41:8, 41:10, 41:11, 41:12, 41:18, 41:19, 41:30, 42:2, 42:3, 42:4, 42:14, 43:9, 43:10, 43:20, 43:23, 43:24, 43:25, 43:26, 44:10, 44:18, 44:20, 44:23, 44:48, 45:1, 45:2, 45:7, 46:4, 46:7, 46:10, 47:2, 47:13, 48:5, 48:8, 49:4, 49:8, 49:12, 49:13, 49:18, 49:22, 50:7, 50:16, 50:19, 50:28, 50:36, 50:37, 50:38, 50:42, 51:2, 51:8, 51:10, 51:12, 51:15, 51:17, 52:1, 52:2, 52:4, 52:6
+Footnote-only notes: 52:9, 53:11, 54:29, 54:32, 54:37, 54:40, 54:43, 54:47, 55:5, 55:8, 56:11, 57:2, 57:3, 57:6, 57:22, 58:18, 59:5, 59:13, 59:16, 59:34, 59:43, 59:45, 60:4, 60:25, 60:29, 60:35, 61:1, 61:7, 61:8, 61:29, 61:36, 62:13, 63:3, 64:27, 64:41, 65:2, 66:6, 66:8, 66:10, 66:19, 66:30, 68:2, 72:5, 72:9, 72:16, 72:27, 72:50, 73:7, 73:15, 73:16, 74:21, 74:23, 74:33, 74:56, 74:66, 74:76, 75:1, 75:27, 75:31, 75:40, 75:59, 76:6, 76:7, 76:9, 77:6, 77:16, 77:24, 78:7, 78:18, 78:28, 78:30, 78:37, 78:57, 78:67, 79:16, 79:25, 79:34, 80:12, 81:7, 81:18, 81:29, 81:36, 81:48, 81:80, 81:84, 81:90, 82:13, 82:24, 83:6, 83:15, 84:32, 84:35, 84:42, 84:51, 84:54, 85:10, 85:17, 85:31, 86:4, 87:10, 88:15, 90:11, 92:24, 92:35, 92:49, 92:56, 93:2, 93:12, 93:21, 93:40, 94:5, 95:2, 95:19, 95:27, 95:44, 95:54, 96:6, 96:12, 96:44, 96:51, 96:52, 96:67, 96:74, 96:82, 96:90, 96:109, 96:115, 97:2, 97:11, 97:18, 97:26, 97:32, 97:40, 97:49, 97:63, 97:64, 97:71, 97:80, 100:8, 101:4, 102:12, 103:2, 103:5, 103:12, 104:29, 105:1, 105:17, 105:25, 105:27, 105:28, 106:11, 107:2, 108:10, 108:20, 108:29, 109:2, 109:11, 109:12, 109:20, 111:11, 111:14, 112:2, 114:4, 114:25, 115:17, 115:44, 116:12, 116:32, 116:41, 118:2, 119:1, 119:9, 119:11, 121:14, 121:22, 121:33, 121:43, 121:69, 122:1, 122:2, 122:3, 122:4, 122:6, 122:7, 122:8, 122:10, 122:14, 122:15, 122:16, 122:21, 122:23, 122:24, 123:4, 123:9, 123:10, 123:13, 125:1, 125:10, 125:20, 125:39, 125:48, 126:8, 127:14, 133:12, 133:21, 133:29, 134:1, 135:1, 135:3, 135:5, 136:5, 137:1, 138:5, 138:14, 139:9, 141:2, 141:7, 141:8, 141:10, 142:1, 142:4, 144:2, 144:17, 145:4, 146:1, 146:2, 146:21, 147:2, 150:15, 151:6, 151:13, 154:15, 156:5, 156:15, 157:16, 157:26, 158:1, 158:27, 158:33, 158:43, 158:48, 158:54, 158:69, 159:12, 160:3, 160:5, 161:3, 162:8, 162:12, 162:18

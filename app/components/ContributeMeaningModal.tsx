@@ -90,8 +90,9 @@ export function ContributeMeaningModal({
   }
 
   function escapeForTemplate(text: string): string {
-    // Basic escaping for template literals: backticks and ${ 
+    // Escape backslashes first, then template delimiters (` and ${)
     return text
+      .replace(/\\/g, '\\\\')
       .replace(/`/g, '\\`')
       .replace(/\$\{/g, '\\${');
   }
