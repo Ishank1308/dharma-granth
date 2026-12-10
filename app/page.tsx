@@ -3,6 +3,7 @@ import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { SplashScreen } from '@/app/components/SplashScreen';
 import { HomeDynamicBackground } from '@/app/components/home/HomeDynamicBackground';
 import { HomeHero } from '@/app/components/home/HomeHero';
+import { HomeLifeQuestions } from '@/app/components/home/HomeLifeQuestions';
 import { ContinueReading } from '@/app/components/ContinueReading';
 import { HomeLibrary } from '@/app/components/home/HomeLibrary';
 import { HomeSanctuaryGateway } from '@/app/components/home/HomeSanctuaryGateway';
@@ -52,18 +53,21 @@ export default function HomePage() {
         {/* 1. The promise, search, the way in, and today's verse */}
         <HomeHero />
 
-        {/* 2. The reader's own place (nothing on a first visit) */}
+        {/* 2. What this site is for: life's questions answered from scripture */}
+        <HomeLifeQuestions />
+
+        {/* 3. The reader's own place (nothing on a first visit) */}
         <div className="mx-auto flex max-w-content flex-col gap-4 px-gutter 2xl:max-w-wide">
           <ContinueReading />
         </div>
 
-        {/* 3. The library as book tiles */}
+        {/* 4. The library as book tiles */}
         <HomeLibrary />
 
-        {/* 4. Direct gateway to live Panchang, Wisdom Pathways, Sacred Mantras, and Daily Sadhana */}
+        {/* 5. Direct gateway to live Panchang, Wisdom Pathways, Sacred Mantras, and Daily Sadhana */}
         <HomeSanctuaryGateway />
 
-        {/* 5. Sourcing and the library's numbers */}
+        {/* 6. Sourcing and the library's numbers */}
         <HomeTrustStrip />
       </main>
     </>
