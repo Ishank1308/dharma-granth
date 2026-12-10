@@ -80,7 +80,7 @@ export default function WordChipDetail({ pada, meaning, onClose }: { pada: strin
           type="button"
           onClick={onClose}
           aria-label="Close word · शब्दार्थ बंद करें"
-          className="tap-halo inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-amber-800 hover:bg-amber-200/60 dark:text-amber-200 dark:hover:bg-amber-900/60"
+          className="tap-halo inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-amber-800 transition-colors hover:bg-amber-200/60 dark:text-amber-200 dark:hover:bg-amber-900/60"
         >
           <X className="h-3.5 w-3.5" aria-hidden="true" />
         </button>

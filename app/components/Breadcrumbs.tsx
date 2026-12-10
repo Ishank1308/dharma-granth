@@ -24,7 +24,7 @@ export function Breadcrumbs({ items, className = '' }: { items: Crumb[]; classNa
               {item.href && !last ? (
                 <Link
                   href={item.href}
-                  className="inline-flex min-h-[44px] min-w-11 max-w-[11rem] items-center truncate whitespace-nowrap rounded sm:max-w-[14rem] font-medium hover:text-saffron-700 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500 dark:hover:text-saffron-300"
+                  className="inline-flex min-h-[44px] min-w-11 max-w-[11rem] items-center truncate whitespace-nowrap rounded sm:max-w-[14rem] font-medium transition-colors hover:text-saffron-700 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500 dark:hover:text-saffron-300"
                 >
                   {item.label}
                 </Link>

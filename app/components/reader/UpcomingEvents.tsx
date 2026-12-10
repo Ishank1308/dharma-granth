@@ -60,7 +60,7 @@ export function UpcomingEvents() {
         {events.map((e) => (
           <li key={`${e.date}-${e.nameEn}`}>
             <Link href={e.href} className="group flex min-h-11 flex-col justify-center py-2">
-              <span lang="hi" className="font-devanagari text-sm font-semibold leading-snug text-dharma-text group-hover:text-saffron-700 dark:group-hover:text-saffron-300">
+              <span lang="hi" className="font-devanagari text-sm font-semibold leading-snug text-dharma-text transition-colors group-hover:text-saffron-700 dark:group-hover:text-saffron-300">
                 {e.nameHi}
               </span>
               <span className="text-caption leading-snug text-dharma-muted">

@@ -91,7 +91,7 @@ export function BackupRestore() {
         <button type="button" onClick={download} className="apple-pill">
           <Download className="h-4 w-4" aria-hidden="true" /> Export JSON
         </button>
-        <button type="button" onClick={() => fileInput.current?.click()} className="inline-flex min-h-11 items-center gap-2 rounded-full bg-dharma-text/[0.06] px-5 text-subhead text-dharma-text hover:bg-dharma-text/[0.1]">
+        <button type="button" onClick={() => fileInput.current?.click()} className="inline-flex min-h-11 items-center gap-2 rounded-full bg-dharma-text/[0.06] px-5 text-subhead text-dharma-text transition-colors hover:bg-dharma-text/[0.1]">
           <Upload className="h-4 w-4" aria-hidden="true" /> Import JSON
         </button>
         <input ref={fileInput} type="file" accept="application/json,.json" className="hidden" onChange={(event) => void upload(event.target.files?.[0])} />

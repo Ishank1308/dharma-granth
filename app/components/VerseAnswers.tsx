@@ -16,7 +16,7 @@ export function VerseAnswers({ scriptureId, chapterId, verseId }: { scriptureId:
     <li key={a.slug}>
       <Link
         href={`/ask/${a.slug}/`}
-        className="flex min-h-11 items-center justify-between gap-3 rounded-2xl border border-dharma-border bg-dharma-bg/60 px-4 py-3 hover:border-saffron-500/60"
+        className="flex min-h-11 items-center justify-between gap-3 rounded-2xl border border-dharma-border bg-dharma-bg/60 px-4 py-3 transition-colors hover:border-saffron-500/60"
       >
         <span>
           <span lang="hi" className="block font-devanagari font-semibold">{a.questionHi}</span>

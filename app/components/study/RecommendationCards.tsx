@@ -84,7 +84,7 @@ export function RecommendationCards() {
 
   const hide = (id: string) => { save({ ...prefs, hidden: [...prefs.hidden, id] }); setNote('Hidden. You can reset hidden suggestions below.'); };
   const visible = (cards ?? []).filter((c) => !prefs.hidden.includes(c.id));
-  const btn = 'focus-ring min-h-[44px] rounded-xl border border-dharma-border px-3 text-sm font-semibold text-dharma-text hover:border-saffron-400';
+  const btn = 'focus-ring min-h-[44px] rounded-xl border border-dharma-border px-3 text-sm font-semibold text-dharma-text transition-colors hover:border-saffron-400';
 
   return (
     <section aria-labelledby="rec-h" className="rounded-2xl border border-dharma-border bg-dharma-card p-5">

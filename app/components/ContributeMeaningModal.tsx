@@ -154,7 +154,7 @@ export function ContributeMeaningModal({
               </div>
               <button
                 onClick={onClose}
-                className="tap-halo inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-dharma-muted hover:bg-dharma-bg hover:text-dharma-text"
+                className="tap-halo inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-dharma-muted transition-colors hover:bg-dharma-bg hover:text-dharma-text"
                 aria-label="Close"
               >
                 <X className="h-5 w-5" />
@@ -235,7 +235,7 @@ export function ContributeMeaningModal({
                   {hasAnyInput && (
                     <button
                       onClick={handleCopySnippet}
-                      className="tap-halo inline-flex min-h-[36px] items-center gap-1.5 rounded-md border border-dharma-border bg-dharma-bg px-2.5 py-1 text-xs font-medium text-dharma-text hover:bg-dharma-card-soft dark:hover:bg-stone-800"
+                      className="tap-halo inline-flex min-h-[36px] items-center gap-1.5 rounded-md border border-dharma-border bg-dharma-bg px-2.5 py-1 text-xs font-medium text-dharma-text transition-colors hover:bg-dharma-card-soft dark:hover:bg-stone-800"
                     >
                       <Copy className="h-3.5 w-3.5" />
                       {copied === 'snippet' ? 'Copied!' : 'Copy snippet'}
@@ -258,7 +258,7 @@ export function ContributeMeaningModal({
             <div className="flex flex-col gap-2 border-t border-dharma-border bg-dharma-bg px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
               <button
                 onClick={onClose}
-                className="min-h-[44px] rounded-xl border border-dharma-border px-4 py-2 text-sm font-medium text-dharma-text hover:bg-dharma-card"
+                className="min-h-[44px] rounded-xl border border-dharma-border px-4 py-2 text-sm font-medium text-dharma-text transition-colors hover:bg-dharma-card"
               >
                 Close
               </button>
@@ -267,7 +267,7 @@ export function ContributeMeaningModal({
                 <button
                   onClick={handleCopyFull}
                   disabled={!hasAnyInput}
-                  className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-dharma-border bg-dharma-card px-4 py-2 text-sm font-semibold text-dharma-text hover:bg-saffron-500/10 disabled:opacity-50"
+                  className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-dharma-border bg-dharma-card px-4 py-2 text-sm font-semibold text-dharma-text transition-colors hover:bg-saffron-500/10 disabled:opacity-50"
                 >
                   <Copy className="h-4 w-4" />
                   {copied === 'full' ? 'Copied full package!' : 'Copy full package'}

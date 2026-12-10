@@ -145,7 +145,7 @@ export function ObservanceNotice({ className = '' }: { className?: string }) {
         type="button"
         onClick={dismiss}
         aria-label="सूचना हटाएँ (Dismiss)"
-        className="focus-ring inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-dharma-muted hover:text-dharma-text"
+        className="focus-ring inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-dharma-muted transition-colors hover:text-dharma-text"
       >
         <X className="h-4 w-4" aria-hidden="true" />
       </button>

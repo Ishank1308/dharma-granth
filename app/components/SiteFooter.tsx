@@ -111,7 +111,7 @@ export function SiteFooter() {
             <span>© {new Date().getFullYear()} Dharma Granth.</span>{' '}
             <span>Free, without ads or accounts. Your notes stay on your device.</span>
           </p>
-          <div className="flex flex-wrap items-center gap-x-5 [&>a]:inline-flex [&>a]:min-h-11 [&>a]:items-center sm:[&>a]:min-h-0">
+          <div className="flex flex-wrap items-center gap-x-5 [&>a]:inline-flex [&>a]:min-h-11 [&>a]:items-center [&>a]:transition-colors sm:[&>a]:min-h-0">
             <Link href="/privacy/" className="hover:text-dharma-text">
               Privacy
             </Link>
