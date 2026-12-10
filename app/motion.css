@@ -772,6 +772,22 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
     animation: page-leaf-back var(--duration-slow) var(--ease-in-out) forwards;
 }
 
+/* Tailwind's own looping utilities (spinners, skeleton pulses, ping halos, swipe hints) are not
+   token-driven, so the duration collapse cannot reach them: still them all here. A frozen spinner
+   or skeleton still reads as loading. */
+@media (prefers-reduced-motion: reduce) {
+    .animate-spin,
+    .animate-ping,
+    .animate-pulse,
+    .animate-spin-slow {
+        animation: none !important;
+    }
+}
+:root:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true'], [data-reading-lite='true']) .animate-ping,
+:root:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true'], [data-reading-lite='true']) .animate-pulse {
+    animation: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
     .chrome-pop,
     .chrome-fade,
