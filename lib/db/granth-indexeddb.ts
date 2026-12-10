@@ -163,7 +163,19 @@ export function getGranthDB(): Promise<IDBDatabase> {
     };
 
     request.onsuccess = () => {
-      resolve(request.result);
+      const db = request.result;
+      db.onversionchange = () => {
+        try {
+          db.close();
+        } catch {
+          // Ignore errors if database is already closing
+        }
+        dbPromise = null;
+      };
+      db.onclose = () => {
+        dbPromise = null;
+      };
+      resolve(db);
     };
 
     request.onerror = () => {
@@ -179,70 +191,133 @@ export function getGranthDB(): Promise<IDBDatabase> {
   return dbPromise;
 }
 
+function awaitTx(tx: IDBTransaction, errMsg = 'IndexedDB transaction failed'): Promise<void> {
+  return new Promise((resolve, reject) => {
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => reject(tx.error || new Error(errMsg));
+    tx.onabort = () => reject(tx.error || new Error('IndexedDB transaction aborted'));
+  });
+}
+
+function isQuotaExceededError(err: unknown): boolean {
+  if (err && typeof err === 'object' && (err as { name?: string }).name === 'QuotaExceededError') {
+    return true;
+  }
+  return /quota/i.test(String(err));
+}
+
+type ChapterVerseInput = {
+  number: number | string;
+  sanskrit?: string;
+  transliteration?: string;
+  translation?: string;
+  hindi?: string;
+  hindiSource?: 'ai';
+  wordMeaning?: string;
+  padaccheda?: string;
+  commentary?: string;
+  explanation?: string;
+  science?: string;
+  lifeLesson?: string;
+  speaker?: string;
+  chandas?: string;
+  keywords?: string[];
+  concepts?: string[];
+};
+
+async function writeChapterVersesAttempt(
+  db: IDBDatabase,
+  scriptureSlug: string,
+  chapter: number,
+  verses: ChapterVerseInput[]
+): Promise<void> {
+  const tx = db.transaction('verses', 'readwrite');
+  const store = tx.objectStore('verses');
+  const now = Date.now();
+
+  for (const v of verses) {
+    const id = `${scriptureSlug}:${chapter}:${v.number}`;
+    const record: StoredVerse = {
+      id,
+      scriptureSlug,
+      chapter,
+      verseNum: v.number,
+      sanskrit: v.sanskrit ?? '',
+      transliteration: v.transliteration,
+      translation: v.translation,
+      hindi: v.hindi,
+      hindiSource: v.hindiSource,
+      wordMeaning: v.wordMeaning,
+      padaccheda: v.padaccheda,
+      commentary: v.commentary,
+      explanation: v.explanation,
+      science: v.science,
+      lifeLesson: v.lifeLesson,
+      speaker: v.speaker,
+      chandas: v.chandas,
+      concepts: v.concepts ?? v.keywords ?? [],
+      keywords: v.keywords,
+      cachedAt: now,
+    };
+    store.put(record);
+  }
+
+  return awaitTx(tx, 'Failed to save chapter verses');
+}
+
+/**
+ * Evict the oldest entries from the `verses` cache store only (LRU by `cachedAt`).
+ * Never touches user study stores.
+ */
+async function evictOldestCachedVerses(db: IDBDatabase, count: number): Promise<void> {
+  if (count <= 0) return;
+  const tx = db.transaction('verses', 'readwrite');
+  const store = tx.objectStore('verses');
+  const entries: Array<{ id: IDBValidKey; cachedAt: number }> = [];
+
+  const cursorRequest = store.openCursor();
+  cursorRequest.onsuccess = () => {
+    const cursor = cursorRequest.result;
+    if (cursor) {
+      const value = cursor.value as Partial<StoredVerse> | undefined;
+      const cachedAt =
+        typeof value?.cachedAt === 'number' && Number.isFinite(value.cachedAt)
+          ? value.cachedAt
+          : 0;
+      entries.push({ id: cursor.primaryKey, cachedAt });
+      cursor.continue();
+    } else {
+      entries.sort((a, b) => a.cachedAt - b.cachedAt);
+      const limit = Math.min(count, entries.length);
+      for (let i = 0; i < limit; i++) {
+        store.delete(entries[i].id);
+      }
+    }
+  };
+
+  return awaitTx(tx, 'Failed to evict cached verses');
+}
+
 /**
  * Save verses from a loaded chapter shard into IndexedDB.
  */
 export async function saveChapterVersesToDB(
   scriptureSlug: string,
   chapter: number,
-  verses: Array<{
-    number: number | string;
-    sanskrit?: string;
-    transliteration?: string;
-    translation?: string;
-    hindi?: string;
-    hindiSource?: 'ai';
-    wordMeaning?: string;
-    padaccheda?: string;
-    commentary?: string;
-    explanation?: string;
-    science?: string;
-    lifeLesson?: string;
-    speaker?: string;
-    chandas?: string;
-    keywords?: string[];
-    concepts?: string[];
-  }>
+  verses: ChapterVerseInput[]
 ): Promise<void> {
-  if (!isIndexedDBAvailable()) return;
+  if (!isIndexedDBAvailable() || verses.length === 0) return;
 
   try {
     const db = await getGranthDB();
-    const tx = db.transaction('verses', 'readwrite');
-    const store = tx.objectStore('verses');
-    const now = Date.now();
-
-    for (const v of verses) {
-      const id = `${scriptureSlug}:${chapter}:${v.number}`;
-      const record: StoredVerse = {
-        id,
-        scriptureSlug,
-        chapter,
-        verseNum: v.number,
-        sanskrit: v.sanskrit ?? '',
-        transliteration: v.transliteration,
-        translation: v.translation,
-        hindi: v.hindi,
-        hindiSource: v.hindiSource,
-        wordMeaning: v.wordMeaning,
-        padaccheda: v.padaccheda,
-        commentary: v.commentary,
-        explanation: v.explanation,
-        science: v.science,
-        lifeLesson: v.lifeLesson,
-        speaker: v.speaker,
-        chandas: v.chandas,
-        concepts: v.concepts ?? v.keywords ?? [],
-        keywords: v.keywords,
-        cachedAt: now,
-      };
-      store.put(record);
+    try {
+      await writeChapterVersesAttempt(db, scriptureSlug, chapter, verses);
+    } catch (err) {
+      if (!isQuotaExceededError(err)) throw err;
+      const evictCount = Math.max(500, verses.length * 2);
+      await evictOldestCachedVerses(db, evictCount);
+      await writeChapterVersesAttempt(db, scriptureSlug, chapter, verses);
     }
-
-    return new Promise((resolve, reject) => {
-      tx.oncomplete = () => resolve();
-      tx.onerror = () => reject(tx.error);
-    });
   } catch (err) {
     console.warn('[dharma-idb] Failed to cache chapter verses to IndexedDB:', err);
   }
@@ -354,10 +429,7 @@ export async function saveOfflineScriptureManifest(
   const tx = db.transaction('offline_scriptures', 'readwrite');
   tx.objectStore('offline_scriptures').put(manifest);
 
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => resolve();
-    tx.onerror = () => reject(tx.error);
-  });
+  return awaitTx(tx, 'Failed to save offline scripture manifest');
 }
 
 /**
@@ -410,10 +482,7 @@ export async function saveMananaItem(item: StoredMananaItem): Promise<void> {
   const tx = db.transaction('user_manana', 'readwrite');
   tx.objectStore('user_manana').put(item);
 
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => resolve();
-    tx.onerror = () => reject(tx.error);
-  });
+  return awaitTx(tx, 'Failed to save manana item');
 }
 
 /**
@@ -471,8 +540,5 @@ export async function deleteMananaItem(id: string): Promise<void> {
   const tx = db.transaction('user_manana', 'readwrite');
   tx.objectStore('user_manana').delete(id);
 
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => resolve();
-    tx.onerror = () => reject(tx.error);
-  });
+  return awaitTx(tx, 'Failed to delete manana item');
 }

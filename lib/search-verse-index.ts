@@ -45,13 +45,20 @@ export interface VerseEntry {
   devKey: string;
   /** Transliteration folded to a single phonetic string. */
   romanKey: string;
-  /** Lower-cased translation and explanation text, for word matching. */
-  textKey: string;
+  /** Lower-cased translation and explanation text, for word matching (lazy). */
+  textKey?: string;
+  hiKey?: string;
+  hiTransKey?: string;
+  enKey?: string;
   /** The same Sanskrit appears under several references in the library: 0 = unique, 1 = first of a group, 2 = a repeat. */
   dup: 0 | 1 | 2;
   grams?: Set<string>;
   /** romanKey without the vowel "a", built on first use. */
   skeleton?: string;
+}
+
+export function getTextKey(e: VerseEntry): string {
+  return (e.textKey ??= normalizeForSearch(`${e.english} ${e.hindi} ${e.explanation}`));
 }
 
 export type VerseMatchKind = 'sanskrit' | 'roman' | 'english' | 'hindi' | 'explanation' | 'fuzzy';
@@ -95,7 +102,6 @@ export function loadVerseIndex(input: VerseIndexFile | VerseIndexFile[]): void {
         flags,
         devKey: normalizeDevanagari(sanskrit).replace(/ /g, ''),
         romanKey: compactTransliteration(transliteration),
-        textKey: normalizeForSearch(`${english} ${hindi} ${explanation}`),
         dup: 0 as 0 | 1 | 2,
       });
     }
@@ -136,9 +142,10 @@ export function stem(word: string): string {
 
 /** Content words of a query, in order, stemmed. A query made only of filler words has none. */
 export function contentTokens(query: string): string[] {
-  return normalizeForSearch(query)
+  return normalizeForSearch(query.trim().slice(0, 240))
     .split(' ')
     .filter((t) => t && !STOP_WORDS.has(t))
+    .slice(0, 16)
     .map(stem);
 }
 
@@ -163,7 +170,7 @@ const wordHit = (haystack: string, token: string): boolean =>
  * the typo-tolerant pass on only when exact matching came up empty.
  */
 export function searchVerses(query: string, options: { fuzzy?: boolean; limit?: number } = {}): VerseHit[] {
-  const q = query.trim();
+  const q = query.trim().slice(0, 240);
   if (!q || entries.length === 0) return [];
   const hits = new Map<string, VerseHit>();
   const keep = (entry: VerseEntry, rawScore: number, kind: VerseMatchKind) => {
@@ -175,6 +182,7 @@ export function searchVerses(query: string, options: { fuzzy?: boolean; limit?: 
 
   const devQuery = isDevanagari(q);
   const tokens = contentTokens(q);
+  let romanQ = '';
 
   if (devQuery) {
     // Sanskrit: compare with spaces and punctuation removed, so word breaks and sandhi spacing do not matter.
@@ -187,13 +195,13 @@ export function searchVerses(query: string, options: { fuzzy?: boolean; limit?: 
       }
     }
     // Hindi words: every word must appear in the Hindi translation or explanation.
-    const hiTokens = normalizeDevanagari(q).split(' ').filter((t) => t && !STOP_WORDS.has(t));
+    const hiTokens = normalizeDevanagari(q).split(' ').filter((t) => t && !STOP_WORDS.has(t)).slice(0, 16);
     if (hiTokens.length > 0) {
       for (const e of entries) {
         if (hits.has(e.id)) continue;
-        const hay = normalizeDevanagari(`${e.hindi} ${e.explanation}`);
+        const hay = (e.hiKey ??= normalizeDevanagari(`${e.hindi} ${e.explanation}`));
         if (hiTokens.every((t) => hay.includes(t))) {
-          const inTranslation = normalizeDevanagari(e.hindi).includes(hiTokens[0]);
+          const inTranslation = (e.hiTransKey ??= normalizeDevanagari(e.hindi)).includes(hiTokens[0]);
           keep(e, 500 + hiTokens.length * 30 + (inTranslation ? 60 : 0), inTranslation ? 'hindi' : 'explanation');
         }
       }
@@ -207,17 +215,17 @@ export function searchVerses(query: string, options: { fuzzy?: boolean; limit?: 
       }
     }
   } else {
-    const roman = compactTransliteration(q);
+    romanQ = compactTransliteration(q);
     // Roman text: spaces, diacritics and spelling variants are folded away on both sides.
-    if (roman.length >= 5) {
+    if (romanQ.length >= 5) {
       for (const e of entries) {
-        const at = e.romanKey.indexOf(roman);
+        const at = e.romanKey.indexOf(romanQ);
         if (at === -1) continue;
-        keep(e, e.romanKey === roman ? 1800 : at === 0 ? 1500 : 1200, 'roman');
+        keep(e, e.romanKey === romanQ ? 1800 : at === 0 ? 1500 : 1200, 'roman');
       }
       // Hinglish often drops the inherent "a" inside a word (upnishad, bhagwad, karmnye): compare with every "a" removed,
       // ranked below a true roman match and only when that found nothing.
-      const skeleton = roman.replace(/a/g, '');
+      const skeleton = romanQ.replace(/a/g, '');
       if (hits.size === 0 && skeleton.length >= 5) {
         for (const e of entries) {
           e.skeleton ??= e.romanKey.replace(/a/g, '');
@@ -229,8 +237,9 @@ export function searchVerses(query: string, options: { fuzzy?: boolean; limit?: 
     if (tokens.length > 0 && !(tokens.length === 1 && tokens[0].length < 3)) {
       for (const e of entries) {
         if (hits.has(e.id)) continue;
-        if (!tokens.every((t) => wordHit(e.textKey, t))) continue;
-        const inEnglish = normalizeForSearch(e.english);
+        const textKey = getTextKey(e);
+        if (!tokens.every((t) => wordHit(textKey, t))) continue;
+        const inEnglish = (e.enKey ??= normalizeForSearch(e.english));
         const inTranslation = tokens.every((t) => wordHit(inEnglish, t));
         keep(e, 500 + tokens.length * 40 + (inTranslation ? 80 : 0), inTranslation ? 'english' : 'explanation');
       }
@@ -238,17 +247,28 @@ export function searchVerses(query: string, options: { fuzzy?: boolean; limit?: 
   }
 
   // Typo tolerance: only when nothing matched, and only for a query long enough to be a verse fragment.
-  const romanQ = compactTransliteration(q);
   if (options.fuzzy && hits.size === 0 && !devQuery && romanQ.length >= 8) {
     const qGrams = trigrams(romanQ);
+    const qSize = qGrams.size;
     for (const e of entries) {
       if (e.romanKey.length < 6) continue;
-      e.grams ??= trigrams(e.romanKey);
-      // A short query is a fragment of a longer verse, so compare against the best window of the verse.
-      const window = e.romanKey.length > romanQ.length * 2 ? windowGrams(e.romanKey, romanQ.length) : [e.grams];
-      let best = 0;
-      for (const g of window) best = Math.max(best, dice(qGrams, g));
-      if (best >= 0.55) keep(e, 300 + Math.round(best * 400), 'fuzzy');
+      const eGrams = (e.grams ??= trigrams(e.romanKey));
+      if (e.romanKey.length <= romanQ.length * 2) {
+        if ((2 * Math.min(qSize, eGrams.size)) / (qSize + eGrams.size) < 0.55) continue;
+        const best = dice(qGrams, eGrams);
+        if (best >= 0.55) keep(e, 300 + Math.round(best * 400), 'fuzzy');
+      } else {
+        let sharedWithFull = 0;
+        qGrams.forEach((g) => {
+          if (eGrams.has(g)) sharedWithFull++;
+        });
+        if ((2 * sharedWithFull) / (qSize + 1) < 0.55) continue;
+        // A short query is a fragment of a longer verse, so compare against the best window of the verse.
+        const window = windowGrams(e.romanKey, romanQ.length);
+        let best = 0;
+        for (const g of window) best = Math.max(best, dice(qGrams, g));
+        if (best >= 0.55) keep(e, 300 + Math.round(best * 400), 'fuzzy');
+      }
     }
   }
 

@@ -955,7 +955,7 @@ const PREPARED_ENTRIES: PreparedEntry[] = STATIC_ENTRIES.map((entry) => {
  * Returns trilingual alignment (Devanagari, IAST, English) for spiritual terms.
  */
 export function getTrilingualEquivalent(rawQuery: string): TrilingualEquivalent | null {
-  const q = rawQuery.trim();
+  const q = rawQuery.trim().slice(0, 200);
   if (!q || q.length < 2) return null;
   const qNorm = norm(q);
   const qPhonetic = normalizePhonetic(q);
@@ -977,7 +977,7 @@ export function getTrilingualEquivalent(rawQuery: string): TrilingualEquivalent 
  * Returns a scored list of all matching typeahead entries for a query.
  */
 function findMatchingEntries(rawQuery: string): Array<{ entry: PreparedEntry; score: number; suffix: string }> {
-  const query = rawQuery.trimStart();
+  const query = rawQuery.trimStart().slice(0, 200);
   if (!query || query.length < 2) return [];
 
   const normalized = norm(query);
@@ -1082,7 +1082,7 @@ function findMatchingEntries(rawQuery: string): Array<{ entry: PreparedEntry; sc
  * Maintains full backward compatibility with single-result callers.
  */
 export function getTypeaheadSuggestion(rawQuery: string): TypeaheadMatch | null {
-  const query = rawQuery.trimStart();
+  const query = rawQuery.trimStart().slice(0, 200);
   if (!query || query.length < 2) return null;
 
   // 1. Direct Citation Check (e.g. "gita 2.47", "bg 2:47", "katha 1.2", "rv 1.1.1")
@@ -1123,7 +1123,7 @@ export function getTypeaheadSuggestion(rawQuery: string): TypeaheadMatch | null 
  * Returns multiple ranked typeahead suggestions for quick-pick UI pills.
  */
 export function getTypeaheadSuggestions(rawQuery: string, limit: number = 4): TypeaheadMatch[] {
-  const query = rawQuery.trimStart();
+  const query = rawQuery.trimStart().slice(0, 200);
   if (!query || query.length < 2) return [];
 
   const out: TypeaheadMatch[] = [];

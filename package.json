@@ -64,6 +64,7 @@
     "test:search-normalizer": "tsx scripts/test-search-normalizer.ts",
     "test:search-queries": "tsx scripts/test-search-queries.ts",
     "test:search-typeahead": "tsx scripts/test-search-typeahead.ts",
+    "test:worst-case": "tsx scripts/test-worst-case-hardening.ts",
     "ocr:scan": "tsx scripts/ocr-granth-pipeline.ts",
     "ocr:validate": "tsx scripts/validate-ocr-output.ts",
     "ocr:import": "tsx scripts/ocr-import.ts",

@@ -77,7 +77,22 @@ export interface QuizResult {
   takenAt: string;
 }
 
+/* ── Keys ──────────────────────────────────────────────────────────── */
+
+const KEYS = {
+  streak: 'dharma.streak',
+  notes: 'dharma.notes',
+  highlights: 'dharma.highlights',
+  collections: 'dharma.collections',
+  pathways: 'dharma.pathways',
+  quizzes: 'dharma.quizzes',
+} as const;
+
 /* ── Helpers ───────────────────────────────────────────────────────── */
+
+function verseKey(scriptureId: string, chapterId: number, verseId: number | string): string {
+  return `${scriptureId}:${chapterId}:${String(verseId)}`;
+}
 
 function todayISO(): string {
   return new Date().toISOString().slice(0, 10);
@@ -103,20 +118,15 @@ function save<T>(key: string, value: T): void {
   try {
     window.localStorage.setItem(key, JSON.stringify(value));
   } catch {
-    // ignore
+    if (key === KEYS.quizzes && Array.isArray(value) && value.length > 200) {
+      try {
+        window.localStorage.setItem(key, JSON.stringify(value.slice(-200)));
+      } catch {
+        // ignore
+      }
+    }
   }
 }
-
-/* ── Keys ──────────────────────────────────────────────────────────── */
-
-const KEYS = {
-  streak: 'dharma.streak',
-  notes: 'dharma.notes',
-  highlights: 'dharma.highlights',
-  collections: 'dharma.collections',
-  pathways: 'dharma.pathways',
-  quizzes: 'dharma.quizzes',
-} as const;
 
 const EMPTY_STREAK: StreakData = {
   currentStreak: 0,
@@ -184,15 +194,19 @@ export function useStudyProgress() {
 
   /* ── Notes ───────────────────────────────────────────────────────── */
 
+  const notesByKey = useMemo(() => {
+    const map = new Map<string, VerseNote>();
+    for (const n of notes) {
+      const key = verseKey(n.scriptureId, n.chapterId, n.verseId);
+      if (!map.has(key)) map.set(key, n);
+    }
+    return map;
+  }, [notes]);
+
   const getNote = useCallback(
     (scriptureId: string, chapterId: number, verseId: number | string) =>
-      notes.find(
-        (n) =>
-          n.scriptureId === scriptureId &&
-          n.chapterId === chapterId &&
-          String(n.verseId) === String(verseId),
-      ),
-    [notes],
+      notesByKey.get(verseKey(scriptureId, chapterId, verseId)),
+    [notesByKey],
   );
 
   const setNote = useCallback(
@@ -228,15 +242,19 @@ export function useStudyProgress() {
 
   /* ── Highlights ──────────────────────────────────────────────────── */
 
+  const highlightsByKey = useMemo(() => {
+    const map = new Map<string, VerseHighlight>();
+    for (const h of highlights) {
+      const key = verseKey(h.scriptureId, h.chapterId, h.verseId);
+      if (!map.has(key)) map.set(key, h);
+    }
+    return map;
+  }, [highlights]);
+
   const getHighlight = useCallback(
     (scriptureId: string, chapterId: number, verseId: number | string) =>
-      highlights.find(
-        (h) =>
-          h.scriptureId === scriptureId &&
-          h.chapterId === chapterId &&
-          String(h.verseId) === String(verseId),
-      ),
-    [highlights],
+      highlightsByKey.get(verseKey(scriptureId, chapterId, verseId)),
+    [highlightsByKey],
   );
 
   const setHighlightKind = useCallback(

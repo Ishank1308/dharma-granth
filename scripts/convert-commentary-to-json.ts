@@ -73,12 +73,19 @@ async function main(): Promise<void> {
   let aiPublished = 0;
 
   const fragmentNames = files.map((f) => path.basename(f, ".ts"));
+  const fragmentNameSet = new Set(fragmentNames);
+  const pilotByScripture = new Map<string, (typeof PILOT)[number][]>();
+  for (const p of PILOT) {
+    const list = pilotByScripture.get(p.scriptureId);
+    if (list) list.push(p);
+    else pilotByScripture.set(p.scriptureId, [p]);
+  }
   // Scriptures that only have AI drafts still get a file.
   const names = Array.from(new Set([...fragmentNames, ...aiQueueScriptureIds(), ...PILOT.map((p) => p.scriptureId)])).sort();
 
   for (const name of names) {
     let curated: HiCommentaryFragment = {};
-    if (fragmentNames.includes(name)) {
+    if (fragmentNameSet.has(name)) {
       const exportName = `${name}Hi`;
       const mod = await import(pathToFileURL(path.join(SRC, `${name}.ts`)).href);
       const fragment = mod[exportName];
@@ -166,7 +173,9 @@ async function main(): Promise<void> {
           if (!text) continue;
           const tail = lastSentence(text);
           if (tail.length < 40) continue;
-          groups.set(tail, [...(groups.get(tail) ?? []), key]);
+          const arr = groups.get(tail);
+          if (arr) arr.push(key);
+          else groups.set(tail, [key]);
         }
         for (const keys of groups.values()) {
           if (keys.length < STOCK_MIN) continue;
@@ -254,7 +263,7 @@ async function main(): Promise<void> {
     }
 
     // Pilot records replace any stored entry for their verse (the old text is kept in the source data).
-    for (const p of PILOT.filter((x) => x.scriptureId === name)) {
+    for (const p of pilotByScripture.get(name) ?? []) {
       const existing = curated[p.commentaryKey];
       const entry = commentaryEntry(p.record) as HiCommentaryFragment[string];
       if (existing?.lifeLesson && existing.lifeLesson.includes('### आधुनिक संदर्भ')) {
@@ -289,8 +298,9 @@ async function main(): Promise<void> {
   }
 
   // A scripture whose sources are gone leaves no published folder behind.
+  const nameSet = new Set(names);
   for (const id of publishedCommentaryIds()) {
-    if (!names.includes(id)) console.log(`removed ${id}/ (${removeRecord(path.join(OUT, id))} files): no commentary sources left`);
+    if (!nameSet.has(id)) console.log(`removed ${id}/ (${removeRecord(path.join(OUT, id))} files): no commentary sources left`);
   }
 
   console.log(

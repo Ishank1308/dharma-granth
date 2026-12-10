@@ -147,6 +147,13 @@ const COMMON_TYPOS: Record<string, string> = {
   'ahimsa': 'Ahimsa',
 };
 
+const PREPARED_COMMON_TYPOS = Object.entries(COMMON_TYPOS).map(([typoKey, correction]) => ({
+  typoKey,
+  compactKey: compactTransliteration(typoKey),
+  correction,
+  normCorrection: normalizeForSearch(correction),
+}));
+
 /* ── Unified Search Item Registry ────────────────────────────────────── */
 interface IndexedItem {
   item: SearchResultItem;
@@ -156,6 +163,10 @@ interface IndexedItem {
   /** Transliteration of the name only (title, subtitle, reference), so English prose is never taken for a transliteration. */
   compactName: string;
   rawSearchText: string;
+  devTitle?: string;
+  devSub?: string;
+  devRest?: string;
+  normTitle?: string;
 }
 
 let cachedStaticIndex: IndexedItem[] | null = null;
@@ -694,9 +705,13 @@ const EMPTY_GROUPS = (): Record<SearchResultGroup, SearchResultItem[]> => ({
 });
 
 export function searchIndex(rawQuery: string, options: SearchOptions = {}): SearchResponse {
+  return searchIndexInternal(rawQuery, options, true);
+}
+
+function searchIndexInternal(rawQuery: string, options: SearchOptions, allowTypoFallback: boolean): SearchResponse {
   const { group = null, category = null, limit = 40 } = options;
   const activeFilter = group ?? category;
-  const trimmed = rawQuery.trim();
+  const trimmed = rawQuery.trim().slice(0, 240);
 
   if (!trimmed) {
     return { results: [], groupedResults: EMPTY_GROUPS(), totalMatches: 0, groupCounts: {}, categoryCounts: {}, suggestion: null };
@@ -855,20 +870,24 @@ export function searchIndex(rawQuery: string, options: SearchOptions = {}): Sear
 
     // A. Devanagari
     if (isDev && devNormQuery) {
-      const devTitle = normalizeDevanagari(item.title);
-      const devSub = normalizeDevanagari(item.subtitle ?? '');
-      const devRest = normalizeDevanagari(`${item.description ?? ''} ${item.extra ?? ''}`);
+      const devTitle = (entry.devTitle ??= normalizeDevanagari(item.title));
       if (devTitle.includes(devNormQuery)) {
         score += devTitle === devNormQuery ? 1500 : 900;
         reason = 'Matches the title (Devanagari)';
         language = 'Sanskrit · Devanagari';
-      } else if (devSub.includes(devNormQuery)) {
-        score += 700;
-        reason = 'Matches the Devanagari name';
-        language = 'Sanskrit · Devanagari';
-      } else if (devRest.includes(devNormQuery)) {
-        score += 400;
-        reason = 'Matches the description';
+      } else {
+        const devSub = (entry.devSub ??= normalizeDevanagari(item.subtitle ?? ''));
+        if (devSub.includes(devNormQuery)) {
+          score += 700;
+          reason = 'Matches the Devanagari name';
+          language = 'Sanskrit · Devanagari';
+        } else {
+          const devRest = (entry.devRest ??= normalizeDevanagari(`${item.description ?? ''} ${item.extra ?? ''}`));
+          if (devRest.includes(devNormQuery)) {
+            score += 400;
+            reason = 'Matches the description';
+          }
+        }
       }
     }
 
@@ -910,8 +929,8 @@ export function searchIndex(rawQuery: string, options: SearchOptions = {}): Sear
 
     // D. A single word that is close to a title (typo tolerance)
     if (score === 0 && queryTokens.length === 1 && queryTokens[0].length >= 4 && !isDev) {
-      const normTitle = normalizeForSearch(item.title);
-      const dist = levenshteinDistance(queryTokens[0], normTitle);
+      const normTitle = (entry.normTitle ??= normalizeForSearch(item.title));
+      const dist = levenshteinDistance(queryTokens[0], normTitle, 2);
       if (dist <= 2) {
         score += 250 - dist * 50;
         reason = 'Close to your spelling (possible typo)';
@@ -924,9 +943,9 @@ export function searchIndex(rawQuery: string, options: SearchOptions = {}): Sear
   }
 
   // 5. Known misspellings, offered as a suggestion only when they differ from what was typed.
-  for (const [typoKey, correction] of Object.entries(COMMON_TYPOS)) {
-    if (normQuery === typoKey || compQuery === compactTransliteration(typoKey) || levenshteinDistance(normQuery, typoKey) <= 2) {
-      if (normalizeForSearch(correction) !== normQuery) didYouMean = correction;
+  for (const { typoKey, compactKey, correction, normCorrection } of PREPARED_COMMON_TYPOS) {
+    if (normQuery === typoKey || compQuery === compactKey || levenshteinDistance(normQuery, typoKey, 2) <= 2) {
+      if (normCorrection !== normQuery) didYouMean = correction;
       break;
     }
   }
@@ -945,8 +964,8 @@ export function searchIndex(rawQuery: string, options: SearchOptions = {}): Sear
       isTypoCorrected = true;
     }
   }
-  if (scored.size === 0 && didYouMean && normalizeForSearch(didYouMean) !== normQuery) {
-    const fallback = searchIndex(didYouMean, { ...options, limit });
+  if (allowTypoFallback && scored.size === 0 && didYouMean && normalizeForSearch(didYouMean) !== normQuery) {
+    const fallback = searchIndexInternal(didYouMean, { ...options, limit }, false);
     if (fallback.totalMatches > 0) {
       return {
         ...fallback,

@@ -2571,6 +2571,28 @@ function getUpcomingFestivalsPreview(date: Date) {
   return pool.slice(startIdx, startIdx + 4);
 }
 
+const EN_FULL_DATE_FMT = new Intl.DateTimeFormat('en-IN', {
+  weekday: 'long',
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+});
+const HI_FULL_DATE_FMT = new Intl.DateTimeFormat('hi-IN', {
+  numberingSystem: 'latn',
+  weekday: 'long',
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+});
+const EN_WEEKDAY_FMT = new Intl.DateTimeFormat('en-IN', { weekday: 'long' });
+const HI_WEEKDAY_FMT = new Intl.DateTimeFormat('hi-IN', {
+  numberingSystem: 'latn',
+  weekday: 'long',
+});
+
+const PANCHANG_CACHE_MAX = 256;
+const panchangCache = new Map<string, PanchangDayData>();
+
 /**
  * Master Panchang Calculation Function
  */
@@ -2578,10 +2600,21 @@ export function calculateEducationalPanchang(
   date: Date,
   location: LocationConfig = PRESET_LOCATIONS[0],
 ): PanchangDayData {
+  const rawTime = date?.getTime?.();
+  const validDate = typeof rawTime === 'number' && Number.isFinite(rawTime) ? date : new Date();
   // The picked year/month/day is the civil date at the selected place, not the browser zone.
-  const year = date.getFullYear();
-  const month = date.getMonth();
-  const day = date.getDate();
+  const year = validDate.getFullYear();
+  const month = validDate.getMonth();
+  const day = validDate.getDate();
+
+  const cacheKey = `${year}-${month}-${day}|${location.id}|${location.latitude ?? ''}|${location.longitude ?? ''}|${location.utcOffsetHours}|${location.hasReliableCoordinates ? 1 : 0}|${location.timezone}`;
+  const cached = panchangCache.get(cacheKey);
+  if (cached) {
+    panchangCache.delete(cacheKey);
+    panchangCache.set(cacheKey, cached);
+    return { ...cached, date: validDate, location };
+  }
+
   const calcDate = locationNoon(year, month, day, location.utcOffsetHours);
   const daysFromJ2000 = (calcDate.getTime() - J2000_EPOCH) / MS_PER_DAY;
   const daysFromNewMoon = (calcDate.getTime() - NEW_MOON_REFERENCE) / MS_PER_DAY;
@@ -2656,37 +2689,25 @@ export function calculateEducationalPanchang(
   const solarTimes = calculateSolarTimes(new Date(year, month, day, 12, 0, 0), location);
 
   // 8. STUDY SUGGESTION (matched with day index or tithi)
-  const studySuggestion = STUDY_SUGGESTIONS[(date.getDate() + tithiNumber) % STUDY_SUGGESTIONS.length];
+  const studySuggestion = STUDY_SUGGESTIONS[(validDate.getDate() + tithiNumber) % STUDY_SUGGESTIONS.length];
 
   // Upcoming festivals
-  const upcomingFestivalsPreview = getUpcomingFestivalsPreview(date);
+  const upcomingFestivalsPreview = getUpcomingFestivalsPreview(validDate);
 
   // Formatted date representations
-  const fullDateEnglish = new Intl.DateTimeFormat('en-IN', {
-    weekday: 'long',
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric',
-  }).format(date);
+  const fullDateEnglish = EN_FULL_DATE_FMT.format(validDate);
+  const fullDateHindi = HI_FULL_DATE_FMT.format(validDate);
+  const dayOfWeek = EN_WEEKDAY_FMT.format(validDate);
+  const dayOfWeekHi = HI_WEEKDAY_FMT.format(validDate);
 
-  const fullDateHindi = new Intl.DateTimeFormat('hi-IN', { numberingSystem: 'latn',
-    weekday: 'long',
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric',
-  }).format(date);
-
-  const dayOfWeek = new Intl.DateTimeFormat('en-IN', { weekday: 'long' }).format(date);
-  const dayOfWeekHi = new Intl.DateTimeFormat('hi-IN', { numberingSystem: 'latn', weekday: 'long' }).format(date);
-
-  return {
-    date,
+  const result: PanchangDayData = {
+    date: validDate,
     isoDate: `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`,
     fullDateEnglish,
     fullDateHindi,
     dayOfWeek,
     dayOfWeekHi,
-    vara: getVaraByIndex(date.getDay()),
+    vara: getVaraByIndex(validDate.getDay()),
     location,
     tithi: {
       number: tithiNumber,
@@ -2742,4 +2763,13 @@ export function calculateEducationalPanchang(
     studySuggestion,
     upcomingFestivalsPreview,
   };
+
+  if (panchangCache.size >= PANCHANG_CACHE_MAX) {
+    const oldestKey = panchangCache.keys().next().value;
+    if (oldestKey !== undefined) {
+      panchangCache.delete(oldestKey);
+    }
+  }
+  panchangCache.set(cacheKey, result);
+  return result;
 }
