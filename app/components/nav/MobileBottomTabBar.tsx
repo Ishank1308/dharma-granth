@@ -21,7 +21,7 @@ export function MobileBottomTabBar({
   return (
     <nav
       aria-label="Mobile quick navigation"
-      className="apple-bar mobile-tab-bar fixed inset-x-3 z-30 rounded-[22px] border lg:hidden"
+      className="apple-bar mobile-tab-bar fixed inset-x-3 z-30 rounded-card border lg:hidden"
       style={{
         bottom: 'calc(env(safe-area-inset-bottom, 0px) + 8px)',
       }}

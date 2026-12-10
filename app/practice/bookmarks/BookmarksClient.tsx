@@ -270,7 +270,7 @@ export function BookmarksClient({ savedScriptureCards }: { savedScriptureCards: 
     <main className="min-h-screen py-8 sm:py-12 px-4 sm:px-6 max-w-wide mx-auto">
       <PracticeSubNav className="mb-6" />
       {/* Sanctuary Header */}
-      <header className="relative isolate mb-8 overflow-hidden rounded-[28px] border border-dharma-border bg-dharma-card/90 p-5 shadow-sm sm:p-8">
+      <header className="relative isolate mb-8 overflow-hidden rounded-panel border border-dharma-border bg-dharma-card/90 p-5 shadow-sm sm:p-8">
         <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-24 -z-10 h-64 w-64 rounded-full bg-saffron-500/10 blur-3xl" />
         <div className="relative z-10">
           <div className="flex items-center gap-2">
@@ -283,7 +283,7 @@ export function BookmarksClient({ savedScriptureCards }: { savedScriptureCards: 
               <span lang="hi" data-bi="hi" className="font-devanagari">व्यक्तिगत स्वाध्याय</span>
             </span>
           </div>
-          <h1 className="mt-3 max-w-3xl text-[clamp(1.9rem,calc(1.5rem+2vw),3rem)] leading-[1.13] font-serif font-bold text-label-primary tracking-tight [overflow-wrap:anywhere]">
+          <h1 className="mt-3 max-w-3xl text-large-title leading-[1.13] font-serif font-bold text-label-primary tracking-tight [overflow-wrap:anywhere]">
             Saved Verses, Highlights &amp; Notes
           </h1>
           <p className="mt-2 text-subhead text-label-secondary max-w-2xl leading-relaxed">

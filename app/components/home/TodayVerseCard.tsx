@@ -359,7 +359,7 @@ export function TodayVerseCard({
                   <span data-bi="sep" aria-hidden="true"> · </span>
                   <span lang="hi" data-bi="hi" className="font-devanagari">हिन्दी भावार्थ</span>
                 </p>
-                <p lang="hi" className="font-devanagari text-sm sm:text-[15px] leading-[1.85] text-dharma-text">
+                <p lang="hi" className="font-devanagari text-sm sm:text-subhead leading-[1.85] text-dharma-text">
                   {item.hindi}
                 </p>
               </div>
@@ -369,7 +369,7 @@ export function TodayVerseCard({
                 <p className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-dharma-saffron">
                   English Translation
                 </p>
-                <p className="font-serif text-sm sm:text-[15.5px] leading-relaxed text-dharma-text">
+                <p className="font-serif text-sm sm:text-subhead leading-relaxed text-dharma-text">
                   {item.translation}
                 </p>
               </div>

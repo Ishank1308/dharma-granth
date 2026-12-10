@@ -339,7 +339,7 @@ export function FestivalsIndex({ festivals }: { festivals: FestivalCard[] }) {
                         <span data-bi="en-only">{lens.en}</span>
                       </>
                     )}
-                    <span className="tabular-nums text-[11px] text-dharma-saffron">{lensCount}</span>
+                    <span className="tabular-nums text-caption text-dharma-saffron">{lensCount}</span>
                   </button>
                 );
               })}

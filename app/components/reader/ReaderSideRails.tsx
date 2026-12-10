@@ -36,7 +36,7 @@ export function ReaderSideRails({ summaryHi, summaryHref, keyVerses = [], nextHr
                 <h2 id="reader-glance-h" className="reader-side-heading">
                   <span lang="hi">{unitHi} एक नज़र में</span> <span className="reader-side-sub">At a glance</span>
                 </h2>
-                <p lang="hi" className="mt-2 line-clamp-6 font-devanagari text-[13px] leading-relaxed text-dharma-text/90">{summaryHi}</p>
+                <p lang="hi" className="mt-2 line-clamp-6 font-devanagari text-footnote leading-relaxed text-dharma-text/90">{summaryHi}</p>
                 {summaryHref && (
                   <Link href={summaryHref} className="mt-1 inline-flex min-h-11 items-center text-xs font-semibold text-saffron-700 hover:underline dark:text-saffron-300">
                     सभी सार · All summaries →
@@ -52,7 +52,7 @@ export function ReaderSideRails({ summaryHi, summaryHref, keyVerses = [], nextHr
                 <ul className="mt-1 divide-y divide-dharma-border/60">
                   {keyVerses.slice(0, 4).map((k) => (
                     <li key={String(k.verse)}>
-                      <a href={`#verse-${k.verse}`} className="group flex min-h-11 gap-2 py-2 text-[12px] leading-snug">
+                      <a href={`#verse-${k.verse}`} className="group flex min-h-11 gap-2 py-2 text-caption leading-snug">
                         <span className="shrink-0 font-semibold tabular-nums text-saffron-700 dark:text-saffron-300">{k.verse}</span>
                         <span className="line-clamp-2 text-dharma-muted group-hover:text-dharma-text">{k.note}</span>
                       </a>
@@ -82,7 +82,7 @@ export function ReaderSideRails({ summaryHi, summaryHref, keyVerses = [], nextHr
                 <span className="mt-1 block h-1 overflow-hidden rounded-full bg-dharma-border/60" aria-hidden="true">
                   <span className="block h-full rounded-full bg-saffron-600" style={{ width: `${Math.max(3, Math.round((book.position / book.total) * 100))}%` }} />
                 </span>
-                <span className="mt-1 block text-[11px] text-dharma-muted">
+                <span className="mt-1 block text-caption text-dharma-muted">
                   <span lang="hi">{unitHi} {book.position} / {book.total}</span> · सभी {unitHi} · All chapters →
                 </span>
               </Link>
