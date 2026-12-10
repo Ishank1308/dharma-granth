@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
+import dynamic from 'next/dynamic';
 import Link from '@/app/components/SiteLink';
 import {
   Bookmark,
@@ -44,7 +45,10 @@ import { PadaLine } from '@/app/components/PadaLine';
 import { readHref, shareVerseUrl } from '@/lib/verse-paths';
 import { SITE_URL } from '@/lib/jsonld';
 import { recordSadhanaActivity, useSadhanaStreak } from '@/lib/sadhana-streak';
-import { SacredShareModal } from '@/app/components/share/SacredShareModal';
+
+// The share card (and its animation library) loads only when a reader opens it.
+const loadShareModal = () => import('@/app/components/share/SacredShareModal');
+const SacredShareModal = dynamic(() => loadShareModal().then((m) => m.SacredShareModal), { ssr: false });
 
 type UnderstandingLevel = 'quick' | 'simple' | 'deep';
 
@@ -389,6 +393,9 @@ export function DailyDharmaJourneySession({
             <button
               type="button"
               onClick={() => setIsShareModalOpen(true)}
+              onPointerEnter={() => void loadShareModal()}
+              onPointerDown={() => void loadShareModal()}
+              onFocus={() => void loadShareModal()}
               className="focus-ring inline-flex min-h-11 items-center gap-1.5 px-3 py-2 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white font-semibold transition-all text-xs shadow-2xs"
               title="Share 9:16 WhatsApp Status Card"
             >
@@ -1034,25 +1041,27 @@ export function DailyDharmaJourneySession({
       </footer>
 
       {/* Sacred Share Modal */}
-      <SacredShareModal
-        isOpen={isShareModalOpen}
-        onClose={() => setIsShareModalOpen(false)}
-        data={{
-          title: session.referenceDisplayEn,
-          reference: session.referenceDisplayEn,
-          sanskrit: session.sanskritDevanagari,
-          transliteration: session.sanskritTransliteration,
-          translation: session.simpleMeaningEn || session.literalTranslationEn,
-          hindi: session.simpleMeaningHi || session.literalTranslationHi,
-          quote: session.thirtySecondCard?.teaching,
-          url: shareVerseUrl(
-            typeof window !== 'undefined' ? window.location.origin : SITE_URL,
-            session.scriptureId,
-            session.chapterNumber,
-            session.verseNumber,
-          ),
-        }}
-      />
+      {isShareModalOpen && (
+        <SacredShareModal
+          isOpen={isShareModalOpen}
+          onClose={() => setIsShareModalOpen(false)}
+          data={{
+            title: session.referenceDisplayEn,
+            reference: session.referenceDisplayEn,
+            sanskrit: session.sanskritDevanagari,
+            transliteration: session.sanskritTransliteration,
+            translation: session.simpleMeaningEn || session.literalTranslationEn,
+            hindi: session.simpleMeaningHi || session.literalTranslationHi,
+            quote: session.thirtySecondCard?.teaching,
+            url: shareVerseUrl(
+              typeof window !== 'undefined' ? window.location.origin : SITE_URL,
+              session.scriptureId,
+              session.chapterNumber,
+              session.verseNumber,
+            ),
+          }}
+        />
+      )}
     </article>
   );
 }
