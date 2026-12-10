@@ -5,7 +5,8 @@ import { unifyAnusvara } from '@/lib/searchNormalizer';
 // Built via the constructor because the tsconfig target (ES5) rejects the
 // `u` flag in regex literals; every supported browser handles it at runtime.
 const NON_WORD = new RegExp('[^\\p{L}\\p{M}\\p{N}]+', 'gu');
-const DEVANAGARI_DIGITS = '०१२३४५६७८९';
+const MAX_LEV_LEN = 256;
+let levRow = new Int32Array(MAX_LEV_LEN + 1);
 
 /**
  * Check if a string contains any Devanagari Unicode characters (U+0900 to U+097F).
@@ -23,11 +24,14 @@ export function isDevanagari(value: string): boolean {
  */
 export function normalizeForSearch(value: string): string {
   if (!value) return '';
+  if (/^[a-z0-9 ]+$/.test(value)) {
+    return value.replace(/\s+/g, ' ').trim();
+  }
   return value
     .normalize('NFKD')
     .replace(/[̀-ͯ]/g, '')
     .toLowerCase()
-    .replace(/[०-९]/g, (d) => String(DEVANAGARI_DIGITS.indexOf(d)))
+    .replace(/[०-९]/g, (d) => String(d.charCodeAt(0) - 0x0966))
     .replace(NON_WORD, ' ')
     .trim();
 }
@@ -43,7 +47,7 @@ export function normalizeDevanagari(value: string): string {
   if (!value) return '';
   return unifyAnusvara(value)
     .normalize('NFC')
-    .replace(/[०-९]/g, (d) => String(DEVANAGARI_DIGITS.indexOf(d)))
+    .replace(/[०-९]/g, (d) => String(d.charCodeAt(0) - 0x0966))
     .replace(/[।॥ऽ.,:;!?'"()\[\]{}\-_\/\\]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
@@ -100,23 +104,80 @@ export function compactTransliteration(value: string): string {
 }
 
 /**
- * Standard Levenshtein distance for typo detection.
+ * Levenshtein distance with optional maxDistance bound (Ukkonen banded DP),
+ * O(1) length-difference rejection, and adversarial length cap.
  */
-export function levenshteinDistance(a: string, b: string): number {
+export function levenshteinDistance(a: string, b: string, maxDistance?: number): number {
   if (a === b) return 0;
+  if (maxDistance !== undefined && Math.abs(a.length - b.length) > maxDistance) {
+    return maxDistance + 1;
+  }
+  if (a.length > MAX_LEV_LEN || b.length > MAX_LEV_LEN) {
+    if (maxDistance !== undefined) return maxDistance + 1;
+    a = a.slice(0, MAX_LEV_LEN);
+    b = b.slice(0, MAX_LEV_LEN);
+  }
   if (!a.length) return b.length;
   if (!b.length) return a.length;
 
-  const row = Array.from({ length: b.length + 1 }, (_, i) => i);
-  for (let i = 1; i <= a.length; i++) {
-    let prev = i;
-    for (let j = 1; j <= b.length; j++) {
-      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
-      const val = Math.min(row[j] + 1, prev + 1, row[j - 1] + cost);
-      row[j - 1] = prev;
+  if (a.length < b.length) {
+    const tmp = a;
+    a = b;
+    b = tmp;
+  }
+
+  const n = a.length;
+  const m = b.length;
+  if (levRow.length < m + 1) {
+    levRow = new Int32Array(m + 1);
+  }
+
+  if (maxDistance === undefined) {
+    for (let j = 0; j <= m; j++) levRow[j] = j;
+    for (let i = 1; i <= n; i++) {
+      let prev = i;
+      const ca = a.charCodeAt(i - 1);
+      for (let j = 1; j <= m; j++) {
+        const cost = ca === b.charCodeAt(j - 1) ? 0 : 1;
+        const val = Math.min(levRow[j] + 1, prev + 1, levRow[j - 1] + cost);
+        levRow[j - 1] = prev;
+        prev = val;
+      }
+      levRow[m] = prev;
+    }
+    return levRow[m];
+  }
+
+  const sentinel = maxDistance + 1;
+  const initEnd = Math.min(m, sentinel);
+  for (let j = 0; j <= initEnd; j++) levRow[j] = j;
+
+  for (let i = 1; i <= n; i++) {
+    const jMin = Math.max(1, i - maxDistance);
+    const jMax = Math.min(m, i + maxDistance);
+    if (i + maxDistance <= m) {
+      levRow[jMax] = sentinel;
+    }
+
+    let diag = jMin === 1 ? i - 1 : levRow[jMin - 1];
+    let prev = jMin === 1 ? i : sentinel;
+    let rowMin = sentinel;
+    const ca = a.charCodeAt(i - 1);
+
+    for (let j = jMin; j <= jMax; j++) {
+      const up = levRow[j];
+      const cost = ca === b.charCodeAt(j - 1) ? 0 : 1;
+      let val = up + 1;
+      if (prev + 1 < val) val = prev + 1;
+      if (diag + cost < val) val = diag + cost;
+      levRow[j] = val;
+      if (val < rowMin) rowMin = val;
+      diag = up;
       prev = val;
     }
-    row[b.length] = prev;
+
+    if (rowMin > maxDistance) return sentinel;
   }
-  return row[b.length];
+
+  return levRow[m] > maxDistance ? sentinel : levRow[m];
 }

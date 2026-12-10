@@ -46,6 +46,7 @@ let core: CoreIndexFile | null = null;
 let shard: SearchShardFile | null = null;
 let prepared: Prepared[] | null = null;
 let shardPrepared: Prepared[] | null = null;
+let scriptureTitles = new Map<string, string>();
 
 export function isCoreIndexLoaded(): boolean {
   return core !== null;
@@ -54,6 +55,7 @@ export function isCoreIndexLoaded(): boolean {
 export function loadCoreIndex(data: CoreIndexFile): void {
   if (!data || data.v !== 1 || !Array.isArray(data.scriptures)) return;
   core = data;
+  scriptureTitles = new Map(data.scriptures.map(([id, title]) => [id, title]));
   prepared = null;
 }
 
@@ -74,7 +76,7 @@ function chapterHref(id: string, n: number): string {
 
 /** Display title for a scripture id ("bhagavatapurana" → "Bhagavata Purana"); results never show a raw slug. */
 function scriptureTitle(id: string): string {
-  return core?.scriptures.find(([sid]) => sid === id)?.[1] ?? id;
+  return scriptureTitles.get(id) ?? id;
 }
 
 function row(item: SearchResultItem, p: string): Prepared {
@@ -100,7 +102,6 @@ function ensurePrepared(): Prepared[] {
       actionLabel: 'Open scripture →',
     }, phoneticIndex(`${title} ${sanskrit} ${id}`)));
   }
-  const titles = new Map(core.scriptures.map(([id, title]) => [id, title]));
   for (const [id, n, title, sanskrit] of core.chapters) {
     const label = title || sanskrit || `Chapter ${n}`;
     next.push(row({
@@ -112,7 +113,7 @@ function ensurePrepared(): Prepared[] {
       category: 'chapter',
       categoryLabel: 'अध्याय · Chapter',
       href: chapterHref(id, n),
-      reference: `${titles.get(id) ?? id} · Ch. ${n}`,
+      reference: `${scriptureTitle(id)} · Ch. ${n}`,
       matchingText: `${label} ${sanskrit}`,
       matchReason: 'Matches a chapter',
       languageLabel: 'Sanskrit & English',
@@ -249,7 +250,7 @@ function scorePrepared(p: string, rowP: string): number {
 
 /** Results from the Tier-1 index, plus the open scripture shard when the query names that book. */
 export function searchCoreIndex(query: string): Array<{ item: SearchResultItem; score: number }> {
-  const cleanedQuery = stripSearchSuffixes(query);
+  const cleanedQuery = stripSearchSuffixes(query.trim().slice(0, 240));
   const p = phoneticIndex(cleanedQuery);
   // "2.47" is chapter 2, verse 47: the folded "247" must not match every book's chapter 247.
   const chapterDotVerse = /\d\s*[.:]\s*\d/.test(cleanedQuery);

@@ -51,7 +51,7 @@ export function findTemplateFields(items: TemplateItem[], opts: { minLength?: nu
       if (typeof raw !== 'string') continue;
       const text = norm(raw);
       if (text.length <= minLength) continue;
-      const id = `${field}\u0001${shape(text)}`;
+      const id = `${field}\u0001${text.replace(/[0-9०-९]+/g, '#')}`;
       const entry = byValue.get(id) ?? { sanskrit: new Set<string>(), where: [] };
       entry.sanskrit.add(sk);
       entry.where.push(`${it.key}|${field}`);
@@ -61,7 +61,7 @@ export function findTemplateFields(items: TemplateItem[], opts: { minLength?: nu
   const out = new Set<string>();
   for (const e of byValue.values()) {
     if (e.sanskrit.size < TEMPLATE_MIN) continue;
-    if (isRangeRun(e.where.map((w) => w.slice(0, w.lastIndexOf('|'))))) continue;
+    if (e.where.length <= MAX_RANGE_RUN && isRangeRun(e.where.map((w) => w.slice(0, w.lastIndexOf('|'))))) continue;
     for (const w of e.where) out.add(w);
   }
   return out;
@@ -106,13 +106,27 @@ function sameVerse(a: string, b: string): boolean {
 }
 
 function isPassage(keys: string[]): boolean {
-  const cut = keys.map((k) => k.lastIndexOf(':'));
-  if (cut.some((c) => c < 0)) return false;
-  const chapter = keys[0].slice(0, cut[0]);
-  if (!keys.every((k, i) => k.slice(0, cut[i]) === chapter)) return false;
-  const pos = keys.map((k, i) => parseInt(k.slice(cut[i] + 1), 10));
-  if (pos.some((n) => Number.isNaN(n))) return false;
-  return Math.max(...pos) - Math.min(...pos) + 1 <= MAX_PASSAGE_SPAN;
+  if (keys.length === 0) return false;
+  let chapter: string | null = null;
+  let min = Infinity;
+  let max = -Infinity;
+  for (let i = 0; i < keys.length; i++) {
+    const k = keys[i];
+    const cut = k.lastIndexOf(':');
+    if (cut < 0) return false;
+    const ch = k.slice(0, cut);
+    if (chapter === null) {
+      chapter = ch;
+    } else if (ch !== chapter) {
+      return false;
+    }
+    const num = parseInt(k.slice(cut + 1), 10);
+    if (Number.isNaN(num)) return false;
+    if (num < min) min = num;
+    if (num > max) max = num;
+    if (max - min + 1 > MAX_PASSAGE_SPAN) return false;
+  }
+  return true;
 }
 
 /** Returns "<key>|<field>" for every translation or gloss that is a template (see above). */
@@ -165,19 +179,36 @@ export function collapsePassages(verses: PassageVerse[], field: 'hindi' | 'trans
     if (text) {
       while (j < verses.length && typeof verses[j][field] === 'string' && norm(verses[j][field] as string) === text) j++;
     }
-    const run = verses.slice(i, j);
-    const refrain = run.every((v) => sameVerse(skeleton(String(v.sanskrit ?? '')), skeleton(String(run[0].sanskrit ?? ''))));
-    const untouched = run.every((v) => v[rangeKey] == null && v[seeKey] == null);
-    if (run.length > 1 && run.length <= MAX_PASSAGE_SPAN && !refrain && untouched) {
-      const first = run[0];
-      const last = run[run.length - 1];
-      // The text often opens with its own range ("(श्लोक 4–6) …"); the label now says it.
-      first[field] = (first[field] as string).replace(/^\s*\((?:श्लोक|verses?)\s*[0-9०-९.]+\s*[-–]\s*[0-9०-९.]+\)\s*/i, '');
-      first[rangeKey] = `${first.number}-${last.number}`;
-      for (const v of run.slice(1)) {
-        delete v[field];
-        v[seeKey] = first.number;
-        collapsed++;
+    const runLen = j - i;
+    if (runLen > 1 && runLen <= MAX_PASSAGE_SPAN) {
+      let untouched = true;
+      for (let k = i; k < j; k++) {
+        if (verses[k][rangeKey] != null || verses[k][seeKey] != null) {
+          untouched = false;
+          break;
+        }
+      }
+      if (untouched) {
+        const first = verses[i];
+        const firstSkeleton = skeleton(String(first.sanskrit ?? ''));
+        let refrain = true;
+        for (let k = i + 1; k < j; k++) {
+          if (!sameVerse(skeleton(String(verses[k].sanskrit ?? '')), firstSkeleton)) {
+            refrain = false;
+            break;
+          }
+        }
+        if (!refrain) {
+          const last = verses[j - 1];
+          // The text often opens with its own range ("(श्लोक 4–6) …"); the label now says it.
+          first[field] = (first[field] as string).replace(/^\s*\((?:श्लोक|verses?)\s*[0-9०-९.]+\s*[-–]\s*[0-9०-९.]+\)\s*/i, '');
+          first[rangeKey] = `${first.number}-${last.number}`;
+          for (let k = i + 1; k < j; k++) {
+            delete verses[k][field];
+            verses[k][seeKey] = first.number;
+            collapsed++;
+          }
+        }
       }
     }
     i = j;

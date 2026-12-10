@@ -19,8 +19,38 @@ import type {
 
 export const STUDY_UPDATE_CHANNEL = 'dharma-study-updates';
 export const STUDY_UPDATE_STORAGE_KEY = 'dharma-study-update-signal';
+const MAX_READING_HISTORY = 1000;
+
+const STUDY_BACKUP_STORES = [
+  'study_collections',
+  'saved_verses',
+  'personal_annotations',
+  'journal_entries',
+  'reading_history',
+  'reading_positions',
+] as const;
 
 let studyUpdateChannel: BroadcastChannel | null = null;
+
+function awaitTx(tx: IDBTransaction, errMsg = 'IndexedDB transaction failed'): Promise<void> {
+  return new Promise((resolve, reject) => {
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => reject(tx.error || new Error(errMsg));
+    tx.onabort = () => reject(tx.error || new Error('IndexedDB transaction aborted'));
+  });
+}
+
+export function safeTime(iso?: string): number {
+  const t = iso ? Date.parse(iso) : 0;
+  return Number.isFinite(t) ? t : 0;
+}
+
+export function sortByDescTime<T>(items: T[], getIso: (item: T) => string | undefined): T[] {
+  return items
+    .map((item) => ({ item, time: safeTime(getIso(item)) }))
+    .sort((a, b) => b.time - a.time)
+    .map((entry) => entry.item);
+}
 
 // Default Builtin Collections
 export const DEFAULT_STUDY_COLLECTIONS: PersonalCollection[] = [
@@ -116,13 +146,8 @@ export async function saveJournalEntry(entry: JournalEntry): Promise<void> {
   const db = await getGranthDB();
   const tx = db.transaction('journal_entries', 'readwrite');
   tx.objectStore('journal_entries').put(entry);
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => {
-      notifyChange('journal_entries', 'save', entry.id);
-      resolve();
-    };
-    tx.onerror = () => reject(tx.error);
-  });
+  await awaitTx(tx, 'Failed to save journal entry');
+  notifyChange('journal_entries', 'save', entry.id);
 }
 
 export async function getJournalEntry(id: string): Promise<JournalEntry | null> {
@@ -143,8 +168,7 @@ export async function getAllJournalEntries(): Promise<JournalEntry[]> {
     return new Promise((resolve) => {
       request.onsuccess = () => {
         const results = (request.result as JournalEntry[]) || [];
-        results.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
-        resolve(results);
+        resolve(sortByDescTime(results, (r) => r.createdAt));
       };
       request.onerror = () => resolve([]);
     });
@@ -157,13 +181,8 @@ export async function deleteJournalEntry(id: string): Promise<void> {
   const db = await getGranthDB();
   const tx = db.transaction('journal_entries', 'readwrite');
   tx.objectStore('journal_entries').delete(id);
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => {
-      notifyChange('journal_entries', 'delete', id);
-      resolve();
-    };
-    tx.onerror = () => reject(tx.error);
-  });
+  await awaitTx(tx, 'Failed to delete journal entry');
+  notifyChange('journal_entries', 'delete', id);
 }
 
 /** Restore only private journal entries. Replace clears and writes in one transaction. */
@@ -177,11 +196,7 @@ export async function restoreJournalEntries(
   if (mode === 'replace') store.clear();
   entries.forEach((entry) => store.put(entry));
 
-  await new Promise<void>((resolve, reject) => {
-    tx.oncomplete = () => resolve();
-    tx.onerror = () => reject(tx.error ?? new Error('Could not restore journal entries'));
-    tx.onabort = () => reject(tx.error ?? new Error('Journal restore was cancelled'));
-  });
+  await awaitTx(tx, 'Could not restore journal entries');
   notifyChange('journal_entries', mode === 'replace' ? 'wipe' : 'save');
 }
 
@@ -190,11 +205,7 @@ export async function clearJournalEntries(): Promise<void> {
   const db = await getGranthDB();
   const tx = db.transaction('journal_entries', 'readwrite');
   tx.objectStore('journal_entries').clear();
-  await new Promise<void>((resolve, reject) => {
-    tx.oncomplete = () => resolve();
-    tx.onerror = () => reject(tx.error ?? new Error('Could not clear journal entries'));
-    tx.onabort = () => reject(tx.error ?? new Error('Journal clear was cancelled'));
-  });
+  await awaitTx(tx, 'Could not clear journal entries');
   notifyChange('journal_entries', 'wipe');
 }
 
@@ -204,13 +215,8 @@ export async function saveAnnotation(anno: PersonalAnnotation): Promise<void> {
   const db = await getGranthDB();
   const tx = db.transaction('personal_annotations', 'readwrite');
   tx.objectStore('personal_annotations').put(anno);
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => {
-      notifyChange('personal_annotations', 'save', anno.id);
-      resolve();
-    };
-    tx.onerror = () => reject(tx.error);
-  });
+  await awaitTx(tx, 'Failed to save annotation');
+  notifyChange('personal_annotations', 'save', anno.id);
 }
 
 export async function getAnnotationForVerse(
@@ -228,8 +234,8 @@ export async function getAnnotationForVerse(
         const results = (request.result as PersonalAnnotation[]) || [];
         // Return latest active note
         const active = results.filter((r) => r.status === 'active');
-        active.sort((a, b) => new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime());
-        resolve(active[0] || null);
+        const sorted = sortByDescTime(active, (r) => r.updatedAt);
+        resolve(sorted[0] || null);
       };
       request.onerror = () => resolve(null);
     });
@@ -259,13 +265,8 @@ export async function deleteAnnotation(id: string): Promise<void> {
   const db = await getGranthDB();
   const tx = db.transaction('personal_annotations', 'readwrite');
   tx.objectStore('personal_annotations').delete(id);
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => {
-      notifyChange('personal_annotations', 'delete', id);
-      resolve();
-    };
-    tx.onerror = () => reject(tx.error);
-  });
+  await awaitTx(tx, 'Failed to delete annotation');
+  notifyChange('personal_annotations', 'delete', id);
 }
 
 // ── 3. SAVED VERSES & SMART COLLECTIONS ────────────────────────────────────
@@ -274,13 +275,8 @@ export async function saveVerseBookmark(saved: SavedVerse): Promise<void> {
   const db = await getGranthDB();
   const tx = db.transaction('saved_verses', 'readwrite');
   tx.objectStore('saved_verses').put(saved);
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => {
-      notifyChange('saved_verses', 'save', saved.id);
-      resolve();
-    };
-    tx.onerror = () => reject(tx.error);
-  });
+  await awaitTx(tx, 'Failed to save verse bookmark');
+  notifyChange('saved_verses', 'save', saved.id);
 }
 
 export async function getSavedVerse(
@@ -310,8 +306,7 @@ export async function getAllSavedVerses(): Promise<SavedVerse[]> {
     return new Promise((resolve) => {
       request.onsuccess = () => {
         const results = (request.result as SavedVerse[]) || [];
-        results.sort((a, b) => new Date(b.savedAt).getTime() - new Date(a.savedAt).getTime());
-        resolve(results);
+        resolve(sortByDescTime(results, (r) => r.savedAt));
       };
       request.onerror = () => resolve([]);
     });
@@ -324,26 +319,16 @@ export async function deleteSavedVerse(id: string): Promise<void> {
   const db = await getGranthDB();
   const tx = db.transaction('saved_verses', 'readwrite');
   tx.objectStore('saved_verses').delete(id);
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => {
-      notifyChange('saved_verses', 'delete', id);
-      resolve();
-    };
-    tx.onerror = () => reject(tx.error);
-  });
+  await awaitTx(tx, 'Failed to delete saved verse');
+  notifyChange('saved_verses', 'delete', id);
 }
 
 export async function saveCollection(collection: PersonalCollection): Promise<void> {
   const db = await getGranthDB();
   const tx = db.transaction('study_collections', 'readwrite');
   tx.objectStore('study_collections').put(collection);
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => {
-      notifyChange('study_collections', 'save', collection.id);
-      resolve();
-    };
-    tx.onerror = () => reject(tx.error);
-  });
+  await awaitTx(tx, 'Failed to save collection');
+  notifyChange('study_collections', 'save', collection.id);
 }
 
 export async function getAllCollections(): Promise<PersonalCollection[]> {
@@ -371,13 +356,8 @@ export async function deleteCollection(id: string): Promise<void> {
   const db = await getGranthDB();
   const tx = db.transaction('study_collections', 'readwrite');
   tx.objectStore('study_collections').delete(id);
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => {
-      notifyChange('study_collections', 'delete', id);
-      resolve();
-    };
-    tx.onerror = () => reject(tx.error);
-  });
+  await awaitTx(tx, 'Failed to delete collection');
+  notifyChange('study_collections', 'delete', id);
 }
 
 // ── 4. READING POSITIONS & HISTORY ─────────────────────────────────────────
@@ -386,13 +366,8 @@ export async function saveReadingPosition(pos: ReadingPosition): Promise<void> {
   const db = await getGranthDB();
   const tx = db.transaction('reading_positions', 'readwrite');
   tx.objectStore('reading_positions').put(pos);
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => {
-      notifyChange('reading_positions', 'save', pos.scriptureId);
-      resolve();
-    };
-    tx.onerror = () => reject(tx.error);
-  });
+  await awaitTx(tx, 'Failed to save reading position');
+  notifyChange('reading_positions', 'save', pos.scriptureId);
 }
 
 export async function getReadingPosition(scriptureId: string): Promise<ReadingPosition | null> {
@@ -417,8 +392,7 @@ export async function getAllReadingPositions(): Promise<ReadingPosition[]> {
     return new Promise((resolve) => {
       request.onsuccess = () => {
         const results = (request.result as ReadingPosition[]) || [];
-        results.sort((a, b) => new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime());
-        resolve(results);
+        resolve(sortByDescTime(results, (r) => r.updatedAt));
       };
       request.onerror = () => resolve([]);
     });
@@ -430,14 +404,28 @@ export async function getAllReadingPositions(): Promise<ReadingPosition[]> {
 export async function recordReadingHistory(entry: ReadingHistoryEntry): Promise<void> {
   const db = await getGranthDB();
   const tx = db.transaction('reading_history', 'readwrite');
-  tx.objectStore('reading_history').put(entry);
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => {
-      notifyChange('reading_history', 'save', entry.id);
-      resolve();
+  const store = tx.objectStore('reading_history');
+  const putReq = store.put(entry);
+
+  putReq.onsuccess = () => {
+    const countReq = store.count();
+    countReq.onsuccess = () => {
+      let excess = countReq.result - MAX_READING_HISTORY;
+      if (excess <= 0) return;
+      const cursorReq = store.index('visitedAt').openKeyCursor();
+      cursorReq.onsuccess = () => {
+        const cursor = cursorReq.result;
+        if (cursor && excess > 0) {
+          store.delete(cursor.primaryKey);
+          excess--;
+          cursor.continue();
+        }
+      };
     };
-    tx.onerror = () => reject(tx.error);
-  });
+  };
+
+  await awaitTx(tx, 'Failed to record reading history');
+  notifyChange('reading_history', 'save', entry.id);
 }
 
 export async function getAllReadingHistory(limit = 100): Promise<ReadingHistoryEntry[]> {
@@ -448,8 +436,7 @@ export async function getAllReadingHistory(limit = 100): Promise<ReadingHistoryE
     return new Promise((resolve) => {
       request.onsuccess = () => {
         const results = (request.result as ReadingHistoryEntry[]) || [];
-        results.sort((a, b) => new Date(b.visitedAt).getTime() - new Date(a.visitedAt).getTime());
-        resolve(results.slice(0, limit));
+        resolve(sortByDescTime(results, (r) => r.visitedAt).slice(0, limit));
       };
       request.onerror = () => resolve([]);
     });
@@ -462,13 +449,8 @@ export async function clearReadingHistory(): Promise<void> {
   const db = await getGranthDB();
   const tx = db.transaction('reading_history', 'readwrite');
   tx.objectStore('reading_history').clear();
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => {
-      notifyChange('reading_history', 'wipe');
-      resolve();
-    };
-    tx.onerror = () => reject(tx.error);
-  });
+  await awaitTx(tx, 'Failed to clear reading history');
+  notifyChange('reading_history', 'wipe');
 }
 
 // ── 5. OFFLINE READING PACKS ───────────────────────────────────────────────
@@ -477,13 +459,8 @@ export async function saveOfflinePack(pack: OfflineReadingPack): Promise<void> {
   const db = await getGranthDB();
   const tx = db.transaction('offline_packs', 'readwrite');
   tx.objectStore('offline_packs').put(pack);
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => {
-      notifyChange('offline_packs', 'save', pack.id);
-      resolve();
-    };
-    tx.onerror = () => reject(tx.error);
-  });
+  await awaitTx(tx, 'Failed to save offline pack');
+  notifyChange('offline_packs', 'save', pack.id);
 }
 
 export async function getAllOfflinePacks(): Promise<OfflineReadingPack[]> {
@@ -504,13 +481,8 @@ export async function deleteOfflinePack(id: string): Promise<void> {
   const db = await getGranthDB();
   const tx = db.transaction('offline_packs', 'readwrite');
   tx.objectStore('offline_packs').delete(id);
-  return new Promise((resolve, reject) => {
-    tx.oncomplete = () => {
-      notifyChange('offline_packs', 'delete', id);
-      resolve();
-    };
-    tx.onerror = () => reject(tx.error);
-  });
+  await awaitTx(tx, 'Failed to delete offline pack');
+  notifyChange('offline_packs', 'delete', id);
 }
 
 // ── 6. COMPREHENSIVE BACKUP & ZERO-SERVER RESTORE ──────────────────────────
@@ -569,71 +541,35 @@ export async function restoreFullStudyBackup(backup: DharmaStudyBackupV2): Promi
   }
 
   const db = await getGranthDB();
+  const tx = db.transaction([...STUDY_BACKUP_STORES], 'readwrite');
 
-  // Restore collections
-  if (Array.isArray(backup.collections)) {
-    const tx = db.transaction('study_collections', 'readwrite');
-    const store = tx.objectStore('study_collections');
-    backup.collections.forEach((c) => store.put(c));
-    await new Promise((res) => {
-      tx.oncomplete = () => res(null);
-    });
-  }
+  const writeItems = (storeName: (typeof STUDY_BACKUP_STORES)[number], items: unknown) => {
+    if (!Array.isArray(items)) return;
+    const store = tx.objectStore(storeName);
+    for (const item of items) {
+      if (item && typeof item === 'object' && !Array.isArray(item)) {
+        store.put(item);
+      }
+    }
+  };
 
-  // Restore saved verses
-  if (Array.isArray(backup.savedVerses)) {
-    const tx = db.transaction('saved_verses', 'readwrite');
-    const store = tx.objectStore('saved_verses');
-    backup.savedVerses.forEach((s) => store.put(s));
-    await new Promise((res) => {
-      tx.oncomplete = () => res(null);
-    });
-  }
+  writeItems('study_collections', backup.collections);
+  writeItems('saved_verses', backup.savedVerses);
+  writeItems('personal_annotations', backup.annotations);
+  writeItems('journal_entries', backup.journal);
+  writeItems('reading_history', backup.readingHistory);
+  writeItems('reading_positions', backup.readingPositions);
 
-  // Restore annotations
-  if (Array.isArray(backup.annotations)) {
-    const tx = db.transaction('personal_annotations', 'readwrite');
-    const store = tx.objectStore('personal_annotations');
-    backup.annotations.forEach((a) => store.put(a));
-    await new Promise((res) => {
-      tx.oncomplete = () => res(null);
-    });
-  }
-
-  // Restore journal
-  if (Array.isArray(backup.journal)) {
-    const tx = db.transaction('journal_entries', 'readwrite');
-    const store = tx.objectStore('journal_entries');
-    backup.journal.forEach((j) => store.put(j));
-    await new Promise((res) => {
-      tx.oncomplete = () => res(null);
-    });
-  }
-
-  // Restore reading history
-  if (Array.isArray(backup.readingHistory)) {
-    const tx = db.transaction('reading_history', 'readwrite');
-    const store = tx.objectStore('reading_history');
-    backup.readingHistory.forEach((h) => store.put(h));
-    await new Promise((res) => {
-      tx.oncomplete = () => res(null);
-    });
-  }
-
-  // Restore reading positions
-  if (Array.isArray(backup.readingPositions)) {
-    const tx = db.transaction('reading_positions', 'readwrite');
-    const store = tx.objectStore('reading_positions');
-    backup.readingPositions.forEach((p) => store.put(p));
-    await new Promise((res) => {
-      tx.oncomplete = () => res(null);
-    });
-  }
+  await awaitTx(tx, 'Failed to restore study backup');
 
   // Restore preferences into localStorage
   if (backup.preferences && typeof window !== 'undefined' && window.localStorage) {
     Object.entries(backup.preferences).forEach(([k, v]) => {
-      window.localStorage.setItem(k, v);
+      try {
+        window.localStorage.setItem(k, String(v));
+      } catch {
+        // Ignore localStorage quota or security errors so a valid IndexedDB restore succeeds
+      }
     });
   }
 
@@ -643,22 +579,11 @@ export async function restoreFullStudyBackup(backup: DharmaStudyBackupV2): Promi
 
 export async function clearAllPersonalStudyData(): Promise<void> {
   const db = await getGranthDB();
-  const stores = [
-    'journal_entries',
-    'personal_annotations',
-    'study_collections',
-    'saved_verses',
-    'reading_history',
-    'reading_positions',
-  ] as const;
-
-  for (const s of stores) {
-    const tx = db.transaction(s, 'readwrite');
+  const tx = db.transaction([...STUDY_BACKUP_STORES], 'readwrite');
+  for (const s of STUDY_BACKUP_STORES) {
     tx.objectStore(s).clear();
-    await new Promise((res) => {
-      tx.oncomplete = () => res(null);
-    });
   }
+  await awaitTx(tx, 'Failed to clear personal study data');
 
   notifyChange('all', 'wipe');
 }
