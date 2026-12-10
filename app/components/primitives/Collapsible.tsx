@@ -35,7 +35,7 @@ export function Collapsible({
         <ChevronDown className={`h-4 w-4 shrink-0 text-dharma-muted transition-transform motion-reduce:transition-none ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
       </button>
       {open ? (
-        <div id={panelId} role="region" className="mt-2">
+        <div id={panelId} role="region" className="liquid-reveal mt-2">
           {children}
         </div>
       ) : null}

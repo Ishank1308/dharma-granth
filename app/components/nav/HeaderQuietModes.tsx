@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
 import { Gauge } from 'lucide-react';
 import { usePerformanceMode } from '@/lib/performance-mode';
+import { usePresence } from '@/app/components/motion/usePresence';
 
 // The panel and the performance-mode code load on the first press (or hover), never with the page.
 const loadPanel = () => import('./QuietModesPanel');
@@ -15,6 +16,7 @@ const QuietModesPanel = dynamic(loadPanel, { ssr: false });
  */
 export function HeaderQuietModes() {
   const [open, setOpen] = useState(false);
+  const { mounted, closing } = usePresence(open);
   // Reading the modes here also applies the saved choice to <html> on every page (data-low-power,
   // data-data-saver, data-reading-lite), which the footer's old switches used to do.
   const { isDataSaver, isLowPower, isReadingLite } = usePerformanceMode();
@@ -61,7 +63,7 @@ export function HeaderQuietModes() {
         <Gauge className="h-5 w-5 lg:h-4 lg:w-4" aria-hidden="true" />
         {anyOn && <span aria-hidden="true" className="absolute right-2 top-2 h-1.5 w-1.5 rounded-full bg-accent lg:right-1 lg:top-1" />}
       </button>
-      {open && <QuietModesPanel />}
+      {mounted && <QuietModesPanel closing={closing} />}
     </div>
   );
 }

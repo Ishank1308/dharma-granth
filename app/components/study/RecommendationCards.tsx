@@ -107,7 +107,7 @@ export function RecommendationCards() {
                 <button type="button" aria-expanded={open === c.id} onClick={() => setOpen(open === c.id ? null : c.id)} className={btn}>Why am I seeing this?</button>
                 <button type="button" onClick={() => hide(c.id)} className={btn}>Hide</button>
               </div>
-              {open === c.id && <p className="mt-2 rounded-lg bg-sky-50 p-2 text-sm text-sky-950 dark:bg-sky-950/30 dark:text-sky-100">This uses only data stored in this browser: {c.basis} It does not use your location, identity or beliefs, and nothing leaves your device.</p>}
+              {open === c.id && <p className="liquid-reveal mt-2 rounded-lg bg-sky-50 p-2 text-sm text-sky-950 dark:bg-sky-950/30 dark:text-sky-100">This uses only data stored in this browser: {c.basis} It does not use your location, identity or beliefs, and nothing leaves your device.</p>}
             </li>
           ))}
         </ul>

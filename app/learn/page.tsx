@@ -235,7 +235,7 @@ export default function LearnPage() {
                   )}
 
                   {isExpanded && (
-                    <ol className="apple-group mt-4 bg-dharma-text/[0.04]">
+                    <ol className="apple-group liquid-reveal mt-4 bg-dharma-text/[0.04]">
                       {course.lessons.map((lesson) => (
                         <li key={lesson.id} className="flex items-center justify-between gap-3 px-4 py-2.5 text-[14px]">
                           <span className="min-w-0">
