@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Check, Globe, MapPin, Search, Sliders, X, AlertCircle } from 'lucide-react';
 import { LocationConfig, PRESET_LOCATIONS } from '@/lib/panchang';
+import { usePresence } from '@/app/components/motion/usePresence';
 
 interface LocationSettingsModalProps {
   isOpen: boolean;
@@ -17,6 +18,7 @@ export function LocationSettingsModal({
   currentLocation,
   onSelectLocation,
 }: LocationSettingsModalProps) {
+  const { mounted, closing } = usePresence(isOpen);
   const [activeTab, setActiveTab] = useState<'presets' | 'custom'>('presets');
   const [searchQuery, setSearchQuery] = useState('');
   const dialogRef = useRef<HTMLDivElement>(null);
@@ -80,7 +82,7 @@ export function LocationSettingsModal({
     }
   };
 
-  if (!isOpen) return null;
+  if (!mounted) return null;
 
   const filteredPresets = PRESET_LOCATIONS.filter((loc) => {
     const q = searchQuery.toLowerCase().trim();
@@ -143,18 +145,20 @@ export function LocationSettingsModal({
       role="dialog"
       aria-modal="true"
       aria-labelledby="location-settings-title"
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 animate-fadeIn"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4"
     >
       <button
         type="button"
         tabIndex={-1}
         aria-label="Close dialog backdrop"
-        className="fixed inset-0 bg-black/60 backdrop-blur-sm -z-10 cursor-default"
+        data-closing={closing || undefined}
+        className="chrome-fade fixed inset-0 bg-black/60 backdrop-blur-sm cursor-default"
         onClick={onClose}
       />
       <div
         ref={dialogRef}
-        className="w-full max-w-xl max-h-[90vh] flex flex-col rounded-3xl border border-dharma-border bg-dharma-card shadow-2xl overflow-hidden"
+        data-closing={closing || undefined}
+        className="chrome-rise relative w-full max-w-xl max-h-[90vh] flex flex-col rounded-3xl border border-dharma-border bg-dharma-card shadow-2xl overflow-hidden"
       >
         {/* Header */}
         <div className="flex items-center justify-between border-b border-dharma-border px-6 py-4 bg-dharma-panel">

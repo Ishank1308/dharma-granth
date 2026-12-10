@@ -667,6 +667,30 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
 }
 .chrome-press:active { transform: scale(0.95); }
 
+/* Older markup carries fade entrance names that no stylesheet defined, so those elements snapped
+   in with no transition at all. They map onto the shared tokens now: durations still collapse
+   under reduced motion, and `backwards` keeps the first frame during any delay. */
+@keyframes fade-in {
+    from { opacity: 0; }
+}
+.animate-fade-in,
+.animate-fadeIn,
+.animate-in {
+    animation: fade-in var(--duration-standard) var(--ease-out) backwards;
+}
+
+/* A menu that is a dropdown at sm and a bottom sheet on a phone (ActionMenu): it pops under the
+   trigger on a wide screen and rises off the bottom edge on a narrow one. */
+@media (max-width: 639.98px) {
+    .menu-sheet {
+        transform-origin: bottom center;
+        animation-name: chrome-rise-in;
+    }
+    .menu-sheet[data-closing] {
+        animation-name: chrome-rise-out;
+    }
+}
+
 /* Reading progress: a hairline under the header that fills as the page scrolls, on the page's own
    scroll timeline. It follows the reader's own scrolling, so it stays under reduced motion; a
    browser without scroll timelines simply leaves it out. */
