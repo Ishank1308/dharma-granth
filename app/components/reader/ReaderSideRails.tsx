@@ -54,7 +54,7 @@ export function ReaderSideRails({ summaryHi, summaryHref, keyVerses = [], nextHr
                     <li key={String(k.verse)}>
                       <a href={`#verse-${k.verse}`} className="group flex min-h-11 gap-2 py-2 text-caption leading-snug">
                         <span className="shrink-0 font-semibold tabular-nums text-saffron-700 dark:text-saffron-300">{k.verse}</span>
-                        <span className="line-clamp-2 text-dharma-muted group-hover:text-dharma-text">{k.note}</span>
+                        <span className="line-clamp-2 text-dharma-muted transition-colors group-hover:text-dharma-text">{k.note}</span>
                       </a>
                     </li>
                   ))}
@@ -66,7 +66,7 @@ export function ReaderSideRails({ summaryHi, summaryHref, keyVerses = [], nextHr
                 <span className="reader-side-sub block">
                   <span lang="hi">अगला {unitHi}</span> · Next
                 </span>
-                <span className="mt-0.5 block text-sm font-semibold leading-snug text-dharma-text group-hover:text-saffron-700 dark:group-hover:text-saffron-300">
+                <span className="mt-0.5 block text-sm font-semibold leading-snug text-dharma-text transition-colors group-hover:text-saffron-700 dark:group-hover:text-saffron-300">
                   {nextLabel ?? 'Continue reading'} →
                 </span>
               </Link>
@@ -76,7 +76,7 @@ export function ReaderSideRails({ summaryHi, summaryHref, keyVerses = [], nextHr
                 <span className="reader-side-sub block">
                   <span lang="hi">इस ग्रन्थ में</span> · This book
                 </span>
-                <span lang="hi" className="mt-0.5 block font-devanagari text-sm font-semibold leading-snug text-dharma-text group-hover:text-saffron-700 dark:group-hover:text-saffron-300">
+                <span lang="hi" className="mt-0.5 block font-devanagari text-sm font-semibold leading-snug text-dharma-text transition-colors group-hover:text-saffron-700 dark:group-hover:text-saffron-300">
                   {book.nameHi}
                 </span>
                 <span className="mt-1 block h-1 overflow-hidden rounded-full bg-dharma-border/60" aria-hidden="true">

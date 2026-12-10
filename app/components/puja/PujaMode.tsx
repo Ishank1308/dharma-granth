@@ -234,7 +234,7 @@ export function PujaMode({ title, titleEn, steps, storageKey, onClose }: PujaMod
           type="button"
           onClick={onClose}
           aria-label="पूजा मोड बंद करें (Close puja mode)"
-          className="focus-ring inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-dharma-border bg-dharma-card text-dharma-text hover:border-saffron-400"
+          className="focus-ring inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-dharma-border bg-dharma-card text-dharma-text transition-colors hover:border-saffron-400"
         >
           <X className="h-5 w-5" aria-hidden="true" />
         </button>

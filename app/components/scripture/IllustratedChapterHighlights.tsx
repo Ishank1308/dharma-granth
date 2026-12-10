@@ -65,7 +65,7 @@ export function IllustratedChapterHighlights({
           <li key={id} className="min-w-0 snap-start">
             <Link
               href={`/scripture/${scriptureId}/chapter/${id}/`}
-              className="chapter-highlight-link focus-ring group flex h-full min-w-0 flex-col overflow-hidden rounded-2xl border border-dharma-border bg-dharma-card shadow-raised hover:border-dharma-saffron/50"
+              className="chapter-highlight-link focus-ring group flex h-full min-w-0 flex-col overflow-hidden rounded-2xl border border-dharma-border bg-dharma-card shadow-raised transition-colors hover:border-dharma-saffron/50"
             >
               <span className="block overflow-hidden bg-dharma-bg">
                 <span

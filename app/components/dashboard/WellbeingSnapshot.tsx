@@ -199,7 +199,7 @@ export function WellbeingSnapshot() {
                   className={`min-h-11 rounded-xl border px-3 text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500 disabled:cursor-not-allowed disabled:opacity-60 ${
                     duration === value
                       ? 'border-saffron-700 bg-saffron-700 text-white dark:border-saffron-500 dark:bg-saffron-600'
-                      : 'border-dharma-border bg-dharma-card text-dharma-text hover:border-saffron-400'
+                      : 'border-dharma-border bg-dharma-card text-dharma-text transition-colors hover:border-saffron-400'
                   }`}
                 >
                   {value} min
@@ -218,25 +218,25 @@ export function WellbeingSnapshot() {
           <div className="mt-3 flex flex-wrap gap-2">
             {running ? (
               <>
-                <button type="button" onClick={pause} className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-dharma-border bg-dharma-card px-4 text-sm font-semibold text-dharma-text hover:border-saffron-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500">
+                <button type="button" onClick={pause} className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-dharma-border bg-dharma-card px-4 text-sm font-semibold text-dharma-text transition-colors hover:border-saffron-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500">
                   <Pause className="h-4 w-4" aria-hidden="true" /> Pause
                 </button>
-                <button type="button" onClick={finish} className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-dharma-border bg-dharma-card px-3 text-sm font-medium text-dharma-text hover:border-saffron-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500">
+                <button type="button" onClick={finish} className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-dharma-border bg-dharma-card px-3 text-sm font-medium text-dharma-text transition-colors hover:border-saffron-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500">
                   <Check className="h-4 w-4" aria-hidden="true" /> Finish &amp; save
                 </button>
               </>
             ) : (
-              <button type="button" onClick={start} className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-saffron-700 px-4 text-sm font-semibold text-white hover:bg-saffron-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500 focus-visible:ring-offset-2">
+              <button type="button" onClick={start} className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-saffron-700 px-4 text-sm font-semibold text-white transition-colors hover:bg-saffron-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500 focus-visible:ring-offset-2">
                 <Play className="h-4 w-4" aria-hidden="true" /> {secondsLeft < duration * 60 ? 'Resume' : 'Begin quietly'}
               </button>
             )}
             {!running && secondsLeft < duration * 60 && (
-              <button type="button" onClick={finish} className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-dharma-border bg-dharma-card px-3 text-sm font-medium text-dharma-text hover:border-saffron-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500">
+              <button type="button" onClick={finish} className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-dharma-border bg-dharma-card px-3 text-sm font-medium text-dharma-text transition-colors hover:border-saffron-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500">
                 <Check className="h-4 w-4" aria-hidden="true" /> Finish &amp; save
               </button>
             )}
             {!running && secondsLeft < duration * 60 && (
-              <button type="button" onClick={() => { endAt.current = null; setSecondsLeft(duration * 60); setStatus(''); }} aria-label="Reset timer" className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-xl border border-dharma-border bg-dharma-card text-dharma-text hover:border-saffron-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500">
+              <button type="button" onClick={() => { endAt.current = null; setSecondsLeft(duration * 60); setStatus(''); }} aria-label="Reset timer" className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-xl border border-dharma-border bg-dharma-card text-dharma-text transition-colors hover:border-saffron-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500">
                 <RotateCcw className="h-4 w-4" aria-hidden="true" />
               </button>
             )}

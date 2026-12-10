@@ -18,7 +18,7 @@ export function HeroSearchButton() {
       type="button"
       onClick={(event) => openGlobalSearch(undefined, event.currentTarget)}
       aria-haspopup="dialog"
-      className="liquid-pill focus-ring mx-auto mt-5 flex min-h-[54px] w-full max-w-[580px] items-center gap-2.5 rounded-2xl border border-dharma-border/80 bg-dharma-card/75 px-4 text-left text-body text-dharma-muted shadow-raised backdrop-blur-xl lift-hover hover:border-dharma-saffron/45 hover:text-dharma-text sm:px-5"
+      className="liquid-pill focus-ring mx-auto mt-5 flex min-h-[54px] w-full max-w-[580px] items-center gap-2.5 rounded-2xl border border-dharma-border/80 bg-dharma-card/75 px-4 text-left text-body text-dharma-muted shadow-raised backdrop-blur-xl lift-hover transition-colors hover:border-dharma-saffron/45 hover:text-dharma-text sm:px-5"
       aria-label="Search scriptures: a verse, word or question / श्लोक या प्रश्न खोजें"
     >
       <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-dharma-saffron/12 text-dharma-saffron shadow-[inset_0_1px_0_var(--glass-specular-top)]">

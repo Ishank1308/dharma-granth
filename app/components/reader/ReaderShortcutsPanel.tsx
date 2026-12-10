@@ -43,7 +43,7 @@ export function ReaderShortcutsPanel({ onClose }: { onClose: () => void }) {
           type="button"
           onClick={onClose}
           aria-label="कुंजीपटल संकेत बंद करें · Close keyboard shortcuts"
-          className="focus-ring inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-xl px-3 text-[11px] font-semibold text-dharma-muted hover:bg-amber-100/70 dark:hover:bg-amber-900/40 hover:text-dharma-text"
+          className="focus-ring inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-xl px-3 text-[11px] font-semibold text-dharma-muted transition-colors hover:bg-amber-100/70 dark:hover:bg-amber-900/40 hover:text-dharma-text"
         >
           <span data-bi="en">Close</span>
           <span data-bi="sep" aria-hidden="true"> · </span>

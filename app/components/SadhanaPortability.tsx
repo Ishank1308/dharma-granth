@@ -175,7 +175,7 @@ export function SadhanaPortability() {
             <button
               type="button"
               onClick={handleCopySyncCode}
-              className="inline-flex min-h-11 items-center gap-1.5 rounded-full bg-dharma-text/[0.06] px-5 text-subhead text-dharma-text hover:bg-dharma-text/[0.1]"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-full bg-dharma-text/[0.06] px-5 text-subhead text-dharma-text transition-colors hover:bg-dharma-text/[0.1]"
             >
               {copiedCode ? <Check className="h-3.5 w-3.5 text-emerald-600" /> : <Copy className="h-3.5 w-3.5" />}
               <span>{copiedCode ? 'कॉपी हो गया!' : 'कोड कॉपी करें'}</span>
@@ -209,7 +209,7 @@ export function SadhanaPortability() {
             type="button"
             onClick={handleRestoreFromSyncCode}
             disabled={!inputSyncCode.trim() || restoringCode}
-            className="inline-flex min-h-11 items-center gap-1.5 rounded-full bg-dharma-text/[0.06] px-5 text-subhead text-dharma-text hover:bg-dharma-text/[0.1] disabled:opacity-40"
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-full bg-dharma-text/[0.06] px-5 text-subhead text-dharma-text transition-colors hover:bg-dharma-text/[0.1] disabled:opacity-40"
           >
             {restoringCode ? <RefreshCw className="h-3.5 w-3.5 animate-spin" /> : <Upload className="h-3.5 w-3.5" />}
             <span>कोड से पुनर्स्थापित करें</span>
@@ -232,7 +232,7 @@ export function SadhanaPortability() {
           <button
             type="button"
             onClick={() => fileInput.current?.click()}
-            className="inline-flex min-h-11 items-center gap-2 rounded-full bg-dharma-text/[0.06] px-5 text-subhead text-dharma-text hover:bg-dharma-text/[0.1]"
+            className="inline-flex min-h-11 items-center gap-2 rounded-full bg-dharma-text/[0.06] px-5 text-subhead text-dharma-text transition-colors hover:bg-dharma-text/[0.1]"
           >
             <Upload className="h-4 w-4" aria-hidden />
             <span>फ़ाइल से Restore करें (.dharma / .json)</span>
