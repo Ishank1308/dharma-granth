@@ -15,42 +15,50 @@ const TYPES = {
   '.woff2': 'font/woff2',
 };
 
+const DIST_ROOT = resolve(DIST);
+
+function resolveUnderDist(...segments) {
+  const candidate = resolve(DIST_ROOT, ...segments);
+  return candidate.startsWith(DIST_ROOT + sep) ? candidate : null;
+}
+
+function resolveDistFile(urlPath) {
+  let decoded;
+  try {
+    decoded = decodeURIComponent(urlPath.split('?')[0]);
+  } catch {
+    return { status: 400, path: null };
+  }
+  const normalized = decoded.endsWith('/') ? `${decoded}index.html` : decoded;
+  const rel = normalized.replace(/^[/\\]+/, '');
+  const direct = resolveUnderDist(rel);
+  if (!direct) {
+    return { status: 403, path: null };
+  }
+  if (existsSync(direct) && statSync(direct).isFile()) {
+    return { status: 200, path: direct };
+  }
+  const htmlFile = resolveUnderDist(`${rel}.html`);
+  if (!htmlFile) {
+    return { status: 403, path: null };
+  }
+  if (existsSync(htmlFile) && statSync(htmlFile).isFile()) {
+    return { status: 200, path: htmlFile };
+  }
+  return { status: 404, path: null };
+}
+
 function startServer(port = 4568) {
-  const rootDir = resolve(DIST);
   return new Promise((res) => {
     const srv = createServer((req, resHttp) => {
-      let urlPath;
-      try {
-        urlPath = decodeURIComponent((req.url || '/').split('?')[0]);
-      } catch {
-        resHttp.writeHead(400);
-        resHttp.end('Bad request');
+      const resolved = resolveDistFile(req.url || '/');
+      if (!resolved.path) {
+        resHttp.writeHead(resolved.status);
+        resHttp.end(resolved.status === 403 ? 'Forbidden' : resolved.status === 400 ? 'Bad request' : 'Not found');
         return;
       }
-      if (urlPath.endsWith('/')) urlPath += 'index.html';
-      const rel = urlPath.replace(/^[/\\]+/, '');
-      let filePath = resolve(rootDir, rel);
-      if (filePath !== rootDir && !filePath.startsWith(rootDir + sep)) {
-        resHttp.writeHead(403);
-        resHttp.end('Forbidden');
-        return;
-      }
-      if (!existsSync(filePath)) {
-        const htmlPath = resolve(`${filePath}.html`);
-        if (!htmlPath.startsWith(rootDir + sep)) {
-          resHttp.writeHead(403);
-          resHttp.end('Forbidden');
-          return;
-        }
-        filePath = htmlPath;
-      }
-      if (!existsSync(filePath) || !statSync(filePath).isFile()) {
-        resHttp.writeHead(404);
-        resHttp.end('Not found');
-        return;
-      }
-      resHttp.writeHead(200, { 'Content-Type': TYPES[extname(filePath)] || 'application/octet-stream' });
-      createReadStream(filePath).pipe(resHttp);
+      resHttp.writeHead(200, { 'Content-Type': TYPES[extname(resolved.path)] || 'application/octet-stream' });
+      createReadStream(resolved.path).pipe(resHttp);
     });
     srv.listen(port, () => res(srv));
   });
