@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from '@/app/components/SiteLink';
 import { ArrowRight, Check, ChevronLeft, ChevronRight, Eye, EyeOff, RotateCcw, Sparkles } from 'lucide-react';
 import { learningPaths } from '@/data/learning-paths';
+import { STUDIO_BTN_SECONDARY, studioPillTab } from '@/app/components/studio/studio-classes';
 
 interface RecallCardItem {
   id: string;
@@ -162,7 +163,7 @@ export function InteractiveShravanaStudio() {
                   } catch {}
                 }}
                 aria-label="स्मरण प्रगति रीसेट करें · Reset recall progress"
-                className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border bg-dharma-bg px-3.5 text-xs text-dharma-muted hover:text-dharma-text"
+                className={STUDIO_BTN_SECONDARY}
               >
                 <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Reset</span>
@@ -190,11 +191,7 @@ export function InteractiveShravanaStudio() {
                   setCardIdx(0);
                   setRevealed(false);
                 }}
-                className={`focus-ring min-h-[44px] rounded-full border px-3.5 text-xs font-semibold transition ${
-                  levelFilter === lvl.id
-                    ? 'border-dharma-saffron bg-dharma-saffron text-dharma-bg'
-                    : 'border-dharma-border bg-dharma-bg/70 text-dharma-text hover:border-dharma-saffron/50'
-                }`}
+                className={studioPillTab(levelFilter === lvl.id)}
               >
                 <span data-bi="en">{lvl.en}</span>
                 <span data-bi="sep"> · </span>
@@ -222,7 +219,7 @@ export function InteractiveShravanaStudio() {
                 setLevelFilter('all');
                 setCardIdx(0);
               }}
-              className="focus-ring inline-flex min-h-[44px] items-center rounded-full border border-dharma-border bg-dharma-card px-4 text-xs font-semibold text-dharma-saffron"
+              className={STUDIO_BTN_SECONDARY}
             >
               Show all concepts
             </button>
@@ -306,7 +303,7 @@ export function InteractiveShravanaStudio() {
               type="button"
               onClick={goPrev}
               aria-label="पिछली अवधारणा · Previous concept"
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border border-dharma-border bg-dharma-card px-4 text-xs font-semibold text-dharma-text hover:border-dharma-saffron"
+              className={STUDIO_BTN_SECONDARY}
             >
               <ChevronLeft className="h-4 w-4" aria-hidden="true" />
               <span lang="hi" data-bi="hi" className="font-devanagari">पिछला</span>
@@ -316,7 +313,7 @@ export function InteractiveShravanaStudio() {
               type="button"
               onClick={goNext}
               aria-label="अगली अवधारणा · Next concept"
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border border-dharma-border bg-dharma-card px-4 text-xs font-semibold text-dharma-text hover:border-dharma-saffron"
+              className={STUDIO_BTN_SECONDARY}
             >
               <span lang="hi" data-bi="hi" className="font-devanagari">अगला</span>
               <span data-bi="en-only">Next</span>

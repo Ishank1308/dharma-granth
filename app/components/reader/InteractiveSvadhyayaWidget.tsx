@@ -13,6 +13,7 @@ import {
   X,
 } from 'lucide-react';
 import { PadaLine } from '@/app/components/PadaLine';
+import { STUDIO_BTN_ICON, STUDIO_BTN_SECONDARY, STUDIO_PROGRESS_FILL, STUDIO_PROGRESS_TRACK, studioCardTab, studioCardTabNum, studioPillFilter } from '@/app/components/studio/studio-classes';
 import { parseModernContext } from '@/app/components/ModernContextBlock';
 import type { ReaderVerseText } from '@/lib/reader-actions';
 import {
@@ -349,12 +350,7 @@ export function InteractiveSvadhyayaWidget({
   const pauseProgress = timerDuration > 0 ? (timerDuration - remainingSec) / timerDuration : 0;
   const pauseOffset = pauseRingC * (1 - pauseProgress);
 
-  const pillBtn = (active: boolean) =>
-    `focus-ring inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
-      active
-        ? 'border-saffron-600/60 bg-saffron-500/15 text-saffron-900 dark:border-saffron-400/60 dark:bg-saffron-400/15 dark:text-saffron-200'
-        : 'border-dharma-border bg-dharma-bg/70 text-dharma-muted hover:border-saffron-500/40 hover:text-dharma-text'
-    }`;
+  const pillBtn = (active: boolean) => studioPillFilter(active);
 
   return (
     <section
@@ -386,7 +382,7 @@ export function InteractiveSvadhyayaWidget({
           type="button"
           onClick={onClose}
           aria-label="स्वाध्याय स्टूडियो बंद करें · Close Svadhyaya Studio"
-          className="focus-ring inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full border border-dharma-border bg-dharma-bg/80 text-dharma-muted transition hover:border-saffron-500/50 hover:text-dharma-text"
+          className={STUDIO_BTN_ICON}
         >
           <X className="h-4 w-4" aria-hidden="true" />
         </button>
@@ -416,17 +412,9 @@ export function InteractiveSvadhyayaWidget({
                 tabIndex={isActive ? 0 : -1}
                 onClick={() => setStage(idx as 0 | 1 | 2 | 3)}
                 onKeyDown={(e) => handleStageKeyDown(e, idx)}
-                className={`focus-ring flex min-h-[44px] min-w-0 items-center gap-2 rounded-xl border px-3 py-2 text-left text-xs font-semibold transition ${
-                  isActive
-                    ? 'border-saffron-600/60 bg-saffron-500/15 text-dharma-text shadow-2xs dark:border-saffron-400/60 dark:bg-saffron-400/15'
-                    : 'border-dharma-border bg-dharma-bg/60 text-dharma-muted hover:border-saffron-500/40 hover:text-dharma-text'
-                }`}
+                className={studioCardTab(isActive)}
               >
-                <span
-                  className={`font-mono text-[11px] font-bold tabular-nums ${
-                    isActive ? 'text-saffron-700 dark:text-saffron-300' : 'text-dharma-muted'
-                  }`}
-                >
+                <span className={studioCardTabNum(isActive)}>
                   {s.num}
                 </span>
                 <span className="min-w-0 truncate">
@@ -444,7 +432,7 @@ export function InteractiveSvadhyayaWidget({
             disabled={stage === 0}
             onClick={() => setStage((s) => (s > 0 ? ((s - 1) as 0 | 1 | 2 | 3) : s))}
             aria-label="पिछला सोपान · Previous stage"
-            className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border bg-dharma-bg/80 px-3 text-xs font-semibold text-dharma-text transition hover:border-saffron-500/50 disabled:cursor-not-allowed disabled:opacity-40"
+            className={STUDIO_BTN_SECONDARY}
           >
             <ChevronLeft className="h-4 w-4" aria-hidden="true" />
             <span className="hidden sm:inline">
@@ -467,11 +455,11 @@ export function InteractiveSvadhyayaWidget({
               aria-valuemin={1}
               aria-valuemax={4}
               aria-valuenow={stage + 1}
-              className="h-2 w-full overflow-hidden rounded-full border border-dharma-border/60 bg-dharma-bg"
+              className={STUDIO_PROGRESS_TRACK}
             >
               <div
                 style={{ width: `${((stage + 1) / 4) * 100}%` }}
-                className="h-full rounded-full bg-saffron-600 dark:bg-saffron-400 motion-safe:transition-[width] motion-safe:duration-standard"
+                className={STUDIO_PROGRESS_FILL}
               />
             </div>
           </div>
@@ -481,7 +469,7 @@ export function InteractiveSvadhyayaWidget({
             disabled={stage === 3}
             onClick={() => setStage((s) => (s < 3 ? ((s + 1) as 0 | 1 | 2 | 3) : s))}
             aria-label="अगला सोपान · Next stage"
-            className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border bg-dharma-bg/80 px-3 text-xs font-semibold text-dharma-text transition hover:border-saffron-500/50 disabled:cursor-not-allowed disabled:opacity-40"
+            className={STUDIO_BTN_SECONDARY}
           >
             <span className="hidden sm:inline">
               <Bi hi="अगला" en="Next" />
