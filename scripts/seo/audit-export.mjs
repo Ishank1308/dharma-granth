@@ -51,15 +51,23 @@ const fileFor = (url) => {
 };
 
 const meta = (html, name) => (html.match(new RegExp(`<meta[^>]+name="${name}"[^>]+content="([^"]*)"`, 'i')) || html.match(new RegExp(`<meta[^>]+content="([^"]*)"[^>]+name="${name}"`, 'i')) || [])[1] ?? null;
-const textLen = (html) =>
-  html
-    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
-    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
-    .replace(/<(header|nav|footer)[\s\S]*?<\/\1>/gi, ' ')
-    .replace(/<[^>]+>/g, ' ')
+const textLen = (html) => {
+  let s = html;
+  let prev;
+  do {
+    prev = s;
+    s = s
+      .replace(/<script\b[\s\S]*?<\/script\b[^>]*>/gi, ' ')
+      .replace(/<style\b[\s\S]*?<\/style\b[^>]*>/gi, ' ')
+      .replace(/<(header|nav|footer)\b[\s\S]*?<\/\1\b[^>]*>/gi, ' ')
+      .replace(/<[^>]+>/g, ' ');
+  } while (s !== prev);
+  return s
+    .replace(/[<>]/g, ' ')
     .replace(/&[a-z#0-9]+;/gi, ' ')
     .replace(/\s+/g, ' ')
     .trim().length;
+};
 
 // Detach V8 SlicedStrings from multi-MB HTML buffers so 8,600+ pages stay well under 150 MB heap.
 const own = (s) => (s == null ? s : Buffer.from(s).toString('utf8'));

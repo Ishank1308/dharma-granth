@@ -2,14 +2,30 @@ const fs = require('fs');
 const path = require('path');
 const Sanscript = require('@indic-transliteration/sanscript');
 
+function stripHtmlTags(s) {
+  let out = s;
+  let prev;
+  do {
+    prev = out;
+    out = out.replace(/<[^>]+>/g, '');
+  } while (out !== prev);
+  return out.replace(/[<>]/g, '').replace(/\s+/g, ' ').trim();
+}
+
 // Load SBE translations for chapters 1 to 7
 const sbeTranslations = {};
 for (let p = 22; p <= 28; p++) {
   const khanda = p - 21;
   const html = fs.readFileSync(`scripts/cache/chandogya-sbe/sbe010${p}.htm`, 'utf8');
-  const cleaned = html
-    .replace(/<font[\s\S]*?<\/font>/gi, '')
-    .replace(/<a[\s\S]*?<\/a>/gi, '')
+  let stripped = html;
+  let prevHtml;
+  do {
+    prevHtml = stripped;
+    stripped = stripped
+      .replace(/<font\b[\s\S]*?<\/font\b[^>]*>/gi, '')
+      .replace(/<a\b[\s\S]*?<\/a\b[^>]*>/gi, '');
+  } while (stripped !== prevHtml);
+  const cleaned = stripped
     .replace(/&nbsp;/g, ' ')
     .replace(/&#146;/g, "'")
     .replace(/&#145;/g, "'")
@@ -18,7 +34,7 @@ for (let p = 22; p <= 28; p++) {
   const vMatches = [...cleaned.matchAll(/<p>\s*(\d+)\.\s*([\s\S]*?)<\/p>/gi)];
   sbeTranslations[khanda] = vMatches.map(m => ({
     number: parseInt(m[1]),
-    text: m[2].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
+    text: stripHtmlTags(m[2])
   }));
 }
 

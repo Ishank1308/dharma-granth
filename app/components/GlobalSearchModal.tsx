@@ -91,9 +91,12 @@ export function parseVerseShortcut(rawQuery: string): DirectVerseShortcut | null
   }
 
   // Fallback for bare "2.47" or "chapter 2 verse 47" (without a non-Gita scripture prefix).
-  const bareMatch = clean.match(
-    /^(?:(?:gita|bg|bhagavad\s*gita|bhagavadgita|गीता|भगवद्गीता|श्रीमद्भगवद्गीता)\s*)?(?:(?:chapter|ch|अध्याय)\s*)?(\d{1,2})(?:[\s.:/-]|(?:verse|v|श्लोक)\s*)+(\d{1,2})$/i,
-  );
+  const bareMatch =
+    clean.length <= 120
+      ? clean.match(
+          /^(?:(?:gita|bg|bhagavad\s*gita|bhagavadgita|गीता|भगवद्गीता|श्रीमद्भगवद्गीता)\s*)?(?:(?:chapter|ch|अध्याय)\s*)?(\d{1,2})(?:[\s.:/-]+(?:(?:verse|v|श्लोक)[\s.:/-]*)?|(?:verse|v|श्लोक)[\s.:/-]*)(\d{1,2})$/i,
+        )
+      : null;
   if (bareMatch) {
     const chapter = parseInt(bareMatch[1], 10);
     const verse = parseInt(bareMatch[2], 10);

@@ -1,7 +1,7 @@
 import { chromium } from 'playwright';
 import { createServer } from 'node:http';
 import { existsSync, statSync, createReadStream } from 'node:fs';
-import { join, resolve, extname } from 'node:path';
+import { resolve, extname, sep } from 'node:path';
 
 const DIST = resolve(process.cwd(), 'dist');
 const TYPES = {
@@ -16,12 +16,34 @@ const TYPES = {
 };
 
 function startServer(port = 4568) {
+  const rootDir = resolve(DIST);
   return new Promise((res) => {
     const srv = createServer((req, resHttp) => {
-      let urlPath = decodeURIComponent(req.url.split('?')[0]);
+      let urlPath;
+      try {
+        urlPath = decodeURIComponent((req.url || '/').split('?')[0]);
+      } catch {
+        resHttp.writeHead(400);
+        resHttp.end('Bad request');
+        return;
+      }
       if (urlPath.endsWith('/')) urlPath += 'index.html';
-      let filePath = join(DIST, urlPath);
-      if (!existsSync(filePath) && existsSync(filePath + '.html')) filePath += '.html';
+      const rel = urlPath.replace(/^[/\\]+/, '');
+      let filePath = resolve(rootDir, rel);
+      if (filePath !== rootDir && !filePath.startsWith(rootDir + sep)) {
+        resHttp.writeHead(403);
+        resHttp.end('Forbidden');
+        return;
+      }
+      if (!existsSync(filePath)) {
+        const htmlPath = resolve(`${filePath}.html`);
+        if (!htmlPath.startsWith(rootDir + sep)) {
+          resHttp.writeHead(403);
+          resHttp.end('Forbidden');
+          return;
+        }
+        filePath = htmlPath;
+      }
       if (!existsSync(filePath) || !statSync(filePath).isFile()) {
         resHttp.writeHead(404);
         resHttp.end('Not found');
