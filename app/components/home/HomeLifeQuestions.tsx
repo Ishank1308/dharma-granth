@@ -11,21 +11,24 @@ const BUTTON =
   'focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full bg-dharma-saffron px-4 py-2 text-xs font-semibold text-white transition-opacity hover:opacity-90 dark:text-black';
 
 /** Three questions a first-time visitor recognises, each opening the guided library. */
-const FEATURED_QUESTIONS: { questionEn: string; questionHi: string; chip: string }[] = [
+const FEATURED_QUESTIONS: { questionEn: string; questionHi: string; chip: string; stageId: string }[] = [
   {
     questionEn: 'Why am I born, and what can I do with this life?',
     questionHi: 'मेरा जन्म क्यों हुआ, और इस जीवन का क्या करूँ?',
     chip: 'var(--hue-saffron)',
+    stageId: 'beginnings',
   },
   {
     questionEn: 'How can I guide my mind when it is restless?',
     questionHi: 'चंचल मन को दिशा कैसे दूँ?',
     chip: 'var(--hue-peacock)',
+    stageId: 'learning',
   },
   {
     questionEn: 'Does death end the self?',
     questionHi: 'क्या मृत्यु आत्मा का अंत है?',
     chip: 'var(--hue-indigo)',
+    stageId: 'death',
   },
 ];
 
@@ -117,7 +120,7 @@ export function HomeLifeQuestions() {
             {FEATURED_QUESTIONS.map((item) => (
               <li key={item.questionEn}>
                 <Link
-                  href="/wisdom-pathways/"
+                  href={`/wisdom-pathways/#life-stage-${item.stageId}`}
                   className="focus-ring group flex min-h-[44px] items-center gap-3.5 px-6 py-4 transition-colors hover:bg-[color:var(--fill-tertiary)] sm:px-7"
                 >
                   <span
