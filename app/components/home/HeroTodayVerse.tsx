@@ -33,7 +33,7 @@ export function HeroTodayVerse({ initialItem, photos }: { initialItem: DailyWisd
       data-vt="open"
       data-tilt="subtle"
       data-testid="hero-today-verse"
-      className="focus-ring group relative flex min-h-[355px] flex-col justify-between overflow-hidden rounded-[30px] border border-amber-200/25 bg-[#321c27] p-6 text-[#fff7e9] shadow-[0_28px_68px_-36px_rgba(58,29,15,0.6)] motion-safe:hover:shadow-[0_34px_74px_-30px_rgba(58,29,15,0.65)] sm:min-h-[400px] sm:p-9"
+      className="focus-ring group relative flex min-h-[355px] flex-col justify-between overflow-hidden rounded-panel border border-amber-200/25 bg-[#321c27] p-6 text-[#fff7e9] shadow-[0_28px_68px_-36px_rgba(58,29,15,0.6)] motion-safe:hover:shadow-[0_34px_74px_-30px_rgba(58,29,15,0.65)] sm:min-h-[400px] sm:p-9"
     >
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_85%_25%,rgba(245,189,100,0.21),transparent_42%),linear-gradient(140deg,rgba(181,88,53,0.13),transparent_65%)]" aria-hidden="true" />
       {/* The scripture's own picture (scene-photos.generated.css), faint behind the verse, with an
@@ -58,7 +58,7 @@ export function HeroTodayVerse({ initialItem, photos }: { initialItem: DailyWisd
 
       <div className="relative flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h2 className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#f4d39a]">
+          <h2 className="text-caption font-bold uppercase tracking-[0.16em] text-[#f4d39a]">
             <span data-bi="en">Verse of the day</span>
             <span data-bi="sep" aria-hidden="true"> · </span>
             <span lang="hi" data-bi="hi" className="font-devanagari normal-case tracking-normal">आज का श्लोक</span>

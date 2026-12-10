@@ -111,7 +111,6 @@
   },
   "app/components/SiteNav.tsx": {
     "text size": 3,
-    "shadow": 2,
     "hex colour": 1
   },
   "app/components/SourcesAndInterpretation.tsx": {
@@ -128,8 +127,7 @@
     "hex colour": 25
   },
   "app/components/daily/DailyDharmaJourneySession.tsx": {
-    "text size": 25,
-    "hex colour": 21
+    "text size": 25
   },
   "app/components/dashboard/WellbeingSnapshot.tsx": {
     "text size": 1
@@ -137,28 +135,23 @@
   "app/components/home/HeroSearchButton.tsx": {
     "shadow": 1
   },
-  "app/components/home/HomeHero.tsx": {
-    "text size": 7,
-    "radius": 4,
-    "shadow": 3,
+  "app/components/home/HeroTodayVerse.tsx": {
+    "text size": 1,
+    "shadow": 2,
     "hex colour": 9
   },
-  "app/components/home/HomeInquiryChips.tsx": {
-    "shadow": 3
+  "app/components/home/HomeHero.tsx": {
+    "text size": 4
   },
   "app/components/home/HomeLivePanchang.tsx": {
     "shadow": 1
   },
-  "app/components/home/HomeSadhanaPulse.tsx": {
-    "shadow": 1
-  },
   "app/components/home/HomeScriptureTabs.tsx": {
     "text size": 2,
-    "radius": 1,
     "shadow": 1
   },
   "app/components/home/TodayVerseCard.tsx": {
-    "text size": 13,
+    "text size": 12,
     "shadow": 2
   },
   "app/components/learn/InteractiveShravanaStudio.tsx": {
@@ -182,14 +175,14 @@
     "duration": 1
   },
   "app/components/nav/DesktopExploreMenu.tsx": {
-    "text size": 4,
-    "shadow": 3
+    "text size": 3,
+    "shadow": 2
   },
   "app/components/nav/MobileBottomTabBar.tsx": {
     "text size": 6
   },
   "app/components/nav/MobileNavDrawer.tsx": {
-    "text size": 11,
+    "text size": 8,
     "hex colour": 1
   },
   "app/components/panchang/AccuracyNotice.tsx": {
@@ -224,9 +217,6 @@
   "app/components/reader/InteractiveSvadhyayaWidget.tsx": {
     "text size": 15
   },
-  "app/components/reader/MananaSelectionBar.tsx": {
-    "text size": 2
-  },
   "app/components/reader/MobileVerseCarousel.tsx": {
     "text size": 4
   },
@@ -234,8 +224,8 @@
     "text size": 1
   },
   "app/components/reader/ReaderLayers.tsx": {
-    "text size": 22,
-    "radius": 2
+    "text size": 17,
+    "radius": 1
   },
   "app/components/reader/ReaderSettingsPanel.tsx": {
     "text size": 1
@@ -253,23 +243,20 @@
     "text size": 3
   },
   "app/components/reader/StudyCompanionRail.tsx": {
-    "text size": 6
+    "text size": 5
   },
   "app/components/reader/SvadhyayaSplitDrawer.tsx": {
     "text size": 13
   },
-  "app/components/reader/VerseReader.tsx": {
-    "text size": 1
-  },
   "app/components/reader/VerseStageCard.tsx": {
-    "text size": 6
+    "text size": 4
   },
   "app/components/reader/VerseTreeStructure.tsx": {
     "text size": 1
   },
   "app/components/share/PatrikaShareStudioModal.tsx": {
-    "text size": 8,
-    "hex colour": 33
+    "text size": 4,
+    "hex colour": 6
   },
   "app/components/study/VerseGraphNetwork.tsx": {
     "text size": 2
@@ -309,9 +296,6 @@
     "text size": 1
   },
   "app/festivals/[id]/page.tsx": {
-    "text size": 2
-  },
-  "app/festivals/page.tsx": {
     "text size": 1
   },
   "app/knowledge/[slug]/page.tsx": {
@@ -351,9 +335,6 @@
   },
   "app/mantras/NavagrahaMandalam.tsx": {
     "text size": 11
-  },
-  "app/mantras/[slug]/page.tsx": {
-    "text size": 1
   },
   "app/network/VerseNetworkClient.tsx": {
     "text size": 2
@@ -397,10 +378,6 @@
   "app/practice/PracticeOpening.tsx": {
     "text size": 1
   },
-  "app/practice/bookmarks/page.tsx": {
-    "text size": 1,
-    "radius": 1
-  },
   "app/practice/gita-sankalpa/GitaSankalpaClient.tsx": {
     "text size": 5
   },
@@ -416,14 +393,11 @@
   "app/scripture/[id]/page.tsx": {
     "text size": 1
   },
-  "app/scriptures/page.tsx": {
-    "text size": 2
-  },
   "app/timelines/page.tsx": {
     "text size": 1
   },
   "app/wisdom-for-life/WisdomClient.tsx": {
-    "text size": 3
+    "text size": 2
   },
   "app/wisdom-for-life/[slug]/TopicDetailClient.tsx": {
     "text size": 11

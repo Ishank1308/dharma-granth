@@ -63,10 +63,10 @@ export function UpcomingEvents() {
               <span lang="hi" className="font-devanagari text-sm font-semibold leading-snug text-dharma-text group-hover:text-saffron-700 dark:group-hover:text-saffron-300">
                 {e.nameHi}
               </span>
-              <span className="text-[11px] leading-snug text-dharma-muted">
+              <span className="text-caption leading-snug text-dharma-muted">
                 {e.nameEn !== e.nameHi ? `${e.nameEn} · ` : ''}{dateLabel(e.date)}
               </span>
-              <span lang="hi" className={`mt-0.5 text-[11px] font-semibold ${e.daysAway <= 1 ? 'text-saffron-700 dark:text-saffron-300' : 'text-dharma-muted'}`}>
+              <span lang="hi" className={`mt-0.5 text-caption font-semibold ${e.daysAway <= 1 ? 'text-saffron-700 dark:text-saffron-300' : 'text-dharma-muted'}`}>
                 {whenLabel(e.daysAway)}
               </span>
             </Link>
@@ -76,7 +76,7 @@ export function UpcomingEvents() {
       <Link href="/panchang/calendar/" className="mt-2 inline-flex min-h-11 items-center text-xs font-semibold text-saffron-700 hover:underline dark:text-saffron-300">
         पूरा पर्व कैलेंडर · Full calendar →
       </Link>
-      <p className="text-[10px] leading-snug text-dharma-muted">Dates as widely published for India; your local panchang may differ by a day.</p>
+      <p className="text-caption leading-snug text-dharma-muted">Dates as widely published for India; your local panchang may differ by a day.</p>
     </section>
   );
 }

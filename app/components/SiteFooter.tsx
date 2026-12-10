@@ -80,7 +80,7 @@ export function SiteFooter() {
           <nav aria-label="Footer" className="grid grid-cols-2 gap-x-6 gap-y-6 sm:grid-cols-4">
             {COLUMNS.map((col) => (
               <div key={col.en}>
-                <h3 className="text-[11px] font-semibold uppercase tracking-[0.08em] text-dharma-text">
+                <h3 className="text-caption font-semibold uppercase tracking-[0.08em] text-dharma-text">
                   <span data-bi="en">{col.en}</span>{' '}
                   <span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari font-normal normal-case tracking-normal text-dharma-muted">
                     {col.hi}
