@@ -1,8 +1,8 @@
 'use client';
 
-import { useId, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useState } from 'react';
 import Link from '@/app/components/SiteLink';
-import { wisdomLifeStages, wisdomReferenceHref } from '@/data/wisdom-life-questions';
+import { wisdomLifeStages, wisdomQuestionAnchor, wisdomReferenceHref } from '@/data/wisdom-life-questions';
 import { courtKeywordMethod, courtKeywordQuestions } from '@/data/wisdom-court-keywords';
 
 /** Editorial summaries guide readers to the cited primary texts. */
@@ -50,6 +50,17 @@ export function LifeQuestionsLibrary() {
   );
 
   const count = visibleStages.reduce((total, stage) => total + stage.questions.length, 0);
+
+  // A deep link (#life-q-…) opens its <details> so the answer is visible on arrival.
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (!id.startsWith('life-q-')) return;
+    const target = document.getElementById(id);
+    if (target instanceof HTMLDetailsElement) {
+      target.open = true;
+      target.scrollIntoView({ block: 'start' });
+    }
+  }, []);
 
   return (
     <section aria-labelledby="life-questions-heading" className="space-y-5">
@@ -132,7 +143,7 @@ export function LifeQuestionsLibrary() {
             <p lang="hi" className="mt-1 font-devanagari text-sm text-dharma-muted">{stage.introductionHi}</p>
             <div className="mt-3 divide-y divide-dharma-border/70">
               {stage.questions.map((item) => (
-                <details key={item.questionEn} className="group">
+                <details key={item.questionEn} id={wisdomQuestionAnchor(item.questionEn)} className="group scroll-mt-24">
                   <summary className="focus-ring flex min-h-[48px] cursor-pointer list-none items-center justify-between gap-3 py-3 text-sm font-semibold text-dharma-text marker:hidden [&::-webkit-details-marker]:hidden">
                     <span>
                       <span className="block">{item.questionEn}</span>
