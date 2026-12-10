@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import type { WisdomTopic } from '@/data/wisdom-for-life';
 import { wisdomVerseHref } from '@/lib/wisdom-links';
+import { studioCardTab, studioCardTabNum } from '@/app/components/studio/studio-classes';
 
 type OptionalStepInput =
   | {
@@ -539,17 +540,9 @@ export function TopicInteractiveWalkthrough({ topic, onClose }: TopicInteractive
               tabIndex={isSelected ? 0 : -1}
               onClick={() => setActiveStep(idx)}
               onKeyDown={(e) => handleTabKeyDown(e, idx)}
-              className={`min-h-[44px] rounded-xl px-3 py-2 text-left text-xs font-semibold transition border flex items-center gap-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-saffron-600 ${
-                isSelected
-                  ? 'border-saffron-600 bg-saffron-700 text-white shadow-sm'
-                  : 'border-dharma-border bg-dharma-card text-dharma-text hover:border-saffron-400'
-              }`}
+className={studioCardTab(isSelected)}
             >
-              <span
-                className={`font-mono text-[11px] tabular-nums font-bold ${
-                  isSelected ? 'text-white' : 'text-saffron-700 dark:text-saffron-400'
-                }`}
-              >
+              <span className={studioCardTabNum(isSelected)}>
                 {step.num}
               </span>
               <span className="truncate leading-snug">

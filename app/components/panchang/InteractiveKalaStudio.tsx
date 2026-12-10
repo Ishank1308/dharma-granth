@@ -3,6 +3,7 @@
 import { useRef, useState, type KeyboardEvent } from 'react';
 import Link from '@/app/components/SiteLink';
 import { ArrowRight, Clock, Compass, Layers, Moon, Sparkles, Star, Sun } from 'lucide-react';
+import { STUDIO_BTN_PRIMARY, studioPillTab } from '@/app/components/studio/studio-classes';
 
 const LIMB_ICONS = [Moon, Clock, Star, Sun, Layers] as const;
 
@@ -222,11 +223,7 @@ export function InteractiveKalaStudio() {
             tabIndex={mode === 'limbs' ? 0 : -1}
             onKeyDown={handleModeKeyDown}
             onClick={() => setMode('limbs')}
-            className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border px-4 text-xs font-semibold transition ${
-              mode === 'limbs'
-                ? 'border-dharma-saffron bg-dharma-saffron text-dharma-bg'
-                : 'border-dharma-border bg-dharma-bg/70 text-dharma-text hover:border-dharma-saffron/50'
-            }`}
+            className={studioPillTab(mode === 'limbs')}
           >
             <Compass className="h-3.5 w-3.5" aria-hidden="true" />
             <span lang="hi" data-bi="hi" className="font-devanagari">5 अंग तत्त्व</span>
@@ -242,11 +239,7 @@ export function InteractiveKalaStudio() {
             tabIndex={mode === 'ahoratra' ? 0 : -1}
             onKeyDown={handleModeKeyDown}
             onClick={() => setMode('ahoratra')}
-            className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border px-4 text-xs font-semibold transition ${
-              mode === 'ahoratra'
-                ? 'border-dharma-saffron bg-dharma-saffron text-dharma-bg'
-                : 'border-dharma-border bg-dharma-bg/70 text-dharma-text hover:border-dharma-saffron/50'
-            }`}
+            className={studioPillTab(mode === 'ahoratra')}
           >
             <Clock className="h-3.5 w-3.5" aria-hidden="true" />
             <span lang="hi" data-bi="hi" className="font-devanagari">अहोरात्र साधना चक्र</span>
@@ -331,7 +324,7 @@ export function InteractiveKalaStudio() {
               <div>
                 <Link
                   href={activeLimb.href}
-                  className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-dharma-saffron px-4 text-xs font-semibold text-dharma-bg hover:opacity-90 transition"
+                  className={STUDIO_BTN_PRIMARY}
                 >
                   <span lang="hi" data-bi="hi" className="font-devanagari">{activeLimb.hi} निर्देशिका खोलें</span>
                   <span data-bi="en-only">Open {activeLimb.en} Directory</span>

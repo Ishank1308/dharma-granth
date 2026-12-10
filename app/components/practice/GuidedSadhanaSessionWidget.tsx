@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { Check, Flame, Lock, Pause, Play, RotateCcw, Sparkles, Wind, X } from 'lucide-react';
 import { localISODate, notifyPracticeSync } from './shared';
+import { STUDIO_BTN_ICON, STUDIO_BTN_PRIMARY, STUDIO_BTN_SECONDARY, studioCardTab, studioCardTabNum } from '@/app/components/studio/studio-classes';
 
 const STEPS = [
   { num: '01', hi: 'प्राण-स्थिरता', en: 'Calm Breath' },
@@ -273,7 +274,7 @@ export function GuidedSadhanaSessionWidget() {
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="focus-ring inline-flex min-h-[44px] shrink-0 items-center justify-center gap-2 rounded-full bg-dharma-saffron px-5 text-xs font-semibold text-dharma-bg transition hover:opacity-90"
+          className={STUDIO_BTN_PRIMARY}
         >
           <Flame className="h-4 w-4" aria-hidden="true" />
           <span lang="hi" data-bi="hi" className="font-devanagari">सत्र प्रारम्भ करें</span>
@@ -310,7 +311,7 @@ export function GuidedSadhanaSessionWidget() {
             setOpen(false);
           }}
           aria-label="साधना स्टूडियो बंद करें · Close Sadhana Studio"
-          className="focus-ring inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full border border-dharma-border bg-dharma-bg text-dharma-muted hover:text-dharma-text"
+          className={STUDIO_BTN_ICON}
         >
           <X className="h-4 w-4" aria-hidden="true" />
         </button>
@@ -337,13 +338,9 @@ export function GuidedSadhanaSessionWidget() {
               tabIndex={active ? 0 : -1}
               onKeyDown={handleStepKeyDown}
               onClick={() => setStep(idx as 0 | 1 | 2)}
-              className={`focus-ring flex min-h-[44px] items-center gap-2 rounded-xl border px-3.5 py-2 text-left text-xs font-semibold transition ${
-                active
-                  ? 'border-dharma-saffron bg-dharma-saffron/15 text-dharma-text'
-                  : 'border-dharma-border bg-dharma-bg/60 text-dharma-muted hover:text-dharma-text'
-              }`}
+              className={studioCardTab(active)}
             >
-              <span className="font-mono text-[11px] font-bold tabular-nums text-dharma-saffron">{s.num}</span>
+              <span className={studioCardTabNum(active)}>{s.num}</span>
               <span>
                 <span data-bi="en">{s.en}</span>
                 <span data-bi="sep"> · </span>
@@ -378,7 +375,7 @@ export function GuidedSadhanaSessionWidget() {
               <button
                 type="button"
                 onClick={() => setBreathRunning((r) => !r)}
-                className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-dharma-saffron px-4 text-xs font-semibold text-dharma-bg"
+                className={STUDIO_BTN_PRIMARY}
               >
                 {breathRunning ? <Pause className="h-3.5 w-3.5" aria-hidden="true" /> : <Play className="h-3.5 w-3.5" aria-hidden="true" />}
                 <span lang="hi" data-bi="hi" className="font-devanagari">{breathRunning ? 'विराम' : 'श्वास प्रारम्भ'}</span>
@@ -394,7 +391,7 @@ export function GuidedSadhanaSessionWidget() {
                   setLiveStatus('श्वास चक्र रीसेट · Breath pacer reset');
                 }}
                 aria-label="श्वास चक्र रीसेट करें · Reset breath pacer"
-                className="focus-ring inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full border border-dharma-border bg-dharma-card text-dharma-text"
+                className={STUDIO_BTN_ICON}
               >
                 <RotateCcw className="h-4 w-4" aria-hidden="true" />
               </button>
@@ -418,7 +415,7 @@ export function GuidedSadhanaSessionWidget() {
             <button
               type="button"
               onClick={() => setStep(1)}
-              className="focus-ring inline-flex min-h-[44px] items-center rounded-full border border-dharma-border bg-dharma-card px-4 text-xs font-semibold text-dharma-saffron hover:border-dharma-saffron"
+              className={STUDIO_BTN_SECONDARY}
             >
               <span lang="hi" data-bi="hi" className="font-devanagari">अगला चरण: 11-मनका जप ›</span>
               <span data-bi="en-only">Next: 11-Bead Japa ›</span>
@@ -499,7 +496,7 @@ export function GuidedSadhanaSessionWidget() {
                 <button
                   type="button"
                   onClick={() => setBeads(0)}
-                  className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border bg-dharma-card px-3.5 text-xs font-semibold text-dharma-muted hover:text-dharma-text"
+                  className={STUDIO_BTN_SECONDARY}
                 >
                   <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>0/11</span>
@@ -509,7 +506,7 @@ export function GuidedSadhanaSessionWidget() {
                 <button
                   type="button"
                   onClick={() => setStep(2)}
-                  className="focus-ring inline-flex min-h-[44px] items-center rounded-full border border-dharma-saffron bg-dharma-card px-4 text-xs font-semibold text-dharma-saffron"
+                  className={STUDIO_BTN_SECONDARY}
                 >
                   <span lang="hi" data-bi="hi" className="font-devanagari">अंतिम चरण: मौन व संकल्प ›</span>
                   <span data-bi="en-only">Final step: Silence &amp; Resolve ›</span>
@@ -554,7 +551,7 @@ export function GuidedSadhanaSessionWidget() {
                   }
                   setSitRunning((r) => !r);
                 }}
-                className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-dharma-saffron px-4 text-xs font-semibold text-dharma-bg"
+                className={STUDIO_BTN_PRIMARY}
               >
                 {sitRunning ? <Pause className="h-3.5 w-3.5" aria-hidden="true" /> : <Play className="h-3.5 w-3.5" aria-hidden="true" />}
                 <span lang="hi" data-bi="hi" className="font-devanagari">{sitRunning ? 'विराम' : sitCompleted ? 'पुनः 60s' : '60s मौन'}</span>
