@@ -21,6 +21,15 @@ export interface WisdomLifeStage {
   questions: WisdomLifeQuestion[];
 }
 
+/** Stable anchor id for one life question, used by deep links (/#life-q-… on /wisdom-pathways/). */
+export function wisdomQuestionAnchor(questionEn: string): string {
+  return `life-q-${questionEn
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/(^-|-$)/g, '')
+    .slice(0, 48)}`;
+}
+
 /** Resolves a display citation from the life-questions library to its canonical reader URL. */
 export function wisdomReferenceHref(reference: string): string {
   const gitaMatch = reference.match(/^Bhagavad Gita (\d+)\.(\d+)(?:[–-].*)?$/);
