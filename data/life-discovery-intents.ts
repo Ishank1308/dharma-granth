@@ -2174,6 +2174,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about three kinds of action',
     },
   },
+  {
+    slug: 'what-food-does-the-gita-recommend',
+    kind: 'practice',
+    labelEn: 'What food is sattvic?',
+    labelHi: 'सात्त्विक भोजन क्या है',
+    searchTerms: ['sattvic food', 'rajasic food', 'tamasic food', 'food and mind', 'सात्त्विक भोजन', 'राजसिक भोजन', 'तामसिक भोजन'],
+    seo: {
+      titleHi: 'गीता किस प्रकार के भोजन की बात करती है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about sattvic, rajasic and tamasic food',
+      libraryTitle: 'What the scriptures say about food and the mind',
+    },
+  },
+  {
+    slug: 'what-is-the-cosmic-form',
+    kind: 'question',
+    labelEn: 'What is the cosmic form?',
+    labelHi: 'विराट् रूप क्या है',
+    searchTerms: ['vishvarupa', 'cosmic form of krishna', 'virat roop', 'thousand suns', 'विश्वरूप दर्शन', 'विराट् रूप', 'दिवि सूर्यसहस्रस्य'],
+    seo: {
+      titleHi: 'अर्जुन ने जो विराट् रूप देखा, वह क्या है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about the cosmic form Arjuna saw',
+      libraryTitle: 'What the scriptures say about the universal form of God',
+    },
+  },
+  {
+    slug: 'how-is-god-both-far-and-near',
+    kind: 'question',
+    labelEn: 'God feels far away',
+    labelHi: 'ईश्वर दूर लगते हैं',
+    searchTerms: ['god far and near', 'god feels distant', 'god within and without', 'ईश्वर दूर और निकट', 'भीतर बाहर ईश्वर', 'दूरस्थं चान्तिके च'],
+    seo: {
+      titleHi: 'ईश्वर दूर और निकट दोनों कैसे हैं: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about God being both far and near',
+      libraryTitle: 'What the scriptures say about God within and without',
+    },
+  },
+  {
+    slug: 'do-my-actions-follow-me-after-death',
+    kind: 'question',
+    labelEn: 'Karma after death',
+    labelHi: 'मृत्यु के पश्चात् कर्म',
+    searchTerms: ['karma after death', 'actions follow after death', 'free from karma', 'karma bandhan', 'कर्मफल अगले जन्म में', 'कर्म बन्धन से मुक्ति', 'कर्मफल का त्याग'],
+    seo: {
+      titleHi: 'क्या कर्म मृत्यु के पश्चात् भी साथ जाते हैं: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about whether actions follow us after death',
+      libraryTitle: 'What the scriptures say about the fruits of action and freedom from them',
+    },
+  },
+  {
+    slug: 'what-is-undivided-devotion',
+    kind: 'question',
+    labelEn: 'What is undivided devotion?',
+    labelHi: 'अनन्य भक्ति क्या है',
+    searchTerms: ['ananya bhakti', 'undivided devotion', 'single minded devotion', 'अनन्य भक्ति', 'अनन्य मन', 'एकनिष्ठ भक्ति'],
+    seo: {
+      titleHi: 'अनन्य भक्ति क्या है: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about undivided devotion',
+      libraryTitle: 'What the scriptures say about single-minded love of God',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(
