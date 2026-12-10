@@ -18,5 +18,5 @@ export function libraryLocation(v: Locatable): { chapter: number; verse: string 
 /** A link that lands on the cited verse: its own page where one exists, else its place in the chapter. */
 export function wisdomVerseHref(v: Locatable): string {
   const { chapter, verse } = libraryLocation(v);
-  return versePageHref(v.scriptureId, chapter, verse) ?? `/scripture/${v.scriptureId}/chapter/${chapter}#verse-${verseSlug(verse) ?? verse}`;
+  return versePageHref(v.scriptureId, chapter, verse) ?? `/scripture/${v.scriptureId}/chapter/${chapter}/#verse-${verseSlug(verse) ?? verse}`;
 }

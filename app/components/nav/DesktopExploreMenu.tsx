@@ -41,17 +41,29 @@ export function DesktopExploreMenu({
   }, [discoverOpen]);
 
   useEffect(() => {
-    function handlePointerDown(event: MouseEvent) {
+    function handlePointerDown(event: MouseEvent | TouchEvent) {
       if (!discoverRef.current?.contains(event.target as Node)) {
         setDiscoverOpen(false);
       }
     }
     document.addEventListener('mousedown', handlePointerDown);
-    return () => document.removeEventListener('mousedown', handlePointerDown);
+    document.addEventListener('touchstart', handlePointerDown);
+    return () => {
+      document.removeEventListener('mousedown', handlePointerDown);
+      document.removeEventListener('touchstart', handlePointerDown);
+    };
   }, []);
 
   return (
-    <div className="relative" ref={discoverRef}>
+    <div
+      className="relative"
+      ref={discoverRef}
+      onBlur={(e) => {
+        if (!discoverRef.current?.contains(e.relatedTarget as Node | null)) {
+          setDiscoverOpen(false);
+        }
+      }}
+    >
       <button
         ref={discoverButtonRef}
         type="button"
@@ -79,7 +91,7 @@ export function DesktopExploreMenu({
         <div
           id="desktop-discovery-menu"
           data-closing={discoverMenu.closing || undefined}
-          className="chrome-pop absolute right-0 top-[calc(100%+0.75rem)] w-[46rem] max-w-[calc(100vw-2rem)] max-h-[calc(100dvh-4.5rem)] overflow-y-auto rounded-2xl border border-dharma-border/80 bg-surface-elevated p-4 shadow-2xl z-50 divide-y divide-dharma-border/60"
+          className="chrome-pop fixed left-1/2 top-[3.5rem] -translate-x-1/2 w-[min(46rem,calc(100vw-2rem))] max-h-[calc(100dvh-4.5rem)] overflow-y-auto rounded-2xl border border-dharma-border/80 bg-surface-elevated p-4 shadow-2xl z-50 divide-y divide-dharma-border/60"
         >
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5 pb-3">
             {discoveryGroups.map((group) => {
@@ -100,6 +112,7 @@ export function DesktopExploreMenu({
                         <Link
                           key={item.href}
                           href={item.href}
+                          onClick={() => setDiscoverOpen(false)}
                           className={`group flex items-start gap-2.5 rounded-xl px-2.5 py-1.5 transition-all ${
                             isActive(item.href)
                               ? 'bg-saffron-500/15 text-saffron-800 shadow-[inset_0_1px_0_var(--glass-specular-top)] dark:bg-saffron-950/50 dark:text-saffron-300'
@@ -131,6 +144,7 @@ export function DesktopExploreMenu({
                 <Link
                   key={item.href}
                   href={item.href}
+                  onClick={() => setDiscoverOpen(false)}
                   className="inline-flex min-h-[32px] items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold text-dharma-muted transition hover:bg-dharma-bg hover:text-saffron-700 dark:hover:text-saffron-300"
                 >
                   <span data-bi="en">{item.labelEn}</span>

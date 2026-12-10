@@ -38,6 +38,7 @@ const VALUE_SHAPES: Record<string, 'array' | 'object'> = {
   'dharma.practice.pranayama': 'object',
   'dharma.practice.reflections': 'object',
   'dharma.gita.sankalpa.v1': 'object',
+  'dharma_manana_collection': 'array',
 };
 
 function hasSavedShape(key: string, value: string): boolean {

@@ -368,8 +368,9 @@ export function GuidedSadhanaSessionWidget() {
           <div className="sm:col-span-5 flex flex-col items-center gap-3 text-center">
             <div className="flex h-24 w-24 flex-col items-center justify-center rounded-full border-2 border-dharma-saffron/50 bg-dharma-card shadow-2xs">
               <Wind className="h-4 w-4 text-dharma-saffron" aria-hidden="true" />
-              <span lang="hi" className="mt-0.5 font-devanagari text-xs font-semibold text-dharma-text">
-                {breathPhase === 'inhale' ? 'पूरक (In)' : 'रेचक (Out)'}
+              <span className="mt-0.5 text-xs font-semibold text-dharma-text">
+                <span lang="hi" data-bi="hi" className="font-devanagari">{breathPhase === 'inhale' ? 'पूरक (4s)' : 'रेचक (6s)'}</span>
+                <span data-bi="en-only">{breathPhase === 'inhale' ? 'Inhale' : 'Exhale'}</span>
               </span>
               <span className="font-mono text-lg font-bold tabular-nums text-dharma-saffron">{breathSec}s</span>
             </div>
@@ -380,7 +381,8 @@ export function GuidedSadhanaSessionWidget() {
                 className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-dharma-saffron px-4 text-xs font-semibold text-dharma-bg"
               >
                 {breathRunning ? <Pause className="h-3.5 w-3.5" aria-hidden="true" /> : <Play className="h-3.5 w-3.5" aria-hidden="true" />}
-                <span lang="hi" className="font-devanagari">{breathRunning ? 'विराम' : 'श्वास प्रारम्भ'}</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">{breathRunning ? 'विराम' : 'श्वास प्रारम्भ'}</span>
+                <span data-bi="en-only">{breathRunning ? 'Pause' : 'Start breath'}</span>
               </button>
               <button
                 type="button"
@@ -400,17 +402,26 @@ export function GuidedSadhanaSessionWidget() {
           </div>
           <div className="sm:col-span-7 space-y-2">
             <p className="font-mono text-xs font-semibold tabular-nums text-dharma-saffron">
-              पूर्ण चक्र · Cycles completed: {breathCycles} / 3
+              <span data-bi="en">Cycles completed</span>
+              <span data-bi="sep" aria-hidden="true"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">पूर्ण चक्र</span>
+              {`: ${breathCycles} / 3`}
             </p>
-            <p lang="hi" className="font-devanagari text-sm leading-loose text-dharma-text">
-              नासिका से 4 सेकंड धीमी श्वास भीतर भरें (पूरक) और 6 सेकंड शांत भाव से बाहर छोड़ें (रेचक)। तीन चक्र पूर्ण होने पर मन स्वतः स्थिर होने लगता है।
+            <p className="text-sm leading-loose text-dharma-text">
+              <span lang="hi" data-bi="hi" className="font-devanagari">
+                नासिका से 4 सेकंड धीमी श्वास भीतर भरें (पूरक) और 6 सेकंड शांत भाव से बाहर छोड़ें (रेचक)। तीन चक्र पूर्ण होने पर मन स्वतः स्थिर होने लगता है।
+              </span>
+              <span data-bi="en-only">
+                Breathe in slowly through the nose for 4 seconds and exhale gently for 6 seconds. Completing three calm cycles settles attention before mantra japa.
+              </span>
             </p>
             <button
               type="button"
               onClick={() => setStep(1)}
               className="focus-ring inline-flex min-h-[44px] items-center rounded-full border border-dharma-border bg-dharma-card px-4 text-xs font-semibold text-dharma-saffron hover:border-dharma-saffron"
             >
-              <span lang="hi" className="font-devanagari">अगला चरण: 11-मनका जप ›</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">अगला चरण: 11-मनका जप ›</span>
+              <span data-bi="en-only">Next: 11-Bead Japa ›</span>
             </button>
           </div>
         </div>
@@ -442,7 +453,9 @@ export function GuidedSadhanaSessionWidget() {
               ))}
             </div>
             <span className="font-mono text-xs font-bold tabular-nums text-dharma-saffron">
-              {beads} / 11 मनके
+              {beads} / 11{' '}
+              <span lang="hi" data-bi="hi" className="font-devanagari">मनके</span>
+              <span data-bi="en-only">beads</span>
             </span>
           </div>
 
@@ -475,8 +488,11 @@ export function GuidedSadhanaSessionWidget() {
                 className="focus-ring inline-flex min-h-[48px] items-center gap-2 rounded-full bg-dharma-saffron px-6 text-sm font-semibold text-dharma-bg transition hover:opacity-90 disabled:opacity-50"
               >
                 {beads >= 11 ? <Check className="h-4 w-4" aria-hidden="true" /> : null}
-                <span lang="hi" className="font-devanagari">
+                <span lang="hi" data-bi="hi" className="font-devanagari">
                   {beads >= 11 ? '11 मनके पूर्ण' : 'मनका आगे बढ़ाएँ (+1)'}
+                </span>
+                <span data-bi="en-only">
+                  {beads >= 11 ? '11 beads complete' : 'Count bead (+1)'}
                 </span>
               </button>
               {beads > 0 && (
@@ -495,7 +511,8 @@ export function GuidedSadhanaSessionWidget() {
                   onClick={() => setStep(2)}
                   className="focus-ring inline-flex min-h-[44px] items-center rounded-full border border-dharma-saffron bg-dharma-card px-4 text-xs font-semibold text-dharma-saffron"
                 >
-                  <span lang="hi" className="font-devanagari">अंतिम चरण: मौन व संकल्प ›</span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">अंतिम चरण: मौन व संकल्प ›</span>
+                  <span data-bi="en-only">Final step: Silence &amp; Resolve ›</span>
                 </button>
               )}
             </div>
@@ -513,10 +530,17 @@ export function GuidedSadhanaSessionWidget() {
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="space-y-1">
               <p className="text-xs font-semibold text-dharma-saffron">
-                <span lang="hi" className="font-devanagari">60-सेकंड शांत ध्यान</span> · 1-Minute Silent Sit
+                <span data-bi="en">1-Minute Silent Sit</span>
+                <span data-bi="sep" aria-hidden="true"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">60-सेकंड शांत ध्यान</span>
               </p>
-              <p lang="hi" className="font-devanagari text-sm text-dharma-muted">
-                जप की ध्वनि को शांत मौन में विलीन होने दें। पूर्ण होने पर यह समय आपकी दैनिक साधना में स्वतः जुड़ जाएगा।
+              <p className="text-sm text-dharma-muted">
+                <span lang="hi" data-bi="hi" className="font-devanagari">
+                  जप की ध्वनि को शांत मौन में विलीन होने दें। पूर्ण होने पर यह समय आपकी दैनिक साधना में स्वतः जुड़ जाएगा।
+                </span>
+                <span data-bi="en-only">
+                  Let the mantra settle into quiet stillness. Once complete, this minute is logged in your daily sadhana on this device.
+                </span>
               </p>
             </div>
             <div className="flex items-center gap-2">
@@ -533,7 +557,8 @@ export function GuidedSadhanaSessionWidget() {
                 className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-dharma-saffron px-4 text-xs font-semibold text-dharma-bg"
               >
                 {sitRunning ? <Pause className="h-3.5 w-3.5" aria-hidden="true" /> : <Play className="h-3.5 w-3.5" aria-hidden="true" />}
-                <span lang="hi" className="font-devanagari">{sitRunning ? 'विराम' : sitCompleted ? 'पुनः 60s' : '60s मौन'}</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">{sitRunning ? 'विराम' : sitCompleted ? 'पुनः 60s' : '60s मौन'}</span>
+                <span data-bi="en-only">{sitRunning ? 'Pause' : sitCompleted ? 'Again 60s' : '60s silence'}</span>
               </button>
             </div>
           </div>
@@ -542,7 +567,8 @@ export function GuidedSadhanaSessionWidget() {
             <label htmlFor="sadhana-daily-sankalpa" className="flex items-center justify-between text-xs font-semibold text-dharma-muted">
               <span>
                 <Lock className="mr-1 inline h-3 w-3" aria-hidden="true" />
-                <span lang="hi" className="font-devanagari">आज का एक सात्त्विक संकल्प (केवल आपके उपकरण पर)</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">आज का एक सात्त्विक संकल्प (केवल आपके उपकरण पर)</span>
+                <span data-bi="en-only">One calm resolve for today (stays on your device)</span>
               </span>
               <span className="font-mono text-[11px]">LocalStorage</span>
             </label>

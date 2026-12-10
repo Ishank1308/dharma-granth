@@ -1,12 +1,15 @@
 import type { Metadata } from 'next';
 import Link from '@/app/components/SiteLink';
 import { wisdomPathways } from '@/data/wisdom-pathways';
+import { wisdomLifeStages } from '@/data/wisdom-life-questions';
+import { courtKeywordQuestions } from '@/data/wisdom-court-keywords';
 import { STARTER_PATHWAYS } from '@/data/wisdom-pathway-starters';
 import { pathwayDiscovery, questionsForStarter, topicsForStarter } from '@/lib/wisdom-pathways';
 import { StarterCard } from '@/components/pathways/StarterCard';
 import { PageHeader, SectionTitle } from '@/app/components/apple/PageHeader';
 import { PageCover } from '@/app/components/PagePhoto';
 import { JsonLd } from '@/app/components/JsonLd';
+import { LifeQuestionsLibrary } from '@/app/components/wisdom/LifeQuestionsLibrary';
 import { BookOpen, Clock, Users } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -21,11 +24,25 @@ export default function WisdomPathwaysPage() {
   const faq = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: wisdomPathways.slice(0, 7).map((p) => ({
-      '@type': 'Question',
-      name: p.questionEn,
-      acceptedAnswer: { '@type': 'Answer', text: `${p.titleEn}. ${p.introduction.en}` },
-    })),
+    mainEntity: [
+      ...wisdomPathways.slice(0, 7).map((p) => ({
+        '@type': 'Question',
+        name: p.questionEn,
+        acceptedAnswer: { '@type': 'Answer', text: `${p.titleEn}. ${p.introduction.en}` },
+      })),
+      ...wisdomLifeStages.flatMap((stage) =>
+        stage.questions.map((item) => ({
+          '@type': 'Question',
+          name: item.questionEn,
+          acceptedAnswer: { '@type': 'Answer', text: `${item.answerEn} Scripture references: ${item.references.join('; ')}.` },
+        })),
+      ),
+      ...courtKeywordQuestions.map((item) => ({
+        '@type': 'Question',
+        name: item.questionEn,
+        acceptedAnswer: { '@type': 'Answer', text: `${item.explanationEn} Scripture references: ${item.references.join('; ')}.` },
+      })),
+    ],
   };
 
   return (
@@ -117,6 +134,8 @@ export default function WisdomPathwaysPage() {
             ))}
           </div>
         </section>
+
+        <LifeQuestionsLibrary />
 
         {/* Life-question starters */}
         <section aria-labelledby="starter-pathways-heading">

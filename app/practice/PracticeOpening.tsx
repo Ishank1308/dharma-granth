@@ -5,6 +5,7 @@ import Link from '@/app/components/SiteLink';
 import { Bookmark, ScrollText } from 'lucide-react';
 import { Bento, BentoCell, Bi } from '@/app/components/bento/Bento';
 import { PRACTICE_SYNC_EVENT, localISODate } from '@/app/components/practice/shared';
+import { BOOKMARKS_CHANGED_EVENT } from '@/lib/reader-actions';
 import { parseStored } from '@/lib/safe-stored';
 
 /**
@@ -84,12 +85,14 @@ export function PracticeOpening({ active }: { active: (id: TodayPracticeId) => b
     if (tile.current) seen.observe(tile.current);
     window.addEventListener('storage', read);
     window.addEventListener(PRACTICE_SYNC_EVENT, read);
+    window.addEventListener(BOOKMARKS_CHANGED_EVENT, read);
     window.addEventListener('focus', read);
     document.addEventListener('visibilitychange', onVisibility);
     return () => {
       seen.disconnect();
       window.removeEventListener('storage', read);
       window.removeEventListener(PRACTICE_SYNC_EVENT, read);
+      window.removeEventListener(BOOKMARKS_CHANGED_EVENT, read);
       window.removeEventListener('focus', read);
       document.removeEventListener('visibilitychange', onVisibility);
     };

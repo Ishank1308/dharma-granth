@@ -33,6 +33,7 @@
     "test:wellbeing": "tsx scripts/test-wellbeing-ledger.ts",
     "test:journal-backup": "tsx scripts/test-journal-backup.ts",
     "test:life-discovery": "tsx scripts/test-life-discovery.ts",
+    "test:life-questions": "tsx scripts/test-life-questions.ts",
     "test:journey-wellbeing": "tsx scripts/test-journey-wellbeing.ts",
     "seed:gita": "tsx scripts/seed-bhagavadgita.ts",
     "seed:ramayana": "node scripts/seed-ramayana.mjs",

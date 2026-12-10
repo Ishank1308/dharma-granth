@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from 'react';
 import Link from '@/app/components/SiteLink';
 import { useRouter } from 'next/navigation';
 import { Search } from 'lucide-react';
@@ -44,10 +44,13 @@ export function VerseNavigationDialogs({
 }) {
   const router = useRouter();
   const [pick, setPick] = useState('');
+  const themeRadioRefs = useRef<Array<HTMLButtonElement | null>>([]);
   const total = verses.length;
-  const visibleVerses = pick.trim()
-    ? verses.filter((v) => String(v.number).startsWith(pick.trim()))
+  const cleanPick = toAsciiDigits(pick.trim());
+  const visibleVerses = cleanPick
+    ? verses.filter((v) => toAsciiDigits(v.number).startsWith(cleanPick))
     : verses;
+  const hasDottedNumbers = verses.some((v) => String(v.number).includes('.'));
 
   return (
     <>
@@ -91,26 +94,44 @@ export function VerseNavigationDialogs({
             Theme <span lang="hi" className="font-devanagari font-normal">थीम</span>
           </p>
           <div className="grid grid-cols-2 gap-2">
-            {THEMES.map((t) => (
-              <button
-                key={t}
-                type="button"
-                role="radio"
-                aria-checked={theme === t}
-                onClick={() => setTheme(t)}
-                title={THEME_NAMES[t].description}
-                className={`focus-ring min-h-[48px] rounded-xl border px-3 text-sm font-semibold transition ${
-                  theme === t
-                    ? 'border-saffron-600 bg-saffron-500/10 text-dharma-text'
-                    : 'border-dharma-border text-dharma-muted hover:border-saffron-400'
-                }`}
-              >
-                <span>{THEME_NAMES[t].name}</span>{' '}
-                <span lang="hi" className="font-devanagari font-normal">
-                  {THEME_NAMES[t].hi}
-                </span>
-              </button>
-            ))}
+            {THEMES.map((t, idx) => {
+              const handleThemeKeyDown = (e: ReactKeyboardEvent<HTMLButtonElement>) => {
+                let next = idx;
+                if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = (idx + 1) % THEMES.length;
+                else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = (idx - 1 + THEMES.length) % THEMES.length;
+                else if (e.key === 'Home') next = 0;
+                else if (e.key === 'End') next = THEMES.length - 1;
+                else return;
+                e.preventDefault();
+                setTheme(THEMES[next]);
+                themeRadioRefs.current[next]?.focus();
+              };
+              return (
+                <button
+                  key={t}
+                  ref={(el) => {
+                    themeRadioRefs.current[idx] = el;
+                  }}
+                  type="button"
+                  role="radio"
+                  aria-checked={theme === t}
+                  tabIndex={theme === t ? 0 : -1}
+                  onKeyDown={handleThemeKeyDown}
+                  onClick={() => setTheme(t)}
+                  title={THEME_NAMES[t].description}
+                  className={`focus-ring min-h-[48px] rounded-xl border px-3 text-sm font-semibold transition ${
+                    theme === t
+                      ? 'border-saffron-600 bg-saffron-500/10 text-dharma-text'
+                      : 'border-dharma-border text-dharma-muted hover:border-saffron-400'
+                  }`}
+                >
+                  <span>{THEME_NAMES[t].name}</span>{' '}
+                  <span lang="hi" className="font-devanagari font-normal">
+                    {THEME_NAMES[t].hi}
+                  </span>
+                </button>
+              );
+            })}
           </div>
         </div>
       </ReaderDialog>
@@ -161,11 +182,14 @@ export function VerseNavigationDialogs({
         <form
           onSubmit={(e) => {
             e.preventDefault();
-            const exact = verses.find((v) => String(v.number) === pick.trim());
-            if (exact) {
+            const target =
+              verses.find((v) => toAsciiDigits(v.number) === cleanPick) ??
+              (visibleVerses.length === 1 ? visibleVerses[0] : undefined);
+            if (target) {
               onClose();
-              if (isDottedVerseRoute(exact.href)) window.location.assign(exact.href);
-              else router.push(exact.href);
+              setPick('');
+              if (isDottedVerseRoute(target.href)) window.location.assign(target.href);
+              else router.push(target.href);
             }
           }}
           className="mb-4"
@@ -175,7 +199,7 @@ export function VerseNavigationDialogs({
           </label>
           <input
             id="reader-verse-pick"
-            inputMode="numeric"
+            inputMode={hasDottedNumbers ? 'text' : 'numeric'}
             autoComplete="off"
             value={pick}
             onChange={(e) => setPick(e.target.value)}

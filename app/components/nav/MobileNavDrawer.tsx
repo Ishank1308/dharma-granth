@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import Link from '@/app/components/SiteLink';
-import { useEffect, useRef, type RefObject } from 'react';
+import { useEffect, useRef, type KeyboardEvent as ReactKeyboardEvent, type RefObject } from 'react';
 import { Check, ChevronRight, Search, Settings2, X } from 'lucide-react';
 import { usePresence } from '@/app/components/motion/usePresence';
 import {
@@ -39,6 +39,7 @@ export function MobileNavDrawer({
   const drawer = usePresence(open, 200);
   const drawerRef = useRef<HTMLDivElement>(null);
   const drawerCloseBtnRef = useRef<HTMLButtonElement>(null);
+  const langRadioRefs = useRef<Array<HTMLButtonElement | null>>([]);
 
   // Background scroll lock & layout shift prevention
   useEffect(() => {
@@ -285,29 +286,50 @@ export function MobileNavDrawer({
             <div className="flex items-center justify-between">
               <h3
                 id="drawer-settings-heading"
-                className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-dharma-muted"
+                className="flex items-center gap-1.5 text-[11px] font-bold text-dharma-muted"
               >
                 <Settings2 className="h-3.5 w-3.5 text-saffron-600" aria-hidden="true" />
-                <span><span data-bi="en">Language</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">भाषा</span></span>
+                <span>
+                  <span data-bi="en" className="uppercase tracking-wider">Language</span>
+                  <span data-bi="sep"> · </span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari">भाषा</span>
+                </span>
               </h3>
             </div>
 
             {/* Language Selector (≥ 44px touch targets) */}
             <div>
               <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label="भाषा प्राथमिकता">
-                {LANGUAGE_OPTIONS.map((opt) => {
+                {LANGUAGE_OPTIONS.map((opt, idx) => {
                   const isSelected = opt.id === preference;
+                  const handleLangRadioKeyDown = (e: ReactKeyboardEvent<HTMLButtonElement>) => {
+                    let next = idx;
+                    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = (idx + 1) % LANGUAGE_OPTIONS.length;
+                    else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = (idx - 1 + LANGUAGE_OPTIONS.length) % LANGUAGE_OPTIONS.length;
+                    else if (e.key === 'Home') next = 0;
+                    else if (e.key === 'End') next = LANGUAGE_OPTIONS.length - 1;
+                    else return;
+                    e.preventDefault();
+                    setPreference(LANGUAGE_OPTIONS[next].id as LanguagePreference);
+                    triggerTactileFeedback('light', 'softTap');
+                    langRadioRefs.current[next]?.focus();
+                  };
                   return (
                     <button
                       key={opt.id}
+                      ref={(el) => {
+                        langRadioRefs.current[idx] = el;
+                      }}
                       type="button"
                       role="radio"
                       aria-checked={isSelected}
+                      tabIndex={isSelected ? 0 : -1}
+                      onKeyDown={handleLangRadioKeyDown}
                       onClick={() => {
                         setPreference(opt.id as LanguagePreference);
                         triggerTactileFeedback('light', 'softTap');
                       }}
-                      className={`flex min-h-[44px] flex-col justify-center rounded-xl px-2.5 py-1.5 text-left transition active:scale-95 ${
+                      className={`focus-ring flex min-h-[44px] flex-col justify-center rounded-xl px-2.5 py-1.5 text-left transition active:scale-95 ${
                         isSelected
                           ? 'border border-saffron-500/50 bg-saffron-500/15 text-saffron-800 dark:text-saffron-200 font-bold shadow-xs'
                           : 'border border-dharma-border/80 bg-dharma-card text-dharma-text hover:border-saffron-300'
@@ -334,9 +356,13 @@ export function MobileNavDrawer({
           <section aria-labelledby="drawer-discover-heading" className="pt-2">
             <h3
               id="drawer-discover-heading"
-              className="mb-2 px-1 text-[11px] font-bold uppercase tracking-wider text-dharma-muted"
+              className="mb-2 px-1 text-[11px] font-bold text-dharma-muted"
             >
-              <span><span data-bi="en">More Reference</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">अतिरिक्त संदर्भ व साधन</span></span>
+              <span>
+                <span data-bi="en" className="uppercase tracking-wider">More Reference</span>
+                <span data-bi="sep"> · </span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">अतिरिक्त संदर्भ व साधन</span>
+              </span>
             </h3>
             <div className="space-y-3">
               {groupsWithUniqueItems.map((group) => {
