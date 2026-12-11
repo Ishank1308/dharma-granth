@@ -3,7 +3,7 @@
 import { Fragment, useCallback, useDeferredValue, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import Link from '@/app/components/SiteLink';
 import { useRouter } from 'next/navigation';
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import { AnimatePresence, motion, useDragControls, useReducedMotion } from 'framer-motion';
 import { SPRINGS } from '@/app/components/motion/primitives';
 import {
   ArrowRight,
@@ -638,6 +638,9 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
   }, [isOpen]);
   const windowRef = useRef<HTMLDivElement>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
+  // Mobile sheet dismissal: only the grab handle starts a drag (dragListener stays off),
+  // so the results list keeps scrolling without fighting the gesture.
+  const sheetDragControls = useDragControls();
 
   // Typing stays responsive: results follow a deferred copy of the query.
   const deferredQuery = useDeferredValue(query);
@@ -1135,8 +1138,26 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
             exit={{ opacity: 0 }}
             transition={{ duration: reduce ? 0 : 0.15 }}
             ref={windowRef}
+            drag="y"
+            dragListener={false}
+            dragControls={sheetDragControls}
+            dragConstraints={{ top: 0, bottom: 0 }}
+            dragElastic={{ top: 0, bottom: 0.45 }}
+            dragMomentum={false}
+            onDragEnd={(_e, info) => {
+              if (info.offset.y > 96 || info.velocity.y > 480) onClose();
+            }}
             className="fluid-search-panel liquid-glass relative z-10 flex max-h-[88dvh] w-full max-w-4xl flex-col overflow-hidden rounded-t-panel shadow-2xl sm:rounded-panel"
           >
+            {/* Mobile grab handle: pull down to dismiss the sheet */}
+            <div
+              aria-hidden="true"
+              onPointerDown={(e) => sheetDragControls.start(e)}
+              className="flex min-h-[24px] shrink-0 cursor-grab touch-none items-start justify-center pt-2 active:cursor-grabbing sm:hidden"
+            >
+              <span className="h-1 w-10 rounded-full bg-label-tertiary/40" />
+            </div>
+
             {/* Search box */}
             <div className="relative flex items-center border-b border-separator px-4 py-3 sm:px-6">
               <Search className={`mr-3.5 h-5 w-5 shrink-0 ${isStale ? 'animate-pulse text-amber-500' : 'text-tint'}`} aria-hidden="true" />
