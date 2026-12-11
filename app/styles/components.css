@@ -14,10 +14,11 @@
 
 /* Interactive defaults ──────────────────────────────────────────────────
    Colour changes on controls ease over the fast duration instead of snapping.
-   An element's own transition-* class always wins (higher specificity), and the
+   :where() keeps this at zero specificity so any transition-* class or component
+   rule wins regardless of source order (Tailwind utilities load earlier), and the
    global reduced-motion rule collapses the duration. Properties beyond colour
    (transform, shadow, layout) stay opt-in per component. */
-:is(a, button, [role='button'], [role='tab'], summary, select) {
+:where(a, button, [role='button'], [role='tab'], summary, select) {
     transition:
         color var(--duration-fast) var(--ease-out),
         background-color var(--duration-fast) var(--ease-out),
