@@ -16,7 +16,7 @@ import { commentaryLookupKey, type CommentaryAmbiguities } from './commentary-lo
  * commentary: seven pages were above this (the largest Maha Upanishad ch. 5, 1.39 MB), 26 above 600 KB.
  * Re-measured 2026-12-10 over 2,436 pages with commentary: a 700 KB cap would defer inline commentary
  * on 88 pages (37–120 verses each) while the heaviest page at this cap still gzips to ~461 KB —
- * inside the ~475 KB export budget — so the cap stays at 1 MB.
+ * inside the ~475 KB export budget — so the cap stays at 1 MB (scripts/measure-commentary-budget.ts).
  */
 export const INLINE_COMMENTARY_MAX_BYTES = 1024 * 1024;
 
