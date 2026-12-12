@@ -3,11 +3,10 @@
  * `dharma.bookmarkedVerses`; this module only records which collection each
  * one belongs to, so nothing about existing saves has to be migrated. A saved
  * verse with no assignment is in Read Later. Private notes are stored apart
- * (`dharma.notes`) and are never part of a collection export unless asked for.
+ * (`dharma.notes`) and are never part of a share link.
  */
 
 export const COLLECTIONS_KEY = 'dharma.verseCollections.v1';
-export const COLLECTIONS_EXPORT_FORMAT = 'dharma-granth-saved-verses';
 
 export interface VerseCollection {
   id: string;
@@ -170,40 +169,6 @@ export function saveState(state: CollectionsState, storage: Pick<Storage, 'setIt
   } catch {
     return false;
   }
-}
-
-/**
- * Export of saved verses and their collections. Private notes are left out
- * unless `notes` is passed, which the caller does only when the reader ticks
- * the box.
- */
-export function buildExport(saved: unknown[], state: CollectionsState, notes?: unknown[]): string {
-  return JSON.stringify(
-    { format: COLLECTIONS_EXPORT_FORMAT, version: 1, exportedAt: new Date().toISOString(), saved, collections: state, ...(notes ? { notes } : {}) },
-    null,
-    2,
-  );
-}
-
-export interface ParsedExport {
-  saved: SavedLike[];
-  state: CollectionsState;
-  notes: Array<{ scriptureId: string; chapterId: number; verseId: number | string; text: string; updatedAt: string }>;
-}
-
-/** Validates an export. Throws on a foreign file; drops malformed entries. */
-export function parseExport(raw: string): ParsedExport {
-  const o = JSON.parse(raw) as { format?: string; version?: number; saved?: unknown; collections?: unknown; notes?: unknown };
-  if (!o || o.format !== COLLECTIONS_EXPORT_FORMAT || o.version !== 1) throw new Error('Not a Dharma Granth saved-verses file');
-  const saved = (Array.isArray(o.saved) ? o.saved : []).filter((v): v is SavedLike => {
-    const s = v as Partial<SavedLike> | null;
-    return Boolean(s) && typeof s!.scriptureId === 'string' && /^[a-z0-9-]+$/i.test(s!.scriptureId) && (typeof s!.verseId === 'string' || typeof s!.verseId === 'number');
-  });
-  const notes = (Array.isArray(o.notes) ? o.notes : []).filter((n): n is ParsedExport['notes'][number] => {
-    const x = n as Partial<ParsedExport['notes'][number]> | null;
-    return Boolean(x) && typeof x!.scriptureId === 'string' && typeof x!.chapterId === 'number' && typeof x!.text === 'string';
-  });
-  return { saved, state: sanitize(o.collections), notes };
 }
 
 /* ── Share links ──────────────────────────────────────────────────────────

@@ -19,7 +19,6 @@ const MAX_VISITS = 6;
 /** Same-tab listeners; the `storage` event only fires in other tabs. */
 const CHANGE_EVENT = 'dharma:recent-chapters';
 const PAUSE_KEY = 'dharma.history.paused';
-export const HISTORY_EXPORT_FORMAT = 'dharma-granth-reading-history';
 
 function isVisit(value: unknown): value is ChapterVisit {
   if (!value || typeof value !== 'object') return false;
@@ -163,33 +162,6 @@ export function clearHistory(): number {
   } catch {
     return 0;
   }
-}
-
-/** The history as a file the reader can keep. Contains only chapters and positions, never notes. */
-export function exportHistory(): string {
-  return JSON.stringify({ format: HISTORY_EXPORT_FORMAT, version: 1, exportedAt: new Date().toISOString(), visits: readRecentChapters() }, null, 2);
-}
-
-/**
- * Merges an exported history into the stored one (newest first, one per
- * scripture, capped). Throws on a foreign file; silently drops malformed
- * entries. Returns how many entries were kept from the file.
- */
-export function importHistory(raw: string): number {
-  const parsed = JSON.parse(raw) as { format?: string; version?: number; visits?: unknown };
-  if (!parsed || parsed.format !== HISTORY_EXPORT_FORMAT || parsed.version !== 1 || !Array.isArray(parsed.visits)) {
-    throw new Error('Not a Dharma Granth reading history file');
-  }
-  const incoming = parsed.visits.filter(isVisit);
-  const byScripture = new Map<string, ChapterVisit>();
-  for (const v of [...readRecentChapters(), ...incoming]) {
-    const prev = byScripture.get(v.scriptureId);
-    if (!prev || prev.readAt < v.readAt) byScripture.set(v.scriptureId, v);
-  }
-  const merged = Array.from(byScripture.values()).sort((a, b) => (a.readAt < b.readAt ? 1 : -1)).slice(0, MAX_VISITS);
-  window.localStorage.setItem(KEY, JSON.stringify(merged));
-  window.dispatchEvent(new Event(CHANGE_EVENT));
-  return incoming.length;
 }
 
 /* ── Streak (written by useStudyProgress under 'dharma.streak') ───── */
