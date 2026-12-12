@@ -266,7 +266,7 @@ export function MananaSelectionBar() {
       <div
         role="status"
         aria-live="polite"
-        className="pointer-events-none fixed inset-x-0 bottom-20 z-[90] flex justify-center px-4 sm:bottom-6"
+        className="pointer-events-none fixed inset-x-0 bottom-[calc(env(safe-area-inset-bottom)+5rem)] z-[90] flex justify-center px-4 lg:bottom-6"
       >
         {toast && (
           <div className="pointer-events-auto inline-flex items-center gap-3 rounded-pill border border-dharma-border bg-dharma-card px-4 py-2 text-footnote font-medium text-dharma-text shadow-overlay">

@@ -34,7 +34,7 @@ export function ChapterCelebrationToast({
       animate={{ opacity: 1, y: 0 }}
       exit={reduce ? { opacity: 0 } : { opacity: 0, y: 24, scale: 0.96 }}
       transition={{ duration: reduce ? 0.2 : 0.6, ease: [0.22, 1, 0.36, 1] }}
-      className="fixed inset-x-4 bottom-24 z-[65] mx-auto max-w-md overflow-hidden rounded-3xl border border-amber-300/50 bg-gradient-to-br from-stone-950 via-stone-900 to-amber-950 p-5 text-white shadow-[0_24px_80px_rgba(234,88,12,0.45)]"
+      className="fixed inset-x-4 bottom-[calc(env(safe-area-inset-bottom)+6rem)] z-[65] mx-auto max-w-md overflow-hidden rounded-3xl border border-amber-300/50 bg-gradient-to-br from-stone-950 via-stone-900 to-amber-950 p-5 text-white shadow-[0_24px_80px_rgba(234,88,12,0.45)]"
     >
       {/* Slow golden sheen across the card */}
       {!reduce && (

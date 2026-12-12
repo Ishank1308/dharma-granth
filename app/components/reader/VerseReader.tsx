@@ -622,7 +622,7 @@ export function VerseReader(props: VerseReaderProps) {
         </div>
       </nav>
 
-      <div aria-live="polite" role="status" className="pointer-events-none fixed inset-x-0 bottom-24 z-[80] flex justify-center px-4 sm:bottom-6">
+      <div aria-live="polite" role="status" className="pointer-events-none fixed inset-x-0 bottom-[calc(env(safe-area-inset-bottom)+6rem)] z-[80] flex justify-center px-4 lg:bottom-6">
         {toast && <p className="rounded-full border border-dharma-border bg-dharma-card px-4 py-2 text-sm font-medium text-dharma-text shadow-lg">{toast}</p>}
       </div>
 
