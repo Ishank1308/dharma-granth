@@ -7,6 +7,7 @@ import { AnimatePresence, motion, useDragControls, useReducedMotion } from 'fram
 import { SPRINGS } from '@/app/components/motion/primitives';
 import {
   ArrowRight,
+  AtSign,
   BookMarked,
   BookOpen,
   Clock,
@@ -14,6 +15,7 @@ import {
   FileText,
   Flame,
   HelpCircle,
+  Mic,
   Quote,
   RotateCcw,
   ScrollText,
@@ -598,6 +600,21 @@ const TOPIC_TINTS = [
   'border-sky-500/25 bg-sky-500/5 hover:border-sky-500/40 hover:bg-sky-500/10',
 ];
 
+/** Minimal Web Speech API shape — lib.dom does not yet ship SpeechRecognition. */
+interface SpeechRecognitionLike {
+  lang: string;
+  interimResults: boolean;
+  continuous: boolean;
+  onresult:
+    | ((e: { results: ArrayLike<{ isFinal: boolean; 0: { transcript: string } }> }) => void)
+    | null;
+  onend: (() => void) | null;
+  onerror: (() => void) | null;
+  start: () => void;
+  stop: () => void;
+  abort: () => void;
+}
+
 /* ── Component ───────────────────────────────────────────────────────── */
 
 /** The search field's hint in each site language: a verse, a concept and a life question. */
@@ -641,6 +658,26 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
   // Mobile sheet dismissal: only the grab handle starts a drag (dragListener stays off),
   // so the results list keeps scrolling without fighting the gesture.
   const sheetDragControls = useDragControls();
+
+  // Voice input (Web Speech API): the mic button only renders where supported.
+  const [speechSupported, setSpeechSupported] = useState(false);
+  const [listening, setListening] = useState(false);
+  const recognitionRef = useRef<{ stop: () => void; abort: () => void } | null>(null);
+  // The @ button stashes typed text here while the scope menu is open, so picking
+  // a scripture re-attaches it instead of destroying the search-in-progress.
+  const scopeStashRef = useRef('');
+  useEffect(() => {
+    const w = window as unknown as { SpeechRecognition?: unknown; webkitSpeechRecognition?: unknown };
+    setSpeechSupported(Boolean(w.SpeechRecognition || w.webkitSpeechRecognition));
+  }, []);
+  useEffect(() => {
+    if (isOpen) return;
+    recognitionRef.current?.abort();
+    recognitionRef.current = null;
+    setListening(false);
+    scopeStashRef.current = '';
+  }, [isOpen]);
+  useEffect(() => () => recognitionRef.current?.abort(), []);
 
   // Typing stays responsive: results follow a deferred copy of the query.
   const deferredQuery = useDeferredValue(query);
@@ -970,8 +1007,59 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
   }, [isOpen, onClose]);
 
   const applyScopeSelection = (scope: ScriptureScopeItem) => {
-    setQuery(`${scope.token} `);
+    const stash = scopeStashRef.current;
+    scopeStashRef.current = '';
+    setQuery(stash ? `${scope.token} ${stash}` : `${scope.token} `);
     setSelectedIndex(-1);
+    inputRef.current?.focus();
+  };
+
+  // The @ button is the tappable path into scoping for touch users who never see
+  // the keyboard hints: text already typed is stashed and re-attached on selection.
+  const openScopeMenu = () => {
+    if (activeScope) {
+      inputRef.current?.focus();
+      return;
+    }
+    if (!query.trimStart().startsWith('@')) {
+      scopeStashRef.current = scopeInfo.scopedSearchQuery.trim() || query.trim();
+      setQuery('@');
+    }
+    setSelectedIndex(-1);
+    inputRef.current?.focus();
+  };
+
+  const toggleVoiceInput = () => {
+    if (listening) {
+      recognitionRef.current?.stop();
+      return;
+    }
+    const w = window as unknown as {
+      SpeechRecognition?: new () => SpeechRecognitionLike;
+      webkitSpeechRecognition?: new () => SpeechRecognitionLike;
+    };
+    const Ctor = w.SpeechRecognition || w.webkitSpeechRecognition;
+    if (!Ctor) return;
+    recognitionRef.current?.abort();
+    const rec = new Ctor();
+    const lang = document.documentElement.getAttribute('data-ui-lang');
+    rec.lang = lang === 'hindi' || lang === 'sanskrit' ? 'hi-IN' : 'en-IN';
+    rec.interimResults = true;
+    rec.continuous = false;
+    rec.onresult = (e) => {
+      let transcript = '';
+      for (let i = 0; i < e.results.length; i++) {
+        transcript += e.results[i][0].transcript;
+      }
+      const text = transcript.trim();
+      if (!text) return;
+      setQuery(activeScope ? `${activeScope.token} ${text}` : text);
+    };
+    rec.onend = () => setListening(false);
+    rec.onerror = () => setListening(false);
+    recognitionRef.current = rec;
+    rec.start();
+    setListening(true);
     inputRef.current?.focus();
   };
 
@@ -1208,6 +1296,33 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                     <WifiOff className="h-3 w-3" aria-hidden="true" />
                     <span className="hidden sm:inline">Offline</span>
                   </span>
+                )}
+                {!activeScope && (
+                  <button
+                    type="button"
+                    onClick={openScopeMenu}
+                    className="focus-ring flex h-11 w-11 items-center justify-center rounded-control text-label-tertiary hover:bg-fill-quaternary hover:text-tint transition"
+                    aria-label="Scope by scripture / शास्त्र-सीमा चुनें"
+                    title="Scope by scripture (@)"
+                  >
+                    <AtSign className="h-4 w-4" aria-hidden="true" />
+                  </button>
+                )}
+                {speechSupported && (
+                  <button
+                    type="button"
+                    onClick={toggleVoiceInput}
+                    aria-pressed={listening}
+                    className={`focus-ring flex h-11 w-11 items-center justify-center rounded-control transition ${
+                      listening
+                        ? 'bg-rose-500/15 text-rose-600 dark:text-rose-400 animate-pulse'
+                        : 'text-label-tertiary hover:bg-fill-quaternary hover:text-tint'
+                    }`}
+                    aria-label={listening ? 'Stop voice input / सुनना बन्द करें' : 'Voice search / बोलकर खोजें'}
+                    title={listening ? 'Stop voice input' : 'Voice search'}
+                  >
+                    <Mic className="h-4 w-4" aria-hidden="true" />
+                  </button>
                 )}
                 {query ? (
                   <>
