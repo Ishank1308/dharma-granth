@@ -19,7 +19,7 @@ import { verseStaticParams } from '@/lib/verse-pages';
 import { commentaryFor, verseMeaningSummary } from '@/lib/verse-meaning';
 import { verseOgPath, versePageHref, verseSlug } from '@/lib/verse-paths';
 import { scriptureLastChanged } from '@/lib/content-dates';
-import { cleanVerseField, splitVyakhyaCommentary, verseLines, formatVerseRef, withPassageMeaning, extractVerseSpeaker } from '@/lib/verse-format';
+import { cleanVerseField, isReadableCommentary, splitVyakhyaCommentary, verseLines, formatVerseRef, withPassageMeaning, extractVerseSpeaker } from '@/lib/verse-format';
 import { resolveVerseKnowledge } from '@/lib/knowledge-graph';
 import { TrustBadges } from '@/app/components/TrustBadges';
 import { VerseCompletion } from '@/app/components/understand/VerseCompletion';
@@ -337,6 +337,17 @@ export default async function VersePage(props: PageProps) {
     verse.wordMeaning,
   );
   const explanation = vyakhya ?? commentary;
+  // A verse with a Hindi व्याख्या and an English commentary shows both, so an English reader is not left with
+  // Hindi alone. OCR lines, placeholders and stock sentences stay out (lib/verse-format isReadableCommentary).
+  const englishCommentary =
+    vyakhya && commentary && isReadableCommentary(commentary, verses.flatMap((v) => [v.explanation, v.commentary]))
+      ? commentary
+      : undefined;
+  // Many Upanishad files carry that commentary a second time in the word-meaning field. Once it shows as the
+  // explanation or the commentary, the word-by-word section must not repeat it as if it were a gloss.
+  const shownProse = englishCommentary ?? explanation;
+  const wordMeaning =
+    verse.wordMeaning && shownProse && verse.wordMeaning.trim() === shownProse.trim() ? undefined : verse.wordMeaning;
   const science = comment?.science ?? verse.science;
   const lesson = comment?.lifeLesson ?? verse.lifeLesson;
 
@@ -501,7 +512,7 @@ export default async function VersePage(props: PageProps) {
           number: verse.number,
           sanskrit: verse.sanskrit,
           transliteration: verse.transliteration,
-          wordMeaning: verse.wordMeaning,
+          wordMeaning,
           hindi: verse.hindi,
           hindiRange: verse.hindiRange,
           hindiSeeVerse: verse.hindiSeeVerse,
@@ -510,6 +521,7 @@ export default async function VersePage(props: PageProps) {
           translationRange: verse.translationRange,
           translationSeeVerse: verse.translationSeeVerse,
           explanation,
+          commentary: englishCommentary,
           reflection: lesson,
           research: science,
           lineExplanations: LINE_EXPLANATIONS[verseKey(meta.id, chapterId, verse.number)],

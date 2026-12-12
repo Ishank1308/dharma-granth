@@ -271,6 +271,11 @@ export function ReaderLayers({
   const resHi = isHi(verse.research);
   const showMarma = Boolean(insight?.marma && settings.showCommentary && !settings.liteMode);
   const hasVyakhya = settings.showCommentary && (showMarma || Boolean(verse.explanation) || Boolean(verse.commentary));
+  // With a Hindi व्याख्या and an English commentary on the same verse, a reader who chose one language reads
+  // the explanation in it, as with the meanings above. Deeper study and "all" keep both; a lone one always shows.
+  const twoExplanations = Boolean(verse.explanation && verse.commentary && expHi && !comHi);
+  const showExplanationHi = !(twoExplanations && settings.preferredLanguage === 'english' && !isDeep);
+  const showCommentaryEn = !(twoExplanations && settings.preferredLanguage === 'hindi' && !isDeep);
   const modernParsed = verse.reflection ? parseModernContext(verse.reflection) : null;
   const showModernLesson = Boolean(!settings.liteMode && verse.reflection && modernParsed
     && (!modernParsed.hasStructuredFormat || modernParsed.contextText || modernParsed.applicationText));
@@ -680,7 +685,7 @@ export function ReaderLayers({
             labelHi: SACRED_SECTION_LABEL.vyakhya.hi,
             labelEn: SACRED_SECTION_LABEL.vyakhya.en,
             icon: Lightbulb,
-            hint: 'श्लोक का सरल हिन्दी विवेचन',
+            hint: expHi && showExplanationHi ? 'श्लोक का सरल हिन्दी विवेचन' : 'A plain explanation of the verse',
             defaultOpen: true,
             content: (
               <div className="space-y-4">
@@ -697,7 +702,7 @@ export function ReaderLayers({
                     </blockquote>
                   </figure>
                 )}
-                {verse.explanation && (
+                {verse.explanation && showExplanationHi && (
                   <Layer
                     id="layer-explanation"
                     kind="editorial"
@@ -715,11 +720,12 @@ export function ReaderLayers({
                     </p>
                   </Layer>
                 )}
-                {verse.commentary && (
+                {verse.commentary && showCommentaryEn && (
                   <Layer
                     id="layer-commentary"
                     kind="editorial"
                     title="Commentary & Explanation"
+                    titleHi="टीका"
                     collapsible={false}
                   >
                     <p
