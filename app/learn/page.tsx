@@ -7,8 +7,6 @@ import { PageCover } from '@/app/components/PagePhoto';
 import { learningPaths, type LearningFormat } from '@/data/learning-paths';
 import { useStudyProgress } from '@/lib/useStudyProgress';
 import { CalmProgress } from '@/app/components/CalmProgress';
-import { SadhanaPortability } from '@/app/components/SadhanaPortability';
-import { BackupRestore } from '@/app/components/BackupRestore';
 import { JsonLd } from '@/app/components/JsonLd';
 import { courseListLd, pageLd } from '@/lib/jsonld';
 import { ChevronDown, ChevronUp, CheckCircle2, Search } from 'lucide-react';
@@ -308,11 +306,6 @@ export default function LearnPage() {
           ))}
         </ol>
       </section>
-
-      <div className="mx-auto max-w-content space-y-4 px-gutter pb-8 pt-16">
-        <SadhanaPortability />
-        <BackupRestore />
-      </div>
     </main>
   );
 }

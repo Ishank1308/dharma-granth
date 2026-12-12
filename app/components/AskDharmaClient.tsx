@@ -19,7 +19,7 @@ import {
 import type { CopilotAnswer } from '@/lib/copilot';
 import { COPILOT_EXAMPLES } from '@/lib/copilot-examples';
 import { matchQuestions, type QuestionMatch, type QuestionBankEntry } from '@/lib/granth-answers-match';
-import { CREDENTIAL_KEYS } from '@/lib/backup';
+import { CREDENTIAL_KEYS } from '@/lib/own-data';
 
 interface AskSlashCommand {
   id: string;

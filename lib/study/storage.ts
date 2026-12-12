@@ -14,14 +14,13 @@ import type {
   ReadingPosition,
   ReadingHistoryEntry,
   OfflineReadingPack,
-  DharmaStudyBackupV2,
 } from './types';
 
 export const STUDY_UPDATE_CHANNEL = 'dharma-study-updates';
 export const STUDY_UPDATE_STORAGE_KEY = 'dharma-study-update-signal';
 const MAX_READING_HISTORY = 1000;
 
-const STUDY_BACKUP_STORES = [
+const STUDY_STORES = [
   'study_collections',
   'saved_verses',
   'personal_annotations',
@@ -183,21 +182,6 @@ export async function deleteJournalEntry(id: string): Promise<void> {
   tx.objectStore('journal_entries').delete(id);
   await awaitTx(tx, 'Failed to delete journal entry');
   notifyChange('journal_entries', 'delete', id);
-}
-
-/** Restore only private journal entries. Replace clears and writes in one transaction. */
-export async function restoreJournalEntries(
-  entries: readonly JournalEntry[],
-  mode: 'merge' | 'replace',
-): Promise<void> {
-  const db = await getGranthDB();
-  const tx = db.transaction('journal_entries', 'readwrite');
-  const store = tx.objectStore('journal_entries');
-  if (mode === 'replace') store.clear();
-  entries.forEach((entry) => store.put(entry));
-
-  await awaitTx(tx, 'Could not restore journal entries');
-  notifyChange('journal_entries', mode === 'replace' ? 'wipe' : 'save');
 }
 
 /** Clear the private journal without touching notes, bookmarks, or reading history. */
@@ -485,102 +469,12 @@ export async function deleteOfflinePack(id: string): Promise<void> {
   notifyChange('offline_packs', 'delete', id);
 }
 
-// ── 6. COMPREHENSIVE BACKUP & ZERO-SERVER RESTORE ──────────────────────────
-
-export async function exportFullStudyBackup(): Promise<DharmaStudyBackupV2> {
-  const [collections, savedVerses, annotations, journal, readingHistory, readingPositions] =
-    await Promise.all([
-      getAllCollections(),
-      getAllSavedVerses(),
-      getAllAnnotations(),
-      getAllJournalEntries(),
-      getAllReadingHistory(500),
-      getAllReadingPositions(),
-    ]);
-
-  const preferences: Record<string, string> = {};
-  if (typeof window !== 'undefined' && window.localStorage) {
-    const prefKeys = [
-      'dharma-theme',
-      'dharma-theme-chosen',
-      'dharma_reader_layers',
-      'dharma_reader_fontsize',
-      'dharma_haptics_enabled',
-      'dharma.desk.pin',
-    ];
-    prefKeys.forEach((k) => {
-      const v = window.localStorage.getItem(k);
-      if (v) preferences[k] = v;
-    });
-  }
-
-  return {
-    version: 2,
-    exportedAt: new Date().toISOString(),
-    source: 'dharmagranth.dev',
-    stats: {
-      journalCount: journal.length,
-      annotationCount: annotations.length,
-      savedVerseCount: savedVerses.length,
-      collectionCount: collections.length,
-      historyCount: readingHistory.length,
-    },
-    collections,
-    savedVerses,
-    annotations,
-    journal,
-    readingHistory,
-    readingPositions,
-    preferences,
-  };
-}
-
-export async function restoreFullStudyBackup(backup: DharmaStudyBackupV2): Promise<boolean> {
-  if (!backup || backup.version !== 2 || (backup.source !== 'dharmagranth.in' && backup.source !== 'dharmagranth.dev')) {
-    throw new Error('Invalid or incompatible Dharma Granth backup file');
-  }
-
-  const db = await getGranthDB();
-  const tx = db.transaction([...STUDY_BACKUP_STORES], 'readwrite');
-
-  const writeItems = (storeName: (typeof STUDY_BACKUP_STORES)[number], items: unknown) => {
-    if (!Array.isArray(items)) return;
-    const store = tx.objectStore(storeName);
-    for (const item of items) {
-      if (item && typeof item === 'object' && !Array.isArray(item)) {
-        store.put(item);
-      }
-    }
-  };
-
-  writeItems('study_collections', backup.collections);
-  writeItems('saved_verses', backup.savedVerses);
-  writeItems('personal_annotations', backup.annotations);
-  writeItems('journal_entries', backup.journal);
-  writeItems('reading_history', backup.readingHistory);
-  writeItems('reading_positions', backup.readingPositions);
-
-  await awaitTx(tx, 'Failed to restore study backup');
-
-  // Restore preferences into localStorage
-  if (backup.preferences && typeof window !== 'undefined' && window.localStorage) {
-    Object.entries(backup.preferences).forEach(([k, v]) => {
-      try {
-        window.localStorage.setItem(k, String(v));
-      } catch {
-        // Ignore localStorage quota or security errors so a valid IndexedDB restore succeeds
-      }
-    });
-  }
-
-  notifyChange('all', 'save');
-  return true;
-}
+// ── 6. CLEAR ALL PERSONAL STUDY DATA ───────────────────────────────────────
 
 export async function clearAllPersonalStudyData(): Promise<void> {
   const db = await getGranthDB();
-  const tx = db.transaction([...STUDY_BACKUP_STORES], 'readwrite');
-  for (const s of STUDY_BACKUP_STORES) {
+  const tx = db.transaction([...STUDY_STORES], 'readwrite');
+  for (const s of STUDY_STORES) {
     tx.objectStore(s).clear();
   }
   await awaitTx(tx, 'Failed to clear personal study data');

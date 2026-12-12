@@ -133,26 +133,6 @@ test('service worker registers and serves an opened page offline', async ({ page
   await context.setOffline(false);
 });
 
-test('dashboard backup exports bookmarks and restores them', async ({ page }) => {
-  await page.goto('/practice/dashboard/');
-  await page.evaluate(() => localStorage.setItem('dharma.bookmarkedVerses', '["x"]'));
-  const download = page.waitForEvent('download');
-  await page.locator('section[aria-labelledby="backup-heading"]').getByRole('button', { name: /export/i }).click();
-  const file = await download;
-  const path = await file.path();
-  const json = JSON.parse(require('node:fs').readFileSync(path!, 'utf8'));
-  expect(json.format).toBe('dharma-granth-backup');
-  expect(json.data['dharma.bookmarkedVerses']).toBe('["x"]');
-
-  await page.evaluate(() => localStorage.clear());
-  page.on('dialog', (dialog) => dialog.accept());
-  await page.locator('section[aria-labelledby="backup-heading"]').locator('input[type=file]').setInputFiles(path!);
-  await page.waitForLoadState('load');
-  await expect
-    .poll(() => page.evaluate(() => localStorage.getItem('dharma.bookmarkedVerses')))
-    .toBe('["x"]');
-});
-
 test('sacred mantras reveal detailed explanation inline without redirecting', async ({ page }) => {
   await page.goto('/mantras/');
   const card = page.locator('article#gayatri-mantra');

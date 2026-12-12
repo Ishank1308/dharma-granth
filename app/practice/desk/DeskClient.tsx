@@ -4,12 +4,11 @@ import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react
 import Link from '@/app/components/SiteLink';
 import { ArrowDown, ArrowUp, Lock, Trash2, Wifi, WifiOff } from 'lucide-react';
 import { RecommendationCards } from '@/app/components/study/RecommendationCards';
-import { BackupRestore } from '@/app/components/BackupRestore';
 import { PracticeSubNav } from '@/app/components/practice/PracticeSubNav';
 import { HistoryControls } from './HistoryControls';
 import { SavedCollections } from './SavedCollections';
 import { daysAgo } from '@/lib/format';
-import { clearOwnData } from '@/lib/backup';
+import { clearOwnData } from '@/lib/own-data';
 import { clearAllPersonalStudyData } from '@/lib/study/storage';
 import { readRecentChapters, type ChapterVisit } from '@/lib/reading-history';
 import { READING_JOURNEYS } from '@/data/reading-journeys';
@@ -197,7 +196,7 @@ export function DeskClient() {
   };
 
   const clearAll = async () => {
-    if (!window.confirm('Delete everything stored by Dharma Granth in this browser (saved verses, notes, journal, queue, journeys, settings, Sadhana)? This cannot be undone.\n\nBack up first if you may want it again.')) return;
+    if (!window.confirm('Delete everything stored by Dharma Granth in this browser (saved verses, notes, journal, queue, journeys, settings, Sadhana)? This cannot be undone.')) return;
     const n = clearOwnData();
     await clearAllPersonalStudyData().catch(() => {});
     window.dispatchEvent(new Event(BOOKMARKS_CHANGED_EVENT));
@@ -231,7 +230,7 @@ export function DeskClient() {
           <span lang="hi" data-bi="hi" data-bi-lead className="block font-devanagari text-lg font-normal text-dharma-muted">मेरा अध्ययन-पटल</span>
         </h1>
         <p className="mt-2 text-sm text-dharma-muted">
-          <strong className="text-dharma-text">Stored only in this browser.</strong> No account, nothing uploaded. Clearing your browser data, or using another device, will not carry this over unless you export a backup. Notes are never shared by the share buttons.
+          <strong className="text-dharma-text">Stored only in this browser.</strong> No account, nothing uploaded. Clearing your browser data removes it, and it does not carry over to another device. Notes are never shared by the share buttons.
         </p>
         {online !== null ? (
           <p className="mt-2 inline-flex items-center gap-2 rounded-full border border-dharma-border px-3 py-1 text-sm text-dharma-muted" role="status">
@@ -358,7 +357,6 @@ export function DeskClient() {
 
           <Section id="settings-h" title="Language and reader settings" titleHi="भाषा एवं सेटिंग">
             <p className="text-dharma-muted">Reader settings (text size, language, depth, focus mode) are saved in this browser. Change them from the settings button on any verse, or <Link href="/learn/start/" className="underline underline-offset-2">redo Start My Journey</Link>.</p>
-            <BackupRestore />
           </Section>
 
           <Section id="pin-h" title="Optional PIN" titleHi="वैकल्पिक पिन">

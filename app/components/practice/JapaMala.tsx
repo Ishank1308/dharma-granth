@@ -24,7 +24,7 @@ import { RudrakshaBead, RudrakshaDefs, SilkTassel } from './Rudraksha';
  * - The count is committed the moment a bead is counted; the spring only follows it, so fast japa never loses a
  *   bead to an animation in flight.
  * - Same storage as the previous counter (dharma.practice.japa and its sound / vibration preferences), so the
- *   day's count, malas and backups carry over.
+ *   day's count and malas carry over.
  * - Sound is synthesised with the Web Audio API (no audio files); vibration no-ops where unsupported.
  */
 
@@ -225,7 +225,7 @@ export function JapaMala() {
   const [wakeLock, setWakeLock] = useState<WakeLockSentinel | null>(null);
   const [wakeLockSupported, setWakeLockSupported] = useState(false);
 
-  // Follow the stored count when it changes from outside (another tab, a backup restore, a new day).
+  // Follow the stored count when it changes from outside (another tab, a new day).
   useEffect(() => {
     if (!turningRef.current && Math.round(pos.get()) !== count) pos.set(count);
   }, [count, pos]);
