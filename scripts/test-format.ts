@@ -1,7 +1,7 @@
 /** Run: npm run test:format */
 import assert from 'node:assert/strict';
 import { chapterCount, countLabel, daysAgo, dayCount, formatDate, formatNumber, languageLabel, parseLocalDate, plural, scriptureTitle, sessionCount, verseCount } from '../lib/format';
-import { toAsciiDigits } from '../lib/verse-format';
+import { isReadableCommentary, splitVyakhyaCommentary, toAsciiDigits } from '../lib/verse-format';
 
 assert.equal(plural(0, 'verse'), 'verses');
 assert.equal(plural(1, 'verse'), 'verse');
@@ -38,5 +38,30 @@ assert.equal(scriptureTitle({ title: 'Bhagavad Gita', titleSanskrit: 'श्र�
 assert.equal(scriptureTitle({ title: 'Isha Upanishad' }, 'hi'), 'Isha Upanishad');
 assert.equal(languageLabel('hi', 'en'), 'Hindi');
 assert.equal(languageLabel('xx'), 'xx');
+
+// English commentary beside a Hindi व्याख्या: real prose passes; OCR lines, placeholders and stock sentences do not.
+const katha = "The most famous call-to-action in the Upaniṣads: 'uttiṣṭhata jāgrata' — 'rise, awake!'";
+assert.equal(isReadableCommentary(katha, [katha, 'Another commentary on the next verse of the chapter.']), true);
+assert.equal(isReadableCommentary('Sense: Suta said Rihis! As you desire to hear those things, listen to me.'), false);
+assert.equal(isReadableCommentary('Vidura Niti Chapter 3, Shloka 61: विदुरनीति श्लोक का अर्थ।'), false);
+const stock = 'In this verse, the text integrates Ayurvedic rasayana principles with esoteric Hatha Yoga.';
+assert.equal(isReadableCommentary(stock, [stock, stock, stock]), false);
+assert.equal(isReadableCommentary('Too short.'), false);
+assert.equal(isReadableCommentary(undefined), false);
+assert.deepEqual(splitVyakhyaCommentary(['उठो! जागो! श्रेष्ठ महापुरुषों के पास जाकर उस सत्य को जानो।', undefined, katha]), {
+  vyakhya: 'उठो! जागो! श्रेष्ठ महापुरुषों के पास जाकर उस सत्य को जानो।',
+  commentary: katha,
+});
+// Upanishad files repeat the commentary in the word-meaning field. It is prose, not a gloss, so it stays.
+assert.deepEqual(splitVyakhyaCommentary(['उठो! जागो! श्रेष्ठ महापुरुषों के पास जाकर उस सत्य को जानो।', undefined, katha], katha), {
+  vyakhya: 'उठो! जागो! श्रेष्ठ महापुरुषों के पास जाकर उस सत्य को जानो।',
+  commentary: katha,
+});
+// A real word list repeated as the commentary is still skipped, so glosses never pose as an explanation.
+const gloss = 'dharma-kṣetre—the land of dharma; kuru-kṣetre—at Kurukshetra; samavetāḥ—having gathered; yuyutsavaḥ—desiring to fight';
+assert.deepEqual(splitVyakhyaCommentary([undefined, undefined, gloss], gloss), { vyakhya: undefined, commentary: undefined });
+// A placeholder repeated in the word-meaning field stays hidden too.
+const placeholder = 'Vidura Niti Chapter 3, Shloka 61: विदुरनीति श्लोक का अर्थ।';
+assert.deepEqual(splitVyakhyaCommentary([undefined, undefined, placeholder], placeholder), { vyakhya: undefined, commentary: undefined });
 
 console.log('format: all assertions passed');
