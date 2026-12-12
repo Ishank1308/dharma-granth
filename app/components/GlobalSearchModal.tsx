@@ -1371,7 +1371,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
 
             {/* Filters: which group of results to show */}
             {result && allCategoryMatches > 0 && (
-              <div role="group" aria-label="Show results from" className="scroll-fade-x flex items-center gap-1.5 overflow-x-auto border-b border-separator bg-surface-canvas/60 py-2 pl-4 text-footnote">
+              <div role="group" aria-label="Show results from" className="scroll-fade-x flex shrink-0 items-center gap-1.5 overflow-x-auto border-b border-separator bg-surface-canvas/60 py-2 pl-4 text-footnote">
                 <button
                   type="button"
                   aria-pressed={selectedGroup === null}
@@ -1565,7 +1565,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
 
             {/* Quick-Pick Suggestions Horizontal Pill Row */}
             {quickPickSuggestions.length > 1 && !isActionQuery && (
-              <div className="flex items-center gap-2 overflow-x-auto no-scrollbar border-b border-separator/60 bg-surface-canvas/60 px-4 py-2 sm:px-6">
+              <div className="flex shrink-0 items-center gap-2 overflow-x-auto no-scrollbar border-b border-separator/60 bg-surface-canvas/60 px-4 py-2 sm:px-6">
                 <span className="text-[11px] font-medium text-label-tertiary shrink-0 mr-0.5">सुझाव · Quick:</span>
                 {quickPickSuggestions.map((item, idx) => (
                   <button
