@@ -144,6 +144,11 @@ assert.ok(chhathPuja, 'searching chhath should direct to /panchang/solar-vratas/
 const lalita = searchCoreIndex('lalita sahasranama').find(({ item }) => item.href === '/mantras/lalita-sahasranama/');
 assert.ok(lalita, 'searching lalita sahasranama should find lalita-sahasranama');
 
+for (const q of ['baglamukhi', 'bagalamukhi', 'baglamukhi mula mantra', 'बगलामुखी']) {
+  const baglamukhi = searchCoreIndex(q).find(({ item }) => item.href === '/mantras/baglamukhi-mula-mantra/');
+  assert.ok(baglamukhi, `searching ${q} should find baglamukhi-mula-mantra`);
+}
+
 const muhurta = searchCoreIndex('muhurta').find(({ item }) => item.href === '/panchang/muhurta/');
 assert.ok(muhurta, 'searching muhurta should direct to /panchang/muhurta/');
 
