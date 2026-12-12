@@ -1,11 +1,10 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import Link from '@/app/components/SiteLink';
-import { Download, Link2, StickyNote, Trash2, Upload } from 'lucide-react';
+import { Link2, StickyNote, Trash2 } from 'lucide-react';
 import { BOOKMARKS_KEY, readBookmarks, type SavedVerse } from '@/lib/reader-actions';
 import {
-  buildExport,
   buildSharePath,
   SHARE_MAX,
   collectionOf,
@@ -15,7 +14,6 @@ import {
   filterSaved,
   loadState,
   moveVerse,
-  parseExport,
   renameCollection,
   saveState,
   verseKey,
@@ -26,7 +24,6 @@ import { readHref } from '@/lib/verse-paths';
 import { track } from '@/lib/analytics';
 
 const NOTES_KEY = 'dharma.notes';
-const MAX_BYTES = 2 * 1024 * 1024;
 
 interface Note { scriptureId: string; chapterId: number; verseId: number | string; text: string; updatedAt: string }
 
@@ -46,8 +43,7 @@ const field = 'mt-1 block min-h-[44px] w-full rounded-xl border border-dharma-bo
 
 /**
  * Saved verses with collections: the five starting collections plus the
- * reader's own, search, a scripture filter, a private note per verse, and an
- * export that leaves notes out unless they are ticked.
+ * reader's own, search, a scripture filter and a private note per verse.
  */
 export function SavedCollections({ onChange, onQueue }: { onChange: () => void; onQueue: (item: { href: string; label: string }) => void }) {
   const [saved, setSaved] = useState<SavedVerse[]>([]);
@@ -60,9 +56,7 @@ export function SavedCollections({ onChange, onQueue }: { onChange: () => void; 
   const [renameTo, setRenameTo] = useState('');
   const [editing, setEditing] = useState<string | null>(null);
   const [draft, setDraft] = useState('');
-  const [withNotes, setWithNotes] = useState(false);
   const [msg, setMsg] = useState('');
-  const file = useRef<HTMLInputElement>(null);
 
   const reload = useCallback(() => {
     setSaved(readBookmarks());
@@ -105,52 +99,6 @@ export function SavedCollections({ onChange, onQueue }: { onChange: () => void; 
     setNotes(next);
     setEditing(null);
     onChange();
-  };
-
-  const download = () => {
-    try {
-      const body = buildExport(saved, state, withNotes ? readNotes().filter((n) => saved.some((v) => sameNote(n, v))) : undefined);
-      const url = URL.createObjectURL(new Blob([body], { type: 'application/json' }));
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `dharma-granth-saved-verses-${new Date().toISOString().slice(0, 10)}.json`;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      setTimeout(() => URL.revokeObjectURL(url), 10_000);
-      setMsg(withNotes ? 'Exported with your private notes.' : 'Exported. Private notes were left out.');
-    } catch {
-      setMsg('Could not export: browser storage may be blocked.');
-    }
-  };
-
-  const upload = async (f: File | undefined) => {
-    if (!f) return;
-    const reset = () => { if (file.current) file.current.value = ''; };
-    if (f.size > MAX_BYTES) { setMsg('That file is too large to be a saved-verses export.'); reset(); return; }
-    if (!window.confirm('Add the verses and collections in this file to this browser? Your current saved verses are kept.')) { reset(); return; }
-    try {
-      const parsed = parseExport(await f.text());
-      const have = new Set(readBookmarks().map(verseKey));
-      const fresh = parsed.saved.filter((v) => !have.has(verseKey(v))) as SavedVerse[];
-      localStorage.setItem(BOOKMARKS_KEY, JSON.stringify([...readBookmarks(), ...fresh]));
-      const merged: CollectionsState = {
-        ...state,
-        collections: [...state.collections, ...parsed.state.collections.filter((c) => !state.collections.some((x) => x.id === c.id))],
-        assign: { ...parsed.state.assign, ...state.assign },
-      };
-      saveState(merged);
-      if (parsed.notes.length) {
-        const existing = readNotes();
-        localStorage.setItem(NOTES_KEY, JSON.stringify([...existing, ...parsed.notes.filter((n) => !existing.some((e) => e.scriptureId === n.scriptureId && e.chapterId === n.chapterId && String(e.verseId) === String(n.verseId)))]));
-      }
-      reload();
-      onChange();
-      setMsg(`${verseCount(fresh.length)} added.`);
-    } catch {
-      setMsg('That is not a valid saved-verses file.');
-    }
-    reset();
   };
 
   // The list on screen, as a link: references and the collection name only, never notes.
@@ -261,13 +209,7 @@ export function SavedCollections({ onChange, onQueue }: { onChange: () => void; 
       </div>
 
       <div className="mt-3 flex flex-wrap items-center gap-2">
-        <label className="flex min-h-[44px] cursor-pointer items-center gap-2 text-sm text-dharma-text">
-          <input type="checkbox" checked={withNotes} onChange={(e) => setWithNotes(e.target.checked)} className="h-5 w-5 accent-saffron-700" /> Include my private notes in the export
-        </label>
-        <button type="button" className={btn} onClick={download}><Download className="h-4 w-4" aria-hidden="true" /> Export saved verses</button>
-        <button type="button" className={btn} onClick={() => file.current?.click()}><Upload className="h-4 w-4" aria-hidden="true" /> Import</button>
         <button type="button" className={btn} disabled={shown.length === 0} onClick={() => void copyShareLink()}><Link2 className="h-4 w-4" aria-hidden="true" /> Copy share link</button>
-        <input ref={file} type="file" accept="application/json,.json" className="sr-only" tabIndex={-1} aria-hidden="true" onChange={(e) => void upload(e.target.files?.[0])} />
       </div>
       <p role="status" aria-live="polite" className="mt-1 min-h-[1.25rem] text-sm text-dharma-muted">{msg}</p>
     </div>

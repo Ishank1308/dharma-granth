@@ -37,19 +37,8 @@ async function main() {
   assert.equal(history.isHistoryPaused(), false);
 
   history.recordChapterVisit(visit('ishavasya'));
-  const exported = history.exportHistory();
-  assert.ok(!/note/i.test(exported), 'export holds chapters and positions only');
   assert.equal(history.clearHistory(), 2);
   assert.equal(history.readRecentChapters().length, 0);
-  assert.equal(history.importHistory(exported), 2, 'export then import round-trips');
-  assert.equal(history.readRecentChapters().length, 2);
-
-  assert.throws(() => history.importHistory('{"format":"something-else","version":1,"visits":[]}'), /Not a Dharma Granth/);
-  assert.throws(() => history.importHistory('not json'));
-  const before = history.readRecentChapters().length;
-  const messy = JSON.stringify({ format: history.HISTORY_EXPORT_FORMAT, version: 1, visits: [{ scriptureId: '../x', scriptureTitle: 'x', chapterId: 1, chapterTitle: 'c', readAt: 'now' }, { nope: true }] });
-  assert.equal(history.importHistory(messy), 0, 'malformed entries are dropped');
-  assert.equal(history.readRecentChapters().length, before);
 
   /* ── Collections ── */
   const col = await import('../lib/verse-collections');
@@ -94,14 +83,6 @@ async function main() {
   assert.equal(col.filterSaved(saved, st, { collectionId: 'favourites' }).length, 1);
   assert.equal(col.filterSaved(saved, st, { query: 'kharma-not-there' }).length, 0);
 
-  // Export leaves private notes out unless they are explicitly passed.
-  const plain = col.buildExport(saved, st);
-  assert.ok(!plain.includes('private reminder') && !('notes' in JSON.parse(plain)));
-  const withNotes = col.buildExport(saved, st, [{ scriptureId: 'ishavasya', chapterId: 1, verseId: 1, text: 'private', updatedAt: 'x' }]);
-  assert.equal(col.parseExport(withNotes).notes.length, 1);
-  assert.equal(col.parseExport(plain).saved.length, 2);
-  assert.equal(col.parseExport(plain).state.assign[col.verseKey(v2)], 'favourites', 'export then import keeps assignments');
-  assert.throws(() => col.parseExport('{"format":"other","version":1}'), /Not a Dharma Granth/);
   const sharePath = col.buildSharePath('Prarthana & courage', [v1, v2]);
   const shared = col.parseSharePath(sharePath.slice(sharePath.indexOf('?')));
   assert.equal(shared.name, 'Prarthana & courage', 'share names survive URL encoding');
