@@ -1555,6 +1555,14 @@ svg.lucide {
         bottom: calc(env(safe-area-inset-bottom, 0px) + 8px);
         border-radius: var(--radius-card);
     }
+    /* Dark theme: on a black page the glass had so little body that the lines scrolling under
+       a bar stayed readable through it. Give the bars most of the card colour; the blur stays. */
+    :root:is([data-theme='night'], [data-theme='dark']) .phone-bar.apple-bar {
+        background-color: color-mix(in srgb, var(--dharma-card) 88%, transparent);
+    }
+    :root:is([data-theme='night'], [data-theme='dark']) .liquid-dock.phone-bar .liquid-glass {
+        background-color: color-mix(in srgb, var(--dharma-card) 82%, transparent);
+    }
 }
 @media (min-width: 1024px) {
     .liquid-dock {
@@ -1584,6 +1592,13 @@ svg.lucide {
     button:not([role='switch']):not(.tap-exempt),
     .tap-target {
         min-width: 44px;
+    }
+    /* iOS Safari zooms the whole page when a focused field's text is under 16px, and does not
+       zoom back out. Fields that are already 16px or larger keep their size. */
+    input:not([type='checkbox']):not([type='radio']):not([type='range']):not([type='hidden']):not(.text-body),
+    textarea:not(.text-body),
+    select:not(.text-body) {
+        font-size: max(16px, 1rem);
     }
 }
 
