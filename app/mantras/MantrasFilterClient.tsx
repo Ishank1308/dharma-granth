@@ -17,6 +17,7 @@ import {
 import { SITE_URL } from '@/lib/jsonld';
 import { NavagrahaMandalam } from './NavagrahaMandalam';
 import { OnThisPage } from '@/app/components/OnThisPage';
+import { MantraShareImageButton } from './MantraShareImageButton';
 
 type CategoryKey = 'all' | 'vedic' | 'shanti' | 'stotra';
 /** A mantra as the index carries it. A very long hymn arrives as its first whole verses plus its full verse count; its own page has the rest. */
@@ -536,6 +537,12 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
                       <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
                       <span className="sr-only sm:not-sr-only">WhatsApp</span>
                     </a>
+                    <MantraShareImageButton
+                      mantra={m}
+                      url={shareUrl(m)}
+                      compact
+                      className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-dharma-border bg-dharma-bg px-3.5 py-2 text-xs font-semibold text-dharma-text hover:border-saffron-500 transition"
+                    />
                   </div>
                   </div>
                 </div>

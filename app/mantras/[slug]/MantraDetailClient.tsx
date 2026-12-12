@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import type { SacredMantra } from '@/data/mantras';
 import { Copy, Check, MessageCircle } from 'lucide-react';
+import { MantraShareImageButton } from '../MantraShareImageButton';
 
 export function MantraDetailClient({ mantra, pageUrl }: { mantra: SacredMantra; pageUrl: string }) {
   const [copied, setCopied] = useState(false);
@@ -59,6 +60,8 @@ export function MantraDetailClient({ mantra, pageUrl }: { mantra: SacredMantra; 
           <MessageCircle className="w-4 h-4 text-emerald-600" />
           <span>Share on WhatsApp</span>
         </a>
+
+        <MantraShareImageButton mantra={mantra} url={pageUrl} />
       </div>
 
       {/* Translations */}

@@ -45,6 +45,12 @@ interface Props {
   data: SacredShareData;
   /** The card shape to open on (Download image opens on the 4:5 portrait). */
   initialFormat?: ShareFormat;
+  /** Window title; the verse page's own words when left out. */
+  heading?: string;
+  /** Hindi line under the title. */
+  headingHi?: string;
+  /** Shown above the card controls, e.g. a choice of which verse of a stotra to share. */
+  picker?: React.ReactNode;
 }
 
 const TONES: Array<{ id: ShareCardTone; name: string; nameHi: string }> = [
@@ -59,7 +65,15 @@ const CARD_FORMAT: Record<ShareFormat, ShareCardFormat> = {
   landscape: 'landscape',
 };
 
-export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story' }: Props) {
+export function SacredShareModal({
+  isOpen,
+  onClose,
+  data,
+  initialFormat = 'story',
+  heading = 'Share this verse',
+  headingHi = 'साझा करने हेतु सुंदर श्लोक चित्र बनाएं',
+  picker,
+}: Props) {
   const [format, setFormat] = useState<ShareFormat>(initialFormat);
   // Opened from "Download image" asks for a card format; each opening starts on the one asked for.
   useEffect(() => {
@@ -69,6 +83,18 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
   const [tone, setTone] = useState<ShareCardTone>('day');
   const [fit, setFit] = useState<ShareCardFit | null>(null);
   const [contentMode, setContentMode] = useState<ContentMode>('full');
+  // A text with no English or no Hindi meaning offers no mode that would show only the verse.
+  const hasEnglish = Boolean(data.translation?.trim());
+  const hasHindi = Boolean(data.hindi?.trim());
+  useEffect(() => {
+    if (
+      (contentMode === 'bilingual' && !hasEnglish) ||
+      (contentMode === 'hindi' && !hasHindi) ||
+      (contentMode === 'quote' && !data.quote)
+    ) {
+      setContentMode('full');
+    }
+  }, [contentMode, hasEnglish, hasHindi, data.quote]);
   const [busy, setBusy] = useState(false);
   const [copied, setCopied] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
@@ -148,7 +174,10 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
       const dataUrl = await toPng(cardRef.current, { pixelRatio: 2.5 });
       const a = document.createElement('a');
       a.href = dataUrl;
-      const safeSlug = (data.reference || data.title).toLowerCase().replace(/[^a-z0-9]+/g, '-');
+      const slugOf = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+      let safeSlug = slugOf(data.reference || data.title);
+      // A reference in Devanagari alone ("… · श्लोक 3") would leave only the number.
+      if (!/[a-z]/.test(safeSlug)) safeSlug = slugOf(`${data.title} ${data.reference}`);
       a.download = `dharmagranth-${safeSlug}-${format}.png`;
       a.click();
     } catch (err) {
@@ -223,10 +252,10 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
               </span>
               <div>
                 <h3 className="font-serif text-lg font-bold text-dharma-text">
-                  Share this verse
+                  {heading}
                 </h3>
-                <p className="text-2xs text-dharma-muted">
-                  साझा करने हेतु सुंदर श्लोक चित्र बनाएं
+                <p lang="hi" className="text-2xs text-dharma-muted">
+                  {headingHi}
                 </p>
               </div>
             </div>
@@ -243,6 +272,7 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
 
           {/* Controls: Format, Theme, Content */}
           <div className="space-y-3 bg-dharma-panel/60 p-3.5 rounded-2xl border border-dharma-border/50 text-xs">
+            {picker}
             {/* Aspect Ratio Format Pills */}
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="font-bold text-dharma-muted flex items-center gap-1">
@@ -352,28 +382,32 @@ export function SacredShareModal({ isOpen, onClose, data, initialFormat = 'story
                 >
                   Full (All)
                 </button>
-                <button
-                  type="button"
-                  onClick={() => setContentMode('bilingual')}
-                  className={`rounded-lg px-2 py-0.5 text-2xs font-semibold transition ${
-                    contentMode === 'bilingual'
-                      ? 'bg-dharma-text text-dharma-bg'
-                      : 'text-dharma-muted hover:text-dharma-text'
-                  }`}
-                >
-                  Sanskrit + English
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setContentMode('hindi')}
-                  className={`rounded-lg px-2 py-0.5 text-2xs font-semibold transition ${
-                    contentMode === 'hindi'
-                      ? 'bg-dharma-text text-dharma-bg'
-                      : 'text-dharma-muted hover:text-dharma-text'
-                  }`}
-                >
-                  Sanskrit + Hindi
-                </button>
+                {hasEnglish && (
+                  <button
+                    type="button"
+                    onClick={() => setContentMode('bilingual')}
+                    className={`rounded-lg px-2 py-0.5 text-2xs font-semibold transition ${
+                      contentMode === 'bilingual'
+                        ? 'bg-dharma-text text-dharma-bg'
+                        : 'text-dharma-muted hover:text-dharma-text'
+                    }`}
+                  >
+                    Sanskrit + English
+                  </button>
+                )}
+                {hasHindi && (
+                  <button
+                    type="button"
+                    onClick={() => setContentMode('hindi')}
+                    className={`rounded-lg px-2 py-0.5 text-2xs font-semibold transition ${
+                      contentMode === 'hindi'
+                        ? 'bg-dharma-text text-dharma-bg'
+                        : 'text-dharma-muted hover:text-dharma-text'
+                    }`}
+                  >
+                    Sanskrit + Hindi
+                  </button>
+                )}
                 {data.quote && (
                   <button
                     type="button"
