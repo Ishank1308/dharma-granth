@@ -1563,6 +1563,39 @@ svg.lucide {
     :root:is([data-theme='night'], [data-theme='dark']) .liquid-dock.phone-bar .liquid-glass {
         background-color: color-mix(in srgb, var(--dharma-card) 82%, transparent);
     }
+    /* The reader dock floats over the text being read. With nothing behind it, the bar's top
+       edge cut a line of the reading text in half and the line showed again in the gap under
+       the bar. A short fade to the page colour lets the lines dissolve before they reach the
+       bar, and gives the glass a plain backdrop. It belongs to the dock, so it leaves with the
+       dock when the dock hides on the way down, and it never takes a tap. */
+    .liquid-dock.phone-bar::before {
+        content: '';
+        position: absolute;
+        z-index: -1;
+        left: -0.75rem;
+        right: -0.75rem;
+        top: -2.25rem;
+        bottom: calc(-1 * (env(safe-area-inset-bottom, 0px) + 8px));
+        background: linear-gradient(to bottom, transparent, color-mix(in srgb, var(--dharma-bg) 94%, transparent) 2.25rem);
+        pointer-events: none;
+    }
+}
+/* Phones in the default two-language mode: the dock's English label is hidden under 480px for
+   room, and the rule that tucks the Hindi half of a control away (styles/components.css) hid
+   the Hindi name as well, which left four icons with no words. Under 480px the Hindi name is
+   the dock's label, as it already is with हिन्दी chosen. */
+@media (max-width: 480px) {
+    html:not([data-ui-lang]) .liquid-dock.phone-bar button [data-dock-label='hindi'][data-bi='hi'],
+    html[data-ui-lang='bilingual'] .liquid-dock.phone-bar button [data-dock-label='hindi'][data-bi='hi'] {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        width: auto !important;
+        height: auto !important;
+        padding: 0 0.125rem !important;
+        overflow: hidden !important;
+        clip-path: none !important;
+    }
 }
 @media (min-width: 1024px) {
     .liquid-dock {
