@@ -1,14 +1,20 @@
 'use client';
 
 import Link from '@/app/components/SiteLink';
-import { Bookmark, BookOpen, Home, Search, Sparkles } from 'lucide-react';
+import { Bookmark, BookOpen, CalendarDays, Home, Search, Sparkles } from 'lucide-react';
 import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
 /**
- * The phone tab bar: a floating glass bar a thumb's reach from the bottom, with the five primary
- * destinations (Home, Search, Library, Sadhana, Saved). The current one sits on a soft saffron
- * pill (motion.css), so the bar carries no other decoration.
+ * The phone tab bar: a floating glass bar a thumb's reach from the bottom (globals.css `.phone-bar`,
+ * the shape every phone bottom bar shares), with six destinations: Home, Search, Library, Sadhana,
+ * Panchang and Saved. The current one sits on a soft saffron pill (motion.css), so the bar carries
+ * no other decoration.
  */
+const TAB = 'group relative flex min-h-[44px] min-w-0 flex-col items-center justify-center gap-0.5 transition active:scale-95';
+const TAB_ON = 'font-semibold text-dharma-saffron';
+const TAB_OFF = 'text-dharma-muted hover:text-dharma-text';
+const LABEL = 'min-w-0 max-w-full truncate px-0.5 text-center text-[clamp(11px,3vw,13px)] tracking-tight';
+
 export function MobileBottomTabBar({
   isActive,
   bookmarkCount,
@@ -21,36 +27,29 @@ export function MobileBottomTabBar({
   return (
     <nav
       aria-label="Mobile quick navigation"
-      className="apple-bar mobile-tab-bar fixed inset-x-3 z-30 rounded-card border lg:hidden"
-      style={{
-        bottom: 'calc(env(safe-area-inset-bottom, 0px) + 8px)',
-      }}
+      className="apple-bar mobile-tab-bar phone-bar fixed z-30 border lg:hidden"
     >
-      <div className="grid h-14 grid-cols-5 px-1">
+      <div className="grid h-14 grid-cols-6 px-1">
         {/* 1. Home */}
         <Link
           href="/"
           onClick={() => setTimeout(() => triggerTactileFeedback('light', 'softTap'), 0)}
           aria-current={isActive('/') ? 'page' : undefined}
-          className={`group relative flex min-h-[44px] flex-col items-center justify-center gap-0.5 transition active:scale-95 ${
-            isActive('/')
-              ? 'font-semibold text-dharma-saffron'
-              : 'text-dharma-muted hover:text-dharma-text'
-          }`}
+          className={`${TAB} ${isActive('/') ? TAB_ON : TAB_OFF}`}
         >
           <Home className="h-5 w-5" aria-hidden="true" />
-          <span data-mobile-nav-label className="min-w-0 max-w-full truncate px-0.5 text-center text-[clamp(11px,3vw,13px)] tracking-tight">Home</span>
+          <span data-mobile-nav-label className={LABEL}>Home</span>
         </Link>
 
         {/* 2. Search Button */}
         <button
           type="button"
           onClick={onOpenSearch}
-          className="group relative flex min-h-[44px] flex-col items-center justify-center gap-0.5 text-dharma-muted transition active:scale-95 hover:text-dharma-text"
+          className={`${TAB} ${TAB_OFF}`}
           aria-label="खोजें (Search)"
         >
           <Search className="h-5 w-5" aria-hidden="true" />
-          <span data-mobile-nav-label className="min-w-0 max-w-full truncate px-0.5 text-center text-[clamp(11px,3vw,13px)] tracking-tight">Search</span>
+          <span data-mobile-nav-label className={LABEL}>Search</span>
         </button>
 
         {/* 3. Library */}
@@ -58,14 +57,10 @@ export function MobileBottomTabBar({
           href="/scriptures/"
           onClick={() => setTimeout(() => triggerTactileFeedback('light', 'softTap'), 0)}
           aria-current={isActive('/scriptures/') ? 'page' : undefined}
-          className={`group relative flex min-h-[44px] flex-col items-center justify-center gap-0.5 transition active:scale-95 ${
-            isActive('/scriptures/')
-              ? 'font-semibold text-dharma-saffron'
-              : 'text-dharma-muted hover:text-dharma-text'
-          }`}
+          className={`${TAB} ${isActive('/scriptures/') ? TAB_ON : TAB_OFF}`}
         >
           <BookOpen className="h-5 w-5" aria-hidden="true" />
-          <span data-mobile-nav-label className="min-w-0 max-w-full truncate px-0.5 text-center text-[clamp(11px,3vw,13px)] tracking-tight">Library</span>
+          <span data-mobile-nav-label className={LABEL}>Library</span>
         </Link>
 
         {/* 4. Sadhana */}
@@ -73,26 +68,29 @@ export function MobileBottomTabBar({
           href="/practice/"
           onClick={() => setTimeout(() => triggerTactileFeedback('light', 'softTap'), 0)}
           aria-current={isActive('/practice/') && !isActive('/practice/bookmarks/') ? 'page' : undefined}
-          className={`group relative flex min-h-[44px] flex-col items-center justify-center gap-0.5 transition active:scale-95 ${
-            isActive('/practice/') && !isActive('/practice/bookmarks/')
-              ? 'font-semibold text-dharma-saffron'
-              : 'text-dharma-muted hover:text-dharma-text'
-          }`}
+          className={`${TAB} ${isActive('/practice/') && !isActive('/practice/bookmarks/') ? TAB_ON : TAB_OFF}`}
         >
           <Sparkles className="h-5 w-5" aria-hidden="true" />
-          <span data-mobile-nav-label className="min-w-0 max-w-full truncate px-0.5 text-center text-[clamp(11px,3vw,13px)] tracking-tight">Sadhana</span>
+          <span data-mobile-nav-label className={LABEL}>Sadhana</span>
         </Link>
 
-        {/* 5. Saved Verses */}
+        {/* 5. Panchang */}
+        <Link
+          href="/panchang/"
+          onClick={() => setTimeout(() => triggerTactileFeedback('light', 'softTap'), 0)}
+          aria-current={isActive('/panchang/') ? 'page' : undefined}
+          className={`${TAB} ${isActive('/panchang/') ? TAB_ON : TAB_OFF}`}
+        >
+          <CalendarDays className="h-5 w-5" aria-hidden="true" />
+          <span data-mobile-nav-label className={LABEL}>Panchang</span>
+        </Link>
+
+        {/* 6. Saved Verses */}
         <Link
           href="/practice/bookmarks/"
           onClick={() => setTimeout(() => triggerTactileFeedback('light', 'softTap'), 0)}
           aria-current={isActive('/practice/bookmarks/') ? 'page' : undefined}
-          className={`group relative flex min-h-[44px] flex-col items-center justify-center gap-0.5 transition active:scale-95 ${
-            isActive('/practice/bookmarks/')
-              ? 'font-semibold text-dharma-saffron'
-              : 'text-dharma-muted hover:text-dharma-text'
-          }`}
+          className={`${TAB} ${isActive('/practice/bookmarks/') ? TAB_ON : TAB_OFF}`}
         >
           <div className="relative">
             <Bookmark className="h-5 w-5" aria-hidden="true" />
@@ -102,7 +100,7 @@ export function MobileBottomTabBar({
               </span>
             )}
           </div>
-          <span data-mobile-nav-label className="min-w-0 max-w-full truncate px-0.5 text-center text-[clamp(11px,3vw,13px)] tracking-tight">Saved</span>
+          <span data-mobile-nav-label className={LABEL}>Saved</span>
         </Link>
       </div>
     </nav>

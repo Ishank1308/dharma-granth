@@ -1542,6 +1542,20 @@ svg.lucide {
         display: none !important;
     }
 }
+
+/* One bottom bar on phones. The tab bar, the chapter dock, the verse navigation and the Ashtavakra
+   reader's navigation all float in the same place with the same shape: 12px from the sides, 8px
+   above the home indicator, card corners. Each keeps its own controls, so the thumb finds the bar
+   in one spot on every page. */
+@media (max-width: 1023px) {
+    .phone-bar {
+        position: fixed;
+        left: 0.75rem;
+        right: 0.75rem;
+        bottom: calc(env(safe-area-inset-bottom, 0px) + 8px);
+        border-radius: var(--radius-card);
+    }
+}
 @media (min-width: 1024px) {
     .liquid-dock {
         top: 50%;
