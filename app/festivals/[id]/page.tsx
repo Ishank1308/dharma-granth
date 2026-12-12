@@ -30,6 +30,7 @@ import {
   ListChecks,
 } from 'lucide-react';
 import { ShareCardButton } from '@/app/components/understand/ShareCard';
+import { ShareImageButton } from '@/app/components/share/ShareImageButton';
 import { OnThisPage } from '@/app/components/OnThisPage';
 import { PujaModeLauncher } from '@/app/components/puja/PujaModeLauncher';
 import { splitStep } from '@/app/components/puja/steps';
@@ -361,6 +362,28 @@ export default async function FestivalDetailPage(props: PageProps) {
                   <p className="text-xs sm:text-sm text-dharma-text pt-1 border-t border-dharma-border/60">
                     <strong>भावार्थ:</strong> {chant.translation}
                   </p>
+                  <ShareImageButton
+                    passages={[
+                      {
+                        id: `chant-${i + 1}`,
+                        label: `मन्त्र ${i + 1}`,
+                        data: {
+                          title: festival.name,
+                          reference: `${festival.sanskrit} · मन्त्र ${i + 1}`,
+                          sanskrit: chant.sanskrit,
+                          transliteration: chant.transliteration,
+                          // The chant's meaning on this page is the Hindi भावार्थ.
+                          hindi: chant.translation,
+                          translation: '',
+                          url: pageUrl,
+                        },
+                      },
+                    ]}
+                    label={`Share this ${festival.name} mantra as an image`}
+                    heading="Share this mantra"
+                    headingHi="साझा करने हेतु सुंदर मन्त्र चित्र बनाएं"
+                    className="focus-ring inline-flex min-h-[44px] max-w-full flex-wrap items-center gap-x-1.5 rounded-lg border border-dharma-border bg-dharma-card px-3 py-1.5 text-xs font-semibold text-dharma-text transition hover:border-saffron-400"
+                  />
                 </div>
               ))}
             </div>

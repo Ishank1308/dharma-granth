@@ -2,11 +2,12 @@ import type { Metadata } from 'next';
 import Link from '@/app/components/SiteLink';
 import { notFound } from 'next/navigation';
 import { clipDescription, pickTitle } from '@/lib/meta-text';
-import { getChapterData, getChapterMeta, getVerse, publishedChapterNumbers, verseHref, verseNeighbours } from '@/lib/ashtavakra';
+import { getChapterData, getChapterMeta, getVerse, keepDanda, publishedChapterNumbers, verseHref, verseNeighbours } from '@/lib/ashtavakra';
 import { VerseFull, VerificationBadge } from '../../VerseView';
 import { ReadMark } from '../../VerseBits';
 import { AshtavakraVerseReader } from '../../AshtavakraVerseReader';
 import { JsonLd } from '@/app/components/JsonLd';
+import { ShareImageButton } from '@/app/components/share/ShareImageButton';
 
 export function generateStaticParams() {
   return publishedChapterNumbers().flatMap((c) =>
@@ -151,7 +152,34 @@ export default async function VersePage(props: { params: Promise<{ chapter: stri
         <h1 lang="hi" className="font-bold" style={{ fontSize: 'clamp(1.6rem, 1.2rem + 1.5vw, 2.2rem)', lineHeight: 1.4 }}>
           अष्टावक्र गीता, श्लोक {v.verseNumber}
         </h1>
-        <p className="mt-2 flex flex-wrap items-center gap-2"><VerificationBadge status={v.verificationStatus} /></p>
+        <div className="mt-2 flex flex-wrap items-center gap-2">
+          <VerificationBadge status={v.verificationStatus} />
+          {/* A verse still being checked against the printed page is not put on a card without that note. */}
+          {v.verificationStatus === 'verified' && (
+            <ShareImageButton
+              passages={[
+                {
+                  id: v.verseNumber,
+                  label: `श्लोक ${v.verseNumber}`,
+                  data: {
+                    title: 'Ashtavakra Gita',
+                    reference: `अष्टावक्र गीता · श्लोक ${v.verseNumber}`,
+                    sanskrit: keepDanda(v.sanskrit),
+                    transliteration: v.iast || undefined,
+                    hindi: v.literalHindiMeaning || undefined,
+                    translation: v.englishTranslation || '',
+                    quote: v.oneLineSummaryHindi || undefined,
+                    url: pageUrl,
+                  },
+                },
+              ]}
+              label={`Share Ashtavakra Gita verse ${v.verseNumber} as an image`}
+              heading="Share this verse"
+              headingHi="साझा करने हेतु सुंदर श्लोक चित्र बनाएं"
+              className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-dharma-border bg-dharma-card px-3.5 text-xs font-semibold text-dharma-text transition hover:border-saffron-400"
+            />
+          )}
+        </div>
 
         <div className="mt-6">
           <VerseFull v={v} />
