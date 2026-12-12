@@ -4,6 +4,7 @@
  * Kept out of VerseCard.tsx: functions exported from a 'use client' module
  * cannot be called on the server.
  */
+import { parseWordMeanings } from './word-gloss';
 
 const DEVANAGARI_DIGITS = '०१२३४५६७८९';
 
@@ -137,7 +138,10 @@ export function isMostlyDevanagari(text: string | undefined): boolean {
  * Hindi exposition is the व्याख्या and English the commentary, whichever field
  * (Hindi commentary file, `explanation`, `commentary`) it was stored in.
  * A word-by-word gloss stored in a commentary field is skipped: the पदच्छेद
- * layer already shows it, and it is not an explanation.
+ * layer already shows it, and it is not an explanation. The reverse also happens:
+ * many legacy `wordMeaning` fields hold a copy of the commentary prose (Katha,
+ * Mundaka, Kena and other Upanishads). That prose is the commentary, so it is
+ * kept unless it is a placeholder (isReadableCommentary).
  */
 export function splitVyakhyaCommentary(
   candidates: Array<string | undefined>,
@@ -146,13 +150,34 @@ export function splitVyakhyaCommentary(
   let vyakhya: string | undefined;
   let commentary: string | undefined;
   const gloss = wordMeaning?.trim();
+  const glossIsWordList = Boolean(gloss) && (looksLikeWordGloss(gloss!) || parseWordMeanings(gloss).length >= 2);
   for (const text of candidates) {
     if (!text || !text.trim()) continue;
-    if ((gloss && text.trim() === gloss) || looksLikeWordGloss(text)) continue;
+    if (looksLikeWordGloss(text)) continue;
+    if (gloss && text.trim() === gloss && (glossIsWordList || !isReadableCommentary(text))) continue;
     if (isMostlyDevanagari(text)) vyakhya ??= text;
     else commentary ??= text;
   }
   return { vyakhya, commentary };
+}
+
+/**
+ * Is this English exposition fit to show beside a Hindi व्याख्या? Three kinds of text sit in the
+ * commentary fields without being commentary: the OCR "Sense: …" lines (a rough rendering of the
+ * verse, often with scan noise), "<Text> Chapter N, Shloka M: …" placeholders, and one stock
+ * sentence repeated down a chapter. `chapterTexts` is every explanation and commentary in the
+ * verse's chapter, its own included.
+ */
+export function isReadableCommentary(text: string | undefined, chapterTexts: Array<string | undefined> = []): boolean {
+  const t = text?.trim();
+  if (!t || t.length < 30) return false;
+  if (/^sense\s*:/i.test(t)) return false;
+  if (/\bchapter\s+\d+,\s*(shloka|verse|sutra|mantra)\s+\d+\s*:/i.test(t.slice(0, 80))) return false;
+  let same = 0;
+  for (const other of chapterTexts) {
+    if (other?.trim() === t && ++same > 1) return false;
+  }
+  return true;
 }
 
 /** "pada—meaning; pada—meaning; …": a word gloss, not prose. */
