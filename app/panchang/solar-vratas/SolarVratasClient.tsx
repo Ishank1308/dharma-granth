@@ -19,6 +19,8 @@ import {
 } from 'lucide-react';
 import { SOLAR_VRATAS, type SolarVrata } from '@/data/solar-vratas-data';
 import { useTodayPanchang } from '@/lib/useTodayPanchang';
+import { SITE_URL } from '@/lib/jsonld';
+import { ShareImageButton } from '@/app/components/share/ShareImageButton';
 
 interface SolarClientProps {
   /** Times for the day the site was built: shown only until the browser has today's. */
@@ -312,6 +314,28 @@ export function SolarVratasClient({ initialSolarTimes }: SolarClientProps) {
                               </>
                             )}
                           </button>
+                          <ShareImageButton
+                            passages={[
+                              {
+                                id: mantraKey,
+                                label: m.titleHi,
+                                data: {
+                                  title: vrata.name,
+                                  reference: `${vrata.nameHi} · ${m.titleHi}`,
+                                  sanskrit: m.sanskrit,
+                                  transliteration: m.iast,
+                                  hindi: m.hindi,
+                                  translation: m.english,
+                                  url: `${SITE_URL}/panchang/solar-vratas/#${vrata.slug}`,
+                                },
+                              },
+                            ]}
+                            label={`Share ${m.title} as an image`}
+                            heading="Share this mantra"
+                            headingHi="साझा करने हेतु सुंदर मन्त्र चित्र बनाएं"
+                            compact
+                            className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg border border-amber-300/60 bg-amber-100/50 dark:bg-amber-900/40 px-2.5 text-2xs font-semibold text-amber-900 dark:text-amber-200 hover:bg-amber-200/50"
+                          />
                         </div>
                       </div>
 

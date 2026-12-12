@@ -19,6 +19,8 @@ import {
   REGIONAL_UPAKARMA_TRADITIONS,
   UPAKARMA_FAQS,
 } from '@/data/upakarma-data';
+import { SITE_URL } from '@/lib/jsonld';
+import { ShareImageButton } from '@/app/components/share/ShareImageButton';
 
 export function UpakarmaClient() {
   const [activeStepIndex, setActiveStepIndex] = useState<number>(0);
@@ -229,6 +231,28 @@ export function UpakarmaClient() {
                       <Copy className="w-4 h-4" aria-hidden="true" />
                     )}
                   </button>
+                  <ShareImageButton
+                    passages={[
+                      {
+                        id: activeMantra.id,
+                        label: activeMantra.titleHi,
+                        data: {
+                          title: 'Upakarma',
+                          reference: `उपाकर्म · ${activeMantra.titleHi}`,
+                          sanskrit: activeMantra.sanskrit,
+                          transliteration: activeMantra.iast,
+                          hindi: activeMantra.hindi,
+                          translation: activeMantra.english,
+                          url: `${SITE_URL}/rituals/upakarma/`,
+                        },
+                      },
+                    ]}
+                    label={`Share ${activeMantra.title} as an image`}
+                    heading="Share this mantra"
+                    headingHi="साझा करने हेतु सुंदर मन्त्र चित्र बनाएं"
+                    compact
+                    className="focus-ring inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-lg border border-dharma-border bg-dharma-card px-2.5 text-xs font-semibold text-dharma-muted transition hover:bg-dharma-bg hover:text-saffron-700 dark:hover:text-saffron-300"
+                  />
                 </div>
               </div>
 

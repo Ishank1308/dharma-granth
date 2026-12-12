@@ -71,6 +71,7 @@
     "test:data-integrity": "tsx scripts/verify-data-integrity.ts",
     "test:panchang": "tsx scripts/test-panchang-day.ts",
     "test:format": "tsx scripts/test-format.ts",
+    "test:sacred-share": "tsx scripts/test-sacred-share.ts",
     "test:chandas": "tsx scripts/test-chandas.ts",
     "test:sanskrit-script": "tsx scripts/test-sanskrit-script.ts",
     "test:sitemap": "tsx scripts/test-sitemap.ts",
