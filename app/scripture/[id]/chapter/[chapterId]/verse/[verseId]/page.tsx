@@ -146,6 +146,16 @@ function opening(sanskrit: string | undefined, max = 24): string {
   return plain(phrase, max);
 }
 
+/** The verse's first line, whole. A shloka is never cut mid-word; only a long prose line is shortened, at a whole word. */
+function firstLine(sanskrit: string | undefined, max = 80): string {
+  const first = extractVerseSpeaker(undefined, verseLines(cleanVerseField(sanskrit))).verseLines[0] ?? '';
+  const flat = first.replace(/\s+/g, ' ').replace(/[|।॥\s]+$/, '').trim();
+  if (flat.length <= max) return flat;
+  const cut = flat.slice(0, max);
+  const lastSpace = cut.lastIndexOf(' ');
+  return `${(lastSpace > 0 ? cut.slice(0, lastSpace) : cut).trimEnd()}…`;
+}
+
 /** Detect classical Sanskrit chandas or sutra form from Devanagari akshara counts. */
 function detectVerseMeter(scriptureId: string, sanskrit: string | undefined): { sa: string; en: string } | undefined {
   if (!sanskrit) return undefined;
@@ -429,7 +439,7 @@ export default async function VersePage(props: PageProps) {
     ...knowledge.verses.map((v) => ({
       href: v.href,
       reference: v.reference,
-      subtitleHi: v.sanskrit ? plain(v.sanskrit, 36) : undefined,
+      subtitleHi: v.sanskrit ? firstLine(v.sanskrit) || undefined : undefined,
     })),
     ...knowledge.concepts.map((c) => ({
       href: c.href,

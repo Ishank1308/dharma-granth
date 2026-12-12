@@ -301,7 +301,7 @@ export function StudyCompanionRail({
                       {item.reference}
                     </span>
                     {(item.subtitleHi || item.subtitleEn) && (
-                      <span className="mt-0.5 block truncate text-[11px] text-dharma-muted">
+                      <span className="mt-0.5 block break-words text-[11px] leading-snug text-dharma-muted">
                         {item.subtitleHi && (
                           <span lang="hi" className="font-devanagari">{item.subtitleHi}</span>
                         )}

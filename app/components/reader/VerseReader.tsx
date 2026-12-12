@@ -405,7 +405,7 @@ export function VerseReader(props: VerseReaderProps) {
           </Link>
 
           <div className="min-w-0 flex-1">
-            <p lang="sa" className="truncate font-devanagari text-sm font-semibold leading-tight text-dharma-text">
+            <p lang="sa" className="truncate pt-0.5 font-devanagari text-sm font-semibold leading-normal text-dharma-text">
               {sanskritName}
             </p>
             <button
