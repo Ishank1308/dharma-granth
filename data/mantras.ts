@@ -5524,6 +5524,80 @@ Dhyana 3. At the time of japa one should remember the Mother: anointed with kumk
       },
     ],
   },
+  {
+    id: 'baglamukhi-mula-mantra',
+    slug: 'baglamukhi-mula-mantra',
+    title: 'Baglamukhi Mula Mantra',
+    titleHi: 'बगलामुखी मूल मन्त्र',
+    sanskrit: `॥ मूलमन्त्रः ॥
+ॐ ह्लीं बगलामुखि सर्वदुष्टानां वाचं मुखं पदं स्तम्भय जिह्वां कीलय बुद्धिं विनाशय ह्लीं ॐ स्वाहा ॥
+
+॥ ध्यानम् ॥
+सौवर्णासनसंस्थिता त्रिनयनां पीतांशुकोल्लासिनीं
+हेमाभाङ्गरुचिं शशाङ्कमुकुटां सच्चम्पकस्रग्युताम् ।
+हस्तैर्मुद्गरपाशवज्ररसनाः सम्बिभ्रतीं भूषणै-
+र्व्याप्ताङ्गीं बगलामुखीं त्रिजगतां संस्तम्भिनीं चिन्तयेत् ॥`,
+    transliteration: `|| mūlamantraḥ ||
+oṃ hlīṃ bagalāmukhi sarvaduṣṭānāṃ vācaṃ mukhaṃ padaṃ stambhaya jihvāṃ kīlaya buddhiṃ vināśaya hlīṃ oṃ svāhā ||
+
+|| dhyānam ||
+sauvarṇāsanasaṃsthitā trinayanāṃ pītāṃśukollāsinīṃ
+hemābhāṅgaruciṃ śaśāṅkamukuṭāṃ saccampakasragyutām |
+hastairmudgarapāśavajrarasanāḥ sambibhratīṃ bhūṣaṇair-
+vyāptāṅgīṃ bagalāmukhīṃ trijagatāṃ saṃstambhinīṃ cintayet ||`,
+    category: 'stotra',
+    categoryLabel: 'Tantric Mahavidya Mantra',
+    categoryLabelHi: 'तान्त्रिक महाविद्या मन्त्र',
+    rishi: 'नारद (Sage Narada)',
+    devata: 'बगलामुखी (Bagalamukhi, the yellow-clad Goddess who stills)',
+    chhandas: 'बृहती (Bṛhatī)',
+    source: 'Mantramahodadhi of Mahidhara; Narada Purana',
+    sourceCoordinates: 'Mantramahodadhi 10.1–6; Narada Purana, Purvabhaga, Adhyaya 86 (vv. 83–89 on Dharma Granth)',
+    sourceHref: '/scripture/naradapuran/chapter/85/',
+    wordMeanings: [
+      { sanskrit: 'ॐ ह्लीं', iast: 'oṃ hlīṃ', hindi: 'प्रणव और भगवती बगलामुखी का बीज', english: 'The pranava and the seed syllable (bija) of Bagalamukhi' },
+      { sanskrit: 'बगलामुखि', iast: 'bagalāmukhi', hindi: 'हे बगलामुखी! (सम्बोधन)', english: 'O Bagalamukhi (addressing the Goddess)' },
+      { sanskrit: 'सर्वदुष्टानाम्', iast: 'sarvaduṣṭānām', hindi: 'सभी दुष्टों (अनिष्ट करने वालों) की', english: 'Of all the wicked, all who intend harm' },
+      { sanskrit: 'वाचं मुखं पदम्', iast: 'vācaṃ mukhaṃ padam', hindi: 'वाणी, मुख और पद (गति) को', english: 'Their speech, their mouth and their steps' },
+      { sanskrit: 'स्तम्भय', iast: 'stambhaya', hindi: 'स्तम्भित करो, रोक दो', english: 'Bring to a standstill' },
+      { sanskrit: 'जिह्वां कीलय', iast: 'jihvāṃ kīlaya', hindi: 'जिह्वा को कीलित करो, बाँध दो', english: 'Pin down their tongue' },
+      { sanskrit: 'बुद्धिं विनाशय', iast: 'buddhiṃ vināśaya', hindi: 'बुद्धि का नाश करो', english: 'Undo their intellect, the mind that plans the harm' },
+      { sanskrit: 'ह्लीं ॐ स्वाहा', iast: 'hlīṃ oṃ svāhā', hindi: 'बीज, प्रणव और समर्पण का शब्द स्वाहा, जिनसे मन्त्र पूरा होता है', english: 'The bija, the pranava and svaha, the word of offering, which close the mantra' },
+      { sanskrit: 'सौवर्णासनसंस्थिता', iast: 'sauvarṇāsanasaṃsthitā', hindi: 'स्वर्ण के आसन पर विराजमान', english: 'Seated on a golden throne' },
+      { sanskrit: 'त्रिनयनाम्', iast: 'trinayanām', hindi: 'तीन नेत्रों वाली', english: 'Three-eyed' },
+      { sanskrit: 'पीतांशुकोल्लासिनीम्', iast: 'pītāṃśukollāsinīm', hindi: 'पीले वस्त्रों से शोभायमान', english: 'Shining in yellow garments' },
+      { sanskrit: 'हेमाभाङ्गरुचिम्', iast: 'hemābhāṅgarucim', hindi: 'जिनके अंगों की कान्ति स्वर्ण जैसी है', english: 'Her limbs glowing like gold' },
+      { sanskrit: 'शशाङ्कमुकुटाम्', iast: 'śaśāṅkamukuṭām', hindi: 'जिनके मुकुट में चन्द्रमा है', english: 'Crowned with the moon' },
+      { sanskrit: 'सच्चम्पकस्रग्युताम्', iast: 'saccampakasragyutām', hindi: 'सुन्दर चम्पा के फूलों की माला धारण किए', english: 'Wearing a garland of fine champaka flowers' },
+      { sanskrit: 'मुद्गरपाशवज्ररसनाः', iast: 'mudgarapāśavajrarasanāḥ', hindi: 'मुद्गर, पाश, वज्र और जिह्वा (परम्परा में शत्रु की जिह्वा मानी जाती है)', english: 'Club, noose, thunderbolt and a tongue (traditionally understood as the adversary\'s)' },
+      { sanskrit: 'त्रिजगतां संस्तम्भिनीम्', iast: 'trijagatāṃ saṃstambhinīm', hindi: 'तीनों लोकों को स्तम्भित करने वाली', english: 'She who stills the three worlds' },
+      { sanskrit: 'चिन्तयेत्', iast: 'cintayet', hindi: 'ध्यान करना चाहिए', english: 'One should meditate on her' },
+    ],
+    hindiMeaning: `मूल मन्त्र: ॐ ह्लीं। हे बगलामुखी! सभी दुष्टों की वाणी, मुख और पद (गति) को स्तम्भित करो, उनकी जिह्वा को कीलित करो, उनकी बुद्धि का नाश करो। ह्लीं ॐ स्वाहा।
+ध्यान: जो स्वर्ण के आसन पर विराजमान हैं, जिनके तीन नेत्र हैं, जो पीले वस्त्रों से शोभित हैं, जिनके अंगों की कान्ति स्वर्ण जैसी है, जिनके मुकुट में चन्द्रमा है, जो सुन्दर चम्पा के फूलों की माला पहने हैं, जो अपने हाथों में मुद्गर, पाश, वज्र और जिह्वा धारण करती हैं और जिनके अंग आभूषणों से भरे हैं, तीनों लोकों को स्तम्भित करने वाली उन बगलामुखी का ध्यान करना चाहिए।`,
+    englishMeaning: `Mula mantra: Om. Hlim. O Bagalamukhi, bring to a standstill the speech, the mouth and the steps of all the wicked; pin down their tongue; undo their intellect. Hlim. Om. Svaha.
+Dhyana: One should meditate on Bagalamukhi, who stills the three worlds: seated on a golden throne, three-eyed, shining in yellow garments, her limbs glowing like gold, crowned with the moon, wearing a garland of fine champaka flowers, holding in her hands a club, a noose, a thunderbolt and a tongue, her limbs covered with ornaments.`,
+    significance: 'Bagalamukhi is one of the ten Mahavidyas, worshipped as the Goddess of stambhana, the power that brings things to a standstill. Her 36-syllable mula mantra is set out in two classical texts that agree closely. The 16th-century Mantramahodadhi of Mahidhara (10.1–6) spells it out in coded letters, names Narada as its rishi, Brihati as its metre and Bagalamukhi as its deity, and gives the dhyana shown here. The Narada Purana (Purvabhaga, Adhyaya 86) has Sanatkumara teach the same mantra to Narada, with the same rishi, metre and deity, and introduces it as another form of Lakshmi. Both texts prescribe one lakh repetitions after meditating on her golden, yellow-clad form, followed by ten thousand oblations of champaka flowers, and both ask the worshipper to wear yellow, offer yellow flowers and count the japa on a mala of turmeric. The mantra asks her to still the speech, mouth and steps of all who intend harm and to undo the intent behind it. In practice today it is widely recited for protection from slander, hostile disputes and enemies.',
+    significanceHi: 'भगवती बगलामुखी दस महाविद्याओं में से एक हैं और स्तम्भन, अर्थात् हर अनिष्ट को रोक देने वाली शक्ति, की देवी के रूप में पूजी जाती हैं। उनका छत्तीस अक्षरों का मूल मन्त्र दो शास्त्रीय ग्रन्थों में मिलता है, जो आपस में लगभग पूरी तरह मेल खाते हैं। महीधर के सोलहवीं शताब्दी के ग्रन्थ मन्त्रमहोदधि (10.1–6) में यह मन्त्र सांकेतिक वर्णों में दिया गया है; वहाँ इसके ऋषि नारद, छन्द बृहती और देवता बगलामुखी बताए गए हैं, और यहाँ दिया गया ध्यान भी वहीं से है। नारद पुराण (पूर्वभाग, अध्याय 86) में सनत्कुमार यही मन्त्र इन्हीं ऋषि, छन्द और देवता के साथ नारद को बताते हैं और इसे लक्ष्मी का एक और अवतार कहकर प्रस्तुत करते हैं। दोनों ग्रन्थ उनके स्वर्णवर्ण, पीताम्बरधारी रूप का ध्यान करके एक लाख जप और फिर चम्पा के फूलों से दस हज़ार आहुतियों का विधान करते हैं, और दोनों में साधक के लिए पीले वस्त्र, पीले फूल और हल्दी की माला से जप का निर्देश है। मन्त्र देवी से प्रार्थना करता है कि अनिष्ट चाहने वालों की वाणी, मुख और गति को रोक दें और उनके अनिष्ट संकल्प को निष्फल कर दें। आज के व्यवहार में यह मन्त्र निन्दा, विवाद और शत्रुओं से रक्षा के लिए बहुत जपा जाता है।',
+    faqs: [
+      {
+        question: 'Where does the Baglamukhi mula mantra come from?',
+        answer: 'It is given in Mahidhara\'s Mantramahodadhi, Taranga 10, verses 1–6, which also states that the mantra has 36 syllables, and in the Narada Purana, Purvabhaga, Adhyaya 86 (verses 83–89 as numbered on Dharma Granth\'s Narada Purana page). Both name Narada as the rishi, Brihati as the metre and Bagalamukhi as the deity, and both describe her golden form holding a club, a noose, a thunderbolt and a tongue.',
+      },
+      {
+        question: 'Is the bija ह्लीं (hlīṃ) or ह्रीं (hrīṃ)?',
+        answer: 'Mantramahodadhi builds the bija from coded letters: gagana (ह), prithvi (ल), shanti (ई) and bindu (ं), which gives ह्लीं, and this page follows it. Some modern renderings print ह्रीं instead, and some manuals give a different metre in the viniyoga. The Narada Purana gives the bija in its own coded wording, which this page has not decoded independently. If you have received the mantra from a teacher, follow the form of your lineage.',
+      },
+      {
+        question: 'How do the texts say this mantra is to be practised?',
+        answer: 'Both texts prescribe one lakh (100,000) japa after meditating on the dhyana, followed by ten thousand homa oblations of champaka flowers (Mantramahodadhi 10.6; Narada Purana vv. 88–89). For her worship the practitioner wears yellow, uses a yellow garland and yellow flowers, and counts the japa on a mala made from turmeric (Mantramahodadhi 10.13–14; Narada Purana vv. 94–95). Separately from these texts, teachers in living traditions generally ask that the mula mantras of the Mahavidyas be received through initiation (diksha) from a qualified guru.',
+      },
+      {
+        question: 'Which text does this page follow, and were any words corrected?',
+        answer: 'The mantra and dhyana follow Mantramahodadhi 10.1–5. Where the transcription we read had evident typing slips (हेमाभाङरुचिं, जिहवाम, र्व्याप्ताङ्गी), we used the grammatical forms हेमाभाङ्गरुचिं, जिह्वां and र्व्याप्ताङ्गीं, which another published copy of the same dhyana also has. The opening word सौवर्णासनसंस्थिता is kept as the sources print it.',
+      },
+    ],
+  },
 ];
 
 export function getMantraBySlug(slug: string): SacredMantra | undefined {

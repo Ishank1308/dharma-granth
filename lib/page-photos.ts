@@ -139,4 +139,5 @@ export const MANTRA_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   'dakshinamurthy-stotram': 'forest', // the teacher under the banyan
   'shiva-mahimna-stotram': 'kailash',
   'lalita-sahasranama': 'devi',
+  'baglamukhi-mula-mantra': 'devi',
 };
