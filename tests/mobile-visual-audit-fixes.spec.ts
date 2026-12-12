@@ -30,13 +30,13 @@ test('long Ramayana introduction keeps primary reading action in the first mobil
   expect(bounds!.y + bounds!.height, 'Reading must be discoverable before a lengthy introduction').toBeLessThan(844);
 });
 
-test('five mobile navigation labels do not collide at 200% text resize', async ({ page }) => {
+test('six mobile navigation labels do not collide at 200% text resize', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
   await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
 
   const labels = page.locator('[data-mobile-nav-label]');
-  await expect(labels).toHaveCount(5);
+  await expect(labels).toHaveCount(6);
   const widths = await labels.evaluateAll((elements) => elements.map((element) => {
     const r = element.getBoundingClientRect();
     const parent = element.parentElement!.getBoundingClientRect();

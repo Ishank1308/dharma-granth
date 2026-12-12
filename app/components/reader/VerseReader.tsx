@@ -599,8 +599,8 @@ export function VerseReader(props: VerseReaderProps) {
       />
 
       {/* Mobile: sticky bottom verse navigation */}
-      <nav aria-label="Verse navigation" className={`apple-bar fixed inset-x-0 bottom-0 z-40 border-t sm:hidden ${LITE_COMPAT}`}>
-        <div className="flex items-center justify-between gap-1.5 px-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2 sm:gap-2 sm:px-3">
+      <nav aria-label="Verse navigation" className={`apple-bar phone-bar fixed z-40 border sm:hidden ${LITE_COMPAT}`}>
+        <div className="flex items-center justify-between gap-1.5 p-1 sm:gap-2">
           {mobileBarLink(prev, 'prev')}
           <button
             type="button"

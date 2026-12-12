@@ -73,8 +73,8 @@ function DockButton({
 
 /**
  * The reader's floating dock: Saṁhitā (plain reading), Anvaya (word by word),
- * Bhāṣya (commentary) and ⌘K. On phones it is a full-width bar in the bottom
- * navigation's place (the header menu still reaches every page), so the chapter
+ * Bhāṣya (commentary) and ⌘K. On phones it is a floating bar in the bottom
+ * navigation's place, with the same shape (globals.css `.phone-bar`) (the header menu still reaches every page), so the chapter
  * has one bar, not two stacked over the text. It hides there while scrolling
  * down through the text and returns on the way back up, like Safari's toolbar;
  * it stays up while a verse is lifted.
@@ -114,9 +114,9 @@ export function LiquidGlassDock({ mode, onModeChange, pinned = false }: Props) {
     <nav
       aria-label="पठन नियंत्रण · Reader dock"
       style={hidden && !pinned ? { transform: 'translateY(120px)', opacity: 0 } : undefined}
-      className={`${reduce ? '' : 'chrome-rise transition-[transform,opacity] duration-[var(--duration-base)] ease-[var(--ease-out)]'} liquid-dock fixed z-40 flex justify-center max-lg:inset-x-0`}
+      className={`${reduce ? '' : 'chrome-rise transition-[transform,opacity] duration-[var(--duration-base)] ease-[var(--ease-out)]'} liquid-dock phone-bar fixed z-40 flex justify-center`}
     >
-      <div className="liquid-glass relative flex items-center gap-0.5 p-1.5 max-lg:w-full max-lg:justify-around max-lg:rounded-none max-lg:pb-[calc(0.375rem+env(safe-area-inset-bottom,0px))] lg:flex-col lg:rounded-[2rem]">
+      <div className="liquid-glass relative flex items-center gap-0.5 p-1.5 max-lg:w-full max-lg:justify-around max-lg:rounded-card lg:flex-col lg:rounded-[2rem]">
         <DockButton active={mode === 'samhita'} label="Read" hintHi="पठन" sublabel="संहिता · Saṁhitā, the verses alone" onClick={() => onModeChange('samhita')}>
           <BookOpen className="h-[18px] w-[18px]" aria-hidden="true" />
         </DockButton>
