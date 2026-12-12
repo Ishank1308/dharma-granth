@@ -7,8 +7,6 @@ const journeyDetailPage = fs.readFileSync('app/learn/journeys/[id]/page.tsx', 'u
 const journeyListingClient = fs.readFileSync('app/learn/journeys/JourneysClient.tsx', 'utf8');
 const journeyReader = fs.readFileSync('app/learn/journeys/[id]/JourneyClient.tsx', 'utf8');
 const sitemap = fs.readFileSync('lib/sitemap-sections.ts', 'utf8');
-const portability = fs.readFileSync('app/components/SadhanaPortability.tsx', 'utf8');
-const generalBackup = fs.readFileSync('app/components/BackupRestore.tsx', 'utf8');
 const siteFooter = fs.readFileSync('app/components/SiteFooter.tsx', 'utf8');
 const dailyStudyHub = fs.readFileSync('app/components/daily/DailyDharmaDashboard.tsx', 'utf8');
 
@@ -35,9 +33,6 @@ assert.match(journeyReader, /Pause or leave this reading/);
 assert.match(journeyReader, /Clear read markers/);
 assert.doesNotMatch(journeyListingClient, /useSadhanaStreak|currentStreak|Personalized Next Step|Trophy|percent%/);
 assert.doesNotMatch(journeyReader, /useSadhanaStreak|currentStreak|percentComplete|Pathway Completed|Trophy/);
-assert.match(portability, /not encrypted/i);
-assert.doesNotMatch(portability, /fully encrypted|completely encrypted|पूर्णतः एन्क्रिप्टेड/i);
-assert.match(generalBackup, /readable and not encrypted/i);
 assert.doesNotMatch(`${siteFooter} ${dailyStudyHub}`, /zero tracking|100% private|completely private/i);
 assert.doesNotMatch(dailyStudyHub, /Recommended Next Teaching|Calm progress|reviewed verse|reviewed topics/i);
 

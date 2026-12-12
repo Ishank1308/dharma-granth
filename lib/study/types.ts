@@ -99,23 +99,3 @@ export interface OfflineReadingPack {
   versionHash: string;
   isComplete: boolean;
 }
-
-export interface DharmaStudyBackupV2 {
-  version: 2;
-  exportedAt: string;
-  source: 'dharmagranth.dev' | 'dharmagranth.in';
-  stats: {
-    journalCount: number;
-    annotationCount: number;
-    savedVerseCount: number;
-    collectionCount: number;
-    historyCount: number;
-  };
-  collections: PersonalCollection[];
-  savedVerses: SavedVerse[];
-  annotations: PersonalAnnotation[];
-  journal: JournalEntry[];
-  readingHistory: ReadingHistoryEntry[];
-  readingPositions: ReadingPosition[];
-  preferences: Record<string, string>;
-}

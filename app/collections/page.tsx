@@ -53,10 +53,7 @@ export default function CollectionsPage() {
         <span lang="hi" className="font-devanagari">पढ़ने की सूचियाँ</span>
       </h2>
       <p lang="hi" className="mt-2 text-sm leading-relaxed text-dharma-text">
-        ये सूचियाँ पहले से बने पृष्ठ खोलती हैं। खाता सर्वर नहीं है। दूसरी ब्राउज़र पर ले जाने के लिए साधना पृष्ठ की बैकअप फ़ाइल उपयोग करें।
-      </p>
-      <p className="mt-2 text-sm">
-        <Link href="/practice/desk/" className="focus-ring rounded font-semibold text-saffron-800 dark:text-saffron-300 underline underline-offset-2"><span data-bi="en">Backup &amp; restore</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">अध्ययन-पटल</span></Link>
+        ये सूचियाँ पहले से बने पृष्ठ खोलती हैं। खाता सर्वर नहीं है; आपकी प्रगति इसी ब्राउज़र में रहती है।
       </p>
       <ul className="mt-4 grid gap-4 md:grid-cols-2">
         {STUDY_PLAYLISTS.map((playlist) => (

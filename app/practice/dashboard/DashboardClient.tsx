@@ -3,7 +3,6 @@
 import dynamic from 'next/dynamic';
 import Link from '@/app/components/SiteLink';
 import { ArrowRight, BookOpen } from 'lucide-react';
-import { BackupRestore } from '@/app/components/BackupRestore';
 import { PracticeSubNav } from '@/app/components/practice/PracticeSubNav';
 import { WellbeingSnapshot } from '@/app/components/dashboard/WellbeingSnapshot';
 
@@ -44,9 +43,8 @@ export function DashboardClient() {
         <PracticeSubNav />
         <WellbeingSnapshot />
         <DailyDharmaDashboard />
-        <BackupRestore />
         <p className="pb-4 text-center text-xs leading-relaxed text-dharma-muted">
-          Your summary stays here on this device. You can pause local reading history, export a backup, or leave at any time.
+          Your summary stays here on this device. You can pause local reading history or leave at any time.
         </p>
       </div>
     </main>

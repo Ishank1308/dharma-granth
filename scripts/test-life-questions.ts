@@ -4,7 +4,6 @@ import path from 'node:path';
 import { wisdomLifeStages, wisdomReferenceHref } from '../data/wisdom-life-questions';
 import { courtKeywordQuestions } from '../data/wisdom-court-keywords';
 import { wisdomVerseHref } from '../lib/wisdom-links';
-import { restoreBackup, type BackupFile } from '../lib/backup';
 
 const ROOT = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT, 'public/data/scriptures-full');
@@ -91,30 +90,6 @@ for (const sample of [
   const [pathname, hash = ''] = link.split('#', 2);
   assert.ok(pathname.endsWith('/'), `wisdomVerseHref lacks trailing slash before # on ${link}`);
   assert.ok(hash.startsWith('verse-'), `Expected #verse- fragment on ${link}`);
-}
-
-// Verify backup VALUE_SHAPES validates dharma_manana_collection as a JSON array.
-{
-  const values = new Map<string, string>();
-  const storage: Storage = {
-    get length() { return values.size; },
-    clear() { values.clear(); },
-    key(i: number) { return [...values.keys()][i] ?? null; },
-    getItem(k: string) { return values.get(k) ?? null; },
-    removeItem(k: string) { values.delete(k); },
-    setItem(k: string, v: string) { values.set(k, String(v)); },
-  };
-  const base: BackupFile = {
-    format: 'dharma-granth-backup',
-    schemaVersion: 1,
-    version: 1,
-    exportedAt: new Date().toISOString(),
-    data: { dharma_manana_collection: JSON.stringify([{ text: 'Dharma', savedAt: '2026-12-10T00:00:00Z', url: '/scripture/bhagavadgita/' }]) },
-  };
-  assert.equal(restoreBackup(JSON.stringify(base), 'merge', storage), 1);
-  assert.throws(() =>
-    restoreBackup(JSON.stringify({ ...base, data: { dharma_manana_collection: '{"not":"an-array"}' } }), 'merge', storage),
-  );
 }
 
 console.log(
