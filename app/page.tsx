@@ -10,9 +10,9 @@ import { HomeSanctuaryGateway } from '@/app/components/home/HomeSanctuaryGateway
 import { HomeTrustStrip } from '@/app/components/HomeTrustStrip';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Dharma Granth — Calm, Bilingual Digital Scripture Library' },
+  title: { absolute: 'Dharma Granth — Gita, Vedas, Upanishads & Puranas with Hindi Meaning' },
   description:
-    'A tranquil, ad-free library of Hindu scriptures. Sanskrit, Hindi, and English appear where the published text includes them.',
+    'Bhagavad Gita, Vedas, Upanishads, Ramayana, Mahabharata and Puranas, verse by verse: Sanskrit with हिंदी अर्थ, English translation and व्याख्या. Free, no ads.',
   keywords: [
     'Bhagavad Gita',
     'Bhagavad Gita in Hindi',
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'Dharma Granth — Calm, Bilingual Digital Scripture Library',
+    title: 'Dharma Granth — Gita, Vedas, Upanishads & Puranas with Hindi Meaning',
     description:
-      'A tranquil, ad-free library of Hindu scriptures. Sanskrit, Hindi, and English appear where the published text includes them.',
+      'Bhagavad Gita, Vedas, Upanishads, Ramayana, Mahabharata and Puranas, verse by verse: Sanskrit with हिंदी अर्थ, English translation and व्याख्या. Free, no ads.',
     url: '/',
     images: [DEFAULT_OG_IMAGE],
   },
