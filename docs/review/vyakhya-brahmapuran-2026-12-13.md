@@ -1,8 +1,8 @@
 # Brahma Purana (brahmapuran) व्याख्या hand-over
 
-Status: 1803 entries in all.json (files brv000-brv120, keys 246:1 to 221:111 in br_miss.json order, not yet on master), 1721 high, 82 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+Status: 2163 entries in all.json (files brv000-brv144, keys 246:1 to 219:89 in br_miss.json order, not yet on master), 2071 high, 92 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
 
-Parts handed over so far: 5; parts.json lists the keys new in each part (part 5: 360 keys, 226:59 to 221:111).
+Parts handed over so far: 6; parts.json lists the keys new in each part (part 6: 360 keys, 221:112 to 219:89).
 Order: chapters run from 246 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly.
 
 ## How it was checked
@@ -98,22 +98,33 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 221:51: First line ('ऋते दिनम्', 'परम्') is too terse to settle: either 'at night bathe only at an eclipse' or 'eclipse bathing is best'; both stated. Second line: not to wipe limbs with the garment's ends, cloth or hands.
 - 221:68: The middle phrase 'स्पर्शे वास्पृष्टस्य' looks corrupt (the Vishnu Purana parallel is often read with touching a cow's back, unverified here); the text says only the certain alternatives (rinsing, seeing the sun, touching the right ear).
 - 221:93: Mantra-phrase after 'वायव्यां' ('यक्ष्मैतत् तैति') is garbled in the text; it is not reconstructed and the text says its sense is uncertain.
+- 221:152: 'स्पर्श एव ... उभयोः' and 'अन्वर्थम्' cannot be settled; list of self-willed deaths (weapon, rope, fire) begins; ATMA caveat added.
+- 221:154: Which death takes immediate purity and which three days is not settled by the verse; stated plainly.
+- 220:108: Printed 'अप्रथमम्' ('not first') conflicts with the context (220:105 invites the day before; 220:109 allows the same day as fallback); the explanation gives the contextual sense and says the word is uncertain. Harsh warning kept brief (KAMA). Sentence runs into 220:109.
+- 220:155: Second half: 'प्रसातिकां सतूलिकां' cannot be settled (possibly a grain plus an unclear or corrupt word); the text says so. First half (grains for arghya) is clear.
+- 220:180: Whether the second line (pomegranate, pippali, dry ginger, ginger, tamarind) is avoided with 'वर्जयेद्' or used with 181's 'नियोजयेत्' cannot be settled: 156 permits pomegranate, 175 forbids the three pungents; the text says so.
+- 219:42: Two words are unclear: 'kamika' (name or adjective) and 'gangadharam' of the water. Sense given only as far as the words allow.
+- 219:69: First half-line is unclear in construction ('यत् ते प्रकारम् आरभ्य नाधिकं ते ततो जगौ'); text says the sense is uncertain and keeps to the three clear names.
+- 219:83: The phrase 'सोराह्ने प्नावतर्पयन्' is garbled (perhaps 'सोऽपराह्णे पुनर् अतर्पयत्'); the text says the sense is uncertain. The rest (silver as fee after 'स्वस्ति') is clear.
+- 219:84: 'स्वद्' is truncated (probably the shraddha question 'स्वदितम्', not 'स्वधा' as the draft had); 'कश्चित्' likely stands for interrogative 'कच्चित्' with Varaha as asker. Both readings are stated as uncertain.
+- 219:87: Middle words 'अलग्नान् विपुलान् वालान्' are unclear; what was thrown or sprinkled cannot be settled. Draft wrongly tied Kotitirtha to Kotivata (219:42); removed.
 
 ## Caveats (constant: keys)
 
-- ATMA (8): 230:25, 229:53, 229:82, 229:83, 229:85, 229:87, 228:89, 228:150
+- ATMA (11): 230:25, 229:53, 229:82, 229:83, 229:85, 229:87, 228:89, 228:150, 221:152, 221:153, 220:199
 - AUSHADH (1): 246:31
-- BALI (4): 221:47, 221:55, 221:57, 221:111
+- BALI (19): 221:47, 221:55, 221:57, 221:111, 221:112, 221:127, 220:24, 220:25, 220:26, 220:27, 220:28, 220:29, 220:114, 220:115, 220:116, 220:185, 220:186, 220:187, 220:188
 - HINSA (8): 231:63, 229:49, 229:50, 229:51, 229:60, 226:18, 226:42, 223:50
-- JYOTISH (1): 221:77
-- KAMA (13): 243:4, 231:23, 228:29, 228:122, 228:123, 228:124, 228:125, 228:140, 225:51, 225:52, 224:12, 223:46, 221:42
-- NARAK (10): 243:17, 234:42, 234:43, 234:44, 234:45, 234:46, 234:47, 234:48, 234:49, 224:50
-- NINDA (12): 231:13, 231:48, 231:49, 231:50, 230:37, 230:39, 230:44, 230:48, 230:49, 230:50, 229:16, 229:17
-- PHAL (129): 246:4, 246:6, 246:14, 246:16, 246:18, 246:19, 246:20, 246:21, 246:22, 246:23, 246:24, 246:25, 246:26, 246:27, 246:28, 246:29, 246:30, 246:31, 246:32, 246:33, 246:34, 246:35, 246:37, 246:40, 231:53, 230:59, 230:61, 230:62, 230:63, 230:64, 230:65, 230:70, 229:13, 229:64, 229:65, 229:66, 228:5, 227:6, 227:7, 227:8, 227:9, 227:10, 227:11, 227:12, 227:13, 227:14, 227:18, 227:19, 227:20, 227:21, 227:22, 227:23, 227:24, 227:25, 227:26, 227:27, 227:28, 227:29, 227:30, 227:31, 227:32, 227:33, 227:34, 227:35, 227:36, 227:37, 227:38, 227:39, 227:40, 227:41, 227:42, 227:43, 227:44, 227:45, 227:46, 227:47, 227:48, 227:49, 227:50, 226:8, 226:49, 226:50, 225:5, 225:6, 225:7, 225:8, 225:27, 225:28, 225:39, 225:40, 225:41, 225:47, 225:48, 225:54, 225:55, 224:9, 224:10, 224:11, 224:12, 224:13, 224:14, 224:16, 224:18, 224:19, 224:20, 224:21, 224:22, 224:23, 224:24, 224:25, 224:28, 224:30, 224:31, 224:32, 224:33, 224:34, 224:35, 224:36, 224:37, 224:50, 224:55, 224:56, 223:61, 222:10, 222:31, 222:38, 222:44, 222:55, 222:56
-- STRI (25): 246:36, 236:68, 231:11, 231:40, 230:16, 230:18, 230:21, 230:28, 230:29, 230:30, 230:31, 230:75, 230:76, 230:79, 229:25, 228:25, 228:27, 228:29, 228:51, 225:4, 222:39, 221:23, 221:73, 221:75, 221:76
-- VARNA (60): 246:18, 241:31, 236:68, 231:5, 231:6, 231:12, 231:13, 231:15, 231:28, 231:36, 231:54, 230:36, 230:37, 230:52, 230:70, 230:71, 230:79, 230:80, 229:6, 228:25, 228:58, 228:59, 228:99, 227:32, 225:22, 225:34, 223:12, 223:13, 223:15, 223:16, 223:17, 223:18, 223:19, 223:20, 223:23, 223:24, 223:25, 223:26, 223:27, 223:28, 223:30, 223:34, 223:52, 223:53, 223:54, 223:55, 223:60, 223:65, 222:4, 222:7, 222:8, 222:10, 222:11, 222:13, 222:14, 222:19, 222:20, 222:50, 221:39, 221:83
+- JYOTISH (18): 221:77, 220:15, 220:16, 220:17, 220:18, 220:19, 220:33, 220:34, 220:35, 220:36, 220:37, 220:38, 220:39, 220:40, 220:41, 220:42, 220:43, 220:44
+- KAMA (19): 243:4, 231:23, 228:29, 228:122, 228:123, 228:124, 228:125, 228:140, 225:51, 225:52, 224:12, 223:46, 221:42, 220:106, 220:107, 220:108, 219:11, 219:14, 219:16
+- LAKSHAN (3): 220:127, 220:128, 220:129
+- NARAK (15): 243:17, 234:42, 234:43, 234:44, 234:45, 234:46, 234:47, 234:48, 234:49, 224:50, 220:189, 220:194, 220:195, 220:197, 220:198
+- NINDA (14): 231:13, 231:48, 231:49, 231:50, 230:37, 230:39, 230:44, 230:48, 230:49, 230:50, 229:16, 229:17, 221:143, 221:170
+- PHAL (171): 246:4, 246:6, 246:14, 246:16, 246:18, 246:19, 246:20, 246:21, 246:22, 246:23, 246:24, 246:25, 246:26, 246:27, 246:28, 246:29, 246:30, 246:31, 246:32, 246:33, 246:34, 246:35, 246:37, 246:40, 231:53, 230:59, 230:61, 230:62, 230:63, 230:64, 230:65, 230:70, 229:13, 229:64, 229:65, 229:66, 228:5, 227:6, 227:7, 227:8, 227:9, 227:10, 227:11, 227:12, 227:13, 227:14, 227:18, 227:19, 227:20, 227:21, 227:22, 227:23, 227:24, 227:25, 227:26, 227:27, 227:28, 227:29, 227:30, 227:31, 227:32, 227:33, 227:34, 227:35, 227:36, 227:37, 227:38, 227:39, 227:40, 227:41, 227:42, 227:43, 227:44, 227:45, 227:46, 227:47, 227:48, 227:49, 227:50, 226:8, 226:49, 226:50, 225:5, 225:6, 225:7, 225:8, 225:27, 225:28, 225:39, 225:40, 225:41, 225:47, 225:48, 225:54, 225:55, 224:9, 224:10, 224:11, 224:12, 224:13, 224:14, 224:16, 224:18, 224:19, 224:20, 224:21, 224:22, 224:23, 224:24, 224:25, 224:28, 224:30, 224:31, 224:32, 224:33, 224:34, 224:35, 224:36, 224:37, 224:50, 224:55, 224:56, 223:61, 222:10, 222:31, 222:38, 222:44, 222:55, 222:56, 221:160, 221:165, 221:166, 221:167, 221:169, 220:15, 220:16, 220:17, 220:18, 220:19, 220:22, 220:29, 220:31, 220:33, 220:34, 220:35, 220:36, 220:37, 220:38, 220:39, 220:40, 220:41, 220:42, 220:43, 220:44, 220:47, 220:48, 220:49, 220:100, 220:112, 220:118, 220:119, 220:120, 220:140, 220:145, 220:149, 220:150, 220:151, 220:204, 220:210, 220:211, 220:212
+- STRI (42): 246:36, 236:68, 231:11, 231:40, 230:16, 230:18, 230:21, 230:28, 230:29, 230:30, 230:31, 230:75, 230:76, 230:79, 229:25, 228:25, 228:27, 228:29, 228:51, 225:4, 222:39, 221:23, 221:73, 221:75, 221:76, 221:120, 221:122, 221:135, 221:136, 221:140, 221:141, 221:142, 221:144, 220:4, 220:17, 220:33, 220:74, 220:78, 220:130, 220:131, 219:16, 219:17
+- VARNA (76): 246:18, 241:31, 236:68, 231:5, 231:6, 231:12, 231:13, 231:15, 231:28, 231:36, 231:54, 230:36, 230:37, 230:52, 230:70, 230:71, 230:79, 230:80, 229:6, 228:25, 228:58, 228:59, 228:99, 227:32, 225:22, 225:34, 223:12, 223:13, 223:15, 223:16, 223:17, 223:18, 223:19, 223:20, 223:23, 223:24, 223:25, 223:26, 223:27, 223:28, 223:30, 223:34, 223:52, 223:53, 223:54, 223:55, 223:60, 223:65, 222:4, 222:7, 222:8, 222:10, 222:11, 222:13, 222:14, 222:19, 222:20, 222:50, 221:39, 221:83, 221:135, 221:136, 221:142, 221:144, 221:147, 221:148, 221:158, 220:3, 220:4, 220:63, 220:79, 220:98, 220:129, 220:130, 220:131, 220:135
 
-## Review notes (1207)
+## Review notes (1523)
 
 - 246:2: Sense of 'जातिशुद्ध' (purity of kind/form) is not spelled out by the verse; the text says so.
 - 246:4: Verse has no verb; the sentence runs on to 246:5. PHAL added for 'सर्ववाञ्छाफलप्रदम्'.
@@ -1322,3 +1333,319 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 221:109: Transitional verse closing the residence teaching and opening the rules on food; 'मया' is the speaker, व्यासजी.
 - 221:110: Rules on food kept over time; the grammatical reading of 'अस्नेहा अपि ...विक्रियाः' follows the verse's wording, with some compactness. Not medical advice.
 - 221:111: List of permitted and forbidden animals as food; identification of 'गोधा', 'श्वाविद्', 'शल्यक' is uncertain; BALI added for the meat rule.
+- 221:112: Meat permitted in stated cases (shraddha remnant, medicine); BALI caveat added.
+- 221:113: Sentence runs across 221:113-114; the verb is in 114.
+- 221:114: Completes the sentence begun in 221:113.
+- 221:116: Verb of the sentence ('शुद्धि') is carried over from the preceding verses.
+- 221:118: Subject of 'उपघातवताम्' is not named in the verse; the text says so.
+- 221:120: Pure things list includes a woman's mouth; STRI caveat added.
+- 221:121: First compound 'रथ्यागमनविज्ञानम्' is uncertain as printed; the text says so. Sentence completes with 'शुचि' in 221:122.
+- 221:122: 'अन्तः प्रभूतम्' and 'वृद्धान्तर' partly uncertain, stated in text; main sense clear. STRI caveat added.
+- 221:124: Sentence runs across 221:124-125; the instruction for food is in 125.
+- 221:125: 'औदुम्बर' taken as copper vessels (traditional gloss); verse does not state it.
+- 221:127: Meat killed by Chandalas or beasts of prey called pure; BALI caveat; the verse ranks no one, so no VARNA. List continues into 128.
+- 221:128: 'गोतृप्तिदं पयः' read as water enough to satisfy a cow (not milk, as the English has it). Verb comes in 221:129.
+- 221:129: Completes the sentence begun in 221:128. 'वत्सस्य च आननम्' construed with 'मातुः प्रस्रवणे मेध्यम्' (221:130): the calf's mouth is pure while the mother's milk flows; the site English reads it as 'not the calf's'.
+- 221:130: 'मातुः प्रस्रवणे मेध्यम्' completes 'वत्सस्य च आननम्' of 221:129 (the calf's mouth is pure during the milk-flow).
+- 221:131: Sentence runs across 221:131-132; the verb 'आचामेत' is in 132.
+- 221:132: Second half joins 221:133 (road mud and water touched by others are purified by wind); the 'द्वि' of 'द्विरथ्या' is unclear and the text says so.
+- 221:133: Opening half completes 221:132 (road mud and water); continues in 221:134.
+- 221:134: Completes the food-purification rule begun in 221:133; the three-night fast applies to eating unknowingly (221:135).
+- 221:135: Fast limited to eating unknowingly; touch list (menstruating woman, woman after childbirth, antyavasayin) needs VARNA and STRI. 'वावलग्नाम्' unclear, stated in the text.
+- 221:136: Bath after touching the persons listed in 221:135 and corpse-carriers; VARNA and STRI caveats.
+- 221:138: The reason for the five clods is not given in the verse; stated as unknown.
+- 221:140: Women without husband or son listed among those not to be spoken with; STRI caveat and plain statement. The instrumental list of revilers construes with 221:141.
+- 221:141: Purification by looking at the sun after contact with revilers (instrumental of 221:140) and after seeing the listed persons; STRI caveat. 'संन्यस्तम्' in this list is unclear, stated in text.
+- 221:142: List of persons whose sight needs purification (outcaste, eunuch, naked, woman after childbirth); VARNA and STRI caveats. Sentence runs 141-143.
+- 221:143: 'पाखण्ड' and 'भिक्षु' appear in a touch-purity list; NINDA caveat added. Verb 'संस्पृश्य' is in 221:144.
+- 221:144: Continues the list of touch-purity; outcaste, fallen, menstruating woman named; VARNA and STRI caveats.
+- 221:145: First half adds two men in birth or death impurity to the touch list; second half begins the sentence completed in 221:146. The verse ranks no one by birth, so no VARNA.
+- 221:146: 'नराधमः' is the predicate of the relative clauses (neglect of daily rites), so it is about conduct, not birth.
+- 221:147: Impurity period after birth or death given by varna; VARNA caveat. Continues in 221:148.
+- 221:148: Unequal impurity periods by varna; VARNA caveat. Continues 221:147.
+- 221:149: Plain funeral ritual; no caveat needed.
+- 221:150: Plain funeral ritual; days exactly as printed.
+- 221:151: Plain funeral ritual; no caveat needed.
+- 221:152: 'स्पर्श एव ... उभयोः' and 'अन्वर्थम्' cannot be settled; list of self-willed deaths (weapon, rope, fire) begins; ATMA caveat added.
+- 221:153: Lists deaths by poison, fasting to death, etc. as cases for impurity rules; ATMA caveat added. Sentence runs 152-154.
+- 221:154: Which death takes immediate purity and which three days is not settled by the verse; stated plainly.
+- 221:155: Completes the sentence from 221:154.
+- 221:156: Rule mentions only the birth of a son; stated as printed. Last key of the chapter's purity section in this batch.
+- 221:157: 'pūrvajanmavataḥ' read as 'of the earlier birth', in line with 221:155 (pūrvaśaucam). Tied to 221:154-156.
+- 221:158: VARNA: the periods of impurity differ by varna (see 221:147-148); the explanation does not endorse ranking by birth.
+- 221:160: PHAL: the verse calls such a gift imperishable ('अक्षयम्').
+- 221:161: Sentence continues in 221:162 (verb kuryuḥ). Statement is addressed to all varnas ('sarve varṇāḥ'), so no VARNA caveat.
+- 221:162: Sentence continues from 221:161.
+- 221:164: 'तत्' here answers 'येन' of 221:163; the last quarter begins the sentence completed in 221:165.
+- 221:165: PHAL: the verse promises dharma, wealth, desire and welfare to the householder who so acts; sentence from 221:164.
+- 221:166: PHAL: list of benefits (removal of sin, health, fame, strength) attributed to the teaching; continues from 221:165.
+- 221:167: PHAL: heaven promised for practising the teaching; the verse lists all four varnas as practitioners.
+- 221:168: Sentence continues in 221:169. Printed 'श्रेयोभिकाङ्क्षिभिः' read as śreyo-'bhikāṅkṣibhiḥ.
+- 221:169: PHAL: freedom from all sin and honour in heaven promised to one who practises it.
+- 221:170: NINDA: the verse lists the unfit recipients (non-believer, hypocrite, fool, sophist); caveat added. Closes the householder-conduct section of ch. 221.
+- 220:1: Speakers inferred: the Naimisha sages ask Vyasa (vocative tapodhana); the answer follows in 220:2.
+- 220:2: Speaker settled by 220:1 (sages ask) and the vocative munishardulah: Vyasa answers.
+- 220:3: Printed 'svavaraṇoditam' read as svavarṇoditam (OCR slip); not quoted. VARNA: the verse assigns mantra-ful shraddha to brahmins, kshatriyas and vaishyas by their own varna rules; caveat added.
+- 220:4: VARNA+STRI: shraddha without mantra and fire assigned to women and lower varnas, 'on the instruction of brahmins'; caveats added.
+- 220:5: Sentence continues through 220:6-7; verb 'dātavyam' in 220:8.
+- 220:6: Sentence continues from 220:5 and through 220:7.
+- 220:7: Syntax: 'sveṣv anujñāpiteṣu' read as 'in one's own homes and in places permitted'; sentence continues in 220:8.
+- 220:8: Place names kept as printed; no judgement of peoples. Sentence runs into 220:9-10 (verb 'na deyam' in 220:10).
+- 220:9: Place names (kumārya, taṅgaṇa, kratha) unidentified; sentence continues into 220:10.
+- 220:10: Completes the sentence begun in 220:8. 'uḍupakṣaye' read as uḍupa-kṣaye, the moon's waning (the new-moon time; cf. candrakṣaye in 220:56).
+- 220:11: Syntax of 'manuṣyaiḥ saha gīyate' is loose; sense from context. Sentence continues in 220:12.
+- 220:12: Names dvijas as performers but neither ranks nor excludes anyone; plain ritual, so VARNA removed.
+- 220:13: Plain ritual (even number of brahmins at a vṛddhi-śrāddha); no ranking by birth, so VARNA removed.
+- 220:14: The 15 days of Kanya (Pitrpaksha) is from the well-known tradition; the verse gives only the sun in Kanya and fifteen days.
+- 220:15: PHAL+JYOTISH: results promised for shraddha on particular tithis. 'dvipadapradā' sense inferred; 'śatrunāśinī' is read as weakening of foes, not as a rite against anyone.
+- 220:16: PHAL+JYOTISH: tithi-wise results (fortune, respect, leadership, intelligence) promised for shraddha.
+- 220:17: PHAL+JYOTISH+STRI: tithi results; 'striyaḥ' named as a result for the performer on navami.
+- 220:18: PHAL+JYOTISH: results by tithi (victory on dvadashi; the list of benefits belongs grammatically to trayodashi in 220:19, with verb avāpnoti).
+- 220:19: PHAL+JYOTISH: long life or lordship promised for trayodashi shraddha; completes the list from 220:18.
+- 220:20: Sentence continues in 220:21 (verb: kāryam, chaturdashi).
+- 220:21: Completes the sentence of 220:20; the amavasya sentence continues in 220:22.
+- 220:22: PHAL: all desires and endless heaven promised to the performer on amavasya. 'mama' is Vyasa's own pronoun.
+- 220:23: Meaning of 'haviṣyānna' kept general (sacrificial food); the list of durations continues through 220:29.
+- 220:24: BALI: fish-flesh and deer meat named as shraddha offerings with durations of satisfaction; caveat added. Sentence continues through 220:29.
+- 220:25: BALI: hare, bird and pig meat named with durations; plain description, no instruction.
+- 220:26: BALI: goat, antelope and ruru-deer meat named; exact species of 'aiṇeya' and 'ruru' kept general.
+- 220:27: BALI: cow meat (gavyaṃ māṃsam) and ram meat named; sensitive. The text's own tension with 220:171 (cows especially forbidden) is stated, not resolved.
+- 220:28: BALI: meat (vādhrīna) named among offerings. 'vādhrīna' and 'loha' are animals whose flesh is offered (both recur in 220:186 as vāghrīṇasa and loha); exact species not identified. Sentence continues in 220:29.
+- 220:29: BALI+PHAL: fish (rohita) named; endless satisfaction and sons promised. 'tṛptiyogaṃ sutāṃs tathā' read as two objects of prayacchanti, with pitṝṇām in 220:30. Tension with 220:190 (rohita forbidden) stated.
+- 220:30: gayāśrāddhaṃ ca read as the last item of the endless-satisfaction list of 220:28-29; the sesame sentence is a new one, continued in 220:31. 'Gayāśrāddha' identified as shraddha at Gaya from tradition only.
+- 220:31: PHAL: imperishable result for gifts of sesame/jaggery/honey. The second line is the well-known pitṛ-gāthā (the ancestors' wish for a descendant who offers water); words 'naḥ'/'no' are the ancestors' own.
+- 220:32: The whole verse continues the pitṛs' wish begun in 220:31b ('yo no dadyāt' governs the pāyasa line). Sentence continues into 220:33.
+- 220:33: Nakshatra-fruit promise (PHAL, JYOTISH); marriage to a 'गौरी' kanya as a path to sons (STRI): the verse does not give her age.
+- 220:34: Nakshatra-wise fruits of shraddha (PHAL, JYOTISH). सौम्य is read as Mrigashira (traditional identification).
+- 220:35: Nakshatra-wise fruits (PHAL, JYOTISH).
+- 220:36: Nakshatra-wise fruits (PHAL, JYOTISH).
+- 220:37: Nakshatra-wise fruits (PHAL, JYOTISH).
+- 220:38: Nakshatra-wise fruits (PHAL, JYOTISH). 'ता' read as the Anuradhas (fem. pl.).
+- 220:39: Nakshatra-wise fruits (PHAL, JYOTISH). 'उत्तरासु' is read as Uttarashadha from the sequence.
+- 220:40: Nakshatra-wise fruits (PHAL, JYOTISH). 'वारुणे' is read as Shatabhisha and 'प्रौष्ठपद्याम्' as Purva Bhadrapada (traditional identifications).
+- 220:41: Nakshatra-wise fruits (PHAL, JYOTISH). 'कुप्य' read as base metal goods, the usual traditional sense; the verse does not define it.
+- 220:42: Summary of the nakshatra list (PHAL, JYOTISH); the sentence's instrumental agent (icchatā) is in 220:43a.
+- 220:43: 43a completes 220:42 (icchatā = agent of deyāni); 43b starts a new sentence ending in 220:44; merit promised (PHAL); sun in Kanya as the auspicious time (JYOTISH).
+- 220:44: Continuation of 220:43; promised fruit (PHAL), sun in Kanya (JYOTISH).
+- 220:45: 45a completes the nāndīmukha sentence of 220:44; 45b is the subject list of 'piṇḍam icchanti pitaraḥ' in 220:46a. The neuter adjectives cannot qualify pitaraḥ directly; read as 'in every realm and form'.
+- 220:46: 46a is the verb of the list in 220:45b; 46b runs into 220:47. The text's own count of 16 days here vs 15 in 220:14 is stated, not resolved. 'पितृपक्ष' is the well-known name, not in the verse.
+- 220:47: Sentence runs from 220:46 through 220:47 into 220:48; merit equated with Rajasuya/Ashvamedha (PHAL).
+- 220:48: Fruit-promise sentence begun in 220:47 (PHAL); the verb 'अर्चयेत्' is in this key. 48b opens the sentence completed in 220:49a.
+- 220:49: Heaven promised for honouring ancestors (PHAL); 49b begins the sentence completed in 220:50a. 'पितृराज' is Yama in tradition; the verse does not name him.
+- 220:50: Completes the sentence begun in 220:49b; continues into 220:51; the arrival of the pitrs is inferred from context, not stated in this key.
+- 220:51: Sentence from 220:50 completes here; the 'curse' is as the verse states, framed as the Purana's warning. Meanings of अष्टका and मन्वन्तरा are the traditional ones, not given in the verse.
+- 220:52: Grammar is elliptical: the list continues from 220:51 and the verb is in 220:53.
+- 220:53: Sentence from 220:52 completes here. The three-ancestor pinda detail of parvana is the traditional understanding, not in this verse.
+- 220:54: Rule of shraddha without pinda on certain days; plain ritual.
+- 220:55: 'अक्षय तृतीया' is the well-known name of Vaishakha shukla tritiya, not stated in the verse.
+- 220:56: Plain ritual list of dates; payasa as offering.
+- 220:57: Plain ritual rule; the qualification of the invited guest is by learning and rite in the verse.
+- 220:58: Plain ritual condition; the mention of meat in earlier verses (24-27) belongs to those verses, no BALI here.
+- 220:59: Plain ritual rule. The verse does not name who performs the shraddha for the childless relative; whether 'aputrasya' also qualifies the elder brother is left open.
+- 220:60: Plain ritual detail; 'ब्राह्मणों की संख्या' is inferred from context, not a printed word.
+- 220:61: Sentence runs from 220:61 into 220:62 (verb 'दद्यात्'). The Mimamsa remark on 'ऊह' is the well-known technical sense, kept brief.
+- 220:62: Sentence runs from 220:61 into 220:62. Funeral-stage ritual; plain description.
+- 220:63: Unequal impurity periods by varna (VARNA caveat added); stated plainly as the Purana's description of its time.
+- 220:64: Sentence runs into 220:65. Plain ritual order.
+- 220:65: Printed word before 'परतरम्' is clipped (OCR slip); sense is certain.
+- 220:66: Plain ritual description of the preta-to-pitr transition as the Purana's belief.
+- 220:67: Count mismatch in the verse (twofold, then threefold) is explained in the text. The nature of 'अमूर्त'/'मूर्तिमान्' is not described.
+- 220:68: Speakers here: the Naimisha sages ask Vyasa (vocatives 'द्विजसत्तम', 'वदतां वर').
+- 220:69: Sentence runs into 220:70. Plain ritual description.
+- 220:70: Plain ritual details; 'अपसव्य' and 'अयुजः' explained in their standard senses.
+- 220:71: Bridging verse; no ritual detail given in this key.
+- 220:72: Plain ritual; the three ancestors 'father, grandfather, great-grandfather' is the traditional reading, not named in the verse.
+- 220:73: Plain ritual; only the opening words of the mantra are in the verse.
+- 220:74: Shraddha rule for women; sapindikarana absent without a son (STRI caveat added).
+- 220:75: Annual ekoddishta for a woman; plain ritual rule, no caveat needed. The performers are named only in the next key.
+- 220:76: The repeated 'सुताः' is not certain in sense; the explanation says so.
+- 220:77: Half-sentence: the verb 'पूजयेयुः' is in 220:78. Traditional senses of पुत्रिका and द्व्यामुष्यायण are given as tradition, not from the verse.
+- 220:78: Statement about women performing shraddha without mantras (STRI). Verb 'पूजयेयुः' belongs to the previous key's sentence.
+- 220:79: Rite to be done by men of the dead person's own jati (VARNA caveat). 'वाहाद्याः' (carrying the body and the rest) may be an OCR slip for 'दाहाद्याः' (cremation and the rest); either way the funeral rites are meant.
+- 220:82: Sentence runs into 220:83, which carries the verb.
+- 220:83: The term लेपभुज is given by its literal sense; the traditional gloss is marked as tradition.
+- 220:84: Sentence runs into 220:85.
+- 220:87: The sense of 'अनुलेपभुजः' is not defined in the verse; read from the name.
+- 220:88: Verb 'समाप्यायते' is in 220:89.
+- 220:90: The word 'पिशाचत्वम्' names a state in the Purana's account of rebirth, not a human group.
+- 220:91: Sentence runs into 220:92.
+- 220:92: Sentence runs into 220:93.
+- 220:93: Sentence runs through 220:94 into 220:95.
+- 220:94: 'संमार्जितजलाशिनः' read as those nourished by the water of sweeping and wiping the ground. Sentence runs into 220:95.
+- 220:95: Sentence runs into 220:96.
+- 220:96: Sentence runs into 220:97.
+- 220:97: Sentence runs into 220:98.
+- 220:98: Read 'ते न' as 'तेन' (correlative of 'यत् श्राद्धम्' in 220:97): ill-gotten shraddha satisfies those born as Chandala, Pulkasa etc.; the site English ('does not satisfy') follows the split. Names births in the account of rebirth; VARNA caveat. Sentence runs into 220:99.
+- 220:99: Sentence runs into 220:100.
+- 220:100: Merit promised to the performer (PHAL). Choosing learned, self-controlled brahmins as guests is plain shraddha rule; no ranking by birth in the verse. Sentence runs on to 220:104.
+- 220:101: Names like त्रिणाचिकेत, त्रिमधु, त्रिसुपर्ण are given as tradition associates them with Vedic recitations; the verse does not define them. Sentence runs on to 220:104.
+- 220:102: 'नियोक्तव्याः' in 220:104 carries the verb for the list; 'भोजयेत्' here has its own object.
+- 220:103: The words द्रोणपाठक and मण्डलब्राह्मण are not explained by the verse; left as printed. Sentence runs to 220:104.
+- 220:104: Guest qualifications are learning and conduct ('पङ्क्तिपावनाः'); no ranking by birth in the verse, so no caveat. Sense of 'अकल्पः कल्पसंतुष्टः' is uncertain and said so.
+- 220:106: Mentions sexual restraint around the rite in non-graphic terms (KAMA caveat). Sentence runs into 220:107.
+- 220:107: Harsh warning about breaking restraint around shraddha; described briefly and non-graphically (KAMA). Sentence runs into 220:108.
+- 220:108: Printed 'अप्रथमम्' ('not first') conflicts with the context (220:105 invites the day before; 220:109 allows the same day as fallback); the explanation gives the contextual sense and says the word is uncertain. Harsh warning kept brief (KAMA). Sentence runs into 220:109.
+- 220:109: Sentence runs into 220:110. The phrase 'योषित्प्रसङ्गिनः' refers to men given to women; no separate caveat.
+- 220:111: Sentence runs into 220:112.
+- 220:112: Promise that one yogi among the guests carries the host and eaters across (PHAL). The gatha begins in 220:113.
+- 220:113: The ऐल of the verse is named only as 'ऐल' King; no further identification added. The gatha runs through 220:116.
+- 220:114: Rhinoceros meat named as an oblation in the Purana's description (BALI caveat). Sentence runs into 220:115.
+- 220:115: Meat (rhinoceros) named as best oblation in the gatha (BALI). Sentence runs into 220:116.
+- 220:116: First half ends the gatha: the pitrs wish for the rhinoceros meat, all but the horn, from head to foot (BALI). Whether the second half is still the gatha or Vyasa's rule is not certain; the sense is the same. Sentence runs into 220:117.
+- 220:117: Sentence runs into 220:118.
+- 220:118: Shraddha framed as the means to all wishes and release from sin (PHAL). The Vasus/Rudras/stars are objects of 'प्रीणयन्ति' in 220:119. Sentence runs into 220:119.
+- 220:119: List of boons (long life, offspring, wealth, learning, heaven, liberation, pleasure) promised for shraddha (PHAL). Sentence runs into 220:120.
+- 220:120: Kingdom promised as fruit of shraddha (PHAL); times of day compared without a stated reason. Sentence runs from 220:119.
+- 220:124: Elliptical verse; exactly which part of the nityakriya is meant is not stated. 'सत्तमाः' may be nominative (the best authorities) or a vocative; the text notes both.
+- 220:125: First half ('पृथक्त्वेन', 'पूर्वं च पूर्ववत्') records two further opinions very tersely; the text says it does not specify what 'separately' refers to.
+- 220:127: Start of the list of persons to be excluded from shraddha (by conduct, bodily features and illness); LAKSHAN caveat added. 'वणिक्पथः' read as one living by trade.
+- 220:128: List of bodily conditions to be avoided at shraddha; LAKSHAN caveat added, and the text says plainly that no one should be judged by body or illness.
+- 220:129: List continues; mixes bodily marks, conduct, birth and occupation; LAKSHAN and VARNA caveats added. 'निराकृतिः' left open in the text.
+- 220:130: Exclusion by marriage order and birth; VARNA and STRI added. English reverses the roles of parivitti and parivetta; the text follows the Dharmashastra sense.
+- 220:131: Exclusion list continues (marital status, paid teaching); VARNA and STRI added. 'दिधिषू' read in the Dharmashastra sense of a remarried woman.
+- 220:132: Exclusion list (occupation and conduct); no birth-based item, so no VARNA caveat; the text states plainly that no one is to be judged by occupation or birth.
+- 220:133: Exclusion list (conduct, office, ignorance); no birth-based item, so no VARNA caveat. Whether 'राज्ञः' governs both 'पुरोहितः' and 'भृत्यः' is not certain.
+- 220:134: Exclusion list (conduct and occupation); no birth-based item, so no VARNA caveat. 'पर्वकारः' sense uncertain; stated in the text.
+- 220:135: Closing verse of the exclusion list; VARNA caveat added. The reason for the exclusions is not stated in the verse.
+- 220:136: General moral maxim after the exclusion list; no caveat.
+- 220:140: Merit promised for giving cloth at shraddha; PHAL added. Verse 220:146 tells to avoid silk (कौशेय), which this verse lists as a gift; the text states the tension without resolving it.
+- 220:142: Printed 'न यन्ति' is read as 'नयन्ति' (carry), which the second half (satisfaction reaches the departed) requires; the English follows the same sense.
+- 220:145: Merit of reciting the mantra; PHAL added.
+- 220:146: The verse tells to avoid silk (कौशेय) while 220:140 lists silk among gifts; the text states the tension without resolving it.
+- 220:148: 'यस् तु जीवति' read as 'whichever of the pitrs is living' (fed instead of receiving a pinda), not as the English 'one whose father is living'.
+- 220:149: Rite for results (enjoyment, offspring); PHAL added. 'मध्यमम्' read as the middle pinda of the three.
+- 220:150: Rite for results (lustre, wisdom, fame); PHAL added.
+- 220:151: Rite for results (long life, a school for boys); PHAL added. The sense of 'कुमारशाला' is not certain; the offering to cocks is food, not slaughter.
+- 220:152: 'अग्रतः' may mean 'first' or 'in front of the Brahmins'; the text gives both. 'कामम् उद्ध्रियताम् इति' read as the Brahmins' words of permission.
+- 220:154: Chickpeas (चणक) are permitted here but listed among forbidden items in 220:168; the text states the tension without resolving it.
+- 220:155: Second half: 'प्रसातिकां सतूलिकां' cannot be settled (possibly a grain plus an unclear or corrupt word); the text says so. First half (grains for arghya) is clear.
+- 220:156: Fruit list begins; 'क्षीरम्' in a list closed as 'फलजातानि' (158) may be milk or a milky fruit; the text leaves it open.
+- 220:157: Fruit list continues; plant identifications are traditional and a few are uncertain.
+- 220:158: 'कस्त्वारुर् वारकान्' not clearly identifiable (perhaps a corruption of कर्कारु and उर्वारुक); the text says only that the names are unclear.
+- 220:159: The sense of the 'मूर्मुर' part of 'फाणितमूर्मुरम्' is uncertain (English: puffed rice); the text says so.
+- 220:162: Flower names as printed; some compounds ('मल्लिकाबाणबर्बरी', 'वृन्ताशोकाटरूषम्') are run together and their splitting is uncertain.
+- 220:163: Sense (flowers fit for shraddha, objects of दद्यात् in 161) is clear; 'पावन्तीं' and 'मृगम्' cannot be identified and the text says so.
+- 220:165: 'मांसी' is a fragrant root (jatamansi), not meat, so no BALI; 'कुक्कुटी' sense is uncertain.
+- 220:166: 'ग्रन्थिपर्णी' and 'सुन्दरी' identifications not settled by the verse; the text says so.
+- 220:167: Plain ritual list; identities of श्रीवास and ऋषिगुग्गुल are not stated in the verse.
+- 220:168: Prohibition list; some names unidentified. 220:154 lists चणक as permitted while this verse forbids it; the text states the tension without resolving it (196 repeats मसूर/कोद्रव as forbidden).
+- 220:169: 'स्त्रैणम्' read as woman's (human) milk in a list of milk sources; plain ritual rule, no caveat.
+- 220:170: Prohibition list; several plant names unidentified in the verse.
+- 220:171: Avoidance list that names animals (fish, boar, tortoise, cows); no offering of meat is prescribed here, so no BALI. Verses 24, 25 and 27 of the same chapter permit fish, boar and cow meat; the text states the tension without resolving it. Verb of the perfume names sits in 172.
+- 220:172: Pure list; several names unidentified; the verb of the second line comes from the neighbouring verses.
+- 220:173: Pure list; verb comes from 174; plant names left unidentified.
+- 220:174: Names onion/garlic among prohibited items for shraddha; stated only as the Purana's rule, not as advice to the reader.
+- 220:175: Sentence spans 175-177; verb for the second line comes from 177; names unidentified.
+- 220:176: List; verb in 177; 'वटानि' sense uncertain; plant names unidentified.
+- 220:177: Verb of the earlier list; 'आरनाल' sense follows common use; no caveat for plain rule.
+- 220:178: 'सूक्ष्मम्' (thin, fine) is not explained further by the verse; the prohibition continues in 179.
+- 220:179: Sentence spans 179-180; verb for the second line sits in 180; 'फणिश' unidentified.
+- 220:180: Whether the second line (pomegranate, pippali, dry ginger, ginger, tamarind) is avoided with 'वर्जयेद्' or used with 181's 'नियोजयेत्' cannot be settled: 156 permits pomegranate, 175 forbids the three pungents; the text says so.
+- 220:181: Names of items to be used; 'आदीन्' signals an open list; continues in 182.
+- 220:182: Sentence continues in 183 (देयानि); 'रसाल' sense not given by the verse.
+- 220:183: Sentence spans 182-184.
+- 220:184: Asura/deva named as story categories of food, not people; sentence runs 182-185 ('देवभोज्यानि' is in 185).
+- 220:185: Meat named as shraddha material (BALI); first line completes 184; the chapter elsewhere forbids boar and other meats (25 vs 190), stated as the text's own tension.
+- 220:186: Meat in shraddha (BALI); sense (meats to be used) is clear, but several animal names in 'शिवालावकराजीवमांसम्' and the second line cannot be identified, as the text says.
+- 220:187: Meat in shraddha (BALI); 'खड्ग' = rhinoceros (cf. 114-115); 190 forbids 'रोहित', so the text conflicts with itself, stated plainly.
+- 220:188: Sentence spans 187-188; 'मया' read as व्यासजी, who addresses the sages as विप्राः and cites Varaha as authority; meat in shraddha (BALI).
+- 220:189: Warning of Raurava hell (NARAK); 'मया' read as व्यासजी (as in 188); list follows in 190.
+- 220:190: Forbidden list of creatures; 'रोहित' conflicts with 29 and 187-188, 'शूकर' with 25; tension stated as the text's.
+- 220:191: Forbidden list; two names unidentified; no offering of meat is prescribed, so no BALI.
+- 220:192: Forbidden list; some names unidentified; 'सुदुर्ग्रहान्' has two possible senses.
+- 220:193: Sentence continues in 194 where the Raurava consequence is stated; names partly unidentified.
+- 220:194: Raurava hell and the fall of the ancestors (NARAK); sentence runs to 195.
+- 220:195: Hell consequence for ancestors (NARAK); a new list begins in the second line, verb in 197.
+- 220:196: Pure list; verb is in 197; several names repeat earlier lists; not all names are identifiable.
+- 220:197: Sentence runs from 195 through 198; hell consequence (NARAK); 'तालिनी' unidentified.
+- 220:198: Hell named पूयवह (NARAK); sentence from 197; its object (things forbidden by Varaha) is the first line of 199.
+- 220:199: Hyperbolic comparison about eating one's own flesh (ATMA caveat); not a prescription; sentence runs into 200-201.
+- 220:200: Sentence continues into 201 (the verb and the penance).
+- 220:201: Penance list is plain ritual (taken as the text's description, not advice); sentence from 200.
+- 220:202: The compound 'भोज्यान्नभोज्यसंभुक्ते' is probably corrupt, but the context (200-201) fixes the case it describes; penance described as the Purana's ritual.
+- 220:203: 'विष्णुभक्तैः विशेषतः': stress on Vishnu-devotees; sentence continues in 204.
+- 220:204: Closing merit of the shraddha: pleasing all beings from Brahma to a blade of grass (PHAL).
+- 220:205: Question by the sages to व्यासजी (speaker inferred from 'वद' and the frame); 'द्वौ पितरौ पितुः' read as the father's father and grandfather.
+- 220:206: Plain ritual rule; answer to 205.
+- 220:207: Question by the sages to व्यासजी ('ब्रह्मन्', singular 'त्वम्').
+- 220:208: Plain ritual rule; answer to 207.
+- 220:209: Plain ritual rule; the clause on सपिण्डीकरण and पार्वण is read as applying to the case just described.
+- 220:210: Phala-shruti (PHAL): growth in life, wealth and sons promised for following the rite.
+- 220:211: Phala-shruti (PHAL): ancestors said to eat the food for three yugas when this chapter is read at shraddha times; 'त्रियुगम्' not explained by the verse.
+- 220:212: Closing verse of the Pitrimedha shraddha-kalpa; speaker taken to be Vyasa. Merit (papapaha, punyavivardhana) promised for hearing and reciting; PHAL added.
+- 219:1: Speaker line missing in this edition; the question is put by the sages (inferred from 219:2-5).
+- 219:2: Speaker (Vyasa) and listeners (sages) settled by the frame and the singular vocative in 219:4; the edition drops speaker lines.
+- 219:3: Sentence is a preview ('yatha tatra') completed by the story; Varaha is named in 219:2 and 219:4, not in this verse.
+- 219:4: The sages address Vyasa (singular vocative); speaker line missing in this edition.
+- 219:5: Tirtha given the epithet bhukti-mukti-phala-prada inside the sages' question; no deed or merit is promised here, so no PHAL (removed).
+- 219:6: Words 'divyamanusha' kept as printed; the verse gives no further explanation of the two kinds.
+- 219:7: Verb of the sentence (ucuh) is at the end of this key; what they said is in 219:8.
+- 219:8: Speakers are the assembled pitrs, as 219:7 states; the sentence of 219:7 (ucuh) governs this verse.
+- 219:9: 'Prabhutve ... varayami' left in the verse's own terms; marriage is not stated here, only later in the chapter. First-person 'I' is in the maiden's reported words.
+- 219:10: The verse gives three names (Urja, Svadha, Koka); the Svadha shraddha-call is marked in the text as well-known context, not as this verse's content.
+- 219:11: Attraction of the pitrs to the maiden, treated briefly and non-graphically; KAMA added.
+- 219:12: Subject of 'gatah' is the Vishvedevas; the three participles (jnatva, niriksya, vihaya) all belong to them.
+- 219:13: Soma/Moon (Shitamshu) is the subject; the story continues in the next verse.
+- 219:14: Whose 'tapobala' is meant is ambiguous in the Sanskrit; the verse's verb (viveda) is completed by the curse in 219:15. Desire (kamatah) mentioned briefly; KAMA added.
+- 219:15: Curse of Soma; subject of 'sasapa' is Soma, cause continues in 219:16-17.
+- 219:16: Soma's angry accusation about his daughter taking husbands without her father's gift; STRI and KAMA added. Sentence continues in 219:17 (tasmat).
+- 219:17: Soma's judgement on his daughter ('svatantra', 'dharmam utsrjya'); STRI added. It is the angry father's word within the story, not the verse's teaching.
+- 219:18: Subject: the pitrs (curse of 219:15 fulfilled).
+- 219:19: 'Saptasamudra' tirtha kept as printed; the verse gives no identification.
+- 219:20: Etymology of 'sarit' (from sarpana) is the verse's own; Koka river formed from Urja per 219:17-20.
+- 219:21: Subject of 'dadrsuh' and 'na viduh' is the pitrs; the identity of the river as Urja is the verse's implication, not stated here.
+- 219:22: Subject of 'adidesa' is the mountain-king (Himalaya).
+- 219:24: 'dasa varsasahasrani' = 10,000 years, as printed; the verse does not give the reason it felt like a day.
+- 219:25: Daityas, yatudhanas and rakshasas are characters of the Purana, not human groups.
+- 219:26: Demons rush at the pitrs; no fight, blow or killing is described, so HINSA was removed.
+- 219:27: The pitrs lift a rock on the bank of Koka; the verse describes no blow. Result is in 219:28.
+- 219:28: Subject of 'chadayamasa' is the river Koka; the sentence of 219:27 supplies the rock.
+- 219:29: Meaning of the demons climbing the vibhitaka tree and being 'nirahara' is stated only as printed; the verse gives no reason.
+- 219:31: Hymn of the pitrs; the verse's imperative 'jayasva' is addressed to Govinda/Keshava/Janardana.
+- 219:33: Epithets in a hymn; 'Madhukaitabhaghna' is only an epithet here, not a battle scene.
+- 219:34: 'Shambho' is here a vocative for the Lord praised as Vishnu/Varaha.
+- 219:35: Hymn's claim that chanting the name drives away night-roamers; stated as the pitrs' faith, not a fact. Second half's grammar is compact.
+- 219:36: Subject 'devah' (Varaha) sees the pitrs bearing a rock; the verse does not say it is the rock seized in 219:27, and the entry says so.
+- 219:40: Place names Vishnutirtha and Loharagala kept as printed; no identification added.
+- 219:41: Kusha and sesame as born from the Lord's body is the verse's statement; the traditional sanctity is marked as context.
+- 219:42: Two words are unclear: 'kamika' (name or adjective) and 'gangadharam' of the water. Sense given only as far as the words allow.
+- 219:43: Long sentence runs over 219:43-45; the main verb (papraccha) is in 219:46.
+- 219:44: Sentence continues from 219:43 to 219:46.
+- 219:45: Sentence runs across 44-46; the finite verb is in 46. The substance 'घर्मोद्भव' is not named by the verse, so the text says so.
+- 219:46: Sentence continues from 45; the verb 'पप्रच्छ' is here. The sages standing in the hair-pores are as printed; the verse gives no names or number.
+- 219:47: 'विष्टर' read as seat (kusha seat); the verse does not name the material. Sentence runs on into 48.
+- 219:48: Sentence runs from 47; the nature and name of akshata follow in 49-51.
+- 219:51: 'कृतं' takes 'क्षयम्' from 219:50: no one has caused their decay, hence 'akshata'.
+- 219:52: Sentence continues into 53; 'तान्' read as the sages (as in 46 and 62), not the Vishvedevas.
+- 219:53: 'आवाहयेत्' is an optative form in the middle of narration; the text reads it as the rite's prescriptive voice.
+- 219:54: A stray extra word appears before 'वेदवित्' in the printed line; sense is clear. Which hand does what is read from the line as printed.
+- 219:55: Sentence continues into 56 (verb 'चक्रे'). Only the opening of the mantra is printed; the text says so.
+- 219:56: Completes the sentence begun in 55. 'अपहता' is only the opening word of a Vedic formula; the verse prints nothing more.
+- 219:57: 'संवत्सरैः' is a formula fragment, text says its sense is incomplete. The word before 'आगच्छत' is garbled in print (read as 'mind-swift'), so it is not quoted; 'तत्' read as 'then'.
+- 219:58: Mantra fragments are partly broken in the printed line; the text keeps to the clear sense (arghya given to the paternal grandfather). 'मैं' appears only inside the quoted mantra.
+- 219:60: Sentence continues into 61 (the verb 'पर्यपृच्छत' appears in 62).
+- 219:61: Sentence continues into 62. The reading of the three names as classes of ancestors rests on 219:102, which names them as the pitrs' forms.
+- 219:62: Sentence runs from 61 into 63. Reference to 46 is from the same chapter as printed.
+- 219:63: 'अच्युतम्' read as neuter, agreeing with 'यजुःसप्तकम्'. Verse shifts into optative (ritual prescription) mid-narrative.
+- 219:66: Count of qualities (eight) taken from the printed words.
+- 219:67: Sentence continues into 68 ('मन्त्रितं पृथिवी'). The verse names no condition on the invited brahmins.
+- 219:68: Only the openings of the mantras are printed; the text says so. Sentence begins in 67.
+- 219:69: First half-line is unclear in construction ('यत् ते प्रकारम् आरभ्य नाधिकं ते ततो जगौ'); text says the sense is uncertain and keeps to the three clear names.
+- 219:71: 'छाया' is read as the wife named in 219:90; this verse itself gives only the name.
+- 219:72: Sentence runs into 73. The verse gives no reason for the 2x3 division.
+- 219:73: Sentence continues into 74. 'संश्रयः' is read as 'resting/support' on the kusha; wording of the verse is compressed.
+- 219:74: The mantra fragment 'पृथिवी दधीर्' is uncertain; the text says so and gives no guessed sense. Completes the sentence of 72-73.
+- 219:75: 'अन्तरिक्षतः' read in parallel with 'पृथिवी' in 74 (pindas given likewise); the alternative 'a voice from the sky' is mentioned as less direct.
+- 219:76: 'लेपभुज' given only its traditional sense, marked as tradition; garments go to the pitrs (vocative 'पितर्').
+- 219:77: 'द्व्यङ्गुलजानि' cannot be construed with certainty; the text says so. Sentence continues into 78.
+- 219:78: 'पैत्रान्' and 'सुरान्' are read as the Brahmins seated for the ancestors and those for the gods; the verse does not say more.
+- 219:80: Only the opening of the second mantra ('यन् मे नाम') is printed; sentence begins in 78-79.
+- 219:81: Sentence continues into 82 ('निक्षिप्य'). 'नः' is inside a quoted prayer. The prayer is the Purana's, no promise of result is stated.
+- 219:82: 'ऊर्जं वहन्ती' is a partial formula, recited over the Koka water (object 'कोकातोयम्'); Koka river is from 219:17-20. Completes the sentence of 81.
+- 219:83: The phrase 'सोराह्ने प्नावतर्पयन्' is garbled (perhaps 'सोऽपराह्णे पुनर् अतर्पयत्'); the text says the sense is uncertain. The rest (silver as fee after 'स्वस्ति') is clear.
+- 219:84: 'स्वद्' is truncated (probably the shraddha question 'स्वदितम्', not 'स्वधा' as the draft had); 'कश्चित्' likely stands for interrogative 'कच्चित्' with Varaha as asker. Both readings are stated as uncertain.
+- 219:85: Last line read as the brahmins urging that the leftover food be taken 'इष्टैः सह' (with dear ones). Sentence runs from 84.
+- 219:86: 'वाजे वाजे' is only the opening of a Vedic formula; no more is printed.
+- 219:87: Middle words 'अलग्नान् विपुलान् वालान्' are unclear; what was thrown or sprinkled cannot be settled. Draft wrongly tied Kotitirtha to Kotivata (219:42); removed.
+- 219:88: Quoted prayer contains 'नः' (we/our), so the text keeps it inside quotation. Who the praying voice is: read as Varaha.
+- 219:89: 'छादयाम् आस' (covered/clothed with what) is left unspecified; sentence continues into 90. Number of pindas not stated; 'मध्यम' read as 'middle one'.
