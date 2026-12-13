@@ -13,7 +13,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { canonicalVerseId } from "../lib/canonical-verse-id";
 import { isReviewKept } from "../lib/ocr-hindi-review";
-import { exemptFields, hideUnalignedMeanings } from "./lib/meaning-alignment";
+import { exemptFields, hideUnalignedMeanings, unalignedFields } from "./lib/meaning-alignment";
 import { loadPilotOverlay } from "./pilot/overlay";
 
 const ROOT = resolve(__dirname, "..");
@@ -33,7 +33,7 @@ for (const id of readdirSync(FULL_DIR).filter((name) => existsSync(join(FULL_DIR
   const isKept = (chapter: number | string, verse: string, field: "hindi" | "translation") =>
     pilot.has(`${id}:${Number(chapter)}:${Number(canonicalVerseId(Number(chapter), verse))}`) ||
     isReviewKept(id, chapter, verse, field);
-  const found = hideUnalignedMeanings({ chapters }, { keepVerse: isKept, measuredOnly: true, skipFields: exemptFields(id) });
+  const found = hideUnalignedMeanings({ chapters }, { keepVerse: isKept, measuredOnly: true, skipFields: exemptFields(id), unalignedFields: unalignedFields(id) });
   checked++;
   if (found.translation || found.hindi || found.notes) {
     failures.push(`${id}: ${found.translation} English, ${found.hindi} Hindi, ${found.notes} note field(s) not aligned to their verse`);
