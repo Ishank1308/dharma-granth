@@ -1,5 +1,6 @@
 import { getAllScriptures, getScriptureChapters } from '@/data/scriptures';
 import { readSeededChapterPreviews } from '@/lib/read-seeded-chapters';
+import { derivedChapterName } from '@/lib/chapter-names';
 import type { ChapterIndex, ChapterIndexEntry } from '@/lib/search';
 
 // "Adhyaya 3", "Chapter 3", "अध्याय ३" carry no information beyond the number,
@@ -30,7 +31,7 @@ export function buildChapterIndex(): ChapterIndex {
 
     for (const n of numbers) {
       const title = meaningful(curated.get(n)?.title ?? seeded.get(n)?.title);
-      const titleSanskrit = meaningful(curated.get(n)?.titleSanskrit ?? seeded.get(n)?.titleSanskrit);
+      const titleSanskrit = meaningful(curated.get(n)?.titleSanskrit ?? seeded.get(n)?.titleSanskrit ?? derivedChapterName(meta.id, n));
       if (!title && !titleSanskrit) continue;
       chapters.push(titleSanskrit ? [meta.id, n, title ?? '', titleSanskrit] : [meta.id, n, title ?? '']);
     }
