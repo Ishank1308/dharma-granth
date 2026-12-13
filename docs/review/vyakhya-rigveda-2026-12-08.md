@@ -22,6 +22,7 @@ Drafting thread: "Write Rigveda explanations". Publisher: "Complete explanations
 - Part 14: 7:16.5 to 7:58.6, 360 keys (358 high, 2 low). Cumulative 5,043 (4,915 high, 128 low), rechecked against master 615a36d.
 - Part 15: 7:59.1 to 6:1.9, 360 keys (358 high, 2 low); mandala 7 complete at 7:104.25, mandala 6 begins. Cumulative 5,403 (5,273 high, 130 low), rechecked against master 756afef (no Rigveda change since parts 1-13 merged).
 - Part 16: 6:1.10 to 6:41.3, 360 keys (356 high, 4 low). Cumulative 5,763 (5,629 high, 134 low), rechecked against master 261b7d0 (no Rigveda change).
+- Part 17: 6:41.4 to 6:71.1, 360 keys (360 high, 0 low). Cumulative 6,123 (5,989 high, 134 low), rechecked against master 261b7d0 (no Rigveda change).
 
 ## How checked
 Three model entries written by the thread (10:1.1-3); each file of 15 mantras drafted by a writer agent from the Sanskrit (batches/BRIEF.md), then a separate verifier agent (batches/VERIFY.md) checked every entry against the Sanskrit and the whole sukta, fixed faults and set high or low. The thread re-ran batches/chkv.sh on every file (keys, 170-290 words, no nukta, no first person, no repeats, `check-hindi-register.mjs` = 0), checked that no caveat text sits in a reviewNote, that no sentence repeats across files, and that no key already exists on master. Verifier corrections are listed in reports.txt.
@@ -33,6 +34,7 @@ Three model entries written by the thread (10:1.1-3); each file of 15 mantras dr
 ## Caveats (constants from batches/rv_hdr.txt)
 ABHICHAR, AUSHADH, STRI, KAMA, HINSA, VARNA, BALI, PHAL, and DASYU (Dasa/Dasyu/Pani never read as a race or present community).
 - Part 16: HINSA 42 (6:5.4, 6.6, 8.5, 13.3, 16.34, 16.39, 16.48, 17.1, 17.3, 17.8-10, 18.3, 18.8-10, 18.13, 20.2, 20.4-7, 20.13, 22.6, 23.2, 25.4, 26.2-6, 27.4-6, 29.6, 30.4, 31.3-4, 32.3, 33.2-3, 39.2), DASYU 18 (6:13.3, 14.3, 16.15, 18.3, 20.4, 20.6, 20.10, 21.11, 22.10, 23.2, 24.8, 25.2, 26.5, 29.6, 31.4, 33.2-3, 39.2), PHAL 10 (6:2.4-5, 3.2, 5.5, 10.3, 13.4, 15.11, 17.15, 28.2-3), ABHICHAR 3 (6:16.28-29, 22.8), BALI 2 (6:16.47, 17.11), STRI 1 (6:27.8).
+- Part 17: HINSA 17 (6:43.1, 44.14, 44.17, 46.4, 46.10, 46.11, 47.2, 47.21, 56.2, 57.3, 59.1, 60.1, 60.6, 61.1, 62.10, 63.10, 68.3); DASYU 11 (44.22, 45.24, 45.31, 47.21, 51.14, 53.3, 53.5-7, 60.6, 61.1); PHAL 11 (54.4, 60.1, 60.11, 64.6, 65.3-6, 68.5, 68.6, 70.3); ABHICHAR 6 (52.1-3, 61.3, 62.8, 62.9); AUSHADH 1 (50.7).
 - Part 15: HINSA 35 (7:59.8, 82.6, 83.1-4, 83.6-9, 85.2-3, 92.4, 93.5, 94.12, 98.3-4, 99.4-5, 104.1-5, 104.7, 104.13, 104.16-22, 104.24-25), ABHICHAR 24 (7:59.8, 94.12, 104.1-5, 104.7-11, 104.14-25), PHAL 6 (7:60.11, 61.4, 82.7, 90.2, 100.1, 6:1.9), DASYU 2 (7:83.1, 99.4).
 - Part 14: HINSA 33 (7:18.5, 18.7-9, 18.11-20, 18.24, 19.2, 19.4-5, 20.3, 21.4, 21.6, 23.3, 25.2, 28.3, 32.7, 32.25, 33.3, 33.5, 38.7, 48.2-3, 56.22, 58.4), PHAL 4 (7:16.10, 16.12, 20.2, 20.6), AUSHADH 4 (7:50.1-4), DASYU 3 (7:19.2, 19.4, 19.9), STRI 2 (7:18.22, 26.3), ABHICHAR 1 (7:21.5).
 - Part 13: HINSA 29 (8:89.3-4, 90.5, 92.11, 93.2, 93.7, 95.9, 96.5, 96.7, 96.9, 96.13-15, 96.17-18, 98.6, 99.5-6, 100.2, 100.7, 100.12; 7:1.7, 5.3, 5.6, 6.3, 6.5, 8.4, 9.6, 15.13), DASYU 9 (8:96.15, 96.18, 97.2, 98.6; 7:5.3, 5.6, 6.3, 6.5, 9.2), PHAL 6 (8:99.4, 102.1, 103.4-5; 7:1.23, 5.8), ABHICHAR 2 (8:97.3, 7:1.13), AUSHADH 1 (7:8.6), STRI 1 (8:91.4), BALI 1 (7:2.10).
@@ -51,6 +53,7 @@ ABHICHAR, AUSHADH, STRI, KAMA, HINSA, VARNA, BALI, PHAL, and DASYU (Dasa/Dasyu/P
 
 ## Low confidence (Sanskrit too obscure to construe with certainty; each entry says what is uncertain)
 Part 16: 6:16.18, 6:20.8, 6:20.11, 6:35.5.
+Part 17: none.
 Part 15: 7:60.9, 7:88.2.
 Part 14: 7:18.10, 7:20.7.
 Part 13: 8:97.12, 8:99.3.
@@ -69,6 +72,7 @@ Part 1: 10:5.5, 10:8.3, 10:11.6, 10:12.3, 10:14.16, 10:18.14, 10:22.14, 10:23.4,
 
 ## Sensitive entries to read first
 Part 16: 6:16.10 and 16.13 (Samaveda opening verse; Atharvan and the lotus, tradition only), 6:16.47 and 17.11 (BALI), 6:18-20 and 26-27 (Divodasa/Indra battles; named foes as figures of the story; Dasa/Dasyu as poles), 6:20.10 (दासीः = forts), 6:22.10 (Arya foes beside Dasa foes), 6:27.8 (वधूमतो, STRI), 6:28 (cows hymn; 28.4 no BALI). Site Hindi departures: 6:14.1, 15.12, 18.7, 19.9, 19.10, 22.2, 25.7, 26.4, 30.3, 31.4-5.
+Part 17: 6:45.31 (Bribu, a giver at the head of the Panis), 6:47.21 (कृष्णा = darkness, never skin colour), 6:52.1-3 (curses, restraint framing), 6:55.4-5 and 58.4 (Pushan kin words as sky images), 6:60.6 (Arya and Dasa foes both struck), 6:61.3 (poison reading by accent), 6:61.14 (वेश्या = neighbourliness), 6:48.17-18 and 6:66.5, 67.7, 67.11 (obscure, hedged).
 Part 15: 7:59.12 (त्र्यम्बकं यजामहे; Mahamrityunjaya as later tradition only), 7:66.16 (पश्येम शरदः शतं), 7:83 (ten kings, Dasa and Arya as poles), 7:86 (Vasishtha's confession; 86.6 सुरा not soma), 7:89 (house of clay, gentle), 7:99.4 (Dasa Vrishashipra), 7:103 (frogs hymn, no mockery of any community), 7:104 (curses against yatudhanas; 104.14-15 seer's oath; female demons are not women). Site Hindi departures: 7:60.1, 61.4-5, 62.1, 62.4, 65.3, 66.6, 66.10, 67.7, 68.7, 70.4, 72.1, 82.2, 83.2, 85.1, 101.3, 104.6.
 Part 14: 7:18 (battle of the ten kings; tribes of that age, not any present people; 18.14 number hedged; 18.22 वधूमन्ता STRI), 7:19.8 (Turvasha, Yadu), 7:21.5 (शिश्नदेवाः, no link to any later or present worship), 7:26.3 (one husband many wives simile, STRI), 7:33.10-13 (Vasishtha birth myth, non-graphic), 7:35 (शं नो peace hymn), 7:41.1 (प्रातरग्निं morning prayer), 7:50 (poison charm, AUSHADH), 7:55.5-8 (sleep charm, three readings hedged). Site Hindi departures: 7:18.8, 18.10, 18.21, 18.23, 19.10, 22.6, 24.2, 26.3, 27.2, 28.1, 32.14, 32.19, 32.21, 35.2, 40.1, 44.2, 44.5, 45.2, 50.4, 51.2.
 Part 13: 8:91.1-7 (Apala, told with dignity; STRI on 91.4), 8:96.13-15 (dark figure कृष्ण, not Krishna of the Gita), 8:100.3-4 (doubt that Indra exists, and his answer), 8:101.15-16 (cow as Aditi, reverent, no modern comment), 7:4.7-8 (adoption lines, no judgement on adopted children), 7:5.3, 5.6, 6.3, 6.5 (Arya/Dasyu as poles, never peoples or skin colour), 7:2.9 (son prayer), 7:12.3 (cites RV 1.164.46). Site Hindi departures: 8:92.18, 93.17, 93.24, 93.31, 95.5, 96.10, 96.19, 97.3, 98.3-4, 101.8, 101.16, 7:4.9, 7:8.4.
