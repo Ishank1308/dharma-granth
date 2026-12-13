@@ -1,8 +1,8 @@
 # Brahmanda Purana (brahmandpuran) व्याख्या hand-over
 
-Status: 1803 entries in all.json (files bdv000-bdv120, keys 156:1 to 139:83 in bd_miss.json order, not yet on master), 1783 high, 20 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+Status: 2163 entries in all.json (files bdv000-bdv144, keys 156:1 to 135:10 in bd_miss.json order, not yet on master), 2140 high, 23 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
 
-Parts handed over so far: 5; parts.json lists the keys new in each part (part 5: 360 keys, 142:93 to 139:83).
+Parts handed over so far: 6; parts.json lists the keys new in each part (part 6: 360 keys, 139:84 to 135:10).
 Order: chapters run from 156 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly. `48:1118` is a real site key (typo for 118).
 
 ## How it was checked
@@ -37,22 +37,25 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 143:35: The number in षट्दशाधिकसाहस्र is ambiguous (1016, 1060, or 1600, which would match the perimeter of the 400-yojana summit); the text says so.
 - 143:66: 'कांस्यशालस्यान्तरोले' is a slip for 'कांस्यशालस्यान्तराले'. The number-word 'सिन्धु' for the height is ambiguous: seven (the seven oceans of vv.18-19) or four (oceans as four; the first wall is four yojanas high, v.35); the text says so.
 - 140:29: Second half (विरुद्धैः पञ्चभिर्बाणैः मिश्रितैः शतकोटिभिः) cannot be construed with certainty; stated in the text.
+- 136:32: Compound 'कृपाणपद्मा' and the role of 'रोमाल्याम्' cannot be construed with certainty; sense is a guess and said so in the text. HINSA added.
+- 136:34: Second half ('स्वस्य प्रियमुव्यास्ततान ह') is not clearly construable (thighs? the earth?); given as a hedged guess. 'उग्रेण' corrected to qualify the sword. HINSA added.
+- 136:102: Subject of 'प्रशंसन्ति' / 'पिप्रियुः' is not stated (survivors of 136:101, as the site English takes it, or the Shaktis of 136:103), and the construction of 'चक्षुः' in the second half is unclear; the text says so.
 
 ## Caveats (constant: keys)
 
-- ABHICHAR (57): 153:12, 153:34, 153:35, 153:36, 153:37, 153:38, 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:50, 153:51, 153:52, 153:53, 153:54, 153:55, 153:56, 153:57, 153:58, 153:59, 153:60, 153:61, 153:62, 150:33, 150:34, 150:35, 150:36, 150:37, 150:38, 150:45, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 150:67, 150:68, 139:24, 139:36, 139:37, 139:38, 139:39, 139:40, 139:54
+- ABHICHAR (58): 153:12, 153:34, 153:35, 153:36, 153:37, 153:38, 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:50, 153:51, 153:52, 153:53, 153:54, 153:55, 153:56, 153:57, 153:58, 153:59, 153:60, 153:61, 153:62, 150:33, 150:34, 150:35, 150:36, 150:37, 150:38, 150:45, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 150:67, 150:68, 139:24, 139:36, 139:37, 139:38, 139:39, 139:40, 139:54, 136:56
 - AUSHADH (5): 153:52, 141:70, 141:71, 141:72, 140:75
 - BALI (1): 139:40
-- HINSA (131): 153:54, 152:56, 151:26, 150:45, 150:80, 149:15, 149:97, 148:10, 145:85, 145:86, 142:26, 142:31, 142:35, 142:36, 142:39, 142:40, 142:103, 141:12, 141:13, 141:26, 141:47, 141:48, 141:49, 141:50, 141:51, 141:52, 141:53, 141:54, 141:55, 141:56, 141:57, 141:58, 141:59, 141:60, 141:61, 141:62, 141:63, 141:64, 141:65, 141:66, 141:67, 141:68, 141:69, 141:73, 141:74, 141:77, 141:78, 141:86, 141:87, 141:88, 141:89, 141:90, 141:91, 141:92, 141:94, 141:95, 141:97, 141:98, 141:99, 141:100, 141:104, 141:105, 141:106, 141:107, 141:108, 141:109, 141:111, 141:112, 141:113, 141:116, 141:117, 141:118, 141:120, 141:121, 141:126, 141:129, 141:130, 141:132, 141:135, 141:137, 141:138, 141:139, 141:140, 141:141, 141:142, 141:143, 141:144, 140:2, 140:16, 140:25, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:44, 140:45, 140:46, 140:47, 140:54, 140:92, 140:93, 140:94, 140:95, 140:96, 140:97, 140:98, 140:99, 140:100, 140:101, 140:102, 140:103, 140:104, 140:105, 140:106, 140:107, 140:108, 140:109, 140:110, 140:111, 140:112, 140:113, 139:6, 139:12, 139:16, 139:22, 139:83
+- HINSA (269): 153:54, 152:56, 151:26, 150:45, 150:80, 149:15, 149:97, 148:10, 145:85, 145:86, 142:26, 142:31, 142:35, 142:36, 142:39, 142:40, 142:103, 141:12, 141:13, 141:26, 141:47, 141:48, 141:49, 141:50, 141:51, 141:52, 141:53, 141:54, 141:55, 141:56, 141:57, 141:58, 141:59, 141:60, 141:61, 141:62, 141:63, 141:64, 141:65, 141:66, 141:67, 141:68, 141:69, 141:73, 141:74, 141:77, 141:78, 141:86, 141:87, 141:88, 141:89, 141:90, 141:91, 141:92, 141:94, 141:95, 141:97, 141:98, 141:99, 141:100, 141:104, 141:105, 141:106, 141:107, 141:108, 141:109, 141:111, 141:112, 141:113, 141:116, 141:117, 141:118, 141:120, 141:121, 141:126, 141:129, 141:130, 141:132, 141:135, 141:137, 141:138, 141:139, 141:140, 141:141, 141:142, 141:143, 141:144, 140:2, 140:16, 140:25, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:44, 140:45, 140:46, 140:47, 140:54, 140:92, 140:93, 140:94, 140:95, 140:96, 140:97, 140:98, 140:99, 140:100, 140:101, 140:102, 140:103, 140:104, 140:105, 140:106, 140:107, 140:108, 140:109, 140:110, 140:111, 140:112, 140:113, 139:6, 139:12, 139:16, 139:22, 139:83, 139:84, 139:85, 139:86, 139:87, 139:88, 139:89, 139:90, 139:91, 139:92, 139:93, 139:94, 139:95, 139:96, 139:97, 139:98, 139:99, 139:100, 139:101, 139:102, 138:1, 138:53, 138:55, 138:56, 138:65, 138:66, 138:76, 138:97, 138:98, 138:99, 138:100, 138:104, 138:106, 138:107, 138:108, 138:109, 138:110, 138:111, 138:112, 137:1, 137:9, 137:12, 137:19, 137:20, 137:25, 137:58, 137:59, 137:60, 137:61, 137:62, 137:63, 137:64, 137:65, 137:66, 137:67, 137:68, 137:69, 137:70, 137:71, 137:72, 137:73, 137:82, 137:84, 137:85, 137:88, 137:89, 137:90, 137:91, 137:92, 137:93, 137:94, 137:95, 137:96, 137:97, 137:98, 137:99, 137:100, 137:101, 137:102, 137:103, 137:107, 136:3, 136:19, 136:23, 136:24, 136:25, 136:26, 136:27, 136:28, 136:29, 136:30, 136:31, 136:32, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:41, 136:44, 136:47, 136:49, 136:55, 136:57, 136:58, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 136:70, 136:71, 136:72, 136:77, 136:78, 136:79, 136:80, 136:81, 136:82, 136:83, 136:84, 136:85, 136:89, 136:91, 136:92, 136:93, 136:95, 136:96, 136:97, 136:98, 136:99, 136:101, 135:1, 135:3, 135:4, 135:5
 - JYOTISH (3): 155:32, 155:33, 141:46
 - KAMA (44): 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:51, 153:52, 153:59, 153:62, 150:34, 150:35, 150:36, 150:44, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 147:62, 147:63, 142:38, 142:59, 142:62, 142:63, 142:64, 142:71, 142:72, 142:73, 142:80, 142:83, 142:85, 142:88
 - NARAK (3): 145:60, 145:61, 145:62
 - NINDA (2): 145:59, 145:60
 - PHAL (76): 155:2, 155:5, 155:25, 155:45, 155:80, 155:81, 155:82, 155:88, 154:11, 154:14, 154:16, 153:10, 153:11, 153:12, 153:13, 153:19, 153:20, 153:21, 153:27, 153:28, 153:29, 153:58, 153:63, 153:69, 153:77, 153:82, 152:87, 152:95, 152:108, 152:109, 152:138, 152:139, 152:140, 152:142, 151:72, 151:99, 151:112, 151:113, 150:12, 150:15, 150:41, 150:42, 150:43, 150:44, 150:46, 150:47, 150:48, 150:49, 150:59, 150:61, 150:62, 150:63, 150:67, 150:68, 150:69, 150:70, 150:71, 150:73, 149:100, 149:101, 149:102, 147:1, 145:8, 145:11, 145:15, 145:31, 145:35, 145:43, 145:53, 145:76, 141:4, 141:5, 141:147, 141:148, 140:89, 140:90
-- STRI (19): 155:81, 155:85, 150:34, 150:35, 150:36, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 142:37, 142:44, 139:13
+- STRI (23): 155:81, 155:85, 150:34, 150:35, 150:36, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 142:37, 142:44, 139:13, 138:55, 138:57, 137:25, 137:26
 - VARNA (6): 155:58, 155:62, 155:81, 151:26, 141:131, 141:132
 
-## Review notes (1157; 6 of them only about the colophon)
+## Review notes (1397; 6 of them only about the colophon)
 
 - 156:1: First key carries the previous chapter's colophon; the verse proper is explained. Site English for this key is an editor's summary of vv. 1-16, not a translation.
 - 156:5: The word vyapakanyasam is split in print; kadikam is read as 'beginning from the head' (ka = head) against padadyam, so the pervading nyasa runs foot-to-head and head-to-foot. Mantra names kept coded as in the verse.
@@ -1205,5 +1208,245 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 139:81: One name in the verse (मुमुखः) is read as सुमुख; the six names continue in 139:82.
 - 139:82: Explained as printed (अरिघ्न); Shri Vidya lists of the six Vighnanayakas usually read अविघ्न here, so अरिघ्न may be a slip.
 - 139:83: Battle advance described; HINSA caveat added. The sentence ends in 139:84.
+- 139:84: War description; HINSA caveat added. The printed word प्रत्य पद्यन्त is a split of प्रत्यपद्यन्त; subject is the elephant-faced Ganas of the previous verse.
+- 139:85: War description; HINSA caveat added.
+- 139:86: War description; HINSA caveat added.
+- 139:87: War description; HINSA caveat added.
+- 139:88: One long sentence runs across 139:88-92 (verb in 92); explained key by key. HINSA added because the sounds are those of battle.
+- 139:89: One long sentence runs across 139:88-92 (verb in 92). HINSA added because the sounds are those of battle.
+- 139:90: Half-verse; part of the long sentence 139:88-92. HINSA added because the sounds are those of battle.
+- 139:91: Last part of the long sentence 139:88-92; 'शरसात्कार' read as the onomatopoeic whizz of arrows. HINSA added because the sounds are those of battle.
+- 139:92: War description; HINSA caveat added. The verb for the thirty-akshauhini army comes in 139:93.
+- 139:93: War description; HINSA caveat added. The participles of 93-96 are read with the elephant-faced Ganas who are the subject of 97.
+- 139:94: War description; HINSA caveat added. Part of the participial clauses 139:93-96.
+- 139:95: War description; HINSA caveat added. Part of the participial clauses 139:93-96.
+- 139:96: War description; HINSA caveat added. Part of the participial clauses 139:93-96.
+- 139:97: War description; HINSA caveat added. The elephant-faced Ganas born from Gananatha's mouth are the warriors of 139:93-96 and the subject of this verb.
+- 139:98: War description; HINSA caveat added. Printed गजासुर मसौ is गजासुरमसौ; the subject (असौ) is Vishukra, read from the context (139:100).
+- 139:99: War description; HINSA caveat added. Gajasura here is the Asura Gaja of Bhanda's army.
+- 139:100: War description; HINSA caveat added.
+- 139:101: War description; HINSA caveat added. The mouse mount is stated in the verse itself (आखुवाहन).
+- 139:102: War description; HINSA caveat added. The printed महागमपतिः is a slip for महागणपतिः; not quoted.
+- 139:103: Continues from the battle in 139:84-102; no caveat added because the verse only closes the night and states the Goddess's pleasure.
+- 139:104: Gives this Purana's reason for the first worship of Ganesha (Lalita's boon); no other accounts are cited.
+- 138:1: First key carries the previous chapter's colophon; the verse proper is explained. War description; HINSA caveat added. The words प्रथमयुद्धदिवसः stand as a heading before the verse.
+- 138:2: Dual verb (आपतुः): Mantrini and Dandanatha are the two who hear and grieve; the 'night deceitful battle' is Vishanga's night rear-attack in ch. 137.
+- 138:3: Speakers are Mantrini and Dandanatha (the 'we' of this verse refers to them).
+- 138:4: 'पराकृतम्' is read as 'harm/assault was done', referring to Vishanga's night rear-attack in ch. 137.
+- 138:8: 'पूजिताः' is read as an epithet of the commanders (honoured ones); 'द्रुतम्' with the verb.
+- 138:13: The singular 'सः' is read as the enemy chief; the verse does not name him. Printed प्रकाशसमारात् and काक्षति are slips (प्रकाशसमरात्, काङ्क्षति); not quoted.
+- 138:14: The subject of 'जीवति' is not stated; read with the next verse as 'all live by the Goddess's protection'.
+- 138:17: The verse is terse; the construction (a plan so that the enemies can neither wage deceit-war nor enter) is read from the context of 138:18-24.
+- 138:19: The printed word वह्लिप्राकारवलयं has a slip (ल्लि for न्नि); the sense (fire-rampart ring) is certain, so the text does not quote it.
+- 138:20: 'मध्यतेशः' is read as a slip for 'मध्यदेशः' (the middle region); the sense is certain from the context.
+- 138:21: 'शून्यकं' is read as the proper name of the enemy city.
+- 138:28: Nitya Jvalamalini is one of the fifteen Nitya goddesses of the Lalita tradition; named as in the verse.
+- 138:32: The first line repeats v.28 (naming Mantrini and Dandanatha); the command was given to Jvalamalini, so the explanation follows that sense. Note: 138:18 places the camp south of Mahendra, 138:32 and 34 north; the text keeps both as printed.
+- 138:33: The epithet 'nityanityamayi' is split as नित्या + नित्यमयी/अनित्यमयी; the second part is left open. Jvalamalini as the fourteenth Nitya is mentioned only as tradition (the verse itself says चतुर्दशीतिथिमयी).
+- 138:35: Second half (दण्डनाथाया मन्त्रिनाथचमूरपि) is construed with 138:36 (प्रविवेश ... गतक्लमा); the alternative reading with बभासे is also stated.
+- 138:36: Subject is the army (चमूः) of 138:35 together with the other Shaktis' force; the feminine 'गतक्लमा' agrees with चमूः.
+- 138:38: Hayasana = Ashvarudha (same name used in 134:101, 104); Sampadeshi read as Sampatkari, marked as probable.
+- 138:40: 'yotriNI' is an OCR slip for 'potriNI' (Varahi/Dandanatha, as in ch 129, 132, 140); explained as Dandanatha. The first line completes the sentence of the previous key.
+- 138:43: One sentence runs across keys 43-45; this key supplies the participle and companions, key 45 the verb.
+- 138:44: Sentence continues from key 43 and ends in key 45; 'chaturbahumukhan' read as 'led by Chaturbahu' (first son named in 138:47, same phrase in 138:72), not 'four arms and faces'.
+- 138:45: Completes the sentence begun in key 43.
+- 138:46: The verse says thirty sons; the names in 138:47-49 total only 22; stated plainly in the text.
+- 138:48: Names listed as printed; some meanings are not clear and are left uninterpreted.
+- 138:49: The three lists give 22 names (7+8+7) against the thirty named in 138:46; stated plainly in the text.
+- 138:53: Boast of past violence in war; HINSA caveat added.
+- 138:55: Bhanda's contemptuous speech about Lalita as 'some woman'; HINSA and STRI caveats added. 'dulalitA' (likely 'durlalitA', a sneer on Lalita's name) is not quoted.
+- 138:56: Bhanda's order in war; HINSA caveat added. The verse speaks of capturing alive.
+- 138:57: Bhanda's view that sending his sons against 'one woman' is beneath them; STRI caveat added.
+- 138:58: Bhanda sends his sons and 200 akshauhinis; no fighting is described yet.
+- 138:59: Army sets out; no fighting described, so no HINSA.
+- 138:60: Omens (utpata) only mentioned as the verse's description; no JYOTISH caveat since no results are promised.
+- 138:61: 'vithIShu' read as 'vIthIShu' (streets). The compound 'pauravRddhapurandhrayaH' may also be read as three groups; both noted.
+- 138:63: The sky is read from the printed 'avaram', an evident slip for 'ambaram'.
+- 138:64: Army marches out; no fighting described, so no HINSA.
+- 138:65: Boast of war; HINSA caveat added.
+- 138:66: Boast of war; HINSA caveat added. Continues the speech begun in 138:65. The word 'sarvaram' looks like a slip for 'satvaram'; read as 'quickly'.
+- 138:67: March up to the fire-rampart; no fighting described, so no HINSA.
+- 138:71: Compound in the second line (मूर्च्छद्वैमानिकच्छटम्) is dense; read as the celestial onlookers swooning, with the other sense of the root noted.
+- 138:72: 'chaturbAhumakhAn' is a slip for 'chaturbAhumukhAn' (as in 138:44): 'led by Chaturbahu'. 'bhUtvA' is likely a slip for 'dRShTvA'; the sense 'seeing them come' is certain from the accusatives. HINSA not added: verse only states arrival and curiosity.
+- 138:73: Sentence continues into 138:74 (finite verb कोपमादधे there). 'pUjya' read as 'pUjyA' (slip noted here only).
+- 138:75: Sentence runs through 138:73-76; the description of Bala continues here.
+- 138:76: Bala resolves to slay Bhanda's sons; HINSA caveat added.
+- 138:88: Swords here are a salute; no killing described, so no caveat.
+- 138:95: Verse prints अग्निवरणद्वारा (varaNa = rampart; ablative ending lost): the gate of the fire-wall. 'satI' is the participle 'being (followed)', not an epithet.
+- 138:96: Sentence continues into 138:97.
+- 138:97: Bala charges at Bhanda's sons; HINSA caveat added. 'prAdeshikam' (her own separate army) is explained by 138:98.
+- 138:98: War begins; HINSA caveat added.
+- 138:99: Battle begins and arrows rained on Bhanda's sons; HINSA caveat added.
+- 138:100: Verse prints कर्मीरथ, a slip for कर्णीरथ (as in 138:87); HINSA caveat added.
+- 138:103: The 'many reflections' is a simile of appearance; verse does not say Bala multiplied herself.
+- 138:104: Fire-crested arrows piercing vital points; HINSA caveat added. Sentence continues into 138:105-106.
+- 138:105: Sentence continues from 138:104 and ends in 138:106.
+- 138:106: Closes the sentence begun in 138:104; HINSA caveat added.
+- 138:107: Battle; HINSA caveat added.
+- 138:108: Army of 200 akshauhinis burnt to ashes by the Narayana weapon; HINSA caveat added.
+- 138:111: Verse prints साहतं (likely सा हृतं/हतम्); sense: she cut off the heads of Bhanda's thirty sons with thirty arrows. HINSA caveat added.
+- 138:113: Verse prints विध्वस्तासुरमैनिका, a slip for -सैनिका.
+- 137:1: First key carries the previous chapter's colophon; the verse proper is explained. HINSA caveat added for the slaying mentioned.
+- 137:2: The dual 'महोदरौ' is very likely a slip for सहोदरौ (two brothers); 137:3 and 137:104 confirm the two brothers, Yuvaraja and Vishanga, are meant.
+- 137:4: The subject of 'चकार' is not named; Bhanda is inferred from context (137:2, 137:5). Verse prints क्वथिताश्यः, a slip for क्वथिताशयः.
+- 137:9: Bhanda describes the fall of his commanders in battle; HINSA caveat added. Verse prints तंया for तया.
+- 137:11: Verse prints जिह्वेति, a slip for जिह्रेति (is ashamed, root ह्री), a pun on जिह्वा; sense certain.
+- 137:12: Bhanda resolves to destroy Lalita at the root; HINSA caveat added. The sentence runs into the next key.
+- 137:16: The plan is Bhanda's own estimate, not a description by the narrator.
+- 137:17: 'बहुसन्नाहमाविधाय' can be read as 'having made great preparation' or (अविधाय) 'without great display'; both noted, core sense certain.
+- 137:18: The form 'लन्तु' is a slip for 'चलन्तु'. 'अल्पीयसी' (small) vs the 15 akshauhinis of the next verse is explained as relative.
+- 137:19: Bhanda orders the killing of Lalita; HINSA caveat added. 15 akshauhinis match the 15 commanders of 137:15 and 137:29.
+- 137:20: Bhanda's appraisal that Lalita is the root of all Shaktis; HINSA caveat added for the plan to destroy her. The remark about Shri Vidya tradition is marked as tradition, not as the verse's claim.
+- 137:21: The simile completes the previous verse; the sentence about the chariot continues into the next verses.
+- 137:24: Verse prints निबृतं for निभृतं.
+- 137:25: Villain's violent plan against Lalita, including dragging her by the hair; HINSA and STRI caveats added. The sentence runs into the next key.
+- 137:26: Villain's dismissive remark 'स्त्रीमात्ररक्षा' (protected only by women); STRI caveat added. The second half introduces the list of commanders in the next key.
+- 137:27: The list of 15 commanders begins here and runs through 137:29. The first is printed मदनक here but दमन in 137:30 and 137:94.
+- 137:28: List of commander names, which return in slightly different forms in the later battle verses.
+- 137:29: List of commanders continues; 10 + 5 = 15 matches 137:15.
+- 137:30: Name discrepancy: the list began with 'मदनक', here 'दमनाद्याः' is used; unclear.
+- 137:32: 'निषङ्ग' read as a variant of Vishanga (also 137:71); 'तभसे' is a slip for 'लभसे' (will obtain).
+- 137:35: 'बाह्यचिकीर्षया' is read as a slip for साह्यचिकीर्षया (wish to help him, i.e. Vishanga), cf. साह्यकार्य in 137:27; editor may confirm.
+- 137:40: The image of embracing a beloved is a poetic simile for darkness; no KAMA content.
+- 137:44: Sentence continues into the next key; the printed word श्मामक- is a slip for श्याम-.
+- 137:46: The verse says only 'agraja' (elder brother) and does not name him; earlier in this chapter Vishanga bows to Bhanda.
+- 137:47: The sentence continues in the next key.
+- 137:51: Directions read with v.50 and v.55: Lalita's army faces west, so its eastern side is the rear the danavas reach by the northern path.
+- 137:53: The first half of the sentence (स्वान्सूचयन्तः) is read as: they declared themselves to be Lalita's own army when questioned.
+- 137:55: Subject (the Goddess) is named only in later verses; read as Lalita from context.
+- 137:57: No finite verb: the accusatives depend on मन्वानः in v.58 (subject Vishanga). Printed वृत्तान्ताम तादृश- read as वृत्तान्ताम् अतादृश- (not prepared for such a fight), as the context of v.56 requires.
+- 137:58: War verse; HINSA caveat added.
+- 137:59: War verse; HINSA caveat added.
+- 137:60: War verse; HINSA caveat added. Weapon names are listed as printed without precise definitions.
+- 137:61: War verse; HINSA caveat added. The long compound qualifies शक्तिमण्डलम् in v.62; masculine मर्दयन्तः makes the danavas the subject.
+- 137:62: War verse; HINSA caveat added. विपाट is read as a kind of arrow.
+- 137:63: War verse; HINSA caveat added. The sentence runs on through the next two keys.
+- 137:64: War verse; HINSA caveat added. The sentence continues into the next key; छन्नवर्मितमर्मवत् read as 'with armoured vitals' (a reading छिन्न- 'pierced' would give the same sense).
+- 137:65: War verse; HINSA caveat added. Printed पूर्वानुक्रम तस् read as पूर्वानुक्रमतः (in sequence, from the eastern side), confirmed by कर्णाकर्णिकया in v.66.
+- 137:66: War verse; HINSA caveat added.
+- 137:67: War verse; HINSA caveat added.
+- 137:68: War verse; HINSA caveat added.
+- 137:69: War verse; HINSA caveat added.
+- 137:70: War verse; HINSA caveat added. कण्टके read as the opposing army (probably for कटके, army, as in v.31); either way the sense is that the danavas threw the shaktis' ranks into disorder.
+- 137:71: War verse; HINSA caveat added. Printed निषङ्ग (also in v.32) and धमन are read as Vishanga and Damana; प्रणहिता read as प्रणिहिताः; शत्रुकोटयः might be शस्त्रकोटयः (ताभिः in v.72 would suit weapons).
+- 137:72: War verse; HINSA caveat added.
+- 137:73: War verse; HINSA caveat added. The grammar of आक्रान्तपर्वणाधस्तात् is read as describing Vishanga.
+- 137:78: Slips: ब्रेक्षिताम् (for प्रेक्षिताम्) and उचुः (for ऊचुः); दण्डिनी and मन्त्रनाथा are read as Dandanatha and Mantrini; चमूम् is the object of धर्षितुं in v.79 (they dare not attack the army in front).
+- 137:82: War verse; HINSA caveat added.
+- 137:83: The sentence runs on into the next key; the last compound is read as the bow being bent.
+- 137:84: War verse; HINSA caveat added. Verb of the sentence is in the previous key (प्रेषिता) and in the next key's speech.
+- 137:85: War verse; HINSA caveat added. The speech is in the Goddess's (Kameshvari Nitya's) own voice, inside quotation marks in the text.
+- 137:88: HINSA added: battle narrative.
+- 137:89: HINSA added: battle narrative. Printed मरान्तं read as महान्तं, as in the identical phrase of v.74.
+- 137:90: HINSA added: battle narrative. Names of the fifteen Nityas are not listed in this verse.
+- 137:91: HINSA added: battle narrative. The samudra-manthana reference is marked as the well-known story, not as content of this verse.
+- 137:92: HINSA added: battle narrative. 'प्रामकोदण्डाः' is slightly unclear in form; sense follows 'कोदण्ड' = bow.
+- 137:93: HINSA added: battle narrative. Number of akshauhinis is not stated in the verse.
+- 137:94: HINSA added: battle narrative. Damana is the first commander (दमनाद्याः, vv.30, 44); Bhanda's list in v.27 prints the first name as मदनक.
+- 137:95: HINSA added: battle narrative. Vahnivasa-Kaklasa pairing is explicit; the first two pairs are given by order only, and said so. Names vary slightly from the list in vv.27-29.
+- 137:96: HINSA added: battle narrative. केकिवाहन and पुक्लस correspond to कक्लिवाहन and थुक्लस in v.28.
+- 137:97: HINSA added: battle narrative. Second line has no verb of its own; समदारयत् of the first line is understood.
+- 137:98: HINSA added: battle narrative. 'बलि' is used figuratively in the verse, not as animal sacrifice, so no BALI.
+- 137:99: HINSA added: battle narrative. चित्रं read as an adverb (wondrously), a play on the Nitya's name; all fifteen commanders of vv.27-29 are accounted for by v.99.
+- 137:100: HINSA added: battle narrative. Sentence runs across 137:100-101.
+- 137:101: HINSA added: battle narrative. Sentence runs across 137:100-101.
+- 137:102: HINSA added: battle narrative.
+- 137:103: HINSA added: battle narrative.
+- 137:107: HINSA added: battle narrative. The verb 'अलोकयत्' has no subject here; Lalita is understood from 137:108.
+- 137:108: The healing by a glance is the verse's devotional claim, presented as such.
+- 136:1: First key carries the previous chapter's colophon; the verse proper is explained. The addressee's name is garbled in the text ('कुजलाश'); 136:8 shows it is Kutilaksha.
+- 136:2: Speaker Bhanda, addressee his commander Kutilaksha (name garbled in 136:1, clear in 136:8).
+- 136:3: HINSA added: the verse reports the killing of commanders. The verse is Bhanda's speech; the characterisation of the Goddess's side is his view, not the text's.
+- 136:6: Sentence continues from 136:5; 'कीकसा' is not explained by the verse.
+- 136:9: List of names: five here, two more in 136:10; Karalayu appears later as Karalaksha (136:52).
+- 136:14: One instrument name (तंपोट्ट) is unclear and left unexplained.
+- 136:17: Sentence continues into 136:18.
+- 136:18: Sentence continues from 136:17.
+- 136:19: HINSA added: the verse describes the charge into battle. 'उच्चलच्छत्रपाणयः' (parasols in hand) may be a slip for weapons in hand; the text says so without guessing.
+- 136:21: The verse prints 'शास्त्रभीषणम्'; read as शस्त्र-भीषणम् (frightening with weapons).
+- 136:23: HINSA added: battle narrative. The reference to Agastya drinking the ocean is the well-known story, marked as such in the text.
+- 136:24: Daitya taunt against the Shaktis, in the demons' own mouth; the verse's sentence is completed in 136:25. HINSA added for the war narrative; the abusive words are the speakers' and not the text's judgment of women.
+- 136:25: Continuation of 136:24 (the verb 'नेष्यामः' completes the taunt). HINSA added for the war narrative.
+- 136:26: Reference 'पट्टिश' = a bladed weapon; the daitya is called only 'दैत्येन्द्र' and the Shakti is unnamed. HINSA added.
+- 136:27: The umbrella of Yama is a poetic comparison (vultures circling), not an appearance of Yama. HINSA added.
+- 136:28: 'मुरारातिम्' read as a slip for सुरारातिम् (enemy of the gods); the text does not quote the slip. HINSA added.
+- 136:29: 'वप्राघात' read as the elephant's mound-butting; the poet's comparison applied to the daitya's chest. HINSA added.
+- 136:30: Last pada read as a poetic conceit (she did what pleased her), matching the pattern of 136:31-34. HINSA added.
+- 136:31: Verb form 'तनेत्' is irregular (likely अतनोत्); sense certain: the broken bow as the likeness of her brows. HINSA added.
+- 136:32: Compound 'कृपाणपद्मा' and the role of 'रोमाल्याम्' cannot be construed with certainty; sense is a guess and said so in the text. HINSA added.
+- 136:33: 'रथ्यक्र' read as a slip for रथचक्र (chariot wheel as the simile for her hips), a poetic conceit continuing 136:30-31; plain iconographic, no KAMA. HINSA added.
+- 136:34: Second half ('स्वस्य प्रियमुव्यास्ततान ह') is not clearly construable (thighs? the earth?); given as a hedged guess. 'उग्रेण' corrected to qualify the sword. HINSA added.
+- 136:35: Mirror-construction verse; continues in 136:36. HINSA added.
+- 136:36: The 'swan separating milk and water' idiom is mentioned as the tradition's well-known saying, not as verse content. HINSA added.
+- 136:37: Simile of boars for elephants with trunk and tusks cut off. HINSA added.
+- 136:38: Long sentence begun here; main verb comes in 136:39-41 (Balahaka and the other six sons of Kikasa). HINSA added.
+- 136:39: Sentence begun here continues to 136:41 (verb 'आरुह्य'). Balahaka is the first of the seven sons of Kikasa named in 136:9.
+- 136:40: Name of the vulture mount 'संहारगुप्त' given as printed; sentence continues from 136:39 to 136:41.
+- 136:41: Completes the sentence of 136:39-40. The wing-spread and eating belong to the vulture; Balahaka rides it. HINSA added.
+- 136:42: Case of 'संहारगुप्तं स महागृध्रः' is irregular; sense: the vulture carries Balahaka. The same vulture as in 136:39-40.
+- 136:43: Pun on the name 'बलाहक' (also 'cloud') noted as a reading of the verse's simile. Sense follows 136:42.
+- 136:44: Second of the seven sons, 'सूचीमुख', on a crow. HINSA added for the war narrative.
+- 136:45: Description of the crow carrying Suchimukha, continuing 136:44. 'मत्तः' read as the bird's epithet.
+- 136:46: Feminine 'समा' in the printed text does not agree with the bird; sense taken as its simile. Cloud names 'पुष्कल' and 'आवर्तक' read as names of cloud kinds.
+- 136:47: The crow is called 'करट' here; it is not the seventh son 'करटक' of 136:55. Gita 17.15 quoted from memory as a well-known line. HINSA added.
+- 136:48: 'फलमुखः' here vs 'फालमुखः' in 136:9: same son taken, the slip is not quoted. 'गिरिसन्निभम्' (accusative) qualifies the kanka bird, not the rider.
+- 136:49: Fourth son 'विकर्ण'; 'भेरुण्डपतन' read as a slip for भेरुण्डपतग (the bherunda bird); slip not quoted in the text. HINSA added.
+- 136:50: Fifth son 'विकटानन' on a cock; the cock is the subject, Vikatanana the one carried (accusative). The same weapon 'पट्टिश' appears in 136:26.
+- 136:51: Continues 136:50: the cock advances; 'चरणायुध' is a name of the cock and its description at once.
+- 136:52: Sixth son called 'करालाक्ष' here but 'करालायुः' in 136:9-10; one epithet ('अत्यन्तगरिष्ठदः') is unclear and said so; the rest of the verse is certain. Sentence continues in 136:53.
+- 136:53: Tantric (cremation-ground mantra) background of the mount is only named; no method given or implied. Subject 'तेन' = Karalaksha of 136:52.
+- 136:54: 'प्रोतो' in the text is taken as a slip for 'प्रेतो' (the preta of 136:53); sense certain. Sentence continues from 136:52-53. Tantric mount only described, no method.
+- 136:55: Seventh son 'करटक' on a vetala. HINSA added. The printed verb ('सर्दयामास') is read as 'मर्दयामास'.
+- 136:56: Asura sorcery (a vetala mastered by mantra at a cremation ground) told as story only, no method; ABHICHAR added. 'अनेन' read as the agent (Karataka), parallel to 'तेन संसाधितः' in 136:53.
+- 136:57: The word for 'shoulder' is corrupt in the printed text ('वर्तमान्ॐससीमनि'); read as 'वर्तमानो ऽंससीमनि', sense certain. HINSA added.
+- 136:58: Summary of the seven sons of Kikasa (कैकसेय). HINSA added.
+- 136:59: Back-story: the seven pleased the Sun by austerity (sentence completes in 136:60-65).
+- 136:60: Speech of the Sun (सूर्य) to the seven sons of Kikasa (कैकसेय, cf. 136:6, 136:11); the first person inside the quoted speech is the Sun's.
+- 136:61: Introduces the boon asked in 136:62-65.
+- 136:62: First part of the boon the seven asked of the Sun (136:62-65). HINSA added.
+- 136:63: Second part of the boon (136:62-65). HINSA added; only the boon is described, no rite.
+- 136:64: Third part of the boon (136:62-65): the effect on opposing soldiers. HINSA added.
+- 136:65: End of the boon (136:62-65). The text only reports the request; no rite or method. HINSA added.
+- 136:66: Printed 'मधोद्धताः' read as 'मदोद्धताः'; printed 'कैकसेयौः' as 'कैकसेयैः'. Conclusion of the Sun-boon story. HINSA added.
+- 136:67: Last pada ('विफलोत्सा हतां गताः') is damaged; read as 'विफलोत्साहतां गताः'. HINSA added.
+- 136:68: 'कीकसा' (here) and 'कैकसेय' (136:60-66) name the same mother (cf. 136:6, 136:11). The Hitopadesha quotation in the draft was removed. HINSA added.
+- 136:70: Battle description; HINSA caveat added. 'वासरं प्राप्य' (literally 'having reached the day') taken in the sense of finding their moment; it may also hide 'अवसरं'. The main sense is certain.
+- 136:71: Battle description; HINSA added. The printed word for 'piercing' (vajra-kankata-bh...) looks like a slip for 'bhedibhih'; sense is certain.
+- 136:72: Battle description with a poetic simile; HINSA added.
+- 136:74: Reading of the compound 'dandanatha pratyangarakshini' (Tiraskarini as Dandanatha's bodyguard) follows the site English.
+- 136:76: Iconographic description; no caveat needed. The locatives continue into 136:77 ('वासन्ती', the goddess seated in the chariot).
+- 136:77: Battle description; HINSA added. The bow is named 'मोहन' (cf. 'महामोहनधन्वनः', 136:82); feminine 'वासन्ती' qualifies the goddess, not the neuter bow, and goes with the locatives of 136:76. The site English takes 'Vasanti Mohana' as the bow's name.
+- 136:78: Text of the simile line is partly unclear ('भानधोमुसल': perhaps 'भुजङ्गाभान् अधोमुसल-' or 'अयोमुसल-', iron pestle); the main sense is certain. HINSA added.
+- 136:79: Battle description; HINSA added.
+- 136:80: Battle description; HINSA added.
+- 136:81: Battle description; HINSA added.
+- 136:82: Battle description; HINSA added.
+- 136:83: Battle description; HINSA added.
+- 136:84: Battle description; HINSA added.
+- 136:85: Battle description; HINSA added.
+- 136:86: Reading note: 'dvipam' looks like a slip for 'dvisham' (of the enemies); sense is certain. Speech of the Shaktis to Tiraskarini continues through v. 91.
+- 136:87: Metaphor 'great herb/medicine' is figurative; no AUSHADH caveat. Praise only, no killing described, so no HINSA.
+- 136:89: Speech of the Shaktis, anticipating the killing of the seven; HINSA added.
+- 136:90: Identification of Dandini with Dandanatha and Mantrini with Shyamala follows the book's background; speech of the Shaktis.
+- 136:91: Speech of the Shaktis; battle context, HINSA added.
+- 136:92: Printed 'शक्तिभियुर्द्धकौतुकान्' read as 'शक्तिभिर्युद्धकौतुकात्' (ablative: she went out of eagerness for battle); the site English gives the eagerness to the Shaktis. Battle context, HINSA added.
+- 136:93: Printed 'सप्ताथ सुराधमाः' taken as 'base asuras' (perhaps 'सप्ताथासुराधमाः'). Battle context; HINSA added.
+- 136:94: 'नाशकं' read as 'नाशकत्' (could not); sense certain.
+- 136:95: Killing of Balahaka described; HINSA added.
+- 136:96: Battle description; HINSA added.
+- 136:97: Killing of the seven described; HINSA added.
+- 136:98: Garland of severed heads: ritual-poetic image of victory, killing described; HINSA added.
+- 136:99: Battle description; HINSA added. Printed 'क्रोधसूर्च्छिताः' read as 'क्रोधमूर्च्छिताः'.
+- 136:101: The participle 'krandantam' agrees grammatically with 'shunyakeshvaram' (the lord), while the site English attaches it to the survivors; sense of the verse otherwise clear. Battle context, HINSA added.
+- 136:102: Subject of 'प्रशंसन्ति' / 'पिप्रियुः' is not stated (survivors of 136:101, as the site English takes it, or the Shaktis of 136:103), and the construction of 'चक्षुः' in the second half is unclear; the text says so.
+- 135:1: First key carries the previous chapter's colophon; the verse proper is explained. Printed 'अश्वरूढया' read as 'अश्वारूढया', the goddess Ashvarudha (named), not just 'a mounted Shakti'. Battle context, HINSA added.
+- 135:2: Speech of Bhandasura, continuing from v.1.
+- 135:3: Speech of Bhandasura; he uses abusive terms for Lalita (a character's view, not the book's). Printed 'हितौ' read as 'हतौ' (slain): the verse has no other verb; the draft's 'हितकारी' was wrong. HINSA added.
+- 135:4: Speech of Bhandasura sending a large army; HINSA added.
+- 135:5: Speech of Bhandasura; battle boasting with a contemptuous term for Lalita, marked as the villain's words. HINSA added.
+- 135:6: Printed 'चत्वरयान्वितः' is 'च त्वरया अन्वितः' (and with haste) run together; sense certain.
+- 135:7: Simile of 'entering fire' is a figure for reckless rage; no ATMA caveat added since no rite or advice is involved.
+- 135:9: Description of an army on the march; no fighting described, so no caveat.
+- 135:10: Description of an army on the march; no fighting described, so no caveat. Printed 'गर्जद्रथयक्रं' read as 'गर्जद्रथचक्रं'.
 
 Colophon-only notes: 153:1, 145:1, 144:1, 143:1, 141:1, 139:1
