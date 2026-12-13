@@ -1,8 +1,8 @@
 # Brahmanda Purana (brahmandpuran) व्याख्या hand-over
 
-Status: 2523 entries in all.json (files bdv000-bdv168, keys 156:1 to 132:62 in bd_miss.json order, not yet on master), 2499 high, 24 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+Status: 2883 entries in all.json (files bdv000-bdv192, keys 156:1 to 125:27 in bd_miss.json order, not yet on master), 2857 high, 26 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
 
-Parts handed over so far: 7; parts.json lists the keys new in each part (part 7: 360 keys, 135:11 to 132:62).
+Parts handed over so far: 8; parts.json lists the keys new in each part (part 8: 360 keys, 132:63 to 125:27).
 Order: chapters run from 156 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly. `48:1118` is a real site key (typo for 118).
 
 ## How it was checked
@@ -41,22 +41,24 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 136:34: Second half ('स्वस्य प्रियमुव्यास्ततान ह') is not clearly construable (thighs? the earth?); given as a hedged guess. 'उग्रेण' corrected to qualify the sword. HINSA added.
 - 136:102: Subject of 'प्रशंसन्ति' / 'पिप्रियुः' is not stated (survivors of 136:101, as the site English takes it, or the Shaktis of 136:103), and the construction of 'चक्षुः' in the second half is unclear; the text says so.
 - 133:18: Portents in the story; no forecast stated, so no JYOTISH caveat. First pada ('शिथिली सवतो जाता घोरपर्णा भयानका') is corrupt and its subject cannot be settled; 'आराविषु' also unclear; the rest read plainly. Printed 'वलोकि' read as 'अवलोकि'.
+- 131:74: The first name 'श्रीभूशाक्ति' is corrupt: read as one name the list gives the sixteen of 131:72, as two (श्री, भूशक्ति) seventeen; its true form is unknown. Text states the uncertainty.
+- 130:6: Half-verse (two padas only); the noun these -म् adjectives qualify is not stated, so the referent is uncertain and the text says so.
 
 ## Caveats (constant: keys)
 
 - ABHICHAR (61): 153:12, 153:34, 153:35, 153:36, 153:37, 153:38, 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:50, 153:51, 153:52, 153:53, 153:54, 153:55, 153:56, 153:57, 153:58, 153:59, 153:60, 153:61, 153:62, 150:33, 150:34, 150:35, 150:36, 150:37, 150:38, 150:45, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 150:67, 150:68, 139:24, 139:36, 139:37, 139:38, 139:39, 139:40, 139:54, 136:56, 133:97, 132:19, 132:38
 - AUSHADH (7): 153:52, 141:70, 141:71, 141:72, 140:75, 135:30, 135:31
 - BALI (1): 139:40
-- HINSA (373): 153:54, 152:56, 151:26, 150:45, 150:80, 149:15, 149:97, 148:10, 145:85, 145:86, 142:26, 142:31, 142:35, 142:36, 142:39, 142:40, 142:103, 141:12, 141:13, 141:26, 141:47, 141:48, 141:49, 141:50, 141:51, 141:52, 141:53, 141:54, 141:55, 141:56, 141:57, 141:58, 141:59, 141:60, 141:61, 141:62, 141:63, 141:64, 141:65, 141:66, 141:67, 141:68, 141:69, 141:73, 141:74, 141:77, 141:78, 141:86, 141:87, 141:88, 141:89, 141:90, 141:91, 141:92, 141:94, 141:95, 141:97, 141:98, 141:99, 141:100, 141:104, 141:105, 141:106, 141:107, 141:108, 141:109, 141:111, 141:112, 141:113, 141:116, 141:117, 141:118, 141:120, 141:121, 141:126, 141:129, 141:130, 141:132, 141:135, 141:137, 141:138, 141:139, 141:140, 141:141, 141:142, 141:143, 141:144, 140:2, 140:16, 140:25, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:44, 140:45, 140:46, 140:47, 140:54, 140:92, 140:93, 140:94, 140:95, 140:96, 140:97, 140:98, 140:99, 140:100, 140:101, 140:102, 140:103, 140:104, 140:105, 140:106, 140:107, 140:108, 140:109, 140:110, 140:111, 140:112, 140:113, 139:6, 139:12, 139:16, 139:22, 139:83, 139:84, 139:85, 139:86, 139:87, 139:88, 139:89, 139:90, 139:91, 139:92, 139:93, 139:94, 139:95, 139:96, 139:97, 139:98, 139:99, 139:100, 139:101, 139:102, 138:1, 138:53, 138:55, 138:56, 138:65, 138:66, 138:76, 138:97, 138:98, 138:99, 138:100, 138:104, 138:106, 138:107, 138:108, 138:109, 138:110, 138:111, 138:112, 137:1, 137:9, 137:12, 137:19, 137:20, 137:25, 137:58, 137:59, 137:60, 137:61, 137:62, 137:63, 137:64, 137:65, 137:66, 137:67, 137:68, 137:69, 137:70, 137:71, 137:72, 137:73, 137:82, 137:84, 137:85, 137:88, 137:89, 137:90, 137:91, 137:92, 137:93, 137:94, 137:95, 137:96, 137:97, 137:98, 137:99, 137:100, 137:101, 137:102, 137:103, 137:107, 136:3, 136:19, 136:23, 136:24, 136:25, 136:26, 136:27, 136:28, 136:29, 136:30, 136:31, 136:32, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:41, 136:44, 136:47, 136:49, 136:55, 136:57, 136:58, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 136:70, 136:71, 136:72, 136:77, 136:78, 136:79, 136:80, 136:81, 136:82, 136:83, 136:84, 136:85, 136:89, 136:91, 136:92, 136:93, 136:95, 136:96, 136:97, 136:98, 136:99, 136:101, 135:1, 135:3, 135:4, 135:5, 135:22, 135:23, 135:24, 135:25, 135:26, 135:27, 135:28, 135:38, 135:39, 135:40, 135:41, 135:43, 135:44, 135:45, 135:46, 135:47, 135:48, 135:49, 135:50, 135:51, 135:57, 135:58, 135:59, 135:60, 135:61, 135:62, 135:63, 135:64, 135:65, 135:66, 135:67, 135:68, 135:69, 135:70, 135:71, 135:72, 135:73, 135:74, 135:75, 135:76, 135:77, 135:80, 135:81, 135:82, 135:88, 135:89, 135:90, 135:91, 135:92, 135:93, 134:32, 134:33, 134:36, 134:37, 134:39, 134:42, 134:43, 134:44, 134:45, 134:46, 134:47, 134:50, 134:51, 134:52, 134:55, 134:56, 134:60, 134:61, 134:62, 134:64, 134:65, 134:66, 134:78, 134:90, 134:93, 134:94, 134:96, 134:97, 134:98, 134:99, 134:100, 134:101, 134:102, 134:103, 134:104, 134:105, 134:106, 134:107, 134:108, 133:41, 133:56, 133:57, 133:58, 132:4, 132:11, 132:17, 132:18, 132:19, 132:20, 132:23, 132:24, 132:26, 132:30, 132:36
-- JYOTISH (3): 155:32, 155:33, 141:46
-- KAMA (44): 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:51, 153:52, 153:59, 153:62, 150:34, 150:35, 150:36, 150:44, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 147:62, 147:63, 142:38, 142:59, 142:62, 142:63, 142:64, 142:71, 142:72, 142:73, 142:80, 142:83, 142:85, 142:88
+- HINSA (380): 153:54, 152:56, 151:26, 150:45, 150:80, 149:15, 149:97, 148:10, 145:85, 145:86, 142:26, 142:31, 142:35, 142:36, 142:39, 142:40, 142:103, 141:12, 141:13, 141:26, 141:47, 141:48, 141:49, 141:50, 141:51, 141:52, 141:53, 141:54, 141:55, 141:56, 141:57, 141:58, 141:59, 141:60, 141:61, 141:62, 141:63, 141:64, 141:65, 141:66, 141:67, 141:68, 141:69, 141:73, 141:74, 141:77, 141:78, 141:86, 141:87, 141:88, 141:89, 141:90, 141:91, 141:92, 141:94, 141:95, 141:97, 141:98, 141:99, 141:100, 141:104, 141:105, 141:106, 141:107, 141:108, 141:109, 141:111, 141:112, 141:113, 141:116, 141:117, 141:118, 141:120, 141:121, 141:126, 141:129, 141:130, 141:132, 141:135, 141:137, 141:138, 141:139, 141:140, 141:141, 141:142, 141:143, 141:144, 140:2, 140:16, 140:25, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:44, 140:45, 140:46, 140:47, 140:54, 140:92, 140:93, 140:94, 140:95, 140:96, 140:97, 140:98, 140:99, 140:100, 140:101, 140:102, 140:103, 140:104, 140:105, 140:106, 140:107, 140:108, 140:109, 140:110, 140:111, 140:112, 140:113, 139:6, 139:12, 139:16, 139:22, 139:83, 139:84, 139:85, 139:86, 139:87, 139:88, 139:89, 139:90, 139:91, 139:92, 139:93, 139:94, 139:95, 139:96, 139:97, 139:98, 139:99, 139:100, 139:101, 139:102, 138:1, 138:53, 138:55, 138:56, 138:65, 138:66, 138:76, 138:97, 138:98, 138:99, 138:100, 138:104, 138:106, 138:107, 138:108, 138:109, 138:110, 138:111, 138:112, 137:1, 137:9, 137:12, 137:19, 137:20, 137:25, 137:58, 137:59, 137:60, 137:61, 137:62, 137:63, 137:64, 137:65, 137:66, 137:67, 137:68, 137:69, 137:70, 137:71, 137:72, 137:73, 137:82, 137:84, 137:85, 137:88, 137:89, 137:90, 137:91, 137:92, 137:93, 137:94, 137:95, 137:96, 137:97, 137:98, 137:99, 137:100, 137:101, 137:102, 137:103, 137:107, 136:3, 136:19, 136:23, 136:24, 136:25, 136:26, 136:27, 136:28, 136:29, 136:30, 136:31, 136:32, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:41, 136:44, 136:47, 136:49, 136:55, 136:57, 136:58, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 136:70, 136:71, 136:72, 136:77, 136:78, 136:79, 136:80, 136:81, 136:82, 136:83, 136:84, 136:85, 136:89, 136:91, 136:92, 136:93, 136:95, 136:96, 136:97, 136:98, 136:99, 136:101, 135:1, 135:3, 135:4, 135:5, 135:22, 135:23, 135:24, 135:25, 135:26, 135:27, 135:28, 135:38, 135:39, 135:40, 135:41, 135:43, 135:44, 135:45, 135:46, 135:47, 135:48, 135:49, 135:50, 135:51, 135:57, 135:58, 135:59, 135:60, 135:61, 135:62, 135:63, 135:64, 135:65, 135:66, 135:67, 135:68, 135:69, 135:70, 135:71, 135:72, 135:73, 135:74, 135:75, 135:76, 135:77, 135:80, 135:81, 135:82, 135:88, 135:89, 135:90, 135:91, 135:92, 135:93, 134:32, 134:33, 134:36, 134:37, 134:39, 134:42, 134:43, 134:44, 134:45, 134:46, 134:47, 134:50, 134:51, 134:52, 134:55, 134:56, 134:60, 134:61, 134:62, 134:64, 134:65, 134:66, 134:78, 134:90, 134:93, 134:94, 134:96, 134:97, 134:98, 134:99, 134:100, 134:101, 134:102, 134:103, 134:104, 134:105, 134:106, 134:107, 134:108, 133:41, 133:56, 133:57, 133:58, 132:4, 132:11, 132:17, 132:18, 132:19, 132:20, 132:23, 132:24, 132:26, 132:30, 132:36, 132:64, 132:65, 132:66, 132:85, 131:86, 129:13, 129:36
+- JYOTISH (4): 155:32, 155:33, 141:46, 128:22
+- KAMA (45): 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:51, 153:52, 153:59, 153:62, 150:34, 150:35, 150:36, 150:44, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 147:62, 147:63, 142:38, 142:59, 142:62, 142:63, 142:64, 142:71, 142:72, 142:73, 142:80, 142:83, 142:85, 142:88, 126:24
 - NARAK (3): 145:60, 145:61, 145:62
 - NINDA (2): 145:59, 145:60
-- PHAL (77): 155:2, 155:5, 155:25, 155:45, 155:80, 155:81, 155:82, 155:88, 154:11, 154:14, 154:16, 153:10, 153:11, 153:12, 153:13, 153:19, 153:20, 153:21, 153:27, 153:28, 153:29, 153:58, 153:63, 153:69, 153:77, 153:82, 152:87, 152:95, 152:108, 152:109, 152:138, 152:139, 152:140, 152:142, 151:72, 151:99, 151:112, 151:113, 150:12, 150:15, 150:41, 150:42, 150:43, 150:44, 150:46, 150:47, 150:48, 150:49, 150:59, 150:61, 150:62, 150:63, 150:67, 150:68, 150:69, 150:70, 150:71, 150:73, 149:100, 149:101, 149:102, 147:1, 145:8, 145:11, 145:15, 145:31, 145:35, 145:43, 145:53, 145:76, 141:4, 141:5, 141:147, 141:148, 140:89, 140:90, 132:1
-- STRI (42): 155:81, 155:85, 150:34, 150:35, 150:36, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 142:37, 142:44, 139:13, 138:55, 138:57, 137:25, 137:26, 134:29, 134:69, 134:70, 134:71, 133:34, 133:36, 133:37, 133:42, 133:43, 133:44, 133:45, 133:55, 133:58, 133:65, 133:66, 133:72, 133:73, 133:92, 133:99
+- PHAL (89): 155:2, 155:5, 155:25, 155:45, 155:80, 155:81, 155:82, 155:88, 154:11, 154:14, 154:16, 153:10, 153:11, 153:12, 153:13, 153:19, 153:20, 153:21, 153:27, 153:28, 153:29, 153:58, 153:63, 153:69, 153:77, 153:82, 152:87, 152:95, 152:108, 152:109, 152:138, 152:139, 152:140, 152:142, 151:72, 151:99, 151:112, 151:113, 150:12, 150:15, 150:41, 150:42, 150:43, 150:44, 150:46, 150:47, 150:48, 150:49, 150:59, 150:61, 150:62, 150:63, 150:67, 150:68, 150:69, 150:70, 150:71, 150:73, 149:100, 149:101, 149:102, 147:1, 145:8, 145:11, 145:15, 145:31, 145:35, 145:43, 145:53, 145:76, 141:4, 141:5, 141:147, 141:148, 140:89, 140:90, 132:1, 131:95, 130:18, 129:18, 129:20, 129:35, 129:37, 127:54, 127:55, 127:56, 127:57, 127:58, 127:59
+- STRI (46): 155:81, 155:85, 150:34, 150:35, 150:36, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 142:37, 142:44, 139:13, 138:55, 138:57, 137:25, 137:26, 134:29, 134:69, 134:70, 134:71, 133:34, 133:36, 133:37, 133:42, 133:43, 133:44, 133:45, 133:55, 133:58, 133:65, 133:66, 133:72, 133:73, 133:92, 133:99, 127:4, 127:5, 127:6, 126:15
 - VARNA (6): 155:58, 155:62, 155:81, 151:26, 141:131, 141:132
 
-## Review notes (1659; 6 of them only about the colophon)
+## Review notes (1837; 8 of them only about the colophon)
 
 - 156:1: First key carries the previous chapter's colophon; the verse proper is explained. Site English for this key is an editor's summary of vv. 1-16, not a translation.
 - 156:5: The word vyapakanyasam is split in print; kadikam is read as 'beginning from the head' (ka = head) against padadyam, so the pervading nyasa runs foot-to-head and head-to-foot. Mantra names kept coded as in the verse.
@@ -1711,5 +1713,181 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 132:60: Words 'फूत्कारी' and 'त्रिपुरायुक्तम्' in the second half are not clearly construed with the noose; the sense of the serpent-noose is kept general.
 - 132:61: Lion mount; the slaying of Bhandasura is only named as her aim (an epithet), so no HINSA. The pronoun 'तस्याः' is read as Dandanatha (nearest feminine 'किटीश्वरीम्' in 132:60, this being her Kiri-chakra chariot), not Lalita as the draft had it; editor may confirm against the earlier description of her lion.
 - 132:62: Second half starts a sentence completed in 132:63-66 (the beings below the tier, radiant like Dandanatha).
+- 132:63: 'शम्याः' is unclear in the Sanskrit; its sense is left open in the text.
+- 132:64: War imagery with blood and skull-bowls; HINSA caveat added. The sentence continues into the next key.
+- 132:65: War imagery with blood and skull-bowls; HINSA caveat added. The phrase on those who harm the devotees (printed without its final m) is completed in the next key.
+- 132:66: War imagery with severed heads; HINSA caveat added. Printed 'समाया' read as समय (cf. v. 23 'स्वकीयसमयद्रुहाम्'); printed 'क्रजः' is a slip for स्रजः.
+- 132:70: Measures are given as the verse gives them (fractions of a krosha) and not converted.
+- 132:73: Describes a goddess of the divine army; wine and meat are description here, not a rule, so no BALI or KAMA.
+- 132:74: Describes goddesses of the divine army; no rule is drawn for life, so no BALI or KAMA.
+- 132:77: Printed 'अद्भुतमे वर्षे' is read as अद्भुतम् एव ऋषे (vocative to Agastya); a spacing slip.
+- 132:79: 'उद्दीप्तायुत तेजोभिः' read as one compound (ten-thousandfold blazing splendour); 'दिवा दीपितभानवः' taken as making the rays shine even by day.
+- 132:82: The list as printed has a dual (two names) in two places; ten names are counted, matching the ten stated in 132:78.
+- 132:85: War foretold with killing of Danavas; HINSA caveat added.
+- 132:91: First line of this key repeats the sense of 132:87; the six charioteers' list begins here and continues in 132:92. Whether the first charioteer 'देवी' is Lalita herself is left open.
+- 132:92: The count of six (with Sarasa as fifth) requires 'रक्तयोगिनिवल्लभः' to be counted as a separate name, which the word 'अन्यः' supports.
+- 132:94: Measure given as printed (ten yojanas), not converted.
+- 132:95: Printed text has a slip in the Geya chariot's name; the explanation follows the clear sense (Geya chariot). Measures kept as printed.
+- 132:101: The sentence continues into the next key, which carries the verb.
+- 132:103: 'हर्षेणाढ्याः…' is taken as continuing the singers of the previous key, which is the natural reading of the plural forms.
+- 132:106: This key has no finite verb of its own; 'चचाल' from 132:99 is understood.
+- 131:1: First key carries the previous chapter's colophon; the verse proper is explained. 'प्रकटाभिख्याः' = the deities called Prakata, as 131:15 confirms ('प्रकटशक्तयः').
+- 131:3: Printed 'तश' is a slip for दश (ten); the ten names in 131:4-5 confirm it.
+- 131:4: 'सिद्धिश्च सप्तमी' = Prapti is the seventh siddhi; with the three names of 131:5 the count is the ten stated in 131:3.
+- 131:5: With 131:4 the names make exactly the ten siddhis stated in 131:3.
+- 131:7: The key packs the end of the list into one line; the eighth name follows in 131:8.
+- 131:9: Printed 'पचक्षते' is a slip for प्रचक्षते; sense is clear.
+- 131:10: Printed 'ऊर्ध्वस्थानगतां' read as ऊर्ध्वस्थानगताः with 'मुद्रा देव्यो' = the mudra-goddesses; 131:11-13 confirm the sense.
+- 131:13: Names of mudra-goddesses in the Shri Chakra list; no rite is described, so no ABHICHAR caveat.
+- 131:14: Printed 'यष्टिः' read as षष्ठी (sixth): Sarvamahankusha is the sixth of the ten mudras, cf. 'नवमी' in 131:15. Names only; no ABHICHAR.
+- 131:15: Tenth mudra printed 'सर्वत्रिशण्डिका', read as Sarvatrikhanda; 'सिद्धिब्राहयादि' is a slip for सिद्धिब्राह्म्यादि. 'Prakata-shaktis' closes the group.
+- 131:16: The first line may close the Prakata list of 131:15 or open the Gupta list; both readings are noted. No killing is described, so no HINSA. The chariot's 'red' colour is as printed.
+- 131:19: Name-forms are slightly corrupt in the printed text ('स्मृत्या कर्षणिका', 'नामाकर्णणिका'); read as the regular names स्मृत्याकर्षणिका, नामाकर्षणिका.
+- 131:25: Names built on 'अनङ्ग' (Kama); a plain list of goddess names, no caveat needed.
+- 131:26: Name of the last goddess in the list is printed with a slip; read as 'अनङ्गमालिनी'.
+- 131:31: 'Born of the ashes of Kama' is as the verse says; the link to the Bhandasura story is the well-known story of this Upakhyana, not stated in this verse.
+- 131:33: Shakti names (स्तम्भन, उन्मादन etc.) in a list of Shri Chakra goddesses; no rite described, so no ABHICHAR caveat.
+- 131:36: Printed first word is slightly corrupt; the plain sense (crystal-like) is given.
+- 131:37: Printed verb form for 'hear' is slightly corrupt ('समाकर्मय', read as 'समाकर्णय').
+- 131:43: Names mention healing and removal of sin only as epithets; no rite or remedy given.
+- 131:44: Printed name has a small slip (सर्वेष्सित-), read as सर्वेप्सितफलप्रदा.
+- 131:47: Site English slightly garbled; construed from Sanskrit. Continues 131:46 (third tier, Rahasyayoginis).
+- 131:48: 'जविन्याख्या' printed; probably जयिनी (OCR slip), construed as the name जविनी/जयिनी. Eight names counted.
+- 131:49: Sentence runs into 131:50; the second tier's goddesses are numbered 'three' only in the next key. 'दैत्यसंहारहेतवः' is an epithet; no killing described, so no HINSA caveat.
+- 131:50: Citron and shield appear in garbled spellings in the print; construed as मातुलुङ्ग and फलक. Weapon count (8) checked across 131:50-51.
+- 131:51: Wine mentioned as a description of the divine figures; no rule is set (no BALI caveat). 'पलकं' in print read as फलक (shield).
+- 131:52: Anger against Bhanda only; no killing described, so no HINSA caveat. Site English agrees with the Sanskrit.
+- 131:54: Fifteen-syllable mantra not decoded; the tradition's guru-to-disciple transmission noted.
+- 131:58: Name 'दूती' is misprinted in the source; counted nine names with the previous key.
+- 131:59: Printed 'ज्वालामालिनिकाचित्रे' is read as ज्वालामालिनी and चित्रा; fifteen names counted across 131:57-59.
+- 131:60: The Goddess sets out to conquer Bhandasura; a march, no killing described, so no HINSA caveat.
+- 131:61: 'गीतिं चक्रे' read as the chariot's name गीतिचक्र (parallels: 'गेयचक्ररथे' 131:62, 'गीतिरथेन्द्रस्य' 131:77, 'गीतिं चक्रू रथेन्द्रस्य' 131:73); the draft's 'she sang a song' reading was dropped. Mantrini as the door to the Goddess is from 131:87-88.
+- 131:62: Printed 'पीढ' read as पीठ (seat).
+- 131:63: Identification of the Mantrini with Sangitayogini is suggested by 'तदेव' here and by 131:90; stated cautiously.
+- 131:64: 'Able to uproot the Danavas' is an epithet; no killing described, so no HINSA caveat.
+- 131:65: Names of the five arrows of Kama are given as divine names in a war array; the sentence runs into 131:66 (fifth name).
+- 131:66: Sentence continues from 131:65 (fifth arrow-goddess) and into 131:67 (names of those below).
+- 131:67: 'कामराज' appears here only as a personal name of the Kama deity; the coded mantra sense is not touched.
+- 131:68: Pearls on the forehead: construed from the compound as printed (pearl-adorned); site English agrees.
+- 131:69: Purpose of slaying Bhanda only; no killing described, so no HINSA caveat. Chariot name printed 'जेयचक्र' is read as गेयचक्र; sentence runs into 131:70.
+- 131:70: Eighth Mother is Chandika here but Mahalakshmi at 131:8; noted, text follows this verse.
+- 131:71: Intent to slay the daitya stated, no killing described, so no HINSA caveat; site English lists Lakshmi and Sarasvati with these six, consistent with the Sanskrit.
+- 131:72: Sixteen goddesses promised; their count is checked at 131:74-75.
+- 131:74: The first name 'श्रीभूशाक्ति' is corrupt: read as one name the list gives the sixteen of 131:72, as two (श्री, भूशक्ति) seventeen; its true form is unknown. Text states the uncertainty.
+- 131:75: Meaning of 'नागबुद्धिका' not clear from the Sanskrit; left unexplained. 'कुरविन्द' read as a red gem; site English says ruby.
+- 131:76: 'महासरसमन्नाहम्' is corrupt (probably महासारसन्नाहम्, strong armour); the sense 'armour' is clear from 'आदधानाः' and context. Weapon names given as in the verse.
+- 131:77: Sentence continues into 131:78 (weapons) and the names of the eight Bhairavas.
+- 131:78: Names continue in 131:79 (eight Bhairavas); the drinking vessel is part of the divine description, not a rule.
+- 131:80: 'महती सिद्धलक्ष्मीः' read as Mahasiddhalakshmi, pairing with Matangi/Mahamatangika: four goddesses. Matangi's Mahavidya link is added as tradition.
+- 131:82: Shankha and Padma as Kubera's treasures is a well-known tradition, stated as such; the verse lists them only as armed attendants.
+- 131:83: 'विष्ण्वन्ताः' printed with a slip; construed. The ten names are not listed in the verse.
+- 131:84: Ten weapons are counted over 131:84-85; 'वज्र' appears twice and the printed word 'अकिं' is read as असिं (sword). The sentence runs from 131:83.
+- 131:86: War narrative (HINSA caveat); meaning of 'दुर्दुरूढान्' not certain (rendered from context). Verb is in 131:87.
+- 131:87: Sentence from 131:86 ends here. 'संश्रयं ददुः' read as took/gave shelter near the chariot.
+- 131:88: Printed 'राक्षी' is read as राज्ञी (queen), as the site English also does.
+- 131:89: The sentence continues into 131:90.
+- 131:90: Sentence continues from 131:89. The identification Mantrini = Sangitavidya = Sangitayogini follows the verse and 131:62-63.
+- 131:91: Subject of 'नातिलङ्घति' not stated; construed as the Goddess from context and the site English. Verb for the Mantrini is in 131:92.
+- 131:92: Sentence continues from 131:91 (subject: Mantrini). Fragmentary on its own.
+- 131:95: Phala-shruti: merit promised for hearing the names; caveat added.
+- 130:1: First key carries the previous chapter's colophon; the verse proper is explained. Sentence continues through 130:11; 'श्रिता' is unclear in construction.
+- 130:2: Sentence continues from 130:1. Nominative construction left to the next verses.
+- 130:3: Printed 'दशयोजनायतिमाता' read as दशयोजनायतिमता (ten yojanas wide).
+- 130:6: Half-verse (two padas only); the noun these -म् adjectives qualify is not stated, so the referent is uncertain and the text says so.
+- 130:8: 'वृष' among the foremost gods: identity not clear from the verse; explanation says so.
+- 130:11: Long sentence from 130:1 ends here. 'आवण' in the first compound is probably आवरण (enclosure shaktis); rendered generally. No killing described, so no HINSA.
+- 130:12: The twenty-five names follow in 130:14-17. Departure for battle only, no killing: no HINSA.
+- 130:13: Printed vocative 'वीजिवक्त्र' read as वाजिवक्त्र (horse-faced).
+- 130:15: Printed form of the third name is a slip for साम्राज्ञी; not quoted.
+- 130:16: Names contain 'काम'/'अनङ्ग' words; they are names of the Goddess as printed, no KAMA caveat; meaning of the coded words left to tradition.
+- 130:17: The counts 7+8+6+4 make the stated 25; checked against 130:14-16.
+- 130:18: Phala-shruti: merit promised for praising with the 25 names; caveat added.
+- 130:19: Advance against Bhandasura; no killing described, so no HINSA.
+- 129:1: First key carries the previous chapter's colophon; the verse proper is explained. Identification of Dandanatha with Varahi is from the Purana's own narrative (Potrini/Varahi names in 129:18-19).
+- 129:3: 'तालवृन्ताः' = royal palm-leaf fans (after the umbrellas of 129:1-2); only the adjective 'क्रोडमुख्याः' is uncertain and the text says so.
+- 129:5: March only: the army advances 'as if burning' the daityas (a simile, no killing), so no HINSA.
+- 129:6: 'पोत्रीमुखी' / 'पोत्रिणी' = boar-faced Goddess (Dandanatha/Varahi), identified from this book's own later names (129:19).
+- 129:7: The printed text has a stray digit and 'ह्र' slip in 'दंष्ट्र' and 'वह्नि'; sense is clear. Verb of the sentence is in 129:8.
+- 129:8: Printed 'करिचक्र' is Dandanatha's Kiri-chakra chariot (किरि = boar), not 'elephant-wheel'; corrected.
+- 129:11: 'आदिकूर्मकठोरास्थि खर्परप्रतिमैर्नखैः' read as one compound (claws like the hard shell of the primeval tortoise). 'विबन्तम्' unclear (perhaps पिबन्तम्/विध्यन्तम्); the sense of claws sinking to Patala is certain and the text does not quote it.
+- 129:12: Printed 'वगात्' is a slip for 'वेगात्'.
+- 129:13: Describes the Goddess entering the destruction of asuras (HINSA).
+- 129:16: The printed 'ता' before देवा is a slip for 'ताम्'; sense unaffected.
+- 129:18: The Goddess's favour is promised for merely hearing the names: PHAL added. Twelve names are split across 129:18-20 (4+7+1).
+- 129:19: Count check: 4 + 7 + 'अरिघ्नी' (129:20) = 12 names, as the verses state.
+- 129:20: Phala-shruti: protection promised to one within the 'vajra-cage' of the twelve names; caveat added. Verse 20 also holds the end of the list (अरिघ्नी).
+- 129:22: 'संकेतयोगिन्या मन्त्रनाथा पदस्पृशः' construed as one genitive (of the Yogini holding the Mantranatha's office = Shyamala), matching the site English and 129:23-31; Dandanatha already set out in 129:21. 'संकेत' here may stand for संगीत (cf. 129:33, 129:38).
+- 129:23: 'शार्दूल' in the compound 'शार्दूलश्यामलत्विषाम्' is unclear (possibly a slip for a word like शाद्वल); the text says so without guessing.
+- 129:28: Sentence runs through vv. 28-31; the main verb is in v. 31. Speaker and listener inferred from the chapter (Hayagriva to Agastya).
+- 129:29: Sentence runs through vv. 28-31; the main verb is in v. 31. Printed 'कटाक्षौधौः' is a slip for कटाक्षौघैः; not quoted.
+- 129:30: Sentence runs through vv. 28-31; the main verb is in v. 31.
+- 129:31: Sentence runs through vv. 28-31; this verse carries the main verb.
+- 129:35: Phala-shruti: whole three worlds promised in the hand of one who praises with the sixteen names even once; caveat added.
+- 129:36: War imagery: the enemy army falls where the Goddess's glance falls; HINSA caveat added.
+- 129:37: Phala-shruti: victory everywhere promised for discussing the Goddess's rule and the Shaktis; caveat added.
+- 129:41: Printed 'चत्रजीवमिमं' is a slip for चित्रजीव (the bow's name as in v. 44); not quoted.
+- 129:45: Verse has no finite verb of its own; read with v. 44. The printed word division in the last quarter is broken.
+- 129:46: One of the two attendants' names is missing in the printed text; only Yantrini is named, and the text says so.
+- 129:48: Printed 'कदंबिनीव' is read as कादम्बिनी (bank of clouds); 'कदम्बच्छत्रकार्मुका' construed as having a kadamba umbrella and a bow.
+- 128:2: Singular 'चकार' is construed with Lalita (v. 1) as agent and plural 'ते' with the seven oceans; an editor may check this construal.
+- 128:3: List of instruments; some names are unclear or corrupt in the printed text (e.g. the run after 'पटहो'); unclear names are called names, not glossed. The main verb is in v. 6.
+- 128:4: List of instruments; the main verb is in v. 6.
+- 128:5: Several instrument names are unclear or corrupt ('उद्धकाश्चैतुहुण्डाश्च', 'इङ्ग्यालिङ्ग्यप्रभेदजाः'; possibly the drum classes of the music treatises); the text calls them names and does not gloss them.
+- 128:10: Slips in the printed text ('धोर' for घोर, 'धनाधनात्' for घनाघनात्); not quoted.
+- 128:11: 'संपन्नाथा' = सम्पत् + नाथा (Sampatkari). 'कण्टक' as a word for armour is unclear (perhaps a slip for कञ्चुक); the text says so. Sense of the verse is clear.
+- 128:14: The Shakti born from the noose is Ashvarudha ('अश्वारूढा' in this verse and v. 28).
+- 128:16: List of horse breeds by country of birth; the noun 'हयाः' comes only in v. 17.
+- 128:17: Several names in this list are unclear (घट्टधराः, काल वन्दिजाः, वाल्मीक); they are called names, not glossed. The sentence continues to v. 22.
+- 128:18: The sentence runs on from the previous key; printed 'कैराता' read as horses of the Kirata land.
+- 128:20: Half-verse. Printed 'शक्षढ्या' read as शिक्षाढ्याः (well trained), which fits 'पञ्चधारासु'; not quoted. The five gaits are not named in the verse, so none are listed.
+- 128:21: The mark names are listed without description; the verse continues in 128:22.
+- 128:22: Marks on horses said to give victory and kingdom (omen-like claim): JYOTISH caveat added. Printed 'ज्यराज्यप्रदानि' is read as जय-राज्य-प्रदानि; not quoted.
+- 128:25: The sentence continues in 128:26.
+- 128:28: First half is garbled ('हुङ्कुर्वतीमि वासुरान्'): who makes the challenging hum is unclear and the text says so; the second half (Ashvarudha rides the horse of vv. 23-27) is clear.
+- 128:32: The compound 'अन्युद्धतभुजाश्मानः' is uncertain in the text; sense taken as arms raised and hard as stone.
+- 128:33: 'चण्डसक्तयः' read as चण्डशक्तयः. War-march description only; no killing is described in this key.
+- 127:1: First key carries the previous chapter's colophon; the verse proper is explained. The printed 'उवाच स ततो' has a corrupt subject; the speaker is the Devi (देवी).
+- 127:4: Marriage types and the status of women; STRI caveat added. This key only lists four names; the next key defines them.
+- 127:5: Statements about women's status in marriage (vesya, dasi); STRI caveat added. 'युक्ता' is read as the svayam-yuta type, matching 127:4 and 127:6.
+- 127:6: Marriage clause read by parallel with 127:4-5 (युक्ता = self-chosen, of equal dharma; भार्या = father-given); the second half begins the stuti of Brahman. STRI caveat added.
+- 127:7: Stuti of the Devi by Brahma; philosophical terms explained plainly. The printed first clause has the relative 'यद्' in the previous key.
+- 127:9: The compound व्यक्ताव्यक्तोदयात्मिकाम् is unclear; the five Brahmas are not named in the verse and are not guessed.
+- 127:15: 'देवसम्प्राप्तः' read as vocative देव + सम्प्राप्तः (the muhurta has arrived); no astrological result is promised, so no JYOTISH caveat.
+- 127:16: The verse's second half begins a new sentence whose verb is in the next key.
+- 127:19: The bow and arrows are the Devi's weapons in the well-known story; this key describes only the gift.
+- 127:25: The Sanskrit word list 'उष्टानरोगानश्वांस्तान्' is read as उष्ट्रान् अरोगान् अश्वान् तान् (camels, healthy horses).
+- 127:26: Subject of 'आतेनुः' is not named in this verse (the gods of the preceding verses, by context); 'विधाता' in the next verse is taken as the maker of the vimana.
+- 127:28: 'भ्रान्तिरोगक्षुर्धातयः' read as भ्रान्ति-रोग-क्षुत् + आर्तयः (pains of delusion, disease and hunger); the printed form has a slip.
+- 127:29: The word for fans in the printed text is corrupt (read as व्यजन); the verb of the sentence is in the following verses.
+- 127:32: One word in the verse (the street-by-street phrase) is corrupt; read as 'गली-गली में'.
+- 127:34: 'साक्षिपातेन' split as सा अक्षिपातेन (she, by a glance); the site English agrees.
+- 127:37: Last pada 'पुरो देव्याजयाय ते' split as पुरः देव्याः जयाय (before the Goddess, for her victory), as the site English also reads it.
+- 127:38: The first word 'ताम्' and the grammar of the verse are loose; the subjects are the dwellers named in the next three keys.
+- 127:43: 'नान्यत्रैत्यखिलाज्जनात्' split as न अन्यत्र एति + अखिलान् जनान् (the printed ablative is a slip); the site English agrees.
+- 127:44: The opening phrase 'विदुषः सकलेप्सिताम्' does not construe cleanly; stated in the text. The king is Kameshvara by context of the next verse.
+- 127:47: The printed 'मदसद्भाव' is read as सदसद्भाव, as in 127:6 and the site English.
+- 127:48: Destruction of the wicked is a general statement of purpose; no battle is described, so no HINSA.
+- 127:49: The well-known origin of Bhanda is marked as the wider story; no battle is described, so no HINSA.
+- 127:53: 'अपराधं त्यक्तुम्' taken as 'to avoid the fault' of leaving the service; the site English agrees.
+- 127:54: PHAL: phala-shruti (longevity and all auspiciousness promised for the account of the Goddess's appearance and coronation).
+- 127:55: PHAL: wealth and nectar-like speech promised to the one who recites at dawn.
+- 127:56: PHAL: freedom from misfortune here and hereafter, vast fame promised to the reciter.
+- 127:57: PHAL: steady prosperity, welfare at every step, fearlessness promised to the reciter.
+- 127:58: PHAL: freedom from the three afflictions and fulfilment of the aims of life promised; the sentence continues into the next key.
+- 127:59: PHAL: great prosperity within six months promised to the daily reciter; last verse of the chapter.
+- 126:9: The accusatives of verses 9-13 are governed by 'विलोक्य' (Brahma beholding) in 126:13.
+- 126:11: One word in the second half of the verse is corrupt (read as 'सभाभिरुपशोभितम्'); sense is clear.
+- 126:15: Brahma's remark that a woman alone is not fit to rule (nor a man without her) is the Purana's court view; STRI caveat added. 'मङ्गलाचार्य' read two ways in the text.
+- 126:16: The printed word 'भूर्ता' is an OCR slip for 'मूर्ता' (embodied); sense is certain.
+- 126:24: Divine couple's mutual attraction; described briefly and non-graphically; KAMA caveat added.
+- 126:26: 'परमाहवे' is unclear ('आहव' = sacrifice or battle); stated as uncertain in the text; the rest of the verse is clear.
+- 125:1: First key carries the previous chapter's colophon; the verse proper is explained. 'कामकलात्मिके' left as the printed name.
+- 125:6: 'काष्ठाहर्' = काष्ठा + अहः (day) by regular sandhi; 'सहस्रशीर्षा पुरुषः' (Rigveda 10.90.1, Purusha-sukta) checked and kept.
+- 125:10: The printed 'बाहव्ॐबिके' is an OCR slip for 'बाहवो ऽम्बिके'; sense is certain.
+- 125:15: 'समाधिकः' is read as 'samadhi-full'; slight uncertainty in the form.
+- 125:16: The printed 'तेङ्गरुहाः' is read as 'ते ऽङ्गरुहाः'; sense is certain.
+- 125:20: The printed 'वह्निसूर्यैदुमारुताः' is read as 'वह्निसूर्येन्दुमारुताः' (fire, sun, moon, wind).
+- 125:25: 'तन्त्रे' and 'यन्त्ररूपे' admit more than one sense; both given as possible.
+- 125:27: Taittiriya quotation (2.4.1) checked word for word and kept.
 
-Colophon-only notes: 153:1, 145:1, 144:1, 143:1, 141:1, 139:1
+Colophon-only notes: 153:1, 145:1, 144:1, 143:1, 141:1, 139:1, 128:1, 126:1
