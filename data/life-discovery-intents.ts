@@ -2234,6 +2234,66 @@ export const LIFE_DISCOVERY_INTENTS: readonly LifeDiscoveryIntent[] = [
       libraryTitle: 'What the scriptures say about single-minded love of God',
     },
   },
+  {
+    slug: 'why-did-arjuna-refuse-to-fight',
+    kind: 'question',
+    labelEn: 'Why did Arjuna refuse to fight?',
+    labelHi: 'अर्जुन ने धनुष क्यों रख दिया',
+    searchTerms: ['arjuna dilemma', 'arjuna vishada', 'why arjuna dropped his bow', 'arjuna grief', 'अर्जुन विषाद', 'अर्जुन का मोह', 'न काङ्क्षे विजयं'],
+    seo: {
+      titleHi: 'अर्जुन ने युद्ध करना अस्वीकार क्यों किया: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about why Arjuna refused to fight',
+      libraryTitle: 'What the scriptures say about Arjuna and his dilemma',
+    },
+  },
+  {
+    slug: 'where-was-i-before-i-was-born',
+    kind: 'question',
+    labelEn: 'Where was I before birth?',
+    labelHi: 'जन्म से पहले हम कहाँ थे',
+    searchTerms: ['before birth', 'did i exist before birth', 'soul before birth', 'unmanifest beginning', 'जन्म से पहले', 'जन्म से पूर्व आत्मा', 'अव्यक्तादीनि भूतानि'],
+    seo: {
+      titleHi: 'जन्म से पहले हम कहाँ थे: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about where we were before birth',
+      libraryTitle: 'What the scriptures say about the soul before birth',
+    },
+  },
+  {
+    slug: 'is-god-a-father-or-a-mother',
+    kind: 'question',
+    labelEn: 'Is God father or mother?',
+    labelHi: 'ईश्वर पिता हैं या माता',
+    searchTerms: ['god as father', 'god as mother', 'divine mother', 'seed giving father', 'ईश्वर पिता', 'ईश्वर माता', 'अहं बीजप्रदः पिता'],
+    seo: {
+      titleHi: 'ईश्वर पिता हैं या माता: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about God as father and mother',
+      libraryTitle: 'What the scriptures say about God as father and mother',
+    },
+  },
+  {
+    slug: 'do-i-need-to-read-every-scripture',
+    kind: 'question',
+    labelEn: 'Must I read every scripture?',
+    labelHi: 'क्या सब शास्त्र पढ़ने होंगे',
+    searchTerms: ['too many scriptures', 'which scripture first', 'purpose of scripture', 'well in a flood', 'कौन सा ग्रन्थ पढ़ें', 'शास्त्र का प्रयोजन', 'यावानर्थ उदपाने'],
+    seo: {
+      titleHi: 'क्या मुझे सब शास्त्र पढ़ने होंगे: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about how much scripture you need to read',
+      libraryTitle: 'What the scriptures say about the purpose of scripture',
+    },
+  },
+  {
+    slug: 'what-is-the-field-and-its-knower',
+    kind: 'question',
+    labelEn: 'What are kshetra and kshetrajna?',
+    labelHi: 'क्षेत्र और क्षेत्रज्ञ क्या हैं',
+    searchTerms: ['kshetra kshetrajna', 'field and knower', 'gita chapter 13', 'body is the field', 'क्षेत्र क्षेत्रज्ञ', 'शरीर क्षेत्र है', 'क्षेत्रज्ञं चापि मां विद्धि'],
+    seo: {
+      titleHi: 'क्षेत्र और क्षेत्रज्ञ क्या हैं: गीता क्या कहती है',
+      gitaTitle: 'What the Bhagavad Gita says about the field and the knower of the field',
+      libraryTitle: 'What the scriptures say about the body as field and the Self as knower',
+    },
+  },
 ] as const;
 
 export const LIFE_DISCOVERY_QUICK_PICKS = LIFE_DISCOVERY_INTENTS.filter(

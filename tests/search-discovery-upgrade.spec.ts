@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { waitForHeaderHydrated } from './header-hydrated';
+import { SEARCH_OPEN_TIMEOUT, waitForHeaderHydrated } from './header-hydrated';
 
 async function openSearch(page: import('@playwright/test').Page) {
   await page.goto('/scriptures/');
@@ -9,7 +9,7 @@ async function openSearch(page: import('@playwright/test').Page) {
   await page.keyboard.press('Control+k');
   const dialog = page.getByRole('dialog', { name: 'Global Search' });
   const input = dialog.getByRole('combobox');
-  await expect(input).toBeFocused();
+  await expect(input).toBeFocused({ timeout: SEARCH_OPEN_TIMEOUT });
   return { dialog, input };
 }
 
