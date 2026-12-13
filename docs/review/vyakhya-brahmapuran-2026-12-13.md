@@ -1,8 +1,8 @@
 # Brahma Purana (brahmapuran) व्याख्या hand-over
 
-Status: 1443 entries in all.json (files brv000-brv096, keys 246:1 to 226:58 in br_miss.json order, not yet on master), 1373 high, 70 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+Status: 1803 entries in all.json (files brv000-brv120, keys 246:1 to 221:111 in br_miss.json order, not yet on master), 1721 high, 82 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
 
-Parts handed over so far: 4; parts.json lists the keys new in each part (part 4: 360 keys, 230:71 to 226:58).
+Parts handed over so far: 5; parts.json lists the keys new in each part (part 5: 360 keys, 226:59 to 221:111).
 Order: chapters run from 246 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly.
 
 ## How it was checked
@@ -86,20 +86,34 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 228:37: List of sins in an oath; the last phrase 'श्रवणे ऽधमे' cannot be construed with certainty and the text says so; 'षण्ढ' and 'अयाज्ययाजक' appear only as items of the list.
 - 228:98: Corrected: 'मुक्ता' (fem. sg.) goes with 'भिक्षा', not the cows; the draft had him abandon the cows. What exactly the fault was (spurning dusty alms, ignoring the theft, or 'रजसा' as rajas) is not clear from the Sanskrit; the text says so.
 - 227:28: The compound 'ऋग्द्व्यष्टकसमन्वितान्' is obscure or corrupt (perhaps for ऋद्ध्यष्टक, the eight powers, but uncertain); the text says so rather than guessing. Rest of the verse is clear. PHAL added.
+- 225:19: Printed pada 'प्रयच्छन्त्य् अभिबुद्धयः' is affirmative and unclear; context (225:17-18) suggests a lost negation ('न प्रयच्छन्त्य् अबुद्धयः'), but both readings are given and marked uncertain in the text.
+- 225:62: The phrase कालकृतोद्योगात् is obscure; sense hedged in the text. 'नराधमाः' is read as conduct-based, not birth-based.
+- 223:44: The phrase धर्मदण्डेन निर्दग्धः is obscure and possibly corrupt; its sense cannot be fixed and the text says so. Qualities of the twice-born ruler.
+- 223:47: First line (वहिस्कान्तरिते...) is corrupt or obscure; second line is clear. Sense hedged in the text.
+- 223:49: Second line (यथान्यायम् उपास्ते भैक्ष्यम् एव च) is hard to construe; hedged in the text.
+- 222:19: VARNA: emergency (आपद्धर्म) exchange of occupations between varnas. Last quarter uncertain: printed 'शूद्रकर्माणि चैतयोः' allows Shudra work to these two, while the Vishnu Purana parallel (3.8) appears to read it as a prohibition ('न'); editor should check; the text says the sense is not settled. Referent of 'एतयोः' inferred.
+- 221:16: Very terse verse; the second line (twofold kama) cannot be construed with certainty and the text says so.
+- 221:33: Last quarter literally says 'the wise should offer homa in the fire' inside a list of things not done in one garment; whether the negation carries over is uncertain, and the text says so.
+- 221:50: 'गन्धवतीष्व् अप्सु' (not to sleep 'in waters having smell') cannot be construed with certainty; the text says so. Directions: आगस्त्या = south, पुरंदरी = east.
+- 221:51: First line ('ऋते दिनम्', 'परम्') is too terse to settle: either 'at night bathe only at an eclipse' or 'eclipse bathing is best'; both stated. Second line: not to wipe limbs with the garment's ends, cloth or hands.
+- 221:68: The middle phrase 'स्पर्शे वास्पृष्टस्य' looks corrupt (the Vishnu Purana parallel is often read with touching a cow's back, unverified here); the text says only the certain alternatives (rinsing, seeing the sun, touching the right ear).
+- 221:93: Mantra-phrase after 'वायव्यां' ('यक्ष्मैतत् तैति') is garbled in the text; it is not reconstructed and the text says its sense is uncertain.
 
 ## Caveats (constant: keys)
 
 - ATMA (8): 230:25, 229:53, 229:82, 229:83, 229:85, 229:87, 228:89, 228:150
 - AUSHADH (1): 246:31
-- HINSA (7): 231:63, 229:49, 229:50, 229:51, 229:60, 226:18, 226:42
-- KAMA (8): 243:4, 231:23, 228:29, 228:122, 228:123, 228:124, 228:125, 228:140
-- NARAK (9): 243:17, 234:42, 234:43, 234:44, 234:45, 234:46, 234:47, 234:48, 234:49
+- BALI (4): 221:47, 221:55, 221:57, 221:111
+- HINSA (8): 231:63, 229:49, 229:50, 229:51, 229:60, 226:18, 226:42, 223:50
+- JYOTISH (1): 221:77
+- KAMA (13): 243:4, 231:23, 228:29, 228:122, 228:123, 228:124, 228:125, 228:140, 225:51, 225:52, 224:12, 223:46, 221:42
+- NARAK (10): 243:17, 234:42, 234:43, 234:44, 234:45, 234:46, 234:47, 234:48, 234:49, 224:50
 - NINDA (12): 231:13, 231:48, 231:49, 231:50, 230:37, 230:39, 230:44, 230:48, 230:49, 230:50, 229:16, 229:17
-- PHAL (82): 246:4, 246:6, 246:14, 246:16, 246:18, 246:19, 246:20, 246:21, 246:22, 246:23, 246:24, 246:25, 246:26, 246:27, 246:28, 246:29, 246:30, 246:31, 246:32, 246:33, 246:34, 246:35, 246:37, 246:40, 231:53, 230:59, 230:61, 230:62, 230:63, 230:64, 230:65, 230:70, 229:13, 229:64, 229:65, 229:66, 228:5, 227:6, 227:7, 227:8, 227:9, 227:10, 227:11, 227:12, 227:13, 227:14, 227:18, 227:19, 227:20, 227:21, 227:22, 227:23, 227:24, 227:25, 227:26, 227:27, 227:28, 227:29, 227:30, 227:31, 227:32, 227:33, 227:34, 227:35, 227:36, 227:37, 227:38, 227:39, 227:40, 227:41, 227:42, 227:43, 227:44, 227:45, 227:46, 227:47, 227:48, 227:49, 227:50, 226:8, 226:49, 226:50
-- STRI (19): 246:36, 236:68, 231:11, 231:40, 230:16, 230:18, 230:21, 230:28, 230:29, 230:30, 230:31, 230:75, 230:76, 230:79, 229:25, 228:25, 228:27, 228:29, 228:51
-- VARNA (24): 246:18, 241:31, 236:68, 231:5, 231:6, 231:12, 231:13, 231:15, 231:28, 231:36, 231:54, 230:36, 230:37, 230:52, 230:70, 230:71, 230:79, 230:80, 229:6, 228:25, 228:58, 228:59, 228:99, 227:32
+- PHAL (129): 246:4, 246:6, 246:14, 246:16, 246:18, 246:19, 246:20, 246:21, 246:22, 246:23, 246:24, 246:25, 246:26, 246:27, 246:28, 246:29, 246:30, 246:31, 246:32, 246:33, 246:34, 246:35, 246:37, 246:40, 231:53, 230:59, 230:61, 230:62, 230:63, 230:64, 230:65, 230:70, 229:13, 229:64, 229:65, 229:66, 228:5, 227:6, 227:7, 227:8, 227:9, 227:10, 227:11, 227:12, 227:13, 227:14, 227:18, 227:19, 227:20, 227:21, 227:22, 227:23, 227:24, 227:25, 227:26, 227:27, 227:28, 227:29, 227:30, 227:31, 227:32, 227:33, 227:34, 227:35, 227:36, 227:37, 227:38, 227:39, 227:40, 227:41, 227:42, 227:43, 227:44, 227:45, 227:46, 227:47, 227:48, 227:49, 227:50, 226:8, 226:49, 226:50, 225:5, 225:6, 225:7, 225:8, 225:27, 225:28, 225:39, 225:40, 225:41, 225:47, 225:48, 225:54, 225:55, 224:9, 224:10, 224:11, 224:12, 224:13, 224:14, 224:16, 224:18, 224:19, 224:20, 224:21, 224:22, 224:23, 224:24, 224:25, 224:28, 224:30, 224:31, 224:32, 224:33, 224:34, 224:35, 224:36, 224:37, 224:50, 224:55, 224:56, 223:61, 222:10, 222:31, 222:38, 222:44, 222:55, 222:56
+- STRI (25): 246:36, 236:68, 231:11, 231:40, 230:16, 230:18, 230:21, 230:28, 230:29, 230:30, 230:31, 230:75, 230:76, 230:79, 229:25, 228:25, 228:27, 228:29, 228:51, 225:4, 222:39, 221:23, 221:73, 221:75, 221:76
+- VARNA (60): 246:18, 241:31, 236:68, 231:5, 231:6, 231:12, 231:13, 231:15, 231:28, 231:36, 231:54, 230:36, 230:37, 230:52, 230:70, 230:71, 230:79, 230:80, 229:6, 228:25, 228:58, 228:59, 228:99, 227:32, 225:22, 225:34, 223:12, 223:13, 223:15, 223:16, 223:17, 223:18, 223:19, 223:20, 223:23, 223:24, 223:25, 223:26, 223:27, 223:28, 223:30, 223:34, 223:52, 223:53, 223:54, 223:55, 223:60, 223:65, 222:4, 222:7, 222:8, 222:10, 222:11, 222:13, 222:14, 222:19, 222:20, 222:50, 221:39, 221:83
 
-## Review notes (922)
+## Review notes (1207)
 
 - 246:2: Sense of 'जातिशुद्ध' (purity of kind/form) is not spelled out by the verse; the text says so.
 - 246:4: Verse has no verb; the sentence runs on to 246:5. PHAL added for 'सर्ववाञ्छाफलप्रदम्'.
@@ -1023,3 +1037,288 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 226:52: Singular vocative 'पुरुषव्याघ्र' in a speech to many sages: addressee unclear, text says so.
 - 226:56: Terse; relation between 'तपः' and 'सज्जनाचरितम्' loosely stated; general sense given.
 - 226:57: Sentence completes in 226:58.
+- 226:59: Speaker taken as Shiva from the chapter flow (sages ask him from 226:3).
+- 226:60: Speaker taken as Shiva from the chapter flow.
+- 226:61: Verse does not name the 'three' (त्रितयं); text reads them as Brahma, Vishnu and Shiva from 226:21 and 226:46-47, marked as inference.
+- 226:62: Bala is identified as Balarama only from the well-known story, marked in text.
+- 226:63: The sentence runs into 226:64 ('यस्य ... अन्तं': whose end Suparna could not see).
+- 226:66: 'Rama' read as Balarama from context; the same sentence continues in 226:67.
+- 226:67: Closes Shiva's address to the sages; speaker from chapter flow.
+- 225:1: Speaker/asker inferred from 225:43-44 (Parvati addresses Shiva); the verse itself names none.
+- 225:2: Start of Shiva's answer; sentence continues through 225:5.
+- 225:4: Gift list names women (योषितः) among things given; STRI caveat added.
+- 225:5: Phala-shruti: heaven promised for steady giving; caveat added.
+- 225:6: Heaven's pleasures described as the fruit of giving; PHAL caveat added; sentence continues in 225:7.
+- 225:7: Rebirth in a wealthy family promised as the fruit of giving; PHAL caveat added.
+- 225:8: Wealth and enjoyment promised as the giver's fruit; PHAL caveat added. Printed 'महाकार्यो' (of great undertakings) followed; draft had read it as 'महाकायः'.
+- 225:10: 'द्विजाः' may describe the misers or be the narrator's vocative to the listening brahmins (as in 226:1-2); text gives both, sense unaffected.
+- 225:13: Hell is only named as the misers' destination, not described, so no NARAK caveat. The opening word 'अप्रलुब्धाश्' is unclear as printed; sense follows the rest of the verse.
+- 225:14: Karma-fruit statement about poverty; text adds that it is not licence to judge the poor.
+- 225:15: Ties hunger and exclusion to past stinginess; text states plainly it must never be used to judge anyone's poverty.
+- 225:16: Ties poverty to past deeds; text states plainly it must never be used to judge the poor.
+- 225:17: The phrase 'परतो रताः' is not clearly construed by the verse alone; text says so.
+- 225:18: Sentence continues from 225:17 and into 225:19.
+- 225:19: Printed pada 'प्रयच्छन्त्य् अभिबुद्धयः' is affirmative and unclear; context (225:17-18) suggests a lost negation ('न प्रयच्छन्त्य् अबुद्धयः'), but both readings are given and marked uncertain in the text.
+- 225:21: Hell only named as destination, not described, so no NARAK caveat. Sentence continues in 225:22.
+- 225:22: Verse ranks families by birth ('कुत्सित' for Shvapaka, Pulkasa etc.); VARNA caveat added. Sentence continues from 225:21.
+- 225:23: First half ends the 225:21-22 sentence on rebirth (text adds it is no licence to judge anyone by family); second half begins the virtuous person, continuing to 225:27.
+- 225:24: 'प्रसूतो' read loosely as 'from whom sweet speech arises'; the verse is compressed here.
+- 225:27: Heaven promised for hospitality; PHAL caveat added.
+- 225:28: Distinguished family as fruit of conduct; PHAL caveat. Sentence continues in 225:29.
+- 225:30: Speaker Shiva: 'मया प्रोक्तः' with Brahma's authority cited.
+- 225:31: Description of violent conduct that the verse condemns; sentence continues into 225:32-33.
+- 225:32: 'निष्कृतिप्रज्ञः' is unclear (perhaps for निकृतिप्रज्ञः, 'deceitful-minded'); text says the sense is uncertain; rest of the verse is clear.
+- 225:33: Hell only named as the tormentor's destination, not described, so no NARAK caveat. Sentence from 225:31-32 ends here.
+- 225:34: 'अधमे' ranks a family as base; VARNA caveat and a plain no-judging statement added. Printed 'जयति' read as 'जायते' (is born).
+- 225:35: Ties low standing to past deeds; text states plainly this must never be used to judge anyone. 'एष ... बोद्धव्यो' may refer to the rule or the man; both noted.
+- 225:36: Sentence continues in the next key (225:37).
+- 225:39: Heaven promised for such conduct; PHAL caveat added.
+- 225:40: Rebirth in comfort promised as fruit of compassion; PHAL caveat added.
+- 225:41: Continuation of 225:40; freedom from affliction promised as fruit of conduct; PHAL caveat added.
+- 225:42: Parvati is the speaker (addresses Shiva as देव in 225:43); the sentence continues in the next key.
+- 225:44: Parvati addresses Shiva as विरूपाक्ष and सर्वधर्मभृतां वर.
+- 225:45: Disabilities and illness are asked about; the answer (225:49-52) uses karma-fruit language. Handled with a plain note in the text.
+- 225:46: Shiva answers Parvati from here (225:46-56).
+- 225:47: Heaven and worldly comfort promised; PHAL caveat added.
+- 225:48: Answer to the question of 225:43; rebirth as intelligent promised; PHAL caveat added.
+- 225:49: Blindness from birth is attributed to a past misuse of the gaze; karma-fruit language, with a plain note that it must not be applied to any person.
+- 225:50: Illness attributed to a lustful gaze; the verse is about the viewer's conduct, not women, so the STRI caveat was removed; text says it must not be applied to any ill person.
+- 225:51: Sexual conduct (non-graphic) tied to impotence; 'पुरुषेषु' may mean 'among men' or 'with men', both noted; KAMA caveat and a plain statement against judging anyone added.
+- 225:52: Sexual conduct and a karmic fruit (impotence) stated in the Purana's moral language; KAMA caveat added; the purpose of binding animals is not stated in the verse.
+- 225:53: Speaker taken as Parvati (vocative देवसत्तम; the verse is elliptical, read as her question and answered by 225:54); the second line is compact.
+- 225:54: Heaven promised; PHAL caveat added.
+- 225:55: Rebirth with intelligence promised; PHAL caveat added.
+- 225:56: Closing of Shiva's first answer; Parvati's next question follows in 225:57.
+- 225:57: Parvati's second question begins here and ends in 225:59; the Brahmins are described by knowledge (वेदविदुषः).
+- 225:58: 'राक्षसोपमाः' is a simile for conduct without restraint, not a human group; the sentence completes in 225:59.
+- 225:59: Completes Parvati's question that began in 225:57. Printed निर्मोहाः does not fit the contrast; Shiva's answer at 225:62 speaks of निर्होमाः (probable misreading); hedged in the text.
+- 225:60: आगमालोकधर्माणां read as आगमात् + लोकधर्माणाम् (scripture setting the bounds of worldly dharma); answers the व्रतवन्तः of 225:58.
+- 225:61: 'ब्रह्मराक्षस' is a label for fallen conduct in story language, not a human group.
+- 225:62: The phrase कालकृतोद्योगात् is obscure; sense hedged in the text. 'नराधमाः' is read as conduct-based, not birth-based.
+- 225:63: Speaker is Shiva closing his answer in 225; address is to Parvati.
+- 224:1: Chapter 224 opens with Parvati asking Shiva (speaker inferred from vocatives; Shiva answers from 224:4).
+- 224:2: Parvati's question; the structure of the chapter's answer (body, speech, mind) is taken from reading 224 in full.
+- 224:3: Parvati's question; Shiva's answer starts at 224:4.
+- 224:4: Shiva begins to answer Parvati here (vocatives देवि, उमे).
+- 224:5: 'सर्वलिङ्ग' is read as outward marks (वेश, चिह्न); the verse does not name a school.
+- 224:9: Heaven promised; PHAL caveat added.
+- 224:10: Heaven promised; PHAL caveat added.
+- 224:11: Rule on conduct towards others' wives, phrased from the men's side; heaven promised; PHAL caveat added.
+- 224:12: Marital conduct rule (non-graphic) with heaven promised; PHAL and KAMA caveats added.
+- 224:13: Heaven promised; PHAL caveat added.
+- 224:14: Heaven promised for restraint of the gaze towards others' wives; PHAL caveat added.
+- 224:16: 'अवृथापकृतः' is condensed; sense hedged in the text; this key holds three half-lines. Heaven path promised; PHAL caveat added.
+- 224:17: Parvati's question on speech, with vocatives देव, भूतपते, अनघ.
+- 224:18: Heaven promised for not lying; PHAL caveat added.
+- 224:19: Refrain promises heaven (PHAL added).
+- 224:20: 'स्वगतेन' is not fully clear; probably स्वागतेन (cf. स्वागतेनैव in 225:25); sense hedged in the text. Heaven promised (PHAL added).
+- 224:21: Heaven promised (PHAL added).
+- 224:22: Heaven promised (PHAL added).
+- 224:23: Heaven promised (PHAL added).
+- 224:24: 'विरुद्धपरिवर्जकाः' only roughly clear; heaven promised (PHAL added).
+- 224:25: Heaven promised (PHAL added).
+- 224:26: Closing verse of the speech section; no merit promised.
+- 224:27: Speaker is Parvati by the vocatives and the flow of the chapter.
+- 224:28: Intro verse; heaven promised (PHAL added).
+- 224:29: Transitional verse; the examples that follow in this chapter are on the positive side.
+- 224:30: Heaven promised (PHAL added).
+- 224:31: Restraint towards others' wives even in thought; heaven promised; PHAL added (no STRI: the verse states nothing about women's nature or duties).
+- 224:32: Heaven promised (PHAL added).
+- 224:33: Heaven promised (PHAL added).
+- 224:34: Heaven promised (PHAL added); 'अनायासाः' only roughly clear.
+- 224:35: Heaven promised (PHAL added).
+- 224:36: Heaven promised (PHAL added).
+- 224:37: Heaven promised (PHAL added); 'द्विज' appears as an object of devotion, not as a ranking.
+- 224:38: Closing verse of the heaven-path section; Parvati's next question follows.
+- 224:39: Speaker is Parvati by the vocatives; the doubt is spelled out in the following verses.
+- 224:40: Question verse; the answer follows in later verses.
+- 224:41: Question verse; the answer follows in later verses.
+- 224:42: Parvati observes differences of fortune and family; no ranking is endorsed.
+- 224:43: Parvati lists differences of appearance as her question; no judging of character by looks is endorsed.
+- 224:44: Parvati lists differences of intellect as her question.
+- 224:45: Closes Parvati's question; Shiva's answer starts at the next key.
+- 224:46: Start of Shiva's answer on karma and its fruit.
+- 224:47: Word योगीन्द्रो does not fit the sense (probably a corrupt reading, perhaps of यो रौद्रो); flagged as uncertain in the text; rest of the sense is certain; sentence continues in 224:48.
+- 224:48: Sentence continues from 224:47 into 224:49.
+- 224:49: Completes the sentence of 224:47-48; hell only named, no torments, so no caveat; sense of 'स्वरूपेण' (own or fine form) not certain, stated so in the text; line added that this must not be used to judge anyone.
+- 224:50: Hell torment and heaven are named (NARAK and PHAL added).
+- 224:51: Mentions rising from hell only as a stage of rebirth; no caveat; line added that short life must never be used to judge anyone.
+- 224:52: Ties short life to past violence; line added that this must never be used to judge anyone who died young.
+- 224:53: The phrase 'शुभेन कर्मणा देवि प्राणिघातविवर्जितः' is printed twice in the key (repetition in the text); explained once.
+- 224:55: Godhood and pleasures promised (PHAL added).
+- 224:56: Long life promised for the non-violent path (PHAL added); Shiva cites Brahma as the source.
+- 223:1: Speaker (the sages asking व्यासजी) settled by the vocatives here and in 223:2-3 and by व्यासजी's reply in 223:6; start of chapter 223.
+- 223:2: Question on higher and lower fates of the varnas by conduct; the question asks about deeds and ranks no one by birth, so no caveat.
+- 223:3: Asks how shudra and brahmin change status by action; a question about conduct, so no caveat; the व्याख्या states plainly it does not support birth-based rank.
+- 223:4: Verse by व्यासजी (settled by 223:6) setting the scene; sentence continues in 223:5-6.
+- 223:5: Sentence runs from 223:4 into 223:6; speaker व्यासजी (settled by 223:6).
+- 223:6: Speaker (व्यासजी) is settled from 'विप्राः' and 'सत्तमाः' and the flow of the chapter.
+- 223:7: Epithets of Shiva recall Daksha's sacrifice; used as honorifics only, so no HINSA added. Speaker is Parvati by context.
+- 223:8: Parvati asks, Shiva answers from 223:12; the question asks which deed changes a varna and ranks no one by birth, so no caveat.
+- 223:9: Second line (प्रतिलोमे... निवर्तितुम्) read from context as how the downward course can be turned back; a question about conduct, so no caveat.
+- 223:10: Question stage; rebirth in a lower varna is presented as the tradition's belief; a question about conduct, so no caveat.
+- 223:11: The three varnas are not named in the verse; read as Kshatriya, Vaishya, Shudra from context (marked as such). A question, so no caveat.
+- 223:12: Flagged reading निसर्गाद् checked: it is sound (by nature or birth), and Shiva states a birth-based view that 223:13-21 and 223:56-57 qualify by conduct; stated plainly, caveat VARNA; speaker is Shiva replying to Parvati.
+- 223:13: Fall by evil deed from the highest varna; caveat added.
+- 223:14: Conduct raises a Kshatriya or Vaishya to brahmin-state; the verse makes conduct decisive and ranks no one by birth, so no caveat.
+- 223:15: Brahmin abandoning his duties is born in a Kshatriya womb (tradition's belief); caveat added.
+- 223:16: Brahmin who takes up vaishya work out of greed; sentence continues in 223:17; caveat added.
+- 223:17: Completes 223:16; ranking of varnas by conduct-based fall; caveat added.
+- 223:18: Mentions niraya as a stage of fall, not a description of torments; exclusion and birth in Shudra womb is tradition's claim, caveat VARNA.
+- 223:19: Shiva speaks; sentence continues in 223:20; caveat added.
+- 223:20: Completes 223:19; varna-mixing language is tradition's; caveat added.
+- 223:21: Shudra by his own dharma enjoys dharma's fruit; conduct decides here and no one is ranked by birth, so no caveat.
+- 223:22: Elliptical verse; the syntax of 'अध्यात्मं' and its link to the following teaching is hedged in the text; the site English ('dharma and desire') misreads धर्मकामैः (those who desire dharma).
+- 223:23: Food rules including exclusion of Shudra's food (birth-based purity rule); caveat VARNA added; 'उग्र' (cruel man or a mixed jati) left open in the text.
+- 223:24: Repeats the Shudra-food censure citing Brahma's authority; caveat VARNA added.
+- 223:25: Rank-based rule about dying with Shudra's food in the stomach (a tradition's belief about afterlife); caveat VARNA added.
+- 223:26: Continues 223:25; 'no deliberation' phrase is the verse's own. Caveat VARNA added.
+- 223:27: Generalises the food-remainder rule to any giver; caveat VARNA added.
+- 223:28: Brahmin who disrespects his status or eats forbidden food falls from dvija-state; caveat VARNA added.
+- 223:29: List of faults that make a Brahmin fall; sentence continues in 223:30.
+- 223:30: Completes 223:29; वृषलीभर्ता is a birth-based marriage rule (VARNA; the text says plainly it holds no woman lower, so STRI not stacked); कुण्डाशी has two traditional senses, left open in the text.
+- 223:31: Verse names a grave wrong against the teacher's wife; kept to a brief, non-graphic gloss. Moral faults only, no ranking by birth, so no caveat.
+- 223:32: Turning point: good conduct lifts Shudra to Brahmin-state and Vaishya to Kshatriya-state; 'these deeds' points to the following verses. Conduct decides, so no caveat.
+- 223:33: Conduct that lifts a Shudra; sentence continues through 223:36. Conduct decides, so no caveat.
+- 223:34: Service to the 'elder varna' described as a conduct of the rising Shudra (the verse ranks varnas); caveat VARNA added.
+- 223:35: Continues the list of conduct for a Shudra who rises; a marital-restraint phrase is glossed briefly. Virtue list, so no caveat.
+- 223:36: Reward: Shudra becomes Vaishya-state by conduct, so no VARNA; meat is named only as restraint (वृथा, without purpose, not explained further by the verse), no offering, so no BALI.
+- 223:37: List of qualities for the rising Vaishya; sentence continues. Virtue list, so no caveat.
+- 223:38: Continues the list of conduct for a Vaishya; no caveat needed as no ranking or restriction is stated.
+- 223:39: Qualities of the rising Vaishya; no caveat needed.
+- 223:40: Result of the Vaishya's conduct: becomes dvija; the 'three-fire' rite is not detailed by the verse; 'मात्र' may be a slip for 'मन्त्र' (cf. 223:51), handled without quoting it. Conduct decides, so no caveat.
+- 223:41: Belief that conduct determines the next birth into a higher family; conduct decides, and the text says plainly it ranks no one by birth, so no caveat.
+- 223:42: Rites of the twice-born as part of the ascent; no caveat needed as no rank or restriction is stated here.
+- 223:43: Conduct of the twice-born ruler; the phrase 'गीले हाथ से देने वाला' is the verse's own word. No caveat needed.
+- 223:44: The phrase धर्मदण्डेन निर्दग्धः is obscure and possibly corrupt; its sense cannot be fixed and the text says so. Qualities of the twice-born ruler.
+- 223:45: Ruler's restraint: षड्भाग is the king's sixth-part tax, ग्राम्यधर्म sensual indulgence (named only, plain restraint teaching, so no KAMA).
+- 223:46: Householder's restraint in marital life (non-graphic); 'सदोपवासी' read figuratively and flagged in text. KAMA added.
+- 223:47: First line (वहिस्कान्तरिते...) is corrupt or obscure; second line is clear. Sense hedged in the text.
+- 223:48: Giving food to Shudras who want it, freely and without self-interest; generosity, no ranking or restriction, so no caveat.
+- 223:49: Second line (यथान्यायम् उपास्ते भैक्ष्यम् एव च) is hard to construe; hedged in the text.
+- 223:50: Death in battle for the protection of cows and brahmins; sentence continues in 223:51. Caveat HINSA added.
+- 223:51: समाविश्य (entering) has no stated object; read from the parallel of 223:41 as rebirth into a brahmin family, said so in the text. Death in battle is mentioned in 223:50, not here.
+- 223:52: Summary line of the ascent: conduct lifts those born in lower-ranked families; caveat VARNA added; sentence continues in 223:53.
+- 223:53: VARNA: verse speaks of Shudra becoming twice-born and a Brahmin falling by conduct; sentence continues in 223:54. Shiva speaks to Parvati.
+- 223:54: VARNA: Brahmin of bad conduct becomes Shudra-like; sentence about the pure-souled Shudra runs into 223:55. Printed 'देवी' read as the vocative देवि.
+- 223:55: VARNA: verse says a pure-conduct Shudra is to be honoured like the twice-born; sentence ends in 223:56.
+- 223:56: Central passage: birth, sacrament, Vedic learning and lineage denied as causes of twice-born status (predicate in 223:57); 'द्विजातिभ्यः' read as ablative of comparison, as in the Anushasana Parva parallel. No VARNA: the verse itself rejects birth as the criterion.
+- 223:57: Whole Brahmin status said to be established by conduct, not birth; no VARNA, since the verse itself rejects birth as the criterion.
+- 223:58: Shudra established in conduct reaches Brahmin-hood; Shiva states Brahman-nature is equal everywhere. No VARNA: the verse itself makes conduct decisive.
+- 223:59: Second sentence ('एते ये विमला देवि स्थानभावनिदर्शकाः') is completed in 223:60; 'एते' taken from context as the marks just described.
+- 223:60: VARNA: the person in whom Brahman abides (traditionally the Brahmin) is called a great, walking field for gifts. 'पादवत्' = having feet; the Anushasana Parva parallel reads this line with 'ब्राह्मणो' as subject, which gives the same sense.
+- 223:61: PHAL: fruit 'after death' promised for what falls in the field; the seed is not named, read from context as the gift or honour given.
+- 223:62: Householder's discipline of daily Veda recitation; sentence continues in 223:63. No caveat: plain ashrama teaching.
+- 223:63: Householder's study not to be made a livelihood; the sentence completes in 223:64. No caveat: plain virtue teaching.
+- 223:64: Brahmin-hood is to be guarded by the self-controlled; the matters in which it is guarded open 223:65. No caveat here: the restricting list is in 223:65.
+- 223:65: VARNA: care in marriage/birth relations, gifts and deeds to guard Brahmin status; closing summary that conduct moves a person between Shudra and twice-born status. Key holds three lines; first line completes 223:64.
+- 222:1: Speaker taken as the sages addressing Vyasa (vocatives ब्रह्मन्, द्विजवर्य); chapter 223:6 shows Vyasa narrating to the sages.
+- 222:2: Vyasa announces the varna duties to the sages; no caveat on the announcement itself (the duties that follow carry VARNA where they restrict by varna).
+- 222:3: Brahmin's daily religious duties; exact rite meant by 'नित्योदकी' is not spelled out. Vyasa speaks to the sages. No caveat: the verse prescribes practices and ranks no one.
+- 222:4: VARNA: occupations assigned to Brahmin (conducting rites, teaching, accepting gifts).
+- 222:6: Brahmin's equal-mindedness toward others' property and marital rule, stated in neutral, non-graphic terms; no caveat needed. Printed 'गवि' (cow) construed as printed; an editor may compare the Vishnu Purana parallel (3.8), which may read another word here.
+- 222:7: VARNA: duties assigned to the Kshatriya.
+- 222:8: VARNA: livelihood assigned to the Kshatriya (weapons, protection of the earth); not a war passage, so no HINSA.
+- 222:9: Continues 222:8 about the king's protection of the earth. Printed 'नृपते' has the form of a vocative ('O king') although the listeners are sages; it does not change the sense.
+- 222:10: PHAL: king gains desired worlds; VARNA: 'वर्णसंस्थापक'. No specific punishment named, so no DANDA.
+- 222:11: VARNA: livelihoods assigned to the Vaishya by Brahma.
+- 222:12: Religious duties of the Vaishya (study, sacrifice, gifts); permissive, ranks no one, so no caveat.
+- 222:13: VARNA: livelihood of the Shudra tied to service of the twice-born; the subject is not named in this verse and is taken from context (222:14 opens 'शूद्रोऽपि'); 'तदर्थं तेन' is loosely rendered.
+- 222:14: VARNA: religious duties of the Shudra, sacrifice limited to pakayajnas; 'तेन' read as 'by that (means)'.
+- 222:15: 'परिग्रहाः' (what is accepted or amassed) is not specified; marital rule mentioned in neutral, non-graphic terms.
+- 222:16: Sentence of common qualities continues in 222:17.
+- 222:19: VARNA: emergency (आपद्धर्म) exchange of occupations between varnas. Last quarter uncertain: printed 'शूद्रकर्माणि चैतयोः' allows Shudra work to these two, while the Vishnu Purana parallel (3.8) appears to read it as a prohibition ('न'); editor should check; the text says the sense is not settled. Referent of 'एतयोः' inferred.
+- 222:20: VARNA: limits on taking another varna's occupation in distress.
+- 222:30: Verse is one long sentence whose verb comes in 222:31.
+- 222:31: PHAL: householder attains worlds earned by his deeds (sentence from 222:30). 'बलिकर्म' read as offering of food to creatures, not animal sacrifice, so no BALI.
+- 222:33: Purposes of the wandering vipras (Veda, tirthas, seeing the earth); describes, ranks no one, so no caveat.
+- 222:38: Promises freedom from bonds and the best worlds for the householder; PHAL caveat added.
+- 222:39: Entrusting the wife to the sons or taking her along; STRI caveat added.
+- 222:42: 'भिक्षा' read from context as giving alms (it stands among the things he offers), as in the vanaprastha rules of Manu 6.7. 'बलिप्रदान' read as food-offering to beings, not animal sacrifice.
+- 222:44: Promises burning of faults and eternal worlds for the forest-dweller; PHAL caveat added.
+- 222:47: Sense of 'त्रैवर्णिक' (pertaining to the three varnas, or to the three aims if read as त्रैवर्गिक; an editor may compare the Vishnu Purana parallel, 3.9) is open and said so; the teaching (renounce all worldly undertakings) is the same either way. No VARNA: the verse ranks no one.
+- 222:49: The Vishnu Purana parallel (3.9) appears to read 'तथा तिष्ठेद् यथा प्रीतिर्' (stay so that no fondness or aversion arises); printed 'तिर्यक्षु' (towards animals) explained as printed.
+- 222:50: Verse limits alms to houses of 'praised varnas'; VARNA caveat added. Printed 'ऽभुक्तवज्जने' read as 'after people have eaten' from context.
+- 222:51: 'मात्रासङ्ग' has two possible senses; the text says so.
+- 222:52: Printed 'जुगुप्सं चैव' is irregular; read with the parallel in the Vishnu Purana (apparently 'जुगुप्सेतैव') as 'he should shun such honoured gains', not as 'avoid censure' (site English).
+- 222:54: Fearlessness after death for the one who gives fearlessness is stated as the fruit of a virtue, not merit for a rite; PHAL caveat removed.
+- 222:55: The ascetic is promised the worlds for this inner agnihotra; PHAL caveat added. 'चिताग्नि' read as the fire of the piled Vedic altar (the site English has 'pyre-fire'); the text notes both senses.
+- 222:56: Promises Brahmaloka for the practitioner of the ashrama of liberation; PHAL caveat added.
+- 221:1: Speaker unnamed in the edition; taken as Vyasa to the sages from the vocatives of the following verses.
+- 221:3: First line completes the sentence of 221:1-2 (all these to be honoured by the good householder); 'भुङ्क्ते' is active ('eats sin'), not passive as the draft had it.
+- 221:4: Speakers (the sages questioning Vyasa) settled from the vocatives 'विप्र', 'मुने'.
+- 221:13: 'परत्रार्थः' and 'अन्यः' agree with 'धर्मः': two kinds of dharma (for the beyond, fruitful here); the draft had read them as two kinds of wealth.
+- 221:14: Terse verse on the two kinds of kama (one pursued for fear of the fault of omission, one harmless); construed from 'प्रत्यवाय' as a dharmashastra term; no examples given.
+- 221:16: Very terse verse; the second line (twofold kama) cannot be construed with certainty and the text says so.
+- 221:20: Reason for the prohibition on looking at the rising/setting sun is not given by the verse; the text says so.
+- 221:23: Rule on avoiding an उदक्या (menstruating woman) is the text's purity norm; STRI caveat added.
+- 221:24: Printed 'केशभस्मसपालिकाः' read as 'केशभस्मकपालिकाः' (hair, ash, potsherds); OCR slip.
+- 221:27: The sense of 'अन्तर्जानुः' (hands within the knees) is the customary reading; the verse does not spell it out.
+- 221:31: 'भिन्न' read as broken; the verse does not decide between 'broken' and 'other'.
+- 221:33: Last quarter literally says 'the wise should offer homa in the fire' inside a list of things not done in one garment; whether the negation carries over is uncertain, and the text says so.
+- 221:35: 'तैलेन' construed with 'उपस्पृशेत्' (after a head-bath, not to touch any limb with oil); the draft had read 'one who bathed the head with oil'.
+- 221:39: List gives way to brahmins and the king as well as to the afflicted, ill, learned and pregnant; VARNA caveat added.
+- 221:40: Sentence continues into the next verse: the verb for the three places (temple, sacred tree, crossroads) comes in 221:41. Printed 'चैद्यतरुं' is a slip for 'चैत्यतरुं'.
+- 221:42: Tithi-based restraint including abstaining from women/sexual enjoyment; KAMA caveat added, kept non-graphic.
+- 221:44: The verse protects even a पुंश्चली and a पतित from abuse; no ranking is endorsed, so no caveat.
+- 221:46: The exception for teaching pupil and son is terse; text clarifies that no physical punishment is endorsed.
+- 221:47: Mentions meat (मांस) among dishes not to be cooked for oneself; BALI caveat added; the verse does not say for whom they are to be prepared.
+- 221:48: Sentence runs into 221:49 (verb and vocative are there).
+- 221:49: Sentence continues from 221:48; the forbidden plants are not named in the verse.
+- 221:50: 'गन्धवतीष्व् अप्सु' (not to sleep 'in waters having smell') cannot be construed with certainty; the text says so. Directions: आगस्त्या = south, पुरंदरी = east.
+- 221:51: First line ('ऋते दिनम्', 'परम्') is too terse to settle: either 'at night bathe only at an eclipse' or 'eclipse bathing is best'; both stated. Second line: not to wipe limbs with the garment's ends, cloth or hands.
+- 221:54: Referent of the neuter adjectives after 'वस्त्रम्' (cloth or food) is not restated; read as food defilements, with the ambiguity stated. List continues into 221:55.
+- 221:55: Mentions meat categories to avoid; BALI caveat added. Sense of 'पृष्ठमांसम्' is the common one, not spelled out here.
+- 221:57: Exception clause mentions meat preparations among foods allowed even if long kept; BALI caveat added.
+- 221:58: Second half begins the list of eating prohibitions whose verb 'न भुञ्जीत' is in 221:59 (221:60 'भुञ्जीत पुरुषः स्नातः' confirms it); the site English wrongly reads it as rules for sleeping.
+- 221:59: Continues the eating prohibitions begun in 221:58; the verb 'न भुञ्जीत' governs both verses.
+- 221:61: Condemns adultery with warnings of lost merit and life; plain moral teaching, no caveat (the earlier KAMA caveat did not fit).
+- 221:62: Sentence runs across 221:61 to 221:63.
+- 221:63: Continues the sentence from 221:62.
+- 221:64: Ablatives belong with 'पञ्च मृदः' in 221:65 (four sources here plus the fifth there); the site English wrongly reads them as water sources for rinsing.
+- 221:66: Construed as 'wiping, repeated twice' (परिमृज्य द्विर् आवर्त्य) with the orifices and head as objects; the verse does not say with what they are wiped, and the text says only what is stated.
+- 221:67: 'अवलीढे' is printed as is; its exact sense is not stated, the text says so. First half closes the rinsing rite of 221:65-66; second half continues in 221:68.
+- 221:68: The middle phrase 'स्पर्शे वास्पृष्टस्य' looks corrupt (the Vishnu Purana parallel is often read with touching a cow's back, unverified here); the text says only the certain alternatives (rinsing, seeing the sun, touching the right ear).
+- 221:69: 'पूर्व' and 'उत्तर' read as the earlier and later remedies in the ordered list of 221:68.
+- 221:70: Second half: Vedic recitation is to be avoided while lying down, on the road and while eating; the site English misreads it as avoiding sleep, travel and eating.
+- 221:71: Twilight prohibitions continue the list of 221:70.
+- 221:72: Purely ritual/personal-care rule; no caveat. The verse gives no reason for the directions.
+- 221:73: Marriage rule restricting the choice of bride (bodily defect, kinship degrees); STRI added. 'सप्तमी' and 'पञ्चमी' read as the traditional kinship degrees; the verse is terse.
+- 221:74: Rule to protect wives is read as the householder's duty; no caveat added since the verse restricts nothing for women.
+- 221:75: Purity rule about menstruation and a stated wish to avoid a daughter's birth; STRI added.
+- 221:76: Stated belief about even/odd nights and sex of the child; STRI added (KAMA dropped: one caveat for the issue). 'ज्येष्ठ' in the pada is not fully clear.
+- 221:77: Construed with 'जायन्ते' carried from 221:76 (offspring conceived at parva and twilight); the text says plainly this belief must never be used to judge anyone. Timing beliefs and the rikta-tithi rule get JYOTISH.
+- 221:78: Advice on whom to heed and whom to honour with a seat; no caveat, as the ranking is by merit, not birth.
+- 221:79: Purity rule: bathing after shaving, intercourse, visiting 'कट' ground (read as cremation ground); plain ritual. KAMA note not needed as non-explicit.
+- 221:80: Verse lists those not to be slandered or mocked; the sentence's verb comes in 221:81. 'द्विजातीनाम्' and 'पतिव्रताः' are only names in a list of the honoured, so no caveat (VARNA removed).
+- 221:81: Completes the sentence of 221:80; dress description continues in 221:82.
+- 221:82: 'वामाङ्गल्यवान्' split as 'वा अमाङ्गल्यवान्' (inauspicious dress). Sentence continues in 221:83.
+- 221:83: List of whom not to befriend includes 'वयोजातिदूषितैः' (age or birth); VARNA added. List continues in 221:84.
+- 221:84: Continuation of the list of unsuitable companions; 'निस्वैः' (poor) and 'अधम' read as conduct and association, not worth; no caveat added.
+- 221:85: Plain rule of hospitality and respect; no caveat. 'उत्तिष्ठेत्' is read as rising to greet.
+- 221:86: First foot read with 221:85: the honoured guests returning after a year's absence; second half begins the household worship continued in 221:87.
+- 221:87: Oblation sequence begins; sentence continues in 221:88.
+- 221:88: Oblation sequence; 'बहुबलि' is read as an offering-portion, not an animal offering; BALI not added.
+- 221:89: Transitional verse; speaker refers to an earlier teaching on daily order (not checked in text). 'वदत' read as 'वदतः' (hear from me as I speak), a lost visarga.
+- 221:90: Ritual portions to Parjanya, Apas, Dharitri 'मणिके'; the sense of 'मणिक' as a water vessel is the common reading, not stated by the verse.
+- 221:91: Ritual list of recipients; no caveat. Sentence continues in 221:92.
+- 221:92: Completes the list of recipients of the daily oblation; placement 'उत्तरतः' is as printed, with 'वा' leaving the exact arrangement unclear.
+- 221:93: Mantra-phrase after 'वायव्यां' ('यक्ष्मैतत् तैति') is garbled in the text; it is not reconstructed and the text says its sense is uncertain.
+- 221:94: Closing of daily rite: water mixed with food remnants, then salutation to gods and brahmins; plain ritual, VARNA removed (the verse does not rank or restrict), the text keeps one sentence on respect for all.
+- 221:95: Hand-tirtha rule for rinsing; plain ritual. Reasons for the names are not given by the verse.
+- 221:96: Pitrya tirtha of the hand and the Nandimukha exception, as construed; the nature of Nandimukha is the well-known meaning, not stated in the verse.
+- 221:97: Completes the list of the four hand-tirthas; the verse gives no reason for the names.
+- 221:98: Rule that these hand-tirthas always be used; compact wording, read as construed.
+- 221:99: Which tirtha serves which rite; 'जितेन' looks corrupt, but the verse's pattern and 221:100 settle the sense (Prajapatya rite with its own tirtha); the word itself is not glossed.
+- 221:100: Nandimukha rite uses the Prajapatya tirtha; its nature as an auspicious shraddha is the well-known meaning, not stated in the verse.
+- 221:101: Etiquette rules: not carrying water and fire together, not stretching feet toward elders and deities; no reason given by the verse.
+- 221:102: Long three-line verse of small prohibitions; sense of 'धयन्तीं गां' follows the common reading and no reasons are given by the verse.
+- 221:103: Choosing a place to live; the four named things are counted from the printed list (lender, physician, Vedic scholar, a river with water).
+- 221:104: Choice of a kingdom to live in; king's qualities listed, no punishment or varna rule.
+- 221:105: Choice of a place by the character of its people; four qualities counted from the printed words (united, just, peaceful, free from envy).
+- 221:106: 'प्रायशः' is read with 'नातिमानिनः'; herbs mentioned only as availability in a good region, so no caveat.
+- 221:107: Three signs of a place not to live in; 'जिगीषुः' is not identified by the verse and is left general.
+- 221:108: Closing marks of a good place to live; qualities of company, king and soil, no caveat.
+- 221:109: Transitional verse closing the residence teaching and opening the rules on food; 'मया' is the speaker, व्यासजी.
+- 221:110: Rules on food kept over time; the grammatical reading of 'अस्नेहा अपि ...विक्रियाः' follows the verse's wording, with some compactness. Not medical advice.
+- 221:111: List of permitted and forbidden animals as food; identification of 'गोधा', 'श्वाविद्', 'शल्यक' is uncertain; BALI added for the meat rule.
