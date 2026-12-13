@@ -1,8 +1,8 @@
 # Brahmanda Purana (brahmandpuran) व्याख्या hand-over
 
-Status: 2883 entries in all.json (files bdv000-bdv192, keys 156:1 to 125:27 in bd_miss.json order, not yet on master), 2857 high, 26 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+Status: 3243 entries in all.json (files bdv000-bdv216, keys 156:1 to 119:5 in bd_miss.json order, not yet on master), 3206 high, 37 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
 
-Parts handed over so far: 8; parts.json lists the keys new in each part (part 8: 360 keys, 132:63 to 125:27).
+Parts handed over so far: 9; parts.json lists the keys new in each part (part 9: 360 keys, 125:28 to 119:5).
 Order: chapters run from 156 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly. `48:1118` is a real site key (typo for 118).
 
 ## How it was checked
@@ -43,22 +43,34 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 133:18: Portents in the story; no forecast stated, so no JYOTISH caveat. First pada ('शिथिली सवतो जाता घोरपर्णा भयानका') is corrupt and its subject cannot be settled; 'आराविषु' also unclear; the rest read plainly. Printed 'वलोकि' read as 'अवलोकि'.
 - 131:74: The first name 'श्रीभूशाक्ति' is corrupt: read as one name the list gives the sixteen of 131:72, as two (श्री, भूशक्ति) seventeen; its true form is unknown. Text states the uncertainty.
 - 130:6: Half-verse (two padas only); the noun these -म् adjectives qualify is not stated, so the referent is uncertain and the text says so.
+- 121:3: Genealogy is unclear: 'दनुरिति स्मृतः' is masculine, so it is uncertain whether Danu is the maiden's father or the maiden herself; 'धात्रे' is not identified. Both readings are stated in the text.
+- 121:5: First half clear (the daitya lord chooses Bhrigu's son, i.e. Shukra by the well-known tradition, as purohita); the second half ('भवान्...वासवः') can be read as said to Indra or to Shukra; both readings stated.
+- 120:18: The measure 'padadinardha' and the grammar of the sentence (who gave and who received) are unclear; the sense is stated with that uncertainty. STRI.
+- 120:20: Sentence is obscure (who acts, the sense of 'tadvinashane' and of the last clause); only the plain words are explained. STRI.
+- 120:21: Obscure verse: who performs the 'tyaga' acts, and by whose favour, is not clear; only the plain words are explained. STRI.
+- 120:24: The last clause ('naharo madanat smritah') cannot be construed with certainty (a comparison with 'madana' is likely from 'tasmat' in 120:25); stated as uncertain in the text.
+- 120:27: 'praapnuyur ye na dhiyutah' (those not wise) vs 'yena dhiyutah' (by which the wise; the site English follows this) are both possible; both readings given in the text.
+- 120:43: Second half is an obscure compound (pura-grama-anga-vaishya-anga-veshya-upayana-vikrayi) not construed with certainty; VARNA caveat added.
+- 120:46: 'svatantram' unclear; 'uktartham' probably 'uktardham' (half), contrasted with 'uktapapam' (full); best construal stated as such. VARNA.
+- 120:47: The link of the first line ('brahma-kshatra-vishaam ... yathaudanam') to the quarter-sin rule is uncertain; the likely sense is stated as such. VARNA.
+- 120:50: Half-verse; 'taya drishtena kinchana' lacks a verb or negation, so whether her seeing defiles food is unclear; stated in the text. VARNA, STRI.
 
 ## Caveats (constant: keys)
 
 - ABHICHAR (61): 153:12, 153:34, 153:35, 153:36, 153:37, 153:38, 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:50, 153:51, 153:52, 153:53, 153:54, 153:55, 153:56, 153:57, 153:58, 153:59, 153:60, 153:61, 153:62, 150:33, 150:34, 150:35, 150:36, 150:37, 150:38, 150:45, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 150:67, 150:68, 139:24, 139:36, 139:37, 139:38, 139:39, 139:40, 139:54, 136:56, 133:97, 132:19, 132:38
+- ATMA (6): 124:66, 124:67, 124:68, 124:69, 123:5, 120:6
 - AUSHADH (7): 153:52, 141:70, 141:71, 141:72, 140:75, 135:30, 135:31
 - BALI (1): 139:40
-- HINSA (380): 153:54, 152:56, 151:26, 150:45, 150:80, 149:15, 149:97, 148:10, 145:85, 145:86, 142:26, 142:31, 142:35, 142:36, 142:39, 142:40, 142:103, 141:12, 141:13, 141:26, 141:47, 141:48, 141:49, 141:50, 141:51, 141:52, 141:53, 141:54, 141:55, 141:56, 141:57, 141:58, 141:59, 141:60, 141:61, 141:62, 141:63, 141:64, 141:65, 141:66, 141:67, 141:68, 141:69, 141:73, 141:74, 141:77, 141:78, 141:86, 141:87, 141:88, 141:89, 141:90, 141:91, 141:92, 141:94, 141:95, 141:97, 141:98, 141:99, 141:100, 141:104, 141:105, 141:106, 141:107, 141:108, 141:109, 141:111, 141:112, 141:113, 141:116, 141:117, 141:118, 141:120, 141:121, 141:126, 141:129, 141:130, 141:132, 141:135, 141:137, 141:138, 141:139, 141:140, 141:141, 141:142, 141:143, 141:144, 140:2, 140:16, 140:25, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:44, 140:45, 140:46, 140:47, 140:54, 140:92, 140:93, 140:94, 140:95, 140:96, 140:97, 140:98, 140:99, 140:100, 140:101, 140:102, 140:103, 140:104, 140:105, 140:106, 140:107, 140:108, 140:109, 140:110, 140:111, 140:112, 140:113, 139:6, 139:12, 139:16, 139:22, 139:83, 139:84, 139:85, 139:86, 139:87, 139:88, 139:89, 139:90, 139:91, 139:92, 139:93, 139:94, 139:95, 139:96, 139:97, 139:98, 139:99, 139:100, 139:101, 139:102, 138:1, 138:53, 138:55, 138:56, 138:65, 138:66, 138:76, 138:97, 138:98, 138:99, 138:100, 138:104, 138:106, 138:107, 138:108, 138:109, 138:110, 138:111, 138:112, 137:1, 137:9, 137:12, 137:19, 137:20, 137:25, 137:58, 137:59, 137:60, 137:61, 137:62, 137:63, 137:64, 137:65, 137:66, 137:67, 137:68, 137:69, 137:70, 137:71, 137:72, 137:73, 137:82, 137:84, 137:85, 137:88, 137:89, 137:90, 137:91, 137:92, 137:93, 137:94, 137:95, 137:96, 137:97, 137:98, 137:99, 137:100, 137:101, 137:102, 137:103, 137:107, 136:3, 136:19, 136:23, 136:24, 136:25, 136:26, 136:27, 136:28, 136:29, 136:30, 136:31, 136:32, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:41, 136:44, 136:47, 136:49, 136:55, 136:57, 136:58, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 136:70, 136:71, 136:72, 136:77, 136:78, 136:79, 136:80, 136:81, 136:82, 136:83, 136:84, 136:85, 136:89, 136:91, 136:92, 136:93, 136:95, 136:96, 136:97, 136:98, 136:99, 136:101, 135:1, 135:3, 135:4, 135:5, 135:22, 135:23, 135:24, 135:25, 135:26, 135:27, 135:28, 135:38, 135:39, 135:40, 135:41, 135:43, 135:44, 135:45, 135:46, 135:47, 135:48, 135:49, 135:50, 135:51, 135:57, 135:58, 135:59, 135:60, 135:61, 135:62, 135:63, 135:64, 135:65, 135:66, 135:67, 135:68, 135:69, 135:70, 135:71, 135:72, 135:73, 135:74, 135:75, 135:76, 135:77, 135:80, 135:81, 135:82, 135:88, 135:89, 135:90, 135:91, 135:92, 135:93, 134:32, 134:33, 134:36, 134:37, 134:39, 134:42, 134:43, 134:44, 134:45, 134:46, 134:47, 134:50, 134:51, 134:52, 134:55, 134:56, 134:60, 134:61, 134:62, 134:64, 134:65, 134:66, 134:78, 134:90, 134:93, 134:94, 134:96, 134:97, 134:98, 134:99, 134:100, 134:101, 134:102, 134:103, 134:104, 134:105, 134:106, 134:107, 134:108, 133:41, 133:56, 133:57, 133:58, 132:4, 132:11, 132:17, 132:18, 132:19, 132:20, 132:23, 132:24, 132:26, 132:30, 132:36, 132:64, 132:65, 132:66, 132:85, 131:86, 129:13, 129:36
+- HINSA (393): 153:54, 152:56, 151:26, 150:45, 150:80, 149:15, 149:97, 148:10, 145:85, 145:86, 142:26, 142:31, 142:35, 142:36, 142:39, 142:40, 142:103, 141:12, 141:13, 141:26, 141:47, 141:48, 141:49, 141:50, 141:51, 141:52, 141:53, 141:54, 141:55, 141:56, 141:57, 141:58, 141:59, 141:60, 141:61, 141:62, 141:63, 141:64, 141:65, 141:66, 141:67, 141:68, 141:69, 141:73, 141:74, 141:77, 141:78, 141:86, 141:87, 141:88, 141:89, 141:90, 141:91, 141:92, 141:94, 141:95, 141:97, 141:98, 141:99, 141:100, 141:104, 141:105, 141:106, 141:107, 141:108, 141:109, 141:111, 141:112, 141:113, 141:116, 141:117, 141:118, 141:120, 141:121, 141:126, 141:129, 141:130, 141:132, 141:135, 141:137, 141:138, 141:139, 141:140, 141:141, 141:142, 141:143, 141:144, 140:2, 140:16, 140:25, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:44, 140:45, 140:46, 140:47, 140:54, 140:92, 140:93, 140:94, 140:95, 140:96, 140:97, 140:98, 140:99, 140:100, 140:101, 140:102, 140:103, 140:104, 140:105, 140:106, 140:107, 140:108, 140:109, 140:110, 140:111, 140:112, 140:113, 139:6, 139:12, 139:16, 139:22, 139:83, 139:84, 139:85, 139:86, 139:87, 139:88, 139:89, 139:90, 139:91, 139:92, 139:93, 139:94, 139:95, 139:96, 139:97, 139:98, 139:99, 139:100, 139:101, 139:102, 138:1, 138:53, 138:55, 138:56, 138:65, 138:66, 138:76, 138:97, 138:98, 138:99, 138:100, 138:104, 138:106, 138:107, 138:108, 138:109, 138:110, 138:111, 138:112, 137:1, 137:9, 137:12, 137:19, 137:20, 137:25, 137:58, 137:59, 137:60, 137:61, 137:62, 137:63, 137:64, 137:65, 137:66, 137:67, 137:68, 137:69, 137:70, 137:71, 137:72, 137:73, 137:82, 137:84, 137:85, 137:88, 137:89, 137:90, 137:91, 137:92, 137:93, 137:94, 137:95, 137:96, 137:97, 137:98, 137:99, 137:100, 137:101, 137:102, 137:103, 137:107, 136:3, 136:19, 136:23, 136:24, 136:25, 136:26, 136:27, 136:28, 136:29, 136:30, 136:31, 136:32, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:41, 136:44, 136:47, 136:49, 136:55, 136:57, 136:58, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 136:70, 136:71, 136:72, 136:77, 136:78, 136:79, 136:80, 136:81, 136:82, 136:83, 136:84, 136:85, 136:89, 136:91, 136:92, 136:93, 136:95, 136:96, 136:97, 136:98, 136:99, 136:101, 135:1, 135:3, 135:4, 135:5, 135:22, 135:23, 135:24, 135:25, 135:26, 135:27, 135:28, 135:38, 135:39, 135:40, 135:41, 135:43, 135:44, 135:45, 135:46, 135:47, 135:48, 135:49, 135:50, 135:51, 135:57, 135:58, 135:59, 135:60, 135:61, 135:62, 135:63, 135:64, 135:65, 135:66, 135:67, 135:68, 135:69, 135:70, 135:71, 135:72, 135:73, 135:74, 135:75, 135:76, 135:77, 135:80, 135:81, 135:82, 135:88, 135:89, 135:90, 135:91, 135:92, 135:93, 134:32, 134:33, 134:36, 134:37, 134:39, 134:42, 134:43, 134:44, 134:45, 134:46, 134:47, 134:50, 134:51, 134:52, 134:55, 134:56, 134:60, 134:61, 134:62, 134:64, 134:65, 134:66, 134:78, 134:90, 134:93, 134:94, 134:96, 134:97, 134:98, 134:99, 134:100, 134:101, 134:102, 134:103, 134:104, 134:105, 134:106, 134:107, 134:108, 133:41, 133:56, 133:57, 133:58, 132:4, 132:11, 132:17, 132:18, 132:19, 132:20, 132:23, 132:24, 132:26, 132:30, 132:36, 132:64, 132:65, 132:66, 132:85, 131:86, 129:13, 129:36, 123:28, 122:5, 122:6, 122:19, 122:22, 122:23, 122:24, 122:39, 122:82, 122:88, 122:90, 121:16, 121:39
 - JYOTISH (4): 155:32, 155:33, 141:46, 128:22
-- KAMA (45): 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:51, 153:52, 153:59, 153:62, 150:34, 150:35, 150:36, 150:44, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 147:62, 147:63, 142:38, 142:59, 142:62, 142:63, 142:64, 142:71, 142:72, 142:73, 142:80, 142:83, 142:85, 142:88, 126:24
+- KAMA (51): 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:51, 153:52, 153:59, 153:62, 150:34, 150:35, 150:36, 150:44, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 147:62, 147:63, 142:38, 142:59, 142:62, 142:63, 142:64, 142:71, 142:72, 142:73, 142:80, 142:83, 142:85, 142:88, 126:24, 124:28, 124:30, 124:31, 122:71, 122:73, 122:74
 - NARAK (3): 145:60, 145:61, 145:62
-- NINDA (2): 145:59, 145:60
-- PHAL (89): 155:2, 155:5, 155:25, 155:45, 155:80, 155:81, 155:82, 155:88, 154:11, 154:14, 154:16, 153:10, 153:11, 153:12, 153:13, 153:19, 153:20, 153:21, 153:27, 153:28, 153:29, 153:58, 153:63, 153:69, 153:77, 153:82, 152:87, 152:95, 152:108, 152:109, 152:138, 152:139, 152:140, 152:142, 151:72, 151:99, 151:112, 151:113, 150:12, 150:15, 150:41, 150:42, 150:43, 150:44, 150:46, 150:47, 150:48, 150:49, 150:59, 150:61, 150:62, 150:63, 150:67, 150:68, 150:69, 150:70, 150:71, 150:73, 149:100, 149:101, 149:102, 147:1, 145:8, 145:11, 145:15, 145:31, 145:35, 145:43, 145:53, 145:76, 141:4, 141:5, 141:147, 141:148, 140:89, 140:90, 132:1, 131:95, 130:18, 129:18, 129:20, 129:35, 129:37, 127:54, 127:55, 127:56, 127:57, 127:58, 127:59
-- STRI (46): 155:81, 155:85, 150:34, 150:35, 150:36, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 142:37, 142:44, 139:13, 138:55, 138:57, 137:25, 137:26, 134:29, 134:69, 134:70, 134:71, 133:34, 133:36, 133:37, 133:42, 133:43, 133:44, 133:45, 133:55, 133:58, 133:65, 133:66, 133:72, 133:73, 133:92, 133:99, 127:4, 127:5, 127:6, 126:15
-- VARNA (6): 155:58, 155:62, 155:81, 151:26, 141:131, 141:132
+- NINDA (3): 145:59, 145:60, 120:44
+- PHAL (95): 155:2, 155:5, 155:25, 155:45, 155:80, 155:81, 155:82, 155:88, 154:11, 154:14, 154:16, 153:10, 153:11, 153:12, 153:13, 153:19, 153:20, 153:21, 153:27, 153:28, 153:29, 153:58, 153:63, 153:69, 153:77, 153:82, 152:87, 152:95, 152:108, 152:109, 152:138, 152:139, 152:140, 152:142, 151:72, 151:99, 151:112, 151:113, 150:12, 150:15, 150:41, 150:42, 150:43, 150:44, 150:46, 150:47, 150:48, 150:49, 150:59, 150:61, 150:62, 150:63, 150:67, 150:68, 150:69, 150:70, 150:71, 150:73, 149:100, 149:101, 149:102, 147:1, 145:8, 145:11, 145:15, 145:31, 145:35, 145:43, 145:53, 145:76, 141:4, 141:5, 141:147, 141:148, 140:89, 140:90, 132:1, 131:95, 130:18, 129:18, 129:20, 129:35, 129:37, 127:54, 127:55, 127:56, 127:57, 127:58, 127:59, 125:34, 125:35, 120:35, 120:37, 120:59, 120:60
+- STRI (71): 155:81, 155:85, 150:34, 150:35, 150:36, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 142:37, 142:44, 139:13, 138:55, 138:57, 137:25, 137:26, 134:29, 134:69, 134:70, 134:71, 133:34, 133:36, 133:37, 133:42, 133:43, 133:44, 133:45, 133:55, 133:58, 133:65, 133:66, 133:72, 133:73, 133:92, 133:99, 127:4, 127:5, 127:6, 126:15, 121:24, 121:25, 121:26, 120:2, 120:3, 120:6, 120:7, 120:8, 120:9, 120:10, 120:11, 120:12, 120:13, 120:14, 120:15, 120:16, 120:17, 120:18, 120:19, 120:20, 120:21, 120:22, 120:48, 120:50, 120:55
+- VARNA (23): 155:58, 155:62, 155:81, 151:26, 141:131, 141:132, 120:9, 120:10, 120:11, 120:12, 120:13, 120:14, 120:43, 120:44, 120:45, 120:46, 120:47, 120:48, 120:49, 120:50, 120:51, 120:55, 119:3
 
-## Review notes (1837; 8 of them only about the colophon)
+## Review notes (2077; 10 of them only about the colophon)
 
 - 156:1: First key carries the previous chapter's colophon; the verse proper is explained. Site English for this key is an editor's summary of vv. 1-16, not a translation.
 - 156:5: The word vyapakanyasam is split in print; kadikam is read as 'beginning from the head' (ka = head) against padadyam, so the pervading nyasa runs foot-to-head and head-to-foot. Mantra names kept coded as in the verse.
@@ -1889,5 +1901,243 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 125:20: The printed 'वह्निसूर्यैदुमारुताः' is read as 'वह्निसूर्येन्दुमारुताः' (fire, sun, moon, wind).
 - 125:25: 'तन्त्रे' and 'यन्त्ररूपे' admit more than one sense; both given as possible.
 - 125:27: Taittiriya quotation (2.4.1) checked word for word and kept.
+- 125:28: OCR slip in the third address (the vocative for 'embodied in mantra' has an extra long vowel); sense is certain. Site English agrees with the Sanskrit.
+- 125:31: OCR slips: the address 'kalyani' is printed with a wrong letter, and 'daityendra' lacks a visarga/plural; the sense (oppressed by the Daitya lord, come for refuge) is clear. 'durdharam' is read as qualifying 'jivitam' (life now hard to sustain).
+- 125:32: Site English agrees. Sentence runs on into the next key (the gods' fearlessness).
+- 125:33: The verse is the start of a sentence completed in 125:34-35; the merit promised there is flagged in those keys.
+- 125:34: Phala-shruti: merit, health and long life promised for praising the Goddess with this hymn; caveat added.
+- 125:35: Phala-shruti continued: sons, friends and spouse promised to those who praise the Goddess; caveat added. First key of a sentence continuing in 125:36.
+- 124:1: First key carries the previous chapter's colophon; the verse proper is explained. Site English for this key belongs to 124:2 (misaligned) and is ignored.
+- 124:3: 'Mayam' is the architect Maya of the Daitya line (as printed); 'niyukto' is read as 'urged by Shukra'. Site English for this key belongs to 124:4 (misaligned) and is ignored.
+- 124:4: 'Shonitapura' is the city's name as printed; no identification is given in the verse. Site English is shifted by one key (this key's English belongs to 124:5) and is ignored.
+- 124:6: The verse describes the coronation of Bhanda, a character of the story; no caveat needed.
+- 124:7: The verse names 'Hiranya' only; the text keeps the name as printed.
+- 124:8: 'sandadhau' is read with Bhanda (from 124:7) as subject and the two chowries ('chamare', dual) as object.
+- 124:10: The conch is called 'ripughatin' (enemy-killing) as an epithet; the verse describes gifts, not a killing, so HINSA is not added.
+- 124:12: Names: 'vijayashruti paragah' is read as two names (Vijaya, Shrutiparaga), which gives the eight the verse states. 'tayashtau' looks like a slip for 'tasyashtau'.
+- 124:13: Plain list of names of Bhanda's four wives; no caveat needed.
+- 124:18: The verse says the havya-eaters (the gods) accepted offerings in the Daityas' sacrifices too; no caveat needed.
+- 124:20: The sentence continues in 124:21 where the verb ('created') appears. Site English for this key belongs to a later verse (misaligned) and is ignored.
+- 124:25: OCR slip in the shore's description ('manasasyagyam' for 'manasasyagryam'); sense is clear.
+- 124:27: OCR slip: 'bhantribhir' for 'mantribhir' in the printed text; sense is certain.
+- 124:28: Attraction and enchantment (kama) theme: the verse describes Bhanda's infatuation produced by Vishnu's maya; KAMA caveat added.
+- 124:29: Printed text has slips ('bhuvantdrdaye smaratapi tah' for 'abhuvan hrdaye smaratapitah'); the sense (the ministers too were burnt by love) is certain.
+- 124:30: The verse describes the infatuated Daityas' request and the women's assent (an enchantment by Vishnu's maya); KAMA caveat added. Printed 'sampratharthita' and 'pratishushruvur' are spelling slips; sense is clear.
+- 124:31: Attraction theme; KAMA caveat added. Site English for this key belongs to a later verse (misaligned) and is ignored.
+- 124:33: The priest (Shukra) is read as slighted by the deluded Daityas, from the context of 124:32 and 124:47.
+- 124:37: 'तत्रैव गमनं ते स्याद्यं धन्यं कर्तुमिच्छसि' is a courteous welcome: the sage goes only to one he wishes to bless. Site English does not match this key.
+- 124:38: Site English for this key does not match the Sanskrit.
+- 124:39: Speaker is Narada (marked in the verse). Site English for this key does not match the Sanskrit.
+- 124:40: Site English for this key does not match the Sanskrit.
+- 124:41: Site English for this key does not match the Sanskrit.
+- 124:42: Site English for this key does not match the Sanskrit.
+- 124:43: Site English for this key does not match the Sanskrit. 
+- 124:44: The name Indraprastha and its attribution are given as this text states. Site English for this key does not match the Sanskrit.
+- 124:45: Sentence continues into the next key. Site English for this key does not match the Sanskrit.
+- 124:46: Completes the sentence begun in 124:45. Site English for this key does not match the Sanskrit.
+- 124:47: Verse's 'मोहितान्' read as the deluded Danavas (masculine plural), as in the following verse. Site English for this key does not match the Sanskrit.
+- 124:48: Speaker is Shukra (continuing from 124:47); printed 'राचैन्द्र' is a slip for 'राजेन्द्र' (not quoted in the text). Site English for this key does not match the Sanskrit.
+- 124:49: 'जातिमात्रं हि भवतो हन्ति सर्वान्' construed as Hari slaying all of Bhanda's kind merely for their birth (Shukra's claim, a story character's view); no battle described, so no HINSA.
+- 124:50: 'भवतां विजयार्थाय' (plural genitive) construed as victory over the Daitya side, in line with the site English. Speaker Shukra.
+- 124:51: Sentence runs across 124:50-51; Shukra advises Bhanda to obstruct the gods' penance (the story's villain's plan, not endorsed). Site English for this key does not match the Sanskrit.
+- 124:52: Subject of the verb in the second half is Bhanda (from 124:51 and 124:53); 'गुरुणा' is Shukra.
+- 124:53: Speaker Shrutavarman is named in the verse. Site English is close to the Sanskrit here.
+- 124:54: Speaker Shrutavarman. 'तस्मात्' = the sixty thousand years of 124:53; the parallels 124:19 and 124:33 settle the sense (the granted span has run out).
+- 124:55: 'तद्' in 'तदभ्यर्चनतो विना' taken as Shiva, from the preceding verse. Speaker Shrutavarman.
+- 124:56: Speaker is Bhimakarman (named in verse); the proposal to obstruct the gods' rite is the story's antagonists' plan and is not endorsed. Site English follows the Sanskrit here.
+- 124:57: 'बलहारिणी विद्या' is a power in the story given by Shiva; no rite described, so no ABHICHAR caveat. Speaker Bhimakarman.
+- 124:58: Site English follows the Sanskrit here.
+- 124:59: Site English follows the Sanskrit here.
+- 124:60: Bhanda breaks the Goddess's rampart with a missile; no battle or killing, so no HINSA. The English follows the Sanskrit.
+- 124:61: Missile used against the Goddess's rampart; no battle or killing, so no HINSA.
+- 124:62: No battle or killing, so no HINSA. 'विषण्मः' in the text is a slip for 'विषण्णः'.
+- 124:63: The verse does not say in what form the gods 'saw' the Goddess before her appearance in 124:69-73; the cause of fear (Bhanda's arrival) is given in 124:64.
+- 124:64: Indra's 'we' is his own speech (quoted); sentence continues in 124:65. Site English follows the Sanskrit here.
+- 124:65: Indra's 'we' paraphrased from his own speech; sentence continues in 124:66.
+- 124:66: Gods plan to worship the Goddess with offerings of their own flesh (carried out in 124:68); ATMA caveat added. 'शाक्तिं' read as 'शक्तिं', 'महामासैः' as 'महामांसैः'. Indra's 'we' is his own speech.
+- 124:67: Prelude to the gods' offering of their own flesh (124:68); ATMA caveat added. Quoted words are Indra's speech. Sentence continues in 124:68.
+- 124:68: Describes the gods cutting and offering their own flesh as a mantra-rite (a story of extreme self-offering); ATMA caveat added. Continues the sentence of 124:67.
+- 124:69: Gods wish to offer their entire bodies; the supreme mass of light appears. ATMA caveat added for the self-offering. Sentence completes 124:68.
+- 124:70: 'महादेवीम्' construed with the adjectives of 124:71-73 and the verb 'विलोक्य' of 124:74.
+- 124:71: Adjectives of the Goddess continue from 124:70.
+- 124:72: Iconographic description of the Goddess; no KAMA caveat needed.
+- 124:73: Iconographic description of the Goddess's glance and her weapons (noose, goad, sugarcane bow, five arrows); no caveat needed.
+- 124:74: Gods bow to the Goddess after her appearance.
+- 124:75: Narrative of the Goddess's grace restoring the gods; not a promise to the reader.
+- 123:1: First key carries the previous chapter's colophon (Mohini-pradurbhava and Malakasura-vadha, end of the Upodghata section); the verse proper (Agastya's question) is explained.
+- 123:2: Terse half-verse; the subject (Shiva) is not named until 123:4 (cf. 'सापि शङ्करमाराध्य'). Sati and Daksha's sacrifice are the well-known story, only alluded to in the verse.
+- 123:3: Subject (Shiva) inferred from 'शङ्करम्' in 123:4; sentence runs 123:2-4.
+- 123:4: 'आराध्य' sentence completes in 123:5. Subject of 'प्रविवेश' is Shiva, per context.
+- 123:5: Narrative of Sati's leaving her body by yoga and rebirth as Himalaya's daughter (well-known story); ATMA caveat added for the mention of leaving the body.
+- 123:6: Sage Narada's disclosure and Himalaya's decision; the 'तस्य' refers to Shiva (from 123:3-4).
+- 123:8: Speakers are the gods addressing Kama (123:7 'इदमब्रुवन्'), not Hayagriva directly.
+- 123:11: The key printed with a stray space inside 'महालक्ष्मीम्'; construed as one word. Speaker is the gods addressing Kama (continuing from 123:7).
+- 123:13: Draft had the roles reversed; 'असौ' = Kama (creates beings), 'भवान्' = Brahma (the witness who gains निर्वृति), confirmed by 123:14. 'स्वजनतः' is unclear; the explanation says so and does not build on it. 'निर्वृन्तिम्' in the text is a slip for 'निर्वृतिम्'.
+- 123:19: The printed word for 'आत्मैक्य' carries an OCR slip; read as आत्मैक्य and not quoted.
+- 123:22: The printed wording of the second half-line (कुसुमषुरुदायुधः) is slightly irregular; read as 'with raised flower-arrow weapons'.
+- 123:25: Kama shoots Shiva with flower arrows; not plainly erotic, so no KAMA caveat (per the lead's rule for 123-124).
+- 123:26: Kama's arrow turns Shiva's gaze to Gauri; dignified and non-erotic, so no KAMA caveat (per the lead's rule for 123-124).
+- 123:28: Shiva burns Kama with the third eye (HINSA caveat added).
+- 123:31: The key's verse is longer than a standard line (three lines); explained as one unit.
+- 123:32: 'वाल' in the text is a slip for 'बाल' (vocative, O boy); not quoted.
+- 123:35: Bhanda's boon: the opponent's strength is added to his own and enemies' weapons fail against him; 124:57 ('बलहारिणी विद्या') confirms the sense. 'बलार्थं' may stand for 'बलार्धं' (half the strength); the text does not state the fraction, so none is given. No battle described, so no HINSA.
+- 123:37: Etymology of the name Bhanda is the verse's own statement.
+- 122:5: Description of the war of gods and asuras (HINSA caveat added).
+- 122:6: War described (HINSA caveat added). 'वृषा' = Indra (Vedic epithet), confirmed by 122:24 where Indra defeats Malaka.
+- 122:11: Speaker is the divine form of verse 8 (Mohini of the well-known story); 'ये' refers to the devas.
+- 122:14: The printed word for 'separate' in this key has a slip (v for p); the sense is certain.
+- 122:19: Slaying of Saimhikeya (Rahu, named only by patronymic here): HINSA added. The well-known identification with Rahu is marked as such.
+- 122:22: Devas fight asuras in the story: HINSA added.
+- 122:23: Devas rout the asuras in the story: HINSA added.
+- 122:24: Indra's victory over the daitya Malaka: HINSA added.
+- 122:25: 'पूर्वदेवजित्' = conqueror of the asuras (पूर्वदेव is a standard synonym for asura).
+- 122:34: The name 'Adi-Narayana' is printed with a slip; the sense is certain.
+- 122:35: The verse describes the Goddess-form's beauty; it sets no rule, so no KAMA caveat. One word in the second half of the verse has a slip (the word for 'effort').
+- 122:36: 'याचिताः' is the passive of a double-accusative verb: the daityas, asked for the vessel; matches 122:12-13.
+- 122:39: Defeat of the daityas in the story: HINSA added.
+- 122:40: The epithet of Shiva is printed with a slip (likely भवानीपतिरव्ययः); 'भवानीपति' makes the subject certain. The reason for the journey is shown by the next verses, and the text says so.
+- 122:47: The verse is Shiva's request to see Vishnu's Mohini form; it sets no rule for life, so no KAMA caveat.
+- 122:57: This is a plain description of the Goddess-form's body in the story's iconographic style; no KAMA caveat.
+- 122:59: Poetic description of the woman (Mohini form) Shiva sees; 'दर्पोन्मदन' may be a slip for 'दर्पोन्मथन', the simile (shank as Kama's quiver) is clear either way; no KAMA constant since it is iconographic description.
+- 122:60: Continuing poetic description of the woman; no KAMA constant (iconographic).
+- 122:61: Continuing poetic description of the woman; no KAMA constant (iconographic).
+- 122:62: Poetic description of the woman's bust and waist, kept restrained; no KAMA constant (iconographic, not about desire).
+- 122:63: Poetic description (arms, fingers, neck); printed text has a slip in the word for 'ring-bearing fingers'; no KAMA constant (iconographic).
+- 122:64: Poetic description (chin, lips, teeth); sentence continues into 122:65. No KAMA constant (iconographic).
+- 122:65: Poetic description (teeth, nose ornament); completes the sentence begun in 122:64. No KAMA constant.
+- 122:66: Poetic description (eyes, forehead, hair); no KAMA constant.
+- 122:67: Poetic description (ears, betel); no KAMA constant.
+- 122:68: Poetic description (face, musk mark, hair); no KAMA constant.
+- 122:69: Half verse; sentence continues in 122:70. Poetic description; no KAMA constant.
+- 122:70: Ends the long description begun at 122:56; printed 'स्फरत्' is a slip for 'स्फुरत्'. No KAMA constant (iconographic).
+- 122:71: Shiva leaves Uma and runs after the enchantress (Maya of the Goddess/Vishnu in this story); KAMA caveat added; kept non-graphic.
+- 122:72: Uma's jealousy and shame as Shiva runs after the enchantress; no caveat needed (emotion, not erotic content); printed 'समोवेक्ष्य' and 'स्वात्मर्सोन्दर्यं' are slips for 'समवेक्ष्य' and 'स्वात्मसौन्दर्यं'.
+- 122:73: Shiva seizes and embraces the enchantress repeatedly; she keeps escaping; KAMA caveat added, kept short and non-graphic; printed 'आलिलिग' is a slip for 'आलिलिङ्ग'.
+- 122:74: Shiva, overcome by desire, embraces the enchantress and his seed falls; KAMA caveat added; kept short and non-graphic. Printed 'कामवशीसृतः' looks slipped, not quoted.
+- 122:75: Birth of Mahashasta from the fall of Shiva's seed; no further identification is given in the verse.
+- 122:76: Word 'लक्षणात्' could not be construed with certainty and was left out; printed 'रजतस्वर्मवर्णाभूत्' has a slip for स्वर्ण.
+- 122:77: Closing of the Mohini episode; the mountain is not named in the verse.
+- 122:78: Speaker Hayagriva to Agastya (singular 'शृणु'); beginning of the Bhandasura narration. Printed 'त्दृदयेस्थितम्' is a slip.
+- 122:79: Introduction of Bhandasura; the daitya is a character of the story, not a human group.
+- 122:80: Genealogy: Vishukra created by Bhandasura; Shukra mentioned as comparison.
+- 122:81: Genealogy: Vishanga (printed 'विषाङ्गं') and sister Dhumini created by Bhandasura. Verse continues the sentence of 122:80.
+- 122:82: Bhandasura, with his two brothers, shatters the cosmic egg; HINSA caveat added (slain foes); the daitya is a story character.
+- 122:83: Brahma, Vishnu and Maheshvara retreat before Bhandasura; the story prepares the Goddess's appearance (later verses).
+- 122:84: Gods' hosts faint, crushed by Bhandasura's arms; no HINSA constant as no killing is described.
+- 122:85: List of hiding places of the gods; sentence completes in 122:86.
+- 122:86: Gods terrified, fallen from their offices, wander in disguise; they abandoned wives, sons and women. No STRI constant (narrative detail).
+- 122:87: Bhandasura regards all as straw and rules the worlds; the daitya is a story character.
+- 122:88: Third form arises from the fire of the great sacrifice to slay Bhandasura and protect the three worlds; HINSA caveat added. The two earlier forms are not named in this verse.
+- 122:89: Names Lalita as the form arising from the sacrificial fire and her four implements; the allegorical meaning is attributed to the Lalitasahasranama, not to this verse.
+- 122:90: Closing statement that the Goddess slew Bhanda in battle; HINSA caveat added.
+- 121:1: First key carries the previous chapter's colophon; the verse proper is explained. Speaker Indra, listener Brihaspati (named in 121:3).
+- 121:2: Printed spacing 'ममापदि यमागता' stands for 'मम आपत् इयम् आगता' ('this calamity has come to me'); not a corrupt reading.
+- 121:3: Genealogy is unclear: 'दनुरिति स्मृतः' is masculine, so it is uncertain whether Danu is the maiden's father or the maiden herself; 'धात्रे' is not identified. Both readings are stated in the text.
+- 121:4: Birth of Vishvarupa.
+- 121:5: First half clear (the daitya lord chooses Bhrigu's son, i.e. Shukra by the well-known tradition, as purohita); the second half ('भवान्...वासवः') can be read as said to Indra or to Shukra; both readings stated.
+- 121:6: Brihaspati recalls to Indra the earlier question put before the sages in the Sudharma hall.
+- 121:7: Printed 'गुमः' read as 'गुणः'. Indra's question to the sages: worldly life versus pilgrimage.
+- 121:8: Brihaspati says he had already given the answer 'विधिबलेन'; the meaning of 'विधि' (fate or injunction) is not made explicit.
+- 121:9: Brihaspati's quick answer (pilgrimage is better than saṃsāra) angers the sages, who curse him; no PHAL as no merit is promised, only a comparison.
+- 121:10: The sages' curse and Brihaspati's entry into Kanchi; the curse is quoted inside single quotes and addressed to him in second person. Printed 'दारिर्द्येण' is a slip for 'दारिद्र्येण'.
+- 121:11: Sentence continues into 121:12; subject of the verse is Indra with the gods.
+- 121:12: Vishvarupa, 'best of ascetics', becomes purohita of the gods though sister's son of the danavas; completes the sentence of 121:11.
+- 121:13: Vishvarupa does not nurse excessive enmity even towards the daityas; the daitya king and Vasava become equal in strength. Printed 'देत्येन्द्र' is a slip.
+- 121:14: Source reads स्वक्लीयं, read as स्वस्रीयं (sister's son) from v.12; the verb अगाः is separated as नगाश्च.
+- 121:15: Verse has no finite verb; construed with v.14 and v.16 (तम् is the object of the cutting in v.16).
+- 121:16: Printed 'छिन्नात्यासंस्' is a slip for 'छिन्नान्यासंस्' (the heads were cut off), so the main sense is certain; only 'चेशानुकूलितः' is uncertain and is marked as such in the text. Killing of Vishvarupa by Indra, HINSA added.
+- 121:18: Speaker of the curse is not named in the verse; read as Vishvarupa's father (धाता of v.3 and v.28). 'तस्य वचः' unclear.
+- 121:19: The curse is a quotation inside Brihaspati's narration; the curser is unnamed here (see v.18).
+- 121:22: Short verse with no stated subject; the subject is taken from v.21 (आत्मभूः).
+- 121:23: Sentence runs into v.24; the verb of the Lord's action is in v.24.
+- 121:24: Women are named as one of three places where the sin is lodged; STRI added. The sin is called only अघ here.
+- 121:25: Boons to women and trees; STRI added. Meaning of ऋतुषु अपि left literal.
+- 121:26: रजः read as women's menses by pairing with the three places; STRI added.
+- 121:28: Speaker 'धाता' and the addressee of 'मुने' are not clear in the verse; read as the sage-father of Vishvarupa (v.3, v.18), per v.29.
+- 121:29: The speaker of the Lord's silent departure is Brihaspati narrating; the sage is read as the same one who spoke in v.28.
+- 121:32: The effects of the two curses are listed in vv.33-37.
+- 121:34: Describes the fallen state of brahmanas after the loss of shri; a description of decline, not a varna rule, so no VARNA; the text says it is not a statement about any group's nature.
+- 121:36: The compound मनुद्धूलिकृताकृतिः has a slip at its start, but उद्धूलि-कृत-आकृतिः (form made dusty) is clear; explained without quoting it.
+- 121:37: The sentence of 'विनष्टप्रयम्' is read as विनष्टप्रायम्.
+- 121:38: Speaker changes to Hayagriva here; the first name of the daityas (मलक) is as printed and may be a slip. No killing or battle described, so no HINSA.
+- 121:39: Attack on Nandana and the guards; HINSA added.
+- 121:40: Attack on the city of the gods; no killing or battle described, so no HINSA.
+- 121:41: Meaning of अप्सरोरत्नानि is ambiguous (best apsarases, or jewels of the apsarases); चक्रुः takes its object घोषम् from v.42. Text reads अबाधिताः as आबाधिताः.
+- 121:43: 'वृषा' read as an epithet of Indra.
+- 121:45: The first words इन्द्रत्वमखिलैर्देवैः are read as इन्द्र त्वम् अखिलैः देवैः (addressed to Indra).
+- 121:48: स कलान् read as सकलान् (all).
+- 121:49: The word उपबृंहमम् is read as उपबृंहणम्; supported by उपबृंहितवान् in vv.63-64.
+- 121:52: Lord's strategy within the story (vv.52-54); the text notes this is the characters' policy, not a rule for life.
+- 121:54: Lord's plan to deprive the daityas of the nectar; presented as the story's divine strategy, not a rule of conduct.
+- 121:55: Sentence continues into v.56.
+- 121:56: Completes the sentence begun in v.55; text reads श्रीराब्धिपयसि as क्षीराब्धिपयसि.
+- 121:60: The site text has a slip in the last word of the second line (a form of 'adhishthana'); the sense is certain.
+- 121:62: Sentence continues in the next key. The printed 'devarshi' is a nominative form where a vocative is meant; the verse addresses Agastya.
+- 121:63: Sentence runs across 62-64; the verb is in 64.
+- 121:66: Sentence runs into 121:67.
+- 121:68: Etymological wordplay (a-sura) is the text's own; no caveat needed as no rule for life is given.
+- 121:69: Text has 'atha sa' printed joined; sense certain.
+- 121:71: The vocative देवर्षे addresses Agastya.
+- 121:72: The verse gives the poison to the naga tribes; the well-known story has Shiva drinking it; the text is followed.
+- 121:73: Verse is a continuous line; the herb Vijaya is named only, not described further.
+- 121:78: Name of the apsara chief printed as 'Vishvaji' (probably Vishvachi); kept as printed.
+- 121:80: The epithet मैक्यजां हरेः (perhaps ऐक्यजां) in the first line is unclear and is not explained; तुलसीं is accusative, read as also offered by the ocean; the rest is certain.
+- 121:82: Site text has a slip in the word for 'chest-abode' (vakshasthala); sense certain.
+- 120:2: Old dharmashastra rule on forbidden unions (STRI caveat); stated plainly without added detail. The opening 'no expiation' sits in tension with the measures in the following keys.
+- 120:3: Old dharmashastra rule on forbidden unions (STRI caveat); no detail added.
+- 120:4: Defines the grades of guru for the rules that follow.
+- 120:5: Defines acharya and deshika; the contrast ekatra/ekatah is read as 'both parts together', with no detail added.
+- 120:6: Old dharmashastra rule; 'atmanta' is read as the lifelong end of the penance (possibly death); ATMA and STRI caveats added; the 'six years for each' follows the three grades in 120:4-5.
+- 120:7: Old dharmashastra penance rule (STRI caveat); the sentence continues into 120:8.
+- 120:8: Old dharmashastra rule (STRI caveat); completes the sentence begun in 120:7.
+- 120:9: Old dharmashastra rule graded by varna (VARNA, STRI caveats); sentence continues in 120:10; group names given as printed.
+- 120:10: Printed 'anantyaja' read as a slip for 'antyaja' (the rising scale 5, 7, 12 days, one year confirms it); 'dharashakti-archana' left as the name of a worship. VARNA, STRI.
+- 120:11: Old classification of women in service for penance rules (VARNA, STRI); sentence continues in 120:12.
+- 120:12: Old dharmashastra rule (VARNA, STRI); 'uktarthe' may be a slip for 'uktardhe' (half the stated), noted as a possible reading in the text.
+- 120:13: Old dharmashastra penance schedule graded by varna (VARNA, STRI); sentence continues in 120:14.
+- 120:14: Old dharmashastra penance schedule graded by varna (VARNA, STRI); completes the list begun in 120:13.
+- 120:15: Old dharmashastra rule on the wife's menstrual period (STRI caveat); 'uktarthena' may be 'uktardhena' (half the stated), noted in the text.
+- 120:16: Old dharmashastra rule (STRI caveat); completes 120:15.
+- 120:17: Old dharmashastra marriage rule (STRI caveat); stated plainly, no added detail.
+- 120:18: The measure 'padadinardha' and the grammar of the sentence (who gave and who received) are unclear; the sense is stated with that uncertainty. STRI.
+- 120:19: Old dharmashastra marriage rule (STRI caveat); the reading of 'kanyabhave' as 'while she is still unmarried' follows 120:17; no added detail.
+- 120:20: Sentence is obscure (who acts, the sense of 'tadvinashane' and of the last clause); only the plain words are explained. STRI.
+- 120:21: Obscure verse: who performs the 'tyaga' acts, and by whose favour, is not clear; only the plain words are explained. STRI.
+- 120:22: Old rule on a remarried widow's ritual standing; 'anyadah' read as 'giver to another' (the father). STRI caveat.
+- 120:24: The last clause ('naharo madanat smritah') cannot be construed with certainty (a comparison with 'madana' is likely from 'tasmat' in 120:25); stated as uncertain in the text.
+- 120:27: 'praapnuyur ye na dhiyutah' (those not wise) vs 'yena dhiyutah' (by which the wise; the site English follows this) are both possible; both readings given in the text.
+- 120:29: Marital union under a mantra, told briefly as a dharmashastra rule; 'panchapancha' = 5 x 5 = 25 tattvas, settled by 120:33. No KAMA: the wording is veiled.
+- 120:30: Marital union under a mantra (dharmashastra rule), not ritual killing; no HINSA/BALI; no KAMA, the wording is veiled.
+- 120:31: Limits on the preceding teaching: only for those strong in tapas, own wife, by injunction.
+- 120:32: Marital union; 'nishiddha-divasa' (forbidden days) are not specified in the verse.
+- 120:33: Sentence quoted as paraphrase of the verse's mantra-like formula.
+- 120:34: Conditions are those of the preceding verses.
+- 120:35: Introduces the one-remedy teaching of the next verses; phala-shruti language, PHAL caveat added.
+- 120:36: Names the fifteen-syllable mantra without spelling it; initiation clause added.
+- 120:37: Phala-shruti completing the sentence of v. 36; PHAL caveat added.
+- 120:39: 'Fourfold' with five words: read 'karta pradhanah' as 'the doer is the principal', then helper, cause, consenter (the site English orders them differently).
+- 120:41: List of forbidden foods; only well-known names are glossed, the rest are named as printed.
+- 120:42: Continuation of the list of forbidden foods; unclear names left as names.
+- 120:43: Second half is an obscure compound (pura-grama-anga-vaishya-anga-veshya-upayana-vikrayi) not construed with certainty; VARNA caveat added.
+- 120:44: Old rule listing persons whose food is faulty, including Vaikhanasa and Shaiva (VARNA, NINDA); no reason given in the verse.
+- 120:45: Completes the list; VARNA caveat added; the comment on the ascetic is stated as uncertain in text.
+- 120:46: 'svatantram' unclear; 'uktartham' probably 'uktardham' (half), contrasted with 'uktapapam' (full); best construal stated as such. VARNA.
+- 120:47: The link of the first line ('brahma-kshatra-vishaam ... yathaudanam') to the quarter-sin rule is uncertain; the likely sense is stated as such. VARNA.
+- 120:48: VARNA and STRI caveats added; graded rule on food by social status.
+- 120:49: VARNA caveat added.
+- 120:50: Half-verse; 'taya drishtena kinchana' lacks a verb or negation, so whether her seeing defiles food is unclear; stated in the text. VARNA, STRI.
+- 120:51: 'bruva' = one who is so in name only (cf. 'brahmanabruva'; 120:55 'bruvadyannam'). VARNA caveat.
+- 120:52: Names two Vedic mantras by opening words only; one-night fast mentioned as the text's expiation.
+- 120:53: Names of Vedic hymns only; no method added.
+- 120:54: Quoted verse is Gita 4.24, named only by its opening word 'brahmarpanam'.
+- 120:55: VARNA and STRI caveats added; the number of brahmins to feed is not stated.
+- 120:58: Mantra named, not spelled; initiation clause added.
+- 120:59: Phala-shruti; PHAL caveat added.
+- 120:60: Phala-shruti; PHAL caveat added.
+- 120:61: Closing verse of the chapter's teaching; addressed to Indra as 'Shakra'.
+- 119:1: First key carries the previous chapter's colophon; the verse proper is explained. The colophon names the chapter on the nature of violence and similar sins.
+- 119:2: Moral ranking of sins; no caveat needed beyond the plain statement.
+- 119:3: VARNA caveat added: the verse names caste groups; its weight is on betrayal of trust, and no killing is licensed.
+- 119:4: Teaching on theft from the poor; no caveat.
 
-Colophon-only notes: 153:1, 145:1, 144:1, 143:1, 141:1, 139:1, 128:1, 126:1
+Colophon-only notes: 153:1, 145:1, 144:1, 143:1, 141:1, 139:1, 128:1, 126:1, 122:1, 120:1
