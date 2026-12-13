@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { ArrowLeft, ArrowRight, BookOpen, FlaskConical, HeartHandshake } from 'lucide-react';
 import { JsonLd } from '@/app/components/JsonLd';
 import { clipDescription, pickTitle } from '@/lib/meta-text';
+import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { ANSWER_THEMES, GRANTH_ANSWERS, getGranthAnswer } from '@/data/granth-answers';
 import { faqLd, pageLd } from '@/lib/jsonld';
 import { groupAnswerVerses, resolveAnswerVerse, type AnswerVerseGroup, type ResolvedAnswerVerse } from '@/lib/granth-answers-server';
@@ -34,7 +35,9 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
     title: { absolute: title },
     description,
     alternates: { canonical: pathFor(a.slug) },
-    openGraph: { type: 'article', locale: 'hi_IN', alternateLocale: ['en_US'], title: ogTitle, description, url: pathFor(a.slug) },
+    // A page's openGraph replaces the layout's whole, so the picture must be named here too.
+    openGraph: { type: 'article', locale: 'hi_IN', alternateLocale: ['en_US'], title: ogTitle, description, url: pathFor(a.slug), images: [DEFAULT_OG_IMAGE] },
+    twitter: { card: 'summary_large_image', title: ogTitle, description, images: [DEFAULT_OG_IMAGE.url] },
   };
 }
 

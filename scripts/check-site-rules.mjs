@@ -252,6 +252,24 @@ const needsSlash = (path) => !path.endsWith('/') && !isFile(path);
     const path = to.split(/[?#]/)[0];
     if (needsSlash(path) && !/:splat|\*$/.test(path)) fail('slash', `_redirects: ${from} → ${to} targets a path without a trailing slash`);
   }
+  // Cloudflare Pages allows 2,000 static and 100 dynamic rules, and counts every rule after the first dynamic
+  // one (a :placeholder or * splat) as dynamic. Past that budget it drops rules silently, so a static rule
+  // below a dynamic one can look fine here and still 404 on the live site. The deploy appends one dynamic rule.
+  let staticCount = 0;
+  let dynamicCount = 1;
+  let firstDynamic = null;
+  for (const line of redirects.split(/\r?\n/)) {
+    const [from] = line.trim().split(/\s+/);
+    if (!from || from.startsWith('#')) continue;
+    if (/[:*]/.test(from)) {
+      dynamicCount += 1;
+      firstDynamic ??= from;
+    } else if (firstDynamic) {
+      fail('redirects', `_redirects: static rule ${from} comes after the dynamic rule ${firstDynamic}; move it above every dynamic rule`);
+    } else staticCount += 1;
+  }
+  if (staticCount > 2000) fail('redirects', `_redirects has ${staticCount} static rules; Cloudflare Pages reads at most 2,000`);
+  if (dynamicCount > 100) fail('redirects', `_redirects has ${dynamicCount} dynamic rules with the deploy's; Cloudflare Pages reads at most 100`);
 }
 
 function htmlPages() {
