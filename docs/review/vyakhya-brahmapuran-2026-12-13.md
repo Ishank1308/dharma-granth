@@ -1,8 +1,8 @@
 # Brahma Purana (brahmapuran) व्याख्या hand-over
 
-Status: 363 entries in all.json (files brv000-brv024, keys 246:1 to 240:26 in br_miss.json order, not yet on master), 333 high, 30 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+Status: 723 entries in all.json (files brv000-brv048, keys 246:1 to 236:66 in br_miss.json order, not yet on master), 673 high, 50 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
 
-Parts handed over so far: 1; parts.json lists the keys new in each part (part 1: 363 keys, 246:1 to 240:26).
+Parts handed over so far: 2; parts.json lists the keys new in each part (part 2: 360 keys, 240:27 to 236:66).
 Order: chapters run from 246 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly.
 
 ## How it was checked
@@ -46,6 +46,26 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 240:20: 'tamo mahasi samsthitam': what 'mahas' denotes (Mahat or light) cannot be settled; text says so. The other three links are clear.
 - 240:24: 'Dvitiyam karma' (a second kind of action, or action as the companion of object-seekers) cannot be settled; text gives both. Line 2 is clear.
 - 240:26: Referents of 'tan' and 'shesan' and the seven-fold scheme are not given; 240:72 (seven Maruts) and 240:25 (five pranas) suggest winds or breaths, stated as uncertain in the text.
+- 240:29: Last phrase 'अर्चार्हाः पापकर्मणाम्' and 'वाचां गतिं शुभाम्' cannot be construed with certainty; text says so and gives no guessed sense.
+- 240:43: Printed 'येन' (by which, answered by 'तेन ज्ञानेन' in 240:44) can also be divided 'ये न' (those who do not), which reverses the sense; the text gives both readings.
+- 240:67: In the second half 'क्षीरं' does not construe with 'वृन्दानुगामिनं' and 'सर्वभूतपयोदधिम्' (ocean whose water is all beings); the text says so.
+- 240:77: Speaker: the sages ask Vyasa (240:77-80). 'आजन्ममरणं वा' does not construe with 'रमन्ते', so the exact question is uncertain; the text says so and takes the sense from 240:79-80.
+- 240:108: Corrupt or compressed verse: 'विपर्ययं तस्य हितम्' and the referent of 'तान्' are uncertain; the relation to 240:75 is not explained by the verse.
+- 239:11: The compound 'योगास्थिरोदितान्' and the verb 'प्राप्नुवन्ति तान्' do not construe; literally the yogis 'obtain' the five faults. The text gives the contextual sense (cutting the faults by yoga, as the simile in 239:12 implies) and says it is not certain.
+- 239:16: The second line's construction is uncertain ('अनघाः' as the sinless yogis who escape bondage, or as a vocative); the text gives the likely reading and says it is not certain. 'द्विजाः' may be birds or a vocative.
+- 238:4: Second half-line is hard to construe; the text states the uncertainty.
+- 238:6: Compressed, loosely connected words; the sense is a hedged reading and the text says so.
+- 238:13: Hard verse; 'देव' (god or fate) and the link of the clauses are uncertain, as the text says.
+- 238:14: Compressed verse; the construction is uncertain and the text says it is a hedged reading.
+- 238:38: Sense of 'bhavanti na bhavanti ca' and of the whole verse is uncertain; the text says so and offers a tentative reading.
+- 237:5: Visibly corrupt verse (yaksha clause); no reliable sense; text states this plainly and gives only the printed words.
+- 237:21: Printed 'kshetrajnas te' for the modifications and 'na janati sa tan api' conflict with Samkhya usage and with this chapter's own 237:85 (the Self always knows the gunas); intended reading uncertain; text says so. Speaker Vyasa (237:3).
+- 237:46: The first line (आकारं तु भवेद् यस्य यस्मिन् देहं न पश्यति) is garbled and cannot be construed with certainty; only the two questions (the elements in bodies, the qualities of the senses) are explained. Taken as the sages' question, since 237:47 answers 'एतद् वो वर्णयिष्यामि'.
+- 237:75: Second half uncertain: masculine 'प्रवर्तमानः' points to 'भावः', not बुद्धि; whether the active state 'goes beyond rajas and sattva' or 'is rajas and goes beyond sattva' cannot be settled; the text says so.
+- 237:84: Sentence runs into 237:85. 'गुणसङ्गेन सज्जतः' (attached? or 'though in contact with the gunas'?) and the main clause in 237:85 are both uncertain; the text says so.
+- 237:85: First half ('स्वयम् आत्मा प्रसवति गुणेष्व् अपि कदाचन') has no negation and its sense is uncertain (the site English adds 'never'); only the clear second half is taught with confidence.
+- 236:15: Sense uncertain: 'सत्त्वस्य आश्रयः', 'गुणशब्दो न चेतनाः' (plural/odd form) and 'सत्त्वं तेजः सृजति' are obscure; the text says so. Editor should check.
+- 236:66: The verb 'abhivartate' with 'shabdabrahma' is ambiguous: with the yogi in the genitive it reads 'the word-Brahman comes forth for him'; the Gita 6.44 parallel 'ativartate' would mean 'he goes beyond the word-Brahman'. The text gives both and says it is uncertain. The six-month result is reported as the verse's statement, not as a guarantee.
 
 ## Caveats (constant: keys)
 
@@ -56,7 +76,7 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - STRI (1): 246:36
 - VARNA (2): 246:18, 241:31
 
-## Review notes (286)
+## Review notes (507)
 
 - 246:2: Sense of 'जातिशुद्ध' (purity of kind/form) is not spelled out by the verse; the text says so.
 - 246:4: Verse has no verb; the sentence runs on to 246:5. PHAL added for 'सर्ववाञ्छाफलप्रदम्'.
@@ -344,3 +364,224 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 240:24: 'Dvitiyam karma' (a second kind of action, or action as the companion of object-seekers) cannot be settled; text gives both. Line 2 is clear.
 - 240:25: Names the five pranas without describing them. Part of the chain of things to be known.
 - 240:26: Referents of 'tan' and 'shesan' and the seven-fold scheme are not given; 240:72 (seven Maruts) and 240:25 (five pranas) suggest winds or breaths, stated as uncertain in the text.
+- 240:27: Speaker is Vyasa to the sages (240:3, vocatives); the participial chain from 240:17 finds its subject 'सांख्याः' in 240:58 and its verb 'संतरन्ति' in 240:61, with the sages' question interrupting at 240:50.
+- 240:29: Last phrase 'अर्चार्हाः पापकर्मणाम्' and 'वाचां गतिं शुभाम्' cannot be construed with certainty; text says so and gives no guessed sense.
+- 240:30: Yama's abode and Vaitarani are only named as one more thing to know, with no torments described; NARAK caveat removed.
+- 240:31: Plain bodily description used for vairagya; no caveat needed.
+- 240:32: Body described as a 'city of nine gates'; nine gates are not listed in the verse.
+- 240:33: Object of the clause is carried into 240:34; 'रमणीयानृतात्मनाम्' construed as 'whose nature is the pleasing-seeming falsehood'.
+- 240:35: 'तेजसः' read as the sun, paired with 'शशिनः'.
+- 240:37: 'पक्षदेहस्य' is unclear in the printed text; the explanation does not rely on it.
+- 240:40: 'भित्त्वा' and 'तथा शुभान्' do not construe exactly (perhaps 'तथाशुभान्', inauspicious); the text says so and keeps only the clear sense of the dead body's decay.
+- 240:42: Verse names brahmins addicted to drink and those attached to the teacher's wife; read as conduct, not rank; no fate is described.
+- 240:43: Printed 'येन' (by which, answered by 'तेन ज्ञानेन' in 240:44) can also be divided 'ये न' (those who do not), which reverses the sense; the text gives both readings.
+- 240:48: Genitives 'संयोगानां', 'युगानां' construed with 'क्षयम्' carried from 240:45-47.
+- 240:50: The sages interrupt Vyasa's long sentence (plural 'नः', singular 'पश्यसि'); the sense of 'उत्पातभव' is read from the compound and the answer in 240:51-52.
+- 240:51: Speaker (Vyasa answering the sages) is settled by the address 'द्विजाः', 'मुनिसत्तमाः' following the question in 240:50.
+- 240:52: 'श्वास' as a bodily fault is not explained in this verse; text reads it from 240:54 only as far as stated.
+- 240:54: 'अल्पाहारतया' is read only as stated; no dietary rule is given by the verse.
+- 240:58: 'स्नेहं प्रजाकृतम्' read as attachment arising from offspring; text states the verse does not say duty is dropped.
+- 240:59: 'गन्ध' is left as printed; its range of sense (smell or bodily influence) is not settled by the verse.
+- 240:62: 'स्थितं व्रतमनीषिणः' does not construe with certainty; the text says so and builds nothing on it.
+- 240:66: The relative clause 'प्रलब्ध्वा जन्मलोको यं' does not construe with certainty; the text says so and gives the general sense only.
+- 240:67: In the second half 'क्षीरं' does not construe with 'वृन्दानुगामिनं' and 'सर्वभूतपयोदधिम्' (ocean whose water is all beings); the text says so.
+- 240:68: A statement of what the yoga of knowledge leads to is teaching, not a merit promise; PHAL caveat removed.
+- 240:69: The journey after liberation is the Purana's account; the Upanishadic parallel is marked as context only.
+- 240:70: 'विषयान्' construed as 'regions' through which the sun carries the liberated.
+- 240:75: The 'does not return' claim is a statement of the goal, not of a rite; no PHAL added.
+- 240:77: Speaker: the sages ask Vyasa (240:77-80). 'आजन्ममरणं वा' does not construe with 'रमन्ते', so the exact question is uncertain; the text says so and takes the sense from 240:79-80.
+- 240:79: The verse is framed as an 'if' objection; the sense of 'सिद्धिं प्राप्य गतान् ऋषीन्' is compressed.
+- 240:80: 'किंतु' may be read as 'but' or as the question 'किं तु'; the sense (the sages fear a further sorrow for one immersed in knowledge) is the same.
+- 240:83: Printed 'सूक्ष्मं पश्यन्ति ... सः' has a number mismatch; the sense (the subtle Self sees through the senses) is clear.
+- 240:85: 'स्वप्न' is read from the next verse; the verse itself speaks only of sleep.
+- 240:86: The verse is compressed; 'he' is the subtle Self of 240:85 and the dream reading comes from 'स्मृत्वा स्पृशति' and 'यथापूर्वम्'.
+- 240:87: 'विषहता' is read as snakes whose poison is gone; the verse gives no more.
+- 240:88: The edition's spelling of the last verb is garbled; read as 'चरति' from context.
+- 240:89: One long sentence runs over 240:89-92; this entry explains the first link only.
+- 240:90: 'स्नेहज' (born of moisture/oil) stands where the usual element order has fire; the text says the element meant is uncertain.
+- 240:91: The verse is compressed; the main verb is in 240:92. 'क्षेत्रज्ञ' explained in its standard sense.
+- 240:92: Verb for the senses is understood from 'चरति'; sentence runs over 240:89-92.
+- 240:93: No main verb in the verse; 'reaches' supplied from the sense of the passage.
+- 240:95: 'गुरु' is read as the Self from the parallel with 240:92; the verse does not name him.
+- 240:96: 'गुणांस् तथा' is not fully construable; the main claim is kept.
+- 240:97: 'No knowledge equal to it' is the speaker's claim for the Sankhya view; no other teaching is condemned here.
+- 240:98: 'पूर्वम्' may mean primeval or 'said before'; both readings are given and no earlier passage is claimed.
+- 240:99: 'कर्तृ' (agent) is left unexplained, as the verse does.
+- 240:101: 'ब्रह्मण्य' glossed in its usual sense as an epithet of Vishnu; the verb is in 240:102.
+- 240:102: The verb for 240:101 is here; 'गुणबुद्धयः' is read as 'those whose understanding rests on qualities'; 'योगाः सांख्याः' read as the practitioners (masc. plural with 'अमितदर्शनाः').
+- 240:103: Read as 'he is formless; Sankhya is his form'; the English takes it differently. 'अभिज्ञानानि' (marks) is not specified.
+- 240:104: 'अगम्य'/'गम्य' read from context as the unmoving and moving beings (स्थावर/जंगम); the text says this is the sense of the passage.
+- 240:105: Sankhya-side claim of priority, as the verse states it; 'महतः' is unclear and left open.
+- 240:106: Sankhya-side claim of priority; 'यथार्थशास्त्र' is read literally.
+- 240:107: 'समस्तदृष्टम्' is not fully clear; read literally.
+- 240:108: Corrupt or compressed verse: 'विपर्ययं तस्य हितम्' and the referent of 'तान्' are uncertain; the relation to 240:75 is not explained by the verse.
+- 240:109: The English reads the last clause as an exhortation; the Sanskrit 'ते ऽभिरताः' is third person, so the text follows the Sanskrit. 'दिवौकसः' construction unclear.
+- 240:110: First clause has no printed negative; sense taken from the two parallel clauses. Praises Sankhya knowledge over its absence; no doctrine or sect is condemned, so no NINDA.
+- 240:111: 'धारयत' can be read as imperative or description; 'महात्म नारायणे' is read as one compound (in the great-souled Narayana).
+- 239:1: Speaker line dropped in this edition; the questioner is read as the sages asking Vyasa.
+- 239:2: Speaker line dropped in this edition; settled from the chapter: Vyasa begins his answer (plural vocative 'मुनिसत्तमाः' in 239:3 after the sages' singular address in 239:1).
+- 239:3: Speaker settled: Vyasa to the sages (plural vocative 'मुनिसत्तमाः'; the sages addressed one teacher in 239:1). 'अनीश्वरः' has two senses, both given.
+- 239:4: 'वेदं' does not construe well with 'कारणम्' and 'सांख्यम्'; the sense is settled by the parallel structure of 239:3 (Yoga's reason) and 239:5. The sentence ends in 239:5.
+- 239:5: Speaker (Vyasa) is inferred from the flow of the chapter; the edition prints no speaker line. The subject 'सः' continues from the end of 239:4.
+- 239:10: The printed second line reads 'तुल्यं तद्दर्शनं कस्मात्' (literally 'why is that view equal'), but the previous verse says the views are unequal; the explanation follows the sense of the context (why do they differ). Speaker of this verse is the sages, inferred from the vocatives.
+- 239:11: The compound 'योगास्थिरोदितान्' and the verb 'प्राप्नुवन्ति तान्' do not construe; literally the yogis 'obtain' the five faults. The text gives the contextual sense (cutting the faults by yoga, as the simile in 239:12 implies) and says it is not certain.
+- 239:15: 'अचलाः' and 'आविलाः' are read from the simile (stuck / disturbed); the verse does not define them further.
+- 239:16: The second line's construction is uncertain ('अनघाः' as the sinless yogis who escape bondage, or as a vocative); the text gives the likely reading and says it is not certain. 'द्विजाः' may be birds or a vocative.
+- 239:26: The sense of 'आत्मनां सहस्राणि' (many thousands of selves/forms) is read from the verse and 239:27; siddhi language, not a practice instruction.
+- 239:27: Siddhi language (many forms of the yogi); not an instruction.
+- 239:28: 'बलार्थम्' is ambiguous (for the sake of strength / purpose of strength); the explanation rests on the clear last words 'विष्णुम् उपपन्नम् असंशयम्'.
+- 239:29: The verse contains 'मया' (by me), so it is rendered inside quotes as Vyasa's own words.
+- 239:32: The sentence of this simile completes in 239:33.
+- 239:33: The last word 'भास्करोपमदर्शने' is not fully construed; the sense (sun-like radiance) is clear.
+- 239:34: The sentence of this simile completes in 239:35.
+- 239:36: The sentence of this simile completes in 239:37.
+- 239:39: Mid-sentence verse (list of places); the subject 'यः योगी' comes in 239:40.
+- 239:40: Mid-sentence verse; the result comes in 239:41. The 'great vows' are not listed in the verse.
+- 239:42: The speaker (the sages, asking Vyasa) is inferred from the vocative and from the answer in 239:43 addressed to 'द्विजाः'.
+- 239:43: Austere diet of an ascetic; a health caution is included in the text.
+- 239:44: Ascetic diet; health caution included.
+- 239:45: Ascetic way of life (living on milk-mixed water); described as the yogi's discipline, with a short health caution.
+- 239:46: Month-long fast of an ascetic; not an instruction, a health caution is included in the text.
+- 239:47: Mid-sentence verse; the sentence runs through 239:49. The meaning of 'पौरुषान् विषयान्' is read as human objects of enjoyment.
+- 239:48: Mid-sentence verse; 'स्पर्शम्' is read as touch / contact with objects.
+- 239:50: Speaker taken as Vyasa to the sages (vocative मुनिपुंगवाः).
+- 239:56: The printed word 'योगाधौ' before 'धारणासु' is an unclear form (slip); read as 'in yoga / the practice of yoga', which the context settles. 'सुखित्व' is read as passing beyond happiness as well, as the Sanskrit lists it with death and the sorrow of birth.
+- 239:57: Half sentence: the verb comes in the next keys (239:61).
+- 239:58: Long list of 'attainables' runs 239:58-61; verb 'प्राप्य ... विशेत' is in 239:61. 'ईशम्' read as an epithet of Brahma.
+- 239:60: 'सनगान्' (with mountains or with trees: नग means both) is left open in the text.
+- 239:61: Verb 'विशेत' completes the list begun in 239:58.
+- 239:62: Last verse of ch 239. 'दैवे महावीर्यमतौ' construed as one divine being (singular locatives), named as Narayana at the end. No PHAL: the verse states what the practice of yoga leads to (teaching), not merit promised for hearing.
+- 238:1: No speaker line; the chapter's vocatives (विप्राः, मुनिसत्तमाः) and the sages' question to Vyasa in 238:15 show Vyasa teaching the sages. Technical Sankhya terms read in their usual sense.
+- 238:2: Subject of 'सृजते' is the neuter 'तद्' = 'सत्त्वं' of 238:1. Spider simile construed as printed.
+- 238:3: Subject of 'प्रवृत्ताः' taken as the गुणाः of 238:1-2. Speaker Vyasa from the chapter (238:15-16).
+- 238:4: Second half-line is hard to construe; the text states the uncertainty.
+- 238:5: No speaker line; Vyasa to the sages from the chapter (238:15-16).
+- 238:6: Compressed, loosely connected words; the sense is a hedged reading and the text says so.
+- 238:7: Main simile (crossing a full river by plunging in) is clear; 'प्रच्युतां पृथ्वीम्' and the referent of 'लोलम् इमम्' are not certain and the text says so. 'विप्राः' read as Vyasa's vocative.
+- 238:8: Latter half-line construction uncertain; sentence continues into the next key.
+- 238:10: Verse names the twice-born, 'especially' the brahmin, but ranks or excludes no one; VARNA not applied (text notes that 238:37 opens this knowledge to man and woman alike). Speaker Vyasa.
+- 238:13: Hard verse; 'देव' (god or fate) and the link of the clauses are uncertain, as the text says.
+- 238:14: Compressed verse; the construction is uncertain and the text says it is a hedged reading.
+- 238:15: Question by the sages to Vyasa; Vyasa inferred from the chapter's flow.
+- 238:17: The sentence begun here with the gerund 'संयम्य' completes in 238:18.
+- 238:18: Speaker (Vyasa) continues from the previous keys.
+- 238:20: Speaker Vyasa; plural 'द्रक्ष्यथ' addresses the sages.
+- 238:21: 'ब्राह्मणा ये मनीषिणः' = the brahmins who are wise; no varna ranking is drawn, so no caveat. Speaker Vyasa.
+- 238:22: First half of a simile; completed in 238:23.
+- 238:23: Completes the tree simile of 238:22.
+- 238:24: Plural 'यूयम्/भवत' addresses the sages.
+- 238:25: Continues the plural exhortation of 238:24 (adjectives agree with 'यूयम्'). No PHAL: freedom from sin and anxiety is stated as what knowledge brings (teaching), not merit promised for a rite or hearing.
+- 238:26: Long river metaphor 238:26-29; verb in 238:28.
+- 238:28: Plural imperative 'प्रतरध्वम्' addresses the sages.
+- 238:29: Long compounds construed directly; only whether the tongue-whirlpool means taste or speech is left open, as the text says.
+- 238:32: Main sense (looking on all beings without anger, elation or cruelty) is clear; the image in 'भूयिष्ठानीव' and the form 'सर्वस्थानान्' look corrupt, and the text says so. Sentence continues in 238:33.
+- 238:33: Speaker taken as Vyasa addressing the sages (vocatives in 238:34-38); sentence runs on from 238:32.
+- 238:34: Compressed syntax; the son is not named in this verse.
+- 238:36: Speaker taken as Vyasa addressing the sages. The Sanskrit says 'idam' neuter; Brahman is named in the next verse.
+- 238:38: Sense of 'bhavanti na bhavanti ca' and of the whole verse is uncertain; the text says so and offers a tentative reading.
+- 238:39: Instrumental forms (putrena etc.) do not fit one clause; sense is clear but the grammar looks disturbed. Speaker inferred as Vyasa.
+- 238:40: Speakers: the sages to Vyasa ('mune'); 'pitamaha' is not named in the verse.
+- 238:41: 'asmasu' does not fit the clause smoothly (MBh-type parallel suggests 'in you'); sense of the praise is clear. Speaker taken as Vyasa praising the sages' question.
+- 238:42: Compressed analogy; its application is settled by the next verse (eastern and western sea).
+- 238:45: 'kshetra' taken as the body, as throughout this Sankhya-Yoga section.
+- 238:46: 'Pratibha' (here distracting fancies, tentatively) is not glossed by the verse; diet described as the yogi's discipline with a short caution; part of a running list.
+- 238:47: 'Dharma by upeksha' is compressed and the reason is not given in the verse; text offers a tentative reading. Run-on list from 238:44.
+- 238:48: Run-on list of antidotes; the sense of 'samarthya' conquered by giving up attachment is compressed and given tentatively.
+- 238:49: Run-on list; first pair ('karunyenatmanatmanam') is unclear and is described as such.
+- 238:51: 'Mahan atma' explained from 237:23-24 and the Katha Upanishad sequence (paraphrased, not quoted).
+- 238:52: Count of five faults matches the five words printed; 'svapna' read as sleep (as in the English hint and the earlier sleep/nidra items).
+- 238:53: Run-on from 238:52; list continues in 238:54.
+- 238:55: Sentence continues in 238:56.
+- 238:56: Sentence continues in 238:57.
+- 238:57: Last clause ('kamato avyayah') is unclear; the text offers a tentative reading. End of the teaching in this chapter.
+- 237:1: Speakers: the sages ask Vyasa (inferred from 237:3 where he answers 'munisardula'). Sentence continues in 237:2.
+- 237:2: Sentence runs on from 237:1; sages speak, Vyasa answers in 237:3.
+- 237:3: Speaker is Vyasa answering the sages; pairing of karma-maya with kshara and vidya-maya with akshara follows 237:8.
+- 237:4: Sentence repeats the question of 237:1 and announces the answer.
+- 237:5: Visibly corrupt verse (yaksha clause); no reliable sense; text states this plainly and gives only the printed words.
+- 237:6: Speaker: Vyasa answering the sages (237:3-4).
+- 237:8: 'Shodashatmaka' (sixteenfold) is not enumerated by the verse; the text says so.
+- 237:9: No NINDA: 'svalpabuddhi' for those who praise karma is the vidya-over-karma argument inside the teaching (as the lead advised), not a condemnation of a sect; the text says so.
+- 237:13: Last word 'adhiyogavit' sits loosely in the syntax (probably the knower who reaches there); the rest is clear.
+- 237:15: Moon description read as the vidya-purusha from context (237:17 describes the karma-purusha separately).
+- 237:16: 'Chakratantu' is not glossed by the verse; the text gives a tentative sense.
+- 237:17: Count 'eleven' is the verse's word; the Samkhya listing is given only as well-known context.
+- 237:18: 'Buddhindu'/'pushkara' simile and 'yogajitatmakam' are not settled by the verse (possibly a corruption of bindu, 'drop on a lotus leaf'); main statement clear.
+- 237:19: Terms are compressed; the text avoids forcing a Samkhya or Vedanta reading.
+- 237:20: Compressed syntax; plural 'prakalpayantah' leaves unclear who fashions the seven worlds; text says so.
+- 237:21: Printed 'kshetrajnas te' for the modifications and 'na janati sa tan api' conflict with Samkhya usage and with this chapter's own 237:85 (the Self always knows the gunas); intended reading uncertain; text says so. Speaker Vyasa (237:3).
+- 237:23: 'महान् आत्मा' in this ladder is explained from context; the verse itself does not define it further.
+- 237:26: The sentence runs into 237:27, which carries the main verb 'गच्छेत्'.
+- 237:27: 'अनीश्वरः' explained as 'without a sense of lordship'; the verse does not define it, and the text says so.
+- 237:29: 'Kalanjara' analysed as kala + jara ('wearer-out of time'), agreeing with the site English.
+- 237:31: 'Svapne' is printed; the site English reads it as deep sleep; explained as sleep without forcing sushupti.
+- 237:33: Speaker Vyasa to the sages (237:3); the verse itself names no speaker.
+- 237:34: The verse continues into 237:35.
+- 237:36: Sentence continues in 237:37-39. The printed 'नादान्ताय तपस्विने' is read as excluding one without tapas (अतपस्वी), since 237:38 names the tranquil ascetic as fit.
+- 237:38: The sentence is completed in 237:39. 'तर्कशास्त्रदग्ध' is not a condemnation of reasoning as such; the text says so.
+- 237:40: Only a comparison of value, so no PHAL.
+- 237:41: The sentence completes in 237:42.
+- 237:42: Speaker व्यासजी per the chapter frame (237:3-4); this verse does not name him. The key holds three lines.
+- 237:43: Speakers here are the Naimisha sages, addressing व्यासजी (singular vocatives 'भगवन्, ऋषिसत्तम'); names not in the verse.
+- 237:45: 'भूतकृत्' is not identified by the verse; the text says so.
+- 237:46: The first line (आकारं तु भवेद् यस्य यस्मिन् देहं न पश्यति) is garbled and cannot be construed with certainty; only the two questions (the elements in bodies, the qualities of the senses) are explained. Taken as the sages' question, since 237:47 answers 'एतद् वो वर्णयिष्यामि'.
+- 237:52: The word 'गुण' is used for elemental qualities here and for sattva etc. later (237:58); the text says to read it by context.
+- 237:53: Gita 2.58 is mentioned only as a parallel image.
+- 237:54: 'अवार्कोर्ध्वं' is unclear as printed; read as अवाक् + ऊर्ध्वम् (below and above), giving the span of the whole body from the soles upward. Sense of the verse is not in doubt.
+- 237:55: 'बुद्ध्या भावात्' is read as बुद्धि-अभावात् (in the absence of the intellect); 'बुद्धिर् एवेन्द्रियाण्य् अपि' taken as 'the intellect is also the senses', as 237:68-69 explain.
+- 237:64: 'निद्राप्रबोधिता' is split as निद्रा + अप्रबोधिता (sleep, not waking).
+- 237:67: 'बुद्धिर् आत्मा मनुष्यस्य' is taken as the intellect being man's inner self here, while 237:66 places the Self beyond the intellect; the text explains this.
+- 237:68: Sentence continues in 237:69.
+- 237:69: Completes the sentence begun in 237:68.
+- 237:71: The subject (the intellect) is carried over from the previous verses; the verse itself names no subject.
+- 237:72: 'Three states' is read from 237:71 (joy, grief, bewilderment); the verse itself does not name them.
+- 237:73: Sentence continues in 237:74.
+- 237:74: The last pada ('यद् यदा च विधीयते') is taken as 'whichever sense is engaged at whatever time'.
+- 237:75: Second half uncertain: masculine 'प्रवर्तमानः' points to 'भावः', not बुद्धि; whether the active state 'goes beyond rajas and sattva' or 'is rajas and goes beyond sattva' cannot be settled; the text says so.
+- 237:77: 'बुद्धिसत्तमैः' taken as a bahuvrihi (senses of which the intellect is chief); 'यदृच्छया' as 'spontaneously, as things come'.
+- 237:78: 'संप्रहृष्यन्' is grammatically positive (rejoicing); the site English reads 'neither grieving nor exulting'. The text follows the Sanskrit.
+- 237:80: 'श्यात्मा' is a slip for 'ऽस्यात्मा' (his self).
+- 237:81: 'तमस्य् उपगते' may mean darkness come (then a lamp reveals all, as in 237:80) or darkness gone; both give the same sense, as the text says.
+- 237:84: Sentence runs into 237:85. 'गुणसङ्गेन सज्जतः' (attached? or 'though in contact with the gunas'?) and the main clause in 237:85 are both uncertain; the text says so.
+- 237:85: First half ('स्वयम् आत्मा प्रसवति गुणेष्व् अपि कदाचन') has no negation and its sense is uncertain (the site English adds 'never'); only the clear second half is taught with confidence.
+- 237:86: 'परिदध्याद्' is obscure; read from context (with 'स द्रष्टा') as the knower overseeing the gunas. The instruction to discern sattva from the kshetrajna is clear.
+- 237:87: Which two are meant (sattva and kshetrajna) is taken from 237:86; sense continues in 237:88-89.
+- 236:1: Speakers: the Naimisha sages ('नः') to व्यासजी, as in the chapters' frame; the speaker line is not printed.
+- 236:2: Speakers: sages to व्यासजी (inferred from 'वयम्' and the vocatives).
+- 236:6: Speaker व्यासजी answering the sages, settled by the vocative 'विप्राः' in 236:16; the verse names none.
+- 236:8: The OCR printed form 'कोष्ठाआकाशं' read as 'कोष्ठाकाशम्' (the space in the body's cavities); slip ignored.
+- 236:10: The verse says 'ten' but names only five; text says so plainly.
+- 236:12: Simile reads 'अवश्यान् इव' with a word for horses; the printed 'राजिनः' looks like a slip for 'वाजिनः' (horses), so the simile is read as horses. Editor should check.
+- 236:15: Sense uncertain: 'सत्त्वस्य आश्रयः', 'गुणशब्दो न चेतनाः' (plural/odd form) and 'सत्त्वं तेजः सृजति' are obscure; the text says so. Editor should check.
+- 236:16: The sixteen guṇas are not enumerated in the verse; the text says so. Printed 'देहं' is read as 'the seventeenth (in the) body'.
+- 236:18: 'चारसागन्धम्' is regular sandhi of च + अरस + अगन्धम् (without taste and smell); no slip.
+- 236:20: Mentions the term 'श्वपाक' (an outcaste label of the period) among those seen with equal vision; the verse ranks no one, so no caveat constant is added.
+- 236:22: Speaker (Vyasa to the sages) inferred from 236:36 and the chapter flow; 'bhutatma' glossed as the embodied self.
+- 236:23: Terse verse; the sense of the paired 'yavan/tavan' is construed with care, not word by word. 'Paratmani' may mean another's self or the supreme Self; both readings are given.
+- 236:24: The gods are read as the 'seekers of the trace' ('padaishinah', nominative plural agreeing with 'devah').
+- 236:27: The last clause is terse; 'kashcana' (nominative) is read as the subject: no one grasps it. 'Punah punah' is not spelled out by the verse.
+- 236:28: The sentence is split across 236:28-29; 'guna' here is the bowstring, not the Sankhya guna.
+- 236:30: Echo of Bhagavad Gita 13.13 mentioned in one clause.
+- 236:31: The remark about the 'illuminated mind' refers to 236:17 of the same chapter, which was read.
+- 236:33: The nine gates are not enumerated in the verse; none are listed.
+- 236:34: Construed: 'abhivikalpanam' qualifies 'naranam sariranam' (bodies of many kinds); the name 'hamsa' is explained by abandoning ('hana') and gathering ('sancaya') bodies. The syllable word-play is offered as a likely hint, not a certainty.
+- 236:36: Speaker (Vyasa) and listeners (the sages, 'viprah') settled from 'bhavatam prcchatam' and the chapter opening.
+- 236:38: The sentence runs on into 236:39; the verse names the qualified knower with three adjectives, and 'adhyatmashilin' is read as one given to inner inquiry.
+- 236:40: 'Svapna' as the fifth fault is read as sleep or drowsiness from the next verse.
+- 236:41: The verse names the organs (genitals and belly) only as things to guard; the explanation keeps this brief and non-graphic.
+- 236:43: Bowing to 'agnis, brahmins and gods' is read as a stated duty of reverence for the yoga practitioner, not as a ranking of people.
+- 236:44: The verse changes subject in its second half; it is completed by 236:45. 'Shukra' is read here as seed or radiant principle.
+- 236:45: The list of seven names (dhyana, adhyayana, dana, satya, hri, arjava, kshama) continues into 236:46.
+- 236:46: 'Shaucam caivatmanah shuddhih' may name two items or one (shauca glossed as self-purification); the text gives both readings and states no total count.
+- 236:47: The sentence runs on to 236:48; 'laghvahara' is kept general because the verse gives no measure.
+- 236:49: 'Purvaratre' and 'pararddhe' are read as the earlier and later parts of the night; the verse gives no hours. The sentence continues into 236:50.
+- 236:51: The sentence with 'yadi' continues into 236:52; the verse does not name touch (sparsha) in this list.
+- 236:52: The 'yadi' clause of 236:51-52 is completed in 236:53; the explanation notes this.
+- 236:54: The seers meant by 'pashyanti' are named in 236:55; the lines compare the Self's light to a smokeless flame, the sun and lightning.
+- 236:55: The word 'brahmana' is read as the wise knowers of Brahman (qualified by 'mahatmanah' and 'manishinah'); no ranking by birth is stated.
+- 236:56: The sentence is completed in 236:57; the duration 'parimita kala' is not specified by the verse.
+- 236:57: 'Aksharasamyata' is rendered as likeness or equality with the imperishable; the list that begins here continues in 236:58.
+- 236:58: The list of experiences (wonders, taste, touch, cold, heat, wind, forms, flashes) is reported as printed; 'pratibhan' is glossed as sudden intuitive flashes.
+- 236:59: The phrase 'trailokye' in this verse does not connect clearly to the rest; the text says so plainly.
+- 236:60: The closing simile 'koshthe bhandamana iva' is terse; it is read as one whose mind rests on goods kept in a storeroom (careful, single-minded attention), and the text marks this as the probable reading. The verse's main instruction is clear.
+- 236:66: The verb 'abhivartate' with 'shabdabrahma' is ambiguous: with the yogi in the genitive it reads 'the word-Brahman comes forth for him'; the Gita 6.44 parallel 'ativartate' would mean 'he goes beyond the word-Brahman'. The text gives both and says it is uncertain. The six-month result is reported as the verse's statement, not as a guarantee.
