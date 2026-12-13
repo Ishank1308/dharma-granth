@@ -1,8 +1,8 @@
 # Brahma Purana (brahmapuran) व्याख्या hand-over
 
-Status: 3603 entries in all.json (files brv000-brv240, keys 246:1 to 193:60 in br_miss.json order, not yet on master), 3496 high, 107 low, 0 medium. Built against master 26eaa21; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+Status: 3963 entries in all.json (files brv000-brv264, keys 246:1 to 187:56 in br_miss.json order, not yet on master), 3849 high, 114 low, 0 medium. Built against master 26eaa21; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
 
-Parts handed over so far: 10; parts.json lists the keys new in each part (part 10: 360 keys, 203:14 to 193:60).
+Parts handed over so far: 11; parts.json lists the keys new in each part (part 11: 360 keys, 193:61 to 187:56).
 Order: chapters run from 246 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly.
 
 ## How it was checked
@@ -123,24 +123,31 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 196:29: 'ते' in 'न शेकुस् ते महत् तेजस्' is ambiguous (your / they, then Muchukunda's own might); both readings given in the text; the conclusion is the same.
 - 196:32: The phrase 'जन्म विकल्पवत्' cannot be construed with certainty (possibly 'अजन्म'); the text says so plainly. Syntax of the verse is loose (neuter accusatives continuing the address).
 - 193:43: The compound 'परिभूताक्षरम्' cannot be construed with certainty (site English 'putting aside the imperishable' is a guess); the text says so and explains the rest. Sentence continues from 193:42.
+- 193:76: 'कृता' (feminine) lacks its noun in the printed text ('परिपातेन' in 193:75 looks corrupt; the Vishnu Purana parallel seems to read 'परिखा तेन'); the furrow is marked in the text as the well-known story. Sentence about Sunama continues in 193:77.
+- 191:10: Second line ('sthitam ... cakara yogato yogam') cannot be construed as printed (the Vishnu Purana parallel seems to read differently); the avatar list and 'alapayisyati' (will speak to me) are clear. Akrura's own thought.
+- 191:27: Text of the second half (hasam uccaih ... datta-anga-sange) cannot be construed with certainty; only the first half is clear. Explained as such.
+- 191:29: Second half (hritani daityanganam nayananatarani) is obscure; text states what is clear and says plainly what is uncertain.
+- 191:31: 'atheśa' may be 'atha isah' (question: will the Lord not honour me?) or a vocative; last quarter ('yasman manah') does not construe. Sense given is probable only.
+- 189:16: Second half looks corrupt: the Vishnu Purana parallel seems to read 'कलपदम्' and 'नानातन्त्रीकृतव्रतम्' (sweet notes, tuned to many strings) where this text has 'कमलपादः' and 'नाम तत्र कृतव्रतः'; the text now says only the first half is certain. 'वनिताप्रियम्' taken as an adjective of the song.
+- 188:8: Low: 'सर्वाः ... प्राणाञ् जहुः' (all cows gave up life) conflicts with 188:9-10 ('अन्याः', 'अपराः', the calves crying); possibly a corrupt reading; the text states the uncertainty.
 
 ## Caveats (constant: keys)
 
 - ABHICHAR (1): 207:31
 - ATMA (21): 230:25, 229:53, 229:82, 229:83, 229:85, 229:87, 228:89, 228:150, 221:152, 221:153, 220:199, 216:50, 216:51, 216:52, 216:54, 216:55, 214:117, 214:118, 212:2, 212:3, 212:4
 - AUSHADH (1): 246:31
-- BALI (19): 221:47, 221:55, 221:57, 221:111, 221:112, 221:127, 220:24, 220:25, 220:26, 220:27, 220:28, 220:29, 220:114, 220:115, 220:116, 220:185, 220:186, 220:187, 220:188
-- HINSA (69): 231:63, 229:49, 229:50, 229:51, 229:60, 226:18, 226:42, 223:50, 216:56, 213:29, 213:79, 213:101, 213:104, 213:114, 213:115, 213:116, 213:117, 213:131, 213:132, 213:134, 213:135, 213:136, 213:137, 213:139, 213:140, 213:141, 213:158, 213:160, 213:161, 213:162, 213:163, 210:40, 210:41, 210:43, 210:44, 210:45, 210:46, 210:49, 209:6, 209:20, 207:20, 207:21, 207:24, 207:26, 207:27, 207:40, 207:43, 206:7, 206:13, 206:20, 206:30, 206:38, 203:57, 202:17, 202:18, 202:19, 202:20, 202:21, 201:23, 201:25, 200:18, 200:19, 199:10, 197:6, 196:20, 196:23, 194:28, 193:16, 193:30
+- BALI (20): 221:47, 221:55, 221:57, 221:111, 221:112, 221:127, 220:24, 220:25, 220:26, 220:27, 220:28, 220:29, 220:114, 220:115, 220:116, 220:185, 220:186, 220:187, 220:188, 187:51
+- HINSA (88): 231:63, 229:49, 229:50, 229:51, 229:60, 226:18, 226:42, 223:50, 216:56, 213:29, 213:79, 213:101, 213:104, 213:114, 213:115, 213:116, 213:117, 213:131, 213:132, 213:134, 213:135, 213:136, 213:137, 213:139, 213:140, 213:141, 213:158, 213:160, 213:161, 213:162, 213:163, 210:40, 210:41, 210:43, 210:44, 210:45, 210:46, 210:49, 209:6, 209:20, 207:20, 207:21, 207:24, 207:26, 207:27, 207:40, 207:43, 206:7, 206:13, 206:20, 206:30, 206:38, 203:57, 202:17, 202:18, 202:19, 202:20, 202:21, 201:23, 201:25, 200:18, 200:19, 199:10, 197:6, 196:20, 196:23, 194:28, 193:16, 193:30, 193:61, 193:62, 193:63, 193:65, 193:66, 193:73, 193:74, 193:77, 192:73, 190:31, 190:32, 190:33, 190:34, 190:35, 190:36, 189:56, 189:57, 189:58, 187:28
 - JYOTISH (19): 221:77, 220:15, 220:16, 220:17, 220:18, 220:19, 220:33, 220:34, 220:35, 220:36, 220:37, 220:38, 220:39, 220:40, 220:41, 220:42, 220:43, 220:44, 210:29
-- KAMA (26): 243:4, 231:23, 228:29, 228:122, 228:123, 228:124, 228:125, 228:140, 225:51, 225:52, 224:12, 223:46, 221:42, 220:106, 220:107, 220:108, 219:11, 219:14, 219:16, 206:6, 205:11, 205:14, 205:15, 200:12, 200:27, 193:11
+- KAMA (28): 243:4, 231:23, 228:29, 228:122, 228:123, 228:124, 228:125, 228:140, 225:51, 225:52, 224:12, 223:46, 221:42, 220:106, 220:107, 220:108, 219:11, 219:14, 219:16, 206:6, 205:11, 205:14, 205:15, 200:12, 200:27, 193:11, 189:37, 189:42
 - LAKSHAN (3): 220:127, 220:128, 220:129
 - NARAK (152): 243:17, 234:42, 234:43, 234:44, 234:45, 234:46, 234:47, 234:48, 234:49, 224:50, 220:189, 220:194, 220:195, 220:197, 220:198, 217:27, 217:81, 217:82, 215:5, 215:6, 215:7, 215:8, 215:9, 215:10, 215:11, 215:12, 215:13, 215:14, 215:15, 215:16, 215:17, 215:18, 215:19, 215:20, 215:21, 215:22, 215:23, 215:24, 215:26, 215:27, 215:28, 215:29, 215:30, 215:39, 215:40, 215:41, 215:67, 215:68, 215:69, 215:70, 215:71, 215:81, 215:82, 215:83, 215:84, 215:85, 215:86, 215:87, 215:88, 215:89, 215:90, 215:91, 215:92, 215:93, 215:94, 215:95, 215:96, 215:97, 215:98, 215:99, 215:100, 215:101, 215:102, 215:103, 215:104, 215:105, 215:106, 215:107, 215:108, 215:109, 215:110, 215:111, 215:112, 215:113, 215:114, 215:115, 215:116, 215:117, 215:118, 215:119, 215:120, 215:121, 215:122, 215:123, 215:124, 215:125, 215:126, 215:127, 215:128, 215:129, 215:130, 215:131, 215:132, 215:133, 215:134, 215:135, 215:136, 215:137, 215:138, 215:139, 215:142, 214:12, 214:14, 214:15, 214:16, 214:17, 214:31, 214:47, 214:54, 214:71, 214:73, 214:74, 214:75, 214:76, 214:77, 214:78, 214:81, 214:82, 214:83, 214:84, 214:85, 214:86, 214:87, 214:88, 214:89, 214:90, 214:91, 214:92, 214:93, 214:94, 214:95, 214:96, 214:97, 214:98, 214:99, 214:100, 214:101, 214:102, 214:120, 214:121, 214:122, 196:43
 - NINDA (15): 231:13, 231:48, 231:49, 231:50, 230:37, 230:39, 230:44, 230:48, 230:49, 230:50, 229:16, 229:17, 221:143, 221:170, 214:42
-- PHAL (283): 246:4, 246:6, 246:14, 246:16, 246:18, 246:19, 246:20, 246:21, 246:22, 246:23, 246:24, 246:25, 246:26, 246:27, 246:28, 246:29, 246:30, 246:31, 246:32, 246:33, 246:34, 246:35, 246:37, 246:40, 231:53, 230:59, 230:61, 230:62, 230:63, 230:64, 230:65, 230:70, 229:13, 229:64, 229:65, 229:66, 228:5, 227:6, 227:7, 227:8, 227:9, 227:10, 227:11, 227:12, 227:13, 227:14, 227:18, 227:19, 227:20, 227:21, 227:22, 227:23, 227:24, 227:25, 227:26, 227:27, 227:28, 227:29, 227:30, 227:31, 227:32, 227:33, 227:34, 227:35, 227:36, 227:37, 227:38, 227:39, 227:40, 227:41, 227:42, 227:43, 227:44, 227:45, 227:46, 227:47, 227:48, 227:49, 227:50, 226:8, 226:49, 226:50, 225:5, 225:6, 225:7, 225:8, 225:27, 225:28, 225:39, 225:40, 225:41, 225:47, 225:48, 225:54, 225:55, 224:9, 224:10, 224:11, 224:12, 224:13, 224:14, 224:16, 224:18, 224:19, 224:20, 224:21, 224:22, 224:23, 224:24, 224:25, 224:28, 224:30, 224:31, 224:32, 224:33, 224:34, 224:35, 224:36, 224:37, 224:50, 224:55, 224:56, 223:61, 222:10, 222:31, 222:38, 222:44, 222:55, 222:56, 221:160, 221:165, 221:166, 221:167, 221:169, 220:15, 220:16, 220:17, 220:18, 220:19, 220:22, 220:29, 220:31, 220:33, 220:34, 220:35, 220:36, 220:37, 220:38, 220:39, 220:40, 220:41, 220:42, 220:43, 220:44, 220:47, 220:48, 220:49, 220:100, 220:112, 220:118, 220:119, 220:120, 220:140, 220:145, 220:149, 220:150, 220:151, 220:204, 220:210, 220:211, 220:212, 219:107, 219:108, 219:109, 219:111, 219:112, 219:116, 218:9, 218:10, 218:13, 218:15, 218:16, 218:17, 218:19, 218:20, 218:21, 218:22, 218:23, 218:24, 218:26, 218:27, 218:30, 218:31, 218:32, 217:8, 217:114, 216:5, 216:6, 216:7, 216:8, 216:9, 216:11, 216:13, 216:15, 216:17, 216:18, 216:20, 216:22, 216:24, 216:25, 216:26, 216:27, 216:29, 216:30, 216:31, 216:32, 216:34, 216:35, 216:36, 216:37, 216:38, 216:39, 216:40, 216:41, 216:42, 216:43, 216:44, 216:45, 216:46, 216:48, 216:49, 216:50, 216:51, 216:52, 216:53, 216:54, 216:55, 216:56, 216:57, 216:58, 216:59, 216:61, 216:62, 216:63, 216:66, 216:67, 216:68, 216:70, 216:71, 216:72, 216:73, 216:75, 216:76, 216:80, 216:82, 216:83, 216:84, 216:85, 216:86, 216:87, 216:88, 216:89, 215:36, 215:38, 214:34, 214:35, 214:36, 214:37, 214:38, 214:39, 214:40, 214:41, 214:112, 214:116, 214:117, 214:118, 213:21, 213:168, 213:169, 213:170, 213:171, 212:11, 206:19
+- PHAL (285): 246:4, 246:6, 246:14, 246:16, 246:18, 246:19, 246:20, 246:21, 246:22, 246:23, 246:24, 246:25, 246:26, 246:27, 246:28, 246:29, 246:30, 246:31, 246:32, 246:33, 246:34, 246:35, 246:37, 246:40, 231:53, 230:59, 230:61, 230:62, 230:63, 230:64, 230:65, 230:70, 229:13, 229:64, 229:65, 229:66, 228:5, 227:6, 227:7, 227:8, 227:9, 227:10, 227:11, 227:12, 227:13, 227:14, 227:18, 227:19, 227:20, 227:21, 227:22, 227:23, 227:24, 227:25, 227:26, 227:27, 227:28, 227:29, 227:30, 227:31, 227:32, 227:33, 227:34, 227:35, 227:36, 227:37, 227:38, 227:39, 227:40, 227:41, 227:42, 227:43, 227:44, 227:45, 227:46, 227:47, 227:48, 227:49, 227:50, 226:8, 226:49, 226:50, 225:5, 225:6, 225:7, 225:8, 225:27, 225:28, 225:39, 225:40, 225:41, 225:47, 225:48, 225:54, 225:55, 224:9, 224:10, 224:11, 224:12, 224:13, 224:14, 224:16, 224:18, 224:19, 224:20, 224:21, 224:22, 224:23, 224:24, 224:25, 224:28, 224:30, 224:31, 224:32, 224:33, 224:34, 224:35, 224:36, 224:37, 224:50, 224:55, 224:56, 223:61, 222:10, 222:31, 222:38, 222:44, 222:55, 222:56, 221:160, 221:165, 221:166, 221:167, 221:169, 220:15, 220:16, 220:17, 220:18, 220:19, 220:22, 220:29, 220:31, 220:33, 220:34, 220:35, 220:36, 220:37, 220:38, 220:39, 220:40, 220:41, 220:42, 220:43, 220:44, 220:47, 220:48, 220:49, 220:100, 220:112, 220:118, 220:119, 220:120, 220:140, 220:145, 220:149, 220:150, 220:151, 220:204, 220:210, 220:211, 220:212, 219:107, 219:108, 219:109, 219:111, 219:112, 219:116, 218:9, 218:10, 218:13, 218:15, 218:16, 218:17, 218:19, 218:20, 218:21, 218:22, 218:23, 218:24, 218:26, 218:27, 218:30, 218:31, 218:32, 217:8, 217:114, 216:5, 216:6, 216:7, 216:8, 216:9, 216:11, 216:13, 216:15, 216:17, 216:18, 216:20, 216:22, 216:24, 216:25, 216:26, 216:27, 216:29, 216:30, 216:31, 216:32, 216:34, 216:35, 216:36, 216:37, 216:38, 216:39, 216:40, 216:41, 216:42, 216:43, 216:44, 216:45, 216:46, 216:48, 216:49, 216:50, 216:51, 216:52, 216:53, 216:54, 216:55, 216:56, 216:57, 216:58, 216:59, 216:61, 216:62, 216:63, 216:66, 216:67, 216:68, 216:70, 216:71, 216:72, 216:73, 216:75, 216:76, 216:80, 216:82, 216:83, 216:84, 216:85, 216:86, 216:87, 216:88, 216:89, 215:36, 215:38, 214:34, 214:35, 214:36, 214:37, 214:38, 214:39, 214:40, 214:41, 214:112, 214:116, 214:117, 214:118, 213:21, 213:168, 213:169, 213:170, 213:171, 212:11, 206:19, 191:4, 191:17
 - STRI (71): 246:36, 236:68, 231:11, 231:40, 230:16, 230:18, 230:21, 230:28, 230:29, 230:30, 230:31, 230:75, 230:76, 230:79, 229:25, 228:25, 228:27, 228:29, 228:51, 225:4, 222:39, 221:23, 221:73, 221:75, 221:76, 221:120, 221:122, 221:135, 221:136, 221:140, 221:141, 221:142, 221:144, 220:4, 220:17, 220:33, 220:74, 220:78, 220:130, 220:131, 219:16, 219:17, 217:115, 216:32, 215:96, 212:2, 212:3, 212:15, 212:20, 212:26, 212:28, 212:51, 212:52, 212:71, 212:82, 212:83, 212:84, 212:86, 208:4, 208:39, 204:14, 204:15, 204:16, 203:68, 203:69, 202:9, 202:33, 201:8, 199:3, 199:6, 199:11
 - VARNA (86): 246:18, 241:31, 236:68, 231:5, 231:6, 231:12, 231:13, 231:15, 231:28, 231:36, 231:54, 230:36, 230:37, 230:52, 230:70, 230:71, 230:79, 230:80, 229:6, 228:25, 228:58, 228:59, 228:99, 227:32, 225:22, 225:34, 223:12, 223:13, 223:15, 223:16, 223:17, 223:18, 223:19, 223:20, 223:23, 223:24, 223:25, 223:26, 223:27, 223:28, 223:30, 223:34, 223:52, 223:53, 223:54, 223:55, 223:60, 223:65, 222:4, 222:7, 222:8, 222:10, 222:11, 222:13, 222:14, 222:19, 222:20, 222:50, 221:39, 221:83, 221:135, 221:136, 221:142, 221:144, 221:147, 221:148, 221:158, 220:3, 220:4, 220:63, 220:79, 220:98, 220:129, 220:130, 220:131, 220:135, 217:77, 217:112, 216:76, 215:92, 215:122, 215:123, 214:93, 214:94, 213:109, 213:148
 
-## Review notes (2658)
+## Review notes (2886)
 
 - 246:2: Sense of 'जातिशुद्ध' (purity of kind/form) is not spelled out by the verse; the text says so.
 - 246:4: Verse has no verb; the sentence runs on to 246:5. PHAL added for 'सर्ववाञ्छाफलप्रदम्'.
@@ -2800,3 +2807,231 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 193:57: Sentence continues in 193:58 ('वारयाम् आस').
 - 193:59: Gods' cheer; no HINSA (exhortation, no killing narrated here).
 - 193:60: Sentence continues into 193:61 ('उत्पाट्य भ्रामयाम् आस'), not in this batch.
+- 193:61: Narrates the start of the killing of Chanura; HINSA added. Sentence continues in 193:62; subject Madhusudana comes from 193:60.
+- 193:62: Narrates the killing of Chanura; HINSA added.
+- 193:63: 'स' is read as Chanura (nominative 'चाणूरः शतधा भवन्' in 193:62 continues here); the verse does not name him. Blood of the slain wrestler described; HINSA added. Sentence continues in 193:64.
+- 193:64: Narrates Balarama's fight with Mushtika; the main verb is in 193:65.
+- 193:65: Narrates the killing of Mushtika by Balarama; HINSA added. Toshalaka's fall completes in 193:66.
+- 193:66: Narrates Toshalaka's fall and sums up the three wrestlers; HINSA added. Main clause continues in 193:67.
+- 193:67: Sentence continues in 193:68.
+- 193:68: Continues Kamsa's speech introduction; speech in 193:69-71.
+- 193:69: Kamsa's speech: 'sinner' for Nanda is Kamsa's own word, not the narrator's. Speech continues in 193:70-71.
+- 193:70: 'अवृद्धार्हेण दण्डेन' = a punishment not fit for an old man (no regard for Vasudeva's age); the gopas' clause is completed by 'एषाम्' in 193:71. Kamsa's speech continues in 193:71.
+- 193:71: End of Kamsa's speech; main verb of 'laughing Madhusudana' in 193:72.
+- 193:72: Kamsa seized; no killing yet in this verse. 'अवनीतले' goes with 'पातयाम् आस' in 193:73.
+- 193:73: Narrates the death-blow to Kamsa; HINSA added. The instrumentals of the second half agree with 'कृष्णेन' in 193:74.
+- 193:74: Narrates Kamsa's death; HINSA added. The note that Kamsa had imprisoned Ugrasena is marked in the text as the well-known story.
+- 193:75: Narrates the dragging of Kamsa's body; second half starts a clause whose feminine verb 'कृता' (193:76) has no printed noun ('परिपातेन' looks corrupt; the Vishnu Purana parallel seems to read 'परिखा तेन', a furrow), uncertainty stated in the text.
+- 193:76: 'कृता' (feminine) lacks its noun in the printed text ('परिपातेन' in 193:75 looks corrupt; the Vishnu Purana parallel seems to read 'परिखा तेन'); the furrow is marked in the text as the well-known story. Sentence about Sunama continues in 193:77.
+- 193:77: Narrates the felling of Sunama; HINSA added.
+- 193:78: 'कृष्णेन' is the agent of 'हतम्'; the onlookers of 193:77 are the ones who see (the draft had Krishna seeing). Sentence about Devaki's feet continues in 193:79.
+- 193:79: Vasudeva and Devaki (nominative) raise Janardana (accusative) and then bow to him; the draft had Krishna raising them. The birth-words are not stated in the verse. Hymn begins in 193:80.
+- 193:80: Speaker is Vasudeva (193:84 names Devaki separately; masculine 'मानुषस्य' 193:85 and 'कृतवता मया' 193:89) with Devaki standing by; the verse does not name the speaker. Sentence runs into 193:81.
+- 193:81: Vasudeva's hymn; purpose of the descent is stated only as a purpose, no killing narrated.
+- 193:82: Hymn of praise by Vasudeva; no caveat needed.
+- 193:83: Hymn of praise; no caveat needed.
+- 193:84: 'सापह्नवम्' read as 'with concealment (of your true nature)'; 'चात्मज प्रीत्या' read as the compound 'आत्मजप्रीत्या' (love as for a son), the vocative reading is mentioned.
+- 193:85: Vasudeva's hymn.
+- 193:86: Vasudeva's hymn; 'सः' (he from whom the world arose) is the subject of 'सम्भविष्यति'.
+- 193:87: Vasudeva's hymn; 'कोष्ठ' read as the womb, as in the verse's contrast.
+- 193:88: The phrase 'अंशावतारकरणैर् न ममासि पुत्रः' is compressed; the text gives the reading and notes the alternative, both with the same sense. Second half is clear.
+- 193:89: Vasudeva recounts carrying the child to Gokula; 'गवाम् अधीश' is a vocative (the draft had 'for me and for the cows').
+- 193:90: 'निरीक्षितानि' = (deeds beyond the gods) have been witnessed; 'परिगतः परमो विमोहः' read in context as 'our great delusion has passed', the other sense of परिगत is noted. End of Vasudeva's hymn.
+- 192:1: Opens a new chapter; 'इति' points back to Akrura's thought in the preceding chapter (not read in detail here).
+- 192:2: Describes Krishna's hand with banner, thunderbolt and lotus marks as printed; no caveat needed.
+- 192:4: Sentence continues in 192:5-6 (what Akrura told them).
+- 192:5: Sentence continues in 192:6.
+- 192:6: Sentence runs from 192:5; the purpose of Akrura's mission is not stated in this verse.
+- 192:10: Announces Kamsa's killing in the future tense; no killing is narrated, so no HINSA.
+- 192:11: Who gave the order ('समादिश्य') is not named; Krishna is likelier from context, the text says so. All three sleep in Nanda's house.
+- 192:13: Gopis' separation grief; read as devotion, no sensual detail; no caveat.
+- 192:14: Gopis' own words of anxiety (devotional longing); no caveat.
+- 192:15: Gopis' words continue from 192:14; devotional longing, no caveat.
+- 192:16: Speakers are the gopis (13-15 show gopijana speaking among themselves); 'heartless wicked' construed with Vidhi, as in 192:28.
+- 192:20: The unnamed 'cruel one' is read as Akrura from context. 'अक्षराह्लादम्' explained as printed; the Vishnu Purana parallel seems to read 'अक्ष्णोराह्लादम्' (delight of the eyes), same overall sense.
+- 192:22: The speaker is a gopi answering another who proposed stopping Govinda; whether the first half is her own hesitation or her friend's echoed is open, the text says so.
+- 192:29: Genitive 'हरेः' makes the first slackness Hari's (in love toward us) and 'अपि' adds the gopis' slackening bangles; the draft had called this ambiguous.
+- 192:36: The sentence continues through 192:37-38 and the vision of Krishna in 39-41; 'hundred thousand' avoided, text says सहस्र.
+- 192:38: 'मत्त' (intoxicated) is left as a descriptive mark; the verse gives no reason.
+- 192:39: The verb ददर्श comes in 192:41; 39-41 form one sentence.
+- 192:44: Sentence runs on into 192:45; Akrura's intended words and the reason for stopping them are not in the verse, and the text does not invent them.
+- 192:48: 'तन्मात्ररूपिणे' is read with the Sankhya sense (subtle elements); the verse itself does not expand it.
+- 192:50: Philosophical verse; five terms counted from the printed text (भूतात्मा, इन्द्रियात्मा, प्रधानात्मा, आत्मा, परमात्मा); the verse does not define आत्मा vs परमात्मा, so only the traditional reading is mentioned.
+- 192:53: 'जाति' here is read as class/category in a philosophical sense, not caste, so no VARNA constant.
+- 192:55: Long compound verse (two sentences in one key); the sense is kept to what the Sanskrit says.
+- 192:56: The identifications of त्रिदशपति, तोयेश, धनपति, अन्तक are the traditional ones.
+- 192:57: 'सदसते' is the regular dative of सदसत् (existent-and-non-existent). 'हन्ति' is cosmic dissolution, so no HINSA.
+- 192:61: Speaker is Vyasa to the Naimisha sages (vocative dvijottamah); the preceding Yamuna vision is from verses 192:36-60 of this chapter.
+- 192:62: Speaker is Vyasa; Krishna's words follow in the next verse. Closing practice is addressed to the reader.
+- 192:63: Speaker is Krishna to Akrura; the answer is in the next verse.
+- 192:64: Speaker is Akrura, answering Krishna; speaker lines are dropped in this edition.
+- 192:65: Speaker is Akrura; the sentence is compact, with 'yasya mahatmanah' relating to the world and 'tena ... bhavata' to Krishna.
+- 192:66: Speaker is Akrura. Closing practice is addressed to the reader.
+- 192:67: The sentence runs across keys: the verb of speaking 'aha' is here, but the words spoken are in 192:68. Speaker of the narration is Vyasa.
+- 192:68: Speaker is Akrura, continuing from 192:67 (aha). 'नो' read as negation: they are told NOT to go to Vasudeva's house (the site English says they must go, which reverses it; 'नो' as 'our' is grammatically possible but the reason clause and the story favour the negation).
+- 192:69: Speaker of narration is Vyasa; dual verbs show only the two brothers walked the royal road.
+- 192:70: Speaker of narration is Vyasa. The simile 'young elephants' is the verse's own; printed अभिविक्षितौ is a slip for अभिवीक्षितौ (not quoted).
+- 192:71: Speaker of narration is Vyasa. The verse gives no reason why they asked for garments; none is added.
+- 192:72: 'विस्मय' here is pride (a standard sense, with आरूढ); the site English 'astonished' misses it. Speaker is Vyasa.
+- 192:73: Killing of the washerman described briefly; HINSA added. Speaker is Vyasa.
+- 192:74: The verse says 'hatva' (having killed); the event is the one in 192:73, which carries the HINSA note. Which garment each wore is not stated.
+- 192:75: Speaker of narration is Vyasa; the garland-maker's thought is quoted from the verse itself.
+- 192:76: Speaker of narration is Vyasa; 'devau' is dual, so the garland-maker supposed two gods.
+- 192:77: Speaker of narration is Vyasa; the reason for the full bow is not stated in this verse.
+- 192:78: Speaker is the garland-maker (maalya-jiivikah), quoted by Vyasa's narration.
+- 192:79: 'Vilobhayan' means tempting or attracting; the verse gives no motive, and none is added. Speaker of narration is Vyasa.
+- 192:80: 'amalani' = spotless. Speaker of narration is Vyasa.
+- 192:81: The boon speech by Krishna begins in this verse and continues through 192:85. The reader is not promised a boon.
+- 192:82: Boon in a story (to the garland-maker), not a promise to readers; no PHAL added. Speaker is Krishna.
+- 192:83: A boon to the garland-maker; the afterlife promise belongs to the story. Speaker is Krishna.
+- 192:84: Boon in a story; Krishna speaking. The verse numbers the boons implicitly only by sequence.
+- 192:85: Boon in a story; Krishna speaking. 'Upasarga' read as calamity (not the grammatical prefix).
+- 192:86: Vocative 'munisresthah' is Vyasa addressing the sages; narration.
+- 191:1: Chapter 191 begins; 'dvijah' appears at 191:23, so Vyasa is speaking. Kamsa's sending of Akrura is flagged as the well-known story, not this verse.
+- 191:2: Akrura's own thought; the 'I' is inside the quoted speech. Speaker lines are dropped in this edition.
+- 191:3: Akrura's own thought.
+- 191:4: Remembrance of Vishnu's face removing sin is a merit claim of the tradition; PHAL added. Akrura's own thought. 'संकल्पनामयम्' read with the face (recalled even as a mental image), not as 'sin born of intention' as first drafted.
+- 191:5: Akrura's own thought; speaker lines are dropped in this edition.
+- 191:6: Akrura's own thought.
+- 191:7: Akrura's own thought. The merit of 'hundred sacrifices' is Indra's, in the story; no PHAL added.
+- 191:8: Akrura's own thought.
+- 191:9: Akrura's own thought. The verse states pervasive divinity in Puranic terms without naming a school.
+- 191:10: Second line ('sthitam ... cakara yogato yogam') cannot be construed as printed (the Vishnu Purana parallel seems to read differently); the avatar list and 'alapayisyati' (will speak to me) are clear. Akrura's own thought.
+- 191:11: Akrura's own thought.
+- 191:12: The verse says only 'anantah'; whether Balarama (Shesha) or Krishna is meant is left open in the text. Akrura's own thought.
+- 191:13: Akrura's own thought. Family ties are called 'maya' in the verse; the explanation does not condemn them.
+- 191:14: Akrura's own thought. 'Yoga-maya' is the verse's own word for ignorance here; the verse speaks of crossing it, not of worldly reward.
+- 191:15: Akrura's own thought. The word 'shashvataih' is not tied by the verse to a defined group (possibly a slip for 'satvataih', the Satvatas); text says so.
+- 191:16: Prayer of Akrura; 'sadasattvam' and 'sattvena' admit more than one reading; the sense of asking gentleness is clear.
+- 191:17: Akrura's own thought; the verse says remembrance makes one a vessel of all welfare, a merit claim, so PHAL added.
+- 191:18: Narration by Vyasa. 'kimcit surye virajati' read as the sun shining only a little; time of day not claimed.
+- 191:19: The sentence continues into the next verses (accusative 'Krishna' with descriptions); Narration by Vyasa.
+- 191:20: Continues the description from 191:19; the verb 'saw' comes from the neighbouring verse. Shrivatsa explanation is the general tradition, marked as such.
+- 191:23: The white, blue-robed figure is Balabhadra (accusative agreement), not Krishna.
+- 191:26: The sentence runs into 191:27; 'dvidha' (twofold) read as the two brothers seen in 191:25; the form 'abhavad' makes the construction loose.
+- 191:27: Text of the second half (hasam uccaih ... datta-anga-sange) cannot be construed with certainty; only the first half is clear. Explained as such.
+- 191:28: The object of 'karishyati' is not stated; it is supplied from 191:27 (making the hand or limb fruitful).
+- 191:29: Second half (hritani daityanganam nayananatarani) is obscure; text states what is clear and says plainly what is uncertain.
+- 191:30: Well-known Vamana-Bali story is marked as context only; 'manobhyam' cannot be construed and is said so in the text (Vishnu Purana parallel seems to read differently).
+- 191:31: 'atheśa' may be 'atha isah' (question: will the Lord not honour me?) or a vocative; last quarter ('yasman manah') does not construe. Sense given is probable only.
+- 191:33: 'ajasya visnoh' is genitive: Krishna is the amsha-avatara of the unborn Vishnu, and is himself called without beginning, middle or end.
+- 190:1: Locative-absolute list; the verb 'prah' (Narada told Kamsa) is in 190:3. Killings are only recalled, so no caveat.
+- 190:2: Locative-absolute list continued from 190:1; the verb 'prah' is in 190:3. Killing of Putana is only recalled, so no caveat.
+- 190:4: 'devadarshanat' is read as an epithet of Narada; its exact sense is uncertain. Background of Kamsa's imprisoning Vasudeva is the well-known story, marked as such.
+- 190:5: The object of the rebuke is not named in the verse; it is likely Vasudeva from 190:4 but this is inference.
+- 190:6: Kamsa's planned killing is a plan, not an act; no caveat. Kamsa's words are given in quotes.
+- 190:7: Kamsa's plan to have the two boys killed is a plan; no caveat.
+- 190:8: Plan of killing under a festival pretext; planned only, no caveat.
+- 190:11: Kamsa's characterisation of the boys is his own view, given in quotes.
+- 190:13: Combat is announced as a spectacle, not described; no HINSA caveat.
+- 190:14: The killing is a plan stated by Kamsa; no HINSA caveat.
+- 190:15: Kamsa's stated plan of killing; 'father' is Ugrasena, as 190:45 (ugrasenasute kamse) confirms.
+- 190:16: Kamsa's plan to seize property; accusation is his own.
+- 190:17: Kamsa's stated plan of killing; the verse gives no reason for Akrura's exemption.
+- 190:18: Kamsa's own Yadava descent is well-known story context, marked as such.
+- 190:21: 'madhupriyah' is printed as an epithet of the subject; its exact sense is not clear.
+- 190:22: Keshi's horse form is from the following verses and the well-known story, not from this verse.
+- 190:26: Words of Krishna; the sense of 'vilopyate' (heroes' valour is lost through your fear) is a reading of a terse sentence.
+- 190:27: Words of Krishna; 'daiteyabalavahyena' admits two readings (mount of the Daitya host / driven by Daitya force), both given; 'hreshitaropakarina' split as hreshita + aropa (show).
+- 190:28: Threat in Krishna's words; Shiva-Pushan allusion is the well-known story, marked as such.
+- 190:31: HINSA: Keshi's teeth broken in the fight; the killing itself comes in later verses. Sentence runs on into 190:32.
+- 190:32: Killing of Keshi described briefly; HINSA added. Sentence continues into the next keys. The Vishnu Purana parallel (5.16) seems to read 'आसम्भूतेः' (neglected from its onset) for 'आप्तभूतैः'; the simile's sense is the same either way.
+- 190:33: Graphic description of Keshi's death; HINSA added. 'चक्रे' is the verb (he made the two mouth-corners gape); the draft's 'eyes' reading (also in the site English) was wrong and removed.
+- 190:34: Death throes of Keshi described briefly; HINSA added. 'पादैः धरणीं जगाम' given literally (went to the ground on his feet) with the contextual sense of staggering; not 'stamping'.
+- 190:35: Keshi's death described briefly; HINSA added.
+- 190:36: Keshi's two halves described; HINSA added. Which parts fall to which half is read from the compound as each half having these parts.
+- 190:37: The cowherds' joy is stated only as 'मुदितैः'. The killing is only referred to (हत्वा), not described, so no HINSA.
+- 190:39: Narada's words begin in 190:40. The reference to 190:3 is from this chapter itself.
+- 190:41: Narada's first-person words are given in quotes.
+- 190:42: Narada speaks; the quoted clause is his. 'अभ्रावलोकिनः' explained cautiously as looking toward the clouds.
+- 190:43: Narada speaks; the etymology Keshi to Keshava is the verse's own link.
+- 190:44: Narada speaks; the quoted clause is his.
+- 190:45: Prophecy by Narada; the verb 'will be' is understood. Kamsa's killing itself is narrated in ch 193.
+- 190:46: Narada speaks; battles of kings are mentioned only as future; no HINSA added. 'युष्मत्' is the compound stem (by you), not an honorific plural.
+- 190:47: Narada speaks; first-person words are in quotes.
+- 190:48: 'गोपीनेत्रपानैकभाजनम्' is a neuter noun: read as in apposition to Krishna (the one vessel the gopis' eyes drink), with the grammatical option of qualifying 'गोकुलम्' noted; the draft's flat claim that it describes Gokula was corrected.
+- 189:1: Sentence continues into 189:2-8 (the gopas' words).
+- 189:2: The gopas speak; first-person plural is in quotes. 'त्राताः' is understood in both clauses. 'अस्मान्' is a slip for 'अस्मात्' (from this great fear).
+- 189:3: Gopas speak; 'जुगुप्सितम्' read as regarded lowly (their own view of cowherd life).
+- 189:4: The gopas speak; Pralamba's killing is only recalled, so no HINSA.
+- 189:5: The gopas speak; read as an oath by Hari's feet (the Vishnu Purana parallel seems to have 'शपामः', we swear, for 'श्रयामः'). The draft's claim that 'हरि' here means Krishna was removed.
+- 189:6: 'बान्धवो ऽस्ति' is third person as printed (probably a slip for 'ऽसि'); read as 'you are our kinsman'.
+- 189:7: The gopas speak.
+- 189:8: The gopas speak; 'अशोभनम्' is read as 'not befitting' (the English 'inauspicious' is too strong).
+- 189:9: Krishna's reply begins in 189:10; 'द्विजोत्तमाः' addresses the sages.
+- 189:10: Krishna speaks; the sentence is complete here and 189:11 continues the thought.
+- 189:11: Krishna speaks. 'अर्घा' is odd (feminine, to agree with 'बन्धुसदृशी'); read as regard or honour, which the sense of the line settles.
+- 189:12: Krishna speaks; the well-known view of Krishna as God is marked as tradition, the verse itself says only 'kinsman'.
+- 189:13: 'बलम्' read as Balarama (Bala, as in 190:6 'बलकृष्णौ'); the draft's invented motive (seeking counsel) removed. Editor: the Vishnu Purana parallel may read 'वनम्' (went to the forest) here.
+- 189:14: Sentence continues into 189:15, where the verb 'विलोक्य' stands.
+- 189:15: Sentence continues from 189:14. KAMA removed: the verse only sets the scene for the rasa ('रतिम्' as delight), with no desire or sexual matter described.
+- 189:16: Second half looks corrupt: the Vishnu Purana parallel seems to read 'कलपदम्' and 'नानातन्त्रीकृतव्रतम्' (sweet notes, tuned to many strings) where this text has 'कमलपादः' and 'नाम तत्र कृतव्रतः'; the text now says only the first half is certain. 'वनिताप्रियम्' taken as an adjective of the song.
+- 189:18: 'पदानुगा' (pada = foot or line of song) is ambiguous; the text gives both senses.
+- 189:21: Rasa begins; told briefly and devotionally, no sensual detail added.
+- 189:22: Krishna's departure is only stated, not explained; the verse gives no reason.
+- 189:23: 'चरणम्' read as footprint from the context.
+- 189:25: The gopis' search; devotion in separation, told briefly.
+- 189:28: The gopi's gaze is told briefly and devotionally; the simile is the verse's own. Corrected: 'भ्रूभङ्गुरं कृत्वा ललाटफलकम्' means she knit her forehead with her brows, not 'as if making the forehead a board'.
+- 189:32: 'अनूद्गता' is unclear as printed (the Vishnu Purana parallel seems to read 'अनुज्झता', not leaving Krishna's side); the sense is settled by 189:33, so raised from low.
+- 189:33: Corrected: 'करस्पर्शनिमीलितदृशम्' is accusative singular agreeing with 'एकैकां गोपिकाम्' (each gopi), not a faulty neuter.
+- 189:36: 'चलद्वलयतापिनी' is probably a slip for 'चलद्वलयलापिनी' (with jingling bracelets), as in the Vishnu Purana parallel; the draft's 'heated' reading was replaced by a hedged one.
+- 189:37: KAMA: embrace and kiss mentioned; kept brief and read as devotion.
+- 189:38: Corrected: 'घन' in 'स्वेदाम्बुघनताम्' is cloud (the arms became clouds of sweat for the crop of horripilation), not density.
+- 189:42: KAMA: love/attraction (रतिप्रिया) and conduct against family wishes; read in the tradition's devotional frame, with the next two verses as context.
+- 189:43: Corrected: 'कैशोरकवया' (कैशोरकवयाः) describes Krishna's own adolescent age, not the gopis'. The object of 'मानयन्' is implied (the gopis; a parallel reading makes it his youthful age).
+- 189:47: Epithets of Arishta, who arrives in 189:46 (समुपागतः); the description runs to 189:51, where 'तम्' takes him up as object.
+- 189:48: Epithets of Arishta, who arrives in 189:46 (समुपागतः); the description runs to 189:51, where 'तम्' takes him up as object.
+- 189:49: Epithets of Arishta, who arrives in 189:46 (समुपागतः); the description runs to 189:51, where 'तम्' takes him up as object.
+- 189:50: Epithets of Arishta, who arrives in 189:46 (समुपागतः); the description runs to 189:51, where 'तम्' takes him up as object.
+- 189:51: The description from 189:46 ends here; the cowherds' cry ('चुक्रुशुः') is in 189:52. 'सूदयन्' is a present participle describing his habit, not a killing in this scene.
+- 189:52: 'तलशब्दम्' (sound of the palm) read as a challenge; the verse does not state its purpose. The sentence continues from 189:51.
+- 189:54: The sentence continues into 189:55, where the verb ('न चचाल') stands.
+- 189:56: HINSA: the killing of the bull-demon Arishta is described; kept brief. The sentence continues into 189:57.
+- 189:57: HINSA: the killing of Arishta continues; kept brief.
+- 189:58: HINSA: Arishta's death is described; the Jambha comparison is only a simile, no story is told.
+- 188:2: The speaker is Indra (his speech begins in this verse and runs to 188:5); its quotation marks are the explanation's own.
+- 188:3: This is Indra's accusation in his own words, not the narrator's judgment.
+- 188:4: Indra's order is to afflict the cows with rain; no killing is yet described here, so no caveat is added.
+- 188:8: Low: 'सर्वाः ... प्राणाञ् जहुः' (all cows gave up life) conflicts with 188:9-10 ('अन्याः', 'अपराः', the calves crying); possibly a corrupt reading; the text states the uncertainty.
+- 188:12: The quoted thought is Krishna's own, rendered in the explanation's single quotes.
+- 188:13: The quoted resolve is Krishna's own, rendered in the explanation's single quotes.
+- 188:15: The Sanskrit sentence runs into 188:16 (where the instructions to sit in sheltered places continue).
+- 188:16: Speaker (Krishna) is not named in the verse; read from 188:15, where he addresses the gopas.
+- 188:22: Verbs हृष्टः/आगमत् are singular; read as the collective Gokula folk.
+- 188:25: The verb ददर्श is here and its object (Krishna, with the epithets) continues in 188:26.
+- 188:26: Continues 188:25: these accusatives describe Krishna, the object of ददर्श there.
+- 188:30: The printed word भारावतरणार्धाय reads as a slip for भारावतरणार्थाय; sense unaffected.
+- 188:31: Indra's words, as in the preceding verses; the speaker is read from the flow.
+- 188:34: Last word-group युष्मत्कारणकारणात् is obscure; overall sense (urged by the cows rescued by Krishna) is clear. English not followed literally.
+- 188:39: The phrases यद् ब्रवीमि and मे शृणु are in the verse; the content of the request follows in 188:40.
+- 188:42: Speaker change: Krishna replies to Indra here (तवांशतः, 'from your portion', cannot be Indra's words after 188:40). The site English runs both speakers together.
+- 188:44: The sentence continues in 188:45 (हतेषु तेषु); the names are printed in the nominative list here.
+- 188:45: Foretold killings and a great war are only named, not described, so no HINSA caveat. The verb of the sentence begun in 188:44 is here.
+- 188:47: The printed last word 'विक्षतान्' (literally 'wounded') reads as 'अविक्षतान्' (unwounded) with a lost a; the site English also gives 'unscathed'.
+- 188:49: दृष्टपूतेन वर्त्मना read as 'by a path purified by the gopis' gaze' (the gopis watching Krishna as he returned).
+- 187:1: The demon is unnamed in the verse; Dhenuka is given only as well-known-story context. The killing is only recalled, so no HINSA caveat.
+- 187:2: The two sons of Vasudeva are not named in the verse; Krishna and Balarama are read from the story and from 187:12.
+- 187:4: महेन्द्रायुध is read as the rainbow in this simile (Indra's weapon could also be the vajra); the verse does not say which.
+- 187:9: मध्यममानुषः split as मध्यम् अमानुषः ('the non-human, into their midst'); 'दानव' is a character of the story.
+- 187:10: The sense of अतिशीघ्रम् अमन्यत कृष्णम् is read as 'judged Krishna very swift'; it could also be taken adverbially. Only an intent to kill is stated, so no HINSA caveat.
+- 187:11: 'हरिणा क्रीडनं नाम' read as the game's name (हरिणाक्रीडन), possibly also 'with Hari'; either way it is a children's leaping game. The pairs and the leap continue in 187:12 (read).
+- 187:12: The disguised-Pralamba detail is taken from verses 8-9 of the same chapter, not from this verse.
+- 187:13: 'गोपैर् अन्यैः' agrees as 'by the other gopas' of Krishna's side; the subject of 'पराजिताः' (the rest of the other side) is understood.
+- 187:14: That Bhandira is the famous banyan of the Vrindavan stories is context from the well-known tradition, not stated in this verse.
+- 187:17: The sentence continues in 187:18, which carries the verb.
+- 187:19: Balarama's divine nature is context from the following verses (187:22-25); here he speaks in the human voice.
+- 187:22: Theological context: the verse addresses Balarama as the Self of all; this is the Purana's own wording, not an added doctrine.
+- 187:23: Syntax: the relative 'यः' at the end refers to the one Self and runs into 187:24; 'एकार्णव' as the single ocean of dissolution is the standard Puranic sense, not given in this verse.
+- 187:27: Violence kept brief; the verb of the sentence is in 187:28, whose entry carries the HINSA caveat.
+- 187:28: Describes the killing of Pralamba; HINSA caveat added.
+- 187:32: The subject of the singular 'ददर्श' is not named here; Krishna is named in 187:33.
+- 187:36: The Gita link (प्राणी अन्न से, अन्न वर्षा से, वर्षा यज्ञ से, Gita 3.14) is the explainer's context, not this verse's wording.
+- 187:38: Printed 'नानृणा' is an OCR slip for नातृणा ('not grassless', as in the Vishnu Purana parallel); explained in that sense without quoting the slip.
+- 187:39: 'गोभिः' read as 'by the sun's rays' (go = ray) from the pairing with 'सूर्यस्य'; the cows reading does not fit.
+- 187:41: The Damodara explanation is context from the well-known tradition, not from this verse.
+- 187:43: The explanations of the four vidyas are traditional context, not given by this verse.
+- 187:44: 'महाभागा' read as agreeing with the vidyas ('these glorious vidyas'); a vocative to Nanda is possible but does not change the sense.
+- 187:48: The feminine 'सा' takes the gender of the predicate 'गतिः' and refers to the land of boundary, forest and hills named just before.
+- 187:50: The verse lists each group's own yajna (vipras, farmers, gopas) without ranking anyone; no VARNA caveat needed.
+- 187:51: Animal sacrifice mentioned in the verse; BALI caveat added.
+- 187:56: Speaker not named in the verse; taken as Nanda from the flow of 187:55-56.
