@@ -253,3 +253,14 @@ None possible: the site has no printed Hindi for this book.
 - ATMA: 214:17, 215:1, 216:3, 217:3, 220:50, 220:51, 220:52, 225:6, 225:8, 225:9
 - NINDA: 227:4
 - Sensitive entries and readings to check first: see the Part 21 writer and verifier reports in reports.txt; every flagged entry also has a reviewNote.
+
+## Part 22: 230:8 to 232:55, 215 keys (215 high, 0 low); checked against master 261b7d0
+- Low (corrupt or ambiguous Sanskrit): none
+- Colophon entries: 230:12, 230:66, 231:1, 232:1
+- HINSA: 230:23, 230:47
+- PHAL: 230:67, 230:75, 230:86, 230:89, 230:95, 230:109, 230:110, 230:111, 230:112, 231:31, 232:3, 232:13, 232:14, 232:15, 232:21, 232:22, 232:23, 232:24, 232:25, 232:26, 232:27, 232:29, 232:31, 232:32, 232:33, 232:35, 232:36, 232:37, 232:40, 232:41, 232:42, 232:43, 232:44, 232:46, 232:48, 232:51, 232:52, 232:53, 232:54
+- VARNA: 230:47, 232:31, 232:32, 232:50
+- STRI: 230:72, 232:33
+- NARAK: 230:32
+- ATMA: 230:24, 230:49
+- Sensitive entries and readings to check first: see the Part 22 writer and verifier reports in reports.txt; every flagged entry also has a reviewNote.
