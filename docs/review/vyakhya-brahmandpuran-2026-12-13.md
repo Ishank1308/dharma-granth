@@ -1,8 +1,8 @@
 # Brahmanda Purana (brahmandpuran) व्याख्या hand-over
 
-Status: 3603 entries in all.json (files bdv000-bdv240, keys 156:1 to 115:101 in bd_miss.json order, not yet on master), 3544 high, 59 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+Status: 3963 entries in all.json (files bdv000-bdv264, keys 156:1 to 113:32 in bd_miss.json order, not yet on master), 3886 high, 77 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
 
-Parts handed over so far: 10; parts.json lists the keys new in each part (part 10: 360 keys, 119:6 to 115:101).
+Parts handed over so far: 11; parts.json lists the keys new in each part (part 11: 360 keys, 115:102 to 113:32).
 Order: chapters run from 156 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly. `48:1118` is a real site key (typo for 118).
 
 ## How it was checked
@@ -76,6 +76,24 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 115:84: Second half (ज्ञानी च सर्वसंसाराविज्ञशारीरमानसः) is corrupt and runs into the obscure first half of 115:85; only the burnt-seed comparison is explained, and the text says the rest is unclear.
 - 115:85: First half of the verse is unclear ('चतुर्दशाबुद्धः'); only the Prakriti-satya / vikara-anrita statement is certain.
 - 115:96: First half of the verse is corrupt; 'ज्ञानविवर्जित' is explained with a hedge.
+- 115:112: Why the prakrita sarga is called 'third' and the phrase 'तदात्यन्तं कालं ज्ञात्वा' are unclear; the text says so. Liberation through knowledge is the chapter's doctrine, not a phala for a rite, so no PHAL.
+- 114:10: Second half-line ('स्थानानि स्थानिभिः सार्द्धं कृतानि तु निबन्धनम्') is unclear; reading is tentative. The seven akrita lokas are not named.
+- 114:23: The clause 'कल्प एते यदा लोके प्रतिष्ठन्ति तदा तपः' is compressed; its link with 'कल्प' is unclear. Completed by v. 24.
+- 114:27: Division of the first half-line ('स्वर्लोकवासिनः सर्वे देवा भुवि निवासिनः') is uncertain: 'भुवि निवासिनः' may close the list of v. 26 (earth-dwellers). The second half's gods are placed in Bhuvarloka by v. 28.
+- 114:30: Sanskrit is obscure ('आरंभन्ते तु तन्मात्रैः शुद्धास्तेषां परस्परम्'; 'शुक्राद्याश्चक्षुषान्ताः ... भुवं श्रिताः'); sense is tentative.
+- 114:37: First half ('षष्ठे काले निवर्त्तते तदा प्राहुर्विपर्ययात्') cannot be construed with certainty (a possible reading via v. 36 is offered as such); second half is clear.
+- 114:44: Second line ('प्रथमानन्तरोद्दिष्टा अन्तराः सांप्रतैः पुनः') cannot be construed with certainty.
+- 114:65: Syntax of 'वैराजः पुनरव्यक्ते कल्पस्थानमकल्पयत्' and 'कल्पस्थान' uncertain; the verb of the sentence is in 114:66.
+- 114:127: Second half unclear: 'शक्रकोशान्तर' cannot be construed with certainty; it may give the krosha (asked for in 114:113) as a thousand dhanus, but 'शक्र' does not fit. The first half is clear.
+- 114:144: Number unclear: 'पञ्च षट्' with niyutas may be 5 and 6 or fifty-six; niyuta value not given. The sense (the upper limit of movement) is clear.
+- 114:153: Several words are corrupt or unclear ('क्रूरग्रह', 'ह्यसक्तः', 'राधो', 'गोध्रो'; the last perhaps गोघ्नो); the destination of the second half is not settled (it may run into 114:154 'शूकरे' or name another hell). Caveat NARAK added.
+- 114:156: First word unclear (printed 'वाश्वणिक्', perhaps वा + अश्ववणिक्, horse-dealer) and the fault in 'धनरक्षिता' is not stated; clear items are the seller of a chaste woman and one who abandons a devoted dependant. Caveat NARAK added.
+- 114:223: The number is not certain: 'दशेषवः' reads 'ten' plus 'इषवः' (arrows), which may mean ten and five, but the verse does not settle it; no total is given.
+- 114:232: Fragmentary syntax: no finite verb; the relation of 'सन्निसर्ग' and 'लोकधातु' to the rest cannot be fixed. Epithets and phrases are given as printed.
+- 114:265: The sense of 'संमोह' (towards devotees) is uncertain and is stated as such; the second line runs into 114:266. 'साप्रतिमशालिनी' read as 'अप्रतिमशालिनी'.
+- 114:275: Second half of the verse ('या प्रसन्ना महेश्वरीम्') is corrupt; 114:250 'प्रपन्ना ये महेश्वरम्' suggests a reading but does not settle it. Sense of the first half is clear.
+- 114:299: Middle phrase 'गत्वा जवं जवीभावे स्थाने स्वेषु प्रसंयमात्' is unclear and no sandhi split or parallel in the chapter settles it; only the last clause (क्षेत्रज्ञाः करणैः पुनः अधियुज्यन्ते) is relied on.
+- 114:304: Pada 1 (अव्यूहाशङ्कराच्चैव) is corrupt or unclear; the construal is tentative. Pada 3-4 (reason for plurality of persons) is clear.
 
 ## Caveats (constant: keys)
 
@@ -86,14 +104,14 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - DANDA (4): 118:41, 118:42, 118:43, 118:44
 - HINSA (395): 153:54, 152:56, 151:26, 150:45, 150:80, 149:15, 149:97, 148:10, 145:85, 145:86, 142:26, 142:31, 142:35, 142:36, 142:39, 142:40, 142:103, 141:12, 141:13, 141:26, 141:47, 141:48, 141:49, 141:50, 141:51, 141:52, 141:53, 141:54, 141:55, 141:56, 141:57, 141:58, 141:59, 141:60, 141:61, 141:62, 141:63, 141:64, 141:65, 141:66, 141:67, 141:68, 141:69, 141:73, 141:74, 141:77, 141:78, 141:86, 141:87, 141:88, 141:89, 141:90, 141:91, 141:92, 141:94, 141:95, 141:97, 141:98, 141:99, 141:100, 141:104, 141:105, 141:106, 141:107, 141:108, 141:109, 141:111, 141:112, 141:113, 141:116, 141:117, 141:118, 141:120, 141:121, 141:126, 141:129, 141:130, 141:132, 141:135, 141:137, 141:138, 141:139, 141:140, 141:141, 141:142, 141:143, 141:144, 140:2, 140:16, 140:25, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:44, 140:45, 140:46, 140:47, 140:54, 140:92, 140:93, 140:94, 140:95, 140:96, 140:97, 140:98, 140:99, 140:100, 140:101, 140:102, 140:103, 140:104, 140:105, 140:106, 140:107, 140:108, 140:109, 140:110, 140:111, 140:112, 140:113, 139:6, 139:12, 139:16, 139:22, 139:83, 139:84, 139:85, 139:86, 139:87, 139:88, 139:89, 139:90, 139:91, 139:92, 139:93, 139:94, 139:95, 139:96, 139:97, 139:98, 139:99, 139:100, 139:101, 139:102, 138:1, 138:53, 138:55, 138:56, 138:65, 138:66, 138:76, 138:97, 138:98, 138:99, 138:100, 138:104, 138:106, 138:107, 138:108, 138:109, 138:110, 138:111, 138:112, 137:1, 137:9, 137:12, 137:19, 137:20, 137:25, 137:58, 137:59, 137:60, 137:61, 137:62, 137:63, 137:64, 137:65, 137:66, 137:67, 137:68, 137:69, 137:70, 137:71, 137:72, 137:73, 137:82, 137:84, 137:85, 137:88, 137:89, 137:90, 137:91, 137:92, 137:93, 137:94, 137:95, 137:96, 137:97, 137:98, 137:99, 137:100, 137:101, 137:102, 137:103, 137:107, 136:3, 136:19, 136:23, 136:24, 136:25, 136:26, 136:27, 136:28, 136:29, 136:30, 136:31, 136:32, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:41, 136:44, 136:47, 136:49, 136:55, 136:57, 136:58, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 136:70, 136:71, 136:72, 136:77, 136:78, 136:79, 136:80, 136:81, 136:82, 136:83, 136:84, 136:85, 136:89, 136:91, 136:92, 136:93, 136:95, 136:96, 136:97, 136:98, 136:99, 136:101, 135:1, 135:3, 135:4, 135:5, 135:22, 135:23, 135:24, 135:25, 135:26, 135:27, 135:28, 135:38, 135:39, 135:40, 135:41, 135:43, 135:44, 135:45, 135:46, 135:47, 135:48, 135:49, 135:50, 135:51, 135:57, 135:58, 135:59, 135:60, 135:61, 135:62, 135:63, 135:64, 135:65, 135:66, 135:67, 135:68, 135:69, 135:70, 135:71, 135:72, 135:73, 135:74, 135:75, 135:76, 135:77, 135:80, 135:81, 135:82, 135:88, 135:89, 135:90, 135:91, 135:92, 135:93, 134:32, 134:33, 134:36, 134:37, 134:39, 134:42, 134:43, 134:44, 134:45, 134:46, 134:47, 134:50, 134:51, 134:52, 134:55, 134:56, 134:60, 134:61, 134:62, 134:64, 134:65, 134:66, 134:78, 134:90, 134:93, 134:94, 134:96, 134:97, 134:98, 134:99, 134:100, 134:101, 134:102, 134:103, 134:104, 134:105, 134:106, 134:107, 134:108, 133:41, 133:56, 133:57, 133:58, 132:4, 132:11, 132:17, 132:18, 132:19, 132:20, 132:23, 132:24, 132:26, 132:30, 132:36, 132:64, 132:65, 132:66, 132:85, 131:86, 129:13, 129:36, 123:28, 122:5, 122:6, 122:19, 122:22, 122:23, 122:24, 122:39, 122:82, 122:88, 122:90, 121:16, 121:39, 119:6, 119:39
 - JYOTISH (7): 155:32, 155:33, 141:46, 128:22, 118:32, 118:33, 118:34
-- KAMA (52): 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:51, 153:52, 153:59, 153:62, 150:34, 150:35, 150:36, 150:44, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 147:62, 147:63, 142:38, 142:59, 142:62, 142:63, 142:64, 142:71, 142:72, 142:73, 142:80, 142:83, 142:85, 142:88, 126:24, 124:28, 124:30, 124:31, 122:71, 122:73, 122:74, 118:8
-- NARAK (7): 145:60, 145:61, 145:62, 119:76, 118:56, 115:50, 115:51
+- KAMA (54): 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:51, 153:52, 153:59, 153:62, 150:34, 150:35, 150:36, 150:44, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 147:62, 147:63, 142:38, 142:59, 142:62, 142:63, 142:64, 142:71, 142:72, 142:73, 142:80, 142:83, 142:85, 142:88, 126:24, 124:28, 124:30, 124:31, 122:71, 122:73, 122:74, 118:8, 114:157, 114:158
+- NARAK (57): 145:60, 145:61, 145:62, 119:76, 118:56, 115:50, 115:51, 114:146, 114:147, 114:148, 114:149, 114:150, 114:151, 114:152, 114:153, 114:154, 114:155, 114:156, 114:157, 114:158, 114:159, 114:160, 114:161, 114:162, 114:163, 114:164, 114:165, 114:166, 114:167, 114:168, 114:169, 114:170, 114:171, 114:172, 114:173, 114:174, 114:175, 114:176, 114:177, 114:178, 114:179, 114:180, 114:181, 114:182, 114:183, 114:184, 114:185, 114:186, 114:187, 114:188, 114:189, 114:190, 114:191, 114:206, 114:207, 114:208, 114:209
 - NINDA (3): 145:59, 145:60, 120:44
-- PHAL (119): 155:2, 155:5, 155:25, 155:45, 155:80, 155:81, 155:82, 155:88, 154:11, 154:14, 154:16, 153:10, 153:11, 153:12, 153:13, 153:19, 153:20, 153:21, 153:27, 153:28, 153:29, 153:58, 153:63, 153:69, 153:77, 153:82, 152:87, 152:95, 152:108, 152:109, 152:138, 152:139, 152:140, 152:142, 151:72, 151:99, 151:112, 151:113, 150:12, 150:15, 150:41, 150:42, 150:43, 150:44, 150:46, 150:47, 150:48, 150:49, 150:59, 150:61, 150:62, 150:63, 150:67, 150:68, 150:69, 150:70, 150:71, 150:73, 149:100, 149:101, 149:102, 147:1, 145:8, 145:11, 145:15, 145:31, 145:35, 145:43, 145:53, 145:76, 141:4, 141:5, 141:147, 141:148, 140:89, 140:90, 132:1, 131:95, 130:18, 129:18, 129:20, 129:35, 129:37, 127:54, 127:55, 127:56, 127:57, 127:58, 127:59, 125:34, 125:35, 120:35, 120:37, 120:59, 120:60, 119:6, 119:9, 119:50, 119:74, 119:75, 118:47, 118:49, 118:73, 117:23, 117:27, 117:28, 117:29, 117:32, 117:33, 116:48, 116:49, 116:50, 116:52, 116:53, 116:54, 116:55, 116:57, 116:58, 116:68
+- PHAL (129): 155:2, 155:5, 155:25, 155:45, 155:80, 155:81, 155:82, 155:88, 154:11, 154:14, 154:16, 153:10, 153:11, 153:12, 153:13, 153:19, 153:20, 153:21, 153:27, 153:28, 153:29, 153:58, 153:63, 153:69, 153:77, 153:82, 152:87, 152:95, 152:108, 152:109, 152:138, 152:139, 152:140, 152:142, 151:72, 151:99, 151:112, 151:113, 150:12, 150:15, 150:41, 150:42, 150:43, 150:44, 150:46, 150:47, 150:48, 150:49, 150:59, 150:61, 150:62, 150:63, 150:67, 150:68, 150:69, 150:70, 150:71, 150:73, 149:100, 149:101, 149:102, 147:1, 145:8, 145:11, 145:15, 145:31, 145:35, 145:43, 145:53, 145:76, 141:4, 141:5, 141:147, 141:148, 140:89, 140:90, 132:1, 131:95, 130:18, 129:18, 129:20, 129:35, 129:37, 127:54, 127:55, 127:56, 127:57, 127:58, 127:59, 125:34, 125:35, 120:35, 120:37, 120:59, 120:60, 119:6, 119:9, 119:50, 119:74, 119:75, 118:47, 118:49, 118:73, 117:23, 117:27, 117:28, 117:29, 117:32, 117:33, 116:48, 116:49, 116:50, 116:52, 116:53, 116:54, 116:55, 116:57, 116:58, 116:68, 114:89, 114:142, 114:250, 114:251, 114:287, 114:288, 114:313, 114:314, 114:315, 114:316
 - STRI (79): 155:81, 155:85, 150:34, 150:35, 150:36, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 142:37, 142:44, 139:13, 138:55, 138:57, 137:25, 137:26, 134:29, 134:69, 134:70, 134:71, 133:34, 133:36, 133:37, 133:42, 133:43, 133:44, 133:45, 133:55, 133:58, 133:65, 133:66, 133:72, 133:73, 133:92, 133:99, 127:4, 127:5, 127:6, 126:15, 121:24, 121:25, 121:26, 120:2, 120:3, 120:6, 120:7, 120:8, 120:9, 120:10, 120:11, 120:12, 120:13, 120:14, 120:15, 120:16, 120:17, 120:18, 120:19, 120:20, 120:21, 120:22, 120:48, 120:50, 120:55, 119:65, 119:66, 119:67, 119:68, 119:71, 118:37, 118:40, 118:68
-- VARNA (48): 155:58, 155:62, 155:81, 151:26, 141:131, 141:132, 120:9, 120:10, 120:11, 120:12, 120:13, 120:14, 120:43, 120:44, 120:45, 120:46, 120:47, 120:48, 120:49, 120:50, 120:51, 120:55, 119:3, 119:8, 119:19, 119:65, 119:67, 119:68, 119:69, 119:70, 119:71, 119:73, 119:78, 119:79, 118:38, 118:40, 118:41, 118:42, 118:43, 118:44, 118:48, 118:68, 117:28, 116:47, 116:55, 116:69, 115:50, 115:74
+- VARNA (59): 155:58, 155:62, 155:81, 151:26, 141:131, 141:132, 120:9, 120:10, 120:11, 120:12, 120:13, 120:14, 120:43, 120:44, 120:45, 120:46, 120:47, 120:48, 120:49, 120:50, 120:51, 120:55, 119:3, 119:8, 119:19, 119:65, 119:67, 119:68, 119:69, 119:70, 119:71, 119:73, 119:78, 119:79, 118:38, 118:40, 118:41, 118:42, 118:43, 118:44, 118:48, 118:68, 117:28, 116:47, 116:55, 116:69, 115:50, 115:74, 114:137, 114:154, 114:162, 114:163, 114:164, 114:165, 114:166, 114:168, 114:177, 114:288, 114:314
 
-## Review notes (2298; 11 of them only about the colophon)
+## Review notes (2558; 12 of them only about the colophon)
 
 - 156:1: First key carries the previous chapter's colophon; the verse proper is explained. Site English for this key is an editor's summary of vv. 1-16, not a translation.
 - 156:5: The word vyapakanyasam is split in print; kadikam is read as 'beginning from the head' (ka = head) against padadyam, so the pervading nyasa runs foot-to-head and head-to-foot. Mantra names kept coded as in the verse.
@@ -2382,5 +2400,264 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 115:97: Last pada 'अहस्तस्मिन्न विद्यते' read as अहं/अतस् तस्मिन् न विद्यते; both readings give the same sense and the text says so.
 - 115:99: Second line runs on into 115:100 (यदा ... तदा); construed together.
 - 115:100: First line completes the यदा clause of 115:99 and has no finite verb; the supplied verb is said to be supplied. 'वृथक्त्वेन' is a slip for पृथक्त्वेन. Brihadaranyaka (2.4.14) phrase quoted as a parallel.
+- 115:102: Verse is the first part of a sentence completed in vv. 103-104; the speaker is Suta (सूत उवाच, v. 1 of this chapter).
+- 115:103: Continuation of the list begun in v. 102; the sentence closes in v. 104.
+- 115:105: Printed word 'अवा येत्वाच्च' is garbled; read as one more negative attribute with 'सर्वशः', the sense of the verse is unaffected. Taittiriya Upanishad 2.4/2.9 parallel is exact.
+- 115:107: Sentence continues from v. 106.
+- 115:108: Subject of 'सृज्यते ग्रसते' is not stated in the verse; read as the manifest/unmanifest cycle of v. 107.
+- 115:109: Compressed philosophical verse; the first half-line's subject is not explicit.
+- 115:111: Verse presents two views (from Pradhana / caused by Isvara) side by side without deciding.
+- 115:112: Why the prakrita sarga is called 'third' and the phrase 'तदात्यन्तं कालं ज्ञात्वा' are unclear; the text says so. Liberation through knowledge is the chapter's doctrine, not a phala for a rite, so no PHAL.
+- 115:113: Printed 'वस्त्रिविदः' is a slip for 'वस्त्रिविधः' (वः त्रिविधः); the speaker is Suta (सूत उवाच, v. 1 of this chapter).
+- 114:3: List of subjects; its verb 'उक्ताः' stands in v. 4.
+- 114:4: Last word 'सरैः' is unclear (perhaps 'सुरैः' or 'नरैः'); either way the sense is certain (cf. v. 2 'देवैः सह'). 'उक्ताः' completes the list of v. 3.
+- 114:5: Plain mention of varnashrama duties as a description of who dwells in Maharloka; no ranking is asserted.
+- 114:6: Sentence of the sages' question continues in v. 7. 'ऋषय ऊचुः' is printed inside the verse.
+- 114:7: Second half-line is the narrator's line about Vayu's reply, not part of the sages' question.
+- 114:9: The seven 'akrita' lokas are not named in this verse.
+- 114:10: Second half-line ('स्थानानि स्थानिभिः सार्द्धं कृतानि तु निबन्धनम्') is unclear; reading is tentative. The seven akrita lokas are not named.
+- 114:11: Term 'आवर्णकानि' could not be parsed with certainty; it is left as a word.
+- 114:12: 'क्षयातिशय' (decay and gradation) is a known Samkhya term; 'तिष्ठन्त्याभूतसंप्लवात्' = तिष्ठन्ति आ भूतसंप्लवात्. The Naimittika-pralaya remark is the well-known doctrine, not stated in this verse.
+- 114:13: 'तिष्ठन्तीहाप्रसंयमात्' = तिष्ठन्ति इह आ प्रसंयमात् (parallel to v. 12 'आभूतसंप्लवात्'); 'प्रसंयम' as in ch. 115:24-25 'तत्त्वप्रसंयमः'.
+- 114:16: The seven-loka list ends here (v. 16, first half); the second half begins the account of the three vyahritis, continued in vv. 17-18.
+- 114:17: Verse is the continuation of v. 16 (second and third vyahritis).
+- 114:19: Verse 19 begins the list of lords of the lokas; the lords of Bhuvah and Div follow in v. 20.
+- 114:21: Printed 'व्यात्दृतेन' and 'विनिवृत्ताधिकारणां' are slips for 'व्याहृतेन' and '-अधिकाराणाम्'. Reading of 'क्षय' as 'dwelling' is by sense.
+- 114:22: Etymology of 'Jana' is the verse's own explanation.
+- 114:23: The clause 'कल्प एते यदा लोके प्रतिष्ठन्ति तदा तपः' is compressed; its link with 'कल्प' is unclear. Completed by v. 24.
+- 114:25: 'ब्रह्मणः शब्दः' could mean the word of Brahma (the god) or of Brahman; the verse then names Brahmaloka. The remark on 'निरालोक' ties to v. 16 but its further explanation is not claimed.
+- 114:26: The list itself is clear; its predicate lies in v. 27, whose division is uncertain (possibly 'भुवि निवासिनः', earth-dwellers); the text says so.
+- 114:27: Division of the first half-line ('स्वर्लोकवासिनः सर्वे देवा भुवि निवासिनः') is uncertain: 'भुवि निवासिनः' may close the list of v. 26 (earth-dwellers). The second half's gods are placed in Bhuvarloka by v. 28.
+- 114:28: Continues the list of v. 27; the grouping with 'भुवर्लोक' is by the verse's own words.
+- 114:29: Printed 'ऋषयोङ्गिर सश्चैव' has a stray space; read as 'ऋषयो ऽङ्गिरसश्चैव'.
+- 114:30: Sanskrit is obscure ('आरंभन्ते तु तन्मात्रैः शुद्धास्तेषां परस्परम्'; 'शुक्राद्याश्चक्षुषान्ताः ... भुवं श्रिताः'); sense is tentative.
+- 114:32: Description of dissolution (kalpa-end); no caveat constant needed.
+- 114:33: List of sages; its verb is in v. 34. Printed 'मारीचिः' is read as Marichi (cf. the same list in v. 47); the note on Kashyapa's line is the well-known story, not stated in this verse.
+- 114:34: Only the adjective 'निःसत्त्वा' is uncertain (the text says so); the loka meant by 'तत्र' is not stated (cf. v. 49, Janaloka). Previous verse (33) names the Prajapatis.
+- 114:35: Names (Ribhu, Sanatkumara) are the Vairaja group; the second half-line is construed with v. 36 ('पुनरावृत्तिहेतवः').
+- 114:36: Sentence continues into the next key.
+- 114:37: First half ('षष्ठे काले निवर्त्तते तदा प्राहुर्विपर्ययात्') cannot be construed with certainty (a possible reading via v. 36 is offered as such); second half is clear.
+- 114:38: 'पर्यासपरिमाणेन' read as 'by its measure' (cf. next verse); exact sense of 'पर्यास' not certain.
+- 114:41: Printed 'उन्नादाः' read as 'अन्नादाः' (food-eaters), as the parallel with 'सोमपा आज्यपाः' requires; the text does not quote the slip.
+- 114:42: The five marks are not listed in this verse.
+- 114:44: Second line ('प्रथमानन्तरोद्दिष्टा अन्तराः सांप्रतैः पुनः') cannot be construed with certainty.
+- 114:45: Syntax of 'तपः' uncertain (the text says so); printed 'सिद्धः' read as 'सिद्धिः' (cf. v. 46). Core sense (those whose office has ended have mental siddhi) is clear.
+- 114:46: Verse closes the siddhi passage; 'तं' read as the arrangement of Jana-loka announced here.
+- 114:47: Names only; sentence completes in 114:48. Wording on Kashyapa and Daksha refers to well-known tradition, not to this verse.
+- 114:48: Continues 114:47.
+- 114:49: Sentence continues into 114:50.
+- 114:50: 'सवासनाः' not certain (could be 'with dwellings' or 'with impressions'); core sense (fire of dissolution engulfing worlds up to Mahar) is clear.
+- 114:53: Sentence continues into 114:54.
+- 114:54: Continues 114:53.
+- 114:55: 'निधनेषु' read as 'in their families' (lexical sense of nidhana, parallel 'अन्वये' in 114:61); 'कनिष्ठाद्याः प्रजापतेः' left open in the text.
+- 114:56: Printed 'संभूत यः' read as 'सम्भूतयः' (confirmed by feminine 'तिस्रः' in 114:57).
+- 114:57: Which of the seven are past and which remain is not named in the verse; no count computed.
+- 114:58: Printed 'जव जवीभावं' read as javañjavībhāva (the round of rebirth); 'ten times' as printed.
+- 114:59: 'पुण्यख्याति' can be read as fame of merit or merit and discernment; both noted, sense of withdrawal is clear.
+- 114:60: Second half begins a sentence whose verb 'जज्ञिरे' is in 114:61.
+- 114:61: 'कथनाच्चैव धर्मस्य' is brief; the text says only what it plainly states.
+- 114:63: Printed 'पूर्णोपूर्णो' read as 'पूर्णे पूर्णे' (each kalpa completed); 'उपप्लवान्' = for ten dissolutions.
+- 114:64: Sentence continues into 114:65.
+- 114:65: Syntax of 'वैराजः पुनरव्यक्ते कल्पस्थानमकल्पयत्' and 'कल्पस्थान' uncertain; the verb of the sentence is in 114:66.
+- 114:66: Continues 114:65.
+- 114:68: The 'मैं' in the text is Vayu's; verse ends Vayu's speech.
+- 114:69: Narrative line: the sages (not Vayu) address Suta.
+- 114:70: The sages' request 'तन्नो ब्रूहि' uses singular imperative: addressed to Suta.
+- 114:72: 'तमाश्रयत्' is an irregular verb form; sense (they take refuge in the pure-minded Lord of all) is clear.
+- 114:73: 'भूतं न विद्यते' read as 'no gross element' (context of subtle bodies); alternative 'past' noted in text.
+- 114:74: Speakers: Sanatkumara and the other Siddhas (plural 'ऊचुः'). Sentence continues in 114:75.
+- 114:75: Printed 'ब्रह्माण्डाध्यवसायि नः' read as one adjective (nom. pl., 'resolved'), qualifying 'सर्वे'; first-person plural is the Siddhas' speech.
+- 114:76: The 'याजयित्वा' object is unclear; the simile of the lamp-flame is as in the verse.
+- 114:78: Second half begins the description of Brahmaloka completed in 114:79; what the sixfold interval is measured against is not stated.
+- 114:81: Last word of the compound (...दर्शनः) is masculine singular where the plural -दर्शिनः is expected; sense unaffected.
+- 114:83: Text has a slip in the first word (ॐ inside तपसो ऽन्ते). The sense of क्षणदर्शिनः is not settled by this verse.
+- 114:85: Construction (श्रद्धां with उपलक्ष्यते) is loose; the general sense is given. Compare 114:142 where अपुनर्मारक names the Brahmaloka.
+- 114:86: OCR slip गाताः for गताः; sense unaffected.
+- 114:88: Sentence runs on from 114:87; second half is a relative clause completed in 114:89 (the promise and its caveat are there).
+- 114:89: Imperishable worlds promised to those of 114:88b who burnt their sins by desireless austerity; PHAL added.
+- 114:94: Compact phrasing in the first line (दशसहस्राणामयुतं कोटिरुच्यते); names given as the verse words them, no totals computed.
+- 114:100: Two different names for 100 and 1000 here than in 114:92 (only 'शत' and 'सहस्र' there); the text says only what the verse says.
+- 114:102: Count mismatch: names from शत to पर come to 17 by my count, the verse says अष्टादश; stated plainly in the text, no 18th name guessed.
+- 114:103: OCR slip (ब्रह्ममः for ब्रह्मणः); sense unaffected.
+- 114:105: OCR slip विर्यं for वीर्यं; sentence continues in 114:106.
+- 114:108: Printed 'दृष्टमपरार्द्धात्' read as 'दृष्टम् आ परार्द्धात्' (up to the parardha), which fits 114:102-109; 'सततं चापि' left open in the text.
+- 114:109: Last half-line is compressed and has slips (read as आनन्त्यं सिकतादिषु दृष्टं, अन्यत् त्वलक्षणम्); only the settled sense is given.
+- 114:116: Vague proportions (दशभागाधिक) with no stated unit; given as the verse words them, no totals computed.
+- 114:118: Printed 'भानैं' read as 'भानौ'.
+- 114:119: Printed 'समावायो' read as 'समवायो'.
+- 114:125: Read with the parallel at site 7:100 (dhanus, danda, nalika and yuga are one length); the draft's 'two dhanus make a nali' was wrong. Printed 'तुल्यान्यस्तैः' read as 'तुल्यान्येतैः'.
+- 114:127: Second half unclear: 'शक्रकोशान्तर' cannot be construed with certainty; it may give the krosha (asked for in 114:113) as a thousand dhanus, but 'शक्र' does not fit. The first half is clear.
+- 114:129: Printed 'रातादूर्ध्वं' read as 'शतादूर्ध्वं'.
+- 114:137: Varna-ashrama mention: caveat VARNA added; the verse only says the worship is performed by the varnas and stages of life. Gita 3.11 quotation checked (exact) and framed as a partial parallel.
+- 114:139: 'एकायोजनकोटीशा' read as 'एका योजनकोटिः सा' (one crore yojanas from Dhruva to Maharloka); 'निश्चयोगतः' = 'निश्चयो गतः'.
+- 114:140: Half-verse; the sentence continues in the next key.
+- 114:141: Printed 'वै राजा' read as 'वैराजाः'. The 'sixfold' interval (six times what) is not specified in this verse.
+- 114:142: Promise of non-return for worshippers of Brahma: caveat PHAL added.
+- 114:143: Printed 'तत्ॐऽडस्य' read as 'तदण्डस्य'.
+- 114:144: Number unclear: 'पञ्च षट्' with niyutas may be 5 and 6 or fifty-six; niyuta value not given. The sense (the upper limit of movement) is clear.
+- 114:146: Hells named (Raurava, Shukara, Tala): caveat NARAK added.
+- 114:147: Names of hells only; no punishments are described here. Caveat NARAK added.
+- 114:148: Names of hells only; caveat NARAK added.
+- 114:149: Names of hells only; 'महाघोरः' is an adjective of अग्निज्वाल, not a separate name. Printed 'ऽथाश्वभोजनः' read as श्वभोजन, as the chapter itself names it at 114:176. Caveat NARAK added.
+- 114:150: Names of hells only; caveat NARAK added. 'अभिज' meaning unclear.
+- 114:151: Caveat NARAK added.
+- 114:152: Caveat NARAK added.
+- 114:153: Several words are corrupt or unclear ('क्रूरग्रह', 'ह्यसक्तः', 'राधो', 'गोध्रो'; the last perhaps गोघ्नो); the destination of the second half is not settled (it may run into 114:154 'शूकरे' or name another hell). Caveat NARAK added.
+- 114:154: Names victims by varna (brahmin, kshatriya, vaishya): VARNA caveat added; hells named, NARAK caveat added.
+- 114:155: Printed 'सप्तकुम्भेषु' read as तप्तकुम्भ, the fourth hell of the list in 114:147 (the punishment verses follow the list order; 114:156 'संताप्यते'). Guru-talpa stated briefly. Caveat NARAK added.
+- 114:156: First word unclear (printed 'वाश्वणिक्', perhaps वा + अश्ववणिक्, horse-dealer) and the fault in 'धनरक्षिता' is not stated; clear items are the seller of a chaste woman and one who abandons a devoted dependant. Caveat NARAK added.
+- 114:157: Incest condemnation stated briefly and non-graphically; NARAK and KAMA caveats added. The sentence continues into 114:158.
+- 114:158: Continues 114:157; mentions forbidden unions briefly; NARAK and KAMA caveats added.
+- 114:159: The second hell is printed 'कीडलोहं', which matches no listed name; the verses follow the list order of 114:147, where कृमि comes after विमोहन (114:160 is कृमिभक्ष), so कृमि is meant. Caveat NARAK added.
+- 114:160: Caveat NARAK added.
+- 114:161: Caveat NARAK added.
+- 114:162: Occupations listed (arrow-maker, potter, physician) with no reason given; VARNA and NARAK caveats added.
+- 114:163: Priestly and astrological livelihoods named as faults; NARAK and VARNA caveats added.
+- 114:164: List of goods whose sale is condemned, no reason given in the verse; VARNA and NARAK caveats added.
+- 114:165: Continues the Puyavaha list; confining animals and birds condemned, purpose not stated. Keepers of animals are a livelihood: VARNA and NARAK caveats added.
+- 114:166: List of livelihoods; 'चक्रध्वजी' (probably oil-presser / liquor-seller) and the word before 'ग्रामयाजकः' (perhaps शाकुनि, fowler) are hedged in the text; the verb is in 114:169. VARNA and NARAK caveats added.
+- 114:167: Condemned items include meat-eating and wine; these are the Purana's conduct rules, not ritual (no BALI). The verb is in 114:169. Caveat NARAK added.
+- 114:168: List of occupations and wrongdoers (butcher, hunter named as trades: VARNA added); two words ('पर्वकार', 'मूची') are unclear; the verb is in 114:169. Caveat NARAK added.
+- 114:169: Hell list: NARAK caveat added. The verb for the second sentence is in the next key.
+- 114:170: Hell list: NARAK caveat added. The verb for this sentence ('falls into the hell strewn with urine') is in the next key.
+- 114:171: Hell list: NARAK caveat added. Site text has an OCR slip in 'Vaitarani'; the sense is certain. 'Mutrakirna' is the hell's name (cf. 114:148).
+- 114:172: Hell list: NARAK caveat added. 'unmatta' and 'chittabhagna' are listed among the sinners; the text explains that illness of mind is not treated as sin.
+- 114:173: Hell list: NARAK caveat added. Site text has slips in 'vanachchheda' and in the verb of the last quarter; the sense is clear from context. 'mrigavyadha' may be the agents or further sinners; the text states both readings.
+- 114:174: Hell list: NARAK caveat added.
+- 114:175: Hell list: NARAK caveat added. The second sentence (celibate students) has its verb in the next key; kept non-graphic.
+- 114:176: Hell list: NARAK caveat added. Word 'akshapita' is unclear (commanded or reproached); reflects ancient family order, not a rule for today.
+- 114:177: Hell list: VARNA and NARAK caveats added.
+- 114:178: Hell description: NARAK caveat added. 'Tapas' here is a hell's name, not austerity.
+- 114:179: Hell scheme introduced: NARAK caveat added.
+- 114:180: NARAK caveat added. The verse names Raurava and Maharaurava together; the text notes the ambiguity.
+- 114:181: Hell list: NARAK caveat added. 'Mahahi' and 'vividha' are not explained by the verse; stated plainly in the text.
+- 114:182: Hell list: NARAK caveat added. Site text splits 'syad avichih' as 'syada vichih'; the name is Avichi, as 114:185 confirms.
+- 114:183: Hell description repeats 114:178: NARAK caveat added.
+- 114:184: Hell description: NARAK caveat added. Site text has an OCR slip at the start of the first line; sense is clear.
+- 114:185: Hell description: NARAK caveat added. The clause 'karmanam shrayanat' is not clear and is said so in the text.
+- 114:186: Hell description: NARAK caveat added. Site text has a slip in 'tathabhutasharira-tvat'; sense is clear.
+- 114:187: Key merges two verses. The phrase 'urdhvalokaih samavetau niralokau cha tavubhau' does not say which two hells; stated plainly. NARAK caveat added.
+- 114:188: Hell description: NARAK caveat added.
+- 114:189: Hell description: NARAK caveat added. This verse repeats 114:188 word for word in the site text; the text says so briefly.
+- 114:190: Hell description: NARAK caveat added. The verb of the sentence is in the next key.
+- 114:191: Hell description: NARAK caveat added. Rebirth as animals is the Purana's karma teaching; stated without contempt. The second half ('devamsh cha tarakash chaiva ... samsthitah') is unclear in case and sense and leads into 114:193; the text says so.
+- 114:194: Verse is about the absence of up and down; the middle word of the third quarter is unclear in the site text.
+- 114:195: View between gods and hell-beings. The next key carries the sages' question.
+- 114:196: Sages' question; the verb of the sentence is in the next key.
+- 114:197: Sages' request, and the narrative line announcing Vayu's reply.
+- 114:198: Vayu's reply begins. The last quarter ('ato hy ante na cha') is slightly unclear; the sense follows the next key.
+- 114:199: Vayu begins the proportions; the series continues in the next keys.
+- 114:200: Numbers and proportions are given as the verse gives them; no totals computed.
+- 114:201: Proportion series; numbers given as the verse gives them.
+- 114:202: Proportion series; numbers given as the verse gives them.
+- 114:203: Proportion series; one word in the site text is a slip for 'pakshinam'.
+- 114:204: Proportion series; numbers given as the verse gives them. 'Dvipada' read as humans, since birds were counted separately in 114:202.
+- 114:205: Proportion series; the sentence continues in the next key. Numbers given as the verse gives them.
+- 114:206: Proportion series ends; mentions places of torment: NARAK caveat added. Numbers given as the verse gives them; no totals computed.
+- 114:207: Hell description: NARAK caveat added. The first quarter is read as 'patita dharmavidveshat' (fallen through hatred of dharma).
+- 114:208: Hell description: NARAK caveat added. The next key carries the cold hell.
+- 114:209: Hell description: NARAK caveat added. The name of the cold hell is garbled in the site text (Tamas/Andha per 114:207, or Tapas per 114:178); the text says the name is uncertain.
+- 114:210: Close of the proportion passage; the count is described as Brahma's, not human.
+- 114:211: Sages' question begins; the question itself is in the next key. The worlds' names are given as printed, with 'mahan' read as 'mahah'.
+- 114:212: Sages' question ends and Vayu's reply is announced; the key holds the verse's three lines together.
+- 114:213: Vayu's reply begins; the sentence continues in the next key.
+- 114:214: The word क्षय (end, dissolution or abode) is left open as the verse does not settle it; the object of 'see' comes from the previous verse.
+- 114:216: Elliptical: the two yatha-clauses hang on the main statement of 114:215; what was done for the Balakhilyas is not stated, and the text says so. Printed forms of the sages' name and of 'मया' are slips.
+- 114:218: The verse is a list of ten qualities; its verb is in the next verse.
+- 114:220: Second-half epithets are neuter and qualify the Lord's abode (स्थानं, 114:221), as 114:262-263 confirms; what the 'eighth' counts is not stated, and the text says so.
+- 114:223: The number is not certain: 'दशेषवः' reads 'ten' plus 'इषवः' (arrows), which may mean ten and five, but the verse does not settle it; no total is given.
+- 114:224: Numbers given as printed; no totals computed. Parallel in this chapter (the verse on the upper part of the egg) settles the reading.
+- 114:225: The second half begins a description of the Prakritis, completed in the next verse.
+- 114:226: Samkhya vocabulary; the earlier verse's adjectives are completed here.
+- 114:227: Nominal sentence of epithets; the overall sense is clear, but 'परेशयम्' and the link of 'प्रकृतिमत्' are uncertain, and the text says so.
+- 114:228: Printed 'त्वमूर्त्तिः' is read as 'अमूर्तिः' (formless), as the sense requires.
+- 114:229: Printed 'तमसः पुरस्तात्' is ambiguous between 'before' and 'beyond' darkness; sense kept open.
+- 114:230: Golden egg; the term औपसर्गिक is not explained in the verse. 'सौवर्म' printed is read as 'सौवर्ण'.
+- 114:231: Cosmogonic metaphor of seed and womb; the subject of 'आचष्टे' is not named.
+- 114:232: Fragmentary syntax: no finite verb; the relation of 'सन्निसर्ग' and 'लोकधातु' to the rest cannot be fixed. Epithets and phrases are given as printed.
+- 114:233: The verse describes the city; sources of its place: after Brahma's world and before the upper part of the egg.
+- 114:235: 'पूर्वम्' in this verse is not clear; the stated measure (a hundred thousand yojanas) is given as printed.
+- 114:236: Sentence runs into the next verse.
+- 114:237: Continues the previous verse; the number of gates is as printed.
+- 114:238: Description of the divine city; no rule for life is laid down.
+- 114:239: Description of the divine realm; no rule for life.
+- 114:240: Description of the divine realm; the word 'गृहान्त' is taken as 'houses'.
+- 114:241: Divine joys described; 'भविष्यानुसारिणः' as printed is read as 'भवस्यानुसारिणः' (followers of Bhava), as the sages' question at 114:247 confirms.
+- 114:242: Description of the divine realm; the verse continues into the next. Final sentence of the verse is a separate fragment.
+- 114:243: The phrase 'जनाश्रयकृतः' is unclear; the rest of the verse is plain. Divine description, no rule for life.
+- 114:244: Description of the divine city; no rule for life.
+- 114:245: Names of the materials and similes as printed; the link with Shiva's moon and fire is the well-known image, not stated in the verse.
+- 114:249: List of qualities of Shiva's devotees; the promise of reward follows in the next verses.
+- 114:250: Phala-shruti: Rudra's world promised to the devout; caveat added.
+- 114:251: Continuation of the reward of the devout (likeness with Shiva); caveat added. Description of the divine state, not a rule for life.
+- 114:252: Iconographic description of the likeness with Shiva; 'तीक्ष्णदंष्ट्राः' is part of the form, not an act of violence.
+- 114:253: Iconographic description of the likeness with Shiva; 'दशभुजाः' as printed.
+- 114:254: Iconographic description (Pinaka bow and white bull as marks of Shiva's form); not a battle verse. Printed 'सर्वेश्वेत' joins two words.
+- 114:255: Description of the divine state; no rule for life.
+- 114:256: Description of the divine state; no rule for life, no KAMA caveat needed.
+- 114:257: Numbers as printed ('ग्यारह रुद्र' with 'अनेक कोटि'); the verse does not reconcile them. The sentence continues in the next verse.
+- 114:258: The sentence of verses 257-259 runs across keys: the 'नानात्वम्' that completes Vayu's statement is in the next verse.
+- 114:262: 'अष्टमम्' and 'औपसार्गिकम्' are not explained in the verse and are left unexplained; the sentence (completed in 114:263) is clear. 'त्वस्माकं' read as 'तु अस्माकम्'.
+- 114:264: The word 'सहस्रस्य' and the link of 'स्वेन माहात्म्ययोगेन' in the second line are unclear; the general sense (praise of Mahadeva's boundless might) is secure.
+- 114:265: The sense of 'संमोह' (towards devotees) is uncertain and is stated as such; the second line runs into 114:266. 'साप्रतिमशालिनी' read as 'अप्रतिमशालिनी'.
+- 114:268: The middle line ('नास्ति किञ्चिदविज्ञेय मन्यच्चैवानुगामिनः') is garbled; its sense is given as uncertain in the text.
+- 114:272: The first half-line precedes 'वायुरुवाच' and closes the sages' question; whose knowing 'विज्ञाय' describes is unclear and is said so. The Kumaras' boy-form is tradition, not this verse.
+- 114:275: Second half of the verse ('या प्रसन्ना महेश्वरीम्') is corrupt; 114:250 'प्रपन्ना ये महेश्वरम्' suggests a reading but does not settle it. Sense of the first half is clear.
+- 114:276: 'अष्टविधाश्रयात्' (eightfold support) is not defined in the verse; the text says so.
+- 114:277: The causal link 'out of compassion' is read with the participle विहाय; the verse gives no further detail.
+- 114:278: The printed form (read as 'परं ब्रह्माणम्', masculine) may mean the supreme Brahman or Brahma; the text says so. The crossing of the river of birth and death is clear.
+- 114:279: The verb of this sentence comes in 114:280-281; the identity of the seven goddesses is not given in this verse.
+- 114:280: The word 'संख्यायोग्यभवान्' is unclear (perhaps 'सांख्ययोगभवान्'); the text says so. The main statement (all the followers absorbed into the Lord) is clear.
+- 114:281: The grammatical subject is not named until 114:282 ('स रुद्रः'); this is read as continuing from 279-280.
+- 114:283: The second half begins a new sentence about the sages, completed in 114:284-285.
+- 114:284: 'सुसत्यं श्रवसः' is unclear in the Sanskrit and 'अग्नि' in the self is not explained by the verse; both are said plainly in the text.
+- 114:286: 'अनुयमं' is unclear (perhaps a slip for 'अनुपमं'); the text says so without quoting the slip.
+- 114:287: Rudra-salokya stated as the fruit of devotion (as at 114:250); the reciter's fruit follows in 114:288. PHAL caveat added.
+- 114:288: Phala-shruti for reciting this text; the verse lists brahmin, kshatriya and vaishya as reciters (varna wording), so PHAL and VARNA caveats added.
+- 114:290: 'आगतागतिकत्वात्' is not fully certain; the text says so.
+- 114:292: 'सप्तद्विरभ्यस्ताः' (seven, repeated twice) is given as printed; no total is computed.
+- 114:296: The sense of 'बुद्धिलक्षमः' (a slip for 'बुद्धिलक्षणः') is certain from context. Samkhya terms 'भूतादि', 'महान्' glossed as the tradition's usage.
+- 114:298: The second half begins a new sentence about the perfected knowers, completed in 114:299.
+- 114:299: Middle phrase 'गत्वा जवं जवीभावे स्थाने स्वेषु प्रसंयमात्' is unclear and no sandhi split or parallel in the chapter settles it; only the last clause (क्षेत्रज्ञाः करणैः पुनः अधियुज्यन्ते) is relied on.
+- 114:300: Mention of the Bhagavad Gita (ch. 13 opening) is the well-known parallel, not part of this verse.
+- 114:301: 'क्षेत्रज्ञानात्' read as 'distinct from the knower of the field'; the wording is slightly irregular.
+- 114:303: The plurality of selves (Samkhya) is the Purana's view here; other traditions read it differently. The verse's sentence is completed in 114:304-305 (not in this batch).
+- 114:304: Pada 1 (अव्यूहाशङ्कराच्चैव) is corrupt or unclear; the construal is tentative. Pada 3-4 (reason for plurality of persons) is clear.
+- 114:305: Sentence continues in the next key (the 'तदा' clause).
+- 114:306: Sentence runs across 305-307.
+- 114:307: Sentence continues from 306; the verb of the clause is not stated in this key.
+- 114:308: 'आत्मवाद' is explained cautiously as the notion of an individual self; the verse does not gloss it.
+- 114:309: Main verb of the sentence comes in 310.
+- 114:310: 'प्रशान्तादर्शनात्मकाः' read as प्रशान्ताः + दर्शनात्मकाः (regular sandhi), matching the site English 'pure seeing'.
+- 114:311: 'चेतनाचेतनास्तथा' is left unglossed because the verse does not explain it.
+- 114:312: 'निर्गुणत्वाग्निरात्मानः' is a slip for निर्गुणत्वान्निरात्मानः; sense certain. Closes the Pratisarga account.
+- 114:313: Phala-shruti: Shiva-salokya promised for hearing the Pratisarga; PHAL caveat added.
+- 114:314: Names a Shudra devotee; fruit stated in 315. VARNA and PHAL caveats added. Sentence continues in the next key.
+- 114:315: Promise of ganapatya status for the abstaining devotee; the drinker's fate is mere description. PHAL caveat added.
+- 114:316: Closing verse of ch 114; Bhava grants boons to those who serve him: PHAL added. 'सेव्यमानो ... वरदो भवः' could also be joined to the drinker of 114:315 (if भवः is a slip for भवेत्); the text notes this.
+- 113:1: First key carries the previous chapter's colophon; the verse proper is explained. Colophon names ch 74 of the middle part, the end of the third pada.
+- 113:3: Part of the sages' question; verb in 113:4.
+- 113:4: 'महात्मनः' read as the present Manu (cf. 113:6); the verb ब्रवीहि is singular, addressed to Suta.
+- 113:8: Phrase 'सप्तसप्तसु वै प्रजाः' is unclear; the sense of the verse (past told, future to be told briefly) is certain.
+- 113:9: 'वैवस्वतस्य' qualifies Savarna Manu as a son of Vivasvat, as 113:51-53 states.
+- 113:10: List of the future seven sages begins here and runs to 113:12; each sage is paired with his lineage name, giving exactly seven.
+- 113:11: Names read in lineage pairs (वसिष्ठ-line द्वैपायन, आत्रेय दीप्तिमान् ...); 'वशिष्टश्च' is a spelling slip for वसिष्ठ.
+- 113:12: Read in lineage pairs, 113:10-12 name exactly seven sages. Three god-groups named: Sutapas, Amitabhas, Sukhas.
+- 113:14: List of god-group names; no meanings invented beyond the plain words.
+- 113:15: Continuation of the Sutapa list; this key is a half-verse and the names listed in 14-15 fall one short of the twenty stated in 16; the text says so without guessing.
+- 113:16: 'रिहा' and the relation of the two 'ऋतु' names are unclear; names left as names. Names such as जेता and हन्ता are god-names, not battle (no HINSA).
+- 113:17: Names given as printed; one name ('समाख्यात') may be an adjective.
+- 113:18: End of Amitabha list and start of the Sukha list.
+- 113:19: Completes the Sukha list (twenty names as stated by the verse).
+- 113:20: Pada 2 has a slip ('प्रथर्मेतरे') read as 'प्रथमे ऽन्तरे' by context; the sense is certain.
+- 113:21: 'सांप्रतस्य' in pada 1 is left without a firm gloss; numbers given as the verse gives them.
+- 113:22: Three names given; the rest are covered by 'आद्य'. Meanings of 'अर्वरीवान्' and of 'निर्मोक' as a name are not explained by the verse.
+- 113:23: Pada 3-4: the word beginning 'मेरुसावर्णि…' is garbled; read with the parallel 113:55.
+- 113:25: 'तेजनिता' read as ते जनिताः; 'वृत्ताः' (past Manus go to Maharloka) contrasted with 'भविष्याः' (on Meru), as 113:33 confirms. Maharloka above Bhuh, Bhuvah, Svah is the Puranic scheme, not stated in this verse.
+- 113:26: Both 'जज्ञिरे' are past: born earlier, their Manu-period is still to come.
+- 113:27: Five and four read cautiously with 113:28 and 113:53 (four Daksha-grandson Savarnas plus Savarni son of Vivasvat); hedged as सम्भवतः.
+- 113:28: Pada 1 calls Savarni Samjna's son; 113:52-53 name Savarna as his mother; reconciled through the well-known Chhaya story, marked as such. 'मुर्वैवस्वतः' is a slip for मनुर्वैवस्वतः (not quoted).
+- 113:31: Numbers (seven dvipas, a thousand yugas) given exactly as the verse gives them; no totals or conversions.
+- 113:32: 'प्रजाभिः' and 'तपसा' are not tied to a verb in this key; the sense is given cautiously.
 
-Colophon-only notes: 153:1, 145:1, 144:1, 143:1, 141:1, 139:1, 128:1, 126:1, 122:1, 120:1, 116:43
+Colophon-only notes: 153:1, 145:1, 144:1, 143:1, 141:1, 139:1, 128:1, 126:1, 122:1, 120:1, 116:43, 114:1
