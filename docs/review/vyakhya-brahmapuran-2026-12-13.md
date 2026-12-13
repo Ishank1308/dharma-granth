@@ -1,8 +1,8 @@
 # Brahma Purana (brahmapuran) व्याख्या hand-over
 
-Status: 2523 entries in all.json (files brv000-brv168, keys 246:1 to 215:94 in br_miss.json order, not yet on master), 2427 high, 96 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+Status: 2883 entries in all.json (files brv000-brv192, keys 246:1 to 212:13 in br_miss.json order, not yet on master), 2782 high, 101 low, 0 medium. Built against master 26eaa21; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
 
-Parts handed over so far: 7; parts.json lists the keys new in each part (part 7: 360 keys, 219:90 to 215:94).
+Parts handed over so far: 8; parts.json lists the keys new in each part (part 8: 360 keys, 215:95 to 212:13).
 Order: chapters run from 246 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly.
 
 ## How it was checked
@@ -112,23 +112,28 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 217:33: Construction uncertain: accusative 'मर्त्यलोकम्' with intransitive 'प्रवर्तते'; the text states both possible readings.
 - 217:52: 'दश चापि चतुर्दश' is unclear (ten and fourteen, a sum of 24, or a stage name lost); site English 'ten and four months' does not match the Sanskrit. Text states the uncertainty.
 - 215:34: Second line has no expressed subject: either 'your wealth was not lost to fire, water, king or thieves, yet you did not give' or the proverbial 'what is given is never lost'; both readings given in the text.
+- 215:130: Printed 'varshakayutam' looks corrupt; the text says the duration is uncertain (perhaps ayuta, ten thousand years). The name 'Vajramahapida' of the diamond hell is read from the printed words. NARAK added.
+- 214:33: Low: 'भुज्यताम्' cannot be fitted into the sentence; sense of the last pada is a best construal (udana checks the downward course of what is eaten and drunk).
+- 214:45: Low: the middle word group 'कासावृष्ट्य् अत्य् अथाननम्' is garbled; the text says only that some distress of the mouth is described.
+- 213:27: Syntax unclear: 'पुराणि चक्रे' with the preceding list of nominatives; the text says what is uncertain.
+- 213:36: Two compounds ('उद्गतान्त्रः', 'वाद्यन्तरात्मा') look corrupt as printed (a parallel tradition may read उद्गात्र- and वाय्वन्तरात्मा, not certain) and 'विकृतः' is unclear; the text says so.
 
 ## Caveats (constant: keys)
 
-- ATMA (16): 230:25, 229:53, 229:82, 229:83, 229:85, 229:87, 228:89, 228:150, 221:152, 221:153, 220:199, 216:50, 216:51, 216:52, 216:54, 216:55
+- ATMA (21): 230:25, 229:53, 229:82, 229:83, 229:85, 229:87, 228:89, 228:150, 221:152, 221:153, 220:199, 216:50, 216:51, 216:52, 216:54, 216:55, 214:117, 214:118, 212:2, 212:3, 212:4
 - AUSHADH (1): 246:31
 - BALI (19): 221:47, 221:55, 221:57, 221:111, 221:112, 221:127, 220:24, 220:25, 220:26, 220:27, 220:28, 220:29, 220:114, 220:115, 220:116, 220:185, 220:186, 220:187, 220:188
-- HINSA (9): 231:63, 229:49, 229:50, 229:51, 229:60, 226:18, 226:42, 223:50, 216:56
+- HINSA (31): 231:63, 229:49, 229:50, 229:51, 229:60, 226:18, 226:42, 223:50, 216:56, 213:29, 213:79, 213:101, 213:104, 213:114, 213:115, 213:116, 213:117, 213:131, 213:132, 213:134, 213:135, 213:136, 213:137, 213:139, 213:140, 213:141, 213:158, 213:160, 213:161, 213:162, 213:163
 - JYOTISH (18): 221:77, 220:15, 220:16, 220:17, 220:18, 220:19, 220:33, 220:34, 220:35, 220:36, 220:37, 220:38, 220:39, 220:40, 220:41, 220:42, 220:43, 220:44
 - KAMA (19): 243:4, 231:23, 228:29, 228:122, 228:123, 228:124, 228:125, 228:140, 225:51, 225:52, 224:12, 223:46, 221:42, 220:106, 220:107, 220:108, 219:11, 219:14, 219:16
 - LAKSHAN (3): 220:127, 220:128, 220:129
-- NARAK (65): 243:17, 234:42, 234:43, 234:44, 234:45, 234:46, 234:47, 234:48, 234:49, 224:50, 220:189, 220:194, 220:195, 220:197, 220:198, 217:27, 217:81, 217:82, 215:5, 215:6, 215:7, 215:8, 215:9, 215:10, 215:11, 215:12, 215:13, 215:14, 215:15, 215:16, 215:17, 215:18, 215:19, 215:20, 215:21, 215:22, 215:23, 215:24, 215:26, 215:27, 215:28, 215:29, 215:30, 215:39, 215:40, 215:41, 215:67, 215:68, 215:69, 215:70, 215:71, 215:81, 215:82, 215:83, 215:84, 215:85, 215:86, 215:87, 215:88, 215:89, 215:90, 215:91, 215:92, 215:93, 215:94
-- NINDA (14): 231:13, 231:48, 231:49, 231:50, 230:37, 230:39, 230:44, 230:48, 230:49, 230:50, 229:16, 229:17, 221:143, 221:170
-- PHAL (264): 246:4, 246:6, 246:14, 246:16, 246:18, 246:19, 246:20, 246:21, 246:22, 246:23, 246:24, 246:25, 246:26, 246:27, 246:28, 246:29, 246:30, 246:31, 246:32, 246:33, 246:34, 246:35, 246:37, 246:40, 231:53, 230:59, 230:61, 230:62, 230:63, 230:64, 230:65, 230:70, 229:13, 229:64, 229:65, 229:66, 228:5, 227:6, 227:7, 227:8, 227:9, 227:10, 227:11, 227:12, 227:13, 227:14, 227:18, 227:19, 227:20, 227:21, 227:22, 227:23, 227:24, 227:25, 227:26, 227:27, 227:28, 227:29, 227:30, 227:31, 227:32, 227:33, 227:34, 227:35, 227:36, 227:37, 227:38, 227:39, 227:40, 227:41, 227:42, 227:43, 227:44, 227:45, 227:46, 227:47, 227:48, 227:49, 227:50, 226:8, 226:49, 226:50, 225:5, 225:6, 225:7, 225:8, 225:27, 225:28, 225:39, 225:40, 225:41, 225:47, 225:48, 225:54, 225:55, 224:9, 224:10, 224:11, 224:12, 224:13, 224:14, 224:16, 224:18, 224:19, 224:20, 224:21, 224:22, 224:23, 224:24, 224:25, 224:28, 224:30, 224:31, 224:32, 224:33, 224:34, 224:35, 224:36, 224:37, 224:50, 224:55, 224:56, 223:61, 222:10, 222:31, 222:38, 222:44, 222:55, 222:56, 221:160, 221:165, 221:166, 221:167, 221:169, 220:15, 220:16, 220:17, 220:18, 220:19, 220:22, 220:29, 220:31, 220:33, 220:34, 220:35, 220:36, 220:37, 220:38, 220:39, 220:40, 220:41, 220:42, 220:43, 220:44, 220:47, 220:48, 220:49, 220:100, 220:112, 220:118, 220:119, 220:120, 220:140, 220:145, 220:149, 220:150, 220:151, 220:204, 220:210, 220:211, 220:212, 219:107, 219:108, 219:109, 219:111, 219:112, 219:116, 218:9, 218:10, 218:13, 218:15, 218:16, 218:17, 218:19, 218:20, 218:21, 218:22, 218:23, 218:24, 218:26, 218:27, 218:30, 218:31, 218:32, 217:8, 217:114, 216:5, 216:6, 216:7, 216:8, 216:9, 216:11, 216:13, 216:15, 216:17, 216:18, 216:20, 216:22, 216:24, 216:25, 216:26, 216:27, 216:29, 216:30, 216:31, 216:32, 216:34, 216:35, 216:36, 216:37, 216:38, 216:39, 216:40, 216:41, 216:42, 216:43, 216:44, 216:45, 216:46, 216:48, 216:49, 216:50, 216:51, 216:52, 216:53, 216:54, 216:55, 216:56, 216:57, 216:58, 216:59, 216:61, 216:62, 216:63, 216:66, 216:67, 216:68, 216:70, 216:71, 216:72, 216:73, 216:75, 216:76, 216:80, 216:82, 216:83, 216:84, 216:85, 216:86, 216:87, 216:88, 216:89, 215:36, 215:38
-- STRI (44): 246:36, 236:68, 231:11, 231:40, 230:16, 230:18, 230:21, 230:28, 230:29, 230:30, 230:31, 230:75, 230:76, 230:79, 229:25, 228:25, 228:27, 228:29, 228:51, 225:4, 222:39, 221:23, 221:73, 221:75, 221:76, 221:120, 221:122, 221:135, 221:136, 221:140, 221:141, 221:142, 221:144, 220:4, 220:17, 220:33, 220:74, 220:78, 220:130, 220:131, 219:16, 219:17, 217:115, 216:32
-- VARNA (80): 246:18, 241:31, 236:68, 231:5, 231:6, 231:12, 231:13, 231:15, 231:28, 231:36, 231:54, 230:36, 230:37, 230:52, 230:70, 230:71, 230:79, 230:80, 229:6, 228:25, 228:58, 228:59, 228:99, 227:32, 225:22, 225:34, 223:12, 223:13, 223:15, 223:16, 223:17, 223:18, 223:19, 223:20, 223:23, 223:24, 223:25, 223:26, 223:27, 223:28, 223:30, 223:34, 223:52, 223:53, 223:54, 223:55, 223:60, 223:65, 222:4, 222:7, 222:8, 222:10, 222:11, 222:13, 222:14, 222:19, 222:20, 222:50, 221:39, 221:83, 221:135, 221:136, 221:142, 221:144, 221:147, 221:148, 221:158, 220:3, 220:4, 220:63, 220:79, 220:98, 220:129, 220:130, 220:131, 220:135, 217:77, 217:112, 216:76, 215:92
+- NARAK (151): 243:17, 234:42, 234:43, 234:44, 234:45, 234:46, 234:47, 234:48, 234:49, 224:50, 220:189, 220:194, 220:195, 220:197, 220:198, 217:27, 217:81, 217:82, 215:5, 215:6, 215:7, 215:8, 215:9, 215:10, 215:11, 215:12, 215:13, 215:14, 215:15, 215:16, 215:17, 215:18, 215:19, 215:20, 215:21, 215:22, 215:23, 215:24, 215:26, 215:27, 215:28, 215:29, 215:30, 215:39, 215:40, 215:41, 215:67, 215:68, 215:69, 215:70, 215:71, 215:81, 215:82, 215:83, 215:84, 215:85, 215:86, 215:87, 215:88, 215:89, 215:90, 215:91, 215:92, 215:93, 215:94, 215:95, 215:96, 215:97, 215:98, 215:99, 215:100, 215:101, 215:102, 215:103, 215:104, 215:105, 215:106, 215:107, 215:108, 215:109, 215:110, 215:111, 215:112, 215:113, 215:114, 215:115, 215:116, 215:117, 215:118, 215:119, 215:120, 215:121, 215:122, 215:123, 215:124, 215:125, 215:126, 215:127, 215:128, 215:129, 215:130, 215:131, 215:132, 215:133, 215:134, 215:135, 215:136, 215:137, 215:138, 215:139, 215:142, 214:12, 214:14, 214:15, 214:16, 214:17, 214:31, 214:47, 214:54, 214:71, 214:73, 214:74, 214:75, 214:76, 214:77, 214:78, 214:81, 214:82, 214:83, 214:84, 214:85, 214:86, 214:87, 214:88, 214:89, 214:90, 214:91, 214:92, 214:93, 214:94, 214:95, 214:96, 214:97, 214:98, 214:99, 214:100, 214:101, 214:102, 214:120, 214:121, 214:122
+- NINDA (15): 231:13, 231:48, 231:49, 231:50, 230:37, 230:39, 230:44, 230:48, 230:49, 230:50, 229:16, 229:17, 221:143, 221:170, 214:42
+- PHAL (282): 246:4, 246:6, 246:14, 246:16, 246:18, 246:19, 246:20, 246:21, 246:22, 246:23, 246:24, 246:25, 246:26, 246:27, 246:28, 246:29, 246:30, 246:31, 246:32, 246:33, 246:34, 246:35, 246:37, 246:40, 231:53, 230:59, 230:61, 230:62, 230:63, 230:64, 230:65, 230:70, 229:13, 229:64, 229:65, 229:66, 228:5, 227:6, 227:7, 227:8, 227:9, 227:10, 227:11, 227:12, 227:13, 227:14, 227:18, 227:19, 227:20, 227:21, 227:22, 227:23, 227:24, 227:25, 227:26, 227:27, 227:28, 227:29, 227:30, 227:31, 227:32, 227:33, 227:34, 227:35, 227:36, 227:37, 227:38, 227:39, 227:40, 227:41, 227:42, 227:43, 227:44, 227:45, 227:46, 227:47, 227:48, 227:49, 227:50, 226:8, 226:49, 226:50, 225:5, 225:6, 225:7, 225:8, 225:27, 225:28, 225:39, 225:40, 225:41, 225:47, 225:48, 225:54, 225:55, 224:9, 224:10, 224:11, 224:12, 224:13, 224:14, 224:16, 224:18, 224:19, 224:20, 224:21, 224:22, 224:23, 224:24, 224:25, 224:28, 224:30, 224:31, 224:32, 224:33, 224:34, 224:35, 224:36, 224:37, 224:50, 224:55, 224:56, 223:61, 222:10, 222:31, 222:38, 222:44, 222:55, 222:56, 221:160, 221:165, 221:166, 221:167, 221:169, 220:15, 220:16, 220:17, 220:18, 220:19, 220:22, 220:29, 220:31, 220:33, 220:34, 220:35, 220:36, 220:37, 220:38, 220:39, 220:40, 220:41, 220:42, 220:43, 220:44, 220:47, 220:48, 220:49, 220:100, 220:112, 220:118, 220:119, 220:120, 220:140, 220:145, 220:149, 220:150, 220:151, 220:204, 220:210, 220:211, 220:212, 219:107, 219:108, 219:109, 219:111, 219:112, 219:116, 218:9, 218:10, 218:13, 218:15, 218:16, 218:17, 218:19, 218:20, 218:21, 218:22, 218:23, 218:24, 218:26, 218:27, 218:30, 218:31, 218:32, 217:8, 217:114, 216:5, 216:6, 216:7, 216:8, 216:9, 216:11, 216:13, 216:15, 216:17, 216:18, 216:20, 216:22, 216:24, 216:25, 216:26, 216:27, 216:29, 216:30, 216:31, 216:32, 216:34, 216:35, 216:36, 216:37, 216:38, 216:39, 216:40, 216:41, 216:42, 216:43, 216:44, 216:45, 216:46, 216:48, 216:49, 216:50, 216:51, 216:52, 216:53, 216:54, 216:55, 216:56, 216:57, 216:58, 216:59, 216:61, 216:62, 216:63, 216:66, 216:67, 216:68, 216:70, 216:71, 216:72, 216:73, 216:75, 216:76, 216:80, 216:82, 216:83, 216:84, 216:85, 216:86, 216:87, 216:88, 216:89, 215:36, 215:38, 214:34, 214:35, 214:36, 214:37, 214:38, 214:39, 214:40, 214:41, 214:112, 214:116, 214:117, 214:118, 213:21, 213:168, 213:169, 213:170, 213:171, 212:11
+- STRI (47): 246:36, 236:68, 231:11, 231:40, 230:16, 230:18, 230:21, 230:28, 230:29, 230:30, 230:31, 230:75, 230:76, 230:79, 229:25, 228:25, 228:27, 228:29, 228:51, 225:4, 222:39, 221:23, 221:73, 221:75, 221:76, 221:120, 221:122, 221:135, 221:136, 221:140, 221:141, 221:142, 221:144, 220:4, 220:17, 220:33, 220:74, 220:78, 220:130, 220:131, 219:16, 219:17, 217:115, 216:32, 215:96, 212:2, 212:3
+- VARNA (86): 246:18, 241:31, 236:68, 231:5, 231:6, 231:12, 231:13, 231:15, 231:28, 231:36, 231:54, 230:36, 230:37, 230:52, 230:70, 230:71, 230:79, 230:80, 229:6, 228:25, 228:58, 228:59, 228:99, 227:32, 225:22, 225:34, 223:12, 223:13, 223:15, 223:16, 223:17, 223:18, 223:19, 223:20, 223:23, 223:24, 223:25, 223:26, 223:27, 223:28, 223:30, 223:34, 223:52, 223:53, 223:54, 223:55, 223:60, 223:65, 222:4, 222:7, 222:8, 222:10, 222:11, 222:13, 222:14, 222:19, 222:20, 222:50, 221:39, 221:83, 221:135, 221:136, 221:142, 221:144, 221:147, 221:148, 221:158, 220:3, 220:4, 220:63, 220:79, 220:98, 220:129, 220:130, 220:131, 220:135, 217:77, 217:112, 216:76, 215:92, 215:122, 215:123, 214:93, 214:94, 213:109, 213:148
 
-## Review notes (1822)
+## Review notes (2120)
 
 - 246:2: Sense of 'जातिशुद्ध' (purity of kind/form) is not spelled out by the verse; the text says so.
 - 246:4: Verse has no verb; the sentence runs on to 246:5. PHAL added for 'सर्ववाञ्छाफलप्रदम्'.
@@ -1952,3 +1957,301 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 215:92: Brahmin-specific penalty (VARNA) and hell (NARAK) both added; 'लाक्षा' read as lac.
 - 215:93: Verse names 'द्विजोत्तमाः' as liquor drinkers: a varna's own rule, not a ranking, so no VARNA; NARAK added.
 - 215:94: Sentence continues into 215:95 (Jayanti's victim). NARAK added.
+- 215:95: Verse continues from 215:94 (Jayanti slab) and into 215:96; hell Shalmala named here, its victims in the next key. NARAK added.
+- 215:96: Feminine 'taya' read as the thorny shalmali (silk-cotton) of 215:95, the usual torment of this hell. STRI and NARAK added.
+- 215:97: 'sadasyaih' of the print cannot be construed with certainty; omitted as an assertion. NARAK added.
+- 215:98: Half-verse: sentence begun in 215:97. NARAK added.
+- 215:99: Mahaaraurava begins; incest and killing of women, children and the old named as deeds in the list. Hindi gloss of 'fourteen Indras' as fourteen manvantaras is Puranic convention, marked as such. NARAK added.
+- 215:100: Half of the sentence continues in 215:101. NARAK added.
+- 215:101: Continues 215:100; Tamisra introduced. NARAK added.
+- 215:102: Tamisra; thieves named. Sentence continues in 215:103 for the instruments and duration. NARAK added.
+- 215:103: Completes 215:102; Mahatamisra begins. NARAK added.
+- 215:104: Mahatamisra described; killers of parents and of a trusting friend named as deeds in the list. NARAK added.
+- 215:105: Completes 215:104; Asipattravana named. NARAK added.
+- 215:106: Asipattravana's size and blades; sentence ends in 215:107. NARAK added.
+- 215:107: Completes 215:106; Karambhavaluka begins. NARAK added.
+- 215:108: Long year-count compound not computed; sentence ends in 215:109. NARAK added.
+- 215:109: Completes 215:108; the antecedent of 'yena' is read as the sufferer in Karambhavaluka. Kakola begins. NARAK added.
+- 215:110: Kakola's victim (one who eats sweets alone); Kudmala begins. NARAK added.
+- 215:111: Five yajnas glossed from the common tradition and marked as such. NARAK added.
+- 215:112: 'mahavatam' read as maha + avata (a great pit); whether a name or a description is left open in the text. NARAK added.
+- 215:113: Sale of a maiden condemned; the verse condemns the seller and says nothing about women's nature, so no STRI. NARAK added.
+- 215:114: Tilapaka victims; Tailapaka begins. NARAK added.
+- 215:115: Killing of friend or of one who has taken refuge named as deeds in the list. NARAK added.
+- 215:116: 'ksheeravikraya' as a sin is the text's own era-specific norm; the verse gives no explanation. NARAK added.
+- 215:117: Obstruction of gifts to Brahmins as a sin; the verse does not rank people by birth, so no VARNA. NARAK added.
+- 215:118: Unfulfilled promise of a gift to a Brahmin; no ranking by birth, so no VARNA. NARAK added.
+- 215:119: Liars' hell Mahapayi; Mahajvala begins. NARAK added.
+- 215:120: Mahajvala's victim; Krakacha begins. NARAK added.
+- 215:121: Forbidden unions named as a sin in the list; kept short and non-graphic. NARAK added.
+- 215:122: 'varnasamkara' is a birth-based social norm of the text; VARNA added with a clear statement. NARAK added.
+- 215:123: Seizing a Brahmin's land (offence graded by the victim's varna); the frame is the text's, hence VARNA. NARAK added.
+- 215:124: Gold theft; the huge number is read as emphasis, not a measure. NARAK added.
+- 215:125: Tree-cutters called 'papakarin' (sinners); the verse gives no condition. NARAK added.
+- 215:126: Poisoner and honey-thief; Kalasutra named. Etymology of Kalasutra offered only as inference from the name. NARAK added.
+- 215:127: Crop plunderers in Kalasutra; Kashmala begins. NARAK added.
+- 215:128: Meat-fondness condemned in the text's own terms; no sacrifice is described, so no BALI. NARAK added.
+- 215:129: Failure to give pinda to ancestors; plain ritual duty. NARAK added.
+- 215:130: Printed 'varshakayutam' looks corrupt; the text says the duration is uncertain (perhaps ayuta, ten thousand years). The name 'Vajramahapida' of the diamond hell is read from the printed words. NARAK added.
+- 215:131: Sentence ends in 215:132; theft of wealth, grain, gold. NARAK added.
+- 215:132: Killing and eating a being condemned in the text's own terms; named as a deed in the list, so NARAK only. NARAK added.
+- 215:133: Completes 215:132; own flesh fed back, a retributive image. NARAK added.
+- 215:134: Small thefts of fruit or leaves. NARAK added.
+- 215:135: Sentence continues in 215:136. NARAK added.
+- 215:136: Completes 215:135; the second half starts the closing sentence. NARAK added.
+- 215:137: Closing summary of the hell list begins; its sentence ends in 215:138. NARAK added.
+- 215:138: Completes 215:137; main clause continues in 215:139. NARAK added.
+- 215:139: Completes 215:138; ends the hell list, the next sentence continues beyond this key. NARAK added.
+- 215:142: NARAK: end of the hell list; one sentence says the Purana uses fear to turn people from wrong deeds. Sentence continues from 215:140-141 (verb pataanti here).
+- 214:1: Speaker/listener: sages to Vyasa, inferred from 'मुने' and the answer at 214:9.
+- 214:5: Sentence continues into 214:6 (means: dana, dharma, niyama).
+- 214:8: Question only; the answer is not summarised.
+- 214:9: Speaker: Vyasa begins the reply here (vocatives मुनिशार्दूलाः, सुव्रताः); the verb 'वदामि' is in 214:10.
+- 214:11: Sentence runs from 214:10 (verb 'वदामि' there).
+- 214:12: NARAK: describes the heat of the road; 86 thousand yojanas given as printed, no conversion.
+- 214:13: The nouns qualified by 'पुण्यान्' and 'पापान्' are not printed; the text says so.
+- 214:14: NARAK: number of hells stated as 22; names follow in 214:15-17.
+- 214:15: NARAK: list of hell names only; no torment described. 'नरको' and 'महाघोरः' may be heading/adjective rather than names; said in text.
+- 214:16: NARAK: names only; one word, 'नाला', left unexplained on purpose.
+- 214:17: NARAK: end of the list; the printed names do not reach the stated 22 however counted ('महाघोरः' may be an adjective), flagged in text.
+- 214:18: Custom of building wells/water-huts as merit is marked as context in the text; no PHAL added since the verse itself promises nothing.
+- 214:21: Sentence continues into 214:22 (verb 'गमिष्यन्ति').
+- 214:23: Gender list is part of the sentence about all beings; no STRI caveat applied.
+- 214:25: Sentence runs 214:23-25 (verb 'गन्तव्यः' here). 'गृहस्थैः' read as those dwelling at home.
+- 214:26: Sentence continues into 214:27.
+- 214:27: Sentence break: second half begins a new sentence whose verb is in 214:28.
+- 214:28: The verse lists occasions of death (water, fire, poison, weapon, hunger, disease, fall) as mere causes; no self-harm is spoken of, so no ATMA caveat. Sentence runs on into 214:29.
+- 214:29: Sentence continues into 214:30; the five element names are tradition's, not this verse's (the text says so).
+- 214:30: Second body 'fit for suffering' is only named, no torment described, so no NARAK here (the sinner's suffering follows in 214:31). Sentence runs from 214:29.
+- 214:31: NARAK: contrasts the sinner's hardships with the virtuous man's pleasures; 'इह नीतो यमक्षये' read as 'led here, into Yama's abode'.
+- 214:32: Medical-style description of the dying process; kept brief and non-graphic; no caveat constant applied.
+- 214:33: Low: 'भुज्यताम्' cannot be fitted into the sentence; sense of the last pada is a best construal (udana checks the downward course of what is eaten and drunk).
+- 214:34: PHAL: merit promised for gifts of water and food-juices at the dying moment.
+- 214:35: PHAL: satisfaction promised at death to one who gave food with faith.
+- 214:36: PHAL: a happy death promised to the truthful and faithful.
+- 214:37: PHAL: happy death promised; no varna ranking intended by the mention of worship of brahmins.
+- 214:38: PHAL: happy death promised to one who keeps dharma against desire, fury and hatred.
+- 214:39: PHAL: happy death promised to givers of water and food.
+- 214:40: PHAL: merits of gifts; the link of 'धनदाः' with conquering cold is not explained by the verse; said in text.
+- 214:41: PHAL on the first half (merit of gifts of knowledge and light). The second half starts a condemnation list whose verb is in 214:42.
+- 214:42: NINDA: 'वेदनिन्दकाः' are named among those who die in delusion; caveat added. Adjectives in the second half most likely qualify Yama's men, whose verb is in 214:43 (read from the chapter).
+- 214:43: Speaker is व्यासजी to the Naimisha sages (settled from 214:9-11 and the vocatives). In context (214:41-42) these are the men who come to those who die in delusion.
+- 214:45: Low: the middle word group 'कासावृष्ट्य् अत्य् अथाननम्' is garbled; the text says only that some distress of the mouth is described.
+- 214:47: NARAK: suffering in the torment-body and binding with Yama's nooses.
+- 214:48: The sentence runs 214:48-49; the verb 'रोरवीति' is in 49.
+- 214:49: 'षाट्कौशिककलेवरे' is locative; read as the six-sheathed body left behind (tied to 214:50). Sentence began in 214:48.
+- 214:52: The accusative series of 214:52-53 attaches to 'गच्छति' (51) and 'तं महापथम्' (54).
+- 214:53: The accusative series of 214:52-53 attaches to 'गच्छति' (51) and 'तं महापथम्' (54).
+- 214:54: NARAK: beating and dragging on Yama's road is described (kept non-graphic). Subject plural; sentence of 214:52-53 completes here.
+- 214:56: The description of the messengers' mounts runs 214:56-57; verb 'समायान्ति' is in 55.
+- 214:57: 'सरघा' read as honey-bee (site English 'sarasa-birds' does not fit the Sanskrit). Description of vehicles continues from 214:56.
+- 214:58: The description from 214:55 continues; verb 'आगच्छन्ति' is in 69.
+- 214:59: 'दीर्घमुष्काः' (bodily description of Yama's messengers) glossed plainly and briefly.
+- 214:62: 'केकरैः' read as squinting (a known word). Several comparisons (cat, owl, firefly, indragopa insect).
+- 214:63: The group 'शोणासरलगात्रैः' is not clearly construable; the text says only that limbs are red and leaves the rest open.
+- 214:69: The sentence began at 214:55 and ends here with 'आगच्छन्ति'.
+- 214:71: NARAK: binding and beating on Yama's road is described, kept brief and non-graphic. 'नीयते' is the verb; the adjectives of 214:72 continue the sentence.
+- 214:73: NARAK: blows with weapons on the road are listed (not elaborated). Verb of the sentence is 'नीयते' in 214:75.
+- 214:74: NARAK: reviling and beating. Sentence continues to 214:75.
+- 214:75: NARAK: dragging along the road after blows (214:73-75).
+- 214:76: NARAK: the burning, thorny road is described; this verse has no verb (214:77 carries 'कृष्यते').
+- 214:77: NARAK: burning heat and dragging; completes the sentence of 214:76-77.
+- 214:78: NARAK: dragged and attacked by jackals on the road. The traveller is called 'पापकर्मा' (one whose deeds are sinful).
+- 214:81: NARAK: burning road for those without charity (दानविवर्जित). Ties a specific deed to the fruit; present as moral teaching.
+- 214:82: NARAK: torments for 'जीवघातकाः' (killers of living beings). 'बस्तगात्रैः' left as printed meaning without explanation.
+- 214:83: NARAK: cries of the killers on the road. 'सद्भिः' construed as the participle 'being' (वेदनार्तैः सद्भिः), not 'the good'.
+- 214:84: NARAK: piercing by weapons for 'जीवघातकाः'. The parallel of act and fruit is the Purana's moral teaching.
+- 214:85: Half verse: the sentence runs into 214:86, which carries 'गन्तव्यम्'. NARAK: being eaten by animals.
+- 214:86: NARAK: torments linked to eating meat (the Purana's ahimsa-leaning teaching); not a condemnation of any community. Sentence continues from 214:85.
+- 214:87: NARAK: swarms and animals attacking; the sentence runs on into 214:88. 'सूची' read as a stinging insect (literally 'needle').
+- 214:88: NARAK; sense of 'मधुघातक' not explained by the verse; sentence about the trusting master/friend/woman is completed in 214:89.
+- 214:89: NARAK; the verb of the last sentence is in 214:90; 'चातुरैः' is sandhi of 'च आतुरैः' (afflicted), not 'clever'.
+- 214:90: NARAK; sentence about stealing clothes of others' wives is completed in 214:91.
+- 214:91: NARAK; the list of stolen things is governed by the verb in 214:92.
+- 214:92: NARAK; beating described briefly; sentence completed in 214:93.
+- 214:93: NARAK, VARNA: ranking of an offence by the victim's varna (Brahmin's property); sentence completed in 214:94.
+- 214:94: NARAK, VARNA: the offence is ranked by the victim's varna; torments are named in the verse and kept brief here.
+- 214:95: NARAK; continuation of the sentence begun in 214:93-94; verb in 214:96.
+- 214:96: NARAK; the sentence continues in 214:97 (description of the road).
+- 214:97: NARAK; adjective-description continuing in 214:98-99; 'रौरवम्' read as an adjective of the road (also a hell's name in 214:15); 'मानुषस्य च' rendered as 'for man'.
+- 214:98: NARAK; part of a long adjective list begun in 214:97, ending in 214:99; no verb in this key.
+- 214:99: NARAK; last of the adjective list; verb in 214:100.
+- 214:100: NARAK; second sentence (struck whenever he cries out) completes in 214:101.
+- 214:101: NARAK; verb for 'लुब्धः ... यो ऽनयः' is in 214:102.
+- 214:102: NARAK; closes the passage and states the general rule that all must travel this road.
+- 214:104: The yojana measure is kept as printed.
+- 214:105: The measure 'योजनायुतम्' read as 10,000 yojanas ('अयुत').
+- 214:107: The sentence about the east gate continues in 214:108-109.
+- 214:109: Subject and verb: 'प्रवेशः' with 'तेन' (by that gate); 'विसर्पिणाम्' may qualify the Vidyadharas or name a separate group; left open.
+- 214:110: No finite verb; the north gate's description continues through 214:111.
+- 214:111: Printed 'रेणु' in the first compound read as a flute-like instrument ('वेणु') from context.
+- 214:112: PHAL: entry by the pleasant north gate promised to the virtuous; list continues through 214:114.
+- 214:113: The sentence of the north-gate list is completed in 214:114.
+- 214:114: Service of the 'द्विज' listed as a virtue (no ranking by birth, so no VARNA); the west gate starts here.
+- 214:115: 'तोमरैः' taken as printed: the gate is adorned with javelins (the draft's emendation to 'तोरण' removed).
+- 214:116: PHAL: entry through the west gate promised to devotees of Shiva; list continues in 214:117.
+- 214:117: PHAL, ATMA: dying on Mount Kalanjara and at departure; text says plainly this is no call to give up one's life. Sense of 'प्रस्थाने' and 'पञ्चाग्नि' not fixed by the verse.
+- 214:118: PHAL, ATMA: death in fire and fasting to death listed with the heroes' entry to the west gate; text says plainly this is no call to give up one's life.
+- 214:119: The sentence about the 'very terrible' gate is completed in 214:120 ('southern gate').
+- 214:120: NARAK; the south gate; list of adjectives continues in 214:121-122.
+- 214:121: NARAK; creature names given as printed; sentence completed in 214:122.
+- 214:122: NARAK; the verb sense 'entry' is carried by 'प्रवेश' with 'तेन' (that gate).
+- 214:123: The list of victims includes Brahmins and cows first; the sentence is completed in 214:128. Killing only named as a deed and no torment described, so no HINSA/NARAK.
+- 214:124: Unlawful sexual relations only named, not described; no torment described, so no NARAK.
+- 214:125: The verb is in 214:128.
+- 214:126: Sale of a daughter ('कन्याविक्रय', taking a price for a bride) named as a wrong; no statement on women's nature or duties, so no STRI; no torment, so no NARAK. The verb is in 214:128.
+- 214:127: Forbidden relations only named; no torment, so no NARAK. Sense of 'पौरुषम्' toward parents not fixed by the verse (taken as arrogant or harsh speech, perhaps for 'पारुष्य').
+- 214:128: Closes the south gate list begun at 214:123; 'महापातक' not itemised by the verse; no torment, so no NARAK.
+- 213:1: Speaker/listener: the sages address Vyasa ('मुनिश्रेष्ठ'); 'रामस्य' read as Balarama in this context.
+- 213:3: 'सतां कथयताम्' read as 'from the good ones who tell'.
+- 213:4: 'हेतुत्वमनीषितम्' not fully clear; the text says so. Continues into 213:5-8 (the sages' questions).
+- 213:5: Sages' question (speaker inferred from the vocatives in 213:1-9 and त्वयोक्तं); sentence continues in 213:6-9.
+- 213:6: Half-sentence: the verb comes in 213:9.
+- 213:7: 'अरिमर्दन' is an epithet here; no HINSA. Verb carried by 213:9.
+- 213:8: 'रिपुघातिन्' used as an epithet; no HINSA caveat. The Sanskrit says 'हरेः कृष्णस्य'.
+- 213:9: Sages to Vyasa; 'प्रादुर्भाव' = manifestation/avatara.
+- 213:10: Speaker Vyasa, settled by 213:1 (त्वयोक्तं) and the sages' address.
+- 213:12: Long relative clause; verb 'आहुः' in 213:19. Purusha-sukta parallel mentioned in one clause.
+- 213:13: Long relative clause; verb 'आहुः' in 213:19.
+- 213:14: List in accusative governed by 'आहुः' in 213:19; Gita 4.24 named as a parallel, not quoted.
+- 213:15: 'दक्षिणायनम्' not explained by the verse; the text says so. The compound prints 'सूर्य' among implements, probably a slip for 'शूर्प' (winnowing basket); that member is not quoted or glossed.
+- 213:16: Item list; verb in 213:19. 'चक्र' and 'ध्रुवा' not further identified.
+- 213:17: Two leading adjectives have no printed noun; the text says so.
+- 213:18: Item list; verb in 213:19. 'उदायुध' not explained by the verse.
+- 213:19: Sentence from 213:12 completes here; genitive 'तस्य विष्णोः' links to 213:20.
+- 213:20: Speaker Vyasa reporting Brahma ('पितामह'); verse links back to 'तस्य विष्णोः' in 213:19.
+- 213:21: Phala-shruti: the story is called 'सर्वपापहराम्'; PHAL appended. Verb 'शृणुध्वम्' in 213:22.
+- 213:22: Vyasa to the sages (plural address). 'प्रवक्ष्यामि' first-person of the speaker.
+- 213:23: 'प्रभवाय' not further defined in the verse; text says so.
+- 213:25: Sentence continues through 213:26-27 (subject/verb spread across keys).
+- 213:26: Pure list of names in the nominative; the governing verb is uncertain across 213:25-27.
+- 213:27: Syntax unclear: 'पुराणि चक्रे' with the preceding list of nominatives; the text says what is uncertain.
+- 213:28: Sentence continues in 213:29; no NARAK or HINSA here (dissolution).
+- 213:29: Madhu-Kaitabha slain; HINSA appended. Verse sequence: boon given, then slain.
+- 213:30: Verse is a continuation of 213:28-29; Vishnu implied by 'कमलनाभ'.
+- 213:31: 'यत्र' construed as 'in which manifestation'; 'देवश्रुति' taken as divine revelation (the Veda).
+- 213:33: Vyasa's description of the Varaha body as the sacrifice; sense of 'ब्रह्म' in 'ब्रह्मशीर्ष' is undecided in the text.
+- 213:35: Some compounds ('क्रमविक्रमसत्कृतः', 'पशुजानुः', 'मुखाकृतिः') are not construable with certainty; the text says so.
+- 213:36: Two compounds ('उद्गतान्त्रः', 'वाद्यन्तरात्मा') look corrupt as printed (a parallel tradition may read उद्गात्र- and वाय्वन्तरात्मा, not certain) and 'विकृतः' is unclear; the text says so.
+- 213:38: 'उपाकर्माष्टरुचकः' is not construable with certainty (printed अष्ट may stand for ओष्ठ); the text says so.
+- 213:39: 'छायापत्नी' only as printed; no outside identification.
+- 213:40: Sentence continues in 213:41 (verbs 'समुद्धृत्य', 'चकार').
+- 213:41: Completes the sentence begun in 213:40.
+- 213:42: Closes the Varaha account begun in 213:32; Vyasa to sages.
+- 213:43: The killing is only named in announcing the next manifestation (it is narrated at 213:77-79), so no HINSA. Prahlada is named only as well-known context.
+- 213:44: Subject Hiranyakashipu carried from 213:43; the verse does not state the aim of the tapas.
+- 213:45: 'दश वर्षसहस्राणि शतानि दश पञ्च च' read as 10 thousand years plus 15 hundred; verse itself does not give the sum.
+- 213:46: Subject of 'प्रीतोऽभवत्' inferred from 213:47 (स्वयंभू).
+- 213:47: Svayambhu = Brahma (per 213:51); verb 'अब्रवीत्' in 213:51.
+- 213:48: 'विश्वसहायैः' not decided with certainty; the text says so.
+- 213:49: List of names only; no JYOTISH caveat (no results promised). Verb in 213:51.
+- 213:50: Sentence runs across 213:47-51; the verb is in neighbouring verses.
+- 213:51: The Daitya is unnamed in this verse; the name comes from 213:66 and 213:43.
+- 213:53: Sentence continues in 213:54, which carries the verb 'शपेयुः'. Speaker is the Daitya (Hiranyakashipu, named at 213:66).
+- 213:54: Sentence began in 213:53 and continues in 213:55-56.
+- 213:55: Sentence runs across 213:54-56; main clause is in 213:56. Speaker is the Daitya.
+- 213:56: Sentence runs across 213:54-56 and the wish continues in 213:57. Speaker is the Daitya.
+- 213:57: Wish continues from 213:56; the identifications of Varuna, Vasava, Yama and Dhanada are stated as common tradition, not from the verse.
+- 213:59: The sense of 'वैराजम्' is not explained in the verse; text says so.
+- 213:62: Sentence unfinished at this verse; 213:63 supplies the hearing and reply. Praise epithets are stated as praise, not a doctrine.
+- 213:64: Foretells a killing (narrated at 213:77-79); no killing is described here, so no HINSA. The timing 'तपसो ऽन्ते' is not explained by the verse.
+- 213:69: Sentence continues in 213:70, which carries the main verb (the gods go to Vishnu).
+- 213:70: The verb of the sentence begun in 213:69.
+- 213:71: Long vocative string; sentence joins 213:70 (the gods approach Vishnu).
+- 213:73: Prayer for the destruction of Diti's line (asura characters of the story); the killing is only prayed for, so no HINSA caveat.
+- 213:75: Vishnu announces the slaying of Hiranyakashipu; the killing is only announced here, so no HINSA caveat (it is on 213:79).
+- 213:77: Sentence runs across 213:77-79 (Narasimha form, qualities, the slaying).
+- 213:78: Mid-sentence between 213:77 and 213:79; the verb is in 213:79.
+- 213:79: Slaying of Hiranyakashipu by Narasimha described briefly; HINSA caveat added. The link to the boon (213:55) is context.
+- 213:80: Sentence continues in 213:81.
+- 213:81: The names listed in 213:82-99 are the 'महासुराः' of this verse (they are the subject of 213:100); the details of the three strides are well-known story, not stated here.
+- 213:82: List of asura names; 'शिवः' here is an asura's name in the printed text.
+- 213:83: The compound 'सोग्रव्यग्रः' may be one name or two; the text states the uncertainty, the sense of the verse (a list of names) is clear.
+- 213:84: List of asura names; 'अनुजः' may be a name or an epithet and the text says so.
+- 213:85: List of asura names.
+- 213:86: List of asura names; 'महान्' may be a name or an adjective of 'विस्करः'.
+- 213:87: List of asura names.
+- 213:88: List of asura names.
+- 213:89: List of asura names.
+- 213:90: List of asura names turning to weapons; the exact kind of 'शतघ्नी' is not given in the verse.
+- 213:91: Weapon list; the compound 'अश्वयन्त्रायुधोपेताः' is not certain in sense.
+- 213:92: Weapon list; 213:82-99 form one sentence with 'दानवाः' as its subject and the verb in 213:100.
+- 213:93: Description of the asura host's forms in the story's imagery; no caveat needed beyond the text's own note.
+- 213:94: Part of the list of the asura host (213:82-99); the link to 213:100 is from the chapter.
+- 213:95: Sentence runs through 213:82-100; the verb is in 213:100. Animal-face list; translated names as printed (गोधा, शल्लकी, क्रोष्टु).
+- 213:96: Continuation of the list begun before 213:95; verb in 213:100. 'क्रौञ्च' glossed as a water bird.
+- 213:97: Dress and face list; sentence completes in 213:100.
+- 213:98: Continuation of list; verb in 213:100.
+- 213:99: Continuation of list; verb in 213:100.
+- 213:100: Verb of the long sentence begun at 213:93-95; 'क्रममाणम्' tied to Vamana's strides by 213:80-81.
+- 213:101: HINSA: Daityas crushed. Sense of 'प्रमथ्य' given as crushing/churning; the transfer of the earth to Indra is from 213:104.
+- 213:102: Sentence runs into 213:103; the 'growth' reading is an inference, flagged in the text.
+- 213:103: Completes the sentence of 213:102.
+- 213:104: HINSA: slaying of Asura chiefs mentioned briefly; the earth given to Indra.
+- 213:106: Dattatreya introduced here; his deeds follow in the sentence of 213:107-109.
+- 213:107: Mixed varnas named as one sign of decline in a list (no ranking, so no VARNA here; it is on 213:109). Sentence continues to 213:109.
+- 213:108: Continues the long sentence; verb in 213:109.
+- 213:109: VARNA: 'चातुर्वर्ण्यम् असंकीर्णम्' (varnas kept unmixed); caveat added. Verb of the sentence from 213:107-108.
+- 213:110: Boon announced here, its content in 213:111-112; Kartavirya = the Haihaya king (the verse gives no further detail).
+- 213:111: Quoted speech of Dattatreya (first and second person only inside the quotation).
+- 213:112: Second half of Dattatreya's boon speech.
+- 213:113: Transition between Dattatreya and Jamadagnya (Parashurama); sentence continues in 213:114.
+- 213:114: HINSA: killing of the thousand-armed Arjuna (Kartavirya) by Parashurama; this Arjuna is not the Pandava.
+- 213:115: HINSA: Parashurama fells and overpowers the thousand-armed king; verb in 213:116.
+- 213:116: HINSA: arms cut off; kinsmen mentioned. Completes the sentence of 213:115.
+- 213:117: HINSA: the earth made free of Kshatriyas twenty-one times; told in the Purana's narrative idiom.
+- 213:118: The verse itself states the purpose (destruction of all sin); the link to the previous slaughter is flagged as a reading in the text.
+- 213:120: List of gifts; the verb 'ददौ' is at the start of 213:121.
+- 213:121: Sentence continues to 213:122 (the verb for 'अद्यापि ...' is 'आस्ते' there).
+- 213:122: 'आस्ते' (present tense) read with 'अद्यापि' of 213:121.
+- 213:124: How 'विश्वामित्रपुरःसरः' applies to a birth is unclear in the verse; the text says so, the rest (birth of Dasharatha's son in the 24th yuga) is certain. Name Rama comes in 213:125.
+- 213:125: Names of the four forms are not in the verse; the text says so.
+- 213:128: Sentence continues from 213:127; 'अनुचर' read as companion.
+- 213:129: The earlier mention of Lakshmi is not located in the verse. No STRI caveat: the verse only identifies Sita with Lakshmi and says she accompanies Rama.
+- 213:130: Sentence continues in 213:131 (verb 'निजघान').
+- 213:131: HINSA: Ravana (named in 213:132) is killed; the genitive list is read with 'अवध्यम्' of 213:132.
+- 213:132: HINSA: Ravana's slaying (verb in 213:134). 'अवध्यम्' linked to the list in 213:131.
+- 213:133: Adjectives for Ravana; verb 'जघान' is in 213:134. 'द्रावण' glossed cautiously.
+- 213:134: HINSA: Ravana killed with ministers and army (verb of 213:132-133).
+- 213:135: HINSA: second statement of Ravana's death; 'येन' of 213:136 continues the relative clause.
+- 213:136: HINSA: Vali slain in battle; relative clause continues from 213:135.
+- 213:137: HINSA: Lavana killed; the verse names no killer but its 'च' joins the 'येन' list of 213:136 (well-known story: Shatrughna, marked in the text).
+- 213:138: Names Maricha and Subahu; Vishvamitra is not named in this verse. Verb in 213:139.
+- 213:139: HINSA: Maricha and Subahu killed or made hopeless (the verse does not separate the two fates).
+- 213:140: HINSA: killing of two Rakshasas described; Rama is the subject only from neighbouring verses (his name is not printed here).
+- 213:141: HINSA: killing of enemies in battle; the verse describes the arrows.
+- 213:143: Verb continues in 213:144; the Sita-swayamvara link is flagged in the text as well-known context only.
+- 213:144: 'जारूथ्यान्' (epithet of the sacrifices) cannot be construed with certainty and the text says so. Ashvamedha is only named, not described.
+- 213:145: Description of the ideal reign; the refrain 'रामे राज्यं प्रशासति' is printed here and recurs in 213:146-152.
+- 213:146: Printed 'परिदेवन्ति' carries no negation of its own; the sense 'widows did not lament' follows the context ('न' of 'नानर्थाः') and the well-known Ramayana description of Rama's reign.
+- 213:148: VARNA: idealised varna order (Shudras serve the three varnas). 'ब्रह्मचर्यपरम्' read literally, with the alternative 'devoted to serving the brahmins' (parallel structure) stated in the text.
+- 213:149: No STRI caveat: the verse states marital fidelity for wives and husbands alike, in matching words, without ranking either.
+- 213:150: Subject of 'आसन्' is not printed; text says so. The numbers are given as printed.
+- 213:151: The sentence runs into 213:152 which carries the verb 'अभूत्'.
+- 213:152: The gatha text itself continues in 213:153-154.
+- 213:153: Verse is part of a gatha describing Rama's form; sentence completes in 213:154. Not treated as LAKSHAN (praise of Rama, no character judgment from marks).
+- 213:154: Rama's name appears only in the second line; Rama's form is praised, not a LAKSHAN reading.
+- 213:155: Rama is the great-souled one only by context of the neighbouring verses.
+- 213:157: 'क्रतुशतैः' is given as 'hundreds of sacrifices' as printed.
+- 213:158: HINSA: Ravana's killing with his host, mentioned briefly; the story is told in earlier verses.
+- 213:159: 'माथुरे कल्पे' kept as printed; Krishna is named from the well-known story and neighbouring verses, not by this verse.
+- 213:160: HINSA: list of enemies slain; the verb is in 213:161. Whether 'अरिष्टं वृषभम्' is one name or two is not settled by the verse.
+- 213:161: HINSA: slaying of the elephant, wrestlers and daityas; Chanura and Mushtika as wrestlers is well-known context, not in the verse.
+- 213:162: HINSA: killing of Naraka and Yavana, cutting of Bana's arms; passive verbs, agent from context.
+- 213:163: HINSA: kings of evil conduct struck down; agent of 'तेजसा' and the killing is carried from the neighbouring verses. Printed 'निहिताः' read as 'निहताः' (struck down).
+- 213:164: Kalki described without a verb; as printed, tense not stated. Context about Kalki being future is flagged as tradition.
+- 213:165: Sentence continues in 213:166, which carries the verb 'गीयन्ते'.
+- 213:166: Why the gods are bewildered is not stated by the verse.
+- 213:167: Sentence continues in 213:168 ('कीर्तितम्').
+- 213:168: PHAL: ancestors of the listener are said to be pleased; 'तस्य' is answered by 'यः शृणोति' in 213:169.
+- 213:169: Half verse: 'यः' answers 'तस्य' of 213:168 (ancestors pleased); further fruit in 213:170. PHAL added.
+- 213:170: PHAL: freedom from sin and prosperity promised for hearing; a new sentence after 213:168-169.
+- 213:171: PHAL: epithet 'सर्वपापहराः' (remover of all sins). Speaker taken as Vyasa to the Naimisha sages from the chapter's frame.
+- 212:1: 'कृष्णरामकलेवरे' is accusative dual, object of 'अन्विष्य' (Arjuna searched out both bodies). Speaker taken as Vyasa to the Naimisha sages.
+- 212:2: ATMA and STRI: queens enter the fire after Krishna's death; the text states that the commentary does not support it.
+- 212:3: ATMA and STRI: Revati enters the fire; the poetic phrase 'तत्सङ्गाह्लादशीतलम्' is explained as the verse's image only.
+- 212:4: ATMA: elders enter the fire; 'तत्' is not printed in this verse. Anakadundubhi = Vasudeva is well-known context.
+- 212:7: Sudharma and Parijata context (from Krishna's life) is flagged in the text as well-known, not this verse.
+- 212:8: Kali yuga beginning is stated with 'किल' (so it is said); no NINDA or JYOTISH since no condemnation or prediction is made here.
+- 212:11: PHAL: merit and freedom from sin promised for seeing the place; 'तत्' refers to the house spared by the sea in 212:9.
+- 212:13: 'लोभः' belongs to the dasyus ('दस्यूनाम्'), confirmed by 'लोभोपहतचेतसः' in 212:14; 'पार्थेनैकेन धन्विना' is the agent of 'नीयमानाः'. No caveat: no attack is described yet.
