@@ -219,3 +219,13 @@ None possible: the site has no printed Hindi for this book.
 - NINDA: 190:32
 - BALI: 186:12
 - Sensitive entries and readings to check first: see the Part 18 writer and verifier reports in reports.txt; every flagged entry also has a reviewNote.
+
+## Part 19: 192:56 to 198:111, 360 keys (356 high, 4 low); checked against master f85b947
+- Low (corrupt or ambiguous Sanskrit): 198:30, 198:65, 198:102, 198:103
+- Colophon entries: 193:1, 194:1, 195:1, 196:1, 197:1, 198:1
+- PHAL: 194:23, 194:27, 194:28, 194:34, 194:37, 194:76, 194:78, 194:80, 195:5, 195:6, 195:8, 195:9, 195:10, 195:11, 195:12, 195:14, 195:15, 195:16, 195:19, 195:21, 195:22, 195:23, 195:24, 195:29, 195:30, 195:31, 195:33, 195:34, 195:36, 195:37, 195:39, 195:40, 195:41, 196:2, 196:3, 196:4, 196:5, 196:6, 197:5, 197:10, 197:11, 198:3, 198:4, 198:41, 198:42, 198:93, 198:94, 198:95, 198:96, 198:110
+- VARNA: 195:14, 195:15, 195:18
+- STRI: 192:77, 192:85, 192:89, 193:35, 193:57, 194:19, 195:23, 198:94, 198:96, 198:110
+- NARAK: 195:21
+- ATMA: 196:5, 198:53
+- Sensitive entries and readings to check first: see the Part 19 writer and verifier reports in reports.txt; every flagged entry also has a reviewNote.
