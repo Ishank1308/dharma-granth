@@ -19206,6 +19206,20 @@
       "verseCount": 3
     }
   ],
+  "bhaktamal": [
+    {
+      "id": 1,
+      "title": "Purvardha",
+      "titleSanskrit": "पूर्वार्द्ध",
+      "verseCount": 27
+    },
+    {
+      "id": 2,
+      "title": "Uttarardha",
+      "titleSanskrit": "उत्तरार्द्ध",
+      "verseCount": 187
+    }
+  ],
   "vamanpuran": [
     {
       "id": 1,

@@ -770,6 +770,20 @@ export const scriptureCatalog: ScriptureMeta[] = [
     hasData: true,
   },
   {
+    id: "bhaktamal",
+    title: "Shri Bhaktamal",
+    titleSanskrit: "श्रीभक्तमाल",
+    titleIast: "Śrī Bhaktamāla",
+    category: "stotra",
+    description:
+      "The Bhaktamal ('Garland of Devotees') of Nabhadas, disciple of Agradas: 214 verses in Brajbhasha, most of them chhappays, that name and praise the devotees, from the avatars and the devotees of the Puranas to the acharyas of the four sampradayas and the saints of Nabhadas's own day. Given here is the complete mool as printed in the 1914 Lucknow edition with Rooplakla's Bhaktisudhasvad tilak, in its two parts: purvardha (verses 1-27) and uttarardha (verses 28-214). Priyadas's kavitt tika, the tilak and meanings are not yet added.",
+    author: "Nabhadas",
+    totalChapters: 2,
+    totalVerses: 214,
+    tags: ["Bhakti","Nabhadas","Agradas","Brajbhasha","Saints","Devotees","Sampradaya","Chhappay","Hagiography"],
+    hasData: true,
+  },
+  {
     id: "vamanpuran",
     title: "Vamana Purana",
     titleSanskrit: "वामनपुराण",

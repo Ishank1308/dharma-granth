@@ -131,6 +131,7 @@ const BY_BOOK: Record<string, EmblemName> = {
   durgasaptashati: 'yantra',
   naradabhaktisutra: 'veena',
   shandilyabhaktisutra: 'lotus',
+  bhaktamal: 'lotus',
   // Vedas
   yajurveda: 'kalasha',
   samaveda: 'veena',

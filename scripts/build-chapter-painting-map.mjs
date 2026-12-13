@@ -144,6 +144,8 @@ const CURATED = {
   viduraniti: { ...range(1, 8, 'palace'), 1: 'manuscript', 8: 'dawn' },
   naradabhaktisutra: list('lotus'),
   shandilyabhaktisutra: range(1, 3, 'lotus'),
+  // Nabhadas's garland of devotees, in its two parts.
+  bhaktamal: range(1, 2, 'lotus'),
   nityakarmakriya: list('dawn', 'yajna', 'temple', 'temple', 'dawn'),
   // Hand-chosen for all 35 adhyayas; the photos are set to match in lib/scripture-bhava.ts.
   kalkipuran: list('dusk', 'lotus', 'kailash', 'palace', 'palace', 'lotus', 'temple', 'temple', 'lotus', 'temple', 'ashram', 'ashram', 'palace', 'kurukshetra', 'kurukshetra', 'forest', 'lanka', 'palace', 'cosmos', 'kurukshetra', 'kurukshetra', 'kurukshetra', 'kurukshetra', 'temple', 'lotus', 'lotus', 'forest', 'palace', 'devi', 'ashram', 'temple', 'lotus', 'dawn', 'ganga', 'dawn'),

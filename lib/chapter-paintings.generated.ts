@@ -51,6 +51,7 @@ export const CHAPTER_PAINTING_CODES: Record<string, string> = {
   "matsyapuran": "-ivqpgvqpfofpqodrrrrgkgtkdvkprkkpqkjpqtkpeoneqaaeeeppgqgpqenhqodnqgdgqqdpqptqqpdptadpqodpkiekeedpppppqgdgggggcgggqgdgdibkgiipttdtlllaalaaladtaoepgdaaqaaaahghhoaiuuppppppaotpaodp",
   "lingapuran": "-hhceehcccochccqbhohpqhdpqqhhrrdphehpqhdsrohhhhhghhgeotdtthftttdphkkpmhhphhhhhdhpqrhpdhhcrccpphdhhhhphndhhndh",
   "kurmapuran": "-iivnqqdooodeqodphhhhoomphmdhhodhghggggtatotpicdisddcqodpcohpqcdqroreqirprreqeocphhqlhhhhqgdgghh",
+  "bhaktamal": "-pp",
   "manusmriti": "-ovvvvvkvvvvr",
   "vivekchudamani": "-v",
   "brahmasutra": "-vvvv",

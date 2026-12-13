@@ -59,6 +59,7 @@ export const SCRIPTURE_NAMES: Record<string, { title: string; titleSanskrit: str
   "shivasamhita": { title: "Shiva Samhita", titleSanskrit: "शिवसंहिता" },
   "yogarasayanam": { title: "Yoga Rasayanam", titleSanskrit: "योगरसायनम्" },
   "vinayapatrika": { title: "Vinaya Patrika", titleSanskrit: "विनयपत्रिका" },
+  "bhaktamal": { title: "Shri Bhaktamal", titleSanskrit: "श्रीभक्तमाल" },
   "vamanpuran": { title: "Vamana Purana", titleSanskrit: "वामनपुराण" },
   "vayupuran": { title: "Revakhanda (Vayu recension)", titleSanskrit: "रेवाखण्ड (वायुपुराण पाठ)" },
   "viduraniti": { title: "Vidura Niti", titleSanskrit: "विदुरनीति" },
