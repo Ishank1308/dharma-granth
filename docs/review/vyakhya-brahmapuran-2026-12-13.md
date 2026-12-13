@@ -1,8 +1,8 @@
 # Brahma Purana (brahmapuran) व्याख्या hand-over
 
-Status: 1083 entries in all.json (files brv000-brv072, keys 246:1 to 230:70 in br_miss.json order, not yet on master), 1019 high, 64 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+Status: 1443 entries in all.json (files brv000-brv096, keys 246:1 to 226:58 in br_miss.json order, not yet on master), 1373 high, 70 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
 
-Parts handed over so far: 3; parts.json lists the keys new in each part (part 3: 360 keys, 236:67 to 230:70).
+Parts handed over so far: 4; parts.json lists the keys new in each part (part 4: 360 keys, 230:71 to 226:58).
 Order: chapters run from 246 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly.
 
 ## How it was checked
@@ -80,20 +80,26 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 231:90: First half ('इष्टवादस् तपो नाम तपो हि स्थविरीकृतः') is obscure; the second half (qualities and works purify each other) is clear and is stated with confidence.
 - 230:23: First half ('सदा सपौरुषं चेतो भावि विप्र') is unclear: 'विप्र' may be a vocative or a slip for a locative; the text gives both possible senses and says neither is certain.
 - 230:54: Printed compound 'शालाद्याहारिभार्याश्' is hard to split (possibly 'शालाद्याः हारिभार्याः'); the text gives the clear part (friends from the wife's side) and says the rest is uncertain.
+- 229:42: The compound 'भूयो ऽर्थधर्मार्थजिगीषितैव यत्' is hard to parse (the site English reads it as a wish beyond wealth and dharma); the text says plainly that its sense is uncertain; the rest of the verse is clear. Speaker is कामदमन's past self to Vishnu.
+- 228:30: First compound of the verse is unclear; text says the sense is uncertain. Marked low.
+- 228:34: Oath list; sense of 'गृहेष्ट्या पातके' and of 'द्विजाधम' is flagged as uncertain in the text.
+- 228:37: List of sins in an oath; the last phrase 'श्रवणे ऽधमे' cannot be construed with certainty and the text says so; 'षण्ढ' and 'अयाज्ययाजक' appear only as items of the list.
+- 228:98: Corrected: 'मुक्ता' (fem. sg.) goes with 'भिक्षा', not the cows; the draft had him abandon the cows. What exactly the fault was (spurning dusty alms, ignoring the theft, or 'रजसा' as rajas) is not clear from the Sanskrit; the text says so.
+- 227:28: The compound 'ऋग्द्व्यष्टकसमन्वितान्' is obscure or corrupt (perhaps for ऋद्ध्यष्टक, the eight powers, but uncertain); the text says so rather than guessing. Rest of the verse is clear. PHAL added.
 
 ## Caveats (constant: keys)
 
-- ATMA (1): 230:25
+- ATMA (8): 230:25, 229:53, 229:82, 229:83, 229:85, 229:87, 228:89, 228:150
 - AUSHADH (1): 246:31
-- HINSA (1): 231:63
-- KAMA (2): 243:4, 231:23
+- HINSA (7): 231:63, 229:49, 229:50, 229:51, 229:60, 226:18, 226:42
+- KAMA (8): 243:4, 231:23, 228:29, 228:122, 228:123, 228:124, 228:125, 228:140
 - NARAK (9): 243:17, 234:42, 234:43, 234:44, 234:45, 234:46, 234:47, 234:48, 234:49
-- NINDA (10): 231:13, 231:48, 231:49, 231:50, 230:37, 230:39, 230:44, 230:48, 230:49, 230:50
-- PHAL (32): 246:4, 246:6, 246:14, 246:16, 246:18, 246:19, 246:20, 246:21, 246:22, 246:23, 246:24, 246:25, 246:26, 246:27, 246:28, 246:29, 246:30, 246:31, 246:32, 246:33, 246:34, 246:35, 246:37, 246:40, 231:53, 230:59, 230:61, 230:62, 230:63, 230:64, 230:65, 230:70
-- STRI (11): 246:36, 236:68, 231:11, 231:40, 230:16, 230:18, 230:21, 230:28, 230:29, 230:30, 230:31
-- VARNA (15): 246:18, 241:31, 236:68, 231:5, 231:6, 231:12, 231:13, 231:15, 231:28, 231:36, 231:54, 230:36, 230:37, 230:52, 230:70
+- NINDA (12): 231:13, 231:48, 231:49, 231:50, 230:37, 230:39, 230:44, 230:48, 230:49, 230:50, 229:16, 229:17
+- PHAL (82): 246:4, 246:6, 246:14, 246:16, 246:18, 246:19, 246:20, 246:21, 246:22, 246:23, 246:24, 246:25, 246:26, 246:27, 246:28, 246:29, 246:30, 246:31, 246:32, 246:33, 246:34, 246:35, 246:37, 246:40, 231:53, 230:59, 230:61, 230:62, 230:63, 230:64, 230:65, 230:70, 229:13, 229:64, 229:65, 229:66, 228:5, 227:6, 227:7, 227:8, 227:9, 227:10, 227:11, 227:12, 227:13, 227:14, 227:18, 227:19, 227:20, 227:21, 227:22, 227:23, 227:24, 227:25, 227:26, 227:27, 227:28, 227:29, 227:30, 227:31, 227:32, 227:33, 227:34, 227:35, 227:36, 227:37, 227:38, 227:39, 227:40, 227:41, 227:42, 227:43, 227:44, 227:45, 227:46, 227:47, 227:48, 227:49, 227:50, 226:8, 226:49, 226:50
+- STRI (19): 246:36, 236:68, 231:11, 231:40, 230:16, 230:18, 230:21, 230:28, 230:29, 230:30, 230:31, 230:75, 230:76, 230:79, 229:25, 228:25, 228:27, 228:29, 228:51
+- VARNA (24): 246:18, 241:31, 236:68, 231:5, 231:6, 231:12, 231:13, 231:15, 231:28, 231:36, 231:54, 230:36, 230:37, 230:52, 230:70, 230:71, 230:79, 230:80, 229:6, 228:25, 228:58, 228:59, 228:99, 227:32
 
-## Review notes (673)
+## Review notes (922)
 
 - 246:2: Sense of 'जातिशुद्ध' (purity of kind/form) is not spelled out by the verse; the text says so.
 - 246:4: Verse has no verb; the sentence runs on to 246:5. PHAL added for 'सर्ववाञ्छाफलप्रदम्'.
@@ -768,3 +774,252 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 230:68: Describes the strict duties of the twice-born; no group is ranked, so no caveat.
 - 230:69: Printed 'यजन्ति' read as 'जयन्ति' (win), as in 230:70 and 230:74 and the site English. The verse describes the twice-born's hardship and promises no merit to the reader, and ranks no group, so no caveat.
 - 230:70: Shudra's duty of service and its promised reward, ranked against the twice-born; VARNA and PHAL added.
+- 230:71: Varna-based food rules: the Shudra is praised as 'sadhu' for having fewer restrictions; VARNA caveat added. Printed 'पापेषु' (sins) sits oddly beside food and may be a corruption; the text says only the food rule is certain.
+- 230:75: Statement about women attaining their husband's world through service; STRI caveat added (PHAL removed: a teaching about the ages, not a rite's merit). Sentence continues in the next key.
+- 230:76: Third 'sadhu' is said of women; STRI caveat added. Completes the sentence of 230:75.
+- 230:79: Shudras and women said to accomplish dharma through service; VARNA and STRI caveats added. Sentence continues from 230:78.
+- 230:80: Calls Kali, Shudras and women 'most blessed' for the ease of dharma, against the hardship of the twice-born; praise, not ranking; VARNA caveat added. Sentence continues in the next key.
+- 230:82: Last verse of the Kali-yuga section; Vyasa speaking to the sages. 
+- 229:1: Sages speak, recalling the Ekadashi vigil and the singer from the previous chapter. The chandala's devotion is honoured; no VARNA caveat needed.
+- 229:4: Half sentence: the verb and subject come in 229:5.
+- 229:5: Sentence continues from 229:4.
+- 229:6: Ladder of attainments places birth as a brahmin as one step above ordinary human birth; VARNA caveat added.
+- 229:8: The Purana here treats worship of other gods as a stage on the way; no condemnation in this verse. Sentence continues in 229:9.
+- 229:10: The Purana presents a graded path of worship: Agni, Surya, Shankara, then Keshava; read as that text's own sequence.
+- 229:12: Same graded path as 229:10-11; no ranking of persons.
+- 229:13: Promise of bhukti and mukti for worship of Vasudeva; PHAL caveat added.
+- 229:14: Sages ask Vyasa why some people are not Vaishnavas.
+- 229:16: The verse speaks of those of 'asuric' nature slandering Hari; NINDA caveat added. Text as the Purana's doctrine, not a judgement of any community.
+- 229:17: Harsh phrase 'narādhama' about those deluded by Maya; NINDA caveat added; the explanation does not apply the word to any real group.
+- 229:20: Speaker taken as Vyasa from 'gadato mama' in 229:21.
+- 229:21: The 'brahmin' is not named in this verse; later verses show he is the sage Sutapa, Kamadamana's former birth.
+- 229:22: The word 'nagare' in the printed text does not clearly attach to a name; Kamadamana is taken as the pure son of the king Agnidhra.
+- 229:25: Father's argument about wives as the root of happiness; STRI caveat added. It is the father's view within the story.
+- 229:27: The three feminine adjectives agree with 'namanurupata'; how the name relates to the Vaishnava way is not spelled out in this verse.
+- 229:28: The feminine gerundive in the second line agrees with नामानुरूपता of 229:27; 229:31 answers it directly.
+- 229:29: Father's fear of the family falling into hell for lack of progeny; no torments described, so no NARAK caveat.
+- 229:30: His own words begin in 229:31. The link of 'saṃsmṛtya' to his memory of past births is inferred from 229:32-35.
+- 229:33: Start of Kamadamana's list of past births; the word 'dvija' in a list of animals is read as bird.
+- 229:34: Nominal list that continues the verb of 229:33 (प्राप्तानि मया). Speaker is the king's son कामदमन to his father आग्नीध्र (229:22-24, 27).
+- 229:35: 'नदीश्वर' (lord of rivers) is explained as the ocean only as the usual Puranic sense, flagged in the text. Speaker is कामदमन to his father.
+- 229:36: Speaker is कामदमन to his father; 'इतस् तृतीये' read as the third birth back from this one, following the plain sense.
+- 229:37: Speaker is कामदमन recalling his third-previous birth as the sage सुतपा; the name's meaning is read from its Sanskrit parts only.
+- 229:38: Speaker is कामदमन recalling the birth as सुतपा. The verse describes vows and fasts as devotion; no merit is promised to the reader, so no PHAL.
+- 229:39: Speaker is कामदमन narrating his past birth; Vishnu's words are quoted inside the narration.
+- 229:40: The printed ending 'जनार्दनो ऽहम्' is awkward; read as the vocative 'Janardana' because the context and sense require it. Speaker is कामदमन narrating his past self addressing Vishnu.
+- 229:41: Speaker is Vishnu (मधुकैटभारिः) in कामदमन's narration. The boon offered is part of the story, not a promised fruit to the reader, so no PHAL.
+- 229:42: The compound 'भूयो ऽर्थधर्मार्थजिगीषितैव यत्' is hard to parse (the site English reads it as a wish beyond wealth and dharma); the text says plainly that its sense is uncertain; the rest of the verse is clear. Speaker is कामदमन's past self to Vishnu.
+- 229:43: Speaker is Vishnu in कामदमन's narration. 'नृसिंहमुख्यः' is rendered as 'chief among man-lions' (epithet, not a reference to the Narasimha avatar); the text keeps it as an epithet.
+- 229:44: Speaker is Vishnu telling Sutapas of Narada. The Narada-maya story is well known elsewhere; this note records that the text here begins that story, told by Vishnu.
+- 229:45: Speaker is Vishnu to Sutapas. 'अतिमूढभावात्' is Vishnu's own phrase about both devotees; explained neutrally as a trait of the story, no insult intended.
+- 229:46: Speaker is Vishnu (the 'मयोक्तः' is his). Well-known story of Narada and the maya, told in first person by Vishnu inside कामदमन's narration.
+- 229:47: 'स्वधर्मणे' may be the prince's name (229:49 has सुधर्मणः); the final 'महर्षिः' does not construe cleanly and is explained as a reminder that the bride is Narada, hedged in the text. Speaker is Vishnu retelling Narada's story.
+- 229:48: Speaker is Vishnu; the subject of 'प्रतापवान्' is the Vidarbha prince (Sudharma) who married Sushila, as 229:49-50 show.
+- 229:49: War and the deaths of kings with sons and grandsons (HINSA). Speaker is Vishnu retelling Narada's story. 'सुयुद्ध' is read as 'fierce war'.
+- 229:50: Description of a battlefield after the slaughter (HINSA). The sentence continues in the next key. Speaker is Vishnu telling Narada's story.
+- 229:51: 'मातरम्' is the object of 'जगाम' (she went to her mother); the brothers, sons etc. are objects of 'गृह्य' in 229:52. Completes the battlefield-slaughter description (HINSA). Speaker is Vishnu.
+- 229:52: Funeral-pyre scene; no killing in this verse, so HINSA removed. Sentence continues into 229:53.
+- 229:53: Fire-entry (ATMA) inside Narada's maya story; 'पुनः मुनिर् नारदो ऽभूत्' read as returning to Narada. Speaker is Vishnu.
+- 229:54: Speaker (narrating the scene to Sutapa) is Vishnu; his words follow in the next key.
+- 229:55: Speaker is Vishnu (Keshava) to Narada; the closing words 'ततो ऽहम् एनं पुनर् एव चाह' are Vishnu's own narration.
+- 229:56: Speaker is Vishnu to Narada (first-person words inside the narration). 'दुर्विभाव्याम्' read as 'hard to conceive'.
+- 229:57: Speaker is Narada (a vow within Vishnu's retelling). The request for remembrance at the time of death is a prayer, not a promise to the reader, so no PHAL.
+- 229:58: Narada's request that the pyre-place become a tirtha; 'सहासं' is unclear in print and the text says so, taking only the general sense. Speaker is Narada within Vishnu's narration.
+- 229:59: Speaker is Vishnu, telling Sutapa ('द्विज') what he said to Narada; the draft had read 'द्विज' as addressing Narada. 'सितोदे' taken as locative 'in the white water' (the English reads it as a name).
+- 229:60: Prophecy of Shiva cutting off Brahma's head (the Kapalamochana motif); HINSA caveat added. Speaker is Vishnu. Only the sentence about release from the skull is in this verse; the well-known sticking of the skull is marked as other-text context.
+- 229:61: Speaker is Vishnu. Naming of the tirtha as Kapalamochana; no merit promised to bathers in this verse, so no PHAL.
+- 229:62: Speaker is Vishnu; the vocative 'द्विज' may address Narada or Sutapa, which does not affect the sense. 'अम्बुदवाहन' identified as Shiva from context (he bathed here in 229:61; 229:63 repeats that he never leaves). The second line is terse but its sense (brahmahatya does not remain in that field) is clear. Draft's low and PHAL removed: no merit is promised to a bather in this verse.
+- 229:63: Printed 'तदा विमुक्तेति' read by sandhi as 'तदा अविमुक्त इति' (Avimukta), which the verse's own logic ('न मोक्षत्य्') requires. The Kashi link is marked as tradition, not this verse. Praise of the tirtha only; no merit promised to a bather, so PHAL removed.
+- 229:64: Tirtha merit: liberation promised for the sinner who enters pure, heedful and meditating (PHAL). Speaker is Vishnu to Narada.
+- 229:65: Read with 229:64 and 229:66 as one sequence for the same sinner ('असौ'): Rudra-pishacha state, release, birth in a brahmin's home, Taraka at death (PHAL). VARNA constant removed: the verse does not rank people by birth; one plain sentence kept. 'रुद्रपिशाच' is not explained by the verse. Speaker is Vishnu.
+- 229:66: Promise of being taught the saving 'तारक' at death (PHAL); the verse does not say what the तारक is, so none is named. Speaker is Vishnu: the first line closes his words to Narada, the second is addressed to Sutapa ('द्विजवर्य').
+- 229:67: Speaker is Vishnu to Sutapas; 'स चापि विप्रः' is read as Narada (the brahmin of the story just told).
+- 229:68: Speaker is Vishnu until 'वेत्सि'; the second half returns to कामदमन's narration. 'द्विजातिः' is read as Sutapas.
+- 229:69: The verse names a chandala household as the place of the maya-birth and praises the girl's virtue (शीलगुणोपपन्ना); it ranks no one, so the VARNA constant was removed. Speaker is कामदमन to his father.
+- 229:70: Speaker is कामदमन; the husband is named सुबाहु here and मतङ्ग in 229:78; the text suggests मतङ्ग/मातङ्ग may denote his caste (chandala), marked as likely only.
+- 229:71: Speaker is कामदमन describing his maya-life. The disabilities of the children are stated as hardships only, treated with respect in the explanation.
+- 229:72: Speaker is कामदमन; the sage returns to his own form on entering the river. 'क्रियायोगरतः' is rendered as devoted to rites and duties.
+- 229:73: Speaker is कामदमन describing the husband's discovery. 'सुपुण्याम्' is read as 'very holy', qualifying the river.
+- 229:74: Speaker is कामदमन; the family gathers at the river. The text avoids guessing how the blind and deaf children perceived the scene beyond what is stated.
+- 229:75: Speaker is कामदमन narrating; the sentence continues in the next key. In the sense the brahmins' reply begins here.
+- 229:76: Speaker is कामदमन; the brahmins' reply to the husband, completing the sentence of 229:75.
+- 229:77: Speaker is कामदमन to his father (क्षितीश); the words 'मैं ... था' are his own account of the memory. Both the sage and the chandala wife are the same person in the story.
+- 229:78: Speaker is कामदमन to his father, quoting what he said to the husband (here called मतङ्ग; the husband was named सुबाहु in 229:70). The harsh word 'मौर्ख्य' is the speaker's own word and reported neutrally.
+- 229:79: Speaker settled from the chapter: Kamadamana narrates to his father; the previous verse is his question to Matanga.
+- 229:80: Printed 'कृतापि' is a slip for 'कृपापि' (pity); the metre fits either and only 'कृपा' gives sense with 'यथा यथा ... तथा तथा'. The explanation does not quote the slip.
+- 229:81: 'स्व' in 'स्ववंशवृत्तान्तम्' refers to the subject (the speaker), so he told his own story; the draft had read it as Matanga's family. What the account contained is not stated; the text marks its inference as such. Entry into the water leads to death in 229:82-83 (caveat there).
+- 229:82: Entering tirtha water and dying (death stated in 229:83): ATMA. PHAL removed: this is a story event, not merit promised to a reader or bather. The text notes the chandala is the one raised to heaven.
+- 229:83: Death in tirtha water (ATMA); PHAL removed as this is a story event. Speaker is Kamadamana addressing his father (नृपवर्य).
+- 229:85: Austere vow that wastes the body before ascending to heaven (ATMA). PHAL removed: heaven here is a story event, not merit promised to the reader.
+- 229:86: 'सो ऽहं ... त्यक्तशुभाशुभेच्छः' is a nominal sentence (implied 'अस्मि'): Kamadamana's present state, the answer to his refusal to marry (229:27); the draft had read it as a future resolve. Second half is the narrator (Vyasa); sentence continues in 229:87.
+- 229:87: Giving up the body at a tirtha (ATMA); PHAL removed as heaven here is a story event. Narrator is Vyasa. 'सहपुत्रपौत्रः' sits oddly with Kamadamana's refusal to marry; the text says so without guessing.
+- 229:88: Speaker is Vyasa to the sages: they asked about Vishnu's maya in 229:19 and he began the story in 229:21 ('शृणुध्वं गदतो मम'). The verse names Sutapa/Narada only through the wider chapter.
+- 228:1: Speaker not named in the verse; taken as Vyasa, whom the sages address in 228:6 and who answers in 228:7; this is part of a sentence that ends in 228:5.
+- 228:2: The verse only lists items. Part of a sentence ending in 228:5.
+- 228:3: Plain ritual list; 'प्रदक्षिणा' sense is the standard one. Part of a sentence ending in 228:5.
+- 228:4: Plain ritual; the sentence continues into 228:5.
+- 228:5: Phala-shruti: the highest abode of Vishnu promised; PHAL added.
+- 228:6: Speaker settled by the vocative 'महामुने': the sages ask Vyasa.
+- 228:8: Present tense 'आस्ते' for Vishnu in the city is as printed; no identification of Avanti with a modern city is made.
+- 228:9: The Chandala is the hero of the story; the verse is read as praising his conduct. No caveat since the verse ranks nobody by birth.
+- 228:11: Five notes counted from the printed compound; the verse's sentence continues into 228:12.
+- 228:16: Sentence continues into 228:17; 'विभीतक' is the baheda tree, as printed.
+- 228:18: Quoted words are the Chandala's. 'प्रातर्' is the printed word and the next verse says 'श्वः'.
+- 228:22: Speaker: the Chandala to the Brahmarakshasa; the oath formula continues to 228:38.
+- 228:23: 'द्यौः' and the sun, moon, fire, wind, earth, water, mind, day-night, Yama and the two twilights are named in the verse; the sense of 'द्यौः' as sky is the standard one.
+- 228:24: Oath list of grave sins; the verb of the oath sentence comes in 228:38.
+- 228:25: Oath list; 'वृषली' marriage and food rules: VARNA added; 'वन्ध्यापति' counted as a sin: STRI added. Senses of 'देवलक' and 'वन्ध्यापति' are the standard dictionary senses.
+- 228:26: Oath list; 'पृष्ठमांस' as backbiting is a possible figurative reading, flagged in the text; meat items are a list of sins here, not a rite.
+- 228:27: Oath list; 'दिधिषूपति' glossed by the Amarakosha sense (husband of a twice-married woman); the exact fault meant by 'सूतक' is not stated, as the text says; STRI added for the remarriage term.
+- 228:28: Oath list; the tithi list is completed in 228:29.
+- 228:29: Oath list continues; marital and menstrual rules, stated non-graphically: KAMA and STRI added.
+- 228:30: First compound of the verse is unclear; text says the sense is uncertain. Marked low.
+- 228:31: Sense of 'मधुघातिन्' is uncertain; text flags it as a possibility.
+- 228:32: Oath list; 'स्त्रीबालहन्तृ' is a sin named in the list, no violence is described.
+- 228:33: Oath list; no doctrine is condemned, only reviling of revered persons and kin.
+- 228:34: Oath list; sense of 'गृहेष्ट्या पातके' and of 'द्विजाधम' is flagged as uncertain in the text.
+- 228:35: Oath list; the seniority sense of 'परिवित्त/परिवेदी' is the standard dharmashastra sense, stated as tradition in the text.
+- 228:36: Oath-list continues in 228:37-38; speaker (the chandala) and listener (the rakshasa) fixed from the vocative and the chapter.
+- 228:37: List of sins in an oath; the last phrase 'श्रवणे ऽधमे' cannot be construed with certainty and the text says so; 'षण्ढ' and 'अयाज्ययाजक' appear only as items of the list.
+- 228:39: Speaker of the first line is Vyasa narrating; the rakshasa speaks in the second line. Chandala is called मातङ्ग as in the text; the story honours his word.
+- 228:40: 'कुणपाशेन' is an epithet (corpse-eater) of the rakshasa, not a name; श्वपाक is the text's word for the chandala.
+- 228:41: The verse does not say why the flowers were washed or who the brahmin was; text avoids guessing.
+- 228:42: The vigil is the monthly Ekadashi practice of 228:10-12; the chandala stands outside the temple, so the text says plainly that exclusion by birth is not endorsed and that the story honours him (228:58-59).
+- 228:44: The passer-by is unnamed in the verse; his speech begins in 228:45.
+- 228:45: The speaker is the unnamed passer-by of 228:44; argument is quoted in the text as his, not endorsed over the chandala's reply.
+- 228:46: Argument for self-preservation put in the passer-by's mouth; the chandala answers in the next verses.
+- 228:47: Half verse: the sentence continues in 228:48.
+- 228:49: Next verse (228:50) gives the Manu citation; the verdict of 'मूढ' is the passer-by's, not the narrator's.
+- 228:50: The passer-by attributes this verse to Manu; the attribution is his and is not asserted in the text; it is rebutted by the chandala in the following verses; no caveat added.
+- 228:51: Passer-by's argument (exceptions list including 'स्त्रीषु'); STRI added because the verse mentions untruth permitted in matters touching women; the chandala rebuts it in the next verses.
+- 228:53: The verse states a Puranic view of order resting on truth; no modern science is implied.
+- 228:55: The line 'सत्यं स्वर्गसमायातम्' links truth with heaven; the exact sense of 'समायातम्' is left general. No PHAL: this is the chandala's praise of truth, not merit promised for a rite.
+- 228:58: VARNA added: the rakshasa's praise ('I do not take you for a Matanga') reflects birth-based categories while honouring the man's truthfulness; the story sides with his character.
+- 228:59: VARNA added: 'by this deed I consider you a brahmin' ranks by conduct but still uses the varna frame; the line after 'यत् किंचित्' is syntactically loose, sense kept to the question asked.
+- 228:61: 'स्थितेनानम्रमूर्तिना' splits either as आनम्र (bowed, humble) or अनम्र (upright); the text gives both and prefers 'bowed'.
+- 228:63: The reason for the laughter is not stated in the verse; the text marks the guess as such.
+- 228:64: The verse asks for the 'vigil' itself; the word 'fruit' enters in later verses.
+- 228:68: The verse does not state why the chandala refuses; none is supplied.
+- 228:72: The chandala's reason for refusing to go home is not stated; the text says so.
+- 228:73: No PHAL: the rakshasa asks for the merit of the song within the story; nothing is promised to the reader.
+- 228:74: Half verse: the sentence continues in 228:75.
+- 228:79: The sentence runs on into 228:80; 'यजमान' and 'नृप' are taken together as a royal patron.
+- 228:80: The verbs in 79-80 slip from first to third person in the printed text (text may be corrupt); sense taken as Somasharma's own account. The sentence runs on into 228:81.
+- 228:81: Speaker is the brahmarakshasa (the former Somasharma, named in 228:78) speaking in first person to Matanga; the previous verse is cited for the earlier sacrifice.
+- 228:82: Sentence runs on to 228:83 which carries the verb 'died'. 'राक्षसे क्षणे' is not explained by the verse; the text says so.
+- 228:83: Gender check: 'विवर्जितम्' is neuter and agrees with the sacrifice done, not with the speaker.
+- 228:86: Matanga is called 'चाण्डाल' in the verse; the story honours his devotion.
+- 228:87: The transfer of merit is the story's own idea; no PHAL caveat added since the verse itself promises no fruit to the reader. Meaning of 'आमन्त्र्य' kept general.
+- 228:89: ATMA: the rakshasa fasts to death at Prithudaka; caveat added. No PHAL: his release is a story event, not merit promised to the reader.
+- 228:90: Tirtha power (Prithudaka) brings the rakshasa to Brahmaloka: a story event, not merit promised to the reader, so no PHAL; the text presents it as the story's faith.
+- 228:92: The Sanskrit 'गदतो मम' is Vyasa's first person; kept in quotes. Sentence continues in 228:93.
+- 228:94: Place names (कोकामुख, स्कन्द, धाराचक्र) given as printed; no identification added. The text avoids claiming links to other chapters.
+- 228:96: No PHAL: the cleansing and the memory of past births are what Matanga gains in the story, not merit promised to the reader. 'चाण्डालवंशजः' is only a descriptor; the story honours Matanga.
+- 228:98: Corrected: 'मुक्ता' (fem. sg.) goes with 'भिक्षा', not the cows; the draft had him abandon the cows. What exactly the fault was (spurning dusty alms, ignoring the theft, or 'रजसा' as rajas) is not clear from the Sanskrit; the text says so.
+- 228:99: VARNA: birth as chandali is shown as a result of a fault; caveat added. Dying on the Narmada bank is only a plain fact here, no ATMA.
+- 228:100: Corrected: this Varanasi brahmin is Matanga's NEXT birth (after dying on the Narmada bank, 228:99), not an earlier one. Verse calls him both 'मूर्ख' and 'ब्राह्मणवर'.
+- 228:106: Sentence continues in 228:107; the content of the message is not stated in this verse.
+- 228:107: The verse is compressed; the second clause is read as asking that Urvashi be told the message and that the Siddha report her reply.
+- 228:108: Corrected: the opening 'बभूव' completes 228:107 ('the brahmin became joyful'); the draft had called it an odd word.
+- 228:109: 'काशिपतिं द्विजम्' read literally; the verse gives no further sense, and the hedge is stated in the text.
+- 228:111: Corrected: 'न जानामि' is Urvashi's words quoted by the Siddha ('माम् उवाच'), not the Siddha saying he does not know; settled by 228:109.
+- 228:112: Corrected: 'कथं वेत्सि' asks how Urvashi could come to know him, settled by her answer in 228:114-115; the draft read it as a challenge and called it unclear.
+- 228:114: Sentence continues in 228:115. Urvashi speaks directly to the Siddha here.
+- 228:116: Sentence continues in 228:117.
+- 228:117: 'शकट' settled: in the vow it means a cart (a mock vow, hence 'उपहासक' in 228:119); Urvashi later exploits the word with a sweet called शकट (228:129, 133, 136 'काष्ठमय').
+- 228:121: The vocative 'मुने' is odd here; speaker is Vyasa to the sages and the word is not built upon.
+- 228:122: KAMA: desire arising on seeing Urvashi; kept non-graphic.
+- 228:123: KAMA: continued rise of desire; kept short and non-graphic.
+- 228:124: KAMA: Urvashi invites the Brahmin to state his wish; non-graphic note.
+- 228:125: Half verse; sentence continues in 228:126. KAMA: a request for union, kept short and non-graphic.
+- 228:140: Verse speaks of the brahmin being love-tormented; short note only; KAMA caveat added.
+- 228:150: Death at Rupatirtha within the story; ATMA caveat added. No PHAL: it is a character's fruit, not a promise to the reader.
+- 228:151: This verse completes 228:150; the Pururavas story itself is not retold beyond the verse.
+- 228:152: Closing summary of Satyatapas's story; PHAL removed, since it states a character's fruit, not a promise to the reader.
+- 227:1: Speakers are the Naimisha sages addressing Vyasa (vocative in 227:2-4); lines of speaker not printed.
+- 227:4: Speakers are the Naimisha sages; vocatives सर्वज्ञ, मुनिसत्तम address Vyasa.
+- 227:6: Promise of liberation through initiation and worship; PHAL caveat added.
+- 227:7: Promises of heaven, liberation and wishes for devotees; PHAL caveat added.
+- 227:8: Simile promising wishes fulfilled through Krishna; PHAL caveat added. 'कृष्णान्' (here and 227:9) is probably a slip for 'कृष्णात्' (from Krishna); the sense is clear.
+- 227:9: Simile of the wish-fulfilling tree; PHAL caveat added.
+- 227:10: Fruits of all four purusharthas promised for worship; PHAL caveat added.
+- 227:11: Promise of rare wishes for pure worship; PHAL caveat added.
+- 227:12: Promise that nothing is unattainable for constant devotees; PHAL caveat added.
+- 227:13: Praise of constant devotees of Hari; PHAL caveat added.
+- 227:14: Lists all varnas, women and antyaja as equal in worship; PHAL caveat added. No VARNA: the verse ranks no one.
+- 227:16: Sentence continues through 227:19; the main verb is in 227:19.
+- 227:17: Sentence continues through 227:19; descriptive passage on the body, not a hell passage.
+- 227:18: Description of the celestial vehicle of devotees; PHAL caveat added.
+- 227:19: Promise of heavenly reception for devotees; PHAL added.
+- 227:20: Time spans in manvantaras as printed; merit of worship promised, PHAL added.
+- 227:21: Merit promised to devotees; PHAL added.
+- 227:22: Merit promised to devotees; PHAL added. Sentence continues into 227:23.
+- 227:23: Merit promised to devotees; PHAL added. Continues the sentence begun in 227:22.
+- 227:24: Merit promised to devotees; PHAL added. 'गुणान्वितम्' read as an adjective of the moon-world.
+- 227:25: Completes the sentence begun in 227:24; merit promised, PHAL added.
+- 227:26: Merit promised to devotees; PHAL added.
+- 227:27: Merit promised to devotees; PHAL added. Sentence continues into 227:28.
+- 227:28: The compound 'ऋग्द्व्यष्टकसमन्वितान्' is obscure or corrupt (perhaps for ऋद्ध्यष्टक, the eight powers, but uncertain); the text says so rather than guessing. Rest of the verse is clear. PHAL added.
+- 227:29: Merit promised to devotees; PHAL added.
+- 227:30: Merit promised to devotees; PHAL added. 'अनुत्तमम्' is read as praise of this stage, not final supremacy.
+- 227:31: Merit promised to devotees; PHAL added.
+- 227:32: Mentions rebirth in the foremost brahmin family; VARNA added. PHAL for the promised fruits.
+- 227:33: Continues 227:32 (birth in a brahmin family); the VARNA caveat stands on 227:32. PHAL for the promised fruits.
+- 227:34: Merit promised to devotees; PHAL added. The verb comes in 227:35.
+- 227:35: Merit promised to devotees; PHAL added. 'यदा' clause completes in 227:36.
+- 227:36: Merit promised to devotees; PHAL added. 'अक्षय' here and the hundred-manvantara measure in 227:37 sit side by side; text says so.
+- 227:37: Varaha's lifting of the earth is mentioned only as well-known background; PHAL added.
+- 227:38: Description of the devotees' divine form; merit promised, PHAL added.
+- 227:39: The large time-count is as printed; merit promised, PHAL added.
+- 227:40: Narasimha's protection of Prahlada is mentioned as well-known background only; PHAL added.
+- 227:41: Merit promised to devotees; PHAL added.
+- 227:42: Merit promised to devotees; PHAL added. Brahma's world appears again; text says so without a stated reason.
+- 227:43: Merit promised to devotees; PHAL added.
+- 227:44: The four-vyuha order is named only as well-known Pancharatra background; merit promised, PHAL added.
+- 227:45: Merit promised to devotees; PHAL added.
+- 227:46: The count 'लक्षकोटिशतत्रयम्' is given as printed; merit promised, PHAL added.
+- 227:47: Merit promised to devotees; PHAL added.
+- 227:48: 'वासुदेवैति' read as वासुदेव इति; 'विरूपाख्ये' (literally 'named virupa', taken as 'beyond form') is uncertain and the text says so; the locatives agree with 'परे तत्त्वे' in 227:49, so the sense is secure. PHAL added.
+- 227:49: Final liberation promised; PHAL added. Completes the sentence begun in 227:48.
+- 227:50: Closing promise of enjoyment and liberation for devotees of Vasudeva; PHAL added.
+- 226:1: Speaker of the narration is not printed (taken as Vyasa to the Naimisha sages); what Shiva had said is not stated in this verse.
+- 226:2: The mountain is not named in the verse; the Tripura story is mentioned only as well-known background.
+- 226:4: Epithet recalls the destruction of Daksha's sacrifice; only an address here, no violence narrated.
+- 226:7: Speaker not printed; taken as Shiva answering the sages (the vocative 'द्विजाः' and the first-person 'प्रपश्यामि' fit him).
+- 226:8: Promise of the supreme state for worshippers; PHAL added.
+- 226:9: The comparison with animal-like conduct is rhetorical emphasis; explained as such.
+- 226:10: The epithet 'भगनेत्रघ्न' alludes to the Daksha story; only an address here.
+- 226:11: Speaker not printed; taken as Shiva continuing his answer.
+- 226:12: Printed 'दशबाहुः' (ten-armed) taken as it stands; epithet of destroying the gods' enemies is not a call to violence.
+- 226:13: Shiva speaks in the first person ('मैं'); his statement of origin from Vasudeva follows this Purana's text.
+- 226:14: Speaker Shiva (verse 13 has 'अहम्' for Shiva); 'तस्य' = Hari of verse 11.
+- 226:18: HINSA: slaying of kings in battle foretold; the well-known Mahabharata story marked as context only.
+- 226:20: 'कार्यस्य च परस्य च' read tentatively as effect and the transcendent; sentence runs on into 226:21; stated as tentative in the text.
+- 226:21: Speaker Shiva speaks of himself ('अहम्'); the lotus-navel story is marked as the well-known story.
+- 226:22: 'श्रीगर्भः' is not explained by the verse; left as uncertain in the text.
+- 226:23: 'सर्वनागरिपुध्वजः' read as Garuda-banner by tradition; verse itself does not name Garuda.
+- 226:24: List item 'आरोहणप्रमाण' meaning (stature) is inferred; no verb in this verse, completed in 226:25.
+- 226:26: 'विरूपाक्ष' as epithet of Vishnu is uncertain in sense; left as printed.
+- 226:27: 'ब्रह्मदायकः' sense (Veda-knowledge or the supreme) is not settled by the verse.
+- 226:30: Verb 'समुत्पत्स्यति' sits in 226:31; text says so.
+- 226:31: Genealogy: names as printed.
+- 226:32: Genealogy: names as printed.
+- 226:33: Genealogy: names as printed; text names Daksha only as a link, no story added.
+- 226:34: Terse genealogy line; Daksha's daughter > Aditya > Manu read with the well-known Aditi-Vivasvan line, marked as such. Names as printed.
+- 226:35: Genealogy: names as printed; link between Ila and Budha not stated in the verse.
+- 226:36: Genealogy: names as printed.
+- 226:37: Reading 'शूर' as an adjective of Chitraratha (so that 226:38 'his younger son Shura' follows) is inferred; the text flags the doubt.
+- 226:38: Sentence runs into 226:39; 'तस्य' read as Chitraratha (see 226:37).
+- 226:40: Names Vasudeva / Anakadundubhi as printed; no etymology story added.
+- 226:42: HINSA: conquest of Jarasandha in battle; the Bhima story is marked as the well-known tale.
+- 226:43: Sentence continues in 226:44.
+- 226:44: 'संहननः' meaning (firm build) is tentative; sentence completes in 226:45.
+- 226:45: Sentence completes in 226:46 ('अर्चयन्तु'); 'भवन्तः' is plural: Shiva addresses the assembled sages.
+- 226:46: Sentence completes in 226:47.
+- 226:47: Shiva speaks in first person ('अहं', 'मे'); this is the Purana's Vaishnava claim presented as such. 
+- 226:48: Sentence completes in 226:49; speaker Shiva.
+- 226:49: PHAL: gods' pleasure and the fruit promised for taking refuge (completes in 226:50).
+- 226:50: PHAL: fame, glory and heaven promised to one who takes refuge in Keshava. 'स धर्मवान्' (teacher of dharmas) read as Keshava himself from context; the other reading is mentioned.
+- 226:52: Singular vocative 'पुरुषव्याघ्र' in a speech to many sages: addressee unclear, text says so.
+- 226:56: Terse; relation between 'तपः' and 'सज्जनाचरितम्' loosely stated; general sense given.
+- 226:57: Sentence completes in 226:58.
