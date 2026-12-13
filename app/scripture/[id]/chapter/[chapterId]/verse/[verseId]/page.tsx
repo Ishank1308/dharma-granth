@@ -10,6 +10,7 @@ import { preloadShlokaFont } from '@/lib/shloka-font';
 import { ChapterVisitRecorder } from '@/app/components/ChapterVisitRecorder';
 import { ReviewRequiredNotice } from '@/app/components/study/ReviewRequiredNotice';
 import { VerseAnswers } from '@/app/components/VerseAnswers';
+import { VerseLifeTopics } from '@/app/components/VerseLifeTopics';
 import { VerseReader } from '@/app/components/reader/VerseReader';
 import { getVerseInsight } from '@/lib/verse-insights';
 import { Breadcrumbs } from '@/app/components/Breadcrumbs';
@@ -457,11 +458,6 @@ export default async function VersePage(props: PageProps) {
       reference: c.labelEn,
       subtitleHi: c.labelHi,
     })),
-    ...(insightData?.situations ?? []).map((s) => ({
-      href: s.href.endsWith('/') ? s.href : `${s.href}/`,
-      reference: s.en,
-      subtitleHi: s.hi,
-    })),
   ]
     .filter((item, idx, arr) => arr.findIndex((x) => x.href === item.href) === idx)
     .slice(0, 3);
@@ -559,6 +555,7 @@ export default async function VersePage(props: PageProps) {
         parallelLinks={parallelLinks}
       >
         <VerseAnswers scriptureId={meta.id} chapterId={chapterId} verseId={String(params.verseId)} />
+        <VerseLifeTopics topics={insightData?.situations ?? []} />
         {!pedagogical && !explanation && <ReviewRequiredNotice className="mt-8" />}
         <VerseCompletion
           reference={ref}
