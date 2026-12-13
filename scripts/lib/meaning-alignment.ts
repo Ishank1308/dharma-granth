@@ -13,7 +13,8 @@
  * Sanskrit of a verse half a chapter away. Aligned text scores far above that baseline (Gita Hindi: 89% against 12%);
  * drifted text scores the same as the baseline (Shiva Purana Hindi: 2% against 1%). A chapter too small to measure
  * takes its book's verdict. English made for one verse at a time (`translationSource: "ai"`) is not measured or
- * removed.
+ * removed, and neither is printed English that an editor has matched to its verses by hand
+ * (`translationVerseChecked: true`, e.g. Narada Purana Adhyaya 86.1-52 from Tagare).
  *
  * Used when publishing, never on the source data. The reader then shows its "meaning not yet added" state, and
  * lib/verse-meaning.ts keeps those pages out of the sitemap.
@@ -87,7 +88,8 @@ const MEASURES = {
     pair: (v: Verse): [Words, Words] => [devanagariStems(str(v.hindi)), devanagariStems(str(v.sanskrit))],
   },
   translation: {
-    applies: (v: Verse) => str(v.translation).trim().length > 0 && v.translationSource !== 'ai',
+    applies: (v: Verse) =>
+      str(v.translation).trim().length > 0 && v.translationSource !== 'ai' && v.translationVerseChecked !== true,
     pair: (v: Verse): [Words, Words] => [englishNames(str(v.translation)), romanStems(str(v.transliteration))],
   },
 } as const;
