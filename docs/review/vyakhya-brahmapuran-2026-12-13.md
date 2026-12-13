@@ -1,0 +1,346 @@
+# Brahma Purana (brahmapuran) व्याख्या hand-over
+
+Status: 363 entries in all.json (files brv000-brv024, keys 246:1 to 240:26 in br_miss.json order, not yet on master), 333 high, 30 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+
+Parts handed over so far: 1; parts.json lists the keys new in each part (part 1: 363 keys, 246:1 to 240:26).
+Order: chapters run from 246 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly.
+
+## How it was checked
+
+Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sanskrit (the site has no usable Hindi for this book; English exists on about 9,000 of 13,797 keys and was used only as a hint). Then separate verifier agents (main model), who had not written them, construed every verse from the Sanskrit and the whole chapter, fixed wrong meanings, removed invented details and outside quotations, checked caveats and endings, and set confidence (high, or low only for corrupt or truncated Sanskrit). The lead re-ran chkv.sh on every file (keys, 170-290 words, nukta, first person, repetition, the site register check: 0 sentences to fix) and a loanword sweep.
+
+## Data problems in the site text
+
+- This edition drops most speaker lines (X उवाच); entries name the speaker from vocatives and context, with a reviewNote where uncertain.
+- Site Hindi in chapters 12 and 165 is misaligned OCR from another page of a Hindi edition; ignored.
+
+## Low confidence
+
+- 246:26: The word 'क्रियम्' (after 'यत् फलं') is unclear and the sentence is partly uncertain; text says so. PHAL: same fruit promised for reading or hearing.
+- 245:5: Subject and object of 'बुध्यते' are ambiguous (both neuter): avyakta knowing the 25th, or the 25th knowing avyakta; both readings given. Gloss of 24th/25th drawn from 245:8 and 245:10.
+- 245:6: Wording of 'ममात्मक इति श्रुतः' and its referent are unclear; text says so. Please read first.
+- 245:8: Second half is ambiguous: the 26th knows both the 25th and the 24th, or the 25th knows the 24th; both readings given in the text. No identification of the 26th is added.
+- 245:13: Printed adjectives 'निर्गुणाम्' and 'गुणयुक्ताम्' sit in tension; the text says so rather than guessing. Speaker Vasishtha inferred.
+- 245:21: 'कर्मजम्' (born of action) applied to the 26th is unusual; sense uncertain and said so. Speaker Vasishtha inferred.
+- 244:2: Second half is elliptical or corrupt: 'विंशकः' (twentieth) has no clear referent and its link to 'सर्गप्रलय' and 'विद्याविद्ये' is unclear; stated plainly in the text. First half read with 244:13 and 245:12.
+- 244:7: Text is compressed and ambiguous: 'तत्त्वानां परमेश्वरः' and 'विधिः' may qualify the avyakta or point to the 25th; both readings stated in the text. 'बुद्ध्या' read as 'of buddhi'.
+- 244:14: Second half unclear: read literally it calls the 'क्षेत्र' the twenty-fifth, which clashes with the 'क्षेत्रज्ञ' of 244:16-18; both readings stated. Site English follows the literal reading.
+- 244:15: Printed 'व्यक्तात्मनि' and 'तद् अहं' make the construction uncertain (context 244:13-16 is the withdrawal of the evolutes, so 'अव्यक्तात्मनि' may be meant); whether it is an instruction or a description of dissolution is unclear and stated in the text.
+- 244:16: First half clear; second half ('क्षेत्रज्ञो ऽपि ... क्षेत्रज्ञः संप्रणीयते') may mean the knower returns to its own state or is led into a higher knower; both stated in the text.
+- 243:11: Vasishtha answers from here. Second half ('yathA vakSye tattvagrAhI yathA bhavAn') can be read as praise of the king or as 'so that you grasp the truth'; left open in the text.
+- 243:18: Second half is compressed and the negation is only implied in the sandhi; the construction is uncertain, so the sense is given cautiously.
+- 243:26: Obscure verse ('vāyu eṣa pumāṃś caiva rasa ity abhidhīyate'); sense of the second half is uncertain. The female mark appears only in a list of genders called prakritic, so no STRI caveat.
+- 243:35: Textually unclear ('avasthātananīravaḥ' cannot be construed with certainty); whether 'samam' names an error or realised sameness is left open in the text.
+- 243:40: The phrase 'varjyasya varjyam ācāram' is obscure; only a literal rendering is given.
+- 243:49: Verbs 'नोपभुञ्जीत / भुञ्जीत' (literally 'enjoy/eat') and 'द्विकालं' do not fit the yoga context cleanly; the 'do not practise at these times' sense is inferred from context and the site English, and the text says so.
+- 243:58: Text is compressed/probably corrupt ('न भाति हि यथा दीपो ...'; 'निलिङ्गश्' read as निर्लिङ्गः); the relation between the lamp simile and the three directions is not clear, and the text says so.
+- 243:86: Verse is obscure/probably corrupt; no confident sense given, and the text says so. An editor should read it first.
+- 242:11: Corrupt or obscure compounds (वीरस्थानाम्बुपाके, फलगृह्यान्वितासु); sense not certain.
+- 242:12: Obscure words (मणिवाल, खललग्ने); sense hedged. List continues in 242:13.
+- 242:55: First half clear. In the second, 'पञ्चदशी' (fifteenth, or the fifteen digits?) and the referent of 'तद् धाम' are uncertain; both stated in the text.
+- 242:58: Key has three lines. Line 1 is clear (the 16th digit is not consumed by the gods). Subject and sense of 'जायते' and of the last line ('त्रिगुणो भवेत्') are uncertain; possible readings stated as such.
+- 241:34: Starts answering Janaka's question about kshara and akshara (241:9-10). Whether bhutatma goes with the waning vyakta (masc. nom.) or with the akshara of the last quarter (as the English takes it) cannot be settled; text gives both.
+- 240:4: Meaning of 'suvibhramah' is not certain and sits oddly in a verse of praise (a reading with a negative would fit, but that is not what is printed); text says so. Speaker Vyasa to the sages.
+- 240:9: 'Pramanasya' (of measure/proof?) cannot be placed from the verse or the chapter; text says so. Part of the participial sentence 240:5-16.
+- 240:14: Counts run 8, 7, 6, then 3, and 'tamas' occurs twice; whether 'mahat' qualifies tamas or names the principle cannot be settled, and the verse does not say what the numbers count. Stated plainly in the text.
+- 240:20: 'tamo mahasi samsthitam': what 'mahas' denotes (Mahat or light) cannot be settled; text says so. The other three links are clear.
+- 240:24: 'Dvitiyam karma' (a second kind of action, or action as the companion of object-seekers) cannot be settled; text gives both. Line 2 is clear.
+- 240:26: Referents of 'tan' and 'shesan' and the seven-fold scheme are not given; 240:72 (seven Maruts) and 240:25 (five pranas) suggest winds or breaths, stated as uncertain in the text.
+
+## Caveats (constant: keys)
+
+- AUSHADH (1): 246:31
+- KAMA (1): 243:4
+- NARAK (1): 243:17
+- PHAL (24): 246:4, 246:6, 246:14, 246:16, 246:18, 246:19, 246:20, 246:21, 246:22, 246:23, 246:24, 246:25, 246:26, 246:27, 246:28, 246:29, 246:30, 246:31, 246:32, 246:33, 246:34, 246:35, 246:37, 246:40
+- STRI (1): 246:36
+- VARNA (2): 246:18, 241:31
+
+## Review notes (286)
+
+- 246:2: Sense of 'जातिशुद्ध' (purity of kind/form) is not spelled out by the verse; the text says so.
+- 246:4: Verse has no verb; the sentence runs on to 246:5. PHAL added for 'सर्ववाञ्छाफलप्रदम्'.
+- 246:6: PHAL: 'सर्वाभिप्रेतफलदं सर्वपापहरम्' are praise-epithets promising fruit. Sentence continues in 246:7.
+- 246:7: 'अक्षरम्' is ambiguous (imperishable / flawless in syllables); text says so.
+- 246:14: Printed 'मुनिश्रेष्ठा' for a vocative plural; read as 'मुनिश्रेष्ठाः'. PHAL for 'सर्वपापप्रणाशनम्'.
+- 246:16: PHAL: promises wealth, happiness and sin-removal for hearing.
+- 246:18: VARNA: different fruits by varna (learning, battle-victory, wealth, happiness); PHAL: merit of hearing.
+- 246:19: PHAL: promises the fulfilment of any desire held while hearing.
+- 246:20: PHAL: sin-destroying and fruit of the four aims promised. The superlative 'विशिष्टं सर्वशास्त्रेभ्यः' is praise, not condemnation of other books.
+- 246:21: PHAL: destruction of the heap of sin promised for hearing.
+- 246:22: PHAL: equates hearing with the merit of fasting at four tirthas.
+- 246:23: PHAL: compares a year of agnihotra with a single hearing. The verb of the main clause is elided in the Sanskrit (supplied from sense).
+- 246:24: PHAL: merit of a Yamuna bath on Jyeshtha shukla dvadashi and darshan at Mathura; the sentence completes in 246:25.
+- 246:25: PHAL: the Yamuna-Mathura fruit promised for devout recitation; continues 246:24.
+- 246:26: The word 'क्रियम्' (after 'यत् फलं') is unclear and the sentence is partly uncertain; text says so. PHAL: same fruit promised for reading or hearing.
+- 246:27: PHAL: world of Hari promised for daily faithful reading or hearing.
+- 246:28: PHAL: Vishnuloka promised to the reciter.
+- 246:29: PHAL: fame, long life, strength and relief from bad dreams promised.
+- 246:30: PHAL: all desires promised for reading at the three twilights.
+- 246:31: PHAL: freedom from disease, bondage, fear and distress promised; AUSHADH: reminder that recitation is not medical treatment.
+- 246:32: PHAL: long list of fruits promised, including remembering past births and liberation.
+- 246:33: PHAL: repeats the promise of 246:19 for reading with a restrained mind.
+- 246:34: PHAL: heaven, liberation and Hari's abode promised. 'स्वर्गापवर्गप्रदम्' could qualify the Purana or Vishnu.
+- 246:35: PHAL: fruits of the Purana. The four varnas are named only as hearers, all included; the birth qualifier 'विशुद्धकुलजैः' is discussed in the text, no VARNA caveat needed.
+- 246:36: STRI: 'अर्थाः स्त्रियश् च' speaks of women from a male householder's view; caveat added.
+- 246:37: PHAL: kingdom, heaven, long life, fame and liberation promised through dharma.
+- 246:39: Restricts the text from the 'wicked-minded' and the 'nastika'; a rule on whom to teach, not a condemnation of a doctrine, so no NINDA caveat; the text adds a respectful note.
+- 246:40: PHAL: epithets 'पापापहं धर्मविवर्धनं च'. Last verse of the book; the sage-audience is addressed as 'मुनयः'.
+- 245:1: Construction of 'धार्यताम्' and the object of 'सृजति आक्षिपते' is unclear; speaker (Vasishtha to Karala Janaka) inferred from 245:38 and 245:42. Sankhya terms explained plainly, no school added.
+- 245:2: Identity of 'अज' is not stated in the verse; no identification added.
+- 245:3: Subject of the verbs is not named; Sankhya terms ('बुध्यमान', 'गुण') explained without adding doctrine.
+- 245:4: Philosophical verse; 'अव्यक्तम्' read as subject of 'बुध्यते' (the avyakta does not know, cf. 245:1 'अप्रबुद्धम्'); two constructions of 'सगुणं निर्गुणम्' given.
+- 245:5: Subject and object of 'बुध्यते' are ambiguous (both neuter): avyakta knowing the 25th, or the 25th knowing avyakta; both readings given. Gloss of 24th/25th drawn from 245:8 and 245:10.
+- 245:6: Wording of 'ममात्मक इति श्रुतः' and its referent are unclear; text says so. Please read first.
+- 245:7: Philosophical verse; the object of the final negation is not stated, text points to the next verse and adds no doctrine.
+- 245:8: Second half is ambiguous: the 26th knows both the 25th and the 24th, or the 25th knows the 24th; both readings given in the text. No identification of the 26th is added.
+- 245:9: 'केवलम्' read as the subject (that brahman, the Kevala) knowing the seen, the unseen and the avyakta, in line with 245:8 and 245:13-14; what 'तत्' in 'तत्स्वभाव' points to is left to context. Speaker Vasishtha to King Karala Janaka inferred from vocatives and verse 38.
+- 245:10: Compressed verse; order of the two halves read from sense. Speaker Vasishtha to Karala inferred.
+- 245:11: 'प्रकृतिमान्' with 'अव्यक्तलोचनः' is compressed; the text states only what the words give.
+- 245:12: Speaker Vasishtha to Karala (राजशार्दूल) inferred.
+- 245:13: Printed adjectives 'निर्गुणाम्' and 'गुणयुक्ताम्' sit in tension; the text says so rather than guessing. Speaker Vasishtha inferred.
+- 245:14: 'केवलेन' read as the 26th (kevala); the verse does not name it. Speaker Vasishtha inferred.
+- 245:15: 'तत्त्वज्ञो जायते' stated by the verse; the list of 25 is not given here. Speaker Vasishtha to the king (नृप) inferred.
+- 245:16: 'लक्षणम्' is not defined in the verse; the text says so. Speaker Vasishtha to the king inferred.
+- 245:17: Grammar of 'गृह्यमाणः' (passive form) is compressed; all nominatives read as the one wise knower, as the text says. Speaker Vasishtha inferred.
+- 245:18: Which 'सांख्यश्रुति' is meant is not named. 'अबुद्धिमान्' is not an insult here; explained in the text.
+- 245:19: Listener is the king; 'चेतन' read as the 26th from the context of verse 18. Text states plainly what the verse gives.
+- 245:20: Read as a change: the one who was 'सङ्गधर्मा' becomes 'निःसङ्गात्मा' (cf. 245:21); the two instrumentals are compressed. Speaker Vasishtha to King Karala (मैथिल) inferred.
+- 245:21: 'कर्मजम्' (born of action) applied to the 26th is unusual; sense uncertain and said so. Speaker Vasishtha inferred.
+- 245:22: First half completes 245:21 (he abandons the unfathomable 24th); second half with 245:23a sums up apratibuddha, budhyamana and buddha. Speaker Vasishtha to Karala ('अनघ') inferred.
+- 245:23: Listener is the king; the pair 'एतयोः' read from context (245:18-19, 245:24) as the 25th and 26th; the verse does not name them. Image of mosquito and fig as printed ('मशकोदुम्बरे').
+- 245:24: Pair 'एतयोः' refers to the 25th and 26th discussed in verses 18-23; read from context. Speaker Vasishtha to Karala inferred.
+- 245:25: Sentence compressed; 'यः ... प्रवर्तते' refers to the 25th. Speaker Vasishtha inferred.
+- 245:26: One printed word ('मोक्षयितव्यैति') appears to have a joining slip (read as 'मोक्षयितव्य इति'). Speaker Vasishtha inferred.
+- 245:27: 'परश्च परधर्मा च' is compressed; read as becoming the 'para' (the 26th) and sharing its nature. Speaker Vasishtha inferred.
+- 245:28: 'बुद्धेन' and 'वियोगधर्मिणा' read from the parallel verses 27-30 as epithets of the 26th. Speaker Vasishtha inferred.
+- 245:29: Loose phrase 'अमितबुद्धिमान्' read as 'of immeasurable intelligence'. Speaker Vasishtha inferred.
+- 245:30: Ends the chain of union verses; text keeps to the three pairs the verse names. Speaker Vasishtha inferred.
+- 245:31: Speaker Vasishtha to King Karala ('महाराज') inferred. 'आदि' read as adjective 'primal'. Sentence continues into verse 32.
+- 245:32: Speaker Vasishtha to Karala. 'वेदनिष्ठ' etc. state the qualifications for receiving the teaching.
+- 245:33: Terms like 'क्लीब' (literally impotent; here lack of resolve) and 'शठ' describe traits, not communities; the text says so. Speaker Vasishtha inferred.
+- 245:34: Lists qualities of a fit recipient; sentence continues into verse 35 (verb 'देयम्'). Speaker Vasishtha inferred.
+- 245:35: 'नहैतुकात्मने' read as न + हैतुक (not a mere disputatious reasoner). Speaker Vasishtha inferred.
+- 245:36: Second half construed: 'कृतम्' (subject) will not join 'धर्मप्रवक्तारम्' (object) to welfare, because of giving to the unworthy. Speaker Vasishtha inferred.
+- 245:37: Speaker Vasishtha to the king inferred. Comparison with 'earth full of jewels' is rhetorical, not a promise (no PHAL).
+- 245:38: Quoted address uses 'तुम्हें' inside quotes. Speaker Vasishtha to King Karala by name. Sentence continues into verse 39.
+- 245:39: Sentence runs from 38 into 40; the gerunds attach to the receiving of the teaching in 40-41. 'परवाद' is only named as a delusion examined, no group condemned (no caveat). Speaker Vasishtha to Karala inferred.
+- 245:40: Sentence from 38 reaches its verb 'अवाप्तम्'; 'तम् उग्रतेजसम्' is Hiranyagarbha, 'सनातनं ब्रह्म' the teaching obtained. Speaker Vasishtha to King Karala inferred. No PHAL: no merit promised.
+- 245:41: 'ब्रह्मणः' = from Brahma, i.e. the Hiranyagarbha of verses 40 and 45. Speaker Vasishtha to Karala inferred.
+- 245:42: Speaker changes here to Vyasa addressing the sages (frame of 241:1-5 and 246:1-5). 'पञ्चविंशम्' read in apposition to the teaching. Gita/Upanishad echo mentioned only as general echo of language.
+- 245:43: Elliptical verse construed: the 'बुध्यमान' (25th) who does not fully awaken to the supreme knowledge returns. 'नाति' read as न + अति. Speaker Vyasa to the sages.
+- 245:44: Speaker Vyasa addressing the sages ('विप्राः/द्विजाः'), per the frame of 241 and 246; 'देवर्षि' = Narada from verses 45-46.
+- 245:45: Lineage as printed: Hiranyagarbha, Vasishtha, Narada. Speaker Vyasa to the sages (frame of 241 and 246).
+- 245:46: Speaker Vyasa (he learned from Narada; frame of 241 and 246). 'मा शुचः' (Gita 18.66) echo noted only as general likeness.
+- 245:47: Speaker Vyasa addressing the sages. 'क्षर/अक्षर' explained plainly without adding school doctrine.
+- 245:48: Speaker Vyasa to the sages; 'सहस्र' used for number. No hell is described (no NARAK).
+- 245:49: Sentence continues from 48; speaker Vyasa to the sages. No hell or reward promised, so no caveat.
+- 245:50: Speaker Vyasa to the sages ('द्विजाः'); the 24th is called 'अगाध' in 245:22 too.
+- 245:51: Double 'तस्मात्' construed (from that avyakta / therefore); verb understood. 'उपक्षीणात्' beside 'सनातनात्' is odd and the text says so. Speaker Vyasa to the sages.
+- 245:52: Speaker Vyasa to 'मुनिश्रेष्ठाः'; no PHAL because no merit is promised beyond the returning-not statement that belongs to the teaching itself.
+- 245:53: Closing rule of eligibility ('नास्तिक', 'अभक्त' etc.) in a list of unfit recipients; no doctrine is condemned, so no caveat. Speaker Vyasa to the sages.
+- 244:1: Speaker taken as Vasishtha to King Karala Janaka from the frame in ch. 241:5-6 (this edition drops speaker lines).
+- 244:2: Second half is elliptical or corrupt: 'विंशकः' (twentieth) has no clear referent and its link to 'सर्गप्रलय' and 'विद्याविद्ये' is unclear; stated plainly in the text. First half read with 244:13 and 245:12.
+- 244:4: 'विशेषाः' is not defined in the verse; read as the specific sense-objects because verse 5 continues with 'विषयाणाम्'.
+- 244:7: Text is compressed and ambiguous: 'तत्त्वानां परमेश्वरः' and 'विधिः' may qualify the avyakta or point to the 25th; both readings stated in the text. 'बुद्ध्या' read as 'of buddhi'.
+- 244:11: The two 'उभौ' are not named in the verse; identified from 244:13 and 244:19 as the avyakta and the 25th.
+- 244:12: The two 'उभौ' are not named in the verse; identified from 244:13-19 as the avyakta and the 25th.
+- 244:13: 'गुण' here means the evolutes beginning with mahat, as verse 14 says; sentence continues into verse 14.
+- 244:14: Second half unclear: read literally it calls the 'क्षेत्र' the twenty-fifth, which clashes with the 'क्षेत्रज्ञ' of 244:16-18; both readings stated. Site English follows the literal reading.
+- 244:15: Printed 'व्यक्तात्मनि' and 'तद् अहं' make the construction uncertain (context 244:13-16 is the withdrawal of the evolutes, so 'अव्यक्तात्मनि' may be meant); whether it is an instruction or a description of dissolution is unclear and stated in the text.
+- 244:16: First half clear; second half ('क्षेत्रज्ञो ऽपि ... क्षेत्रज्ञः संप्रणीयते') may mean the knower returns to its own state or is led into a higher knower; both stated in the text.
+- 244:17: Printed 'प्रकृतिर् यं' read as 'प्रकृतिर् इयं' (a lost vowel); the sense is then clear. Sentence completes in verse 18.
+- 244:18: 'प्रकृत्या' read in its idiomatic sense 'by nature'; compound split as क्षेत्र-ज्ञान-परिक्षय.
+- 244:23: The speaker shifts to the first person here: the awakening 25th's reflection voiced by Vasishtha (up to 244:39; 244:40 returns to his own voice). First-person lines kept inside quotes.
+- 244:27: First half read with the parallel 244:39 ('क्षेमं मम सहानेन'): 'क्षयम्' = abode, 'अनुभवेद्' taken as 'be' (possible slip); the text says so. Editor may wish to check the reading.
+- 244:30: 'उत्तमाधममध्यानाम्' read as the high, low and middle births, with 244:35.
+- 244:34: The word order of 'मूर्तिर् अमूर्तिमान् अमूर्तिश् चाप्य् अमूर्तात्मा' is complex; the plain gist is given.
+- 244:36: 'समता' in the second half has no stated object beyond 'अहंकारे'; kept as stated.
+- 244:37: The subject of 'आत्मानं बहुधा कृत्वा ... युनक्ति' is masculine and not named; read tentatively as ahamkara (last masculine noun, 244:36), marked as inference in the text.
+- 244:41: Subject of 'भवति' is not stated in the verse; taken from 244:40 (the twenty-fifth).
+- 244:43: The nouns qualified by the four adjectives are not stated in the verse.
+- 244:46: Sentence continues in 244:47; the force of 'punarbhava-puraHsaram' is uncertain and said so in the text.
+- 244:47: Sentence continues from 244:46; the 26th principle is not named in the verse.
+- 244:48: Technical triad (buddha / apratibuddha / budhyamana) explained only in verbal terms; the doctrinal meaning is developed in 243:32-36.
+- 243:1: Speaker is King Karala Janaka (243:1-10 is his objection; vocatives dvija 243:5, bhagavan 243:8). Referent of 'sah' in the last pada is uncertain.
+- 243:2: Procreation analogy used by the king in his argument; it states no rule about women, so no caveat.
+- 243:4: Sexual/procreative analogy; kept non-graphic, KAMA caveat added.
+- 243:5: The king has been speaking since 243:1 (vocative 'dvija' here); sentence continues in 243:6.
+- 243:8: Objection by the king; the final clause is compressed and read as 'then (it follows that) there is no moksha-dharma'.
+- 243:9: The word 'anantarakRtam' is uncertain; rendered cautiously.
+- 243:11: Vasishtha answers from here. Second half ('yathA vakSye tattvagrAhI yathA bhavAn') can be read as praise of the king or as 'so that you grasp the truth'; left open in the text.
+- 243:13: Teacher's maxim on memorising texts; continues the thought of 243:12.
+- 243:15: 'mAdRzaH' ('one like me') is the teacher speaking of himself; no first-person pronoun is used in the explanation.
+- 243:17: Mentions hell as a fruit of greed/pride in debate; NARAK caveat added.
+- 243:18: Second half is compressed and the negation is only implied in the sandhi; the construction is uncertain, so the sense is given cautiously.
+- 243:20: The Sankhya-Yoga unity statement is also known from the Gita (5.4-5), mentioned only as context.
+- 243:21: Speaker is the teacher, replying to the king's earlier list (243:5-6); 'ātha' is the second person 'you say'.
+- 243:23: Philosophical question; 'mahātmanaḥ' read as the Self/Purusha.
+- 243:24: Last pada 'na ca yānti ca' is ambiguous and is said to be so in the text; the main teaching is clear. The wave simile is marked as from 243:72.
+- 243:25: Repeats the list of 243:21 with a new conclusion; the word 'Sukra' appears and is explained non-graphically.
+- 243:26: Obscure verse ('vāyu eṣa pumāṃś caiva rasa ity abhidhīyate'); sense of the second half is uncertain. The female mark appears only in a list of genders called prakritic, so no STRI caveat.
+- 243:27: 'mUrtaM cAmUrtayas' is awkward and what flowers and fruit reveal is not named; the text says so and keeps only the clear sense (the unmanifest known by its products).
+- 243:32: Compressed, technical verse; 'prabuddha-parivarjanāt' read as 'being distinct from the fully awakened', supported by 243:36 and 244:47-48.
+- 243:33: Read as two uses of 'īśvara': the unawakened avyakta through its gunas, and the gunaless presider (the 25th; the sentence ends in 243:34). No theology added.
+- 243:35: Textually unclear ('avasthātananīravaḥ' cannot be construed with certainty); whether 'samam' names an error or realised sameness is left open in the text.
+- 243:36: First half admits two construals; both are given and they agree in sense.
+- 243:38: The sentence continues in 243:39.
+- 243:39: Sentence continues from 243:38; 'tattvayoḥ' (dual) read as the perishable and imperishable.
+- 243:40: The phrase 'varjyasya varjyam ācāram' is obscure; only a literal rendering is given.
+- 243:41: The king speaks again (vocative 'dvijasattama'); 'mujhe' appears only inside quotation marks.
+- 243:43: Speaker names (Janaka questioning, Vasishtha teaching) are inferred from ch. 241, the vocative 'मिथिलेश्वर' in 243:54 and the flow; this edition drops speaker lines.
+- 243:44: Technical Sankhya list; 'अनिरुद्ध' is not defined by the verse and the text says so. The sentence continues in 243:45.
+- 243:46: Speaker (Vasishtha) inferred from ch. 241 and the flow. 'शृणुष्व' is singular: the listener is the king.
+- 243:48: Construed as: pranayama is saguna, the mental (one-pointedness) dhyana is nirguna; the site English agrees.
+- 243:49: Verbs 'नोपभुञ्जीत / भुञ्जीत' (literally 'enjoy/eat') and 'द्विकालं' do not fit the yoga context cleanly; the 'do not practise at these times' sense is inferred from context and the site English, and the text says so.
+- 243:50: Construed with 243:51: 'दशद्वादशभिः' agrees with 'चोदनाभिः' there; 'यतः' read as 'restrained' (with मुनिः); the 24 are the 8 prakritis and 16 vikaras of 243:69. Continues in 243:51.
+- 243:51: Read 'नात्मानं' as ना (man) + आत्मानम्, not a negation, with 'दशद्वादशभिः' (243:50) agreeing with 'चोदनाभिः'; the earlier draft read 'should not urge the self'. Editor may confirm the split.
+- 243:52: 'द्रव्य' is not defined by the verse; the text says so and does not guess further.
+- 243:54: Speaker/listener from the vocative 'मिथिलेश्वर' (king of Mithila, i.e. Janaka). Sentence continues in 243:55.
+- 243:57: 'प्रकृति' here is not defined by the verse (own nature vs Sankhya Prakriti); the text states the uncertainty.
+- 243:58: Text is compressed/probably corrupt ('न भाति हि यथा दीपो ...'; 'निलिङ्गश्' read as निर्लिङ्गः); the relation between the lamp simile and the three directions is not clear, and the text says so.
+- 243:59: The verse is compact; 'यस्मिन् दृष्टे च कथ्यते' is rendered loosely. 'मद्विधैः' is quoted as the speaker's own words.
+- 243:61: 'ब्रह्मयोनिस्था' is not defined by the verse; the text gives only the literal sense.
+- 243:63: The verb 'is seen' is supplied from the sense ('दृश्येन' is an adjective); 'लोककृत्' as 'world-maker' is only named, not elaborated, in the verse.
+- 243:64: 'विमतः' is not certain (possibly 'beyond opinions'); the text says so.
+- 243:69: The verse names 5 'विशेष' and 5 senses but states 16 modifications; the remaining names are not given, and the text says so.
+- 243:74: Compressed syntax: how 'अव्यक्तम्' and 'अधिष्ठातारम्' relate is not stated; the text gives the likely sense from 243:76-79 as probable only.
+- 243:76: The exact sense of 'प्रकुर्वीत' (and the split of 'बहुधात्मा') in the first half is hedged in the text. Second half (the 25th presides over the field) is clear.
+- 243:80: The verse leaves unexplained how the 25th is called both 'knower' (v. 79) and 'knowable' (v. 80); the text says so.
+- 243:81: Paradoxical statement (25th is 'not-lord, not-principle, yet the principle'); resolved from 243:39 and 243:83 (outside the 24, yet counted as the 25th tattva); 'अनीश्वरम्' left unelaborated.
+- 243:82: Second half ('संख्या प्रकुरुते चैव प्रकृतिं च प्रवक्ष्यते') has an uncertain construction; the text says so.
+- 243:83: The number 'forty' is not explained by the verse; the text says so.
+- 243:85: 'तव' addresses the king, and the singular matters; note the text's glosses.
+- 243:86: Verse is obscure/probably corrupt; no confident sense given, and the text says so. An editor should read it first.
+- 243:87: Second half ('न परस्परम् अव्ययम्') has an unclear construction; the text says so. Promise of non-return is the tradition's teaching, no caveat constant added as the verse states a philosophical result, not a rite.
+- 243:88: 'तेषु च दर्शनम्' read with 'न सम्यक्' (their vision is not right); the earlier draft's 'their vision rests on those objects' was dropped. Philosophical (Sankhya).
+- 243:89: Philosophical (Sankhya); sense of 'सर्वस्य प्रबोधनात्' taken as awakening to the whole.
+- 243:90: Closing verse of the chapter's Sankhya teaching; philosophical.
+- 242:1: Sankhya teaching about transmigration; subject supplied from context. 'न स भिद्यते' admits two readings (not split / not separated from prakriti); both are given.
+- 242:2: Compact construction of तपोयोगाद् गुणैः सह गुणक्षयात्; the gist (births among animals and gods) is clear and 'गुणक्षयात्' is hedged in the text.
+- 242:4: Philosophical simile (silkworm); verse is Sankhya teaching, not a statement about any creature's treatment.
+- 242:5: List of ailments continues in the next verse; this verse only names four.
+- 242:6: Names of ailments given with approximate glosses only; this verse lists them and prescribes no treatment.
+- 242:7: Philosophical; the verse closes the list begun in 242:5.
+- 242:8: Beginning of a long list of ascetic practices (to 242:24); sentence completes at 242:25. The genitive 'अभिमानातिमानानां' is hedged in the text.
+- 242:9: 'आकाशे' sense (in the open air) is hedged in the text; list continues.
+- 242:10: 'चक्रक' and 'अनुलेप' material not explained by the verse; the text says so.
+- 242:11: Corrupt or obscure compounds (वीरस्थानाम्बुपाके, फलगृह्यान्वितासु); sense not certain.
+- 242:12: Obscure words (मणिवाल, खललग्ने); sense hedged. List continues in 242:13.
+- 242:13: Obscure words (फलकं परिधानः, कटक); hedged in text. List continues to 242:25.
+- 242:14: 'बुद्धिमान्' read as 'endowed with buddhi', not praise (the chapter calls this self अप्रतिबुद्ध); list of garments ends here.
+- 242:15: List of foods, jewels and fasting patterns; continues to 242:25.
+- 242:16: Fasting intervals as printed; the unit 'काल' is not defined in the verse.
+- 242:17: Austere diets listed; no endorsement implied. Includes cow-dung and oil-cake as printed; reader is not directed to practise any of them.
+- 242:18: Austere diets listed as printed; sentence runs on to the next verse. No endorsement implied.
+- 242:19: Completes the sentence of 242:18; ascetic practices, no endorsement.
+- 242:20: 'चान्द्रायण' gloss is the well-known meaning, marked as such. List continues to 242:25.
+- 242:21: 'पाखण्ड' appears only in a list of things the self adopts; no condemnation, so no caveat. List continues to 242:25.
+- 242:22: List of secluded places; continues to 242:25.
+- 242:23: List continues to 242:25.
+- 242:24: Four varna names appear only in a list of roles the self takes as its own; no ranking, so no caveat. List continues to 242:25.
+- 242:25: Main verb of the long sentence begun at 242:8; philosophical.
+- 242:26: Two readings of प्रकृत्यात्मानम् (instrumental or compound) left open in the text. Sentence continues in 242:27.
+- 242:27: List of sacrificial and teaching duties; sentence resumes in 242:28 (read from the source line).
+- 242:28: 'विशसन' (slaughter) is not explained by the verse; no animal named. 'शुभाशुभभयम्' may be read as 'fear of good and bad' or as 'made of good and bad' (भय/मय); both given in the text. Completes the sentence begun at 242:26.
+- 242:29: Referent of 'एकः' (the 25th) and 'दिवसान्ते' (Brahma's day, cf. 241:12-13) from context. Printed 'भयं' paired with प्रलय likely means origination; literal reading also given.
+- 242:30: Simile of the sun and its rays; 'अभिमन्यते' read as in 242:25 (taking as one's own), which 242:31-32 confirm ('रक्तः').
+- 242:31: Accusative 'एताम्' agrees with 'क्रियाम्' in the next verse; sentence continues there. 'Dear to the heart' read as the start of attachment, as 242:32 'रक्तः' shows.
+- 242:32: Earlier draft read this as the liberated knower; corrected: 'रक्तः' (attached) shows the self binding itself. Referent of 'तद्' taken from context, hedged.
+- 242:33: Sankhya; the verse omits sattva. 'विभो' addresses the listener (king).
+- 242:34: Words of the deluded self (quoted thought); sense of 'अतीतानि' hedged.
+- 242:35: Quoted thought of the deluded self; the clause on good deeds runs into 242:36.
+- 242:36: Thought of the deluded self about enjoying fruits of deeds; not a promise of merit, so no PHAL.
+- 242:37: Thought of the deluded self; final clause of the verse runs into 242:38.
+- 242:38: Hell named only as a stage of rebirth, no torments, so no NARAK. Clause boundaries between the self's thought and the teacher's remark are not marked in the verse; both readings given.
+- 242:39: Words of the deluded self; hell named only as a stage of rebirth, no torments, so no NARAK.
+- 242:40: Hell named only as a stage of rebirth, so no NARAK. 'द्विजातीनाम्' is not defined by the verse; read with the dvija duties of 242:27, hedged in the text.
+- 242:41: Hell named only among rebirth destinations, no torments, so no NARAK.
+- 242:42: Sentence continues into 242:43 (which the chapter has but is not in this batch).
+- 242:43: Speaker not named in the verse; Vasishtha to King Karala Janaka from the frame (241:5-11) and the vocatives of ch. 242 (नराधिप 35, नृप 57).
+- 242:44: Vasishtha to the king. Subject Prakriti is feminine, matching kamaga ('moving at will').
+- 242:45: Vasishtha to Karala Janaka; Sankhya inference of prakriti from its marks.
+- 242:46: Sentence runs into the next key. 'अव्रणम्' agrees with लिङ्गम् as printed, but 242:49 calls the purusha निर्व्रण; both noted in the text.
+- 242:47: Sentence continues into the next key; Sankhya terms used as printed.
+- 242:48: Verb manyeta sits in the next key; the first-person phrase is the verse's own quotation of the deluded self.
+- 242:49: Philosophical list of inversions; the subject (the Purusha) is carried from the previous verses.
+- 242:50: Philosophical list; no caveat needed. 'असत्त्वम्' has two possible senses (guna or creature); both given.
+- 242:51: Philosophical list (kshetra, tattva as in Sankhya).
+- 242:52: Sentence continues into 242:53. Phrase about unawakened company is a caution about association, not a slur.
+- 242:53: Sentence continues from 242:52; the large numbers are idiomatic, not a count.
+- 242:54: 'कोशानाम्' hedged in the text (sheaths/bodies); the moon comparison and the cycle of births are clear, and 242:55-57 develop it.
+- 242:55: First half clear. In the second, 'पञ्चदशी' (fifteenth, or the fifteen digits?) and the referent of 'तद् धाम' are uncertain; both stated in the text.
+- 242:56: Moon-phase image; the relation to rebirth is the verse's own.
+- 242:57: Addressee is the king (vocative nrip). First half admits two construals (the unwise does not become wise / the wise is not born so); both given, same sense.
+- 242:58: Key has three lines. Line 1 is clear (the 16th digit is not consumed by the gods). Subject and sense of 'जायते' and of the last line ('त्रिगुणो भवेत्') are uncertain; possible readings stated as such.
+- 241:1: Speaker and addressee not named in the verse; the sages to Vyasa from the frame (235:30, 240:1-3, 246:1). New chapter begins here.
+- 241:2: The sages to Vyasa (from the frame; not named in the verse).
+- 241:3: The sages to Vyasa (from the frame; not named in the verse).
+- 241:4: The sages to Vyasa (from the frame; not named in the verse).
+- 241:5: Speaker not named in the verse; Vyasa to the sages from the frame (235:30, 246:1).
+- 241:6: Dialogue begins; Janaka is the questioner, Vasishtha the teacher, per the verse's own verb and accusative.
+- 241:7: Verb पप्रच्छ is in 241:6 and 241:8; this verse supplies the posture and epithets.
+- 241:8: The four adjectives are neuter accusative and describe the manner of the question; read adverbially.
+- 241:9: Quoted first-person is King Janaka's own question to Vasishtha.
+- 241:10: Janaka's question; kshara/akshara defined by the verse's own adjectives.
+- 241:11: Vasishtha answers Janaka (vocative prithivipala). The reading of purvena is uncertain, kept loose.
+- 241:12: Cosmic time units given as printed; the verse does not state the unit of the yuga figure.
+- 241:13: Sentence runs into 241:14; the subject (Shambhu) is named there.
+- 241:14: Syntax of svayambhuvah is unclear; the identity of the creator is as the verse names him (Shambhu).
+- 241:15: Speaker inferred (Vasishtha to Janaka). Only three siddhis are printed; list left as printed.
+- 241:16: Identification of Hiranyagarbha with Buddhi is the verse's own; smriti = tradition.
+- 241:17: Yoga and Sankhya terms are reported as printed, not merged.
+- 241:18: Ekakshara read as the one imperishable; the verse does not explain it further.
+- 241:19: Philosophical description of creation as self-modification.
+- 241:20: Speaker Vasishtha to Karala Janaka. Construction of 'pradhanam' in line 1 is compressed; text says so. Removed an unverified claim about the previous chapter.
+- 241:21: Read as vidya-sarga = the first-born Mahat (masc. tam), avidya-sarga = ahamkara, matching the count third/fourth/fifth in 241:23-25; the English pairs Mahat with avidya.
+- 241:22: Philosophical; subject continues from the previous verse.
+- 241:23: Terms vaikrita and ahamkaresu are as printed; the verse gives no further detail.
+- 241:24: List of five elements and five qualities as printed; order kept.
+- 241:25: The word arthakrit is unclear; read as serving a purpose, pointing to the senses of the next verse.
+- 241:26: Anatomical terms kept brief and non-graphic; sentence completes in 241:27.
+- 241:27: The count of eleven (ten senses plus mind) is inferred from the list, not stated in the verse.
+- 241:28: Twenty-four tattvas stated by the verse; individual items not re-counted. 'Brahmana' read as the knower of truth.
+- 241:29: 'Narakarnava' is a figure for samsara, not a description of hell torments, so no NARAK caveat; sentence continues in the next keys.
+- 241:30: Sentence continues across 241:30-32; the locatives qualify narakarnave of 241:29. Speaker Vasishtha to King Karala Janaka from the frame in 241:5-11.
+- 241:31: Lists human groups (shvapaka, chandala, pulkasa) beside animals and vermin among embodied forms; VARNA caveat kept because of that juxtaposition, though the list also includes devarshis (241:30). Continues the sentence of 241:30.
+- 241:32: Closes the three-verse list begun in 241:30.
+- 241:33: Speaker's 'we have heard' (anushushruma) is quoted as the speaker's own words.
+- 241:34: Starts answering Janaka's question about kshara and akshara (241:9-10). Whether bhutatma goes with the waning vyakta (masc. nom.) or with the akshara of the last quarter (as the English takes it) cannot be settled; text gives both.
+- 241:36: 'mahan' and 'akshara' are both singular and can be read as one principle or two; text says so.
+- 241:37: Whether 'sattva' here equals the guna sattva is not settled by the verse; text says so.
+- 241:38: Exact subject of 'srijat' (the formless one creating the manifest) follows the plain reading; the English hint agrees.
+- 241:40: 'Nirguna yet called by gunas' is rendered literally; no school's doctrine added.
+- 241:41: 'Abhimanyeta' has no stated object in the verse; read as 'should not identify with Prakriti's changes' (matches the English hint).
+- 241:42: Avagraha omitted in print (liyate 'pratibuddhatvat); sense (lack of awakening) is certain from the context and from 242:1 'evam apratibuddhatvad'.
+- 241:43: Syntax of 'yo 'ham na so 'ham' (who I am, I am not that) is compressed; rendered as the self-image versus the true Self. 'balo 'ham' read as 'the unawakened one takes [the gunas] as I'; the alternative 'I am a child' is noted in the text.
+- 241:45: Colour-to-guna pairing is marked in the text as tradition, not as the verse's words.
+- 241:46: Destinations by guna (niraya, human birth, devaloka) stated as doctrine; no torments described and no merit promised to a hearer, so NARAK and PHAL caveats removed.
+- 241:47: Rebirth classes by merit and sin stated as doctrine; not a phala-shruti, so PHAL caveat removed.
+- 241:48: Subject of pravartate is the 25th (masc. yo 'yam); liberation through knowledge alone. Chapter 241 ends here; the dialogue continues in 242.
+- 240:1: Chapter opens mid-dialogue; speakers inferred as the sages addressing Vyasa (viprendra; Vyasa named as the teacher in 235:2; reply to munayah in 240:3).
+- 240:2: Questioners and teacher inferred: the sages to Vyasa (see 240:1).
+- 240:3: Speaker inferred as Vyasa replying to the sages' question of 240:2; only the vocative munayah is printed.
+- 240:4: Meaning of 'suvibhramah' is not certain and sits oddly in a verse of praise (a reading with a negative would fit, but that is not what is printed); text says so. Speaker Vyasa to the sages.
+- 240:5: Part of the long participial sentence 240:5-16; the finite verb (prapnuvanti moksham) is in 240:16.
+- 240:6: Part of the long participial sentence 240:5-16.
+- 240:7: Part of the long list-sentence.
+- 240:8: 'yoganam api vai paran' read with the genitive: the highest (objects) of the yogas too, not 'beyond the yogas'.
+- 240:9: 'Pramanasya' (of measure/proof?) cannot be placed from the verse or the chapter; text says so. Part of the participial sentence 240:5-16.
+- 240:10: Part of the participial sentence 240:5-16; 'patatam' (those who fall) continues in 240:11.
+- 240:11: Mentions the misery of animal birth and of the hells only as things to be known; no torments described, so NARAK caveat removed. Part of the participial sentence 240:5-16.
+- 240:12: Names faults and merits of the Vedic and jnana paths as part of a neutral survey; no condemnation, so no NINDA caveat. Part of the participial sentence 240:5-16.
+- 240:13: Meaning of 'gunam' in the numbers (fold or quality) is not given by the verse; text says so. Part of the participial sentence 240:5-16.
+- 240:14: Counts run 8, 7, 6, then 3, and 'tamas' occurs twice; whether 'mahat' qualifies tamas or names the principle cannot be settled, and the verse does not say what the numbers count. Stated plainly in the text.
+- 240:15: Part of the participial sentence 240:5-16; the 'path' (margam) is not named in the verse.
+- 240:16: Main verb of the participial chain 240:5-16. 'karanair bhavitatmabhih' read as instrumental of means; simile read as 'as subtle things reach the highest sky' (cf. 240:69). Doctrine of liberation, not a phala-shruti, so PHAL caveat removed.
+- 240:17: Begins a new chain of things to be known.
+- 240:18: Printed 'shakyam' does not construe; the pattern of 240:17-21 ('saktam', joined) makes the sense certain: skin joined with touch. Not mentioned in the text.
+- 240:19: Pairs deities with bodily functions as printed; 'devi' joined to the waters is read as the earth from the element chain of 240:19-20.
+- 240:20: 'tamo mahasi samsthitam': what 'mahas' denotes (Mahat or light) cannot be settled; text says so. The other three links are clear.
+- 240:21: Printed 'rajah sattvam' read as rajas joined to sattva, following the chain; the chain continues to moksha in 240:22.
+- 240:22: Read as the end of the support-chain of 240:19-22: the deva rests in moksha, and moksha rests on nothing further. 'Sixteen gunas' are not listed.
+- 240:23: Part of the chain of things to be known that begins in 240:17.
+- 240:24: 'Dvitiyam karma' (a second kind of action, or action as the companion of object-seekers) cannot be settled; text gives both. Line 2 is clear.
+- 240:25: Names the five pranas without describing them. Part of the chain of things to be known.
+- 240:26: Referents of 'tan' and 'shesan' and the seven-fold scheme are not given; 240:72 (seven Maruts) and 240:25 (five pranas) suggest winds or breaths, stated as uncertain in the text.
