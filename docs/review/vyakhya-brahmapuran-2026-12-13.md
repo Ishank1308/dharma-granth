@@ -1,8 +1,8 @@
 # Brahma Purana (brahmapuran) व्याख्या hand-over
 
-Status: 723 entries in all.json (files brv000-brv048, keys 246:1 to 236:66 in br_miss.json order, not yet on master), 673 high, 50 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+Status: 1083 entries in all.json (files brv000-brv072, keys 246:1 to 230:70 in br_miss.json order, not yet on master), 1019 high, 64 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
 
-Parts handed over so far: 2; parts.json lists the keys new in each part (part 2: 360 keys, 240:27 to 236:66).
+Parts handed over so far: 3; parts.json lists the keys new in each part (part 3: 360 keys, 236:67 to 230:70).
 Order: chapters run from 246 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly.
 
 ## How it was checked
@@ -66,17 +66,34 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 237:85: First half ('स्वयम् आत्मा प्रसवति गुणेष्व् अपि कदाचन') has no negation and its sense is uncertain (the site English adds 'never'); only the clear second half is taught with confidence.
 - 236:15: Sense uncertain: 'सत्त्वस्य आश्रयः', 'गुणशब्दो न चेतनाः' (plural/odd form) and 'सत्त्वं तेजः सृजति' are obscure; the text says so. Editor should check.
 - 236:66: The verb 'abhivartate' with 'shabdabrahma' is ambiguous: with the yogi in the genitive it reads 'the word-Brahman comes forth for him'; the Gita 6.44 parallel 'ativartate' would mean 'he goes beyond the word-Brahman'. The text gives both and says it is uncertain. The six-month result is reported as the verse's statement, not as a guarantee.
+- 233:12: Sentence is incomplete here; 'शय्यालये' cannot be construed with certainty, so the explanation says so.
+- 231:11: Three compounds ending in 'शूल' (अट्ट-, शिव-, केश-) cannot be construed with certainty; the text says so. STRI caveat added.
+- 231:12: Compressed wording; 'शूद्राभा वादिनः' and the naming of the Vajasaneyi branch cannot be settled from the verse. VARNA caveat added.
+- 231:18: The sentence is compressed and the link between its two halves ('यथा') is uncertain; the text says so. 'शूरकुले' may be a slip for 'शूद्रकुले' (which would fit a Kali-yuga sign), not assumed in the text.
+- 231:19: First half of the verse is incomplete in construction (no clear verb for 'सुताः'); only the second half is certain, and the text says so.
+- 231:41: The verb linking the four accusatives (sick, ugly, उद्यत, envious) is not stated; reading them with 'प्रतिकर्ता' is tentative and the text says so.
+- 231:60: Sense of 'अभाविनः' (of no account, or vanishing) and the odd form 'प्रभवमाणेषु' leave the predicate uncertain; the text says so. Sentence concludes the list begun at 231:56.
+- 231:66: The sense of 'उद्देशेषु ... श्रेष्ठाः' is ambiguous (regions where these are found, or excellence only in name as in 231:47); both readings given in the text. The site English takes the second.
+- 231:73: Both halves are ambiguous: 'नवारण्या' (न वा अरण्या, or newly forested) and 'अगोप्तारश् च गोप्तारो' (non-protectors become protectors, or rulers protectors in name only); both readings given in the text.
+- 231:76: Construal of 'अकृतस्नेहा' and 'आहताः काष्ठशङ्कुभिः' is uncertain; the text states this and gives the likely sense.
+- 231:89: Compressed and obscure verse; the sense of 'अर्थवादः परं ब्रह्म' and 'दायाद्यम्' is a probable reading, not certain.
+- 231:90: First half ('इष्टवादस् तपो नाम तपो हि स्थविरीकृतः') is obscure; the second half (qualities and works purify each other) is clear and is stated with confidence.
+- 230:23: First half ('सदा सपौरुषं चेतो भावि विप्र') is unclear: 'विप्र' may be a vocative or a slip for a locative; the text gives both possible senses and says neither is certain.
+- 230:54: Printed compound 'शालाद्याहारिभार्याश्' is hard to split (possibly 'शालाद्याः हारिभार्याः'); the text gives the clear part (friends from the wife's side) and says the rest is uncertain.
 
 ## Caveats (constant: keys)
 
+- ATMA (1): 230:25
 - AUSHADH (1): 246:31
-- KAMA (1): 243:4
-- NARAK (1): 243:17
-- PHAL (24): 246:4, 246:6, 246:14, 246:16, 246:18, 246:19, 246:20, 246:21, 246:22, 246:23, 246:24, 246:25, 246:26, 246:27, 246:28, 246:29, 246:30, 246:31, 246:32, 246:33, 246:34, 246:35, 246:37, 246:40
-- STRI (1): 246:36
-- VARNA (2): 246:18, 241:31
+- HINSA (1): 231:63
+- KAMA (2): 243:4, 231:23
+- NARAK (9): 243:17, 234:42, 234:43, 234:44, 234:45, 234:46, 234:47, 234:48, 234:49
+- NINDA (10): 231:13, 231:48, 231:49, 231:50, 230:37, 230:39, 230:44, 230:48, 230:49, 230:50
+- PHAL (32): 246:4, 246:6, 246:14, 246:16, 246:18, 246:19, 246:20, 246:21, 246:22, 246:23, 246:24, 246:25, 246:26, 246:27, 246:28, 246:29, 246:30, 246:31, 246:32, 246:33, 246:34, 246:35, 246:37, 246:40, 231:53, 230:59, 230:61, 230:62, 230:63, 230:64, 230:65, 230:70
+- STRI (11): 246:36, 236:68, 231:11, 231:40, 230:16, 230:18, 230:21, 230:28, 230:29, 230:30, 230:31
+- VARNA (15): 246:18, 241:31, 236:68, 231:5, 231:6, 231:12, 231:13, 231:15, 231:28, 231:36, 231:54, 230:36, 230:37, 230:52, 230:70
 
-## Review notes (507)
+## Review notes (673)
 
 - 246:2: Sense of 'जातिशुद्ध' (purity of kind/form) is not spelled out by the verse; the text says so.
 - 246:4: Verse has no verb; the sentence runs on to 246:5. PHAL added for 'सर्ववाञ्छाफलप्रदम्'.
@@ -585,3 +602,169 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 236:59: The phrase 'trailokye' in this verse does not connect clearly to the rest; the text says so plainly.
 - 236:60: The closing simile 'koshthe bhandamana iva' is terse; it is read as one whose mind rests on goods kept in a storeroom (careful, single-minded attention), and the text marks this as the probable reading. The verse's main instruction is clear.
 - 236:66: The verb 'abhivartate' with 'shabdabrahma' is ambiguous: with the yogi in the genitive it reads 'the word-Brahman comes forth for him'; the Gita 6.44 parallel 'ativartate' would mean 'he goes beyond the word-Brahman'. The text gives both and says it is uncertain. The six-month result is reported as the verse's statement, not as a guarantee.
+- 236:68: Verse ranks 'वर्णावकृष्ट' and speaks of women's eligibility for dharma; VARNA and STRI caveats added. The verse itself is inclusive.
+- 236:69: 'परमेष्ठिसाम्यता' explained literally, without adding doctrine.
+- 235:2: Narrative line; the narrator is not named in this verse.
+- 235:6: Words of the diet list glossed from the Sanskrit; no caveat: dietary list for sadhana, not a medical recipe.
+- 235:7: 'ध्माते' and 'द्वंद्वे' are uncertain; stated in text. The verb comes in 235:9.
+- 235:8: Reasons for the prohibitions are not given by the verse; the text says so.
+- 235:9: 'चैत्य' contrasts with 'देवतालय' in 235:13; sense not settled by the verse; stated in text.
+- 235:11: Lists bodily afflictions as consequences of faulty practice; read as a traditional caution, not a medical statement.
+- 235:14: 'पूर्वे' read as the first part of the night, as the pairing with 'पश्चिमे यामे' suggests.
+- 235:17: Physical yoga posture description; no medical or breathing instructions beyond what the verse states.
+- 235:19: The verse gives the order of covering gunas without saying how; the text says so rather than adding a school's account.
+- 235:21: The verse is compressed; 'करण' read as the instruments of knowing and acting; no school's doctrine added.
+- 235:25: 'धामत्रय' not enumerated by the verse; usual reading (waking, dream, deep sleep) given as tradition.
+- 235:28: The word 'संयोग' is literally 'union'; its exact sense is not unfolded by the verse; the text says so.
+- 234:3: Disease names only, no treatment; not marked AUSHADH. Some disease glosses are traditional.
+- 234:4: Disease names only; no treatment given.
+- 234:7: 'पिशाच' and 'राक्षस' are beings of the Purana's cosmology; described neutrally.
+- 234:10: Description of the womb as stage of suffering, traditional; read as teaching on detachment, not as medical fact.
+- 234:11: Traditional description; not medical or dietary advice. Subject 'जन्तुः' comes from 234:10.
+- 234:12: Printed 'नागानां' is an OCR slip for 'नाङ्गानां' (not master of the limbs), as the sense requires; explained accordingly.
+- 234:23: The Sanskrit is one question-run continuing from 234:22; the English is a rough hint only.
+- 234:24: The verse compares unreflective, pleasure-bound living to beasts; explained as a way of life, not a group.
+- 234:27: The description beginning here runs on to 234:35 (verb 'निश्वसिति'); 234:36 sums it up.
+- 234:36: The verse uses singular 'शृणु' although the listeners are the Naimisha sages; read as generic address.
+- 234:42: Yama's servants and the torment-body: NARAK caveat added.
+- 234:43: Introduces the hell passage; NARAK caveat added.
+- 234:44: Hell description; NARAK caveat added.
+- 234:45: Hell description; 'करम्भवालुका' read as scorching sand, and the compressed second half ('यातनायाश् च यातनादि') as torment upon torment. NARAK caveat added.
+- 234:46: Hell description, one clause among several; printed 'मृषायां' is a slip for 'मूषायां' (crucible). NARAK caveat added.
+- 234:47: Hell description; NARAK caveat added.
+- 234:48: Hell description; NARAK caveat added.
+- 234:49: Conclusion of the hell list; NARAK caveat added.
+- 234:52: The sentence runs on into 234:53.
+- 234:53: The sentence continues into 234:54-55.
+- 234:54: The sentence ends in 234:55; 'यथासुखम्' is read as 'यथा असुखम्'.
+- 234:55: The second half begins a sentence that runs through 234:56-57.
+- 234:56: Compound words here are dense; the sentence completes in 234:57.
+- 234:61: The speaker's 'मम' is Vyasa; Manu's statement is introduced as the content of 'तद् एतत्'.
+- 234:64: Printed 'वित्तं' is a slip for 'विभुं' (all-pervading), as in the Vishnu Purana parallel and Mundaka Upanishad 1.1.6; the explanation does not gloss it.
+- 234:69: Vyasa reports what Prajapati once told the great sages; the object of 'उवाच' arrives in the next verse.
+- 234:72: Compound 'स्वशक्तिलेशादृत...' read as held/enveloped by a fraction of his power (the Vishnu Purana parallel has 'आवृत'); the sentence continues in the next two verses.
+- 234:73: Printed 'महावरोधः' is a slip for 'महावबोधः' (great knowledge), as the six qualities of 234:67 and the Vishnu Purana parallel show; rendered as ज्ञान without quoting the slip. The sentence continues from 234:72 into 234:74.
+- 234:75: Last verse of chapter 234; no caveat needed (definition of knowledge).
+- 233:12: Sentence is incomplete here; 'शय्यालये' cannot be construed with certainty, so the explanation says so.
+- 233:13: Sentence runs 233:12-14; 'विशेषात्' read as 'from the gross elements (viśeṣa) onward', the order the following verses describe.
+- 233:16: 'लोकालोक' (nominative) is the well-known boundary mountain of Puranic cosmography, itself covered by the waters.
+- 233:18: Printed 'ऽमृतरसा' fits the context poorly (possibly a slip for 'हृतरसा', 'their taste taken'); explanation avoids glossing it.
+- 233:19: Printed 'आपूर्यतो चाभिस्' is a slip (sense 'is filled with flames', confirmed by 'अर्चिभिः संतते' opening 233:20); not quoted in the text.
+- 233:21: Printed 'कृतरूपो' read as a slip ('whose form is taken', as the context of the lost rūpa-tanmātra requires); not glossed in the text.
+- 233:23: 'वायुसंभवम् आत्मनः' read as 'वायुः संभवम् आत्मनः' (wind reaching its own source, space), which 233:24 confirms.
+- 233:27: Sentence of 233:27 continues into 233:28; 'भूतादि' is explained as in that verse (tamasic ahamkara).
+- 233:28: Sankhya chain (bhutadi into mahat) explained as stated; 'महाबुद्धिः विचक्षणा' is feminine (buddhi), so the agreement is regular.
+- 233:29: Verse names only earth and Mahat; the list of seven is taken from the sequence of the preceding verses and is marked so in the text.
+- 233:31: The verse is part of the Purana's cosmology (seven continents and worlds), presented as the text's picture. Reference to verses 14-18 is checked against the chapter.
+- 233:32: Note: 'तं' is masculine and refers to bhutadi (the latest masculine noun), not to space.
+- 233:35: Subject of the second half ('एकः शुद्धः…') identified as Purusha from 233:36 and 233:39; printed 'पुनः' may stand for 'पुमान्'.
+- 233:36: 'जाति' here means class or kind in a general sense; the verse itself ranks no group, so no VARNA caveat was added.
+- 233:38: Sense of 'यतो नावर्तते पुनः' read as 'from [attaining] whom there is no return'; text is compressed.
+- 233:43: The sentence 'whatever is named by short, long and prolonged syllables' continues into the next verse. 'मुक्तिफलप्रदः' is stated as the text's claim about the paths, without a separate caveat.
+- 233:46: Compressed construction ('पुरुषश्चापि… यस्तदव्याकृतात्मनि'); sense taken from the surrounding verses. Parardha count is cited from the immediately preceding chapter 232 (verses 4-5), which was read.
+- 232:1: Speaker is not named in this edition; taken as Vyasa speaking to the Naimisha sages (the sages address him as 'भगवन्' in 232:3). The three types are only named here; they are described in 232:2.
+- 232:3: Printed 'द्विगुणीकृतयज्ज्ञेयः' read as 'द्विगुणीकृतया ज्ञेयः' (sense confirmed by 232:5); not quoted. Speaker/listener (sages asking Vyasa) from the vocative 'भगवन्'.
+- 232:4: The number is not converted; the verse only gives the rule of tenfold places up to the eighteenth.
+- 232:5: 'सहेतौ' (locative, with 'अव्यक्ते') read as 'into the unmanifest together with/as the cause'; sense of the verse is clear.
+- 232:6: 'मात्रामात्रप्रमाणतः' read as 'equal in measure to one mātrā'; counts 15 and 30 are as printed.
+- 232:8: 'कृतच्छिद्रा' (feminine) refers to the nāḍikā; 'सः' to the 12.5 palas of water called a jalaprastha. Units are not converted and no procedure is added.
+- 232:9: 'त्रिंशन् मासो दिनैस् तथा' read as thirty muhurtas to a day-night and likewise thirty days to a month.
+- 232:11: Numbers kept as printed (12,000 divine years; thousand caturyugas); not converted to human years.
+- 232:12: The statement that fourteen manvantaras make a kalpa is general Puranic tradition, flagged in the text; the verse itself gives fourteen Manus.
+- 232:14: Presented as the Purana's picture of dissolution, not as a prediction.
+- 232:16: The text names Krishna in Rudra's form as the agent of dissolution; stated as the verse says. No HINSA caveat: this is cosmic dissolution, not a battle.
+- 232:21: Presented as the Purana's picture of dissolution, not as a prediction.
+- 232:22: 'निःस्नेह' means dry (without moisture) in this verse; the Hindi sense of affection is pointed out as a reader's association, not the verse's. 'नग' glossed as tree/mountain, both possible.
+- 232:29: Word 'दशावृत्या' is unclear; the text says so and gives no guessed meaning; the main sense is certain.
+- 232:34: The verse repeats कुन्द in two compounds; explained as printed.
+- 231:3: Speaker inferred (the sages to Vyasa; singular vocative 'धर्मज्ञ').
+- 231:5: Kali-yuga complaint about varna roles; VARNA caveat added.
+- 231:6: Dining-row purity rules in a Kali-yuga lament; VARNA caveat added.
+- 231:10: Kali-yuga picture of men's disfigurement and early motherhood; the verse blames no one, so no STRI caveat; the literal sense of 'प्रनष्टनासाः' is clear but its intended point is not.
+- 231:11: Three compounds ending in 'शूल' (अट्ट-, शिव-, केश-) cannot be construed with certainty; the text says so. STRI caveat added.
+- 231:12: Compressed wording; 'शूद्राभा वादिनः' and the naming of the Vajasaneyi branch cannot be settled from the verse. VARNA caveat added.
+- 231:13: Kali-yuga complaint about shudras preaching dharma in ochre robes with shaven heads; the verse blames deceit, names no sect. VARNA and NINDA caveats added.
+- 231:15: Kali-yuga complaint using ranked groups ('अन्त्य', 'मध्य'); VARNA caveat added.
+- 231:18: The sentence is compressed and the link between its two halves ('यथा') is uncertain; the text says so. 'शूरकुले' may be a slip for 'शूद्रकुले' (which would fit a Kali-yuga sign), not assumed in the text.
+- 231:19: First half of the verse is incomplete in construction (no clear verb for 'सुताः'); only the second half is certain, and the text says so.
+- 231:20: The text has a stray punctuation mark in the middle (a syllable may be lost); sense is not affected.
+- 231:22: Women's adornment in the Kali-yuga picture; the verse blames no one, so no STRI caveat.
+- 231:23: Sexual attachment in a Kali-yuga sign, kept non-graphic; KAMA caveat added.
+- 231:24: Population-ratio and 'अनार्य' in a Kali-yuga picture; read as conduct, not a group. The ratio of men to women blames no one, so no STRI caveat.
+- 231:28: Kshatriyas living on trade like Vaishyas, in a Kali-yuga picture; VARNA caveat added. 'पूर्वम्' context is unclear.
+- 231:29: Speaker (Vyasa) inferred from chapter flow; 'प्रपश्यन्ति' construed with 'अप्रवृत्ताः' (they will regard agreements and oaths as void).
+- 231:34: Exact sense of 'कुण्डीवृषाः' is not certain and is said so in the text; the verse blames conduct, not a varna, so no VARNA caveat.
+- 231:35: The verse names 'अयाज्य' (those one should not sacrifice for) without saying who they are; it ranks no group, so no VARNA caveat.
+- 231:36: VARNA: verse blames brahmins as a group for greed and neglect of study; shown as the Purana's picture of a declining age.
+- 231:37: 'गवेधुक' (a grass) is as printed; its exact identification is left open in the text.
+- 231:38: 'स्वकर्मसु' – whose work is meant is not stated outright; read as the juniors' own tasks.
+- 231:40: STRI: verse generalises about women's conduct in the declining age; stated as the Purana's picture only. 'बलि' here is the household food-share, not animal sacrifice.
+- 231:41: The verb linking the four accusatives (sick, ugly, उद्यत, envious) is not stated; reading them with 'प्रतिकर्ता' is tentative and the text says so.
+- 231:42: Speaker of 42-43 (the sages questioning Vyasa) is inferred from the chapter's opening question and the change of voice; Vyasa's answer begins at 44.
+- 231:43: Speaker inferred as the sages (see 231:42); 'किंप्रमाणाः' read as bodily measure, with the 'authority' reading noted.
+- 231:48: NINDA: describes views (only perception/inference valid; or none valid) as signs of the declining age. Construction of the second half allows two readings; noted in the text.
+- 231:49: NINDA: the verse condemns 'unbelief' and those who destroy dharma; presented as the Purana's description of the age, with no group named and none targeted.
+- 231:50: NINDA: describes those cut off from scripture as hypocrites; presented as the Purana's picture of decline.
+- 231:52: 'कषाय' read as the dregs/impurity phase of the age; stance of the commentary, not an exact definition from the verse.
+- 231:53: PHAL: promises quick 'siddhi' to the unadorned; given as the tradition's reassurance, not as a guarantee.
+- 231:54: VARNA: verse treats lower-varna adoption of brahmin livelihood as a sign of decline; stated as the text's view, not endorsed.
+- 231:56: Sense of 'कर्णवेदिनः' is uncertain and said so in the text; 'यक्षांसि' may be a slip for रक्षांसि, same sense (non-human beings in brahmin guise). VARNA removed: the verse blames impostors, it does not rank by birth.
+- 231:57: List continues from 231:56 into 58-60. VARNA removed: the verse blames impostors in brahmin guise, it does not rank by birth.
+- 231:58: Sentence continues from 231:56-57 into 59-60 (next file); read together.
+- 231:59: Sentence continues into 231:60. 'प्रियसाहसाः' read as fond of violent/forceful acts.
+- 231:60: Sense of 'अभाविनः' (of no account, or vanishing) and the odd form 'प्रभवमाणेषु' leave the predicate uncertain; the text says so. Sentence concludes the list begun at 231:56.
+- 231:63: HINSA added: the verse speaks of killers being killed.
+- 231:66: The sense of 'उद्देशेषु ... श्रेष्ठाः' is ambiguous (regions where these are found, or excellence only in name as in 231:47); both readings given in the text. The site English takes the second.
+- 231:67: 'प्लवसंभार' not certain; flagged in the text.
+- 231:70: Place names kept exactly as printed; 'ऋषिकान्त' is uncertain and said so.
+- 231:71: Continues the places of 231:70 (verb संश्रयिष्यन्ति); the garments sentence completes in 231:72.
+- 231:72: Word 'म्लेच्छ' appears as printed; the text states it is the Purana's word and does not belittle any community. Completes the sentence of 231:71.
+- 231:73: Both halves are ambiguous: 'नवारण्या' (न वा अरण्या, or newly forested) and 'अगोप्तारश् च गोप्तारो' (non-protectors become protectors, or rulers protectors in name only); both readings given in the text.
+- 231:76: Construal of 'अकृतस्नेहा' and 'आहताः काष्ठशङ्कुभिः' is uncertain; the text states this and gives the likely sense.
+- 231:78: The pairing 'बह्वपत्याः प्रजाहीनाः' is not explained by the verse; the text gives a probable sense and says it is not certain.
+- 231:81: The sense of 'आयुःप्रत्ययसंरोधात्' is not certain; the text says so.
+- 231:83: The verse leaves 'संस्कार' open between rite and self-refinement; the text keeps both.
+- 231:85: 'स्वादु किं त्व् इति' can be read as a question ('what is truly sweet?') or as a statement; the verse is compressed and the sense is stated with that caution.
+- 231:89: Compressed and obscure verse; the sense of 'अर्थवादः परं ब्रह्म' and 'दायाद्यम्' is a probable reading, not certain.
+- 231:90: First half ('इष्टवादस् तपो नाम तपो हि स्थविरीकृतः') is obscure; the second half (qualities and works purify each other) is clear and is stated with confidence.
+- 231:92: 'प्रतिक्रिया' is not defined by the verse; the text says so and keeps a cautious sense.
+- 230:1: Speaker: the Naimisha sages address व्यासजी (vocative 'व्यास'); the edition omits the speaker line.
+- 230:3: Speaker: व्यासजी, answering the sages' request in 230:1-2; inferred from the vocative 'मुनिश्रेष्ठाः' and the flow.
+- 230:4: Numbers are given exactly as the verse states; the verse is elliptical (the 'अहोरात्र' of the gods is understood), and the text says so.
+- 230:5: Numbers as printed: twelve (thousands of) divine years. The text notes that decline of dharma across the four yugas is the Purana's well-known view, not this verse's words.
+- 230:8: Speaker: the sages to व्यासजी (vocative 'भगवन्', and 230:9 answers); the edition omits the speaker line.
+- 230:10: VARNA removed: the verse says varna-ashrama conduct and Vedic rites lapse in Kali; it does not rank or blame any group, and the text says so.
+- 230:12: 'कन्योपजीवनः' read in its usual sense (living on a daughter's bride-price); no caveat, since the verse blames the men who do this and ranks no group.
+- 230:16: STRI caveat: the verse speaks of women's pride in beauty in the Kali-age picture; it describes the Purana's complaint and the text notes it names pride in both men and women.
+- 230:17: No STRI caveat: the verse describes scarcity (women adorned only with their hair) and blames no one; the text frames it as a sign of poverty.
+- 230:18: STRI caveat: a Kali-age complaint about wives and wealth; the text frames it as the Purana's picture of social decline, not a judgment on women.
+- 230:19: The second half ('स्वामित्वहेतुसंबन्धो भविताभिजनस् तदा') is compressed; the text gives its sense (status and lineage will follow wealth and power).
+- 230:21: STRI caveat: a Kali-age complaint about women's conduct; the text frames it as the Purana's social picture and notes that men's unjust gains are named as a fault in the same verse.
+- 230:22: Printed 'तु' read as the negation 'न' (OCR slip; the context of miserliness settles it): a man will not bear even a quarter-pana loss for a friend.
+- 230:23: First half ('सदा सपौरुषं चेतो भावि विप्र') is unclear: 'विप्र' may be a vocative or a slip for a locative; the text gives both possible senses and says neither is certain.
+- 230:25: ATMA caveat: the verse says men will kill themselves in a drought; the text frames it as the Purana's picture of extreme distress and adds a support note.
+- 230:28: Kali-yuga complaint about women, read as the Purana's picture of a declining age; STRI added.
+- 230:29: Kali-yuga complaint about women; read as a period picture of etiquette and obedience; STRI added.
+- 230:30: Kali-yuga complaint about women; STRI added.
+- 230:31: Kali-yuga complaint about women of good family; STRI added.
+- 230:32: The printed 'वडवाः' (mares) is read as an OCR slip for 'बटवः' (young Vedic students), which the context requires.
+- 230:36: Varna-based occupations; faithful description of the Purana's picture of Kali, VARNA added.
+- 230:37: Describes Shudras as 'low' and 'heresy' as condemned, both from the Purana's Kali picture; VARNA and NINDA added.
+- 230:39: 'पाखण्ड' is condemned; NINDA added.
+- 230:40: The verse parallels Gita 17.5; the Gita reference is stated cautiously.
+- 230:41: Describes very early childbearing as a Kali-yuga lament; no caveat constant fits exactly, text says it is not an endorsement.
+- 230:44: 'पाखण्ड' conduct is condemned as a Kali sign; NINDA added.
+- 230:48: 'पाखण्ड' is condemned; NINDA added.
+- 230:49: 'पाखण्ड' is condemned; NINDA added.
+- 230:50: A quoted 'heretic' speech; NINDA added. 'अम्बुजल्पना' (talk of water) read as dismissive of purity rites.
+- 230:52: 'शूद्रप्रायाः' ranks varnas as part of the Kali picture; VARNA added.
+- 230:54: Printed compound 'शालाद्याहारिभार्याश्' is hard to split (possibly 'शालाद्याः हारिभार्याः'); the text gives the clear part (friends from the wife's side) and says the rest is uncertain.
+- 230:59: Vyasa continuing (he speaks from 230:3); the sages' question follows in the next verse. PHAL added.
+- 230:60: Speaker taken as the Naimisha sages, addressed to Vyasa; the edition marks no speaker.
+- 230:61: Praises Kali, women and Shudras as 'blessed' because dharma is gained with little hardship; the verse praises and ranks no one, so only PHAL is added. The reason is the one Vyasa gives in 230:66-70 and 75-76.
+- 230:65: Vyasa speaks in the first person ('I am pleased with Kali').
+- 230:66: Describes the twice-born's hard duties as the foil for Kali's ease; no group is ranked, so no caveat. 'धर्मसंप्राप्तैः' qualifies 'धनैः' (wealth gained righteously).
+- 230:67: Conduct rules addressed to the twice-born; no group is ranked, so no caveat. 'संयतिभिः' read as 'with restraints' (self-control), not 'with restrained people'.
+- 230:68: Describes the strict duties of the twice-born; no group is ranked, so no caveat.
+- 230:69: Printed 'यजन्ति' read as 'जयन्ति' (win), as in 230:70 and 230:74 and the site English. The verse describes the twice-born's hardship and promises no merit to the reader, and ranks no group, so no caveat.
+- 230:70: Shudra's duty of service and its promised reward, ranked against the twice-born; VARNA and PHAL added.
