@@ -20,6 +20,7 @@ Drafting thread: "Write Rigveda explanations". Publisher: "Complete explanations
 - Part 12: 8:57.2 to 8:88.4, 360 keys (355 high, 5 low). Cumulative 4,323 (4,199 high, 124 low), rechecked against master 609cfda.
 - Part 13: 8:88.5 to 7:16.4, 360 keys (358 high, 2 low); mandala 8 complete at 8:103.14, mandala 7 begins. Cumulative 4,683 (4,557 high, 126 low), rechecked against master 609cfda.
 - Part 14: 7:16.5 to 7:58.6, 360 keys (358 high, 2 low). Cumulative 5,043 (4,915 high, 128 low), rechecked against master 615a36d.
+- Part 15: 7:59.1 to 6:1.9, 360 keys (358 high, 2 low); mandala 7 complete at 7:104.25, mandala 6 begins. Cumulative 5,403 (5,273 high, 130 low), rechecked against master 756afef (no Rigveda change since parts 1-13 merged).
 
 ## How checked
 Three model entries written by the thread (10:1.1-3); each file of 15 mantras drafted by a writer agent from the Sanskrit (batches/BRIEF.md), then a separate verifier agent (batches/VERIFY.md) checked every entry against the Sanskrit and the whole sukta, fixed faults and set high or low. The thread re-ran batches/chkv.sh on every file (keys, 170-290 words, no nukta, no first person, no repeats, `check-hindi-register.mjs` = 0), checked that no caveat text sits in a reviewNote, that no sentence repeats across files, and that no key already exists on master. Verifier corrections are listed in reports.txt.
@@ -30,6 +31,7 @@ Three model entries written by the thread (10:1.1-3); each file of 15 mantras dr
 
 ## Caveats (constants from batches/rv_hdr.txt)
 ABHICHAR, AUSHADH, STRI, KAMA, HINSA, VARNA, BALI, PHAL, and DASYU (Dasa/Dasyu/Pani never read as a race or present community).
+- Part 15: HINSA 35 (7:59.8, 82.6, 83.1-4, 83.6-9, 85.2-3, 92.4, 93.5, 94.12, 98.3-4, 99.4-5, 104.1-5, 104.7, 104.13, 104.16-22, 104.24-25), ABHICHAR 24 (7:59.8, 94.12, 104.1-5, 104.7-11, 104.14-25), PHAL 6 (7:60.11, 61.4, 82.7, 90.2, 100.1, 6:1.9), DASYU 2 (7:83.1, 99.4).
 - Part 14: HINSA 33 (7:18.5, 18.7-9, 18.11-20, 18.24, 19.2, 19.4-5, 20.3, 21.4, 21.6, 23.3, 25.2, 28.3, 32.7, 32.25, 33.3, 33.5, 38.7, 48.2-3, 56.22, 58.4), PHAL 4 (7:16.10, 16.12, 20.2, 20.6), AUSHADH 4 (7:50.1-4), DASYU 3 (7:19.2, 19.4, 19.9), STRI 2 (7:18.22, 26.3), ABHICHAR 1 (7:21.5).
 - Part 13: HINSA 29 (8:89.3-4, 90.5, 92.11, 93.2, 93.7, 95.9, 96.5, 96.7, 96.9, 96.13-15, 96.17-18, 98.6, 99.5-6, 100.2, 100.7, 100.12; 7:1.7, 5.3, 5.6, 6.3, 6.5, 8.4, 9.6, 15.13), DASYU 9 (8:96.15, 96.18, 97.2, 98.6; 7:5.3, 5.6, 6.3, 6.5, 9.2), PHAL 6 (8:99.4, 102.1, 103.4-5; 7:1.23, 5.8), ABHICHAR 2 (8:97.3, 7:1.13), AUSHADH 1 (7:8.6), STRI 1 (8:91.4), BALI 1 (7:2.10).
 - Part 12: HINSA 18 (8:60.7, 60.20, 61.13, 62.8, 63.7, 64.1-2, 70.10-11, 73.18, 75.7, 75.10, 76.2-3, 76.11, 77.3, 77.5, 84.9), DASYU 8 (8:64.2, 66.10, 70.10-11, 73.18, 75.7, 76.11, 77.3), PHAL 3 (8:70.3, 70.14, 71.4), ABHICHAR 2 (8:60.20, 75.13), AUSHADH 2 (8:72.17, 79.2), STRI 1 (8:68.17), BALI 1 (8:69.15).
@@ -46,6 +48,7 @@ ABHICHAR, AUSHADH, STRI, KAMA, HINSA, VARNA, BALI, PHAL, and DASYU (Dasa/Dasyu/P
 - Part 1: HINSA 21 (10:8.8-9, 10:18.9, 10:22.7-14, 10:23.2-5, 10:25.9, 10:27.1-6/10/22, 10:28.6-7, 10:29.8); DASYU 10:22.8, 10:23.2; KAMA 9 (Yami's verses in 10.10, 10:30.5-6); STRI 10:18.7, 10:18.8, 10:27.10-12, 10:34.4; BALI 10:16.4, 10:16.7, 10:27.2, 10:27.17, 10:28.3; PHAL 7 (10:11.7, 10:14.14, 10:15.7, 10:15.11, 10:18.10, 10:21.6, 10:28.2); AUSHADH 10:9.5-7; ABHICHAR 10:28.11.
 
 ## Low confidence (Sanskrit too obscure to construe with certainty; each entry says what is uncertain)
+Part 15: 7:60.9, 7:88.2.
 Part 14: 7:18.10, 7:20.7.
 Part 13: 8:97.12, 8:99.3.
 Part 12: 8:62.9, 8:63.9, 8:69.13, 8:72.4, 8:74.10.
@@ -62,6 +65,7 @@ Part 2: 10:40.10, 10:46.6, 10:48.10, 10:52.3, 10:55.4, 10:59.10, 10:62.10, and 1
 Part 1: 10:5.5, 10:8.3, 10:11.6, 10:12.3, 10:14.16, 10:18.14, 10:22.14, 10:23.4, 10:27.7, 10:27.11, 10:27.19, 10:27.20, 10:27.23, 10:29.1, 10:29.4, 10:31.4, 10:31.5, 10:31.9, 10:31.10, 10:31.11, 10:32.4.
 
 ## Sensitive entries to read first
+Part 15: 7:59.12 (त्र्यम्बकं यजामहे; Mahamrityunjaya as later tradition only), 7:66.16 (पश्येम शरदः शतं), 7:83 (ten kings, Dasa and Arya as poles), 7:86 (Vasishtha's confession; 86.6 सुरा not soma), 7:89 (house of clay, gentle), 7:99.4 (Dasa Vrishashipra), 7:103 (frogs hymn, no mockery of any community), 7:104 (curses against yatudhanas; 104.14-15 seer's oath; female demons are not women). Site Hindi departures: 7:60.1, 61.4-5, 62.1, 62.4, 65.3, 66.6, 66.10, 67.7, 68.7, 70.4, 72.1, 82.2, 83.2, 85.1, 101.3, 104.6.
 Part 14: 7:18 (battle of the ten kings; tribes of that age, not any present people; 18.14 number hedged; 18.22 वधूमन्ता STRI), 7:19.8 (Turvasha, Yadu), 7:21.5 (शिश्नदेवाः, no link to any later or present worship), 7:26.3 (one husband many wives simile, STRI), 7:33.10-13 (Vasishtha birth myth, non-graphic), 7:35 (शं नो peace hymn), 7:41.1 (प्रातरग्निं morning prayer), 7:50 (poison charm, AUSHADH), 7:55.5-8 (sleep charm, three readings hedged). Site Hindi departures: 7:18.8, 18.10, 18.21, 18.23, 19.10, 22.6, 24.2, 26.3, 27.2, 28.1, 32.14, 32.19, 32.21, 35.2, 40.1, 44.2, 44.5, 45.2, 50.4, 51.2.
 Part 13: 8:91.1-7 (Apala, told with dignity; STRI on 91.4), 8:96.13-15 (dark figure कृष्ण, not Krishna of the Gita), 8:100.3-4 (doubt that Indra exists, and his answer), 8:101.15-16 (cow as Aditi, reverent, no modern comment), 7:4.7-8 (adoption lines, no judgement on adopted children), 7:5.3, 5.6, 6.3, 6.5 (Arya/Dasyu as poles, never peoples or skin colour), 7:2.9 (son prayer), 7:12.3 (cites RV 1.164.46). Site Hindi departures: 8:92.18, 93.17, 93.24, 93.31, 95.5, 96.10, 96.19, 97.3, 98.3-4, 101.8, 101.16, 7:4.9, 7:8.4.
 Part 12: 8:58.2 (one Agni kindled in many places, kept plain), 8:68.17 (वधूमतः, women possibly among gifts, STRI), 8:69.15 (buffalo cooking or cloud, BALI), 8:70.10-11 (dasa, no warrant against other beliefs), 8:73.18 (कृष्णया विशा, never skin colour), 8:66.10 (बेकनाटान्, no trade or community), 8:77.5 (ब्रह्मभ्यः = priest-poets, no VARNA), 8:77.10 (Vishnu, buffaloes, boar Emusha, myth), 8:85.3 (seer Krishna Angirasa, not Krishna of the Gita). Site Hindi departures: 8:62.5, 65.9, 66.10, 68.9, 68.14, 69.10, 70.2, 72.4, 73.9, 73.18, 74.4, 74.10, 75.13, 76.8, 77.10, 79.9, 83.7-9, 86.1, 86.4.
