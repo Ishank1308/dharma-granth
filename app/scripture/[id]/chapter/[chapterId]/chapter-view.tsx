@@ -48,6 +48,7 @@ import { commentaryAmbiguities } from '@/lib/commentary-lookup';
 import { budgetPageCommentary, inlineCommentaryBudget } from '@/lib/commentary-budget';
 import { clipDescription, pickTitle } from '@/lib/meta-text';
 import { JsonLd } from '@/app/components/JsonLd';
+import { derivedChapterName, printedAdhyaya } from '@/lib/chapter-names';
 
 export interface ChapterParams {
   id: string;
@@ -67,7 +68,7 @@ function getChapterPreview(scriptureId: string, chapterId: number): ChapterPrevi
   return {
     id: chapterId,
     title: indexedChapter?.title ?? seededChapter?.title ?? `अध्याय ${chapterId}`,
-    titleSanskrit: indexedChapter?.titleSanskrit ?? seededChapter?.titleSanskrit,
+    titleSanskrit: indexedChapter?.titleSanskrit ?? seededChapter?.titleSanskrit ?? derivedChapterName(scriptureId, chapterId),
     summary: seededChapter?.summary,
     verseCount: seededChapter ? seededChapter.verseCount : (indexedChapter?.verseCount ?? 0),
   };
@@ -154,8 +155,10 @@ export function chapterMetadata(params: ChapterParams, partNumber = 1): Metadata
   // ("भगवद गीता अध्याय 2 हिंदी अर्थ"). The English names stay in the title for
   // English searches; the first verse's meaning makes each description unique.
   const genericTitle = GENERIC_TITLE.test(chapter.title);
-  const hindiPart = `${meta.titleSanskrit} अध्याय ${chapter.id}${chapter.titleSanskrit ? ` — ${chapter.titleSanskrit}` : ''}`;
-  const englishPart = genericTitle ? ` (${meta.title} ${chapter.id})` : ` (${chapter.title})`;
+  // The number readers search for is the printed adhyaya, which the heading shows ("Adhyaya 232" on page 231).
+  const adhyaya = printedAdhyaya(chapter.title, chapter.id) ?? chapter.id;
+  const hindiPart = `${meta.titleSanskrit} अध्याय ${adhyaya}${chapter.titleSanskrit ? ` — ${chapter.titleSanskrit}` : ''}`;
+  const englishPart = genericTitle ? ` (${meta.title} ${adhyaya})` : ` (${chapter.title})`;
   // Long English chapter names ("Adhyāya 1 · Vallī 1 — Naciketas Goes to
   // Death") would push the title far past what results show; keep the
   // Hindi, and fall back to just the book's English name.
@@ -165,18 +168,21 @@ export function chapterMetadata(params: ChapterParams, partNumber = 1): Metadata
     ? pickTitle([
         `${hindiPart}${partLabel} — हिंदी अर्थ | Dharma Granth`,
         `${hindiPart}${partLabel} — हिंदी अर्थ`,
-        `${meta.titleSanskrit} अध्याय ${chapter.id} भाग ${part.part}/${parts.length} (श्लोक ${partRange(part)}) — अर्थ`,
-        `${meta.titleSanskrit} अध्याय ${chapter.id} — भाग ${part.part}/${parts.length} — हिंदी अर्थ`,
-        `${meta.title} ${chapter.id} भाग ${part.part}/${parts.length} — हिंदी अर्थ`,
+        `${meta.titleSanskrit} अध्याय ${adhyaya} भाग ${part.part}/${parts.length} (श्लोक ${partRange(part)}) — अर्थ`,
+        `${meta.titleSanskrit} अध्याय ${adhyaya} — भाग ${part.part}/${parts.length} — हिंदी अर्थ`,
+        `${meta.title} ${adhyaya} भाग ${part.part}/${parts.length} — हिंदी अर्थ`,
       ])
     : pickTitle([
         `${hindiPart}${englishPart} — हिंदी अर्थ | Dharma Granth`,
         `${hindiPart}${englishPart} — हिंदी अर्थ`,
-        `${meta.titleSanskrit} अध्याय ${chapter.id}${englishPart} — हिंदी अर्थ`,
+        // A chapter's name says more than "— हिंदी अर्थ" does: keep it before dropping anything else.
+        chapter.titleSanskrit && `${hindiPart}${englishPart}`,
+        chapter.titleSanskrit && `${hindiPart} — हिंदी अर्थ`,
+        `${meta.titleSanskrit} अध्याय ${adhyaya}${englishPart} — हिंदी अर्थ`,
         `${hindiPart} — हिंदी अर्थ`,
-        `${meta.titleSanskrit} अध्याय ${chapter.id} (${meta.title}) — अर्थ`,
-        `${meta.titleSanskrit} अध्याय ${chapter.id} — हिंदी अर्थ`,
-        `${meta.title} Chapter ${chapter.id} — हिंदी अर्थ`,
+        `${meta.titleSanskrit} अध्याय ${adhyaya} (${meta.title}) — अर्थ`,
+        `${meta.titleSanskrit} अध्याय ${adhyaya} — हिंदी अर्थ`,
+        `${meta.title} Chapter ${adhyaya} — हिंदी अर्थ`,
       ]);
   const firstVerse = readSeededChapter(meta.id, chapterId)?.chapter.verses[part?.start ?? 0] as
     | { hindi?: string; translation?: string }
@@ -185,8 +191,8 @@ export function chapterMetadata(params: ChapterParams, partNumber = 1): Metadata
   const editorialSummary = !part ? getChapterSummary(meta.id, chapter.id)?.summaryHi : undefined;
   const opening = (editorialSummary || firstVerse?.hindi || firstVerse?.translation || chapter.summary || '').replace(/\s+/g, ' ').trim();
   const lead = part
-    ? `${meta.titleSanskrit} (${meta.title}) अध्याय ${chapter.id}, भाग ${part.part}: श्लोक ${partRange(part)} — संस्कृत मूल, हिंदी अर्थ और English translation।`
-    : `${meta.titleSanskrit} (${meta.title}) अध्याय ${chapter.id}` +
+    ? `${meta.titleSanskrit} (${meta.title}) अध्याय ${adhyaya}, भाग ${part.part}: श्लोक ${partRange(part)} — संस्कृत मूल, हिंदी अर्थ और English translation।`
+    : `${meta.titleSanskrit} (${meta.title}) अध्याय ${adhyaya}` +
       (chapter.verseCount > 0 ? ` के ${chapter.verseCount} श्लोक` : '') +
       ' — संस्कृत मूल, हिंदी अर्थ और English translation।';
   const rawHref = chapterPartHref(meta.id, chapter.id, part?.part ?? 1);
@@ -212,8 +218,8 @@ export function chapterMetadata(params: ChapterParams, partNumber = 1): Metadata
       `${meta.title} chapter ${chapter.id}`,
       `${meta.title} chapter ${chapter.id} meaning in english`,
       `${meta.title} chapter ${chapter.id} meaning in hindi`,
-      `${meta.title} adhyay ${chapter.id}`,
-      `${meta.titleSanskrit} अध्याय ${chapter.id} अर्थ`,
+      `${meta.title} adhyay ${adhyaya}`,
+      `${meta.titleSanskrit} अध्याय ${adhyaya} अर्थ`,
     ],
     alternates: { canonical },
     openGraph: {
@@ -368,6 +374,8 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
     : undefined;
   const prevLabel = prevHref ? neighbourLabel(meta.id, previousChapterId!) : undefined;
   const nextLabel = nextHref ? neighbourLabel(meta.id, nextChapterId!) : undefined;
+  // The printed adhyaya, as the neighbour's own heading shows it.
+  const neighbourNumber = (id: number) => printedAdhyaya(getChapterPreview(meta.id, id)?.title, id) ?? id;
 
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://dharmagranth.dev';
   // Share links are built here, at build time: the WhatsApp link is a plain anchor (no JS),
@@ -444,7 +452,7 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
           <span className="inline-flex items-center gap-1 rounded-pill bg-fill-tertiary px-2.5 py-1 text-caption-1 font-medium text-label-secondary border border-separator/40">
             <span>Chapter {chapter.id} of {totalChapterCount}</span>
             <span aria-hidden="true" className="opacity-40">·</span>
-            <span lang="hi" className="font-devanagari">अध्याय {chapter.id}</span>
+            <span lang="hi" className="font-devanagari">अध्याय {printedAdhyaya(chapter.title, chapter.id) ?? chapter.id}</span>
           </span>
           {part && parts && (
             <span className="inline-flex items-center rounded-pill bg-fill-tertiary px-2.5 py-1 text-caption-1 font-medium text-label-secondary border border-separator/40">
@@ -649,7 +657,7 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
                 <ArrowLeft className="h-5 w-5 shrink-0 text-label-secondary transition-transform group-hover:-translate-x-1" aria-hidden="true" />
                 <span className="min-w-0">
                   <span className="block text-caption-2 uppercase font-semibold tracking-wider text-label-tertiary">Previous · <span lang="hi">पिछला अध्याय</span></span>
-                  <span lang="hi" className="block text-subhead font-bold text-label-primary">अध्याय {chapterId - 1}</span>
+                  <span lang="hi" className="block text-subhead font-bold text-label-primary">अध्याय {neighbourNumber(previousChapterId!)}</span>
                   {prevLabel && <span className="block truncate text-caption-1 text-label-secondary">{prevLabel}</span>}
                 </span>
               </Link>
@@ -665,7 +673,7 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
               >
                 <span className="min-w-0">
                   <span className="block text-caption-2 uppercase font-semibold tracking-wider text-label-tertiary">Next · <span lang="hi">अगला अध्याय</span></span>
-                  <span lang="hi" className="block text-subhead font-bold text-label-primary">अध्याय {chapterId + 1}</span>
+                  <span lang="hi" className="block text-subhead font-bold text-label-primary">अध्याय {neighbourNumber(nextChapterId!)}</span>
                   {nextLabel && <span className="block truncate text-caption-1 text-label-secondary">{nextLabel}</span>}
                 </span>
                 <ArrowRight className="h-5 w-5 shrink-0 text-label-secondary transition-transform group-hover:translate-x-1" aria-hidden="true" />

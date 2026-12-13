@@ -76,6 +76,11 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
     `${festival.name} — अर्थ, कथा व पूजा विधि | Dharma Granth`,
     `${festival.name} (${festival.sanskrit}) — कथा व पूजा विधि`,
   ]);
+  // The page's own painting, as a JPEG made by scripts/generate-photo-og.mjs (npm run og:photos).
+  const photo = FESTIVAL_PHOTOS[festival.id];
+  const shareImage = photo
+    ? { url: `/og/photo/${photo}.jpg`, width: 1200, height: 630, alt: `${festival.name} · ${festival.sanskrit}` }
+    : DEFAULT_OG_IMAGE;
   const description = clipDescription(
     `${next ? `${festival.sanskrit} ${next.year}: ${next.weekdayHi}, ${next.dayHi}। ` : ''}${festival.shortDesc} ${festival.meaning}`,
     158,
@@ -107,13 +112,13 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
       title: `${ogTitle} | Dharma Granth`,
       description,
       url: `https://dharmagranth.dev${canonical}`,
-      images: [DEFAULT_OG_IMAGE],
+      images: [shareImage],
     },
     twitter: {
       card: 'summary_large_image',
       title: `${ogTitle} | Dharma Granth`,
       description,
-      images: [DEFAULT_OG_IMAGE.url],
+      images: [shareImage.url],
     },
   };
 }

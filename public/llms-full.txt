@@ -74,6 +74,8 @@ Included Scriptures:
   - Narada Bhakti Sutras (`naradabhaktisutra`)
   - Shandilya Bhakti Sutras (`shandilyabhaktisutra`)
   - Vivekachudamani (`vivekchudamani`)
+- **Bhakti Poetry**:
+  - Shri Bhaktamal of Nabhadas (`bhaktamal`)
 
 ---
 
