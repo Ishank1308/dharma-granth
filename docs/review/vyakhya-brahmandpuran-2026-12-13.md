@@ -1,8 +1,8 @@
 # Brahmanda Purana (brahmandpuran) व्याख्या hand-over
 
-Status: 3243 entries in all.json (files bdv000-bdv216, keys 156:1 to 119:5 in bd_miss.json order, not yet on master), 3206 high, 37 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+Status: 3603 entries in all.json (files bdv000-bdv240, keys 156:1 to 115:101 in bd_miss.json order, not yet on master), 3544 high, 59 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
 
-Parts handed over so far: 9; parts.json lists the keys new in each part (part 9: 360 keys, 125:28 to 119:5).
+Parts handed over so far: 10; parts.json lists the keys new in each part (part 10: 360 keys, 119:6 to 115:101).
 Order: chapters run from 156 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly. `48:1118` is a real site key (typo for 118).
 
 ## How it was checked
@@ -54,23 +54,46 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 120:46: 'svatantram' unclear; 'uktartham' probably 'uktardham' (half), contrasted with 'uktapapam' (full); best construal stated as such. VARNA.
 - 120:47: The link of the first line ('brahma-kshatra-vishaam ... yathaudanam') to the quarter-sin rule is uncertain; the likely sense is stated as such. VARNA.
 - 120:50: Half-verse; 'taya drishtena kinchana' lacks a verb or negation, so whether her seeing defiles food is unclear; stated in the text. VARNA, STRI.
+- 119:19: VARNA: statement that Lakshmi does not stay with certain groups, from the wife's mouth. Low: the first half (subject of 'stheyam ced rajavallabha') cannot be construed with certainty; the curse of the anthill-born one is not explained here.
+- 119:68: Numbers 10/8/6/4 have no stated unit and the four numbers do not match three twice-born varnas; sense uncertain. VARNA and STRI added.
+- 118:39: Numbers with no stated unit; the compound 'दशपञ्चत्रिरेकार्धम्' can be split several ways and the count does not match the list in v.38; confidence low.
+- 118:40: Compressed verse: 'उक्तार्थे' may stand for 'उक्तार्धे' (half of the stated), which changes the rule for women; the second line has no verb. VARNA and STRI caveats added.
+- 118:41: First half ('गुर्वाज्ञया … लङ्घनेर्ऽथकम्', perhaps 'लङ्घने ऽर्धकम्') is unclear; second half is a varna- and numbers-based punishment rule; VARNA and DANDA caveats added.
+- 118:42: Elliptical text: subject/verb of the first half unclear and 'त्रैश्य' is uncertain (probably वैश्य); VARNA and DANDA caveats added.
+- 118:45: What the fractions (three-quarters, half, nothing) apply to is not stated: sin of killing on behalf of others, or a reduction; 'अर्थं' is read as 'अर्धं' (half).
+- 118:48: Seven names but four numbers; unit not stated and 'एकद्विपञ्चाशत्' could be read as 1, 2, 50 or 52; confidence low. VARNA caveat added.
+- 117:2: Benedictory verse: first half clear; the construction of 'यतस्तृतीयो विदुषां तृतीयस्तु' is uncertain, so the second half is explained only in general terms.
+- 116:7: Last words 'सहसा योज्यगैस्तदा' are unclear (योज्यगैः cannot be construed); the text says so and gives only the clear sense.
+- 116:20: Verb 'प्रजक्षते' is unclear (perhaps a corrupt form, e.g. for प्रजायते or प्रचक्षते); only the clear sense is given.
+- 116:21: Corrupt verse: 'वरमुत्पादौ' and the last pada cannot be construed; only the clear words are explained, with a cautious reading of the two as Pradhana and Purusha.
+- 116:22: Corrupt verse; only 'अबुद्धिपूर्वकम्' and the water-and-fish simile are construed, the rest is left open in the text.
+- 116:24: Last compound 'गुणावसानौषधिभिः' cannot be construed and 'मनुष्यः' is out of place in a cosmological verse; only the clear stages (rajas, mahat, bhutadi, vishesha, indriya) are explained.
+- 116:26: Middle clause 'क्षेत्रमज्ञाम्वु सर्वशः' cannot be construed; only the clear parts are explained.
+- 116:30: Subject uncertain: printed 'शर्वः' (Shiva), but 116:31-32 speak of all beings and repeat 'तस्मात्तत्तस्य रोचते', so 'सर्वः' (every being) would fit better; the text keeps both readings open.
+- 115:3: The first compound (पुरान्तद्व्यणुकाद्यानाम्) cannot be construed with certainty and no parallel was found; the sense of the rest (kalpa-dissolution complete, terrible, imperceptible to anyone) is given, the compound is flagged as unclear. 'पुरान्त' may stand for 'परान्ते' (cf. 'परस्यान्ते' in 115:1), but that is not certain.
+- 115:70: Verse text is corrupt (second half especially); only the dream comparison and the word 'रञ्जन' are certain. Its end (ते तान्यो न च विद्यते) and 115:71 seem to echo 115:59-60. An editor should read this first.
+- 115:82: First line is obscure (नष्टं चैव यथा तत्त्वं); sense (tattvas dissolve on seeing the truth; the knower departs as he wishes) is a hedged reading.
+- 115:84: Second half (ज्ञानी च सर्वसंसाराविज्ञशारीरमानसः) is corrupt and runs into the obscure first half of 115:85; only the burnt-seed comparison is explained, and the text says the rest is unclear.
+- 115:85: First half of the verse is unclear ('चतुर्दशाबुद्धः'); only the Prakriti-satya / vikara-anrita statement is certain.
+- 115:96: First half of the verse is corrupt; 'ज्ञानविवर्जित' is explained with a hedge.
 
 ## Caveats (constant: keys)
 
 - ABHICHAR (61): 153:12, 153:34, 153:35, 153:36, 153:37, 153:38, 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:50, 153:51, 153:52, 153:53, 153:54, 153:55, 153:56, 153:57, 153:58, 153:59, 153:60, 153:61, 153:62, 150:33, 150:34, 150:35, 150:36, 150:37, 150:38, 150:45, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 150:67, 150:68, 139:24, 139:36, 139:37, 139:38, 139:39, 139:40, 139:54, 136:56, 133:97, 132:19, 132:38
-- ATMA (6): 124:66, 124:67, 124:68, 124:69, 123:5, 120:6
+- ATMA (7): 124:66, 124:67, 124:68, 124:69, 123:5, 120:6, 119:77
 - AUSHADH (7): 153:52, 141:70, 141:71, 141:72, 140:75, 135:30, 135:31
-- BALI (1): 139:40
-- HINSA (393): 153:54, 152:56, 151:26, 150:45, 150:80, 149:15, 149:97, 148:10, 145:85, 145:86, 142:26, 142:31, 142:35, 142:36, 142:39, 142:40, 142:103, 141:12, 141:13, 141:26, 141:47, 141:48, 141:49, 141:50, 141:51, 141:52, 141:53, 141:54, 141:55, 141:56, 141:57, 141:58, 141:59, 141:60, 141:61, 141:62, 141:63, 141:64, 141:65, 141:66, 141:67, 141:68, 141:69, 141:73, 141:74, 141:77, 141:78, 141:86, 141:87, 141:88, 141:89, 141:90, 141:91, 141:92, 141:94, 141:95, 141:97, 141:98, 141:99, 141:100, 141:104, 141:105, 141:106, 141:107, 141:108, 141:109, 141:111, 141:112, 141:113, 141:116, 141:117, 141:118, 141:120, 141:121, 141:126, 141:129, 141:130, 141:132, 141:135, 141:137, 141:138, 141:139, 141:140, 141:141, 141:142, 141:143, 141:144, 140:2, 140:16, 140:25, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:44, 140:45, 140:46, 140:47, 140:54, 140:92, 140:93, 140:94, 140:95, 140:96, 140:97, 140:98, 140:99, 140:100, 140:101, 140:102, 140:103, 140:104, 140:105, 140:106, 140:107, 140:108, 140:109, 140:110, 140:111, 140:112, 140:113, 139:6, 139:12, 139:16, 139:22, 139:83, 139:84, 139:85, 139:86, 139:87, 139:88, 139:89, 139:90, 139:91, 139:92, 139:93, 139:94, 139:95, 139:96, 139:97, 139:98, 139:99, 139:100, 139:101, 139:102, 138:1, 138:53, 138:55, 138:56, 138:65, 138:66, 138:76, 138:97, 138:98, 138:99, 138:100, 138:104, 138:106, 138:107, 138:108, 138:109, 138:110, 138:111, 138:112, 137:1, 137:9, 137:12, 137:19, 137:20, 137:25, 137:58, 137:59, 137:60, 137:61, 137:62, 137:63, 137:64, 137:65, 137:66, 137:67, 137:68, 137:69, 137:70, 137:71, 137:72, 137:73, 137:82, 137:84, 137:85, 137:88, 137:89, 137:90, 137:91, 137:92, 137:93, 137:94, 137:95, 137:96, 137:97, 137:98, 137:99, 137:100, 137:101, 137:102, 137:103, 137:107, 136:3, 136:19, 136:23, 136:24, 136:25, 136:26, 136:27, 136:28, 136:29, 136:30, 136:31, 136:32, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:41, 136:44, 136:47, 136:49, 136:55, 136:57, 136:58, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 136:70, 136:71, 136:72, 136:77, 136:78, 136:79, 136:80, 136:81, 136:82, 136:83, 136:84, 136:85, 136:89, 136:91, 136:92, 136:93, 136:95, 136:96, 136:97, 136:98, 136:99, 136:101, 135:1, 135:3, 135:4, 135:5, 135:22, 135:23, 135:24, 135:25, 135:26, 135:27, 135:28, 135:38, 135:39, 135:40, 135:41, 135:43, 135:44, 135:45, 135:46, 135:47, 135:48, 135:49, 135:50, 135:51, 135:57, 135:58, 135:59, 135:60, 135:61, 135:62, 135:63, 135:64, 135:65, 135:66, 135:67, 135:68, 135:69, 135:70, 135:71, 135:72, 135:73, 135:74, 135:75, 135:76, 135:77, 135:80, 135:81, 135:82, 135:88, 135:89, 135:90, 135:91, 135:92, 135:93, 134:32, 134:33, 134:36, 134:37, 134:39, 134:42, 134:43, 134:44, 134:45, 134:46, 134:47, 134:50, 134:51, 134:52, 134:55, 134:56, 134:60, 134:61, 134:62, 134:64, 134:65, 134:66, 134:78, 134:90, 134:93, 134:94, 134:96, 134:97, 134:98, 134:99, 134:100, 134:101, 134:102, 134:103, 134:104, 134:105, 134:106, 134:107, 134:108, 133:41, 133:56, 133:57, 133:58, 132:4, 132:11, 132:17, 132:18, 132:19, 132:20, 132:23, 132:24, 132:26, 132:30, 132:36, 132:64, 132:65, 132:66, 132:85, 131:86, 129:13, 129:36, 123:28, 122:5, 122:6, 122:19, 122:22, 122:23, 122:24, 122:39, 122:82, 122:88, 122:90, 121:16, 121:39
-- JYOTISH (4): 155:32, 155:33, 141:46, 128:22
-- KAMA (51): 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:51, 153:52, 153:59, 153:62, 150:34, 150:35, 150:36, 150:44, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 147:62, 147:63, 142:38, 142:59, 142:62, 142:63, 142:64, 142:71, 142:72, 142:73, 142:80, 142:83, 142:85, 142:88, 126:24, 124:28, 124:30, 124:31, 122:71, 122:73, 122:74
-- NARAK (3): 145:60, 145:61, 145:62
+- BALI (17): 139:40, 118:51, 118:52, 118:54, 118:55, 118:56, 118:57, 118:58, 118:65, 118:66, 118:67, 118:68, 118:69, 118:70, 118:71, 118:72, 118:73
+- DANDA (4): 118:41, 118:42, 118:43, 118:44
+- HINSA (395): 153:54, 152:56, 151:26, 150:45, 150:80, 149:15, 149:97, 148:10, 145:85, 145:86, 142:26, 142:31, 142:35, 142:36, 142:39, 142:40, 142:103, 141:12, 141:13, 141:26, 141:47, 141:48, 141:49, 141:50, 141:51, 141:52, 141:53, 141:54, 141:55, 141:56, 141:57, 141:58, 141:59, 141:60, 141:61, 141:62, 141:63, 141:64, 141:65, 141:66, 141:67, 141:68, 141:69, 141:73, 141:74, 141:77, 141:78, 141:86, 141:87, 141:88, 141:89, 141:90, 141:91, 141:92, 141:94, 141:95, 141:97, 141:98, 141:99, 141:100, 141:104, 141:105, 141:106, 141:107, 141:108, 141:109, 141:111, 141:112, 141:113, 141:116, 141:117, 141:118, 141:120, 141:121, 141:126, 141:129, 141:130, 141:132, 141:135, 141:137, 141:138, 141:139, 141:140, 141:141, 141:142, 141:143, 141:144, 140:2, 140:16, 140:25, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:44, 140:45, 140:46, 140:47, 140:54, 140:92, 140:93, 140:94, 140:95, 140:96, 140:97, 140:98, 140:99, 140:100, 140:101, 140:102, 140:103, 140:104, 140:105, 140:106, 140:107, 140:108, 140:109, 140:110, 140:111, 140:112, 140:113, 139:6, 139:12, 139:16, 139:22, 139:83, 139:84, 139:85, 139:86, 139:87, 139:88, 139:89, 139:90, 139:91, 139:92, 139:93, 139:94, 139:95, 139:96, 139:97, 139:98, 139:99, 139:100, 139:101, 139:102, 138:1, 138:53, 138:55, 138:56, 138:65, 138:66, 138:76, 138:97, 138:98, 138:99, 138:100, 138:104, 138:106, 138:107, 138:108, 138:109, 138:110, 138:111, 138:112, 137:1, 137:9, 137:12, 137:19, 137:20, 137:25, 137:58, 137:59, 137:60, 137:61, 137:62, 137:63, 137:64, 137:65, 137:66, 137:67, 137:68, 137:69, 137:70, 137:71, 137:72, 137:73, 137:82, 137:84, 137:85, 137:88, 137:89, 137:90, 137:91, 137:92, 137:93, 137:94, 137:95, 137:96, 137:97, 137:98, 137:99, 137:100, 137:101, 137:102, 137:103, 137:107, 136:3, 136:19, 136:23, 136:24, 136:25, 136:26, 136:27, 136:28, 136:29, 136:30, 136:31, 136:32, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:41, 136:44, 136:47, 136:49, 136:55, 136:57, 136:58, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 136:70, 136:71, 136:72, 136:77, 136:78, 136:79, 136:80, 136:81, 136:82, 136:83, 136:84, 136:85, 136:89, 136:91, 136:92, 136:93, 136:95, 136:96, 136:97, 136:98, 136:99, 136:101, 135:1, 135:3, 135:4, 135:5, 135:22, 135:23, 135:24, 135:25, 135:26, 135:27, 135:28, 135:38, 135:39, 135:40, 135:41, 135:43, 135:44, 135:45, 135:46, 135:47, 135:48, 135:49, 135:50, 135:51, 135:57, 135:58, 135:59, 135:60, 135:61, 135:62, 135:63, 135:64, 135:65, 135:66, 135:67, 135:68, 135:69, 135:70, 135:71, 135:72, 135:73, 135:74, 135:75, 135:76, 135:77, 135:80, 135:81, 135:82, 135:88, 135:89, 135:90, 135:91, 135:92, 135:93, 134:32, 134:33, 134:36, 134:37, 134:39, 134:42, 134:43, 134:44, 134:45, 134:46, 134:47, 134:50, 134:51, 134:52, 134:55, 134:56, 134:60, 134:61, 134:62, 134:64, 134:65, 134:66, 134:78, 134:90, 134:93, 134:94, 134:96, 134:97, 134:98, 134:99, 134:100, 134:101, 134:102, 134:103, 134:104, 134:105, 134:106, 134:107, 134:108, 133:41, 133:56, 133:57, 133:58, 132:4, 132:11, 132:17, 132:18, 132:19, 132:20, 132:23, 132:24, 132:26, 132:30, 132:36, 132:64, 132:65, 132:66, 132:85, 131:86, 129:13, 129:36, 123:28, 122:5, 122:6, 122:19, 122:22, 122:23, 122:24, 122:39, 122:82, 122:88, 122:90, 121:16, 121:39, 119:6, 119:39
+- JYOTISH (7): 155:32, 155:33, 141:46, 128:22, 118:32, 118:33, 118:34
+- KAMA (52): 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:51, 153:52, 153:59, 153:62, 150:34, 150:35, 150:36, 150:44, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 147:62, 147:63, 142:38, 142:59, 142:62, 142:63, 142:64, 142:71, 142:72, 142:73, 142:80, 142:83, 142:85, 142:88, 126:24, 124:28, 124:30, 124:31, 122:71, 122:73, 122:74, 118:8
+- NARAK (7): 145:60, 145:61, 145:62, 119:76, 118:56, 115:50, 115:51
 - NINDA (3): 145:59, 145:60, 120:44
-- PHAL (95): 155:2, 155:5, 155:25, 155:45, 155:80, 155:81, 155:82, 155:88, 154:11, 154:14, 154:16, 153:10, 153:11, 153:12, 153:13, 153:19, 153:20, 153:21, 153:27, 153:28, 153:29, 153:58, 153:63, 153:69, 153:77, 153:82, 152:87, 152:95, 152:108, 152:109, 152:138, 152:139, 152:140, 152:142, 151:72, 151:99, 151:112, 151:113, 150:12, 150:15, 150:41, 150:42, 150:43, 150:44, 150:46, 150:47, 150:48, 150:49, 150:59, 150:61, 150:62, 150:63, 150:67, 150:68, 150:69, 150:70, 150:71, 150:73, 149:100, 149:101, 149:102, 147:1, 145:8, 145:11, 145:15, 145:31, 145:35, 145:43, 145:53, 145:76, 141:4, 141:5, 141:147, 141:148, 140:89, 140:90, 132:1, 131:95, 130:18, 129:18, 129:20, 129:35, 129:37, 127:54, 127:55, 127:56, 127:57, 127:58, 127:59, 125:34, 125:35, 120:35, 120:37, 120:59, 120:60
-- STRI (71): 155:81, 155:85, 150:34, 150:35, 150:36, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 142:37, 142:44, 139:13, 138:55, 138:57, 137:25, 137:26, 134:29, 134:69, 134:70, 134:71, 133:34, 133:36, 133:37, 133:42, 133:43, 133:44, 133:45, 133:55, 133:58, 133:65, 133:66, 133:72, 133:73, 133:92, 133:99, 127:4, 127:5, 127:6, 126:15, 121:24, 121:25, 121:26, 120:2, 120:3, 120:6, 120:7, 120:8, 120:9, 120:10, 120:11, 120:12, 120:13, 120:14, 120:15, 120:16, 120:17, 120:18, 120:19, 120:20, 120:21, 120:22, 120:48, 120:50, 120:55
-- VARNA (23): 155:58, 155:62, 155:81, 151:26, 141:131, 141:132, 120:9, 120:10, 120:11, 120:12, 120:13, 120:14, 120:43, 120:44, 120:45, 120:46, 120:47, 120:48, 120:49, 120:50, 120:51, 120:55, 119:3
+- PHAL (119): 155:2, 155:5, 155:25, 155:45, 155:80, 155:81, 155:82, 155:88, 154:11, 154:14, 154:16, 153:10, 153:11, 153:12, 153:13, 153:19, 153:20, 153:21, 153:27, 153:28, 153:29, 153:58, 153:63, 153:69, 153:77, 153:82, 152:87, 152:95, 152:108, 152:109, 152:138, 152:139, 152:140, 152:142, 151:72, 151:99, 151:112, 151:113, 150:12, 150:15, 150:41, 150:42, 150:43, 150:44, 150:46, 150:47, 150:48, 150:49, 150:59, 150:61, 150:62, 150:63, 150:67, 150:68, 150:69, 150:70, 150:71, 150:73, 149:100, 149:101, 149:102, 147:1, 145:8, 145:11, 145:15, 145:31, 145:35, 145:43, 145:53, 145:76, 141:4, 141:5, 141:147, 141:148, 140:89, 140:90, 132:1, 131:95, 130:18, 129:18, 129:20, 129:35, 129:37, 127:54, 127:55, 127:56, 127:57, 127:58, 127:59, 125:34, 125:35, 120:35, 120:37, 120:59, 120:60, 119:6, 119:9, 119:50, 119:74, 119:75, 118:47, 118:49, 118:73, 117:23, 117:27, 117:28, 117:29, 117:32, 117:33, 116:48, 116:49, 116:50, 116:52, 116:53, 116:54, 116:55, 116:57, 116:58, 116:68
+- STRI (79): 155:81, 155:85, 150:34, 150:35, 150:36, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 142:37, 142:44, 139:13, 138:55, 138:57, 137:25, 137:26, 134:29, 134:69, 134:70, 134:71, 133:34, 133:36, 133:37, 133:42, 133:43, 133:44, 133:45, 133:55, 133:58, 133:65, 133:66, 133:72, 133:73, 133:92, 133:99, 127:4, 127:5, 127:6, 126:15, 121:24, 121:25, 121:26, 120:2, 120:3, 120:6, 120:7, 120:8, 120:9, 120:10, 120:11, 120:12, 120:13, 120:14, 120:15, 120:16, 120:17, 120:18, 120:19, 120:20, 120:21, 120:22, 120:48, 120:50, 120:55, 119:65, 119:66, 119:67, 119:68, 119:71, 118:37, 118:40, 118:68
+- VARNA (48): 155:58, 155:62, 155:81, 151:26, 141:131, 141:132, 120:9, 120:10, 120:11, 120:12, 120:13, 120:14, 120:43, 120:44, 120:45, 120:46, 120:47, 120:48, 120:49, 120:50, 120:51, 120:55, 119:3, 119:8, 119:19, 119:65, 119:67, 119:68, 119:69, 119:70, 119:71, 119:73, 119:78, 119:79, 118:38, 118:40, 118:41, 118:42, 118:43, 118:44, 118:48, 118:68, 117:28, 116:47, 116:55, 116:69, 115:50, 115:74
 
-## Review notes (2077; 10 of them only about the colophon)
+## Review notes (2298; 11 of them only about the colophon)
 
 - 156:1: First key carries the previous chapter's colophon; the verse proper is explained. Site English for this key is an editor's summary of vv. 1-16, not a translation.
 - 156:5: The word vyapakanyasam is split in print; kadikam is read as 'beginning from the head' (ka = head) against padadyam, so the pervading nyasa runs foot-to-head and head-to-foot. Mantra names kept coded as in the verse.
@@ -2139,5 +2162,225 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 119:2: Moral ranking of sins; no caveat needed beyond the plain statement.
 - 119:3: VARNA caveat added: the verse names caste groups; its weight is on betrayal of trust, and no killing is licensed.
 - 119:4: Teaching on theft from the poor; no caveat.
+- 119:6: HINSA and PHAL: the verse promises the ashvamedha fruit to one who kills a thief of temple or brahmin gold; presented as an old rule, with no endorsement of private killing.
+- 119:7: Reading of 'adhahkrama': counted from the last-named term (own pleasure) up to the first (guru); this agrees with v. 8, where the sin grows as the owner's rank rises.
+- 119:8: VARNA: the verse grades the sin of theft by the caste of the victim; presented as the old rule, with a sentence that theft from anyone is wrong.
+- 119:9: PHAL: the verse claims the story destroys all sins; framed as the tradition's phalashruti language.
+- 119:13: Kirata and Vajra are characters of the story; the Kirata is named Viradatta in v. 32.
+- 119:16: The Kirata calls the money 'found'; the verse does not say he told his wife where it came from.
+- 119:18: The verb of speaking is understood from context; the verse does not say how the brahmin knew.
+- 119:19: VARNA: statement that Lakshmi does not stay with certain groups, from the wife's mouth. Low: the first half (subject of 'stheyam ced rajavallabha') cannot be construed with certainty; the curse of the anthill-born one is not explained here.
+- 119:24: A word in the second line ('subahudravyasam sadhyam') is slightly corrupt; the sense (a lake to be accomplished with much wealth) is clear.
+- 119:31: 'padattani' is a slip for 'pradattani'; 'devavratamukhan' read as 'led by Devavrata' (v. 34 has 'devavratamukha dvijah'); the priest of v. 37 is 'Devarata', identity not stated.
+- 119:32: The Kirata's name Viradatta appears here for the first time; his question continues in v. 33.
+- 119:37: Devavrata (v. 31, 34) and the purohita Devarata (this verse) are given as printed; the verse does not say whether they are the same person.
+- 119:39: HINSA: the verse describes a battle among the messengers of Yama, Brahma, Vishnu and Rudra (only by comparison with the devasura war).
+- 119:40: The OCR reads 'chairyena' for 'cauryena'; the sense (by theft) is certain.
+- 119:42: The OCR joins the words 'vayubhuto 'ntariksagah' in a garbled form; the sense is certain.
+- 119:45: The first words of the second line are printed as 'hahaiva' (likely 'ihaiva'); the sense is clear.
+- 119:47: The sense of the first line is terse; the literal rendering is given and the intended point stated as probable.
+- 119:48: Prayashchitta advice: the verse lists fasting ('nirahara') together with eating roots and fruits in v. 49; stated as an old rule, with a sentence that harm to the body is no remedy.
+- 119:50: PHAL: the verse promises release from the gravest sins by 1,008 recitations; the tradition's phalashruti language.
+- 119:63: One word-slip ('कश्चवा' for 'कश्च वा'); sense certain.
+- 119:65: Old rule graded by varna and sex; VARNA and STRI added. Not advice to drink.
+- 119:66: Old rule on women's drinking; STRI added. The sentence runs into 119:67.
+- 119:67: Old rule on women's drinking with a simile comparing to an outcaste; VARNA and STRI added.
+- 119:68: Numbers 10/8/6/4 have no stated unit and the four numbers do not match three twice-born varnas; sense uncertain. VARNA and STRI added.
+- 119:69: Old penance rule for the twice-born; VARNA added; states no fasting details; harm to oneself noted as never a remedy.
+- 119:70: Old graded penance; varna-based halving; VARNA added. 'Ambika Hridaya' named only.
+- 119:71: Old rule: halved penance for women, may be done through brahmins; recitation within water. VARNA and STRI added; no self-harm.
+- 119:72: List of goddess names; 'महाशास्त्री' is only a name.
+- 119:73: Ritual allowance of 'madhu' (liquor in context) in Shakti worship, with brahmin excluded; VARNA added; no rule for life.
+- 119:74: Phalashruti-like promise of the supreme goal; PHAL added. 'प्रवाहाः' sense hedged in text.
+- 119:75: Expiation of all sins by remembering the feet of the supreme Shakti; PHAL added.
+- 119:76: Hell Raurava named as consequence for drinking without worship; NARAK added.
+- 119:77: States that no expiation exists except falling from rock or into fire; ATMA added; text says self-harm is never a remedy.
+- 119:78: Prohibition for the twice-born; sentence runs into 119:79; VARNA added.
+- 119:79: Purification list for a brahmin; deliberate offence doubled; VARNA added; vows noted as never harming health.
+- 118:1: First key carries the previous chapter's colophon; the verse proper is explained. Agastya seats Hayagriva (cf. 117:38-39).
+- 118:4: String of epithets; 'सदसत्कर्मरूपिणी' read as good and bad karma (cf. 117:26-27, 118:63).
+- 118:5: The sentence continues from 118:4.
+- 118:7: The form is not named in the verse (Mohini given as the well-known story); last word 'गोजरम्' is a slip for 'गोचरम्'; sentence continues in 118:8.
+- 118:8: Puranic account of Shiva's infatuation; non-graphic; KAMA added. Sentence continues in 118:9.
+- 118:9: The sentence continues from 118:8; 'शास्ता' is not further identified in the verse.
+- 118:11: Indra not named in the verse; 'अमरपुराधीश' read as Indra from the narrative.
+- 118:12: Sentence continues into 118:13; the last word 'पतिख्ययः' is a slip (probably 'पतिरव्ययः'), but the subject (Shiva, Bhavani's lord) is certain.
+- 118:15: The sentence continues from 118:14 and into 118:16.
+- 118:19: 'अतिर्षितः' is a slip for 'अतिहर्षितः'; sense certain.
+- 118:21: 'भविष्यच्छोभनाकारे' (literally 'whose fair form is yet to be') is read as a blessing-vocative.
+- 118:23: Printed text splits 'गायन्' as 'गा यन्'; sense is certain.
+- 118:32: Omens are only named; JYOTISH caveat added.
+- 118:33: Omens are only named; JYOTISH caveat added.
+- 118:34: Omens and their results are asked about; JYOTISH caveat added.
+- 118:37: Forbidden-union list; STRI caveat added. 'धरणीपतेः' read as 'of the king' (possibly an address to Indra).
+- 118:38: List ranking beings by varna; VARNA caveat added.
+- 118:39: Numbers with no stated unit; the compound 'दशपञ्चत्रिरेकार्धम्' can be split several ways and the count does not match the list in v.38; confidence low.
+- 118:40: Compressed verse: 'उक्तार्थे' may stand for 'उक्तार्धे' (half of the stated), which changes the rule for women; the second line has no verb. VARNA and STRI caveats added.
+- 118:41: First half ('गुर्वाज्ञया … लङ्घनेर्ऽथकम्', perhaps 'लङ्घने ऽर्धकम्') is unclear; second half is a varna- and numbers-based punishment rule; VARNA and DANDA caveats added.
+- 118:42: Elliptical text: subject/verb of the first half unclear and 'त्रैश्य' is uncertain (probably वैश्य); VARNA and DANDA caveats added.
+- 118:43: Varna-graded punishment scale; VARNA and DANDA caveats added.
+- 118:44: Varna-graded punishment scale; VARNA and DANDA caveats added.
+- 118:45: What the fractions (three-quarters, half, nothing) apply to is not stated: sin of killing on behalf of others, or a reduction; 'अर्थं' is read as 'अर्धं' (half).
+- 118:46: Rule on killing an attacker in self-defence; explained as an old rule; text adds that no one may take the law into their own hands.
+- 118:47: Merit promised for protecting; PHAL caveat added. The vocative 'द्विजोत्तम' in Brihaspati's speech to Indra is as printed; the direction of the tenfold scale is not stated.
+- 118:48: Seven names but four numbers; unit not stated and 'एकद्विपञ्चाशत्' could be read as 1, 2, 50 or 52; confidence low. VARNA caveat added.
+- 118:49: Merit promised for protecting, giving to, seeing, bowing to and serving the persons of v.48; PHAL caveat added.
+- 118:50: Rule on killing animals that endanger people; sense of 'मृग' as wild beast is probable.
+- 118:51: Meat-eating permitted only in distress; BALI caveat added.
+- 118:52: Cooking for the gods and brahmins versus for oneself alone; Gita 3.13 words 'ये पचन्त्यात्मकारणात्' quoted; BALI caveat added.
+- 118:54: Creation of animals and sacrificial rules; BALI caveat added. The fourteen animals are not listed in the verse.
+- 118:55: Mythic origin of animal sacrifice; BALI caveat added. Gita 3.12 quoted as a parallel ('यज्ञभाविताः'); the giver in line 2 is read in its light.
+- 118:56: Warning of poverty and hell for not following the sacrificial cycle; BALI and NARAK caveats added. First line equals Gita 3.16 opening.
+- 118:57: Occasions on which animals may be killed for guests and rites; BALI caveat added.
+- 118:58: Distress exception for a brahmin eating pure meat, with general rule; BALI caveat added.
+- 118:60: Brahma apportions men and animals among the gods; what 'giving' means is not stated in the verse.
+- 118:61: Cause of the Shakti's anger is not stated in the verse. 'भूतसंध' read as भूतसंघ (OCR slip); not quoted.
+- 118:65: Animal sacrifice (apportioned animals offered to the Goddess); BALI caveat added.
+- 118:66: Subject of 'चकार' is not named; 'तदुक्तेन' suggests someone other than Brahma (probably the sacrificer Yuvanashva of v.59); BALI caveat added.
+- 118:67: Animal sacrifice in the Purana's account of an old rite; BALI caveat added. The sacrificer is not named (see 118:66).
+- 118:68: Meat rule graded by varna and sex; BALI, VARNA, STRI caveats added. 'ब्राह्मणं विना' read as 'except a brahmin' (supported by 'ब्राह्मणो वापि' in the next line); the site English reads 'without a brahmin'.
+- 118:69: Address to the sacrificial animal; BALI caveat added. 'अत्यथ' looks like an OCR slip (probably 'अद्याथ', 'now'); not quoted.
+- 118:70: Continuation of the formula addressed to the sacrificial animal; BALI caveat added.
+- 118:71: States an old sacrificial rule that killing animals by this formula is free of fault; BALI caveat added; the text says it does not license killing.
+- 118:72: The word 'बलि' between 'आखु' and 'वृश्चिक' is unclear in this list and the text says so; the sense of the verse is otherwise clear. BALI caveat added.
+- 118:73: Animal sacrifice contrasted with japa and homa; promised fulfilment of wishes; BALI and PHAL caveats added.
+- 117:1: First key carries the previous chapter's colophon (the whole upasamhara, closing the 4th chapter 'ब्रह्माण्डावर्त्त') and the opening of the Lalitopakhyana; the verse proper is the salutation to the Goddess.
+- 117:2: Benedictory verse: first half clear; the construction of 'यतस्तृतीयो विदुषां तृतीयस्तु' is uncertain, so the second half is explained only in general terms.
+- 117:7: Names of the deity forms at Kanchi; the grammar leaves open whether 'वारणशैलेन्द्र' (printed with an OCR slip, not quoted) is a separate deity or an epithet; 'करिदोषघ्नी' likewise printed with a slip.
+- 117:15: Speaker is Janardana (Vishnu) answering Agastya; the speech continues in the next keys.
+- 117:16: Very short verse (one line); 'प्रश्नः' is supplied from the previous key.
+- 117:17: Plural 'भवद्भिः' may be honorific for Agastya or address all the questioners listed before; the text gives both.
+- 117:18: Janardana speaking; the sentence continues into the next keys.
+- 117:19: Janardana's self-description continues across keys 18-22.
+- 117:22: Terse closing phrase 'ते उभे किमु' construed as an a fortiori ('तयोः' partitive: knowing either frees, what to say of both); the site English agrees.
+- 117:23: Liberation promised for tapas and restraints; PHAL caveat added.
+- 117:26: Adjectives without a noun in this line; construed with the neuter 'यज्ज्ञानम्' of the next key.
+- 117:27: All siddhis promised for this knowledge; PHAL caveat added. Last word printed with an OCR slip, not quoted.
+- 117:28: Promise that meditation turns sin to merit, with a varna-based phrase ('those without the three varnas'); VARNA and PHAL caveats added.
+- 117:29: Liberation promised to worshippers of the supreme Shakti; PHAL caveat added.
+- 117:31: Sentence completes in the next key; Tripura = the Goddess as named in the tradition.
+- 117:32: Enjoyment and liberation together promised for worship of Tripura; PHAL caveat added. Sentence continues from key 31 and into key 33.
+- 117:33: Liberation promised through action done in identity with the Goddess; PHAL caveat added. The sentence closes in the next key.
+- 117:36: The 'form spoken of before' (by Janardana in Hayagriva form) is not named in the verse; a cautious reading is offered.
+- 117:37: Printed label 'हयग्रीव उवाच' sits before the verse, but the sense (and v.38 'इत्यादिश्य') shows Janardana speaking of Hayagriva in the third person.
+- 116:1: First key carries the previous chapter's colophon (Pratisarga, 115); the verse proper is explained. The sentence runs on into vv.2-4.
+- 116:2: Verse is a list of beings continuing the sentence of 116:1; no Hindi given for particular names beyond plain meaning.
+- 116:3: The sense of 'जन्म चाग्र्यमनुत्तमम्' (whose birth) is not stated in the verse; left open in the text.
+- 116:4: 'सौते' is a vocative to Suta (a form of address); no further claim made about the form.
+- 116:6: 'सुत' printed for सूत; the sense of 'बन्धेषु' is not explained in the verse and is given with 'सम्भवतः'.
+- 116:7: Last words 'सहसा योज्यगैस्तदा' are unclear (योज्यगैः cannot be construed); the text says so and gives only the clear sense.
+- 116:11: The first half echoes the well-known Taittiriya Upanishad formula; no quotation is made.
+- 116:14: Printed 'तमोमात्रात्मको धर्मो' is read as 'तमोमात्रात्मको ऽधर्मो' (adharma) from the pairing with 116:13.
+- 116:19: The verse names only the first (Mahat) and last (Vishesha) of the 24; the middle members are not listed in the text.
+- 116:20: Verb 'प्रजक्षते' is unclear (perhaps a corrupt form, e.g. for प्रजायते or प्रचक्षते); only the clear sense is given.
+- 116:21: Corrupt verse: 'वरमुत्पादौ' and the last pada cannot be construed; only the clear words are explained, with a cautious reading of the two as Pradhana and Purusha.
+- 116:22: Corrupt verse; only 'अबुद्धिपूर्वकम्' and the water-and-fish simile are construed, the rest is left open in the text.
+- 116:24: Last compound 'गुणावसानौषधिभिः' cannot be construed and 'मनुष्यः' is out of place in a cosmological verse; only the clear stages (rajas, mahat, bhutadi, vishesha, indriya) are explained.
+- 116:25: The referent of 'तस्य' is not stated; the sentence continues in 116:26.
+- 116:26: Middle clause 'क्षेत्रमज्ञाम्वु सर्वशः' cannot be construed; only the clear parts are explained.
+- 116:29: Printed 'आरप्संते' is read as आरप्स्यन्ते (future of आ-रभ्); whose boon or grace ('वरेण', 'अनुग्रहेण') is not stated and is left open.
+- 116:30: Subject uncertain: printed 'शर्वः' (Shiva), but 116:31-32 speak of all beings and repeat 'तस्मात्तत्तस्य रोचते', so 'सर्वः' (every being) would fit better; the text keeps both readings open.
+- 116:32: The verse lists opposite pairs (harmful/harmless etc.); no killing is described, so no HINSA caveat.
+- 116:39: Narrates what the Naimisha sages attained at the end of their sattra; no fruit is promised to the hearer here, so no PHAL.
+- 116:40: Blessing to the assembled sages for their completed sacrifice; no fruit is promised for hearing or reciting, so no PHAL. Sanskrit shows OCR slips (the dative-looking आयुष्ॐऽते for आयुषो ऽन्ते; देवातादीन् for देवतादीन्); sense certain.
+- 116:41: Narrative of the Naimisha sattrins going to heaven; the objects of 'seeing and touching' are not stated in the verse.
+- 116:42: Heaven is foretold for the listeners' many sacrifices, not for hearing or reciting, so no PHAL. 'इष्टा' is a slip for 'इष्ट्वा'; sense certain.
+- 116:44: Sentence continues into 116:45; speaker of the verse is Suta, subject Vayu. 'भागवान्सक्षाद्' is an OCR slip for 'भगवान् साक्षाद्'.
+- 116:45: Completes the sentence of 116:44. The grammar of 'तत्प्रसादं' is loose; the main sense (Vayu spoke the Purana at Naimisha; it deals with origin and dissolution) is certain.
+- 116:47: Opens a phala-shruti sentence (fruit in 116:48). Names the brahmin as hearer/teacher; VARNA caveat added.
+- 116:48: Fruit of hearing/teaching the Purana (PHAL caveat added).
+- 116:49: Phala-shruti for spreading the fame of Prajapatis and kings (PHAL caveat added).
+- 116:50: Praise of the Purana: blessings, fame, long life (PHAL caveat added). 'पुराण' is printed without the final anusvara; sense certain.
+- 116:51: Dependent clause; fruit in 116:52. 'द्रविम' appears for 'द्रविण' (wealth), not quoted in the text.
+- 116:52: Fruit of spreading the fame, then a new clause about causing the Purana to be heard at each parva (PHAL caveat added).
+- 116:53: Fruit of 116:52, then a new clause on reciting at least one 'पाद' at a shraddha (fruit in 116:54); 'पाद' read as one of the four pādas named in 116:43, 'अन्ततः' as 'at least'.
+- 116:54: Fruit of causing hearing at a shraddha (PHAL caveat added); gives the Purana's own etymology of 'purāṇa'. 'अक्षेयं' and 'तच्छोपतिष्ठते' show OCR slips (for अक्षय्यम्, तच्चोपतिष्ठते); sense certain.
+- 116:55: Phala-shruti (freed from sins) and a rule naming 'three varnas' as students (PHAL, VARNA caveats added). Sentence continues in 116:56-57.
+- 116:56: Clause continues from 116:55 and into 116:57. Printed 'अधीयते' and 'विदधे' as in the Sanskrit; sense certain.
+- 116:57: Heaven for as many thousand-crores of years as there are pores on the body; stated as printed, no calculation (PHAL caveat added).
+- 116:58: Start of the guru-lineage; praise of the Purana as sin-removing and purifying (PHAL caveat added).
+- 116:59: List of teachers; the remark on Brihaspati and Ushanas as teachers of the devas and asuras is marked in the text as the well-known story, not this verse.
+- 116:60: Continuing list of teachers. The Katha Upanishad reference (Yama teaching Nachiketas) is marked as the well-known story, not this verse.
+- 116:61: List of teachers; 'स्ॐऽतरिक्षाय' is an OCR slip for 'सो ऽन्तरिक्षाय'; 'सः' in the last line is read as Trivishta (the chain continues with Antariksha in 116:62). The names are not described in the verse.
+- 116:62: List of teachers (names only).
+- 116:63: List of teachers. 'भरद्वाज' and 'गौतम' are taken as names; the verse gives no further identification.
+- 116:64: List of teachers (names only).
+- 116:65: List of teachers. The remark on Shakti as father of Parashara is marked in the text as the well-known tradition, not this verse.
+- 116:66: End of the lineage; the speaker (Suta) says he received it from Dvaipayana. The singular vocative 'द्विजोत्तम' addresses one listener, unnamed. 'द्वैपायना त्पुनः' is a printing split.
+- 116:67: The speaker's own 'I told it to my son' is put in quotes. 'समुदात्दृतम्' is a printing slip for 'समुदाहृतम्'.
+- 116:68: Teaching to salute teachers, then praise adjectives of the Purana (PHAL caveat added).
+- 116:69: Opens a list of those to whom the Purana is not to be given (continued in 116:70); it also says brahmins should hear it (VARNA caveat added). Unclear what 'असंवत्सरोषिते' refers to beyond 'one who has not stayed a year'.
+- 116:70: Completes the list of those to whom the Purana is not to be given (starts in 116:69). It is an old rule of transmission, not advice; the text says it must not be used to deny anyone knowledge today.
+- 116:71: Opening of the concluding hymn (relative clauses; the verb 'नमस्ये' is in 116:73). The word 'एतम्' in the first line is not fully construable; the sense is clear.
+- 116:72: Continues the relative clauses of the hymn; the verb is in 116:73.
+- 116:73: Last key of the chapter; completes the benediction begun in 116:71. The speaker's 'I bow' is quoted as the meaning of 'नमस्ये'.
+- 115:1: First key carries the previous chapter's colophon (Shivapuravarnana, second chapter of the Upasamhara-pada); the verse proper is explained. 'पर' is not defined in the verse.
+- 115:3: The first compound (पुरान्तद्व्यणुकाद्यानाम्) cannot be construed with certainty and no parallel was found; the sense of the rest (kalpa-dissolution complete, terrible, imperceptible to anyone) is given, the compound is flagged as unclear. 'पुरान्त' may stand for 'परान्ते' (cf. 'परस्यान्ते' in 115:1), but that is not certain.
+- 115:4: One word, 'द्रुमस्य', does not fit the sense (perhaps a corruption); the rest of the verse (end of the last Manu's age, end of Kali, then dissolution) is clear. The text says so plainly.
+- 115:5: Absolute-locative clauses of the dissolution sequence. 'संप्रक्षाले ... वृ-त्ते' is printed with a hyphen slip; 'संप्रक्षाल' is only partly clear, as the text says.
+- 115:6: Absolute-locative clauses continuing the dissolution sequence (the main clause is in 115:7).
+- 115:7: Beginning of the main clause of the dissolution sequence: water absorbs earth's quality of smell. 'गुमम्' is a slip for 'गुणम्'.
+- 115:8: Dissolution sequence: earth becomes water; the sentence continues into 115:9.
+- 115:9: Completes 115:8 and begins the absorption of water's quality (taste) into fire. 'गणो' is read as 'गुणो' (quality), as the parallels in 115:7, 13 and 16 require; the slip is not mentioned in the text.
+- 115:10: Dissolution sequence: water into fire (jyotis).
+- 115:11: Dissolution sequence: fire takes up the water. The verb 'ईक्षते' is read as 'looks / appears'; the text says the construction is not fully certain.
+- 115:12: Cosmology of pralaya; verse continues in the next key.
+- 115:14: OCR slip in the second half (हिवायुः for हि वायुः); sense certain.
+- 115:15: Phrase संबन्धमात्मनः is hard; construed loosely and said so in the text. Verb दोधवीति sits in the next key.
+- 115:16: Verb of previous key is completed here; two sentences in one key.
+- 115:19: OCR slip in the second half (गुमं for गुणं, भूतदिर्ग्रसते for भूतादिर्ग्रसते); sense certain.
+- 115:24: Sentence continues in the next key.
+- 115:25: Addresses the sages (द्विजाः); list of pairs continues into the next key.
+- 115:27: The key word प्रकृत्यां is a locative form as printed; sense is 'in prakriti'.
+- 115:28: The opening phrase यात्यवस्था is unclear; the text says so and relies on the second half.
+- 115:29: Last pada परत्वेन तथैव च is unclear; stated in the text.
+- 115:31: Main verbs continue in the next key.
+- 115:32: Completes the sentence begun in the previous key.
+- 115:36: Phrase शुभात्पापात्मिकाः construed as 'of the nature of good and sin'.
+- 115:37: Sentence continues in the next key; text of the second pada has a slip (तथ्यावैकारिकेण for तथा वैकारिकेण).
+- 115:38: Third bondage is दक्षिणा; Samkhya name 'dakshina bandha' mentioned from tradition, not from the verse.
+- 115:39: Yogasutra 2.5 named as a parallel (not quoted); its fourth error differs (anatman as atman) and the text says so.
+- 115:41: OCR slip in the first pada (मूरं for मूलं); sense certain.
+- 115:43: OCR slip in the oil-press word (तैलवीडकवत्, probably तैलपीडकवत्); sense of the simile is certain.
+- 115:46: The phrase भूतापहारिणम् is hard; construed from the parts and said so in the text.
+- 115:47: The clause दुःखलाभे न तापश्च is read as दुःखलाभेन तापः (word division); the list closes with इत्येष वैषयो रागः in 115:48.
+- 115:49: Sentence continues in the next key.
+- 115:50: Caveats VARNA and NARAK added: varnashrama rule and hell/animal-birth warning; completes the sentence begun in 115:49.
+- 115:51: NARAK caveat added; counts three and six are given by the verse without names.
+- 115:56: Sense of 'अचैतन्य' is hard; text says so.
+- 115:57: Wording 'विरूपाख्येन' is brief and unexplained in the text; the sense is given with a hedge. Site English reads 'formless'.
+- 115:60: 'नितान्यो नैव विद्यते' is garbled (probably ततो ऽन्यो); 'अन्यो नैव विद्यते' gives the sense 'nothing beyond' with certainty.
+- 115:62: The printed 'तप' is read as 'ताप' (cf. 115:47 and 115:72 'प्रीतितापविवर्जनम्'); slip not mentioned in the text.
+- 115:63: Printed 'अतिनिषैवया' read as 'अतिनिषेवया'; slip not mentioned in the text.
+- 115:64: Sentence runs on into the next key (death-process description).
+- 115:65: Traditional description of the dying process; not medical advice.
+- 115:66: Traditional description of dying; no practice is prescribed.
+- 115:67: Sentence continues in the next key.
+- 115:68: 'अष्टाङ्गप्रणवृत्ति' read as अष्टाङ्गप्राणवृत्ति; the eight members are not named and the text says so. नाभ्यधिष्ठानः read as navel-seated.
+- 115:69: Printed 'स्ॐऽते' is a slip for 'सो ऽन्ते'; not mentioned in the text.
+- 115:70: Verse text is corrupt (second half especially); only the dream comparison and the word 'रञ्जन' are certain. Its end (ते तान्यो न च विद्यते) and 115:71 seem to echo 115:59-60. An editor should read this first.
+- 115:71: Printed 'नृष्णा' read as 'तृष्णा'; slip not mentioned in the text.
+- 115:74: Varna-ashrama duty as cause of attaining divine abodes; VARNA caveat added.
+- 115:75: The verse names only the first and last of the eight stations and only the first of the eight lordly powers.
+- 115:76: Read with 115:75: aishvarya is the cause of non-obstruction (cf. 115:52, anaishvarya = obstruction). The 'eight forms' are not named; identified from context as the eight states of the passage, with a hedge.
+- 115:77: Simile continues into the next key.
+- 115:78: Sentence continues into the next key; traditional doctrine of rebirth presented as the text's view.
+- 115:79: Continuation of the sentence begun in 115:78; the four names are synonyms per 115:80.
+- 115:81: Compound अव्यक्तानुग्रहान्तं is explained with a hedge; main sense certain.
+- 115:82: First line is obscure (नष्टं चैव यथा तत्त्वं); sense (tattvas dissolve on seeing the truth; the knower departs as he wishes) is a hedged reading.
+- 115:83: 'प्रणाद्येन' read as प्राणाद्येन (from prana and the rest); slip not mentioned in the text.
+- 115:84: Second half (ज्ञानी च सर्वसंसाराविज्ञशारीरमानसः) is corrupt and runs into the obscure first half of 115:85; only the burnt-seed comparison is explained, and the text says the rest is unclear.
+- 115:85: First half of the verse is unclear ('चतुर्दशाबुद्धः'); only the Prakriti-satya / vikara-anrita statement is certain.
+- 115:86: Second line ('अनामरूपं क्षेत्रज्ञनामरूपं प्रचक्षते') is read with a hedge.
+- 115:87: Gita 13.1 half-line (इदं शरीरं कौन्तेय क्षेत्रमित्यभिधीयते) checked and quoted in full as a parallel.
+- 115:88: 'त्वत्प्रत्ययं' read as तु अप्रत्ययम् (the field is without cognition), which pairs with क्षेत्रज्ञः प्रत्ययः सदा; site English differs.
+- 115:91: 'ज्ञरम्' is a slip for क्षरम्; sense is fixed by 115:90 and 115:94; slip not mentioned in the text.
+- 115:92: Hells are only named in an etymology; no NARAK caveat needed.
+- 115:94: Gita 15.16 half-line checked and kept as a word-pair parallel. The verse's 'तत्' is unnamed; identified from context (115:85, 115:90) as Prakriti, with a hedge.
+- 115:95: Two traditional etymologies of 'पुरुष', given as the text's own.
+- 115:96: First half of the verse is corrupt; 'ज्ञानविवर्जित' is explained with a hedge.
+- 115:97: Last pada 'अहस्तस्मिन्न विद्यते' read as अहं/अतस् तस्मिन् न विद्यते; both readings give the same sense and the text says so.
+- 115:99: Second line runs on into 115:100 (यदा ... तदा); construed together.
+- 115:100: First line completes the यदा clause of 115:99 and has no finite verb; the supplied verb is said to be supplied. 'वृथक्त्वेन' is a slip for पृथक्त्वेन. Brihadaranyaka (2.4.14) phrase quoted as a parallel.
 
-Colophon-only notes: 153:1, 145:1, 144:1, 143:1, 141:1, 139:1, 128:1, 126:1, 122:1, 120:1
+Colophon-only notes: 153:1, 145:1, 144:1, 143:1, 141:1, 139:1, 128:1, 126:1, 122:1, 120:1, 116:43
