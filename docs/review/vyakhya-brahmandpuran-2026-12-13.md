@@ -1,8 +1,8 @@
 # Brahmanda Purana (brahmandpuran) व्याख्या hand-over
 
-Status: 723 entries in all.json (files bdv000-bdv048, keys 156:1 to 149:37 in bd_miss.json order, not yet on master), 712 high, 11 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+Status: 1083 entries in all.json (files bdv000-bdv072, keys 156:1 to 145:1 in bd_miss.json order, not yet on master), 1066 high, 17 low, 0 medium. Built against master 261b7d0; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
 
-Parts handed over so far: 2; parts.json lists the keys new in each part (part 2: 360 keys, 152:24 to 149:37).
+Parts handed over so far: 3; parts.json lists the keys new in each part (part 3: 360 keys, 149:38 to 145:1).
 Order: chapters run from 156 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly. `48:1118` is a real site key (typo for 118).
 
 ## How it was checked
@@ -28,19 +28,25 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 151:4: Pada one ends in a corrupt word ('चक्रूषणम्' as printed) and the last pada's relation is unclear; sense given only where plain. Text refers to nine enclosures as printed.
 - 151:78: First half: who placed whom north of the seat is not named, and masculine 'sthitavan' rules out the Goddess the draft assumed; Vishnu or Shiva are possible, the text says it is uncertain. Second half is clear. A long foot-to-head description of the reflection (pratibimba) begins here and runs to 151:94.
 - 151:106: Corrupt/elliptical verse (vamabhage vritam lakshyam vishnunanyatra sevinam); sense uncertain, so the text says so. Continuation of the previous key's sentence.
+- 149:39: First half uncertain: who the fifteen 'ईश्वराः' are is not stated; 'विसृष्टि-बिन्दु' suggests a letter scheme (possibly 'पञ्चदश स्वराः', fifteen vowels); the text says so.
+- 149:44: Last pāda 'वशीनां पीठवर्तिकाः' cannot be construed with certainty (also masculine 'भ्राम्यन्तो' with feminine subject); the text says so.
+- 148:5: Second line is clear, but 'अनुत्तरपराधीना' splits two opposite ways (dependent on the Supreme / supreme and dependent on none), and it is unclear whether 'कामः' is Kameshvara (the hota of 148:4) or Kamadeva; both uncertainties are stated in the text.
+- 148:14: Second line ('तप्तमेतत्तु गायत्री तप्तं स्याद भयङ्करम्') cannot be construed with confidence ('भयङ्करम्' or 'अभयङ्करम्' give opposite senses); the first line (the ever-blazing fire-pit in the south-east, as in 148:1-3) is clear.
+- 148:36: Text is compressed and the measure (20 yojanas) is not clearly attached to a dimension; read with the neighbouring verses.
+- 147:19: Genitive participles of 147:19-20 qualify तारातरणिशक्तीनाम् in 147:21; the second half (महाराज्ञी महौदार्यं पतन्तीनां पदेपदे) cannot be construed with certainty and the text says so. Low confidence.
 
 ## Caveats (constant: keys)
 
 - ABHICHAR (50): 153:12, 153:34, 153:35, 153:36, 153:37, 153:38, 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:50, 153:51, 153:52, 153:53, 153:54, 153:55, 153:56, 153:57, 153:58, 153:59, 153:60, 153:61, 153:62, 150:33, 150:34, 150:35, 150:36, 150:37, 150:38, 150:45, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 150:67, 150:68
 - AUSHADH (1): 153:52
-- HINSA (6): 153:54, 152:56, 151:26, 150:45, 150:80, 149:15
+- HINSA (8): 153:54, 152:56, 151:26, 150:45, 150:80, 149:15, 149:97, 148:10
 - JYOTISH (2): 155:32, 155:33
-- KAMA (30): 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:51, 153:52, 153:59, 153:62, 150:34, 150:35, 150:36, 150:44, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60
-- PHAL (58): 155:2, 155:5, 155:25, 155:45, 155:80, 155:81, 155:82, 155:88, 154:11, 154:14, 154:16, 153:10, 153:11, 153:12, 153:13, 153:19, 153:20, 153:21, 153:27, 153:28, 153:29, 153:58, 153:63, 153:69, 153:77, 153:82, 152:87, 152:95, 152:108, 152:109, 152:138, 152:139, 152:140, 152:142, 151:72, 151:99, 151:112, 151:113, 150:12, 150:15, 150:41, 150:42, 150:43, 150:44, 150:46, 150:47, 150:48, 150:49, 150:59, 150:61, 150:62, 150:63, 150:67, 150:68, 150:69, 150:70, 150:71, 150:73
+- KAMA (32): 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:51, 153:52, 153:59, 153:62, 150:34, 150:35, 150:36, 150:44, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 147:62, 147:63
+- PHAL (62): 155:2, 155:5, 155:25, 155:45, 155:80, 155:81, 155:82, 155:88, 154:11, 154:14, 154:16, 153:10, 153:11, 153:12, 153:13, 153:19, 153:20, 153:21, 153:27, 153:28, 153:29, 153:58, 153:63, 153:69, 153:77, 153:82, 152:87, 152:95, 152:108, 152:109, 152:138, 152:139, 152:140, 152:142, 151:72, 151:99, 151:112, 151:113, 150:12, 150:15, 150:41, 150:42, 150:43, 150:44, 150:46, 150:47, 150:48, 150:49, 150:59, 150:61, 150:62, 150:63, 150:67, 150:68, 150:69, 150:70, 150:71, 150:73, 149:100, 149:101, 149:102, 147:1
 - STRI (16): 155:81, 155:85, 150:34, 150:35, 150:36, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60
 - VARNA (4): 155:58, 155:62, 155:81, 151:26
 
-## Review notes (445; 1 of them only about the colophon)
+## Review notes (643; 2 of them only about the colophon)
 
 - 156:1: First key carries the previous chapter's colophon; the verse proper is explained. Site English for this key is an editor's summary of vv. 1-16, not a translation.
 - 156:5: The word vyapakanyasam is split in print; kadikam is read as 'beginning from the head' (ka = head) against padadyam, so the pervading nyasa runs foot-to-head and head-to-foot. Mantra names kept coded as in the verse.
@@ -486,5 +492,202 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 149:34: 'Duti' is printed as a name in the list; 'nitya' as one of the names is read as a name, not an adjective.
 - 149:36: प्रथमा मुख्यतिथितां read as one compound (tithis headed by Pratipada), which resolves the draft's worry about the singular प्रथमा. Tithi association is stated plainly; no results promised, so no JYOTISH caveat.
 - 149:37: 'Brahma' etc. with lifespans of a hundred years in their own time-scales; the verse states the Nityas as the forms of those lifespans by the Goddess's command. Wording kept close to the verse.
+- 149:38: The subject (the fifteen Nityas of the preceding verses) is carried over from verses 33-37.
+- 149:39: First half uncertain: who the fifteen 'ईश्वराः' are is not stated; 'विसृष्टि-बिन्दु' suggests a letter scheme (possibly 'पञ्चदश स्वराः', fifteen vowels); the text says so.
+- 149:40: Height given as printed.
+- 149:44: Last pāda 'वशीनां पीठवर्तिकाः' cannot be construed with certainty (also masculine 'भ्राम्यन्तो' with feminine subject); the text says so.
+- 149:51: 'पञ्चपादः' is evidently a slip for 'मञ्चपादः' (cf. 149:52 'चतुर्थो मञ्चपादः'); sense certain.
+- 149:52: The Brahma and Ishvara legs are given in 51 and 52; the two middle legs are not described in these two verses.
+- 149:60: Kāla (time) and kalā are separate tattvas here; 25 + 11 = 36, as 149:57 and 149:61 state.
+- 149:61: 'पूषा' is probably a slip for 'एषा' (this row of steps); the sense (the row of steps on the east side of the couch) is clear.
+- 149:63: 'पाटलत्विषा' read as the rosy sheen of the cushions; the count 64 is as printed.
+- 149:65: Verses 65-67 form one sentence; the subject Kameshvara is named only in 67.
+- 149:66: Verses 65-67 form one sentence; the verb is in 67.
+- 149:67: Last verse of the sentence begun in 65; Kameshvara is named here.
+- 149:68: Subject is feminine and unnamed here; Lalita is named in verse 84.
+- 149:71: Iconographic body-description in the classical devotional style, kept non-graphic; no caveat needed.
+- 149:72: Iconographic body-description in the classical devotional style, kept non-graphic; no caveat needed. 'अर्धोरुक' read as a lower garment.
+- 149:73: Iconographic body-description in the classical devotional style, kept non-graphic; no caveat needed.
+- 149:74: One-line verse; its verb 'वहन्ती' is in verse 75.
+- 149:77: Printed 'केतकान्तर्दलश्रोणी' (hips) is read as 'केतकान्तर्दलश्रेणी' (row of inner ketaka petals) qualifying the long eyes, as the English also takes it; editor may check.
+- 149:78: 'पालीवतं समाणिक्य' read as पाली (ear-lobe) + अवतंस (ear-ornament) with ruby earrings; word division in print is off; sense certain.
+- 149:80: 'भालनेत्र' read as the forehead (third) eye; 'forehead and eye' is mentioned as an alternative.
+- 149:81: 'क्षाम' in the hair compound is not construed separately; 'रेशा' and 'किन्दूर' are slips for रेखा and सिन्दूर; sense clear.
+- 149:82: The long sentence of epithets begun at 68 continues to 84.
+- 149:85: 'प्राहुयस्या' is a slip for 'प्राहुर्यस्या'; first line read as 'her worship is the fruit of the worship of other deities'. Shakta claim of her worship's supremacy; not a condemnation of other worship.
+- 149:93: 'चतुरस्रवया' is evidently a slip for 'चतुरस्रतया' (in square form), as the site English also takes it; sense certain.
+- 149:97: HINSA added: the slaying of Bhanda and burning of the Danavas are recalled; the main verb is in 149:98. 'प्रादुर्भुता' is a spelling slip for 'प्रादुर्भूता'.
+- 149:100: PHAL: promises the supreme goal for those who recount the story of Shripura in order.
+- 149:101: PHAL: promises the supreme goal for those who listen to, question, investigate and preserve the account in writing.
+- 149:102: PHAL: promises the supreme goal for devotees who have a great temple of the Goddess built after the plan of Shripura.
+- 148:1: First key carries the previous chapter's colophon; the verse proper is explained. 'कुन्दमानकम्' read as the fire-pit (कुण्डम्) on the parallel of 148:14 ('आनलं कुण्डमाग्नेये'); the end of 'योजनोच्छासचातकम्' is unclear and is not glossed.
+- 148:5: Second line is clear, but 'अनुत्तरपराधीना' splits two opposite ways (dependent on the Supreme / supreme and dependent on none), and it is unclear whether 'कामः' is Kameshvara (the hota of 148:4) or Kamadeva; both uncertainties are stated in the text.
+- 148:6: Half-verse: the location is given here and the chariot (Chakraraja) that stands there is named in the next key.
+- 148:9: 'तत्त्वैरु पचरद्भिश्च' is split by a spacing slip; read as 'तत्त्वैः उपचरद्भिः' with the chamaras.
+- 148:10: HINSA added: refers to the great war with Bhandasura.
+- 148:11: The epithet 'श्रीदेव्यासनपाटितः' cannot be construed with confidence ('पाटितः' ordinarily 'split') and is left unglossed; the rest (Chakraraja, foremost of chariots; the north-west lotus forest) is clear.
+- 148:14: Second line ('तप्तमेतत्तु गायत्री तप्तं स्याद भयङ्करम्') cannot be construed with confidence ('भयङ्करम्' or 'अभयङ्करम्' give opposite senses); the first line (the ever-blazing fire-pit in the south-east, as in 148:1-3) is clear.
+- 148:17: 'पहामन्त्र' in the print is a slip for 'महामन्त्र'.
+- 148:19: 'वाच्यर्त्र्यक्षरमात्रतः' in the print is read as 'वाच्यः त्र्यक्षरमात्रतः'.
+- 148:21: The phrase 'देव्याविर्भावकारणम्' probably qualifies the last name in the list, but the print does not make this certain.
+- 148:22: 'विशदज्योत्स्ना' and 'निर्मलविग्रहा' may be two names or epithets of one goddess; the print does not decide.
+- 148:25: The word 'परा' occurs twice; only three names are clear and the 'fifth' is unnamed, so the count of five does not match cleanly; stated in the text.
+- 148:26: Names are listed without description.
+- 148:27: The work or teaching called 'षडाम्नायसागर' is not identified by the verse; the explanation stays with what is printed.
+- 148:28: 'श्रीरश्मिमाला' is not explained by the verse; the sense of the name is left open.
+- 148:29: Identification of मन्त्रिनाथा with मन्त्रिणी/श्यामला is the well-known tradition, not stated in this verse.
+- 148:30: 'Brahma-Vishnu-Mahesha arghya place' phrase carries into the next verse; Varahi identification is the well-known tradition.
+- 148:31: Verse completes the previous one; the genitive 'ब्रह्मविष्णुमहेशानाम्' (148:30) may go with the house or with the arghya place; stated in the text.
+- 148:32: Orthography of the first line is partly corrupt (space inside a word); sense is clear: the arrangement is the same at all four doors.
+- 148:33: Printed 'विस्मृतम्' appears to be a slip for 'विस्तृतम्'; sense (two yojanas wide) is clear.
+- 148:34: 'कोश' printed for the measure 'क्रोश' (read as क्रोश); sentence continues into the next key.
+- 148:35: Sentence continues from the previous key; the four yojanas are the height of the wall ('उन्नम्रा').
+- 148:36: Text is compressed and the measure (20 yojanas) is not clearly attached to a dimension; read with the neighbouring verses.
+- 148:37: The identification of the three crowns with the three powers is stated in the verse; the Shakta-tradition remark is background.
+- 148:38: Numbers kept as printed (four doors, half-kroshas); width is in the next verse.
+- 148:39: Sentence runs across 148:39-40; what is present at the doors is described only in the next key.
+- 148:40: 'मूतर्लोहित…' read as 'मूर्तिर्लोहित…' (the Goddess's form, feminine subject of all the epithets; metre and gender fit); the exact nuance of 'पिहिता' (enclosed within, or screening the doors) is left open in the text.
+- 148:45: 'भित्तिः क्रोशं' read as the wall's krosha (cf. 148:34 'कोशसुविस्तृता'), excluded from the three kroshas of middle ground.
+- 148:46: '24 सहस्र हस्त' kept as printed (24 thousand hastas).
+- 148:47: 'मयोच्यते' is the speaker's own word; it is quoted, not made the explanation's voice.
+- 148:49: Second line read as 'किष्कुचतुःशती नल्वः, किष्कुर्हस्त उदीर्यते' (a nalva = 400 kishkus; a kishku = a hasta), the standard definition; it also fits the chapter's figures (14 enclosures of 4 nalvas each + the bindupitha's radius = 24,000 hastas = 3 kroshas, 148:46).
+- 148:50: Siddhis are presented as the Purana's goddesses of the enclosure, not as a promise to the reader.
+- 148:51: The verse's list, with 148:50, gives eleven names; the number 'eight' in 148:53 does not fit this group either (see 148:53).
+- 148:52: Names only; no meaning is given for each siddhi by the verse.
+- 148:53: The verse says 'eight' siddhis but 148:52-53 name nine (and 148:50-51 eleven); the mismatch is stated plainly in the text.
+- 148:55: 'मदा' appears to be a slip for 'सदा' (site English: ever sixteen years old); sentence-end of the Sanskrit is fully clear.
+- 148:56: Sentence runs into the next key.
+- 148:57: The printed first word of the second line looks like a slip for ब्राह्म्यादि; it is not quoted. Sense is fixed by the next verse.
+- 148:58: Names listed as printed; no story given for them in this verse.
+- 148:61: Names of ten mudras (as goddesses) only; meanings are lexical, not instructions.
+- 148:62: Sentence continues in 148:63.
+- 148:65: Tripura as a name of Lalita is the tradition's identification, not stated in the verse.
+- 148:66: Printed पर्वतश्चैव read as a slip for पूर्ववच्चैव (cf. 148:74 प्राग्वत्सोपानसंयुक्तं); no mountain is described.
+- 148:67: Sentence runs into the next key.
+- 148:69: Names only; 'आकर्षणिका' read as 'drawing toward', not as a rite of attraction.
+- 148:70: Names only; continues the list begun in 148:69. 148:67 says sixteen, but 148:69-71 print only twelve names; stated in the text.
+- 148:71: Names only; the site text counts sixteen kalas in 148:67 but 148:69-71 print twelve names. No caveat.
+- 148:72: Names only; no caveat.
+- 148:73: Names only; the 'Dravinika' mudra is named, no gesture described. No caveat.
+- 148:74: Measures only: 20 hastas high and 4 nalvas wide are given as printed.
+- 148:75: Names only; the Sanskrit gives no source for the 'mada' except fresh youth.
+- 148:76: Names only; two names are not glossed because the verse gives no meaning.
+- 148:77: Names only; 'Ananga' is not glossed because the verse does not explain it.
+- 148:78: Names only; no caveat.
+- 148:79: Names only; 'grants all good fortune' is read as the enclosure's attribute, not a promise to the worshipper.
+- 148:80: Names only; count of fourteen matches the names in 148:81-84.
+- 148:81: Names only. Printed 'शाक्तिः' read as 'शक्तिः'. No caveat.
+- 148:82: Names of shaktis only; no rite described, so no ABHICHAR caveat; text states the names are not a licence to subdue anyone.
+- 148:83: Names only; the printed name 'सर्वोन्मादनिशक्तिका' is not quoted in full. No caveat.
+- 148:84: Names only. The compound चक्रिणीपुरवासिनीः may be read as 'dwelling in the Chakrini's city' or as naming the Chakrini Puravasini (as each other enclosure names its Chakrini); both readings are given in the text.
+- 148:85: Names only; 'Sarvavashya' is a mudra name here, no rite described. No caveat.
+- 148:86: Printed विष्ट्यम् is unclear (probably धिष्ण्यम्, as in 148:57 and 148:73); not quoted, sense of 'seat/dwelling' is fixed by मन्दिरम्.
+- 148:87: Names only; no caveat.
+- 148:88: Names only; no caveat (names of goddesses, no medical or rite instruction).
+- 148:89: Names only. The group name कलोत्कीर्णा is given as a name, not glossed; it resembles the Kulottirna yoginis of the Shri Chakra tradition and may be a misprint of it.
+- 148:90: Names only; no caveat.
+- 148:91: Sentence runs on into 148:92; numbers (20 hastas, 4 nalvas) as printed.
+- 148:92: Names only; continues the sentence of 148:91; no caveat.
+- 148:93: Names only; 'Sarvavyadhivinashini' is a goddess name, not a treatment; text carries a short note not to read it as medical advice.
+- 148:94: Names only. No caveat (a name meaning 'remover of all sin', not a promise of merit).
+- 148:95: Printed निर्गर्वा stands where each enclosure gives its yogini-class name (cf. Nigarbha in the tradition; site English 'Nirgarbha'); text treats it as a class name and builds no lesson on 'pride'. Names only.
+- 148:96: Names only; closes this chapter's list of enclosures up to the Sarvajna enclosure and promises more.
+- 147:1: First key carries the previous chapter's colophon; the verse proper is explained. Phala-shruti: merit promised for hearing; caveat added. Printed वापीत्र यादीनां read as वापीत्रयादीनाम्, 'the three pools and the rest' (147:3, 26, 35).
+- 147:2: 'Maruta-yojana' kept as printed, not converted. Printed first word of the line has a spelling slip; sense is clear.
+- 147:3: Names and structure only; 'amrita-vapika' is described as a feature of the Purana's picture.
+- 147:4: Describes the nectar pool of the divine city, not a promise to the reader, so no PHAL; 'Rasayana' here is a mythic elixir, not a medical recipe; no AUSHADH.
+- 147:5: Describes the power of the nectar pool in the divine city, not merit promised to the reader or hearer, so no PHAL; the text says so.
+- 147:6: Sin removed in the divine city by the nectar's fragrance: a description of the realm, not merit promised to the reader, so no PHAL. The second half of the verse runs on into 147:7.
+- 147:7: Measures as printed (half a krosha long; floor at 4 yojanas below the water). The sentence continues from 147:6.
+- 147:8: Printed 'स्वर्णवर्णा रत्नवर्णाः' could describe either the steps or the birds; the text says so.
+- 147:9: Subject of the passive आस्फोट्यते is not stated; the two banks are taken from the compound. Sentence runs on into 147:10.
+- 147:10: Sentence continues from 147:9 and into 147:11. लक्षेण read as 'under the guise of' (their cooing), which fits जपन्ति in 147:11; 'Karandava' kept without identification.
+- 147:11: Mantra is not named or decoded; the text notes it is received from a guru. Sentence continues from 147:10; the second half gives the reason stated in 147:12.
+- 147:12: Mantrini and Dandanatha are identified as Shyamala and Varahi from the wider Lalitopakhyana; Tara acts by their command.
+- 147:13: Names and scene only; no caveat.
+- 147:14: Scene only; no caveat.
+- 147:15: Scene of devotion only; no caveat.
+- 147:16: Printed छूगाम्बुपाणयः is corrupt and not quoted; the text says the object in their hands is unclear. The rest is clear.
+- 147:17: Scene only; no caveat.
+- 147:18: Mantrini and Dandanatha are the two commanding goddesses named in 147:12; Shiva is named as 'Trinetra'. No caveat.
+- 147:19: Genitive participles of 147:19-20 qualify तारातरणिशक्तीनाम् in 147:21; the second half (महाराज्ञी महौदार्यं पतन्तीनां पदेपदे) cannot be construed with certainty and the text says so. Low confidence.
+- 147:32: Meat and liquor held by the goddess in the Purana's description of her realm; not a rite, so no BALI caveat; text says it sets no rule.
+- 147:38: Name printed as 'क्लरुकुल्ला', an OCR form of कुरुकुल्ला; explained as कुरुकुल्ला.
+- 147:42: First half is compressed; read with 147:43 (the sun gained its radiance here). 'कुरविन्दक' taken as the ruby-like gem कुरविन्द.
+- 147:46: Key merges two lines and carries a stray printed marker ('३५।४५'); 147:45 is not in the list. Last pada is compressed.
+- 147:62: Kamadeva (Kusumayudha) and his attendants in the Purana's description; KAMA caveat added.
+- 147:63: Attraction and bewilderment by Kama's arrows; KAMA caveat added.
+- 147:64: First pada is elliptic; read with 147:65-69 (the deluded cannot reach the lotus forest). 'वनितुं' read as वनितुम्, to attain.
+- 147:65: The antecedent of 'तद्' (Lalita) is inferred from the neighbouring verses, not stated here.
+- 147:66: Sentence runs across two keys; the verb 'not skilled to cross' is in 147:67. 'महाकुलाः' read as महा+आकुलाः (greatly agitated), which fits the list; the site English takes it as 'of great families'.
+- 147:69: Refers to 147:64-65 for the 'by her command' and devotion sense; this verse itself says only that no one is able.
+- 147:72: Printed text names the wall oddly (a word that reads as 'Mahakala'), probably a slip for a word meaning 'great wall'; the sense that gopuras go up to the Shringara wall is explained, the odd word is not quoted.
+- 147:73: Verse text for 'a hundred gopuras' is slightly garbled in print; read as 'a hundred gate-towers in all directions'.
+- 147:77: Printed adjective on the pericarp height is slightly garbled; read as 'ten tala high'.
+- 147:78: Closing word on the count of lotuses is spelt with a slip in print; sense (crores upon crores) is plain.
+- 147:79: Sentence continues in 147:80; the vocative 'ghatodbhava' is one of Agastya's names (pot-born).
+- 147:80: Completes the sentence of 147:79.
+- 147:81: The sentence continues in 147:82; names of the ten kalas come in 147:83.
+- 147:82: Sentence continues from 147:81; the 'languid with love' epithet is kept to the verse's own devotional imagery.
+- 147:83: The last two names are printed joined in one word (havya- and kavya-vahaka); they are read as two names, making ten.
+- 147:87: The first two names (tapini, tapini) differ only in vowel length; both are kept as printed.
+- 147:88: The text names 'herb essences' only as part of a mythic description of the nectar; no recipe is given or implied.
+- 147:92: The list continues into 147:93.
+- 147:93: Completes the list begun in 147:92; the two verses give sixteen names, though the verse states no total.
+- 147:94: One name in the list ('Jara') is printed so; its sense is uncertain and no meaning is claimed.
+- 147:95: One name-pair is garbled in print ('ततिकामिके', probably Rati and Kamika, as the site English also reads it); the text gives this only as probable. 'Sthiti' also occurs in the preceding list.
+- 147:96: The ten names include fear, sleep, hunger, anger, shame and death as kalas of Rudra; no further description in the verse.
+- 147:98: One name is garbled in print ('Tridya', read as Vidya from the well-known Nivritti-Pratishtha-Vidya-Shanti sequence); the list continues in 147:99.
+- 147:99: Verse says sixteen but the two keys give fifteen names; one name ('Vyadhini') is doubtful in print. Explained as given, count mismatch stated.
+- 147:101: 'Mada' (intoxication) is read as bliss in the verse's own devotional idiom, per 147:88; no recommendation of intoxicants.
+- 147:102: Long sentence runs 147:102-104; the main verb is in 147:104.
+- 147:104: Main verb of the sentence begun in 147:102.
+- 146:1: First key carries the previous chapter's colophon; the verse proper is explained. The colophon prints one word slightly oddly ('muktakara'/'bhuktakara'); not quoted. Speaker: Agastya asks, Hayagriva answers from 146:3.
+- 146:3: Printed 'rudra layah' is read as Rudralaya (abode of the Rudras); reading from context.
+- 146:4: Sentence continues in 146:5. The Shatarudriya reference is the well-known Vedic hymn (named in 146:52), not this verse; no line is quoted.
+- 146:5: Printed 'सच्च' in the bow epithet is read as सज्ज (strung), by the parallel 'सज्जशरासनाः' in 146:11. Names of the three Rudras are in 146:6.
+- 146:6: Names follow the Rudram passage; the list continues across keys. Printed spacing in the first name.
+- 146:10: Printed 'अहं त्वन्यो' is read as one more name (cf. Rudram's 'sutaya ahantyaya'); with it the ten-petal list counts ten. 'सूत' here reads as charioteer.
+- 146:12: Printed forms 'भवन्तिः' and 'वारिवः' differ from the Rudram names (possible corruption); explained as printed.
+- 146:16: 'सृकाविषः' as printed is unclear; sense taken from the Rudram name (srkavibhyah). 'अधः' is read as a transition, not a location.
+- 146:18: 'कुलुञ्चानाम्' unclear; kept as a name.
+- 146:19: Counting the names from 146:16 gives one more than the sixteen the verse states; the mismatch is said plainly.
+- 146:20: 'समाधिपाः' as printed reads 'lords of assemblies'; the Rudram has 'सभाभ्यः सभापतिभ्यः'.
+- 146:21: 'अव्याधिन्यः' is read as a name (cf. Rudram 'avyadhinibhyah'). Vindhya story is the well-known tradition, marked as such.
+- 146:22: The eighteen of the eighth enclosure are the names from 146:19b (visrjantah) to grtsah; the count matches.
+- 146:25: The list names craft and forest groups as Rudra forms, as in the Rudram; no ranking by birth is implied.
+- 146:26: Hunters and dogs appear only as names in a list; no hunting is enjoined. 'चैवश्वपतयो' is split as ca eva shvapatayah (lords of dogs), matching the Rudram.
+- 146:30: Two dual compounds ('शीघ्रशिभ्यकौ', 'उर्म्यावस्वन्यरुद्रौ') are split into two names each, as in the Rudram; ten names here, part of the twenty-four counted in 146:32.
+- 146:32: The count of twenty-four matches the names in 29 to 31.
+- 146:33: Printed 'क्षेम्योवोचवखल्यश्च' is read as three names, the middle one unclear (Rudram has urvarya there); counting it, 146:32-35 give the twenty-six the verse states.
+- 146:36: 'निपङ्गिणः' (possibly निषङ्गिणः) and 'तक्ष्णेषुः' are as printed and unclear.
+- 146:37: Several printed names ('काप्यः', 'नाढ्यः', 'सूधः') are unclear; read as names.
+- 146:38: Names such as 'कुप्यः' and 'अवधवर्ष्यः' are only partly clear; the list follows the Shatarudriya order.
+- 146:39: 'इध्र्यः' is unclear as printed; the names follow the Shatarudriya order (आतप्य, वात्य, रेष्मिय, वास्तव्य, वास्तुप, सोम).
+- 146:41: 'वध' words are epithets in a name list, not a call to violence.
+- 146:44: 'किंशिलः' and 'क्षयणः' are only partly clear.
+- 146:45: 'पुलस्त्यः' here is a Rudra name in a list, distinct from the sage.
+- 146:46: Most names are unclear as printed ('हरीत्यलोथा', 'उर्य्यसूर्म्यै'); only हरित्य is glossed; Shatarudriya parallel (पांसव्य, रजस्य, शुष्क्य, हरित्य) mentioned without forcing meanings.
+- 146:47: Printed 'अभिघ्ननाशिदुश्च' is split as two names by the Shatarudriya parallel (अभिघ्नत्, आखिदत्), which also gives the verse's count of 32; 'पयेयः' and 'किरिकाः' left unglossed.
+- 146:48: The names in 44 to 48 add up to thirty-two as the verse says.
+- 146:49: Names 'विक्षिणत्काः', 'विचिन्वत्काः', 'निर्हतनामकाः' match the Shatarudriya's closing names (विक्षीणक, विचिन्वत्क, आनिर्हत); meanings left mostly unglossed.
+- 146:50: Verse is the start of a sentence that continues in 51; names partly unclear.
+- 146:54: 'मारुतयोजन' taken as seven yojanas from the parallel 146:66 ('सप्तयोजने'); site English also reads seven. 54 and 55 form one sentence.
+- 146:55: 55 and 56 form one sentence; Dandanatha is identified with Varahi from the wider tradition.
+- 146:56: Printed 'गीतिचक्र' (tradition: Geyachakra, Mantrini's chariot); sentence continues into 146:57.
+- 146:59: Printed compound 'हलोद्धर्णहलाद्धर्णमुसलाः' is garbled; sense (ploughs and pestles) follows the site English and Varahi's known weapons.
+- 146:61: Palm-wine pots ('हाला') are a scene in the Goddess's realm, not a prescription; no caveat constant fits; the text says so plainly.
+- 146:62: Palm-wine intoxication is described as the festive scene of the Goddess's realm; no caveat constant fits; the text says plainly it sets no rule for life.
+- 146:63: First half completes 146:62; the second half (यत्रयत्र) runs into 146:64 (तत्र). Who 'महादृशः' are is not clear (possibly a slip for महागृहाः); the text says so.
+- 146:64: Completes the यत्रयत्र...तत्र sentence begun in 146:63; 'चव' read as च एव.
+- 146:69: Sentence runs on into 146:70; the list of fourteen vidyas is from the well-known tradition, not stated in the verse.
+- 146:72: 'चतुर्धा' (fourfold) is not spelled out in this verse or nearby; the twelve names follow in 146:76-83.
+- 146:73: The war with Bhandasura is referred to only as the origin of the avatars; no killing is described.
+- 146:76: 'पश्चात्' read as 'in the west', following the site English and the direction sequence.
+- 146:77: The verse gives no direction for Madhava; stated plainly in the text.
+- 146:80: 'अवाच्यां दिशि' (normally 'south') read as the lower direction, since Govinda already holds the south in 146:77; the text states both.
+- 146:85: Site English reads 'seven yojanas' for 'मारुतयोजन'; text keeps the printed word.
+- 146:89: The noun for 'उत्तमाः' is not stated in the verse; Nandi, Bhringi and Mahakala are named as foremost.
+- 146:94: Verses 146:91-94 form one sentence about Ishana (Mahadeva).
 
-Colophon-only notes: 153:1
+Colophon-only notes: 153:1, 145:1
