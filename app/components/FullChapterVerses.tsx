@@ -19,6 +19,7 @@ import { commentaryAmbiguities, type CommentaryAmbiguities } from '@/lib/comment
 import { commentaryUnitUrl } from '@/lib/commentary-units.mjs';
 import { normalizeForSearch, normalizeTransliteration } from '@/lib/normalize-search';
 import { splitVyakhyaCommentary, toAsciiDigits, toDevanagari } from '@/lib/verse-format';
+import { printedAdhyaya } from '@/lib/printed-adhyaya';
 import { useStudyProgress, type VerseRef } from '@/lib/useStudyProgress';
 import { useReaderSettings } from '@/lib/useReaderSettings';
 import { useTheme } from '@/app/components/ThemeProvider';
@@ -1053,7 +1054,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
                 ) : (
                   <span>
                     <span className="hidden font-semibold text-dharma-text truncate sm:inline" title={chapterTitle}>
-                      अध्याय {toAsciiDigits(chapterId)}
+                      अध्याय {toAsciiDigits(printedAdhyaya(chapterTitle, chapterId) ?? chapterId)}
                     </span>
                     <span className="mx-1 hidden text-dharma-muted/60 sm:inline" aria-hidden="true">·</span>
                     <span className="font-medium text-dharma-text">
