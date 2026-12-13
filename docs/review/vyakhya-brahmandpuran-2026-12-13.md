@@ -1,8 +1,8 @@
 # Brahmanda Purana (brahmandpuran) व्याख्या hand-over
 
-Status: 4323 entries in all.json (files bdv000-bdv288, keys 156:1 to 112:149 in bd_miss.json order, not yet on master), 4232 high, 91 low, 0 medium. Built against master 26eaa21; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+Status: 4683 entries in all.json (files bdv000-bdv312, keys 156:1 to 110:105 in bd_miss.json order, not yet on master), 4585 high, 98 low, 0 medium. Built against master 26eaa21; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
 
-Parts handed over so far: 12; parts.json lists the keys new in each part (part 12: 360 keys, 113:33 to 112:149).
+Parts handed over so far: 13; parts.json lists the keys new in each part (part 13: 360 keys, 112:150 to 110:105).
 Order: chapters run from 156 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly. `48:1118` is a real site key (typo for 118).
 
 ## How it was checked
@@ -108,6 +108,13 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 112:133: 'चतुर्थे ऽह्नि' literally 'on the fourth day'; the site English reads 'fourth year'; of what period is not said. Stated as uncertain in the text.
 - 112:143: No HINSA: 'उद्धरिष्यति' (uproot) of the Nandas, no killing described. The second half (भुक्त्वा … नरेन्द्रः स भविष्यति) is unclear as to who 'he' is; the site English reads it as the dynasty passing. 'Kautilya = Chanakya' is the well-known identification, marked.
 - 112:145: The second half (राजा अशोकानां च तृप्तिदः) names no king clearly and 'अशोकानां' is unclear; rendered literally with the doubt stated.
+- 112:230: Second half ('सप्तविंशैः शतैः भाव्या अन्ध्राणां ते अन्वयाः') is unclear in how it connects; first half is clear. Pitrya taken as Magha (well-known identification).
+- 112:248: 'ह्यस्मिन्न निमिवंशः': the doubled न may be a negation or a slip, so whether Nimi's line ends or does not end in this manvantara is uncertain; the text says so.
+- 112:266: The first half ('भजते त्र्यंशकं क्षत्त्रं चतुर्थात्तद्यथा दिशम्') is obscure; no parallel in the chapter settles it.
+- 111:19: The word 'देवयाजी' does not construe clearly; it may be a garbled name (possibly Devayani, Shukra's daughter), in which case the verse would report something the explanation cannot confirm. The rest (at the end of the ten years Kavya resolved to see his disciples) is clear.
+- 110:22: First half now construed (पुरायम् = पुरा यम्: Aditi bore him as divine embryo). Second half ('रूद्धं', 'गर्भावमानेन') is unclear and no parallel in the chapter settles it; the text says so. Vamana identification marked as well-known story only.
+- 110:93: Syntax unclear: object and motive of Shukra's curse ('राष्ट्रम्') and the verb 'अभ्ययात्' are uncertain; the sense is given cautiously.
+- 110:98: Last pada 'papas tesham sureshu vai' is unclear (perhaps 'padas', a quarter of them with the gods; the site English says 'evil'); the text says it is uncertain.
 
 ## Caveats (constant: keys)
 
@@ -116,16 +123,16 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - AUSHADH (7): 153:52, 141:70, 141:71, 141:72, 140:75, 135:30, 135:31
 - BALI (17): 139:40, 118:51, 118:52, 118:54, 118:55, 118:56, 118:57, 118:58, 118:65, 118:66, 118:67, 118:68, 118:69, 118:70, 118:71, 118:72, 118:73
 - DANDA (4): 118:41, 118:42, 118:43, 118:44
-- HINSA (396): 153:54, 152:56, 151:26, 150:45, 150:80, 149:15, 149:97, 148:10, 145:85, 145:86, 142:26, 142:31, 142:35, 142:36, 142:39, 142:40, 142:103, 141:12, 141:13, 141:26, 141:47, 141:48, 141:49, 141:50, 141:51, 141:52, 141:53, 141:54, 141:55, 141:56, 141:57, 141:58, 141:59, 141:60, 141:61, 141:62, 141:63, 141:64, 141:65, 141:66, 141:67, 141:68, 141:69, 141:73, 141:74, 141:77, 141:78, 141:86, 141:87, 141:88, 141:89, 141:90, 141:91, 141:92, 141:94, 141:95, 141:97, 141:98, 141:99, 141:100, 141:104, 141:105, 141:106, 141:107, 141:108, 141:109, 141:111, 141:112, 141:113, 141:116, 141:117, 141:118, 141:120, 141:121, 141:126, 141:129, 141:130, 141:132, 141:135, 141:137, 141:138, 141:139, 141:140, 141:141, 141:142, 141:143, 141:144, 140:2, 140:16, 140:25, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:44, 140:45, 140:46, 140:47, 140:54, 140:92, 140:93, 140:94, 140:95, 140:96, 140:97, 140:98, 140:99, 140:100, 140:101, 140:102, 140:103, 140:104, 140:105, 140:106, 140:107, 140:108, 140:109, 140:110, 140:111, 140:112, 140:113, 139:6, 139:12, 139:16, 139:22, 139:83, 139:84, 139:85, 139:86, 139:87, 139:88, 139:89, 139:90, 139:91, 139:92, 139:93, 139:94, 139:95, 139:96, 139:97, 139:98, 139:99, 139:100, 139:101, 139:102, 138:1, 138:53, 138:55, 138:56, 138:65, 138:66, 138:76, 138:97, 138:98, 138:99, 138:100, 138:104, 138:106, 138:107, 138:108, 138:109, 138:110, 138:111, 138:112, 137:1, 137:9, 137:12, 137:19, 137:20, 137:25, 137:58, 137:59, 137:60, 137:61, 137:62, 137:63, 137:64, 137:65, 137:66, 137:67, 137:68, 137:69, 137:70, 137:71, 137:72, 137:73, 137:82, 137:84, 137:85, 137:88, 137:89, 137:90, 137:91, 137:92, 137:93, 137:94, 137:95, 137:96, 137:97, 137:98, 137:99, 137:100, 137:101, 137:102, 137:103, 137:107, 136:3, 136:19, 136:23, 136:24, 136:25, 136:26, 136:27, 136:28, 136:29, 136:30, 136:31, 136:32, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:41, 136:44, 136:47, 136:49, 136:55, 136:57, 136:58, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 136:70, 136:71, 136:72, 136:77, 136:78, 136:79, 136:80, 136:81, 136:82, 136:83, 136:84, 136:85, 136:89, 136:91, 136:92, 136:93, 136:95, 136:96, 136:97, 136:98, 136:99, 136:101, 135:1, 135:3, 135:4, 135:5, 135:22, 135:23, 135:24, 135:25, 135:26, 135:27, 135:28, 135:38, 135:39, 135:40, 135:41, 135:43, 135:44, 135:45, 135:46, 135:47, 135:48, 135:49, 135:50, 135:51, 135:57, 135:58, 135:59, 135:60, 135:61, 135:62, 135:63, 135:64, 135:65, 135:66, 135:67, 135:68, 135:69, 135:70, 135:71, 135:72, 135:73, 135:74, 135:75, 135:76, 135:77, 135:80, 135:81, 135:82, 135:88, 135:89, 135:90, 135:91, 135:92, 135:93, 134:32, 134:33, 134:36, 134:37, 134:39, 134:42, 134:43, 134:44, 134:45, 134:46, 134:47, 134:50, 134:51, 134:52, 134:55, 134:56, 134:60, 134:61, 134:62, 134:64, 134:65, 134:66, 134:78, 134:90, 134:93, 134:94, 134:96, 134:97, 134:98, 134:99, 134:100, 134:101, 134:102, 134:103, 134:104, 134:105, 134:106, 134:107, 134:108, 133:41, 133:56, 133:57, 133:58, 132:4, 132:11, 132:17, 132:18, 132:19, 132:20, 132:23, 132:24, 132:26, 132:30, 132:36, 132:64, 132:65, 132:66, 132:85, 131:86, 129:13, 129:36, 123:28, 122:5, 122:6, 122:19, 122:22, 122:23, 122:24, 122:39, 122:82, 122:88, 122:90, 121:16, 121:39, 119:6, 119:39, 112:8
-- JYOTISH (7): 155:32, 155:33, 141:46, 128:22, 118:32, 118:33, 118:34
+- HINSA (442): 153:54, 152:56, 151:26, 150:45, 150:80, 149:15, 149:97, 148:10, 145:85, 145:86, 142:26, 142:31, 142:35, 142:36, 142:39, 142:40, 142:103, 141:12, 141:13, 141:26, 141:47, 141:48, 141:49, 141:50, 141:51, 141:52, 141:53, 141:54, 141:55, 141:56, 141:57, 141:58, 141:59, 141:60, 141:61, 141:62, 141:63, 141:64, 141:65, 141:66, 141:67, 141:68, 141:69, 141:73, 141:74, 141:77, 141:78, 141:86, 141:87, 141:88, 141:89, 141:90, 141:91, 141:92, 141:94, 141:95, 141:97, 141:98, 141:99, 141:100, 141:104, 141:105, 141:106, 141:107, 141:108, 141:109, 141:111, 141:112, 141:113, 141:116, 141:117, 141:118, 141:120, 141:121, 141:126, 141:129, 141:130, 141:132, 141:135, 141:137, 141:138, 141:139, 141:140, 141:141, 141:142, 141:143, 141:144, 140:2, 140:16, 140:25, 140:35, 140:36, 140:37, 140:38, 140:39, 140:40, 140:41, 140:42, 140:43, 140:44, 140:45, 140:46, 140:47, 140:54, 140:92, 140:93, 140:94, 140:95, 140:96, 140:97, 140:98, 140:99, 140:100, 140:101, 140:102, 140:103, 140:104, 140:105, 140:106, 140:107, 140:108, 140:109, 140:110, 140:111, 140:112, 140:113, 139:6, 139:12, 139:16, 139:22, 139:83, 139:84, 139:85, 139:86, 139:87, 139:88, 139:89, 139:90, 139:91, 139:92, 139:93, 139:94, 139:95, 139:96, 139:97, 139:98, 139:99, 139:100, 139:101, 139:102, 138:1, 138:53, 138:55, 138:56, 138:65, 138:66, 138:76, 138:97, 138:98, 138:99, 138:100, 138:104, 138:106, 138:107, 138:108, 138:109, 138:110, 138:111, 138:112, 137:1, 137:9, 137:12, 137:19, 137:20, 137:25, 137:58, 137:59, 137:60, 137:61, 137:62, 137:63, 137:64, 137:65, 137:66, 137:67, 137:68, 137:69, 137:70, 137:71, 137:72, 137:73, 137:82, 137:84, 137:85, 137:88, 137:89, 137:90, 137:91, 137:92, 137:93, 137:94, 137:95, 137:96, 137:97, 137:98, 137:99, 137:100, 137:101, 137:102, 137:103, 137:107, 136:3, 136:19, 136:23, 136:24, 136:25, 136:26, 136:27, 136:28, 136:29, 136:30, 136:31, 136:32, 136:33, 136:34, 136:35, 136:36, 136:37, 136:38, 136:41, 136:44, 136:47, 136:49, 136:55, 136:57, 136:58, 136:62, 136:63, 136:64, 136:65, 136:66, 136:67, 136:68, 136:70, 136:71, 136:72, 136:77, 136:78, 136:79, 136:80, 136:81, 136:82, 136:83, 136:84, 136:85, 136:89, 136:91, 136:92, 136:93, 136:95, 136:96, 136:97, 136:98, 136:99, 136:101, 135:1, 135:3, 135:4, 135:5, 135:22, 135:23, 135:24, 135:25, 135:26, 135:27, 135:28, 135:38, 135:39, 135:40, 135:41, 135:43, 135:44, 135:45, 135:46, 135:47, 135:48, 135:49, 135:50, 135:51, 135:57, 135:58, 135:59, 135:60, 135:61, 135:62, 135:63, 135:64, 135:65, 135:66, 135:67, 135:68, 135:69, 135:70, 135:71, 135:72, 135:73, 135:74, 135:75, 135:76, 135:77, 135:80, 135:81, 135:82, 135:88, 135:89, 135:90, 135:91, 135:92, 135:93, 134:32, 134:33, 134:36, 134:37, 134:39, 134:42, 134:43, 134:44, 134:45, 134:46, 134:47, 134:50, 134:51, 134:52, 134:55, 134:56, 134:60, 134:61, 134:62, 134:64, 134:65, 134:66, 134:78, 134:90, 134:93, 134:94, 134:96, 134:97, 134:98, 134:99, 134:100, 134:101, 134:102, 134:103, 134:104, 134:105, 134:106, 134:107, 134:108, 133:41, 133:56, 133:57, 133:58, 132:4, 132:11, 132:17, 132:18, 132:19, 132:20, 132:23, 132:24, 132:26, 132:30, 132:36, 132:64, 132:65, 132:66, 132:85, 131:86, 129:13, 129:36, 123:28, 122:5, 122:6, 122:19, 122:22, 122:23, 122:24, 122:39, 122:82, 122:88, 122:90, 121:16, 121:39, 119:6, 119:39, 112:8, 112:157, 112:206, 112:209, 112:262, 111:61, 111:62, 111:67, 111:71, 111:74, 111:81, 111:82, 111:99, 111:100, 111:101, 111:102, 111:103, 111:105, 111:106, 111:107, 111:108, 111:109, 111:114, 111:115, 111:116, 111:117, 111:119, 110:16, 110:20, 110:21, 110:71, 110:76, 110:77, 110:78, 110:79, 110:80, 110:81, 110:82, 110:83, 110:84, 110:85, 110:86, 110:87, 110:101, 110:102, 110:103, 110:105
+- JYOTISH (8): 155:32, 155:33, 141:46, 128:22, 118:32, 118:33, 118:34, 112:225
 - KAMA (61): 153:39, 153:40, 153:41, 153:42, 153:43, 153:44, 153:45, 153:46, 153:47, 153:48, 153:49, 153:51, 153:52, 153:59, 153:62, 150:34, 150:35, 150:36, 150:44, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 147:62, 147:63, 142:38, 142:59, 142:62, 142:63, 142:64, 142:71, 142:72, 142:73, 142:80, 142:83, 142:85, 142:88, 126:24, 124:28, 124:30, 124:31, 122:71, 122:73, 122:74, 118:8, 114:157, 114:158, 112:41, 112:42, 112:58, 112:59, 112:78, 112:79, 112:80
 - NARAK (59): 145:60, 145:61, 145:62, 119:76, 118:56, 115:50, 115:51, 114:146, 114:147, 114:148, 114:149, 114:150, 114:151, 114:152, 114:153, 114:154, 114:155, 114:156, 114:157, 114:158, 114:159, 114:160, 114:161, 114:162, 114:163, 114:164, 114:165, 114:166, 114:167, 114:168, 114:169, 114:170, 114:171, 114:172, 114:173, 114:174, 114:175, 114:176, 114:177, 114:178, 114:179, 114:180, 114:181, 114:182, 114:183, 114:184, 114:185, 114:186, 114:187, 114:188, 114:189, 114:190, 114:191, 114:206, 114:207, 114:208, 114:209, 113:195, 113:196
-- NINDA (3): 145:59, 145:60, 120:44
-- PHAL (130): 155:2, 155:5, 155:25, 155:45, 155:80, 155:81, 155:82, 155:88, 154:11, 154:14, 154:16, 153:10, 153:11, 153:12, 153:13, 153:19, 153:20, 153:21, 153:27, 153:28, 153:29, 153:58, 153:63, 153:69, 153:77, 153:82, 152:87, 152:95, 152:108, 152:109, 152:138, 152:139, 152:140, 152:142, 151:72, 151:99, 151:112, 151:113, 150:12, 150:15, 150:41, 150:42, 150:43, 150:44, 150:46, 150:47, 150:48, 150:49, 150:59, 150:61, 150:62, 150:63, 150:67, 150:68, 150:69, 150:70, 150:71, 150:73, 149:100, 149:101, 149:102, 147:1, 145:8, 145:11, 145:15, 145:31, 145:35, 145:43, 145:53, 145:76, 141:4, 141:5, 141:147, 141:148, 140:89, 140:90, 132:1, 131:95, 130:18, 129:18, 129:20, 129:35, 129:37, 127:54, 127:55, 127:56, 127:57, 127:58, 127:59, 125:34, 125:35, 120:35, 120:37, 120:59, 120:60, 119:6, 119:9, 119:50, 119:74, 119:75, 118:47, 118:49, 118:73, 117:23, 117:27, 117:28, 117:29, 117:32, 117:33, 116:48, 116:49, 116:50, 116:52, 116:53, 116:54, 116:55, 116:57, 116:58, 116:68, 114:89, 114:142, 114:250, 114:251, 114:287, 114:288, 114:313, 114:314, 114:315, 114:316, 113:243
-- STRI (85): 155:81, 155:85, 150:34, 150:35, 150:36, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 142:37, 142:44, 139:13, 138:55, 138:57, 137:25, 137:26, 134:29, 134:69, 134:70, 134:71, 133:34, 133:36, 133:37, 133:42, 133:43, 133:44, 133:45, 133:55, 133:58, 133:65, 133:66, 133:72, 133:73, 133:92, 133:99, 127:4, 127:5, 127:6, 126:15, 121:24, 121:25, 121:26, 120:2, 120:3, 120:6, 120:7, 120:8, 120:9, 120:10, 120:11, 120:12, 120:13, 120:14, 120:15, 120:16, 120:17, 120:18, 120:19, 120:20, 120:21, 120:22, 120:48, 120:50, 120:55, 119:65, 119:66, 119:67, 119:68, 119:71, 118:37, 118:40, 118:68, 112:69, 112:70, 112:77, 112:81, 112:83, 112:88
-- VARNA (66): 155:58, 155:62, 155:81, 151:26, 141:131, 141:132, 120:9, 120:10, 120:11, 120:12, 120:13, 120:14, 120:43, 120:44, 120:45, 120:46, 120:47, 120:48, 120:49, 120:50, 120:51, 120:55, 119:3, 119:8, 119:19, 119:65, 119:67, 119:68, 119:69, 119:70, 119:71, 119:73, 119:78, 119:79, 118:38, 118:40, 118:41, 118:42, 118:43, 118:44, 118:48, 118:68, 117:28, 116:47, 116:55, 116:69, 115:50, 115:74, 114:137, 114:154, 114:162, 114:163, 114:164, 114:165, 114:166, 114:168, 114:177, 114:288, 114:314, 112:31, 112:71, 112:75, 112:96, 112:98, 112:139, 112:140
+- NINDA (4): 145:59, 145:60, 120:44, 112:207
+- PHAL (132): 155:2, 155:5, 155:25, 155:45, 155:80, 155:81, 155:82, 155:88, 154:11, 154:14, 154:16, 153:10, 153:11, 153:12, 153:13, 153:19, 153:20, 153:21, 153:27, 153:28, 153:29, 153:58, 153:63, 153:69, 153:77, 153:82, 152:87, 152:95, 152:108, 152:109, 152:138, 152:139, 152:140, 152:142, 151:72, 151:99, 151:112, 151:113, 150:12, 150:15, 150:41, 150:42, 150:43, 150:44, 150:46, 150:47, 150:48, 150:49, 150:59, 150:61, 150:62, 150:63, 150:67, 150:68, 150:69, 150:70, 150:71, 150:73, 149:100, 149:101, 149:102, 147:1, 145:8, 145:11, 145:15, 145:31, 145:35, 145:43, 145:53, 145:76, 141:4, 141:5, 141:147, 141:148, 140:89, 140:90, 132:1, 131:95, 130:18, 129:18, 129:20, 129:35, 129:37, 127:54, 127:55, 127:56, 127:57, 127:58, 127:59, 125:34, 125:35, 120:35, 120:37, 120:59, 120:60, 119:6, 119:9, 119:50, 119:74, 119:75, 118:47, 118:49, 118:73, 117:23, 117:27, 117:28, 117:29, 117:32, 117:33, 116:48, 116:49, 116:50, 116:52, 116:53, 116:54, 116:55, 116:57, 116:58, 116:68, 114:89, 114:142, 114:250, 114:251, 114:287, 114:288, 114:313, 114:314, 114:315, 114:316, 113:243, 112:276, 112:277
+- STRI (86): 155:81, 155:85, 150:34, 150:35, 150:36, 150:50, 150:51, 150:52, 150:53, 150:54, 150:55, 150:56, 150:57, 150:58, 150:59, 150:60, 142:37, 142:44, 139:13, 138:55, 138:57, 137:25, 137:26, 134:29, 134:69, 134:70, 134:71, 133:34, 133:36, 133:37, 133:42, 133:43, 133:44, 133:45, 133:55, 133:58, 133:65, 133:66, 133:72, 133:73, 133:92, 133:99, 127:4, 127:5, 127:6, 126:15, 121:24, 121:25, 121:26, 120:2, 120:3, 120:6, 120:7, 120:8, 120:9, 120:10, 120:11, 120:12, 120:13, 120:14, 120:15, 120:16, 120:17, 120:18, 120:19, 120:20, 120:21, 120:22, 120:48, 120:50, 120:55, 119:65, 119:66, 119:67, 119:68, 119:71, 118:37, 118:40, 118:68, 112:69, 112:70, 112:77, 112:81, 112:83, 112:88, 112:204
+- VARNA (75): 155:58, 155:62, 155:81, 151:26, 141:131, 141:132, 120:9, 120:10, 120:11, 120:12, 120:13, 120:14, 120:43, 120:44, 120:45, 120:46, 120:47, 120:48, 120:49, 120:50, 120:51, 120:55, 119:3, 119:8, 119:19, 119:65, 119:67, 119:68, 119:69, 119:70, 119:71, 119:73, 119:78, 119:79, 118:38, 118:40, 118:41, 118:42, 118:43, 118:44, 118:48, 118:68, 117:28, 116:47, 116:55, 116:69, 115:50, 115:74, 114:137, 114:154, 114:162, 114:163, 114:164, 114:165, 114:166, 114:168, 114:177, 114:288, 114:314, 112:31, 112:71, 112:75, 112:96, 112:98, 112:139, 112:140, 112:177, 112:191, 112:193, 112:212, 112:237, 112:238, 112:239, 111:115, 111:122
 
-## Review notes (2797; 12 of them only about the colophon)
+## Review notes (3051; 12 of them only about the colophon)
 
 - 156:1: First key carries the previous chapter's colophon; the verse proper is explained. Site English for this key is an editor's summary of vv. 1-16, not a translation.
 - 156:5: The word vyapakanyasam is split in print; kadikam is read as 'beginning from the head' (ka = head) against padadyam, so the pervading nyasa runs foot-to-head and head-to-foot. Mantra names kept coded as in the verse.
@@ -2912,5 +2919,259 @@ Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sansk
 - 112:145: The second half (राजा अशोकानां च तृप्तिदः) names no king clearly and 'अशोकानां' is unclear; rendered literally with the doubt stated.
 - 112:146: The verse uses two forms (कुलाल / कुशाल); relation of the first 'his' is unclear from the neighbouring verse; stated in the text.
 - 112:149: The idiom सप्तत्रिंशच्छतम् is read as 'a hundred and thirty-seven' (as in the previous genealogy line), with the verse's own numerals.
+- 112:150: Verse reads Pushpamitra; the well-known name Pushyamitra Shunga is given as the well-known account.
+- 112:156: The years of the ten Shunga kings in 112:150-155 do not add up to the figure given here; not computed in the text. Printed 'पूर्मं' read as 'पूर्णं'. Narrative continues in 112:157.
+- 112:157: HINSA: the verse reports a minister killing a king. Verse continues the sentence of 112:156.
+- 112:160: Sentence runs across 112:159-161.
+- 112:162: 'tasya' most naturally points to Krishna (nearest name); the verse does not name the father outright, and the text says so.
+- 112:164: Verse gives no relation for Patuman and Anishtakarman; only order and years.
+- 112:169: Garbled names (Deda, Pulomari) kept as names; no meaning invented.
+- 112:170: Verse states thirty kings and 456 years; the names listed in 112:161-169 are fewer (the text says so); their years are not totalled.
+- 112:171: Construed: five Andhra (kings) 'samsthitah', seven of their descendants, then ten Abhira kings; 'samsthitah' may mean established or ended, and the text says so. Writer's low raised after construing.
+- 112:173: 'shate dve cha shatam cha' given as two hundred and a hundred years; which Andhras it refers to (112:170 gave a different figure) is not clear and the text says so. Sentence continues in 112:174.
+- 112:176: Construed with 112:173 and 112:177: Tusharas 500 years; the thirteen are the Gurundas (named in 112:177), 350 years. Figures as printed.
+- 112:177: VARNA: words 'mleccha' and 'vrishala' occur; treated neutrally as the text's classification terms. Gurundas' 350 years come from 112:176.
+- 112:180: 'sura' in the verse is unclear and left unexplained; whether Puranjaya is Bhogin's epithet or a separate name is said to be open. Sense (Shesha's son, king Bhogin, Naga line) is clear. Site English calls Puranjaya a prince of the gods; not followed.
+- 112:181: Names with word meanings only; no character claimed. Printed 'chandrashu' read as Chandramshu (slip). Ordinals 'second'/'fourth' kept as printed; whether counted from Bhogin is not clear.
+- 112:183: Tenses mix in the verse (future then past); text keeps this. 'tasya' read with the nearest name (Nandiyashas), Bhutinanda not excluded.
+- 112:186: Singular verb with two names (Supratika, Gabhira): the years' reference is not clear and the text says so.
+- 112:187: 'Mahishinam' read as a people or region (cf. 'mahishah' in 112:198, and the site English), not 'queens'. Strimitra kept as a name. Writer's low raised.
+- 112:188: Whether 'seventy' counts years is not stated; text says so.
+- 112:191: VARNA: verse speaks of raising 'other varnas' (Kaivartas, Madrakas, Pulindas, brahmins). Sense of 'anyan varnan' as listed is kept literal.
+- 112:192: Verse printed 'gajanah', an obvious slip for 'rajanah'; explained as kings.
+- 112:193: VARNA: kshatra class 'created anew'; the remark about his appearance is reported as 'it is said' and treated neutrally.
+- 112:194: Verse printed 'pura' for 'puri' (slip); read as 'city'.
+- 112:195: Pada reads 'सप्तवंशजाः' (born of the seven / of seven lineages; the text says this is open); some Puranic recensions read 'गुप्तवंशजाः' here, the well-known account, not mentioned in the text. Place names only.
+- 112:196: First pada 'नैष धान्य दुकान्' read by sandhi as naishadhan + yadukan (site English agrees). 'manidhanyajan' is accusative in print but stands as the subject; read as 'those born of Manidhanya'.
+- 112:197: Place names; 'देवरक्षिताः' (Devarakshitas) may be a lineage or a king's name, not clear from the verse.
+- 112:198: Names of regions; Guha is a singular ruler (verb singular).
+- 112:199: Place names ('Striraashtra' is a country name, no STRI caveat). Kanaka is a singular ruler.
+- 112:200: Kali-age prophecy about Yavana rulers; neutral caveat in text, no contempt for any people intended.
+- 112:201: Kali-age prophecy; describes decline of kingship, judges no community.
+- 112:202: Kali-age prophecy; OCR slips in 'पर्याये' and 'पृथिवीक्षितः' do not change the sense.
+- 112:203: Kali-age prophecy; 'म्लेच्छ' treated neutrally as the Purana's term for those outside Vedic custom; text says the verse describes an age's decline and judges no community.
+- 112:204: Kali-age verse: 'बहुस्त्रीके युगे' (age with many women) is stated without blame; STRI caveat added; verse is about rulers' greed and falsehood.
+- 112:205: Sentence continues into 112:206. Printed 'काष्ठं' read as 'काष्ठां' (the limit); the slip is not quoted.
+- 112:206: Prophecy of Kalki destroying the 'mlecchas' (with the unrighteous of 112:207); HINSA caveat added; no link to any present people; Kalki as Vishnu's future avatar is the well-known account.
+- 112:207: Kali-age prophecy; first half completes 112:206 (the unrighteous and pashandas also perish with the mlecchas); second half begins the sentence completed in 112:208. 'पाखण्ड' in the Purana's own vocabulary; NINDA caveat.
+- 112:208: 'नष्टे परिग्रहाः' read by sandhi as 'नष्टे ऽपरिग्रहाः' (without possessions; site English agrees). Writer's low raised. Continues 112:207.
+- 112:209: Half-verse; sentence continues into 112:210. HINSA caveat for 'mutual slaying' in the prophecy of decline.
+- 112:210: Sentence begun in 112:208-209.
+- 112:211: Prophecy of decline; 'दुरापन्ना' read as fallen into misfortune.
+- 112:212: Kali-age decline described; VARNA caveat added.
+- 112:213: Place names; sentence continues into 112:214.
+- 112:214: Continues 112:213. 'ऋषिकान्तागिरिद्रोणीः' read as the Rishika land and mountain valleys (verifier: sense certain).
+- 112:215: Kali-age prophecy; 'आर्य' and 'म्लेच्छ' worded neutrally. Sentence continues into 112:216.
+- 112:216: Kali-age prophecy; continues from 112:215 and into 112:217.
+- 112:217: Kali-age prophecy; sense of 'ईहन्तः' read from the printed 'ई हन्तः'.
+- 112:218: Kali-age prophecy; no sensitive content beyond decline.
+- 112:219: Adjective list in the second half construed with 'नराः' of 112:220; 'बहुमन्याः' = self-esteeming (verifier).
+- 112:220: Kali-age prophecy; no sensitive content beyond decline.
+- 112:221: Age 23 as the verse gives it; unit (years) is inferred from context, not stated in the verse.
+- 112:222: Kali-age prophecy.
+- 112:223: Sentence continues into 112:224; the 'divine thousand years' is given as the verse states, no conversion.
+- 112:224: Sentence begun in 112:223; Krita yuga = the Satya age.
+- 112:225: Yuga-change sign stated as an astrological conjunction (JYOTISH caveat); no dates computed.
+- 112:226: Closing of the dynasty section; 'वः' = the sages (plural).
+- 112:227: Number reported as printed (a thousand and fifty), no computation.
+- 112:228: Number reported as printed (eight hundred and thirty-six); the end point comes from 112:229 (Andhras).
+- 112:229: 'भविष्यैः' read as knowers of the future (cf. 'भविष्यज्ज्ञैः' in 112:105); sense is clear.
+- 112:230: Second half ('सप्तविंशैः शतैः भाव्या अन्ध्राणां ते अन्वयाः') is unclear in how it connects; first half is clear. Pitrya taken as Magha (well-known identification).
+- 112:231: Counts are stated as the verse gives them; no totals computed.
+- 112:232: Numbers as printed (six divine months, seven divine years); no conversion or totals.
+- 112:233: Verse is a description of observing two stars in the north; their names are not in the verse. Sentence continues into 112:234.
+- 112:234: Continues 112:233; no star or nakshatra named in the verse.
+- 112:235: 'भोग' here is the sages' stay in a nakshatra.
+- 112:236: 'सचतुर्विंशे' read from context as the twenty-fourth nakshatra (starting point not stated); no years computed.
+- 112:237: Kali-age decline; VARNA caveat. Locative absolute continues into 112:238.
+- 112:238: Kali-age decline; VARNA caveat; the verse names delusion and weak-mindedness as the cause and judges no community.
+- 112:239: Kali-age inversion of roles; VARNA caveat; 'दौर्वृत्त्यलिप्सवः' is the subject of the last clause (those seeking an ill livelihood attend those brahmins).
+- 112:242: Numbers given as the verse gives them, not totalled.
+- 112:243: Number of divine years given as printed; not converted. Draft had placed the thousand divine years inside the twilight portion; corrected (cf. 112:223-224).
+- 112:246: Four varnas are only named as groups remembered; no ranking, so VARNA is not added.
+- 112:248: 'ह्यस्मिन्न निमिवंशः': the doubled न may be a negation or a slip, so whether Nimi's line ends or does not end in this manvantara is uncertain; the text says so.
+- 112:251: Numbers 24 and 29 are given as printed; not interpreted.
+- 112:252: Word 'सपौल' is unclear (a name or epithet); sense taken from context. Numbers as printed.
+- 112:253: 'लत्रणम्' read as 'लक्षणम्'.
+- 112:254: Clause continues into the next key, which carries the verb.
+- 112:255: Verb of the previous key's clause is carried here; 'द्वापरांशेन' read as during the Dvapara portion.
+- 112:257: 'तिष्ठन्तीहासुरेषु' looks like a slip (probably for 'इहान्तरेषु', in all the intervals); sense is certain from 'युगेयुगे'; the slip is not quoted in the text.
+- 112:258: Phrase 'क्षत्रस्य समुच्छेदसम्बन्धः' is terse; read in the context of the revival of kshatra.
+- 112:261: Continues the previous key's sentence.
+- 112:262: Parashurama's destruction of the kshatriyas recalled; HINSA caveat added.
+- 112:263: 'द्विपंश' read as 'द्विवंश' (the two lines); 'प्रकृतिः परिवर्त्तते' construed with the chapter's cycle of rise and decline (112:260-261).
+- 112:265: Numbers as printed; 'एकशतं' = 101 (usual sense); how 'as many' and 'twice' for the Bhojas fit together is left as the verse states it.
+- 112:266: The first half ('भजते त्र्यंशकं क्षत्त्रं चतुर्थात्तद्यथा दिशम्') is obscure; no parallel in the chapter settles it.
+- 112:267: Names and numbers as printed; garbled or collective names are left as names.
+- 112:268: Several names unclear and left as names.
+- 112:269: Unit 'नियुत' is not defined in the verse and is left unconverted.
+- 112:271: Verse sentence continues into the next key.
+- 112:272: Number 28 given as the verse gives it.
+- 112:273: Numbers 28 and 43 as printed; no totals; word 'भविष्याः' read with the 43.
+- 112:276: Phala-shruti: five boons promised for hearing; caveat added.
+- 112:277: Phala-shruti: five boons plus 'आनन्त्य' named for hearing and remembering; the verse does not explain the extra word; caveat added.
+- 112:278: Suta's closing of the third pada; the question invites the sages' next request.
+- 111:1: First key carries the previous chapter's colophon; the verse proper is explained. Speaker is named only in the next key (Kavya).
+- 111:4: Jayanti is addressed in the feminine; 'सहता' read as a slip for 'महता'.
+- 111:9: Union of Shukra and Jayanti is described briefly and in dignified terms; no KAMA caveat needed.
+- 111:13: The verse has a garbled participle (the sense 'returned, his purpose accomplished' is clear from context).
+- 111:14: The printed word for 'sign/mark' is slightly irregular; sense (they understood his hidden state) is clear.
+- 111:16: Deceit by Brihaspati in Shukra's form is the story's device, not a rule for life; stated in the text.
+- 111:17: The deceit is the story's device, not a rule for life.
+- 111:19: The word 'देवयाजी' does not construe clearly; it may be a garbled name (possibly Devayani, Shukra's daughter), in which case the verse would report something the explanation cannot confirm. The rest (at the end of the ten years Kavya resolved to see his disciples) is clear.
+- 111:20: 'तव याज्यान्' ('your' disciples) is odd; construed as Shukra's own disciples from the context. The verse's second half runs on into 111:21.
+- 111:21: 'भक्तां महाव्रत' read as the sandhi of 'भक्तान् महाव्रत' (Jayanti tells Shukra to go to his devotees). The first half of this key is Shukra's continuing address.
+- 111:22: 'गत्वा सुरान्' read as the sandhi गत्वा + असुरान्.
+- 111:26: 'देवायार्यः' is a slip for 'देवाचार्यः' (meaning certain). The speaker is the real Kavya (111:22, 111:27).
+- 111:28: One word ('भ्रातो', also 'एनामं') in the second half is unclear and left unglossed; the sense (the asuras could not tell the two apart; Brihaspati says the other is the Angirasa, continued in 111:29) is clear.
+- 111:29: The deceit is the story's device, not a rule for life.
+- 111:34: 'एवमुक्त्वा सुराः' read as the sandhi एवमुक्त्वा + असुराः.
+- 111:36: The verse is Kavya's curse in the story; no community is condemned.
+- 111:38: The printed participle for 'having accomplished his purpose' is corrupted by a stray character; sense is clear.
+- 111:40: 'धर्मतो ऽविमुखाः' read with the printed avagraha (not turned from dharma); 'वेधसा' = by the Ordainer. The verse does not say what they were made to do; context supplies it.
+- 111:41: Prahlada is named as in the verse; his story is only alluded to as the well-known account.
+- 111:50: Speaker of 'मत्प्रसादात्' is read as Shukra continuing his speech; the line 'प्राप्तः पर्यायकालो वा' has an unclear particle.
+- 111:51: The unit 'युग' is not defined in the verse; no figure is computed.
+- 111:55: Subject of 'अदृश्यः ... तिष्ठति' read as Bali (the 'सः' of the previous verses).
+- 111:56: Negation before 'आकुलः' is not in the text; sense taken from context ('do not be agitated').
+- 111:61: War narration; HINSA caveat added.
+- 111:62: War narration; HINSA caveat added. The printed word for 'defeated' (नग्रा) is an OCR slip for 'भग्ना'; sense follows context and the site English.
+- 111:63: Spelling of the names in this verse follows the compound 'शण्डामर्क'.
+- 111:64: Names printed with OCR slip (शण्डामकारै); read as Shanda and Amarka, as in v. 63.
+- 111:65: Verse is one half-sentence continuing into the next key; the imperative in the printed text is slightly garbled, sense clear from context.
+- 111:66: Printed 'सुरान्' in the last pāda is read as 'असुरान्' (the two left the Asuras, as the sense and site English require).
+- 111:67: War outcome narrated; HINSA caveat added. Purpose of the gods' approach is not stated in the verse; the pledge of v. 66 is the context.
+- 111:69: The sentence continues into v. 70; the Bhrigu curse is only named, not narrated, here.
+- 111:70: Main verb is not in this verse; 'born/manifests' is supplied from the infinitive 'कर्तुम्' and v. 72 'सम्भूतः'. The sentence continues from v. 69.
+- 111:71: Killing is declared as a destiny in the Purana's narrative; HINSA caveat added. Prahlada's 'निदेश' is not specified in the verse.
+- 111:73: Sentence continues into v. 74; 'fourth yuga' read by the chapter's own yuga-count parallels (vv. 88-91).
+- 111:74: Continues v. 73. The first part of 'सुतपुरस्सरः' (the priest's name) cannot be read with certainty and the text says so; the slaying of Hiranyakashipu is the purpose stated; HINSA caveat added.
+- 111:75: Well-known Vamana story is referred to only through the verse's own words.
+- 111:76: Dialogue in the verse; the three strides are named here, the object (land) is not stated in this verse.
+- 111:77: Well-known Vamana story: Shukra's attempt to stop Bali is NOT in this verse and is not stated as such in the text.
+- 111:80: Sentence continues into v. 81.
+- 111:81: Compressed construction: the verse names Namuchi, Shambara and Prahlada 'by Vishnu' and the predicate is in v. 82; the text does not say Prahlada is slain. HINSA caveat added for the context.
+- 111:82: Verse completes the sentence of v. 81; compressed grammar leaves open whether the three named figures share the predicate (Prahlada is not called cruel). HINSA caveat added.
+- 111:83: The seer in 'अनुपश्यति' is not named in the verse; Bali is understood from v. 82.
+- 111:84: Sentence continues into v. 85.
+- 111:85: The bonds are not attributed to anyone in the verse; the well-known story's detail is mentioned as such. Printed 'सुत्दृद्' read as 'सुहृद्'.
+- 111:86: Sentence continues into v. 87.
+- 111:87: Which three are meant is inferred from the verses of this chapter (72, 74, 75-78); the verse itself only says 'these three'.
+- 111:88: Seven human births follow (Dattatreya, Mandhata, Jamadagnya, Rama, Vyasa, Krishna, Kalki) across the following verses.
+- 111:89: Count 'चतुर्थः' includes the three divine births before the human ones, inferred from vv. 87-88.
+- 111:90: 'सर्वक्षत्रान्तकृत्' is an epithet of Jamadagnya in v. 91 (no HINSA added: the verse only names the epithet).
+- 111:91: Jamadagnya = Parashurama is the well-known identification, marked as such. Printed 'विश्पामित्र' is a spelling slip for 'विश्वामित्र'.
+- 111:92: Numbers as printed; Rama's purpose (Ravana) is the well-known story, the verse says only 'रावणस्यार्थे'.
+- 111:93: The phrase 'अदित्याः कश्यपात्मजः' is read as an epithet of Vishnu (Aditi's son by Kashyapa), linking the ninth birth to the Vamana form.
+- 111:94: The epithets 'नियोगः' and 'यतकामवरः' are unclear; the text says their sense is a guess. Krishna identification is the well-known one.
+- 111:96: Sentence continues into v. 97 (the Vrishni-clan birth).
+- 111:97: The verb 'माहयन्' is read as 'मोहयन्' (bewildering). Destruction of asuras is only named as the purpose, so no HINSA caveat.
+- 111:99: Names of Kamsa, Shalva and Dvivida are the objects of the verb in 111:101, so HINSA is attached. 'Sandipani' as Krishna's teacher is the well-known tradition, not stated by the verse.
+- 111:100: List of names only; verb in 111:101. Identification of the lord of Rajagriha with Jarasandha is the well-known account.
+- 111:101: Verb 'सूदयामास' completes the object list of 111:99-100. Bana episode named only briefly; story outside the verse is marked as well-known.
+- 111:102: Subject (the Lord) is implied from the context; the verse gives no names beyond Naraka and the Yavana, whose identification is the well-known account.
+- 111:103: Half-line 'पार्थिवा ये रसातले' is brief; its identification is not given by the verse and the text says so plainly.
+- 111:104: Future tense; prophecy of the Kalki incarnation. The verse itself describes no killing.
+- 111:105: Prophecy of Kalki's army; HINSA attached as battle context. 'दशम' read with 111:88-94 list.
+- 111:106: Prophecy of Kalki's war; the verb comes in 111:107-109. The verse targets an attitude, not a community; HINSA attached.
+- 111:107: List of regions and peoples as printed (107-109); named neutrally, no judgement on any living community.
+- 111:108: Printed पवन/तुबर read as यवन/तुषार; 'बरद' and 'वस' left as names (possibly दरद and खस of the stock lists). Neutral on all peoples.
+- 111:109: Mleccha is treated as a neutral term of the prophecy; no contempt for any people. Printed 'आङ्घ्रकान्' read as आन्ध्रक (Andhra).
+- 111:110: Genitive 'देवसेनस्य' gives only a relation, said plainly. Past tense 'संजज्ञे' within a prophecy.
+- 111:111: Identification chain Vishnu / Pramiti / lunar lineage given as printed; relation between them is not explained by the verse.
+- 111:112: 'दक्षसंभूतयः' read as 'दश संभूतयः' (ten manifestations), which the chapter's own count supports (three divine in 111:87, seven human in 111:88, Kalki 'दशमः' in 111:105); the site English 'born through Daksha' follows the slip.
+- 111:113: Subject of the second half (stationed in the 25th kalpa for 25 years) is taken to be Kalki from 111:115; numbers given as the verse gives them.
+- 111:114: Description of Kalki's destruction in the prophecy; HINSA attached. The verse itself calls the act cruel ('क्रूरेण कर्मणा').
+- 111:115: Prophecy of Kalki; 'तान धार्मिकान्' read as 'तानधार्मिकान्' (those unrighteous). The word 'वृषल' is qualified by the verse as mostly unrighteous: HINSA and VARNA caveats attached.
+- 111:116: Subject of the second half is not named in the verse; read from context as the opposing people. HINSA attached.
+- 111:117: 'निष्ठा' kept open (rest or end); the verse does not specify. HINSA attached.
+- 111:118: Reading of 'कल्प' follows the same word in 111:113; the verse leaves the unit open.
+- 111:119: 'विनिपृत्ते' is read as 'विनिवृत्ते' (ceased). Description of killing among the people in the Kali decline; HINSA attached. No community is judged.
+- 111:120: Description of the Kali decline: loss of shruti-dharma and the ashramas, no varna ranked or blamed, so no VARNA caveat; 'तुल्यास्ता' split as तुल्याः ताः.
+- 111:121: Description of the Kali decline; no community judged.
+- 111:122: Kali decline; 'सङ्कर' left as mixture or disorder, with the dharmashastra sense (mixture of varnas) given only as the tradition's; VARNA caveat attached.
+- 111:123: Kali decline; 'सन्ध्यांश' explained as the twilight portion of the yuga scheme; no numbers added.
+- 111:124: Kali ends and Krita begins again; verb object not stated by the verse; read as return to right order.
+- 111:125: 'वैष्मवम्' read as 'वैष्णवम्'. A closing summary of the Vishnu section; it recounts, with no killing described, so no HINSA.
+- 111:126: Short announcement; the identification of the four as sons of Yayati is the well-known account, not stated in the verse.
+- 110:1: First key carries the previous chapter's colophon (Vrishnivamsha-anukirtana); the verse proper is explained. The identification of the names with Balarama, Krishna and his sons is the well-known account.
+- 110:2: List of names; printed 'यज्ञे' before 'मणिवरः' is read as 'यक्षो' (the yaksha Manivara, beside Kubera), so the slip is not quoted.
+- 110:3: List of names given as names. The closing clause about Vishnu 'with these deities' has no verb; read with the sages' question in 110:4.
+- 110:5: 'शस्तेषु' read as 'praised, excellent'; the alternative 'slain' is noted in the text as less natural. Passage ends the sages' question; the answer is not in the verse.
+- 110:6: Epithet only; the verb comes in 110:7, so no HINSA.
+- 110:8: 'सुरेष्वरिनिषूदनः' split as सुरेषु अरिनिषूदनः (among the gods, the slayer of foes); the question runs on into 110:9.
+- 110:9: Second half-line modifies 'देवलोकम्' in 110:10; read as one question across two keys.
+- 110:11: The phrase 'मनोमयं चक्रम्' is not explained by the verse; the text says so and offers only a possible sense.
+- 110:14: Allusion to Vamana is marked as read from ch 111:75-86. 'श्रीगर्भ' meaning given as probable, not certain.
+- 110:15: Passage is still the sages' question (the answer begins after this key). Allusion to Vamana is marked as the well-known story; ch 111:75-86 tells it.
+- 110:16: HINSA: Narasimha's slaying of Hiranyakashipu. Neuter 'tat' goes with neuter 'vapuh' (the lion body made twofold); the well-known Narasimha story is marked as such.
+- 110:20: HINSA: slaying of daityas in the Tarakamaya war. The list of the twelve wars is in this chapter's later verses (read, v.74).
+- 110:21: HINSA: Kalanemi's fall. The phrase about covering the great darkness is not fully clear; the plain sense is given.
+- 110:22: First half now construed (पुरायम् = पुरा यम्: Aditi bore him as divine embryo). Second half ('रूद्धं', 'गर्भावमानेन') is unclear and no parallel in the chapter settles it; the text says so. Vamana identification marked as well-known story only.
+- 110:23: Allusion to Vamana's three strides is the well-known story; the verse itself says only 'padani lokapadani'.
+- 110:24: Sentence fragment: the verb comes with 'yash cakre' in v.26.
+- 110:25: Plain list of sacrificial items. 'Shrutam' is unclear in a list of ritual items; noted in the text. Verb is in v.26.
+- 110:26: Sacrifice theology; no animal offering is mentioned, so no BALI.
+- 110:27: Plain list; the accusatives hang on 'yash cakre' (v.26) or 'yah kritva' (v.29).
+- 110:28: Names of sacrifices only; no killing described. The sense of 'parameshthyena karmana' is stated as uncertain in the text.
+- 110:29: List of time units as printed; no durations given or added.
+- 110:30: Time units as printed. What the three in 'trishu' are is not stated; noted in the text.
+- 110:31: Plain list of faculties and qualities; 'kshetrani' and 'kshanam' flagged as unclear in the text.
+- 110:32: Triads only; no varna ranking stated. Which three matras are meant is not stated.
+- 110:34: The first half ('kshanam sandhaya purvena yogena') is terse; the text says plainly what is unclear.
+- 110:35: Mentions the fourfold varna order only as an attribute of Vishnu; no rules or ranking, so no VARNA caveat.
+- 110:38: 'Daityantaka' here is an epithet, not a battle description: no HINSA.
+- 110:39: Last epithet ('medhah madhyakarmanam') is unclear and left unexplained in the text.
+- 110:42: Some phrases are nominal epithets; the cosmology is the Purana's own scheme.
+- 110:43: Traditional account of body-formation as stated by the verse; no treatment advice, so no AUSHADH caveat.
+- 110:44: Traditional list of bodily tissues as printed; description only.
+- 110:45: Traditional embryology stated plainly, not as advice. Verse in the site text has a joined word ('samabhava drasamulena') read as 'samabhavad rasamulena'.
+- 110:46: Site text 'garbho 'shmasambhavo' read as 'garbhoshmasambhavo' (born of heat): the sandhi and the soma/fire pairing of vv.45-46 settle it.
+- 110:47: Traditional physiology as stated; description only, so no AUSHADH caveat.
+- 110:48: Traditional physiology as stated; Site text has a stray letter in 'hridayam'; sense unaffected.
+- 110:49: Traditional physiology and deity-identification of bodily parts as stated.
+- 110:50: Verse closes one sentence and opens the next (completed in v.51).
+- 110:52: 'Paramatmanam' is not fully clear in context; the text gives only the plain reading.
+- 110:53: Verse gives udana only 'ardham' (half), possibly a slip for 'urdhvam' (upward); the text gives the traditional upper half as the tradition's reading.
+- 110:56: The last phrase ('kostho smat tesham yan namatah smritam') is unclear; the text says so and explains only the clear parts.
+- 110:57: The subject of 'samgrahya' is not stated in the verse; the sense is given in outline in the text.
+- 110:58: Sages question Suta; 'dhiman' addresses Suta.
+- 110:59: Question continues from v.58; the pronouns 'we' belong to the sages' speech.
+- 110:60: Site text 'devashcai' read as 'devaish ca' (by the gods) and 'ashcaya' as 'ashcaryam'. The sages' question runs on to v.61; Suta replies from v.62.
+- 110:61: Sages' request continuing from 110:58-60; verse 61 is the sages' speech.
+- 110:66: Sages' question; 'व्याहार' read as the curse (see 110:63).
+- 110:70: Verse sentence 'बद्धे बलौ' refers to Bali's binding by Vamana, which 110:77 also states.
+- 110:71: War narrative (HINSA); 71 and 72 are one sentence-pair introducing the twelve wars.
+- 110:72: 'Shandamarkantagah' read with 110:86-87, where the account of the twelfth war (Kolahala) ends with the gods defeating Shanda and Amarka; no contradiction.
+- 110:73: List of war names; only names are given in the verse.
+- 110:74: Names only; 'आडीबक' left as a name. Well-known Taraka/Tara link marked as tradition.
+- 110:75: Names only; sense of names beyond what is plain is not claimed.
+- 110:76: Closes the list of twelve wars; Hiranyakashipu's slaying (HINSA).
+- 110:77: The last phrase 'प्रतिवादे च दैवते' is not fully clear and is left unexplained; Bali is bound, not killed (Vamana story).
+- 110:78: Hiranyaksha's slaying by Varaha (HINSA).
+- 110:79: Battle result (HINSA); Prahlada's devotion is the well-known story, not stated in the verse.
+- 110:80: Verse 80b ('who obtained invulnerability from Bhava') continues into 81 (Jambha).
+- 110:81: Jambha's slaying (HINSA); 81b continues into 82 (Tripura).
+- 110:82: Tripura slaying by Shiva (HINSA); the word 'सुराः' in 82c does not fit the sense (the victors are gods), possibly a slip for 'असुराः'.
+- 110:83: Battle result (HINSA); verb for Vritra's party is in 84.
+- 110:84: Battle results (HINSA). 'mayachatrash' read as 'mayacchannah' (hidden by illusion) and construed with 'viprachittih' in 85; the site English takes it as the asura Maya.
+- 110:85: Battle (HINSA). Construed with 84d: Viprachitti is the one slain in the Dhvaja war; 'mahanujah' unclear (perhaps 'sahanujah') and left unexplained; 85cd objects are governed by 'jayat' in 86.
+- 110:86: Battle results (HINSA); verb for 85cd.
+- 110:87: Battle (HINSA). Closes the list of twelve; 'shandamakarai' is a slip for Shanda and Amarka; this fulfils 72's 'ending with Shanda and Amarka'.
+- 110:88: Numbers continue in 89; 'अर्बुद' left as printed, no value given.
+- 110:89: Numbers given as printed; no totals computed. 'द्विसफति' in the text is read as seventy-two (a slip).
+- 110:90: Numbers given as printed; no totals computed ('वर्षार्बुध' is a spelling slip for arbuda).
+- 110:92: The three Indras are not named in this verse; from context they are Hiranyakashipu, Bali and Prahlada (vv.88-91).
+- 110:93: Syntax unclear: object and motive of Shukra's curse ('राष्ट्रम्') and the verb 'अभ्ययात्' are uncertain; the sense is given cautiously.
+- 110:96: Asuras' speech to Kavya.
+- 110:97: Kavya's consolation; the address word in 97d (printed 'सुराः') most likely means the asuras he is addressing.
+- 110:98: Last pada 'papas tesham sureshu vai' is unclear (perhaps 'padas', a quarter of them with the gods; the site English says 'evil'); the text says it is uncertain.
+- 110:99: Kavya's promise ends in 99ab; the gods' reaction begins in 99cd and its verb is in 100.
+- 110:100: Gods' deliberation; the word printed 'संविघ्नाः' is probably 'संविग्नाः' (agitated).
+- 110:101: Gods propose to attack (HINSA); a war-story proposal, not a model for conduct.
+- 110:102: Battle (HINSA).
+- 110:103: Pursuit and protection (HINSA).
+- 110:104: Kavya's address begins in 105; the listeners are identified from 105-111 ('यूयम्', 'वः').
+- 110:105: Kavya's speech begins; recollection of earlier battles (HINSA).
 
 Colophon-only notes: 153:1, 145:1, 144:1, 143:1, 141:1, 139:1, 128:1, 126:1, 122:1, 120:1, 116:43, 114:1
