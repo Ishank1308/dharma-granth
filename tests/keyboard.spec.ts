@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { SEARCH_OPEN_TIMEOUT } from './header-hydrated';
 
 /** Keyboard-only use of the search modal and the skip link. */
 
@@ -14,7 +15,9 @@ async function openSearchWith(page: Page, key: string) {
     check();
   }));
   await page.keyboard.press(key);
-  return page.getByRole('dialog', { name: 'Global Search' });
+  const dialog = page.getByRole('dialog', { name: 'Global Search' });
+  await expect(dialog).toBeVisible({ timeout: SEARCH_OPEN_TIMEOUT });
+  return dialog;
 }
 
 test('search modal: open with Ctrl+K, arrow to a result, Enter navigates', async ({ page }) => {
