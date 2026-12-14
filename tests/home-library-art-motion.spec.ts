@@ -74,7 +74,7 @@ test('featured artwork stays decorative and the hero aura honors reduced-motion 
   await expect(artwork).toHaveAttribute('aria-hidden', 'true');
   // The server HTML carries the build day's verse and the page then moves to the pinned day's
   // verse, so wait for that picture instead of reading the style once.
-  await expect(artwork).toHaveCSS('background-image', /gita-chariot/);
+  await expect(artwork).toHaveCSS('background-image', /sanctuary-granthalaya/);
   await expect(passage).toContainText('कर्मण्येवाधिकारस्ते');
 
   const aura = page.locator('.hero-halo-aura');
