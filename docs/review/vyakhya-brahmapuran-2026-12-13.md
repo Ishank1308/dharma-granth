@@ -1,0 +1,3259 @@
+# Brahma Purana (brahmapuran) व्याख्या hand-over
+
+Status: 4323 entries in all.json (files brv000-brv288, keys 246:1 to 178:13 in br_miss.json order, not yet on master), 4205 high, 118 low, 0 medium. Built against master 26eaa21; 0 keys already on master were left out. updates.json holds 0 of those whose text differs: .
+
+Parts handed over so far: 12; parts.json lists the keys new in each part (part 12: 360 keys, 187:57 to 178:13).
+Order: chapters run from 246 backwards (verses ascending inside a chapter), to stay clear of any in-order sweep by another tool. Keys are plain `chapter:verse` integers (no dotted numbers), so the reader looks them up directly.
+
+## How it was checked
+
+Each part: Sonnet writer agents drafted 3 files of 15 verses each from the Sanskrit (the site has no usable Hindi for this book; English exists on about 9,000 of 13,797 keys and was used only as a hint). Then separate verifier agents (main model), who had not written them, construed every verse from the Sanskrit and the whole chapter, fixed wrong meanings, removed invented details and outside quotations, checked caveats and endings, and set confidence (high, or low only for corrupt or truncated Sanskrit). The lead re-ran chkv.sh on every file (keys, 170-290 words, nukta, first person, repetition, the site register check: 0 sentences to fix) and a loanword sweep.
+
+## Data problems in the site text
+
+- This edition drops most speaker lines (X उवाच); entries name the speaker from vocatives and context, with a reviewNote where uncertain.
+- Site Hindi in chapters 12 and 165 is misaligned OCR from another page of a Hindi edition; ignored.
+
+## Low confidence
+
+- 246:26: The word 'क्रियम्' (after 'यत् फलं') is unclear and the sentence is partly uncertain; text says so. PHAL: same fruit promised for reading or hearing.
+- 245:5: Subject and object of 'बुध्यते' are ambiguous (both neuter): avyakta knowing the 25th, or the 25th knowing avyakta; both readings given. Gloss of 24th/25th drawn from 245:8 and 245:10.
+- 245:6: Wording of 'ममात्मक इति श्रुतः' and its referent are unclear; text says so. Please read first.
+- 245:8: Second half is ambiguous: the 26th knows both the 25th and the 24th, or the 25th knows the 24th; both readings given in the text. No identification of the 26th is added.
+- 245:13: Printed adjectives 'निर्गुणाम्' and 'गुणयुक्ताम्' sit in tension; the text says so rather than guessing. Speaker Vasishtha inferred.
+- 245:21: 'कर्मजम्' (born of action) applied to the 26th is unusual; sense uncertain and said so. Speaker Vasishtha inferred.
+- 244:2: Second half is elliptical or corrupt: 'विंशकः' (twentieth) has no clear referent and its link to 'सर्गप्रलय' and 'विद्याविद्ये' is unclear; stated plainly in the text. First half read with 244:13 and 245:12.
+- 244:7: Text is compressed and ambiguous: 'तत्त्वानां परमेश्वरः' and 'विधिः' may qualify the avyakta or point to the 25th; both readings stated in the text. 'बुद्ध्या' read as 'of buddhi'.
+- 244:14: Second half unclear: read literally it calls the 'क्षेत्र' the twenty-fifth, which clashes with the 'क्षेत्रज्ञ' of 244:16-18; both readings stated. Site English follows the literal reading.
+- 244:15: Printed 'व्यक्तात्मनि' and 'तद् अहं' make the construction uncertain (context 244:13-16 is the withdrawal of the evolutes, so 'अव्यक्तात्मनि' may be meant); whether it is an instruction or a description of dissolution is unclear and stated in the text.
+- 244:16: First half clear; second half ('क्षेत्रज्ञो ऽपि ... क्षेत्रज्ञः संप्रणीयते') may mean the knower returns to its own state or is led into a higher knower; both stated in the text.
+- 243:11: Vasishtha answers from here. Second half ('yathA vakSye tattvagrAhI yathA bhavAn') can be read as praise of the king or as 'so that you grasp the truth'; left open in the text.
+- 243:18: Second half is compressed and the negation is only implied in the sandhi; the construction is uncertain, so the sense is given cautiously.
+- 243:26: Obscure verse ('vāyu eṣa pumāṃś caiva rasa ity abhidhīyate'); sense of the second half is uncertain. The female mark appears only in a list of genders called prakritic, so no STRI caveat.
+- 243:35: Textually unclear ('avasthātananīravaḥ' cannot be construed with certainty); whether 'samam' names an error or realised sameness is left open in the text.
+- 243:40: The phrase 'varjyasya varjyam ācāram' is obscure; only a literal rendering is given.
+- 243:49: Verbs 'नोपभुञ्जीत / भुञ्जीत' (literally 'enjoy/eat') and 'द्विकालं' do not fit the yoga context cleanly; the 'do not practise at these times' sense is inferred from context and the site English, and the text says so.
+- 243:58: Text is compressed/probably corrupt ('न भाति हि यथा दीपो ...'; 'निलिङ्गश्' read as निर्लिङ्गः); the relation between the lamp simile and the three directions is not clear, and the text says so.
+- 243:86: Verse is obscure/probably corrupt; no confident sense given, and the text says so. An editor should read it first.
+- 242:11: Corrupt or obscure compounds (वीरस्थानाम्बुपाके, फलगृह्यान्वितासु); sense not certain.
+- 242:12: Obscure words (मणिवाल, खललग्ने); sense hedged. List continues in 242:13.
+- 242:55: First half clear. In the second, 'पञ्चदशी' (fifteenth, or the fifteen digits?) and the referent of 'तद् धाम' are uncertain; both stated in the text.
+- 242:58: Key has three lines. Line 1 is clear (the 16th digit is not consumed by the gods). Subject and sense of 'जायते' and of the last line ('त्रिगुणो भवेत्') are uncertain; possible readings stated as such.
+- 241:34: Starts answering Janaka's question about kshara and akshara (241:9-10). Whether bhutatma goes with the waning vyakta (masc. nom.) or with the akshara of the last quarter (as the English takes it) cannot be settled; text gives both.
+- 240:4: Meaning of 'suvibhramah' is not certain and sits oddly in a verse of praise (a reading with a negative would fit, but that is not what is printed); text says so. Speaker Vyasa to the sages.
+- 240:9: 'Pramanasya' (of measure/proof?) cannot be placed from the verse or the chapter; text says so. Part of the participial sentence 240:5-16.
+- 240:14: Counts run 8, 7, 6, then 3, and 'tamas' occurs twice; whether 'mahat' qualifies tamas or names the principle cannot be settled, and the verse does not say what the numbers count. Stated plainly in the text.
+- 240:20: 'tamo mahasi samsthitam': what 'mahas' denotes (Mahat or light) cannot be settled; text says so. The other three links are clear.
+- 240:24: 'Dvitiyam karma' (a second kind of action, or action as the companion of object-seekers) cannot be settled; text gives both. Line 2 is clear.
+- 240:26: Referents of 'tan' and 'shesan' and the seven-fold scheme are not given; 240:72 (seven Maruts) and 240:25 (five pranas) suggest winds or breaths, stated as uncertain in the text.
+- 240:29: Last phrase 'अर्चार्हाः पापकर्मणाम्' and 'वाचां गतिं शुभाम्' cannot be construed with certainty; text says so and gives no guessed sense.
+- 240:43: Printed 'येन' (by which, answered by 'तेन ज्ञानेन' in 240:44) can also be divided 'ये न' (those who do not), which reverses the sense; the text gives both readings.
+- 240:67: In the second half 'क्षीरं' does not construe with 'वृन्दानुगामिनं' and 'सर्वभूतपयोदधिम्' (ocean whose water is all beings); the text says so.
+- 240:77: Speaker: the sages ask Vyasa (240:77-80). 'आजन्ममरणं वा' does not construe with 'रमन्ते', so the exact question is uncertain; the text says so and takes the sense from 240:79-80.
+- 240:108: Corrupt or compressed verse: 'विपर्ययं तस्य हितम्' and the referent of 'तान्' are uncertain; the relation to 240:75 is not explained by the verse.
+- 239:11: The compound 'योगास्थिरोदितान्' and the verb 'प्राप्नुवन्ति तान्' do not construe; literally the yogis 'obtain' the five faults. The text gives the contextual sense (cutting the faults by yoga, as the simile in 239:12 implies) and says it is not certain.
+- 239:16: The second line's construction is uncertain ('अनघाः' as the sinless yogis who escape bondage, or as a vocative); the text gives the likely reading and says it is not certain. 'द्विजाः' may be birds or a vocative.
+- 238:4: Second half-line is hard to construe; the text states the uncertainty.
+- 238:6: Compressed, loosely connected words; the sense is a hedged reading and the text says so.
+- 238:13: Hard verse; 'देव' (god or fate) and the link of the clauses are uncertain, as the text says.
+- 238:14: Compressed verse; the construction is uncertain and the text says it is a hedged reading.
+- 238:38: Sense of 'bhavanti na bhavanti ca' and of the whole verse is uncertain; the text says so and offers a tentative reading.
+- 237:5: Visibly corrupt verse (yaksha clause); no reliable sense; text states this plainly and gives only the printed words.
+- 237:21: Printed 'kshetrajnas te' for the modifications and 'na janati sa tan api' conflict with Samkhya usage and with this chapter's own 237:85 (the Self always knows the gunas); intended reading uncertain; text says so. Speaker Vyasa (237:3).
+- 237:46: The first line (आकारं तु भवेद् यस्य यस्मिन् देहं न पश्यति) is garbled and cannot be construed with certainty; only the two questions (the elements in bodies, the qualities of the senses) are explained. Taken as the sages' question, since 237:47 answers 'एतद् वो वर्णयिष्यामि'.
+- 237:75: Second half uncertain: masculine 'प्रवर्तमानः' points to 'भावः', not बुद्धि; whether the active state 'goes beyond rajas and sattva' or 'is rajas and goes beyond sattva' cannot be settled; the text says so.
+- 237:84: Sentence runs into 237:85. 'गुणसङ्गेन सज्जतः' (attached? or 'though in contact with the gunas'?) and the main clause in 237:85 are both uncertain; the text says so.
+- 237:85: First half ('स्वयम् आत्मा प्रसवति गुणेष्व् अपि कदाचन') has no negation and its sense is uncertain (the site English adds 'never'); only the clear second half is taught with confidence.
+- 236:15: Sense uncertain: 'सत्त्वस्य आश्रयः', 'गुणशब्दो न चेतनाः' (plural/odd form) and 'सत्त्वं तेजः सृजति' are obscure; the text says so. Editor should check.
+- 236:66: The verb 'abhivartate' with 'shabdabrahma' is ambiguous: with the yogi in the genitive it reads 'the word-Brahman comes forth for him'; the Gita 6.44 parallel 'ativartate' would mean 'he goes beyond the word-Brahman'. The text gives both and says it is uncertain. The six-month result is reported as the verse's statement, not as a guarantee.
+- 233:12: Sentence is incomplete here; 'शय्यालये' cannot be construed with certainty, so the explanation says so.
+- 231:11: Three compounds ending in 'शूल' (अट्ट-, शिव-, केश-) cannot be construed with certainty; the text says so. STRI caveat added.
+- 231:12: Compressed wording; 'शूद्राभा वादिनः' and the naming of the Vajasaneyi branch cannot be settled from the verse. VARNA caveat added.
+- 231:18: The sentence is compressed and the link between its two halves ('यथा') is uncertain; the text says so. 'शूरकुले' may be a slip for 'शूद्रकुले' (which would fit a Kali-yuga sign), not assumed in the text.
+- 231:19: First half of the verse is incomplete in construction (no clear verb for 'सुताः'); only the second half is certain, and the text says so.
+- 231:41: The verb linking the four accusatives (sick, ugly, उद्यत, envious) is not stated; reading them with 'प्रतिकर्ता' is tentative and the text says so.
+- 231:60: Sense of 'अभाविनः' (of no account, or vanishing) and the odd form 'प्रभवमाणेषु' leave the predicate uncertain; the text says so. Sentence concludes the list begun at 231:56.
+- 231:66: The sense of 'उद्देशेषु ... श्रेष्ठाः' is ambiguous (regions where these are found, or excellence only in name as in 231:47); both readings given in the text. The site English takes the second.
+- 231:73: Both halves are ambiguous: 'नवारण्या' (न वा अरण्या, or newly forested) and 'अगोप्तारश् च गोप्तारो' (non-protectors become protectors, or rulers protectors in name only); both readings given in the text.
+- 231:76: Construal of 'अकृतस्नेहा' and 'आहताः काष्ठशङ्कुभिः' is uncertain; the text states this and gives the likely sense.
+- 231:89: Compressed and obscure verse; the sense of 'अर्थवादः परं ब्रह्म' and 'दायाद्यम्' is a probable reading, not certain.
+- 231:90: First half ('इष्टवादस् तपो नाम तपो हि स्थविरीकृतः') is obscure; the second half (qualities and works purify each other) is clear and is stated with confidence.
+- 230:23: First half ('सदा सपौरुषं चेतो भावि विप्र') is unclear: 'विप्र' may be a vocative or a slip for a locative; the text gives both possible senses and says neither is certain.
+- 230:54: Printed compound 'शालाद्याहारिभार्याश्' is hard to split (possibly 'शालाद्याः हारिभार्याः'); the text gives the clear part (friends from the wife's side) and says the rest is uncertain.
+- 229:42: The compound 'भूयो ऽर्थधर्मार्थजिगीषितैव यत्' is hard to parse (the site English reads it as a wish beyond wealth and dharma); the text says plainly that its sense is uncertain; the rest of the verse is clear. Speaker is कामदमन's past self to Vishnu.
+- 228:30: First compound of the verse is unclear; text says the sense is uncertain. Marked low.
+- 228:34: Oath list; sense of 'गृहेष्ट्या पातके' and of 'द्विजाधम' is flagged as uncertain in the text.
+- 228:37: List of sins in an oath; the last phrase 'श्रवणे ऽधमे' cannot be construed with certainty and the text says so; 'षण्ढ' and 'अयाज्ययाजक' appear only as items of the list.
+- 228:98: Corrected: 'मुक्ता' (fem. sg.) goes with 'भिक्षा', not the cows; the draft had him abandon the cows. What exactly the fault was (spurning dusty alms, ignoring the theft, or 'रजसा' as rajas) is not clear from the Sanskrit; the text says so.
+- 227:28: The compound 'ऋग्द्व्यष्टकसमन्वितान्' is obscure or corrupt (perhaps for ऋद्ध्यष्टक, the eight powers, but uncertain); the text says so rather than guessing. Rest of the verse is clear. PHAL added.
+- 225:19: Printed pada 'प्रयच्छन्त्य् अभिबुद्धयः' is affirmative and unclear; context (225:17-18) suggests a lost negation ('न प्रयच्छन्त्य् अबुद्धयः'), but both readings are given and marked uncertain in the text.
+- 225:62: The phrase कालकृतोद्योगात् is obscure; sense hedged in the text. 'नराधमाः' is read as conduct-based, not birth-based.
+- 223:44: The phrase धर्मदण्डेन निर्दग्धः is obscure and possibly corrupt; its sense cannot be fixed and the text says so. Qualities of the twice-born ruler.
+- 223:47: First line (वहिस्कान्तरिते...) is corrupt or obscure; second line is clear. Sense hedged in the text.
+- 223:49: Second line (यथान्यायम् उपास्ते भैक्ष्यम् एव च) is hard to construe; hedged in the text.
+- 222:19: VARNA: emergency (आपद्धर्म) exchange of occupations between varnas. Last quarter uncertain: printed 'शूद्रकर्माणि चैतयोः' allows Shudra work to these two, while the Vishnu Purana parallel (3.8) appears to read it as a prohibition ('न'); editor should check; the text says the sense is not settled. Referent of 'एतयोः' inferred.
+- 221:16: Very terse verse; the second line (twofold kama) cannot be construed with certainty and the text says so.
+- 221:33: Last quarter literally says 'the wise should offer homa in the fire' inside a list of things not done in one garment; whether the negation carries over is uncertain, and the text says so.
+- 221:50: 'गन्धवतीष्व् अप्सु' (not to sleep 'in waters having smell') cannot be construed with certainty; the text says so. Directions: आगस्त्या = south, पुरंदरी = east.
+- 221:51: First line ('ऋते दिनम्', 'परम्') is too terse to settle: either 'at night bathe only at an eclipse' or 'eclipse bathing is best'; both stated. Second line: not to wipe limbs with the garment's ends, cloth or hands.
+- 221:68: The middle phrase 'स्पर्शे वास्पृष्टस्य' looks corrupt (the Vishnu Purana parallel is often read with touching a cow's back, unverified here); the text says only the certain alternatives (rinsing, seeing the sun, touching the right ear).
+- 221:93: Mantra-phrase after 'वायव्यां' ('यक्ष्मैतत् तैति') is garbled in the text; it is not reconstructed and the text says its sense is uncertain.
+- 221:152: 'स्पर्श एव ... उभयोः' and 'अन्वर्थम्' cannot be settled; list of self-willed deaths (weapon, rope, fire) begins; ATMA caveat added.
+- 221:154: Which death takes immediate purity and which three days is not settled by the verse; stated plainly.
+- 220:108: Printed 'अप्रथमम्' ('not first') conflicts with the context (220:105 invites the day before; 220:109 allows the same day as fallback); the explanation gives the contextual sense and says the word is uncertain. Harsh warning kept brief (KAMA). Sentence runs into 220:109.
+- 220:155: Second half: 'प्रसातिकां सतूलिकां' cannot be settled (possibly a grain plus an unclear or corrupt word); the text says so. First half (grains for arghya) is clear.
+- 220:180: Whether the second line (pomegranate, pippali, dry ginger, ginger, tamarind) is avoided with 'वर्जयेद्' or used with 181's 'नियोजयेत्' cannot be settled: 156 permits pomegranate, 175 forbids the three pungents; the text says so.
+- 219:42: Two words are unclear: 'kamika' (name or adjective) and 'gangadharam' of the water. Sense given only as far as the words allow.
+- 219:69: First half-line is unclear in construction ('यत् ते प्रकारम् आरभ्य नाधिकं ते ततो जगौ'); text says the sense is uncertain and keeps to the three clear names.
+- 219:83: The phrase 'सोराह्ने प्नावतर्पयन्' is garbled (perhaps 'सोऽपराह्णे पुनर् अतर्पयत्'); the text says the sense is uncertain. The rest (silver as fee after 'स्वस्ति') is clear.
+- 219:84: 'स्वद्' is truncated (probably the shraddha question 'स्वदितम्', not 'स्वधा' as the draft had); 'कश्चित्' likely stands for interrogative 'कच्चित्' with Varaha as asker. Both readings are stated as uncertain.
+- 219:87: Middle words 'अलग्नान् विपुलान् वालान्' are unclear; what was thrown or sprinkled cannot be settled. Draft wrongly tied Kotitirtha to Kotivata (219:42); removed.
+- 219:96: First half reads literally 'Soma never protects', which clashes with 219:95; text says plainly that both a complaint reading and a corrupt-text reading are possible.
+- 217:33: Construction uncertain: accusative 'मर्त्यलोकम्' with intransitive 'प्रवर्तते'; the text states both possible readings.
+- 217:52: 'दश चापि चतुर्दश' is unclear (ten and fourteen, a sum of 24, or a stage name lost); site English 'ten and four months' does not match the Sanskrit. Text states the uncertainty.
+- 215:34: Second line has no expressed subject: either 'your wealth was not lost to fire, water, king or thieves, yet you did not give' or the proverbial 'what is given is never lost'; both readings given in the text.
+- 215:130: Printed 'varshakayutam' looks corrupt; the text says the duration is uncertain (perhaps ayuta, ten thousand years). The name 'Vajramahapida' of the diamond hell is read from the printed words. NARAK added.
+- 214:33: Low: 'भुज्यताम्' cannot be fitted into the sentence; sense of the last pada is a best construal (udana checks the downward course of what is eaten and drunk).
+- 214:45: Low: the middle word group 'कासावृष्ट्य् अत्य् अथाननम्' is garbled; the text says only that some distress of the mouth is described.
+- 213:27: Syntax unclear: 'पुराणि चक्रे' with the preceding list of nominatives; the text says what is uncertain.
+- 213:36: Two compounds ('उद्गतान्त्रः', 'वाद्यन्तरात्मा') look corrupt as printed (a parallel tradition may read उद्गात्र- and वाय्वन्तरात्मा, not certain) and 'विकृतः' is unclear; the text says so.
+- 204:13: 'कुर्वतो मुखदर्शनम्' cannot be construed with certainty (whose faces, seen how); the likely 'mirror' reading is given as such. The wealth's verb and source (Naraka's possessions) are in 204:14.
+- 199:10: Army slain and Rukmi felled: HINSA appended. Low: whose army was slain, and by whom, is ambiguous ('सः' suggests Rukmi slew the Yadava force; the passive agent 'चक्रिणा' allows Krishna); both readings given.
+- 196:28: Text likely corrupt: 'वाक्यं तम् इति होवाच' and 'युष्मत्पादसुलालितम्' do not construe with certainty; whether the deep voice is Krishna's (proof, with 'तथा हि') or Muchukunda's is unclear. English says 'ocean'; Sanskrit has 'अम्भोद' (cloud).
+- 196:29: 'ते' in 'न शेकुस् ते महत् तेजस्' is ambiguous (your / they, then Muchukunda's own might); both readings given in the text; the conclusion is the same.
+- 196:32: The phrase 'जन्म विकल्पवत्' cannot be construed with certainty (possibly 'अजन्म'); the text says so plainly. Syntax of the verse is loose (neuter accusatives continuing the address).
+- 193:43: The compound 'परिभूताक्षरम्' cannot be construed with certainty (site English 'putting aside the imperishable' is a guess); the text says so and explains the rest. Sentence continues from 193:42.
+- 193:76: 'कृता' (feminine) lacks its noun in the printed text ('परिपातेन' in 193:75 looks corrupt; the Vishnu Purana parallel seems to read 'परिखा तेन'); the furrow is marked in the text as the well-known story. Sentence about Sunama continues in 193:77.
+- 191:10: Second line ('sthitam ... cakara yogato yogam') cannot be construed as printed (the Vishnu Purana parallel seems to read differently); the avatar list and 'alapayisyati' (will speak to me) are clear. Akrura's own thought.
+- 191:27: Text of the second half (hasam uccaih ... datta-anga-sange) cannot be construed with certainty; only the first half is clear. Explained as such.
+- 191:29: Second half (hritani daityanganam nayananatarani) is obscure; text states what is clear and says plainly what is uncertain.
+- 191:31: 'atheśa' may be 'atha isah' (question: will the Lord not honour me?) or a vocative; last quarter ('yasman manah') does not construe. Sense given is probable only.
+- 189:16: Second half looks corrupt: the Vishnu Purana parallel seems to read 'कलपदम्' and 'नानातन्त्रीकृतव्रतम्' (sweet notes, tuned to many strings) where this text has 'कमलपादः' and 'नाम तत्र कृतव्रतः'; the text now says only the first half is certain. 'वनिताप्रियम्' taken as an adjective of the song.
+- 188:8: Low: 'सर्वाः ... प्राणाञ् जहुः' (all cows gave up life) conflicts with 188:9-10 ('अन्याः', 'अपराः', the calves crying); possibly a corrupt reading; the text states the uncertainty.
+- 185:6: The second half of the verse (यो मया निर्जितस् त्यक्त्वा दुष्टो नष्टः पयोनिधौ) is compressed and cannot be construed with certainty (Kaliya is in this pool, yet 'lost in the ocean'); text says so. Please check against the manuscript reading.
+- 181:22: The long compound (pradhana-buddhi-indriya-vak-pradhana mula-apara-atman) cannot be grouped with certainty; first half and the closing prayer are certain.
+- 179:39: The phrase 'नृणाम् इन्द्रियपूर्वेण योगेन' is ambiguous; two readings are given and the text says the sense is uncertain.
+- 179:48: Ancient physiology; the first half ('दिवो हुताशनः प्राणः प्राणो ऽग्निर् मधुसूदनः') has no verb and can be construed several ways; the text says so.
+
+## Caveats (constant: keys)
+
+- ABHICHAR (1): 207:31
+- ATMA (22): 230:25, 229:53, 229:82, 229:83, 229:85, 229:87, 228:89, 228:150, 221:152, 221:153, 220:199, 216:50, 216:51, 216:52, 216:54, 216:55, 214:117, 214:118, 212:2, 212:3, 212:4, 185:26
+- AUSHADH (1): 246:31
+- BALI (22): 221:47, 221:55, 221:57, 221:111, 221:112, 221:127, 220:24, 220:25, 220:26, 220:27, 220:28, 220:29, 220:114, 220:115, 220:116, 220:185, 220:186, 220:187, 220:188, 187:51, 187:57, 181:52
+- HINSA (98): 231:63, 229:49, 229:50, 229:51, 229:60, 226:18, 226:42, 223:50, 216:56, 213:29, 213:79, 213:101, 213:104, 213:114, 213:115, 213:116, 213:117, 213:131, 213:132, 213:134, 213:135, 213:136, 213:137, 213:139, 213:140, 213:141, 213:158, 213:160, 213:161, 213:162, 213:163, 210:40, 210:41, 210:43, 210:44, 210:45, 210:46, 210:49, 209:6, 209:20, 207:20, 207:21, 207:24, 207:26, 207:27, 207:40, 207:43, 206:7, 206:13, 206:20, 206:30, 206:38, 203:57, 202:17, 202:18, 202:19, 202:20, 202:21, 201:23, 201:25, 200:18, 200:19, 199:10, 197:6, 196:20, 196:23, 194:28, 193:16, 193:30, 193:61, 193:62, 193:63, 193:65, 193:66, 193:73, 193:74, 193:77, 192:73, 190:31, 190:32, 190:33, 190:34, 190:35, 190:36, 189:56, 189:57, 189:58, 187:28, 186:9, 186:11, 184:8, 184:9, 184:10, 180:28, 180:29, 180:31, 180:33, 180:38
+- JYOTISH (20): 221:77, 220:15, 220:16, 220:17, 220:18, 220:19, 220:33, 220:34, 220:35, 220:36, 220:37, 220:38, 220:39, 220:40, 220:41, 220:42, 220:43, 220:44, 210:29, 184:44
+- KAMA (28): 243:4, 231:23, 228:29, 228:122, 228:123, 228:124, 228:125, 228:140, 225:51, 225:52, 224:12, 223:46, 221:42, 220:106, 220:107, 220:108, 219:11, 219:14, 219:16, 206:6, 205:11, 205:14, 205:15, 200:12, 200:27, 193:11, 189:37, 189:42
+- LAKSHAN (3): 220:127, 220:128, 220:129
+- NARAK (152): 243:17, 234:42, 234:43, 234:44, 234:45, 234:46, 234:47, 234:48, 234:49, 224:50, 220:189, 220:194, 220:195, 220:197, 220:198, 217:27, 217:81, 217:82, 215:5, 215:6, 215:7, 215:8, 215:9, 215:10, 215:11, 215:12, 215:13, 215:14, 215:15, 215:16, 215:17, 215:18, 215:19, 215:20, 215:21, 215:22, 215:23, 215:24, 215:26, 215:27, 215:28, 215:29, 215:30, 215:39, 215:40, 215:41, 215:67, 215:68, 215:69, 215:70, 215:71, 215:81, 215:82, 215:83, 215:84, 215:85, 215:86, 215:87, 215:88, 215:89, 215:90, 215:91, 215:92, 215:93, 215:94, 215:95, 215:96, 215:97, 215:98, 215:99, 215:100, 215:101, 215:102, 215:103, 215:104, 215:105, 215:106, 215:107, 215:108, 215:109, 215:110, 215:111, 215:112, 215:113, 215:114, 215:115, 215:116, 215:117, 215:118, 215:119, 215:120, 215:121, 215:122, 215:123, 215:124, 215:125, 215:126, 215:127, 215:128, 215:129, 215:130, 215:131, 215:132, 215:133, 215:134, 215:135, 215:136, 215:137, 215:138, 215:139, 215:142, 214:12, 214:14, 214:15, 214:16, 214:17, 214:31, 214:47, 214:54, 214:71, 214:73, 214:74, 214:75, 214:76, 214:77, 214:78, 214:81, 214:82, 214:83, 214:84, 214:85, 214:86, 214:87, 214:88, 214:89, 214:90, 214:91, 214:92, 214:93, 214:94, 214:95, 214:96, 214:97, 214:98, 214:99, 214:100, 214:101, 214:102, 214:120, 214:121, 214:122, 196:43
+- NINDA (15): 231:13, 231:48, 231:49, 231:50, 230:37, 230:39, 230:44, 230:48, 230:49, 230:50, 229:16, 229:17, 221:143, 221:170, 214:42
+- PHAL (290): 246:4, 246:6, 246:14, 246:16, 246:18, 246:19, 246:20, 246:21, 246:22, 246:23, 246:24, 246:25, 246:26, 246:27, 246:28, 246:29, 246:30, 246:31, 246:32, 246:33, 246:34, 246:35, 246:37, 246:40, 231:53, 230:59, 230:61, 230:62, 230:63, 230:64, 230:65, 230:70, 229:13, 229:64, 229:65, 229:66, 228:5, 227:6, 227:7, 227:8, 227:9, 227:10, 227:11, 227:12, 227:13, 227:14, 227:18, 227:19, 227:20, 227:21, 227:22, 227:23, 227:24, 227:25, 227:26, 227:27, 227:28, 227:29, 227:30, 227:31, 227:32, 227:33, 227:34, 227:35, 227:36, 227:37, 227:38, 227:39, 227:40, 227:41, 227:42, 227:43, 227:44, 227:45, 227:46, 227:47, 227:48, 227:49, 227:50, 226:8, 226:49, 226:50, 225:5, 225:6, 225:7, 225:8, 225:27, 225:28, 225:39, 225:40, 225:41, 225:47, 225:48, 225:54, 225:55, 224:9, 224:10, 224:11, 224:12, 224:13, 224:14, 224:16, 224:18, 224:19, 224:20, 224:21, 224:22, 224:23, 224:24, 224:25, 224:28, 224:30, 224:31, 224:32, 224:33, 224:34, 224:35, 224:36, 224:37, 224:50, 224:55, 224:56, 223:61, 222:10, 222:31, 222:38, 222:44, 222:55, 222:56, 221:160, 221:165, 221:166, 221:167, 221:169, 220:15, 220:16, 220:17, 220:18, 220:19, 220:22, 220:29, 220:31, 220:33, 220:34, 220:35, 220:36, 220:37, 220:38, 220:39, 220:40, 220:41, 220:42, 220:43, 220:44, 220:47, 220:48, 220:49, 220:100, 220:112, 220:118, 220:119, 220:120, 220:140, 220:145, 220:149, 220:150, 220:151, 220:204, 220:210, 220:211, 220:212, 219:107, 219:108, 219:109, 219:111, 219:112, 219:116, 218:9, 218:10, 218:13, 218:15, 218:16, 218:17, 218:19, 218:20, 218:21, 218:22, 218:23, 218:24, 218:26, 218:27, 218:30, 218:31, 218:32, 217:8, 217:114, 216:5, 216:6, 216:7, 216:8, 216:9, 216:11, 216:13, 216:15, 216:17, 216:18, 216:20, 216:22, 216:24, 216:25, 216:26, 216:27, 216:29, 216:30, 216:31, 216:32, 216:34, 216:35, 216:36, 216:37, 216:38, 216:39, 216:40, 216:41, 216:42, 216:43, 216:44, 216:45, 216:46, 216:48, 216:49, 216:50, 216:51, 216:52, 216:53, 216:54, 216:55, 216:56, 216:57, 216:58, 216:59, 216:61, 216:62, 216:63, 216:66, 216:67, 216:68, 216:70, 216:71, 216:72, 216:73, 216:75, 216:76, 216:80, 216:82, 216:83, 216:84, 216:85, 216:86, 216:87, 216:88, 216:89, 215:36, 215:38, 214:34, 214:35, 214:36, 214:37, 214:38, 214:39, 214:40, 214:41, 214:112, 214:116, 214:117, 214:118, 213:21, 213:168, 213:169, 213:170, 213:171, 212:11, 206:19, 191:4, 191:17, 181:51, 181:52, 181:53, 180:42, 178:1
+- STRI (71): 246:36, 236:68, 231:11, 231:40, 230:16, 230:18, 230:21, 230:28, 230:29, 230:30, 230:31, 230:75, 230:76, 230:79, 229:25, 228:25, 228:27, 228:29, 228:51, 225:4, 222:39, 221:23, 221:73, 221:75, 221:76, 221:120, 221:122, 221:135, 221:136, 221:140, 221:141, 221:142, 221:144, 220:4, 220:17, 220:33, 220:74, 220:78, 220:130, 220:131, 219:16, 219:17, 217:115, 216:32, 215:96, 212:2, 212:3, 212:15, 212:20, 212:26, 212:28, 212:51, 212:52, 212:71, 212:82, 212:83, 212:84, 212:86, 208:4, 208:39, 204:14, 204:15, 204:16, 203:68, 203:69, 202:9, 202:33, 201:8, 199:3, 199:6, 199:11
+- VARNA (86): 246:18, 241:31, 236:68, 231:5, 231:6, 231:12, 231:13, 231:15, 231:28, 231:36, 231:54, 230:36, 230:37, 230:52, 230:70, 230:71, 230:79, 230:80, 229:6, 228:25, 228:58, 228:59, 228:99, 227:32, 225:22, 225:34, 223:12, 223:13, 223:15, 223:16, 223:17, 223:18, 223:19, 223:20, 223:23, 223:24, 223:25, 223:26, 223:27, 223:28, 223:30, 223:34, 223:52, 223:53, 223:54, 223:55, 223:60, 223:65, 222:4, 222:7, 222:8, 222:10, 222:11, 222:13, 222:14, 222:19, 222:20, 222:50, 221:39, 221:83, 221:135, 221:136, 221:142, 221:144, 221:147, 221:148, 221:158, 220:3, 220:4, 220:63, 220:79, 220:98, 220:129, 220:130, 220:131, 220:135, 217:77, 217:112, 216:76, 215:92, 215:122, 215:123, 214:93, 214:94, 213:109, 213:148
+
+## Review notes (3104)
+
+- 246:2: Sense of 'जातिशुद्ध' (purity of kind/form) is not spelled out by the verse; the text says so.
+- 246:4: Verse has no verb; the sentence runs on to 246:5. PHAL added for 'सर्ववाञ्छाफलप्रदम्'.
+- 246:6: PHAL: 'सर्वाभिप्रेतफलदं सर्वपापहरम्' are praise-epithets promising fruit. Sentence continues in 246:7.
+- 246:7: 'अक्षरम्' is ambiguous (imperishable / flawless in syllables); text says so.
+- 246:14: Printed 'मुनिश्रेष्ठा' for a vocative plural; read as 'मुनिश्रेष्ठाः'. PHAL for 'सर्वपापप्रणाशनम्'.
+- 246:16: PHAL: promises wealth, happiness and sin-removal for hearing.
+- 246:18: VARNA: different fruits by varna (learning, battle-victory, wealth, happiness); PHAL: merit of hearing.
+- 246:19: PHAL: promises the fulfilment of any desire held while hearing.
+- 246:20: PHAL: sin-destroying and fruit of the four aims promised. The superlative 'विशिष्टं सर्वशास्त्रेभ्यः' is praise, not condemnation of other books.
+- 246:21: PHAL: destruction of the heap of sin promised for hearing.
+- 246:22: PHAL: equates hearing with the merit of fasting at four tirthas.
+- 246:23: PHAL: compares a year of agnihotra with a single hearing. The verb of the main clause is elided in the Sanskrit (supplied from sense).
+- 246:24: PHAL: merit of a Yamuna bath on Jyeshtha shukla dvadashi and darshan at Mathura; the sentence completes in 246:25.
+- 246:25: PHAL: the Yamuna-Mathura fruit promised for devout recitation; continues 246:24.
+- 246:26: The word 'क्रियम्' (after 'यत् फलं') is unclear and the sentence is partly uncertain; text says so. PHAL: same fruit promised for reading or hearing.
+- 246:27: PHAL: world of Hari promised for daily faithful reading or hearing.
+- 246:28: PHAL: Vishnuloka promised to the reciter.
+- 246:29: PHAL: fame, long life, strength and relief from bad dreams promised.
+- 246:30: PHAL: all desires promised for reading at the three twilights.
+- 246:31: PHAL: freedom from disease, bondage, fear and distress promised; AUSHADH: reminder that recitation is not medical treatment.
+- 246:32: PHAL: long list of fruits promised, including remembering past births and liberation.
+- 246:33: PHAL: repeats the promise of 246:19 for reading with a restrained mind.
+- 246:34: PHAL: heaven, liberation and Hari's abode promised. 'स्वर्गापवर्गप्रदम्' could qualify the Purana or Vishnu.
+- 246:35: PHAL: fruits of the Purana. The four varnas are named only as hearers, all included; the birth qualifier 'विशुद्धकुलजैः' is discussed in the text, no VARNA caveat needed.
+- 246:36: STRI: 'अर्थाः स्त्रियश् च' speaks of women from a male householder's view; caveat added.
+- 246:37: PHAL: kingdom, heaven, long life, fame and liberation promised through dharma.
+- 246:39: Restricts the text from the 'wicked-minded' and the 'nastika'; a rule on whom to teach, not a condemnation of a doctrine, so no NINDA caveat; the text adds a respectful note.
+- 246:40: PHAL: epithets 'पापापहं धर्मविवर्धनं च'. Last verse of the book; the sage-audience is addressed as 'मुनयः'.
+- 245:1: Construction of 'धार्यताम्' and the object of 'सृजति आक्षिपते' is unclear; speaker (Vasishtha to Karala Janaka) inferred from 245:38 and 245:42. Sankhya terms explained plainly, no school added.
+- 245:2: Identity of 'अज' is not stated in the verse; no identification added.
+- 245:3: Subject of the verbs is not named; Sankhya terms ('बुध्यमान', 'गुण') explained without adding doctrine.
+- 245:4: Philosophical verse; 'अव्यक्तम्' read as subject of 'बुध्यते' (the avyakta does not know, cf. 245:1 'अप्रबुद्धम्'); two constructions of 'सगुणं निर्गुणम्' given.
+- 245:5: Subject and object of 'बुध्यते' are ambiguous (both neuter): avyakta knowing the 25th, or the 25th knowing avyakta; both readings given. Gloss of 24th/25th drawn from 245:8 and 245:10.
+- 245:6: Wording of 'ममात्मक इति श्रुतः' and its referent are unclear; text says so. Please read first.
+- 245:7: Philosophical verse; the object of the final negation is not stated, text points to the next verse and adds no doctrine.
+- 245:8: Second half is ambiguous: the 26th knows both the 25th and the 24th, or the 25th knows the 24th; both readings given in the text. No identification of the 26th is added.
+- 245:9: 'केवलम्' read as the subject (that brahman, the Kevala) knowing the seen, the unseen and the avyakta, in line with 245:8 and 245:13-14; what 'तत्' in 'तत्स्वभाव' points to is left to context. Speaker Vasishtha to King Karala Janaka inferred from vocatives and verse 38.
+- 245:10: Compressed verse; order of the two halves read from sense. Speaker Vasishtha to Karala inferred.
+- 245:11: 'प्रकृतिमान्' with 'अव्यक्तलोचनः' is compressed; the text states only what the words give.
+- 245:12: Speaker Vasishtha to Karala (राजशार्दूल) inferred.
+- 245:13: Printed adjectives 'निर्गुणाम्' and 'गुणयुक्ताम्' sit in tension; the text says so rather than guessing. Speaker Vasishtha inferred.
+- 245:14: 'केवलेन' read as the 26th (kevala); the verse does not name it. Speaker Vasishtha inferred.
+- 245:15: 'तत्त्वज्ञो जायते' stated by the verse; the list of 25 is not given here. Speaker Vasishtha to the king (नृप) inferred.
+- 245:16: 'लक्षणम्' is not defined in the verse; the text says so. Speaker Vasishtha to the king inferred.
+- 245:17: Grammar of 'गृह्यमाणः' (passive form) is compressed; all nominatives read as the one wise knower, as the text says. Speaker Vasishtha inferred.
+- 245:18: Which 'सांख्यश्रुति' is meant is not named. 'अबुद्धिमान्' is not an insult here; explained in the text.
+- 245:19: Listener is the king; 'चेतन' read as the 26th from the context of verse 18. Text states plainly what the verse gives.
+- 245:20: Read as a change: the one who was 'सङ्गधर्मा' becomes 'निःसङ्गात्मा' (cf. 245:21); the two instrumentals are compressed. Speaker Vasishtha to King Karala (मैथिल) inferred.
+- 245:21: 'कर्मजम्' (born of action) applied to the 26th is unusual; sense uncertain and said so. Speaker Vasishtha inferred.
+- 245:22: First half completes 245:21 (he abandons the unfathomable 24th); second half with 245:23a sums up apratibuddha, budhyamana and buddha. Speaker Vasishtha to Karala ('अनघ') inferred.
+- 245:23: Listener is the king; the pair 'एतयोः' read from context (245:18-19, 245:24) as the 25th and 26th; the verse does not name them. Image of mosquito and fig as printed ('मशकोदुम्बरे').
+- 245:24: Pair 'एतयोः' refers to the 25th and 26th discussed in verses 18-23; read from context. Speaker Vasishtha to Karala inferred.
+- 245:25: Sentence compressed; 'यः ... प्रवर्तते' refers to the 25th. Speaker Vasishtha inferred.
+- 245:26: One printed word ('मोक्षयितव्यैति') appears to have a joining slip (read as 'मोक्षयितव्य इति'). Speaker Vasishtha inferred.
+- 245:27: 'परश्च परधर्मा च' is compressed; read as becoming the 'para' (the 26th) and sharing its nature. Speaker Vasishtha inferred.
+- 245:28: 'बुद्धेन' and 'वियोगधर्मिणा' read from the parallel verses 27-30 as epithets of the 26th. Speaker Vasishtha inferred.
+- 245:29: Loose phrase 'अमितबुद्धिमान्' read as 'of immeasurable intelligence'. Speaker Vasishtha inferred.
+- 245:30: Ends the chain of union verses; text keeps to the three pairs the verse names. Speaker Vasishtha inferred.
+- 245:31: Speaker Vasishtha to King Karala ('महाराज') inferred. 'आदि' read as adjective 'primal'. Sentence continues into verse 32.
+- 245:32: Speaker Vasishtha to Karala. 'वेदनिष्ठ' etc. state the qualifications for receiving the teaching.
+- 245:33: Terms like 'क्लीब' (literally impotent; here lack of resolve) and 'शठ' describe traits, not communities; the text says so. Speaker Vasishtha inferred.
+- 245:34: Lists qualities of a fit recipient; sentence continues into verse 35 (verb 'देयम्'). Speaker Vasishtha inferred.
+- 245:35: 'नहैतुकात्मने' read as न + हैतुक (not a mere disputatious reasoner). Speaker Vasishtha inferred.
+- 245:36: Second half construed: 'कृतम्' (subject) will not join 'धर्मप्रवक्तारम्' (object) to welfare, because of giving to the unworthy. Speaker Vasishtha inferred.
+- 245:37: Speaker Vasishtha to the king inferred. Comparison with 'earth full of jewels' is rhetorical, not a promise (no PHAL).
+- 245:38: Quoted address uses 'तुम्हें' inside quotes. Speaker Vasishtha to King Karala by name. Sentence continues into verse 39.
+- 245:39: Sentence runs from 38 into 40; the gerunds attach to the receiving of the teaching in 40-41. 'परवाद' is only named as a delusion examined, no group condemned (no caveat). Speaker Vasishtha to Karala inferred.
+- 245:40: Sentence from 38 reaches its verb 'अवाप्तम्'; 'तम् उग्रतेजसम्' is Hiranyagarbha, 'सनातनं ब्रह्म' the teaching obtained. Speaker Vasishtha to King Karala inferred. No PHAL: no merit promised.
+- 245:41: 'ब्रह्मणः' = from Brahma, i.e. the Hiranyagarbha of verses 40 and 45. Speaker Vasishtha to Karala inferred.
+- 245:42: Speaker changes here to Vyasa addressing the sages (frame of 241:1-5 and 246:1-5). 'पञ्चविंशम्' read in apposition to the teaching. Gita/Upanishad echo mentioned only as general echo of language.
+- 245:43: Elliptical verse construed: the 'बुध्यमान' (25th) who does not fully awaken to the supreme knowledge returns. 'नाति' read as न + अति. Speaker Vyasa to the sages.
+- 245:44: Speaker Vyasa addressing the sages ('विप्राः/द्विजाः'), per the frame of 241 and 246; 'देवर्षि' = Narada from verses 45-46.
+- 245:45: Lineage as printed: Hiranyagarbha, Vasishtha, Narada. Speaker Vyasa to the sages (frame of 241 and 246).
+- 245:46: Speaker Vyasa (he learned from Narada; frame of 241 and 246). 'मा शुचः' (Gita 18.66) echo noted only as general likeness.
+- 245:47: Speaker Vyasa addressing the sages. 'क्षर/अक्षर' explained plainly without adding school doctrine.
+- 245:48: Speaker Vyasa to the sages; 'सहस्र' used for number. No hell is described (no NARAK).
+- 245:49: Sentence continues from 48; speaker Vyasa to the sages. No hell or reward promised, so no caveat.
+- 245:50: Speaker Vyasa to the sages ('द्विजाः'); the 24th is called 'अगाध' in 245:22 too.
+- 245:51: Double 'तस्मात्' construed (from that avyakta / therefore); verb understood. 'उपक्षीणात्' beside 'सनातनात्' is odd and the text says so. Speaker Vyasa to the sages.
+- 245:52: Speaker Vyasa to 'मुनिश्रेष्ठाः'; no PHAL because no merit is promised beyond the returning-not statement that belongs to the teaching itself.
+- 245:53: Closing rule of eligibility ('नास्तिक', 'अभक्त' etc.) in a list of unfit recipients; no doctrine is condemned, so no caveat. Speaker Vyasa to the sages.
+- 244:1: Speaker taken as Vasishtha to King Karala Janaka from the frame in ch. 241:5-6 (this edition drops speaker lines).
+- 244:2: Second half is elliptical or corrupt: 'विंशकः' (twentieth) has no clear referent and its link to 'सर्गप्रलय' and 'विद्याविद्ये' is unclear; stated plainly in the text. First half read with 244:13 and 245:12.
+- 244:4: 'विशेषाः' is not defined in the verse; read as the specific sense-objects because verse 5 continues with 'विषयाणाम्'.
+- 244:7: Text is compressed and ambiguous: 'तत्त्वानां परमेश्वरः' and 'विधिः' may qualify the avyakta or point to the 25th; both readings stated in the text. 'बुद्ध्या' read as 'of buddhi'.
+- 244:11: The two 'उभौ' are not named in the verse; identified from 244:13 and 244:19 as the avyakta and the 25th.
+- 244:12: The two 'उभौ' are not named in the verse; identified from 244:13-19 as the avyakta and the 25th.
+- 244:13: 'गुण' here means the evolutes beginning with mahat, as verse 14 says; sentence continues into verse 14.
+- 244:14: Second half unclear: read literally it calls the 'क्षेत्र' the twenty-fifth, which clashes with the 'क्षेत्रज्ञ' of 244:16-18; both readings stated. Site English follows the literal reading.
+- 244:15: Printed 'व्यक्तात्मनि' and 'तद् अहं' make the construction uncertain (context 244:13-16 is the withdrawal of the evolutes, so 'अव्यक्तात्मनि' may be meant); whether it is an instruction or a description of dissolution is unclear and stated in the text.
+- 244:16: First half clear; second half ('क्षेत्रज्ञो ऽपि ... क्षेत्रज्ञः संप्रणीयते') may mean the knower returns to its own state or is led into a higher knower; both stated in the text.
+- 244:17: Printed 'प्रकृतिर् यं' read as 'प्रकृतिर् इयं' (a lost vowel); the sense is then clear. Sentence completes in verse 18.
+- 244:18: 'प्रकृत्या' read in its idiomatic sense 'by nature'; compound split as क्षेत्र-ज्ञान-परिक्षय.
+- 244:23: The speaker shifts to the first person here: the awakening 25th's reflection voiced by Vasishtha (up to 244:39; 244:40 returns to his own voice). First-person lines kept inside quotes.
+- 244:27: First half read with the parallel 244:39 ('क्षेमं मम सहानेन'): 'क्षयम्' = abode, 'अनुभवेद्' taken as 'be' (possible slip); the text says so. Editor may wish to check the reading.
+- 244:30: 'उत्तमाधममध्यानाम्' read as the high, low and middle births, with 244:35.
+- 244:34: The word order of 'मूर्तिर् अमूर्तिमान् अमूर्तिश् चाप्य् अमूर्तात्मा' is complex; the plain gist is given.
+- 244:36: 'समता' in the second half has no stated object beyond 'अहंकारे'; kept as stated.
+- 244:37: The subject of 'आत्मानं बहुधा कृत्वा ... युनक्ति' is masculine and not named; read tentatively as ahamkara (last masculine noun, 244:36), marked as inference in the text.
+- 244:41: Subject of 'भवति' is not stated in the verse; taken from 244:40 (the twenty-fifth).
+- 244:43: The nouns qualified by the four adjectives are not stated in the verse.
+- 244:46: Sentence continues in 244:47; the force of 'punarbhava-puraHsaram' is uncertain and said so in the text.
+- 244:47: Sentence continues from 244:46; the 26th principle is not named in the verse.
+- 244:48: Technical triad (buddha / apratibuddha / budhyamana) explained only in verbal terms; the doctrinal meaning is developed in 243:32-36.
+- 243:1: Speaker is King Karala Janaka (243:1-10 is his objection; vocatives dvija 243:5, bhagavan 243:8). Referent of 'sah' in the last pada is uncertain.
+- 243:2: Procreation analogy used by the king in his argument; it states no rule about women, so no caveat.
+- 243:4: Sexual/procreative analogy; kept non-graphic, KAMA caveat added.
+- 243:5: The king has been speaking since 243:1 (vocative 'dvija' here); sentence continues in 243:6.
+- 243:8: Objection by the king; the final clause is compressed and read as 'then (it follows that) there is no moksha-dharma'.
+- 243:9: The word 'anantarakRtam' is uncertain; rendered cautiously.
+- 243:11: Vasishtha answers from here. Second half ('yathA vakSye tattvagrAhI yathA bhavAn') can be read as praise of the king or as 'so that you grasp the truth'; left open in the text.
+- 243:13: Teacher's maxim on memorising texts; continues the thought of 243:12.
+- 243:15: 'mAdRzaH' ('one like me') is the teacher speaking of himself; no first-person pronoun is used in the explanation.
+- 243:17: Mentions hell as a fruit of greed/pride in debate; NARAK caveat added.
+- 243:18: Second half is compressed and the negation is only implied in the sandhi; the construction is uncertain, so the sense is given cautiously.
+- 243:20: The Sankhya-Yoga unity statement is also known from the Gita (5.4-5), mentioned only as context.
+- 243:21: Speaker is the teacher, replying to the king's earlier list (243:5-6); 'ātha' is the second person 'you say'.
+- 243:23: Philosophical question; 'mahātmanaḥ' read as the Self/Purusha.
+- 243:24: Last pada 'na ca yānti ca' is ambiguous and is said to be so in the text; the main teaching is clear. The wave simile is marked as from 243:72.
+- 243:25: Repeats the list of 243:21 with a new conclusion; the word 'Sukra' appears and is explained non-graphically.
+- 243:26: Obscure verse ('vāyu eṣa pumāṃś caiva rasa ity abhidhīyate'); sense of the second half is uncertain. The female mark appears only in a list of genders called prakritic, so no STRI caveat.
+- 243:27: 'mUrtaM cAmUrtayas' is awkward and what flowers and fruit reveal is not named; the text says so and keeps only the clear sense (the unmanifest known by its products).
+- 243:32: Compressed, technical verse; 'prabuddha-parivarjanāt' read as 'being distinct from the fully awakened', supported by 243:36 and 244:47-48.
+- 243:33: Read as two uses of 'īśvara': the unawakened avyakta through its gunas, and the gunaless presider (the 25th; the sentence ends in 243:34). No theology added.
+- 243:35: Textually unclear ('avasthātananīravaḥ' cannot be construed with certainty); whether 'samam' names an error or realised sameness is left open in the text.
+- 243:36: First half admits two construals; both are given and they agree in sense.
+- 243:38: The sentence continues in 243:39.
+- 243:39: Sentence continues from 243:38; 'tattvayoḥ' (dual) read as the perishable and imperishable.
+- 243:40: The phrase 'varjyasya varjyam ācāram' is obscure; only a literal rendering is given.
+- 243:41: The king speaks again (vocative 'dvijasattama'); 'mujhe' appears only inside quotation marks.
+- 243:43: Speaker names (Janaka questioning, Vasishtha teaching) are inferred from ch. 241, the vocative 'मिथिलेश्वर' in 243:54 and the flow; this edition drops speaker lines.
+- 243:44: Technical Sankhya list; 'अनिरुद्ध' is not defined by the verse and the text says so. The sentence continues in 243:45.
+- 243:46: Speaker (Vasishtha) inferred from ch. 241 and the flow. 'शृणुष्व' is singular: the listener is the king.
+- 243:48: Construed as: pranayama is saguna, the mental (one-pointedness) dhyana is nirguna; the site English agrees.
+- 243:49: Verbs 'नोपभुञ्जीत / भुञ्जीत' (literally 'enjoy/eat') and 'द्विकालं' do not fit the yoga context cleanly; the 'do not practise at these times' sense is inferred from context and the site English, and the text says so.
+- 243:50: Construed with 243:51: 'दशद्वादशभिः' agrees with 'चोदनाभिः' there; 'यतः' read as 'restrained' (with मुनिः); the 24 are the 8 prakritis and 16 vikaras of 243:69. Continues in 243:51.
+- 243:51: Read 'नात्मानं' as ना (man) + आत्मानम्, not a negation, with 'दशद्वादशभिः' (243:50) agreeing with 'चोदनाभिः'; the earlier draft read 'should not urge the self'. Editor may confirm the split.
+- 243:52: 'द्रव्य' is not defined by the verse; the text says so and does not guess further.
+- 243:54: Speaker/listener from the vocative 'मिथिलेश्वर' (king of Mithila, i.e. Janaka). Sentence continues in 243:55.
+- 243:57: 'प्रकृति' here is not defined by the verse (own nature vs Sankhya Prakriti); the text states the uncertainty.
+- 243:58: Text is compressed/probably corrupt ('न भाति हि यथा दीपो ...'; 'निलिङ्गश्' read as निर्लिङ्गः); the relation between the lamp simile and the three directions is not clear, and the text says so.
+- 243:59: The verse is compact; 'यस्मिन् दृष्टे च कथ्यते' is rendered loosely. 'मद्विधैः' is quoted as the speaker's own words.
+- 243:61: 'ब्रह्मयोनिस्था' is not defined by the verse; the text gives only the literal sense.
+- 243:63: The verb 'is seen' is supplied from the sense ('दृश्येन' is an adjective); 'लोककृत्' as 'world-maker' is only named, not elaborated, in the verse.
+- 243:64: 'विमतः' is not certain (possibly 'beyond opinions'); the text says so.
+- 243:69: The verse names 5 'विशेष' and 5 senses but states 16 modifications; the remaining names are not given, and the text says so.
+- 243:74: Compressed syntax: how 'अव्यक्तम्' and 'अधिष्ठातारम्' relate is not stated; the text gives the likely sense from 243:76-79 as probable only.
+- 243:76: The exact sense of 'प्रकुर्वीत' (and the split of 'बहुधात्मा') in the first half is hedged in the text. Second half (the 25th presides over the field) is clear.
+- 243:80: The verse leaves unexplained how the 25th is called both 'knower' (v. 79) and 'knowable' (v. 80); the text says so.
+- 243:81: Paradoxical statement (25th is 'not-lord, not-principle, yet the principle'); resolved from 243:39 and 243:83 (outside the 24, yet counted as the 25th tattva); 'अनीश्वरम्' left unelaborated.
+- 243:82: Second half ('संख्या प्रकुरुते चैव प्रकृतिं च प्रवक्ष्यते') has an uncertain construction; the text says so.
+- 243:83: The number 'forty' is not explained by the verse; the text says so.
+- 243:85: 'तव' addresses the king, and the singular matters; note the text's glosses.
+- 243:86: Verse is obscure/probably corrupt; no confident sense given, and the text says so. An editor should read it first.
+- 243:87: Second half ('न परस्परम् अव्ययम्') has an unclear construction; the text says so. Promise of non-return is the tradition's teaching, no caveat constant added as the verse states a philosophical result, not a rite.
+- 243:88: 'तेषु च दर्शनम्' read with 'न सम्यक्' (their vision is not right); the earlier draft's 'their vision rests on those objects' was dropped. Philosophical (Sankhya).
+- 243:89: Philosophical (Sankhya); sense of 'सर्वस्य प्रबोधनात्' taken as awakening to the whole.
+- 243:90: Closing verse of the chapter's Sankhya teaching; philosophical.
+- 242:1: Sankhya teaching about transmigration; subject supplied from context. 'न स भिद्यते' admits two readings (not split / not separated from prakriti); both are given.
+- 242:2: Compact construction of तपोयोगाद् गुणैः सह गुणक्षयात्; the gist (births among animals and gods) is clear and 'गुणक्षयात्' is hedged in the text.
+- 242:4: Philosophical simile (silkworm); verse is Sankhya teaching, not a statement about any creature's treatment.
+- 242:5: List of ailments continues in the next verse; this verse only names four.
+- 242:6: Names of ailments given with approximate glosses only; this verse lists them and prescribes no treatment.
+- 242:7: Philosophical; the verse closes the list begun in 242:5.
+- 242:8: Beginning of a long list of ascetic practices (to 242:24); sentence completes at 242:25. The genitive 'अभिमानातिमानानां' is hedged in the text.
+- 242:9: 'आकाशे' sense (in the open air) is hedged in the text; list continues.
+- 242:10: 'चक्रक' and 'अनुलेप' material not explained by the verse; the text says so.
+- 242:11: Corrupt or obscure compounds (वीरस्थानाम्बुपाके, फलगृह्यान्वितासु); sense not certain.
+- 242:12: Obscure words (मणिवाल, खललग्ने); sense hedged. List continues in 242:13.
+- 242:13: Obscure words (फलकं परिधानः, कटक); hedged in text. List continues to 242:25.
+- 242:14: 'बुद्धिमान्' read as 'endowed with buddhi', not praise (the chapter calls this self अप्रतिबुद्ध); list of garments ends here.
+- 242:15: List of foods, jewels and fasting patterns; continues to 242:25.
+- 242:16: Fasting intervals as printed; the unit 'काल' is not defined in the verse.
+- 242:17: Austere diets listed; no endorsement implied. Includes cow-dung and oil-cake as printed; reader is not directed to practise any of them.
+- 242:18: Austere diets listed as printed; sentence runs on to the next verse. No endorsement implied.
+- 242:19: Completes the sentence of 242:18; ascetic practices, no endorsement.
+- 242:20: 'चान्द्रायण' gloss is the well-known meaning, marked as such. List continues to 242:25.
+- 242:21: 'पाखण्ड' appears only in a list of things the self adopts; no condemnation, so no caveat. List continues to 242:25.
+- 242:22: List of secluded places; continues to 242:25.
+- 242:23: List continues to 242:25.
+- 242:24: Four varna names appear only in a list of roles the self takes as its own; no ranking, so no caveat. List continues to 242:25.
+- 242:25: Main verb of the long sentence begun at 242:8; philosophical.
+- 242:26: Two readings of प्रकृत्यात्मानम् (instrumental or compound) left open in the text. Sentence continues in 242:27.
+- 242:27: List of sacrificial and teaching duties; sentence resumes in 242:28 (read from the source line).
+- 242:28: 'विशसन' (slaughter) is not explained by the verse; no animal named. 'शुभाशुभभयम्' may be read as 'fear of good and bad' or as 'made of good and bad' (भय/मय); both given in the text. Completes the sentence begun at 242:26.
+- 242:29: Referent of 'एकः' (the 25th) and 'दिवसान्ते' (Brahma's day, cf. 241:12-13) from context. Printed 'भयं' paired with प्रलय likely means origination; literal reading also given.
+- 242:30: Simile of the sun and its rays; 'अभिमन्यते' read as in 242:25 (taking as one's own), which 242:31-32 confirm ('रक्तः').
+- 242:31: Accusative 'एताम्' agrees with 'क्रियाम्' in the next verse; sentence continues there. 'Dear to the heart' read as the start of attachment, as 242:32 'रक्तः' shows.
+- 242:32: Earlier draft read this as the liberated knower; corrected: 'रक्तः' (attached) shows the self binding itself. Referent of 'तद्' taken from context, hedged.
+- 242:33: Sankhya; the verse omits sattva. 'विभो' addresses the listener (king).
+- 242:34: Words of the deluded self (quoted thought); sense of 'अतीतानि' hedged.
+- 242:35: Quoted thought of the deluded self; the clause on good deeds runs into 242:36.
+- 242:36: Thought of the deluded self about enjoying fruits of deeds; not a promise of merit, so no PHAL.
+- 242:37: Thought of the deluded self; final clause of the verse runs into 242:38.
+- 242:38: Hell named only as a stage of rebirth, no torments, so no NARAK. Clause boundaries between the self's thought and the teacher's remark are not marked in the verse; both readings given.
+- 242:39: Words of the deluded self; hell named only as a stage of rebirth, no torments, so no NARAK.
+- 242:40: Hell named only as a stage of rebirth, so no NARAK. 'द्विजातीनाम्' is not defined by the verse; read with the dvija duties of 242:27, hedged in the text.
+- 242:41: Hell named only among rebirth destinations, no torments, so no NARAK.
+- 242:42: Sentence continues into 242:43 (which the chapter has but is not in this batch).
+- 242:43: Speaker not named in the verse; Vasishtha to King Karala Janaka from the frame (241:5-11) and the vocatives of ch. 242 (नराधिप 35, नृप 57).
+- 242:44: Vasishtha to the king. Subject Prakriti is feminine, matching kamaga ('moving at will').
+- 242:45: Vasishtha to Karala Janaka; Sankhya inference of prakriti from its marks.
+- 242:46: Sentence runs into the next key. 'अव्रणम्' agrees with लिङ्गम् as printed, but 242:49 calls the purusha निर्व्रण; both noted in the text.
+- 242:47: Sentence continues into the next key; Sankhya terms used as printed.
+- 242:48: Verb manyeta sits in the next key; the first-person phrase is the verse's own quotation of the deluded self.
+- 242:49: Philosophical list of inversions; the subject (the Purusha) is carried from the previous verses.
+- 242:50: Philosophical list; no caveat needed. 'असत्त्वम्' has two possible senses (guna or creature); both given.
+- 242:51: Philosophical list (kshetra, tattva as in Sankhya).
+- 242:52: Sentence continues into 242:53. Phrase about unawakened company is a caution about association, not a slur.
+- 242:53: Sentence continues from 242:52; the large numbers are idiomatic, not a count.
+- 242:54: 'कोशानाम्' hedged in the text (sheaths/bodies); the moon comparison and the cycle of births are clear, and 242:55-57 develop it.
+- 242:55: First half clear. In the second, 'पञ्चदशी' (fifteenth, or the fifteen digits?) and the referent of 'तद् धाम' are uncertain; both stated in the text.
+- 242:56: Moon-phase image; the relation to rebirth is the verse's own.
+- 242:57: Addressee is the king (vocative nrip). First half admits two construals (the unwise does not become wise / the wise is not born so); both given, same sense.
+- 242:58: Key has three lines. Line 1 is clear (the 16th digit is not consumed by the gods). Subject and sense of 'जायते' and of the last line ('त्रिगुणो भवेत्') are uncertain; possible readings stated as such.
+- 241:1: Speaker and addressee not named in the verse; the sages to Vyasa from the frame (235:30, 240:1-3, 246:1). New chapter begins here.
+- 241:2: The sages to Vyasa (from the frame; not named in the verse).
+- 241:3: The sages to Vyasa (from the frame; not named in the verse).
+- 241:4: The sages to Vyasa (from the frame; not named in the verse).
+- 241:5: Speaker not named in the verse; Vyasa to the sages from the frame (235:30, 246:1).
+- 241:6: Dialogue begins; Janaka is the questioner, Vasishtha the teacher, per the verse's own verb and accusative.
+- 241:7: Verb पप्रच्छ is in 241:6 and 241:8; this verse supplies the posture and epithets.
+- 241:8: The four adjectives are neuter accusative and describe the manner of the question; read adverbially.
+- 241:9: Quoted first-person is King Janaka's own question to Vasishtha.
+- 241:10: Janaka's question; kshara/akshara defined by the verse's own adjectives.
+- 241:11: Vasishtha answers Janaka (vocative prithivipala). The reading of purvena is uncertain, kept loose.
+- 241:12: Cosmic time units given as printed; the verse does not state the unit of the yuga figure.
+- 241:13: Sentence runs into 241:14; the subject (Shambhu) is named there.
+- 241:14: Syntax of svayambhuvah is unclear; the identity of the creator is as the verse names him (Shambhu).
+- 241:15: Speaker inferred (Vasishtha to Janaka). Only three siddhis are printed; list left as printed.
+- 241:16: Identification of Hiranyagarbha with Buddhi is the verse's own; smriti = tradition.
+- 241:17: Yoga and Sankhya terms are reported as printed, not merged.
+- 241:18: Ekakshara read as the one imperishable; the verse does not explain it further.
+- 241:19: Philosophical description of creation as self-modification.
+- 241:20: Speaker Vasishtha to Karala Janaka. Construction of 'pradhanam' in line 1 is compressed; text says so. Removed an unverified claim about the previous chapter.
+- 241:21: Read as vidya-sarga = the first-born Mahat (masc. tam), avidya-sarga = ahamkara, matching the count third/fourth/fifth in 241:23-25; the English pairs Mahat with avidya.
+- 241:22: Philosophical; subject continues from the previous verse.
+- 241:23: Terms vaikrita and ahamkaresu are as printed; the verse gives no further detail.
+- 241:24: List of five elements and five qualities as printed; order kept.
+- 241:25: The word arthakrit is unclear; read as serving a purpose, pointing to the senses of the next verse.
+- 241:26: Anatomical terms kept brief and non-graphic; sentence completes in 241:27.
+- 241:27: The count of eleven (ten senses plus mind) is inferred from the list, not stated in the verse.
+- 241:28: Twenty-four tattvas stated by the verse; individual items not re-counted. 'Brahmana' read as the knower of truth.
+- 241:29: 'Narakarnava' is a figure for samsara, not a description of hell torments, so no NARAK caveat; sentence continues in the next keys.
+- 241:30: Sentence continues across 241:30-32; the locatives qualify narakarnave of 241:29. Speaker Vasishtha to King Karala Janaka from the frame in 241:5-11.
+- 241:31: Lists human groups (shvapaka, chandala, pulkasa) beside animals and vermin among embodied forms; VARNA caveat kept because of that juxtaposition, though the list also includes devarshis (241:30). Continues the sentence of 241:30.
+- 241:32: Closes the three-verse list begun in 241:30.
+- 241:33: Speaker's 'we have heard' (anushushruma) is quoted as the speaker's own words.
+- 241:34: Starts answering Janaka's question about kshara and akshara (241:9-10). Whether bhutatma goes with the waning vyakta (masc. nom.) or with the akshara of the last quarter (as the English takes it) cannot be settled; text gives both.
+- 241:36: 'mahan' and 'akshara' are both singular and can be read as one principle or two; text says so.
+- 241:37: Whether 'sattva' here equals the guna sattva is not settled by the verse; text says so.
+- 241:38: Exact subject of 'srijat' (the formless one creating the manifest) follows the plain reading; the English hint agrees.
+- 241:40: 'Nirguna yet called by gunas' is rendered literally; no school's doctrine added.
+- 241:41: 'Abhimanyeta' has no stated object in the verse; read as 'should not identify with Prakriti's changes' (matches the English hint).
+- 241:42: Avagraha omitted in print (liyate 'pratibuddhatvat); sense (lack of awakening) is certain from the context and from 242:1 'evam apratibuddhatvad'.
+- 241:43: Syntax of 'yo 'ham na so 'ham' (who I am, I am not that) is compressed; rendered as the self-image versus the true Self. 'balo 'ham' read as 'the unawakened one takes [the gunas] as I'; the alternative 'I am a child' is noted in the text.
+- 241:45: Colour-to-guna pairing is marked in the text as tradition, not as the verse's words.
+- 241:46: Destinations by guna (niraya, human birth, devaloka) stated as doctrine; no torments described and no merit promised to a hearer, so NARAK and PHAL caveats removed.
+- 241:47: Rebirth classes by merit and sin stated as doctrine; not a phala-shruti, so PHAL caveat removed.
+- 241:48: Subject of pravartate is the 25th (masc. yo 'yam); liberation through knowledge alone. Chapter 241 ends here; the dialogue continues in 242.
+- 240:1: Chapter opens mid-dialogue; speakers inferred as the sages addressing Vyasa (viprendra; Vyasa named as the teacher in 235:2; reply to munayah in 240:3).
+- 240:2: Questioners and teacher inferred: the sages to Vyasa (see 240:1).
+- 240:3: Speaker inferred as Vyasa replying to the sages' question of 240:2; only the vocative munayah is printed.
+- 240:4: Meaning of 'suvibhramah' is not certain and sits oddly in a verse of praise (a reading with a negative would fit, but that is not what is printed); text says so. Speaker Vyasa to the sages.
+- 240:5: Part of the long participial sentence 240:5-16; the finite verb (prapnuvanti moksham) is in 240:16.
+- 240:6: Part of the long participial sentence 240:5-16.
+- 240:7: Part of the long list-sentence.
+- 240:8: 'yoganam api vai paran' read with the genitive: the highest (objects) of the yogas too, not 'beyond the yogas'.
+- 240:9: 'Pramanasya' (of measure/proof?) cannot be placed from the verse or the chapter; text says so. Part of the participial sentence 240:5-16.
+- 240:10: Part of the participial sentence 240:5-16; 'patatam' (those who fall) continues in 240:11.
+- 240:11: Mentions the misery of animal birth and of the hells only as things to be known; no torments described, so NARAK caveat removed. Part of the participial sentence 240:5-16.
+- 240:12: Names faults and merits of the Vedic and jnana paths as part of a neutral survey; no condemnation, so no NINDA caveat. Part of the participial sentence 240:5-16.
+- 240:13: Meaning of 'gunam' in the numbers (fold or quality) is not given by the verse; text says so. Part of the participial sentence 240:5-16.
+- 240:14: Counts run 8, 7, 6, then 3, and 'tamas' occurs twice; whether 'mahat' qualifies tamas or names the principle cannot be settled, and the verse does not say what the numbers count. Stated plainly in the text.
+- 240:15: Part of the participial sentence 240:5-16; the 'path' (margam) is not named in the verse.
+- 240:16: Main verb of the participial chain 240:5-16. 'karanair bhavitatmabhih' read as instrumental of means; simile read as 'as subtle things reach the highest sky' (cf. 240:69). Doctrine of liberation, not a phala-shruti, so PHAL caveat removed.
+- 240:17: Begins a new chain of things to be known.
+- 240:18: Printed 'shakyam' does not construe; the pattern of 240:17-21 ('saktam', joined) makes the sense certain: skin joined with touch. Not mentioned in the text.
+- 240:19: Pairs deities with bodily functions as printed; 'devi' joined to the waters is read as the earth from the element chain of 240:19-20.
+- 240:20: 'tamo mahasi samsthitam': what 'mahas' denotes (Mahat or light) cannot be settled; text says so. The other three links are clear.
+- 240:21: Printed 'rajah sattvam' read as rajas joined to sattva, following the chain; the chain continues to moksha in 240:22.
+- 240:22: Read as the end of the support-chain of 240:19-22: the deva rests in moksha, and moksha rests on nothing further. 'Sixteen gunas' are not listed.
+- 240:23: Part of the chain of things to be known that begins in 240:17.
+- 240:24: 'Dvitiyam karma' (a second kind of action, or action as the companion of object-seekers) cannot be settled; text gives both. Line 2 is clear.
+- 240:25: Names the five pranas without describing them. Part of the chain of things to be known.
+- 240:26: Referents of 'tan' and 'shesan' and the seven-fold scheme are not given; 240:72 (seven Maruts) and 240:25 (five pranas) suggest winds or breaths, stated as uncertain in the text.
+- 240:27: Speaker is Vyasa to the sages (240:3, vocatives); the participial chain from 240:17 finds its subject 'सांख्याः' in 240:58 and its verb 'संतरन्ति' in 240:61, with the sages' question interrupting at 240:50.
+- 240:29: Last phrase 'अर्चार्हाः पापकर्मणाम्' and 'वाचां गतिं शुभाम्' cannot be construed with certainty; text says so and gives no guessed sense.
+- 240:30: Yama's abode and Vaitarani are only named as one more thing to know, with no torments described; NARAK caveat removed.
+- 240:31: Plain bodily description used for vairagya; no caveat needed.
+- 240:32: Body described as a 'city of nine gates'; nine gates are not listed in the verse.
+- 240:33: Object of the clause is carried into 240:34; 'रमणीयानृतात्मनाम्' construed as 'whose nature is the pleasing-seeming falsehood'.
+- 240:35: 'तेजसः' read as the sun, paired with 'शशिनः'.
+- 240:37: 'पक्षदेहस्य' is unclear in the printed text; the explanation does not rely on it.
+- 240:40: 'भित्त्वा' and 'तथा शुभान्' do not construe exactly (perhaps 'तथाशुभान्', inauspicious); the text says so and keeps only the clear sense of the dead body's decay.
+- 240:42: Verse names brahmins addicted to drink and those attached to the teacher's wife; read as conduct, not rank; no fate is described.
+- 240:43: Printed 'येन' (by which, answered by 'तेन ज्ञानेन' in 240:44) can also be divided 'ये न' (those who do not), which reverses the sense; the text gives both readings.
+- 240:48: Genitives 'संयोगानां', 'युगानां' construed with 'क्षयम्' carried from 240:45-47.
+- 240:50: The sages interrupt Vyasa's long sentence (plural 'नः', singular 'पश्यसि'); the sense of 'उत्पातभव' is read from the compound and the answer in 240:51-52.
+- 240:51: Speaker (Vyasa answering the sages) is settled by the address 'द्विजाः', 'मुनिसत्तमाः' following the question in 240:50.
+- 240:52: 'श्वास' as a bodily fault is not explained in this verse; text reads it from 240:54 only as far as stated.
+- 240:54: 'अल्पाहारतया' is read only as stated; no dietary rule is given by the verse.
+- 240:58: 'स्नेहं प्रजाकृतम्' read as attachment arising from offspring; text states the verse does not say duty is dropped.
+- 240:59: 'गन्ध' is left as printed; its range of sense (smell or bodily influence) is not settled by the verse.
+- 240:62: 'स्थितं व्रतमनीषिणः' does not construe with certainty; the text says so and builds nothing on it.
+- 240:66: The relative clause 'प्रलब्ध्वा जन्मलोको यं' does not construe with certainty; the text says so and gives the general sense only.
+- 240:67: In the second half 'क्षीरं' does not construe with 'वृन्दानुगामिनं' and 'सर्वभूतपयोदधिम्' (ocean whose water is all beings); the text says so.
+- 240:68: A statement of what the yoga of knowledge leads to is teaching, not a merit promise; PHAL caveat removed.
+- 240:69: The journey after liberation is the Purana's account; the Upanishadic parallel is marked as context only.
+- 240:70: 'विषयान्' construed as 'regions' through which the sun carries the liberated.
+- 240:75: The 'does not return' claim is a statement of the goal, not of a rite; no PHAL added.
+- 240:77: Speaker: the sages ask Vyasa (240:77-80). 'आजन्ममरणं वा' does not construe with 'रमन्ते', so the exact question is uncertain; the text says so and takes the sense from 240:79-80.
+- 240:79: The verse is framed as an 'if' objection; the sense of 'सिद्धिं प्राप्य गतान् ऋषीन्' is compressed.
+- 240:80: 'किंतु' may be read as 'but' or as the question 'किं तु'; the sense (the sages fear a further sorrow for one immersed in knowledge) is the same.
+- 240:83: Printed 'सूक्ष्मं पश्यन्ति ... सः' has a number mismatch; the sense (the subtle Self sees through the senses) is clear.
+- 240:85: 'स्वप्न' is read from the next verse; the verse itself speaks only of sleep.
+- 240:86: The verse is compressed; 'he' is the subtle Self of 240:85 and the dream reading comes from 'स्मृत्वा स्पृशति' and 'यथापूर्वम्'.
+- 240:87: 'विषहता' is read as snakes whose poison is gone; the verse gives no more.
+- 240:88: The edition's spelling of the last verb is garbled; read as 'चरति' from context.
+- 240:89: One long sentence runs over 240:89-92; this entry explains the first link only.
+- 240:90: 'स्नेहज' (born of moisture/oil) stands where the usual element order has fire; the text says the element meant is uncertain.
+- 240:91: The verse is compressed; the main verb is in 240:92. 'क्षेत्रज्ञ' explained in its standard sense.
+- 240:92: Verb for the senses is understood from 'चरति'; sentence runs over 240:89-92.
+- 240:93: No main verb in the verse; 'reaches' supplied from the sense of the passage.
+- 240:95: 'गुरु' is read as the Self from the parallel with 240:92; the verse does not name him.
+- 240:96: 'गुणांस् तथा' is not fully construable; the main claim is kept.
+- 240:97: 'No knowledge equal to it' is the speaker's claim for the Sankhya view; no other teaching is condemned here.
+- 240:98: 'पूर्वम्' may mean primeval or 'said before'; both readings are given and no earlier passage is claimed.
+- 240:99: 'कर्तृ' (agent) is left unexplained, as the verse does.
+- 240:101: 'ब्रह्मण्य' glossed in its usual sense as an epithet of Vishnu; the verb is in 240:102.
+- 240:102: The verb for 240:101 is here; 'गुणबुद्धयः' is read as 'those whose understanding rests on qualities'; 'योगाः सांख्याः' read as the practitioners (masc. plural with 'अमितदर्शनाः').
+- 240:103: Read as 'he is formless; Sankhya is his form'; the English takes it differently. 'अभिज्ञानानि' (marks) is not specified.
+- 240:104: 'अगम्य'/'गम्य' read from context as the unmoving and moving beings (स्थावर/जंगम); the text says this is the sense of the passage.
+- 240:105: Sankhya-side claim of priority, as the verse states it; 'महतः' is unclear and left open.
+- 240:106: Sankhya-side claim of priority; 'यथार्थशास्त्र' is read literally.
+- 240:107: 'समस्तदृष्टम्' is not fully clear; read literally.
+- 240:108: Corrupt or compressed verse: 'विपर्ययं तस्य हितम्' and the referent of 'तान्' are uncertain; the relation to 240:75 is not explained by the verse.
+- 240:109: The English reads the last clause as an exhortation; the Sanskrit 'ते ऽभिरताः' is third person, so the text follows the Sanskrit. 'दिवौकसः' construction unclear.
+- 240:110: First clause has no printed negative; sense taken from the two parallel clauses. Praises Sankhya knowledge over its absence; no doctrine or sect is condemned, so no NINDA.
+- 240:111: 'धारयत' can be read as imperative or description; 'महात्म नारायणे' is read as one compound (in the great-souled Narayana).
+- 239:1: Speaker line dropped in this edition; the questioner is read as the sages asking Vyasa.
+- 239:2: Speaker line dropped in this edition; settled from the chapter: Vyasa begins his answer (plural vocative 'मुनिसत्तमाः' in 239:3 after the sages' singular address in 239:1).
+- 239:3: Speaker settled: Vyasa to the sages (plural vocative 'मुनिसत्तमाः'; the sages addressed one teacher in 239:1). 'अनीश्वरः' has two senses, both given.
+- 239:4: 'वेदं' does not construe well with 'कारणम्' and 'सांख्यम्'; the sense is settled by the parallel structure of 239:3 (Yoga's reason) and 239:5. The sentence ends in 239:5.
+- 239:5: Speaker (Vyasa) is inferred from the flow of the chapter; the edition prints no speaker line. The subject 'सः' continues from the end of 239:4.
+- 239:10: The printed second line reads 'तुल्यं तद्दर्शनं कस्मात्' (literally 'why is that view equal'), but the previous verse says the views are unequal; the explanation follows the sense of the context (why do they differ). Speaker of this verse is the sages, inferred from the vocatives.
+- 239:11: The compound 'योगास्थिरोदितान्' and the verb 'प्राप्नुवन्ति तान्' do not construe; literally the yogis 'obtain' the five faults. The text gives the contextual sense (cutting the faults by yoga, as the simile in 239:12 implies) and says it is not certain.
+- 239:15: 'अचलाः' and 'आविलाः' are read from the simile (stuck / disturbed); the verse does not define them further.
+- 239:16: The second line's construction is uncertain ('अनघाः' as the sinless yogis who escape bondage, or as a vocative); the text gives the likely reading and says it is not certain. 'द्विजाः' may be birds or a vocative.
+- 239:26: The sense of 'आत्मनां सहस्राणि' (many thousands of selves/forms) is read from the verse and 239:27; siddhi language, not a practice instruction.
+- 239:27: Siddhi language (many forms of the yogi); not an instruction.
+- 239:28: 'बलार्थम्' is ambiguous (for the sake of strength / purpose of strength); the explanation rests on the clear last words 'विष्णुम् उपपन्नम् असंशयम्'.
+- 239:29: The verse contains 'मया' (by me), so it is rendered inside quotes as Vyasa's own words.
+- 239:32: The sentence of this simile completes in 239:33.
+- 239:33: The last word 'भास्करोपमदर्शने' is not fully construed; the sense (sun-like radiance) is clear.
+- 239:34: The sentence of this simile completes in 239:35.
+- 239:36: The sentence of this simile completes in 239:37.
+- 239:39: Mid-sentence verse (list of places); the subject 'यः योगी' comes in 239:40.
+- 239:40: Mid-sentence verse; the result comes in 239:41. The 'great vows' are not listed in the verse.
+- 239:42: The speaker (the sages, asking Vyasa) is inferred from the vocative and from the answer in 239:43 addressed to 'द्विजाः'.
+- 239:43: Austere diet of an ascetic; a health caution is included in the text.
+- 239:44: Ascetic diet; health caution included.
+- 239:45: Ascetic way of life (living on milk-mixed water); described as the yogi's discipline, with a short health caution.
+- 239:46: Month-long fast of an ascetic; not an instruction, a health caution is included in the text.
+- 239:47: Mid-sentence verse; the sentence runs through 239:49. The meaning of 'पौरुषान् विषयान्' is read as human objects of enjoyment.
+- 239:48: Mid-sentence verse; 'स्पर्शम्' is read as touch / contact with objects.
+- 239:50: Speaker taken as Vyasa to the sages (vocative मुनिपुंगवाः).
+- 239:56: The printed word 'योगाधौ' before 'धारणासु' is an unclear form (slip); read as 'in yoga / the practice of yoga', which the context settles. 'सुखित्व' is read as passing beyond happiness as well, as the Sanskrit lists it with death and the sorrow of birth.
+- 239:57: Half sentence: the verb comes in the next keys (239:61).
+- 239:58: Long list of 'attainables' runs 239:58-61; verb 'प्राप्य ... विशेत' is in 239:61. 'ईशम्' read as an epithet of Brahma.
+- 239:60: 'सनगान्' (with mountains or with trees: नग means both) is left open in the text.
+- 239:61: Verb 'विशेत' completes the list begun in 239:58.
+- 239:62: Last verse of ch 239. 'दैवे महावीर्यमतौ' construed as one divine being (singular locatives), named as Narayana at the end. No PHAL: the verse states what the practice of yoga leads to (teaching), not merit promised for hearing.
+- 238:1: No speaker line; the chapter's vocatives (विप्राः, मुनिसत्तमाः) and the sages' question to Vyasa in 238:15 show Vyasa teaching the sages. Technical Sankhya terms read in their usual sense.
+- 238:2: Subject of 'सृजते' is the neuter 'तद्' = 'सत्त्वं' of 238:1. Spider simile construed as printed.
+- 238:3: Subject of 'प्रवृत्ताः' taken as the गुणाः of 238:1-2. Speaker Vyasa from the chapter (238:15-16).
+- 238:4: Second half-line is hard to construe; the text states the uncertainty.
+- 238:5: No speaker line; Vyasa to the sages from the chapter (238:15-16).
+- 238:6: Compressed, loosely connected words; the sense is a hedged reading and the text says so.
+- 238:7: Main simile (crossing a full river by plunging in) is clear; 'प्रच्युतां पृथ्वीम्' and the referent of 'लोलम् इमम्' are not certain and the text says so. 'विप्राः' read as Vyasa's vocative.
+- 238:8: Latter half-line construction uncertain; sentence continues into the next key.
+- 238:10: Verse names the twice-born, 'especially' the brahmin, but ranks or excludes no one; VARNA not applied (text notes that 238:37 opens this knowledge to man and woman alike). Speaker Vyasa.
+- 238:13: Hard verse; 'देव' (god or fate) and the link of the clauses are uncertain, as the text says.
+- 238:14: Compressed verse; the construction is uncertain and the text says it is a hedged reading.
+- 238:15: Question by the sages to Vyasa; Vyasa inferred from the chapter's flow.
+- 238:17: The sentence begun here with the gerund 'संयम्य' completes in 238:18.
+- 238:18: Speaker (Vyasa) continues from the previous keys.
+- 238:20: Speaker Vyasa; plural 'द्रक्ष्यथ' addresses the sages.
+- 238:21: 'ब्राह्मणा ये मनीषिणः' = the brahmins who are wise; no varna ranking is drawn, so no caveat. Speaker Vyasa.
+- 238:22: First half of a simile; completed in 238:23.
+- 238:23: Completes the tree simile of 238:22.
+- 238:24: Plural 'यूयम्/भवत' addresses the sages.
+- 238:25: Continues the plural exhortation of 238:24 (adjectives agree with 'यूयम्'). No PHAL: freedom from sin and anxiety is stated as what knowledge brings (teaching), not merit promised for a rite or hearing.
+- 238:26: Long river metaphor 238:26-29; verb in 238:28.
+- 238:28: Plural imperative 'प्रतरध्वम्' addresses the sages.
+- 238:29: Long compounds construed directly; only whether the tongue-whirlpool means taste or speech is left open, as the text says.
+- 238:32: Main sense (looking on all beings without anger, elation or cruelty) is clear; the image in 'भूयिष्ठानीव' and the form 'सर्वस्थानान्' look corrupt, and the text says so. Sentence continues in 238:33.
+- 238:33: Speaker taken as Vyasa addressing the sages (vocatives in 238:34-38); sentence runs on from 238:32.
+- 238:34: Compressed syntax; the son is not named in this verse.
+- 238:36: Speaker taken as Vyasa addressing the sages. The Sanskrit says 'idam' neuter; Brahman is named in the next verse.
+- 238:38: Sense of 'bhavanti na bhavanti ca' and of the whole verse is uncertain; the text says so and offers a tentative reading.
+- 238:39: Instrumental forms (putrena etc.) do not fit one clause; sense is clear but the grammar looks disturbed. Speaker inferred as Vyasa.
+- 238:40: Speakers: the sages to Vyasa ('mune'); 'pitamaha' is not named in the verse.
+- 238:41: 'asmasu' does not fit the clause smoothly (MBh-type parallel suggests 'in you'); sense of the praise is clear. Speaker taken as Vyasa praising the sages' question.
+- 238:42: Compressed analogy; its application is settled by the next verse (eastern and western sea).
+- 238:45: 'kshetra' taken as the body, as throughout this Sankhya-Yoga section.
+- 238:46: 'Pratibha' (here distracting fancies, tentatively) is not glossed by the verse; diet described as the yogi's discipline with a short caution; part of a running list.
+- 238:47: 'Dharma by upeksha' is compressed and the reason is not given in the verse; text offers a tentative reading. Run-on list from 238:44.
+- 238:48: Run-on list of antidotes; the sense of 'samarthya' conquered by giving up attachment is compressed and given tentatively.
+- 238:49: Run-on list; first pair ('karunyenatmanatmanam') is unclear and is described as such.
+- 238:51: 'Mahan atma' explained from 237:23-24 and the Katha Upanishad sequence (paraphrased, not quoted).
+- 238:52: Count of five faults matches the five words printed; 'svapna' read as sleep (as in the English hint and the earlier sleep/nidra items).
+- 238:53: Run-on from 238:52; list continues in 238:54.
+- 238:55: Sentence continues in 238:56.
+- 238:56: Sentence continues in 238:57.
+- 238:57: Last clause ('kamato avyayah') is unclear; the text offers a tentative reading. End of the teaching in this chapter.
+- 237:1: Speakers: the sages ask Vyasa (inferred from 237:3 where he answers 'munisardula'). Sentence continues in 237:2.
+- 237:2: Sentence runs on from 237:1; sages speak, Vyasa answers in 237:3.
+- 237:3: Speaker is Vyasa answering the sages; pairing of karma-maya with kshara and vidya-maya with akshara follows 237:8.
+- 237:4: Sentence repeats the question of 237:1 and announces the answer.
+- 237:5: Visibly corrupt verse (yaksha clause); no reliable sense; text states this plainly and gives only the printed words.
+- 237:6: Speaker: Vyasa answering the sages (237:3-4).
+- 237:8: 'Shodashatmaka' (sixteenfold) is not enumerated by the verse; the text says so.
+- 237:9: No NINDA: 'svalpabuddhi' for those who praise karma is the vidya-over-karma argument inside the teaching (as the lead advised), not a condemnation of a sect; the text says so.
+- 237:13: Last word 'adhiyogavit' sits loosely in the syntax (probably the knower who reaches there); the rest is clear.
+- 237:15: Moon description read as the vidya-purusha from context (237:17 describes the karma-purusha separately).
+- 237:16: 'Chakratantu' is not glossed by the verse; the text gives a tentative sense.
+- 237:17: Count 'eleven' is the verse's word; the Samkhya listing is given only as well-known context.
+- 237:18: 'Buddhindu'/'pushkara' simile and 'yogajitatmakam' are not settled by the verse (possibly a corruption of bindu, 'drop on a lotus leaf'); main statement clear.
+- 237:19: Terms are compressed; the text avoids forcing a Samkhya or Vedanta reading.
+- 237:20: Compressed syntax; plural 'prakalpayantah' leaves unclear who fashions the seven worlds; text says so.
+- 237:21: Printed 'kshetrajnas te' for the modifications and 'na janati sa tan api' conflict with Samkhya usage and with this chapter's own 237:85 (the Self always knows the gunas); intended reading uncertain; text says so. Speaker Vyasa (237:3).
+- 237:23: 'महान् आत्मा' in this ladder is explained from context; the verse itself does not define it further.
+- 237:26: The sentence runs into 237:27, which carries the main verb 'गच्छेत्'.
+- 237:27: 'अनीश्वरः' explained as 'without a sense of lordship'; the verse does not define it, and the text says so.
+- 237:29: 'Kalanjara' analysed as kala + jara ('wearer-out of time'), agreeing with the site English.
+- 237:31: 'Svapne' is printed; the site English reads it as deep sleep; explained as sleep without forcing sushupti.
+- 237:33: Speaker Vyasa to the sages (237:3); the verse itself names no speaker.
+- 237:34: The verse continues into 237:35.
+- 237:36: Sentence continues in 237:37-39. The printed 'नादान्ताय तपस्विने' is read as excluding one without tapas (अतपस्वी), since 237:38 names the tranquil ascetic as fit.
+- 237:38: The sentence is completed in 237:39. 'तर्कशास्त्रदग्ध' is not a condemnation of reasoning as such; the text says so.
+- 237:40: Only a comparison of value, so no PHAL.
+- 237:41: The sentence completes in 237:42.
+- 237:42: Speaker व्यासजी per the chapter frame (237:3-4); this verse does not name him. The key holds three lines.
+- 237:43: Speakers here are the Naimisha sages, addressing व्यासजी (singular vocatives 'भगवन्, ऋषिसत्तम'); names not in the verse.
+- 237:45: 'भूतकृत्' is not identified by the verse; the text says so.
+- 237:46: The first line (आकारं तु भवेद् यस्य यस्मिन् देहं न पश्यति) is garbled and cannot be construed with certainty; only the two questions (the elements in bodies, the qualities of the senses) are explained. Taken as the sages' question, since 237:47 answers 'एतद् वो वर्णयिष्यामि'.
+- 237:52: The word 'गुण' is used for elemental qualities here and for sattva etc. later (237:58); the text says to read it by context.
+- 237:53: Gita 2.58 is mentioned only as a parallel image.
+- 237:54: 'अवार्कोर्ध्वं' is unclear as printed; read as अवाक् + ऊर्ध्वम् (below and above), giving the span of the whole body from the soles upward. Sense of the verse is not in doubt.
+- 237:55: 'बुद्ध्या भावात्' is read as बुद्धि-अभावात् (in the absence of the intellect); 'बुद्धिर् एवेन्द्रियाण्य् अपि' taken as 'the intellect is also the senses', as 237:68-69 explain.
+- 237:64: 'निद्राप्रबोधिता' is split as निद्रा + अप्रबोधिता (sleep, not waking).
+- 237:67: 'बुद्धिर् आत्मा मनुष्यस्य' is taken as the intellect being man's inner self here, while 237:66 places the Self beyond the intellect; the text explains this.
+- 237:68: Sentence continues in 237:69.
+- 237:69: Completes the sentence begun in 237:68.
+- 237:71: The subject (the intellect) is carried over from the previous verses; the verse itself names no subject.
+- 237:72: 'Three states' is read from 237:71 (joy, grief, bewilderment); the verse itself does not name them.
+- 237:73: Sentence continues in 237:74.
+- 237:74: The last pada ('यद् यदा च विधीयते') is taken as 'whichever sense is engaged at whatever time'.
+- 237:75: Second half uncertain: masculine 'प्रवर्तमानः' points to 'भावः', not बुद्धि; whether the active state 'goes beyond rajas and sattva' or 'is rajas and goes beyond sattva' cannot be settled; the text says so.
+- 237:77: 'बुद्धिसत्तमैः' taken as a bahuvrihi (senses of which the intellect is chief); 'यदृच्छया' as 'spontaneously, as things come'.
+- 237:78: 'संप्रहृष्यन्' is grammatically positive (rejoicing); the site English reads 'neither grieving nor exulting'. The text follows the Sanskrit.
+- 237:80: 'श्यात्मा' is a slip for 'ऽस्यात्मा' (his self).
+- 237:81: 'तमस्य् उपगते' may mean darkness come (then a lamp reveals all, as in 237:80) or darkness gone; both give the same sense, as the text says.
+- 237:84: Sentence runs into 237:85. 'गुणसङ्गेन सज्जतः' (attached? or 'though in contact with the gunas'?) and the main clause in 237:85 are both uncertain; the text says so.
+- 237:85: First half ('स्वयम् आत्मा प्रसवति गुणेष्व् अपि कदाचन') has no negation and its sense is uncertain (the site English adds 'never'); only the clear second half is taught with confidence.
+- 237:86: 'परिदध्याद्' is obscure; read from context (with 'स द्रष्टा') as the knower overseeing the gunas. The instruction to discern sattva from the kshetrajna is clear.
+- 237:87: Which two are meant (sattva and kshetrajna) is taken from 237:86; sense continues in 237:88-89.
+- 236:1: Speakers: the Naimisha sages ('नः') to व्यासजी, as in the chapters' frame; the speaker line is not printed.
+- 236:2: Speakers: sages to व्यासजी (inferred from 'वयम्' and the vocatives).
+- 236:6: Speaker व्यासजी answering the sages, settled by the vocative 'विप्राः' in 236:16; the verse names none.
+- 236:8: The OCR printed form 'कोष्ठाआकाशं' read as 'कोष्ठाकाशम्' (the space in the body's cavities); slip ignored.
+- 236:10: The verse says 'ten' but names only five; text says so plainly.
+- 236:12: Simile reads 'अवश्यान् इव' with a word for horses; the printed 'राजिनः' looks like a slip for 'वाजिनः' (horses), so the simile is read as horses. Editor should check.
+- 236:15: Sense uncertain: 'सत्त्वस्य आश्रयः', 'गुणशब्दो न चेतनाः' (plural/odd form) and 'सत्त्वं तेजः सृजति' are obscure; the text says so. Editor should check.
+- 236:16: The sixteen guṇas are not enumerated in the verse; the text says so. Printed 'देहं' is read as 'the seventeenth (in the) body'.
+- 236:18: 'चारसागन्धम्' is regular sandhi of च + अरस + अगन्धम् (without taste and smell); no slip.
+- 236:20: Mentions the term 'श्वपाक' (an outcaste label of the period) among those seen with equal vision; the verse ranks no one, so no caveat constant is added.
+- 236:22: Speaker (Vyasa to the sages) inferred from 236:36 and the chapter flow; 'bhutatma' glossed as the embodied self.
+- 236:23: Terse verse; the sense of the paired 'yavan/tavan' is construed with care, not word by word. 'Paratmani' may mean another's self or the supreme Self; both readings are given.
+- 236:24: The gods are read as the 'seekers of the trace' ('padaishinah', nominative plural agreeing with 'devah').
+- 236:27: The last clause is terse; 'kashcana' (nominative) is read as the subject: no one grasps it. 'Punah punah' is not spelled out by the verse.
+- 236:28: The sentence is split across 236:28-29; 'guna' here is the bowstring, not the Sankhya guna.
+- 236:30: Echo of Bhagavad Gita 13.13 mentioned in one clause.
+- 236:31: The remark about the 'illuminated mind' refers to 236:17 of the same chapter, which was read.
+- 236:33: The nine gates are not enumerated in the verse; none are listed.
+- 236:34: Construed: 'abhivikalpanam' qualifies 'naranam sariranam' (bodies of many kinds); the name 'hamsa' is explained by abandoning ('hana') and gathering ('sancaya') bodies. The syllable word-play is offered as a likely hint, not a certainty.
+- 236:36: Speaker (Vyasa) and listeners (the sages, 'viprah') settled from 'bhavatam prcchatam' and the chapter opening.
+- 236:38: The sentence runs on into 236:39; the verse names the qualified knower with three adjectives, and 'adhyatmashilin' is read as one given to inner inquiry.
+- 236:40: 'Svapna' as the fifth fault is read as sleep or drowsiness from the next verse.
+- 236:41: The verse names the organs (genitals and belly) only as things to guard; the explanation keeps this brief and non-graphic.
+- 236:43: Bowing to 'agnis, brahmins and gods' is read as a stated duty of reverence for the yoga practitioner, not as a ranking of people.
+- 236:44: The verse changes subject in its second half; it is completed by 236:45. 'Shukra' is read here as seed or radiant principle.
+- 236:45: The list of seven names (dhyana, adhyayana, dana, satya, hri, arjava, kshama) continues into 236:46.
+- 236:46: 'Shaucam caivatmanah shuddhih' may name two items or one (shauca glossed as self-purification); the text gives both readings and states no total count.
+- 236:47: The sentence runs on to 236:48; 'laghvahara' is kept general because the verse gives no measure.
+- 236:49: 'Purvaratre' and 'pararddhe' are read as the earlier and later parts of the night; the verse gives no hours. The sentence continues into 236:50.
+- 236:51: The sentence with 'yadi' continues into 236:52; the verse does not name touch (sparsha) in this list.
+- 236:52: The 'yadi' clause of 236:51-52 is completed in 236:53; the explanation notes this.
+- 236:54: The seers meant by 'pashyanti' are named in 236:55; the lines compare the Self's light to a smokeless flame, the sun and lightning.
+- 236:55: The word 'brahmana' is read as the wise knowers of Brahman (qualified by 'mahatmanah' and 'manishinah'); no ranking by birth is stated.
+- 236:56: The sentence is completed in 236:57; the duration 'parimita kala' is not specified by the verse.
+- 236:57: 'Aksharasamyata' is rendered as likeness or equality with the imperishable; the list that begins here continues in 236:58.
+- 236:58: The list of experiences (wonders, taste, touch, cold, heat, wind, forms, flashes) is reported as printed; 'pratibhan' is glossed as sudden intuitive flashes.
+- 236:59: The phrase 'trailokye' in this verse does not connect clearly to the rest; the text says so plainly.
+- 236:60: The closing simile 'koshthe bhandamana iva' is terse; it is read as one whose mind rests on goods kept in a storeroom (careful, single-minded attention), and the text marks this as the probable reading. The verse's main instruction is clear.
+- 236:66: The verb 'abhivartate' with 'shabdabrahma' is ambiguous: with the yogi in the genitive it reads 'the word-Brahman comes forth for him'; the Gita 6.44 parallel 'ativartate' would mean 'he goes beyond the word-Brahman'. The text gives both and says it is uncertain. The six-month result is reported as the verse's statement, not as a guarantee.
+- 236:68: Verse ranks 'वर्णावकृष्ट' and speaks of women's eligibility for dharma; VARNA and STRI caveats added. The verse itself is inclusive.
+- 236:69: 'परमेष्ठिसाम्यता' explained literally, without adding doctrine.
+- 235:2: Narrative line; the narrator is not named in this verse.
+- 235:6: Words of the diet list glossed from the Sanskrit; no caveat: dietary list for sadhana, not a medical recipe.
+- 235:7: 'ध्माते' and 'द्वंद्वे' are uncertain; stated in text. The verb comes in 235:9.
+- 235:8: Reasons for the prohibitions are not given by the verse; the text says so.
+- 235:9: 'चैत्य' contrasts with 'देवतालय' in 235:13; sense not settled by the verse; stated in text.
+- 235:11: Lists bodily afflictions as consequences of faulty practice; read as a traditional caution, not a medical statement.
+- 235:14: 'पूर्वे' read as the first part of the night, as the pairing with 'पश्चिमे यामे' suggests.
+- 235:17: Physical yoga posture description; no medical or breathing instructions beyond what the verse states.
+- 235:19: The verse gives the order of covering gunas without saying how; the text says so rather than adding a school's account.
+- 235:21: The verse is compressed; 'करण' read as the instruments of knowing and acting; no school's doctrine added.
+- 235:25: 'धामत्रय' not enumerated by the verse; usual reading (waking, dream, deep sleep) given as tradition.
+- 235:28: The word 'संयोग' is literally 'union'; its exact sense is not unfolded by the verse; the text says so.
+- 234:3: Disease names only, no treatment; not marked AUSHADH. Some disease glosses are traditional.
+- 234:4: Disease names only; no treatment given.
+- 234:7: 'पिशाच' and 'राक्षस' are beings of the Purana's cosmology; described neutrally.
+- 234:10: Description of the womb as stage of suffering, traditional; read as teaching on detachment, not as medical fact.
+- 234:11: Traditional description; not medical or dietary advice. Subject 'जन्तुः' comes from 234:10.
+- 234:12: Printed 'नागानां' is an OCR slip for 'नाङ्गानां' (not master of the limbs), as the sense requires; explained accordingly.
+- 234:23: The Sanskrit is one question-run continuing from 234:22; the English is a rough hint only.
+- 234:24: The verse compares unreflective, pleasure-bound living to beasts; explained as a way of life, not a group.
+- 234:27: The description beginning here runs on to 234:35 (verb 'निश्वसिति'); 234:36 sums it up.
+- 234:36: The verse uses singular 'शृणु' although the listeners are the Naimisha sages; read as generic address.
+- 234:42: Yama's servants and the torment-body: NARAK caveat added.
+- 234:43: Introduces the hell passage; NARAK caveat added.
+- 234:44: Hell description; NARAK caveat added.
+- 234:45: Hell description; 'करम्भवालुका' read as scorching sand, and the compressed second half ('यातनायाश् च यातनादि') as torment upon torment. NARAK caveat added.
+- 234:46: Hell description, one clause among several; printed 'मृषायां' is a slip for 'मूषायां' (crucible). NARAK caveat added.
+- 234:47: Hell description; NARAK caveat added.
+- 234:48: Hell description; NARAK caveat added.
+- 234:49: Conclusion of the hell list; NARAK caveat added.
+- 234:52: The sentence runs on into 234:53.
+- 234:53: The sentence continues into 234:54-55.
+- 234:54: The sentence ends in 234:55; 'यथासुखम्' is read as 'यथा असुखम्'.
+- 234:55: The second half begins a sentence that runs through 234:56-57.
+- 234:56: Compound words here are dense; the sentence completes in 234:57.
+- 234:61: The speaker's 'मम' is Vyasa; Manu's statement is introduced as the content of 'तद् एतत्'.
+- 234:64: Printed 'वित्तं' is a slip for 'विभुं' (all-pervading), as in the Vishnu Purana parallel and Mundaka Upanishad 1.1.6; the explanation does not gloss it.
+- 234:69: Vyasa reports what Prajapati once told the great sages; the object of 'उवाच' arrives in the next verse.
+- 234:72: Compound 'स्वशक्तिलेशादृत...' read as held/enveloped by a fraction of his power (the Vishnu Purana parallel has 'आवृत'); the sentence continues in the next two verses.
+- 234:73: Printed 'महावरोधः' is a slip for 'महावबोधः' (great knowledge), as the six qualities of 234:67 and the Vishnu Purana parallel show; rendered as ज्ञान without quoting the slip. The sentence continues from 234:72 into 234:74.
+- 234:75: Last verse of chapter 234; no caveat needed (definition of knowledge).
+- 233:12: Sentence is incomplete here; 'शय्यालये' cannot be construed with certainty, so the explanation says so.
+- 233:13: Sentence runs 233:12-14; 'विशेषात्' read as 'from the gross elements (viśeṣa) onward', the order the following verses describe.
+- 233:16: 'लोकालोक' (nominative) is the well-known boundary mountain of Puranic cosmography, itself covered by the waters.
+- 233:18: Printed 'ऽमृतरसा' fits the context poorly (possibly a slip for 'हृतरसा', 'their taste taken'); explanation avoids glossing it.
+- 233:19: Printed 'आपूर्यतो चाभिस्' is a slip (sense 'is filled with flames', confirmed by 'अर्चिभिः संतते' opening 233:20); not quoted in the text.
+- 233:21: Printed 'कृतरूपो' read as a slip ('whose form is taken', as the context of the lost rūpa-tanmātra requires); not glossed in the text.
+- 233:23: 'वायुसंभवम् आत्मनः' read as 'वायुः संभवम् आत्मनः' (wind reaching its own source, space), which 233:24 confirms.
+- 233:27: Sentence of 233:27 continues into 233:28; 'भूतादि' is explained as in that verse (tamasic ahamkara).
+- 233:28: Sankhya chain (bhutadi into mahat) explained as stated; 'महाबुद्धिः विचक्षणा' is feminine (buddhi), so the agreement is regular.
+- 233:29: Verse names only earth and Mahat; the list of seven is taken from the sequence of the preceding verses and is marked so in the text.
+- 233:31: The verse is part of the Purana's cosmology (seven continents and worlds), presented as the text's picture. Reference to verses 14-18 is checked against the chapter.
+- 233:32: Note: 'तं' is masculine and refers to bhutadi (the latest masculine noun), not to space.
+- 233:35: Subject of the second half ('एकः शुद्धः…') identified as Purusha from 233:36 and 233:39; printed 'पुनः' may stand for 'पुमान्'.
+- 233:36: 'जाति' here means class or kind in a general sense; the verse itself ranks no group, so no VARNA caveat was added.
+- 233:38: Sense of 'यतो नावर्तते पुनः' read as 'from [attaining] whom there is no return'; text is compressed.
+- 233:43: The sentence 'whatever is named by short, long and prolonged syllables' continues into the next verse. 'मुक्तिफलप्रदः' is stated as the text's claim about the paths, without a separate caveat.
+- 233:46: Compressed construction ('पुरुषश्चापि… यस्तदव्याकृतात्मनि'); sense taken from the surrounding verses. Parardha count is cited from the immediately preceding chapter 232 (verses 4-5), which was read.
+- 232:1: Speaker is not named in this edition; taken as Vyasa speaking to the Naimisha sages (the sages address him as 'भगवन्' in 232:3). The three types are only named here; they are described in 232:2.
+- 232:3: Printed 'द्विगुणीकृतयज्ज्ञेयः' read as 'द्विगुणीकृतया ज्ञेयः' (sense confirmed by 232:5); not quoted. Speaker/listener (sages asking Vyasa) from the vocative 'भगवन्'.
+- 232:4: The number is not converted; the verse only gives the rule of tenfold places up to the eighteenth.
+- 232:5: 'सहेतौ' (locative, with 'अव्यक्ते') read as 'into the unmanifest together with/as the cause'; sense of the verse is clear.
+- 232:6: 'मात्रामात्रप्रमाणतः' read as 'equal in measure to one mātrā'; counts 15 and 30 are as printed.
+- 232:8: 'कृतच्छिद्रा' (feminine) refers to the nāḍikā; 'सः' to the 12.5 palas of water called a jalaprastha. Units are not converted and no procedure is added.
+- 232:9: 'त्रिंशन् मासो दिनैस् तथा' read as thirty muhurtas to a day-night and likewise thirty days to a month.
+- 232:11: Numbers kept as printed (12,000 divine years; thousand caturyugas); not converted to human years.
+- 232:12: The statement that fourteen manvantaras make a kalpa is general Puranic tradition, flagged in the text; the verse itself gives fourteen Manus.
+- 232:14: Presented as the Purana's picture of dissolution, not as a prediction.
+- 232:16: The text names Krishna in Rudra's form as the agent of dissolution; stated as the verse says. No HINSA caveat: this is cosmic dissolution, not a battle.
+- 232:21: Presented as the Purana's picture of dissolution, not as a prediction.
+- 232:22: 'निःस्नेह' means dry (without moisture) in this verse; the Hindi sense of affection is pointed out as a reader's association, not the verse's. 'नग' glossed as tree/mountain, both possible.
+- 232:29: Word 'दशावृत्या' is unclear; the text says so and gives no guessed meaning; the main sense is certain.
+- 232:34: The verse repeats कुन्द in two compounds; explained as printed.
+- 231:3: Speaker inferred (the sages to Vyasa; singular vocative 'धर्मज्ञ').
+- 231:5: Kali-yuga complaint about varna roles; VARNA caveat added.
+- 231:6: Dining-row purity rules in a Kali-yuga lament; VARNA caveat added.
+- 231:10: Kali-yuga picture of men's disfigurement and early motherhood; the verse blames no one, so no STRI caveat; the literal sense of 'प्रनष्टनासाः' is clear but its intended point is not.
+- 231:11: Three compounds ending in 'शूल' (अट्ट-, शिव-, केश-) cannot be construed with certainty; the text says so. STRI caveat added.
+- 231:12: Compressed wording; 'शूद्राभा वादिनः' and the naming of the Vajasaneyi branch cannot be settled from the verse. VARNA caveat added.
+- 231:13: Kali-yuga complaint about shudras preaching dharma in ochre robes with shaven heads; the verse blames deceit, names no sect. VARNA and NINDA caveats added.
+- 231:15: Kali-yuga complaint using ranked groups ('अन्त्य', 'मध्य'); VARNA caveat added.
+- 231:18: The sentence is compressed and the link between its two halves ('यथा') is uncertain; the text says so. 'शूरकुले' may be a slip for 'शूद्रकुले' (which would fit a Kali-yuga sign), not assumed in the text.
+- 231:19: First half of the verse is incomplete in construction (no clear verb for 'सुताः'); only the second half is certain, and the text says so.
+- 231:20: The text has a stray punctuation mark in the middle (a syllable may be lost); sense is not affected.
+- 231:22: Women's adornment in the Kali-yuga picture; the verse blames no one, so no STRI caveat.
+- 231:23: Sexual attachment in a Kali-yuga sign, kept non-graphic; KAMA caveat added.
+- 231:24: Population-ratio and 'अनार्य' in a Kali-yuga picture; read as conduct, not a group. The ratio of men to women blames no one, so no STRI caveat.
+- 231:28: Kshatriyas living on trade like Vaishyas, in a Kali-yuga picture; VARNA caveat added. 'पूर्वम्' context is unclear.
+- 231:29: Speaker (Vyasa) inferred from chapter flow; 'प्रपश्यन्ति' construed with 'अप्रवृत्ताः' (they will regard agreements and oaths as void).
+- 231:34: Exact sense of 'कुण्डीवृषाः' is not certain and is said so in the text; the verse blames conduct, not a varna, so no VARNA caveat.
+- 231:35: The verse names 'अयाज्य' (those one should not sacrifice for) without saying who they are; it ranks no group, so no VARNA caveat.
+- 231:36: VARNA: verse blames brahmins as a group for greed and neglect of study; shown as the Purana's picture of a declining age.
+- 231:37: 'गवेधुक' (a grass) is as printed; its exact identification is left open in the text.
+- 231:38: 'स्वकर्मसु' – whose work is meant is not stated outright; read as the juniors' own tasks.
+- 231:40: STRI: verse generalises about women's conduct in the declining age; stated as the Purana's picture only. 'बलि' here is the household food-share, not animal sacrifice.
+- 231:41: The verb linking the four accusatives (sick, ugly, उद्यत, envious) is not stated; reading them with 'प्रतिकर्ता' is tentative and the text says so.
+- 231:42: Speaker of 42-43 (the sages questioning Vyasa) is inferred from the chapter's opening question and the change of voice; Vyasa's answer begins at 44.
+- 231:43: Speaker inferred as the sages (see 231:42); 'किंप्रमाणाः' read as bodily measure, with the 'authority' reading noted.
+- 231:48: NINDA: describes views (only perception/inference valid; or none valid) as signs of the declining age. Construction of the second half allows two readings; noted in the text.
+- 231:49: NINDA: the verse condemns 'unbelief' and those who destroy dharma; presented as the Purana's description of the age, with no group named and none targeted.
+- 231:50: NINDA: describes those cut off from scripture as hypocrites; presented as the Purana's picture of decline.
+- 231:52: 'कषाय' read as the dregs/impurity phase of the age; stance of the commentary, not an exact definition from the verse.
+- 231:53: PHAL: promises quick 'siddhi' to the unadorned; given as the tradition's reassurance, not as a guarantee.
+- 231:54: VARNA: verse treats lower-varna adoption of brahmin livelihood as a sign of decline; stated as the text's view, not endorsed.
+- 231:56: Sense of 'कर्णवेदिनः' is uncertain and said so in the text; 'यक्षांसि' may be a slip for रक्षांसि, same sense (non-human beings in brahmin guise). VARNA removed: the verse blames impostors, it does not rank by birth.
+- 231:57: List continues from 231:56 into 58-60. VARNA removed: the verse blames impostors in brahmin guise, it does not rank by birth.
+- 231:58: Sentence continues from 231:56-57 into 59-60 (next file); read together.
+- 231:59: Sentence continues into 231:60. 'प्रियसाहसाः' read as fond of violent/forceful acts.
+- 231:60: Sense of 'अभाविनः' (of no account, or vanishing) and the odd form 'प्रभवमाणेषु' leave the predicate uncertain; the text says so. Sentence concludes the list begun at 231:56.
+- 231:63: HINSA added: the verse speaks of killers being killed.
+- 231:66: The sense of 'उद्देशेषु ... श्रेष्ठाः' is ambiguous (regions where these are found, or excellence only in name as in 231:47); both readings given in the text. The site English takes the second.
+- 231:67: 'प्लवसंभार' not certain; flagged in the text.
+- 231:70: Place names kept exactly as printed; 'ऋषिकान्त' is uncertain and said so.
+- 231:71: Continues the places of 231:70 (verb संश्रयिष्यन्ति); the garments sentence completes in 231:72.
+- 231:72: Word 'म्लेच्छ' appears as printed; the text states it is the Purana's word and does not belittle any community. Completes the sentence of 231:71.
+- 231:73: Both halves are ambiguous: 'नवारण्या' (न वा अरण्या, or newly forested) and 'अगोप्तारश् च गोप्तारो' (non-protectors become protectors, or rulers protectors in name only); both readings given in the text.
+- 231:76: Construal of 'अकृतस्नेहा' and 'आहताः काष्ठशङ्कुभिः' is uncertain; the text states this and gives the likely sense.
+- 231:78: The pairing 'बह्वपत्याः प्रजाहीनाः' is not explained by the verse; the text gives a probable sense and says it is not certain.
+- 231:81: The sense of 'आयुःप्रत्ययसंरोधात्' is not certain; the text says so.
+- 231:83: The verse leaves 'संस्कार' open between rite and self-refinement; the text keeps both.
+- 231:85: 'स्वादु किं त्व् इति' can be read as a question ('what is truly sweet?') or as a statement; the verse is compressed and the sense is stated with that caution.
+- 231:89: Compressed and obscure verse; the sense of 'अर्थवादः परं ब्रह्म' and 'दायाद्यम्' is a probable reading, not certain.
+- 231:90: First half ('इष्टवादस् तपो नाम तपो हि स्थविरीकृतः') is obscure; the second half (qualities and works purify each other) is clear and is stated with confidence.
+- 231:92: 'प्रतिक्रिया' is not defined by the verse; the text says so and keeps a cautious sense.
+- 230:1: Speaker: the Naimisha sages address व्यासजी (vocative 'व्यास'); the edition omits the speaker line.
+- 230:3: Speaker: व्यासजी, answering the sages' request in 230:1-2; inferred from the vocative 'मुनिश्रेष्ठाः' and the flow.
+- 230:4: Numbers are given exactly as the verse states; the verse is elliptical (the 'अहोरात्र' of the gods is understood), and the text says so.
+- 230:5: Numbers as printed: twelve (thousands of) divine years. The text notes that decline of dharma across the four yugas is the Purana's well-known view, not this verse's words.
+- 230:8: Speaker: the sages to व्यासजी (vocative 'भगवन्', and 230:9 answers); the edition omits the speaker line.
+- 230:10: VARNA removed: the verse says varna-ashrama conduct and Vedic rites lapse in Kali; it does not rank or blame any group, and the text says so.
+- 230:12: 'कन्योपजीवनः' read in its usual sense (living on a daughter's bride-price); no caveat, since the verse blames the men who do this and ranks no group.
+- 230:16: STRI caveat: the verse speaks of women's pride in beauty in the Kali-age picture; it describes the Purana's complaint and the text notes it names pride in both men and women.
+- 230:17: No STRI caveat: the verse describes scarcity (women adorned only with their hair) and blames no one; the text frames it as a sign of poverty.
+- 230:18: STRI caveat: a Kali-age complaint about wives and wealth; the text frames it as the Purana's picture of social decline, not a judgment on women.
+- 230:19: The second half ('स्वामित्वहेतुसंबन्धो भविताभिजनस् तदा') is compressed; the text gives its sense (status and lineage will follow wealth and power).
+- 230:21: STRI caveat: a Kali-age complaint about women's conduct; the text frames it as the Purana's social picture and notes that men's unjust gains are named as a fault in the same verse.
+- 230:22: Printed 'तु' read as the negation 'न' (OCR slip; the context of miserliness settles it): a man will not bear even a quarter-pana loss for a friend.
+- 230:23: First half ('सदा सपौरुषं चेतो भावि विप्र') is unclear: 'विप्र' may be a vocative or a slip for a locative; the text gives both possible senses and says neither is certain.
+- 230:25: ATMA caveat: the verse says men will kill themselves in a drought; the text frames it as the Purana's picture of extreme distress and adds a support note.
+- 230:28: Kali-yuga complaint about women, read as the Purana's picture of a declining age; STRI added.
+- 230:29: Kali-yuga complaint about women; read as a period picture of etiquette and obedience; STRI added.
+- 230:30: Kali-yuga complaint about women; STRI added.
+- 230:31: Kali-yuga complaint about women of good family; STRI added.
+- 230:32: The printed 'वडवाः' (mares) is read as an OCR slip for 'बटवः' (young Vedic students), which the context requires.
+- 230:36: Varna-based occupations; faithful description of the Purana's picture of Kali, VARNA added.
+- 230:37: Describes Shudras as 'low' and 'heresy' as condemned, both from the Purana's Kali picture; VARNA and NINDA added.
+- 230:39: 'पाखण्ड' is condemned; NINDA added.
+- 230:40: The verse parallels Gita 17.5; the Gita reference is stated cautiously.
+- 230:41: Describes very early childbearing as a Kali-yuga lament; no caveat constant fits exactly, text says it is not an endorsement.
+- 230:44: 'पाखण्ड' conduct is condemned as a Kali sign; NINDA added.
+- 230:48: 'पाखण्ड' is condemned; NINDA added.
+- 230:49: 'पाखण्ड' is condemned; NINDA added.
+- 230:50: A quoted 'heretic' speech; NINDA added. 'अम्बुजल्पना' (talk of water) read as dismissive of purity rites.
+- 230:52: 'शूद्रप्रायाः' ranks varnas as part of the Kali picture; VARNA added.
+- 230:54: Printed compound 'शालाद्याहारिभार्याश्' is hard to split (possibly 'शालाद्याः हारिभार्याः'); the text gives the clear part (friends from the wife's side) and says the rest is uncertain.
+- 230:59: Vyasa continuing (he speaks from 230:3); the sages' question follows in the next verse. PHAL added.
+- 230:60: Speaker taken as the Naimisha sages, addressed to Vyasa; the edition marks no speaker.
+- 230:61: Praises Kali, women and Shudras as 'blessed' because dharma is gained with little hardship; the verse praises and ranks no one, so only PHAL is added. The reason is the one Vyasa gives in 230:66-70 and 75-76.
+- 230:65: Vyasa speaks in the first person ('I am pleased with Kali').
+- 230:66: Describes the twice-born's hard duties as the foil for Kali's ease; no group is ranked, so no caveat. 'धर्मसंप्राप्तैः' qualifies 'धनैः' (wealth gained righteously).
+- 230:67: Conduct rules addressed to the twice-born; no group is ranked, so no caveat. 'संयतिभिः' read as 'with restraints' (self-control), not 'with restrained people'.
+- 230:68: Describes the strict duties of the twice-born; no group is ranked, so no caveat.
+- 230:69: Printed 'यजन्ति' read as 'जयन्ति' (win), as in 230:70 and 230:74 and the site English. The verse describes the twice-born's hardship and promises no merit to the reader, and ranks no group, so no caveat.
+- 230:70: Shudra's duty of service and its promised reward, ranked against the twice-born; VARNA and PHAL added.
+- 230:71: Varna-based food rules: the Shudra is praised as 'sadhu' for having fewer restrictions; VARNA caveat added. Printed 'पापेषु' (sins) sits oddly beside food and may be a corruption; the text says only the food rule is certain.
+- 230:75: Statement about women attaining their husband's world through service; STRI caveat added (PHAL removed: a teaching about the ages, not a rite's merit). Sentence continues in the next key.
+- 230:76: Third 'sadhu' is said of women; STRI caveat added. Completes the sentence of 230:75.
+- 230:79: Shudras and women said to accomplish dharma through service; VARNA and STRI caveats added. Sentence continues from 230:78.
+- 230:80: Calls Kali, Shudras and women 'most blessed' for the ease of dharma, against the hardship of the twice-born; praise, not ranking; VARNA caveat added. Sentence continues in the next key.
+- 230:82: Last verse of the Kali-yuga section; Vyasa speaking to the sages. 
+- 229:1: Sages speak, recalling the Ekadashi vigil and the singer from the previous chapter. The chandala's devotion is honoured; no VARNA caveat needed.
+- 229:4: Half sentence: the verb and subject come in 229:5.
+- 229:5: Sentence continues from 229:4.
+- 229:6: Ladder of attainments places birth as a brahmin as one step above ordinary human birth; VARNA caveat added.
+- 229:8: The Purana here treats worship of other gods as a stage on the way; no condemnation in this verse. Sentence continues in 229:9.
+- 229:10: The Purana presents a graded path of worship: Agni, Surya, Shankara, then Keshava; read as that text's own sequence.
+- 229:12: Same graded path as 229:10-11; no ranking of persons.
+- 229:13: Promise of bhukti and mukti for worship of Vasudeva; PHAL caveat added.
+- 229:14: Sages ask Vyasa why some people are not Vaishnavas.
+- 229:16: The verse speaks of those of 'asuric' nature slandering Hari; NINDA caveat added. Text as the Purana's doctrine, not a judgement of any community.
+- 229:17: Harsh phrase 'narādhama' about those deluded by Maya; NINDA caveat added; the explanation does not apply the word to any real group.
+- 229:20: Speaker taken as Vyasa from 'gadato mama' in 229:21.
+- 229:21: The 'brahmin' is not named in this verse; later verses show he is the sage Sutapa, Kamadamana's former birth.
+- 229:22: The word 'nagare' in the printed text does not clearly attach to a name; Kamadamana is taken as the pure son of the king Agnidhra.
+- 229:25: Father's argument about wives as the root of happiness; STRI caveat added. It is the father's view within the story.
+- 229:27: The three feminine adjectives agree with 'namanurupata'; how the name relates to the Vaishnava way is not spelled out in this verse.
+- 229:28: The feminine gerundive in the second line agrees with नामानुरूपता of 229:27; 229:31 answers it directly.
+- 229:29: Father's fear of the family falling into hell for lack of progeny; no torments described, so no NARAK caveat.
+- 229:30: His own words begin in 229:31. The link of 'saṃsmṛtya' to his memory of past births is inferred from 229:32-35.
+- 229:33: Start of Kamadamana's list of past births; the word 'dvija' in a list of animals is read as bird.
+- 229:34: Nominal list that continues the verb of 229:33 (प्राप्तानि मया). Speaker is the king's son कामदमन to his father आग्नीध्र (229:22-24, 27).
+- 229:35: 'नदीश्वर' (lord of rivers) is explained as the ocean only as the usual Puranic sense, flagged in the text. Speaker is कामदमन to his father.
+- 229:36: Speaker is कामदमन to his father; 'इतस् तृतीये' read as the third birth back from this one, following the plain sense.
+- 229:37: Speaker is कामदमन recalling his third-previous birth as the sage सुतपा; the name's meaning is read from its Sanskrit parts only.
+- 229:38: Speaker is कामदमन recalling the birth as सुतपा. The verse describes vows and fasts as devotion; no merit is promised to the reader, so no PHAL.
+- 229:39: Speaker is कामदमन narrating his past birth; Vishnu's words are quoted inside the narration.
+- 229:40: The printed ending 'जनार्दनो ऽहम्' is awkward; read as the vocative 'Janardana' because the context and sense require it. Speaker is कामदमन narrating his past self addressing Vishnu.
+- 229:41: Speaker is Vishnu (मधुकैटभारिः) in कामदमन's narration. The boon offered is part of the story, not a promised fruit to the reader, so no PHAL.
+- 229:42: The compound 'भूयो ऽर्थधर्मार्थजिगीषितैव यत्' is hard to parse (the site English reads it as a wish beyond wealth and dharma); the text says plainly that its sense is uncertain; the rest of the verse is clear. Speaker is कामदमन's past self to Vishnu.
+- 229:43: Speaker is Vishnu in कामदमन's narration. 'नृसिंहमुख्यः' is rendered as 'chief among man-lions' (epithet, not a reference to the Narasimha avatar); the text keeps it as an epithet.
+- 229:44: Speaker is Vishnu telling Sutapas of Narada. The Narada-maya story is well known elsewhere; this note records that the text here begins that story, told by Vishnu.
+- 229:45: Speaker is Vishnu to Sutapas. 'अतिमूढभावात्' is Vishnu's own phrase about both devotees; explained neutrally as a trait of the story, no insult intended.
+- 229:46: Speaker is Vishnu (the 'मयोक्तः' is his). Well-known story of Narada and the maya, told in first person by Vishnu inside कामदमन's narration.
+- 229:47: 'स्वधर्मणे' may be the prince's name (229:49 has सुधर्मणः); the final 'महर्षिः' does not construe cleanly and is explained as a reminder that the bride is Narada, hedged in the text. Speaker is Vishnu retelling Narada's story.
+- 229:48: Speaker is Vishnu; the subject of 'प्रतापवान्' is the Vidarbha prince (Sudharma) who married Sushila, as 229:49-50 show.
+- 229:49: War and the deaths of kings with sons and grandsons (HINSA). Speaker is Vishnu retelling Narada's story. 'सुयुद्ध' is read as 'fierce war'.
+- 229:50: Description of a battlefield after the slaughter (HINSA). The sentence continues in the next key. Speaker is Vishnu telling Narada's story.
+- 229:51: 'मातरम्' is the object of 'जगाम' (she went to her mother); the brothers, sons etc. are objects of 'गृह्य' in 229:52. Completes the battlefield-slaughter description (HINSA). Speaker is Vishnu.
+- 229:52: Funeral-pyre scene; no killing in this verse, so HINSA removed. Sentence continues into 229:53.
+- 229:53: Fire-entry (ATMA) inside Narada's maya story; 'पुनः मुनिर् नारदो ऽभूत्' read as returning to Narada. Speaker is Vishnu.
+- 229:54: Speaker (narrating the scene to Sutapa) is Vishnu; his words follow in the next key.
+- 229:55: Speaker is Vishnu (Keshava) to Narada; the closing words 'ततो ऽहम् एनं पुनर् एव चाह' are Vishnu's own narration.
+- 229:56: Speaker is Vishnu to Narada (first-person words inside the narration). 'दुर्विभाव्याम्' read as 'hard to conceive'.
+- 229:57: Speaker is Narada (a vow within Vishnu's retelling). The request for remembrance at the time of death is a prayer, not a promise to the reader, so no PHAL.
+- 229:58: Narada's request that the pyre-place become a tirtha; 'सहासं' is unclear in print and the text says so, taking only the general sense. Speaker is Narada within Vishnu's narration.
+- 229:59: Speaker is Vishnu, telling Sutapa ('द्विज') what he said to Narada; the draft had read 'द्विज' as addressing Narada. 'सितोदे' taken as locative 'in the white water' (the English reads it as a name).
+- 229:60: Prophecy of Shiva cutting off Brahma's head (the Kapalamochana motif); HINSA caveat added. Speaker is Vishnu. Only the sentence about release from the skull is in this verse; the well-known sticking of the skull is marked as other-text context.
+- 229:61: Speaker is Vishnu. Naming of the tirtha as Kapalamochana; no merit promised to bathers in this verse, so no PHAL.
+- 229:62: Speaker is Vishnu; the vocative 'द्विज' may address Narada or Sutapa, which does not affect the sense. 'अम्बुदवाहन' identified as Shiva from context (he bathed here in 229:61; 229:63 repeats that he never leaves). The second line is terse but its sense (brahmahatya does not remain in that field) is clear. Draft's low and PHAL removed: no merit is promised to a bather in this verse.
+- 229:63: Printed 'तदा विमुक्तेति' read by sandhi as 'तदा अविमुक्त इति' (Avimukta), which the verse's own logic ('न मोक्षत्य्') requires. The Kashi link is marked as tradition, not this verse. Praise of the tirtha only; no merit promised to a bather, so PHAL removed.
+- 229:64: Tirtha merit: liberation promised for the sinner who enters pure, heedful and meditating (PHAL). Speaker is Vishnu to Narada.
+- 229:65: Read with 229:64 and 229:66 as one sequence for the same sinner ('असौ'): Rudra-pishacha state, release, birth in a brahmin's home, Taraka at death (PHAL). VARNA constant removed: the verse does not rank people by birth; one plain sentence kept. 'रुद्रपिशाच' is not explained by the verse. Speaker is Vishnu.
+- 229:66: Promise of being taught the saving 'तारक' at death (PHAL); the verse does not say what the तारक is, so none is named. Speaker is Vishnu: the first line closes his words to Narada, the second is addressed to Sutapa ('द्विजवर्य').
+- 229:67: Speaker is Vishnu to Sutapas; 'स चापि विप्रः' is read as Narada (the brahmin of the story just told).
+- 229:68: Speaker is Vishnu until 'वेत्सि'; the second half returns to कामदमन's narration. 'द्विजातिः' is read as Sutapas.
+- 229:69: The verse names a chandala household as the place of the maya-birth and praises the girl's virtue (शीलगुणोपपन्ना); it ranks no one, so the VARNA constant was removed. Speaker is कामदमन to his father.
+- 229:70: Speaker is कामदमन; the husband is named सुबाहु here and मतङ्ग in 229:78; the text suggests मतङ्ग/मातङ्ग may denote his caste (chandala), marked as likely only.
+- 229:71: Speaker is कामदमन describing his maya-life. The disabilities of the children are stated as hardships only, treated with respect in the explanation.
+- 229:72: Speaker is कामदमन; the sage returns to his own form on entering the river. 'क्रियायोगरतः' is rendered as devoted to rites and duties.
+- 229:73: Speaker is कामदमन describing the husband's discovery. 'सुपुण्याम्' is read as 'very holy', qualifying the river.
+- 229:74: Speaker is कामदमन; the family gathers at the river. The text avoids guessing how the blind and deaf children perceived the scene beyond what is stated.
+- 229:75: Speaker is कामदमन narrating; the sentence continues in the next key. In the sense the brahmins' reply begins here.
+- 229:76: Speaker is कामदमन; the brahmins' reply to the husband, completing the sentence of 229:75.
+- 229:77: Speaker is कामदमन to his father (क्षितीश); the words 'मैं ... था' are his own account of the memory. Both the sage and the chandala wife are the same person in the story.
+- 229:78: Speaker is कामदमन to his father, quoting what he said to the husband (here called मतङ्ग; the husband was named सुबाहु in 229:70). The harsh word 'मौर्ख्य' is the speaker's own word and reported neutrally.
+- 229:79: Speaker settled from the chapter: Kamadamana narrates to his father; the previous verse is his question to Matanga.
+- 229:80: Printed 'कृतापि' is a slip for 'कृपापि' (pity); the metre fits either and only 'कृपा' gives sense with 'यथा यथा ... तथा तथा'. The explanation does not quote the slip.
+- 229:81: 'स्व' in 'स्ववंशवृत्तान्तम्' refers to the subject (the speaker), so he told his own story; the draft had read it as Matanga's family. What the account contained is not stated; the text marks its inference as such. Entry into the water leads to death in 229:82-83 (caveat there).
+- 229:82: Entering tirtha water and dying (death stated in 229:83): ATMA. PHAL removed: this is a story event, not merit promised to a reader or bather. The text notes the chandala is the one raised to heaven.
+- 229:83: Death in tirtha water (ATMA); PHAL removed as this is a story event. Speaker is Kamadamana addressing his father (नृपवर्य).
+- 229:85: Austere vow that wastes the body before ascending to heaven (ATMA). PHAL removed: heaven here is a story event, not merit promised to the reader.
+- 229:86: 'सो ऽहं ... त्यक्तशुभाशुभेच्छः' is a nominal sentence (implied 'अस्मि'): Kamadamana's present state, the answer to his refusal to marry (229:27); the draft had read it as a future resolve. Second half is the narrator (Vyasa); sentence continues in 229:87.
+- 229:87: Giving up the body at a tirtha (ATMA); PHAL removed as heaven here is a story event. Narrator is Vyasa. 'सहपुत्रपौत्रः' sits oddly with Kamadamana's refusal to marry; the text says so without guessing.
+- 229:88: Speaker is Vyasa to the sages: they asked about Vishnu's maya in 229:19 and he began the story in 229:21 ('शृणुध्वं गदतो मम'). The verse names Sutapa/Narada only through the wider chapter.
+- 228:1: Speaker not named in the verse; taken as Vyasa, whom the sages address in 228:6 and who answers in 228:7; this is part of a sentence that ends in 228:5.
+- 228:2: The verse only lists items. Part of a sentence ending in 228:5.
+- 228:3: Plain ritual list; 'प्रदक्षिणा' sense is the standard one. Part of a sentence ending in 228:5.
+- 228:4: Plain ritual; the sentence continues into 228:5.
+- 228:5: Phala-shruti: the highest abode of Vishnu promised; PHAL added.
+- 228:6: Speaker settled by the vocative 'महामुने': the sages ask Vyasa.
+- 228:8: Present tense 'आस्ते' for Vishnu in the city is as printed; no identification of Avanti with a modern city is made.
+- 228:9: The Chandala is the hero of the story; the verse is read as praising his conduct. No caveat since the verse ranks nobody by birth.
+- 228:11: Five notes counted from the printed compound; the verse's sentence continues into 228:12.
+- 228:16: Sentence continues into 228:17; 'विभीतक' is the baheda tree, as printed.
+- 228:18: Quoted words are the Chandala's. 'प्रातर्' is the printed word and the next verse says 'श्वः'.
+- 228:22: Speaker: the Chandala to the Brahmarakshasa; the oath formula continues to 228:38.
+- 228:23: 'द्यौः' and the sun, moon, fire, wind, earth, water, mind, day-night, Yama and the two twilights are named in the verse; the sense of 'द्यौः' as sky is the standard one.
+- 228:24: Oath list of grave sins; the verb of the oath sentence comes in 228:38.
+- 228:25: Oath list; 'वृषली' marriage and food rules: VARNA added; 'वन्ध्यापति' counted as a sin: STRI added. Senses of 'देवलक' and 'वन्ध्यापति' are the standard dictionary senses.
+- 228:26: Oath list; 'पृष्ठमांस' as backbiting is a possible figurative reading, flagged in the text; meat items are a list of sins here, not a rite.
+- 228:27: Oath list; 'दिधिषूपति' glossed by the Amarakosha sense (husband of a twice-married woman); the exact fault meant by 'सूतक' is not stated, as the text says; STRI added for the remarriage term.
+- 228:28: Oath list; the tithi list is completed in 228:29.
+- 228:29: Oath list continues; marital and menstrual rules, stated non-graphically: KAMA and STRI added.
+- 228:30: First compound of the verse is unclear; text says the sense is uncertain. Marked low.
+- 228:31: Sense of 'मधुघातिन्' is uncertain; text flags it as a possibility.
+- 228:32: Oath list; 'स्त्रीबालहन्तृ' is a sin named in the list, no violence is described.
+- 228:33: Oath list; no doctrine is condemned, only reviling of revered persons and kin.
+- 228:34: Oath list; sense of 'गृहेष्ट्या पातके' and of 'द्विजाधम' is flagged as uncertain in the text.
+- 228:35: Oath list; the seniority sense of 'परिवित्त/परिवेदी' is the standard dharmashastra sense, stated as tradition in the text.
+- 228:36: Oath-list continues in 228:37-38; speaker (the chandala) and listener (the rakshasa) fixed from the vocative and the chapter.
+- 228:37: List of sins in an oath; the last phrase 'श्रवणे ऽधमे' cannot be construed with certainty and the text says so; 'षण्ढ' and 'अयाज्ययाजक' appear only as items of the list.
+- 228:39: Speaker of the first line is Vyasa narrating; the rakshasa speaks in the second line. Chandala is called मातङ्ग as in the text; the story honours his word.
+- 228:40: 'कुणपाशेन' is an epithet (corpse-eater) of the rakshasa, not a name; श्वपाक is the text's word for the chandala.
+- 228:41: The verse does not say why the flowers were washed or who the brahmin was; text avoids guessing.
+- 228:42: The vigil is the monthly Ekadashi practice of 228:10-12; the chandala stands outside the temple, so the text says plainly that exclusion by birth is not endorsed and that the story honours him (228:58-59).
+- 228:44: The passer-by is unnamed in the verse; his speech begins in 228:45.
+- 228:45: The speaker is the unnamed passer-by of 228:44; argument is quoted in the text as his, not endorsed over the chandala's reply.
+- 228:46: Argument for self-preservation put in the passer-by's mouth; the chandala answers in the next verses.
+- 228:47: Half verse: the sentence continues in 228:48.
+- 228:49: Next verse (228:50) gives the Manu citation; the verdict of 'मूढ' is the passer-by's, not the narrator's.
+- 228:50: The passer-by attributes this verse to Manu; the attribution is his and is not asserted in the text; it is rebutted by the chandala in the following verses; no caveat added.
+- 228:51: Passer-by's argument (exceptions list including 'स्त्रीषु'); STRI added because the verse mentions untruth permitted in matters touching women; the chandala rebuts it in the next verses.
+- 228:53: The verse states a Puranic view of order resting on truth; no modern science is implied.
+- 228:55: The line 'सत्यं स्वर्गसमायातम्' links truth with heaven; the exact sense of 'समायातम्' is left general. No PHAL: this is the chandala's praise of truth, not merit promised for a rite.
+- 228:58: VARNA added: the rakshasa's praise ('I do not take you for a Matanga') reflects birth-based categories while honouring the man's truthfulness; the story sides with his character.
+- 228:59: VARNA added: 'by this deed I consider you a brahmin' ranks by conduct but still uses the varna frame; the line after 'यत् किंचित्' is syntactically loose, sense kept to the question asked.
+- 228:61: 'स्थितेनानम्रमूर्तिना' splits either as आनम्र (bowed, humble) or अनम्र (upright); the text gives both and prefers 'bowed'.
+- 228:63: The reason for the laughter is not stated in the verse; the text marks the guess as such.
+- 228:64: The verse asks for the 'vigil' itself; the word 'fruit' enters in later verses.
+- 228:68: The verse does not state why the chandala refuses; none is supplied.
+- 228:72: The chandala's reason for refusing to go home is not stated; the text says so.
+- 228:73: No PHAL: the rakshasa asks for the merit of the song within the story; nothing is promised to the reader.
+- 228:74: Half verse: the sentence continues in 228:75.
+- 228:79: The sentence runs on into 228:80; 'यजमान' and 'नृप' are taken together as a royal patron.
+- 228:80: The verbs in 79-80 slip from first to third person in the printed text (text may be corrupt); sense taken as Somasharma's own account. The sentence runs on into 228:81.
+- 228:81: Speaker is the brahmarakshasa (the former Somasharma, named in 228:78) speaking in first person to Matanga; the previous verse is cited for the earlier sacrifice.
+- 228:82: Sentence runs on to 228:83 which carries the verb 'died'. 'राक्षसे क्षणे' is not explained by the verse; the text says so.
+- 228:83: Gender check: 'विवर्जितम्' is neuter and agrees with the sacrifice done, not with the speaker.
+- 228:86: Matanga is called 'चाण्डाल' in the verse; the story honours his devotion.
+- 228:87: The transfer of merit is the story's own idea; no PHAL caveat added since the verse itself promises no fruit to the reader. Meaning of 'आमन्त्र्य' kept general.
+- 228:89: ATMA: the rakshasa fasts to death at Prithudaka; caveat added. No PHAL: his release is a story event, not merit promised to the reader.
+- 228:90: Tirtha power (Prithudaka) brings the rakshasa to Brahmaloka: a story event, not merit promised to the reader, so no PHAL; the text presents it as the story's faith.
+- 228:92: The Sanskrit 'गदतो मम' is Vyasa's first person; kept in quotes. Sentence continues in 228:93.
+- 228:94: Place names (कोकामुख, स्कन्द, धाराचक्र) given as printed; no identification added. The text avoids claiming links to other chapters.
+- 228:96: No PHAL: the cleansing and the memory of past births are what Matanga gains in the story, not merit promised to the reader. 'चाण्डालवंशजः' is only a descriptor; the story honours Matanga.
+- 228:98: Corrected: 'मुक्ता' (fem. sg.) goes with 'भिक्षा', not the cows; the draft had him abandon the cows. What exactly the fault was (spurning dusty alms, ignoring the theft, or 'रजसा' as rajas) is not clear from the Sanskrit; the text says so.
+- 228:99: VARNA: birth as chandali is shown as a result of a fault; caveat added. Dying on the Narmada bank is only a plain fact here, no ATMA.
+- 228:100: Corrected: this Varanasi brahmin is Matanga's NEXT birth (after dying on the Narmada bank, 228:99), not an earlier one. Verse calls him both 'मूर्ख' and 'ब्राह्मणवर'.
+- 228:106: Sentence continues in 228:107; the content of the message is not stated in this verse.
+- 228:107: The verse is compressed; the second clause is read as asking that Urvashi be told the message and that the Siddha report her reply.
+- 228:108: Corrected: the opening 'बभूव' completes 228:107 ('the brahmin became joyful'); the draft had called it an odd word.
+- 228:109: 'काशिपतिं द्विजम्' read literally; the verse gives no further sense, and the hedge is stated in the text.
+- 228:111: Corrected: 'न जानामि' is Urvashi's words quoted by the Siddha ('माम् उवाच'), not the Siddha saying he does not know; settled by 228:109.
+- 228:112: Corrected: 'कथं वेत्सि' asks how Urvashi could come to know him, settled by her answer in 228:114-115; the draft read it as a challenge and called it unclear.
+- 228:114: Sentence continues in 228:115. Urvashi speaks directly to the Siddha here.
+- 228:116: Sentence continues in 228:117.
+- 228:117: 'शकट' settled: in the vow it means a cart (a mock vow, hence 'उपहासक' in 228:119); Urvashi later exploits the word with a sweet called शकट (228:129, 133, 136 'काष्ठमय').
+- 228:121: The vocative 'मुने' is odd here; speaker is Vyasa to the sages and the word is not built upon.
+- 228:122: KAMA: desire arising on seeing Urvashi; kept non-graphic.
+- 228:123: KAMA: continued rise of desire; kept short and non-graphic.
+- 228:124: KAMA: Urvashi invites the Brahmin to state his wish; non-graphic note.
+- 228:125: Half verse; sentence continues in 228:126. KAMA: a request for union, kept short and non-graphic.
+- 228:140: Verse speaks of the brahmin being love-tormented; short note only; KAMA caveat added.
+- 228:150: Death at Rupatirtha within the story; ATMA caveat added. No PHAL: it is a character's fruit, not a promise to the reader.
+- 228:151: This verse completes 228:150; the Pururavas story itself is not retold beyond the verse.
+- 228:152: Closing summary of Satyatapas's story; PHAL removed, since it states a character's fruit, not a promise to the reader.
+- 227:1: Speakers are the Naimisha sages addressing Vyasa (vocative in 227:2-4); lines of speaker not printed.
+- 227:4: Speakers are the Naimisha sages; vocatives सर्वज्ञ, मुनिसत्तम address Vyasa.
+- 227:6: Promise of liberation through initiation and worship; PHAL caveat added.
+- 227:7: Promises of heaven, liberation and wishes for devotees; PHAL caveat added.
+- 227:8: Simile promising wishes fulfilled through Krishna; PHAL caveat added. 'कृष्णान्' (here and 227:9) is probably a slip for 'कृष्णात्' (from Krishna); the sense is clear.
+- 227:9: Simile of the wish-fulfilling tree; PHAL caveat added.
+- 227:10: Fruits of all four purusharthas promised for worship; PHAL caveat added.
+- 227:11: Promise of rare wishes for pure worship; PHAL caveat added.
+- 227:12: Promise that nothing is unattainable for constant devotees; PHAL caveat added.
+- 227:13: Praise of constant devotees of Hari; PHAL caveat added.
+- 227:14: Lists all varnas, women and antyaja as equal in worship; PHAL caveat added. No VARNA: the verse ranks no one.
+- 227:16: Sentence continues through 227:19; the main verb is in 227:19.
+- 227:17: Sentence continues through 227:19; descriptive passage on the body, not a hell passage.
+- 227:18: Description of the celestial vehicle of devotees; PHAL caveat added.
+- 227:19: Promise of heavenly reception for devotees; PHAL added.
+- 227:20: Time spans in manvantaras as printed; merit of worship promised, PHAL added.
+- 227:21: Merit promised to devotees; PHAL added.
+- 227:22: Merit promised to devotees; PHAL added. Sentence continues into 227:23.
+- 227:23: Merit promised to devotees; PHAL added. Continues the sentence begun in 227:22.
+- 227:24: Merit promised to devotees; PHAL added. 'गुणान्वितम्' read as an adjective of the moon-world.
+- 227:25: Completes the sentence begun in 227:24; merit promised, PHAL added.
+- 227:26: Merit promised to devotees; PHAL added.
+- 227:27: Merit promised to devotees; PHAL added. Sentence continues into 227:28.
+- 227:28: The compound 'ऋग्द्व्यष्टकसमन्वितान्' is obscure or corrupt (perhaps for ऋद्ध्यष्टक, the eight powers, but uncertain); the text says so rather than guessing. Rest of the verse is clear. PHAL added.
+- 227:29: Merit promised to devotees; PHAL added.
+- 227:30: Merit promised to devotees; PHAL added. 'अनुत्तमम्' is read as praise of this stage, not final supremacy.
+- 227:31: Merit promised to devotees; PHAL added.
+- 227:32: Mentions rebirth in the foremost brahmin family; VARNA added. PHAL for the promised fruits.
+- 227:33: Continues 227:32 (birth in a brahmin family); the VARNA caveat stands on 227:32. PHAL for the promised fruits.
+- 227:34: Merit promised to devotees; PHAL added. The verb comes in 227:35.
+- 227:35: Merit promised to devotees; PHAL added. 'यदा' clause completes in 227:36.
+- 227:36: Merit promised to devotees; PHAL added. 'अक्षय' here and the hundred-manvantara measure in 227:37 sit side by side; text says so.
+- 227:37: Varaha's lifting of the earth is mentioned only as well-known background; PHAL added.
+- 227:38: Description of the devotees' divine form; merit promised, PHAL added.
+- 227:39: The large time-count is as printed; merit promised, PHAL added.
+- 227:40: Narasimha's protection of Prahlada is mentioned as well-known background only; PHAL added.
+- 227:41: Merit promised to devotees; PHAL added.
+- 227:42: Merit promised to devotees; PHAL added. Brahma's world appears again; text says so without a stated reason.
+- 227:43: Merit promised to devotees; PHAL added.
+- 227:44: The four-vyuha order is named only as well-known Pancharatra background; merit promised, PHAL added.
+- 227:45: Merit promised to devotees; PHAL added.
+- 227:46: The count 'लक्षकोटिशतत्रयम्' is given as printed; merit promised, PHAL added.
+- 227:47: Merit promised to devotees; PHAL added.
+- 227:48: 'वासुदेवैति' read as वासुदेव इति; 'विरूपाख्ये' (literally 'named virupa', taken as 'beyond form') is uncertain and the text says so; the locatives agree with 'परे तत्त्वे' in 227:49, so the sense is secure. PHAL added.
+- 227:49: Final liberation promised; PHAL added. Completes the sentence begun in 227:48.
+- 227:50: Closing promise of enjoyment and liberation for devotees of Vasudeva; PHAL added.
+- 226:1: Speaker of the narration is not printed (taken as Vyasa to the Naimisha sages); what Shiva had said is not stated in this verse.
+- 226:2: The mountain is not named in the verse; the Tripura story is mentioned only as well-known background.
+- 226:4: Epithet recalls the destruction of Daksha's sacrifice; only an address here, no violence narrated.
+- 226:7: Speaker not printed; taken as Shiva answering the sages (the vocative 'द्विजाः' and the first-person 'प्रपश्यामि' fit him).
+- 226:8: Promise of the supreme state for worshippers; PHAL added.
+- 226:9: The comparison with animal-like conduct is rhetorical emphasis; explained as such.
+- 226:10: The epithet 'भगनेत्रघ्न' alludes to the Daksha story; only an address here.
+- 226:11: Speaker not printed; taken as Shiva continuing his answer.
+- 226:12: Printed 'दशबाहुः' (ten-armed) taken as it stands; epithet of destroying the gods' enemies is not a call to violence.
+- 226:13: Shiva speaks in the first person ('मैं'); his statement of origin from Vasudeva follows this Purana's text.
+- 226:14: Speaker Shiva (verse 13 has 'अहम्' for Shiva); 'तस्य' = Hari of verse 11.
+- 226:18: HINSA: slaying of kings in battle foretold; the well-known Mahabharata story marked as context only.
+- 226:20: 'कार्यस्य च परस्य च' read tentatively as effect and the transcendent; sentence runs on into 226:21; stated as tentative in the text.
+- 226:21: Speaker Shiva speaks of himself ('अहम्'); the lotus-navel story is marked as the well-known story.
+- 226:22: 'श्रीगर्भः' is not explained by the verse; left as uncertain in the text.
+- 226:23: 'सर्वनागरिपुध्वजः' read as Garuda-banner by tradition; verse itself does not name Garuda.
+- 226:24: List item 'आरोहणप्रमाण' meaning (stature) is inferred; no verb in this verse, completed in 226:25.
+- 226:26: 'विरूपाक्ष' as epithet of Vishnu is uncertain in sense; left as printed.
+- 226:27: 'ब्रह्मदायकः' sense (Veda-knowledge or the supreme) is not settled by the verse.
+- 226:30: Verb 'समुत्पत्स्यति' sits in 226:31; text says so.
+- 226:31: Genealogy: names as printed.
+- 226:32: Genealogy: names as printed.
+- 226:33: Genealogy: names as printed; text names Daksha only as a link, no story added.
+- 226:34: Terse genealogy line; Daksha's daughter > Aditya > Manu read with the well-known Aditi-Vivasvan line, marked as such. Names as printed.
+- 226:35: Genealogy: names as printed; link between Ila and Budha not stated in the verse.
+- 226:36: Genealogy: names as printed.
+- 226:37: Reading 'शूर' as an adjective of Chitraratha (so that 226:38 'his younger son Shura' follows) is inferred; the text flags the doubt.
+- 226:38: Sentence runs into 226:39; 'तस्य' read as Chitraratha (see 226:37).
+- 226:40: Names Vasudeva / Anakadundubhi as printed; no etymology story added.
+- 226:42: HINSA: conquest of Jarasandha in battle; the Bhima story is marked as the well-known tale.
+- 226:43: Sentence continues in 226:44.
+- 226:44: 'संहननः' meaning (firm build) is tentative; sentence completes in 226:45.
+- 226:45: Sentence completes in 226:46 ('अर्चयन्तु'); 'भवन्तः' is plural: Shiva addresses the assembled sages.
+- 226:46: Sentence completes in 226:47.
+- 226:47: Shiva speaks in first person ('अहं', 'मे'); this is the Purana's Vaishnava claim presented as such. 
+- 226:48: Sentence completes in 226:49; speaker Shiva.
+- 226:49: PHAL: gods' pleasure and the fruit promised for taking refuge (completes in 226:50).
+- 226:50: PHAL: fame, glory and heaven promised to one who takes refuge in Keshava. 'स धर्मवान्' (teacher of dharmas) read as Keshava himself from context; the other reading is mentioned.
+- 226:52: Singular vocative 'पुरुषव्याघ्र' in a speech to many sages: addressee unclear, text says so.
+- 226:56: Terse; relation between 'तपः' and 'सज्जनाचरितम्' loosely stated; general sense given.
+- 226:57: Sentence completes in 226:58.
+- 226:59: Speaker taken as Shiva from the chapter flow (sages ask him from 226:3).
+- 226:60: Speaker taken as Shiva from the chapter flow.
+- 226:61: Verse does not name the 'three' (त्रितयं); text reads them as Brahma, Vishnu and Shiva from 226:21 and 226:46-47, marked as inference.
+- 226:62: Bala is identified as Balarama only from the well-known story, marked in text.
+- 226:63: The sentence runs into 226:64 ('यस्य ... अन्तं': whose end Suparna could not see).
+- 226:66: 'Rama' read as Balarama from context; the same sentence continues in 226:67.
+- 226:67: Closes Shiva's address to the sages; speaker from chapter flow.
+- 225:1: Speaker/asker inferred from 225:43-44 (Parvati addresses Shiva); the verse itself names none.
+- 225:2: Start of Shiva's answer; sentence continues through 225:5.
+- 225:4: Gift list names women (योषितः) among things given; STRI caveat added.
+- 225:5: Phala-shruti: heaven promised for steady giving; caveat added.
+- 225:6: Heaven's pleasures described as the fruit of giving; PHAL caveat added; sentence continues in 225:7.
+- 225:7: Rebirth in a wealthy family promised as the fruit of giving; PHAL caveat added.
+- 225:8: Wealth and enjoyment promised as the giver's fruit; PHAL caveat added. Printed 'महाकार्यो' (of great undertakings) followed; draft had read it as 'महाकायः'.
+- 225:10: 'द्विजाः' may describe the misers or be the narrator's vocative to the listening brahmins (as in 226:1-2); text gives both, sense unaffected.
+- 225:13: Hell is only named as the misers' destination, not described, so no NARAK caveat. The opening word 'अप्रलुब्धाश्' is unclear as printed; sense follows the rest of the verse.
+- 225:14: Karma-fruit statement about poverty; text adds that it is not licence to judge the poor.
+- 225:15: Ties hunger and exclusion to past stinginess; text states plainly it must never be used to judge anyone's poverty.
+- 225:16: Ties poverty to past deeds; text states plainly it must never be used to judge the poor.
+- 225:17: The phrase 'परतो रताः' is not clearly construed by the verse alone; text says so.
+- 225:18: Sentence continues from 225:17 and into 225:19.
+- 225:19: Printed pada 'प्रयच्छन्त्य् अभिबुद्धयः' is affirmative and unclear; context (225:17-18) suggests a lost negation ('न प्रयच्छन्त्य् अबुद्धयः'), but both readings are given and marked uncertain in the text.
+- 225:21: Hell only named as destination, not described, so no NARAK caveat. Sentence continues in 225:22.
+- 225:22: Verse ranks families by birth ('कुत्सित' for Shvapaka, Pulkasa etc.); VARNA caveat added. Sentence continues from 225:21.
+- 225:23: First half ends the 225:21-22 sentence on rebirth (text adds it is no licence to judge anyone by family); second half begins the virtuous person, continuing to 225:27.
+- 225:24: 'प्रसूतो' read loosely as 'from whom sweet speech arises'; the verse is compressed here.
+- 225:27: Heaven promised for hospitality; PHAL caveat added.
+- 225:28: Distinguished family as fruit of conduct; PHAL caveat. Sentence continues in 225:29.
+- 225:30: Speaker Shiva: 'मया प्रोक्तः' with Brahma's authority cited.
+- 225:31: Description of violent conduct that the verse condemns; sentence continues into 225:32-33.
+- 225:32: 'निष्कृतिप्रज्ञः' is unclear (perhaps for निकृतिप्रज्ञः, 'deceitful-minded'); text says the sense is uncertain; rest of the verse is clear.
+- 225:33: Hell only named as the tormentor's destination, not described, so no NARAK caveat. Sentence from 225:31-32 ends here.
+- 225:34: 'अधमे' ranks a family as base; VARNA caveat and a plain no-judging statement added. Printed 'जयति' read as 'जायते' (is born).
+- 225:35: Ties low standing to past deeds; text states plainly this must never be used to judge anyone. 'एष ... बोद्धव्यो' may refer to the rule or the man; both noted.
+- 225:36: Sentence continues in the next key (225:37).
+- 225:39: Heaven promised for such conduct; PHAL caveat added.
+- 225:40: Rebirth in comfort promised as fruit of compassion; PHAL caveat added.
+- 225:41: Continuation of 225:40; freedom from affliction promised as fruit of conduct; PHAL caveat added.
+- 225:42: Parvati is the speaker (addresses Shiva as देव in 225:43); the sentence continues in the next key.
+- 225:44: Parvati addresses Shiva as विरूपाक्ष and सर्वधर्मभृतां वर.
+- 225:45: Disabilities and illness are asked about; the answer (225:49-52) uses karma-fruit language. Handled with a plain note in the text.
+- 225:46: Shiva answers Parvati from here (225:46-56).
+- 225:47: Heaven and worldly comfort promised; PHAL caveat added.
+- 225:48: Answer to the question of 225:43; rebirth as intelligent promised; PHAL caveat added.
+- 225:49: Blindness from birth is attributed to a past misuse of the gaze; karma-fruit language, with a plain note that it must not be applied to any person.
+- 225:50: Illness attributed to a lustful gaze; the verse is about the viewer's conduct, not women, so the STRI caveat was removed; text says it must not be applied to any ill person.
+- 225:51: Sexual conduct (non-graphic) tied to impotence; 'पुरुषेषु' may mean 'among men' or 'with men', both noted; KAMA caveat and a plain statement against judging anyone added.
+- 225:52: Sexual conduct and a karmic fruit (impotence) stated in the Purana's moral language; KAMA caveat added; the purpose of binding animals is not stated in the verse.
+- 225:53: Speaker taken as Parvati (vocative देवसत्तम; the verse is elliptical, read as her question and answered by 225:54); the second line is compact.
+- 225:54: Heaven promised; PHAL caveat added.
+- 225:55: Rebirth with intelligence promised; PHAL caveat added.
+- 225:56: Closing of Shiva's first answer; Parvati's next question follows in 225:57.
+- 225:57: Parvati's second question begins here and ends in 225:59; the Brahmins are described by knowledge (वेदविदुषः).
+- 225:58: 'राक्षसोपमाः' is a simile for conduct without restraint, not a human group; the sentence completes in 225:59.
+- 225:59: Completes Parvati's question that began in 225:57. Printed निर्मोहाः does not fit the contrast; Shiva's answer at 225:62 speaks of निर्होमाः (probable misreading); hedged in the text.
+- 225:60: आगमालोकधर्माणां read as आगमात् + लोकधर्माणाम् (scripture setting the bounds of worldly dharma); answers the व्रतवन्तः of 225:58.
+- 225:61: 'ब्रह्मराक्षस' is a label for fallen conduct in story language, not a human group.
+- 225:62: The phrase कालकृतोद्योगात् is obscure; sense hedged in the text. 'नराधमाः' is read as conduct-based, not birth-based.
+- 225:63: Speaker is Shiva closing his answer in 225; address is to Parvati.
+- 224:1: Chapter 224 opens with Parvati asking Shiva (speaker inferred from vocatives; Shiva answers from 224:4).
+- 224:2: Parvati's question; the structure of the chapter's answer (body, speech, mind) is taken from reading 224 in full.
+- 224:3: Parvati's question; Shiva's answer starts at 224:4.
+- 224:4: Shiva begins to answer Parvati here (vocatives देवि, उमे).
+- 224:5: 'सर्वलिङ्ग' is read as outward marks (वेश, चिह्न); the verse does not name a school.
+- 224:9: Heaven promised; PHAL caveat added.
+- 224:10: Heaven promised; PHAL caveat added.
+- 224:11: Rule on conduct towards others' wives, phrased from the men's side; heaven promised; PHAL caveat added.
+- 224:12: Marital conduct rule (non-graphic) with heaven promised; PHAL and KAMA caveats added.
+- 224:13: Heaven promised; PHAL caveat added.
+- 224:14: Heaven promised for restraint of the gaze towards others' wives; PHAL caveat added.
+- 224:16: 'अवृथापकृतः' is condensed; sense hedged in the text; this key holds three half-lines. Heaven path promised; PHAL caveat added.
+- 224:17: Parvati's question on speech, with vocatives देव, भूतपते, अनघ.
+- 224:18: Heaven promised for not lying; PHAL caveat added.
+- 224:19: Refrain promises heaven (PHAL added).
+- 224:20: 'स्वगतेन' is not fully clear; probably स्वागतेन (cf. स्वागतेनैव in 225:25); sense hedged in the text. Heaven promised (PHAL added).
+- 224:21: Heaven promised (PHAL added).
+- 224:22: Heaven promised (PHAL added).
+- 224:23: Heaven promised (PHAL added).
+- 224:24: 'विरुद्धपरिवर्जकाः' only roughly clear; heaven promised (PHAL added).
+- 224:25: Heaven promised (PHAL added).
+- 224:26: Closing verse of the speech section; no merit promised.
+- 224:27: Speaker is Parvati by the vocatives and the flow of the chapter.
+- 224:28: Intro verse; heaven promised (PHAL added).
+- 224:29: Transitional verse; the examples that follow in this chapter are on the positive side.
+- 224:30: Heaven promised (PHAL added).
+- 224:31: Restraint towards others' wives even in thought; heaven promised; PHAL added (no STRI: the verse states nothing about women's nature or duties).
+- 224:32: Heaven promised (PHAL added).
+- 224:33: Heaven promised (PHAL added).
+- 224:34: Heaven promised (PHAL added); 'अनायासाः' only roughly clear.
+- 224:35: Heaven promised (PHAL added).
+- 224:36: Heaven promised (PHAL added).
+- 224:37: Heaven promised (PHAL added); 'द्विज' appears as an object of devotion, not as a ranking.
+- 224:38: Closing verse of the heaven-path section; Parvati's next question follows.
+- 224:39: Speaker is Parvati by the vocatives; the doubt is spelled out in the following verses.
+- 224:40: Question verse; the answer follows in later verses.
+- 224:41: Question verse; the answer follows in later verses.
+- 224:42: Parvati observes differences of fortune and family; no ranking is endorsed.
+- 224:43: Parvati lists differences of appearance as her question; no judging of character by looks is endorsed.
+- 224:44: Parvati lists differences of intellect as her question.
+- 224:45: Closes Parvati's question; Shiva's answer starts at the next key.
+- 224:46: Start of Shiva's answer on karma and its fruit.
+- 224:47: Word योगीन्द्रो does not fit the sense (probably a corrupt reading, perhaps of यो रौद्रो); flagged as uncertain in the text; rest of the sense is certain; sentence continues in 224:48.
+- 224:48: Sentence continues from 224:47 into 224:49.
+- 224:49: Completes the sentence of 224:47-48; hell only named, no torments, so no caveat; sense of 'स्वरूपेण' (own or fine form) not certain, stated so in the text; line added that this must not be used to judge anyone.
+- 224:50: Hell torment and heaven are named (NARAK and PHAL added).
+- 224:51: Mentions rising from hell only as a stage of rebirth; no caveat; line added that short life must never be used to judge anyone.
+- 224:52: Ties short life to past violence; line added that this must never be used to judge anyone who died young.
+- 224:53: The phrase 'शुभेन कर्मणा देवि प्राणिघातविवर्जितः' is printed twice in the key (repetition in the text); explained once.
+- 224:55: Godhood and pleasures promised (PHAL added).
+- 224:56: Long life promised for the non-violent path (PHAL added); Shiva cites Brahma as the source.
+- 223:1: Speaker (the sages asking व्यासजी) settled by the vocatives here and in 223:2-3 and by व्यासजी's reply in 223:6; start of chapter 223.
+- 223:2: Question on higher and lower fates of the varnas by conduct; the question asks about deeds and ranks no one by birth, so no caveat.
+- 223:3: Asks how shudra and brahmin change status by action; a question about conduct, so no caveat; the व्याख्या states plainly it does not support birth-based rank.
+- 223:4: Verse by व्यासजी (settled by 223:6) setting the scene; sentence continues in 223:5-6.
+- 223:5: Sentence runs from 223:4 into 223:6; speaker व्यासजी (settled by 223:6).
+- 223:6: Speaker (व्यासजी) is settled from 'विप्राः' and 'सत्तमाः' and the flow of the chapter.
+- 223:7: Epithets of Shiva recall Daksha's sacrifice; used as honorifics only, so no HINSA added. Speaker is Parvati by context.
+- 223:8: Parvati asks, Shiva answers from 223:12; the question asks which deed changes a varna and ranks no one by birth, so no caveat.
+- 223:9: Second line (प्रतिलोमे... निवर्तितुम्) read from context as how the downward course can be turned back; a question about conduct, so no caveat.
+- 223:10: Question stage; rebirth in a lower varna is presented as the tradition's belief; a question about conduct, so no caveat.
+- 223:11: The three varnas are not named in the verse; read as Kshatriya, Vaishya, Shudra from context (marked as such). A question, so no caveat.
+- 223:12: Flagged reading निसर्गाद् checked: it is sound (by nature or birth), and Shiva states a birth-based view that 223:13-21 and 223:56-57 qualify by conduct; stated plainly, caveat VARNA; speaker is Shiva replying to Parvati.
+- 223:13: Fall by evil deed from the highest varna; caveat added.
+- 223:14: Conduct raises a Kshatriya or Vaishya to brahmin-state; the verse makes conduct decisive and ranks no one by birth, so no caveat.
+- 223:15: Brahmin abandoning his duties is born in a Kshatriya womb (tradition's belief); caveat added.
+- 223:16: Brahmin who takes up vaishya work out of greed; sentence continues in 223:17; caveat added.
+- 223:17: Completes 223:16; ranking of varnas by conduct-based fall; caveat added.
+- 223:18: Mentions niraya as a stage of fall, not a description of torments; exclusion and birth in Shudra womb is tradition's claim, caveat VARNA.
+- 223:19: Shiva speaks; sentence continues in 223:20; caveat added.
+- 223:20: Completes 223:19; varna-mixing language is tradition's; caveat added.
+- 223:21: Shudra by his own dharma enjoys dharma's fruit; conduct decides here and no one is ranked by birth, so no caveat.
+- 223:22: Elliptical verse; the syntax of 'अध्यात्मं' and its link to the following teaching is hedged in the text; the site English ('dharma and desire') misreads धर्मकामैः (those who desire dharma).
+- 223:23: Food rules including exclusion of Shudra's food (birth-based purity rule); caveat VARNA added; 'उग्र' (cruel man or a mixed jati) left open in the text.
+- 223:24: Repeats the Shudra-food censure citing Brahma's authority; caveat VARNA added.
+- 223:25: Rank-based rule about dying with Shudra's food in the stomach (a tradition's belief about afterlife); caveat VARNA added.
+- 223:26: Continues 223:25; 'no deliberation' phrase is the verse's own. Caveat VARNA added.
+- 223:27: Generalises the food-remainder rule to any giver; caveat VARNA added.
+- 223:28: Brahmin who disrespects his status or eats forbidden food falls from dvija-state; caveat VARNA added.
+- 223:29: List of faults that make a Brahmin fall; sentence continues in 223:30.
+- 223:30: Completes 223:29; वृषलीभर्ता is a birth-based marriage rule (VARNA; the text says plainly it holds no woman lower, so STRI not stacked); कुण्डाशी has two traditional senses, left open in the text.
+- 223:31: Verse names a grave wrong against the teacher's wife; kept to a brief, non-graphic gloss. Moral faults only, no ranking by birth, so no caveat.
+- 223:32: Turning point: good conduct lifts Shudra to Brahmin-state and Vaishya to Kshatriya-state; 'these deeds' points to the following verses. Conduct decides, so no caveat.
+- 223:33: Conduct that lifts a Shudra; sentence continues through 223:36. Conduct decides, so no caveat.
+- 223:34: Service to the 'elder varna' described as a conduct of the rising Shudra (the verse ranks varnas); caveat VARNA added.
+- 223:35: Continues the list of conduct for a Shudra who rises; a marital-restraint phrase is glossed briefly. Virtue list, so no caveat.
+- 223:36: Reward: Shudra becomes Vaishya-state by conduct, so no VARNA; meat is named only as restraint (वृथा, without purpose, not explained further by the verse), no offering, so no BALI.
+- 223:37: List of qualities for the rising Vaishya; sentence continues. Virtue list, so no caveat.
+- 223:38: Continues the list of conduct for a Vaishya; no caveat needed as no ranking or restriction is stated.
+- 223:39: Qualities of the rising Vaishya; no caveat needed.
+- 223:40: Result of the Vaishya's conduct: becomes dvija; the 'three-fire' rite is not detailed by the verse; 'मात्र' may be a slip for 'मन्त्र' (cf. 223:51), handled without quoting it. Conduct decides, so no caveat.
+- 223:41: Belief that conduct determines the next birth into a higher family; conduct decides, and the text says plainly it ranks no one by birth, so no caveat.
+- 223:42: Rites of the twice-born as part of the ascent; no caveat needed as no rank or restriction is stated here.
+- 223:43: Conduct of the twice-born ruler; the phrase 'गीले हाथ से देने वाला' is the verse's own word. No caveat needed.
+- 223:44: The phrase धर्मदण्डेन निर्दग्धः is obscure and possibly corrupt; its sense cannot be fixed and the text says so. Qualities of the twice-born ruler.
+- 223:45: Ruler's restraint: षड्भाग is the king's sixth-part tax, ग्राम्यधर्म sensual indulgence (named only, plain restraint teaching, so no KAMA).
+- 223:46: Householder's restraint in marital life (non-graphic); 'सदोपवासी' read figuratively and flagged in text. KAMA added.
+- 223:47: First line (वहिस्कान्तरिते...) is corrupt or obscure; second line is clear. Sense hedged in the text.
+- 223:48: Giving food to Shudras who want it, freely and without self-interest; generosity, no ranking or restriction, so no caveat.
+- 223:49: Second line (यथान्यायम् उपास्ते भैक्ष्यम् एव च) is hard to construe; hedged in the text.
+- 223:50: Death in battle for the protection of cows and brahmins; sentence continues in 223:51. Caveat HINSA added.
+- 223:51: समाविश्य (entering) has no stated object; read from the parallel of 223:41 as rebirth into a brahmin family, said so in the text. Death in battle is mentioned in 223:50, not here.
+- 223:52: Summary line of the ascent: conduct lifts those born in lower-ranked families; caveat VARNA added; sentence continues in 223:53.
+- 223:53: VARNA: verse speaks of Shudra becoming twice-born and a Brahmin falling by conduct; sentence continues in 223:54. Shiva speaks to Parvati.
+- 223:54: VARNA: Brahmin of bad conduct becomes Shudra-like; sentence about the pure-souled Shudra runs into 223:55. Printed 'देवी' read as the vocative देवि.
+- 223:55: VARNA: verse says a pure-conduct Shudra is to be honoured like the twice-born; sentence ends in 223:56.
+- 223:56: Central passage: birth, sacrament, Vedic learning and lineage denied as causes of twice-born status (predicate in 223:57); 'द्विजातिभ्यः' read as ablative of comparison, as in the Anushasana Parva parallel. No VARNA: the verse itself rejects birth as the criterion.
+- 223:57: Whole Brahmin status said to be established by conduct, not birth; no VARNA, since the verse itself rejects birth as the criterion.
+- 223:58: Shudra established in conduct reaches Brahmin-hood; Shiva states Brahman-nature is equal everywhere. No VARNA: the verse itself makes conduct decisive.
+- 223:59: Second sentence ('एते ये विमला देवि स्थानभावनिदर्शकाः') is completed in 223:60; 'एते' taken from context as the marks just described.
+- 223:60: VARNA: the person in whom Brahman abides (traditionally the Brahmin) is called a great, walking field for gifts. 'पादवत्' = having feet; the Anushasana Parva parallel reads this line with 'ब्राह्मणो' as subject, which gives the same sense.
+- 223:61: PHAL: fruit 'after death' promised for what falls in the field; the seed is not named, read from context as the gift or honour given.
+- 223:62: Householder's discipline of daily Veda recitation; sentence continues in 223:63. No caveat: plain ashrama teaching.
+- 223:63: Householder's study not to be made a livelihood; the sentence completes in 223:64. No caveat: plain virtue teaching.
+- 223:64: Brahmin-hood is to be guarded by the self-controlled; the matters in which it is guarded open 223:65. No caveat here: the restricting list is in 223:65.
+- 223:65: VARNA: care in marriage/birth relations, gifts and deeds to guard Brahmin status; closing summary that conduct moves a person between Shudra and twice-born status. Key holds three lines; first line completes 223:64.
+- 222:1: Speaker taken as the sages addressing Vyasa (vocatives ब्रह्मन्, द्विजवर्य); chapter 223:6 shows Vyasa narrating to the sages.
+- 222:2: Vyasa announces the varna duties to the sages; no caveat on the announcement itself (the duties that follow carry VARNA where they restrict by varna).
+- 222:3: Brahmin's daily religious duties; exact rite meant by 'नित्योदकी' is not spelled out. Vyasa speaks to the sages. No caveat: the verse prescribes practices and ranks no one.
+- 222:4: VARNA: occupations assigned to Brahmin (conducting rites, teaching, accepting gifts).
+- 222:6: Brahmin's equal-mindedness toward others' property and marital rule, stated in neutral, non-graphic terms; no caveat needed. Printed 'गवि' (cow) construed as printed; an editor may compare the Vishnu Purana parallel (3.8), which may read another word here.
+- 222:7: VARNA: duties assigned to the Kshatriya.
+- 222:8: VARNA: livelihood assigned to the Kshatriya (weapons, protection of the earth); not a war passage, so no HINSA.
+- 222:9: Continues 222:8 about the king's protection of the earth. Printed 'नृपते' has the form of a vocative ('O king') although the listeners are sages; it does not change the sense.
+- 222:10: PHAL: king gains desired worlds; VARNA: 'वर्णसंस्थापक'. No specific punishment named, so no DANDA.
+- 222:11: VARNA: livelihoods assigned to the Vaishya by Brahma.
+- 222:12: Religious duties of the Vaishya (study, sacrifice, gifts); permissive, ranks no one, so no caveat.
+- 222:13: VARNA: livelihood of the Shudra tied to service of the twice-born; the subject is not named in this verse and is taken from context (222:14 opens 'शूद्रोऽपि'); 'तदर्थं तेन' is loosely rendered.
+- 222:14: VARNA: religious duties of the Shudra, sacrifice limited to pakayajnas; 'तेन' read as 'by that (means)'.
+- 222:15: 'परिग्रहाः' (what is accepted or amassed) is not specified; marital rule mentioned in neutral, non-graphic terms.
+- 222:16: Sentence of common qualities continues in 222:17.
+- 222:19: VARNA: emergency (आपद्धर्म) exchange of occupations between varnas. Last quarter uncertain: printed 'शूद्रकर्माणि चैतयोः' allows Shudra work to these two, while the Vishnu Purana parallel (3.8) appears to read it as a prohibition ('न'); editor should check; the text says the sense is not settled. Referent of 'एतयोः' inferred.
+- 222:20: VARNA: limits on taking another varna's occupation in distress.
+- 222:30: Verse is one long sentence whose verb comes in 222:31.
+- 222:31: PHAL: householder attains worlds earned by his deeds (sentence from 222:30). 'बलिकर्म' read as offering of food to creatures, not animal sacrifice, so no BALI.
+- 222:33: Purposes of the wandering vipras (Veda, tirthas, seeing the earth); describes, ranks no one, so no caveat.
+- 222:38: Promises freedom from bonds and the best worlds for the householder; PHAL caveat added.
+- 222:39: Entrusting the wife to the sons or taking her along; STRI caveat added.
+- 222:42: 'भिक्षा' read from context as giving alms (it stands among the things he offers), as in the vanaprastha rules of Manu 6.7. 'बलिप्रदान' read as food-offering to beings, not animal sacrifice.
+- 222:44: Promises burning of faults and eternal worlds for the forest-dweller; PHAL caveat added.
+- 222:47: Sense of 'त्रैवर्णिक' (pertaining to the three varnas, or to the three aims if read as त्रैवर्गिक; an editor may compare the Vishnu Purana parallel, 3.9) is open and said so; the teaching (renounce all worldly undertakings) is the same either way. No VARNA: the verse ranks no one.
+- 222:49: The Vishnu Purana parallel (3.9) appears to read 'तथा तिष्ठेद् यथा प्रीतिर्' (stay so that no fondness or aversion arises); printed 'तिर्यक्षु' (towards animals) explained as printed.
+- 222:50: Verse limits alms to houses of 'praised varnas'; VARNA caveat added. Printed 'ऽभुक्तवज्जने' read as 'after people have eaten' from context.
+- 222:51: 'मात्रासङ्ग' has two possible senses; the text says so.
+- 222:52: Printed 'जुगुप्सं चैव' is irregular; read with the parallel in the Vishnu Purana (apparently 'जुगुप्सेतैव') as 'he should shun such honoured gains', not as 'avoid censure' (site English).
+- 222:54: Fearlessness after death for the one who gives fearlessness is stated as the fruit of a virtue, not merit for a rite; PHAL caveat removed.
+- 222:55: The ascetic is promised the worlds for this inner agnihotra; PHAL caveat added. 'चिताग्नि' read as the fire of the piled Vedic altar (the site English has 'pyre-fire'); the text notes both senses.
+- 222:56: Promises Brahmaloka for the practitioner of the ashrama of liberation; PHAL caveat added.
+- 221:1: Speaker unnamed in the edition; taken as Vyasa to the sages from the vocatives of the following verses.
+- 221:3: First line completes the sentence of 221:1-2 (all these to be honoured by the good householder); 'भुङ्क्ते' is active ('eats sin'), not passive as the draft had it.
+- 221:4: Speakers (the sages questioning Vyasa) settled from the vocatives 'विप्र', 'मुने'.
+- 221:13: 'परत्रार्थः' and 'अन्यः' agree with 'धर्मः': two kinds of dharma (for the beyond, fruitful here); the draft had read them as two kinds of wealth.
+- 221:14: Terse verse on the two kinds of kama (one pursued for fear of the fault of omission, one harmless); construed from 'प्रत्यवाय' as a dharmashastra term; no examples given.
+- 221:16: Very terse verse; the second line (twofold kama) cannot be construed with certainty and the text says so.
+- 221:20: Reason for the prohibition on looking at the rising/setting sun is not given by the verse; the text says so.
+- 221:23: Rule on avoiding an उदक्या (menstruating woman) is the text's purity norm; STRI caveat added.
+- 221:24: Printed 'केशभस्मसपालिकाः' read as 'केशभस्मकपालिकाः' (hair, ash, potsherds); OCR slip.
+- 221:27: The sense of 'अन्तर्जानुः' (hands within the knees) is the customary reading; the verse does not spell it out.
+- 221:31: 'भिन्न' read as broken; the verse does not decide between 'broken' and 'other'.
+- 221:33: Last quarter literally says 'the wise should offer homa in the fire' inside a list of things not done in one garment; whether the negation carries over is uncertain, and the text says so.
+- 221:35: 'तैलेन' construed with 'उपस्पृशेत्' (after a head-bath, not to touch any limb with oil); the draft had read 'one who bathed the head with oil'.
+- 221:39: List gives way to brahmins and the king as well as to the afflicted, ill, learned and pregnant; VARNA caveat added.
+- 221:40: Sentence continues into the next verse: the verb for the three places (temple, sacred tree, crossroads) comes in 221:41. Printed 'चैद्यतरुं' is a slip for 'चैत्यतरुं'.
+- 221:42: Tithi-based restraint including abstaining from women/sexual enjoyment; KAMA caveat added, kept non-graphic.
+- 221:44: The verse protects even a पुंश्चली and a पतित from abuse; no ranking is endorsed, so no caveat.
+- 221:46: The exception for teaching pupil and son is terse; text clarifies that no physical punishment is endorsed.
+- 221:47: Mentions meat (मांस) among dishes not to be cooked for oneself; BALI caveat added; the verse does not say for whom they are to be prepared.
+- 221:48: Sentence runs into 221:49 (verb and vocative are there).
+- 221:49: Sentence continues from 221:48; the forbidden plants are not named in the verse.
+- 221:50: 'गन्धवतीष्व् अप्सु' (not to sleep 'in waters having smell') cannot be construed with certainty; the text says so. Directions: आगस्त्या = south, पुरंदरी = east.
+- 221:51: First line ('ऋते दिनम्', 'परम्') is too terse to settle: either 'at night bathe only at an eclipse' or 'eclipse bathing is best'; both stated. Second line: not to wipe limbs with the garment's ends, cloth or hands.
+- 221:54: Referent of the neuter adjectives after 'वस्त्रम्' (cloth or food) is not restated; read as food defilements, with the ambiguity stated. List continues into 221:55.
+- 221:55: Mentions meat categories to avoid; BALI caveat added. Sense of 'पृष्ठमांसम्' is the common one, not spelled out here.
+- 221:57: Exception clause mentions meat preparations among foods allowed even if long kept; BALI caveat added.
+- 221:58: Second half begins the list of eating prohibitions whose verb 'न भुञ्जीत' is in 221:59 (221:60 'भुञ्जीत पुरुषः स्नातः' confirms it); the site English wrongly reads it as rules for sleeping.
+- 221:59: Continues the eating prohibitions begun in 221:58; the verb 'न भुञ्जीत' governs both verses.
+- 221:61: Condemns adultery with warnings of lost merit and life; plain moral teaching, no caveat (the earlier KAMA caveat did not fit).
+- 221:62: Sentence runs across 221:61 to 221:63.
+- 221:63: Continues the sentence from 221:62.
+- 221:64: Ablatives belong with 'पञ्च मृदः' in 221:65 (four sources here plus the fifth there); the site English wrongly reads them as water sources for rinsing.
+- 221:66: Construed as 'wiping, repeated twice' (परिमृज्य द्विर् आवर्त्य) with the orifices and head as objects; the verse does not say with what they are wiped, and the text says only what is stated.
+- 221:67: 'अवलीढे' is printed as is; its exact sense is not stated, the text says so. First half closes the rinsing rite of 221:65-66; second half continues in 221:68.
+- 221:68: The middle phrase 'स्पर्शे वास्पृष्टस्य' looks corrupt (the Vishnu Purana parallel is often read with touching a cow's back, unverified here); the text says only the certain alternatives (rinsing, seeing the sun, touching the right ear).
+- 221:69: 'पूर्व' and 'उत्तर' read as the earlier and later remedies in the ordered list of 221:68.
+- 221:70: Second half: Vedic recitation is to be avoided while lying down, on the road and while eating; the site English misreads it as avoiding sleep, travel and eating.
+- 221:71: Twilight prohibitions continue the list of 221:70.
+- 221:72: Purely ritual/personal-care rule; no caveat. The verse gives no reason for the directions.
+- 221:73: Marriage rule restricting the choice of bride (bodily defect, kinship degrees); STRI added. 'सप्तमी' and 'पञ्चमी' read as the traditional kinship degrees; the verse is terse.
+- 221:74: Rule to protect wives is read as the householder's duty; no caveat added since the verse restricts nothing for women.
+- 221:75: Purity rule about menstruation and a stated wish to avoid a daughter's birth; STRI added.
+- 221:76: Stated belief about even/odd nights and sex of the child; STRI added (KAMA dropped: one caveat for the issue). 'ज्येष्ठ' in the pada is not fully clear.
+- 221:77: Construed with 'जायन्ते' carried from 221:76 (offspring conceived at parva and twilight); the text says plainly this belief must never be used to judge anyone. Timing beliefs and the rikta-tithi rule get JYOTISH.
+- 221:78: Advice on whom to heed and whom to honour with a seat; no caveat, as the ranking is by merit, not birth.
+- 221:79: Purity rule: bathing after shaving, intercourse, visiting 'कट' ground (read as cremation ground); plain ritual. KAMA note not needed as non-explicit.
+- 221:80: Verse lists those not to be slandered or mocked; the sentence's verb comes in 221:81. 'द्विजातीनाम्' and 'पतिव्रताः' are only names in a list of the honoured, so no caveat (VARNA removed).
+- 221:81: Completes the sentence of 221:80; dress description continues in 221:82.
+- 221:82: 'वामाङ्गल्यवान्' split as 'वा अमाङ्गल्यवान्' (inauspicious dress). Sentence continues in 221:83.
+- 221:83: List of whom not to befriend includes 'वयोजातिदूषितैः' (age or birth); VARNA added. List continues in 221:84.
+- 221:84: Continuation of the list of unsuitable companions; 'निस्वैः' (poor) and 'अधम' read as conduct and association, not worth; no caveat added.
+- 221:85: Plain rule of hospitality and respect; no caveat. 'उत्तिष्ठेत्' is read as rising to greet.
+- 221:86: First foot read with 221:85: the honoured guests returning after a year's absence; second half begins the household worship continued in 221:87.
+- 221:87: Oblation sequence begins; sentence continues in 221:88.
+- 221:88: Oblation sequence; 'बहुबलि' is read as an offering-portion, not an animal offering; BALI not added.
+- 221:89: Transitional verse; speaker refers to an earlier teaching on daily order (not checked in text). 'वदत' read as 'वदतः' (hear from me as I speak), a lost visarga.
+- 221:90: Ritual portions to Parjanya, Apas, Dharitri 'मणिके'; the sense of 'मणिक' as a water vessel is the common reading, not stated by the verse.
+- 221:91: Ritual list of recipients; no caveat. Sentence continues in 221:92.
+- 221:92: Completes the list of recipients of the daily oblation; placement 'उत्तरतः' is as printed, with 'वा' leaving the exact arrangement unclear.
+- 221:93: Mantra-phrase after 'वायव्यां' ('यक्ष्मैतत् तैति') is garbled in the text; it is not reconstructed and the text says its sense is uncertain.
+- 221:94: Closing of daily rite: water mixed with food remnants, then salutation to gods and brahmins; plain ritual, VARNA removed (the verse does not rank or restrict), the text keeps one sentence on respect for all.
+- 221:95: Hand-tirtha rule for rinsing; plain ritual. Reasons for the names are not given by the verse.
+- 221:96: Pitrya tirtha of the hand and the Nandimukha exception, as construed; the nature of Nandimukha is the well-known meaning, not stated in the verse.
+- 221:97: Completes the list of the four hand-tirthas; the verse gives no reason for the names.
+- 221:98: Rule that these hand-tirthas always be used; compact wording, read as construed.
+- 221:99: Which tirtha serves which rite; 'जितेन' looks corrupt, but the verse's pattern and 221:100 settle the sense (Prajapatya rite with its own tirtha); the word itself is not glossed.
+- 221:100: Nandimukha rite uses the Prajapatya tirtha; its nature as an auspicious shraddha is the well-known meaning, not stated in the verse.
+- 221:101: Etiquette rules: not carrying water and fire together, not stretching feet toward elders and deities; no reason given by the verse.
+- 221:102: Long three-line verse of small prohibitions; sense of 'धयन्तीं गां' follows the common reading and no reasons are given by the verse.
+- 221:103: Choosing a place to live; the four named things are counted from the printed list (lender, physician, Vedic scholar, a river with water).
+- 221:104: Choice of a kingdom to live in; king's qualities listed, no punishment or varna rule.
+- 221:105: Choice of a place by the character of its people; four qualities counted from the printed words (united, just, peaceful, free from envy).
+- 221:106: 'प्रायशः' is read with 'नातिमानिनः'; herbs mentioned only as availability in a good region, so no caveat.
+- 221:107: Three signs of a place not to live in; 'जिगीषुः' is not identified by the verse and is left general.
+- 221:108: Closing marks of a good place to live; qualities of company, king and soil, no caveat.
+- 221:109: Transitional verse closing the residence teaching and opening the rules on food; 'मया' is the speaker, व्यासजी.
+- 221:110: Rules on food kept over time; the grammatical reading of 'अस्नेहा अपि ...विक्रियाः' follows the verse's wording, with some compactness. Not medical advice.
+- 221:111: List of permitted and forbidden animals as food; identification of 'गोधा', 'श्वाविद्', 'शल्यक' is uncertain; BALI added for the meat rule.
+- 221:112: Meat permitted in stated cases (shraddha remnant, medicine); BALI caveat added.
+- 221:113: Sentence runs across 221:113-114; the verb is in 114.
+- 221:114: Completes the sentence begun in 221:113.
+- 221:116: Verb of the sentence ('शुद्धि') is carried over from the preceding verses.
+- 221:118: Subject of 'उपघातवताम्' is not named in the verse; the text says so.
+- 221:120: Pure things list includes a woman's mouth; STRI caveat added.
+- 221:121: First compound 'रथ्यागमनविज्ञानम्' is uncertain as printed; the text says so. Sentence completes with 'शुचि' in 221:122.
+- 221:122: 'अन्तः प्रभूतम्' and 'वृद्धान्तर' partly uncertain, stated in text; main sense clear. STRI caveat added.
+- 221:124: Sentence runs across 221:124-125; the instruction for food is in 125.
+- 221:125: 'औदुम्बर' taken as copper vessels (traditional gloss); verse does not state it.
+- 221:127: Meat killed by Chandalas or beasts of prey called pure; BALI caveat; the verse ranks no one, so no VARNA. List continues into 128.
+- 221:128: 'गोतृप्तिदं पयः' read as water enough to satisfy a cow (not milk, as the English has it). Verb comes in 221:129.
+- 221:129: Completes the sentence begun in 221:128. 'वत्सस्य च आननम्' construed with 'मातुः प्रस्रवणे मेध्यम्' (221:130): the calf's mouth is pure while the mother's milk flows; the site English reads it as 'not the calf's'.
+- 221:130: 'मातुः प्रस्रवणे मेध्यम्' completes 'वत्सस्य च आननम्' of 221:129 (the calf's mouth is pure during the milk-flow).
+- 221:131: Sentence runs across 221:131-132; the verb 'आचामेत' is in 132.
+- 221:132: Second half joins 221:133 (road mud and water touched by others are purified by wind); the 'द्वि' of 'द्विरथ्या' is unclear and the text says so.
+- 221:133: Opening half completes 221:132 (road mud and water); continues in 221:134.
+- 221:134: Completes the food-purification rule begun in 221:133; the three-night fast applies to eating unknowingly (221:135).
+- 221:135: Fast limited to eating unknowingly; touch list (menstruating woman, woman after childbirth, antyavasayin) needs VARNA and STRI. 'वावलग्नाम्' unclear, stated in the text.
+- 221:136: Bath after touching the persons listed in 221:135 and corpse-carriers; VARNA and STRI caveats.
+- 221:138: The reason for the five clods is not given in the verse; stated as unknown.
+- 221:140: Women without husband or son listed among those not to be spoken with; STRI caveat and plain statement. The instrumental list of revilers construes with 221:141.
+- 221:141: Purification by looking at the sun after contact with revilers (instrumental of 221:140) and after seeing the listed persons; STRI caveat. 'संन्यस्तम्' in this list is unclear, stated in text.
+- 221:142: List of persons whose sight needs purification (outcaste, eunuch, naked, woman after childbirth); VARNA and STRI caveats. Sentence runs 141-143.
+- 221:143: 'पाखण्ड' and 'भिक्षु' appear in a touch-purity list; NINDA caveat added. Verb 'संस्पृश्य' is in 221:144.
+- 221:144: Continues the list of touch-purity; outcaste, fallen, menstruating woman named; VARNA and STRI caveats.
+- 221:145: First half adds two men in birth or death impurity to the touch list; second half begins the sentence completed in 221:146. The verse ranks no one by birth, so no VARNA.
+- 221:146: 'नराधमः' is the predicate of the relative clauses (neglect of daily rites), so it is about conduct, not birth.
+- 221:147: Impurity period after birth or death given by varna; VARNA caveat. Continues in 221:148.
+- 221:148: Unequal impurity periods by varna; VARNA caveat. Continues 221:147.
+- 221:149: Plain funeral ritual; no caveat needed.
+- 221:150: Plain funeral ritual; days exactly as printed.
+- 221:151: Plain funeral ritual; no caveat needed.
+- 221:152: 'स्पर्श एव ... उभयोः' and 'अन्वर्थम्' cannot be settled; list of self-willed deaths (weapon, rope, fire) begins; ATMA caveat added.
+- 221:153: Lists deaths by poison, fasting to death, etc. as cases for impurity rules; ATMA caveat added. Sentence runs 152-154.
+- 221:154: Which death takes immediate purity and which three days is not settled by the verse; stated plainly.
+- 221:155: Completes the sentence from 221:154.
+- 221:156: Rule mentions only the birth of a son; stated as printed. Last key of the chapter's purity section in this batch.
+- 221:157: 'pūrvajanmavataḥ' read as 'of the earlier birth', in line with 221:155 (pūrvaśaucam). Tied to 221:154-156.
+- 221:158: VARNA: the periods of impurity differ by varna (see 221:147-148); the explanation does not endorse ranking by birth.
+- 221:160: PHAL: the verse calls such a gift imperishable ('अक्षयम्').
+- 221:161: Sentence continues in 221:162 (verb kuryuḥ). Statement is addressed to all varnas ('sarve varṇāḥ'), so no VARNA caveat.
+- 221:162: Sentence continues from 221:161.
+- 221:164: 'तत्' here answers 'येन' of 221:163; the last quarter begins the sentence completed in 221:165.
+- 221:165: PHAL: the verse promises dharma, wealth, desire and welfare to the householder who so acts; sentence from 221:164.
+- 221:166: PHAL: list of benefits (removal of sin, health, fame, strength) attributed to the teaching; continues from 221:165.
+- 221:167: PHAL: heaven promised for practising the teaching; the verse lists all four varnas as practitioners.
+- 221:168: Sentence continues in 221:169. Printed 'श्रेयोभिकाङ्क्षिभिः' read as śreyo-'bhikāṅkṣibhiḥ.
+- 221:169: PHAL: freedom from all sin and honour in heaven promised to one who practises it.
+- 221:170: NINDA: the verse lists the unfit recipients (non-believer, hypocrite, fool, sophist); caveat added. Closes the householder-conduct section of ch. 221.
+- 220:1: Speakers inferred: the Naimisha sages ask Vyasa (vocative tapodhana); the answer follows in 220:2.
+- 220:2: Speaker settled by 220:1 (sages ask) and the vocative munishardulah: Vyasa answers.
+- 220:3: Printed 'svavaraṇoditam' read as svavarṇoditam (OCR slip); not quoted. VARNA: the verse assigns mantra-ful shraddha to brahmins, kshatriyas and vaishyas by their own varna rules; caveat added.
+- 220:4: VARNA+STRI: shraddha without mantra and fire assigned to women and lower varnas, 'on the instruction of brahmins'; caveats added.
+- 220:5: Sentence continues through 220:6-7; verb 'dātavyam' in 220:8.
+- 220:6: Sentence continues from 220:5 and through 220:7.
+- 220:7: Syntax: 'sveṣv anujñāpiteṣu' read as 'in one's own homes and in places permitted'; sentence continues in 220:8.
+- 220:8: Place names kept as printed; no judgement of peoples. Sentence runs into 220:9-10 (verb 'na deyam' in 220:10).
+- 220:9: Place names (kumārya, taṅgaṇa, kratha) unidentified; sentence continues into 220:10.
+- 220:10: Completes the sentence begun in 220:8. 'uḍupakṣaye' read as uḍupa-kṣaye, the moon's waning (the new-moon time; cf. candrakṣaye in 220:56).
+- 220:11: Syntax of 'manuṣyaiḥ saha gīyate' is loose; sense from context. Sentence continues in 220:12.
+- 220:12: Names dvijas as performers but neither ranks nor excludes anyone; plain ritual, so VARNA removed.
+- 220:13: Plain ritual (even number of brahmins at a vṛddhi-śrāddha); no ranking by birth, so VARNA removed.
+- 220:14: The 15 days of Kanya (Pitrpaksha) is from the well-known tradition; the verse gives only the sun in Kanya and fifteen days.
+- 220:15: PHAL+JYOTISH: results promised for shraddha on particular tithis. 'dvipadapradā' sense inferred; 'śatrunāśinī' is read as weakening of foes, not as a rite against anyone.
+- 220:16: PHAL+JYOTISH: tithi-wise results (fortune, respect, leadership, intelligence) promised for shraddha.
+- 220:17: PHAL+JYOTISH+STRI: tithi results; 'striyaḥ' named as a result for the performer on navami.
+- 220:18: PHAL+JYOTISH: results by tithi (victory on dvadashi; the list of benefits belongs grammatically to trayodashi in 220:19, with verb avāpnoti).
+- 220:19: PHAL+JYOTISH: long life or lordship promised for trayodashi shraddha; completes the list from 220:18.
+- 220:20: Sentence continues in 220:21 (verb: kāryam, chaturdashi).
+- 220:21: Completes the sentence of 220:20; the amavasya sentence continues in 220:22.
+- 220:22: PHAL: all desires and endless heaven promised to the performer on amavasya. 'mama' is Vyasa's own pronoun.
+- 220:23: Meaning of 'haviṣyānna' kept general (sacrificial food); the list of durations continues through 220:29.
+- 220:24: BALI: fish-flesh and deer meat named as shraddha offerings with durations of satisfaction; caveat added. Sentence continues through 220:29.
+- 220:25: BALI: hare, bird and pig meat named with durations; plain description, no instruction.
+- 220:26: BALI: goat, antelope and ruru-deer meat named; exact species of 'aiṇeya' and 'ruru' kept general.
+- 220:27: BALI: cow meat (gavyaṃ māṃsam) and ram meat named; sensitive. The text's own tension with 220:171 (cows especially forbidden) is stated, not resolved.
+- 220:28: BALI: meat (vādhrīna) named among offerings. 'vādhrīna' and 'loha' are animals whose flesh is offered (both recur in 220:186 as vāghrīṇasa and loha); exact species not identified. Sentence continues in 220:29.
+- 220:29: BALI+PHAL: fish (rohita) named; endless satisfaction and sons promised. 'tṛptiyogaṃ sutāṃs tathā' read as two objects of prayacchanti, with pitṝṇām in 220:30. Tension with 220:190 (rohita forbidden) stated.
+- 220:30: gayāśrāddhaṃ ca read as the last item of the endless-satisfaction list of 220:28-29; the sesame sentence is a new one, continued in 220:31. 'Gayāśrāddha' identified as shraddha at Gaya from tradition only.
+- 220:31: PHAL: imperishable result for gifts of sesame/jaggery/honey. The second line is the well-known pitṛ-gāthā (the ancestors' wish for a descendant who offers water); words 'naḥ'/'no' are the ancestors' own.
+- 220:32: The whole verse continues the pitṛs' wish begun in 220:31b ('yo no dadyāt' governs the pāyasa line). Sentence continues into 220:33.
+- 220:33: Nakshatra-fruit promise (PHAL, JYOTISH); marriage to a 'गौरी' kanya as a path to sons (STRI): the verse does not give her age.
+- 220:34: Nakshatra-wise fruits of shraddha (PHAL, JYOTISH). सौम्य is read as Mrigashira (traditional identification).
+- 220:35: Nakshatra-wise fruits (PHAL, JYOTISH).
+- 220:36: Nakshatra-wise fruits (PHAL, JYOTISH).
+- 220:37: Nakshatra-wise fruits (PHAL, JYOTISH).
+- 220:38: Nakshatra-wise fruits (PHAL, JYOTISH). 'ता' read as the Anuradhas (fem. pl.).
+- 220:39: Nakshatra-wise fruits (PHAL, JYOTISH). 'उत्तरासु' is read as Uttarashadha from the sequence.
+- 220:40: Nakshatra-wise fruits (PHAL, JYOTISH). 'वारुणे' is read as Shatabhisha and 'प्रौष्ठपद्याम्' as Purva Bhadrapada (traditional identifications).
+- 220:41: Nakshatra-wise fruits (PHAL, JYOTISH). 'कुप्य' read as base metal goods, the usual traditional sense; the verse does not define it.
+- 220:42: Summary of the nakshatra list (PHAL, JYOTISH); the sentence's instrumental agent (icchatā) is in 220:43a.
+- 220:43: 43a completes 220:42 (icchatā = agent of deyāni); 43b starts a new sentence ending in 220:44; merit promised (PHAL); sun in Kanya as the auspicious time (JYOTISH).
+- 220:44: Continuation of 220:43; promised fruit (PHAL), sun in Kanya (JYOTISH).
+- 220:45: 45a completes the nāndīmukha sentence of 220:44; 45b is the subject list of 'piṇḍam icchanti pitaraḥ' in 220:46a. The neuter adjectives cannot qualify pitaraḥ directly; read as 'in every realm and form'.
+- 220:46: 46a is the verb of the list in 220:45b; 46b runs into 220:47. The text's own count of 16 days here vs 15 in 220:14 is stated, not resolved. 'पितृपक्ष' is the well-known name, not in the verse.
+- 220:47: Sentence runs from 220:46 through 220:47 into 220:48; merit equated with Rajasuya/Ashvamedha (PHAL).
+- 220:48: Fruit-promise sentence begun in 220:47 (PHAL); the verb 'अर्चयेत्' is in this key. 48b opens the sentence completed in 220:49a.
+- 220:49: Heaven promised for honouring ancestors (PHAL); 49b begins the sentence completed in 220:50a. 'पितृराज' is Yama in tradition; the verse does not name him.
+- 220:50: Completes the sentence begun in 220:49b; continues into 220:51; the arrival of the pitrs is inferred from context, not stated in this key.
+- 220:51: Sentence from 220:50 completes here; the 'curse' is as the verse states, framed as the Purana's warning. Meanings of अष्टका and मन्वन्तरा are the traditional ones, not given in the verse.
+- 220:52: Grammar is elliptical: the list continues from 220:51 and the verb is in 220:53.
+- 220:53: Sentence from 220:52 completes here. The three-ancestor pinda detail of parvana is the traditional understanding, not in this verse.
+- 220:54: Rule of shraddha without pinda on certain days; plain ritual.
+- 220:55: 'अक्षय तृतीया' is the well-known name of Vaishakha shukla tritiya, not stated in the verse.
+- 220:56: Plain ritual list of dates; payasa as offering.
+- 220:57: Plain ritual rule; the qualification of the invited guest is by learning and rite in the verse.
+- 220:58: Plain ritual condition; the mention of meat in earlier verses (24-27) belongs to those verses, no BALI here.
+- 220:59: Plain ritual rule. The verse does not name who performs the shraddha for the childless relative; whether 'aputrasya' also qualifies the elder brother is left open.
+- 220:60: Plain ritual detail; 'ब्राह्मणों की संख्या' is inferred from context, not a printed word.
+- 220:61: Sentence runs from 220:61 into 220:62 (verb 'दद्यात्'). The Mimamsa remark on 'ऊह' is the well-known technical sense, kept brief.
+- 220:62: Sentence runs from 220:61 into 220:62. Funeral-stage ritual; plain description.
+- 220:63: Unequal impurity periods by varna (VARNA caveat added); stated plainly as the Purana's description of its time.
+- 220:64: Sentence runs into 220:65. Plain ritual order.
+- 220:65: Printed word before 'परतरम्' is clipped (OCR slip); sense is certain.
+- 220:66: Plain ritual description of the preta-to-pitr transition as the Purana's belief.
+- 220:67: Count mismatch in the verse (twofold, then threefold) is explained in the text. The nature of 'अमूर्त'/'मूर्तिमान्' is not described.
+- 220:68: Speakers here: the Naimisha sages ask Vyasa (vocatives 'द्विजसत्तम', 'वदतां वर').
+- 220:69: Sentence runs into 220:70. Plain ritual description.
+- 220:70: Plain ritual details; 'अपसव्य' and 'अयुजः' explained in their standard senses.
+- 220:71: Bridging verse; no ritual detail given in this key.
+- 220:72: Plain ritual; the three ancestors 'father, grandfather, great-grandfather' is the traditional reading, not named in the verse.
+- 220:73: Plain ritual; only the opening words of the mantra are in the verse.
+- 220:74: Shraddha rule for women; sapindikarana absent without a son (STRI caveat added).
+- 220:75: Annual ekoddishta for a woman; plain ritual rule, no caveat needed. The performers are named only in the next key.
+- 220:76: The repeated 'सुताः' is not certain in sense; the explanation says so.
+- 220:77: Half-sentence: the verb 'पूजयेयुः' is in 220:78. Traditional senses of पुत्रिका and द्व्यामुष्यायण are given as tradition, not from the verse.
+- 220:78: Statement about women performing shraddha without mantras (STRI). Verb 'पूजयेयुः' belongs to the previous key's sentence.
+- 220:79: Rite to be done by men of the dead person's own jati (VARNA caveat). 'वाहाद्याः' (carrying the body and the rest) may be an OCR slip for 'दाहाद्याः' (cremation and the rest); either way the funeral rites are meant.
+- 220:82: Sentence runs into 220:83, which carries the verb.
+- 220:83: The term लेपभुज is given by its literal sense; the traditional gloss is marked as tradition.
+- 220:84: Sentence runs into 220:85.
+- 220:87: The sense of 'अनुलेपभुजः' is not defined in the verse; read from the name.
+- 220:88: Verb 'समाप्यायते' is in 220:89.
+- 220:90: The word 'पिशाचत्वम्' names a state in the Purana's account of rebirth, not a human group.
+- 220:91: Sentence runs into 220:92.
+- 220:92: Sentence runs into 220:93.
+- 220:93: Sentence runs through 220:94 into 220:95.
+- 220:94: 'संमार्जितजलाशिनः' read as those nourished by the water of sweeping and wiping the ground. Sentence runs into 220:95.
+- 220:95: Sentence runs into 220:96.
+- 220:96: Sentence runs into 220:97.
+- 220:97: Sentence runs into 220:98.
+- 220:98: Read 'ते न' as 'तेन' (correlative of 'यत् श्राद्धम्' in 220:97): ill-gotten shraddha satisfies those born as Chandala, Pulkasa etc.; the site English ('does not satisfy') follows the split. Names births in the account of rebirth; VARNA caveat. Sentence runs into 220:99.
+- 220:99: Sentence runs into 220:100.
+- 220:100: Merit promised to the performer (PHAL). Choosing learned, self-controlled brahmins as guests is plain shraddha rule; no ranking by birth in the verse. Sentence runs on to 220:104.
+- 220:101: Names like त्रिणाचिकेत, त्रिमधु, त्रिसुपर्ण are given as tradition associates them with Vedic recitations; the verse does not define them. Sentence runs on to 220:104.
+- 220:102: 'नियोक्तव्याः' in 220:104 carries the verb for the list; 'भोजयेत्' here has its own object.
+- 220:103: The words द्रोणपाठक and मण्डलब्राह्मण are not explained by the verse; left as printed. Sentence runs to 220:104.
+- 220:104: Guest qualifications are learning and conduct ('पङ्क्तिपावनाः'); no ranking by birth in the verse, so no caveat. Sense of 'अकल्पः कल्पसंतुष्टः' is uncertain and said so.
+- 220:106: Mentions sexual restraint around the rite in non-graphic terms (KAMA caveat). Sentence runs into 220:107.
+- 220:107: Harsh warning about breaking restraint around shraddha; described briefly and non-graphically (KAMA). Sentence runs into 220:108.
+- 220:108: Printed 'अप्रथमम्' ('not first') conflicts with the context (220:105 invites the day before; 220:109 allows the same day as fallback); the explanation gives the contextual sense and says the word is uncertain. Harsh warning kept brief (KAMA). Sentence runs into 220:109.
+- 220:109: Sentence runs into 220:110. The phrase 'योषित्प्रसङ्गिनः' refers to men given to women; no separate caveat.
+- 220:111: Sentence runs into 220:112.
+- 220:112: Promise that one yogi among the guests carries the host and eaters across (PHAL). The gatha begins in 220:113.
+- 220:113: The ऐल of the verse is named only as 'ऐल' King; no further identification added. The gatha runs through 220:116.
+- 220:114: Rhinoceros meat named as an oblation in the Purana's description (BALI caveat). Sentence runs into 220:115.
+- 220:115: Meat (rhinoceros) named as best oblation in the gatha (BALI). Sentence runs into 220:116.
+- 220:116: First half ends the gatha: the pitrs wish for the rhinoceros meat, all but the horn, from head to foot (BALI). Whether the second half is still the gatha or Vyasa's rule is not certain; the sense is the same. Sentence runs into 220:117.
+- 220:117: Sentence runs into 220:118.
+- 220:118: Shraddha framed as the means to all wishes and release from sin (PHAL). The Vasus/Rudras/stars are objects of 'प्रीणयन्ति' in 220:119. Sentence runs into 220:119.
+- 220:119: List of boons (long life, offspring, wealth, learning, heaven, liberation, pleasure) promised for shraddha (PHAL). Sentence runs into 220:120.
+- 220:120: Kingdom promised as fruit of shraddha (PHAL); times of day compared without a stated reason. Sentence runs from 220:119.
+- 220:124: Elliptical verse; exactly which part of the nityakriya is meant is not stated. 'सत्तमाः' may be nominative (the best authorities) or a vocative; the text notes both.
+- 220:125: First half ('पृथक्त्वेन', 'पूर्वं च पूर्ववत्') records two further opinions very tersely; the text says it does not specify what 'separately' refers to.
+- 220:127: Start of the list of persons to be excluded from shraddha (by conduct, bodily features and illness); LAKSHAN caveat added. 'वणिक्पथः' read as one living by trade.
+- 220:128: List of bodily conditions to be avoided at shraddha; LAKSHAN caveat added, and the text says plainly that no one should be judged by body or illness.
+- 220:129: List continues; mixes bodily marks, conduct, birth and occupation; LAKSHAN and VARNA caveats added. 'निराकृतिः' left open in the text.
+- 220:130: Exclusion by marriage order and birth; VARNA and STRI added. English reverses the roles of parivitti and parivetta; the text follows the Dharmashastra sense.
+- 220:131: Exclusion list continues (marital status, paid teaching); VARNA and STRI added. 'दिधिषू' read in the Dharmashastra sense of a remarried woman.
+- 220:132: Exclusion list (occupation and conduct); no birth-based item, so no VARNA caveat; the text states plainly that no one is to be judged by occupation or birth.
+- 220:133: Exclusion list (conduct, office, ignorance); no birth-based item, so no VARNA caveat. Whether 'राज्ञः' governs both 'पुरोहितः' and 'भृत्यः' is not certain.
+- 220:134: Exclusion list (conduct and occupation); no birth-based item, so no VARNA caveat. 'पर्वकारः' sense uncertain; stated in the text.
+- 220:135: Closing verse of the exclusion list; VARNA caveat added. The reason for the exclusions is not stated in the verse.
+- 220:136: General moral maxim after the exclusion list; no caveat.
+- 220:140: Merit promised for giving cloth at shraddha; PHAL added. Verse 220:146 tells to avoid silk (कौशेय), which this verse lists as a gift; the text states the tension without resolving it.
+- 220:142: Printed 'न यन्ति' is read as 'नयन्ति' (carry), which the second half (satisfaction reaches the departed) requires; the English follows the same sense.
+- 220:145: Merit of reciting the mantra; PHAL added.
+- 220:146: The verse tells to avoid silk (कौशेय) while 220:140 lists silk among gifts; the text states the tension without resolving it.
+- 220:148: 'यस् तु जीवति' read as 'whichever of the pitrs is living' (fed instead of receiving a pinda), not as the English 'one whose father is living'.
+- 220:149: Rite for results (enjoyment, offspring); PHAL added. 'मध्यमम्' read as the middle pinda of the three.
+- 220:150: Rite for results (lustre, wisdom, fame); PHAL added.
+- 220:151: Rite for results (long life, a school for boys); PHAL added. The sense of 'कुमारशाला' is not certain; the offering to cocks is food, not slaughter.
+- 220:152: 'अग्रतः' may mean 'first' or 'in front of the Brahmins'; the text gives both. 'कामम् उद्ध्रियताम् इति' read as the Brahmins' words of permission.
+- 220:154: Chickpeas (चणक) are permitted here but listed among forbidden items in 220:168; the text states the tension without resolving it.
+- 220:155: Second half: 'प्रसातिकां सतूलिकां' cannot be settled (possibly a grain plus an unclear or corrupt word); the text says so. First half (grains for arghya) is clear.
+- 220:156: Fruit list begins; 'क्षीरम्' in a list closed as 'फलजातानि' (158) may be milk or a milky fruit; the text leaves it open.
+- 220:157: Fruit list continues; plant identifications are traditional and a few are uncertain.
+- 220:158: 'कस्त्वारुर् वारकान्' not clearly identifiable (perhaps a corruption of कर्कारु and उर्वारुक); the text says only that the names are unclear.
+- 220:159: The sense of the 'मूर्मुर' part of 'फाणितमूर्मुरम्' is uncertain (English: puffed rice); the text says so.
+- 220:162: Flower names as printed; some compounds ('मल्लिकाबाणबर्बरी', 'वृन्ताशोकाटरूषम्') are run together and their splitting is uncertain.
+- 220:163: Sense (flowers fit for shraddha, objects of दद्यात् in 161) is clear; 'पावन्तीं' and 'मृगम्' cannot be identified and the text says so.
+- 220:165: 'मांसी' is a fragrant root (jatamansi), not meat, so no BALI; 'कुक्कुटी' sense is uncertain.
+- 220:166: 'ग्रन्थिपर्णी' and 'सुन्दरी' identifications not settled by the verse; the text says so.
+- 220:167: Plain ritual list; identities of श्रीवास and ऋषिगुग्गुल are not stated in the verse.
+- 220:168: Prohibition list; some names unidentified. 220:154 lists चणक as permitted while this verse forbids it; the text states the tension without resolving it (196 repeats मसूर/कोद्रव as forbidden).
+- 220:169: 'स्त्रैणम्' read as woman's (human) milk in a list of milk sources; plain ritual rule, no caveat.
+- 220:170: Prohibition list; several plant names unidentified in the verse.
+- 220:171: Avoidance list that names animals (fish, boar, tortoise, cows); no offering of meat is prescribed here, so no BALI. Verses 24, 25 and 27 of the same chapter permit fish, boar and cow meat; the text states the tension without resolving it. Verb of the perfume names sits in 172.
+- 220:172: Pure list; several names unidentified; the verb of the second line comes from the neighbouring verses.
+- 220:173: Pure list; verb comes from 174; plant names left unidentified.
+- 220:174: Names onion/garlic among prohibited items for shraddha; stated only as the Purana's rule, not as advice to the reader.
+- 220:175: Sentence spans 175-177; verb for the second line comes from 177; names unidentified.
+- 220:176: List; verb in 177; 'वटानि' sense uncertain; plant names unidentified.
+- 220:177: Verb of the earlier list; 'आरनाल' sense follows common use; no caveat for plain rule.
+- 220:178: 'सूक्ष्मम्' (thin, fine) is not explained further by the verse; the prohibition continues in 179.
+- 220:179: Sentence spans 179-180; verb for the second line sits in 180; 'फणिश' unidentified.
+- 220:180: Whether the second line (pomegranate, pippali, dry ginger, ginger, tamarind) is avoided with 'वर्जयेद्' or used with 181's 'नियोजयेत्' cannot be settled: 156 permits pomegranate, 175 forbids the three pungents; the text says so.
+- 220:181: Names of items to be used; 'आदीन्' signals an open list; continues in 182.
+- 220:182: Sentence continues in 183 (देयानि); 'रसाल' sense not given by the verse.
+- 220:183: Sentence spans 182-184.
+- 220:184: Asura/deva named as story categories of food, not people; sentence runs 182-185 ('देवभोज्यानि' is in 185).
+- 220:185: Meat named as shraddha material (BALI); first line completes 184; the chapter elsewhere forbids boar and other meats (25 vs 190), stated as the text's own tension.
+- 220:186: Meat in shraddha (BALI); sense (meats to be used) is clear, but several animal names in 'शिवालावकराजीवमांसम्' and the second line cannot be identified, as the text says.
+- 220:187: Meat in shraddha (BALI); 'खड्ग' = rhinoceros (cf. 114-115); 190 forbids 'रोहित', so the text conflicts with itself, stated plainly.
+- 220:188: Sentence spans 187-188; 'मया' read as व्यासजी, who addresses the sages as विप्राः and cites Varaha as authority; meat in shraddha (BALI).
+- 220:189: Warning of Raurava hell (NARAK); 'मया' read as व्यासजी (as in 188); list follows in 190.
+- 220:190: Forbidden list of creatures; 'रोहित' conflicts with 29 and 187-188, 'शूकर' with 25; tension stated as the text's.
+- 220:191: Forbidden list; two names unidentified; no offering of meat is prescribed, so no BALI.
+- 220:192: Forbidden list; some names unidentified; 'सुदुर्ग्रहान्' has two possible senses.
+- 220:193: Sentence continues in 194 where the Raurava consequence is stated; names partly unidentified.
+- 220:194: Raurava hell and the fall of the ancestors (NARAK); sentence runs to 195.
+- 220:195: Hell consequence for ancestors (NARAK); a new list begins in the second line, verb in 197.
+- 220:196: Pure list; verb is in 197; several names repeat earlier lists; not all names are identifiable.
+- 220:197: Sentence runs from 195 through 198; hell consequence (NARAK); 'तालिनी' unidentified.
+- 220:198: Hell named पूयवह (NARAK); sentence from 197; its object (things forbidden by Varaha) is the first line of 199.
+- 220:199: Hyperbolic comparison about eating one's own flesh (ATMA caveat); not a prescription; sentence runs into 200-201.
+- 220:200: Sentence continues into 201 (the verb and the penance).
+- 220:201: Penance list is plain ritual (taken as the text's description, not advice); sentence from 200.
+- 220:202: The compound 'भोज्यान्नभोज्यसंभुक्ते' is probably corrupt, but the context (200-201) fixes the case it describes; penance described as the Purana's ritual.
+- 220:203: 'विष्णुभक्तैः विशेषतः': stress on Vishnu-devotees; sentence continues in 204.
+- 220:204: Closing merit of the shraddha: pleasing all beings from Brahma to a blade of grass (PHAL).
+- 220:205: Question by the sages to व्यासजी (speaker inferred from 'वद' and the frame); 'द्वौ पितरौ पितुः' read as the father's father and grandfather.
+- 220:206: Plain ritual rule; answer to 205.
+- 220:207: Question by the sages to व्यासजी ('ब्रह्मन्', singular 'त्वम्').
+- 220:208: Plain ritual rule; answer to 207.
+- 220:209: Plain ritual rule; the clause on सपिण्डीकरण and पार्वण is read as applying to the case just described.
+- 220:210: Phala-shruti (PHAL): growth in life, wealth and sons promised for following the rite.
+- 220:211: Phala-shruti (PHAL): ancestors said to eat the food for three yugas when this chapter is read at shraddha times; 'त्रियुगम्' not explained by the verse.
+- 220:212: Closing verse of the Pitrimedha shraddha-kalpa; speaker taken to be Vyasa. Merit (papapaha, punyavivardhana) promised for hearing and reciting; PHAL added.
+- 219:1: Speaker line missing in this edition; the question is put by the sages (inferred from 219:2-5).
+- 219:2: Speaker (Vyasa) and listeners (sages) settled by the frame and the singular vocative in 219:4; the edition drops speaker lines.
+- 219:3: Sentence is a preview ('yatha tatra') completed by the story; Varaha is named in 219:2 and 219:4, not in this verse.
+- 219:4: The sages address Vyasa (singular vocative); speaker line missing in this edition.
+- 219:5: Tirtha given the epithet bhukti-mukti-phala-prada inside the sages' question; no deed or merit is promised here, so no PHAL (removed).
+- 219:6: Words 'divyamanusha' kept as printed; the verse gives no further explanation of the two kinds.
+- 219:7: Verb of the sentence (ucuh) is at the end of this key; what they said is in 219:8.
+- 219:8: Speakers are the assembled pitrs, as 219:7 states; the sentence of 219:7 (ucuh) governs this verse.
+- 219:9: 'Prabhutve ... varayami' left in the verse's own terms; marriage is not stated here, only later in the chapter. First-person 'I' is in the maiden's reported words.
+- 219:10: The verse gives three names (Urja, Svadha, Koka); the Svadha shraddha-call is marked in the text as well-known context, not as this verse's content.
+- 219:11: Attraction of the pitrs to the maiden, treated briefly and non-graphically; KAMA added.
+- 219:12: Subject of 'gatah' is the Vishvedevas; the three participles (jnatva, niriksya, vihaya) all belong to them.
+- 219:13: Soma/Moon (Shitamshu) is the subject; the story continues in the next verse.
+- 219:14: Whose 'tapobala' is meant is ambiguous in the Sanskrit; the verse's verb (viveda) is completed by the curse in 219:15. Desire (kamatah) mentioned briefly; KAMA added.
+- 219:15: Curse of Soma; subject of 'sasapa' is Soma, cause continues in 219:16-17.
+- 219:16: Soma's angry accusation about his daughter taking husbands without her father's gift; STRI and KAMA added. Sentence continues in 219:17 (tasmat).
+- 219:17: Soma's judgement on his daughter ('svatantra', 'dharmam utsrjya'); STRI added. It is the angry father's word within the story, not the verse's teaching.
+- 219:18: Subject: the pitrs (curse of 219:15 fulfilled).
+- 219:19: 'Saptasamudra' tirtha kept as printed; the verse gives no identification.
+- 219:20: Etymology of 'sarit' (from sarpana) is the verse's own; Koka river formed from Urja per 219:17-20.
+- 219:21: Subject of 'dadrsuh' and 'na viduh' is the pitrs; the identity of the river as Urja is the verse's implication, not stated here.
+- 219:22: Subject of 'adidesa' is the mountain-king (Himalaya).
+- 219:24: 'dasa varsasahasrani' = 10,000 years, as printed; the verse does not give the reason it felt like a day.
+- 219:25: Daityas, yatudhanas and rakshasas are characters of the Purana, not human groups.
+- 219:26: Demons rush at the pitrs; no fight, blow or killing is described, so HINSA was removed.
+- 219:27: The pitrs lift a rock on the bank of Koka; the verse describes no blow. Result is in 219:28.
+- 219:28: Subject of 'chadayamasa' is the river Koka; the sentence of 219:27 supplies the rock.
+- 219:29: Meaning of the demons climbing the vibhitaka tree and being 'nirahara' is stated only as printed; the verse gives no reason.
+- 219:31: Hymn of the pitrs; the verse's imperative 'jayasva' is addressed to Govinda/Keshava/Janardana.
+- 219:33: Epithets in a hymn; 'Madhukaitabhaghna' is only an epithet here, not a battle scene.
+- 219:34: 'Shambho' is here a vocative for the Lord praised as Vishnu/Varaha.
+- 219:35: Hymn's claim that chanting the name drives away night-roamers; stated as the pitrs' faith, not a fact. Second half's grammar is compact.
+- 219:36: Subject 'devah' (Varaha) sees the pitrs bearing a rock; the verse does not say it is the rock seized in 219:27, and the entry says so.
+- 219:40: Place names Vishnutirtha and Loharagala kept as printed; no identification added.
+- 219:41: Kusha and sesame as born from the Lord's body is the verse's statement; the traditional sanctity is marked as context.
+- 219:42: Two words are unclear: 'kamika' (name or adjective) and 'gangadharam' of the water. Sense given only as far as the words allow.
+- 219:43: Long sentence runs over 219:43-45; the main verb (papraccha) is in 219:46.
+- 219:44: Sentence continues from 219:43 to 219:46.
+- 219:45: Sentence runs across 44-46; the finite verb is in 46. The substance 'घर्मोद्भव' is not named by the verse, so the text says so.
+- 219:46: Sentence continues from 45; the verb 'पप्रच्छ' is here. The sages standing in the hair-pores are as printed; the verse gives no names or number.
+- 219:47: 'विष्टर' read as seat (kusha seat); the verse does not name the material. Sentence runs on into 48.
+- 219:48: Sentence runs from 47; the nature and name of akshata follow in 49-51.
+- 219:51: 'कृतं' takes 'क्षयम्' from 219:50: no one has caused their decay, hence 'akshata'.
+- 219:52: Sentence continues into 53; 'तान्' read as the sages (as in 46 and 62), not the Vishvedevas.
+- 219:53: 'आवाहयेत्' is an optative form in the middle of narration; the text reads it as the rite's prescriptive voice.
+- 219:54: A stray extra word appears before 'वेदवित्' in the printed line; sense is clear. Which hand does what is read from the line as printed.
+- 219:55: Sentence continues into 56 (verb 'चक्रे'). Only the opening of the mantra is printed; the text says so.
+- 219:56: Completes the sentence begun in 55. 'अपहता' is only the opening word of a Vedic formula; the verse prints nothing more.
+- 219:57: 'संवत्सरैः' is a formula fragment, text says its sense is incomplete. The word before 'आगच्छत' is garbled in print (read as 'mind-swift'), so it is not quoted; 'तत्' read as 'then'.
+- 219:58: Mantra fragments are partly broken in the printed line; the text keeps to the clear sense (arghya given to the paternal grandfather). 'मैं' appears only inside the quoted mantra.
+- 219:60: Sentence continues into 61 (the verb 'पर्यपृच्छत' appears in 62).
+- 219:61: Sentence continues into 62. The reading of the three names as classes of ancestors rests on 219:102, which names them as the pitrs' forms.
+- 219:62: Sentence runs from 61 into 63. Reference to 46 is from the same chapter as printed.
+- 219:63: 'अच्युतम्' read as neuter, agreeing with 'यजुःसप्तकम्'. Verse shifts into optative (ritual prescription) mid-narrative.
+- 219:66: Count of qualities (eight) taken from the printed words.
+- 219:67: Sentence continues into 68 ('मन्त्रितं पृथिवी'). The verse names no condition on the invited brahmins.
+- 219:68: Only the openings of the mantras are printed; the text says so. Sentence begins in 67.
+- 219:69: First half-line is unclear in construction ('यत् ते प्रकारम् आरभ्य नाधिकं ते ततो जगौ'); text says the sense is uncertain and keeps to the three clear names.
+- 219:71: 'छाया' is read as the wife named in 219:90; this verse itself gives only the name.
+- 219:72: Sentence runs into 73. The verse gives no reason for the 2x3 division.
+- 219:73: Sentence continues into 74. 'संश्रयः' is read as 'resting/support' on the kusha; wording of the verse is compressed.
+- 219:74: The mantra fragment 'पृथिवी दधीर्' is uncertain; the text says so and gives no guessed sense. Completes the sentence of 72-73.
+- 219:75: 'अन्तरिक्षतः' read in parallel with 'पृथिवी' in 74 (pindas given likewise); the alternative 'a voice from the sky' is mentioned as less direct.
+- 219:76: 'लेपभुज' given only its traditional sense, marked as tradition; garments go to the pitrs (vocative 'पितर्').
+- 219:77: 'द्व्यङ्गुलजानि' cannot be construed with certainty; the text says so. Sentence continues into 78.
+- 219:78: 'पैत्रान्' and 'सुरान्' are read as the Brahmins seated for the ancestors and those for the gods; the verse does not say more.
+- 219:80: Only the opening of the second mantra ('यन् मे नाम') is printed; sentence begins in 78-79.
+- 219:81: Sentence continues into 82 ('निक्षिप्य'). 'नः' is inside a quoted prayer. The prayer is the Purana's, no promise of result is stated.
+- 219:82: 'ऊर्जं वहन्ती' is a partial formula, recited over the Koka water (object 'कोकातोयम्'); Koka river is from 219:17-20. Completes the sentence of 81.
+- 219:83: The phrase 'सोराह्ने प्नावतर्पयन्' is garbled (perhaps 'सोऽपराह्णे पुनर् अतर्पयत्'); the text says the sense is uncertain. The rest (silver as fee after 'स्वस्ति') is clear.
+- 219:84: 'स्वद्' is truncated (probably the shraddha question 'स्वदितम्', not 'स्वधा' as the draft had); 'कश्चित्' likely stands for interrogative 'कच्चित्' with Varaha as asker. Both readings are stated as uncertain.
+- 219:85: Last line read as the brahmins urging that the leftover food be taken 'इष्टैः सह' (with dear ones). Sentence runs from 84.
+- 219:86: 'वाजे वाजे' is only the opening of a Vedic formula; no more is printed.
+- 219:87: Middle words 'अलग्नान् विपुलान् वालान्' are unclear; what was thrown or sprinkled cannot be settled. Draft wrongly tied Kotitirtha to Kotivata (219:42); removed.
+- 219:88: Quoted prayer contains 'नः' (we/our), so the text keeps it inside quotation. Who the praying voice is: read as Varaha.
+- 219:89: 'छादयाम् आस' (covered/clothed with what) is left unspecified; sentence continues into 90. Number of pindas not stated; 'मध्यम' read as 'middle one'.
+- 219:90: Speaker is Vyasa (219:116 'मया'); the sentence runs into 219:91. Well-known birth of Bhauma is only pointed to via 219:115.
+- 219:91: Sentence runs from 219:90 (pinda) into 219:92 (the speakers).
+- 219:92: Speakers are Koka and the Pitrs (pl. 'शप्ताः'); the curse itself is in 219:93.
+- 219:93: Speakers still Koka and the Pitrs; the 'तुम' words are the Moon's curse, kept inside quotes.
+- 219:94: 'विश्वेशाः' = the Vishvedevas who left the fallen Pitrs (219:12); 'ते' is 'they', not 'you' as the site English has it.
+- 219:96: First half reads literally 'Soma never protects', which clashes with 219:95; text says plainly that both a complaint reading and a corrupt-text reading are possible.
+- 219:97: Sentence continues in 219:98; the atmosphere clause completes the dwelling wish of 219:96; the month clause is brief and its exact scope is not stated.
+- 219:98: Sentence of 219:97 completes here; Vishnu's reply verb is 'प्रोवाच' in 219:99.
+- 219:99: Vishnu (Varaha) speaks to the Pitrs and to the river Koka; his words are in quotes.
+- 219:100: Yama is called adhidevata here although the Pitrs asked for Soma in 219:95; the verse gives no reason.
+- 219:102: The plural nominatives describe the Pitrs, subject of 'विचरिष्यध्वम्' in 219:103.
+- 219:103: 'नरकस्थान्' appears only as a name in a list; no hell is described, so no NARAK caveat.
+- 219:104: 'कीलाल' read as a drink/nectar word; the sentence on Urja is completed in 219:105.
+- 219:105: Feminine subjects continue from 219:104 (Urja); Urja becomes Svadha, Daksha's daughter, per the verse. The English agrees.
+- 219:106: The feminine subject is Urja/Svadha, whom 219:10 also names Koka.
+- 219:107: PHAL: darshan and worship of Varaha promised to give worldly enjoyment and liberation.
+- 219:108: PHAL: drinking Koka's water, bathing at the tirthas and fasting there are said to destroy great sins and give heaven.
+- 219:109: PHAL: the gift is declared inexhaustible and said to remove birth, death and old age; the exact tithi of 'उडुपक्षये' is not given.
+- 219:110: Plain ritual instruction; the fruit promise follows in 219:111.
+- 219:111: PHAL: shraddha at Kokamukha is said to give the earlier-stated fruit; Ekadashi and Dvadashi are named as Varaha's days there.
+- 219:112: PHAL: fasting at the place on Ekadashi and Dvadashi is said to give the fruit stated before.
+- 219:114: 'क्रोडी' = feminine of 'क्रोड' (boar), i.e. Varaha's consort.
+- 219:115: Well-known story context (Naraka) is marked as such; the verse itself states only birth and the gift of the city.
+- 219:116: PHAL: hearing the account is said to bring the fruit of ten Ashvamedha sacrifices. Speaker is Vyasa ('मया').
+- 218:1: Speaker/listener: the Naimisha sages ask Vyasa (per lead note and vocatives). The verse says the course of adharma was already told; no chapter is named.
+- 218:3: Vyasa begins his answer; 'niraya' is only named, no hell is described, so no NARAK caveat.
+- 218:4: Speaker is Vyasa; the sentence continues in 218:5 (same subject 'यः').
+- 218:5: Object of 'कथयते' is not stated; 218:6 ('अधर्मम् अनुभाषते') shows it is one's own wrong. The Naimisha sages are addressed as 'विप्राः'.
+- 218:8: The sentence continues in 218:9; the gift is to a 'विप्र' with no further qualifier, so no VARNA caveat added.
+- 218:9: PHAL: giving with a steady mind is said to lead to a good or heavenly state.
+- 218:10: PHAL: giving is said to join even one who did forbidden acts to dharma; food is called the best gift.
+- 218:13: PHAL: giving food is said to bring heaven. Recipients named as 'द्विजातिभ्यः' is not ranking by birth, so no VARNA.
+- 218:14: Sentence continues into 218:15; 'सकृद् दश' = ten Brahmins, even once.
+- 218:15: PHAL: glad-hearted food-giving is said to avert an animal rebirth. 'दशाभोज्य' = having fed ten thousand; the result is in 218:16. The 'tiryag-gati' mention is not a judgement on any creature.
+- 218:16: PHAL: feeding Brahmins is said to free even one fond of sins from adharma. A Brahmin's alms-gift is a varna duty, not ranking, so no VARNA.
+- 218:17: PHAL: giving food here is said to bring happiness. Varna duty only, no ranking, so no VARNA. The second half is a participial phrase whose subject (the Kshatriya) appears only in 218:18.
+- 218:18: Kshatriya duty and gift to Brahmins, no ranking by birth, so no VARNA; the promised result is in 218:19, so no PHAL here.
+- 218:19: Sin-removal promised: PHAL. A varna's own gift is not ranking by birth, so no VARNA. The 'sixth part' is not explained by the verse; the king's tax is only the usual reading, marked so. Verb for the farming clause is in the next key.
+- 218:20: Sin-removal promised: PHAL. Varna-wise giving without ranking, so no VARNA. Second line is a participial clause completed in the next key.
+- 218:21: 'अर्जयित्वा विहिंसकः' is read as 'अर्जयित्वा अविहिंसकः' (आ+अ sandhi gives the same letters); the chapter's stress on justly earned food decides it. Sin-removal promised: PHAL. Same result for all three varnas, no ranking, so no VARNA.
+- 218:22: Sentence runs across 218:21-23; verbs located from the neighbours. Promise of being spared hard states: PHAL added.
+- 218:23: Verb from the previous key completes the sentence; sin-freedom and vigour promised: PHAL added.
+- 218:24: 'आवृत्य' rendered as adopting/following the path (sense from context). Sin-removal promised: PHAL added.
+- 218:25: Praise of food-givers, no reward promised here, so PHAL removed. The sentence ends in 218:26 ('कार्यान्' = 'कार्यात्' before 'न्याय-').
+- 218:26: 'कार्यान्' is regular sandhi for 'कार्यात्' (from one's work) before 'न्यायागतम्'; no 'should be given' verb in the line (the site English adds one). The supreme goal is promised for food-giving: PHAL.
+- 218:27: Heaven/happiness after death promised for food-giving: PHAL added. The first line recurs in 218:31.
+- 218:28: The householder clause runs into 218:29 ('अवन्ध्यं दिवसं कुर्यात्'); prana-ahuti detail not added.
+- 218:29: Sentence continues in 218:30 (the fruit). Number 'शतम्' read as printed.
+- 218:30: Freedom from hell and rebirth promised for feeding learned people: PHAL added. Hell is only mentioned as avoided, no torments, so no NARAK.
+- 218:31: Repetition of 218:27a; the second line differs ('कर्म' for 'पुण्य'). Happiness after death promised: PHAL added.
+- 218:32: Closing verse of the chapter: result of food-giving (beauty, fame, wealth) is promised: PHAL added. Added a plain line that this must not be used to judge anyone born poor or ill.
+- 217:1: Speaker of the narrating line is not named (probably सूतजी); the hell torments are only recalled, not described, so no NARAK.
+- 217:3: Question begun in 217:2 completes here; speakers are the Naimisha sages addressing व्यासजी.
+- 217:4: Speaker is व्यासजी (vocative 'विप्राः'); answer begins here.
+- 217:5: Sentence completes in 217:6; 'असहायः' is printed singular and applies to the whole list.
+- 217:6: Completes the sentence of 217:5; 'जनाः' are the relatives listed there.
+- 217:8: Heaven for dharma and hell for adharma stated as results: PHAL added. Hell is only named; no torments, so no NARAK.
+- 217:10: 'अनुक्रोश' read as compassion/pity, as a motive for wrong acts done on behalf of others; kept as the verse lists it.
+- 217:11: 'कामः' appears only as one of the three aims, with no sexual content; no KAMA caveat.
+- 217:12: Speakers are the sages (the phrase 'भगवतो वाक्यम्' answers व्यासजी's teaching); the question itself is completed in 217:13.
+- 217:13: 'सूक्ष्मम् अव्यक्ततां गतम्' read as the departing person's body/form becoming subtle and unseen; the sages' question, answered from 217:14.
+- 217:14: 'मनोन्तरम्' read as 'the inner mind' (मनः + अन्तरम्); the sentence is completed in 217:15.
+- 217:15: Completes the sentence of 217:14.
+- 217:16: Speaker व्यासजी (vocative 'द्विजोत्तमाः'). Masculine 'एते' = the witness elements of 217:14-15; skin, bone etc. describe the body they leave.
+- 217:17: Speaker व्यासजी to the sages; 'कथयामि' is first person inside his own words and is rendered without a first-person voice of the commentator.
+- 217:18: Sages' question on the origin of life; the answer is in 217:19-21 and is kept non-graphic.
+- 217:19: Speaker व्यासजी (vocative 'द्विजोत्तमाः'). 'अश्नन्ति' is plural; the six named are the 'देवाः'.
+- 217:20: 'शुद्धात्मा' (masc.) does not agree with neuter 'रेतः'; left open (possibly a vocative-like use); main sense unaffected. Biology kept non-graphic.
+- 217:21: 'श्लेष्मा स्त्रीपुंसयोः' is obscure and left as printed; non-graphic. No KAMA caveat since this is embryology, not sexual matter.
+- 217:22: Sages' question; the verse addresses the teacher respectfully (भगवता).
+- 217:23: 'आसन्नमात्रपुरुषः' is ambiguous (just arrived/near); the text says so openly rather than guessing.
+- 217:24: Echo of 217:14-15 (the five elements as witnesses). Speaker व्यासजी.
+- 217:25: Sages' question; answer in 217:26-31. Speaker identified from 'भगवन्'.
+- 217:26: The sentence has no finite verb in this key; sense completed by context. 'पुष्पम्' is read non-graphically as part of conception; no STRI caveat since no statement on women's nature or impurity.
+- 217:27: Mentions Yama's men inflicting suffering and blows; kept non-graphic and NARAK added. No speaker named in the verse; context is व्यासजी's answer.
+- 217:28: General statement on karma-fruit from birth; added a line that it must not be used to judge anyone's present condition.
+- 217:29: Conditional statement ('यदि'); read as an ideal, not a guarantee.
+- 217:30: General karma teaching; added a line that ups and downs must not be read as marks of a person's fault.
+- 217:31: Rebirth in animal wombs as result of adharma: gentle, non-judgemental treatment; sentence continues with 217:32 (not mine). Added line that this must not be used to judge any creature or person.
+- 217:32: Start of the karma-vipaka list; speaker Vyasa to the sages. Added plain note that the list must not be used to judge anyone.
+- 217:33: Construction uncertain: accusative 'मर्त्यलोकम्' with intransitive 'प्रवर्तते'; the text states both possible readings.
+- 217:34: 'इह' read as Yama's realm (33, 35), stated as probable; 'गतिमन्ति' left at its literal sense.
+- 217:36: Speaker Vyasa to the sages; announces the list that begins in 37. Added caution that the list is not for judging anyone.
+- 217:37: Rule for a learned dvija taking gifts from a fallen person; a fault of conduct, not a ranking by birth, so no VARNA.
+- 217:38: Numbers as printed; the verse continues the list from 37.
+- 217:39: Brahma-rakshasa explained from tradition, flagged as such. The return to a brahmin birth is the same being's former state, not a ranking, so no VARNA.
+- 217:40: Priest officiating for a fallen person: a fault of conduct, not a ranking by birth, so no VARNA; continued in 41.
+- 217:41: Numbers as printed; sentence continues in 42.
+- 217:42: Completes the sentence begun in 41.
+- 217:43: Sentence completes in 44 (the three births).
+- 217:44: Lists the three births; the closing brahmin birth is a return to the pupil's former state, not a ranking, so no VARNA. 'क्रव्यात्' is a generic flesh-eater; the verse does not name the animal.
+- 217:45: Concerns a pupil and the teacher's wife; the verse puts the fault on the man's mind and act. Result continues in 46.
+- 217:46: Continues 45; the lesson that the list must not be used to explain anyone's present suffering is repeated briefly.
+- 217:47: Completes 45-46; the closing brahmin birth is a return to the pupil's former state, not a ranking, so no VARNA.
+- 217:48: Teacher who strikes or harms ('हन्यात्') a pupil without cause; the verse condemns the act.
+- 217:49: Sentence runs into 50.
+- 217:50: Completes 49; 'कुम्भीर' read as crocodile (ग्राह) on common tradition.
+- 217:52: 'दश चापि चतुर्दश' is unclear (ten and fourteen, a sum of 24, or a stage name lost); site English 'ten and four months' does not match the Sanskrit. Text states the uncertainty.
+- 217:55: Betrayal of the one whose food one eats; the king's displeasure is period context, not endorsed.
+- 217:56: Completes 55.
+- 217:58: Completes 57; repeats the caution that these lists must not explain anyone's present condition.
+- 217:59: 'शार्ङ्गक' left unidentified (the verse does not say what creature it is); site English calls it a bird.
+- 217:60: Continues 59; sentence completes in 61.
+- 217:61: Completes the chain begun at 59-60.
+- 217:62: Long list; the verb of the sentence is in 63.
+- 217:63: Verb for 62; no caveat needed.
+- 217:64: Boar dying of disease right after birth; added explicit note that the verse must not be used to explain any person's illness.
+- 217:65: 'मूकः' here describes the dog; added note that it must not be applied to people with speech or hearing difficulty.
+- 217:66: Fault attributed to the man's act; the verse gives names without durations.
+- 217:69: Durations as printed; continues from 68.
+- 217:70: Closes the sequence begun at 68; 14 months as printed.
+- 217:71: Marriage promise made earlier and broken; sentence completes in 72.
+- 217:72: Completes 71.
+- 217:73: Completes 72; the sentence on neglected rites for gods and ancestors continues in 74.
+- 217:74: Rite neglect; the crow is noted as a known association, not stated in the verse.
+- 217:75: Completes 74; fault concerns disrespect to the elder brother; fruit in 76.
+- 217:76: Creature 'जीवकः' is unidentified; left as printed without guessing. Sentence completes in 77.
+- 217:77: VARNA: verse ranks by birth (a vrishala going to a Brahmin woman); plain note added that the list must not be used to judge anyone.
+- 217:80: Mouse-birth reason is not stated in this verse (sequence continues from earlier keys); ungrateful person goes to Yama's realm, torments follow in 217:81.
+- 217:81: NARAK: names of instruments of torment in Yama's realm; the 'cruel ones' are not identified in the verse.
+- 217:82: NARAK: hell-places named (asipattravana, valuka, kutashalmali); sentence verb is in 217:81; 'गताः' agrees with the torments (located in Yama's realm).
+- 217:84: Death in the womb: text says plainly this must never be used to explain any pregnancy loss.
+- 217:87: Object stolen in the last clause is not named (site English: honey); the text says so. Creatures प्लव and मधुदंश left unidentified.
+- 217:90: Sense of stealing water not explained by the verse; text says so.
+- 217:92: 'नर्तकः' (literally a dancer) may be a creature's name in this list; left unidentified, and the text says so.
+- 217:94: The verb of the sentence that begins here (silk and woollen cloth stolen) is in 217:95.
+- 217:95: Sentence begun in 217:94 completes here; 'churna' (powder) is not specified in the verse.
+- 217:96: Verb for the second line (pigments and perfumes stolen) is in 217:97; jivajivaka is left unidentified.
+- 217:97: 'Vipra' appears only as the subject of greed; no ranking intended, so no caveat added.
+- 217:105: The sentence begun in the second line has its verb in 217:106; 'lomasha' is not identified further.
+- 217:106: 'Babhrusata' (brown-maned) is not identified by the verse; the text gives the word sense only and says so.
+- 217:107: Meat and fish appear only as stolen objects, not as a rite; no caveat applied.
+- 217:108: Verb of the 'deposit-denier' sentence is in 217:109; 'chirikaka' is not identified.
+- 217:110: Plain note added that a short life or illness must never be read as proof of sin.
+- 217:111: Line 1 is singular and continues 110 (the one born in an animal womb); line 2 is a new plural relative clause completed in 112a (those who expiate by vows: mixed pleasure-pain, illness). Writer's low reading joined the two lines against the grammar.
+- 217:112: VARNA: verse links birth as a 'mleccha' (and illness, nakedness) with sinful conduct; plain note added that no community or sufferer is judged. Line 1 completes 217:111; the subject of line 2 is in 217:113.
+- 217:113: Sentence begun in 217:112 completes here; the result for those who avoid sin is in 217:114.
+- 217:114: PHAL: health, beauty and wealth promised to those who avoid sin. Women are named only to say the same law applies to them, so STRI is kept for 217:115.
+- 217:115: STRI: wives of sinners; plain note added that suffering in marriage is not judged. 'पापानां' agrees with 'एतेषाम्' (of these sinful men).
+- 217:117: Last words ('prishtam chapi yatha tatha') are terse; sense given with the uncertainty stated in the text.
+- 217:118: 'Tubhyam' is singular while the audience is plural (printed as such); 'kuruta' is plural.
+- 216:1: Speakers (the Naimisha sages to Vyasa) inferred from 'sattama' and the chapter; no finite verb (the participle 'उदितम्' serves as predicate); leads into 216:2.
+- 216:3: Speaker Vyasa inferred from the answer form; the main verb and the promised ease of the road come in 216:4-5, so no PHAL here.
+- 216:4: Speaker taken as Vyasa answering the sages' question at 216:1-2. 'यस्मिन्' is loosely construed; the subject sits in 216:3.
+- 216:5: Phala-shruti: heavenly journey promised to the doers listed in the following verses; PHAL added.
+- 216:6: Phala-shruti: easy passage on Yama's road promised for giving; PHAL added.
+- 216:7: Sentence continues into 216:8, which carries the verb; PHAL added for the promised result.
+- 216:8: Verb of the sentence begun in 216:7; PHAL added.
+- 216:9: Phala-shruti for truthfulness and inner and outer purity; PHAL added.
+- 216:10: Sentence continues into 216:11, which carries the verb.
+- 216:11: Verb of the sentence begun in 216:10; printed 'श्रीमान्' read as qualifying the city; PHAL added.
+- 216:12: Sentence continues into 216:13, which carries the verb. The closing thought about travel is a reading from the list, marked as such.
+- 216:13: Verb of the sentence begun in 216:12; PHAL added.
+- 216:14: Sentence continues into 216:15, which carries the verb.
+- 216:15: Verb of the sentence begun in 216:14; PHAL added.
+- 216:16: Sentence continues into 216:17, which carries the verb.
+- 216:17: Verb of the sentence begun in 216:16; PHAL added.
+- 216:18: Phala-shruti for giving fruit and fragrant flowers; PHAL added.
+- 216:19: Sentence continues into 216:20, which carries the verb. The forms of tiladhenu and ghritadhenu are not described in the verse.
+- 216:20: Verb of the sentence begun in 216:19; PHAL added.
+- 216:21: Sentence continues into 216:22, which carries the verb.
+- 216:22: Verb of the sentence begun in 216:21; PHAL added.
+- 216:23: Sentence continues into 216:24, which carries the verb.
+- 216:24: Verb of the sentence begun in 216:23; the construction of 'लोकपालैः' is loose and said to be so; PHAL added.
+- 216:25: Phala-shruti for giving water; PHAL added.
+- 216:26: Phala-shruti for giving sandals, seats and conveyances; PHAL added. The compound 'काष्ठपादुकयानानि' is read as wooden sandals plus conveyances.
+- 216:27: Phala-shruti continuing 216:26; PHAL added.
+- 216:28: Sentence continues into 216:29, which carries the verb. The remark about long-term benefit is a reading of the word 'उपकारिणः'.
+- 216:29: Verb of the sentence begun in 216:28; PHAL added.
+- 216:30: Phala-shruti for giving gold, silver, coral and pearls; PHAL added. The verse does not name the recipient.
+- 216:31: Phala-shruti for land-gifts; the verb is understood from neighbouring verses; PHAL added.
+- 216:32: Gift of a daughter in marriage with a promised reward; PHAL and STRI added. 'ब्रह्मदेया' is read as a daughter given by the Brahma form of marriage; the verse does not say so itself.
+- 216:33: Sentence continues into 216:34, which carries the verb. Speaker Vyasa addresses the sages as 'द्विजोत्तमाः'.
+- 216:34: Verb of the sentence begun in 216:33; PHAL added.
+- 216:35: Phala-shruti for lamp-gifts; PHAL added.
+- 216:36: Phala-shruti for giving houses and resting places; PHAL added.
+- 216:37: Phala-shruti for giving water vessels; the difference between 'कुण्डिका' and 'करक' is not given, said so in the text; PHAL added.
+- 216:38: Phala-shruti for hospitality gifts; PHAL added.
+- 216:39: Phala-shruti for giving rest to weary travellers; PHAL added.
+- 216:40: Phala-shruti for welcoming and honouring a guest; PHAL added.
+- 216:41: Phala-shruti for salutation to Hari and to the cow; PHAL added.
+- 216:42: 'अनन्तराशिनः' construed as not eating between the set meals, the mildest step of the graded fasts in 216:43-49; PHAL added.
+- 216:43: Phala-shruti for a one-meal discipline; the verse gives no further detail on the rule; PHAL added.
+- 216:44: Phala-shruti for a fasting discipline; the verse's counting of 'चतुर्थ' is not specified, said so in the text; PHAL added.
+- 216:45: Phala-shruti for a fasting discipline; PHAL added. The counting of days is not specified in the verse.
+- 216:46: Phala-shruti for a fasting discipline; the verb sits here and the destination in 216:47; PHAL added.
+- 216:47: Describes the city, the destination of the verb in 216:46; 'जयशब्द' read as welcome from context. No caveat: the verse only describes the city.
+- 216:48: Phala-shruti for a fortnight's fast; PHAL added. Suras and asuras are characters of the story.
+- 216:49: Phala-shruti: results promised for a month-long fast; PHAL added. Speaker taken as Vyasa from 216:3-4.
+- 216:50: Mahaprasthana (final journey toward death) with promised result; ATMA and PHAL added. The Pandava reference is flagged in the text as the well-known story.
+- 216:51: 'शरीरं साधयेत्' read in the context of 216:50-55 (ways of leaving the body); the alternative reading (disciplining the body) is stated in the text. ATMA and PHAL added; the text says plainly it is no call to self-harm.
+- 216:52: Entering fire as an act of devotion; ATMA and PHAL added.
+- 216:53: Gita 8.5 is referred to only as a parallel (no quotation); PHAL added for the promised result.
+- 216:54: Death by entering water, with a promised result; ATMA and PHAL added.
+- 216:55: Offering one's own body to vultures; ATMA and PHAL added; the text states it is not a call to self-harm.
+- 216:56: Death in battle or defending women and cattle, with a promised result; HINSA and PHAL added.
+- 216:57: Pilgrimage merit promised; PHAL added.
+- 216:58: Sacrificers with ample fees; 'द्विजश्रेष्ठाः' taken as vocative to the sages (a nominative reading is possible); PHAL added.
+- 216:59: Merit for not harming others and supporting dependants; PHAL added.
+- 216:60: Sentence continues in 216:61, which carries the verb; text says so.
+- 216:61: Verb of the sentence begun in 216:60; PHAL added for the promised result.
+- 216:62: Worship of Vishnu, Brahma, Tryambaka and the Sun with promised result; PHAL added. 'एकभावेन' (single-minded, or regarding the four as one) is left open in the text.
+- 216:63: Abstaining from meat with a promised result; PHAL added.
+- 216:65: Comparison of merit between a gift of a thousand cows and abstaining from meat; kept as comparison, PHAL not added here (added on 216:66).
+- 216:66: Merit of abstaining from meat said to equal all tirthas and sacrifices; PHAL added. Not a ruling on anyone's diet.
+- 216:67: Summary verse of the passage; PHAL added for the promised easy journey.
+- 216:68: Yama honouring the righteous; PHAL added for the promised welcome.
+- 216:69: Yama's words, quoted inside Vyasa's account; praise only, so no PHAL (the promise of heaven follows in 216:70).
+- 216:70: Yama continues speaking; the heavenly pleasures are described in traditional language; PHAL added.
+- 216:71: Yama's words about the end of heavenly enjoyment; PHAL added. The place meant by 'इह' is not specified in the verse.
+- 216:72: Syntactically incomplete: a relative clause ('ये ... पश्यन्ति') with no main clause in this key; the next verse begins with 'तस्मात्'. Sense of the clause is clear; PHAL added.
+- 216:73: Conclusion of the passage: dharma gives artha, kama and moksha; PHAL added.
+- 216:75: Fruits of dharma listed in sequence; PHAL added.
+- 216:76: Dharma said to give rebirth as a god or as a twice-born ('द्विजत्व'), treating dvija birth as a reward; VARNA and PHAL added.
+- 216:79: Karma-based explanation of poverty, illness and low station; no varna ranking here, so no caveat constant. The text states plainly that it must not be used to judge anyone.
+- 216:80: Results of earlier dharma listed; PHAL added. Read together with 216:79: never a measure of any person's worth.
+- 216:82: Devotees of Vasudeva said not to see Yama or the hells; PHAL added.
+- 216:83: Constant bowing to the beginningless and endless god; PHAL added. The epithet 'दैत्यदानवदारणम्' is only a name, so HINSA is not used.
+- 216:84: Refuge in Achyuta by deed, mind and word; PHAL added for the promised liberation.
+- 216:85: Constant bowing to Narayana; PHAL added.
+- 216:86: Devotees do not see the messengers, the road, Yama, the city or the hells; PHAL added. No hell is described here.
+- 216:87: Grace for repeated sin through bowing to Hari; PHAL added. The text states it does not license wrongdoing.
+- 216:88: Even insincere remembrance of Janardana is said to bring Vishnu's world; PHAL added.
+- 216:89: Even an angry man who once utters Hari's name is said to be freed; the Chedi king is only the verse's comparison (Shishupala is the well-known identification, flagged as context in the text); PHAL added.
+- 215:1: Speaker of the question taken as the Naimisha sages from the vocative 'तपोधन' and the lead note.
+- 215:2: Description of the gate of Yama's city (terrifying, non-graphic); no torment described, so no NARAK. Jackal sense of 'शिवा' noted in text.
+- 215:4: Sinners faint at the sight of the gate; no torment described yet, so no NARAK (it begins at 215:5).
+- 215:5: NARAK: Yama's messengers binding and beating; kept short and non-graphic.
+- 215:6: NARAK: the wounded sinners led to the southern gate.
+- 215:7: Sentence continues to 215:9, which carries the verb; NARAK for the road's torments. The Katha Upanishad's razor's-edge image is only mentioned, not quoted.
+- 215:8: Sentence continues to 215:9; whose teeth are meant is not stated; 'निचिता' for 'निचितेन' is a gender slip. NARAK added.
+- 215:9: Verse completes the sentence begun at 215:7; NARAK added.
+- 215:10: List of the road's hazards continuing the sentence of 215:7-9; NARAK added.
+- 215:11: 'अयःशृङ्गाटक' read as heated iron caltrops (spiked pieces), not crossroads as drafted; NARAK added.
+- 215:12: NARAK: torments of the road. The exact meaning of 'कर्षाग्निना' is not certain from the verse.
+- 215:13: 'दशकीटैः' is probably a slip for 'दंशकीटैः' (stinging insects); not quoted in the text. NARAK added.
+- 215:14: Sentence continues across 215:13-16; NARAK added.
+- 215:15: NARAK: beasts on the road.
+- 215:16: NARAK: torments of the road. Disease is named only as one of the road's troubles; no blame on the sick is implied.
+- 215:17: Sentence continues to 215:18; NARAK added.
+- 215:18: NARAK: lightning and arrows on the road.
+- 215:19: NARAK: burning torments; one constant added.
+- 215:20: NARAK: dust-rain and thunder on the road.
+- 215:21: NARAK: arrow-rain and brine torment on the road; one constant.
+- 215:22: NARAK: cold wind torment.
+- 215:23: The sentence's verb 'नीयन्ते' is in 215:24. The remark that good deeds are the provision is the Puranas' general teaching, marked as such, not this verse's words. NARAK added.
+- 215:24: The construction of 'निर्गतेनाश्रमाय' is not certain from the printed text; the explanation says so (sense of the verse unaffected). Sentence begun at 215:23. NARAK added.
+- 215:26: NARAK: the sinners' lament and thirst. The exact sense of 'निषिद्धाः' here is not certain; text says so.
+- 215:27: Hunger and drag torments; NARAK added. 'उत्तानपादयोः' read as dragged by the feet lying face up (contrast 'अधोमुखाः' in 215:28); verb is in 215:28.
+- 215:28: Sentence continues from 215:27; NARAK added.
+- 215:29: NARAK: hunger and thirst of the sinners.
+- 215:30: Sentence continues to 215:31; NARAK added.
+- 215:32: Long compound verse; the speech of the messengers begins in 215:33.
+- 215:33: Messengers' speech; gifts to brahmins/dvijatis are named as duties but no ranking is taught, so no VARNA constant. 'प्रसभम्' read with 'वारितम्' (forcibly prevented).
+- 215:34: Second line has no expressed subject: either 'your wealth was not lost to fire, water, king or thieves, yet you did not give' or the proverbial 'what is given is never lost'; both readings given in the text.
+- 215:35: Messengers' speech continues; the sentence runs into 215:36. 'पुराधमाः' is the messengers' harsh address, not a verdict on any group.
+- 215:36: PHAL: the reward promised to those who gave food-gifts. Completes the sentence begun at 215:35.
+- 215:37: The verse names honouring brahmins among the good deeds; it does not rank anyone by birth, so no VARNA constant.
+- 215:38: PHAL: the stored food of the givers. Ends the messengers' speech begun at 215:33.
+- 215:39: NARAK: weapons torment; kept short.
+- 215:40: NARAK: list of the weapons of torment. 'भिन्दिपाल' form is not clear from the verse, the text says so.
+- 215:41: NARAK: beating and beasts; short. Printed 'हन्यमान्याश्' looks like a slip; sense is clear.
+- 215:45: Sentence runs through 215:46-49; 'पश्यन्ति' is here.
+- 215:46: Description of Yama's form begins; sentence started at 215:45.
+- 215:47: Continues the description of Yama's form.
+- 215:49: Continues the description of Yama's form; the adjectives of 'तं' run on into 215:50.
+- 215:50: The verb (पश्यन्ति) is in 215:45 and 215:55; this key only adds accusative attributes of Yama's form.
+- 215:51: मारीचोग्रा = 'मारी च उग्रा' by regular sandhi; the verb is in 215:55.
+- 215:54: The sentence runs on: the verb पश्यन्ति is in 215:55.
+- 215:55: Names the verb पश्यन्ति for the sentence running from 215:45; Chitragupta first appears here.
+- 215:56: Half verse: only one line is given; the speech begins in 215:57.
+- 215:57: Chitragupta's speech opens; the question follows in 215:58.
+- 215:60: Speaker inferred as Yama (मत्समीपतः here; 215:65 says the kings were reproached by Yama); sentence continues into 215:61.
+- 215:67: Hell-fire purification of kings; NARAK caveat added. Speaker is Yama (धर्मराट् in 215:66).
+- 215:68: Sentence runs on: verb आस्फोटयन्ति is in 215:69. NARAK added (torment description, kept brief).
+- 215:69: Completes the sentence of 215:68. NARAK added.
+- 215:70: NARAK added; brief non-graphic reading. 'देही' read as embodied one, as printed.
+- 215:71: Sentence about the hell-ocean; NARAK added.
+- 215:72: Speaker is Vyasa to the sages (vocative विप्रेन्द्राः).
+- 215:73: The verb आनीतः carries the sense; the speech of the messengers continues to 215:77.
+- 215:74: Printed 'हिंसारतो शुचिः' has lost the avagraha (हिंसारतो ऽशुचिः); read as अशुचिः, dealt with here only in the note.
+- 215:77: Compact last quarter (प्रभुर् अस्य क्रियायोगे वयं वा परिपन्थिनः) construed as 'will the lord act on him, or we his adversaries?'; either way the decision rests with Yama, as 215:79-80 confirm.
+- 215:78: Numbers of hells given as printed; the second line attaches loosely (it recurs at 215:82); the verb 'यान्ति' is in 215:79. Hells only named here, so no NARAK.
+- 215:79: Sentence continues into 215:80, where Yama's command is the verb.
+- 215:80: Completes the sentence begun in 215:79. Only the order to punish, no torment described, so no NARAK.
+- 215:81: Sentence continues in 215:82. NARAK added.
+- 215:82: Completes the sentence of 215:81; the numbers of hells repeat 215:78. NARAK added.
+- 215:83: Verb शृणुध्वम् is plural (to the assembly of sages). NARAK added for the hell list that follows.
+- 215:84: Printed hell name is garbled (possibly महावीचि); the text does not quote or name it and says the name is uncertain. NARAK added.
+- 215:85: Names of kinds are as printed; the unit 'अयुत' is 10,000. NARAK added.
+- 215:86: Number 'योजनानां शतं लक्षम्' left as printed (ambiguous). NARAK added.
+- 215:87: 'ब्रह्महा' is named as one grave offence among others; the verse does not rank people by birth, so no VARNA. NARAK added.
+- 215:88: Verb दह्यन्ते completes 215:87. NARAK added.
+- 215:89: Sentence joins 215:88. NARAK added.
+- 215:90: NARAK added; the name 'मञ्जूष' as printed.
+- 215:91: Sentence about Apratishtha continues into 215:92. NARAK added.
+- 215:92: Brahmin-specific penalty (VARNA) and hell (NARAK) both added; 'लाक्षा' read as lac.
+- 215:93: Verse names 'द्विजोत्तमाः' as liquor drinkers: a varna's own rule, not a ranking, so no VARNA; NARAK added.
+- 215:94: Sentence continues into 215:95 (Jayanti's victim). NARAK added.
+- 215:95: Verse continues from 215:94 (Jayanti slab) and into 215:96; hell Shalmala named here, its victims in the next key. NARAK added.
+- 215:96: Feminine 'taya' read as the thorny shalmali (silk-cotton) of 215:95, the usual torment of this hell. STRI and NARAK added.
+- 215:97: 'sadasyaih' of the print cannot be construed with certainty; omitted as an assertion. NARAK added.
+- 215:98: Half-verse: sentence begun in 215:97. NARAK added.
+- 215:99: Mahaaraurava begins; incest and killing of women, children and the old named as deeds in the list. Hindi gloss of 'fourteen Indras' as fourteen manvantaras is Puranic convention, marked as such. NARAK added.
+- 215:100: Half of the sentence continues in 215:101. NARAK added.
+- 215:101: Continues 215:100; Tamisra introduced. NARAK added.
+- 215:102: Tamisra; thieves named. Sentence continues in 215:103 for the instruments and duration. NARAK added.
+- 215:103: Completes 215:102; Mahatamisra begins. NARAK added.
+- 215:104: Mahatamisra described; killers of parents and of a trusting friend named as deeds in the list. NARAK added.
+- 215:105: Completes 215:104; Asipattravana named. NARAK added.
+- 215:106: Asipattravana's size and blades; sentence ends in 215:107. NARAK added.
+- 215:107: Completes 215:106; Karambhavaluka begins. NARAK added.
+- 215:108: Long year-count compound not computed; sentence ends in 215:109. NARAK added.
+- 215:109: Completes 215:108; the antecedent of 'yena' is read as the sufferer in Karambhavaluka. Kakola begins. NARAK added.
+- 215:110: Kakola's victim (one who eats sweets alone); Kudmala begins. NARAK added.
+- 215:111: Five yajnas glossed from the common tradition and marked as such. NARAK added.
+- 215:112: 'mahavatam' read as maha + avata (a great pit); whether a name or a description is left open in the text. NARAK added.
+- 215:113: Sale of a maiden condemned; the verse condemns the seller and says nothing about women's nature, so no STRI. NARAK added.
+- 215:114: Tilapaka victims; Tailapaka begins. NARAK added.
+- 215:115: Killing of friend or of one who has taken refuge named as deeds in the list. NARAK added.
+- 215:116: 'ksheeravikraya' as a sin is the text's own era-specific norm; the verse gives no explanation. NARAK added.
+- 215:117: Obstruction of gifts to Brahmins as a sin; the verse does not rank people by birth, so no VARNA. NARAK added.
+- 215:118: Unfulfilled promise of a gift to a Brahmin; no ranking by birth, so no VARNA. NARAK added.
+- 215:119: Liars' hell Mahapayi; Mahajvala begins. NARAK added.
+- 215:120: Mahajvala's victim; Krakacha begins. NARAK added.
+- 215:121: Forbidden unions named as a sin in the list; kept short and non-graphic. NARAK added.
+- 215:122: 'varnasamkara' is a birth-based social norm of the text; VARNA added with a clear statement. NARAK added.
+- 215:123: Seizing a Brahmin's land (offence graded by the victim's varna); the frame is the text's, hence VARNA. NARAK added.
+- 215:124: Gold theft; the huge number is read as emphasis, not a measure. NARAK added.
+- 215:125: Tree-cutters called 'papakarin' (sinners); the verse gives no condition. NARAK added.
+- 215:126: Poisoner and honey-thief; Kalasutra named. Etymology of Kalasutra offered only as inference from the name. NARAK added.
+- 215:127: Crop plunderers in Kalasutra; Kashmala begins. NARAK added.
+- 215:128: Meat-fondness condemned in the text's own terms; no sacrifice is described, so no BALI. NARAK added.
+- 215:129: Failure to give pinda to ancestors; plain ritual duty. NARAK added.
+- 215:130: Printed 'varshakayutam' looks corrupt; the text says the duration is uncertain (perhaps ayuta, ten thousand years). The name 'Vajramahapida' of the diamond hell is read from the printed words. NARAK added.
+- 215:131: Sentence ends in 215:132; theft of wealth, grain, gold. NARAK added.
+- 215:132: Killing and eating a being condemned in the text's own terms; named as a deed in the list, so NARAK only. NARAK added.
+- 215:133: Completes 215:132; own flesh fed back, a retributive image. NARAK added.
+- 215:134: Small thefts of fruit or leaves. NARAK added.
+- 215:135: Sentence continues in 215:136. NARAK added.
+- 215:136: Completes 215:135; the second half starts the closing sentence. NARAK added.
+- 215:137: Closing summary of the hell list begins; its sentence ends in 215:138. NARAK added.
+- 215:138: Completes 215:137; main clause continues in 215:139. NARAK added.
+- 215:139: Completes 215:138; ends the hell list, the next sentence continues beyond this key. NARAK added.
+- 215:142: NARAK: end of the hell list; one sentence says the Purana uses fear to turn people from wrong deeds. Sentence continues from 215:140-141 (verb pataanti here).
+- 214:1: Speaker/listener: sages to Vyasa, inferred from 'मुने' and the answer at 214:9.
+- 214:5: Sentence continues into 214:6 (means: dana, dharma, niyama).
+- 214:8: Question only; the answer is not summarised.
+- 214:9: Speaker: Vyasa begins the reply here (vocatives मुनिशार्दूलाः, सुव्रताः); the verb 'वदामि' is in 214:10.
+- 214:11: Sentence runs from 214:10 (verb 'वदामि' there).
+- 214:12: NARAK: describes the heat of the road; 86 thousand yojanas given as printed, no conversion.
+- 214:13: The nouns qualified by 'पुण्यान्' and 'पापान्' are not printed; the text says so.
+- 214:14: NARAK: number of hells stated as 22; names follow in 214:15-17.
+- 214:15: NARAK: list of hell names only; no torment described. 'नरको' and 'महाघोरः' may be heading/adjective rather than names; said in text.
+- 214:16: NARAK: names only; one word, 'नाला', left unexplained on purpose.
+- 214:17: NARAK: end of the list; the printed names do not reach the stated 22 however counted ('महाघोरः' may be an adjective), flagged in text.
+- 214:18: Custom of building wells/water-huts as merit is marked as context in the text; no PHAL added since the verse itself promises nothing.
+- 214:21: Sentence continues into 214:22 (verb 'गमिष्यन्ति').
+- 214:23: Gender list is part of the sentence about all beings; no STRI caveat applied.
+- 214:25: Sentence runs 214:23-25 (verb 'गन्तव्यः' here). 'गृहस्थैः' read as those dwelling at home.
+- 214:26: Sentence continues into 214:27.
+- 214:27: Sentence break: second half begins a new sentence whose verb is in 214:28.
+- 214:28: The verse lists occasions of death (water, fire, poison, weapon, hunger, disease, fall) as mere causes; no self-harm is spoken of, so no ATMA caveat. Sentence runs on into 214:29.
+- 214:29: Sentence continues into 214:30; the five element names are tradition's, not this verse's (the text says so).
+- 214:30: Second body 'fit for suffering' is only named, no torment described, so no NARAK here (the sinner's suffering follows in 214:31). Sentence runs from 214:29.
+- 214:31: NARAK: contrasts the sinner's hardships with the virtuous man's pleasures; 'इह नीतो यमक्षये' read as 'led here, into Yama's abode'.
+- 214:32: Medical-style description of the dying process; kept brief and non-graphic; no caveat constant applied.
+- 214:33: Low: 'भुज्यताम्' cannot be fitted into the sentence; sense of the last pada is a best construal (udana checks the downward course of what is eaten and drunk).
+- 214:34: PHAL: merit promised for gifts of water and food-juices at the dying moment.
+- 214:35: PHAL: satisfaction promised at death to one who gave food with faith.
+- 214:36: PHAL: a happy death promised to the truthful and faithful.
+- 214:37: PHAL: happy death promised; no varna ranking intended by the mention of worship of brahmins.
+- 214:38: PHAL: happy death promised to one who keeps dharma against desire, fury and hatred.
+- 214:39: PHAL: happy death promised to givers of water and food.
+- 214:40: PHAL: merits of gifts; the link of 'धनदाः' with conquering cold is not explained by the verse; said in text.
+- 214:41: PHAL on the first half (merit of gifts of knowledge and light). The second half starts a condemnation list whose verb is in 214:42.
+- 214:42: NINDA: 'वेदनिन्दकाः' are named among those who die in delusion; caveat added. Adjectives in the second half most likely qualify Yama's men, whose verb is in 214:43 (read from the chapter).
+- 214:43: Speaker is व्यासजी to the Naimisha sages (settled from 214:9-11 and the vocatives). In context (214:41-42) these are the men who come to those who die in delusion.
+- 214:45: Low: the middle word group 'कासावृष्ट्य् अत्य् अथाननम्' is garbled; the text says only that some distress of the mouth is described.
+- 214:47: NARAK: suffering in the torment-body and binding with Yama's nooses.
+- 214:48: The sentence runs 214:48-49; the verb 'रोरवीति' is in 49.
+- 214:49: 'षाट्कौशिककलेवरे' is locative; read as the six-sheathed body left behind (tied to 214:50). Sentence began in 214:48.
+- 214:52: The accusative series of 214:52-53 attaches to 'गच्छति' (51) and 'तं महापथम्' (54).
+- 214:53: The accusative series of 214:52-53 attaches to 'गच्छति' (51) and 'तं महापथम्' (54).
+- 214:54: NARAK: beating and dragging on Yama's road is described (kept non-graphic). Subject plural; sentence of 214:52-53 completes here.
+- 214:56: The description of the messengers' mounts runs 214:56-57; verb 'समायान्ति' is in 55.
+- 214:57: 'सरघा' read as honey-bee (site English 'sarasa-birds' does not fit the Sanskrit). Description of vehicles continues from 214:56.
+- 214:58: The description from 214:55 continues; verb 'आगच्छन्ति' is in 69.
+- 214:59: 'दीर्घमुष्काः' (bodily description of Yama's messengers) glossed plainly and briefly.
+- 214:62: 'केकरैः' read as squinting (a known word). Several comparisons (cat, owl, firefly, indragopa insect).
+- 214:63: The group 'शोणासरलगात्रैः' is not clearly construable; the text says only that limbs are red and leaves the rest open.
+- 214:69: The sentence began at 214:55 and ends here with 'आगच्छन्ति'.
+- 214:71: NARAK: binding and beating on Yama's road is described, kept brief and non-graphic. 'नीयते' is the verb; the adjectives of 214:72 continue the sentence.
+- 214:73: NARAK: blows with weapons on the road are listed (not elaborated). Verb of the sentence is 'नीयते' in 214:75.
+- 214:74: NARAK: reviling and beating. Sentence continues to 214:75.
+- 214:75: NARAK: dragging along the road after blows (214:73-75).
+- 214:76: NARAK: the burning, thorny road is described; this verse has no verb (214:77 carries 'कृष्यते').
+- 214:77: NARAK: burning heat and dragging; completes the sentence of 214:76-77.
+- 214:78: NARAK: dragged and attacked by jackals on the road. The traveller is called 'पापकर्मा' (one whose deeds are sinful).
+- 214:81: NARAK: burning road for those without charity (दानविवर्जित). Ties a specific deed to the fruit; present as moral teaching.
+- 214:82: NARAK: torments for 'जीवघातकाः' (killers of living beings). 'बस्तगात्रैः' left as printed meaning without explanation.
+- 214:83: NARAK: cries of the killers on the road. 'सद्भिः' construed as the participle 'being' (वेदनार्तैः सद्भिः), not 'the good'.
+- 214:84: NARAK: piercing by weapons for 'जीवघातकाः'. The parallel of act and fruit is the Purana's moral teaching.
+- 214:85: Half verse: the sentence runs into 214:86, which carries 'गन्तव्यम्'. NARAK: being eaten by animals.
+- 214:86: NARAK: torments linked to eating meat (the Purana's ahimsa-leaning teaching); not a condemnation of any community. Sentence continues from 214:85.
+- 214:87: NARAK: swarms and animals attacking; the sentence runs on into 214:88. 'सूची' read as a stinging insect (literally 'needle').
+- 214:88: NARAK; sense of 'मधुघातक' not explained by the verse; sentence about the trusting master/friend/woman is completed in 214:89.
+- 214:89: NARAK; the verb of the last sentence is in 214:90; 'चातुरैः' is sandhi of 'च आतुरैः' (afflicted), not 'clever'.
+- 214:90: NARAK; sentence about stealing clothes of others' wives is completed in 214:91.
+- 214:91: NARAK; the list of stolen things is governed by the verb in 214:92.
+- 214:92: NARAK; beating described briefly; sentence completed in 214:93.
+- 214:93: NARAK, VARNA: ranking of an offence by the victim's varna (Brahmin's property); sentence completed in 214:94.
+- 214:94: NARAK, VARNA: the offence is ranked by the victim's varna; torments are named in the verse and kept brief here.
+- 214:95: NARAK; continuation of the sentence begun in 214:93-94; verb in 214:96.
+- 214:96: NARAK; the sentence continues in 214:97 (description of the road).
+- 214:97: NARAK; adjective-description continuing in 214:98-99; 'रौरवम्' read as an adjective of the road (also a hell's name in 214:15); 'मानुषस्य च' rendered as 'for man'.
+- 214:98: NARAK; part of a long adjective list begun in 214:97, ending in 214:99; no verb in this key.
+- 214:99: NARAK; last of the adjective list; verb in 214:100.
+- 214:100: NARAK; second sentence (struck whenever he cries out) completes in 214:101.
+- 214:101: NARAK; verb for 'लुब्धः ... यो ऽनयः' is in 214:102.
+- 214:102: NARAK; closes the passage and states the general rule that all must travel this road.
+- 214:104: The yojana measure is kept as printed.
+- 214:105: The measure 'योजनायुतम्' read as 10,000 yojanas ('अयुत').
+- 214:107: The sentence about the east gate continues in 214:108-109.
+- 214:109: Subject and verb: 'प्रवेशः' with 'तेन' (by that gate); 'विसर्पिणाम्' may qualify the Vidyadharas or name a separate group; left open.
+- 214:110: No finite verb; the north gate's description continues through 214:111.
+- 214:111: Printed 'रेणु' in the first compound read as a flute-like instrument ('वेणु') from context.
+- 214:112: PHAL: entry by the pleasant north gate promised to the virtuous; list continues through 214:114.
+- 214:113: The sentence of the north-gate list is completed in 214:114.
+- 214:114: Service of the 'द्विज' listed as a virtue (no ranking by birth, so no VARNA); the west gate starts here.
+- 214:115: 'तोमरैः' taken as printed: the gate is adorned with javelins (the draft's emendation to 'तोरण' removed).
+- 214:116: PHAL: entry through the west gate promised to devotees of Shiva; list continues in 214:117.
+- 214:117: PHAL, ATMA: dying on Mount Kalanjara and at departure; text says plainly this is no call to give up one's life. Sense of 'प्रस्थाने' and 'पञ्चाग्नि' not fixed by the verse.
+- 214:118: PHAL, ATMA: death in fire and fasting to death listed with the heroes' entry to the west gate; text says plainly this is no call to give up one's life.
+- 214:119: The sentence about the 'very terrible' gate is completed in 214:120 ('southern gate').
+- 214:120: NARAK; the south gate; list of adjectives continues in 214:121-122.
+- 214:121: NARAK; creature names given as printed; sentence completed in 214:122.
+- 214:122: NARAK; the verb sense 'entry' is carried by 'प्रवेश' with 'तेन' (that gate).
+- 214:123: The list of victims includes Brahmins and cows first; the sentence is completed in 214:128. Killing only named as a deed and no torment described, so no HINSA/NARAK.
+- 214:124: Unlawful sexual relations only named, not described; no torment described, so no NARAK.
+- 214:125: The verb is in 214:128.
+- 214:126: Sale of a daughter ('कन्याविक्रय', taking a price for a bride) named as a wrong; no statement on women's nature or duties, so no STRI; no torment, so no NARAK. The verb is in 214:128.
+- 214:127: Forbidden relations only named; no torment, so no NARAK. Sense of 'पौरुषम्' toward parents not fixed by the verse (taken as arrogant or harsh speech, perhaps for 'पारुष्य').
+- 214:128: Closes the south gate list begun at 214:123; 'महापातक' not itemised by the verse; no torment, so no NARAK.
+- 213:1: Speaker/listener: the sages address Vyasa ('मुनिश्रेष्ठ'); 'रामस्य' read as Balarama in this context.
+- 213:3: 'सतां कथयताम्' read as 'from the good ones who tell'.
+- 213:4: 'हेतुत्वमनीषितम्' not fully clear; the text says so. Continues into 213:5-8 (the sages' questions).
+- 213:5: Sages' question (speaker inferred from the vocatives in 213:1-9 and त्वयोक्तं); sentence continues in 213:6-9.
+- 213:6: Half-sentence: the verb comes in 213:9.
+- 213:7: 'अरिमर्दन' is an epithet here; no HINSA. Verb carried by 213:9.
+- 213:8: 'रिपुघातिन्' used as an epithet; no HINSA caveat. The Sanskrit says 'हरेः कृष्णस्य'.
+- 213:9: Sages to Vyasa; 'प्रादुर्भाव' = manifestation/avatara.
+- 213:10: Speaker Vyasa, settled by 213:1 (त्वयोक्तं) and the sages' address.
+- 213:12: Long relative clause; verb 'आहुः' in 213:19. Purusha-sukta parallel mentioned in one clause.
+- 213:13: Long relative clause; verb 'आहुः' in 213:19.
+- 213:14: List in accusative governed by 'आहुः' in 213:19; Gita 4.24 named as a parallel, not quoted.
+- 213:15: 'दक्षिणायनम्' not explained by the verse; the text says so. The compound prints 'सूर्य' among implements, probably a slip for 'शूर्प' (winnowing basket); that member is not quoted or glossed.
+- 213:16: Item list; verb in 213:19. 'चक्र' and 'ध्रुवा' not further identified.
+- 213:17: Two leading adjectives have no printed noun; the text says so.
+- 213:18: Item list; verb in 213:19. 'उदायुध' not explained by the verse.
+- 213:19: Sentence from 213:12 completes here; genitive 'तस्य विष्णोः' links to 213:20.
+- 213:20: Speaker Vyasa reporting Brahma ('पितामह'); verse links back to 'तस्य विष्णोः' in 213:19.
+- 213:21: Phala-shruti: the story is called 'सर्वपापहराम्'; PHAL appended. Verb 'शृणुध्वम्' in 213:22.
+- 213:22: Vyasa to the sages (plural address). 'प्रवक्ष्यामि' first-person of the speaker.
+- 213:23: 'प्रभवाय' not further defined in the verse; text says so.
+- 213:25: Sentence continues through 213:26-27 (subject/verb spread across keys).
+- 213:26: Pure list of names in the nominative; the governing verb is uncertain across 213:25-27.
+- 213:27: Syntax unclear: 'पुराणि चक्रे' with the preceding list of nominatives; the text says what is uncertain.
+- 213:28: Sentence continues in 213:29; no NARAK or HINSA here (dissolution).
+- 213:29: Madhu-Kaitabha slain; HINSA appended. Verse sequence: boon given, then slain.
+- 213:30: Verse is a continuation of 213:28-29; Vishnu implied by 'कमलनाभ'.
+- 213:31: 'यत्र' construed as 'in which manifestation'; 'देवश्रुति' taken as divine revelation (the Veda).
+- 213:33: Vyasa's description of the Varaha body as the sacrifice; sense of 'ब्रह्म' in 'ब्रह्मशीर्ष' is undecided in the text.
+- 213:35: Some compounds ('क्रमविक्रमसत्कृतः', 'पशुजानुः', 'मुखाकृतिः') are not construable with certainty; the text says so.
+- 213:36: Two compounds ('उद्गतान्त्रः', 'वाद्यन्तरात्मा') look corrupt as printed (a parallel tradition may read उद्गात्र- and वाय्वन्तरात्मा, not certain) and 'विकृतः' is unclear; the text says so.
+- 213:38: 'उपाकर्माष्टरुचकः' is not construable with certainty (printed अष्ट may stand for ओष्ठ); the text says so.
+- 213:39: 'छायापत्नी' only as printed; no outside identification.
+- 213:40: Sentence continues in 213:41 (verbs 'समुद्धृत्य', 'चकार').
+- 213:41: Completes the sentence begun in 213:40.
+- 213:42: Closes the Varaha account begun in 213:32; Vyasa to sages.
+- 213:43: The killing is only named in announcing the next manifestation (it is narrated at 213:77-79), so no HINSA. Prahlada is named only as well-known context.
+- 213:44: Subject Hiranyakashipu carried from 213:43; the verse does not state the aim of the tapas.
+- 213:45: 'दश वर्षसहस्राणि शतानि दश पञ्च च' read as 10 thousand years plus 15 hundred; verse itself does not give the sum.
+- 213:46: Subject of 'प्रीतोऽभवत्' inferred from 213:47 (स्वयंभू).
+- 213:47: Svayambhu = Brahma (per 213:51); verb 'अब्रवीत्' in 213:51.
+- 213:48: 'विश्वसहायैः' not decided with certainty; the text says so.
+- 213:49: List of names only; no JYOTISH caveat (no results promised). Verb in 213:51.
+- 213:50: Sentence runs across 213:47-51; the verb is in neighbouring verses.
+- 213:51: The Daitya is unnamed in this verse; the name comes from 213:66 and 213:43.
+- 213:53: Sentence continues in 213:54, which carries the verb 'शपेयुः'. Speaker is the Daitya (Hiranyakashipu, named at 213:66).
+- 213:54: Sentence began in 213:53 and continues in 213:55-56.
+- 213:55: Sentence runs across 213:54-56; main clause is in 213:56. Speaker is the Daitya.
+- 213:56: Sentence runs across 213:54-56 and the wish continues in 213:57. Speaker is the Daitya.
+- 213:57: Wish continues from 213:56; the identifications of Varuna, Vasava, Yama and Dhanada are stated as common tradition, not from the verse.
+- 213:59: The sense of 'वैराजम्' is not explained in the verse; text says so.
+- 213:62: Sentence unfinished at this verse; 213:63 supplies the hearing and reply. Praise epithets are stated as praise, not a doctrine.
+- 213:64: Foretells a killing (narrated at 213:77-79); no killing is described here, so no HINSA. The timing 'तपसो ऽन्ते' is not explained by the verse.
+- 213:69: Sentence continues in 213:70, which carries the main verb (the gods go to Vishnu).
+- 213:70: The verb of the sentence begun in 213:69.
+- 213:71: Long vocative string; sentence joins 213:70 (the gods approach Vishnu).
+- 213:73: Prayer for the destruction of Diti's line (asura characters of the story); the killing is only prayed for, so no HINSA caveat.
+- 213:75: Vishnu announces the slaying of Hiranyakashipu; the killing is only announced here, so no HINSA caveat (it is on 213:79).
+- 213:77: Sentence runs across 213:77-79 (Narasimha form, qualities, the slaying).
+- 213:78: Mid-sentence between 213:77 and 213:79; the verb is in 213:79.
+- 213:79: Slaying of Hiranyakashipu by Narasimha described briefly; HINSA caveat added. The link to the boon (213:55) is context.
+- 213:80: Sentence continues in 213:81.
+- 213:81: The names listed in 213:82-99 are the 'महासुराः' of this verse (they are the subject of 213:100); the details of the three strides are well-known story, not stated here.
+- 213:82: List of asura names; 'शिवः' here is an asura's name in the printed text.
+- 213:83: The compound 'सोग्रव्यग्रः' may be one name or two; the text states the uncertainty, the sense of the verse (a list of names) is clear.
+- 213:84: List of asura names; 'अनुजः' may be a name or an epithet and the text says so.
+- 213:85: List of asura names.
+- 213:86: List of asura names; 'महान्' may be a name or an adjective of 'विस्करः'.
+- 213:87: List of asura names.
+- 213:88: List of asura names.
+- 213:89: List of asura names.
+- 213:90: List of asura names turning to weapons; the exact kind of 'शतघ्नी' is not given in the verse.
+- 213:91: Weapon list; the compound 'अश्वयन्त्रायुधोपेताः' is not certain in sense.
+- 213:92: Weapon list; 213:82-99 form one sentence with 'दानवाः' as its subject and the verb in 213:100.
+- 213:93: Description of the asura host's forms in the story's imagery; no caveat needed beyond the text's own note.
+- 213:94: Part of the list of the asura host (213:82-99); the link to 213:100 is from the chapter.
+- 213:95: Sentence runs through 213:82-100; the verb is in 213:100. Animal-face list; translated names as printed (गोधा, शल्लकी, क्रोष्टु).
+- 213:96: Continuation of the list begun before 213:95; verb in 213:100. 'क्रौञ्च' glossed as a water bird.
+- 213:97: Dress and face list; sentence completes in 213:100.
+- 213:98: Continuation of list; verb in 213:100.
+- 213:99: Continuation of list; verb in 213:100.
+- 213:100: Verb of the long sentence begun at 213:93-95; 'क्रममाणम्' tied to Vamana's strides by 213:80-81.
+- 213:101: HINSA: Daityas crushed. Sense of 'प्रमथ्य' given as crushing/churning; the transfer of the earth to Indra is from 213:104.
+- 213:102: Sentence runs into 213:103; the 'growth' reading is an inference, flagged in the text.
+- 213:103: Completes the sentence of 213:102.
+- 213:104: HINSA: slaying of Asura chiefs mentioned briefly; the earth given to Indra.
+- 213:106: Dattatreya introduced here; his deeds follow in the sentence of 213:107-109.
+- 213:107: Mixed varnas named as one sign of decline in a list (no ranking, so no VARNA here; it is on 213:109). Sentence continues to 213:109.
+- 213:108: Continues the long sentence; verb in 213:109.
+- 213:109: VARNA: 'चातुर्वर्ण्यम् असंकीर्णम्' (varnas kept unmixed); caveat added. Verb of the sentence from 213:107-108.
+- 213:110: Boon announced here, its content in 213:111-112; Kartavirya = the Haihaya king (the verse gives no further detail).
+- 213:111: Quoted speech of Dattatreya (first and second person only inside the quotation).
+- 213:112: Second half of Dattatreya's boon speech.
+- 213:113: Transition between Dattatreya and Jamadagnya (Parashurama); sentence continues in 213:114.
+- 213:114: HINSA: killing of the thousand-armed Arjuna (Kartavirya) by Parashurama; this Arjuna is not the Pandava.
+- 213:115: HINSA: Parashurama fells and overpowers the thousand-armed king; verb in 213:116.
+- 213:116: HINSA: arms cut off; kinsmen mentioned. Completes the sentence of 213:115.
+- 213:117: HINSA: the earth made free of Kshatriyas twenty-one times; told in the Purana's narrative idiom.
+- 213:118: The verse itself states the purpose (destruction of all sin); the link to the previous slaughter is flagged as a reading in the text.
+- 213:120: List of gifts; the verb 'ददौ' is at the start of 213:121.
+- 213:121: Sentence continues to 213:122 (the verb for 'अद्यापि ...' is 'आस्ते' there).
+- 213:122: 'आस्ते' (present tense) read with 'अद्यापि' of 213:121.
+- 213:124: How 'विश्वामित्रपुरःसरः' applies to a birth is unclear in the verse; the text says so, the rest (birth of Dasharatha's son in the 24th yuga) is certain. Name Rama comes in 213:125.
+- 213:125: Names of the four forms are not in the verse; the text says so.
+- 213:128: Sentence continues from 213:127; 'अनुचर' read as companion.
+- 213:129: The earlier mention of Lakshmi is not located in the verse. No STRI caveat: the verse only identifies Sita with Lakshmi and says she accompanies Rama.
+- 213:130: Sentence continues in 213:131 (verb 'निजघान').
+- 213:131: HINSA: Ravana (named in 213:132) is killed; the genitive list is read with 'अवध्यम्' of 213:132.
+- 213:132: HINSA: Ravana's slaying (verb in 213:134). 'अवध्यम्' linked to the list in 213:131.
+- 213:133: Adjectives for Ravana; verb 'जघान' is in 213:134. 'द्रावण' glossed cautiously.
+- 213:134: HINSA: Ravana killed with ministers and army (verb of 213:132-133).
+- 213:135: HINSA: second statement of Ravana's death; 'येन' of 213:136 continues the relative clause.
+- 213:136: HINSA: Vali slain in battle; relative clause continues from 213:135.
+- 213:137: HINSA: Lavana killed; the verse names no killer but its 'च' joins the 'येन' list of 213:136 (well-known story: Shatrughna, marked in the text).
+- 213:138: Names Maricha and Subahu; Vishvamitra is not named in this verse. Verb in 213:139.
+- 213:139: HINSA: Maricha and Subahu killed or made hopeless (the verse does not separate the two fates).
+- 213:140: HINSA: killing of two Rakshasas described; Rama is the subject only from neighbouring verses (his name is not printed here).
+- 213:141: HINSA: killing of enemies in battle; the verse describes the arrows.
+- 213:143: Verb continues in 213:144; the Sita-swayamvara link is flagged in the text as well-known context only.
+- 213:144: 'जारूथ्यान्' (epithet of the sacrifices) cannot be construed with certainty and the text says so. Ashvamedha is only named, not described.
+- 213:145: Description of the ideal reign; the refrain 'रामे राज्यं प्रशासति' is printed here and recurs in 213:146-152.
+- 213:146: Printed 'परिदेवन्ति' carries no negation of its own; the sense 'widows did not lament' follows the context ('न' of 'नानर्थाः') and the well-known Ramayana description of Rama's reign.
+- 213:148: VARNA: idealised varna order (Shudras serve the three varnas). 'ब्रह्मचर्यपरम्' read literally, with the alternative 'devoted to serving the brahmins' (parallel structure) stated in the text.
+- 213:149: No STRI caveat: the verse states marital fidelity for wives and husbands alike, in matching words, without ranking either.
+- 213:150: Subject of 'आसन्' is not printed; text says so. The numbers are given as printed.
+- 213:151: The sentence runs into 213:152 which carries the verb 'अभूत्'.
+- 213:152: The gatha text itself continues in 213:153-154.
+- 213:153: Verse is part of a gatha describing Rama's form; sentence completes in 213:154. Not treated as LAKSHAN (praise of Rama, no character judgment from marks).
+- 213:154: Rama's name appears only in the second line; Rama's form is praised, not a LAKSHAN reading.
+- 213:155: Rama is the great-souled one only by context of the neighbouring verses.
+- 213:157: 'क्रतुशतैः' is given as 'hundreds of sacrifices' as printed.
+- 213:158: HINSA: Ravana's killing with his host, mentioned briefly; the story is told in earlier verses.
+- 213:159: 'माथुरे कल्पे' kept as printed; Krishna is named from the well-known story and neighbouring verses, not by this verse.
+- 213:160: HINSA: list of enemies slain; the verb is in 213:161. Whether 'अरिष्टं वृषभम्' is one name or two is not settled by the verse.
+- 213:161: HINSA: slaying of the elephant, wrestlers and daityas; Chanura and Mushtika as wrestlers is well-known context, not in the verse.
+- 213:162: HINSA: killing of Naraka and Yavana, cutting of Bana's arms; passive verbs, agent from context.
+- 213:163: HINSA: kings of evil conduct struck down; agent of 'तेजसा' and the killing is carried from the neighbouring verses. Printed 'निहिताः' read as 'निहताः' (struck down).
+- 213:164: Kalki described without a verb; as printed, tense not stated. Context about Kalki being future is flagged as tradition.
+- 213:165: Sentence continues in 213:166, which carries the verb 'गीयन्ते'.
+- 213:166: Why the gods are bewildered is not stated by the verse.
+- 213:167: Sentence continues in 213:168 ('कीर्तितम्').
+- 213:168: PHAL: ancestors of the listener are said to be pleased; 'तस्य' is answered by 'यः शृणोति' in 213:169.
+- 213:169: Half verse: 'यः' answers 'तस्य' of 213:168 (ancestors pleased); further fruit in 213:170. PHAL added.
+- 213:170: PHAL: freedom from sin and prosperity promised for hearing; a new sentence after 213:168-169.
+- 213:171: PHAL: epithet 'सर्वपापहराः' (remover of all sins). Speaker taken as Vyasa to the Naimisha sages from the chapter's frame.
+- 212:1: 'कृष्णरामकलेवरे' is accusative dual, object of 'अन्विष्य' (Arjuna searched out both bodies). Speaker taken as Vyasa to the Naimisha sages.
+- 212:2: ATMA and STRI: queens enter the fire after Krishna's death; the text states that the commentary does not support it.
+- 212:3: ATMA and STRI: Revati enters the fire; the poetic phrase 'तत्सङ्गाह्लादशीतलम्' is explained as the verse's image only.
+- 212:4: ATMA: elders enter the fire; 'तत्' is not printed in this verse. Anakadundubhi = Vasudeva is well-known context.
+- 212:7: Sudharma and Parijata context (from Krishna's life) is flagged in the text as well-known, not this verse.
+- 212:8: Kali yuga beginning is stated with 'किल' (so it is said); no NINDA or JYOTISH since no condemnation or prediction is made here.
+- 212:11: PHAL: merit and freedom from sin promised for seeing the place; 'तत्' refers to the house spared by the sea in 212:9.
+- 212:13: 'लोभः' belongs to the dasyus ('दस्यूनाम्'), confirmed by 'लोभोपहतचेतसः' in 212:14; 'पार्थेनैकेन धन्विना' is the agent of 'नीयमानाः'. No caveat: no attack is described yet.
+- 212:14: 'आभीर' here is the verse's name for this band of robbers; the explanation keeps it to the band and makes no statement about any community. Speaker is Vyasa to the sages (212:54, 212:95).
+- 212:15: STRI: women treated as property by the robbers' speech; verse only reports their view. Speaker is the Abhira band.
+- 212:16: Words of the Abhira band, not the narrator's judgement of Arjuna.
+- 212:19: Half-length verse; complete sentence. 'अधर्मज्ञाः' read as 'ignorant of dharma' (or 'versed only in adharma'); the sense is the same.
+- 212:20: STRI: abduction of the women of Dvaraka; stated plainly, no blame on the women. 'विष्वक्सेनपरिग्रहम्' read as Krishna's household (his wives); that Arjuna was leading them is from 212:5-6.
+- 212:23: 'हर्षितः' read as 'roused/excited' (हृष्); Vishnu Purana's parallel line may read differently, so an editor may glance at it.
+- 212:24: The Khandava-Agni gift of the inexhaustible quiver is the well-known story, marked as context in the text.
+- 212:26: STRI: abduction of women, stated plainly with the blame on the robbers. 'कामात्' for the other women is reported without a stated motive.
+- 212:27: 'जघान' here means struck (the robbers laugh at the blows); no killing is described, so no HINSA. Speaker Vyasa to the sages, vocative 'द्विजाः'.
+- 212:28: STRI: abduction of the women of the Vrishni and Andhaka houses; the word 'म्लेच्छाः' is the verse's word for the raiders and is kept as a description of this band only.
+- 212:29: Speaker of the quoted words is Arjuna; narrator is Vyasa.
+- 212:30: The simile of a gift to an 'अश्रोत्रिय' is the verse's; explained as a gift wasted, not as a statement about any group.
+- 212:31: 'नीचैः' is Arjuna's bitter word for the raiders, reported as his speech.
+- 212:32: 'स्थानम्' read as the archer's stance, which fits arms and fist.
+- 212:33: Arjuna's words; 'Bhima' mention is as printed.
+- 212:34: Vajra as Krishna's great-grandson is well-known context, marked as such in the text.
+- 212:35: Vyasa narrates the meeting with himself in the third person; noted for the editor.
+- 212:36: 'सुनिश्चितम्' taken adverbially with 'अवलोक्य' (looking closely); the narrator Vyasa speaks of himself in the third person here (he is first person at 212:54).
+- 212:37: 'अजारजोनुगमनम्' split as अजा-रजः-अनुगमनम् (walking in the dust raised by goats), an inauspicious contact of the same kind as 212:41; the list of possible faults is Vyasa's questioning, not an accusation.
+- 212:38: List of possible lapses asked by Vyasa; the 'अगम्यस्त्री' item concerns a man's conduct and is stated as such. No caveat constant used.
+- 212:39: Printed 'भुङ्क्ते प्रदाय' is read as 'भुङ्क्ते ऽप्रदाय' (avagraha lost): the fault list requires 'without giving', and the explanation follows that sense.
+- 212:40: 'दुष्टचक्षुः' is a folk-belief item in the list of possible causes, not endorsed. 'सूर्यवात' is explained as printed (sun and wind); since the list is of inauspicious contacts (212:37, 41), an editor may check whether the source reads 'शूर्पवात' (wind of a winnowing fan).
+- 212:41: Folk-belief items (water from a nail, water from a pot) are explained only as far as the verse states them.
+- 212:42: Narrator Vyasa to the sages (vocative 'विप्राः').
+- 212:43: Arjuna's reply begins here; 'नः' and 'अस्मान्' plural, referring to the Pandavas.
+- 212:44: 'इतरेणेव महता' tentatively read as 'great, yet like an ordinary man (approachable)'; the text says this part is not certain, the main sense is. Speaker Arjuna to Vyasa ('मुने').
+- 212:45: Arjuna's speech; 'सारता' read as essence/efficacy.
+- 212:46: Construction: 'न तत्याज' (singular) taken with the four subjects listed; speaker Arjuna.
+- 212:47: Arjuna's words; the war deaths are only recalled, no battle is described.
+- 212:48: Printed 'तात' addresses Vyasa; Arjuna's speech.
+- 212:49: Arjuna's speech; 'अग्नौ शलभायितम्' read as moths rushing at fire.
+- 212:50: Arjuna's speech.
+- 212:51: STRI: abduction of thousands of women, stated plainly; blame on the robbers. Speaker Arjuna.
+- 212:52: STRI: abduction of Krishna's household, stated plainly; blame on the robbers. 'आनीयमानम्' (neuter, with the collective 'अवरोधनम्') = being escorted by Arjuna; 'आभीरैः' goes with 'हृतम्'.
+- 212:53: Arjuna calls himself 'निर्लज्ज' in grief; the sentence is reported as his self-judgement. The word 'नीच' in the compound is his own bitter word. Addressed to Vyasa as 'पितामह'.
+- 212:54: Vyasa's first-person narration ('अब्रवम्') to the sages; the speech itself starts at 212:55.
+- 212:55: Vyasa to Arjuna (singular).
+- 212:56: Vyasa's teaching on time; second person singular to Arjuna.
+- 212:57: Sentence runs into 212:58, which carries the verb; the text says so.
+- 212:58: Verb of the sentence begun in 212:57 is here; 'शमम् अवाप्नुहि' is singular, to Arjuna.
+- 212:59: Speaker Vyasa to Arjuna (his reply begins after 'अब्रवम्' at 212:54); the sentence continues in 212:60.
+- 212:60: Continuation of the sentence begun in 212:59; the earth's appeal to the gods is the standard Puranic motif, stated here only briefly.
+- 212:61: The slaying of the kings and the end of the Vrishni-Andhaka clan are only recalled as accomplished, so no HINSA.
+- 212:63: 'अन्ते तापसमर्थो ऽयम्' construed as 'ताप-समर्थः' (able to consume/destroy at the end); the triad creation-maintenance-end settles the sense even if the pada was once 'अन्ते ऽन्ताय समर्थः'.
+- 212:65: The slaying of Bhishma, Drona and others is only recalled, so no HINSA. 'न्यूनाभिभवः' = defeat by a lesser one, echoing 'न्यूनैः' at 212:41.
+- 212:66: The defeat of the Kauravas is only recalled, so no HINSA.
+- 212:68: 'भवोद्भवे/भवान्ते' read as the rise and the end of Arjuna's time of ascendancy (cf. 'भवकालेषु' 212:64): Krishna aided him, then looked on his opponents (the robbers). Reading 'your enemies (Kauravas) were doomed by his glance' is possible but fits the argument less.
+- 212:69: Arjuna's slaying of the Kauravas is only recalled, so no HINSA. 'आभीर' kept to this band only.
+- 212:70: The destruction of the Kauravas is only recalled, so no HINSA.
+- 212:71: STRI: recalls the seizure of the women Arjuna guarded; the coming curse story is the Purana's stated cause and puts no blame on the women taken.
+- 212:78: Half-verse: the sentence continues in 212:79.
+- 212:79: 'द्विजाः' is the narrator's address to the sages, breaking into the apsaras' speech; sentence begun in 212:78.
+- 212:82: STRI: the apsaras are cursed for laughing; stated plainly without blame on women.
+- 212:83: STRI: the curse on the apsaras (continued in 212:84); stated plainly.
+- 212:84: STRI: a curse on women; the text states it as the Purana's story and notes the severity.
+- 212:86: STRI: women taken by dasyus as the result of a curse; stated plainly without blame on them.
+- 212:89: Verse is general wisdom on impermanence; no caveat needed.
+- 212:95: Closing verse of the Krishna section; speaker is Vyasa addressing the Naimisha sages.
+- 211:2: Grammatical subject of 'चक्रे' is Daruka; 212:34 gives the same act to Arjuna (at Indraprastha) and 210:58 has Krishna foretell it. Both kept as printed; the text says so.
+- 211:3: Yogic phrasing: Krishna fixes the supreme Brahman in himself and holds it as present in all beings.
+- 211:4: The verse does not say what Durvasa had said.
+- 211:5: 'परम्' at the end of the pada is left untranslated; sentence continues in 211:6.
+- 211:6: The wounding of Krishna's foot by mistake; no killing is described here (he leaves the body by yoga in 211:11-12), so no HINSA caveat.
+- 211:7: The sentence continues in 211:8.
+- 211:8: The hunter speaks here; Krishna answers in 211:9. Continues from 211:7.
+- 211:9: Speaker is Krishna to the hunter Jara; Vyasa narrates (frame settled from 211:1-12).
+- 211:11: Sentence continues in 211:12, which carries the verb; epithets listed here belong to the Self.
+- 211:12: 'त्रिविधां गतिम्' is not explained in the verse; left unexplained. Verb of the sentence begun in 211:11.
+- 210:1: Past slayings only recalled in summary, so no HINSA caveat. Vyasa to the sages; sentence continues in 210:2.
+- 210:2: The slaughter of the akshauhini armies is only recalled in summary, so no HINSA caveat.
+- 210:3: Killing of kings recalled and the Yadavas' end announced in summary only (narrated from 210:39), so no HINSA caveat here.
+- 210:5: Voice of the questioner is not settled by the verse (probably the Naimisha sages); described as a questioner. Answer begins at 210:6.
+- 210:6: Sentence continues in 210:7. The printed form 'दृष्टा' is read as 'seen' (agrees with the sages).
+- 210:8: Half verse: one line, continues the speech begun in 210:7. Sentence carries no STRI issue; Samba is dressed as a woman in the story.
+- 210:9: Printed 'विप्रलब्धा' read as the plural 'deceived'; sense certain.
+- 210:11: Sentence structure: the youths report to Ugrasena; the pestle's birth follows as the next event in the verse.
+- 210:12: Grammar of 'जज्ञे तच् चैरका चूर्णं प्रक्षिप्तं' read as: that powder, thrown into the sea, became the eraka (the draft's 'remaining powder' corrected).
+- 210:13: 'अन्धकैः' read as the Andhaka clansmen doing the grinding.
+- 210:15: 'विधिना' (by ordinance/providence) is left as the verse gives it; no reason is supplied by the verse.
+- 210:16: Word 'रहस्य् एवम्' is read as 'in private'; messenger is unnamed in the verse.
+- 210:17: Speaker: the messenger relays Indra's words to Krishna; the actual message is in 210:18-21.
+- 210:19: The Daityas' slaying is only recalled, so no HINSA caveat. 'त्रिदिवेशताम्' read as lordship of heaven, sought by the gods with Krishna as their protector.
+- 210:21: Messenger's closing words (Krishna answers him as 'दूत' in 210:22); site EN makes 'the god' the speaker. Whether 'देवः' means Krishna or Indra is open; the sense is the same either way.
+- 210:23: 'अवतारं करोमि' read as 'I shall unload/bring to an end' (the same sense of unloading as 210:2); the Yadavas' destruction is announced, not yet described.
+- 210:24: Dvaraka's gain from the sea is the well-known story; the verse only says 'as taken'.
+- 210:25: 'संकर्षण' is Balarama; verse itself uses the name.
+- 210:26: Jarasandha and others' slaying only recalled, so no HINSA caveat. 'तेभ्यः... समधीयत' read as the burden gathering in the Yadus (ablative of source or comparison; same sense).
+- 210:29: JYOTISH: portents (utpata) are described as omens of destruction.
+- 210:30: Vyasa narrating; Krishna speaks to the Yadavas. No forecast from omens is given here (only a call to go to Prabhasa for pacification), so no JYOTISH.
+- 210:31: Half verse: the sentence's content (Uddhava's speech) is in 210:32.
+- 210:33: 'गन्धमादनपर्वते' attaches to the hermitage; sentence continues in 210:34.
+- 210:34: 'सिद्धिम्' is a personal promise to Uddhava, not a promise to the reader; no PHAL added. Printed 'मन्मना' read as 'with mind on me'.
+- 210:35: Well-known detail (Dvaraka sinking) is stated by the verse itself.
+- 210:38: Plain narrative of the Yadavas drinking at Prabhasa 'with Vasudeva's approval' (as the verse says); no moral is added by the verse itself.
+- 210:40: HINSA: the Yadavas' mutual killing begins. 'The eraka grown from the pestle powder' is from 210:12 of this chapter.
+- 210:41: HINSA: the mutual killing with the eraka reeds. 'वज्रभूतेव' is a simile ('seemed like a thunderbolt').
+- 210:42: Name list only; the verb sits in 210:43. Plain list, no caveat.
+- 210:43: HINSA: the Yadavas killing one another. Sentence runs on from 210:42, whose list of names carries the subject. Ref to 210:41 read in the chapter.
+- 210:44: HINSA: the Yadavas keep killing one another. Motive of the Yadavas' misreading is not given in the verse; none added.
+- 210:45: HINSA: Krishna's killing of the Yadavas begins. Link to 210:12 read in the chapter; Krishna's anger and the club are as printed, no motive added.
+- 210:46: HINSA: Krishna kills the Yadavas; 'आततायी' applied to him as printed, reason not given. Reference to 210:3 read in the chapter.
+- 210:47: Subject of the sentence is the chariot; who drove the horses is not stated. Link to 210:53 (Daruka sent as messenger) read in the chapter.
+- 210:48: Whom the weapons circle is not printed; Krishna taken from the context of 210:47.
+- 210:49: HINSA: end of the Yadava clan.
+- 210:50: Dvaraka-end scene; Shesha identification taken from 208:3, marked as such. Speaker Vyasa to sages.
+- 210:51: Scene continues from 210:50; no caveat needed.
+- 210:52: Speech introduced here; its content is in 210:53-58. No caveat: departure scene, no killing described.
+- 210:53: Krishna to Daruka; the two named recipients are Vasudeva and Ugrasena. Message continues in 54-58.
+- 210:54: Krishna speaks of leaving his body by yoga: the Lord's own departure, stated in one plain sentence as not a model for anyone; the ATMA constant (tirtha/expiation wording) does not fit and was removed. Message continues in 210:55.
+- 210:55: Message for the people of Dvaraka inside Krishna's instruction to Daruka; Arjuna's coming is named in the verse itself.
+- 210:56: Message to the Dvaraka people continues from 210:55; Arjuna is meant by 'पाण्डव' and 'कौरव'.
+- 210:57: Krishna's message to Arjuna, relayed through Daruka; continues in 210:58.
+- 210:58: 'भवान्' read as Daruka (addressed by Krishna); Vajra's relationship not stated in the verse. Ends Krishna's message begun at 210:52.
+- 209:1: Vyasa to the sages; opens the story of Dvivida (209:2 onward).
+- 209:2: Speaker Vyasa. Reason for Dvivida's friendship with Naraka is not stated in the verse.
+- 209:3: Half verse; sentence continues in 209:4.
+- 209:4: Naraka's killing is only recalled, so no HINSA. Whole verse read as Dvivida's thought (first-person 'करिष्ये'; no speaker line printed).
+- 209:5: No caveat: destruction of rites, no killing stated in this verse.
+- 209:6: HINSA: destruction of embodied beings and burning of towns by Dvivida is described briefly.
+- 209:7: No caveat: property destruction; no killing in this verse.
+- 209:8: 'जायते' is present tense in the verse; read as a statement of consequence. Subject of 'क्षोभयाम् आस' is Dvivida.
+- 209:9: Sentence continues into 209:10, which carries the verb; no caveat.
+- 209:10: 'दुरात्मा' is the verse's own epithet for the ape, a story character; verb 'संचूर्णयति' closes the sentence begun in 209:9.
+- 209:11: Wine in the story: the verse says only 'पानम्'; wine identified from 209:15 and the well-known story, marked as such. No caveat. 'द्विजाः' is the vocative to the sages ('सुदुःखितम्' agrees with जगत्); the site English wrongly makes the Brahmins the ones distressed.
+- 209:12: Festive scene in the Raivata garden; nothing explicit, so no KAMA/STRI note; Revati's wifehood is marked as the well-known story.
+- 209:13: Sentence runs into 209:14 (the plough and pestle taken, the mockery). 'सीरी' = plough-bearer, a name of Balarama.
+- 209:14: 'मुशलं च' read with 'गृहीत्वा... हलम्' of 209:13: the ape seizes plough and pestle; how the pestle is back in Bala's hand in 209:16 is not stated.
+- 209:15: Balarama rebukes the ape: 209:16 'तथापि तम् अवज्ञाय' (the ape ignores him) settles it; printed 'बलम्' read as a slip for the nominative 'बलः'. 'पान' is wine only by the well-known story.
+- 209:16: No killing here, so no HINSA. 'तम्' = Balarama, whose rebuke (209:15) the ape ignores.
+- 209:17: The verb 'बिभेद' sits at the start of 209:18; subject 'यादवश्रेष्ठः' (Balarama). No killing yet.
+- 209:18: Printed 'अपतन् मुशलं' read as the participle (आ)पतत् + मुशलम् by sandhi: the ape leaps over the descending pestle; sense certain from the flow. Combat only; no killing in this verse.
+- 209:19: Exchange of blows; the death itself is in 209:20 (HINSA there). Meaning of 'बलेन' in the first line (force) vs the second (Bala, agent of 'ताडितः') explained in the text.
+- 209:20: HINSA: death of Dvivida is narrated briefly. Sentence continues in 209:21 (the simile for the peak).
+- 209:21: Simile in 'वज्रिवज्रेणेव' compares the shattered peak to a thunderbolt strike; 'ताडितम्' is neuter, so it agrees with 'शृङ्गम्'.
+- 209:22: Gods' speech to Balarama; no printed speaker line. Dvivida's death is only recalled in the praise, so no HINSA (it is on 209:20).
+- 209:23: Closing line of the Dvivida story; Shesha identification matches 208:3 (read in the chapter).
+- 208:1: Sages to Vyasa ('मुने'); first-person plural kept inside quotation marks.
+- 208:2: Yamuna-dragging explained as well-known story, marked as such. Sages' request to Vyasa.
+- 208:3: Vyasa to the sages; Rama = Balarama identified with Shesha by the verse's own epithets.
+- 208:4: STRI: a woman taken by force; stated plainly, no blame on her. Her name (Lakshmana) is the well-known story, not in the verse.
+- 208:5: War lists need no caveat; no killing described. 'निर्जितम्' read as Samba from 208:4.
+- 208:7: The verse says Balarama's words were slurred from intoxication (मद); stated plainly, nothing added.
+- 208:8: The verse does not give a reason for Balarama staying outside the city; none is supplied.
+- 208:12: Sentence continues into the next key; the speakers' view 'not fit for a king' is theirs, not the narrator's.
+- 208:15: The abduction of Duryodhana's daughter is from 208:4; the Kauravas' accusation here is their own view.
+- 208:16: 'न नाम सा कृता' read as a rhetorical question (the Yadavas did bow to us); Kauravas' claim, not the narrator's.
+- 208:17: Second half is compressed ('नीतिर् यत् प्रीणात्य् अनपेक्षिता'); read as the Kauravas blaming their own indulgent policy. The accusation of pride is the angry kings' claim.
+- 208:18: Site English reverses the second half (the honour was not what our family owes yours); 'अर्च्यो' read as the welcome offering of 208:9.
+- 208:22: 'कालजम्' read as 'merely born of time' with ironic 'किल'; epithets are Balarama's angry words.
+- 208:24: Sudharma-hall link to Krishna's story is well-known context only; the verse says Ugrasena sits there.
+- 208:25: The Parijata story is well-known context, not this verse's content.
+- 208:26: Angry boast, no killing is described; 'तां पुरीम्' is not named in this verse (Dvaraka appears in 208:29).
+- 208:27: Names only; the governing verb is in the next key.
+- 208:28: Threat of killing in a boast only; no killing described. Names of the twins are not given in the verse.
+- 208:30: Half-sentence; the verb is in 208:31. Reference to the avatar's purpose is the story's frame, not stated more than 'भारावतरणे' here.
+- 208:31: Boast only; no killing or destruction completed in this verse.
+- 208:38: The claim that the city still looks turned is the Purana's own statement of tradition, not verified here.
+- 208:39: STRI: the story carries off a woman by force and ends with her sent away with Samba and wedding-wealth; she has no voice in the verse. Kauravas' honour of Samba is the Purana's resolution.
+- 207:1: Speaker line is missing in this edition; sages asking Vyasa is inferred from 207:2 vocative 'मुनिश्रेष्ठ'. Indra/Shiva episodes are well-known context only.
+- 207:6: 'मात्मनः' read as a slip for 'चात्मनः' (my name, Vasudeva, taken for yourself); sense is certain. Sentence continues into 207:7.
+- 207:7: Half-verse; completes the sentence begun in 207:6.
+- 207:8: Half-verse. Nothing is said about the meaning of the laugh; none added.
+- 207:9: 'समुत्स्रक्ष्ये ... त्वयि' = 'I shall release (hurl) the discus on you', answering the demand to give it up; a threat only, no killing here.
+- 207:11: Sentence runs into 207:12, which carries the main verb.
+- 207:12: Speaker is Krishna answering through the messenger (continuing 207:8-11); the sentence runs across keys. 'आगच्छ' is quoted from 207:11 context.
+- 207:15: Speaker is Vyasa; 'असौ' and the earlier verses 207:4-5 give the sense.
+- 207:17: 'वक्षस्थलकृतम्' read as 'made on the chest'; the sense that it was fashioned comes from the word 'कृत' and from 207:4-5.
+- 207:18: 'भावगम्भीरम्' read as 'serious in his own conceit/role'; the verse does not state why Krishna laughed.
+- 207:19: List of weapons: ऋष्टि is an old term for a weapon (spear or sword); no battle outcome here.
+- 207:20: HINSA: describes the destruction of an army in battle.
+- 207:21: HINSA: the Kashi king's army is destroyed; 'आत्मचिह्नोपलक्षणम्' is read as 'marked by emblems he had made his own'.
+- 207:22: The quotation is Krishna's reply to Paundraka and runs into 207:23; 'चिह्नानि' wording is as printed.
+- 207:23: The quote is Krishna to Paundraka; the next verse (207:24) states the effect.
+- 207:24: HINSA: describes the killing of Paundraka; the first 'गरुत्मान्' is the banner-bird of 207:17.
+- 207:25: 'अपचिति' (honour / requital) is read as duty to his friend; the verb 'युयुधे' is in this verse.
+- 207:26: HINSA: killing of the Kashi king and the throwing of his head.
+- 207:27: HINSA: the killing of Paundraka and the Kashi king is stated; 'सानुगम्' can attach to either king grammatically.
+- 207:29: 'ज्ञात्वा' sentence: the son is unnamed in the verse.
+- 207:30: The verse names the place only as Avimukta, 'the great kshetra'; its identification with Kashi is the tradition's, marked as such.
+- 207:31: ABHICHAR: a Kritya is requested to kill an enemy; presented only as the story, not a rite to follow.
+- 207:32: Reading 'तस्यैव' as 'of that same prince'; the dakshinagni is one of the three ritual fires.
+- 207:33: 'कृत्वा' in the last line is read as 'having called out'; slightly elliptical.
+- 207:35: Speaker (the people of Dvaravati) is inferred from 207:34; the verse itself names no speaker.
+- 207:36: The sentence continues into 207:37; 'उत्सृष्टम्' is read as 'released'.
+- 207:37: The sentence continues into 207:38 ('जगाम'); 'विध्वस्ता' read as 'struck down/routed'.
+- 207:39: Speaker is Vyasa ('मुनिसत्तमाः'); the verb is in 207:40.
+- 207:40: HINSA: the burning of an army is described. 'दग्ध्वा' belongs to the discus; the sentence runs into 207:41.
+- 207:41: The construction 'कृत्वाक्षेमाम्' is awkward; read as 'having made [it] unsafe'. The sentence continues into 207:42-43.
+- 207:42: No finite verb: the adjectives qualify 'तां पुरीम्' of 207:43 ('ददाह'). 'दुर्निरीक्ष्याम्' kept literal (hard to look at / hard to assail).
+- 207:43: HINSA: burning of the city. The long compound 'अत्यल्पसाध्यसाधननिस्पृहम्' is read as 'indifferent to accomplishing so slight an aim' (corrected by verifier).
+- 206:1: Half verse; the sentence continues in 206:2. 'अपि' read as the narrative particle that turns the story to Bana (verifier).
+- 206:2: Speaker is Bana to Shiva (continuing 206:1); this is a character's wish for battle, not an ideal.
+- 206:3: Speaker (Shiva) is inferred from the vocative 'बाण' and 206:1-2; the verse names none.
+- 206:4: The printed 'गृहात्' ('from home') is read as 'returned home' (probably a slip for 'गृहान्'); the verse does not say how the banner broke.
+- 206:5: 'योगविद्या' is not explained in the verse; the owner of the 'सखी' (Usha) is named in 206:6. Verse says nothing of Aniruddha's consent.
+- 206:6: KAMA: a short, non-graphic mention that Aniruddha was 'रममाणम्' with Usha; the verse says no more.
+- 206:7: HINSA: killing of an army of servants. 'तेन महात्मना' goes with 'व्यादिष्टम्' (ordered by Bana); the subject of 'जघान' is 'परवीरहा', Aniruddha (corrected by verifier).
+- 206:8: The sentence runs into 206:9 ('तदा'); 'वीरेण' is Aniruddha (206:5-7).
+- 206:9: 'मन्त्रचोदितः' may mean spell-prompted or counsel-prompted; the verse does not decide.
+- 206:11: The printed last words 'नाम वैरिति' are read as 'न अमरैः इति' ('not by the gods'), a र/व slip, as in the parallel Vishnu Purana verse ('नामरैरिति'); editor may confirm. Raised from low by verifier.
+- 206:12: 'बल' is read as Balarama (the standard reading in this story), 'प्रद्युम्न' as Krishna's son.
+- 206:13: HINSA: the destruction of the Pramathas is stated. Why the Pramathas guard the city is not in this verse.
+- 206:14: Maheshvara fever as a personified fighter; the verse does not say what three feet or heads signify.
+- 206:16: The English gloss reverses who expelled whom; the instrumental 'वैष्णवेन ज्वरेण' makes the Vaishnava fever the agent.
+- 206:19: Phala-shruti: freedom from fever promised to those who remember this battle; PHAL added.
+- 206:20: HINSA: destruction of the Danava host is stated; the five fires are not identified by the verse.
+- 206:21: 'शौरि' explained as a well-known name, marked as context.
+- 206:26: 'गुह' is a well-known name of Kartikeya, named at 206:21.
+- 206:27: Absolute-locative chain; the verb is in 206:28.
+- 206:28: 'कृष्णकार्ष्णिबलैः' = Krishna, Pradyumna and Balarama (as at 206:12 and 206:50), not 'with his forces' as the site English has it (corrected by verifier).
+- 206:29: Verifier's reading: 'धर्मतश् चापलायतः' = 'धर्मतः च अपलायतः' (accusative plural participle): Pradyumna, by the rules of war, struck only those who were not fleeing. The site English ('did not flee') misreads it.
+- 206:30: HINSA: army crushed by the plough and pestle. 'बलं बलेन' = the army (acc.) by Bala(rama); the site English ('Bala was seen dragged') misreads it.
+- 206:31: The sentence runs into 206:32, which carries the verbs.
+- 206:34: The killing is only intended here, not yet described.
+- 206:36: 'Kotari' is the verse's name for the Daitya power; no further identification given.
+- 206:38: HINSA: Bana's arms are cut by the discus; 'शस्त्रास्त्रक्षेपणाद् द्रुतम्' read as an ablative of comparison ('faster than the hurling of weapons') by the verifier.
+- 206:39: 'मुमुक्षुः' is read as 'wishing to release (the weapon)', not 'seeking liberation'.
+- 206:41: Praise in the voice of Shiva, from a Vishnu-centred text; presented as the text's own language.
+- 206:42: 'तिर्यक्' read as animal forms, a well-known group beside gods and humans.
+- 206:44: The phrase 'नापराधस् तवाव्यय' is compressed and can be read two ways; the whole verse is a plea for forgiveness.
+- 206:45: The sentence runs into 206:46.
+- 206:47: Advaita-leaning statement placed in Krishna's mouth by this Vaishnava text.
+- 206:48: Krishna's teaching of non-difference with Shiva; no caveat needed, the verse names ignorance, not any group.
+- 206:50: 'सपत्नीकम्' read as Usha only through the well-known story and 205:7; the verse names no one.
+- 205:1: Speaker taken to be Vyasa from the vocative 'द्विजाः'; chapter verses 205:9-10 are the sages' question.
+- 205:2: 'दीप्तिमन्तः' may be a name or an adjective; the text leaves both open.
+- 205:4: Grammar is compressed ('सुता माद्री'); sons are assigned to mothers by word order, as in the neighbouring verses.
+- 205:5: The count is given in words and is not converted; how 'सहस्राणि शतं' combines with 'अष्टायुतानि' is open, so no total is stated.
+- 205:7: The sentence continues in 205:8.
+- 205:8: Summary verse; the full story is in chapter 206 (read).
+- 205:9: Question of the Naimisha sages to Vyasa (vocative ब्रह्मन्); the sentence runs on into 205:10.
+- 205:10: Sages to Vyasa; the sentence continues from 205:9.
+- 205:11: KAMA added: a young woman's longing for marriage, non-graphic. The sentence runs on into 205:12 (Gauri's words).
+- 205:12: Half verse: Gauri to Usha; it completes the sentence begun in 205:11.
+- 205:13: Site English makes Parvati ask the second question; in the Sanskrit both questions (कदा, को भर्ता) are Usha's thought and Parvati speaks again in 205:14.
+- 205:14: KAMA added: dream-marriage promise, kept non-graphic; the word अभिभव is explained plainly and no more.
+- 205:15: KAMA added: dream passion of Usha, non-graphic. The sentence runs on into 205:16.
+- 205:16: 'सखीम्' is the accusative of the friend addressed; Chitralekha is introduced in the second half. Text says Usha is 'निर्लज्जा'; explained neutrally.
+- 205:17: 'सख्य् अभवत्' in the printed text is read as 'सखी अभवत्' (she was a friend); the sentence continues into 205:18.
+- 205:18: The subject of 'अन्ववेदयत्' is not stated; read as Usha telling Chitralekha after trust was built. 'तदा' answers the 'यदा' of 205:17.
+- 205:19: Chitralekha draws on a cloth; 'प्रधानतः' read as 'the chief figures' of each class, not (as the site English has it) a stress on Gandharvas.
+- 205:21: Verse gives no reason for her lowered eyes; text only points to 205:6 (Pradyumna is Aniruddha's father) as a reader's link.
+- 205:22: 'योगगामिनी' read as one who travels by yogic power; the verse gives no details of the journey.
+- 204:1: Vyasa to the sages (vocative द्विजोत्तमाः); speech of Krishna follows in 204:2 onwards.
+- 204:2: Krishna's speech to Indra, reported by Vyasa; the verse sits after the fight narrated in ch. 203.
+- 204:3: 'सत्यावचन' taken as Satyabhama's word (203:29-32 report her request); the text could also read 'a true promise'.
+- 204:4: 'यष्टव्यं' is unusual here (a parallel reading may differ); construed as an adjective of the vajra, 'to be worshipped'. The main sense, the return of Indra's vajra, is certain.
+- 204:5: Indra's reply to Krishna; the grammar of 'भगवतो ऽनन्तसौख्यविदो वयम्' is uncertain, text says so and keeps the main sense.
+- 204:6: Indra speaking; the verse is addressed to Krishna with epithets (असुरसूदन is an epithet, no HINSA).
+- 204:7: The locative absolute 'मर्त्यलोके त्वया मुक्ते' is read as 'when the mortal world is left by you'; site English reads it as 'once released by you'.
+- 204:9: The vehicle (Garuda) is inferred from 204:10; the verse itself does not name it.
+- 204:11: The tree's property (recalling former birth) is the story's claim, not presented as fact.
+- 204:12: The sentence continues in 204:13 (verb ददृशुः, and the crux 'कुर्वतो मुखदर्शनम्'); 'देवगन्धान्' read as an adjective 'divine-scented'; 'त्रियोजनम्' kept as printed.
+- 204:13: 'कुर्वतो मुखदर्शनम्' cannot be construed with certainty (whose faces, seen how); the likely 'mirror' reading is given as such. The wealth's verb and source (Naraka's possessions) are in 204:14.
+- 204:14: STRI added: women taken from Naraka's possession (abducted by him in the well-known story) and then married; stated plainly, no blame on them. Sentence runs from 204:13 and on into 204:15-16.
+- 204:15: STRI added: the maidens gathered into Naraka's abode (abducted in the well-known story); no blame on them. Object of उपयेमे (204:14); the verb जग्राह sits in 204:16; 'कालेनासां' read as 'at one time' + 'आसाम्' (their), the case does not match एकस्मिन्न् but the sense is clear.
+- 204:16: STRI added: marriage of the women freed from Naraka, number as printed (16,000 and 100 more); no blame on the women.
+- 204:17: Sentence continues in 204:18 (what each maiden thought).
+- 204:18: Completes the sentence from 204:17.
+- 203:1: Start of ch. 203, Vyasa to the sages; the origin of the umbrella and mountain is not given in the verse.
+- 203:4: Brief mention of Naraka's destruction (a report, not a description of a killing); no HINSA constant added. Ownership of the earrings is marked as the well-known story, not the verse.
+- 203:5: The hymn of Aditi begins in 203:6.
+- 203:6: Aditi's hymn; the words are quoted as vocatives in paraphrase.
+- 203:7: Hymn of Aditi; philosophical epithets rendered as printed; the sentence runs on into 203:8.
+- 203:8: Hymn continues; 'स्वप्नादिवारिवर्जितः' has an unclear 'वारि' (probably a slip for 'परि'; sense 'free from dream etc.' is clear). The pronoun 'त्वम्' that the list joins is in 203:9.
+- 203:9: Completes the list begun in 203:8; 'भूतादि' kept as printed, no school's doctrine added.
+- 203:10: Aditi's hymn; the verse names Brahma, Vishnu and Shiva as forms of Vishnu himself; stated as printed. 'ईश्वरः' is nominative, read as 'you are the Lord through these forms'.
+- 203:11: Aditi's hymn; philosophical statement rendered as printed (no school added).
+- 203:12: Aditi's hymn; relative clause whose main verb is in 203:13. 'स्वधर्म' here is each person's own duty; no ranking of varna.
+- 203:13: Completes 203:12; the list 'ब्रह्मा आदि ... पशु' continues into 203:14, whose content is summarised only as the neighbouring verse.
+- 203:14: Subject of the participles sits at the end of 203:13.
+- 203:15: The verb 'आराधितः' is in 203:16; a mere statement about past worship of enemy-side destruction, no HINSA needed.
+- 203:16: Sentence runs across 203:15-17; the simile is taken as the petitioner's view of her own request.
+- 203:17: Completes the sentence begun in 203:16.
+- 203:18: Salutation list continues into 203:19.
+- 203:19: End of Aditi's hymn; first person quoted inside single quotes.
+- 203:20: Content of the speech is in 203:21.
+- 203:21: Speaker line dropped in this edition; speaker inferred from 203:20 ('आह') and 'अस्माकम्'.
+- 203:22: Speaker is Aditi, inferred from the vocative and 'यथेच्छा ते'; the speaker line is dropped in this edition.
+- 203:23: Printed name in the verse is 'दितिम्'; context (Aditi's house, 203:24 boon, 'अदित्या' in 203:25) shows the goddess is Aditi, and the text says so.
+- 203:24: Speaker is the goddess addressed in 203:23 (Aditi); the closing remark about what follows is context from the next verses only.
+- 203:26: The 'later desire' remark is context from the following verses of this chapter.
+- 203:27: Tree is named in 203:28; verb 'ददर्श' here.
+- 203:28: 'केशिसूदन' is an epithet only; no HINSA needed. 'द्विजोत्तमाः' is Vyasa's vocative to the sages; Krishna's names are nominative (subject of 'ददर्श' in 203:27).
+- 203:29: Sentence runs across 203:29-30; 'मे' is part of Krishna's recalled words, as in the next verse.
+- 203:30: Mentions of co-wives are Krishna's recalled words quoted by Satyabhama; no blame placed on any woman.
+- 203:31: Krishna's recalled words run 203:30b-31a ('तादृक् ... यथा त्वम्'); the condition runs into 203:32.
+- 203:32: The 'later conflict' remark is from the following verses of this chapter.
+- 203:35: Guards say the tree was produced for Shachi; Satyabhama's counter-claim of common ownership comes in 203:39-41.
+- 203:37: Warning of battle only; the fight itself is told from 203:46 on.
+- 203:38: Her reply is in 203:39-44.
+- 203:39: Sentence runs across 203:39-40.
+- 203:40: Site English reads 'gods' for 'सुरा'; sandhi allows either, but beside the moon and Shri the churning-born sura (Varuni) fits; the text states no endorsement of intoxication.
+- 203:41: The charge of pride against Shachi is Satyabhama's own speech, not the narrator's judgement.
+- 203:42: Message itself is given in 203:43-44.
+- 203:43: Message continues in 203:44; challenge is Satyabhama's, quoted within her message to Shachi.
+- 203:44: Satyabhama's boast and challenge only; the fight follows from 203:46. Speaker's first person is quoted inside single quotes.
+- 203:46: Printed 'प्रवृक्तः' is read as a slip for 'प्रवृत्तः'.
+- 203:48: Sentence runs across 203:48-49; the verb 'चकार' is in 203:49.
+- 203:49: Battle opening is described; killing is not described here, so no HINSA constant (put on 203:57).
+- 203:52: Subject inferred from 'उरगाशन' (Garuda); the noose is Varuna's weapon, not a person.
+- 203:53: Yama's rod is a weapon in the story; no death is described.
+- 203:55: Defeat and rout only; no killing is stated, so no HINSA constant.
+- 203:57: Garuda's killing is described; HINSA added. The verse names 'दानवान्' alongside gods, which does not fit the two sides of the fight; stated as printed.
+- 203:58: Exchange of arrows only; no killing described.
+- 203:59: Battle scene without a killing described; no caveat. Site English column is misaligned by one verse; construed from the Sanskrit.
+- 203:62: Addressee of 'तिष्ठ तिष्ठ' not stated; context suggests Indra.
+- 203:64: 'पारिजातस्रगाभोगात्' construed as 'with the abundance of Parijata garlands'.
+- 203:66: Who is to take the tree ('नीयताम्') is not stated; read with 203:69 as Satyabhama giving it up to Indra.
+- 203:67: 'बहुमानपुरःसरम् ... उपचारेण' construed with 'न ददर्श' (did not receive me with honour). Site English is shifted by one verse here. Satyabhama's own account; Shachi's side is not given.
+- 203:68: STRI: Satyabhama's self-description in the story ('being a woman, light-minded'), not a rule; caveat added.
+- 203:69: STRI: a rhetorical generalisation by Satyabhama about pride in beauty and fame; caveat added.
+- 203:72: Terse vasantatilaka verse; 'अनादिमध्ये' taken with 'यस्मिन्'. Indra's speech runs 203:71-73.
+- 203:73: First pada is two syllables short of the malini metre ('सकलभुवनमूर्तिर् अल्पा सुसूक्ष्मा'); its sense (form of all worlds, yet subtle) and the closing question are clear. Ends Indra's speech begun in 203:71.
+- 202:3: Indra speaking to Krishna (vocative मधुसूदन).
+- 202:4: Recalled killings only; no HINSA appended. Names are as printed; their stories are the well-known Krishna-lila, marked as such.
+- 202:5: Recalled killings only; no HINSA appended.
+- 202:6: The compound 'युष्मद्दोर्दण्डसंबुद्धिपरित्राते' is hard; read as 'while the three worlds are protected by your arms'.
+- 202:9: Maidens held captive by the asura; the text says plainly that the wrong is his, no blame on them; STRI added. 'हत्वा' has no stated object (possibly for हृत्वा, 'having carried off'); 'सुर' as printed (probably असुर).
+- 202:10: 'मन्दरस्य शृङ्गं ... मणिपर्वतम्' read as one object (Mandara's peak called Mani-parvata), as verse 34 supports.
+- 202:14: Reason for taking Satyabhama along is not stated in the verse.
+- 202:16: The yojana measure is only as printed ('शतयोजनम्'); no conversion given.
+- 202:17: HINSA: Krishna slays Mura; caveat added.
+- 202:18: HINSA: burning of Mura's sons. 'सप्त सहस्रास्' read as seven thousand (सहस्रान्, agreeing with तनयान्).
+- 202:19: HINSA: killing of Mura, Hayagriva and Panchajana is reported in a list; caveat added.
+- 202:20: HINSA: battle with Naraka's army, daityas slain; caveat added.
+- 202:21: HINSA: Naraka cut in two by the discus; caveat added.
+- 202:23: Earth speaking to Krishna; the Varaha lifting is only alluded to.
+- 202:25: Earth speaking. 'ममैव' read as 'for my own sake'.
+- 202:27: Compound 'सर्वभूतात्मभूतात्मा' is terse; sense given as 'self of the selves of all beings'.
+- 202:29: 'अदोषाय' (dative, 'so that no fault remains') most naturally goes with क्षम्यताम्; the text notes the other attachment.
+- 202:30: 'तथा' taken as assent to Earth's plea in 202:29; the verse does not itemise it.
+- 202:32: Numbers kept as printed; niyuta not converted.
+- 202:33: STRI: the freed maidens are sent to Dvaraka in one sentence with elephants and horses; the text says they are not property. What follows for them is not in this verse.
+- 201:1: List of names; verb 'ajanayat' is in the next key. Number of names not stated and not counted.
+- 201:2: Continuation of 201:1; daughter named Charumati.
+- 201:3: Printed count 'sapta' vs eight names across 201:3-5 (Satya Nagnajiti taken as one queen); text says so plainly. No caveat constant for a plain list of wives.
+- 201:4: List continues; sapta count as in 201:3.
+- 201:5: Sixteen thousand other women are mentioned plainly; compared with 202:31 only as a pointer.
+- 201:6: Svayamvara: bride chose; mutual acceptance; verb jagraha carries to second half.
+- 201:7: 'रणे रुद्धो' read as रणे ऽरुद्धः (avagraha lost): 'unchecked in battle', matching the name Aniruddha.
+- 201:8: STRI: a bride is asked for and given; stated plainly, no blame on the woman.
+- 201:10: Sentence runs into 201:11: the kings' words come in the next key.
+- 201:11: 'बलं' read as Balarama (accusative of Bala, as in 201:13-15), not 'force'.
+- 201:14: Corrected: Rukmi wins (आददे) the 10,000 nishkas staked by Balabhadra (बलभद्रप्रपन्नानि); confirmed by 201:15-16.
+- 201:16: Rukmi's taunt reported as the verse's own speech; not endorsed.
+- 201:19: 'Alam balam' read as 'enough, Bala'; dice scores not stated.
+- 201:20: Final pada read as Rukmi's retort: if a one-sided declaration wins, he too can claim to have won.
+- 201:21: Source of the sky-voice is not named in the verse.
+- 201:23: HINSA: Rukmi is killed in the dice quarrel; one brief verb, stated without endorsement.
+- 201:24: Violence without a killing (the Kalinga king's teeth broken); per the lead's rule no HINSA, and the text itself says it licenses no harm.
+- 201:25: HINSA: Balarama strikes kings of the opposing party; 'tatpaksha' read as the party of Rukmi and the Kalinga king.
+- 201:27: Reason given is 'bhayat' (from fear of both); the verse does not say what the fear was, so none is added.
+- 201:28: Mentions only the groom; the verse says nothing about the bride travelling.
+- 200:1: Question by the Naimisha sages to Vyasa; speaker inferred from the flow of the chapter, not named in the verse.
+- 200:2: Vyasa begins the answer; the abduction of the infant is stated, with the abductor's own words quoted.
+- 200:3: Printed 'ग्राहो ऽग्रे' is a mis-split of ग्राहोग्रे (ग्राह + उग्रे, 'fierce with sea-beasts', qualifying the ocean); explained in that sense.
+- 200:4: Last pada: 'dipitah' qualifies the child (though heated by the fish's digestive fire he did not die). No cause for survival is stated in the verse.
+- 200:5: Brief mention of the fish being killed by fishermen; no HINSA constant, as it is incidental.
+- 200:6: Mayavati as Rati is taken from 200:25-28 of this chapter and marked as such.
+- 200:7: Simile points to Kama's burning; well-known story marked as context.
+- 200:9: Printed instrumental 'kārinā' ties 'maker of creation and dissolution' to Shambara (so the English); the epithet suits Krishna, and the text gives both readings.
+- 200:10: Narada's words continue from 200:9.
+- 200:11: Attraction and the mention of 'raga' kept brief; Mayavati as Rati taken from 200:28 and marked as such.
+- 200:12: KAMA: desire of Mayavati stated briefly; non-graphic; Rati context taken from 200:25-28 and marked as such.
+- 200:13: Sentence continues: the words spoken come in the next key (200:14). Verb of the sentence is आह here.
+- 200:14: Speaker is Pradyumna (the verb आह is in 200:13). Delicate theme handled briefly; no caveat since the verse is a gentle rebuke.
+- 200:15: Speaker is Mayavati. Sentence continues in 200:16.
+- 200:16: Speaker Mayavati; 'कान्ताद्याप्य्' is ordinary sandhi of कान्ता + अद्य + अपि.
+- 200:17: Speaker is Vyasa narrating. Challenge to battle only; no HINSA since no killing is described here.
+- 200:18: Killing of an army is described; HINSA appended. The next key finishes the sentence with the killing of Shambara.
+- 200:19: Killing of Shambara described; HINSA appended.
+- 200:20: Narration by Vyasa; Rukmini's words follow in 200:21.
+- 200:21: Speaker is Rukmini. The verb 'would be' is understood (elided) in the second half.
+- 200:22: Speaker is Rukmini, addressing the youth in the singular.
+- 200:23: Narada's words follow in 200:24; verb प्राह is in this key.
+- 200:24: Speaker is Narada. Killing of Shambara is only recalled here, so no HINSA constant.
+- 200:25: Speaker is Narada to Rukmini; reasoning follows in 200:26-28.
+- 200:26: Speaker is Narada. The woman is not named in this key; 200:27-28 identify her. Kama's destruction is mentioned in passing; well-known story marked as such.
+- 200:27: Brief non-graphic note on marriage/enjoyment imagery; KAMA appended. The sentence of identification (Rati) completes in 200:28.
+- 200:28: Speaker is Narada to Rukmini. Rati and Kama identified here; no caveat added as the verse is about recognition and family.
+- 200:29: Narration by Vyasa. The repeated exclamation is printed as 'साध्व्' after sandhi; text uses the base word.
+- 200:30: Closing verse of chapter 200; narration by Vyasa.
+- 199:1: Vyasa to the sages (द्विजाः). Opens chapter 199; introduction of characters.
+- 199:2: Speaker is Vyasa. The verb 'चकमे' is carried over to the second subject (सा च तम्). No caveat: mutual wish and Rukmi's refusal are plainly stated.
+- 199:3: Bhishmaka is the subject (with Rukmi), prompted by Jarasandha. A daughter being given in marriage by male kin: STRI appended.
+- 199:4: Vyasa narrating; the groom is Shishupala per the sentence.
+- 199:5: Vyasa narrating; Krishna goes with Balabhadra and the Yadus.
+- 199:6: 'विपक्षभावम् आसाद्य रामाद्येषु बन्धुषु' read as leaving the fight with the opposing side to Rama and the kinsmen (confirmed by 199:8; the draft's reading was changed). A maiden being carried off: STRI appended.
+- 199:7: Names listed as printed; the sentence's verb is in 199:8.
+- 199:8: Defeat in battle is stated; no killing is described, so no HINSA constant.
+- 199:9: Rukmi's vow and threat are quoted; no killing is described here, so no HINSA constant.
+- 199:10: Army slain and Rukmi felled: HINSA appended. Low: whose army was slain, and by whom, is ambiguous ('सः' suggests Rukmi slew the Yadava force; the passive agent 'चक्रिणा' allows Krishna); both readings given.
+- 199:11: 'राक्षस' marriage is the dharmashastra technical name; explained without endorsement. Woman carried off/married: STRI appended.
+- 199:12: Closing verse of chapter 199; Shambara's killing is only recalled. Next chapter (200:1) opens with the sages' question, as read.
+- 198:1: Vyasa narrating; Balarama not named, identified as Shesha. Sentence continues through 198:2 (verb प्राह).
+- 198:2: Vyasa; subject Varuna, object (indirect) Varuni; the words spoken come in 198:3.
+- 198:3: Varuna speaks to Varuni (feminine vocative 'मदिरे'); Ananta/Mahaujas is Balarama. Drinking told as narrative, no endorsement; the text says so.
+- 198:4: Vyasa narrating; Varuni takes position in the hollow of the kadamba.
+- 198:5: Vyasa narrating; the drinking is told as story, not endorsed. No caveat constant exists for intoxication; clause in text.
+- 198:6: Vyasa to the sages ('मुनयः'); Balarama (लाङ्गली) is the subject of 'प्रययौ'. Drinking told as story.
+- 198:7: Vyasa narrating; drinking told as story with consequences following; no endorsement.
+- 198:8: Speaker is Balarama (verb 'आह' in this key), addressing the Yamuna.
+- 198:9: Vyasa narrating; the Yamuna (nadi) did not come; Balarama (लाङ्गली) took the plough.
+- 198:10: Words of Balarama quoted; the last clause ('गम्यताम् इच्छयान्यतः') is read as a taunt while dragging her (now go elsewhere at will). Drinking told as story, not endorsed.
+- 198:11: Vyasa narrating; the river leaves her course and floods the forest.
+- 198:12: Speaker is the Yamuna in embodied form (feminine शरीरिणी), speaking to Balarama.
+- 198:13: Words of Balarama to the Yamuna; a threat only, no killing described, so no HINSA constant.
+- 198:14: Vyasa narrating; the river propitiated Balarama and he released her. Printed 'अतिसंत्रस्तस्' does not agree with anything; read as the river's great fear (parallel reading अतिसंत्रासात्).
+- 198:15: Sentence completed in 198:16 (Lakshmi gives garland and garments). 'कान्तिः' read as a personified radiance carrying the ornaments; compact Sanskrit.
+- 198:16: Speaker taken as Vyasa to the sages (vocative 'मुनयः' at 198:6); 'Lakshmi' as printed.
+- 198:17: Subject 'सः' is Balarama, named in the next verse; 'कान्ति' also personified in 198:15.
+- 198:19: Names exactly as printed (रैवत, रेवती, निशठ, उल्मुक). Marriage stated plainly; no other detail in the verse.
+- 197:1: Verb 'प्राह' is here; the words spoken are 197:2-3. Praise by Muchukunda is from before this chapter.
+- 197:2: Boon to a character in the story; not treated as PHAL. Sentence continues in 197:3.
+- 197:3: Boon in the story (rebirth with memory, then liberation); not general PHAL.
+- 197:4: The cause of the 'smaller men' is not stated in this verse; 197:5 mentions Kali-yuga.
+- 197:5: 'Kali-yuga' as printed; place names as printed.
+- 197:6: HINSA: the killing of the enemy (Kalayavana) is only recalled in one word; the cave story is in 196. Subject 'Krishna' construed with 'घातयित्वा' as causative.
+- 197:7: Ugrasena as king is well-known context, not stated in verse; 'न्यवेदयत्' translated as presented.
+- 197:8: 'Nanda's Gokula' as printed; speaker Vyasa addressing the sages ('विप्रेन्द्राः').
+- 197:9: 'अमित्रजित्' read as epithet of Balarama from context.
+- 197:11: Their words follow in 197:12-18; two groups of gopis: some joyful with love, others ('अपराः') speaking with jealous reproach.
+- 197:12: Speakers: gopis to Balarama; Sanskrit word order read as a question about Krishna.
+- 197:13: The gopis' words are framed as questions and suspicion; 'क्षणसौहृदः' is as printed.
+- 197:14: 'गीतानुगमनं कृतम्' read as the following-after of song done (by the gopis); the verse does not give more.
+- 197:15: Last clause 'यद् अस्माभिर् विना तेन...' is terse; read as: if he does without us, we shall do without him.
+- 197:16: Gopis' own claim; the verse itself passes no judgement. Misprinted word read as 'अस्माभिः'.
+- 197:17: 'भवता' is singular, so Balarama is addressed; the clause is compressed.
+- 197:18: Gopis' impression ('प्रतिभाति नः'), not a statement of fact about Krishna. 'पुर' read as the city.
+- 197:19: 'सः' read as Balarama, whom the absorbed gopis address by Krishna's names; no etymology of the names is given in the verse.
+- 197:20: Message content is not given; only its qualities. Sentence order of the instrumentals read together.
+- 196:1: Insult to Garga reported without repeating the word; the verse does not say whose brother-in-law the speaker was. Speaker Vyasa, vocative 'द्विजाः'.
+- 196:2: Subject 'सः' taken as Garga from 196:1; wanting a son who would terrify the Yadavas is as printed.
+- 196:3: Content of the boon is not in the verse; the well-known story is marked as such. The iron-powder austerity is told as a story, not as advice.
+- 196:4: 'अनात्मजम्' (with 'तं') read as the childless Garga, and 'अस्य पुत्रः' as his son born of the Yavana king's wife; the text says only this, in a few words. No caveat constant.
+- 196:5: Subject 'यवनेश्वरः' (Yavana king) as printed; 'tam' is the son named Kalayavana.
+- 196:6: Speaker is Vyasa; 'सः' is Kalayavana (named in 196:5).
+- 196:7: The Purana's word 'म्लेच्छ' is the book's term for the Yavana host; explained once as story-language. Counts not computed.
+- 196:8: The printed word 'चातवच्छिन्नैः' read as 'च अव्यवच्छिन्नैः' (uninterrupted), agreeing with the English hint; sense certain.
+- 196:9: 'यवनेन' construed as agent of 'क्षपितम्' (army worn down by the Yavana, then Jarasandha attacks); the site English ('come with the Yavana') reads it otherwise.
+- 196:10: Krishna's reflection; 'हन्ता' is a prediction, not a described killing. 'मागधस्य बलं क्षीणं' read as the counterpart of 196:9 (army worn down against Magadha); site English reads it as Magadha's own force weakened.
+- 196:11: Krishna's words about even women fighting from the fort are given neutrally as his reasoning on the strength of the fort; no caveat constant added.
+- 196:12: 'मत्ते' glossed as elated or heedless; no endorsement of intoxication. Sentence continues from 196:11.
+- 196:13: Measure as printed ('twelve yojanas'); not interpreted. Subject Govinda=Krishna.
+- 196:14: 'शत' read as the idiom of abundance; the verse does not give a count. Continues 196:13.
+- 196:15: The verse states only the move of the people and Krishna going to Mathura; an unsupported gloss of 'जनार्दन' was removed.
+- 196:16: 'Yavana' here is Kalayavana, named in the previous verses; plan behind going unarmed is not stated.
+- 196:17: 'Vasudeva' and Krishna are the same; the closing relative clause 'महायोगिचेतोभिः प्राप्यते न यः' describes him.
+- 196:18: Why Krishna enters the cave is not given in this verse.
+- 196:19: The sleeper is Muchukunda (named in 196:18). Kicking is not a killing; HINSA is on the next verse.
+- 196:20: HINSA: Kalayavana is burned to ashes by fire from Muchukunda's anger, told briefly. The boon explaining it is in 196:21-22 (read in chapter).
+- 196:23: Killing of the Yavana (burnt) is described here; HINSA added. Subject of the verbs 'दग्ध्वा' and 'आह' is Muchukunda, from context.
+- 196:28: Text likely corrupt: 'वाक्यं तम् इति होवाच' and 'युष्मत्पादसुलालितम्' do not construe with certainty; whether the deep voice is Krishna's (proof, with 'तथा हि') or Muchukunda's is unclear. English says 'ocean'; Sanskrit has 'अम्भोद' (cloud).
+- 196:29: 'ते' in 'न शेकुस् ते महत् तेजस्' is ambiguous (your / they, then Muchukunda's own might); both readings given in the text; the conclusion is the same.
+- 196:32: The phrase 'जन्म विकल्पवत्' cannot be construed with certainty (possibly 'अजन्म'); the text says so plainly. Syntax of the verse is loose (neuter accusatives continuing the address).
+- 196:38: The list names wives as part of a king's own possessions and attachments; no general statement about women, so no STRI caveat.
+- 196:43: Hell description (NARAK added). The last phrase 'विश्वरूपम् इदं तव' is read as placing even this under the Lord's universal form; the exact grammar is loose.
+- 196:45: The closing locative 'निर्विण्णे परिणतधाम्नि' is awkward (the Vishnu Purana parallel seems to read निर्वाणे); the text gives the clear overall sense and notes the word.
+- 195:4: Fight begins but no killing is described, so no HINSA caveat. 'समम्' read as 'together/alike'.
+- 195:5: Plural/singular mismatch in 'महाबलः' (one adjective, two subjects); read as applying to both brothers. Speaker is Vyasa (vocative 'मुनिसत्तमाः').
+- 195:6: No killing described; no HINSA caveat.
+- 195:8: 'स्वसैन्यम्' read as 'his own army' (the Vishnu Purana parallel seems to read ससैन्यम्, 'with his army'). No killing is described.
+- 195:10: 'अपकृत्य' may stand for a 'withdrew' reading (cf. 'अपक्रान्तः' in 195:12); the text notes both, main sense unaffected.
+- 195:11: The count 'दश चाष्टौ च' is 10 + 8 = 18 as printed.
+- 195:12: 'स्वल्पसैन्यैः' (instr. plural) taken with 'यदुभिः' (the Yadus with small forces defeated the stronger Jarasandha); the site English attaches it to Jarasandha.
+- 195:14: Mentions weapons hurled at enemies only as a statement about 'lila'; no killing is described, so no HINSA.
+- 195:16: The verse's policy (peace with the strong, war with the weak) is stated as human custom; no HINSA constant needed as no killing is described.
+- 194:1: The verb 'विततान' and the adjective 'वैष्णवीम्' come from the next key; the text says so. Speaker is Vyasa to the sages (context).
+- 194:3: Sentence runs across 194:3-4; verb sits in 194:4. Speaker Krishna per 194:2.
+- 194:4: Completes the sentence begun in 194:3; its second half runs into the first line of 194:5.
+- 194:5: Krishna's plea for forgiveness; the captivity of the parents is well-known story context, not stated in this verse.
+- 194:7: Describes mourning after Kamsa's death; no killing is described in this verse.
+- 194:8: Speakers/subject: Hari consoles the women of Kamsa's house; what he said is not stated.
+- 194:9: Kamsa's slaying is only recalled here (hatātmajam), not described.
+- 194:10: Speaker is Vyasa to the sages; funeral rites only, no killing described.
+- 194:11: Sentence continues in 194:12.
+- 194:12: Yayati's curse is mentioned only by name; its story is not in this verse.
+- 194:13: Speaker/subject: Keshava speaks to Vayu; his words come in 194:14-15.
+- 194:14: Krishna's message to Indra; sentence continues in 194:15.
+- 194:15: Speaker Krishna through Vayu; the message begins in 194:14.
+- 194:18: Speaker Vyasa to the sages; the sentence continues in 194:19.
+- 194:21: Number 64 (catuḥṣaṣṭyā) as printed; 'ससंग्रहम्' not further explained in the verse.
+- 194:22: Simile of sun and moon is the guru's judgement (मेने), not a fact stated by the narrator.
+- 194:24: Prabhasa/salt sea location as printed; no further identification added.
+- 194:26: Sentence runs 194:26-27; 'द्विजसत्तमाः' addresses the sages (Vyasa speaking), not Krishna.
+- 194:27: Name printed as 'पञ्चजन' in 194:27 and 194:28; Sanskrit has the same form.
+- 194:28: HINSA: Krishna slays the daitya Panchajana (one line). Printed spelling 'पञ्चजन'.
+- 194:29: Tradition's description of the conch's power; no merit promised to the reader.
+- 194:30: Verb of the sentence ('प्रदत्तवान्') is in 194:31; both brothers (gerund 'जित्वा') conquer Yama, stated not described.
+- 194:32: 'प्रहृष्टपुरुषस्त्रीकौ' is a dual bahuvrihi qualifying the brothers; sense plain.
+- 193:1: Kubja is the name as printed; nothing about her body is said beyond the verse. Speaker Vyasa to the sages.
+- 193:3: Last pada 'ददर्श च बलात् ततः' looks like a variant of a smoother reading; construed as 'then she gazed (at him) irresistibly'. सकामेन = Krishna, the agent of प्रोक्ता.
+- 193:4: Epithet 'नैकवक्रा' is glossed literally once as the name she was known by; nothing belittling about the body.
+- 193:8: 'भक्तिच्छेद' glossed as decorative lines of unguent on the body.
+- 193:9: Krishna's gentle touch; the straightening is told in 193:10. Nothing belittling said about her body.
+- 193:10: Told as Krishna's grace in the story; no belittling of any body. The sentence continues in 193:11.
+- 193:11: KAMA: affectionate invitation in the story, kept non-graphic. The quoted invitation is the woman's words.
+- 193:12: Reason for Krishna's laughter is not stated in the verse.
+- 193:13: Repeats the first line of 193:8.
+- 193:14: 'अध्यास्य' is read loosely as 'having come to'; guards' answer is not given in the verse. Both brothers ask (ताभ्याम्).
+- 193:15: Omen for Kamsa is well-known story context, not in this verse. Bow breaks in the story; no killing described.
+- 193:16: Rakshi-sainya cut down (nikritya): killing described briefly; HINSA added. The two are not named in the verse; identified from 193:14-15.
+- 193:17: Speech of Kamsa begins here and runs to 193:20; verb 'प्राह' is in this verse.
+- 193:18: Kamsa's speech (continues from 193:17); order to kill is a threat, no HINSA.
+- 193:19: Kamsa's speech; reward promised for the killing, no HINSA (threat only).
+- 193:20: Kamsa's speech; 'न्यायतो ऽन्यायतो वा' shown as his adharma, not endorsed.
+- 193:21: Sentence runs across 193:21-22; verb 'स्थाप्यः' is in 193:22.
+- 193:22: Kamsa's speech completed; order to have boys killed is a plan/threat, no HINSA.
+- 193:23: 'आसन्नमरणः' is the narrator's word about Kamsa.
+- 193:25: Link to 193:49 rests on the same word प्राश्निक there. समीपगः read as near the fighting ground, not near Kamsa (he sits on the high stand).
+- 193:26: Plain description of seating; no STRI needed.
+- 193:28: Devaki's thought is quoted from the verse; the background about her separated sons is well-known story, marked as such.
+- 193:29: Locative-absolute phrases; main verb 'प्रविष्टौ' is in 193:31.
+- 193:30: Killing of the elephant Kuvalayapida described briefly; HINSA added. Sentence runs on to 193:31.
+- 193:31: Main verb 'प्रविष्टौ' of the sentence begun at 193:29-30.
+- 193:33: Recalled killings (Putana etc.) told by the crowd; no HINSA.
+- 193:35: Recalled killings of Arishta, Dhenuka, Keshi; told as the crowd's memory, no HINSA.
+- 193:37: Prophecy attributed to learned persons ('प्राज्ञैः'); background on Kamsa's rule marked as well-known story. 'अयम्' is unnamed (193:36 was about Balarama); read as Krishna because of 'गोपालः', stated as such.
+- 193:38: Citizens' statement of Krishna as a portion (अंश) of Vishnu; presented as their belief within the story.
+- 193:39: Verse speaks of Devaki's maternal feeling (milk flowing); kept short and non-graphic.
+- 193:41: Plain description of women spectators; verb singular with collective subject.
+- 193:42: Speaker is one of the city women (unnamed); the sentence continues in 193:43.
+- 193:43: The compound 'परिभूताक्षरम्' cannot be construed with certainty (site English 'putting aside the imperishable' is a guess); the text says so and explains the rest. Sentence continues from 193:42.
+- 193:45: Read as Balarama's slight smile caused by the leaping wrestlers (instrumental agents of क्रियते, with ईषत्); the 'mocking' reading is mentioned and set aside.
+- 193:46: Speaker is one of the city women (unnamed).
+- 193:47: Citizen woman's view; story context only, no body is belittled.
+- 193:48: 'दैतेय' is a story-label for the wrestlers, not a human group.
+- 193:49: Citizen woman's complaint against the judges; link to 193:25 (Kamsa placed them) is from the chapter text.
+- 193:50: 'चालयन् भुवम्' is read as Hari shaking the earth as he moves; the verse gives no further detail.
+- 193:52: Start of the fight; no killing yet, so no HINSA.
+- 193:53: 'कीलावज्र…' and a participle in 193:54 are wrestling terms of uncertain precise sense; text says so. Verb 'अभूत्' is in 193:54.
+- 193:54: Wrestling terms 'प्रमृष्टाभिः' etc. of uncertain precise sense; main verb of the sentence begun in 193:53.
+- 193:55: Sentence runs 193:54-56; correlative 'यावद् यावत्…तावत् तावत्' completed in 193:56.
+- 193:56: Raised from writer's low: sense is settled by the correlative with 193:55 and 'बलक्षयम्' in 193:57. The syllables 'न बान्धवम्' look corrupt (not construable as 'not kin') and are left out of the explanation. प्राणहानि here is waning strength; Chanura is killed only in 193:61-63, so HINSA removed.
+- 193:57: Sentence continues in 193:58 ('वारयाम् आस').
+- 193:59: Gods' cheer; no HINSA (exhortation, no killing narrated here).
+- 193:60: Sentence continues into 193:61 ('उत्पाट्य भ्रामयाम् आस'), not in this batch.
+- 193:61: Narrates the start of the killing of Chanura; HINSA added. Sentence continues in 193:62; subject Madhusudana comes from 193:60.
+- 193:62: Narrates the killing of Chanura; HINSA added.
+- 193:63: 'स' is read as Chanura (nominative 'चाणूरः शतधा भवन्' in 193:62 continues here); the verse does not name him. Blood of the slain wrestler described; HINSA added. Sentence continues in 193:64.
+- 193:64: Narrates Balarama's fight with Mushtika; the main verb is in 193:65.
+- 193:65: Narrates the killing of Mushtika by Balarama; HINSA added. Toshalaka's fall completes in 193:66.
+- 193:66: Narrates Toshalaka's fall and sums up the three wrestlers; HINSA added. Main clause continues in 193:67.
+- 193:67: Sentence continues in 193:68.
+- 193:68: Continues Kamsa's speech introduction; speech in 193:69-71.
+- 193:69: Kamsa's speech: 'sinner' for Nanda is Kamsa's own word, not the narrator's. Speech continues in 193:70-71.
+- 193:70: 'अवृद्धार्हेण दण्डेन' = a punishment not fit for an old man (no regard for Vasudeva's age); the gopas' clause is completed by 'एषाम्' in 193:71. Kamsa's speech continues in 193:71.
+- 193:71: End of Kamsa's speech; main verb of 'laughing Madhusudana' in 193:72.
+- 193:72: Kamsa seized; no killing yet in this verse. 'अवनीतले' goes with 'पातयाम् आस' in 193:73.
+- 193:73: Narrates the death-blow to Kamsa; HINSA added. The instrumentals of the second half agree with 'कृष्णेन' in 193:74.
+- 193:74: Narrates Kamsa's death; HINSA added. The note that Kamsa had imprisoned Ugrasena is marked in the text as the well-known story.
+- 193:75: Narrates the dragging of Kamsa's body; second half starts a clause whose feminine verb 'कृता' (193:76) has no printed noun ('परिपातेन' looks corrupt; the Vishnu Purana parallel seems to read 'परिखा तेन', a furrow), uncertainty stated in the text.
+- 193:76: 'कृता' (feminine) lacks its noun in the printed text ('परिपातेन' in 193:75 looks corrupt; the Vishnu Purana parallel seems to read 'परिखा तेन'); the furrow is marked in the text as the well-known story. Sentence about Sunama continues in 193:77.
+- 193:77: Narrates the felling of Sunama; HINSA added.
+- 193:78: 'कृष्णेन' is the agent of 'हतम्'; the onlookers of 193:77 are the ones who see (the draft had Krishna seeing). Sentence about Devaki's feet continues in 193:79.
+- 193:79: Vasudeva and Devaki (nominative) raise Janardana (accusative) and then bow to him; the draft had Krishna raising them. The birth-words are not stated in the verse. Hymn begins in 193:80.
+- 193:80: Speaker is Vasudeva (193:84 names Devaki separately; masculine 'मानुषस्य' 193:85 and 'कृतवता मया' 193:89) with Devaki standing by; the verse does not name the speaker. Sentence runs into 193:81.
+- 193:81: Vasudeva's hymn; purpose of the descent is stated only as a purpose, no killing narrated.
+- 193:82: Hymn of praise by Vasudeva; no caveat needed.
+- 193:83: Hymn of praise; no caveat needed.
+- 193:84: 'सापह्नवम्' read as 'with concealment (of your true nature)'; 'चात्मज प्रीत्या' read as the compound 'आत्मजप्रीत्या' (love as for a son), the vocative reading is mentioned.
+- 193:85: Vasudeva's hymn.
+- 193:86: Vasudeva's hymn; 'सः' (he from whom the world arose) is the subject of 'सम्भविष्यति'.
+- 193:87: Vasudeva's hymn; 'कोष्ठ' read as the womb, as in the verse's contrast.
+- 193:88: The phrase 'अंशावतारकरणैर् न ममासि पुत्रः' is compressed; the text gives the reading and notes the alternative, both with the same sense. Second half is clear.
+- 193:89: Vasudeva recounts carrying the child to Gokula; 'गवाम् अधीश' is a vocative (the draft had 'for me and for the cows').
+- 193:90: 'निरीक्षितानि' = (deeds beyond the gods) have been witnessed; 'परिगतः परमो विमोहः' read in context as 'our great delusion has passed', the other sense of परिगत is noted. End of Vasudeva's hymn.
+- 192:1: Opens a new chapter; 'इति' points back to Akrura's thought in the preceding chapter (not read in detail here).
+- 192:2: Describes Krishna's hand with banner, thunderbolt and lotus marks as printed; no caveat needed.
+- 192:4: Sentence continues in 192:5-6 (what Akrura told them).
+- 192:5: Sentence continues in 192:6.
+- 192:6: Sentence runs from 192:5; the purpose of Akrura's mission is not stated in this verse.
+- 192:10: Announces Kamsa's killing in the future tense; no killing is narrated, so no HINSA.
+- 192:11: Who gave the order ('समादिश्य') is not named; Krishna is likelier from context, the text says so. All three sleep in Nanda's house.
+- 192:13: Gopis' separation grief; read as devotion, no sensual detail; no caveat.
+- 192:14: Gopis' own words of anxiety (devotional longing); no caveat.
+- 192:15: Gopis' words continue from 192:14; devotional longing, no caveat.
+- 192:16: Speakers are the gopis (13-15 show gopijana speaking among themselves); 'heartless wicked' construed with Vidhi, as in 192:28.
+- 192:20: The unnamed 'cruel one' is read as Akrura from context. 'अक्षराह्लादम्' explained as printed; the Vishnu Purana parallel seems to read 'अक्ष्णोराह्लादम्' (delight of the eyes), same overall sense.
+- 192:22: The speaker is a gopi answering another who proposed stopping Govinda; whether the first half is her own hesitation or her friend's echoed is open, the text says so.
+- 192:29: Genitive 'हरेः' makes the first slackness Hari's (in love toward us) and 'अपि' adds the gopis' slackening bangles; the draft had called this ambiguous.
+- 192:36: The sentence continues through 192:37-38 and the vision of Krishna in 39-41; 'hundred thousand' avoided, text says सहस्र.
+- 192:38: 'मत्त' (intoxicated) is left as a descriptive mark; the verse gives no reason.
+- 192:39: The verb ददर्श comes in 192:41; 39-41 form one sentence.
+- 192:44: Sentence runs on into 192:45; Akrura's intended words and the reason for stopping them are not in the verse, and the text does not invent them.
+- 192:48: 'तन्मात्ररूपिणे' is read with the Sankhya sense (subtle elements); the verse itself does not expand it.
+- 192:50: Philosophical verse; five terms counted from the printed text (भूतात्मा, इन्द्रियात्मा, प्रधानात्मा, आत्मा, परमात्मा); the verse does not define आत्मा vs परमात्मा, so only the traditional reading is mentioned.
+- 192:53: 'जाति' here is read as class/category in a philosophical sense, not caste, so no VARNA constant.
+- 192:55: Long compound verse (two sentences in one key); the sense is kept to what the Sanskrit says.
+- 192:56: The identifications of त्रिदशपति, तोयेश, धनपति, अन्तक are the traditional ones.
+- 192:57: 'सदसते' is the regular dative of सदसत् (existent-and-non-existent). 'हन्ति' is cosmic dissolution, so no HINSA.
+- 192:61: Speaker is Vyasa to the Naimisha sages (vocative dvijottamah); the preceding Yamuna vision is from verses 192:36-60 of this chapter.
+- 192:62: Speaker is Vyasa; Krishna's words follow in the next verse. Closing practice is addressed to the reader.
+- 192:63: Speaker is Krishna to Akrura; the answer is in the next verse.
+- 192:64: Speaker is Akrura, answering Krishna; speaker lines are dropped in this edition.
+- 192:65: Speaker is Akrura; the sentence is compact, with 'yasya mahatmanah' relating to the world and 'tena ... bhavata' to Krishna.
+- 192:66: Speaker is Akrura. Closing practice is addressed to the reader.
+- 192:67: The sentence runs across keys: the verb of speaking 'aha' is here, but the words spoken are in 192:68. Speaker of the narration is Vyasa.
+- 192:68: Speaker is Akrura, continuing from 192:67 (aha). 'नो' read as negation: they are told NOT to go to Vasudeva's house (the site English says they must go, which reverses it; 'नो' as 'our' is grammatically possible but the reason clause and the story favour the negation).
+- 192:69: Speaker of narration is Vyasa; dual verbs show only the two brothers walked the royal road.
+- 192:70: Speaker of narration is Vyasa. The simile 'young elephants' is the verse's own; printed अभिविक्षितौ is a slip for अभिवीक्षितौ (not quoted).
+- 192:71: Speaker of narration is Vyasa. The verse gives no reason why they asked for garments; none is added.
+- 192:72: 'विस्मय' here is pride (a standard sense, with आरूढ); the site English 'astonished' misses it. Speaker is Vyasa.
+- 192:73: Killing of the washerman described briefly; HINSA added. Speaker is Vyasa.
+- 192:74: The verse says 'hatva' (having killed); the event is the one in 192:73, which carries the HINSA note. Which garment each wore is not stated.
+- 192:75: Speaker of narration is Vyasa; the garland-maker's thought is quoted from the verse itself.
+- 192:76: Speaker of narration is Vyasa; 'devau' is dual, so the garland-maker supposed two gods.
+- 192:77: Speaker of narration is Vyasa; the reason for the full bow is not stated in this verse.
+- 192:78: Speaker is the garland-maker (maalya-jiivikah), quoted by Vyasa's narration.
+- 192:79: 'Vilobhayan' means tempting or attracting; the verse gives no motive, and none is added. Speaker of narration is Vyasa.
+- 192:80: 'amalani' = spotless. Speaker of narration is Vyasa.
+- 192:81: The boon speech by Krishna begins in this verse and continues through 192:85. The reader is not promised a boon.
+- 192:82: Boon in a story (to the garland-maker), not a promise to readers; no PHAL added. Speaker is Krishna.
+- 192:83: A boon to the garland-maker; the afterlife promise belongs to the story. Speaker is Krishna.
+- 192:84: Boon in a story; Krishna speaking. The verse numbers the boons implicitly only by sequence.
+- 192:85: Boon in a story; Krishna speaking. 'Upasarga' read as calamity (not the grammatical prefix).
+- 192:86: Vocative 'munisresthah' is Vyasa addressing the sages; narration.
+- 191:1: Chapter 191 begins; 'dvijah' appears at 191:23, so Vyasa is speaking. Kamsa's sending of Akrura is flagged as the well-known story, not this verse.
+- 191:2: Akrura's own thought; the 'I' is inside the quoted speech. Speaker lines are dropped in this edition.
+- 191:3: Akrura's own thought.
+- 191:4: Remembrance of Vishnu's face removing sin is a merit claim of the tradition; PHAL added. Akrura's own thought. 'संकल्पनामयम्' read with the face (recalled even as a mental image), not as 'sin born of intention' as first drafted.
+- 191:5: Akrura's own thought; speaker lines are dropped in this edition.
+- 191:6: Akrura's own thought.
+- 191:7: Akrura's own thought. The merit of 'hundred sacrifices' is Indra's, in the story; no PHAL added.
+- 191:8: Akrura's own thought.
+- 191:9: Akrura's own thought. The verse states pervasive divinity in Puranic terms without naming a school.
+- 191:10: Second line ('sthitam ... cakara yogato yogam') cannot be construed as printed (the Vishnu Purana parallel seems to read differently); the avatar list and 'alapayisyati' (will speak to me) are clear. Akrura's own thought.
+- 191:11: Akrura's own thought.
+- 191:12: The verse says only 'anantah'; whether Balarama (Shesha) or Krishna is meant is left open in the text. Akrura's own thought.
+- 191:13: Akrura's own thought. Family ties are called 'maya' in the verse; the explanation does not condemn them.
+- 191:14: Akrura's own thought. 'Yoga-maya' is the verse's own word for ignorance here; the verse speaks of crossing it, not of worldly reward.
+- 191:15: Akrura's own thought. The word 'shashvataih' is not tied by the verse to a defined group (possibly a slip for 'satvataih', the Satvatas); text says so.
+- 191:16: Prayer of Akrura; 'sadasattvam' and 'sattvena' admit more than one reading; the sense of asking gentleness is clear.
+- 191:17: Akrura's own thought; the verse says remembrance makes one a vessel of all welfare, a merit claim, so PHAL added.
+- 191:18: Narration by Vyasa. 'kimcit surye virajati' read as the sun shining only a little; time of day not claimed.
+- 191:19: The sentence continues into the next verses (accusative 'Krishna' with descriptions); Narration by Vyasa.
+- 191:20: Continues the description from 191:19; the verb 'saw' comes from the neighbouring verse. Shrivatsa explanation is the general tradition, marked as such.
+- 191:23: The white, blue-robed figure is Balabhadra (accusative agreement), not Krishna.
+- 191:26: The sentence runs into 191:27; 'dvidha' (twofold) read as the two brothers seen in 191:25; the form 'abhavad' makes the construction loose.
+- 191:27: Text of the second half (hasam uccaih ... datta-anga-sange) cannot be construed with certainty; only the first half is clear. Explained as such.
+- 191:28: The object of 'karishyati' is not stated; it is supplied from 191:27 (making the hand or limb fruitful).
+- 191:29: Second half (hritani daityanganam nayananatarani) is obscure; text states what is clear and says plainly what is uncertain.
+- 191:30: Well-known Vamana-Bali story is marked as context only; 'manobhyam' cannot be construed and is said so in the text (Vishnu Purana parallel seems to read differently).
+- 191:31: 'atheśa' may be 'atha isah' (question: will the Lord not honour me?) or a vocative; last quarter ('yasman manah') does not construe. Sense given is probable only.
+- 191:33: 'ajasya visnoh' is genitive: Krishna is the amsha-avatara of the unborn Vishnu, and is himself called without beginning, middle or end.
+- 190:1: Locative-absolute list; the verb 'prah' (Narada told Kamsa) is in 190:3. Killings are only recalled, so no caveat.
+- 190:2: Locative-absolute list continued from 190:1; the verb 'prah' is in 190:3. Killing of Putana is only recalled, so no caveat.
+- 190:4: 'devadarshanat' is read as an epithet of Narada; its exact sense is uncertain. Background of Kamsa's imprisoning Vasudeva is the well-known story, marked as such.
+- 190:5: The object of the rebuke is not named in the verse; it is likely Vasudeva from 190:4 but this is inference.
+- 190:6: Kamsa's planned killing is a plan, not an act; no caveat. Kamsa's words are given in quotes.
+- 190:7: Kamsa's plan to have the two boys killed is a plan; no caveat.
+- 190:8: Plan of killing under a festival pretext; planned only, no caveat.
+- 190:11: Kamsa's characterisation of the boys is his own view, given in quotes.
+- 190:13: Combat is announced as a spectacle, not described; no HINSA caveat.
+- 190:14: The killing is a plan stated by Kamsa; no HINSA caveat.
+- 190:15: Kamsa's stated plan of killing; 'father' is Ugrasena, as 190:45 (ugrasenasute kamse) confirms.
+- 190:16: Kamsa's plan to seize property; accusation is his own.
+- 190:17: Kamsa's stated plan of killing; the verse gives no reason for Akrura's exemption.
+- 190:18: Kamsa's own Yadava descent is well-known story context, marked as such.
+- 190:21: 'madhupriyah' is printed as an epithet of the subject; its exact sense is not clear.
+- 190:22: Keshi's horse form is from the following verses and the well-known story, not from this verse.
+- 190:26: Words of Krishna; the sense of 'vilopyate' (heroes' valour is lost through your fear) is a reading of a terse sentence.
+- 190:27: Words of Krishna; 'daiteyabalavahyena' admits two readings (mount of the Daitya host / driven by Daitya force), both given; 'hreshitaropakarina' split as hreshita + aropa (show).
+- 190:28: Threat in Krishna's words; Shiva-Pushan allusion is the well-known story, marked as such.
+- 190:31: HINSA: Keshi's teeth broken in the fight; the killing itself comes in later verses. Sentence runs on into 190:32.
+- 190:32: Killing of Keshi described briefly; HINSA added. Sentence continues into the next keys. The Vishnu Purana parallel (5.16) seems to read 'आसम्भूतेः' (neglected from its onset) for 'आप्तभूतैः'; the simile's sense is the same either way.
+- 190:33: Graphic description of Keshi's death; HINSA added. 'चक्रे' is the verb (he made the two mouth-corners gape); the draft's 'eyes' reading (also in the site English) was wrong and removed.
+- 190:34: Death throes of Keshi described briefly; HINSA added. 'पादैः धरणीं जगाम' given literally (went to the ground on his feet) with the contextual sense of staggering; not 'stamping'.
+- 190:35: Keshi's death described briefly; HINSA added.
+- 190:36: Keshi's two halves described; HINSA added. Which parts fall to which half is read from the compound as each half having these parts.
+- 190:37: The cowherds' joy is stated only as 'मुदितैः'. The killing is only referred to (हत्वा), not described, so no HINSA.
+- 190:39: Narada's words begin in 190:40. The reference to 190:3 is from this chapter itself.
+- 190:41: Narada's first-person words are given in quotes.
+- 190:42: Narada speaks; the quoted clause is his. 'अभ्रावलोकिनः' explained cautiously as looking toward the clouds.
+- 190:43: Narada speaks; the etymology Keshi to Keshava is the verse's own link.
+- 190:44: Narada speaks; the quoted clause is his.
+- 190:45: Prophecy by Narada; the verb 'will be' is understood. Kamsa's killing itself is narrated in ch 193.
+- 190:46: Narada speaks; battles of kings are mentioned only as future; no HINSA added. 'युष्मत्' is the compound stem (by you), not an honorific plural.
+- 190:47: Narada speaks; first-person words are in quotes.
+- 190:48: 'गोपीनेत्रपानैकभाजनम्' is a neuter noun: read as in apposition to Krishna (the one vessel the gopis' eyes drink), with the grammatical option of qualifying 'गोकुलम्' noted; the draft's flat claim that it describes Gokula was corrected.
+- 189:1: Sentence continues into 189:2-8 (the gopas' words).
+- 189:2: The gopas speak; first-person plural is in quotes. 'त्राताः' is understood in both clauses. 'अस्मान्' is a slip for 'अस्मात्' (from this great fear).
+- 189:3: Gopas speak; 'जुगुप्सितम्' read as regarded lowly (their own view of cowherd life).
+- 189:4: The gopas speak; Pralamba's killing is only recalled, so no HINSA.
+- 189:5: The gopas speak; read as an oath by Hari's feet (the Vishnu Purana parallel seems to have 'शपामः', we swear, for 'श्रयामः'). The draft's claim that 'हरि' here means Krishna was removed.
+- 189:6: 'बान्धवो ऽस्ति' is third person as printed (probably a slip for 'ऽसि'); read as 'you are our kinsman'.
+- 189:7: The gopas speak.
+- 189:8: The gopas speak; 'अशोभनम्' is read as 'not befitting' (the English 'inauspicious' is too strong).
+- 189:9: Krishna's reply begins in 189:10; 'द्विजोत्तमाः' addresses the sages.
+- 189:10: Krishna speaks; the sentence is complete here and 189:11 continues the thought.
+- 189:11: Krishna speaks. 'अर्घा' is odd (feminine, to agree with 'बन्धुसदृशी'); read as regard or honour, which the sense of the line settles.
+- 189:12: Krishna speaks; the well-known view of Krishna as God is marked as tradition, the verse itself says only 'kinsman'.
+- 189:13: 'बलम्' read as Balarama (Bala, as in 190:6 'बलकृष्णौ'); the draft's invented motive (seeking counsel) removed. Editor: the Vishnu Purana parallel may read 'वनम्' (went to the forest) here.
+- 189:14: Sentence continues into 189:15, where the verb 'विलोक्य' stands.
+- 189:15: Sentence continues from 189:14. KAMA removed: the verse only sets the scene for the rasa ('रतिम्' as delight), with no desire or sexual matter described.
+- 189:16: Second half looks corrupt: the Vishnu Purana parallel seems to read 'कलपदम्' and 'नानातन्त्रीकृतव्रतम्' (sweet notes, tuned to many strings) where this text has 'कमलपादः' and 'नाम तत्र कृतव्रतः'; the text now says only the first half is certain. 'वनिताप्रियम्' taken as an adjective of the song.
+- 189:18: 'पदानुगा' (pada = foot or line of song) is ambiguous; the text gives both senses.
+- 189:21: Rasa begins; told briefly and devotionally, no sensual detail added.
+- 189:22: Krishna's departure is only stated, not explained; the verse gives no reason.
+- 189:23: 'चरणम्' read as footprint from the context.
+- 189:25: The gopis' search; devotion in separation, told briefly.
+- 189:28: The gopi's gaze is told briefly and devotionally; the simile is the verse's own. Corrected: 'भ्रूभङ्गुरं कृत्वा ललाटफलकम्' means she knit her forehead with her brows, not 'as if making the forehead a board'.
+- 189:32: 'अनूद्गता' is unclear as printed (the Vishnu Purana parallel seems to read 'अनुज्झता', not leaving Krishna's side); the sense is settled by 189:33, so raised from low.
+- 189:33: Corrected: 'करस्पर्शनिमीलितदृशम्' is accusative singular agreeing with 'एकैकां गोपिकाम्' (each gopi), not a faulty neuter.
+- 189:36: 'चलद्वलयतापिनी' is probably a slip for 'चलद्वलयलापिनी' (with jingling bracelets), as in the Vishnu Purana parallel; the draft's 'heated' reading was replaced by a hedged one.
+- 189:37: KAMA: embrace and kiss mentioned; kept brief and read as devotion.
+- 189:38: Corrected: 'घन' in 'स्वेदाम्बुघनताम्' is cloud (the arms became clouds of sweat for the crop of horripilation), not density.
+- 189:42: KAMA: love/attraction (रतिप्रिया) and conduct against family wishes; read in the tradition's devotional frame, with the next two verses as context.
+- 189:43: Corrected: 'कैशोरकवया' (कैशोरकवयाः) describes Krishna's own adolescent age, not the gopis'. The object of 'मानयन्' is implied (the gopis; a parallel reading makes it his youthful age).
+- 189:47: Epithets of Arishta, who arrives in 189:46 (समुपागतः); the description runs to 189:51, where 'तम्' takes him up as object.
+- 189:48: Epithets of Arishta, who arrives in 189:46 (समुपागतः); the description runs to 189:51, where 'तम्' takes him up as object.
+- 189:49: Epithets of Arishta, who arrives in 189:46 (समुपागतः); the description runs to 189:51, where 'तम्' takes him up as object.
+- 189:50: Epithets of Arishta, who arrives in 189:46 (समुपागतः); the description runs to 189:51, where 'तम्' takes him up as object.
+- 189:51: The description from 189:46 ends here; the cowherds' cry ('चुक्रुशुः') is in 189:52. 'सूदयन्' is a present participle describing his habit, not a killing in this scene.
+- 189:52: 'तलशब्दम्' (sound of the palm) read as a challenge; the verse does not state its purpose. The sentence continues from 189:51.
+- 189:54: The sentence continues into 189:55, where the verb ('न चचाल') stands.
+- 189:56: HINSA: the killing of the bull-demon Arishta is described; kept brief. The sentence continues into 189:57.
+- 189:57: HINSA: the killing of Arishta continues; kept brief.
+- 189:58: HINSA: Arishta's death is described; the Jambha comparison is only a simile, no story is told.
+- 188:2: The speaker is Indra (his speech begins in this verse and runs to 188:5); its quotation marks are the explanation's own.
+- 188:3: This is Indra's accusation in his own words, not the narrator's judgment.
+- 188:4: Indra's order is to afflict the cows with rain; no killing is yet described here, so no caveat is added.
+- 188:8: Low: 'सर्वाः ... प्राणाञ् जहुः' (all cows gave up life) conflicts with 188:9-10 ('अन्याः', 'अपराः', the calves crying); possibly a corrupt reading; the text states the uncertainty.
+- 188:12: The quoted thought is Krishna's own, rendered in the explanation's single quotes.
+- 188:13: The quoted resolve is Krishna's own, rendered in the explanation's single quotes.
+- 188:15: The Sanskrit sentence runs into 188:16 (where the instructions to sit in sheltered places continue).
+- 188:16: Speaker (Krishna) is not named in the verse; read from 188:15, where he addresses the gopas.
+- 188:22: Verbs हृष्टः/आगमत् are singular; read as the collective Gokula folk.
+- 188:25: The verb ददर्श is here and its object (Krishna, with the epithets) continues in 188:26.
+- 188:26: Continues 188:25: these accusatives describe Krishna, the object of ददर्श there.
+- 188:30: The printed word भारावतरणार्धाय reads as a slip for भारावतरणार्थाय; sense unaffected.
+- 188:31: Indra's words, as in the preceding verses; the speaker is read from the flow.
+- 188:34: Last word-group युष्मत्कारणकारणात् is obscure; overall sense (urged by the cows rescued by Krishna) is clear. English not followed literally.
+- 188:39: The phrases यद् ब्रवीमि and मे शृणु are in the verse; the content of the request follows in 188:40.
+- 188:42: Speaker change: Krishna replies to Indra here (तवांशतः, 'from your portion', cannot be Indra's words after 188:40). The site English runs both speakers together.
+- 188:44: The sentence continues in 188:45 (हतेषु तेषु); the names are printed in the nominative list here.
+- 188:45: Foretold killings and a great war are only named, not described, so no HINSA caveat. The verb of the sentence begun in 188:44 is here.
+- 188:47: The printed last word 'विक्षतान्' (literally 'wounded') reads as 'अविक्षतान्' (unwounded) with a lost a; the site English also gives 'unscathed'.
+- 188:49: दृष्टपूतेन वर्त्मना read as 'by a path purified by the gopis' gaze' (the gopis watching Krishna as he returned).
+- 187:1: The demon is unnamed in the verse; Dhenuka is given only as well-known-story context. The killing is only recalled, so no HINSA caveat.
+- 187:2: The two sons of Vasudeva are not named in the verse; Krishna and Balarama are read from the story and from 187:12.
+- 187:4: महेन्द्रायुध is read as the rainbow in this simile (Indra's weapon could also be the vajra); the verse does not say which.
+- 187:9: मध्यममानुषः split as मध्यम् अमानुषः ('the non-human, into their midst'); 'दानव' is a character of the story.
+- 187:10: The sense of अतिशीघ्रम् अमन्यत कृष्णम् is read as 'judged Krishna very swift'; it could also be taken adverbially. Only an intent to kill is stated, so no HINSA caveat.
+- 187:11: 'हरिणा क्रीडनं नाम' read as the game's name (हरिणाक्रीडन), possibly also 'with Hari'; either way it is a children's leaping game. The pairs and the leap continue in 187:12 (read).
+- 187:12: The disguised-Pralamba detail is taken from verses 8-9 of the same chapter, not from this verse.
+- 187:13: 'गोपैर् अन्यैः' agrees as 'by the other gopas' of Krishna's side; the subject of 'पराजिताः' (the rest of the other side) is understood.
+- 187:14: That Bhandira is the famous banyan of the Vrindavan stories is context from the well-known tradition, not stated in this verse.
+- 187:17: The sentence continues in 187:18, which carries the verb.
+- 187:19: Balarama's divine nature is context from the following verses (187:22-25); here he speaks in the human voice.
+- 187:22: Theological context: the verse addresses Balarama as the Self of all; this is the Purana's own wording, not an added doctrine.
+- 187:23: Syntax: the relative 'यः' at the end refers to the one Self and runs into 187:24; 'एकार्णव' as the single ocean of dissolution is the standard Puranic sense, not given in this verse.
+- 187:27: Violence kept brief; the verb of the sentence is in 187:28, whose entry carries the HINSA caveat.
+- 187:28: Describes the killing of Pralamba; HINSA caveat added.
+- 187:32: The subject of the singular 'ददर्श' is not named here; Krishna is named in 187:33.
+- 187:36: The Gita link (प्राणी अन्न से, अन्न वर्षा से, वर्षा यज्ञ से, Gita 3.14) is the explainer's context, not this verse's wording.
+- 187:38: Printed 'नानृणा' is an OCR slip for नातृणा ('not grassless', as in the Vishnu Purana parallel); explained in that sense without quoting the slip.
+- 187:39: 'गोभिः' read as 'by the sun's rays' (go = ray) from the pairing with 'सूर्यस्य'; the cows reading does not fit.
+- 187:41: The Damodara explanation is context from the well-known tradition, not from this verse.
+- 187:43: The explanations of the four vidyas are traditional context, not given by this verse.
+- 187:44: 'महाभागा' read as agreeing with the vidyas ('these glorious vidyas'); a vocative to Nanda is possible but does not change the sense.
+- 187:48: The feminine 'सा' takes the gender of the predicate 'गतिः' and refers to the land of boundary, forest and hills named just before.
+- 187:50: The verse lists each group's own yajna (vipras, farmers, gopas) without ranking anyone; no VARNA caveat needed.
+- 187:51: Animal sacrifice mentioned in the verse; BALI caveat added.
+- 187:56: Speaker not named in the verse; taken as Nanda from the flow of 187:55-56.
+- 187:57: Offering list includes मांस (meat) among the items offered to the mountain; BALI caveat added.
+- 187:59: Sentence has no verb here; the verb 'बुभुजे' is in 187:60. Understood as the mountain-form of Govinda speaking: the verse's own words only.
+- 187:61: The verse does not say who gave the boons or what they were.
+- 186:8: The asura Dhenuka strikes and is seized (the killing follows in 186:9, which carries HINSA). The verse does not name who is struck and who seizes; named only as context from the well-known story.
+- 186:9: Describes the killing of the asura Dhenuka; HINSA caveat. The verse does not name the subject (understood from 186:8); 'तृणराज' = palm tree.
+- 186:11: Describes the slaying of more asuras (Dhenuka's kin); HINSA caveat.
+- 186:12: Aftermath only (the bodies of the slain asuras lie among the fruits); no killing is narrated in this verse, so no HINSA here (186:9 and 186:11 carry it).
+- 186:13: The closing clause 'यत्र भुक्तम् अभूत् पुरा' is elliptical (whose eating is meant is unclear; the familiar parallel may read यन्न, 'not eaten before'); the text says so, the main sense is certain.
+- 185:4: No finite verb: both compounds describe the pool seen with 'ददर्श' in 185:3.
+- 185:5: Speech follows in 185:6-10.
+- 185:6: The second half of the verse (यो मया निर्जितस् त्यक्त्वा दुष्टो नष्टः पयोनिधौ) is compressed and cannot be construed with certainty (Kaliya is in this pool, yet 'lost in the ocean'); text says so. Please check against the manuscript reading.
+- 185:10: 'जीवनाशिनः' is genitive (of the destroyer of living beings, i.e. Kaliya), qualifying the pool; the site English reads it as destroying Kaliya's life.
+- 185:12: The sentence continues in 185:13: the sprinkled trees blaze.
+- 185:16: The verse has no verb; the sense of coming is supplied from 185:15. Their later role is their plea in 185:38-42 of this chapter.
+- 185:26: The gopis' grief-stricken words speak of entering the serpent's pool; ATMA caveat added. The verse does not say they did so.
+- 185:27: The last clause 'विनाकृता न यास्यामः' is read as the gopis' resolve not to go back to Gokula without Krishna.
+- 185:28: Speech begins at 185:30; 185:29 supplies further objects of 'विलोक्य'. Speaker Rohineya = Balarama.
+- 185:29: Sentence continues from 185:28 (verb उवाच there) into the speech from 185:30.
+- 185:30: Terse second half ('स्वं तम् आत्मानं किम् अन्यं त्वं न वेत्सि यत्') is read as 'do you not know that Self of yours; why another?'.
+- 185:33: Verb 'दम्यताम्' means subdued, not slain; no HINSA caveat added because no killing is described.
+- 185:36: Wounds and blows to Kaliya, who is subdued, not killed; no killing is described, so no HINSA (per the lead's rule).
+- 185:37: Kaliya faints and vomits blood after the blows; he is subdued, not killed, so no HINSA (per the lead's rule).
+- 185:38: Wives of Kaliya take refuge on seeing the wounded serpent; no killing, so no HINSA.
+- 185:39: Second line construed: 'that which is the supreme inconceivable light, of that the Supreme Lord (Krishna, addressed) is a portion'. Speakers: Kaliya's wives.
+- 185:40: The word योषित् is the speakers' humble self-reference, not a general statement about women; no STRI caveat added. 'सुर' stands for सुराः (visarga lost).
+- 185:41: Plural speakers: the serpent's wives. 'अल्पकांशांश' construed as a small portion of a portion.
+- 185:42: Plural/singular: the wives speak ('भर्तृभिक्षा' = alms of a husband).
+- 185:43: Speaker: Kaliya (the serpent). Speech runs to 185:49.
+- 185:44: The 'eightfold' lordship is not enumerated in the verse; not counted here.
+- 185:45: 'तत्परात्मकम्' construed as 'consisting of that supreme'. 'मैं' not used; paraphrase of Kaliya's question.
+- 185:46: Kaliya's self-defence (nature given by the creator); verse gives no verdict.
+- 185:47: Last pada ('तवैव वचनं यथा') is terse; read as 'as your own word is'. Kaliya's 'मैं' appears only as paraphrase.
+- 185:48: The last clause is terse: 'let there be no other boon for me from you'.
+- 185:50: Speaker: Krishna. 
+- 185:51: Speaker: Krishna ('मेरे' as he speaks). The verse does not explain the Garuda background.
+- 185:52: Sentence continues in 185:53 (adverbial phrases of the departure).
+- 184:1: 'विमुक्तः' refers to Kamsa releasing Vasudeva and Devaki at 183:11. Well-known context marked as such.
+- 184:2: Speaker: Vasudeva to Nanda; speech runs to 184:5.
+- 184:3: 'नृपति' = king (Kamsa in the well-known story; marked as context). 184:4 repeats the advice to leave.
+- 184:5: 'रोहिणीप्रसवः' identified with Balarama only as the well-known story (marked in text).
+- 184:7: Introduces Putana; 'बालघातिनी' is an epithet, no killing narrated here, so no HINSA.
+- 184:8: Describes the killing of infants by Putana (HINSA caveat added).
+- 184:9: Describes Putana's killing by Krishna (HINSA caveat added).
+- 184:10: Describes the death of Putana (HINSA caveat added).
+- 184:12: 'द्विजाः' = Vyasa to the sages. Folk protective rite; described neutrally, not medical.
+- 184:13: Folk protective rite described neutrally; mantra continues in 184:14-19.
+- 184:14: Speaker: Nanda. The mantra of protection continues to 184:19 (not in this part).
+- 184:16: Protective invocation by body part; 'यः क्षणाद् अभूत्' read with 184:17's Trivikrama: 'who in an instant became (vast)'.
+- 184:17: The long compound is construed as: he who as Trivikrama traversed the three worlds with his strides, with gleaming weapons. The speaker of the protective chant is Nanda (184:13), inferred from that verse.
+- 184:21: The verse only says the cowherds saw the huge body and felt terror and wonder; nothing more is added.
+- 184:24: Addresses the sages as 'द्विजाः'; the next verses carry the villagers' reaction.
+- 184:25: The boys' speech runs on into 184:26; this verse opens it.
+- 184:26: 'अस्माभिः' is the boys' own 'we'; kept inside quotation marks.
+- 184:29: 'संस्कारम्' is read as the naming rite from the next verse; the reason for secrecy is not stated.
+- 184:30: The verse gives only the names Rama (elder) and Krishna; their traditional meanings are not in it and were not added.
+- 184:31: 'विज्ञातौ' read as 'known, named', linking to the naming in 184:30; the main sense (crawling on knees and hands) is certain.
+- 184:34: The sentence continues into 184:35, which carries the main verb; this entry is shorter in teaching for that reason.
+- 184:35: The ordinary-word gloss of 'ऊखल' is given from the Sanskrit; the speech of Yashoda is in the next verse.
+- 184:36: Half verse: Yashoda's words begin at 184:35 ('आह चेदम्'); speech kept in single quotes.
+- 184:37: The sentence runs on to 184:38, which carries the verb 'जगाम'.
+- 184:39: Sentence continues in 184:40, which carries the verb 'आजगाम'.
+- 184:43: Quoted words of the elders kept in single quotes; place named in the following verses.
+- 184:44: Omen-reading as the cowherds' own belief (JYOTISH caveat added); the verse's sentence is completed in 184:45.
+- 184:46: Elders' words in single quotes; the main verb of the sentence ('ऊचुः') is in 184:47.
+- 184:47: The quoted order of the Vraja-dwellers is in single quotes; the verb 'ऊचुः' completes the sentence begun in 184:46.
+- 184:48: 'वत्सपालीः' read as rows of calves (पाली = row); the English 'calf-keepers' differs. The verb of 'तत्' is 'अभूत्' in 184:49.
+- 184:49: The sentence about Vrindavana continues into 184:50 ('ध्यातम्').
+- 184:50: 'धर्मकाले' is taken as घर्मकाले (hot season), the reading the contrast with 'प्रावृट्काल इव' in 184:51 requires (and, as far as known, the Vishnu Purana parallel); the English 'season of dharma' is wrong. The slip is not quoted in the text.
+- 184:53: 'अवतंसक' can mean ear-ornament or head-garland; the text keeps both readings open.
+- 184:54: The comparison 'कुमाराव् इव पावकौ' is not further explained by the verse; the text keeps it as a note of radiance.
+- 184:59: Sentence continues into 184:60 (the comparison of the rivers).
+- 184:60: 'विकाले' is read as evening; the English has 'out of season'. The long verse joins a simile and a new clause.
+- 183:1: First verse of chapter 183; Kamsa's speech is in 183:2 onward. Chapter 183 precedes 184 in reading order.
+- 183:4: The girl's earlier words are only summarised here; the verse does not say what they were. Antecedent of 'तेषु' inferred from context.
+- 183:5: 'मया ... यतनीयम्' construed as Kamsa's own resolve ('I must strive more'), addressed to the Daityas.
+- 183:6: The girl's origin as stated here ('देवकीगर्भसंभवा') is Kamsa's belief; 182:24-27 say Yashoda bore her and Vasudeva placed her on Devaki's bed.
+- 183:7: Kamsa's order to kill strong boys, presented as a tyrant's act; no killing is narrated, so no HINSA caveat.
+- 183:9: Kamsa speaks of the embryos he had killed; recalled, not narrated, so no HINSA caveat.
+- 182:1: Subject 'सा जगद्धात्री' is not named; identified as Yoganidra from 181:36-38.
+- 182:2: 'गर्भे गर्भे' is doubled in the printed text (probably गर्भे गर्भं); sense is clear and the slip is not mentioned in the text.
+- 182:3: 'परमेष्ठिना' identified with the one who gave the order in 181:43-45; the verse itself does not say.
+- 182:4: Traditional auspicious signs at the avatar's descent; no result is promised, so no caveat.
+- 182:6: 'अदृष्टां' agrees with Devaki as printed; a variant reading (अदृष्टाः) would make the gods the unseen ones. The text follows the printed form.
+- 182:10: 'देवक्याः पूर्वसंध्यायाम्' read as 'in the dawn that is Devaki', a metaphor, not a time (the birth is at midnight, 182:11).
+- 182:11: The remark that the soft thunder suits a secret birth is the explainer's reading, marked as such in the text.
+- 182:16: Speaker unmarked: the draft had Vasudeva; the Lord's reply to 'देवि' in 182:18 (and, as far as known, the Vishnu Purana parallel) points to Devaki. The text says so.
+- 182:17: Speaker unmarked; continues 182:16, probably Devaki (see 182:18).
+- 182:18: The earlier praise by Devaki is not narrated here; the verse says only 'पूर्वम्'.
+- 182:22: The reason the water became shallow is not stated in the verse; the text says so.
+- 182:23: 'आदाय' construed with 'अभ्यागतान्': Nanda's party had come bringing Kamsa's tax; the site English ('Taking Kamsa's tax he saw') makes Vasudeva the bearer, which is wrong.
+- 182:25: Site English reads 'came to Yashoda's bed'; the Sanskrit places the boy on Yashoda's bed and Vasudeva returns with the girl.
+- 182:29: Site English makes Devaki the one restrained; the Sanskrit (masculine 'निवारितः', instrumental 'देवक्या') makes Kamsa the one held back. The compound is split देवक्या सन्नकण्ठम् ('with choked voice').
+- 182:30: Kamsa throws the infant on a stone slab; an attempt, no killing is narrated, so no HINSA caveat. The goddess is not named in this verse (181:43-46 identify her as Yoganidra).
+- 181:2: The sentence continues in 181:3 where the verb sits.
+- 181:6: Earth's account itself begins at 181:7; this verse only introduces it.
+- 181:7: 'Guru' glossed as revered authority; the verse does not explain why Agni/Surya are gurus of gold/cows.
+- 181:9: Kalanemi's earlier slaying is mentioned only as identification.
+- 181:10: Seven names counted from the verse; 'atyugra' may qualify Sunda or Bana (unclear).
+- 181:12: Verifier: 'surah' read as vocative; 'divyamurtidhritah' (fem. pl.) qualifies the akshauhini armies, not the gods.
+- 181:14: The link bhara-avatarana / avatara is the commentator's observation, flagged as such in the text.
+- 181:17: Philosophical sentence runs 181:16-17; text keeps to what is stated; the link to going to Hari comes from 'tad' in 181:18.
+- 181:21: Hymn continues across 181:21-25.
+- 181:22: The long compound (pradhana-buddhi-indriya-vak-pradhana mula-apara-atman) cannot be grouped with certainty; first half and the closing prayer are certain.
+- 181:23: 'shailabandha' (mountain-fastenings) and 'aparapara' (further shore of the shoreless) glossed cautiously; sense of the verse is clear.
+- 181:24: Sentence runs to 181:25 where the verb 'tishthama' stands.
+- 181:25: Brahma is the speaker ('maya' = Brahma); the 'we' of 181:24 are the gods with him.
+- 181:28: War against asuras is commanded but no killing is narrated, so no HINSA caveat.
+- 181:29: Destruction of the daityas is foretold, not narrated; no HINSA caveat.
+- 181:30: Which of the two hairs is meant is not stated in this verse.
+- 181:31: Kamsa's slaying is foretold, not narrated; no HINSA caveat.
+- 181:33: Narada's purpose is not stated in the verse; none added.
+- 181:35: 'tena' read as Vasudeva (his well-known promise), marked as the well-known story; the verse does not say what Kamsa did with each child.
+- 181:36: Whose womb is not named in this verse; context of 181:38 shows Devaki.
+- 181:38: 'ekaikashyena' is an irregular form of 'ekaikashah' (one by one); sense certain.
+- 181:39: Killing of the six children is foretold in a locative absolute, not narrated; no HINSA caveat.
+- 181:41: 'Fell' is the people's version of the event; text marks it so.
+- 181:42: 'Svetadri' simile left open between colour and height.
+- 181:46: Kamsa's hurling of the newborn girl is foretold, not narrated; no killing, so no HINSA caveat.
+- 181:48: Slaying of Shumbha, Nishumbha and others is foretold, not narrated; no HINSA caveat.
+- 181:50: 'वेदगर्भे' read as a vocative addressed to the Goddess; the sentence is completed in 181:51.
+- 181:51: Phala-shruti: all wishes promised to those who praise the Goddess; PHAL added.
+- 181:52: Offerings of liquor and meat to the Goddess (BALI) and promise of all desires (PHAL); caveats added.
+- 181:53: Phala-shruti: lasting prosperity promised to the Goddess's worshippers; PHAL added.
+- 180:1: Speaker of the opening salutation (180:1-12) is Vyasa ('मया' and 'द्विजोत्तमाः' in 180:42); verb 'कथयामि' is in 180:13.
+- 180:2: 'निर्गुणाय गुणाय च' is left as printed; the verse does not resolve the pairing.
+- 180:4: Last adjective ('आविर्भाव…विलक्षणम्') read as agreeing with the neuter 'विश्वम्'; the verse does not explain 'विलक्षण' further.
+- 180:5: 'ब्रह्मणे चादिदेवाय' read as Brahma, the first god (one person); the sentence's verb is 'कथयामि' in 180:13.
+- 180:6: 'अविकार…सदैकरूपरूप' set beside 'एकानेकस्वरूप' (180:8); the verse does not reconcile them, and the text says so.
+- 180:7: Five names in the dative singular under one 'namah'; reading them as one being comes from the chapter's context, and the text says so.
+- 180:10: The salutation (180:1-12) has no main verb of its own; 'कथयामि' is in 180:13.
+- 180:11: Philosophical verse; construed literally and no school's doctrine added.
+- 180:13: Printed 'यक्षाद्यैः' is read as 'दक्षाद्यैः' (yakshas cannot be 'मुनिसत्तमैः'; the parallel Vishnu Purana 1.2 opening has Daksha); editor may confirm. The 'I will tell' speaker is Vyasa (cf. 180:42).
+- 180:14: 'ईशान' is not named further in the verse; the reading as Brahma rests on 180:15 ('ब्रह्मणो ऽव्यक्तजन्मनः').
+- 180:15: 'यस्य' is taken with the Ishana of 180:14; the verse does not say how the sacrifices stay unbroken.
+- 180:16: 'येन' is taken to refer to Brahma of 180:15 (masculine relative after 'ब्रह्मणः').
+- 180:18: 'ब्रह्मा' here read as the supreme Being who stands in four forms, continuing 'नारायण' of 180:17; four forms described in 180:19-25.
+- 180:20: 'न भावाः कल्पनामयाः' admits two readings; the more usual one (form and colour are not its real states, only imagined) is followed. Vasudeva is the first of the four forms.
+- 180:21: Shesha is the second of the four forms.
+- 180:24: The line mixes the fourth form (rajas, creation) with the start of the description of the third; the text keeps them apart.
+- 180:25: Third form's general role of slaying dharma-breaking asuras; a statement of function, not a narrated killing, so no HINSA.
+- 180:26: The 'यदा यदा' clause is completed in 180:27.
+- 180:28: Boar lifts the earth; Narasimha slays Hiranyakashipu; HINSA added.
+- 180:29: Danavas felled (HINSA added); Vamana binds Bali by maya; sentence runs on to 180:30.
+- 180:31: Rama Jamadagnya slays kshatriyas (HINSA added); the verse gives the remembered killing of his father as the motive; Dattatreya's act is in 180:32.
+- 180:32: The eight limbs of yoga are not listed in the verse; none are added.
+- 180:33: Rama slays Ravana (HINSA added); the 'यदा' clause runs on to 180:37.
+- 180:34: The 'यदा' clause continues; no verb yet.
+- 180:37: Whose ear the danavas sprang from is not stated; the sleeping god of 180:33 is the natural reading.
+- 180:38: Madhu and Kaitabha are slain (HINSA added); the slayer is not named in the verse and is taken from 180:33.
+- 180:39: 'असंख्यातुम् इहोत्सहे' construed as 'cannot count', by the parallel 'न संख्यातुम् उत्सहे' in 181:11.
+- 180:40: Names the third form Pradyumna; the fourth form is not named in this passage (180:18-25).
+- 180:41: Speaker taken from 180:13 and 180:42 (first person 'मया'); the sense of the sattvic form follows 180:40.
+- 180:42: Phala-shruti: worship of the form is said to grant wished-for desires; PHAL added. Speaker taken from 'मया' and 'द्विजोत्तमाः'.
+- 179:1: Narrator not named in the verse; sense of the scene follows 179:2-5.
+- 179:2: 'पुरुषोत्तम' read as the sages' address to Vyasa.
+- 179:5: 'भद्रा' taken as Subhadra from the Purushottama-kshetra context.
+- 179:7: One sentence runs 179:7-8; the verb 'अरोचत' is in 179:8.
+- 179:8: Plural 'तेषाम्' refers to the persons asked about in 179:5-6; the verb of the sentence begun in 179:7 is here.
+- 179:10: One long question runs 179:10-13.
+- 179:11: 'वासुदेवत्वम्' is ambiguous between 'being Vasudeva's son' and 'bearing the name Vasudeva'; the neuter accusatives of the second line belong with 'उत्सृज्य' in 179:12.
+- 179:12: The first question's verb is 'इहागतः'; the epithets of the second line are the subject of 'न्ययोजयत्' in 179:13.
+- 179:13: 'चक्रं ... अनामयम्' construed as the wholesome wheel (of world order) turned for men; the relative 'यः' is answered by 'स' in 179:14; which wheel is meant is not named.
+- 179:15: 'गाम्' can mean earth or cow; the verse's pun is noted.
+- 179:16: 'श्रीगर्भः' left as printed; the Vamana allusion is marked as the well-known story.
+- 179:17: 'त्रिवर्गाश् चाभवंस् त्रयः': the verse does not name them; the usual sense (dharma, artha, kama) is given as the tradition's. 'लोकम् एकार्णवं चक्रे' belongs to 179:18.
+- 179:18: First line completes the dissolution clause of 179:17; the boar clause runs into 179:19 ('उज्जहार').
+- 179:19: 'अरिसूदन' is an epithet here; no HINSA caveat added.
+- 179:20: Neuter 'तत्' refers to 'वपुः' (the body made twofold, man-lion), not to Hiranyakashipu; the lion-form clause runs into 179:21.
+- 179:21: Hiranyakashipu's killing is only recalled in the sages' chain of epithets, so no HINSA (per lead); the clause begins in 179:20.
+- 179:22: The compound 'सहस्रांशुसहस्रदम्' is not fully clear; explained only as the thousand-fold epithet.
+- 179:24: Daityas slain in the Tarakamaya battle are only recalled in the epithet chain, so no HINSA (per lead); the Tarakamaya identification is marked as the well-known story.
+- 179:25: Kalanemi's felling is only recalled in the epithet chain, so no HINSA (per lead); 'गुहासंस्थेन' is left as 'abiding in a hidden place'.
+- 179:26: Exact place ('उत्तरान्ते समुद्रस्य') is not identified by the verse.
+- 179:27: 'गर्भावधानेन कृतं चकार' construed as 'by his conception made (Indra) accomplished'; Vamana is marked as the well-known story.
+- 179:28: 'पदानि योगमयानि' read as strides (cf. 179:16); 'सलिलेशयस्थान्' is not explained by the verse.
+- 179:29: Start of a long list of sacrificial items; the governing verb 'चक्रे' sits in 179:30.
+- 179:30: 'अवाक्पाणिः' is not clearly construed in the verse; the text says so.
+- 179:32: A pure list of sacrificial items; no ritual steps are given by the verse.
+- 179:34: Governing verb 'विबभाज' is here; its objects are the items of 179:29-33.
+- 179:35: List of time units given without conversions; the governing verb 'सृष्टाः' is in 179:38.
+- 179:36: One phrase ('प्रमाणं त्रिविधं त्रिषु') is terse and its sense is not pinned down in the text.
+- 179:37: The 'three varnas' appear inside a list of threes; no ranking by birth, so no VARNA caveat.
+- 179:39: The phrase 'नृणाम् इन्द्रियपूर्वेण योगेन' is ambiguous; two readings are given and the text says the sense is uncertain.
+- 179:40: 'चातुर्वर्ण्य' is only named as created and protected; no ranking by birth, so no VARNA caveat.
+- 179:43: 'दैत्यान्तकः' is an epithet here; no HINSA caveat added. The long relative chain runs on to 179:62; the question comes at 179:63.
+- 179:44: Continuation of a long relative clause begun earlier in 179; the speakers are the sages addressing Vyasa (the main question is at 179:63).
+- 179:45: Sages' praise continues; speakers are the sages addressing Vyasa.
+- 179:47: The phrase 'विग्रहो विग्रहार्हाणाम्' is ambiguous (body or strife); left open in the text.
+- 179:48: Ancient physiology; the first half ('दिवो हुताशनः प्राणः प्राणो ऽग्निर् मधुसूदनः') has no verb and can be construed several ways; the text says so.
+- 179:49: Ancient physiology (a chain of seven bodily constituents), stated neutrally.
+- 179:50: Ancient physiology of conception, stated neutrally; sentence continues in 179:51.
+- 179:51: Ancient physiology; 'आर्तव' (menstrual fluid) mentioned plainly and briefly, no caveat added.
+- 179:52: Ancient physiology; 'भाव' read as states/conditions, a loose rendering.
+- 179:53: Ancient physiology: places of bodily humours and of the mind, stated neutrally.
+- 179:55: The sentence beginning 'एवं प्रवर्तिते गर्भे' is completed by the verb in 179:56.
+- 179:58: The first two clauses have no finite verb; the paraphrase supplies it. 'पश्चिमं कायम्' and 'अर्धं शरीरिणः' are not specified further in the verse.
+- 179:59: Continuation of the sages' account; speakers are the sages addressing Vyasa.
+- 179:61: Ancient correspondence of body parts to elements; 'आत्मा' read as the inner presiding faculty, not as a doctrinal term.
+- 179:62: The participle 'सृजन्' awaits its main verb 'आगतः' in 179:63; meaning of 'ग्रामाः' in this context is not fixed by the verse.
+- 179:63: Speakers are the Naimisha sages addressing Vyasa ('ब्रह्मन्'); the sentence's verb 'आगतः' completes the participle 'सृजन्' of 179:62.
+- 179:65: The sages ask Vyasa; 'महामुने' addresses one listener.
+- 179:66: The sentence 'कथं स देवः…' continues through 179:67-70 and ends with the verb in 179:75.
+- 179:68: A string of epithets; 'निर्गुणः' is left unexplained as the verse does not explain it.
+- 179:69: Philosophical epithets; no doctrine added beyond what the words state.
+- 179:70: 'हरित्वम्' is ambiguous (Hari-hood or a colour); read with the names in 179:71. Sentence runs on into 179:71.
+- 179:71: Sentence continues in 179:72; the speakers are the sages addressing Vyasa.
+- 179:73: Order of the names (Narayana, then Hari) is given by 'भूत्वा'; no reason is stated in the verse.
+- 179:74: The six names are nominatives without their own verb; read as predicates of 'हरिर् आसीत्' in 179:73, which the text marks as the natural construal.
+- 179:75: End of the sages' long question to Vyasa; the main verb 'यातः' arrives here after the clauses beginning at 179:63.
+- 178:1: Speaker (Vyasa) inferred from context since the edition drops speaker lines; tirtha merit promised, PHAL added.
+- 178:2: Speaker (Vyasa) inferred; the sentence's main verb is in 178:3.
+- 178:4: Speaker (Vyasa) inferred; the sentence has no finite verb.
+- 178:5: Speaker (the sages asking Vyasa) inferred from the vocative 'सत्तम' and from 178:6.
+- 178:6: Speaker: Vyasa replying to the sages (inferred from context).
+- 178:7: The description of the place continues in 178:8 and the clause is completed in 178:9.
+- 178:11: Austerities described as one sage's practice; 'पञ्चतपाः' meaning (five fires) is the traditional reading, not stated in the verse.
+- 178:12: The four classes of beings are those printed: देव, गन्धर्व, सिद्ध, विद्याधर.
+- 178:13: The effect described is the Purana's rhetoric of the power of tapas; the verse does not say anyone was harmed.
