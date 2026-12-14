@@ -94,9 +94,12 @@ function writeStore(next: Store) {
 export function DailyBhava() {
   const reduce = useReducedMotion();
   const [store, setStore] = useState<Store | null>(null);
-  const today = localISODate();
+  // The date is read only after mount: the static export is built on another day than the reader
+  // opens it, and a date in the first render would not match the HTML (React hydration #418).
+  const [today, setToday] = useState('');
 
   useEffect(() => {
+    setToday(localISODate());
     const read = () => setStore(readStore());
     read();
     const onStorage = (e: StorageEvent) => {
@@ -106,10 +109,11 @@ export function DailyBhava() {
     return () => window.removeEventListener('storage', onStorage);
   }, []);
 
-  const entry = store?.[today];
+  const entry = today ? store?.[today] : undefined;
   const current = entry ? BHAVAS.find((b) => b.id === entry.id) : undefined;
 
   function update(next: DayEntry | null) {
+    if (!today) return;
     setStore((prev) => {
       const base = { ...(prev ?? {}) };
       if (next) base[today] = next;
@@ -119,8 +123,9 @@ export function DailyBhava() {
     });
   }
 
-  // Last seven days, oldest first, ending today.
+  // Last seven days, oldest first, ending today. Before mount: seven blank slots of the same size.
   const week = Array.from({ length: 7 }, (_, i) => {
+    if (!today) return { day: `slot-${i}`, label: '', entry: undefined };
     const day = offsetISODate(today, i - 6);
     const [y, m, d] = day.split('-').map(Number);
     const weekday = new Date(Date.UTC(y, m - 1, d, 12)).getUTCDay();
@@ -170,9 +175,9 @@ export function DailyBhava() {
                   style={b ? (e?.kept ? { backgroundColor: b.tint } : { borderColor: b.tint, color: b.tint }) : undefined}
                 >
                   {b && <b.Icon className="h-3.5 w-3.5" aria-hidden="true" />}
-                  <span className="sr-only">{`${day}: ${state}`}</span>
+                  <span className="sr-only">{today ? `${day}: ${state}` : ''}</span>
                 </span>
-                <span lang="hi" aria-hidden="true" className={`font-devanagari text-caption-2 ${isToday ? 'font-bold text-dharma-text' : 'text-dharma-muted'}`}>
+                <span lang="hi" aria-hidden="true" className={`min-h-[1.3em] font-devanagari text-caption-2 ${isToday ? 'font-bold text-dharma-text' : 'text-dharma-muted'}`}>
                   {label}
                 </span>
               </li>
