@@ -11,7 +11,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { isTranslationEchoNote, TRANSLATION_ECHO_SCRIPTURES } from "../data/hi-commentary/quality";
 import { collapsePassages, findMeaningTemplates, findTemplateFields, isSanskritCopy, type PassageVerse } from "./lib/template-text";
-import { exemptFields, hideUnalignedMeanings } from "./lib/meaning-alignment";
+import { exemptFields, hideUnalignedMeanings, unalignedFields } from "./lib/meaning-alignment";
 import { FOOTNOTE_SCRIPTURES, stripPrintedFootnote } from "./lib/printed-footnotes";
 import { fillerChapters } from "./lib/filler-chapters";
 import { isOcrJunkEnglish, isScannedSenseNote } from "./lib/translation-quality";
@@ -213,6 +213,7 @@ function main(): void {
       const hidden = hideUnalignedMeanings(book, {
         keepVerse: (chapter, verse, field) => pilotVerses.has(`${chapter}:${verse}`) || isReviewKept(id, chapter, verse, field),
         skipFields: exemptFields(id),
+        unalignedFields: unalignedFields(id),
       });
       if (hidden.translation || hidden.hindi || hidden.notes) {
         console.log(`  ${id}: hid ${hidden.translation} English, ${hidden.hindi} Hindi and ${hidden.notes} note field(s) not aligned to their verse`);

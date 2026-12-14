@@ -118,6 +118,8 @@ export interface AlignmentOptions {
   measuredOnly?: boolean;
   /** Fields this book is exempt from (see ALIGNMENT_EXEMPT): neither removed nor counted. */
   skipFields?: readonly Field[];
+  /** Fields known not to follow this book's verses (see KNOWN_UNALIGNED): every value is removed, whatever it measures. */
+  unalignedFields?: readonly Field[];
 }
 
 /**
@@ -146,10 +148,31 @@ export const exemptFields = (scriptureId: string): Field[] =>
 
 const NOTE_FIELDS = ['explanation', 'commentary', 'science', 'lifeLesson', 'wordMeaning'] as const;
 
+/**
+ * Books whose printed Hindi or English is known to sit on the wrong verses throughout, so no chapter of it is published
+ * even when the word test passes it by chance.
+ *
+ * Agni Purana (2026-12-13): the Hindi is OCR of the Gita Press Hindi-only edition and the English OCR of a printed
+ * translation with its footnotes, each spread over the GRETIL Sanskrit by length, not by verse. The Gita Press chapter
+ * ends ("… अध्याय पूरा हुआ") fall from 23 chapters before to 18 chapters after their own Sanskrit chapter, and across the
+ * book a Hindi meaning shares a word with its own verse no more often than with a verse half the book away (11% against
+ * 9%). The word test still passed five chapters (102, 221, 257, 276, 335: ritual and mantra words recur nearby) and the
+ * English of chapter 18, which drifts by one to three verses between footnotes. English written for one verse at a time
+ * (`translationSource: "ai"`, 54% against 1%) is not affected and stays.
+ */
+export const KNOWN_UNALIGNED: Record<Field, ReadonlySet<string>> = {
+  hindi: new Set(['agnipuran']),
+  translation: new Set(['agnipuran']),
+};
+
+/** The fields of `scriptureId` that are never published, for AlignmentOptions.unalignedFields. */
+export const unalignedFields = (scriptureId: string): Field[] =>
+  (Object.keys(KNOWN_UNALIGNED) as Field[]).filter((f) => KNOWN_UNALIGNED[f].has(scriptureId));
+
 /** Removes unaligned meanings from a parsed book in place and returns how many fields were removed. */
 export function hideUnalignedMeanings(
   book: { chapters?: Array<{ number: number | string; verses?: unknown[] }> },
-  { keepVerse = () => false, measuredOnly = false, skipFields = [] }: AlignmentOptions = {},
+  { keepVerse = () => false, measuredOnly = false, skipFields = [], unalignedFields = [] }: AlignmentOptions = {},
 ): AlignmentCounts {
   const counts: AlignmentCounts = { translation: 0, hindi: 0, notes: 0 };
   const chapters = (book.chapters ?? []).map((ch) => ({ ch, verses: (ch.verses ?? []) as Verse[] }));
@@ -208,7 +231,7 @@ export function hideUnalignedMeanings(
   for (const c of chapters) {
     for (const field of ['hindi', 'translation'] as const) {
       const verses = judgedIn(field, [c]);
-      const verdict = measure(field, verses) ?? (measuredOnly ? null : bookVerdict[field]);
+      const verdict = unalignedFields.includes(field) ? false : (measure(field, verses) ?? (measuredOnly ? null : bookVerdict[field]));
       if (verdict !== false) continue;
       for (const v of verses) drop(v, field);
     }
