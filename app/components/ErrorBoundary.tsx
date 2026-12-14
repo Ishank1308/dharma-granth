@@ -56,10 +56,13 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
     if (this.state.hasError) {
       if (isChunkLoadError(this.state.error) && (canAttemptChunkReload() || isChunkReloadInProgress())) {
         return (
-          <section role="status" aria-live="polite" className="my-4 mx-auto max-w-lg rounded-2xl border border-saffron-200 bg-dharma-bg p-5 text-center text-dharma-text">
-            <p className="font-semibold" lang="hi">नवीनतम पृष्ठ लोड हो रहा है…</p>
-            <p className="mt-1 text-sm text-dharma-muted" lang="en">Refreshing the latest site assets…</p>
-          </section>
+          <>
+            <meta name="robots" content="noindex, nofollow" />
+            <section role="status" aria-live="polite" className="my-4 mx-auto max-w-lg rounded-2xl border border-saffron-200 bg-dharma-bg p-5 text-center text-dharma-text">
+              <p className="font-semibold" lang="hi">नवीनतम पृष्ठ लोड हो रहा है…</p>
+              <p className="mt-1 text-sm text-dharma-muted" lang="en">Refreshing the latest site assets…</p>
+            </section>
+          </>
         );
       }
       if (this.props.fallback) {

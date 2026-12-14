@@ -8,7 +8,7 @@ import { getChapterOrientation } from '@/data/chapter-orientation';
 import { articleLd, pageLd } from '@/lib/jsonld';
 import { readHref } from '@/lib/verse-paths';
 
-const pathFor = (id: string) => `/scripture/${id}/summary`;
+const pathFor = (id: string) => `/scripture/${id}/summary/`;
 
 export const dynamicParams = false;
 
@@ -25,8 +25,8 @@ export async function generateMetadata(props: { params: Promise<{ id: string }> 
     title: { absolute: `${c.title} — Dharma Granth` },
     description: c.description,
     keywords: c.keywords,
-    alternates: { canonical: `${path}/` },
-    openGraph: { type: 'article', locale: 'hi_IN', alternateLocale: ['en_US'], title: c.title, description: c.description, url: `${path}/` },
+    alternates: { canonical: path },
+    openGraph: { type: 'article', locale: 'hi_IN', alternateLocale: ['en_US'], title: c.title, description: c.description, url: path },
   };
 }
 
@@ -52,7 +52,7 @@ export default async function ChapterSummariesPage(props: { params: Promise<{ id
       <JsonLd
         data={pageLd(
           [
-            { name: collection.scriptureNameEn, path: `/scripture/${scriptureId}` },
+            { name: collection.scriptureNameEn, path: `/scripture/${scriptureId}/` },
             { name: 'Chapter summaries', path },
           ],
           articleLd({ path, headline: collection.title, description: collection.description, languages: ['hi', 'en'] }),
@@ -61,7 +61,7 @@ export default async function ChapterSummariesPage(props: { params: Promise<{ id
       <section className="border-b border-dharma-border bg-gradient-to-b from-amber-50/70 via-dharma-card to-dharma-bg px-5 py-12 dark:from-amber-950/20 sm:px-8">
         <div className="mx-auto max-w-3xl">
           <nav aria-label="Breadcrumb" className="text-xs text-dharma-muted">
-            <Link href={`/scripture/${scriptureId}`} className="hover:text-saffron-700">
+            <Link href={`/scripture/${scriptureId}/`} className="hover:text-saffron-700">
               {collection.scriptureNameHi}
             </Link>{' '}
             / सार
@@ -95,7 +95,7 @@ export default async function ChapterSummariesPage(props: { params: Promise<{ id
 
       <div className="mx-auto max-w-3xl space-y-6 px-5 py-10 sm:px-8">
         {chapters.map((c) => {
-          const chapterHref = `/scripture/${scriptureId}/chapter/${c.chapter}`;
+          const chapterHref = `/scripture/${scriptureId}/chapter/${c.chapter}/`;
           return (
             <article
               key={c.chapter}
@@ -118,8 +118,10 @@ export default async function ChapterSummariesPage(props: { params: Promise<{ id
               </p>
               {c.keyVerses.length > 0 && (
                 <div className="mt-5">
-                  <h3 className="text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
-                    {collection.keyVersesHi} · Key verses
+                  <h3 className="text-xs font-bold text-saffron-700 dark:text-saffron-400">
+                    <span lang="hi" className="font-devanagari">{collection.keyVersesHi}</span>{' '}
+                    <span aria-hidden="true">·</span>{' '}
+                    <span className="uppercase tracking-wider">Key verses</span>
                   </h3>
                   <ul className="mt-2 space-y-1.5 text-sm">
                     {c.keyVerses.map((v) => {

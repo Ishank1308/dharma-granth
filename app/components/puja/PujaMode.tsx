@@ -307,9 +307,9 @@ export function PujaMode({ title, titleEn, steps, storageKey, onClose }: PujaMod
                   </button>
                 </p>
               )}
-              <p className="text-caption-1 font-bold uppercase tracking-wider text-dharma-saffron">
-                <span data-bi="en">Step {index + 1}</span>
-                <span data-bi="sep"> · </span>
+              <p className="text-caption-1 font-bold text-dharma-saffron">
+                <span data-bi="en" className="uppercase tracking-wider">Step {index + 1}</span>
+                <span data-bi="sep" aria-hidden="true"> · </span>
                 <span lang="hi" data-bi="hi" className="font-devanagari">चरण {index + 1}</span>
               </p>
               <p lang="hi" className="mt-2 font-devanagari text-large-title font-bold leading-snug [overflow-wrap:anywhere]">

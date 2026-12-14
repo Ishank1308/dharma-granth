@@ -656,7 +656,11 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
               >
                 <ArrowLeft className="h-5 w-5 shrink-0 text-label-secondary transition-transform group-hover:-translate-x-1" aria-hidden="true" />
                 <span className="min-w-0">
-                  <span className="block text-caption-2 uppercase font-semibold tracking-wider text-label-tertiary">Previous · <span lang="hi">पिछला अध्याय</span></span>
+                  <span className="block text-caption-2 font-semibold text-label-tertiary">
+                    <span className="uppercase tracking-wider">Previous</span>{' '}
+                    <span aria-hidden="true">·</span>{' '}
+                    <span lang="hi" className="font-devanagari">पिछला अध्याय</span>
+                  </span>
                   <span lang="hi" className="block text-subhead font-bold text-label-primary">अध्याय {neighbourNumber(previousChapterId!)}</span>
                   {prevLabel && <span className="block truncate text-caption-1 text-label-secondary">{prevLabel}</span>}
                 </span>
@@ -672,7 +676,11 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
                 className="group flex flex-1 min-w-0 items-center justify-end text-right gap-3 rounded-card border border-separator/80 bg-surface-raised p-4 transition-all hover:bg-fill-quaternary hover:border-separator shadow-xs"
               >
                 <span className="min-w-0">
-                  <span className="block text-caption-2 uppercase font-semibold tracking-wider text-label-tertiary">Next · <span lang="hi">अगला अध्याय</span></span>
+                  <span className="block text-caption-2 font-semibold text-label-tertiary">
+                    <span className="uppercase tracking-wider">Next</span>{' '}
+                    <span aria-hidden="true">·</span>{' '}
+                    <span lang="hi" className="font-devanagari">अगला अध्याय</span>
+                  </span>
                   <span lang="hi" className="block text-subhead font-bold text-label-primary">अध्याय {neighbourNumber(nextChapterId!)}</span>
                   {nextLabel && <span className="block truncate text-caption-1 text-label-secondary">{nextLabel}</span>}
                 </span>

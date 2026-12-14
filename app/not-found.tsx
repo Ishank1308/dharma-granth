@@ -19,8 +19,8 @@ export default function NotFound() {
         >
           ॐ
         </div>
-        <p className="text-xs uppercase tracking-[0.3em] text-saffron-700 font-semibold mb-3">
-          <span lang="hi">पृष्ठ नहीं मिला</span> · Page Not Found
+        <p className="text-xs text-saffron-700 font-semibold mb-3">
+          <span lang="hi" className="font-devanagari">पृष्ठ नहीं मिला</span> · <span className="uppercase tracking-[0.3em]">Page Not Found</span>
         </p>
         <h1 lang="hi" className="text-4xl md:text-5xl font-serif font-bold text-dharma-text mb-4">
           यह पथ ग्रंथालय में उपलब्ध नहीं है

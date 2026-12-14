@@ -387,7 +387,7 @@ export function MobileNavDrawer({
                               : 'border-dharma-border/80 bg-dharma-bg text-dharma-muted hover:border-saffron-300 hover:text-dharma-text'
                           }`}
                         >
-                          <span data-bi="en">{item.labelEn}</span>
+                          <span data-bi="en">{item.labelEn}</span>{' '}
                           <span lang="hi" data-bi="hi" className="font-devanagari font-normal">{item.label}</span>
                         </Link>
                       ))}

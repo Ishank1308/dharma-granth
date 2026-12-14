@@ -133,15 +133,15 @@ export function InteractiveShravanaStudio() {
       <div className="apple-card p-5 sm:p-7 space-y-5 border border-dharma-border">
         <div className="flex flex-wrap items-start justify-between gap-3 border-b border-dharma-border pb-4">
           <div className="min-w-0 space-y-1">
-            <p className="inline-flex flex-wrap items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-dharma-saffron">
+            <p className="inline-flex flex-wrap items-center gap-1.5 text-[11px] font-bold text-dharma-saffron">
               <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <span data-bi="en">Editorial Application · Not Scripture · Saved on Device</span>
-              <span data-bi="sep"> · </span>
-              <span lang="hi" data-bi="hi" className="font-devanagari normal-case">संपादकीय अभ्यास · मूल शास्त्र नहीं · उपकरण पर सुरक्षित</span>
+              <span data-bi="en" className="uppercase tracking-wider">Editorial Application · Not Scripture · Saved on Device</span>
+              <span data-bi="sep" aria-hidden="true"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari normal-case tracking-normal">संपादकीय अभ्यास · मूल शास्त्र नहीं · उपकरण पर सुरक्षित</span>
             </p>
             <h2 id="learn-shravana-heading" className="text-title-2 font-semibold text-dharma-text">
               <span data-bi="en">Quick Concept Studio</span>
-              <span data-bi="sep"> · </span>
+              <span data-bi="sep" aria-hidden="true"> · </span>
               <span lang="hi" data-bi="hi" className="font-devanagari">त्वरित तत्त्व-स्मरण स्टूडियो</span>
             </h2>
           </div>

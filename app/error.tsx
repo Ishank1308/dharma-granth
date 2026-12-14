@@ -63,8 +63,8 @@ export default function Error({
         <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-saffron-100 dark:bg-saffron-950/60 text-saffron-700 dark:text-saffron-400 mb-6 shadow-sm border border-saffron-300/40">
           <AlertTriangle className="w-8 h-8" />
         </div>
-        <p className="text-xs uppercase tracking-[0.3em] text-saffron-700 dark:text-saffron-400 font-semibold mb-3">
-          एक छोटा विराम · A quiet pause
+        <p className="text-xs text-saffron-700 dark:text-saffron-400 font-semibold mb-3">
+          <span lang="hi" className="font-devanagari">एक छोटा विराम</span> · <span className="uppercase tracking-[0.3em]">A quiet pause</span>
         </p>
         <h1 className="text-3xl md:text-5xl font-serif font-bold text-dharma-text mb-2">
           पृष्ठ लोड नहीं हो सका

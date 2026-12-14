@@ -17,6 +17,7 @@ import {
   X,
   Share2,
 } from 'lucide-react';
+import { useAccessibleModal } from '@/lib/useAccessibleModal';
 import { saveMananaItem, type StoredMananaItem } from '@/lib/db/granth-indexeddb';
 import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 
@@ -101,6 +102,10 @@ export function SvadhyayaSplitDrawer({
 }: Props) {
   const reduce = useReducedMotion();
   const drawerRef = useRef<HTMLDivElement>(null);
+  const fetchedConcordanceRef = useRef(false);
+  const savedTimerRef = useRef<number | null>(null);
+  const panelBaseId = useId();
+  const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
 
   // Concept concordance data
   const [concordance, setConcordance] = useState<ConceptConcordanceEntry[]>([]);
@@ -124,33 +129,29 @@ export function SvadhyayaSplitDrawer({
     }
   }, [mananaContext]);
 
-  // Load concordance index once
+  // Load concordance index once when drawer opens
   useEffect(() => {
-    if (concordance.length === 0 && !loadingConcordance) {
-      setLoadingConcordance(true);
-      fetch('/data/concordance-index.json')
-        .then((res) => (res.ok ? res.json() : []))
-        .then((data: ConceptConcordanceEntry[]) => {
-          setConcordance(data);
-          if (!selectedConceptSlug && data.length > 0) {
-            setSelectedConceptSlug(data[0].slug);
-          }
-        })
-        .catch(() => {})
-        .finally(() => setLoadingConcordance(false));
-    }
-  }, [concordance.length, loadingConcordance, selectedConceptSlug]);
+    if (!isOpen || fetchedConcordanceRef.current) return;
+    fetchedConcordanceRef.current = true;
+    setLoadingConcordance(true);
+    fetch('/data/concordance-index.json')
+      .then((res) => (res.ok ? res.json() : []))
+      .then((data: ConceptConcordanceEntry[]) => {
+        if (!Array.isArray(data)) return;
+        setConcordance(data);
+        setSelectedConceptSlug((prev) => prev ?? (data[0]?.slug ?? null));
+      })
+      .catch(() => {})
+      .finally(() => setLoadingConcordance(false));
+  }, [isOpen]);
 
-  // Handle Escape key
+  useAccessibleModal(isOpen, drawerRef, onClose);
+
   useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && isOpen) {
-        onClose();
-      }
+    return () => {
+      if (savedTimerRef.current !== null) window.clearTimeout(savedTimerRef.current);
     };
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isOpen, onClose]);
+  }, []);
 
   const activeConceptData = concordance.find(
     (c) => c.slug.toLowerCase() === (selectedConceptSlug || '').toLowerCase()
@@ -192,7 +193,8 @@ export function SvadhyayaSplitDrawer({
 
     triggerTactileFeedback('success', 'success');
     setSavedSuccess(true);
-    setTimeout(() => setSavedSuccess(false), 2000);
+    if (savedTimerRef.current !== null) window.clearTimeout(savedTimerRef.current);
+    savedTimerRef.current = window.setTimeout(() => setSavedSuccess(false), 2000);
   };
 
   const toggleTag = (tag: string) => {
@@ -218,6 +220,7 @@ export function SvadhyayaSplitDrawer({
         role="dialog"
         aria-modal="true"
         aria-label="स्वाध्याय एवं संदर्भ पट्टिका (Svadhyaya Study Workbench)"
+        tabIndex={-1}
         className="fixed z-50 transition-all duration-standard
           inset-x-0 bottom-0 max-h-[85vh] rounded-t-3xl border-t border-dharma-border bg-dharma-card shadow-2xl flex flex-col
           lg:inset-y-0 lg:right-0 lg:left-auto lg:h-screen lg:max-h-none lg:w-[380px] xl:w-[420px] lg:rounded-none lg:border-l lg:border-t-0"
@@ -250,55 +253,58 @@ export function SvadhyayaSplitDrawer({
 
         {/* Tab Navigation Pill Bar */}
         <div role="tablist" aria-label="स्वाध्याय पट्टिका · Study workbench tabs" className="flex border-b border-dharma-border/70 bg-dharma-bg/50 px-2 py-1.5 gap-1">
-          <button
-            type="button"
-            role="tab"
-            aria-selected={activeTab === 'concept'}
-            onClick={() => onTabChange('concept')}
-            className={`focus-ring flex-1 flex min-h-[44px] items-center justify-center gap-1.5 py-1.5 text-xs font-semibold rounded-lg transition ${
-              activeTab === 'concept'
-                ? 'bg-dharma-card text-saffron-700 shadow-2xs dark:text-saffron-300'
-                : 'text-dharma-muted hover:text-dharma-text'
-            }`}
-          >
-            <Compass className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>संकल्पना</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={activeTab === 'parallel'}
-            onClick={() => onTabChange('parallel')}
-            className={`focus-ring flex-1 flex min-h-[44px] items-center justify-center gap-1.5 py-1.5 text-xs font-semibold rounded-lg transition ${
-              activeTab === 'parallel'
-                ? 'bg-dharma-card text-saffron-700 shadow-2xs dark:text-saffron-300'
-                : 'text-dharma-muted hover:text-dharma-text'
-            }`}
-          >
-            <Layers className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>समानांतर</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={activeTab === 'manana'}
-            onClick={() => onTabChange('manana')}
-            className={`focus-ring flex-1 flex min-h-[44px] items-center justify-center gap-1.5 py-1.5 text-xs font-semibold rounded-lg transition ${
-              activeTab === 'manana'
-                ? 'bg-dharma-card text-saffron-700 shadow-2xs dark:text-saffron-300'
-                : 'text-dharma-muted hover:text-dharma-text'
-            }`}
-          >
-            <FileText className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>मनन टिप्पणी</span>
-          </button>
+          {([
+            { id: 'concept' as const, label: 'संकल्पना', Icon: Compass },
+            { id: 'parallel' as const, label: 'समानांतर', Icon: Layers },
+            { id: 'manana' as const, label: 'मनन टिप्पणी', Icon: FileText },
+          ]).map(({ id, label, Icon }, idx, arr) => {
+            const selected = activeTab === id;
+            return (
+              <button
+                key={id}
+                ref={(el) => { tabRefs.current[idx] = el; }}
+                id={`${panelBaseId}-tab-${id}`}
+                type="button"
+                role="tab"
+                aria-selected={selected}
+                aria-controls={selected ? `${panelBaseId}-panel-${id}` : undefined}
+                tabIndex={selected ? 0 : -1}
+                onKeyDown={(e) => {
+                  let next = -1;
+                  if (e.key === 'ArrowRight') next = (idx + 1) % arr.length;
+                  else if (e.key === 'ArrowLeft') next = (idx - 1 + arr.length) % arr.length;
+                  else if (e.key === 'Home') next = 0;
+                  else if (e.key === 'End') next = arr.length - 1;
+                  if (next >= 0) {
+                    e.preventDefault();
+                    onTabChange(arr[next].id);
+                    tabRefs.current[next]?.focus();
+                  }
+                }}
+                onClick={() => onTabChange(id)}
+                className={`focus-ring flex-1 flex min-h-[44px] items-center justify-center gap-1.5 py-1.5 text-xs font-semibold rounded-lg transition ${
+                  selected
+                    ? 'bg-dharma-card text-saffron-700 shadow-2xs dark:text-saffron-300'
+                    : 'text-dharma-muted hover:text-dharma-text'
+                }`}
+              >
+                <Icon className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>{label}</span>
+              </button>
+            );
+          })}
         </div>
 
         {/* Tab Content Body */}
         <div className="flex-1 overflow-y-auto p-4 space-y-4">
           {/* TAB 1: PHILOSOPHICAL CONCEPTS */}
           {activeTab === 'concept' && (
-            <div className="space-y-4">
+            <div
+              id={`${panelBaseId}-panel-concept`}
+              role="tabpanel"
+              aria-labelledby={`${panelBaseId}-tab-concept`}
+              className="space-y-4"
+            >
               {/* Concept Selector Chips */}
               <div className="flex gap-1.5 overflow-x-auto pb-1 scrollbar-none">
                 {concordance.map((c) => (
@@ -367,8 +373,8 @@ export function SvadhyayaSplitDrawer({
                   {/* Canonical Defining Verses */}
                   <div>
                     <h4 className="text-xs font-bold uppercase tracking-wider text-dharma-muted mb-2 flex items-center gap-1.5">
-                      <Sparkles className="h-3.5 w-3.5 text-saffron-500" />
-                      <span><span data-bi="en">Canonical Verses</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">प्रामाणिक संदर्भ श्लोक</span><span data-bi="sep">)</span></span>
+                      <Sparkles className="h-3.5 w-3.5 text-saffron-500" aria-hidden="true" />
+                      <span><span data-bi="en">Canonical Verses</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi" className="normal-case tracking-normal">प्रामाणिक संदर्भ श्लोक</span><span data-bi="sep">)</span></span>
                     </h4>
                     <div className="space-y-3">
                       {activeConceptData.canonicalVerses.map((cv, idx) => (
@@ -384,7 +390,7 @@ export function SvadhyayaSplitDrawer({
                               <button
                                 type="button"
                                 onClick={() => onJumpToVerse(cv.scriptureSlug, cv.chapter, cv.verseNum)}
-                                className="text-[11px] text-saffron-600 hover:underline font-semibold"
+                                className="focus-ring inline-flex min-h-[44px] items-center px-2 text-xs text-saffron-600 hover:underline font-semibold"
                               >
                                 पढ़ें →
                               </button>
@@ -416,7 +422,12 @@ export function SvadhyayaSplitDrawer({
 
           {/* TAB 2: PARALLEL VERSES */}
           {activeTab === 'parallel' && (
-            <div className="space-y-4">
+            <div
+              id={`${panelBaseId}-panel-parallel`}
+              role="tabpanel"
+              aria-labelledby={`${panelBaseId}-tab-parallel`}
+              className="space-y-4"
+            >
               {parallelVerse ? (
                 <div className="space-y-4">
                   <div className="rounded-2xl border border-emerald-200/80 bg-emerald-50/50 p-4 dark:border-emerald-900/40 dark:bg-emerald-950/20">
@@ -468,7 +479,12 @@ export function SvadhyayaSplitDrawer({
 
           {/* TAB 3: MANANA NOTES (मनन टिप्पणी) */}
           {activeTab === 'manana' && (
-            <div className="space-y-4">
+            <div
+              id={`${panelBaseId}-panel-manana`}
+              role="tabpanel"
+              aria-labelledby={`${panelBaseId}-tab-manana`}
+              className="space-y-4"
+            >
               <div className="rounded-2xl border border-indigo-200/80 bg-indigo-50/50 p-4 dark:border-indigo-900/40 dark:bg-indigo-950/20">
                 <p className="text-xs font-bold text-indigo-900 dark:text-indigo-200 flex items-center gap-1.5 mb-1">
                   <FileText className="h-3.5 w-3.5" />
@@ -487,8 +503,8 @@ export function SvadhyayaSplitDrawer({
 
               {/* Tag Selector */}
               <div>
-                <div className="text-[11px] font-semibold text-dharma-muted uppercase tracking-wider mb-1.5 flex items-center gap-1">
-                  <Tag className="h-3 w-3" /> अध्ययन टैग चुनें:
+                <div className="text-[11px] font-semibold text-dharma-muted mb-1.5 flex items-center gap-1">
+                  <Tag className="h-3 w-3" aria-hidden="true" /> <span lang="hi" className="font-devanagari">अध्ययन टैग चुनें:</span>
                 </div>
                 <div className="flex flex-wrap gap-1.5">
                   {MANANA_TAGS.map((t) => (

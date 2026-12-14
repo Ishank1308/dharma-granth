@@ -17,12 +17,13 @@ import { parseStored } from '@/lib/safe-stored';
  * HTML and a first visit show the same rows without a state, so nothing moves when it fills in.
  */
 
-export type TodayPracticeId = 'japa' | 'meditation' | 'pranayama';
+export type TodayPracticeId = 'japa' | 'meditation' | 'pranayama' | 'prayers';
 
 const PRACTICES: Array<{ id: TodayPracticeId; en: string; hi: string }> = [
   { id: 'japa', en: 'Japa', hi: 'जप' },
   { id: 'meditation', en: 'Meditation', hi: 'ध्यान' },
   { id: 'pranayama', en: 'Pranayama', hi: 'प्राणायाम' },
+  { id: 'prayers', en: 'Daily prayers', hi: 'नित्य प्रार्थना' },
 ];
 
 const MY_SPACE = [
@@ -52,6 +53,7 @@ function readToday(): Today {
   const japa = parseStored(get('dharma.practice.japa'), { date: '', count: 0, rounds: 0 });
   const meditation = parseStored<{ history?: Record<string, number> }>(get('dharma.practice.meditation'), {});
   const pranayama = parseStored(get('dharma.practice.pranayama'), { date: '', cyclesToday: 0 });
+  const prayers = parseStored<{ date?: string; recitedIds?: unknown[] }>(get('dharma.practice.prayers'), {});
   const saved = parseStored<unknown[]>(get('dharma.bookmarkedVerses'), []);
   // Read the Sankalpa key directly (same key as lib/gita-sankalpa) so this tile does not pull in
   // the 18-chapter metadata bundle.
@@ -61,12 +63,15 @@ function readToday(): Today {
   const malas = japa.date === day ? Number(japa.rounds) || 0 : 0;
   const minutes = Number(meditation.history?.[day]) || 0;
   const breaths = pranayama.date === day ? Number(pranayama.cyclesToday) || 0 : 0;
+  const recitedCount =
+    prayers.date === day && Array.isArray(prayers.recitedIds) ? prayers.recitedIds.length : 0;
 
   return {
     done: {
       japa: malas > 0 ? plural(malas, 'mala', 'malas') : beads > 0 ? `${beads} of 108` : '',
       meditation: minutes > 0 ? `${minutes} min` : '',
       pranayama: breaths > 0 ? plural(breaths, 'round', 'rounds') : '',
+      prayers: recitedCount > 0 ? plural(recitedCount, 'prayer', 'prayers') : '',
     },
     saved: saved.length,
     sankalpa: {

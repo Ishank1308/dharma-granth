@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useRef, useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import {
   X,
   Share2,
@@ -17,6 +18,7 @@ import {
   RectangleVertical,
 } from 'lucide-react';
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring } from 'framer-motion';
+import { useAccessibleModal } from '@/lib/useAccessibleModal';
 import {
   SHARE_CARD_SIZE,
   VerseShareCard,
@@ -98,6 +100,8 @@ export function SacredShareModal({
   const [busy, setBusy] = useState(false);
   const [copied, setCopied] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const copyTimerRef = useRef<number | null>(null);
   const reduceMotion = useReducedMotion();
   const rotateX = useSpring(useMotionValue(0), { stiffness: 180, damping: 22, mass: 0.55 });
   const rotateY = useSpring(useMotionValue(0), { stiffness: 180, damping: 22, mass: 0.55 });
@@ -120,16 +124,13 @@ export function SacredShareModal({
     event.currentTarget.style.setProperty('--sheen-y', '35%');
   }
 
-  // Close on Escape key
+  useAccessibleModal(isOpen, dialogRef, onClose);
+
   useEffect(() => {
-    function handleKeyDown(e: KeyboardEvent) {
-      if (e.key === 'Escape' && isOpen) {
-        onClose();
-      }
-    }
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isOpen, onClose]);
+    return () => {
+      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
+    };
+  }, []);
 
   if (!isOpen) return null;
 
@@ -158,7 +159,8 @@ export function SacredShareModal({
     try {
       await navigator.clipboard.writeText(whatsappText);
       setCopied(true);
-      setTimeout(() => setCopied(false), 2200);
+      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
+      copyTimerRef.current = window.setTimeout(() => setCopied(false), 2200);
     } catch {
       // Fallback
     }
@@ -225,7 +227,7 @@ export function SacredShareModal({
   const { width: cardWidth, height: cardHeight } = SHARE_CARD_SIZE[cardFormat];
   const showMeaning = contentMode !== 'quote';
 
-  return (
+  const modal = (
     <AnimatePresence>
       <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
         {/* Backdrop */}
@@ -234,11 +236,17 @@ export function SacredShareModal({
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           onClick={onClose}
+          aria-hidden="true"
           className="fixed inset-0 bg-stone-950/75 backdrop-blur-sm"
         />
 
         {/* Modal Window */}
         <motion.div
+          ref={dialogRef}
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="sacred-share-dialog-title"
+          tabIndex={-1}
           initial={{ opacity: 0, scale: 0.95, y: 16 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.95, y: 16 }}
@@ -247,11 +255,11 @@ export function SacredShareModal({
           {/* Header */}
           <div className="flex items-center justify-between border-b border-dharma-border/60 pb-3">
             <div className="flex items-center gap-2">
-              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-saffron-500/10 text-saffron-700 dark:text-saffron-300">
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-saffron-500/10 text-saffron-700 dark:text-saffron-300" aria-hidden="true">
                 <Sparkles className="h-4 w-4" />
               </span>
               <div>
-                <h3 className="font-serif text-lg font-bold text-dharma-text">
+                <h3 id="sacred-share-dialog-title" className="font-serif text-lg font-bold text-dharma-text">
                   {heading}
                 </h3>
                 <p lang="hi" className="text-2xs text-dharma-muted">
@@ -263,10 +271,10 @@ export function SacredShareModal({
             <button
               type="button"
               onClick={onClose}
-              className="rounded-full p-1.5 text-dharma-muted hover:bg-dharma-panel hover:text-dharma-text transition"
+              className="focus-ring inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-dharma-muted hover:bg-dharma-panel hover:text-dharma-text transition"
               aria-label="Close"
             >
-              <X className="h-5 w-5" />
+              <X className="h-5 w-5" aria-hidden="true" />
             </button>
           </div>
 
@@ -276,35 +284,35 @@ export function SacredShareModal({
             {/* Aspect Ratio Format Pills */}
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="font-bold text-dharma-muted flex items-center gap-1">
-                <Smartphone className="h-3.5 w-3.5" />
+                <Smartphone className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Format:</span>
               </span>
-              <div className="flex items-center gap-1">
+              <div className="flex flex-wrap items-center gap-1.5">
                 <button
                   type="button"
                   onClick={() => setFormat('story')}
                   aria-pressed={format === 'story'}
-                  className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
+                  className={`focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
                     format === 'story'
                       ? 'bg-saffron-600 text-white shadow-2xs'
                       : 'border border-dharma-border bg-dharma-card text-dharma-muted hover:text-dharma-text'
                   }`}
                 >
-                  <Smartphone className="h-3 w-3" />
+                  <Smartphone className="h-3 w-3" aria-hidden="true" />
                   <span>9:16 WhatsApp / Story</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => setFormat('portrait')}
                   aria-pressed={format === 'portrait'}
-                  className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
+                  className={`focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
                     format === 'portrait'
                       ? 'bg-saffron-600 text-white shadow-2xs'
                       : 'border border-dharma-border bg-dharma-card text-dharma-muted hover:text-dharma-text'
                   }`}
                   data-testid="share-format-portrait"
                 >
-                  <RectangleVertical className="h-3 w-3" />
+                  <RectangleVertical className="h-3 w-3" aria-hidden="true" />
                   <span>4:5 Portrait</span>
                 </button>
                 <button
@@ -312,26 +320,26 @@ export function SacredShareModal({
                   onClick={() => setFormat('post')}
                   aria-pressed={format === 'post'}
                   data-testid="share-format-square"
-                  className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
+                  className={`focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
                     format === 'post'
                       ? 'bg-saffron-600 text-white shadow-2xs'
                       : 'border border-dharma-border bg-dharma-card text-dharma-muted hover:text-dharma-text'
                   }`}
                 >
-                  <Square className="h-3 w-3" />
+                  <Square className="h-3 w-3" aria-hidden="true" />
                   <span>1:1 Square</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => setFormat('landscape')}
                   aria-pressed={format === 'landscape'}
-                  className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
+                  className={`focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
                     format === 'landscape'
                       ? 'bg-saffron-600 text-white shadow-2xs'
                       : 'border border-dharma-border bg-dharma-card text-dharma-muted hover:text-dharma-text'
                   }`}
                 >
-                  <Monitor className="h-3 w-3" />
+                  <Monitor className="h-3 w-3" aria-hidden="true" />
                   <span>16:9 Banner</span>
                 </button>
               </div>
@@ -340,7 +348,7 @@ export function SacredShareModal({
             {/* Aesthetic Theme Selection */}
             <div className="flex flex-wrap items-center justify-between gap-2 border-t border-dharma-border/40 pt-2.5">
               <span className="font-bold text-dharma-muted flex items-center gap-1">
-                <Palette className="h-3.5 w-3.5" />
+                <Palette className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Paper:</span>
               </span>
               <div className="flex items-center gap-1.5 flex-wrap">
@@ -351,13 +359,13 @@ export function SacredShareModal({
                     onClick={() => setTone(t.id)}
                     aria-pressed={tone === t.id}
                     data-testid={`share-tone-${t.id}`}
-                    className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 font-semibold transition ${
+                    className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-2.5 py-1 font-semibold transition ${
                       tone === t.id
                         ? 'border border-saffron-500 bg-saffron-500/15 text-saffron-900 dark:text-saffron-100 font-bold'
                         : 'border border-dharma-border bg-dharma-card text-dharma-muted hover:text-dharma-text'
                     }`}
                   >
-                    <span>{t.name}</span>
+                    <span>{t.name}</span>{' '}
                     <span lang="hi" className="font-devanagari font-medium">{t.nameHi}</span>
                   </button>
                 ))}
@@ -367,14 +375,15 @@ export function SacredShareModal({
             {/* Content Display Mode */}
             <div className="flex flex-wrap items-center justify-between gap-2 border-t border-dharma-border/40 pt-2.5">
               <span className="font-bold text-dharma-muted flex items-center gap-1">
-                <Layers className="h-3.5 w-3.5" />
+                <Layers className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Text Details:</span>
               </span>
-              <div className="flex items-center gap-1 flex-wrap">
+              <div className="flex items-center gap-1.5 flex-wrap">
                 <button
                   type="button"
                   onClick={() => setContentMode('full')}
-                  className={`rounded-lg px-2 py-0.5 text-2xs font-semibold transition ${
+                  aria-pressed={contentMode === 'full'}
+                  className={`focus-ring min-h-[44px] rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
                     contentMode === 'full'
                       ? 'bg-dharma-text text-dharma-bg'
                       : 'text-dharma-muted hover:text-dharma-text'
@@ -386,7 +395,8 @@ export function SacredShareModal({
                   <button
                     type="button"
                     onClick={() => setContentMode('bilingual')}
-                    className={`rounded-lg px-2 py-0.5 text-2xs font-semibold transition ${
+                    aria-pressed={contentMode === 'bilingual'}
+                    className={`focus-ring min-h-[44px] rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
                       contentMode === 'bilingual'
                         ? 'bg-dharma-text text-dharma-bg'
                         : 'text-dharma-muted hover:text-dharma-text'
@@ -399,7 +409,8 @@ export function SacredShareModal({
                   <button
                     type="button"
                     onClick={() => setContentMode('hindi')}
-                    className={`rounded-lg px-2 py-0.5 text-2xs font-semibold transition ${
+                    aria-pressed={contentMode === 'hindi'}
+                    className={`focus-ring min-h-[44px] rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
                       contentMode === 'hindi'
                         ? 'bg-dharma-text text-dharma-bg'
                         : 'text-dharma-muted hover:text-dharma-text'
@@ -412,7 +423,8 @@ export function SacredShareModal({
                   <button
                     type="button"
                     onClick={() => setContentMode('quote')}
-                    className={`rounded-lg px-2 py-0.5 text-2xs font-semibold transition ${
+                    aria-pressed={contentMode === 'quote'}
+                    className={`focus-ring min-h-[44px] rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
                       contentMode === 'quote'
                         ? 'bg-dharma-text text-dharma-bg'
                         : 'text-dharma-muted hover:text-dharma-text'
@@ -545,4 +557,6 @@ export function SacredShareModal({
       </div>
     </AnimatePresence>
   );
+
+  return typeof document !== 'undefined' ? createPortal(modal, document.body) : null;
 }

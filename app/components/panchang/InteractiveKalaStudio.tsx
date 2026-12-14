@@ -195,15 +195,15 @@ export function InteractiveKalaStudio() {
     >
       <div className="flex flex-wrap items-start justify-between gap-3 border-b border-dharma-border pb-4">
         <div className="min-w-0 space-y-1">
-          <p className="inline-flex flex-wrap items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-dharma-saffron">
+          <p className="inline-flex flex-wrap items-center gap-1.5 text-[11px] font-bold text-dharma-saffron">
             <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            <span data-bi="en">Interactive Study Aid · Not Personal Astrology</span>
-            <span data-bi="sep"> · </span>
-            <span lang="hi" data-bi="hi" className="font-devanagari normal-case">संवादात्मक अध्ययन सहायक · ज्योतिष भविष्यवाणी नहीं</span>
+            <span data-bi="en" className="uppercase tracking-wider">Interactive Study Aid · Not Personal Astrology</span>
+            <span data-bi="sep" aria-hidden="true"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari normal-case tracking-normal">संवादात्मक अध्ययन सहायक · ज्योतिष भविष्यवाणी नहीं</span>
           </p>
           <h2 id="panchang-kala-studio-heading" className="text-title-2 font-semibold text-dharma-text">
             <span data-bi="en">Kala-Chakra Study Studio</span>
-            <span data-bi="sep"> · </span>
+            <span data-bi="sep" aria-hidden="true"> · </span>
             <span lang="hi" data-bi="hi" className="font-devanagari">काल-चक्र अध्ययन स्टूडियो</span>
           </h2>
         </div>

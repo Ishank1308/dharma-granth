@@ -17,6 +17,8 @@ export function DataSourceModal({ isOpen, onClose }: DataSourceModalProps) {
   useEffect(() => {
     if (!isOpen) return;
     const previousFocus = document.activeElement as HTMLElement | null;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
     closeBtnRef.current?.focus();
 
     function handleKeyDown(e: KeyboardEvent) {
@@ -27,7 +29,7 @@ export function DataSourceModal({ isOpen, onClose }: DataSourceModalProps) {
       }
       if (e.key === 'Tab' && dialogRef.current) {
         const focusables = dialogRef.current.querySelectorAll<HTMLElement>(
-          'a[href], button:not([disabled]), textarea, input, select, [tabindex]:not([tabindex="-1"])',
+          'a[href], button:not([disabled]):not([tabindex="-1"]), textarea, input, select, [tabindex]:not([tabindex="-1"])',
         );
         if (focusables.length === 0) return;
         const first = focusables[0];
@@ -44,6 +46,7 @@ export function DataSourceModal({ isOpen, onClose }: DataSourceModalProps) {
     window.addEventListener('keydown', handleKeyDown);
     return () => {
       window.removeEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = previousOverflow;
       previousFocus?.focus?.();
     };
   }, [isOpen, onClose]);
@@ -74,11 +77,13 @@ export function DataSourceModal({ isOpen, onClose }: DataSourceModalProps) {
         <div className="flex items-center justify-between border-b border-dharma-border px-6 py-4 bg-dharma-panel">
           <div className="flex items-center gap-2.5">
             <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-500/15 text-indigo-700 dark:text-indigo-300">
-              <BookOpen className="h-5 w-5" />
+              <BookOpen className="h-5 w-5" aria-hidden="true" />
             </div>
             <div>
               <h2 id="datasource-modal-title" className="font-serif text-lg font-bold text-dharma-text">
-                <span data-bi="en">Data Sources & Methodology</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">डेटा स्रोत व पंचांग विज्ञान</span>
+                <span data-bi="en">Data Sources &amp; Methodology</span>{' '}
+                <span data-bi="sep" aria-hidden="true">·</span>{' '}
+                <span lang="hi" data-bi="hi" className="font-devanagari">डेटा स्रोत व पंचांग विज्ञान</span>
               </h2>
               <p className="text-xs text-dharma-muted">
                 Mathematical ephemeris, regional traditions, and educational framing
@@ -101,7 +106,7 @@ export function DataSourceModal({ isOpen, onClose }: DataSourceModalProps) {
           {/* Section 1: Non-authoritative framing */}
           <div className="rounded-2xl border border-amber-500/30 bg-amber-500/10 p-4">
             <div className="flex items-center gap-2 text-xs font-bold text-amber-900 dark:text-amber-200">
-              <ShieldAlert className="h-4 w-4 text-amber-600 shrink-0" />
+              <ShieldAlert className="h-4 w-4 text-amber-600 shrink-0" aria-hidden="true" />
               <span>Educational Focus vs Authoritative Ritual Calculator</span>
             </div>
             <p className="mt-2 text-xs text-dharma-muted leading-relaxed">

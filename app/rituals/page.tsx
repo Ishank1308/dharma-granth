@@ -227,14 +227,14 @@ export default function RitualsPage() {
               onChange={(e) => setQuery(e.target.value)}
               placeholder="पूजा, आरती, हवन खोजें…"
               aria-label="अनुष्ठान खोजें (Search rituals)"
-              className="glass-pill focus-ring min-h-[44px] w-full rounded-full border border-dharma-border bg-dharma-card pl-10 pr-10 py-2 text-sm text-dharma-text placeholder:text-dharma-muted"
+              className="glass-pill focus-ring min-h-[44px] w-full rounded-full border border-dharma-border bg-dharma-card pl-10 pr-12 py-2 text-sm text-dharma-text placeholder:text-dharma-muted"
             />
             {query && (
               <button
                 type="button"
                 onClick={() => setQuery('')}
                 aria-label="खोज साफ़ करें"
-                className="focus-ring absolute right-1 top-1/2 -translate-y-1/2 flex h-10 w-10 items-center justify-center rounded-full text-dharma-muted hover:text-dharma-text"
+                className="focus-ring absolute right-1 top-1/2 -translate-y-1/2 flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-dharma-muted hover:text-dharma-text"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
@@ -378,6 +378,13 @@ function RitualDetail({ ritual, onClose, onStartPuja }: { ritual: Ritual; onClos
   const reduce = useReducedMotion();
   const closeBtnRef = useRef<HTMLButtonElement>(null);
   const [copiedLink, setCopiedLink] = useState(false);
+  const copiedTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (copiedTimerRef.current !== null) window.clearTimeout(copiedTimerRef.current);
+    };
+  }, []);
 
   const dialogRef = useRef<HTMLDivElement>(null);
   useAccessibleModal(true, dialogRef, onClose, closeBtnRef);
@@ -396,7 +403,8 @@ function RitualDetail({ ritual, onClose, onStartPuja }: { ritual: Ritual; onClos
       url.searchParams.set('ritual', ritual.id);
       await navigator.clipboard.writeText(url.toString());
       setCopiedLink(true);
-      window.setTimeout(() => setCopiedLink(false), 2000);
+      if (copiedTimerRef.current !== null) window.clearTimeout(copiedTimerRef.current);
+      copiedTimerRef.current = window.setTimeout(() => setCopiedLink(false), 2000);
     } catch {
       // ignore
     }

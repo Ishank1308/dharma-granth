@@ -292,10 +292,10 @@ export function GuidedSadhanaSessionWidget() {
     >
       <div className="flex flex-wrap items-start justify-between gap-3 border-b border-dharma-border pb-4">
         <div>
-          <p className="text-[11px] font-bold uppercase tracking-wider text-dharma-saffron">
-            <span data-bi="en">Editorial Application · Not Scripture · Private on Device</span>
-            <span data-bi="sep"> · </span>
-            <span lang="hi" data-bi="hi" className="font-devanagari normal-case">संपादकीय साधना अभ्यास · मूल शास्त्र नहीं · उपकरण पर निजी</span>
+          <p className="text-[11px] font-bold text-dharma-saffron">
+            <span data-bi="en" className="uppercase tracking-wider">Editorial Application · Not Scripture · Private on Device</span>
+            <span data-bi="sep" aria-hidden="true"> · </span>
+            <span lang="hi" data-bi="hi" className="font-devanagari normal-case tracking-normal">संपादकीय साधना अभ्यास · मूल शास्त्र नहीं · उपकरण पर निजी</span>
           </p>
           <h2 id="guided-sadhana-heading" className="mt-1 text-title-2 font-semibold text-dharma-text">
             <span data-bi="en">5-Minute Sadhana Studio</span>

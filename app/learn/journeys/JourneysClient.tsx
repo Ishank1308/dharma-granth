@@ -244,7 +244,7 @@ export function JourneysClient() {
                       </span>
                     )}
                     <span className="inline-flex items-center gap-1 text-2xs text-dharma-muted">
-                      <Clock className="h-3 w-3" />
+                      <Clock className="h-3 w-3" aria-hidden="true" />
                       <span>~{j.minutesPerLesson} min / reading</span>
                     </span>
                   </div>
@@ -253,7 +253,7 @@ export function JourneysClient() {
                 {/* Card Title & Objective */}
                 <div>
                   <h2 className="font-serif text-lg sm:text-xl font-bold text-dharma-text leading-snug">
-                    <Link href={`/learn/journeys/${j.id}`} className="-my-3 inline-block py-3 hover:underline">
+                    <Link href={`/learn/journeys/${j.id}/`} className="-my-3 inline-block py-3 hover:underline">
                       {j.title}
                     </Link>
                   </h2>

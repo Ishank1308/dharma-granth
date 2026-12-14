@@ -399,8 +399,8 @@ export function StartJourney() {
               </button>
 
               <Link
-                href="/scriptures"
-                className="text-xs text-dharma-muted hover:text-dharma-text underline focus-ring"
+                href="/scriptures/"
+                className="inline-flex min-h-[44px] items-center text-xs text-dharma-muted hover:text-dharma-text underline focus-ring"
               >
                 Skip and browse library directly
               </Link>

@@ -3,6 +3,8 @@ import Link from '@/app/components/SiteLink';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, ArrowRight, BookOpen, FlaskConical, HeartHandshake } from 'lucide-react';
 import { JsonLd } from '@/app/components/JsonLd';
+import { QuestionAnswerShareButton } from '@/app/components/share/QuestionAnswerShareButton';
+import type { QuestionAnswerShareData, ShareExplanationSection } from '@/app/components/share/QuestionAnswerShareCard';
 import { clipDescription, pickTitle } from '@/lib/meta-text';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { ANSWER_THEMES, GRANTH_ANSWERS, getGranthAnswer } from '@/data/granth-answers';
@@ -104,6 +106,58 @@ export default async function GranthAnswerPage(props: { params: Promise<{ slug: 
   const theme = ANSWER_THEMES.find((t) => t.id === answer.theme);
   const next = answer.next.map(getGranthAnswer).filter((a): a is NonNullable<typeof a> => Boolean(a));
 
+  const explanationSections: ShareExplanationSection[] = [];
+  if (answer.story) {
+    explanationSections.push({
+      headingHi: `दृष्टान्त · ${answer.story.titleHi}`,
+      headingEn: `Tradition Story · ${answer.story.titleEn}`,
+      bodyHi: answer.story.hi,
+      bodyEn: answer.story.en,
+    });
+  }
+  if (answer.myth) {
+    explanationSections.push({
+      headingHi: 'भ्रान्ति और सत्य',
+      headingEn: 'Common misreading & truth',
+      bodyHi: `${answer.myth.hi}\n${answer.myth.truthHi}`,
+      bodyEn: `${answer.myth.en}\n${answer.myth.truthEn}`,
+    });
+  }
+  if (answer.science) {
+    explanationSections.push({
+      headingHi: 'विज्ञान की दृष्टि से',
+      headingEn: 'What research says',
+      bodyHi: answer.science.hi,
+      bodyEn: answer.science.en,
+    });
+  }
+
+  const shareData: QuestionAnswerShareData = {
+    slug: answer.slug,
+    themeHi: theme?.titleHi,
+    themeEn: theme?.titleEn,
+    questionHi: answer.questionHi,
+    questionEn: answer.questionEn,
+    summaryHi: answer.sarHi,
+    summaryEn: answer.sarEn,
+    verses: groups.flatMap((g) =>
+      g.verses.map((v, i) => ({
+        labelHi: g.verses.length > 1 ? v.labelHi : g.labelHi,
+        labelEn: g.verses.length > 1 ? v.labelEn : g.labelEn,
+        sanskrit: v.sanskrit,
+        hindi: i === 0 ? g.hindi : undefined,
+        english: v.english,
+        whyHi: v.whyHi,
+        whyEn: v.whyEn,
+        vyakhya: v.vyakhya,
+      })),
+    ),
+    explanationSections,
+    practiceHi: answer.practiceHi,
+    practiceEn: answer.practiceEn,
+    url: `https://dharmagranth.dev${path}`,
+  };
+
   return (
     <main className="min-h-screen bg-dharma-bg pb-20 text-dharma-text">
       <JsonLd
@@ -146,10 +200,10 @@ export default async function GranthAnswerPage(props: { params: Promise<{ slug: 
               <p lang="hi" className="font-devanagari text-lg font-semibold leading-relaxed">आप अकेले नहीं हैं। अभी किसी से बात करना चाहें, तो Tele‑MANAS पर निःशुल्क, चौबीसों घण्टे, अपनी भाषा में बात कर सकते हैं।</p>
               <p className="mt-1 text-dharma-muted">You are not alone. To talk to someone now, Tele‑MANAS is free, 24 hours, in your own language.</p>
               <p className="mt-3 flex flex-wrap gap-3">
-                <a href="tel:14416" className="inline-flex items-center gap-2 rounded-full bg-sky-700 px-4 py-2 font-semibold text-white hover:bg-sky-800">
+                <a href="tel:14416" className="focus-ring inline-flex min-h-[44px] items-center gap-2 rounded-full bg-sky-700 px-4 py-2 font-semibold text-white hover:bg-sky-800">
                   <span>Tele‑MANAS 14416</span>
                 </a>
-                <a href="tel:112" className="inline-flex items-center gap-2 rounded-full border border-sky-700 px-4 py-2 font-semibold text-sky-800 dark:text-sky-200">
+                <a href="tel:112" className="focus-ring inline-flex min-h-[44px] items-center gap-2 rounded-full border border-sky-700 px-4 py-2 font-semibold text-sky-800 dark:text-sky-200">
                   <span lang="hi" className="font-devanagari">तुरन्त खतरा:</span> <span>Emergency 112</span>
                 </a>
               </p>
@@ -157,11 +211,16 @@ export default async function GranthAnswerPage(props: { params: Promise<{ slug: 
           )}
 
           <div className="mt-6 rounded-3xl border-2 border-saffron-500/40 bg-dharma-card p-5 shadow-sm sm:p-6">
-            <p className="text-xs font-bold uppercase tracking-widest text-saffron-700 dark:text-saffron-300">
-              <span lang="hi">सार</span> <span>In one line</span>
+            <p className="text-xs font-bold text-saffron-700 dark:text-saffron-300">
+              <span lang="hi" className="font-devanagari">सार</span>{' '}
+              <span className="uppercase tracking-widest">In one line</span>
             </p>
             <p lang="hi" className="mt-2 font-devanagari text-lg leading-relaxed sm:text-xl">{answer.sarHi}</p>
             <p lang="en" className="mt-2 leading-relaxed text-dharma-muted">{answer.sarEn}</p>
+          </div>
+
+          <div className="mt-4 flex flex-wrap items-center gap-3">
+            <QuestionAnswerShareButton data={shareData} />
           </div>
 
           <p className="mt-4 text-xs text-dharma-muted">
@@ -271,11 +330,12 @@ export default async function GranthAnswerPage(props: { params: Promise<{ slug: 
           </Section>
         )}
 
-        <p className="text-center">
+        <div className="flex flex-wrap items-center justify-center gap-4">
+          <QuestionAnswerShareButton data={shareData} />
           <Link href="/ask/" className="inline-flex min-h-11 items-center gap-2 font-semibold text-saffron-700 dark:text-saffron-300 underline underline-offset-4">
             <span lang="hi">अपना प्रश्न पूछें</span> <span>Ask your own question</span>
           </Link>
-        </p>
+        </div>
       </div>
     </main>
   );

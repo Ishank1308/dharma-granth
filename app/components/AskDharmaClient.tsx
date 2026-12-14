@@ -19,6 +19,8 @@ import {
 import type { CopilotAnswer } from '@/lib/copilot';
 import { COPILOT_EXAMPLES } from '@/lib/copilot-examples';
 import { matchQuestions, type QuestionMatch, type QuestionBankEntry } from '@/lib/granth-answers-match';
+import { QuestionAnswerShareButton } from '@/app/components/share/QuestionAnswerShareButton';
+import type { ShareExplanationSection } from '@/app/components/share/QuestionAnswerShareCard';
 import { CREDENTIAL_KEYS } from '@/lib/own-data';
 
 interface AskSlashCommand {
@@ -483,6 +485,7 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
             lang="hi"
             role="combobox"
             aria-autocomplete="list"
+            aria-haspopup="listbox"
             aria-expanded={activePopover !== null}
             aria-controls={
               activePopover === 'slash'
@@ -916,6 +919,19 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
               <span lang="hi" data-bi="hi" className="font-devanagari">पूरा उत्तर पढ़ें</span> <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </span>
           </Link>
+          <div className="flex flex-wrap items-center justify-between gap-2 px-1">
+            <QuestionAnswerShareButton
+              compact
+              data={{
+                slug: matches[0].entry.slug,
+                questionHi: matches[0].entry.questionHi,
+                questionEn: matches[0].entry.questionEn,
+                summaryHi: matches[0].entry.sarHi,
+                verses: [],
+                url: `https://dharmagranth.dev/ask/${matches[0].entry.slug}/`,
+              }}
+            />
+          </div>
           {matches.length > 1 && (
             <p className="px-1 text-sm text-dharma-text-secondary">
               <span data-bi="en">Close questions:</span>
@@ -946,11 +962,39 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
           <header className="grid gap-2">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <p className="text-sm text-dharma-text-secondary">{asked}</p>
-              {activeLens !== 'all' && (
-                <span className="rounded-full border border-dharma-saffron/40 bg-dharma-saffron/10 px-2.5 py-0.5 text-xs font-semibold text-saffron-800 dark:text-saffron-300">
-                  {currentLensObj.token} · {currentLensObj.labelHi}
-                </span>
-              )}
+              <div className="flex flex-wrap items-center gap-2">
+                {activeLens !== 'all' && (
+                  <span className="rounded-full border border-dharma-saffron/40 bg-dharma-saffron/10 px-2.5 py-0.5 text-xs font-semibold text-saffron-800 dark:text-saffron-300">
+                    {currentLensObj.token} · {currentLensObj.labelHi}
+                  </span>
+                )}
+                <QuestionAnswerShareButton
+                  compact
+                  data={{
+                    questionHi: asked || answer.titleHi,
+                    questionEn: answer.titleEn !== answer.titleHi ? answer.titleEn : undefined,
+                    summaryHi: answer.simpleHi || answer.titleHi,
+                    verses: scopedVerses.map((v) => ({
+                      labelHi: v.refHi,
+                      labelEn: v.refEn,
+                      sanskrit: v.sanskrit,
+                      hindi: v.hindi,
+                      english: v.english,
+                      whyHi: v.noteHi,
+                    })),
+                    explanationSections: [
+                      ...(answer.contextHi
+                        ? [{ headingHi: 'पुस्तकालय में दर्ज संदर्भ', bodyHi: answer.contextHi }]
+                        : []),
+                      ...(answer.applicationHi
+                        ? [{ headingHi: 'आज के जीवन में', bodyHi: answer.applicationHi }]
+                        : []),
+                    ] satisfies ShareExplanationSection[],
+                    practiceHi: answer.dailyHi,
+                    url: 'https://dharmagranth.dev/ask/',
+                  }}
+                />
+              </div>
             </div>
             <h2 className="text-2xl font-semibold sm:text-3xl">{answer.titleHi}</h2>
             {answer.titleEn !== answer.titleHi && <p className="text-dharma-text-secondary">{answer.titleEn}</p>}
