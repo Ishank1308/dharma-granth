@@ -242,7 +242,7 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
             onChange={(e) => setQuery(e.target.value)}
             placeholder="मन्त्र खोजें — गायत्री, महामृत्युंजय, शान्ति पाठ, हनुमान चालीसा…"
             aria-label="मन्त्र खोजें (Search sacred mantras)"
-            className="focus-ring w-full min-h-[44px] rounded-2xl border border-dharma-border bg-dharma-card pl-11 pr-11 py-2.5 text-sm text-dharma-text placeholder:text-dharma-muted transition-colors hover:border-saffron-500/50"
+            className="glass-pill focus-ring w-full min-h-[44px] rounded-2xl border pl-11 pr-11 py-2.5 text-sm text-dharma-text placeholder:text-dharma-muted transition-colors hover:border-saffron-500/50"
           />
           {query && (
             <button
@@ -276,7 +276,7 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
                 className={`focus-ring inline-flex min-h-[44px] items-center px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
                   active
                     ? 'bg-saffron-700 text-white shadow-sm hover:bg-saffron-800'
-                    : 'border border-dharma-border bg-dharma-card text-dharma-text hover:border-saffron-400'
+                    : 'glass-pill border text-dharma-text hover:border-saffron-400'
                 }`}
               >
                 <span>
@@ -296,7 +296,7 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
             className={`focus-ring inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-semibold transition-colors sm:text-sm ${
               showIast
                 ? 'border-saffron-600 bg-saffron-500/10 text-saffron-800 dark:text-saffron-300'
-                : 'border-dharma-border bg-dharma-card text-dharma-muted hover:text-dharma-text'
+                : 'glass-pill text-dharma-muted hover:text-dharma-text'
             }`}
           >
             <span data-bi="en">IAST</span>
@@ -316,7 +316,7 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
       />
 
       {filtered.length === 0 ? (
-        <div className="rounded-3xl border border-dharma-border bg-dharma-card p-10 text-center space-y-3">
+        <div className="glass-card rounded-3xl border p-10 text-center space-y-3">
           <p lang="hi" className="font-devanagari text-base font-semibold text-dharma-text">
             इस खोज से मेल खाता कोई मन्त्र नहीं मिला।
           </p>
@@ -373,7 +373,7 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
                 ref={(el) => {
                   cardRefs.current[m.slug] = el;
                 }}
-                className="scroll-mt-32 rounded-3xl border border-dharma-border bg-dharma-card p-5 sm:p-8 shadow-sm transition-all hover:border-saffron-500/40 hover:shadow-md"
+                className="apple-card scroll-mt-32 rounded-3xl border p-5 sm:p-8 transition-all duration-standard ease-standard hover:-translate-y-0.5 hover:border-saffron-500/40 hover:shadow-raised motion-reduce:hover:translate-y-0"
               >
                 {/* Top row */}
                 <div className="flex flex-wrap items-start justify-between gap-3 border-b border-dharma-border/60 pb-3 mb-4">

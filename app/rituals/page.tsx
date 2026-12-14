@@ -192,7 +192,7 @@ export default function RitualsPage() {
                   className={`focus-ring relative isolate inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-full border px-4 py-2 text-xs font-semibold transition-colors duration-fast ease-standard ${
                     active
                       ? 'border-saffron-700 text-white'
-                      : 'border-dharma-border bg-dharma-card text-dharma-muted hover:border-saffron-400 hover:text-dharma-text'
+                      : 'glass-pill text-dharma-muted hover:border-saffron-400 hover:text-dharma-text'
                   }`}
                 >
                   {active && (
@@ -227,7 +227,7 @@ export default function RitualsPage() {
               onChange={(e) => setQuery(e.target.value)}
               placeholder="पूजा, आरती, हवन खोजें…"
               aria-label="अनुष्ठान खोजें (Search rituals)"
-              className="focus-ring min-h-[44px] w-full rounded-full border border-dharma-border bg-dharma-card pl-10 pr-10 py-2 text-sm text-dharma-text placeholder:text-dharma-muted"
+              className="glass-pill focus-ring min-h-[44px] w-full rounded-full border border-dharma-border bg-dharma-card pl-10 pr-10 py-2 text-sm text-dharma-text placeholder:text-dharma-muted"
             />
             {query && (
               <button
@@ -253,7 +253,7 @@ export default function RitualsPage() {
       {/* Ritual Grid */}
       <section className="mx-auto max-w-wide px-gutter pb-20">
         {filteredRituals.length === 0 ? (
-          <div className="rounded-card border border-dharma-border bg-dharma-card p-8 text-center">
+          <div className="glass-card rounded-card border p-8 text-center">
             <p lang="hi" className="font-devanagari text-base font-semibold text-dharma-text">
               इस खोज से मेल खाता कोई अनुष्ठान नहीं मिला।
             </p>
@@ -525,7 +525,7 @@ function RitualDetail({ ritual, onClose, onStartPuja }: { ritual: Ritual; onClos
           <Section icon={MapPin} titleHi="क्षेत्रीय विविधता" titleEn="Regional Variations">
             <div className="grid sm:grid-cols-2 gap-3">
               {ritual.regionalVariations.map((rv, i) => (
-                <div key={i} className="bg-dharma-card border border-dharma-border rounded-xl p-3.5">
+                <div key={i} className="glass-card rounded-xl border p-3.5">
                   <p lang="hi" className="font-devanagari text-xs font-bold text-saffron-700 dark:text-saffron-300 mb-1">
                     {rv.region}
                   </p>
@@ -600,7 +600,7 @@ function Section({
   children: React.ReactNode;
 }) {
   return (
-    <section className="rounded-2xl border border-dharma-border/70 bg-dharma-card/50 p-4">
+    <section className="glass-card rounded-2xl border p-4">
       <h3 className="text-xs font-bold text-dharma-muted mb-2.5 flex items-center gap-2">
         <span aria-hidden="true" className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-saffron-500/15 ring-1 ring-inset ring-saffron-500/20">
           <Icon className="w-3.5 h-3.5 text-dharma-saffron" />

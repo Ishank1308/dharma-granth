@@ -11,7 +11,7 @@ const BUTTON =
 
 /** Small quick-entry pills that fill a card's quiet middle with real ways in. */
 const PILL =
-  'focus-ring inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-dharma-border/80 bg-dharma-bg/60 px-3 py-1.5 text-xs text-dharma-text backdrop-blur-sm transition-colors duration-fast ease-standard hover:border-saffron-500/60 hover:text-dharma-saffron';
+  'glass-pill focus-ring inline-flex min-h-[36px] items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs text-dharma-text transition-colors duration-fast ease-standard hover:border-saffron-500/60 hover:text-dharma-saffron';
 
 const ARROW = (
   <span aria-hidden="true" className="inline-block transition-transform duration-standard ease-standard group-hover/btn:translate-x-0.5">›</span>

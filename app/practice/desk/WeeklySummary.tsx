@@ -72,7 +72,7 @@ export function WeeklySummary({ onChange }: { onChange?: () => void }) {
   };
 
   return (
-    <section aria-labelledby="ws-h" className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
+    <section aria-labelledby="ws-h" className="apple-card rounded-2xl border p-5">
       <h2 id="ws-h" className="font-serif text-xl font-bold text-dharma-text">Your week in Dharma Granth <span lang="hi" className="font-devanagari text-base font-normal text-dharma-muted">· आपका सप्ताह</span></h2>
       {!on ? (
         <>
