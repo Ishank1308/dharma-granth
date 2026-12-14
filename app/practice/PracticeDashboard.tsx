@@ -14,6 +14,7 @@ const ReadingPlan = dynamic(() => retryImport(() => import('@/app/components/pra
 const JapaMala = dynamic(() => retryImport(() => import('@/app/components/practice/JapaMala').then((m) => m.JapaMala)));
 const MeditationTimer = dynamic(() => retryImport(() => import('@/app/components/practice/MeditationTimer').then((m) => m.MeditationTimer)));
 const PranayamaPacer = dynamic(() => retryImport(() => import('@/app/components/practice/PranayamaPacer').then((m) => m.PranayamaPacer)));
+const DailyBhava = dynamic(() => retryImport(() => import('@/app/components/practice/DailyBhava').then((m) => m.DailyBhava)));
 const GuidedSadhanaSessionWidget = dynamic(() =>
   retryImport(() => import('@/app/components/practice/GuidedSadhanaSessionWidget').then((m) => m.GuidedSadhanaSessionWidget)),
 );
@@ -35,6 +36,9 @@ const TOOLS = [
 ] as const;
 
 type ToolId = (typeof TOOLS)[number]['id'];
+
+/** The tools that sit in the two-column card grid (the daily verse sits above it). */
+const GRID_TOOLS: ToolId[] = ['japa', 'meditation', 'pranayama', 'reading'];
 
 const DEFAULT_ENABLED: Record<ToolId, boolean> = {
   japa: true,
@@ -91,6 +95,8 @@ export function PracticeDashboard() {
           <PracticeOpening active={on} />
         </nav>
 
+        <DailyBhava />
+
         <GuidedSadhanaSessionWidget />
 
         {/* If PIN is set and dashboard is locked, hide private practices */}
@@ -120,12 +126,33 @@ export function PracticeDashboard() {
                             type="button"
                             onClick={() => toggle(tool.id)}
                             aria-pressed={on(tool.id)}
-                            className={`practice-tool-chip inline-flex min-h-11 items-center gap-1.5 rounded-full px-4 text-[14px] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dharma-saffron focus-visible:ring-offset-2 ${
+                            className={`practice-tool-chip group inline-flex min-h-11 items-center gap-2 rounded-full pl-2 pr-4 text-[14px] transition-colors duration-fast ease-standard active:scale-[0.97] motion-reduce:active:scale-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dharma-saffron focus-visible:ring-offset-2 ${
                               on(tool.id)
                                 ? 'practice-tool-chip-on bg-dharma-saffron text-dharma-bg font-medium shadow-xs'
                                 : 'bg-dharma-text/[0.06] text-dharma-text hover:bg-dharma-text/[0.1]'
                             }`}
                           >
+                            {/* Toggle indicator: an empty ring when off, a filled tick when on. */}
+                            <span
+                              aria-hidden="true"
+                              className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full transition-all duration-standard ease-standard ${
+                                on(tool.id)
+                                  ? 'bg-white/25'
+                                  : 'border-[1.5px] border-dharma-muted/50 group-hover:border-dharma-saffron'
+                              }`}
+                            >
+                              <svg
+                                viewBox="0 0 16 16"
+                                className={`h-3.5 w-3.5 transition-all duration-standard ease-standard ${on(tool.id) ? 'scale-100 opacity-100' : 'scale-50 opacity-0'}`}
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth={2.4}
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                              >
+                                <path d="M3.5 8.5l3 3 6-7" />
+                              </svg>
+                            </span>
                             <span>
                               <span data-bi="en">{tool.sub}</span>{' '}
                               <span lang="hi" data-bi="hi" className="font-devanagari">{tool.label}</span>
@@ -156,6 +183,36 @@ export function PracticeDashboard() {
               {on('meditation') && <div id="practice-meditation" className="grid min-w-0 scroll-mt-24"><MeditationTimer /></div>}
               {on('pranayama') && <div id="practice-pranayama" className="grid min-w-0 scroll-mt-24"><PranayamaPacer /></div>}
               {on('reading') && <div id="practice-reading" className="grid min-w-0 scroll-mt-24"><ReadingPlan /></div>}
+              {/* An odd number of tools leaves a hole beside the last card; offer the ones that are off instead. */}
+              {GRID_TOOLS.filter(on).length % 2 === 1 && (() => {
+                const off = TOOLS.filter((t) => GRID_TOOLS.includes(t.id) && !on(t.id));
+                if (off.length === 0) return null;
+                return (
+                  <div className="hidden min-w-0 md:grid">
+                    <div className="flex flex-col items-center justify-center gap-4 rounded-panel border-2 border-dashed border-dharma-border/80 bg-dharma-card/30 p-8 text-center">
+                      <span aria-hidden="true" className="flex h-12 w-12 items-center justify-center rounded-2xl bg-saffron-500/10 text-2xl text-dharma-saffron">+</span>
+                      <p className="text-subhead font-semibold text-dharma-text">
+                        <span>Add a practice</span>{' '}
+                        <span lang="hi" className="block font-devanagari text-footnote font-normal text-dharma-muted">एक और साधन जोड़ें</span>
+                      </p>
+                      <div className="flex flex-wrap justify-center gap-2">
+                        {off.map((t) => (
+                          <button
+                            key={t.id}
+                            type="button"
+                            onClick={() => toggle(t.id)}
+                            className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-dharma-border bg-dharma-card px-4 text-footnote text-dharma-text transition-colors duration-fast ease-standard hover:border-saffron-500/60 hover:text-dharma-saffron focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dharma-saffron focus-visible:ring-offset-2"
+                          >
+                            <span aria-hidden="true">+</span>
+                            <span>{t.sub}</span>{' '}
+                            <span lang="hi" className="font-devanagari text-dharma-muted">{t.label}</span>
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                );
+              })()}
             </div>
       </div>
     </main>
