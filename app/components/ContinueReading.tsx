@@ -2,6 +2,7 @@
 
 import Link from '@/app/components/SiteLink';
 import { X } from 'lucide-react';
+import { printedAdhyaya } from '@/lib/printed-adhyaya';
 import { forgetScripture, useRecentChapters, type ChapterVisit } from '@/lib/reading-history';
 
 function chapterHref(v: ChapterVisit, chapterId = v.chapterId): string {
@@ -34,6 +35,8 @@ export function ContinueReading() {
   const [latest, ...others] = visits;
   const total = Math.max(latest.totalChapters, latest.chapterId);
   const percent = Math.round((latest.chapterId / total) * 100);
+  /** The adhyaya number the reader sees on the chapter page (Agni page 231 is Adhyaya 232). */
+  const shown = (v: ChapterVisit) => printedAdhyaya(v.chapterTitle, v.chapterId) ?? v.chapterId;
 
   return (
     <section aria-labelledby="continue-reading-heading" className="reveal flex flex-col gap-3">
@@ -46,7 +49,7 @@ export function ContinueReading() {
           aria-valuemin={0}
           aria-valuemax={total}
           aria-valuenow={latest.chapterId}
-          aria-label={`अध्याय ${latest.chapterId} / ${total}`}
+          aria-label={`अध्याय ${shown(latest)} / ${total}`}
           className="grid h-[52px] w-[52px] shrink-0 place-items-center rounded-full"
           style={{ background: `conic-gradient(var(--tint, var(--dharma-saffron)) ${percent}%, var(--fill-secondary) 0)` }}
         >
@@ -54,7 +57,7 @@ export function ContinueReading() {
             className="grid h-[42px] w-[42px] place-items-center rounded-full text-xs font-semibold tabular-nums text-label-primary"
             style={{ backgroundColor: 'var(--surface-raised)' }}
           >
-            {latest.chapterId}
+            {shown(latest)}
           </span>
         </div>
         <div className="min-w-0 flex-1">
@@ -95,7 +98,7 @@ export function ContinueReading() {
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-body font-medium text-label-primary">{v.scriptureTitle}</span>
                   <span className="block truncate text-footnote text-label-secondary">
-                    अध्याय {v.chapterId} · {v.chapterTitle}
+                    अध्याय {shown(v)} · {v.chapterTitle}
                   </span>
                 </span>
                 <span aria-hidden="true" className="apple-chevron">›</span>
