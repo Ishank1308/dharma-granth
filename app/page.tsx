@@ -7,6 +7,7 @@ import { HomeLifeQuestions } from '@/app/components/home/HomeLifeQuestions';
 import { ContinueReading } from '@/app/components/ContinueReading';
 import { HomeLibrary } from '@/app/components/home/HomeLibrary';
 import { HomeSanctuaryGateway } from '@/app/components/home/HomeSanctuaryGateway';
+import { HomeLifeAndKala } from '@/app/components/home/HomeLifeAndKala';
 import { HomeTrustStrip } from '@/app/components/HomeTrustStrip';
 
 export const metadata: Metadata = {
@@ -67,7 +68,10 @@ export default function HomePage() {
         {/* 5. Direct gateway to live Panchang, Wisdom Pathways, Sacred Mantras, and Daily Sadhana */}
         <HomeSanctuaryGateway />
 
-        {/* 6. Sourcing and the library's numbers */}
+        {/* 6. Daily rotating life question & upcoming Hindu festivals and Ekadashis */}
+        <HomeLifeAndKala />
+
+        {/* 7. Sourcing and the library's numbers */}
         <HomeTrustStrip />
       </main>
     </>
