@@ -229,7 +229,7 @@ export default async function FestivalDetailPage(props: PageProps) {
           cover={photo ? <PageCover photo={photo} /> : undefined}
         >
           {/* When it falls, and the two quick actions */}
-          <div className="mt-6 flex flex-col gap-4 rounded-card border border-dharma-border bg-dharma-card p-5 shadow-xs md:flex-row md:items-center md:justify-between md:gap-8">
+          <div className="apple-card mt-6 flex flex-col gap-4 rounded-card border p-5 md:flex-row md:items-center md:justify-between md:gap-8">
             <div className="min-w-0 space-y-1.5">
               <p className="flex items-center gap-2 text-footnote font-semibold text-dharma-saffron">
                 <Clock className="h-4 w-4" aria-hidden="true" />
@@ -260,7 +260,7 @@ export default async function FestivalDetailPage(props: PageProps) {
               </a>
               <Link
                 href="/panchang/"
-                className="focus-ring inline-flex min-h-11 items-center gap-2 rounded-field border border-dharma-border bg-dharma-bg px-4 text-footnote font-semibold text-dharma-text transition hover:border-saffron-500/60"
+                className="glass-pill focus-ring inline-flex min-h-11 items-center gap-2 rounded-field border px-4 text-footnote font-semibold text-dharma-text transition hover:border-saffron-500/60"
               >
                 <Calendar className="h-4 w-4" aria-hidden="true" />
                 <span>
@@ -387,7 +387,7 @@ export default async function FestivalDetailPage(props: PageProps) {
                     label={`Share this ${festival.name} mantra as an image`}
                     heading="Share this mantra"
                     headingHi="साझा करने हेतु सुंदर मन्त्र चित्र बनाएं"
-                    className="focus-ring inline-flex min-h-[44px] max-w-full flex-wrap items-center gap-x-1.5 rounded-lg border border-dharma-border bg-dharma-card px-3 py-1.5 text-xs font-semibold text-dharma-text transition hover:border-saffron-400"
+                    className="glass-pill focus-ring inline-flex min-h-[44px] max-w-full flex-wrap items-center gap-x-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold text-dharma-text transition hover:border-saffron-400"
                   />
                 </div>
               ))}

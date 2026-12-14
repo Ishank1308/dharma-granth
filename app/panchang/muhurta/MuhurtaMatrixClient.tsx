@@ -214,7 +214,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
           className={`flex min-h-[44px] items-center justify-center sm:justify-start gap-2 px-3 sm:px-4 py-2.5 rounded-xl font-medium text-xs sm:text-sm transition-all ${
             activeTab === 'today'
               ? 'bg-saffron-600 text-white shadow-sm'
-              : 'bg-dharma-card hover:bg-dharma-border/30 text-dharma-text'
+              : 'glass-pill border hover:border-saffron-400/50 text-dharma-text'
           }`}
         >
           <Calendar className="w-4 h-4 shrink-0" />
@@ -229,7 +229,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
           className={`flex min-h-[44px] items-center justify-center sm:justify-start gap-2 px-3 sm:px-4 py-2.5 rounded-xl font-medium text-xs sm:text-sm transition-all ${
             activeTab === 'simulator'
               ? 'bg-saffron-600 text-white shadow-sm'
-              : 'bg-dharma-card hover:bg-dharma-border/30 text-dharma-text'
+              : 'glass-pill border hover:border-saffron-400/50 text-dharma-text'
           }`}
         >
           <Sliders className="w-4 h-4 shrink-0" />
@@ -244,7 +244,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
           className={`flex min-h-[44px] items-center justify-center sm:justify-start gap-2 px-3 sm:px-4 py-2.5 rounded-xl font-medium text-xs sm:text-sm transition-all ${
             activeTab === 'principles'
               ? 'bg-saffron-600 text-white shadow-sm'
-              : 'bg-dharma-card hover:bg-dharma-border/30 text-dharma-text'
+              : 'glass-pill border hover:border-saffron-400/50 text-dharma-text'
           }`}
         >
           <BookOpen className="w-4 h-4 shrink-0" />
@@ -259,7 +259,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
           className={`flex min-h-[44px] items-center justify-center sm:justify-start gap-2 px-3 sm:px-4 py-2.5 rounded-xl font-medium text-xs sm:text-sm transition-all ${
             activeTab === 'faqs'
               ? 'bg-saffron-600 text-white shadow-sm'
-              : 'bg-dharma-card hover:bg-dharma-border/30 text-dharma-text'
+              : 'glass-pill border hover:border-saffron-400/50 text-dharma-text'
           }`}
         >
           <Info className="w-4 h-4 shrink-0" />
@@ -271,7 +271,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
       {activeTab === 'today' && (
         <div className="space-y-6">
           {/* Active Panchang Coordinates Banner */}
-          <div className="rounded-2xl border border-dharma-border bg-dharma-card/80 backdrop-blur-sm p-5 md:p-6 shadow-sm">
+          <div className="apple-card rounded-2xl border p-5 md:p-6">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-dharma-border/50">
               <div>
                 <p className="text-xs uppercase tracking-wider font-semibold text-saffron-600 dark:text-saffron-400">
@@ -281,8 +281,8 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                   <span data-bi="en">{livePanchang.dayOfWeek}</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">{livePanchang.dayOfWeekHi}</span><span data-bi="sep">)</span> · {livePanchang.isoDate}
                 </h2>
               </div>
-              <div className="flex flex-wrap items-center gap-2.5">
-                <div className="flex items-center gap-2 rounded-xl border border-dharma-border bg-dharma-bg px-3 py-1.5 text-xs">
+              <div className="flex min-w-0 max-w-full flex-wrap items-center gap-2.5">
+                <div className="glass-pill flex min-w-0 max-w-full items-center gap-2 rounded-xl border px-3 py-1.5 text-xs">
                   <MapPin className="h-3.5 w-3.5 text-dharma-saffron shrink-0" />
                   <label htmlFor="muhurta-city" className="sr-only">
                     स्थान चुनें · Choose city
@@ -291,7 +291,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                     id="muhurta-city"
                     value={activeLocation.id}
                     onChange={(e) => selectCity(e.target.value)}
-                    className="focus-ring min-h-[44px] max-w-full rounded-lg bg-transparent font-medium text-dharma-text"
+                    className="focus-ring min-h-[44px] min-w-0 max-w-full truncate rounded-lg bg-transparent font-medium text-dharma-text"
                   >
                     {PRESET_LOCATIONS.map((loc) => (
                       <option key={loc.id} value={loc.id} className="bg-dharma-card text-dharma-text">
@@ -300,7 +300,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                     ))}
                   </select>
                 </div>
-                <label className="flex items-center gap-2 rounded-xl border border-dharma-border bg-dharma-bg px-3 py-1.5 text-xs">
+                <label className="glass-pill flex items-center gap-2 rounded-xl border px-3 py-1.5 text-xs">
                   <Calendar className="h-4 w-4 shrink-0 text-dharma-saffron" aria-hidden="true" />
                   <span className="sr-only">तिथि चुनें · Choose date</span>
                   <input
@@ -315,7 +315,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                 <button
                   type="button"
                   onClick={() => selectDate('')}
-                  className="focus-ring min-h-[44px] rounded-xl border border-dharma-border px-3 text-xs font-semibold text-dharma-text hover:border-dharma-saffron"
+                  className="glass-pill focus-ring min-h-[44px] rounded-xl border px-3 text-xs font-semibold text-dharma-text hover:border-dharma-saffron"
                 >
                   आज · Today
                 </button>
@@ -332,31 +332,31 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
             </p>
 
             <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 pt-4 text-center">
-              <div className="p-2.5 rounded-xl bg-dharma-bg/60 border border-dharma-border/40">
+              <div className="glass-pill p-2.5 rounded-xl border">
                 <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Tithi</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">तिथि</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.tithiNameHi}</span>
                 <span className="text-[11px] text-dharma-muted">{livePanchang.pakshaHi}</span>
               </div>
 
-              <div className="p-2.5 rounded-xl bg-dharma-bg/60 border border-dharma-border/40">
+              <div className="glass-pill p-2.5 rounded-xl border">
                 <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Vara</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">वार</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.dayOfWeekHi}</span>
                 <span className="text-[11px] text-dharma-muted">{livePanchang.dayOfWeek}</span>
               </div>
 
-              <div className="p-2.5 rounded-xl bg-dharma-bg/60 border border-dharma-border/40">
+              <div className="glass-pill p-2.5 rounded-xl border">
                 <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Nakshatra</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">नक्षत्र</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.nakshatraNameHi}</span>
                 <span className="text-[11px] text-dharma-muted">{livePanchang.nakshatraName}</span>
               </div>
 
-              <div className="p-2.5 rounded-xl bg-dharma-bg/60 border border-dharma-border/40">
+              <div className="glass-pill p-2.5 rounded-xl border">
                 <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Karana</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">करण</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.karanaNameHi}</span>
                 <span className="text-[11px] text-dharma-muted">{livePanchang.karanaName}</span>
               </div>
 
-              <div className="p-2.5 rounded-xl bg-dharma-bg/60 border border-dharma-border/40 col-span-2 sm:col-span-1">
+              <div className="glass-pill p-2.5 rounded-xl border col-span-2 sm:col-span-1">
                 <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Yoga</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">योग</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.yogaNameHi}</span>
                 <span className="text-[11px] text-dharma-muted">{livePanchang.yogaName}</span>
@@ -364,7 +364,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
             </div>
           </div>
 
-          <section aria-labelledby="muhurta-daylight-title" className="space-y-4 rounded-2xl border border-dharma-border bg-dharma-card p-4 sm:p-6">
+          <section aria-labelledby="muhurta-daylight-title" className="apple-card space-y-4 rounded-2xl border p-4 sm:p-6">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h3 id="muhurta-daylight-title" className="text-lg font-serif font-bold text-dharma-text">
                 <span data-bi="en">Daylight timeline</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">दिन का समय-क्रम</span>
@@ -451,7 +451,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                 return (
                   <div
                     key={evalItem.endeavor.id}
-                    className="rounded-2xl border border-dharma-border bg-dharma-card hover:border-saffron-500/40 transition-all flex flex-col p-5 shadow-sm"
+                    className="apple-card rounded-2xl border flex flex-col p-5 transition-all duration-standard ease-standard hover:-translate-y-0.5 hover:border-saffron-500/40 hover:shadow-raised motion-reduce:hover:translate-y-0"
                   >
                     <div className="flex flex-wrap items-start justify-between gap-2 mb-3">
                       <div className="flex items-center gap-2.5">
@@ -557,7 +557,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
       {/* TAB 2: SIMULATOR */}
       {activeTab === 'simulator' && (
         <div className="space-y-6">
-          <div className="rounded-2xl border border-dharma-border bg-dharma-card p-6 shadow-sm">
+          <div className="apple-card rounded-2xl border p-6">
             <div className="mb-6">
               <span className="text-xs uppercase tracking-wider font-semibold text-saffron-600 dark:text-saffron-400">
                 संवादात्मक पञ्चाङ्ग विश्लेषक · Interactive Decision Matrix
@@ -605,7 +605,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                   id="muhurta-tithi"
                   value={simTithi}
                   onChange={(e) => setSimTithi(Number(e.target.value))}
-                  className="w-full text-xs p-2.5 rounded-lg border border-dharma-border bg-dharma-card text-dharma-text focus:outline-none focus:border-saffron-500"
+                  className="glass-pill w-full text-xs p-2.5 rounded-lg border text-dharma-text focus:outline-none focus:border-saffron-500"
                 >
                   {Array.from({ length: 30 }, (_, i) => i + 1).map((t) => {
                     const paksha = t <= 15 ? 'शुक्ल' : 'कृष्ण';
@@ -629,7 +629,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                   id="muhurta-weekday"
                   value={simVara}
                   onChange={(e) => setSimVara(Number(e.target.value))}
-                  className="w-full text-xs p-2.5 rounded-lg border border-dharma-border bg-dharma-card text-dharma-text focus:outline-none focus:border-saffron-500"
+                  className="glass-pill w-full text-xs p-2.5 rounded-lg border text-dharma-text focus:outline-none focus:border-saffron-500"
                 >
                   {VARA_DATA.map((v, idx) => (
                     <option key={v.slug} value={idx} className="bg-dharma-card text-dharma-text">
@@ -648,7 +648,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                   id="muhurta-nakshatra"
                   value={simNakshatra}
                   onChange={(e) => setSimNakshatra(Number(e.target.value))}
-                  className="w-full text-xs p-2.5 rounded-lg border border-dharma-border bg-dharma-card text-dharma-text focus:outline-none focus:border-saffron-500"
+                  className="glass-pill w-full text-xs p-2.5 rounded-lg border text-dharma-text focus:outline-none focus:border-saffron-500"
                 >
                   {NAKSHATRA_DATA.map((n) => {
                     const sw = NAKSHATRA_SWABHAVAS.find((s) => s.nakshatraIndices.includes(n.index));
@@ -670,7 +670,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                   id="muhurta-karana"
                   value={simKarana}
                   onChange={(e) => setSimKarana(e.target.value)}
-                  className="w-full text-xs p-2.5 rounded-lg border border-dharma-border bg-dharma-card text-dharma-text focus:outline-none focus:border-saffron-500"
+                  className="glass-pill w-full text-xs p-2.5 rounded-lg border text-dharma-text focus:outline-none focus:border-saffron-500"
                 >
                   {getAllKaranas().map((k) => (
                     <option key={k.key} value={k.key} className="bg-dharma-card text-dharma-text">
@@ -689,7 +689,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                   id="muhurta-yoga"
                   value={simYoga}
                   onChange={(e) => setSimYoga(e.target.value)}
-                  className="w-full text-xs p-2.5 rounded-lg border border-dharma-border bg-dharma-card text-dharma-text focus:outline-none focus:border-saffron-500"
+                  className="glass-pill w-full text-xs p-2.5 rounded-lg border text-dharma-text focus:outline-none focus:border-saffron-500"
                 >
                   {YOGA_DATA.map((y) => (
                     <option key={y.slug} value={y.name} className="bg-dharma-card text-dharma-text">
@@ -739,7 +739,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                 {simEvaluation.factors.map((f, i) => (
                   <div
                     key={i}
-                    className="p-3 rounded-xl bg-dharma-card/80 border border-dharma-border/80 flex items-start gap-2.5"
+                    className="glass-pill p-3 rounded-xl border flex items-start gap-2.5"
                   >
                     {f.status === 'positive' && (
                       <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
@@ -772,7 +772,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
       {activeTab === 'principles' && (
         <div className="space-y-6">
           {/* 5 Tithi Categories */}
-          <div className="rounded-2xl border border-dharma-border bg-dharma-card p-6 shadow-sm">
+          <div className="apple-card rounded-2xl border p-6">
             <h3 className="text-lg font-serif font-bold text-dharma-text mb-2 flex items-center gap-2">
               <Compass className="w-5 h-5 text-saffron-500" />
               <span><span data-bi="en">5 Tithi Archetypes in Muhurta</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">पञ्च-तिथि वर्गीकरण</span><span data-bi="sep">)</span></span>
@@ -783,7 +783,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {TITHI_GROUPS.map((tg) => (
-                <div key={tg.id} className="p-4 rounded-xl border border-dharma-border bg-dharma-bg/60 space-y-2">
+                <div key={tg.id} className="glass-pill p-4 rounded-xl border space-y-2">
                   <div className="flex items-center justify-between">
                     <h4 className="font-serif font-bold text-sm text-dharma-text">{tg.nameHi}</h4>
                     <span className="text-[11px] px-2 py-0.5 rounded-md bg-saffron-500/10 text-saffron-700 dark:text-saffron-300 font-semibold">
@@ -805,7 +805,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
           </div>
 
           {/* Nakshatra Swabhavas */}
-          <div className="rounded-2xl border border-dharma-border bg-dharma-card p-6 shadow-sm">
+          <div className="apple-card rounded-2xl border p-6">
             <h3 className="text-lg font-serif font-bold text-dharma-text mb-2 flex items-center gap-2">
               <Sparkles className="w-5 h-5 text-saffron-500" />
               <span>नक्षत्र स्वभाव एवं कर्मानुकूलता (7 Nakshatra Dispositions)</span>
@@ -816,7 +816,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {NAKSHATRA_SWABHAVAS.map((ns, idx) => (
-                <div key={idx} className="p-4 rounded-xl border border-dharma-border bg-dharma-bg/60 space-y-2">
+                <div key={idx} className="glass-pill p-4 rounded-xl border space-y-2">
                   <h4 className="font-serif font-bold text-sm text-dharma-text">{ns.typeHi} ({ns.type.split(' ')[0]})</h4>
                   <p className="text-xs text-dharma-muted">
                     <strong>नक्षत्र:</strong> {ns.nakshatras.join(', ')}
@@ -830,7 +830,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
           </div>
 
           {/* Rahu Kalam Master Reference */}
-          <div className="rounded-2xl border border-dharma-border bg-dharma-card p-6 shadow-sm">
+          <div className="apple-card rounded-2xl border p-6">
             <h3 className="text-lg font-serif font-bold text-dharma-text mb-2 flex items-center gap-2">
               <ShieldAlert className="w-5 h-5 text-rose-500" />
               <span><span data-bi="en">Standard Rahu Kalam Guide</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">साप्ताहिक राहुकाल तालिका</span><span data-bi="sep">)</span></span>
@@ -843,7 +843,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
               {VARA_DATA.map((v, i) => {
                 const rk = getStandardRahuKalam(i);
                 return (
-                  <div key={v.slug} className="p-3 rounded-xl border border-dharma-border bg-dharma-bg/50">
+                  <div key={v.slug} className="glass-pill p-3 rounded-xl border">
                     <span className="font-semibold text-dharma-text block">{v.nameHi}</span>
                     <span className="text-[11px] text-dharma-muted block mb-1">भाग {rk.part}/8</span>
                     <span className="text-[11px] font-bold text-rose-600 dark:text-rose-400 block leading-tight">
@@ -861,7 +861,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
       {activeTab === 'faqs' && (
         <div className="space-y-4">
           {MUHURTA_FAQS.map((faq, idx) => (
-            <div key={idx} className="rounded-2xl border border-dharma-border bg-dharma-card p-5 md:p-6 shadow-sm">
+            <div key={idx} className="apple-card rounded-2xl border p-5 md:p-6">
               <h3 className="font-serif font-bold text-base text-dharma-text mb-2">
                 {faq.questionHi}
               </h3>
