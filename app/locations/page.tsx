@@ -239,7 +239,7 @@ export default function LocationsPage() {
               className={`focus-ring inline-flex min-h-[44px] items-center rounded-xl px-4 py-2 text-sm font-semibold transition ${
                 selectedType === 'all'
                   ? 'bg-gradient-to-r from-teal-700 to-cyan-700 text-white shadow-sm'
-                  : 'bg-dharma-card/85 text-dharma-text border border-dharma-border hover:border-teal-500/50'
+                  : 'glass-pill text-dharma-text border hover:border-teal-500/50'
               }`}
             >
               सभी ({sacredLocations.length})
@@ -262,7 +262,7 @@ export default function LocationsPage() {
                   className={`focus-ring inline-flex min-h-[44px] items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
                     active
                       ? 'bg-gradient-to-r from-teal-700 to-cyan-700 text-white shadow-sm'
-                      : 'bg-dharma-card/85 text-dharma-text border border-dharma-border hover:border-teal-500/50'
+                      : 'glass-pill text-dharma-text border hover:border-teal-500/50'
                   }`}
                 >
                   {typeIcons[type.key]}
@@ -275,7 +275,7 @@ export default function LocationsPage() {
 
         {/* ── Interactive Yatra Path Overlay Pills ────────────────── */}
         <FadeUp>
-          <div className="mb-6 rounded-2xl border border-dharma-border/80 bg-dharma-card/85 p-3.5 sm:p-4 shadow-hairline">
+          <div className="apple-card mb-6 rounded-2xl border p-3.5 sm:p-4">
             <div className="flex items-center gap-2 mb-2.5 text-xs font-bold text-dharma-muted">
               <Route className="w-4 h-4 text-teal-700 dark:text-teal-400 shrink-0" aria-hidden="true" />
               <span>
@@ -304,7 +304,7 @@ export default function LocationsPage() {
                     className={`focus-ring inline-flex min-h-[44px] max-w-full items-center gap-1.5 rounded-xl border px-3.5 py-2 text-left text-xs sm:text-sm font-semibold transition ${
                       active
                         ? activeClass
-                        : 'bg-dharma-bg/70 text-dharma-text border-dharma-border hover:border-teal-500/60'
+                        : 'glass-pill text-dharma-text border hover:border-teal-500/60'
                     }`}
                   >
                     <span data-bi="en">{circuit.en}</span>
@@ -362,7 +362,7 @@ export default function LocationsPage() {
                       onClick={() => stepTour(-1)}
                       disabled={tourLocations.length === 0}
                       aria-label="पिछला तीर्थ स्थान · Previous sacred location"
-                      className="focus-ring inline-flex min-h-[44px] items-center justify-center rounded-xl border border-dharma-border bg-dharma-card px-3 py-1.5 text-xs sm:text-sm font-semibold text-dharma-text hover:border-teal-500/60 disabled:opacity-40 transition"
+                      className="glass-pill focus-ring inline-flex min-h-[44px] items-center justify-center rounded-xl border px-3 py-1.5 text-xs sm:text-sm font-semibold text-dharma-text hover:border-teal-500/60 disabled:opacity-40 transition"
                     >
                       <span aria-hidden="true" className="mr-1">◀</span>
                       <span lang="hi" data-bi="hi" className="font-devanagari">पिछला</span>
@@ -381,7 +381,7 @@ export default function LocationsPage() {
                       onClick={() => stepTour(1)}
                       disabled={tourLocations.length === 0}
                       aria-label="अगला तीर्थ स्थान · Next sacred location"
-                      className="focus-ring inline-flex min-h-[44px] items-center justify-center rounded-xl border border-dharma-border bg-dharma-card px-3 py-1.5 text-xs sm:text-sm font-semibold text-dharma-text hover:border-teal-500/60 disabled:opacity-40 transition"
+                      className="glass-pill focus-ring inline-flex min-h-[44px] items-center justify-center rounded-xl border px-3 py-1.5 text-xs sm:text-sm font-semibold text-dharma-text hover:border-teal-500/60 disabled:opacity-40 transition"
                     >
                       <span lang="hi" data-bi="hi" className="font-devanagari">अगला</span>
                       <span data-bi="en-only">Next</span>
@@ -734,7 +734,7 @@ export default function LocationsPage() {
                   </svg>
 
                   {/* Legend overlay */}
-                  <div className="absolute bottom-2.5 left-2.5 right-2.5 sm:right-auto sm:max-w-xs rounded-xl border border-dharma-border/75 bg-dharma-card/90 backdrop-blur-md px-3 py-2 text-xs text-dharma-muted shadow-sm">
+                  <div className="glass-card absolute bottom-2.5 left-2.5 right-2.5 sm:right-auto sm:max-w-xs rounded-xl border px-3 py-2 text-xs text-dharma-muted">
                     <p lang="hi" className="font-devanagari font-bold text-dharma-text mb-0.5">मानचित्र संकेत</p>
                     <p lang="hi" className="font-devanagari">● स्थान चुनने के लिए चिह्न पर टैप करें या Enter दबाएँ</p>
                     <p lang="hi" className="font-devanagari">● ब्रह्मांडीय स्थान (मेरु, वैकुण्ठ) नीचे सूची में उपलब्ध</p>
@@ -749,7 +749,7 @@ export default function LocationsPage() {
             {selectedLocation ? (
               <LocationDetail location={selectedLocation} />
             ) : (
-              <div className="rounded-2xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl shadow-raised overflow-hidden h-full">
+              <div className="apple-card rounded-2xl border overflow-hidden h-full">
                 <div className="h-1.5 bg-gradient-to-r from-teal-500 to-cyan-600" />
                 <div className="p-6 flex flex-col items-center justify-center text-center h-full min-h-[300px]">
                   <MapPin className="w-12 h-12 text-teal-600 dark:text-teal-400 mb-4" aria-hidden="true" />
@@ -788,12 +788,12 @@ export default function LocationsPage() {
                   type="button"
                   aria-pressed={isSelected}
                   onClick={() => setSelectedLocation(loc)}
-                  className={`focus-ring group text-left rounded-2xl border p-5 backdrop-blur-xl transition-all duration-standard ${
+                  className={`apple-card focus-ring group text-left rounded-2xl border p-5 transition-all duration-standard ease-standard hover:-translate-y-0.5 motion-reduce:hover:translate-y-0 ${
                     isSelected
-                      ? 'border-teal-500/70 bg-dharma-card shadow-raised ring-1 ring-teal-500/30'
+                      ? 'border-teal-500/70 shadow-raised ring-1 ring-teal-500/30'
                       : inCircuit
-                        ? 'border-saffron-500/50 bg-dharma-card/90 shadow-hairline hover:shadow-raised'
-                        : 'border-dharma-border/80 bg-dharma-card/80 hover:shadow-raised hover:border-teal-500/45'
+                        ? 'border-saffron-500/50 hover:shadow-raised'
+                        : 'hover:shadow-raised hover:border-teal-500/45'
                   }`}
                 >
                   <div className="flex items-start justify-between gap-2 mb-3">
@@ -833,7 +833,7 @@ export default function LocationsPage() {
 
 function LocationDetail({ location }: { location: SacredLocation }) {
   return (
-    <div className="rounded-2xl border border-dharma-border/80 bg-dharma-card/85 backdrop-blur-xl shadow-raised overflow-hidden">
+    <div className="apple-card rounded-2xl border overflow-hidden">
       <div className={`h-1.5 bg-gradient-to-r ${location.gradient}`} />
       <div className="p-5 sm:p-6">
         <div className="flex items-start gap-3 mb-4">

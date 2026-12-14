@@ -153,10 +153,10 @@ export function GitaSankalpaClient() {
     return (
       <div
         key={ch.number}
-        className={`flex flex-col justify-between rounded-2xl border transition ${
+        className={`flex flex-col justify-between rounded-2xl border transition-all duration-fast ease-standard ${
           done
             ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-800 dark:text-emerald-200'
-            : 'border-dharma-border bg-dharma-panel/60 text-dharma-text hover:border-saffron-400/50'
+            : 'glass-pill text-dharma-text hover:-translate-y-0.5 hover:border-saffron-400/60 motion-reduce:hover:translate-y-0'
         }`}
       >
         <button
@@ -228,9 +228,9 @@ export function GitaSankalpaClient() {
 
           {/* Streak Badge */}
           {state.isActive && (
-            <div className="flex items-center gap-3 rounded-2xl border border-amber-500/40 bg-dharma-card/80 p-3 sm:px-5 shadow-sm backdrop-blur-xs">
+            <div className="glass-card flex items-center gap-3 rounded-2xl border border-amber-500/40 p-3 sm:px-5">
               <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-tr from-amber-600 to-orange-500 text-white shadow-xs">
-                <Flame className="h-6 w-6 animate-pulse" />
+                <Flame className="h-6 w-6 motion-safe:animate-pulse" />
               </div>
               <div>
                 <div className="flex items-baseline gap-1">
@@ -252,7 +252,7 @@ export function GitaSankalpaClient() {
 
       {/* ── NOT ACTIVE: SANKALPA INTAKE CARD ── */}
       {!state.isActive ? (
-        <section aria-label="Sankalpa Selection" className="mt-8 rounded-3xl border border-dharma-border bg-dharma-card p-6 sm:p-8 shadow-xs">
+        <section aria-label="Sankalpa Selection" className="apple-card mt-8 rounded-3xl border p-6 sm:p-8">
           <h2 className="font-serif text-2xl font-bold text-dharma-text flex items-center gap-2">
             <Sparkles className="h-5 w-5 text-saffron-600" />
             <span>अपना पावन स्वाध्याय संकल्प चुनें</span>
@@ -269,10 +269,10 @@ export function GitaSankalpaClient() {
                 triggerHaptic('selection');
                 setSelectedMode('18-days');
               }}
-              className={`rounded-2xl border p-5 text-left transition ${
+              className={`rounded-2xl border p-5 text-left transition-all duration-fast ease-standard ${
                 selectedMode === '18-days'
-                  ? 'border-saffron-600 bg-saffron-500/10 ring-2 ring-saffron-500/30'
-                  : 'border-dharma-border bg-dharma-card hover:border-saffron-400/50'
+                  ? 'glass-card border-saffron-600 ring-2 ring-saffron-500/30'
+                  : 'glass-pill hover:-translate-y-0.5 hover:border-saffron-400/50 motion-reduce:hover:translate-y-0'
               }`}
             >
               <span className="text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400"><span data-bi="en">Recommended</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">अनुशंसित</span></span>
@@ -290,10 +290,10 @@ export function GitaSankalpaClient() {
                 triggerHaptic('selection');
                 setSelectedMode('daily-chapter');
               }}
-              className={`rounded-2xl border p-5 text-left transition ${
+              className={`rounded-2xl border p-5 text-left transition-all duration-fast ease-standard ${
                 selectedMode === 'daily-chapter'
-                  ? 'border-saffron-600 bg-saffron-500/10 ring-2 ring-saffron-500/30'
-                  : 'border-dharma-border bg-dharma-card hover:border-saffron-400/50'
+                  ? 'glass-card border-saffron-600 ring-2 ring-saffron-500/30'
+                  : 'glass-pill hover:-translate-y-0.5 hover:border-saffron-400/50 motion-reduce:hover:translate-y-0'
               }`}
             >
               <span className="text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400"><span data-bi="en">Daily Chapter</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">नित्य नियम</span></span>
@@ -311,10 +311,10 @@ export function GitaSankalpaClient() {
                 triggerHaptic('selection');
                 setSelectedMode('weekly-parayana');
               }}
-              className={`rounded-2xl border p-5 text-left transition ${
+              className={`rounded-2xl border p-5 text-left transition-all duration-fast ease-standard ${
                 selectedMode === 'weekly-parayana'
-                  ? 'border-saffron-600 bg-saffron-500/10 ring-2 ring-saffron-500/30'
-                  : 'border-dharma-border bg-dharma-card hover:border-saffron-400/50'
+                  ? 'glass-card border-saffron-600 ring-2 ring-saffron-500/30'
+                  : 'glass-pill hover:-translate-y-0.5 hover:border-saffron-400/50 motion-reduce:hover:translate-y-0'
               }`}
             >
               <span className="text-xs font-bold uppercase tracking-wider text-purple-700 dark:text-purple-400"><span data-bi="en">Weekly</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">साप्ताहिक</span></span>
@@ -336,7 +336,7 @@ export function GitaSankalpaClient() {
                 id="target-chapter-select"
                 value={targetChapter}
                 onChange={(e) => setTargetChapter(Number(e.target.value))}
-                className="w-full rounded-xl border border-dharma-border bg-dharma-card px-4 py-2.5 text-sm text-dharma-text outline-none focus:border-saffron-600 focus:ring-2 focus:ring-saffron-600/20"
+                className="glass-pill w-full rounded-xl border px-4 py-2.5 text-sm text-dharma-text outline-none focus:border-saffron-600 focus:ring-2 focus:ring-saffron-600/20"
               >
                 {GITA_CHAPTERS.map((c) => (
                   <option key={c.number} value={c.number}>
@@ -362,7 +362,7 @@ export function GitaSankalpaClient() {
         /* ── ACTIVE SANKALPA DASHBOARD ── */
         <div className="mt-8 space-y-8">
           {/* 1. Today's Assignment Card */}
-          <section aria-labelledby="today-assignment-h" className="relative overflow-hidden rounded-3xl border border-saffron-500/40 bg-dharma-card p-6 sm:p-8 shadow-xs">
+          <section aria-labelledby="today-assignment-h" className="apple-card relative overflow-hidden rounded-3xl border border-saffron-500/40 p-6 sm:p-8">
             <div className="flex flex-wrap items-center justify-between gap-3 border-b border-dharma-border pb-4">
               <div className="flex items-center gap-2">
                 <Calendar className="h-4 w-4 text-saffron-600" />
@@ -561,7 +561,7 @@ export function GitaSankalpaClient() {
           </section>
 
           {/* 2. Traditional Sankalpa Invocation Panel (Expandable) */}
-          <section aria-labelledby="invocation-h" className="rounded-3xl border border-dharma-border bg-dharma-card overflow-hidden shadow-xs">
+          <section aria-labelledby="invocation-h" className="apple-card rounded-3xl border overflow-hidden">
             <button
               type="button"
               onClick={() => {
@@ -586,7 +586,7 @@ export function GitaSankalpaClient() {
 
             {showInvocation && (
               <div className="border-t border-dharma-border p-5 sm:p-6 bg-dharma-panel/40 space-y-4">
-                <div className="rounded-2xl border border-saffron-500/30 bg-dharma-card p-4 sm:p-5">
+                <div className="glass-pill rounded-2xl border border-saffron-500/30 p-4 sm:p-5">
                   <span className="text-[11px] font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
                     संस्कृत मूल संकल्प
                   </span>
@@ -596,7 +596,7 @@ export function GitaSankalpaClient() {
                 </div>
 
                 <div className="grid gap-4 sm:grid-cols-2">
-                  <div className="rounded-2xl border border-dharma-border bg-dharma-card p-4">
+                  <div className="glass-pill rounded-2xl border p-4">
                     <span className="text-[11px] font-bold uppercase tracking-wider text-dharma-muted">
                       हिंदी भावार्थ
                     </span>
@@ -604,7 +604,7 @@ export function GitaSankalpaClient() {
                       {invocation.hindi}
                     </p>
                   </div>
-                  <div className="rounded-2xl border border-dharma-border bg-dharma-card p-4">
+                  <div className="glass-pill rounded-2xl border p-4">
                     <span className="text-[11px] font-bold uppercase tracking-wider text-dharma-muted">
                       English Contemplation
                     </span>
@@ -618,7 +618,7 @@ export function GitaSankalpaClient() {
           </section>
 
           {/* 3. 18-Chapter Bead Mala / Progress Wheel */}
-          <section aria-labelledby="parayana-mala-h" className="rounded-3xl border border-dharma-border bg-dharma-card p-6 sm:p-8 shadow-xs">
+          <section aria-labelledby="parayana-mala-h" className="apple-card rounded-3xl border p-6 sm:p-8">
             <div className="flex flex-wrap items-center justify-between gap-4 border-b border-dharma-border pb-4">
               <div>
                 <h3 id="parayana-mala-h" className="font-serif text-xl font-bold text-dharma-text">
@@ -679,7 +679,7 @@ export function GitaSankalpaClient() {
           </section>
 
           {/* 4. Offline Bhagavad Gita Download & Storage */}
-          <section aria-labelledby="offline-gita-h" className="rounded-3xl border border-dharma-border bg-gradient-to-br from-amber-500/10 via-dharma-card to-transparent p-6 sm:p-8 shadow-xs">
+          <section aria-labelledby="offline-gita-h" className="apple-card rounded-3xl border bg-gradient-to-br from-amber-500/10 via-dharma-card to-transparent p-6 sm:p-8">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="space-y-1">
                 <div className="flex items-center gap-2">
@@ -734,7 +734,7 @@ export function GitaSankalpaClient() {
           </section>
 
           {/* 5. Reset & Cycle Statistics */}
-          <section className="rounded-3xl border border-dharma-border bg-dharma-card p-6 space-y-3 text-xs text-dharma-muted">
+          <section className="glass-card rounded-3xl border p-6 space-y-3 text-xs text-dharma-muted">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div className="flex flex-wrap items-center gap-4">
                 <span>आरम्भ तिथि: <strong className="text-dharma-text">{state.startDate}</strong></span>
@@ -772,7 +772,7 @@ export function GitaSankalpaClient() {
                   <button
                     type="button"
                     onClick={() => setConfirmingReset(false)}
-                    className="rounded-xl border border-dharma-border bg-dharma-card hover:bg-dharma-panel px-3 py-1.5 font-medium text-dharma-text transition"
+                    className="glass-pill rounded-xl border px-3 py-1.5 font-medium text-dharma-text transition"
                   >
                     रद्द करें
                   </button>

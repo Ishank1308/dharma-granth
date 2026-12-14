@@ -189,7 +189,7 @@ export function TopicDetailClient({
         <section
           id="compassionate-introduction"
           aria-labelledby="heading-compassionate-intro"
-          className="rounded-3xl border border-dharma-border bg-dharma-card p-6 sm:p-10 shadow-xl"
+          className="apple-card rounded-3xl border p-6 sm:p-10"
         >
           <div className="flex items-center gap-3 mb-6">
             <div className="w-10 h-10 rounded-2xl bg-saffron-500/10 text-saffron-700 dark:text-saffron-400 flex items-center justify-center">
@@ -226,7 +226,7 @@ export function TopicDetailClient({
               </div>
 
               <div className="space-y-3">
-                <h3 lang="hi" className="text-xs font-bold uppercase tracking-wider text-dharma-muted">
+                <h3 lang="hi" className="font-devanagari text-xs font-bold text-dharma-muted">
                   आंतरिक परिप्रेक्ष्य (हिंदी)
                 </h3>
                 <p lang="hi" className="text-sm sm:text-base font-devanagari text-dharma-muted leading-loose">
@@ -275,7 +275,7 @@ export function TopicDetailClient({
               <article
                 key={verse.id}
                 id={`verse-${verse.id}`}
-                className="rounded-3xl border border-dharma-border bg-dharma-card overflow-hidden shadow-xl transition-all"
+                className="apple-card rounded-3xl border overflow-hidden transition-all"
               >
                 {/* Verse Header Banner */}
                 <div className="bg-dharma-bg/80 border-b border-dharma-border px-6 py-4 flex items-center justify-between flex-wrap gap-3">
@@ -312,7 +312,7 @@ export function TopicDetailClient({
                     <button
                       type="button"
                       onClick={() => handleCopyVerse(verse)}
-                      className="inline-flex min-h-[40px] items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card text-xs font-semibold text-dharma-text hover:border-saffron-400 hover:text-saffron-700 transition"
+                      className="glass-pill inline-flex min-h-[40px] items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-xl border text-xs font-semibold text-dharma-text hover:border-saffron-400 hover:text-saffron-700 transition"
                       aria-label={`Copy verse ${verse.referenceDisplay}`}
                     >
                       {copiedVerseId === verse.id ? (
@@ -331,7 +331,7 @@ export function TopicDetailClient({
                     <button
                       type="button"
                       onClick={() => handleWhatsAppVerse(verse)}
-                      className="inline-flex min-h-[40px] items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card text-xs font-semibold text-dharma-text hover:border-emerald-500 hover:text-emerald-800 transition"
+                      className="glass-pill inline-flex min-h-[40px] items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-xl border text-xs font-semibold text-dharma-text hover:border-emerald-500 hover:text-emerald-800 transition"
                       aria-label={`WhatsApp Share ${verse.referenceDisplay}`}
                     >
                       <MessageCircle className="w-3.5 h-3.5" />
@@ -341,7 +341,7 @@ export function TopicDetailClient({
                     <button
                       type="button"
                       onClick={() => handleDownloadVerse(verse)}
-                      className="inline-flex min-h-[40px] items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-xl border border-dharma-border bg-dharma-card text-xs font-semibold text-dharma-text hover:border-saffron-400 hover:text-saffron-800 transition"
+                      className="glass-pill inline-flex min-h-[40px] items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-xl border text-xs font-semibold text-dharma-text hover:border-saffron-400 hover:text-saffron-800 transition"
                       aria-label={`Download Image ${verse.referenceDisplay}`}
                     >
                       <Download className="w-3.5 h-3.5" />
@@ -537,7 +537,7 @@ export function TopicDetailClient({
           </div>
 
           {/* Traditional Context Overview Box */}
-          <div className="rounded-3xl border border-dharma-border bg-dharma-card p-6 sm:p-8">
+          <div className="apple-card rounded-3xl border p-6 sm:p-8">
             <h3 className="text-lg font-serif font-bold text-dharma-text mb-2">
               {topic.traditionalContextOverview.titleEn}
             </h3>
@@ -571,7 +571,7 @@ export function TopicDetailClient({
         <section
           id="practical-reflection"
           aria-labelledby="heading-practical-reflection"
-          className="rounded-3xl border border-dharma-border bg-dharma-card p-6 sm:p-10 shadow-xl"
+          className="apple-card rounded-3xl border p-6 sm:p-10"
         >
           <div className="flex items-center gap-3 mb-6">
             <div className="w-10 h-10 rounded-2xl bg-amber-500/10 text-amber-700 dark:text-amber-400 flex items-center justify-center">
@@ -603,7 +603,7 @@ export function TopicDetailClient({
                 </div>
 
                 <div className="grid md:grid-cols-2 gap-5 text-sm">
-                  <div className="p-4 rounded-xl bg-dharma-card border border-dharma-border">
+                  <div className="glass-pill p-4 rounded-xl border">
                     <p className="text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400 mb-1.5">
                       Core Philosophical Insight
                     </p>
@@ -613,7 +613,7 @@ export function TopicDetailClient({
                     </p>
                   </div>
 
-                  <div className="p-4 rounded-xl bg-dharma-card border border-dharma-border">
+                  <div className="glass-pill p-4 rounded-xl border">
                     <p className="text-xs font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300 mb-1.5 flex items-center gap-1.5">
                       <HelpCircle className="w-3.5 h-3.5" />
                       Contemplation & Journaling Prompt
@@ -647,7 +647,7 @@ export function TopicDetailClient({
         {/* ── 7 & 8. RELATED CONCEPTS & RELATED SCRIPTURES ─────────── */}
         <section className="grid md:grid-cols-2 gap-8">
           {/* 7. Related Concepts */}
-          <div className="rounded-3xl border border-dharma-border bg-dharma-card p-6 sm:p-8 flex flex-col">
+          <div className="apple-card rounded-3xl border p-6 sm:p-8 flex flex-col">
             <div className="flex items-center gap-2 mb-4">
               <Tag className="w-4 h-4 text-saffron-600" />
               <h3 className="text-lg font-serif font-bold text-dharma-text">
@@ -663,7 +663,7 @@ export function TopicDetailClient({
                 <Link
                   key={concept.id}
                   href={concept.href}
-                  className="group block p-3.5 rounded-2xl border border-dharma-border bg-dharma-bg/60 hover:border-saffron-400 hover:bg-saffron-500/5 transition"
+                  className="glass-pill group block p-3.5 rounded-2xl border hover:border-saffron-400 transition"
                 >
                   <div className="flex items-center justify-between mb-1">
                     <span className="font-serif font-bold text-sm text-dharma-text group-hover:text-saffron-700 transition">
@@ -682,7 +682,7 @@ export function TopicDetailClient({
           </div>
 
           {/* 8. Related Scriptures */}
-          <div className="rounded-3xl border border-dharma-border bg-dharma-card p-6 sm:p-8 flex flex-col">
+          <div className="apple-card rounded-3xl border p-6 sm:p-8 flex flex-col">
             <div className="flex items-center gap-2 mb-4">
               <BookOpen className="w-4 h-4 text-saffron-600" />
               <h3 className="text-lg font-serif font-bold text-dharma-text">
@@ -698,7 +698,7 @@ export function TopicDetailClient({
                 <Link
                   key={scr.id}
                   href={scr.href}
-                  className="group block p-3.5 rounded-2xl border border-dharma-border bg-dharma-bg/60 hover:border-saffron-400 hover:bg-saffron-500/5 transition"
+                  className="glass-pill group block p-3.5 rounded-2xl border hover:border-saffron-400 transition"
                 >
                   <div className="flex items-center justify-between mb-1">
                     <span className="font-serif font-bold text-sm text-dharma-text group-hover:text-saffron-700 transition">
@@ -721,7 +721,7 @@ export function TopicDetailClient({
         <section
           id="sources"
           aria-labelledby="heading-sources"
-          className="rounded-3xl border border-dharma-border bg-dharma-card p-6 sm:p-8"
+          className="apple-card rounded-3xl border p-6 sm:p-8"
         >
           <div className="flex items-center gap-2 mb-4">
             <Scroll className="w-4 h-4 text-saffron-600" />
@@ -834,8 +834,8 @@ export function TopicDetailClient({
         >
           {prevTopic ? (
             <Link
-              href={`/wisdom-for-life/${prevTopic.slug}`}
-              className="p-5 rounded-2xl border border-dharma-border bg-dharma-card hover:border-saffron-300 hover:shadow-md transition text-left flex items-center gap-4 group"
+              href={`/wisdom-for-life/${prevTopic.slug}/`}
+              className="apple-card p-5 rounded-2xl border hover:border-saffron-300 transition text-left flex items-center gap-4 group"
             >
               <ArrowLeft className="w-5 h-5 text-dharma-muted group-hover:text-saffron-600 transition group-hover:-translate-x-1" />
               <div>
@@ -856,8 +856,8 @@ export function TopicDetailClient({
 
           {nextTopic ? (
             <Link
-              href={`/wisdom-for-life/${nextTopic.slug}`}
-              className="p-5 rounded-2xl border border-dharma-border bg-dharma-card hover:border-saffron-300 hover:shadow-md transition text-right flex items-center justify-end gap-4 group"
+              href={`/wisdom-for-life/${nextTopic.slug}/`}
+              className="apple-card p-5 rounded-2xl border hover:border-saffron-300 transition text-right flex items-center justify-end gap-4 group"
             >
               <div>
                 <span className="text-[11px] uppercase tracking-wider font-bold text-dharma-muted block">
