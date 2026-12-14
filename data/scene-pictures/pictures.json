@@ -29,7 +29,7 @@
   "shiva": {"title": "Shiva in meditation before Kailash", "fx": "none", "focus": "62% 38%"},
   "vishnu": {"title": "Vishnu on Shesha, with Lakshmi", "fx": "none", "focus": "62% 36%"},
   "rama": {"title": "Rama and Sita walk into the forest", "fx": "none", "focus": "62% 36%"},
-  "kalki": {"title": "Kalki on the white horse, sword raised", "fx": "none", "focus": "66% 20%"},
+  "kalki": {"title": "Kalki on the white horse, sword raised", "fx": "none", "focus": "60% 34%"},
   "gurukul": {"title": "A gurukul under the banyan tree", "fx": "none", "focus": "66% 60%"},
   "vyasa": {"title": "Vyasa dictates, Ganesha writes", "fx": "none", "focus": "58% 50%"},
   "palmleaf": {"title": "Writing on a palm leaf", "fx": "dust", "focus": "52% 55%"},
@@ -71,5 +71,18 @@
   "deity-nataraja": {"title": "Lord Shiva Nataraja inside the cosmic ring of fire", "fx": "embers", "focus": "60% 40%"},
   "deity-radha-krishna": {"title": "Shri Radha and Shri Krishna by the moonlit Yamuna", "fx": "glints", "focus": "62% 38%"},
   "deity-lalita": {"title": "Goddess Lalita Tripurasundari on her golden lotus throne", "fx": "embers", "focus": "62% 38%"},
-  "deity-dakshinamurthy": {"title": "Lord Dakshinamurthy seated in silent wisdom beneath the banyan", "fx": "mist", "focus": "62% 38%"}
+  "deity-dakshinamurthy": {"title": "Lord Dakshinamurthy seated in silent wisdom beneath the banyan", "fx": "mist", "focus": "62% 38%"},
+  "deity-sita": {"title": "Goddess Sita beneath flowering Ashoka boughs", "fx": "embers", "focus": "62% 38%"},
+  "deity-brahma": {"title": "Lord Brahma seated upon the cosmic pink lotus", "fx": "dust", "focus": "62% 38%"},
+  "deity-kartikeya": {"title": "Lord Kartikeya with golden Vel and peacock at dawn", "fx": "mist", "focus": "62% 36%"},
+  "deity-matsya": {"title": "Lord Matsya Avatara guarding the Vedas over moonlit waters", "fx": "glints", "focus": "62% 38%"},
+  "deity-kurma": {"title": "Lord Kurma Avatara supporting Mount Mandara", "fx": "glints", "focus": "60% 42%"},
+  "deity-vamana": {"title": "Lord Vamana Avatara with palm-leaf parasol and kamandalu", "fx": "dust", "focus": "62% 36%"},
+  "deity-dhanvantari": {"title": "Lord Dhanvantari holding the golden Amrita Kalasha", "fx": "embers", "focus": "62% 36%"},
+  "deity-kali": {"title": "Goddess Mahakali radiating cosmic protection in starlight", "fx": "embers", "focus": "62% 36%"},
+  "deity-ram-darbar": {"title": "Shri Ram Darbar enthroned in lamp-lit Ayodhya", "fx": "embers", "focus": "60% 40%"},
+  "deity-dattatreya": {"title": "Lord Dattatreya beneath the Udumbara tree at dawn", "fx": "mist", "focus": "62% 36%"},
+  "deity-garuda": {"title": "Shri Garuda soaring with Lord Vishnu in twilight clouds", "fx": "mist", "focus": "60% 38%"},
+  "deity-agni": {"title": "Lord Agni Deva manifesting amidst sacred Vedic flames", "fx": "embers", "focus": "62% 38%"},
+  "deity-narada": {"title": "Devarshi Narada with Mahati veena under twilight stars", "fx": "stars", "focus": "62% 36%"}
 }

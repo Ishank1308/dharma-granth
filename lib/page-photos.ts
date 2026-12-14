@@ -30,23 +30,23 @@ export const FESTIVAL_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   'raksha-bandhan': 'storm', // Indra in the monsoon, whom Indrani tied the raksha on
   dussehra: 'lanka', // the war for Lanka
   'sharad-purnima': 'deity-radha-krishna', // the full moon of Rasa Lila
-  dhanteras: 'rasayana-alchemy', // Dhanvantari Trayodashi Ayurvedic vessel & hearth glow
+  dhanteras: 'deity-dhanvantari', // Lord Dhanvantari bringing the golden Amrita Kalasha
   'govardhan-puja': 'vrindavan', // Braj, where the hill stands
   'bhai-dooj': 'dusk', // the river at evening: Yamuna
   'kartik-purnima': 'ganga', // lamps on the Ganga ghats
   'rath-yatra': 'corridor', // grand carved temple colonnade
   'mauni-amavasya': 'kaivalya-cave', // silent meditation cave of mauna
   'ratha-saptami': 'deity-surya', // Surya riding his seven-horse solar chariot
-  'ugadi-gudi-padwa': 'cosmos', // the day Brahma made the world
+  'ugadi-gudi-padwa': 'deity-brahma', // Lord Brahma, creator of the cosmic cycle
   'vat-savitri': 'forest', // the forest where Savitri followed Yama
   'ganga-dussehra': 'kailash', // where Shiva caught the falling river
   'nag-panchami': 'shiva', // who wears Vasuki
   'hartalika-teej': 'deity-lalita', // Gauri-Shakti devotion
-  onam: 'palace', // the kingdom of Mahabali
+  onam: 'deity-vamana', // Lord Vamana and King Mahabali
   'pitru-paksha': 'katha-yama', // three lamps at the dusk stone gateway of Yama
   'karwa-chauth': 'stars', // the night sky before moonrise
   'chhath-puja': 'deity-surya', // worship of Lord Surya at the river
-  'dev-uthani-ekadashi': 'kurma-churning', // twilight coastal pavilion overlooking the ocean
+  'dev-uthani-ekadashi': 'deity-kurma', // Lord Vishnu / Kurma above cosmic ocean
   'nirjala-ekadashi': 'amrita-drop', // still sacred reflection pool catching light
   'devshayani-ekadashi': 'ocean', // the ocean of milk where Vishnu sleeps
   'anant-chaturdashi': 'vishvarupa', // the infinite cosmic form
@@ -56,13 +56,13 @@ export const FESTIVAL_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   'sankashti-chaturthi': 'deity-ganesha', // sacred Chaturthi of Lord Ganesha
   'pradosh-vrat': 'deity-nataraja', // Lord Shiva's twilight dance
   'radha-ashtami': 'deity-radha-krishna', // Radha & Krishna by the Yamuna
-  'skanda-shashthi': 'skanda-ghat', // pilgrimage stone steps & riverfront shrines
-  'vamana-jayanti': 'vamana-umbrella', // woven palm-leaf parasol & copper kamandalu
-  'dattatreya-jayanti': 'niralamba-sky', // supportless Himalayan ridge above clouds
+  'skanda-shashthi': 'deity-kartikeya', // Lord Kartikeya with Vel & peacock
+  'vamana-jayanti': 'deity-vamana', // Lord Vamana with parasol and kamandalu
+  'dattatreya-jayanti': 'deity-dattatreya', // Lord Dattatreya beneath the Udumbara tree
   'masik-shivaratri': 'shvetashvatara-rudra', // misty Himalayan stone shrine with rudraksha mala
   'vaikuntha-ekadashi': 'vishnu', // whose gate is opened
   pongal: 'atharva-herbs', // sacred dawn harvest courtyard & hearth
-  lohri: 'agni-sanctum', // soaring golden flames inside carved fire hall
+  lohri: 'deity-agni', // Lord Agni manifesting amidst the sacred fire
   'kalabhairav-jayanti': 'jabala-kashi', // pre-dawn misty sandstone ghats of Kashi
   'bhishma-ashtami': 'kurukshetra', // where he lay on the bed of arrows
   'magha-purnima': 'kaushitaki-prana', // moonlit river sanctuary
@@ -73,9 +73,9 @@ export const FESTIVAL_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   'rishi-panchami': 'muktika-library', // candlelit palm-leaf scripture sanctuary
   'akshaya-navami': 'maitri-chariot', // golden-hour forest clearing beside sacred trees
   'ganga-saptami': 'markandeya-shrine', // rushing turquoise Himalayan river beside cliff shrine
-  'sita-navami': 'lotus', // Mithila's serene lotus purity
+  'sita-navami': 'deity-sita', // Goddess Maa Sita beneath Ashoka boughs
   'shani-jayanti': 'prashna-pippalada', // Pippalada beneath the sacred peepal tree
-  'narak-chaturdashi': 'tejobindu-flame', // steady glowing brass lamp in stone alcove
+  'narak-chaturdashi': 'deity-kali', // Goddess Mahakali overcoming Naraka's darkness
   'somvati-amavasya': 'shandilya-offering', // jasmine, sandalwood & rising incense on altar
   baisakhi: 'dawn', // the sun entering Mesha
 };
@@ -85,7 +85,7 @@ export const CHARACTER_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   arjuna: 'gita-chariot',
   bhishma: 'dusk', // waiting by the river for the sun's turn north
   rama: 'rama',
-  sita: 'ashram',
+  sita: 'deity-sita',
   hanuman: 'setu', // the leap across the sea
   yudhishthira: 'amrita-drop', // the Yaksha's still reflection pool
   duryodhana: 'kurukshetra',
@@ -125,16 +125,16 @@ export const MANTRA_PHOTOS: Readonly<Record<string, CoverPhoto>> = {
   madhurashtakam: 'deity-radha-krishna', // Radha & Krishna by the Yamuna
   lingashtakam: 'linga-jyoti', // pillar of golden sunlight onto granite Shiva linga
   'shiva-panchakshara-stotram': 'jabala-kashi', // sacred Kashi riverfront temples
-  achyutashtakam: 'narada-veena', // veena, kartals & jasmine in twilight temple courtyard
+  achyutashtakam: 'deity-narada', // Devarshi Narada singing Hari's praise with Mahati veena
   'ganapati-atharvashirsha': 'deity-ganesha',
   'sankat-mochan-hanuman-ashtak': 'deity-hanuman',
   'bajrang-baan': 'deity-hanuman',
   'mahishasura-mardini-stotram': 'devi',
   'shiv-chalisa': 'shiva', // Shiva in meditation before Kailash
-  'argala-stotram': 'markandeya-shrine', // Markandeya Purana / Chandi hermitage
-  'devi-kavacham': 'agni-sanctum', // protective sacred fire sanctum
+  'argala-stotram': 'deity-kali', // Goddess Chandi / Mahakali
+  'devi-kavacham': 'deity-agni', // protective Vedic fire shield
   'keelaka-stotram': 'kaivalya-cave', // intimate single-lamp mountain sanctum
-  'tantroktam-ratri-suktam': 'stars', // the hymn to night
+  'tantroktam-ratri-suktam': 'deity-kali', // cosmic Goddess Mahakali in starlight
   'navagraha-stotram': 'cosmos',
   'dakshinamurthy-stotram': 'deity-dakshinamurthy', // Lord Dakshinamurthy beneath the banyan
   'shiva-mahimna-stotram': 'deity-nataraja',

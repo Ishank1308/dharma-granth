@@ -29,7 +29,7 @@
 [data-photo='shiva'] { --photo: image-set(url('./photos/shiva.avif') type('image/avif'), url('./photos/shiva.webp') type('image/webp')); --photo-focus: 62% 38%; --photo-fx: var(--fx-none); }
 [data-photo='vishnu'] { --photo: image-set(url('./photos/vishnu.avif') type('image/avif'), url('./photos/vishnu.webp') type('image/webp')); --photo-focus: 62% 36%; --photo-fx: var(--fx-none); }
 [data-photo='rama'] { --photo: image-set(url('./photos/rama.avif') type('image/avif'), url('./photos/rama.webp') type('image/webp')); --photo-focus: 62% 36%; --photo-fx: var(--fx-none); }
-[data-photo='kalki'] { --photo: image-set(url('./photos/kalki.avif') type('image/avif'), url('./photos/kalki.webp') type('image/webp')); --photo-focus: 66% 20%; --photo-fx: var(--fx-none); }
+[data-photo='kalki'] { --photo: image-set(url('./photos/kalki.avif') type('image/avif'), url('./photos/kalki.webp') type('image/webp')); --photo-focus: 60% 34%; --photo-fx: var(--fx-none); }
 [data-photo='gurukul'] { --photo: image-set(url('./photos/gurukul.avif') type('image/avif'), url('./photos/gurukul.webp') type('image/webp')); --photo-focus: 66% 60%; --photo-fx: var(--fx-none); }
 [data-photo='vyasa'] { --photo: image-set(url('./photos/vyasa.avif') type('image/avif'), url('./photos/vyasa.webp') type('image/webp')); --photo-focus: 58% 50%; --photo-fx: var(--fx-none); }
 [data-photo='palmleaf'] { --photo: image-set(url('./photos/palmleaf.avif') type('image/avif'), url('./photos/palmleaf.webp') type('image/webp')); --photo-focus: 52% 55%; --photo-fx: var(--fx-dust); }
@@ -72,3 +72,16 @@
 [data-photo='deity-radha-krishna'] { --photo: image-set(url('./photos/deity-radha-krishna.avif') type('image/avif'), url('./photos/deity-radha-krishna.webp') type('image/webp')); --photo-focus: 62% 38%; --photo-fx: var(--fx-glints); }
 [data-photo='deity-lalita'] { --photo: image-set(url('./photos/deity-lalita.avif') type('image/avif'), url('./photos/deity-lalita.webp') type('image/webp')); --photo-focus: 62% 38%; --photo-fx: var(--fx-embers); }
 [data-photo='deity-dakshinamurthy'] { --photo: image-set(url('./photos/deity-dakshinamurthy.avif') type('image/avif'), url('./photos/deity-dakshinamurthy.webp') type('image/webp')); --photo-focus: 62% 38%; --photo-fx: var(--fx-mist); }
+[data-photo='deity-sita'] { --photo: image-set(url('./photos/deity-sita.avif') type('image/avif'), url('./photos/deity-sita.webp') type('image/webp')); --photo-focus: 62% 38%; --photo-fx: var(--fx-embers); }
+[data-photo='deity-brahma'] { --photo: image-set(url('./photos/deity-brahma.avif') type('image/avif'), url('./photos/deity-brahma.webp') type('image/webp')); --photo-focus: 62% 38%; --photo-fx: var(--fx-dust); }
+[data-photo='deity-kartikeya'] { --photo: image-set(url('./photos/deity-kartikeya.avif') type('image/avif'), url('./photos/deity-kartikeya.webp') type('image/webp')); --photo-focus: 62% 36%; --photo-fx: var(--fx-mist); }
+[data-photo='deity-matsya'] { --photo: image-set(url('./photos/deity-matsya.avif') type('image/avif'), url('./photos/deity-matsya.webp') type('image/webp')); --photo-focus: 62% 38%; --photo-fx: var(--fx-glints); }
+[data-photo='deity-kurma'] { --photo: image-set(url('./photos/deity-kurma.avif') type('image/avif'), url('./photos/deity-kurma.webp') type('image/webp')); --photo-focus: 60% 42%; --photo-fx: var(--fx-glints); }
+[data-photo='deity-vamana'] { --photo: image-set(url('./photos/deity-vamana.avif') type('image/avif'), url('./photos/deity-vamana.webp') type('image/webp')); --photo-focus: 62% 36%; --photo-fx: var(--fx-dust); }
+[data-photo='deity-dhanvantari'] { --photo: image-set(url('./photos/deity-dhanvantari.avif') type('image/avif'), url('./photos/deity-dhanvantari.webp') type('image/webp')); --photo-focus: 62% 36%; --photo-fx: var(--fx-embers); }
+[data-photo='deity-kali'] { --photo: image-set(url('./photos/deity-kali.avif') type('image/avif'), url('./photos/deity-kali.webp') type('image/webp')); --photo-focus: 62% 36%; --photo-fx: var(--fx-embers); }
+[data-photo='deity-ram-darbar'] { --photo: image-set(url('./photos/deity-ram-darbar.avif') type('image/avif'), url('./photos/deity-ram-darbar.webp') type('image/webp')); --photo-focus: 60% 40%; --photo-fx: var(--fx-embers); }
+[data-photo='deity-dattatreya'] { --photo: image-set(url('./photos/deity-dattatreya.avif') type('image/avif'), url('./photos/deity-dattatreya.webp') type('image/webp')); --photo-focus: 62% 36%; --photo-fx: var(--fx-mist); }
+[data-photo='deity-garuda'] { --photo: image-set(url('./photos/deity-garuda.avif') type('image/avif'), url('./photos/deity-garuda.webp') type('image/webp')); --photo-focus: 60% 38%; --photo-fx: var(--fx-mist); }
+[data-photo='deity-agni'] { --photo: image-set(url('./photos/deity-agni.avif') type('image/avif'), url('./photos/deity-agni.webp') type('image/webp')); --photo-focus: 62% 38%; --photo-fx: var(--fx-embers); }
+[data-photo='deity-narada'] { --photo: image-set(url('./photos/deity-narada.avif') type('image/avif'), url('./photos/deity-narada.webp') type('image/webp')); --photo-focus: 62% 36%; --photo-fx: var(--fx-stars); }

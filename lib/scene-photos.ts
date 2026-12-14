@@ -95,6 +95,19 @@ export const PHOTO_IDS = [
   'deity-radha-krishna',
   'deity-lalita',
   'deity-dakshinamurthy',
+  'deity-sita',
+  'deity-brahma',
+  'deity-kartikeya',
+  'deity-matsya',
+  'deity-kurma',
+  'deity-vamana',
+  'deity-dhanvantari',
+  'deity-kali',
+  'deity-ram-darbar',
+  'deity-dattatreya',
+  'deity-garuda',
+  'deity-agni',
+  'deity-narada',
 ] as const;
 export type PhotoId = (typeof PHOTO_IDS)[number];
 
