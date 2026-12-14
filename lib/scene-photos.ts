@@ -85,6 +85,16 @@ export const PHOTO_IDS = [
   'bhakti-flute',
   'shandilya-offering',
   'rasayana-alchemy',
+  // Reverent chiaroscuro God & Goddess devotional artworks.
+  'deity-ganesha',
+  'deity-saraswati',
+  'deity-lakshmi',
+  'deity-hanuman',
+  'deity-surya',
+  'deity-nataraja',
+  'deity-radha-krishna',
+  'deity-lalita',
+  'deity-dakshinamurthy',
 ] as const;
 export type PhotoId = (typeof PHOTO_IDS)[number];
 

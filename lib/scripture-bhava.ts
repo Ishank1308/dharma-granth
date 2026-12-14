@@ -58,13 +58,15 @@ export const BHAVAS: Record<BhavaId, Bhava> = {
       'niralamba-sky',
       'muktika-library',
       'rasayana-alchemy',
+      'deity-dakshinamurthy',
+      'deity-saraswati',
     ],
     home: ['gurukul', 'forest', 'dawn', 'stars'],
   },
   // वीर: resolve on the field of dharma (Gita, Mahabharata, Vidura).
   vira: { feeling: 'resolve', light: 'dust', fits: [...ELEMENTS, 'gita-chariot', 'kurukshetra', 'vishvarupa', 'palace', 'vyasa', 'manuscript', 'ashram'], home: ['gita-chariot', 'kurukshetra'] },
   // करुण: tenderness and longing (Ramayana, Ramcharitmanas).
-  karuna: { feeling: 'tenderness', light: 'mist', fits: [...ELEMENTS, 'rama', 'ashram', 'lanka', 'palace', 'kishkindha', 'setu'], home: ['rama', 'ashram'] },
+  karuna: { feeling: 'tenderness', light: 'mist', fits: [...ELEMENTS, 'rama', 'ashram', 'lanka', 'palace', 'kishkindha', 'setu', 'deity-hanuman'], home: ['rama', 'ashram'] },
   // भक्ति: loving devotion (Bhagavata, Harivamsha, the Vishnu Puranas, the bhakti sutras, Vinaya Patrika).
   bhakti: {
     feeling: 'devotion',
@@ -89,20 +91,24 @@ export const BHAVAS: Record<BhavaId, Bhava> = {
       'vamana-umbrella',
       'bhakti-flute',
       'shandilya-offering',
+      'deity-ganesha',
+      'deity-lakshmi',
+      'deity-hanuman',
+      'deity-radha-krishna',
     ],
     home: ['krishna', 'vrindavan', 'lotus'],
   },
   // शक्ति: the fierce, protecting power of the Goddess.
-  shakti: { feeling: 'power', light: 'embers', fits: [...ELEMENTS, 'devi', 'devi-shakti', 'markandeya-shrine', 'shiva', 'temple', 'ashram', 'palace'], home: ['devi'] },
+  shakti: { feeling: 'power', light: 'embers', fits: [...ELEMENTS, 'devi', 'devi-shakti', 'deity-lalita', 'deity-lakshmi', 'deity-saraswati', 'markandeya-shrine', 'shiva', 'temple', 'ashram', 'palace'], home: ['devi'] },
   // शैव: awe and silence on the mountain (the Shiva texts).
   shaiva: {
     feeling: 'awe',
     light: 'mist',
-    fits: [...ELEMENTS, 'shiva', 'devi', 'temple', 'ashram', 'manuscript', 'lanka', 'linga-jyoti', 'kurma-churning', 'reva-narmada', 'skanda-ghat'],
+    fits: [...ELEMENTS, 'shiva', 'devi', 'temple', 'ashram', 'manuscript', 'lanka', 'linga-jyoti', 'kurma-churning', 'reva-narmada', 'skanda-ghat', 'deity-nataraja', 'deity-dakshinamurthy', 'deity-ganesha'],
     home: ['shiva', 'kailash', 'stars'],
   },
   // तेज: the sacred fire and the wonder of dawn (Vedas, daily rites).
-  tejas: { feeling: 'radiance', light: 'embers', fits: [...ELEMENTS, 'ashram', 'temple', 'palace', 'sama-chant', 'atharva-herbs'], home: ['yajna', 'dawn'] },
+  tejas: { feeling: 'radiance', light: 'embers', fits: [...ELEMENTS, 'ashram', 'temple', 'palace', 'sama-chant', 'atharva-herbs', 'deity-surya', 'deity-ganesha', 'deity-saraswati'], home: ['yajna', 'dawn'] },
   // वैराग्य: dusk, impermanence and release (Garuda Purana).
   vairagya: { feeling: 'release', light: 'none', fits: [...ELEMENTS, 'vishnu', 'temple', 'ashram', 'manuscript', 'kurukshetra'], home: ['dusk', 'lamp', 'ganga'] },
   // धर्म: the wide, lamp-lit telling of the Puranas, Smritis and Sutras. Every picture fits.
@@ -136,7 +142,7 @@ const OWN: Record<string, { home: readonly PhotoId[]; fits?: readonly PhotoId[];
   taittiriya: { home: ['stepwell', 'gurukul', 'dawn'] },
   chandogya: { home: ['forest', 'gurukul', 'dawn'] },
   brihadaranyaka: { home: ['ashram', 'forest', 'yajna'] },
-  shvetashvatara: { home: ['shvetashvatara-rudra', 'kailash', 'yogi'] },
+  shvetashvatara: { home: ['deity-dakshinamurthy', 'shvetashvatara-rudra', 'kailash'] },
   aitareya: { home: ['vishvarupa', 'cosmos', 'dawn'] },
   kaushitaki: { home: ['kaushitaki-prana', 'stars', 'ganga'] },
   maitri: { home: ['maitri-chariot', 'forest', 'ashram'] },
@@ -152,13 +158,13 @@ const OWN: Record<string, { home: readonly PhotoId[]; fits?: readonly PhotoId[];
   vishnupurana: { home: ['vishnu', 'lotus', 'ocean'] },
   shivpurana: { home: ['shiva', 'kailash', 'temple'] },
   bhagavatapurana: { home: ['krishna', 'vrindavan', 'vishnu'] },
-  devibhagavat: { home: ['devi-shakti', 'devi', 'lotus'] },
+  devibhagavat: { home: ['deity-lalita', 'devi-shakti', 'devi'] },
   garudpurana: { home: ['dusk', 'vishnu', 'lamp', 'ganga'] },
   agnipuran: { home: ['agni-sanctum', 'yajna', 'temple'] },
   brahmapuran: { home: ['brahma-sunrise', 'cosmos', 'dawn'] },
   brahmandpuran: { home: ['cosmos', 'stars', 'devi'] },
   markandeypuran: { home: ['markandeya-shrine', 'devi', 'ashram'] },
-  harivanshpuran: { home: ['vrindavan', 'krishna', 'vishnu'] },
+  harivanshpuran: { home: ['deity-radha-krishna', 'vrindavan', 'krishna'] },
   narasimhapuran: { home: ['pillar', 'vishnu', 'lotus'] },
   naradapuran: { home: ['narada-veena', 'temple', 'vishnu'] },
   matsyapuran: { home: ['ocean', 'vishnu', 'lotus'] },

@@ -131,6 +131,7 @@ export function TodayVerseCard({
   const verseHref = readHref(item.scriptureId, item.chapterId, item.verseId);
   // A dotted verse number (Chandogya 6.8.7) makes the export's prefetch file name wrong (404).
   const dottedVerse = String(item.verseId).includes('.');
+  const coord = String(item.verseId).includes('.') ? String(item.verseId) : `${item.chapterId}.${item.verseId}`;
   const words = item.wordMeaning ?? [];
 
   return (
@@ -254,7 +255,7 @@ export function TodayVerseCard({
         <div className={`flex flex-col gap-5 lg:col-span-7 ${study ? 'justify-start' : 'justify-between'}`}>
           {/* Sacred Sanskrit Manuscript Sanctuary (on the home page the hero card shows the verse) */}
           {!study && (
-          <div className="verse-folio relative isolate overflow-hidden rounded-2xl border border-amber-300/25 bg-[#140b06] px-5 pt-28 pb-6 text-left text-[#fffaf0] shadow-[0_22px_52px_-26px_rgba(24,11,4,0.68)] sm:px-7 sm:pt-36 sm:pb-7">
+          <div className="verse-folio relative isolate flex min-h-[420px] flex-col justify-between overflow-hidden rounded-2xl border border-amber-300/30 bg-[#140b06] p-5 text-left text-[#fffaf0] shadow-[0_24px_56px_-26px_rgba(24,11,4,0.72)] sm:min-h-[470px] sm:p-7">
             <div
               aria-hidden="true"
               data-decorative
@@ -262,42 +263,84 @@ export function TodayVerseCard({
               className="verse-sanctuary-art pointer-events-none absolute inset-0 -z-20 bg-cover bg-no-repeat"
               style={{
                 backgroundImage: 'var(--sanctuary-photo)',
-                backgroundPosition: 'var(--sanctuary-focus, 58% 34%)',
+                backgroundPosition: 'var(--sanctuary-focus, 50% 24%)',
               }}
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(16,8,3,0.14)_0%,rgba(16,8,3,0.04)_28%,rgba(16,8,3,0.52)_50%,rgba(14,7,3,0.92)_74%,rgba(11,5,2,0.97)_100%)]"
+              className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(14,7,3,0.12)_0%,rgba(14,7,3,0.02)_26%,rgba(14,7,3,0.46)_44%,rgba(14,7,3,0.88)_62%,rgba(12,6,2,0.96)_78%,rgba(10,4,1,0.99)_100%)]"
             />
-            <div className="mb-2.5 flex flex-wrap items-center gap-2 text-[11px] font-semibold">
-              <span className="inline-flex items-center rounded-md bg-[#e59a28] px-2 py-0.5 font-extrabold uppercase tracking-[0.08em] text-[#1a0e05]">
-                Daily Verse
-              </span>
-              <span lang="sa" className="font-devanagari text-[#fdf0d5]">
-                {item.scriptureTitleSanskrit} · अध्याय {item.chapterId}, श्लोक {item.verseId}
-              </span>
+            <span aria-hidden="true" className="cinemagraph-beam -z-10" />
+            <div aria-hidden="true" className="pointer-events-none absolute inset-0 rounded-2xl ring-1 ring-inset ring-amber-200/25" />
+
+            {/* Upper architectural window */}
+            <div className="relative flex min-h-[130px] items-start justify-between gap-2 sm:min-h-[165px]">
+              <p
+                lang="hi"
+                className="inline-flex items-center rounded-full border border-amber-200/25 bg-[#160a04]/75 px-3 py-1 font-devanagari text-xs font-semibold text-[#fdf0d5] backdrop-blur-md sm:text-sm"
+              >
+                {item.scriptureTitleSanskrit || item.scriptureTitle} · {coord}
+              </p>
             </div>
 
-            <p lang="sa" className="shloka-text text-[clamp(1.25rem,2.2vw,1.9rem)] font-semibold leading-[1.76] text-[#fffaf0] [text-shadow:0_2px_14px_rgba(0,0,0,0.8)]">
-              {lines.map((line, i) => (
-                <span key={i} className="verse-line block" style={{ '--i': i } as CSSProperties}>
-                  {line ? <PadaLine line={line} /> : '\u00a0'}
+            {/* Lower chiaroscuro verse & frosted explanation stage */}
+            <div className="relative mt-auto pt-3">
+              <div className="mb-2.5 flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+                <span className="inline-flex items-center gap-1.5 rounded-md bg-[#e59a28] px-2.5 py-1 font-extrabold uppercase tracking-[0.09em] text-[#1a0e05] shadow-xs">
+                  <span data-bi="en">Verse of the day</span>
+                  <span data-bi="sep" aria-hidden="true">·</span>
+                  <span lang="hi" data-bi="hi" className="font-devanagari font-bold normal-case tracking-normal">
+                    आज का श्लोक
+                  </span>
                 </span>
-              ))}
-            </p>
+                <span lang="sa" className="font-devanagari text-xs font-semibold text-[#fdf0d5]">
+                  अध्याय {item.chapterId}, श्लोक {item.verseId}
+                </span>
+              </div>
 
-            <span aria-hidden="true" className="verse-mark mt-2.5 block text-sm font-semibold text-[#f5c97b]">
-              ॥ {item.chapterId}.{item.verseId} ॥
-            </span>
-
-            {showTranslit && item.transliteration && (
-              <p
-                lang="sa-Latn"
-                className="mt-4 whitespace-pre-line border-t border-amber-100/20 pt-3 font-serif text-xs sm:text-sm italic leading-relaxed text-[#f3dec0]"
-              >
-                {item.transliteration}
+              <p lang="sa" className="shloka-text text-[clamp(1.22rem,2.1vw,1.82rem)] font-semibold leading-[1.74] text-[#fffaf0] [text-shadow:0_2px_14px_rgba(0,0,0,0.85)]">
+                {lines.map((line, i) => (
+                  <span key={i} className="verse-line block" style={{ '--i': i } as CSSProperties}>
+                    {line ? <PadaLine line={line} /> : '\u00a0'}
+                  </span>
+                ))}
               </p>
-            )}
+
+              <span aria-hidden="true" className="verse-mark mt-2 block text-sm font-semibold text-[#f5c97b]">
+                ॥ {coord} ॥
+              </span>
+
+              {showTranslit && item.transliteration && (
+                <p
+                  lang="sa-Latn"
+                  className="mt-3 whitespace-pre-line border-t border-amber-100/20 pt-3 font-serif text-xs sm:text-sm italic leading-relaxed text-[#f3dec0]"
+                >
+                  {item.transliteration}
+                </p>
+              )}
+
+              {(item.practicalTeachingHi || item.practicalTeaching) && (
+                <div className="mt-4 rounded-xl border border-amber-200/20 bg-[#160a04]/82 p-3.5 backdrop-blur-md shadow-[inset_0_1px_0_rgba(255,236,195,0.12)]">
+                  <p className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.11em] text-[#f5c97b]">
+                    <span data-bi="en">Explanation</span>
+                    <span data-bi="sep" aria-hidden="true">·</span>
+                    <span lang="hi" data-bi="hi" className="font-devanagari normal-case tracking-normal">
+                      संक्षिप्त व्याख्या
+                    </span>
+                  </p>
+                  {item.practicalTeachingHi && (
+                    <p lang="hi" className="mt-1 font-devanagari text-xs leading-[1.6] text-[#fdf0d5] sm:text-sm">
+                      {item.practicalTeachingHi}
+                    </p>
+                  )}
+                  {item.practicalTeaching && (
+                    <p className="mt-1 text-xs leading-relaxed text-[#dec8a4]">
+                      {item.practicalTeaching}
+                    </p>
+                  )}
+                </div>
+              )}
+            </div>
           </div>
           )}
 
