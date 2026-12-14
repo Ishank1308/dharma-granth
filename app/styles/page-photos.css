@@ -307,28 +307,28 @@
         url('./photos/sanctuary-granthalaya.avif') type('image/avif'),
         url('./photos/sanctuary-granthalaya.webp') type('image/webp')
     );
-    --sanctuary-focus: 58% 34%;
+    --sanctuary-focus: 50% 24%;
 }
 :root:not([data-data-saver='true']) [data-sanctuary='tapovana'] {
     --sanctuary-photo: image-set(
         url('./photos/sanctuary-tapovana.avif') type('image/avif'),
         url('./photos/sanctuary-tapovana.webp') type('image/webp')
     );
-    --sanctuary-focus: 58% 36%;
+    --sanctuary-focus: 50% 22%;
 }
 :root:not([data-data-saver='true']) [data-sanctuary='veda'] {
     --sanctuary-photo: image-set(
         url('./photos/sanctuary-veda.avif') type('image/avif'),
         url('./photos/sanctuary-veda.webp') type('image/webp')
     );
-    --sanctuary-focus: 60% 36%;
+    --sanctuary-focus: 50% 22%;
 }
 :root:not([data-data-saver='true']) [data-sanctuary='sandhya'] {
     --sanctuary-photo: image-set(
         url('./photos/sanctuary-sandhya.avif') type('image/avif'),
         url('./photos/sanctuary-sandhya.webp') type('image/webp')
     );
-    --sanctuary-focus: 64% 38%;
+    --sanctuary-focus: 50% 24%;
 }
 
 @media (forced-colors: active), print {

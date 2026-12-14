@@ -33,7 +33,34 @@ const ELEMENTS: readonly PhotoId[] = ['forest', 'dawn', 'dusk', 'stars', 'cosmos
 
 export const BHAVAS: Record<BhavaId, Bhava> = {
   // शान्त: the stillness of the forest teaching (Upanishads, Vedanta, Yoga).
-  shanta: { feeling: 'stillness', light: 'mist', fits: [...ELEMENTS, 'ashram', 'gurukul', 'manuscript'], home: ['gurukul', 'forest', 'dawn', 'stars'] },
+  shanta: {
+    feeling: 'stillness',
+    light: 'mist',
+    fits: [
+      ...ELEMENTS,
+      'ashram',
+      'gurukul',
+      'manuscript',
+      'stepwell',
+      'vishvarupa',
+      'corridor',
+      'katha-yama',
+      'mundaka-bow',
+      'prashna-pippalada',
+      'shvetashvatara-rudra',
+      'kaushitaki-prana',
+      'maitri-chariot',
+      'maha-vasudha',
+      'kaivalya-cave',
+      'amrita-drop',
+      'tejobindu-flame',
+      'jabala-kashi',
+      'niralamba-sky',
+      'muktika-library',
+      'rasayana-alchemy',
+    ],
+    home: ['gurukul', 'forest', 'dawn', 'stars'],
+  },
   // वीर: resolve on the field of dharma (Gita, Mahabharata, Vidura).
   vira: { feeling: 'resolve', light: 'dust', fits: [...ELEMENTS, 'gita-chariot', 'kurukshetra', 'vishvarupa', 'palace', 'vyasa', 'manuscript', 'ashram'], home: ['gita-chariot', 'kurukshetra'] },
   // करुण: tenderness and longing (Ramayana, Ramcharitmanas).
@@ -42,15 +69,40 @@ export const BHAVAS: Record<BhavaId, Bhava> = {
   bhakti: {
     feeling: 'devotion',
     light: 'glints',
-    fits: [...ELEMENTS, 'krishna', 'vrindavan', 'vishnu', 'vishvarupa', 'rama', 'temple', 'ashram', 'palace', 'pillar', 'kurukshetra', 'vyasa', 'manuscript', 'lanka'],
+    fits: [
+      ...ELEMENTS,
+      'krishna',
+      'vrindavan',
+      'vishnu',
+      'vishvarupa',
+      'rama',
+      'temple',
+      'ashram',
+      'palace',
+      'pillar',
+      'kurukshetra',
+      'vyasa',
+      'manuscript',
+      'lanka',
+      'palmleaf',
+      'narada-veena',
+      'vamana-umbrella',
+      'bhakti-flute',
+      'shandilya-offering',
+    ],
     home: ['krishna', 'vrindavan', 'lotus'],
   },
   // शक्ति: the fierce, protecting power of the Goddess.
-  shakti: { feeling: 'power', light: 'embers', fits: [...ELEMENTS, 'devi', 'shiva', 'temple', 'ashram', 'palace'], home: ['devi'] },
+  shakti: { feeling: 'power', light: 'embers', fits: [...ELEMENTS, 'devi', 'devi-shakti', 'markandeya-shrine', 'shiva', 'temple', 'ashram', 'palace'], home: ['devi'] },
   // शैव: awe and silence on the mountain (the Shiva texts).
-  shaiva: { feeling: 'awe', light: 'mist', fits: [...ELEMENTS, 'shiva', 'devi', 'temple', 'ashram', 'manuscript', 'lanka'], home: ['shiva', 'kailash', 'stars'] },
+  shaiva: {
+    feeling: 'awe',
+    light: 'mist',
+    fits: [...ELEMENTS, 'shiva', 'devi', 'temple', 'ashram', 'manuscript', 'lanka', 'linga-jyoti', 'kurma-churning', 'reva-narmada', 'skanda-ghat'],
+    home: ['shiva', 'kailash', 'stars'],
+  },
   // तेज: the sacred fire and the wonder of dawn (Vedas, daily rites).
-  tejas: { feeling: 'radiance', light: 'embers', fits: [...ELEMENTS, 'ashram', 'temple', 'palace'], home: ['yajna', 'dawn'] },
+  tejas: { feeling: 'radiance', light: 'embers', fits: [...ELEMENTS, 'ashram', 'temple', 'palace', 'sama-chant', 'atharva-herbs'], home: ['yajna', 'dawn'] },
   // वैराग्य: dusk, impermanence and release (Garuda Purana).
   vairagya: { feeling: 'release', light: 'none', fits: [...ELEMENTS, 'vishnu', 'temple', 'ashram', 'manuscript', 'kurukshetra'], home: ['dusk', 'lamp', 'ganga'] },
   // धर्म: the wide, lamp-lit telling of the Puranas, Smritis and Sutras. Every picture fits.
@@ -60,16 +112,61 @@ export const BHAVAS: Record<BhavaId, Bhava> = {
 /**
  * A scripture whose own pictures differ from its bhāva's: the same devotion turns to Vishnu
  * in the Vishnu Purana and to Rama in the Vinaya Patrika. `fits` narrows the bhāva's list.
+ * Every scripture leads (`home[0]`) with its own unique, vibe-matched photograph from lib/book-covers.ts.
  */
 const OWN: Record<string, { home: readonly PhotoId[]; fits?: readonly PhotoId[]; chapters?: Readonly<Record<number, PhotoId>> }> = {
   // The Gita is one conversation: its chapters keep to Krishna and Arjuna, and to the images Krishna himself names.
   bhagavadgita: { home: ['gita-chariot', 'kurukshetra'], fits: ['gita-chariot', 'kurukshetra', 'vishvarupa', 'cosmos', 'dawn', 'dusk', 'forest', 'kailash', 'lotus', 'ganga', 'stars', 'lamp', 'ocean'] },
   mahabharata: { home: ['kurukshetra', 'vyasa', 'gita-chariot'] },
-  viduraniti: { home: ['palace', 'vyasa'] },
-  vishnupurana: { home: ['vishnu', 'lotus', 'krishna'] },
-  matsyapuran: { home: ['vishnu', 'ocean', 'lotus'] },
-  vamanpuran: { home: ['vishnu', 'lotus', 'temple'] },
-  naradapuran: { home: ['vishnu', 'lotus', 'temple'] },
+  ramayana: { home: ['rama', 'ashram', 'palace'] },
+  ramcharitmanas: { home: ['ganga', 'rama', 'temple'] },
+  viduraniti: { home: ['palace', 'vyasa', 'lamp'] },
+  // Four Vedas
+  rigveda: { home: ['dawn', 'yajna', 'stars'] },
+  yajurveda: { home: ['yajna', 'dawn'] },
+  samaveda: { home: ['sama-chant', 'dawn', 'yajna'] },
+  atharvaveda: { home: ['atharva-herbs', 'yajna', 'dawn'] },
+  // Upanishads (21)
+  ishavasya: { home: ['lotus', 'dawn'] },
+  kena: { home: ['storm', 'stars', 'dawn'] },
+  katha: { home: ['katha-yama', 'dusk', 'lamp'] },
+  mundaka: { home: ['mundaka-bow', 'yajna', 'forest'] },
+  mandukya: { home: ['stars', 'cosmos'] },
+  prashna: { home: ['prashna-pippalada', 'ashram', 'stars'] },
+  taittiriya: { home: ['stepwell', 'gurukul', 'dawn'] },
+  chandogya: { home: ['forest', 'gurukul', 'dawn'] },
+  brihadaranyaka: { home: ['ashram', 'forest', 'yajna'] },
+  shvetashvatara: { home: ['shvetashvatara-rudra', 'kailash', 'yogi'] },
+  aitareya: { home: ['vishvarupa', 'cosmos', 'dawn'] },
+  kaushitaki: { home: ['kaushitaki-prana', 'stars', 'ganga'] },
+  maitri: { home: ['maitri-chariot', 'forest', 'ashram'] },
+  mahanarayana: { home: ['corridor', 'yajna', 'temple'] },
+  mahaupanishad: { home: ['maha-vasudha', 'dawn', 'cosmos'] },
+  kaivalya: { home: ['kaivalya-cave', 'yogi', 'kailash'] },
+  amritabindu: { home: ['amrita-drop', 'lotus', 'stars'] },
+  tejobindu: { home: ['tejobindu-flame', 'lamp', 'stars'] },
+  jabala: { home: ['jabala-kashi', 'ganga', 'dusk'] },
+  niralamba: { home: ['niralamba-sky', 'kailash', 'cosmos'] },
+  muktika: { home: ['muktika-library', 'manuscript', 'rama'] },
+  // Puranas (19)
+  vishnupurana: { home: ['vishnu', 'lotus', 'ocean'] },
+  shivpurana: { home: ['shiva', 'kailash', 'temple'] },
+  bhagavatapurana: { home: ['krishna', 'vrindavan', 'vishnu'] },
+  devibhagavat: { home: ['devi-shakti', 'devi', 'lotus'] },
+  garudpurana: { home: ['dusk', 'vishnu', 'lamp', 'ganga'] },
+  agnipuran: { home: ['agni-sanctum', 'yajna', 'temple'] },
+  brahmapuran: { home: ['brahma-sunrise', 'cosmos', 'dawn'] },
+  brahmandpuran: { home: ['cosmos', 'stars', 'devi'] },
+  markandeypuran: { home: ['markandeya-shrine', 'devi', 'ashram'] },
+  harivanshpuran: { home: ['vrindavan', 'krishna', 'vishnu'] },
+  narasimhapuran: { home: ['pillar', 'vishnu', 'lotus'] },
+  naradapuran: { home: ['narada-veena', 'temple', 'vishnu'] },
+  matsyapuran: { home: ['ocean', 'vishnu', 'lotus'] },
+  lingapuran: { home: ['linga-jyoti', 'shiva', 'kailash'] },
+  kurmapuran: { home: ['kurma-churning', 'ocean', 'shiva'] },
+  vamanpuran: { home: ['vamana-umbrella', 'vishnu', 'temple'] },
+  vayupuran: { home: ['reva-narmada', 'ganga', 'kailash'] },
+  skandapuran: { home: ['skanda-ghat', 'shiva', 'ganga'] },
   // Every chapter's picture is chosen by hand from what the chapter tells (35 adhyayas in 3 amshas).
   // 'storm' is Indra on Airavata, so it is not used here.
   kalkipuran: {
@@ -112,15 +209,20 @@ const OWN: Record<string, { home: readonly PhotoId[]; fits?: readonly PhotoId[];
       35: 'kalki', // the fruit of hearing the Purana
     },
   },
-  narasimhapuran: { home: ['pillar', 'vishnu', 'lotus'] },
-  garudpurana: { home: ['dusk', 'vishnu', 'lamp', 'ganga'] },
+  // Vedanta, Sutras, Shakta, Smriti, Tantra & Stotra (12)
+  vivekchudamani: { home: ['gurukul', 'forest', 'dawn'] },
+  brahmasutra: { home: ['vyasa', 'gurukul', 'manuscript'] },
+  yogasutra: { home: ['yogi', 'dawn', 'stars', 'forest'] },
+  naradabhaktisutra: { home: ['bhakti-flute', 'vrindavan', 'lamp'] },
+  shandilyabhaktisutra: { home: ['shandilya-offering', 'lamp', 'lotus'] },
+  durgasaptashati: { home: ['devi'] },
+  manusmriti: { home: ['manuscript', 'yajna', 'palace'] },
+  nityakarmakriya: { home: ['lamp', 'yajna', 'dawn'] },
+  shivasamhita: { home: ['kailash', 'yogi', 'shiva'] },
+  yogarasayanam: { home: ['rasayana-alchemy', 'dawn', 'stars', 'forest'] },
   // Tulsidas's petition to Rama: the temple photographs give way to Rama himself.
-  vinayapatrika: { home: ['rama', 'lamp', 'rama', 'temple'], fits: ['rama', 'lotus', 'lamp', 'ganga', 'dawn'] },
-  // One-chapter Upanishads keep the picture of their own teaching.
-  ishavasya: { home: ['dawn'] },
-  mandukya: { home: ['stars'] },
-  yogasutra: { home: ['dawn', 'stars', 'forest'] },
-  yogarasayanam: { home: ['dawn', 'stars', 'forest'] },
+  vinayapatrika: { home: ['temple', 'rama', 'lamp', 'rama'], fits: ['rama', 'lotus', 'lamp', 'ganga', 'dawn', 'temple'] },
+  bhaktamal: { home: ['palmleaf', 'manuscript', 'temple'] },
 };
 
 const BY_CATEGORY: Record<ScriptureCategory, BhavaId> = {

@@ -9,8 +9,8 @@ const CASES: [path: string, bhava: string, photo: RegExp][] = [
   ['/scripture/bhagavadgita/chapter/3/', 'vira', /^(gita-chariot|kurukshetra)$/],
   // A battle painting stood behind this Upanishad section.
   ['/scripture/chandogya/chapter/5/', 'shanta', /^(gurukul|forest|dawn|stars)$/],
-  // No picture at all before.
-  ['/scripture/tejobindu/chapter/1/', 'shanta', /^(gurukul|forest|dawn|stars)$/],
+  // Unique scripture-specific sanctuary picture for Tejobindu.
+  ['/scripture/tejobindu/chapter/1/', 'shanta', /^tejobindu-flame$/],
   ['/scripture/durgasaptashati/chapter/2/', 'shakti', /^devi$/],
 ];
 
