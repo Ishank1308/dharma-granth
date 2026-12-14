@@ -31,6 +31,8 @@ interface Kala {
   hi: string;
   en: string;
   color: string;
+  /** Deeper shade (>= 5:1 WCAG AA contrast against white text) for filled status pills. */
+  badgeColor: string;
   practiceHi: string;
   practiceEn: string;
   href: string;
@@ -38,25 +40,25 @@ interface Kala {
 
 const KALAS: Record<KalaId, Kala> = {
   brahma: {
-    id: 'brahma', hi: 'ब्रह्म मुहूर्त', en: 'Brahma muhurta', color: '#6366f1',
+    id: 'brahma', hi: 'ब्रह्म मुहूर्त', en: 'Brahma muhurta', color: '#6366f1', badgeColor: '#4f46e5',
     practiceHi: 'शान्त बैठकर ध्यान करें — मन इस समय सबसे स्थिर रहता है।',
     practiceEn: 'Sit quietly for meditation; the mind is at its stillest.',
     href: '#practice-meditation',
   },
   pratah: {
-    id: 'pratah', hi: 'प्रातः सन्ध्या', en: 'Dawn sandhya', color: '#f59e0b',
+    id: 'pratah', hi: 'प्रातः सन्ध्या', en: 'Dawn sandhya', color: '#f59e0b', badgeColor: '#b45309',
     practiceHi: 'सूर्य की ओर मुख करके जप करें।',
     practiceEn: 'Face the rising sun and begin your japa.',
     href: '#practice-japa',
   },
   madhyahna: {
-    id: 'madhyahna', hi: 'मध्याह्न सन्ध्या', en: 'Midday sandhya', color: '#ea580c',
+    id: 'madhyahna', hi: 'मध्याह्न सन्ध्या', en: 'Midday sandhya', color: '#ea580c', badgeColor: '#c2410c',
     practiceHi: 'काम के बीच कुछ क्षण रुकें और श्वास को सम करें।',
     practiceEn: 'Pause your work and even out the breath for a few minutes.',
     href: '#practice-pranayama',
   },
   sayam: {
-    id: 'sayam', hi: 'सायं सन्ध्या', en: 'Dusk sandhya', color: '#db2777',
+    id: 'sayam', hi: 'सायं सन्ध्या', en: 'Dusk sandhya', color: '#db2777', badgeColor: '#be123c',
     practiceHi: 'दीप जलाएँ और दिन भर के लिए कृतज्ञता व्यक्त करें।',
     practiceEn: 'Light a lamp and give thanks for the day.',
     href: '#practice-meditation',
@@ -269,7 +271,7 @@ export function SandhyaKala() {
                 <p className="flex flex-wrap items-baseline gap-x-2">
                   <span
                     className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-caption-2 font-semibold text-white"
-                    style={{ backgroundColor: focus.color }}
+                    style={{ backgroundColor: focus.badgeColor, color: '#ffffff' }}
                   >
                     <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-current motion-safe:animate-pulse" />
                     <span lang="hi" className="font-devanagari">{current ? 'अभी' : 'अगला'}</span>
