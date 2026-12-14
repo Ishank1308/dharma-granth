@@ -56,7 +56,7 @@ const verseHref = (s: { scriptureId: string; chapterId?: number; verseId: number
 
 function Section({ id, title, titleHi, children }: { id: string; title: string; titleHi: string; children: ReactNode }) {
   return (
-    <section aria-labelledby={id} className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
+    <section aria-labelledby={id} className="apple-card rounded-2xl border p-5">
       <h2 id={id} className="font-serif text-xl font-bold text-dharma-text"><span data-bi="en">{title}</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari text-base font-normal text-dharma-muted">{titleHi}</span></h2>
       <div className="mt-3 text-sm">{children}</div>
     </section>
@@ -243,7 +243,7 @@ export function DeskClient() {
       {msg && <p role="status" aria-live="polite" className="rounded-lg bg-sky-50 px-3 py-2 text-sm text-sky-950 dark:bg-sky-950/30 dark:text-sky-100">{msg}</p>}
 
       {locked ? (
-        <section aria-labelledby="lock-h" className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
+        <section aria-labelledby="lock-h" className="apple-card rounded-2xl border p-5">
           <h2 id="lock-h" className="flex items-center gap-2 font-serif text-xl font-bold text-dharma-text"><Lock className="h-5 w-5" aria-hidden="true" /> Enter your PIN</h2>
           <form onSubmit={(e) => { e.preventDefault(); void unlock(); }} className="mt-3 flex flex-wrap items-end gap-2">
             <label className="text-sm font-semibold text-dharma-muted">PIN

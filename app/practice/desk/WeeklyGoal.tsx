@@ -35,7 +35,7 @@ export function WeeklyGoal() {
   if (!ready) return null;
 
   return (
-    <section aria-labelledby="week-goal" className="rounded-2xl border border-dharma-border bg-dharma-card p-5">
+    <section aria-labelledby="week-goal" className="apple-card rounded-2xl p-5">
       <h2 id="week-goal" className="font-serif text-xl font-bold text-dharma-text">
         <span lang="hi" className="font-devanagari">इस सप्ताह का लक्ष्य</span>
       </h2>

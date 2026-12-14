@@ -199,8 +199,8 @@ export function DailyBhava() {
               onClick={() => update(active ? null : { id: b.id, kept: false })}
               className={`group relative flex min-h-[52px] items-center gap-2.5 rounded-2xl border px-3 py-2 text-left transition-all duration-fast ease-standard active:scale-[0.98] motion-reduce:active:scale-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dharma-saffron focus-visible:ring-offset-2 ${
                 active
-                  ? 'border-transparent bg-dharma-bg shadow-raised'
-                  : 'border-dharma-border bg-dharma-bg/40 hover:-translate-y-px hover:border-dharma-text/20 motion-reduce:hover:translate-y-0'
+                  ? 'glass-pill border-transparent shadow-raised'
+                  : 'glass-pill hover:-translate-y-px hover:border-dharma-text/20 motion-reduce:hover:translate-y-0'
               }`}
               style={active ? { boxShadow: `0 0 0 2px ${b.tint}` } : undefined}
             >
@@ -230,7 +230,7 @@ export function DailyBhava() {
               animate={{ opacity: 1, y: 0 }}
               exit={reduce ? { opacity: 0 } : { opacity: 0, y: -6 }}
               transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
-              className="mt-4 rounded-2xl border-l-4 bg-dharma-bg/70 p-4"
+              className="glass-card mt-4 rounded-2xl border border-l-4 p-4"
               style={{ borderLeftColor: current.tint }}
             >
               <p lang="hi" className="font-devanagari text-body leading-relaxed text-dharma-text">{current.promptHi}</p>
@@ -242,7 +242,7 @@ export function DailyBhava() {
                   aria-pressed={entry.kept}
                   onClick={() => update({ ...entry, kept: !entry.kept })}
                   className={`inline-flex min-h-[44px] items-center gap-2 rounded-full px-4 text-footnote font-semibold transition-colors duration-fast ease-standard focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dharma-saffron focus-visible:ring-offset-2 ${
-                    entry.kept ? 'text-white shadow-xs' : 'border border-dharma-border bg-dharma-card text-dharma-text hover:border-dharma-text/25'
+                    entry.kept ? 'text-white shadow-xs' : 'glass-pill border text-dharma-text hover:border-dharma-text/25'
                   }`}
                   style={entry.kept ? { backgroundColor: current.tint } : undefined}
                 >
