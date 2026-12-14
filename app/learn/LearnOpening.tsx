@@ -127,7 +127,14 @@ export function LearnOpening({
 
         {WAYS.map(({ tile, href, en, hi, sub, Icon, chip }) => (
           <BentoCell key={href} tile={tile}>
-            <Link href={href} style={{ '--chip': chip } as CSSProperties} className="apple-card bento-tile">
+            <Link href={href} style={{ '--chip': chip } as CSSProperties} className="apple-card bento-tile group relative isolate overflow-hidden">
+              {/* Quiet oversized icon in the corner, drifting up on hover */}
+              <Icon
+                aria-hidden="true"
+                strokeWidth={1.25}
+                className="pointer-events-none absolute -bottom-5 -right-5 -z-10 h-28 w-28 opacity-[0.08] transition-transform duration-deliberate ease-out-soft group-hover:-translate-y-1 group-hover:-rotate-6 motion-reduce:transform-none"
+                style={{ color: chip }}
+              />
               <span className="apple-tint-chip" aria-hidden="true">
                 <Icon className="h-4 w-4" />
               </span>
@@ -136,6 +143,7 @@ export function LearnOpening({
                 <span lang="hi" className="block font-devanagari text-footnote text-dharma-muted">{hi}</span>{' '}
                 <span className={`mt-1 text-[14px] leading-snug text-dharma-muted ${tile === 'tall' ? 'block' : 'hidden sm:block'}`}>{sub}</span>
               </span>
+              {tile === 'tall' && <JourneyPath chip={chip} />}
               {tile === 'tall' && (
                 <span className="mt-auto pt-3 text-footnote font-medium text-dharma-saffron">
                   <span data-bi="en">Explore journeys</span>
@@ -153,19 +161,55 @@ export function LearnOpening({
       <ul className="mt-3 grid grid-cols-1 gap-3 md:mt-4 md:gap-4">
         {REFERENCE.map(({ href, en, hi, sub, Icon, chip }) => (
           <li key={href}>
-            <Link href={href} style={{ '--chip': chip } as CSSProperties} className="apple-card flex min-h-[60px] items-center gap-3 px-4 py-3">
+            <Link href={href} style={{ '--chip': chip } as CSSProperties} className="apple-card group flex min-h-[60px] items-center gap-3 px-4 py-3">
               <span className="apple-tint-chip" aria-hidden="true">
                 <Icon className="h-4 w-4" />
               </span>
-              <span className="min-w-0 leading-tight">
+              <span className="min-w-0 flex-1 leading-tight">
                 <span className="block text-subhead font-semibold tracking-[-0.01em] text-dharma-text">{en}</span>{' '}
                 <span lang="hi" className="block font-devanagari text-footnote text-dharma-muted">{hi}</span>{' '}
                 <span className="mt-0.5 hidden text-footnote text-dharma-muted sm:block">{sub}</span>
+              </span>
+              <span
+                aria-hidden="true"
+                className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-dharma-border text-dharma-muted transition-all duration-standard ease-standard group-hover:translate-x-0.5 group-hover:border-transparent group-hover:bg-dharma-saffron group-hover:text-white dark:group-hover:text-black"
+              >
+                ›
               </span>
             </Link>
           </li>
         ))}
       </ul>
     </section>
+  );
+}
+
+/**
+ * A seven-stop path in the Guided journeys tile: the first stop lit, the rest waiting, joined by
+ * a dashed line. Decorative only (the tile's own text says what it is); the stops warm in turn on
+ * hover, and stay still under reduced motion.
+ */
+function JourneyPath({ chip }: { chip: string }) {
+  return (
+    <span aria-hidden="true" className="relative mt-5 block w-full max-w-[15rem]">
+      <span className="absolute inset-x-2 top-1/2 h-px -translate-y-1/2 border-t border-dashed border-dharma-text/20" />
+      <span className="relative flex items-center justify-between">
+        {Array.from({ length: 7 }, (_, i) => (
+          <span
+            key={i}
+            className={`flex items-center justify-center rounded-full transition-transform duration-standard ease-spring motion-reduce:transition-none ${
+              i === 0 ? 'h-5 w-5 text-white shadow-xs' : 'h-2.5 w-2.5 border border-dharma-text/20 bg-dharma-card group-hover:scale-125'
+            }`}
+            style={i === 0 ? { backgroundColor: chip } : { transitionDelay: `${i * 40}ms` }}
+          >
+            {i === 0 && <Flame className="h-3 w-3" />}
+          </span>
+        ))}
+      </span>
+      <span className="mt-1.5 flex justify-between text-caption-2 tabular-nums text-dharma-muted">
+        <span lang="hi" className="font-devanagari">दिन 1</span>
+        <span lang="hi" className="font-devanagari">दिन 7</span>
+      </span>
+    </span>
   );
 }

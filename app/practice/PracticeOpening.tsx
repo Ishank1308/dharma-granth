@@ -34,6 +34,8 @@ interface Today {
   /** What each practice shows on the right of its row; empty when not done today. */
   done: Record<TodayPracticeId, string>;
   saved: number;
+  /** Gita Sankalpa: whether a resolve is running, and the chapters read in this cycle (1..18). */
+  sankalpa: { active: boolean; chapters: number[] };
 }
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
@@ -51,6 +53,9 @@ function readToday(): Today {
   const meditation = parseStored<{ history?: Record<string, number> }>(get('dharma.practice.meditation'), {});
   const pranayama = parseStored(get('dharma.practice.pranayama'), { date: '', cyclesToday: 0 });
   const saved = parseStored<unknown[]>(get('dharma.bookmarkedVerses'), []);
+  // Read the Sankalpa key directly (same key as lib/gita-sankalpa) so this tile does not pull in
+  // the 18-chapter metadata bundle.
+  const sankalpa = parseStored<{ isActive?: boolean; cycleChapters?: unknown[] }>(get('dharma.gita.sankalpa.v1'), {});
 
   const beads = japa.date === day ? Number(japa.count) || 0 : 0;
   const malas = japa.date === day ? Number(japa.rounds) || 0 : 0;
@@ -64,6 +69,12 @@ function readToday(): Today {
       pranayama: breaths > 0 ? plural(breaths, 'round', 'rounds') : '',
     },
     saved: saved.length,
+    sankalpa: {
+      active: sankalpa.isActive === true,
+      chapters: Array.isArray(sankalpa.cycleChapters)
+        ? sankalpa.cycleChapters.filter((n): n is number => typeof n === 'number' && n >= 1 && n <= 18)
+        : [],
+    },
   };
 }
 
@@ -155,10 +166,15 @@ export function PracticeOpening({ active }: { active: (id: TodayPracticeId) => b
 
       {MY_SPACE.map(({ tile: size, href, hi, en, sub, Icon }) => (
         <BentoCell key={href} tile={size}>
-          <Link href={href} className="apple-card bento-tile">
+          <Link href={href} className="apple-card bento-tile group relative isolate overflow-hidden">
             <span className="apple-tint-chip" aria-hidden="true">
               <Icon className="h-4 w-4" />
             </span>
+            {href === '/practice/gita-sankalpa/' ? (
+              <SankalpaStrip chapters={today?.sankalpa.chapters ?? []} active={today?.sankalpa.active ?? false} />
+            ) : (
+              <SavedStack count={today?.saved ?? 0} />
+            )}
             <span className="mt-auto min-w-0 pt-2 text-subhead font-semibold tracking-[-0.01em] text-dharma-text leading-tight sm:text-body">
               <span data-bi="en" className="block">{en}</span>{' '}
               <span lang="hi" data-bi="hi" data-bi-lead className="block font-devanagari text-footnote font-normal text-dharma-muted">{hi}</span>
@@ -172,5 +188,59 @@ export function PracticeOpening({ active }: { active: (id: TodayPracticeId) => b
         </BentoCell>
       ))}
     </Bento>
+  );
+}
+
+/**
+ * Eighteen small cells, one per Gita chapter, in the tile's quiet top-right corner. Cells read in
+ * the current Sankalpa cycle fill; before a resolve is taken they sit as an empty outline.
+ */
+function SankalpaStrip({ chapters, active }: { chapters: number[]; active: boolean }) {
+  const read = new Set(chapters);
+  return (
+    <span className="pointer-events-none absolute right-4 top-4 flex flex-col items-end gap-1.5">
+      <span aria-hidden="true" className="grid grid-cols-9 gap-1">
+        {Array.from({ length: 18 }, (_, i) => {
+          const filled = read.has(i + 1);
+          return (
+            <span
+              key={i}
+              className={`h-2.5 w-2.5 rounded-[3px] transition-colors duration-standard ease-standard ${
+                filled ? 'bg-dharma-saffron' : active ? 'bg-dharma-text/10' : 'border border-dharma-text/15'
+              }`}
+              style={filled ? { transitionDelay: `${i * 20}ms` } : undefined}
+            />
+          );
+        })}
+      </span>
+      <span className="text-caption-2 tabular-nums text-dharma-muted">
+        {active ? (
+          <>
+            <span aria-hidden="true">{read.size}/18</span>
+            <span className="sr-only">{`${read.size} of 18 chapters read in this cycle`}</span>
+          </>
+        ) : (
+          <span aria-hidden="true">18 अध्याय</span>
+        )}
+      </span>
+    </span>
+  );
+}
+
+/** Three fanned verse cards that spread a little on hover; the top one carries a ॥ mark.
+ *  Once a verse is saved, the top card takes a saffron edge. */
+function SavedStack({ count }: { count: number }) {
+  const base =
+    'absolute inset-0 rounded-lg border border-dharma-border/80 bg-dharma-card shadow-xs transition-transform duration-standard ease-out-soft motion-reduce:transition-none';
+  return (
+    <span aria-hidden="true" className="pointer-events-none absolute right-5 top-4 h-12 w-10">
+      <span className={`${base} rotate-[-10deg] opacity-60 group-hover:-translate-x-1.5 group-hover:rotate-[-16deg]`} />
+      <span className={`${base} rotate-[6deg] opacity-80 group-hover:translate-x-1.5 group-hover:rotate-[12deg]`} />
+      <span className={`${base} flex flex-col items-center justify-center gap-1 group-hover:-translate-y-1 ${count > 0 ? 'border-saffron-500/40' : ''}`}>
+        <span lang="sa" className="font-devanagari text-xs leading-none text-dharma-saffron">॥</span>
+        <span className="h-0.5 w-5 rounded-full bg-dharma-text/10" />
+        <span className="h-0.5 w-3.5 rounded-full bg-dharma-text/10" />
+      </span>
+    </span>
   );
 }

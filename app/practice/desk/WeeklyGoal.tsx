@@ -44,22 +44,36 @@ export function WeeklyGoal() {
           ? 'इस सप्ताह का लक्ष्य पूरा हुआ।'
           : `इस सप्ताह का लक्ष्य: ${goal} दिन। अभी ${active} दिन।`}
       </p>
+      {/* Quiet progress track: how far this week has come toward the reader's own goal. */}
+      <div aria-hidden="true" className="mt-3 h-1.5 overflow-hidden rounded-full bg-dharma-text/[0.06]">
+        <div
+          className="h-full origin-left rounded-full bg-gradient-to-r from-saffron-500 to-amber-500 transition-transform duration-base ease-out-soft"
+          style={{ transform: `scaleX(${Math.min(1, active / goal)})` }}
+        />
+      </div>
       <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label="Days to read this week">
-        {DAYS.map((day) => (
-          <button
-            key={day}
-            type="button"
-            onClick={() => choose(day)}
-            aria-pressed={day === goal}
-            className={`min-h-[44px] min-w-[44px] rounded-xl border px-3 text-sm font-semibold ${
-              day === goal
-                ? 'border-saffron-600 bg-dharma-bg text-dharma-text'
-                : 'border-dharma-border bg-dharma-card text-dharma-text-secondary'
-            }`}
-          >
-            {day}
-          </button>
-        ))}
+        {DAYS.map((day) => {
+          const reached = day <= active;
+          return (
+            <button
+              key={day}
+              type="button"
+              onClick={() => choose(day)}
+              aria-pressed={day === goal}
+              className={`relative min-h-[44px] min-w-[44px] rounded-xl border px-3 text-sm font-semibold tabular-nums transition-colors duration-fast ease-standard focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dharma-saffron focus-visible:ring-offset-2 ${
+                day === goal
+                  ? 'border-saffron-600 bg-saffron-500/10 text-dharma-text shadow-xs'
+                  : 'border-dharma-border bg-dharma-card text-dharma-text-secondary hover:border-saffron-400 hover:text-dharma-text'
+              }`}
+            >
+              {day}
+              {/* A small dot under each day already practised this week. */}
+              {reached && (
+                <span aria-hidden="true" className="absolute bottom-1.5 left-1/2 h-1 w-1 -translate-x-1/2 rounded-full bg-saffron-600" />
+              )}
+            </button>
+          );
+        })}
       </div>
     </section>
   );
