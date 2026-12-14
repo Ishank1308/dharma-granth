@@ -326,7 +326,7 @@ export function DeskClient() {
               <ul className="space-y-2">
                 {activeJourneys.map((j) => (
                   <li key={j.id} className="flex items-center gap-2 rounded-xl border border-dharma-border p-2">
-                    <Link href={`/learn/journeys/${j.id}`} className="min-w-0 flex-1">
+                    <Link href={`/learn/journeys/${j.id}/`} className="min-w-0 flex-1">
                       <span className="font-semibold text-dharma-text">{j.title}</span>
                       <span className="block text-dharma-muted">You have completed {(journeyProgress[j.id] ?? []).length} of {j.lessons.length} readings.</span>
                     </Link>

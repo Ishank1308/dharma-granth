@@ -440,7 +440,7 @@ export function ScriptureLibraryClient({
                 <span data-bi="en">Filters</span> <span lang="hi" data-bi="hi" data-bi-lead className="ml-1 font-devanagari text-sm font-normal text-dharma-muted">फ़िल्टर</span>
               </h2>
               {activeCount > 0 && (
-                <button type="button" onClick={clearFilters} className="focus-ring min-h-[36px] rounded px-2 text-footnote text-dharma-saffron hover:underline">
+                <button type="button" onClick={clearFilters} className="focus-ring min-h-[44px] rounded px-2 text-footnote text-dharma-saffron hover:underline">
                   Clear all
                 </button>
               )}
@@ -527,8 +527,8 @@ export function ScriptureLibraryClient({
                   className="apple-card focus-ring group flex items-center justify-between gap-4 border border-dharma-saffron/35 p-4 transition hover:border-dharma-saffron/70"
                 >
                   <div className="min-w-0">
-                    <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-dharma-saffron">
-                      <span>Exact reference</span>{' '}
+                    <p className="text-[11px] font-bold text-dharma-saffron">
+                      <span className="uppercase tracking-[0.14em]">Exact reference</span>{' '}
                       <span aria-hidden="true">·</span>{' '}
                       <span lang="hi" className="font-devanagari">सीधा श्लोक</span>
                     </p>
@@ -539,7 +539,7 @@ export function ScriptureLibraryClient({
                       {directCitation.subtitle}
                     </p>
                   </div>
-                  <span className="inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-full bg-dharma-saffron px-3.5 py-2 text-xs font-bold text-dharma-bg shadow-xs transition group-hover:translate-x-0.5">
+                  <span className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-full bg-dharma-saffron px-3.5 py-2 text-xs font-bold text-dharma-bg shadow-xs transition group-hover:translate-x-0.5">
                     <span>Open</span>
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </span>

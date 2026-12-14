@@ -24,6 +24,9 @@ export default function GlobalError({
   if (isChunkLoadError(error) && (canAttemptChunkReload() || isChunkReloadInProgress())) {
     return (
       <html lang="hi">
+        <head>
+          <meta name="robots" content="noindex, nofollow" />
+        </head>
         <body style={{ margin: 0, minHeight: '100vh', display: 'grid', placeItems: 'center', background: '#fdfbf7', color: '#2d2a26', fontFamily: 'Arial, sans-serif' }}>
           <main role="status" aria-live="polite" style={{ padding: 24, textAlign: 'center' }}>
             <p>नवीनतम पृष्ठ लोड हो रहा है…</p>

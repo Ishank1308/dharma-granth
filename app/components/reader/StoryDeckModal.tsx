@@ -194,27 +194,32 @@ export function StoryDeckModal({ isOpen, onClose, data, onOpenShare }: Props) {
                 type="button"
                 onClick={onClose}
                 aria-label="कथा डेक बंद करें"
-                className="min-h-[44px] min-w-[44px] rounded-full flex items-center justify-center text-stone-300 hover:text-white hover:bg-white/10 transition"
+                className="focus-ring min-h-[44px] min-w-[44px] rounded-full flex items-center justify-center text-stone-300 hover:text-white hover:bg-white/10 transition"
               >
                 <X className="w-4 h-4" aria-hidden="true" />
               </button>
             </div>
 
             {/* 5-Segment Story Progress Bar */}
-            <div className="grid gap-1.5 h-1" style={{ gridTemplateColumns: `repeat(${TOTAL_CARDS}, minmax(0, 1fr))` }}>
+            <div className="grid gap-1.5" style={{ gridTemplateColumns: `repeat(${TOTAL_CARDS}, minmax(0, 1fr))` }}>
               {Array.from({ length: TOTAL_CARDS }).map((_, idx) => (
                 <button
                   key={idx}
                   type="button"
                   onClick={() => setCurrentCard(idx)}
                   aria-label={`कार्ड ${idx + 1} पर जाएँ`}
-                  className={`h-full rounded-full transition-all duration-standard ${idx === currentCard
-                    ? 'bg-saffron-500 shadow-sm'
-                    : idx < currentCard
-                      ? 'bg-amber-400/60'
-                      : 'bg-white/15'
-                    }`}
-                />
+                  className="focus-ring flex min-h-[36px] items-center rounded"
+                >
+                  <span
+                    aria-hidden="true"
+                    className={`block h-1 w-full rounded-full transition-all duration-standard ${idx === currentCard
+                      ? 'bg-saffron-500 shadow-sm'
+                      : idx < currentCard
+                        ? 'bg-amber-400/60'
+                        : 'bg-white/15'
+                      }`}
+                  />
+                </button>
               ))}
             </div>
           </div>
@@ -417,10 +422,10 @@ export function StoryDeckModal({ isOpen, onClose, data, onOpenShare }: Props) {
                     {data.chapterHref && (
                       <a
                         href={data.chapterHref}
-                        className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-saffron-600 hover:bg-saffron-500 text-white text-xs font-bold transition shadow"
+                        className="focus-ring flex-1 inline-flex min-h-[44px] items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-saffron-600 hover:bg-saffron-500 text-white text-xs font-bold transition shadow"
                       >
-                        <BookOpen className="w-3.5 h-3.5" />
-                        <span>पूरा अध्याय पढ़ें</span>
+                        <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
+                        <span lang="hi" className="font-devanagari">पूरा अध्याय पढ़ें</span>
                       </a>
                     )}
 
@@ -428,11 +433,11 @@ export function StoryDeckModal({ isOpen, onClose, data, onOpenShare }: Props) {
                       <button
                         type="button"
                         onClick={onOpenShare}
-                        className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl border border-stone-600 text-stone-200 hover:bg-white/10 text-xs font-bold transition"
+                        className="focus-ring inline-flex min-h-[44px] items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl border border-stone-600 text-stone-200 hover:bg-white/10 text-xs font-bold transition"
                         title="पत्रिका कोट शेयर करें"
                       >
-                        <Share2 className="w-3.5 h-3.5" />
-                        <span className="hidden sm:inline">पत्रिका</span>
+                        <Share2 className="w-3.5 h-3.5" aria-hidden="true" />
+                        <span lang="hi" className="hidden font-devanagari sm:inline">पत्रिका</span>
                       </button>
                     )}
                   </div>
@@ -447,9 +452,10 @@ export function StoryDeckModal({ isOpen, onClose, data, onOpenShare }: Props) {
               type="button"
               onClick={handlePrev}
               disabled={currentCard === 0}
-              className="inline-flex items-center gap-1 px-3 py-2 rounded-xl text-xs font-semibold text-stone-300 hover:text-white disabled:opacity-30 disabled:pointer-events-none transition cursor-pointer"
+              className="focus-ring inline-flex min-h-[44px] items-center gap-1 px-3 py-2 rounded-xl text-xs font-semibold text-stone-300 hover:text-white disabled:opacity-30 disabled:pointer-events-none transition cursor-pointer"
             >
-              <ChevronLeft className="w-4 h-4" /> पिछला
+              <ChevronLeft className="w-4 h-4" aria-hidden="true" />{' '}
+              <span lang="hi" className="font-devanagari">पिछला</span>
             </button>
 
             <span className="text-xs text-stone-400 font-mono">
@@ -460,17 +466,19 @@ export function StoryDeckModal({ isOpen, onClose, data, onOpenShare }: Props) {
               <button
                 type="button"
                 onClick={handleNext}
-                className="inline-flex items-center gap-1 px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-bold transition cursor-pointer"
+                className="focus-ring inline-flex min-h-[44px] items-center gap-1 px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-bold transition cursor-pointer"
               >
-                आगे बढ़ें <ChevronRight className="w-4 h-4" />
+                <span lang="hi" className="font-devanagari">आगे बढ़ें</span>{' '}
+                <ChevronRight className="w-4 h-4" aria-hidden="true" />
               </button>
             ) : (
               <button
                 type="button"
                 onClick={onClose}
-                className="inline-flex items-center gap-1 px-4 py-2 rounded-xl bg-saffron-600 hover:bg-saffron-500 text-white text-xs font-bold transition cursor-pointer"
+                className="focus-ring inline-flex min-h-[44px] items-center gap-1 px-4 py-2 rounded-xl bg-saffron-600 hover:bg-saffron-500 text-white text-xs font-bold transition cursor-pointer"
               >
-                समाप्त <Check className="w-4 h-4" />
+                <span lang="hi" className="font-devanagari">समाप्त</span>{' '}
+                <Check className="w-4 h-4" aria-hidden="true" />
               </button>
             )}
           </div>

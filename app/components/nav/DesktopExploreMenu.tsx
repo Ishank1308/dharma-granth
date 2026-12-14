@@ -145,9 +145,9 @@ export function DesktopExploreMenu({
                   key={item.href}
                   href={item.href}
                   onClick={() => setDiscoverOpen(false)}
-                  className="inline-flex min-h-[32px] items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold text-dharma-muted transition hover:bg-dharma-bg hover:text-saffron-700 dark:hover:text-saffron-300"
+                  className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-semibold text-dharma-muted transition hover:bg-dharma-bg hover:text-saffron-700 dark:hover:text-saffron-300"
                 >
-                  <span data-bi="en">{item.labelEn}</span>
+                  <span data-bi="en">{item.labelEn}</span>{' '}
                   <span lang="hi" data-bi="hi" className="font-devanagari font-normal">{item.label}</span>
                 </Link>
               ))}

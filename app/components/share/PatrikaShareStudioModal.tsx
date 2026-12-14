@@ -19,6 +19,7 @@ import {
   Send,
 } from 'lucide-react';
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring } from 'framer-motion';
+import { useAccessibleModal } from '@/lib/useAccessibleModal';
 import { triggerTactileFeedback } from '@/lib/haptics-lazy';
 import { SHARE_CARD_SIZE, VerseShareCard, type ShareCardFit, type ShareCardTone } from './VerseShareCard';
 
@@ -61,6 +62,7 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
   const [busy, setBusy] = useState(false);
   const [exportError, setExportError] = useState('');
   const dialogRef = useRef<HTMLDivElement>(null);
+  const copyTimerRef = useRef<number | null>(null);
   const [copied, setCopied] = useState(false);
   const reduce = useReducedMotion();
   const cardRef = useRef<HTMLDivElement>(null);
@@ -93,29 +95,20 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
     coreShift: true,
   });
 
-  // Close on Escape
-  useEffect(() => {
-    function handleKeyDown(e: KeyboardEvent) {
-      if (e.key === 'Escape' && isOpen) onClose();
-    }
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isOpen, onClose]);
+  useAccessibleModal(isOpen, dialogRef, onClose);
 
-  // Move focus into the dialog, lock page scroll behind it, and give focus back on close.
+  // Capture photo token and clean up copy timer.
   useEffect(() => {
     if (!isOpen) return;
     const previous = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     setPhoto(previous?.closest('[data-photo]')?.getAttribute('data-photo') ?? undefined);
-    const overflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    const t = window.setTimeout(() => dialogRef.current?.querySelector<HTMLElement>('button')?.focus(), 60);
-    return () => {
-      window.clearTimeout(t);
-      document.body.style.overflow = overflow;
-      previous?.focus?.();
-    };
   }, [isOpen]);
+
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
+    };
+  }, []);
 
   if (!isOpen) return null;
 
@@ -139,13 +132,14 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
     .filter(Boolean)
     .join('\n');
 
-  const tweetText = [
+  const fullSanskrit = data.sanskrit ? data.sanskrit.trim() : '';
+  const tweetParts = [
     `🕉️ ${data.scriptureTitle} ${data.reference ? `· ${data.reference}` : ''}`,
-    data.sanskrit ? data.sanskrit.slice(0, 120).trim() : '',
-    data.hindi ? data.hindi.slice(0, 100).trim() : '',
-  ]
-    .filter(Boolean)
-    .join('\n\n');
+    // Rule 4: never slice Sanskrit mid-shloka; include only if complete verse fits comfortably with meaning.
+    fullSanskrit && fullSanskrit.length <= 140 ? fullSanskrit : '',
+    data.hindi ? data.hindi.trim() : '',
+  ].filter(Boolean);
+  const tweetText = tweetParts.join('\n\n');
 
   const twitterUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(tweetText)}&url=${encodeURIComponent(data.url)}`;
   const telegramUrl = `https://t.me/share/url?url=${encodeURIComponent(data.url)}&text=${encodeURIComponent(whatsappMessage)}`;
@@ -155,7 +149,8 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
       await navigator.clipboard.writeText(whatsappMessage);
       setCopied(true);
       triggerTactileFeedback('light', 'softTap');
-      setTimeout(() => setCopied(false), 2200);
+      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
+      copyTimerRef.current = window.setTimeout(() => setCopied(false), 2200);
     } catch {
       // Fallback
     }
@@ -267,9 +262,12 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
           <div className="flex flex-1 min-h-0 flex-col lg:flex-row overflow-y-auto lg:overflow-hidden">
           {/* Left / Top Studio Canvas Workspace */}
           <div className="flex-1 flex flex-col items-center justify-center p-4 sm:p-6 bg-stone-950/60 lg:overflow-y-auto">
-            <div className="mb-3 text-[11px] font-bold uppercase tracking-widest text-stone-400 flex items-center gap-2">
-              <Sparkles className="w-3.5 h-3.5 text-amber-400" />
-              <span>पत्रिका पूर्वावलोकन (Live 2x Preview)</span>
+            <div className="mb-3 text-[11px] font-bold text-stone-400 flex items-center gap-2">
+              <Sparkles className="w-3.5 h-3.5 text-amber-400" aria-hidden="true" />
+              <span>
+                <span lang="hi" className="font-devanagari">पत्रिका पूर्वावलोकन</span>{' '}
+                <span className="uppercase tracking-widest">(Live 2x Preview)</span>
+              </span>
             </div>
 
             {/* Responsive Preview Frame (scales cleanly on 320px-375px phones while keeping full capture dimensions) */}
@@ -325,46 +323,50 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
             <div className="space-y-5">
               {/* 1. Aspect Ratio Selector */}
               <div>
-                <span className="text-[11px] font-bold uppercase tracking-wider text-stone-400 block mb-2">
-                  आकार (Aspect Ratio):
+                <span className="text-[11px] font-bold text-stone-400 block mb-2">
+                  <span lang="hi" className="font-devanagari">आकार</span>{' '}
+                  <span className="uppercase tracking-wider">(Aspect Ratio):</span>
                 </span>
                 <div className="grid grid-cols-3 gap-2">
                   <button
                     type="button"
                     onClick={() => setAspectRatio('story')}
-                    className={`flex flex-col items-center gap-1.5 p-2 rounded-xl text-xs font-semibold border transition ${
+                    aria-pressed={aspectRatio === 'story'}
+                    className={`focus-ring flex min-h-[44px] flex-col items-center justify-center gap-1.5 p-2 rounded-xl text-xs font-semibold border transition ${
                       aspectRatio === 'story'
                         ? 'border-saffron-500 bg-saffron-500/15 text-white'
                         : 'border-stone-800 bg-stone-950 text-stone-400 hover:text-stone-200'
                     }`}
                   >
-                    <Smartphone className="w-4 h-4" />
+                    <Smartphone className="w-4 h-4" aria-hidden="true" />
                     <span>9:16 Story</span>
                   </button>
 
                   <button
                     type="button"
                     onClick={() => setAspectRatio('portrait')}
-                    className={`flex flex-col items-center gap-1.5 p-2 rounded-xl text-xs font-semibold border transition ${
+                    aria-pressed={aspectRatio === 'portrait'}
+                    className={`focus-ring flex min-h-[44px] flex-col items-center justify-center gap-1.5 p-2 rounded-xl text-xs font-semibold border transition ${
                       aspectRatio === 'portrait'
                         ? 'border-saffron-500 bg-saffron-500/15 text-white'
                         : 'border-stone-800 bg-stone-950 text-stone-400 hover:text-stone-200'
                     }`}
                   >
-                    <Layers className="w-4 h-4" />
+                    <Layers className="w-4 h-4" aria-hidden="true" />
                     <span>4:5 Portrait</span>
                   </button>
 
                   <button
                     type="button"
                     onClick={() => setAspectRatio('square')}
-                    className={`flex flex-col items-center gap-1.5 p-2 rounded-xl text-xs font-semibold border transition ${
+                    aria-pressed={aspectRatio === 'square'}
+                    className={`focus-ring flex min-h-[44px] flex-col items-center justify-center gap-1.5 p-2 rounded-xl text-xs font-semibold border transition ${
                       aspectRatio === 'square'
                         ? 'border-saffron-500 bg-saffron-500/15 text-white'
                         : 'border-stone-800 bg-stone-950 text-stone-400 hover:text-stone-200'
                     }`}
                   >
-                    <Square className="w-4 h-4" />
+                    <Square className="w-4 h-4" aria-hidden="true" />
                     <span>1:1 Square</span>
                   </button>
                 </div>
@@ -372,8 +374,9 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
 
               {/* 2. Paper: day or night */}
               <div>
-                <span className="text-[11px] font-bold uppercase tracking-wider text-stone-400 block mb-2">
-                  पत्र (Paper):
+                <span className="text-[11px] font-bold text-stone-400 block mb-2">
+                  <span lang="hi" className="font-devanagari">पत्र</span>{' '}
+                  <span className="uppercase tracking-wider">(Paper):</span>
                 </span>
                 <div className="grid grid-cols-2 gap-2">
                   {(
@@ -387,12 +390,12 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
                       type="button"
                       onClick={() => setTone(t.id)}
                       aria-pressed={tone === t.id}
-                      className={`flex items-center gap-2 p-2 rounded-xl text-xs font-medium border transition ${t.swatch} ${
+                      className={`focus-ring flex min-h-[44px] items-center gap-2 p-2 rounded-xl text-xs font-medium border transition ${t.swatch} ${
                         tone === t.id ? 'ring-2 ring-saffron-500 font-bold' : 'opacity-85'
                       }`}
                     >
-                      <span className="w-2.5 h-2.5 rounded-full bg-current" />
-                      <span>{t.label}</span>
+                      <span className="w-2.5 h-2.5 rounded-full bg-current" aria-hidden="true" />
+                      <span>{t.label}</span>{' '}
                       <span lang="hi" className="font-devanagari">{t.labelHi}</span>
                     </button>
                   ))}
@@ -401,8 +404,9 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
 
               {/* 3. Layer Toggles */}
               <div>
-                <span className="text-[11px] font-bold uppercase tracking-wider text-stone-400 block mb-2">
-                  सामग्री परतें (Layer Controls):
+                <span className="text-[11px] font-bold text-stone-400 block mb-2">
+                  <span lang="hi" className="font-devanagari">सामग्री परतें</span>{' '}
+                  <span className="uppercase tracking-wider">(Layer Controls):</span>
                 </span>
                 <div className="space-y-1.5">
                   {(
@@ -417,11 +421,13 @@ export function PatrikaShareStudioModal({ isOpen, onClose, data }: Props) {
                     <button
                       key={layer.key}
                       type="button"
+                      aria-pressed={layers[layer.key]}
                       onClick={() => toggleLayer(layer.key)}
-                      className="w-full flex items-center justify-between p-2 rounded-lg bg-stone-950/70 border border-stone-800 text-xs text-stone-300 hover:text-white transition"
+                      className="focus-ring w-full flex min-h-[44px] items-center justify-between p-2 rounded-lg bg-stone-950/70 border border-stone-800 text-xs text-stone-300 hover:text-white transition"
                     >
                       <span>{layer.label}</span>
                       <CheckSquare
+                        aria-hidden="true"
                         className={`w-4 h-4 ${
                           layers[layer.key] ? 'text-saffron-500' : 'text-stone-600'
                         }`}

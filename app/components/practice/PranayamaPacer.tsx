@@ -246,21 +246,25 @@ export function PranayamaPacer() {
               vibrate ? 'border-amber-300 bg-amber-100 text-amber-900 dark:bg-amber-950/40 dark:text-amber-200' : 'border-dharma-border text-dharma-muted'
             }`}
           >
-            <Smartphone className="h-3.5 w-3.5" aria-hidden="true" /> {vibrate ? 'कंपन' : 'स्थिर'}
+            <Smartphone className="h-3.5 w-3.5" aria-hidden="true" />{' '}
+            <span lang="hi" className="font-devanagari">{vibrate ? 'कंपन' : 'स्थिर'}</span>
           </button>
         </div>
 
         <div className="flex flex-wrap w-full items-center justify-between gap-2 rounded-xl border border-dharma-border/60 bg-dharma-panel-muted px-3 py-2 text-xs text-dharma-muted">
           <span>
-            आज: <strong className="font-bold text-dharma-text">{cyclesToday}</strong> चक्र · cycles
+            <span lang="hi" className="font-devanagari">आज:</span>{' '}
+            <strong className="font-bold text-dharma-text">{cyclesToday}</strong>{' '}
+            <span lang="hi" className="font-devanagari">चक्र</span> · cycles
           </span>
           <span>
-            कुल: <strong className="font-bold text-dharma-text">{state.lifetimeCycles}</strong>
+            <span lang="hi" className="font-devanagari">कुल:</span>{' '}
+            <strong className="font-bold text-dharma-text">{state.lifetimeCycles}</strong>
           </span>
         </div>
 
         <p className="flex items-start gap-1.5 text-center text-[11px] leading-relaxed text-dharma-muted">
-          <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-600" />
+          <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-600" aria-hidden="true" />
           <span>
             A pacing aid, not medical advice. Breathe naturally and never strain or hold hard. Stop if you feel dizzy or uncomfortable, and
             check with a doctor first if you are pregnant or have a heart, lung or blood-pressure condition.

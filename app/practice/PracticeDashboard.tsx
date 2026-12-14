@@ -10,7 +10,7 @@ import { PracticeSubNav } from '@/app/components/practice/PracticeSubNav';
 import { ObservanceNotice } from '@/app/components/puja/ObservanceNotice';
 
 const TodayVerseCard = dynamic(() => retryImport(() => import('@/app/components/home/TodayVerseCard').then((m) => m.TodayVerseCard)));
-const ReadingPlan = dynamic(() => retryImport(() => import('@/app/components/practice/ReadingPlan').then((m) => m.ReadingPlan)));
+const NityaPrarthana = dynamic(() => retryImport(() => import('@/app/components/practice/NityaPrarthana').then((m) => m.NityaPrarthana)));
 const JapaMala = dynamic(() => retryImport(() => import('@/app/components/practice/JapaMala').then((m) => m.JapaMala)));
 const MeditationTimer = dynamic(() => retryImport(() => import('@/app/components/practice/MeditationTimer').then((m) => m.MeditationTimer)));
 const PranayamaPacer = dynamic(() => retryImport(() => import('@/app/components/practice/PranayamaPacer').then((m) => m.PranayamaPacer)));
@@ -32,20 +32,20 @@ const TOOLS = [
   { id: 'japa', label: 'जप माला', sub: '108 Japa counter' },
   { id: 'meditation', label: 'ध्यान साधना', sub: 'Meditation timer' },
   { id: 'pranayama', label: 'प्राणायाम', sub: 'Breath pacer' },
-  { id: 'reading', label: 'पठन योजना', sub: 'Reading plan' },
+  { id: 'prayers', label: 'नित्य प्रार्थना', sub: 'Daily prayers' },
   { id: 'verse', label: 'दैनिक श्लोक', sub: 'Daily verse' },
 ] as const;
 
 type ToolId = (typeof TOOLS)[number]['id'];
 
 /** The tools that sit in the two-column card grid (the daily verse sits above it). */
-const GRID_TOOLS: ToolId[] = ['japa', 'meditation', 'pranayama', 'reading'];
+const GRID_TOOLS: ToolId[] = ['japa', 'meditation', 'pranayama', 'prayers'];
 
 const DEFAULT_ENABLED: Record<ToolId, boolean> = {
   japa: true,
   meditation: true,
   pranayama: true,
-  reading: false,
+  prayers: true,
   verse: false,
 };
 
@@ -56,7 +56,7 @@ const TOOL_GROUPS: Array<{
   toolIds: ToolId[];
 }> = [
   { id: 'dhyana', title: 'Japa & Meditation', titleHi: 'जप, ध्यान व प्राण', toolIds: ['japa', 'meditation', 'pranayama'] },
-  { id: 'svadhyaya', title: 'Svadhyaya & Contemplation', titleHi: 'स्वाध्याय व चिन्तन', toolIds: ['reading', 'verse'] },
+  { id: 'svadhyaya', title: 'Prayers & Svadhyaya', titleHi: 'प्रार्थना व स्वाध्याय', toolIds: ['prayers', 'verse'] },
 ];
 
 export function PracticeDashboard() {
@@ -179,13 +179,13 @@ export function PracticeDashboard() {
               </div>
             )}
 
-            {/* Core Practice Grid: Japa, Meditation, Pranayama, Reflection, Reading */}
+            {/* Core Practice Grid: Japa, Meditation, Pranayama, Daily Prayers */}
             <div className="reveal-grid grid grid-cols-1 items-stretch gap-5 md:grid-cols-2">
               {/* Each tool sits in a named cell, so a row of today's tile above can jump to it. */}
               {on('japa') && <div id="practice-japa" className="grid min-w-0 scroll-mt-24"><JapaMala /></div>}
               {on('meditation') && <div id="practice-meditation" className="grid min-w-0 scroll-mt-24"><MeditationTimer /></div>}
               {on('pranayama') && <div id="practice-pranayama" className="grid min-w-0 scroll-mt-24"><PranayamaPacer /></div>}
-              {on('reading') && <div id="practice-reading" className="grid min-w-0 scroll-mt-24"><ReadingPlan /></div>}
+              {on('prayers') && <div id="practice-prayers" className="grid min-w-0 scroll-mt-24"><NityaPrarthana /></div>}
               {/* An odd number of tools leaves a hole beside the last card; offer the ones that are off instead. */}
               {GRID_TOOLS.filter(on).length % 2 === 1 && (() => {
                 const off = TOOLS.filter((t) => GRID_TOOLS.includes(t.id) && !on(t.id));

@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from '@/app/components/SiteLink';
 import {
   BookOpen,
@@ -64,7 +64,8 @@ export function GitaSankalpaClient() {
   const [offlineError, setOfflineError] = useState('');
   const [canOffline, setCanOffline] = useState(false);
 
-  const [todayStr, setTodayStr] = useState(() => getTodayISODate());
+  const [todayStr, setTodayStr] = useState('');
+  const celebrateTimerRef = useRef<number | null>(null);
 
   useEffect(() => {
     setTodayStr(getTodayISODate());
@@ -83,15 +84,19 @@ export function GitaSankalpaClient() {
     };
     refreshOffline();
     window.addEventListener('dharma-offline-changed', refreshOffline);
-    return () => window.removeEventListener('dharma-offline-changed', refreshOffline);
+    return () => {
+      window.removeEventListener('dharma-offline-changed', refreshOffline);
+      if (celebrateTimerRef.current !== null) window.clearTimeout(celebrateTimerRef.current);
+    };
   }, []);
 
-  const { chapters: todayChapters, isFulfilledToday, dayIndexInCycle, isReviewDay } = getTodayAssignment(state, todayStr);
+  const effectiveToday = todayStr || '2026-01-01';
+  const { chapters: todayChapters, isFulfilledToday, dayIndexInCycle, isReviewDay } = getTodayAssignment(state, effectiveToday);
   const activeChapter = todayChapters[0] ?? GITA_CHAPTERS[0];
 
   const handleStartSankalpa = () => {
     triggerHaptic('medium');
-    const nextState = activateSankalpa(state, selectedMode, targetChapter, todayStr);
+    const nextState = activateSankalpa(state, selectedMode, targetChapter, todayStr || getTodayISODate());
     setState(nextState);
     setConfirmingReset(false);
   };
@@ -99,14 +104,15 @@ export function GitaSankalpaClient() {
   const handleMarkFulfilled = () => {
     triggerHaptic('success');
     setCelebrate(true);
-    setTimeout(() => setCelebrate(false), 3000);
-    const nextState = fulfillTodayAssignment(state, todayStr);
+    if (celebrateTimerRef.current !== null) window.clearTimeout(celebrateTimerRef.current);
+    celebrateTimerRef.current = window.setTimeout(() => setCelebrate(false), 3000);
+    const nextState = fulfillTodayAssignment(state, todayStr || getTodayISODate());
     setState(nextState);
   };
 
   const handleToggleChapter = (chapterNum: number) => {
     triggerHaptic('light');
-    const nextState = toggleChapterInCycle(state, chapterNum, todayStr);
+    const nextState = toggleChapterInCycle(state, chapterNum, todayStr || getTodayISODate());
     setState(nextState);
   };
 
@@ -275,7 +281,7 @@ export function GitaSankalpaClient() {
                   : 'glass-pill hover:-translate-y-0.5 hover:border-saffron-400/50 motion-reduce:hover:translate-y-0'
               }`}
             >
-              <span className="text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400"><span data-bi="en">Recommended</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">अनुशंसित</span></span>
+              <span className="text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400"><span data-bi="en">Recommended</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="normal-case tracking-normal font-devanagari">अनुशंसित</span></span>
               <h3 className="mt-1 font-serif text-lg font-bold text-dharma-text">18-दिवसीय पारायण</h3>
               <p className="text-xs text-dharma-muted mt-0.5">18-Day Sequential Parayana</p>
               <p className="mt-3 text-xs leading-relaxed text-dharma-muted">
@@ -296,7 +302,7 @@ export function GitaSankalpaClient() {
                   : 'glass-pill hover:-translate-y-0.5 hover:border-saffron-400/50 motion-reduce:hover:translate-y-0'
               }`}
             >
-              <span className="text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400"><span data-bi="en">Daily Chapter</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">नित्य नियम</span></span>
+              <span className="text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400"><span data-bi="en">Daily Chapter</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="normal-case tracking-normal font-devanagari">नित्य नियम</span></span>
               <h3 className="mt-1 font-serif text-lg font-bold text-dharma-text">नित्य प्रिय अध्याय</h3>
               <p className="text-xs text-dharma-muted mt-0.5">Single Chapter Daily</p>
               <p className="mt-3 text-xs leading-relaxed text-dharma-muted">
@@ -317,7 +323,7 @@ export function GitaSankalpaClient() {
                   : 'glass-pill hover:-translate-y-0.5 hover:border-saffron-400/50 motion-reduce:hover:translate-y-0'
               }`}
             >
-              <span className="text-xs font-bold uppercase tracking-wider text-purple-700 dark:text-purple-400"><span data-bi="en">Weekly</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">साप्ताहिक</span></span>
+              <span className="text-xs font-bold uppercase tracking-wider text-purple-700 dark:text-purple-400"><span data-bi="en">Weekly</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="normal-case tracking-normal font-devanagari">साप्ताहिक</span></span>
               <h3 className="mt-1 font-serif text-lg font-bold text-dharma-text">साप्ताहिक पारायण</h3>
               <p className="text-xs text-dharma-muted mt-0.5">3 Chapters / Day</p>
               <p className="mt-3 text-xs leading-relaxed text-dharma-muted">

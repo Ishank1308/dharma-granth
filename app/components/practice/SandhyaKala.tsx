@@ -333,7 +333,7 @@ export function SandhyaKala() {
 
           <p className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-caption-2 text-dharma-muted">
             {clock && (
-              <Link href="/panchang/" className="inline-flex min-h-[32px] items-center gap-1 rounded-full hover:text-dharma-saffron focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dharma-saffron">
+              <Link href="/panchang/" className="inline-flex min-h-[44px] items-center gap-1 rounded-full px-1.5 hover:text-dharma-saffron focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dharma-saffron">
                 <MapPin className="h-3 w-3" aria-hidden="true" />
                 <span lang="hi" className="font-devanagari">{clock.city}</span>
                 <span className="sr-only">(change city on the Panchang page)</span>

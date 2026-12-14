@@ -17,14 +17,14 @@ export function SavedConcepts() {
   useEffect(() => setIds(readSavedConcepts()), []);
   if (ids === null) return null;
   if (ids.length === 0) {
-    return <p className="text-dharma-muted">No saved concepts yet. Use Save concept on a <Link href="/concepts" className="underline underline-offset-2">concept page</Link>.</p>;
+    return <p className="text-dharma-muted">No saved concepts yet. Use Save concept on a <Link href="/concepts/" className="underline underline-offset-2">concept page</Link>.</p>;
   }
   return (
     <div>
       <ul className="space-y-2">
         {ids.map((id) => (
           <li key={id} className="flex items-center gap-2 rounded-xl border border-dharma-border p-2">
-            <Link href={`/concepts/${id}`} className="min-w-0 flex-1 font-semibold text-dharma-text">{LABELS[id] ?? id}</Link>
+            <Link href={`/concepts/${id}/`} className="min-w-0 flex-1 font-semibold text-dharma-text">{LABELS[id] ?? id}</Link>
             <button
               type="button"
               aria-label={`Remove ${LABELS[id] ?? id} from saved concepts`}

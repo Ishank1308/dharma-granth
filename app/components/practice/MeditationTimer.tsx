@@ -264,7 +264,7 @@ export function MeditationTimer() {
               title="कस्टम समय सेट करें · Custom duration"
             >
               <Sliders className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>कस्टम</span>
+              <span lang="hi" className="font-devanagari">कस्टम</span>
             </button>
 
             <button
@@ -279,7 +279,7 @@ export function MeditationTimer() {
               title="गति कम करें · Reduced motion"
             >
               <Wind className="w-3.5 h-3.5" aria-hidden="true" />
-              <span className="hidden sm:inline">{isReducedMotion ? 'शांत' : 'गति'}</span>
+              <span lang="hi" className="hidden font-devanagari sm:inline">{isReducedMotion ? 'शांत' : 'गति'}</span>
             </button>
           </div>
         </div>

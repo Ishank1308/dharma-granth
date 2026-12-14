@@ -161,11 +161,11 @@ export function CoursePageClient({ course, pathOptions }: CoursePageClientProps)
           {/* Back to Hub Breadcrumb */}
           <div className="flex flex-wrap items-center justify-between gap-3 mb-7 text-xs">
             <Link
-              href="/learn"
-              className="inline-flex items-center gap-1.5 text-saffron-300/80 hover:text-saffron-200 transition font-serif"
+              href="/learn/"
+              className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 text-saffron-300/80 hover:text-saffron-200 transition font-serif"
             >
-              <ArrowLeft className="w-3.5 h-3.5" />
-              <span>Return to Learning Hub (ज्ञान पीठ)</span>
+              <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>Return to Learning Hub (<span lang="hi" className="font-devanagari">ज्ञान पीठ</span>)</span>
             </Link>
 
             {/* Other Courses Switcher */}
@@ -173,7 +173,7 @@ export function CoursePageClient({ course, pathOptions }: CoursePageClientProps)
               <span className="hidden sm:inline">Pathways:</span>
               <select
                 value={course.id}
-                onChange={(e) => router.push(`/learn/${e.target.value}`)}
+                onChange={(e) => router.push(`/learn/${e.target.value}/`)}
                 className="min-h-[44px] max-w-[min(13rem,78vw)] bg-stone-800/90 border border-stone-600 text-stone-100 text-xs rounded-xl px-3 py-2 focus-ring font-serif"
                 aria-label="Switch learning path"
               >
@@ -190,15 +190,15 @@ export function CoursePageClient({ course, pathOptions }: CoursePageClientProps)
             <div className="lg:col-span-8">
               {/* Badges */}
               <div className="flex flex-wrap items-center gap-2.5 mb-3 text-xs">
-                <span className="px-2.5 py-0.5 rounded-full font-serif font-bold uppercase tracking-widest bg-saffron-500/20 text-saffron-300 border border-saffron-500/30">
+                <span lang="sa" className="font-devanagari px-2.5 py-0.5 rounded-full font-bold bg-saffron-500/20 text-saffron-300 border border-saffron-500/30">
                   {course.difficultySanskrit}
                 </span>
                 <span className="text-stone-300 flex items-center gap-1 font-serif">
-                  <Clock className="w-3.5 h-3.5 text-saffron-400" />
+                  <Clock className="w-3.5 h-3.5 text-saffron-400" aria-hidden="true" />
                   {course.estimatedTime}
                 </span>
                 <span className="text-stone-300 flex items-center gap-1 font-serif">
-                  <BookOpen className="w-3.5 h-3.5 text-saffron-400" />
+                  <BookOpen className="w-3.5 h-3.5 text-saffron-400" aria-hidden="true" />
                   {course.lessons.length} structured lessons
                 </span>
               </div>

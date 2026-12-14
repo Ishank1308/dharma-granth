@@ -204,15 +204,15 @@ export function MobileVerseCarousel({
               onClick={() => handleSelectVerse(verses[verses.length - 1].href)}
               className="focus-ring flex min-h-[44px] items-center gap-1 rounded-lg px-2 py-1 font-devanagari font-semibold text-saffron-700 hover:bg-saffron-500/10 dark:text-saffron-300"
             >
-              अंतिम श्लोक ({toAsciiDigits(verses[verses.length - 1].number)}) <ChevronRight className="h-3 w-3" />
+              अंतिम श्लोक ({toAsciiDigits(verses[verses.length - 1].number)}) <ChevronRight className="h-3 w-3" aria-hidden="true" />
             </button>
           )}
         </div>
 
         {/* Horizontal Tactile Verse Carousel */}
         <div className="mt-3">
-          <p className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-dharma-muted">
-            <span className="font-devanagari">त्वरित माला (क्षैतिज स्क्रॉल)</span>
+          <p className="mb-2 text-[11px] font-semibold text-dharma-muted">
+            <span lang="hi" className="font-devanagari">त्वरित माला (क्षैतिज स्क्रॉल)</span>
           </p>
           <div
             ref={listRef}
@@ -257,8 +257,8 @@ export function MobileVerseCarousel({
 
         {/* Complete Verse Grid for larger jumps */}
         <div className="mt-2 min-h-0 flex-1 overflow-y-auto overscroll-contain border-t border-dharma-border/50 pt-2.5">
-          <p className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-dharma-muted">
-            <span className="font-devanagari">सभी श्लोक तालिका</span>
+          <p className="mb-2 text-[11px] font-semibold text-dharma-muted">
+            <span lang="hi" className="font-devanagari">सभी श्लोक तालिका</span>
           </p>
           {verses.some((v) => v.isBookmarked) && (
             <p className="mb-2 flex items-center gap-1.5 text-[11px] text-dharma-muted">

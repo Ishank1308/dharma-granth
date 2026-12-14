@@ -83,8 +83,8 @@ test('Sadhana opens with today, and each row jumps to its practice', async ({ pa
   const today = lead(page);
   await expect(today.getByRole('heading', { name: /Today.s sadhana/ })).toBeVisible();
   const rows = today.locator('.bento-rows a');
-  await expect(rows).toHaveCount(3);
-  for (const id of ['japa', 'meditation', 'pranayama']) {
+  await expect(rows).toHaveCount(4);
+  for (const id of ['japa', 'meditation', 'pranayama', 'prayers']) {
     await expect(today.locator(`a[href="#practice-${id}"]`)).toHaveCount(1);
     await expect(page.locator(`#practice-${id}`)).toHaveCount(1);
   }
@@ -136,7 +136,7 @@ test('Sadhana lists only the practices the reader keeps active', async ({ page }
   await page.addInitScript(() =>
     localStorage.setItem(
       'dharma.practice.tools',
-      JSON.stringify({ japa: true, meditation: false, pranayama: true, reading: false, verse: false }),
+      JSON.stringify({ japa: true, meditation: false, pranayama: true, prayers: false, verse: false }),
     ),
   );
   await page.setViewportSize(PHONE);
@@ -213,7 +213,7 @@ test.describe('without script', () => {
     await page.goto('/learn/');
     await expect(page.locator('[data-learn-lead="start"] a[href="/learn/start/"]')).toHaveCount(1);
     await page.goto('/practice/');
-    await expect(lead(page).locator('.bento-rows a')).toHaveCount(3);
+    await expect(lead(page).locator('.bento-rows a')).toHaveCount(4);
 
     test.info().annotations.push({ type: 'festival lead height without script', description: String(staticHeight) });
   });

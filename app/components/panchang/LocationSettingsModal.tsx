@@ -335,7 +335,7 @@ export function LocationSettingsModal({
                       value={customName}
                       onChange={(e) => setCustomName(e.target.value)}
                       placeholder="e.g. Jaipur"
-                      className="mt-1 w-full rounded-xl border border-dharma-border bg-dharma-bg px-3 py-2 text-xs text-dharma-text focus:border-saffron-500 focus:outline-none"
+                      className="mt-1 min-h-[44px] w-full rounded-xl border border-dharma-border bg-dharma-bg px-3 py-2 text-xs text-dharma-text focus:border-saffron-500 focus:outline-none"
                     />
                   </label>
                 </div>
@@ -347,7 +347,7 @@ export function LocationSettingsModal({
                       value={customRegion}
                       onChange={(e) => setCustomRegion(e.target.value)}
                       placeholder="e.g. Rajasthan"
-                      className="mt-1 w-full rounded-xl border border-dharma-border bg-dharma-bg px-3 py-2 text-xs text-dharma-text focus:border-saffron-500 focus:outline-none"
+                      className="mt-1 min-h-[44px] w-full rounded-xl border border-dharma-border bg-dharma-bg px-3 py-2 text-xs text-dharma-text focus:border-saffron-500 focus:outline-none"
                     />
                   </label>
                 </div>
@@ -364,7 +364,7 @@ export function LocationSettingsModal({
                       value={customLat}
                       onChange={(e) => setCustomLat(e.target.value)}
                       placeholder="e.g. 26.9124"
-                      className="mt-1 w-full rounded-xl border border-dharma-border bg-dharma-bg px-3 py-2 text-xs font-mono text-dharma-text focus:border-saffron-500 focus:outline-none"
+                      className="mt-1 min-h-[44px] w-full rounded-xl border border-dharma-border bg-dharma-bg px-3 py-2 text-xs font-mono text-dharma-text focus:border-saffron-500 focus:outline-none"
                     />
                   </label>
                 </div>
@@ -378,7 +378,7 @@ export function LocationSettingsModal({
                       value={customLon}
                       onChange={(e) => setCustomLon(e.target.value)}
                       placeholder="e.g. 75.7873"
-                      className="mt-1 w-full rounded-xl border border-dharma-border bg-dharma-bg px-3 py-2 text-xs font-mono text-dharma-text focus:border-saffron-500 focus:outline-none"
+                      className="mt-1 min-h-[44px] w-full rounded-xl border border-dharma-border bg-dharma-bg px-3 py-2 text-xs font-mono text-dharma-text focus:border-saffron-500 focus:outline-none"
                     />
                   </label>
                 </div>
@@ -393,7 +393,7 @@ export function LocationSettingsModal({
                       value={customTimezone}
                       onChange={(e) => setCustomTimezone(e.target.value)}
                       placeholder="e.g. IST, PST, CET"
-                      className="mt-1 w-full rounded-xl border border-dharma-border bg-dharma-bg px-3 py-2 text-xs text-dharma-text focus:border-saffron-500 focus:outline-none"
+                      className="mt-1 min-h-[44px] w-full rounded-xl border border-dharma-border bg-dharma-bg px-3 py-2 text-xs text-dharma-text focus:border-saffron-500 focus:outline-none"
                     />
                   </label>
                 </div>
@@ -407,7 +407,7 @@ export function LocationSettingsModal({
                       value={customUtcOffset}
                       onChange={(e) => setCustomUtcOffset(e.target.value)}
                       placeholder="e.g. 5.5 for IST"
-                      className="mt-1 w-full rounded-xl border border-dharma-border bg-dharma-bg px-3 py-2 text-xs font-mono text-dharma-text focus:border-saffron-500 focus:outline-none"
+                      className="mt-1 min-h-[44px] w-full rounded-xl border border-dharma-border bg-dharma-bg px-3 py-2 text-xs font-mono text-dharma-text focus:border-saffron-500 focus:outline-none"
                     />
                   </label>
                 </div>
