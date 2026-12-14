@@ -298,9 +298,43 @@
     }
 }
 
+/* ── Photorealistic Chiaroscuro Sandstone Sanctuary Artworks (Verse of the Day) ─────────
+   Four carved golden-sandstone Indian mandapa & palm-leaf granthalaya interiors with deep
+   espresso-umber foreground shadow for high-contrast Sanskrit verse legibility. Bundled via
+   image-set (AVIF first, WebP fallback); Data Saver loads 0 bytes. */
+:root:not([data-data-saver='true']) [data-sanctuary='granthalaya'] {
+    --sanctuary-photo: image-set(
+        url('./photos/sanctuary-granthalaya.avif') type('image/avif'),
+        url('./photos/sanctuary-granthalaya.webp') type('image/webp')
+    );
+    --sanctuary-focus: 58% 34%;
+}
+:root:not([data-data-saver='true']) [data-sanctuary='tapovana'] {
+    --sanctuary-photo: image-set(
+        url('./photos/sanctuary-tapovana.avif') type('image/avif'),
+        url('./photos/sanctuary-tapovana.webp') type('image/webp')
+    );
+    --sanctuary-focus: 58% 36%;
+}
+:root:not([data-data-saver='true']) [data-sanctuary='veda'] {
+    --sanctuary-photo: image-set(
+        url('./photos/sanctuary-veda.avif') type('image/avif'),
+        url('./photos/sanctuary-veda.webp') type('image/webp')
+    );
+    --sanctuary-focus: 60% 36%;
+}
+:root:not([data-data-saver='true']) [data-sanctuary='sandhya'] {
+    --sanctuary-photo: image-set(
+        url('./photos/sanctuary-sandhya.avif') type('image/avif'),
+        url('./photos/sanctuary-sandhya.webp') type('image/webp')
+    );
+    --sanctuary-focus: 64% 38%;
+}
+
 @media (forced-colors: active), print {
     .page-cover,
-    .hero-photo {
+    .hero-photo,
+    .verse-sanctuary-art {
         display: none !important;
     }
 }
