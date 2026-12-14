@@ -2,8 +2,8 @@
 
 /**
  * The home hero's big card: today's verse, complete, with a short Hindi meaning and the way into
- * the verse page. Its meanings, word chips and three contemplation steps follow just below the
- * hero (TodayVerseCard in study mode), so the home page shows the verse once.
+ * the verse page, set over a full-bleed chiaroscuro carved sandstone mandapa & palm-leaf
+ * granthalaya sanctuary artwork matched to the scripture's tradition.
  *
  * The verse is in the server HTML (the build day's verse), so the first screen reads without
  * JavaScript; after load it moves to today's verse.
@@ -17,13 +17,57 @@ import { readHref } from '@/lib/verse-paths';
 import { cleanVerseField, verseLines } from '@/lib/verse-format';
 import { useDailyVerseIndex } from './daily-verse-choice';
 
-export function HeroTodayVerse({ initialItem, photos }: { initialItem: DailyWisdomItem; photos: Record<string, string | undefined> }) {
+export type SanctuaryArtId = 'granthalaya' | 'tapovana' | 'veda' | 'sandhya';
+
+const VEDA_IDS = new Set(['rigveda', 'samaveda', 'yajurveda', 'atharvaveda']);
+const TAPOVANA_IDS = new Set([
+  'chandogya',
+  'ishavasya',
+  'katha',
+  'mundaka',
+  'kena',
+  'prashna',
+  'mandukya',
+  'taittiriya',
+  'aitareya',
+  'brihadaranyaka',
+  'shvetashvatara',
+  'vivekchudamani',
+  'ashtavakra',
+  'yogasutra',
+  'brahmasutra',
+]);
+const SANDHYA_IDS = new Set([
+  'bhagavatapurana',
+  'shivpurana',
+  'vishnupurana',
+  'durgasaptashati',
+  'ramcharitmanas',
+  'vinayapatrika',
+  'naradabhaktisutra',
+  'shandilyabhaktisutra',
+]);
+
+export function sanctuaryArtFor(scriptureId: string): SanctuaryArtId {
+  if (VEDA_IDS.has(scriptureId)) return 'veda';
+  if (TAPOVANA_IDS.has(scriptureId)) return 'tapovana';
+  if (SANDHYA_IDS.has(scriptureId)) return 'sandhya';
+  return 'granthalaya';
+}
+
+export function HeroTodayVerse({
+  initialItem,
+}: {
+  initialItem: DailyWisdomItem;
+  photos?: Record<string, string | undefined>;
+}) {
   const index = useDailyVerseIndex(initialItem);
   const item = DAILY_WISDOM_REGISTRY[index] ?? initialItem;
   const href = readHref(item.scriptureId, item.chapterId, item.verseId);
   // A danda stays on the line it closes.
   const lines = verseLines(cleanVerseField(item.sanskrit)).map((line) => line.replace(/\s+(।|॥)/g, '\u00a0$1'));
-  const photo = photos[item.id];
+  const sanctuary = sanctuaryArtFor(item.scriptureId);
+  const coord = String(item.verseId).includes('.') ? String(item.verseId) : `${item.chapterId}.${item.verseId}`;
 
   return (
     <Link
@@ -33,70 +77,85 @@ export function HeroTodayVerse({ initialItem, photos }: { initialItem: DailyWisd
       data-vt="open"
       data-tilt="subtle"
       data-testid="hero-today-verse"
-      className="focus-ring group relative flex min-h-[355px] flex-col justify-between overflow-hidden rounded-panel border border-amber-200/25 bg-[#321c27] p-6 text-[#fff7e9] shadow-[0_28px_68px_-36px_rgba(58,29,15,0.6)] motion-safe:hover:shadow-[0_34px_74px_-30px_rgba(58,29,15,0.65)] sm:min-h-[400px] sm:p-9"
+      className="focus-ring group relative isolate flex min-h-[450px] flex-col justify-between overflow-hidden rounded-panel border border-amber-300/25 bg-[#140b06] p-6 text-[#fffaf0] shadow-[0_28px_68px_-32px_rgba(24,11,4,0.72)] motion-safe:hover:shadow-[0_34px_76px_-28px_rgba(24,11,4,0.8)] sm:min-h-[515px] sm:p-8"
     >
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_85%_25%,rgba(245,189,100,0.21),transparent_42%),linear-gradient(140deg,rgba(181,88,53,0.13),transparent_65%)]" aria-hidden="true" />
-      {/* The scripture's own picture (scene-photos.generated.css), faint behind the verse, with an
-          isolated cinemagraph dawn-beam. */}
-      {photo && (
-        <div
-          aria-hidden="true"
-          data-decorative
-          data-photo={photo}
-          className="pointer-events-none absolute inset-y-0 right-0 w-[72%] bg-cover opacity-[0.3]"
-          style={{
-            backgroundImage: 'var(--photo)',
-            backgroundPosition: 'var(--photo-focus, 50% 50%)',
-            maskImage: 'linear-gradient(to right, transparent, black 55%)',
-          }}
-        />
-      )}
-      <span aria-hidden="true" className="cinemagraph-beam" />
-      <div data-depth="4" className="pointer-events-none absolute -right-24 top-12 size-[310px] rounded-full border border-amber-200/15 sm:size-[370px]" aria-hidden="true" />
-      <div data-depth="8" className="pointer-events-none absolute -right-12 top-24 size-[235px] rounded-full border border-amber-200/20 sm:size-[275px]" aria-hidden="true" />
-      <div data-depth="4" className="pointer-events-none absolute -right-4 top-32 size-[165px] rounded-full border border-amber-200/15 sm:size-[200px]" aria-hidden="true" />
+      {/* Full-bleed sandstone mandapa & palm-leaf granthalaya sanctuary artwork */}
+      <div
+        aria-hidden="true"
+        data-decorative
+        data-sanctuary={sanctuary}
+        className="verse-sanctuary-art pointer-events-none absolute inset-0 -z-20 bg-cover bg-no-repeat motion-safe:transition-transform motion-safe:duration-slow motion-safe:ease-out-soft motion-safe:group-hover:scale-[1.03]"
+        style={{
+          backgroundImage: 'var(--sanctuary-photo)',
+          backgroundPosition: 'var(--sanctuary-focus, 58% 34%)',
+        }}
+      />
 
-      <div className="relative flex flex-wrap items-start justify-between gap-3">
-        <div>
-          <h2 className="text-caption font-bold uppercase tracking-[0.16em] text-[#f4d39a]">
-            <span data-bi="en">Verse of the day</span>
-            <span data-bi="sep" aria-hidden="true"> · </span>
-            <span lang="hi" data-bi="hi" className="font-devanagari normal-case tracking-normal">आज का श्लोक</span>
-          </h2>
-          <p lang="hi" className="mt-1 font-devanagari text-sm text-[#fbe6c4]">
-            {item.scriptureTitleSanskrit || item.scriptureTitle} · अध्याय {item.chapterId}, श्लोक {item.verseId}
-          </p>
-        </div>
-        <span className="grid h-10 w-10 place-items-center rounded-full border border-amber-100/25 bg-white/10 text-[#fff7e9] motion-safe:transition-transform motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5">
+      {/* Two-zone chiaroscuro scrim: leaves the upper jali sunbeams, carved pillars & scholar
+          crystal-clear, and melts into deep espresso-umber shadow behind the verse stage */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(16,8,3,0.14)_0%,rgba(16,8,3,0.02)_34%,rgba(16,8,3,0.38)_50%,rgba(16,8,3,0.82)_66%,rgba(14,7,3,0.94)_82%,rgba(11,5,2,0.98)_100%)]"
+      />
+      <span aria-hidden="true" className="cinemagraph-beam -z-10" />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 rounded-panel ring-1 ring-inset ring-amber-200/20" />
+
+      {/* Upper architectural window: open breathing space for the sanctuary scene, orb at top-right */}
+      <div className="relative flex min-h-[165px] items-start justify-end sm:min-h-[215px]">
+        <span className="grid h-10 w-10 place-items-center rounded-full border border-amber-100/30 bg-black/35 text-[#fffaf0] backdrop-blur-md motion-safe:transition-transform motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5">
           <ArrowUpRight aria-hidden="true" className="h-5 w-5" />
         </span>
       </div>
 
-      <div className="relative my-7">
+      {/* Lower chiaroscuro verse stage */}
+      <div className="relative mt-auto pt-4">
+        <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5">
+          <h2 className="inline-flex items-center gap-1.5 rounded-md bg-[#e59a28] px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-[0.1em] text-[#1a0e05] shadow-xs">
+            <span data-bi="en">Verse of the day</span>
+            <span data-bi="sep" aria-hidden="true">·</span>
+            <span lang="hi" data-bi="hi" className="font-devanagari font-bold normal-case tracking-normal">
+              आज का श्लोक
+            </span>
+          </h2>
+          <p
+            lang="hi"
+            className="font-devanagari text-xs font-semibold text-[#fdf0d5] [text-shadow:0_1px_10px_rgba(0,0,0,0.85)] sm:text-sm"
+          >
+            {item.scriptureTitleSanskrit || item.scriptureTitle} · {coord}
+          </p>
+        </div>
+
         {item.theme && (
-          <span className="mb-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.13em] text-[#f4d39a]">
-            <Sparkles aria-hidden="true" className="h-4 w-4" />
+          <span className="mt-2.5 inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#f5c97b] [text-shadow:0_1px_8px_rgba(0,0,0,0.8)]">
+            <Sparkles aria-hidden="true" className="h-3.5 w-3.5" />
             {item.theme}
           </span>
         )}
-        <p lang="sa" className="max-w-[28ch] font-devanagari text-[clamp(1.25rem,2.3vw,1.85rem)] font-semibold leading-[1.8] text-[#fffaf0]">
+
+        <p
+          lang="sa"
+          className="mt-2.5 max-w-[30ch] font-devanagari text-[clamp(1.2rem,2.1vw,1.72rem)] font-semibold leading-[1.72] text-[#fffaf0] [text-shadow:0_2px_14px_rgba(0,0,0,0.8)]"
+        >
           {lines.map((line, i) => (
             <span key={i} className="verse-line block" style={{ '--i': i } as CSSProperties}>
-              {line || ' '}
+              {line || '\u00a0'}
             </span>
           ))}
         </p>
-      </div>
 
-      <div className="relative flex flex-wrap items-end justify-between gap-3 border-t border-amber-100/20 pt-5">
-        {item.hindi && (
-          <p lang="hi" className="line-clamp-2 max-w-[34ch] font-devanagari text-sm leading-[1.9] text-[#f8ddad]">
-            {item.hindi}
-          </p>
-        )}
-        <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#fff7e9]">
-          Read the verse <ArrowRight aria-hidden="true" className="h-4 w-4" />
-        </span>
+        <div className="mt-4 flex flex-wrap items-end justify-between gap-3 border-t border-amber-100/20 pt-3.5">
+          {item.hindi && (
+            <p
+              lang="hi"
+              className="line-clamp-2 max-w-[38ch] font-devanagari text-xs leading-[1.45] text-[#f3dec0] sm:text-sm"
+            >
+              {item.hindi}
+            </p>
+          )}
+          <span className="inline-flex shrink-0 items-center gap-1.5 text-xs font-semibold text-[#fffaf0]">
+            Read the verse <ArrowRight aria-hidden="true" className="h-4 w-4" />
+          </span>
+        </div>
       </div>
     </Link>
   );

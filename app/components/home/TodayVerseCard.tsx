@@ -18,6 +18,7 @@ import { PadaLine } from '@/app/components/PadaLine';
 import { useEffect, useId, useState, useCallback, type CSSProperties } from 'react';
 import { DAILY_WISDOM_REGISTRY, type DailyWisdomItem } from '@/data/daily-wisdom-engine';
 import { setDailyVerseIndex, useDailyVerseIndex } from './daily-verse-choice';
+import { sanctuaryArtFor } from './HeroTodayVerse';
 import { SITE_URL } from '@/lib/jsonld';
 import { readHref } from '@/lib/verse-paths';
 import type { vibeAttrs } from '@/lib/scripture-vibes';
@@ -253,15 +254,31 @@ export function TodayVerseCard({
         <div className={`flex flex-col gap-5 lg:col-span-7 ${study ? 'justify-start' : 'justify-between'}`}>
           {/* Sacred Sanskrit Manuscript Sanctuary (on the home page the hero card shows the verse) */}
           {!study && (
-          <div className="verse-folio relative overflow-hidden rounded-2xl border border-amber-500/25 bg-gradient-to-br from-amber-500/[0.07] via-dharma-bg/75 to-dharma-card/90 px-5 py-6 text-center shadow-[inset_0_1px_0_var(--glass-specular-top)] sm:px-7 sm:py-8">
-            <div className="mb-2 flex items-center justify-between text-[11px] font-semibold text-dharma-muted">
-              <span lang="sa" className="font-devanagari text-dharma-saffron/90">
-                {item.scriptureTitleSanskrit} · {item.chapterTitle}
+          <div className="verse-folio relative isolate overflow-hidden rounded-2xl border border-amber-300/25 bg-[#140b06] px-5 pt-28 pb-6 text-left text-[#fffaf0] shadow-[0_22px_52px_-26px_rgba(24,11,4,0.68)] sm:px-7 sm:pt-36 sm:pb-7">
+            <div
+              aria-hidden="true"
+              data-decorative
+              data-sanctuary={sanctuaryArtFor(item.scriptureId)}
+              className="verse-sanctuary-art pointer-events-none absolute inset-0 -z-20 bg-cover bg-no-repeat"
+              style={{
+                backgroundImage: 'var(--sanctuary-photo)',
+                backgroundPosition: 'var(--sanctuary-focus, 58% 34%)',
+              }}
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(16,8,3,0.14)_0%,rgba(16,8,3,0.04)_28%,rgba(16,8,3,0.52)_50%,rgba(14,7,3,0.92)_74%,rgba(11,5,2,0.97)_100%)]"
+            />
+            <div className="mb-2.5 flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+              <span className="inline-flex items-center rounded-md bg-[#e59a28] px-2 py-0.5 font-extrabold uppercase tracking-[0.08em] text-[#1a0e05]">
+                Daily Verse
               </span>
-              <span className="font-serif">अध्याय {item.chapterId}, श्लोक {item.verseId}</span>
+              <span lang="sa" className="font-devanagari text-[#fdf0d5]">
+                {item.scriptureTitleSanskrit} · अध्याय {item.chapterId}, श्लोक {item.verseId}
+              </span>
             </div>
 
-            <p lang="sa" className="shloka-text text-[clamp(1.35rem,2.3vw,2.05rem)] font-semibold leading-[1.78] text-dharma-text">
+            <p lang="sa" className="shloka-text text-[clamp(1.25rem,2.2vw,1.9rem)] font-semibold leading-[1.76] text-[#fffaf0] [text-shadow:0_2px_14px_rgba(0,0,0,0.8)]">
               {lines.map((line, i) => (
                 <span key={i} className="verse-line block" style={{ '--i': i } as CSSProperties}>
                   {line ? <PadaLine line={line} /> : '\u00a0'}
@@ -269,14 +286,14 @@ export function TodayVerseCard({
               ))}
             </p>
 
-            <span aria-hidden="true" className="verse-mark mt-3 block text-sm font-semibold text-dharma-saffron">
+            <span aria-hidden="true" className="verse-mark mt-2.5 block text-sm font-semibold text-[#f5c97b]">
               ॥ {item.chapterId}.{item.verseId} ॥
             </span>
 
             {showTranslit && item.transliteration && (
               <p
                 lang="sa-Latn"
-                className="mt-4 whitespace-pre-line border-t border-amber-500/20 pt-3 font-serif text-xs sm:text-sm italic leading-relaxed text-dharma-muted"
+                className="mt-4 whitespace-pre-line border-t border-amber-100/20 pt-3 font-serif text-xs sm:text-sm italic leading-relaxed text-[#f3dec0]"
               >
                 {item.transliteration}
               </p>
