@@ -15,6 +15,7 @@ const JapaMala = dynamic(() => retryImport(() => import('@/app/components/practi
 const MeditationTimer = dynamic(() => retryImport(() => import('@/app/components/practice/MeditationTimer').then((m) => m.MeditationTimer)));
 const PranayamaPacer = dynamic(() => retryImport(() => import('@/app/components/practice/PranayamaPacer').then((m) => m.PranayamaPacer)));
 const DailyBhava = dynamic(() => retryImport(() => import('@/app/components/practice/DailyBhava').then((m) => m.DailyBhava)));
+const SandhyaKala = dynamic(() => retryImport(() => import('@/app/components/practice/SandhyaKala').then((m) => m.SandhyaKala)));
 const GuidedSadhanaSessionWidget = dynamic(() =>
   retryImport(() => import('@/app/components/practice/GuidedSadhanaSessionWidget').then((m) => m.GuidedSadhanaSessionWidget)),
 );
@@ -94,6 +95,8 @@ export function PracticeDashboard() {
         <nav aria-label="Today and your practice spaces">
           <PracticeOpening active={on} />
         </nav>
+
+        <SandhyaKala />
 
         <DailyBhava />
 
@@ -189,7 +192,7 @@ export function PracticeDashboard() {
                 if (off.length === 0) return null;
                 return (
                   <div className="hidden min-w-0 md:grid">
-                    <div className="flex flex-col items-center justify-center gap-4 rounded-panel border-2 border-dashed border-dharma-border/80 bg-dharma-card/30 p-8 text-center">
+                    <div className="glass-card flex flex-col items-center justify-center gap-4 rounded-panel border-2 border-dashed p-8 text-center">
                       <span aria-hidden="true" className="flex h-12 w-12 items-center justify-center rounded-2xl bg-saffron-500/10 text-2xl text-dharma-saffron">+</span>
                       <p className="text-subhead font-semibold text-dharma-text">
                         <span>Add a practice</span>{' '}
@@ -201,7 +204,7 @@ export function PracticeDashboard() {
                             key={t.id}
                             type="button"
                             onClick={() => toggle(t.id)}
-                            className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-dharma-border bg-dharma-card px-4 text-footnote text-dharma-text transition-colors duration-fast ease-standard hover:border-saffron-500/60 hover:text-dharma-saffron focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dharma-saffron focus-visible:ring-offset-2"
+                            className="glass-pill inline-flex min-h-11 items-center gap-1.5 rounded-full border px-4 text-footnote text-dharma-text transition-colors duration-fast ease-standard hover:border-saffron-500/60 hover:text-dharma-saffron focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dharma-saffron focus-visible:ring-offset-2"
                           >
                             <span aria-hidden="true">+</span>
                             <span>{t.sub}</span>{' '}
