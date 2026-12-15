@@ -185,7 +185,7 @@ export function TodayVerseCard({
       <div className="relative z-10 flex flex-wrap items-center justify-between gap-3 border-b border-dharma-border/60 pb-4">
         <div className="flex flex-wrap items-center gap-2.5">
           <h2 id="today-verse-heading" className="inline-flex items-center gap-2 text-sm font-bold text-dharma-saffron">
-            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-dharma-saffron/15 text-dharma-saffron shadow-[inset_0_1px_0_var(--glass-specular-top)]">
+            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-dharma-saffron/15 text-dharma-saffron shadow-hairline">
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
             </span>
             {study ? (
@@ -204,13 +204,13 @@ export function TodayVerseCard({
           </h2>
 
           {item.theme && (
-            <span className="rounded-full border border-dharma-saffron/25 bg-dharma-saffron/10 px-2.5 py-0.5 text-[11px] font-semibold text-dharma-saffron">
+            <span className="rounded-full border border-dharma-saffron/25 bg-dharma-saffron/10 px-2.5 py-0.5 text-caption-2 font-semibold text-dharma-saffron">
               {item.theme}
             </span>
           )}
 
           {item.meter && (
-            <span className="hidden rounded-full border border-dharma-border/70 bg-dharma-bg/65 px-2.5 py-0.5 font-serif text-[11px] text-dharma-muted sm:inline-block">
+            <span className="hidden rounded-full border border-dharma-border/70 bg-dharma-bg/65 px-2.5 py-0.5 font-serif text-caption-2 text-dharma-muted sm:inline-block">
               छन्द: {item.meter}
             </span>
           )}
@@ -255,7 +255,7 @@ export function TodayVerseCard({
         <div className={`flex flex-col gap-5 lg:col-span-7 ${study ? 'justify-start' : 'justify-between'}`}>
           {/* Sacred Sanskrit Manuscript Sanctuary (on the home page the hero card shows the verse) */}
           {!study && (
-          <div className="verse-folio relative isolate flex min-h-[420px] flex-col justify-between overflow-hidden rounded-2xl border border-amber-300/30 bg-[#140b06] p-5 text-left text-[#fffaf0] shadow-[0_24px_56px_-26px_rgba(24,11,4,0.72)] sm:min-h-[470px] sm:p-7">
+          <div className="verse-folio relative isolate flex min-h-[420px] flex-col justify-between overflow-hidden rounded-2xl border border-amber-300/30 bg-sanctuary-ink-deep p-5 text-left text-sanctuary-cream shadow-lifted sm:min-h-[470px] sm:p-7">
             <div
               aria-hidden="true"
               data-decorative
@@ -277,7 +277,7 @@ export function TodayVerseCard({
             <div className="relative flex min-h-[130px] items-start justify-between gap-2 sm:min-h-[165px]">
               <p
                 lang="hi"
-                className="inline-flex items-center rounded-full border border-amber-200/25 bg-[#160a04]/75 px-3 py-1 font-devanagari text-xs font-semibold text-[#fdf0d5] backdrop-blur-md sm:text-sm"
+                className="inline-flex items-center rounded-full border border-amber-200/25 bg-sanctuary-panel/75 px-3 py-1 font-devanagari text-xs font-semibold text-sanctuary-parchment backdrop-blur-md sm:text-sm"
               >
                 {item.scriptureTitleSanskrit || item.scriptureTitle} · {coord}
               </p>
@@ -285,20 +285,20 @@ export function TodayVerseCard({
 
             {/* Lower chiaroscuro verse & frosted explanation stage */}
             <div className="relative mt-auto pt-3">
-              <div className="mb-2.5 flex flex-wrap items-center gap-2 text-[11px] font-semibold">
-                <span className="inline-flex items-center gap-1.5 rounded-md bg-[#e59a28] px-2.5 py-1 font-extrabold uppercase tracking-[0.09em] text-[#1a0e05] shadow-xs">
+              <div className="mb-2.5 flex flex-wrap items-center gap-2 text-caption-2 font-semibold">
+                <span className="inline-flex items-center gap-1.5 rounded-md bg-sanctuary-gold px-2.5 py-1 font-extrabold uppercase tracking-[0.09em] text-sanctuary-ink-on-gold shadow-xs">
                   <span data-bi="en">Verse of the day</span>
                   <span data-bi="sep" aria-hidden="true">·</span>
                   <span lang="hi" data-bi="hi" className="font-devanagari font-bold normal-case tracking-normal">
                     आज का श्लोक
                   </span>
                 </span>
-                <span lang="sa" className="font-devanagari text-xs font-semibold text-[#fdf0d5]">
+                <span lang="sa" className="font-devanagari text-xs font-semibold text-sanctuary-parchment">
                   अध्याय {item.chapterId}, श्लोक {item.verseId}
                 </span>
               </div>
 
-              <p lang="sa" className="shloka-text text-[clamp(1.22rem,2.1vw,1.82rem)] font-semibold leading-[1.74] text-[#fffaf0] [text-shadow:0_2px_14px_rgba(0,0,0,0.85)]">
+              <p lang="sa" className="shloka-text text-title-3 sm:text-title-2 font-semibold leading-[1.74] text-sanctuary-cream [text-shadow:0_2px_14px_rgba(0,0,0,0.85)]">
                 {lines.map((line, i) => (
                   <span key={i} className="verse-line block" style={{ '--i': i } as CSSProperties}>
                     {line ? <PadaLine line={line} /> : '\u00a0'}
@@ -306,22 +306,22 @@ export function TodayVerseCard({
                 ))}
               </p>
 
-              <span aria-hidden="true" className="verse-mark mt-2 block text-sm font-semibold text-[#f5c97b]">
+              <span aria-hidden="true" className="verse-mark mt-2 block text-sm font-semibold text-sanctuary-gold-soft">
                 ॥ {coord} ॥
               </span>
 
               {showTranslit && item.transliteration && (
                 <p
                   lang="sa-Latn"
-                  className="mt-3 whitespace-pre-line border-t border-amber-100/20 pt-3 font-serif text-xs sm:text-sm italic leading-relaxed text-[#f3dec0]"
+                  className="mt-3 whitespace-pre-line border-t border-amber-100/20 pt-3 font-serif text-xs sm:text-sm italic leading-relaxed text-sanctuary-parchment"
                 >
                   {item.transliteration}
                 </p>
               )}
 
               {(item.practicalTeachingHi || item.practicalTeaching) && (
-                <div className="mt-4 rounded-xl border border-amber-200/20 bg-[#160a04]/82 p-3.5 backdrop-blur-md shadow-[inset_0_1px_0_rgba(255,236,195,0.12)]">
-                  <p className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.11em] text-[#f5c97b]">
+                <div className="mt-4 rounded-xl border border-amber-200/20 bg-sanctuary-panel/82 p-3.5 shadow-hairline backdrop-blur-md">
+                  <p className="inline-flex items-center gap-1.5 text-caption-2 font-bold uppercase tracking-[0.11em] text-sanctuary-gold-soft">
                     <span data-bi="en">Explanation</span>
                     <span data-bi="sep" aria-hidden="true">·</span>
                     <span lang="hi" data-bi="hi" className="font-devanagari normal-case tracking-normal">
@@ -329,12 +329,12 @@ export function TodayVerseCard({
                     </span>
                   </p>
                   {item.practicalTeachingHi && (
-                    <p lang="hi" className="mt-1 font-devanagari text-xs leading-[1.6] text-[#fdf0d5] sm:text-sm">
+                    <p lang="hi" className="mt-1 font-devanagari text-xs leading-[1.6] text-sanctuary-parchment sm:text-sm">
                       {item.practicalTeachingHi}
                     </p>
                   )}
                   {item.practicalTeaching && (
-                    <p className="mt-1 text-xs leading-relaxed text-[#dec8a4]">
+                    <p className="mt-1 text-xs leading-relaxed text-sanctuary-sand-muted">
                       {item.practicalTeaching}
                     </p>
                   )}
@@ -353,7 +353,7 @@ export function TodayVerseCard({
                   <span lang="hi" className="font-devanagari">पदच्छेद व शब्दार्थ</span>
                   <span className="font-normal text-dharma-muted">· Tap a Sanskrit word</span>
                 </p>
-                <span className="text-[11px] text-dharma-muted">{words.length} padas</span>
+                <span className="text-caption-2 text-dharma-muted">{words.length} padas</span>
               </div>
 
               <div className="flex flex-wrap gap-1.5" role="group" aria-label="Word-by-word meanings">
@@ -399,7 +399,7 @@ export function TodayVerseCard({
           {/* On the home page the verse itself is in the hero card; its Roman reading sits here. */}
           {study && item.transliteration && (
             <div className="rounded-2xl border border-dharma-border/75 bg-dharma-card p-4">
-              <p className="mb-1.5 text-[11px] font-bold text-dharma-saffron">
+              <p className="mb-1.5 text-caption-2 font-bold text-dharma-saffron">
                 <span data-bi="en" className="uppercase tracking-wider">Transliteration (IAST)</span>
                 <span data-bi="sep" aria-hidden="true"> · </span>
                 <span lang="hi" data-bi="hi" className="font-devanagari">रोमन लिप्यंतरण</span>
@@ -414,7 +414,7 @@ export function TodayVerseCard({
           <div className={`grid grid-cols-1 gap-3.5 sm:grid-cols-2${study ? ' order-first' : ''}`}>
             {item.hindi && (
               <div className="rounded-2xl border border-dharma-border/75 bg-dharma-card p-4 shadow-2xs">
-                <p className="mb-1.5 text-[11px] font-bold text-dharma-saffron">
+                <p className="mb-1.5 text-caption-2 font-bold text-dharma-saffron">
                   <span data-bi="en" className="uppercase tracking-wider">Hindi Meaning</span>
                   <span data-bi="sep" aria-hidden="true"> · </span>
                   <span lang="hi" data-bi="hi" className="font-devanagari">हिन्दी भावार्थ</span>
@@ -426,7 +426,7 @@ export function TodayVerseCard({
             )}
             {item.translation && (
               <div className="rounded-2xl border border-dharma-border/75 bg-dharma-card p-4 shadow-2xs">
-                <p className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-dharma-saffron">
+                <p className="mb-1.5 text-caption-2 font-bold uppercase tracking-wider text-dharma-saffron">
                   English Translation
                 </p>
                 <p className="font-serif text-sm sm:text-subhead leading-relaxed text-dharma-text">
@@ -467,7 +467,7 @@ export function TodayVerseCard({
                 <span data-bi="sep" aria-hidden="true"> · </span>
                 <span lang="hi" data-bi="hi" className="font-devanagari normal-case">त्रि-चरणीय स्वाध्याय</span>
               </span>
-              <span className="shrink-0 whitespace-nowrap text-[11px] font-medium tabular-nums text-dharma-muted">
+              <span className="shrink-0 whitespace-nowrap text-caption-2 font-medium tabular-nums text-dharma-muted">
                 {STEPS.findIndex((st) => st.id === activeStep) + 1} / 3
               </span>
             </div>
@@ -505,7 +505,7 @@ export function TodayVerseCard({
                       <Icon className="h-3.5 w-3.5 shrink-0 max-sm:hidden" aria-hidden="true" />
                       <span>{i + 1}. {en}</span>
                     </span>
-                    <span lang="hi" className="font-devanagari text-[11px] opacity-80">{hi}</span>
+                    <span lang="hi" className="font-devanagari text-caption-2 opacity-80">{hi}</span>
                   </button>
                 );
               })}
@@ -533,7 +533,7 @@ export function TodayVerseCard({
                       <span aria-hidden="true">·</span>
                       <span lang="hi" className="font-devanagari normal-case">{title.hi}</span>
                       {id === 'sadhana' && sadhanaDone && (
-                        <span className="ml-auto rounded-full bg-emerald-600/20 px-2.5 py-0.5 text-[11px] font-bold normal-case tracking-normal text-emerald-800 dark:text-emerald-200">
+                        <span className="ml-auto rounded-full bg-emerald-600/20 px-2.5 py-0.5 text-caption-2 font-bold normal-case tracking-normal text-emerald-800 dark:text-emerald-200">
                           ✓ पूर्ण
                         </span>
                       )}
@@ -623,7 +623,7 @@ export function TodayVerseCard({
                 <ChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
                 <span lang="hi" className="whitespace-nowrap font-devanagari">पिछला श्लोक</span>
               </button>
-              <span className="whitespace-nowrap tabular-nums text-[11px]">
+              <span className="whitespace-nowrap tabular-nums text-caption-2">
                 श्लोक {itemIndex + 1} / {DAILY_WISDOM_REGISTRY.length}
               </span>
               <button

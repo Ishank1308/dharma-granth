@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import Link from '@/app/components/SiteLink';
 import { Sparkles, Compass } from 'lucide-react';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
+import { JsonLd } from '@/app/components/JsonLd';
+import { collectionPageLd } from '@/lib/jsonld';
 import { ConceptGraph } from '@/app/components/ConceptGraph';
 import { concepts } from '@/data/concepts';
 import { getAllConceptDetails, getConceptDetail } from '@/data/concept-details';
@@ -64,9 +66,25 @@ export default function ConceptsPage() {
       })),
   ];
   const articleCount = cards.filter((card) => card.hasPage).length;
+  const structuredData = collectionPageLd({
+    path: '/concepts/',
+    crumbName: 'Concepts',
+    name: 'Dharmic Concepts · अवधारणा ज्ञान ग्राफ',
+    description:
+      'Classical meanings, Sanskrit etymology and scriptural citations for core Hindu concepts — Dharma, Karma, Moksha, Atman, Brahman, Maya, Ahimsa, and Yajna.',
+    items: cards.map((card) => ({
+      id: card.id,
+      name: card.label,
+      alt: card.sanskrit,
+      description: card.description,
+      path: card.hasPage ? `/concepts/${card.id}/` : undefined,
+      type: 'DefinedTerm',
+    })),
+  });
 
   return (
     <main className="long-read min-h-screen bg-dharma-bg">
+      <JsonLd data={structuredData} />
       <PageHeader
         width="wide"
         eyebrow="Vedic reference"

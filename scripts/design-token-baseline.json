@@ -3,9 +3,6 @@
     "text size": 2,
     "radius": 1
   },
-  "app/ashtavakra/AshtavakraVerseReader.tsx": {
-    "text size": 1
-  },
   "app/ashtavakra/VerseView.tsx": {
     "text size": 9
   },
@@ -132,11 +129,6 @@
   "app/components/home/HeroSearchButton.tsx": {
     "shadow": 1
   },
-  "app/components/home/HeroTodayVerse.tsx": {
-    "text size": 1,
-    "shadow": 2,
-    "hex colour": 9
-  },
   "app/components/home/HomeHero.tsx": {
     "text size": 4
   },
@@ -146,10 +138,6 @@
   "app/components/home/HomeScriptureTabs.tsx": {
     "text size": 2,
     "shadow": 1
-  },
-  "app/components/home/TodayVerseCard.tsx": {
-    "text size": 12,
-    "shadow": 2
   },
   "app/components/learn/InteractiveShravanaStudio.tsx": {
     "text size": 1
@@ -176,7 +164,7 @@
     "shadow": 2
   },
   "app/components/nav/MobileBottomTabBar.tsx": {
-    "text size": 6
+    "text size": 2
   },
   "app/components/nav/MobileNavDrawer.tsx": {
     "text size": 8,
@@ -196,7 +184,7 @@
     "text size": 1
   },
   "app/components/practice/GuidedSadhanaSessionWidget.tsx": {
-    "text size": 3
+    "text size": 2
   },
   "app/components/practice/JapaMala.tsx": {
     "hex colour": 23
@@ -212,7 +200,7 @@
     "text size": 3
   },
   "app/components/reader/InteractiveSvadhyayaWidget.tsx": {
-    "text size": 15
+    "text size": 14
   },
   "app/components/reader/MobileVerseCarousel.tsx": {
     "text size": 4
@@ -243,7 +231,7 @@
     "text size": 5
   },
   "app/components/reader/SvadhyayaSplitDrawer.tsx": {
-    "text size": 13
+    "text size": 12
   },
   "app/components/reader/VerseStageCard.tsx": {
     "text size": 4
@@ -262,7 +250,7 @@
     "text size": 5
   },
   "app/components/wisdom/TopicInteractiveWalkthrough.tsx": {
-    "text size": 8
+    "text size": 7
   },
   "app/components/wos/WisdomOperatingSystem.tsx": {
     "text size": 13
@@ -371,9 +359,6 @@
   },
   "app/practice/PracticeDashboard.tsx": {
     "text size": 2
-  },
-  "app/practice/PracticeOpening.tsx": {
-    "text size": 1
   },
   "app/practice/gita-sankalpa/GitaSankalpaClient.tsx": {
     "text size": 5

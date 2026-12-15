@@ -87,7 +87,18 @@ const config: Config = {
           success: themeVar('--dharma-success'),
           warning: themeVar('--dharma-warning'),
           error: themeVar('--dharma-error'),
-        }
+        },
+        sanctuary: {
+          'ink-deep': themeVar('--sanctuary-ink-deep'),
+          panel: themeVar('--sanctuary-panel'),
+          'ink-on-gold': themeVar('--sanctuary-ink-on-gold'),
+          gold: themeVar('--sanctuary-gold'),
+          'gold-soft': themeVar('--sanctuary-gold-soft'),
+          cream: themeVar('--sanctuary-cream'),
+          parchment: themeVar('--sanctuary-parchment'),
+          sand: themeVar('--sanctuary-sand'),
+          'sand-muted': themeVar('--sanctuary-sand-muted'),
+        },
       },
       // Design tokens (app/styles/tokens.css). Type roles carry their own leading and tracking.
       fontSize: {

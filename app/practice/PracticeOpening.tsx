@@ -183,7 +183,7 @@ export function PracticeOpening({ active }: { active: (id: TodayPracticeId) => b
             <span className="mt-auto min-w-0 pt-2 text-subhead font-semibold tracking-[-0.01em] text-dharma-text leading-tight sm:text-body">
               <span data-bi="en" className="block">{en}</span>{' '}
               <span lang="hi" data-bi="hi" data-bi-lead className="block font-devanagari text-footnote font-normal text-dharma-muted">{hi}</span>
-              {sub && <>{' '}<span className="mt-1 block text-[14px] leading-snug text-dharma-muted">{sub}</span></>}
+              {sub && <>{' '}<span className="mt-1 block text-sm leading-snug text-dharma-muted">{sub}</span></>}
               {/* Every tile keeps this line so their titles sit at the same height; only Saved verses fills it. */}
               {href === '/practice/bookmarks/' ? (
                 <>{' '}<span className="mt-1 block min-h-[1.125rem] text-footnote tabular-nums text-dharma-muted" data-saved-count>{today && today.saved > 0 ? `${today.saved} saved` : ''}</span></>
@@ -210,7 +210,7 @@ function SankalpaStrip({ chapters, active }: { chapters: number[]; active: boole
           return (
             <span
               key={i}
-              className={`h-2.5 w-2.5 rounded-[3px] transition-colors duration-standard ease-standard ${
+              className={`h-2.5 w-2.5 rounded-sm transition-colors duration-standard ease-standard ${
                 filled ? 'bg-dharma-saffron' : active ? 'bg-dharma-text/10' : 'border border-dharma-text/15'
               }`}
               style={filled ? { transitionDelay: `${i * 20}ms` } : undefined}

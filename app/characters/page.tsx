@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
+import { JsonLd } from '@/app/components/JsonLd';
+import { collectionPageLd } from '@/lib/jsonld';
 import { CharacterMap } from '@/app/components/CharacterMap';
 import { characters } from '@/data/characters';
 import { PageHeader, SectionTitle } from '@/app/components/apple/PageHeader';
@@ -30,8 +32,25 @@ export const metadata: Metadata = {
 };
 
 export default function CharactersPage() {
+  const structuredData = collectionPageLd({
+    path: '/characters/',
+    crumbName: 'Characters',
+    name: 'Hindu Scriptural Characters & Lineages (पात्र ज्ञान ग्राफ)',
+    description:
+      'Family trees, spiritual lineages, dialogues, and moral dilemmas of key characters from the Mahabharata, Ramayana, Upanishads, and Puranas.',
+    items: characters.map((c) => ({
+      id: c.id,
+      name: c.name,
+      alt: c.sanskrit,
+      description: c.shortDesc,
+      path: `/characters/${c.id}/`,
+      type: 'Person',
+    })),
+  });
+
   return (
     <main className="apple-scope min-h-screen bg-dharma-bg">
+      <JsonLd data={structuredData} />
       <PageHeader
         width="wide"
         eyebrow="Vedic reference"
