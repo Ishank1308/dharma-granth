@@ -478,6 +478,8 @@ export function JapaMala() {
         <label className="mt-4 block">
           <span className="sr-only">Mantra label</span>
           <input
+            id="japa-mantra-label"
+            name="japa-mantra-label"
             value={state.mantra}
             onChange={(e) => setState({ ...state, mantra: e.target.value })}
             placeholder="मन्त्र (वैकल्पिक) · Mantra (optional)"

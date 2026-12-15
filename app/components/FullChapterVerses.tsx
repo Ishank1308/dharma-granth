@@ -1080,7 +1080,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
                         scrollToVerse(prevVerseNum, 'smooth', false, 'start');
                       }
                     }}
-                    className="inline-flex h-7 w-7 items-center justify-center rounded-full text-dharma-muted hover:text-dharma-text hover:bg-dharma-card-soft disabled:opacity-25 disabled:pointer-events-none transition"
+                    className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-dharma-border/60 bg-dharma-bg/65 text-dharma-text/80 hover:text-dharma-text hover:bg-dharma-card-soft disabled:opacity-35 disabled:pointer-events-none transition"
                     title="पिछला श्लोक (Previous verse)"
                     aria-label="पिछला श्लोक (Previous verse)"
                   >
@@ -1095,7 +1095,7 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
                         scrollToVerse(nextVerseNum, 'smooth', false, 'start');
                       }
                     }}
-                    className="inline-flex h-7 w-7 items-center justify-center rounded-full text-dharma-muted hover:text-dharma-text hover:bg-dharma-card-soft disabled:opacity-25 disabled:pointer-events-none transition"
+                    className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-dharma-border/60 bg-dharma-bg/65 text-dharma-text/80 hover:text-dharma-text hover:bg-dharma-card-soft disabled:opacity-35 disabled:pointer-events-none transition"
                     title="अगला श्लोक (Next verse)"
                     aria-label="अगला श्लोक (Next verse)"
                   >
@@ -1110,6 +1110,8 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
                 <label className="liquid-pill inline-flex min-h-[40px] items-center rounded-full px-2 text-xs sm:px-2.5 font-medium text-dharma-muted hover:text-dharma-text">
                   <span className="sr-only">श्लोक पर जाएं</span>
                   <select
+                    id="chapter-verse-jump"
+                    name="chapter-verse-jump"
                     onChange={(e) => {
                       if (e.target.value) {
                         scrollToVerse(e.target.value);
@@ -1178,6 +1180,8 @@ export function FullChapterVerses({ scriptureId, category, chapterId, curatedVer
             <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-dharma-muted" aria-hidden="true" />
             <input
               ref={searchInputRef}
+              id="chapter-verse-search-input"
+              name="chapter-verse-search-input"
               type="search"
               aria-label="श्लोक संख्या या शब्द खोजें (Search verses in this chapter)"
               value={filterQuery}

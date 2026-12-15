@@ -438,27 +438,32 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
       <JsonLd data={jsonLdGraph(chapterJsonLd, breadcrumbJsonLd)} />
       {/* A book's chapter opening, as an Apple large title: the chapter, its Sanskrit name and two quiet actions,
           nothing else between the reader and the first verse. The summary lives in "About this chapter" below. */}
-      <header data-vt-hero className="mx-auto max-w-3xl px-4 pb-3 pt-4 sm:px-6 sm:pb-6 sm:pt-8">
+      <header data-vt-hero className="mx-auto max-w-3xl px-4 pb-2 pt-3 sm:px-6 sm:pb-4 sm:pt-6">
         {painting && <div className="chapter-painting" aria-hidden="true" />}
-        <div className="flex flex-wrap items-center gap-2">
-          {/* Phones only: from sm up the breadcrumb above already leads back to the book. */}
-          <Link
-            href={`/scripture/${meta.id}/`}
-            className="focus-ring tap-halo inline-flex items-center gap-1.5 rounded-pill sm:hidden border border-separator/80 bg-surface-raised px-3 py-1 text-caption-1 font-semibold text-label-secondary transition hover:bg-fill-quaternary hover:text-label-primary shadow-xs"
-          >
-            <span>{meta.title}</span>
-            <span aria-hidden="true" className="opacity-40">›</span>
-          </Link>
-          <span className="inline-flex items-center gap-1 rounded-pill bg-fill-tertiary px-2.5 py-1 text-caption-1 font-medium text-label-secondary border border-separator/40">
-            <span>Chapter {chapter.id} of {totalChapterCount}</span>
-            <span aria-hidden="true" className="opacity-40">·</span>
-            <span lang="hi" className="font-devanagari">अध्याय {printedAdhyaya(chapter.title, chapter.id) ?? chapter.id}</span>
-          </span>
-          {part && parts && (
-            <span className="inline-flex items-center rounded-pill bg-fill-tertiary px-2.5 py-1 text-caption-1 font-medium text-label-secondary border border-separator/40">
-              <span lang="hi" className="font-devanagari">भाग {part.part}/{parts.length} · श्लोक {partRange(part)}</span>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            {/* Phones only: from sm up the breadcrumb above already leads back to the book. */}
+            <Link
+              href={`/scripture/${meta.id}/`}
+              className="focus-ring tap-halo inline-flex items-center gap-1.5 rounded-pill sm:hidden border border-separator/80 bg-surface-raised px-3 py-1 text-caption-1 font-semibold text-label-secondary transition hover:bg-fill-quaternary hover:text-label-primary shadow-xs"
+            >
+              <span>{meta.title}</span>
+              <span aria-hidden="true" className="opacity-40">›</span>
+            </Link>
+            <span className="inline-flex items-center gap-1 rounded-pill bg-fill-tertiary px-2.5 py-1 text-caption-1 font-medium text-label-secondary border border-separator/40">
+              <span>Chapter {chapter.id} of {totalChapterCount}</span>
+              <span aria-hidden="true" className="opacity-40">·</span>
+              <span lang="hi" className="font-devanagari">अध्याय {printedAdhyaya(chapter.title, chapter.id) ?? chapter.id}</span>
             </span>
-          )}
+            {part && parts && (
+              <span className="inline-flex items-center rounded-pill bg-fill-tertiary px-2.5 py-1 text-caption-1 font-medium text-label-secondary border border-separator/40">
+                <span lang="hi" className="font-devanagari">भाग {part.part}/{parts.length} · श्लोक {partRange(part)}</span>
+              </span>
+            )}
+          </div>
+          <ShareButton title={`${shareHeading} · Dharma Granth`} text={shareLines[0]} url={shareUrl} className={quietAction}>
+            Share
+          </ShareButton>
         </div>
         {/* Previous and next sit beside the title, not in a bar of their own, so the first shloka starts
             higher on the page. The contents link is the scripture chip above. */}
@@ -496,14 +501,11 @@ export function ChapterView({ params, part: partNumber = 1 }: { params: ChapterP
             )}
           </>
         )}
-        <div className="mt-3 flex flex-wrap items-center gap-2 sm:mt-5 sm:gap-2.5">
-          {chapter.verseCount === 0 && (
+        {chapter.verseCount === 0 && (
+          <div className="mt-3 flex flex-wrap items-center gap-2">
             <span lang="hi" className="text-footnote text-label-tertiary">श्लोक पाठ अभी प्रकाशित नहीं है</span>
-          )}
-          <ShareButton title={`${shareHeading} · Dharma Granth`} text={shareLines[0]} url={shareUrl} className={quietAction}>
-            Share
-          </ShareButton>
-        </div>
+          </div>
+        )}
       </header>
 
       <div className="relative mx-auto w-full max-w-3xl px-4 pb-[calc(11rem+env(safe-area-inset-bottom))] sm:px-6 lg:pb-32">

@@ -52,7 +52,7 @@ export function ResumeVersePrompt({ scriptureId, chapterId, splitChapter = false
         <button type="button" onClick={resume} className="min-h-11 rounded-lg bg-saffron-600 px-3 text-xs font-semibold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500">
           वहीं से पढ़ें
         </button>
-        <button type="button" onClick={() => setDismissed(true)} aria-label="पिछला स्थान सुझाव हटाएँ" className="min-h-11 rounded-lg px-3 text-xs text-dharma-muted underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500">
+        <button type="button" onClick={() => setDismissed(true)} aria-label="अभी नहीं — पिछला स्थान सुझाव हटाएँ" className="min-h-11 rounded-lg px-3 text-xs text-dharma-muted underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500">
           अभी नहीं
         </button>
       </div>

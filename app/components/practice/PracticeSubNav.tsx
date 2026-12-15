@@ -30,7 +30,7 @@ export function PracticeSubNav({ className = '' }: { className?: string }) {
 
   return (
     <nav aria-label="Practice sections · साधना अनुभाग" className={className}>
-      <div className="flex min-w-0 snap-x snap-proximity items-center gap-1.5 overflow-x-auto rounded-2xl border border-separator bg-dharma-card/85 p-1.5 shadow-2xs scrollbar-none md:flex-wrap md:overflow-visible">
+      <div className="flex min-w-0 snap-x snap-proximity items-center gap-1.5 overflow-x-auto rounded-2xl border border-separator bg-dharma-card/85 p-1.5 shadow-2xs scrollbar-none md:inline-flex md:w-fit md:flex-wrap md:overflow-visible">
         {PRACTICE_ITEMS.map(({ href, en, hi, Icon }) => {
           const active = pathname === href;
           return (
