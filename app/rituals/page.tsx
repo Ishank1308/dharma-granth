@@ -61,6 +61,33 @@ export default function RitualsPage() {
   const pendingPuja = useRef<string | null>(null);
   const [category, setCategory] = useState<RitualCategory>('all');
   const [query, setQuery] = useState('');
+  const [progressByRitual, setProgressByRitual] = useState<Record<string, number>>({});
+
+  // Sync per-ritual checklist progress whenever the modal opens/closes or another tab updates storage.
+  useEffect(() => {
+    const readProgress = () => {
+      const next: Record<string, number> = {};
+      try {
+        for (const r of rituals) {
+          if (!r.steps?.length) continue;
+          const raw = window.localStorage.getItem(`dharma.ritual.checklist.${r.id}`);
+          if (!raw) continue;
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) {
+            const count = parsed.filter((n): n is number => typeof n === 'number').length;
+            if (count > 0) next[r.id] = Math.min(count, r.steps.length);
+          }
+        }
+      } catch {
+        // Ignore storage restrictions
+      }
+      setProgressByRitual(next);
+    };
+
+    readProgress();
+    window.addEventListener('storage', readProgress);
+    return () => window.removeEventListener('storage', readProgress);
+  }, [selectedId]);
 
   // Support shareable ?ritual=<id> or #<id> links on client mount without breaking static export
   useEffect(() => {
@@ -267,7 +294,7 @@ export default function RitualsPage() {
               }}
               className="focus-ring mt-3 inline-flex min-h-[44px] items-center rounded-full border border-dharma-border bg-dharma-bg px-4 py-2 text-xs font-semibold text-dharma-saffron hover:underline"
             >
-              सभी {rituals.length} अनुष्ठान दिखाएँ
+              <span lang="hi" className="font-devanagari">सभी {rituals.length} अनुष्ठान दिखाएँ</span>
             </button>
           </div>
         ) : (
@@ -309,21 +336,31 @@ export default function RitualsPage() {
 
                 <div className="space-y-2.5 pt-2 border-t border-dharma-border/60">
                   {ritual.steps && ritual.steps.length > 0 && !ritual.requiresInitiation && (
-                    <div className="inline-flex items-center gap-1.5 text-xs text-saffron-800 dark:text-saffron-200 bg-saffron-500/10 border border-saffron-500/30 rounded-lg px-2.5 py-1 mr-2">
-                      <ListChecks className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                      <span lang="hi" className="font-devanagari font-semibold">पूजा मोड · {ritual.steps.length} चरण</span>
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      <div className="inline-flex items-center gap-1.5 text-xs text-saffron-800 dark:text-saffron-200 bg-saffron-500/10 border border-saffron-500/30 rounded-lg px-2.5 py-1">
+                        <ListChecks className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                        <span lang="hi" className="font-devanagari font-semibold">पूजा मोड · {ritual.steps.length} चरण</span>
+                      </div>
+                      {(progressByRitual[ritual.id] ?? 0) > 0 && (
+                        <div className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-800 dark:text-emerald-300 bg-emerald-500/12 border border-emerald-500/35 rounded-lg px-2 py-1 tabular-nums">
+                          <Check className="w-3 h-3 shrink-0" aria-hidden="true" />
+                          <span lang="hi" className="font-devanagari">
+                            {progressByRitual[ritual.id]} / {ritual.steps.length} पूर्ण
+                          </span>
+                        </div>
+                      )}
                     </div>
                   )}
                   {ritual.requiresInitiation && (
                     <div className="inline-flex items-center gap-1.5 text-xs text-amber-800 dark:text-amber-200 bg-amber-500/10 border border-amber-500/30 rounded-lg px-2.5 py-1">
                       <AlertTriangle className="w-3.5 h-3.5 shrink-0 text-amber-600 dark:text-amber-400" aria-hidden="true" />
-                      <span lang="hi" className="font-semibold">दीक्षा/निर्देशन आवश्यक</span>
+                      <span lang="hi" className="font-devanagari font-semibold">दीक्षा/निर्देशन आवश्यक</span>
                     </div>
                   )}
                   <div className="flex items-center justify-between text-xs">
                     <span className="italic text-dharma-muted">{ritual.transliteration}</span>
                     <span className="inline-flex items-center gap-1.5 font-semibold text-saffron-700 dark:text-saffron-300">
-                      <span lang="hi">विवरण देखें</span>
+                      <span lang="hi" className="font-devanagari">विवरण देखें</span>
                       <span
                         aria-hidden="true"
                         className="flex h-6 w-6 items-center justify-center rounded-full border border-saffron-500/30 transition-all duration-standard ease-standard group-hover:translate-x-0.5 group-hover:border-saffron-700 group-hover:bg-saffron-700 group-hover:text-white"
