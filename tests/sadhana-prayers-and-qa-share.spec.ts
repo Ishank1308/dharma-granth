@@ -127,12 +127,21 @@ test.describe('Rituals detail modal quick-jump and step checklist (/rituals/)', 
     await expect(dialogAfter).toBeVisible();
     await expect(dialogAfter.locator('#ritual-sec-steps button[aria-pressed]').first()).toHaveAttribute('aria-pressed', 'true');
 
-    // Reset clears progress
-    await dialogAfter.getByRole('button', { name: /Reset/i }).click();
-    await expect(dialogAfter.locator('#ritual-sec-steps button[aria-pressed]').first()).toHaveAttribute('aria-pressed', 'false');
+    // Closing modal shows checklist progress badge on the ritual grid card
+    await page.keyboard.press('Escape');
+    await expect(dialogAfter).toBeHidden();
+    const pujaCard = page.locator('.reveal-grid > button.apple-card').filter({ hasText: /Pūjā|पूजा/ }).first();
+    await expect(pujaCard).toContainText('1 /');
+
+    // Reopen card and reset checklist progress
+    await pujaCard.click();
+    const dialogReopened = page.getByRole('dialog');
+    await expect(dialogReopened).toBeVisible();
+    await dialogReopened.getByRole('button', { name: /Reset/i }).click();
+    await expect(dialogReopened.locator('#ritual-sec-steps button[aria-pressed]').first()).toHaveAttribute('aria-pressed', 'false');
 
     // Escape closes modal
     await page.keyboard.press('Escape');
-    await expect(dialogAfter).toBeHidden();
+    await expect(dialogReopened).toBeHidden();
   });
 });
