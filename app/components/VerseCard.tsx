@@ -142,7 +142,7 @@ function CommentarySourceTag({ source }: { source: keyof typeof SOURCE_TAGS }) {
 function DraftBadge({ lang }: { lang: 'hi' | 'en' }) {
   return (
     <span
-      className="inline-flex items-center gap-1 text-[11px] font-medium text-violet-700/80 dark:text-violet-300/80"
+      className="inline-flex items-center gap-1 text-caption-2 font-medium text-violet-700/80 dark:text-violet-300/80"
       title="धर्म ग्रन्थ का संपादकीय प्रारूप; किसी विद्वान ने अभी इसकी समीक्षा नहीं की · Dharma Granth editorial draft; not yet reviewed by a scholar"
     >
       {lang === 'hi' ? 'संपादकीय प्रारूप · समीक्षा बाकी' : 'Editor draft · review pending'}
@@ -635,7 +635,7 @@ export function VerseCard({
               <span className="font-serif text-xs">𑁍</span>
               <span className="h-full w-px bg-gradient-to-b from-transparent via-amber-500/30 to-transparent" />
               {chandas && (
-                <span className="my-1.5 rounded-full border border-amber-500/25 bg-amber-500/[0.07] px-2 py-0.5 font-devanagari text-[10px] font-semibold text-amber-800/80 dark:text-amber-200/75">
+                <span className="my-1.5 rounded-full border border-amber-500/25 bg-amber-500/[0.07] px-2 py-0.5 font-devanagari text-2xs font-semibold text-amber-800/80 dark:text-amber-200/75">
                   {chandas.name}
                 </span>
               )}
@@ -649,7 +649,7 @@ export function VerseCard({
             >
               <span className="font-serif text-xs">𑁍</span>
               <span className="h-full w-px bg-gradient-to-b from-transparent via-amber-500/30 to-transparent" />
-              <span className="my-1.5 rounded-full border border-amber-500/25 bg-amber-500/[0.07] px-2 py-0.5 font-serif text-[10px] font-semibold tabular-nums text-amber-800/80 dark:text-amber-200/75">
+              <span className="my-1.5 rounded-full border border-amber-500/25 bg-amber-500/[0.07] px-2 py-0.5 font-serif text-2xs font-semibold tabular-nums text-amber-800/80 dark:text-amber-200/75">
                 {chapterId}.{verseMarkNumber(verseLabel)}
               </span>
               <span className="h-full w-px bg-gradient-to-b from-transparent via-amber-500/30 to-transparent" />
@@ -658,9 +658,9 @@ export function VerseCard({
             {speaker && (
               <div className="mb-3.5 flex justify-center">
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-300/40 bg-amber-100/70 px-3 py-0.5 text-xs font-semibold tracking-wide text-amber-900/90 transition-all dark:border-amber-800/30 dark:bg-amber-950/40 dark:text-amber-200/90">
-                  <span className="text-[10px] opacity-75 font-serif" aria-hidden="true">✦</span>
+                  <span className="text-2xs opacity-75 font-serif" aria-hidden="true">✦</span>
                   <span lang={hasSpeakerInText ? 'sa' : undefined} className="font-devanagari">{speaker}</span>
-                  <span className="text-[10px] opacity-75 font-serif" aria-hidden="true">✦</span>
+                  <span className="text-2xs opacity-75 font-serif" aria-hidden="true">✦</span>
                 </span>
               </div>
             )}
@@ -712,7 +712,7 @@ export function VerseCard({
                     )}
                   </div>
                 )}
-                <p className="mt-2 text-[11px] text-dharma-muted italic">
+                <p className="mt-2 text-caption-2 text-dharma-muted italic">
                   किसी पद पर कर्सर ले जाएँ या टैप करें — हिंदी और अंग्रेज़ी अर्थ देखें
                 </p>
               </div>
@@ -721,7 +721,7 @@ export function VerseCard({
               <p
                 data-reveal="2"
                 lang="sa-Latn"
-                className="mx-auto mt-4 max-w-2xl whitespace-pre-line border-t border-amber-700/15 pt-4 text-sm italic leading-relaxed text-dharma-muted md:text-[15px]"
+                className="mx-auto mt-4 max-w-2xl whitespace-pre-line border-t border-amber-700/15 pt-4 text-sm italic leading-relaxed text-dharma-muted md:text-subhead"
               >
                 {/* The ॥ N ॥ above already closes the verse; drop the source's trailing "||". */}
                 {transliterationText}
@@ -762,7 +762,7 @@ export function VerseCard({
                 {showHindi && (
                   <div className="rounded-2xl border border-dharma-border/50 bg-dharma-card/55 p-3.5 sm:p-4 transition-colors duration-fast">
                     {showEnglish && state.hi === 'text' && !v.hindiRange && (
-                      <p className="mb-1 text-[11px] font-semibold tracking-wide text-saffron-800/80 dark:text-saffron-300/80 font-devanagari">
+                      <p className="mb-1 text-caption-2 font-semibold tracking-wide text-saffron-800/80 dark:text-saffron-300/80 font-devanagari">
                         भावार्थ · Hindi
                       </p>
                     )}
@@ -785,7 +785,7 @@ export function VerseCard({
                         )}
                         {v.hindiSource === 'ai' && (
                           <span
-                            className="ml-2 inline-block rounded-full border border-blue-200 bg-blue-50 px-1.5 py-px align-middle text-[9px] font-medium text-blue-700 dark:border-blue-400/30 dark:bg-blue-500/10 dark:text-blue-300"
+                            className="ml-2 inline-block rounded-full border border-blue-200 bg-blue-50 px-1.5 py-px align-middle text-2xs font-medium text-blue-700 dark:border-blue-400/30 dark:bg-blue-500/10 dark:text-blue-300"
                             title={STUDY_TRANSLATION_SHORT.detailHi}
                           >
                             {STUDY_TRANSLATION_SHORT.hi}
@@ -814,7 +814,7 @@ export function VerseCard({
                 {showEnglish && (
                   <div className="rounded-2xl border border-dharma-border/50 bg-dharma-card/55 p-3.5 sm:p-4 transition-colors duration-fast">
                     {showHindi && state.en === 'text' && !v.translationRange && (
-                      <p className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-saffron-800/80 dark:text-saffron-300/80 font-serif">
+                      <p className="mb-1 text-caption-2 font-semibold uppercase tracking-wider text-saffron-800/80 dark:text-saffron-300/80 font-serif">
                         Translation · English
                       </p>
                     )}
@@ -831,7 +831,7 @@ export function VerseCard({
                         )}
                         {v.translationSource === 'ai' && (
                           <span
-                            className="ml-2 inline-block rounded-full border border-blue-200 bg-blue-50 px-1.5 py-px align-middle text-[9px] font-medium text-blue-700 dark:border-blue-400/30 dark:bg-blue-500/10 dark:text-blue-300"
+                            className="ml-2 inline-block rounded-full border border-blue-200 bg-blue-50 px-1.5 py-px align-middle text-2xs font-medium text-blue-700 dark:border-blue-400/30 dark:bg-blue-500/10 dark:text-blue-300"
                             title={STUDY_TRANSLATION_SHORT.detail}
                           >
                             {STUDY_TRANSLATION_SHORT.en}
@@ -898,16 +898,16 @@ export function VerseCard({
                           }`}
                         >
                           <div className="mb-2 flex items-center justify-between gap-2">
-                            <p className="flex items-center gap-1 text-[11px] font-semibold tracking-wide text-amber-900/90 dark:text-amber-200/90">
+                            <p className="flex items-center gap-1 text-caption-2 font-semibold tracking-wide text-amber-900/90 dark:text-amber-200/90">
                               <ScrollText className="h-3 w-3 shrink-0 text-amber-700 dark:text-amber-400" aria-hidden="true" />
                               <span>पदच्छेद एवं शब्दार्थ</span>
-                              <span className="font-normal text-amber-800/70 dark:text-amber-300/70 text-[10px]">· Word-by-Word</span>
+                              <span className="font-normal text-amber-800/70 dark:text-amber-300/70 text-2xs">· Word-by-Word</span>
                             </p>
                             {hasSplitData && (
                               <button
                                 type="button"
                                 onClick={() => setIsSandhiSplit(!isSandhiSplit)}
-                                className="tap-halo inline-flex min-h-[32px] items-center rounded-md px-2 text-[11px] font-medium text-saffron-700 hover:underline dark:text-saffron-300"
+                                className="tap-halo inline-flex min-h-[32px] items-center rounded-md px-2 text-caption-2 font-medium text-saffron-700 hover:underline dark:text-saffron-300"
                               >
                                 {isSandhiSplit ? 'संयुक्त श्लोक देखें' : 'विच्छेद दृश्य (Split View)'}
                               </button>
@@ -930,7 +930,7 @@ export function VerseCard({
                                         triggerTactileFeedback('selection', 'softTap');
                                         setActiveWordIndex((cur) => (cur === gIdx ? null : gIdx));
                                       }}
-                                      className={`tap-halo inline-flex min-h-[34px] sm:min-h-[30px] items-center gap-1.5 rounded-lg border px-2.5 py-1 text-[11px] transition active:scale-95 text-left ${
+                                      className={`tap-halo inline-flex min-h-[34px] sm:min-h-[30px] items-center gap-1.5 rounded-lg border px-2.5 py-1 text-caption-2 transition active:scale-95 text-left ${
                                         isSpoken || isHighlighted
                                           ? 'border-amber-400 bg-amber-100/90 text-amber-950 dark:border-amber-400 dark:bg-amber-900/40 dark:text-amber-100 ring-1 ring-amber-400/50 shadow-2xs'
                                           : 'border-amber-200/70 bg-amber-50/60 text-dharma-text hover:border-amber-300 hover:bg-amber-100/40 dark:border-amber-900/50 dark:bg-amber-950/30'
@@ -941,8 +941,8 @@ export function VerseCard({
                                       <span className="font-devanagari text-xs font-semibold text-amber-900 dark:text-amber-200">{g.pada}</span>
                                       {g.meaning && (
                                         <>
-                                          <span className="text-amber-400/80 dark:text-amber-600/80 font-serif text-[10px]">·</span>
-                                          <span className="text-dharma-muted text-[10px] font-sans leading-tight">{g.meaning}</span>
+                                          <span className="text-amber-400/80 dark:text-amber-600/80 font-serif text-2xs">·</span>
+                                          <span className="text-dharma-muted text-2xs font-sans leading-tight">{g.meaning}</span>
                                         </>
                                       )}
                                     </button>
@@ -979,7 +979,7 @@ export function VerseCard({
                                   <ContentLabelBadge kind="explanation" />
                                   {meaning.editorial && <DraftBadge lang="hi" />}
                                   {meaning.isAi && (
-                                    <span className="inline-flex items-center gap-1.5 rounded-full border border-violet-200 bg-violet-50 px-2 py-0.5 text-[10px] font-semibold text-violet-700 dark:border-violet-400/30 dark:bg-violet-500/10 dark:text-violet-300" title={`${EDITORIAL_DRAFT_LABEL.detailHi} ${EDITORIAL_DRAFT_LABEL.detail}`}>
+                                    <span className="inline-flex items-center gap-1.5 rounded-full border border-violet-200 bg-violet-50 px-2 py-0.5 text-2xs font-semibold text-violet-700 dark:border-violet-400/30 dark:bg-violet-500/10 dark:text-violet-300" title={`${EDITORIAL_DRAFT_LABEL.detailHi} ${EDITORIAL_DRAFT_LABEL.detail}`}>
                                       <Sparkles className="h-3 w-3" aria-hidden="true" />
                                       {EDITORIAL_DRAFT_LABEL.hi}
                                     </span>
@@ -1022,27 +1022,27 @@ export function VerseCard({
                             <Collapsible title={<><span lang="hi" className="font-devanagari">सामान्य भ्रम और वास्तविक दृष्टि</span> · Common misreading &amp; deeper truth</>}>
                               <div className="mt-3 grid grid-cols-1 md:grid-cols-2 gap-3">
                                 <div className="rounded-2xl border border-rose-200/80 bg-rose-50/60 p-4 dark:border-rose-900/40 dark:bg-rose-950/20 shadow-2xs">
-                                  <p className="text-[11px] font-bold text-rose-800 dark:text-rose-300 uppercase tracking-wider flex items-center gap-1.5 mb-1.5">
+                                  <p className="text-caption-2 font-bold text-rose-800 dark:text-rose-300 uppercase tracking-wider flex items-center gap-1.5 mb-1.5">
                                     <span>❌</span> सामान्य भ्रम (What It Does NOT Mean)
                                   </p>
                                   <p lang="hi" className="font-devanagari text-xs sm:text-sm text-rose-950 dark:text-rose-100 leading-relaxed">
                                     {literaryMeta.misreadingHi}
                                   </p>
                                   {literaryMeta.misreadingEn && (
-                                    <p className="text-[11px] text-rose-800/80 dark:text-rose-300/70 italic mt-1 font-serif">
+                                    <p className="text-caption-2 text-rose-800/80 dark:text-rose-300/70 italic mt-1 font-serif">
                                       &ldquo;{literaryMeta.misreadingEn}&rdquo;
                                     </p>
                                   )}
                                 </div>
                                 <div className="rounded-2xl border border-emerald-200/80 bg-emerald-50/60 p-4 dark:border-emerald-900/40 dark:bg-emerald-950/20 shadow-2xs">
-                                  <p className="text-[11px] font-bold text-emerald-800 dark:text-emerald-300 uppercase tracking-wider flex items-center gap-1.5 mb-1.5">
+                                  <p className="text-caption-2 font-bold text-emerald-800 dark:text-emerald-300 uppercase tracking-wider flex items-center gap-1.5 mb-1.5">
                                     <span>✓</span> वास्तविक दृष्टि (The Deeper Truth)
                                   </p>
                                   <p lang="hi" className="font-devanagari text-xs sm:text-sm text-emerald-950 dark:text-emerald-100 leading-relaxed font-medium">
                                     {literaryMeta.deeperTruthHi}
                                   </p>
                                   {literaryMeta.deeperTruthEn && (
-                                    <p className="text-[11px] text-emerald-800/80 dark:text-emerald-300/70 mt-1 font-serif">
+                                    <p className="text-caption-2 text-emerald-800/80 dark:text-emerald-300/70 mt-1 font-serif">
                                       {literaryMeta.deeperTruthEn}
                                     </p>
                                   )}
@@ -1067,11 +1067,11 @@ export function VerseCard({
                             {meaning.editorial ? (
                               <span className="flex flex-wrap items-center gap-1.5">
                                 {VIJNANA_CATEGORIES[meaning.editorial.vijnanaCategory] && (
-                                  <span data-content-label="vijnana" className="rounded-full border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-[10px] font-semibold text-indigo-700 dark:border-indigo-400/30 dark:bg-indigo-500/10 dark:text-indigo-300">
+                                  <span data-content-label="vijnana" className="rounded-full border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-2xs font-semibold text-indigo-700 dark:border-indigo-400/30 dark:bg-indigo-500/10 dark:text-indigo-300">
                                     {VIJNANA_CATEGORIES[meaning.editorial.vijnanaCategory]}
                                   </span>
                                 )}
-                                <span data-content-label="editorial" className="rounded-full border border-dharma-border/70 bg-dharma-bg/70 px-2 py-0.5 text-[10px] font-semibold text-dharma-muted">
+                                <span data-content-label="editorial" className="rounded-full border border-dharma-border/70 bg-dharma-bg/70 px-2 py-0.5 text-2xs font-semibold text-dharma-muted">
                                   संपादकीय अवलोकन · Editorial observation
                                 </span>
                                 <DraftBadge lang="hi" />
@@ -1080,7 +1080,7 @@ export function VerseCard({
                               <span className="flex flex-wrap items-center gap-1.5">
                                 <ContentLabelBadge kind="research" />
                                 {meaning.scienceIsAi && (
-                                  <span className="inline-flex items-center gap-1.5 rounded-full border border-violet-200 bg-violet-50 px-2 py-0.5 text-[10px] font-semibold text-violet-700 dark:border-violet-400/30 dark:bg-violet-500/10 dark:text-violet-300" title={`${EDITORIAL_DRAFT_LABEL.detailHi} ${EDITORIAL_DRAFT_LABEL.detail}`}>
+                                  <span className="inline-flex items-center gap-1.5 rounded-full border border-violet-200 bg-violet-50 px-2 py-0.5 text-2xs font-semibold text-violet-700 dark:border-violet-400/30 dark:bg-violet-500/10 dark:text-violet-300" title={`${EDITORIAL_DRAFT_LABEL.detailHi} ${EDITORIAL_DRAFT_LABEL.detail}`}>
                                     <Sparkles className="h-3 w-3" aria-hidden="true" />
                                     {EDITORIAL_DRAFT_LABEL.hi}
                                   </span>
@@ -1126,7 +1126,7 @@ export function VerseCard({
                       {literaryMeta.isCurated ? (
                         <div className="rounded-2xl border border-dharma-border bg-dharma-card-soft p-4 sm:p-5 shadow-2xs">
                           <div className="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-                            <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-amber-800 dark:text-amber-300">
+                            <p className="flex items-center gap-1.5 text-caption-2 font-bold uppercase tracking-widest text-amber-800 dark:text-amber-300">
                               <Sparkles className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" aria-hidden="true" />
                               मर्म · In One Breath
                             </p>
@@ -1135,7 +1135,7 @@ export function VerseCard({
                                 <span
                                   key={m.id}
                                   title={m.descriptionEn}
-                                  className="inline-flex items-center gap-1 rounded-full border border-amber-300/70 bg-white/80 px-2.5 py-0.5 text-[11px] font-medium text-amber-950 dark:border-amber-800/60 dark:bg-amber-900/40 dark:text-amber-200"
+                                  className="inline-flex items-center gap-1 rounded-full border border-amber-300/70 bg-white/80 px-2.5 py-0.5 text-caption-2 font-medium text-amber-950 dark:border-amber-800/60 dark:bg-amber-900/40 dark:text-amber-200"
                                 >
                                   <span>{m.emoji}</span>
                                   <span>{m.labelHi}</span>
@@ -1151,14 +1151,14 @@ export function VerseCard({
                               {literaryMeta.coreShiftEn}
                             </p>
                           )}
-                          <p className="mt-2.5 text-[10px] font-semibold uppercase tracking-wider text-dharma-muted">
+                          <p className="mt-2.5 text-2xs font-semibold uppercase tracking-wider text-dharma-muted">
                             {literaryMeta.editorialLabel} · {literaryMeta.editorialStatus}
                           </p>
                         </div>
                       ) : (
                         insight?.marma && (
                           <figure className="border-l-4 border-saffron-500 pl-4 dark:border-saffron-400">
-                            <figcaption className="mb-1 flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-saffron-800 dark:text-saffron-300">
+                            <figcaption className="mb-1 flex flex-wrap items-center gap-2 text-caption-2 font-bold uppercase tracking-[0.16em] text-saffron-800 dark:text-saffron-300">
                               <span lang="hi">मर्म</span>
                               <span aria-hidden="true">·</span>
                               <span lang="en">The Core Shift</span>
@@ -1181,12 +1181,12 @@ export function VerseCard({
                       {/* Life situations */}
                       {insight && insight.situations.length > 0 && (
                         <div className="flex flex-wrap items-center gap-1.5">
-                          <span lang="hi" className="mr-1 text-[11px] font-semibold text-dharma-muted">जीवन प्रसंग:</span>
+                          <span lang="hi" className="mr-1 text-caption-2 font-semibold text-dharma-muted">जीवन प्रसंग:</span>
                           {insight.situations.map((s) => (
                             <Link
                               key={s.slug}
                               href={s.href}
-                              className="inline-flex items-center gap-1 rounded-full border border-indigo-200/80 bg-indigo-50/70 px-2.5 py-0.5 text-[11px] font-semibold text-indigo-800 transition hover:border-indigo-400 hover:bg-indigo-100 dark:border-indigo-400/30 dark:bg-indigo-500/10 dark:text-indigo-200 dark:hover:bg-indigo-500/20"
+                              className="inline-flex items-center gap-1 rounded-full border border-indigo-200/80 bg-indigo-50/70 px-2.5 py-0.5 text-caption-2 font-semibold text-indigo-800 transition hover:border-indigo-400 hover:bg-indigo-100 dark:border-indigo-400/30 dark:bg-indigo-500/10 dark:text-indigo-200 dark:hover:bg-indigo-500/20"
                             >
                               <span lang="en">{s.en}</span>
                               <span aria-hidden="true" className="opacity-50">·</span>
@@ -1199,7 +1199,7 @@ export function VerseCard({
                       {/* Keywords */}
                       {studyDepth === 'study' && v.keywords && v.keywords.length > 0 && (
                         <div className="flex flex-wrap items-center gap-1.5">
-                          <span className="text-[11px] font-medium text-dharma-muted/80 mr-1">संबंधित:</span>
+                          <span className="text-caption-2 font-medium text-dharma-muted/80 mr-1">संबंधित:</span>
                           {v.keywords.map((k) => {
                             const target = resolveKeywordTarget(k);
                             return (
@@ -1213,7 +1213,7 @@ export function VerseCard({
                                   }
                                 }}
                                 title={target.tooltip}
-                                className="inline-flex items-center gap-1 rounded-full border border-saffron-200/80 bg-saffron-50/70 px-2.5 py-0.5 text-[11px] font-semibold text-saffron-800 transition-all hover:border-saffron-400 hover:bg-saffron-100 hover:text-saffron-900 hover:shadow-sm hover:-translate-y-0.5 active:translate-y-0 dark:border-saffron-400/25 dark:bg-saffron-500/10 dark:text-saffron-200 dark:hover:bg-saffron-500/20"
+                                className="inline-flex items-center gap-1 rounded-full border border-saffron-200/80 bg-saffron-50/70 px-2.5 py-0.5 text-caption-2 font-semibold text-saffron-800 transition-all hover:border-saffron-400 hover:bg-saffron-100 hover:text-saffron-900 hover:shadow-sm hover:-translate-y-0.5 active:translate-y-0 dark:border-saffron-400/25 dark:bg-saffron-500/10 dark:text-saffron-200 dark:hover:bg-saffron-500/20"
                               >
                                 <span>#{k.replace(/^#+/, '')}</span>
                               </Link>
@@ -1235,7 +1235,7 @@ export function VerseCard({
                             <ul className="space-y-3">
                               {relatedTeachings.slice(0, 3).map((connection) => (
                                 <li key={`${connection.scriptureTitle}-${connection.reference}`} className="rounded-xl border border-dharma-border/60 bg-dharma-card/70 p-3">
-                                  <p className="text-[11px] font-bold uppercase tracking-wide text-dharma-muted">
+                                  <p className="text-caption-2 font-bold uppercase tracking-wide text-dharma-muted">
                                     {CONNECTION_KIND_LABEL[connection.kind]}
                                   </p>
                                   <p className="mt-1 font-semibold text-dharma-text">

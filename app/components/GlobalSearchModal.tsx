@@ -566,7 +566,7 @@ function Highlighted({ text, query }: { text: string; query: string }): ReactNod
   spans.forEach(([start, end], i) => {
     if (start > at) out.push(<Fragment key={`t${i}`}>{text.slice(at, start)}</Fragment>);
     out.push(
-      <mark key={`m${i}`} className="rounded-[3px] bg-amber-400/25 text-inherit font-medium dark:bg-amber-400/30">
+      <mark key={`m${i}`} className="rounded-sm bg-amber-400/25 text-inherit font-medium dark:bg-amber-400/30">
         {text.slice(start, end)}
       </mark>,
     );
@@ -585,7 +585,7 @@ function matchedTextStyle(item: SearchResultItem): { lang: string; className: st
   if (field === 'roman') return { lang: 'sa-Latn', className: 'font-serif text-body italic leading-relaxed text-label-primary' };
   if (field === 'english') return { lang: 'en', className: 'font-serif text-body leading-relaxed text-label-primary' };
   if (field === 'hindi' || (field === 'explanation' && isDevanagariText(text))) {
-    return { lang: 'hi', className: 'font-devanagari text-[1.0625rem] leading-[1.9] text-label-primary' };
+    return { lang: 'hi', className: 'font-devanagari text-body leading-[1.9] text-label-primary' };
   }
   if (isDevanagariText(text)) return { lang: 'sa', className: 'font-devanagari text-lg font-semibold leading-[1.85] text-label-primary' };
   return { lang: 'en', className: 'text-body font-semibold leading-relaxed text-label-primary' };
@@ -1259,7 +1259,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                   >
                     <span className="invisible whitespace-pre">{query}</span>
                     <span className="text-label-tertiary/60 whitespace-pre">{typeaheadSuggestion.suffix}</span>
-                    <span className="ml-2.5 hidden sm:inline-flex items-center gap-1 rounded border border-separator/80 bg-fill-quaternary px-1.5 py-0.5 text-[10px] font-mono font-medium text-label-secondary shadow-2xs">
+                    <span className="ml-2.5 hidden sm:inline-flex items-center gap-1 rounded border border-separator/80 bg-fill-quaternary px-1.5 py-0.5 text-2xs font-mono font-medium text-label-secondary shadow-2xs">
                       →
                     </span>
                   </div>
@@ -1472,7 +1472,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                 <span className="text-label-tertiary hidden sm:inline">—</span>
                 <span className="text-label-tertiary truncate hidden sm:inline">{trilingualHint.english}</span>
                 {trilingualHint.meaning && (
-                  <span className="ml-auto hidden md:inline text-[11px] text-label-tertiary italic truncate max-w-xs">
+                  <span className="ml-auto hidden md:inline text-caption-2 text-label-tertiary italic truncate max-w-xs">
                     {trilingualHint.meaning}
                   </span>
                 )}
@@ -1497,7 +1497,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                       {verseShortcut.chapter}.{verseShortcut.verse}
                     </span>
                     <div className="min-w-0">
-                      <div className="flex items-center gap-1.5 text-[10px] font-bold text-saffron-800 dark:text-saffron-300">
+                      <div className="flex items-center gap-1.5 text-2xs font-bold text-saffron-800 dark:text-saffron-300">
                         <span data-bi="en" className="uppercase tracking-wider">Direct Verse Jump</span>
                         <span data-bi="sep" aria-hidden="true">·</span>
                         <span lang="hi" data-bi="hi" className="font-devanagari">त्वरित श्लोक दर्शन</span>
@@ -1539,12 +1539,12 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                     </span>
                     <div className="min-w-0">
                       <div className="flex items-center gap-1.5">
-                        <span className="inline-flex items-center gap-1 text-[10px] font-bold text-saffron-800 dark:text-saffron-300">
+                        <span className="inline-flex items-center gap-1 text-2xs font-bold text-saffron-800 dark:text-saffron-300">
                           <span data-bi="en" className="uppercase tracking-wider">Instant Jump</span>
                           <span data-bi="sep" aria-hidden="true">·</span>
                           <span lang="hi" data-bi="hi" className="font-devanagari">त्वरित प्रवेश</span>
                         </span>
-                        <span className="rounded-full bg-saffron-100 dark:bg-saffron-900/50 px-2 py-0.5 text-[10px] font-semibold text-saffron-800 dark:text-saffron-300">
+                        <span className="rounded-full bg-saffron-100 dark:bg-saffron-900/50 px-2 py-0.5 text-2xs font-semibold text-saffron-800 dark:text-saffron-300">
                           {typeaheadSuggestion.category}
                         </span>
                       </div>
@@ -1555,7 +1555,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                   </div>
                   <div className="flex shrink-0 items-center gap-1.5 text-xs font-semibold text-saffron-700 dark:text-saffron-400">
                     <span className="hidden sm:inline">सीधे पढ़ें</span>
-                    <kbd className="rounded border border-saffron-500/40 bg-saffron-500/10 px-2 py-1 font-mono text-[11px] shadow-2xs">
+                    <kbd className="rounded border border-saffron-500/40 bg-saffron-500/10 px-2 py-1 font-mono text-caption-2 shadow-2xs">
                       Enter ↵
                     </kbd>
                   </div>
@@ -1566,7 +1566,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
             {/* Quick-Pick Suggestions Horizontal Pill Row */}
             {quickPickSuggestions.length > 1 && !isActionQuery && (
               <div className="flex shrink-0 items-center gap-2 overflow-x-auto no-scrollbar border-b border-separator/60 bg-surface-canvas/60 px-4 py-2 sm:px-6">
-                <span className="text-[11px] font-medium text-label-tertiary shrink-0 mr-0.5">सुझाव · Quick:</span>
+                <span className="text-caption-2 font-medium text-label-tertiary shrink-0 mr-0.5">सुझाव · Quick:</span>
                 {quickPickSuggestions.map((item, idx) => (
                   <button
                     key={`${item.directHref || item.completion}-${idx}`}
@@ -1781,7 +1781,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                         <span data-bi="en">Quick Commands</span>
                         <span data-bi="sep" aria-hidden="true">·</span>
                         <span lang="hi" data-bi="hi" className="font-devanagari">पवित्र क्रियाएँ</span>
-                        <code className="rounded border border-separator bg-fill-quaternary px-1.5 py-0.5 font-mono text-[11px] text-label-secondary">/</code>
+                        <code className="rounded border border-separator bg-fill-quaternary px-1.5 py-0.5 font-mono text-caption-2 text-label-secondary">/</code>
                       </h3>
                     </div>
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
@@ -1810,7 +1810,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                         <span data-bi="en">Scope by Scripture</span>
                         <span data-bi="sep" aria-hidden="true">·</span>
                         <span lang="hi" data-bi="hi" className="font-devanagari">शास्त्र-सीमा</span>
-                        <code className="rounded border border-separator bg-fill-quaternary px-1.5 py-0.5 font-mono text-[11px] text-label-secondary">@</code>
+                        <code className="rounded border border-separator bg-fill-quaternary px-1.5 py-0.5 font-mono text-caption-2 text-label-secondary">@</code>
                       </h3>
                     </div>
                     <div className="flex flex-wrap gap-2">
@@ -2060,7 +2060,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                                     <Highlighted text={item.translationExcerpt} query={effectiveTrimmed} />
                                   </span>
                                   {item.translationIsAi && (
-                                    <span className="ml-2 rounded-pill border border-violet-500/30 bg-violet-500/10 px-1.5 py-px text-[10px] font-semibold text-violet-900 dark:text-violet-200" title={STUDY_TRANSLATION_SHORT.detail}>{STUDY_TRANSLATION_SHORT.en}</span>
+                                    <span className="ml-2 rounded-pill border border-violet-500/30 bg-violet-500/10 px-1.5 py-px text-2xs font-semibold text-violet-900 dark:text-violet-200" title={STUDY_TRANSLATION_SHORT.detail}>{STUDY_TRANSLATION_SHORT.en}</span>
                                   )}
                                 </p>
                               )}
@@ -2070,7 +2070,7 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
                                   <span className="mr-1 font-semibold">Explanation:</span>
                                   <Highlighted text={item.commentaryExcerpt} query={effectiveTrimmed} />
                                   {item.aiDrafted && (
-                                    <span className="ml-2 rounded-pill border border-violet-500/30 bg-violet-500/10 px-1.5 py-px text-[10px] font-semibold text-violet-900 dark:text-violet-200" title={EDITORIAL_DRAFT_LABEL.detail}>{EDITORIAL_DRAFT_LABEL.en}</span>
+                                    <span className="ml-2 rounded-pill border border-violet-500/30 bg-violet-500/10 px-1.5 py-px text-2xs font-semibold text-violet-900 dark:text-violet-200" title={EDITORIAL_DRAFT_LABEL.detail}>{EDITORIAL_DRAFT_LABEL.en}</span>
                                   )}
                                 </p>
                               )}
@@ -2095,11 +2095,11 @@ export function GlobalSearchModal({ isOpen, onClose, initialQuery = '', anchor }
             {/* Footer: keys and count */}
             <div className="flex items-center justify-between border-t border-separator bg-surface-canvas/60 px-4 py-2.5 text-caption text-label-tertiary">
               <div className="hidden items-center gap-3.5 sm:flex">
-                <span className="flex items-center gap-1"><kbd className="rounded-control border border-separator bg-surface-raised px-1.5 py-0.5 font-mono text-[10px] text-label-secondary shadow-xs">↑↓</kbd> Navigate</span>
-                <span className="flex items-center gap-1"><kbd className="rounded-control border border-separator bg-surface-raised px-1.5 py-0.5 font-mono text-[10px] text-label-secondary shadow-xs">↵</kbd> Open</span>
-                <span className="flex items-center gap-1"><kbd className="rounded-control border border-separator bg-surface-raised px-1.5 py-0.5 font-mono text-[10px] text-label-secondary shadow-xs">/</kbd> Commands</span>
-                <span className="flex items-center gap-1"><kbd className="rounded-control border border-separator bg-surface-raised px-1.5 py-0.5 font-mono text-[10px] text-label-secondary shadow-xs">@</kbd> Scripture</span>
-                <span className="flex items-center gap-1"><kbd className="rounded-control border border-separator bg-surface-raised px-1.5 py-0.5 font-mono text-[10px] text-label-secondary shadow-xs">Esc</kbd> Close</span>
+                <span className="flex items-center gap-1"><kbd className="rounded-control border border-separator bg-surface-raised px-1.5 py-0.5 font-mono text-2xs text-label-secondary shadow-xs">↑↓</kbd> Navigate</span>
+                <span className="flex items-center gap-1"><kbd className="rounded-control border border-separator bg-surface-raised px-1.5 py-0.5 font-mono text-2xs text-label-secondary shadow-xs">↵</kbd> Open</span>
+                <span className="flex items-center gap-1"><kbd className="rounded-control border border-separator bg-surface-raised px-1.5 py-0.5 font-mono text-2xs text-label-secondary shadow-xs">/</kbd> Commands</span>
+                <span className="flex items-center gap-1"><kbd className="rounded-control border border-separator bg-surface-raised px-1.5 py-0.5 font-mono text-2xs text-label-secondary shadow-xs">@</kbd> Scripture</span>
+                <span className="flex items-center gap-1"><kbd className="rounded-control border border-separator bg-surface-raised px-1.5 py-0.5 font-mono text-2xs text-label-secondary shadow-xs">Esc</kbd> Close</span>
               </div>
               <span className="ml-auto font-medium text-label-secondary">
                 {waitingForIndex ? 'Searching…' : result ? `${result.totalMatches} result${result.totalMatches === 1 ? '' : 's'}${result.totalMatches > RESULT_LIMIT ? ` · top ${RESULT_LIMIT}` : ''}` : 'Dharma Granth search'}

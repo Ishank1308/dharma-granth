@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
+import { JsonLd } from '@/app/components/JsonLd';
+import { collectionPageLd } from '@/lib/jsonld';
 import { getBookExplanation } from '@/data/book-explanations';
 import { categories } from '@/data/scripture-meta';
 import type { LibraryItem } from '@/lib/library';
@@ -74,8 +76,25 @@ export default function ScripturesPage() {
     loadError = true;
   }
 
+  const structuredData = collectionPageLd({
+    path: '/scriptures/',
+    crumbName: 'Library',
+    name: 'ग्रंथालय · Hindu Scriptures, Vedas & Puranas',
+    description:
+      'Vedas, Upanishads, Bhagavad Gita, Ramayana, Mahabharata, and Puranas with Sanskrit verses, Hindi meanings, and English translations.',
+    items: scriptures.map((s) => ({
+      id: s.id,
+      name: s.title,
+      alt: s.titleSanskrit,
+      description: s.description,
+      path: s.id === 'ashtavakra' ? '/ashtavakra/' : `/scripture/${s.id}/`,
+      type: 'Book',
+    })),
+  });
+
   return (
     <main className="min-h-screen bg-dharma-bg">
+      <JsonLd data={structuredData} />
       <PageHeader
         width="wide"
         eyebrow="Vedas to Puranas"

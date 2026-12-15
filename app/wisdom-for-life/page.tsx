@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
+import { JsonLd } from '@/app/components/JsonLd';
+import { collectionPageLd } from '@/lib/jsonld';
 import { PageCover } from '@/app/components/PagePhoto';
 import { PageHeader } from '@/app/components/apple/PageHeader';
 import { WisdomClient } from './WisdomClient';
@@ -21,8 +23,25 @@ export const metadata: Metadata = {
 };
 
 export default function WisdomForLifeIndexPage() {
+  const structuredData = collectionPageLd({
+    path: '/wisdom-for-life/',
+    crumbName: 'Wisdom for Life',
+    name: 'Wisdom for Life — जीवन के लिए शास्त्रीय मार्गदर्शन',
+    description:
+      'Source-linked passages from the Gita and Upanishads for reflecting on life questions, relationships, discipline, grief, purpose, and attention.',
+    items: wisdomTopics.map((t) => ({
+      id: t.id,
+      name: t.titleEn,
+      alt: t.titleHi,
+      description: t.shortDescEn,
+      path: `/wisdom-for-life/${t.slug}/`,
+      type: 'Article',
+    })),
+  });
+
   return (
     <main className="min-h-screen bg-dharma-bg">
+      <JsonLd data={structuredData} />
       {/* The same header as the other hub pages: title at the left, picture beside it. */}
       <PageHeader
         eyebrow="Study & guidance"
