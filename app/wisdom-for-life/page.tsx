@@ -29,14 +29,15 @@ export default function WisdomForLifeIndexPage() {
     name: 'Wisdom for Life — जीवन के लिए शास्त्रीय मार्गदर्शन',
     description:
       'Source-linked passages from the Gita and Upanishads for reflecting on life questions, relationships, discipline, grief, purpose, and attention.',
-    items: wisdomTopics.map((t) => ({
-      id: t.id,
-      name: t.titleEn,
-      alt: t.titleHi,
-      description: t.shortDescEn,
-      path: `/wisdom-for-life/${t.slug}/`,
-      type: 'Article',
-    })),
+    items: wisdomCategories
+      .filter((c) => c.key !== 'all')
+      .map((c) => ({
+        id: c.key,
+        name: c.labelEn,
+        alt: c.labelHi,
+        description: c.description,
+        type: 'Thing',
+      })),
   });
 
   return (
