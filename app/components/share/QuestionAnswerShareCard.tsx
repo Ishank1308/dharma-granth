@@ -2,7 +2,7 @@
 
 import React, { forwardRef, useEffect, useState } from 'react';
 
-export type QAShareTone = 'day' | 'night';
+export type QAShareTone = 'day' | 'ivory' | 'night';
 export type QAShareLang = 'bilingual' | 'hi' | 'en';
 
 export interface ShareAnswerVerse {
@@ -60,6 +60,19 @@ const TONES = {
     border: 'rgba(185, 138, 60, 0.55)',
     boxBg: 'rgba(185, 138, 60, 0.13)',
     verseBg: 'rgba(255, 251, 240, 0.65)',
+  },
+  ivory: {
+    paper: '#fcfaf5',
+    paperInner: '#ffffff',
+    ink: '#1f160e',
+    meaning: '#3d2d20',
+    soft: '#665242',
+    rubric: '#9a2c14',
+    gold: '#a8792c',
+    hair: 'rgba(154, 44, 20, 0.28)',
+    border: 'rgba(168, 121, 44, 0.42)',
+    boxBg: 'rgba(168, 121, 44, 0.08)',
+    verseBg: '#faf6ed',
   },
   night: {
     paper: '#170e29',
