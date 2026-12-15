@@ -90,7 +90,7 @@ export default function LearnPage() {
         eyebrowHi="स्वाध्यायान्मा प्रमदः"
         eyebrowLang="sa"
         title="Study the scriptures"
-        cover={<PageCover photo="ashram" />}
+        cover={<PageCover photo="deity-dakshinamurthy" />}
         titleHi="शास्त्र स्वाध्याय"
         lead={
           <p>

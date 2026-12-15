@@ -183,7 +183,7 @@ export function FestivalsIndex({ festivals }: { festivals: FestivalCard[] }) {
           eyebrow="Panchang & festivals"
           eyebrowHi="पंचांग व पर्व"
           title="Festivals"
-          cover={<PageCover photo="ganga" />}
+          cover={<PageCover photo="deity-ram-darbar" />}
           titleHi="उत्सव ज्ञान केंद्र"
           lead={
             <p lang="hi" className="font-devanagari">

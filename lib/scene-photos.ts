@@ -108,6 +108,19 @@ export const PHOTO_IDS = [
   'deity-garuda',
   'deity-agni',
   'deity-narada',
+  // Reverent chiaroscuro portraits of scriptural sages & epic heroes.
+  'char-bhishma',
+  'char-yudhishthira',
+  'char-duryodhana',
+  'char-karna',
+  'char-valmiki',
+  'char-shankara',
+  'char-ramanuja',
+  'char-nachiketa',
+  'char-janaka',
+  'char-vidura',
+  'char-draupadi',
+  'char-lakshmana',
 ] as const;
 export type PhotoId = (typeof PHOTO_IDS)[number];
 

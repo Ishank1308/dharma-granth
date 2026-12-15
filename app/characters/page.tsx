@@ -37,7 +37,7 @@ export default function CharactersPage() {
         eyebrow="Vedic reference"
         eyebrowHi="वैदिक संदर्भ"
         title="Characters"
-        cover={<PageCover photo="kurukshetra" />}
+        cover={<PageCover photo="gita-chariot" />}
         titleHi="पात्र एवं संबंध"
         lead={
           <p lang="hi" className="font-devanagari">
