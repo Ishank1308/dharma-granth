@@ -234,15 +234,15 @@ export function SandhyaKala() {
               const [x2, y2] = point(m, 67);
               return <line key={m} x1={x1} y1={y1} x2={x2} y2={y2} stroke="currentColor" strokeWidth="1.5" className="text-dharma-muted/60" />;
             })}
-            <text x="100" y="56" textAnchor="middle" className="fill-dharma-muted text-[9px] tabular-nums">12</text>
-            <text x="100" y="151" textAnchor="middle" className="fill-dharma-muted text-[9px] tabular-nums">0</text>
-            <text x="52" y="103" textAnchor="middle" className="fill-dharma-muted text-[9px] tabular-nums">6</text>
-            <text x="148" y="103" textAnchor="middle" className="fill-dharma-muted text-[9px] tabular-nums">18</text>
+            <text x="100" y="56" textAnchor="middle" fontSize="9" className="fill-dharma-muted tabular-nums">12</text>
+            <text x="100" y="151" textAnchor="middle" fontSize="9" className="fill-dharma-muted tabular-nums">0</text>
+            <text x="52" y="103" textAnchor="middle" fontSize="9" className="fill-dharma-muted tabular-nums">6</text>
+            <text x="148" y="103" textAnchor="middle" fontSize="9" className="fill-dharma-muted tabular-nums">18</text>
             {/* Centre: the time now */}
-            <text x="100" y="98" textAnchor="middle" className="fill-dharma-text text-[22px] font-semibold tabular-nums">
+            <text x="100" y="98" textAnchor="middle" fontSize="22" className="fill-dharma-text font-semibold tabular-nums">
               {clock ? hhmm(clock.now) : '--:--'}
             </text>
-            <text x="100" y="116" textAnchor="middle" lang="hi" className="fill-dharma-muted font-devanagari text-[10px]">
+            <text x="100" y="116" textAnchor="middle" lang="hi" fontSize="10" className="fill-dharma-muted font-devanagari">
               {clock ? (isDay ? 'दिन' : 'रात्रि') : ''}
             </text>
             {/* The sun (or moon) at the present moment */}

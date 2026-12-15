@@ -192,3 +192,76 @@ export function readingListLd(opts: { path: string; name: string; description: s
     },
   };
 }
+
+export interface CollectionItemLdInput {
+  id: string;
+  name: string;
+  alt?: string;
+  description?: string;
+  path?: string;
+  type?: 'DefinedTerm' | 'Person' | 'Thing';
+}
+
+/**
+ * Shared hub-page JSON-LD builder returning CollectionPage (or DefinedTermSet)
+ * paired with a trailing-slash BreadcrumbList via pageLd().
+ */
+export function collectionPageLd(opts: {
+  path: string;
+  name: string;
+  description: string;
+  crumbName: string;
+  collectionType?: 'CollectionPage' | 'DefinedTermSet';
+  items: CollectionItemLdInput[];
+}) {
+  const url = absUrl(opts.path);
+  const collectionType = opts.collectionType ?? 'CollectionPage';
+  const entities = opts.items.map((item, index) => {
+    const itemUrl = item.path ? absUrl(item.path) : `${url}#${item.id}`;
+    const entity = {
+      '@type': item.type ?? (collectionType === 'DefinedTermSet' ? 'DefinedTerm' : 'Thing'),
+      '@id': `${itemUrl}#item`,
+      name: item.name,
+      ...(item.alt ? { alternateName: item.alt } : {}),
+      ...(item.description ? { description: item.description } : {}),
+      url: itemUrl,
+    };
+    return collectionType === 'DefinedTermSet'
+      ? entity
+      : {
+          '@type': 'ListItem',
+          position: index + 1,
+          item: entity,
+        };
+  });
+
+  const main: Record<string, unknown> =
+    collectionType === 'DefinedTermSet'
+      ? {
+          '@type': 'DefinedTermSet',
+          '@id': `${url}#termset`,
+          name: opts.name,
+          description: opts.description,
+          url,
+          inLanguage: ['en', 'hi', 'sa'],
+          isPartOf: { '@id': `${SITE_URL}/#website` },
+          hasDefinedTerm: entities,
+        }
+      : {
+          '@type': 'CollectionPage',
+          '@id': `${url}#collection`,
+          name: opts.name,
+          description: opts.description,
+          url,
+          inLanguage: ['en', 'hi', 'sa'],
+          isAccessibleForFree: true,
+          isPartOf: { '@id': `${SITE_URL}/#website` },
+          mainEntity: {
+            '@type': 'ItemList',
+            numberOfItems: entities.length,
+            itemListElement: entities,
+          },
+        };
+
+  return pageLd([{ name: opts.crumbName, path: opts.path }], main);
+}

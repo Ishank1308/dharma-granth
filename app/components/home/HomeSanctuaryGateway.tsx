@@ -43,7 +43,7 @@ function GatewayCard({
       <span
         aria-hidden="true"
         lang="sa"
-        className="pointer-events-none absolute -bottom-6 right-3 -z-10 select-none font-devanagari text-[7.5rem] font-bold leading-none text-dharma-saffron/[0.07] transition-transform duration-deliberate ease-out-soft group-hover:-translate-y-1 group-hover:scale-105 motion-reduce:transform-none"
+        className="pointer-events-none absolute -bottom-6 right-3 -z-10 select-none font-devanagari text-9xl font-bold leading-none text-dharma-saffron/[0.07] transition-transform duration-deliberate ease-out-soft group-hover:-translate-y-1 group-hover:scale-105 motion-reduce:transform-none"
       >
         {glyph}
       </span>

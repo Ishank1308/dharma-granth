@@ -262,7 +262,7 @@ export function QuestionAnswerShareModal({ isOpen, onClose, data }: Props) {
                     }`}
                   >
                     <span className="block">{opt.en}</span>
-                    <span lang="hi" className="block font-devanagari text-[11px] font-normal">
+                    <span lang="hi" className="block font-devanagari text-caption-2 font-normal">
                       {opt.hi}
                     </span>
                   </button>

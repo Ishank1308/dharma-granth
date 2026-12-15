@@ -18,6 +18,16 @@
     --scripture-accent-fallback: var(--dharma-saffron);
     --scripture-foil-fallback: #e0b65a;
     --scripture-pill-foreground: var(--color-absolute-white);
+    /* Sanctuary folio surface + warm parchment inks (contrast-locked over dusk imagery). */
+    --sanctuary-ink-deep: #140b06;
+    --sanctuary-panel: #160a04;
+    --sanctuary-ink-on-gold: #1a0e05;
+    --sanctuary-gold: #e59a28;
+    --sanctuary-gold-soft: #f5c97b;
+    --sanctuary-cream: #fffaf0;
+    --sanctuary-parchment: #fdf0d5;
+    --sanctuary-sand: #e8d5b5;
+    --sanctuary-sand-muted: #dec8a4;
 
     /* 1. Type ───────────────────────────────────────────────────────────
        Roles follow Apple's text styles. Sizes above body are fluid: the phone size at

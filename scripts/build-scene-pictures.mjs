@@ -12,9 +12,10 @@
  */
 import { readFile, writeFile, access } from 'node:fs/promises';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const LIST = path.join(root, 'data/scene-pictures/pictures.json');
 const OUT_DIR = path.join(root, 'app/styles/photos');
 const OUT_TS = path.join(root, 'lib/scene-photos.generated.ts');

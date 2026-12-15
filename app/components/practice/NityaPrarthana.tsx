@@ -342,7 +342,7 @@ export function NityaPrarthana() {
 
           <blockquote
             lang="sa"
-            className="mt-3 whitespace-pre-line break-words font-devanagari text-base leading-relaxed text-dharma-text sm:text-[17px]"
+            className="mt-3 whitespace-pre-line break-words font-devanagari text-base leading-relaxed text-dharma-text sm:text-body"
           >
             {activePrayer.sanskrit}
           </blockquote>
@@ -475,7 +475,7 @@ export function NityaPrarthana() {
                       {prayer.titleHi}
                     </span>
                   </span>
-                  <span className="shrink-0 text-[11px] text-dharma-muted">
+                  <span className="shrink-0 text-caption-2 text-dharma-muted">
                     <span data-bi="en">
                       {prayer.window === 'morning' ? 'Dawn' : 'Evening'}
                     </span>{' '}
