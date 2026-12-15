@@ -114,7 +114,7 @@ export default function AskDharmaPage() {
         eyebrow="Ask"
         eyebrowHi="धर्म सहायक"
         title="Ask the scriptures"
-        cover={<PageCover photo="lamp" />}
+        cover={<PageCover photo="vyasa" />}
         titleHi="जीवन के प्रश्न, शास्त्रों के प्रकाश में"
         lead={
           <>

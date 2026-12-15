@@ -29,7 +29,7 @@ export default function WisdomForLifeIndexPage() {
         eyebrowHi="स्वाध्याय व मार्गदर्शन"
         title="Wisdom for Life"
         titleHi="जीवन के लिए शास्त्रीय मार्गदर्शन"
-        cover={<PageCover photo="yogi" />}
+        cover={<PageCover photo="krishna" />}
         lead={
           <>
             <span data-bi="en">

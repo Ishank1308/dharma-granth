@@ -158,7 +158,7 @@ export default function MantrasPage() {
         title="Sacred Mantras"
         titleHi="वैदिक मन्त्र व शान्ति पाठ"
         lead="Every mantra with its original Devanagari, IAST transliteration, word-by-word meaning (पदच्छेद), Hindi and English translation, and where it comes from in the scriptures."
-        cover={<PageCover photo="yajna" />}
+        cover={<PageCover photo="deity-saraswati" />}
       />
 
       {/* Client Filter & Interactive Cards */}

@@ -72,7 +72,7 @@ export default function ConceptsPage() {
         eyebrow="Vedic reference"
         eyebrowHi="वैदिक संदर्भ"
         title="Concepts"
-        cover={<PageCover photo="lotus" />}
+        cover={<PageCover photo="deity-brahma" />}
         titleHi="अवधारणाएँ"
         lead={
           <p lang="hi" className="font-devanagari">

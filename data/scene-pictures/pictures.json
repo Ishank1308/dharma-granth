@@ -31,7 +31,7 @@
   "rama": {"title": "Rama and Sita walk into the forest", "fx": "none", "focus": "62% 36%"},
   "kalki": {"title": "Kalki on the white horse, sword raised", "fx": "none", "focus": "60% 34%"},
   "gurukul": {"title": "A gurukul under the banyan tree", "fx": "none", "focus": "66% 60%"},
-  "vyasa": {"title": "Vyasa dictates, Ganesha writes", "fx": "none", "focus": "58% 50%"},
+  "vyasa": {"title": "Maharishi Veda Vyasa in his Himalayan ashram with cord-bound Vedas", "fx": "embers", "focus": "62% 22%"},
   "palmleaf": {"title": "Writing on a palm leaf", "fx": "dust", "focus": "52% 55%"},
   "stepwell": {"title": "An Indian stepwell", "fx": "none", "focus": "55% 50%"},
   "corridor": {"title": "A temple corridor of carved pillars", "fx": "dust", "focus": "56% 60%"},
@@ -84,5 +84,17 @@
   "deity-dattatreya": {"title": "Lord Dattatreya beneath the Udumbara tree at dawn", "fx": "mist", "focus": "62% 36%"},
   "deity-garuda": {"title": "Shri Garuda soaring with Lord Vishnu in twilight clouds", "fx": "mist", "focus": "60% 38%"},
   "deity-agni": {"title": "Lord Agni Deva manifesting amidst sacred Vedic flames", "fx": "embers", "focus": "62% 38%"},
-  "deity-narada": {"title": "Devarshi Narada with Mahati veena under twilight stars", "fx": "stars", "focus": "62% 36%"}
+  "deity-narada": {"title": "Devarshi Narada with Mahati veena under twilight stars", "fx": "stars", "focus": "62% 36%"},
+  "char-bhishma": {"title": "Pitamaha Bhishma in reverence on the twilight Ganga banks", "fx": "glints", "focus": "62% 18%"},
+  "char-yudhishthira": {"title": "Dharmaraja Yudhishthira beside the still forest reflection pool", "fx": "mist", "focus": "62% 18%"},
+  "char-duryodhana": {"title": "Prince Duryodhana with golden Gada inside the Hastinapura pavilion", "fx": "embers", "focus": "62% 18%"},
+  "char-karna": {"title": "Danaveera Karna in golden Kavacha beside his dawn war chariot", "fx": "dust", "focus": "62% 16%"},
+  "char-valmiki": {"title": "Adi Kavi Maharishi Valmiki writing upon palm leaves beside the Tamasa", "fx": "embers", "focus": "62% 22%"},
+  "char-shankara": {"title": "Adi Shankaracharya with Ekadanda staff beneath the temple banyan", "fx": "embers", "focus": "62% 22%"},
+  "char-ramanuja": {"title": "Acharya Ramanuja in Anjali mudra inside a lamp-lit stone mandapa", "fx": "embers", "focus": "62% 20%"},
+  "char-nachiketa": {"title": "Young Sage Nachiketa standing before the lamp-lit gateway of Yama", "fx": "embers", "focus": "62% 18%"},
+  "char-janaka": {"title": "Rajarshi Janaka in tranquil meditation overlooking the dawn fields of Mithila", "fx": "dust", "focus": "62% 22%"},
+  "char-vidura": {"title": "Mahatma Vidura studying a palm-leaf scroll by temple lamplight", "fx": "embers", "focus": "62% 20%"},
+  "char-draupadi": {"title": "Empress Draupadi beside the rising flames of the sacred yajna altar", "fx": "embers", "focus": "62% 16%"},
+  "char-lakshmana": {"title": "Shri Lakshmana keeping twilight watch with his golden bow in Dandaka forest", "fx": "mist", "focus": "62% 18%"}
 }
