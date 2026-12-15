@@ -21,6 +21,8 @@ import {
   Search,
   Share2,
   Check,
+  Copy,
+  RotateCcw,
 } from 'lucide-react';
 
 type RitualCategory = 'all' | 'daily' | 'temple' | 'homa' | 'sacred-forms';
@@ -122,7 +124,7 @@ export default function RitualsPage() {
         eyebrow="Āgama & Saṃskāra"
         eyebrowHi="आगम एवं संस्कार"
         title="Temple & Ritual Explainer"
-        cover={<PageCover photo="temple" />}
+        cover={<PageCover photo="deity-ganesha" />}
         titleHi="मंदिर एवं अनुष्ठान विवरण"
         width="wide"
         lead={
@@ -378,11 +380,32 @@ function RitualDetail({ ritual, onClose, onStartPuja }: { ritual: Ritual; onClos
   const reduce = useReducedMotion();
   const closeBtnRef = useRef<HTMLButtonElement>(null);
   const [copiedLink, setCopiedLink] = useState(false);
+  const [copiedSteps, setCopiedSteps] = useState(false);
+  const [checkedSteps, setCheckedSteps] = useState<number[]>([]);
   const copiedTimerRef = useRef<number | null>(null);
+  const stepsCopyTimerRef = useRef<number | null>(null);
+  const checklistKey = `dharma.ritual.checklist.${ritual.id}`;
+
+  useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem(checklistKey);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) {
+          setCheckedSteps(parsed.filter((n): n is number => typeof n === 'number'));
+        }
+      } else {
+        setCheckedSteps([]);
+      }
+    } catch {
+      setCheckedSteps([]);
+    }
+  }, [checklistKey]);
 
   useEffect(() => {
     return () => {
       if (copiedTimerRef.current !== null) window.clearTimeout(copiedTimerRef.current);
+      if (stepsCopyTimerRef.current !== null) window.clearTimeout(stepsCopyTimerRef.current);
     };
   }, []);
 
@@ -409,6 +432,58 @@ function RitualDetail({ ritual, onClose, onStartPuja }: { ritual: Ritual; onClos
       // ignore
     }
   };
+
+  const toggleStepDone = (idx: number) => {
+    setCheckedSteps((prev) => {
+      const next = prev.includes(idx) ? prev.filter((item) => item !== idx) : [...prev, idx].sort((a, b) => a - b);
+      try {
+        window.localStorage.setItem(checklistKey, JSON.stringify(next));
+      } catch {
+        // ignore storage errors
+      }
+      return next;
+    });
+  };
+
+  const resetChecklist = () => {
+    setCheckedSteps([]);
+    try {
+      window.localStorage.removeItem(checklistKey);
+    } catch {
+      // ignore
+    }
+  };
+
+  const handleCopySteps = async () => {
+    if (!ritual.steps?.length) return;
+    const text = [
+      `${ritual.name} · ${ritual.sanskrit}`,
+      '',
+      ...ritual.steps.map((step, i) => `${i + 1}. ${step}`),
+    ].join('\n');
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopiedSteps(true);
+      if (stepsCopyTimerRef.current !== null) window.clearTimeout(stepsCopyTimerRef.current);
+      stepsCopyTimerRef.current = window.setTimeout(() => setCopiedSteps(false), 2000);
+    } catch {
+      // ignore
+    }
+  };
+
+  const jumpToSection = (sectionId: string) => {
+    const target = dialogRef.current?.querySelector<HTMLElement>(`#${sectionId}`);
+    target?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  };
+
+  const jumpLinks = [
+    { id: 'ritual-sec-meaning', hi: 'अर्थ' },
+    { id: 'ritual-sec-basis', hi: 'शास्त्रीय आधार' },
+    { id: 'ritual-sec-symbolism', hi: 'प्रतीकवाद' },
+    { id: 'ritual-sec-regional', hi: 'क्षेत्रीय विविधता' },
+    { id: 'ritual-sec-etiquette', hi: 'शिष्टाचार' },
+    ...(ritual.steps && ritual.steps.length > 0 ? [{ id: 'ritual-sec-steps', hi: 'विधि चरण' }] : []),
+  ];
 
   return (
     <motion.div
@@ -494,13 +569,27 @@ function RitualDetail({ ritual, onClose, onStartPuja }: { ritual: Ritual; onClos
         </div>
 
         <div className="p-5 sm:p-6 space-y-6 overflow-y-auto overscroll-contain" onScroll={handleBodyScroll}>
+          {/* Quick Section Jump Pills */}
+          <nav aria-label="अनुष्ठान अनुभाग · Quick section jump" className="flex flex-wrap gap-1.5">
+            {jumpLinks.map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => jumpToSection(item.id)}
+                className="focus-ring inline-flex min-h-[44px] items-center rounded-full border border-dharma-border bg-dharma-card px-3 text-xs font-medium text-dharma-muted transition hover:border-saffron-400 hover:text-dharma-text"
+              >
+                <span lang="hi" className="font-devanagari">{item.hi}</span>
+              </button>
+            ))}
+          </nav>
+
           {/* Initiation Warning */}
           {ritual.requiresInitiation && ritual.initiationWarning && (
             <div className="flex items-start gap-3 bg-amber-500/10 border border-amber-500/35 rounded-2xl p-4">
               <AlertTriangle className="w-5 h-5 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" aria-hidden="true" />
               <div>
-                <p className="text-xs font-bold text-amber-900 dark:text-amber-200 uppercase mb-1">
-                  <span data-bi="en">Initiation Guidance</span>
+                <p className="text-xs font-bold text-amber-900 dark:text-amber-200 mb-1">
+                  <span data-bi="en" className="uppercase tracking-wider">Initiation Guidance</span>
                   <span data-bi="sep" aria-hidden="true"> (</span>
                   <span lang="hi" data-bi="hi" className="font-devanagari">चेतावनी: दीक्षा/निर्देशन आवश्यक</span>
                   <span data-bi="sep" aria-hidden="true">)</span>
@@ -512,25 +601,25 @@ function RitualDetail({ ritual, onClose, onStartPuja }: { ritual: Ritual; onClos
             </div>
           )}
 
-          <Section icon={Sparkles} titleHi="अर्थ" titleEn="Meaning">
+          <Section id="ritual-sec-meaning" icon={Sparkles} titleHi="अर्थ" titleEn="Meaning">
             <p lang="hi" className="font-devanagari text-sm text-dharma-text leading-relaxed">
               {ritual.meaning}
             </p>
           </Section>
 
-          <Section icon={BookOpen} titleHi="शास्त्रीय एवं पारंपरिक आधार" titleEn="Scriptural Basis">
+          <Section id="ritual-sec-basis" icon={BookOpen} titleHi="शास्त्रीय एवं पारंपरिक आधार" titleEn="Scriptural Basis">
             <p lang="hi" className="font-devanagari text-sm text-dharma-text leading-relaxed">
               {ritual.scripturalBasis}
             </p>
           </Section>
 
-          <Section icon={Lightbulb} titleHi="प्रतीकवाद" titleEn="Symbolism">
+          <Section id="ritual-sec-symbolism" icon={Lightbulb} titleHi="प्रतीकवाद" titleEn="Symbolism">
             <p lang="hi" className="font-devanagari text-sm text-dharma-text leading-relaxed">
               {ritual.symbolism}
             </p>
           </Section>
 
-          <Section icon={MapPin} titleHi="क्षेत्रीय विविधता" titleEn="Regional Variations">
+          <Section id="ritual-sec-regional" icon={MapPin} titleHi="क्षेत्रीय विविधता" titleEn="Regional Variations">
             <div className="grid sm:grid-cols-2 gap-3">
               {ritual.regionalVariations.map((rv, i) => (
                 <div key={i} className="glass-card rounded-xl border p-3.5">
@@ -545,13 +634,13 @@ function RitualDetail({ ritual, onClose, onStartPuja }: { ritual: Ritual; onClos
             </div>
           </Section>
 
-          <Section icon={Sparkles} titleHi="दार्शनिक व्याख्या" titleEn="Philosophical Interpretation">
+          <Section id="ritual-sec-meaning-phil" icon={Sparkles} titleHi="दार्शनिक व्याख्या" titleEn="Philosophical Interpretation">
             <p lang="hi" className="font-devanagari text-sm text-dharma-text leading-relaxed">
               {ritual.philosophicalInterpretation}
             </p>
           </Section>
 
-          <Section icon={HandHeart} titleHi="व्यावहारिक शिष्टाचार" titleEn="Practical Etiquette">
+          <Section id="ritual-sec-etiquette" icon={HandHeart} titleHi="व्यावहारिक शिष्टाचार" titleEn="Practical Etiquette">
             <ul className="space-y-2">
               {ritual.practicalEtiquette.map((item, i) => (
                 <li key={i} lang="hi" className="font-devanagari text-sm leading-relaxed text-dharma-text flex items-start gap-2.5">
@@ -568,21 +657,71 @@ function RitualDetail({ ritual, onClose, onStartPuja }: { ritual: Ritual; onClos
           </Section>
 
           {ritual.steps && ritual.steps.length > 0 && (
-            <Section icon={ListChecks} titleHi="विधि चरण" titleEn="Steps">
-              <PujaModeButton count={ritual.steps.length} onClick={onStartPuja} className="mb-4" />
+            <Section id="ritual-sec-steps" icon={ListChecks} titleHi="विधि चरण" titleEn="Steps">
+              <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+                <PujaModeButton count={ritual.steps.length} onClick={onStartPuja} />
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span lang="hi" className="font-devanagari text-xs font-semibold tabular-nums text-dharma-muted">
+                    {checkedSteps.length} / {ritual.steps.length} पूर्ण
+                  </span>
+                  {checkedSteps.length > 0 && (
+                    <button
+                      type="button"
+                      onClick={resetChecklist}
+                      className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border px-3 text-xs font-medium text-dharma-muted hover:text-dharma-text"
+                    >
+                      <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Reset</span>{' '}
+                      <span lang="hi" className="font-devanagari">पुनः</span>
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={handleCopySteps}
+                    aria-label="विधि कॉपी करें · Copy ritual steps"
+                    className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border px-3 text-xs font-medium text-dharma-muted hover:text-dharma-text"
+                  >
+                    {copiedSteps ? <Check className="h-3.5 w-3.5 text-emerald-700 dark:text-emerald-400" aria-hidden="true" /> : <Copy className="h-3.5 w-3.5" aria-hidden="true" />}
+                    <span lang="hi" className="font-devanagari">{copiedSteps ? 'विधि कॉपी हुई' : 'विधि कॉपी करें'}</span>
+                  </button>
+                </div>
+              </div>
+              <p role="status" aria-live="polite" className="sr-only">
+                {copiedSteps ? 'विधि कॉपी हुई · Ritual steps copied' : ''}
+              </p>
               <ol>
-                {ritual.steps.map((step, i, arr) => (
-                  <li key={i} lang="hi" className="relative font-devanagari text-sm leading-relaxed text-dharma-text flex items-start gap-3 pb-3 last:pb-0">
-                    {/* Timeline connector between step badges */}
-                    {i < arr.length - 1 && (
-                      <span aria-hidden="true" className="absolute left-3 top-7 bottom-0 w-px -translate-x-1/2 bg-saffron-500/25" />
-                    )}
-                    <span className="relative w-6 h-6 rounded-full bg-saffron-500/15 ring-2 ring-dharma-card text-saffron-800 dark:text-saffron-300 font-bold text-xs tabular-nums flex items-center justify-center shrink-0 mt-0.5">
-                      {i + 1}
-                    </span>
-                    <span>{step}</span>
-                  </li>
-                ))}
+                {ritual.steps.map((step, i, arr) => {
+                  const done = checkedSteps.includes(i);
+                  return (
+                    <li key={i} className="relative flex items-start gap-2.5 pb-2.5 last:pb-0">
+                      {/* Timeline connector between step badges */}
+                      {i < arr.length - 1 && (
+                        <span aria-hidden="true" className="absolute left-5 top-10 bottom-0 w-px -translate-x-1/2 bg-saffron-500/25" />
+                      )}
+                      <button
+                        type="button"
+                        aria-pressed={done}
+                        aria-label={`चरण ${i + 1} चिह्नित करें · Toggle step ${i + 1}`}
+                        onClick={() => toggleStepDone(i)}
+                        className={`focus-ring relative flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full border text-xs font-bold tabular-nums transition ${
+                          done
+                            ? 'border-emerald-700 bg-emerald-700 text-white'
+                            : 'border-saffron-500/35 bg-dharma-card text-saffron-800 hover:border-saffron-500 dark:text-saffron-300'
+                        }`}
+                      >
+                        {done ? <Check className="h-4 w-4" aria-hidden="true" /> : i + 1}
+                      </button>
+                      <span
+                        lang="hi"
+                        className={`font-devanagari pt-2.5 text-sm leading-relaxed transition ${
+                          done ? 'text-dharma-muted line-through' : 'text-dharma-text'
+                        }`}
+                      >
+                        {step}
+                      </span>
+                    </li>
+                  );
+                })}
               </ol>
               <p lang="hi" className="mt-3 border-t border-dharma-border/60 pt-3 font-devanagari text-xs leading-relaxed text-dharma-muted">
                 {ritual.stepsAiDrafted ? 'ये चरण सामान्य गृह-परम्परा का सार हैं। ' : ''}
@@ -597,18 +736,20 @@ function RitualDetail({ ritual, onClose, onStartPuja }: { ritual: Ritual; onClos
 }
 
 function Section({
+  id,
   icon: Icon,
   titleHi,
   titleEn,
   children,
 }: {
+  id?: string;
   icon: typeof BookOpen;
   titleHi: string;
   titleEn: string;
   children: React.ReactNode;
 }) {
   return (
-    <section className="glass-card rounded-2xl border p-4">
+    <section id={id} className="glass-card scroll-mt-4 rounded-2xl border p-4">
       <h3 className="text-xs font-bold text-dharma-muted mb-2.5 flex items-center gap-2">
         <span aria-hidden="true" className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-saffron-500/15 ring-1 ring-inset ring-saffron-500/20">
           <Icon className="w-3.5 h-3.5 text-dharma-saffron" />

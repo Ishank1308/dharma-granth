@@ -18,7 +18,8 @@ interface Props {
 }
 
 const TONE_OPTIONS: Array<{ id: QAShareTone; en: string; hi: string }> = [
-  { id: 'day', en: 'Day', hi: 'दिन' },
+  { id: 'day', en: 'Day', hi: 'पत्रा' },
+  { id: 'ivory', en: 'Ivory', hi: 'श्वेतपत्र' },
   { id: 'night', en: 'Night', hi: 'रात्रि' },
 ];
 
@@ -28,26 +29,61 @@ const LANG_OPTIONS: Array<{ id: QAShareLang; en: string; hi: string }> = [
   { id: 'en', en: 'English', hi: 'अंग्रेजी' },
 ];
 
-function buildShareText(data: QuestionAnswerShareData): string {
-  const parts: string[] = [
-    data.questionHi,
-    ...(data.questionEn ? [data.questionEn] : []),
-    '',
-    `सार: ${data.summaryHi}`,
-    ...(data.summaryEn ? [data.summaryEn] : []),
-  ];
-  for (const v of data.verses) {
-    parts.push('', `${v.labelHi} (${v.labelEn})`, v.sanskrit);
-    if (v.hindi) parts.push(v.hindi);
-    if (v.whyHi) parts.push(v.whyHi);
-    if (v.vyakhya) parts.push(`पूरी व्याख्या: ${v.vyakhya}`);
+function buildShareText(
+  data: QuestionAnswerShareData,
+  langMode: QAShareLang,
+  includeVerses: boolean,
+  includeFullExplanation: boolean,
+  includePractice: boolean,
+): string {
+  const showHi = langMode === 'bilingual' || langMode === 'hi';
+  const showEn = langMode === 'bilingual' || langMode === 'en';
+  const parts: string[] = [];
+  if (showHi && data.questionHi) parts.push(data.questionHi);
+  if (showEn && data.questionEn) parts.push(data.questionEn);
+  parts.push('');
+  if (showHi && data.summaryHi) parts.push(`सार: ${data.summaryHi}`);
+  if (showEn && data.summaryEn) parts.push(data.summaryEn);
+
+  if (includeVerses || includeFullExplanation) {
+    for (const v of data.verses) {
+      const heading =
+        showHi && showEn
+          ? `${v.labelHi} (${v.labelEn})`
+          : showHi
+            ? v.labelHi
+            : v.labelEn;
+      parts.push('', heading, v.sanskrit);
+      if (includeVerses) {
+        if (showHi && v.hindi) parts.push(v.hindi);
+        if (showEn && v.english) parts.push(v.english);
+      }
+      if (includeFullExplanation) {
+        if (showHi && v.whyHi) parts.push(v.whyHi);
+        if (showEn && v.whyEn) parts.push(v.whyEn);
+        if (showHi && v.vyakhya) parts.push(`पूरी व्याख्या: ${v.vyakhya}`);
+      }
+    }
   }
-  for (const s of data.explanationSections ?? []) {
-    parts.push('', `${s.headingHi}${s.headingEn ? ` · ${s.headingEn}` : ''}`);
-    if (s.bodyHi) parts.push(s.bodyHi);
-    if (s.bodyEn) parts.push(s.bodyEn);
+
+  if (includeFullExplanation) {
+    for (const s of data.explanationSections ?? []) {
+      const heading =
+        showHi && showEn
+          ? `${s.headingHi}${s.headingEn ? ` · ${s.headingEn}` : ''}`
+          : showHi
+            ? s.headingHi
+            : s.headingEn || s.headingHi;
+      parts.push('', heading);
+      if (showHi && s.bodyHi) parts.push(s.bodyHi);
+      if (showEn && s.bodyEn) parts.push(s.bodyEn);
+    }
   }
-  if (data.practiceHi) parts.push('', `आज का अभ्यास: ${data.practiceHi}`);
+
+  if (includePractice) {
+    if (showHi && data.practiceHi) parts.push('', `आज का अभ्यास: ${data.practiceHi}`);
+    if (showEn && data.practiceEn) parts.push(data.practiceEn);
+  }
   parts.push('', data.url);
   return parts.join('\n');
 }
@@ -66,7 +102,10 @@ export function QuestionAnswerShareModal({ isOpen, onClose, data }: Props) {
   const copyTimerRef = useRef<number | null>(null);
   // Capture from a dedicated unscaled 540px element so responsive preview scaling never clips/shrinks the PNG.
   const exportRef = useRef<HTMLDivElement>(null);
-  const shareText = useMemo(() => buildShareText(data), [data]);
+  const shareText = useMemo(
+    () => buildShareText(data, langMode, includeVerses, includeFullExplanation, includePractice),
+    [data, langMode, includeVerses, includeFullExplanation, includePractice],
+  );
 
   useAccessibleModal(isOpen, dialogRef, onClose);
 
@@ -209,21 +248,21 @@ export function QuestionAnswerShareModal({ isOpen, onClose, data }: Props) {
               <p className="mb-2 text-xs font-bold uppercase tracking-wider text-dharma-muted">
                 <span>Tone</span> · <span lang="hi" className="normal-case tracking-normal font-devanagari">पृष्ठभूमि</span>
               </p>
-              <div className="grid grid-cols-2 gap-2">
+              <div className="grid grid-cols-3 gap-1.5">
                 {TONE_OPTIONS.map((opt) => (
                   <button
                     key={opt.id}
                     type="button"
                     onClick={() => setTone(opt.id)}
                     aria-pressed={tone === opt.id}
-                    className={`focus-ring min-h-[44px] rounded-xl border px-3 text-xs font-semibold transition ${
+                    className={`focus-ring min-h-[44px] rounded-xl border px-2 text-xs font-semibold transition ${
                       tone === opt.id
                         ? 'border-dharma-saffron bg-dharma-saffron/15 text-dharma-text'
                         : 'border-dharma-border text-dharma-muted hover:text-dharma-text'
                     }`}
                   >
-                    <span>{opt.en}</span>{' '}
-                    <span lang="hi" className="font-devanagari">
+                    <span className="block">{opt.en}</span>
+                    <span lang="hi" className="block font-devanagari text-[11px] font-normal">
                       {opt.hi}
                     </span>
                   </button>
@@ -244,7 +283,7 @@ export function QuestionAnswerShareModal({ isOpen, onClose, data }: Props) {
                     aria-pressed={langMode === opt.id}
                     className={`focus-ring min-h-[44px] rounded-full border px-3 text-xs font-semibold transition ${
                       langMode === opt.id
-                        ? 'border-dharma-saffron bg-dharma-saffron text-white'
+                        ? 'border-dharma-saffron bg-dharma-saffron/15 text-dharma-text'
                         : 'border-dharma-border text-dharma-muted hover:text-dharma-text'
                     }`}
                   >

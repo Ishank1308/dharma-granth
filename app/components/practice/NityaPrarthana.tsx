@@ -1,8 +1,19 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from '@/app/components/SiteLink';
-import { Check, CheckCircle2, Circle, Flame, Languages, ExternalLink } from 'lucide-react';
+import {
+  Check,
+  CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
+  Circle,
+  Copy,
+  ExternalLink,
+  Flame,
+  Languages,
+  Sun,
+} from 'lucide-react';
 import { useLocalStorage } from '@/lib/useLocalStorage';
 import { ToolCard, localISODate, notifyPracticeSync } from './shared';
 
@@ -128,6 +139,18 @@ export function NityaPrarthana() {
   const [windowFilter, setWindowFilter] = useState<PrayerWindow>('all');
   const [activeId, setActiveId] = useState<string>(PRAYERS[0].id);
   const [showIast, setShowIast] = useState(false);
+  const [suggestedWindow, setSuggestedWindow] = useState<'morning' | 'evening' | null>(null);
+  const [copied, setCopied] = useState(false);
+  const copyTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    const hour = new Date().getHours();
+    if (hour < 12) setSuggestedWindow('morning');
+    else if (hour >= 16) setSuggestedWindow('evening');
+    return () => {
+      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
+    };
+  }, []);
 
   const today = localISODate();
   const recitedToday = state.date === today ? state.recitedIds : [];
@@ -136,8 +159,44 @@ export function NityaPrarthana() {
   const visiblePrayers =
     windowFilter === 'all' ? PRAYERS : PRAYERS.filter((p) => p.window === windowFilter);
 
-  const activePrayer =
-    visiblePrayers.find((p) => p.id === activeId) ?? visiblePrayers[0] ?? PRAYERS[0];
+  const activeIndex = Math.max(
+    0,
+    visiblePrayers.findIndex((p) => p.id === activeId),
+  );
+  const activePrayer = visiblePrayers[activeIndex] ?? PRAYERS[0];
+
+  function stepPrayer(delta: -1 | 1) {
+    if (visiblePrayers.length <= 1) return;
+    const nextIdx = (activeIndex + delta + visiblePrayers.length) % visiblePrayers.length;
+    setActiveId(visiblePrayers[nextIdx].id);
+  }
+
+  function applySuggestedWindow(targetWindow: 'morning' | 'evening') {
+    setWindowFilter(targetWindow);
+    const matches = PRAYERS.filter((p) => p.window === targetWindow);
+    const firstPending = matches.find((p) => !recitedSet.has(p.id)) ?? matches[0];
+    if (firstPending) setActiveId(firstPending.id);
+  }
+
+  async function handleCopyPrayer() {
+    const text = [
+      `${activePrayer.titleEn} · ${activePrayer.titleHi} (${activePrayer.sourceEn})`,
+      '',
+      activePrayer.sanskrit,
+      activePrayer.iast,
+      '',
+      activePrayer.meaningHi,
+      activePrayer.meaningEn,
+    ].join('\n');
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopied(true);
+      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
+      copyTimerRef.current = window.setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // Clipboard blocked in restricted browser contexts
+    }
+  }
 
   function toggleRecited(id: string) {
     const current = state.date === today ? state.recitedIds : [];
@@ -201,6 +260,30 @@ export function NityaPrarthana() {
           </span>
         </div>
 
+        {suggestedWindow && windowFilter !== suggestedWindow && (
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/[0.07] px-3 py-1.5 text-xs">
+            <span className="flex items-center gap-1.5 text-dharma-text">
+              <Sun className="h-3.5 w-3.5 shrink-0 text-emerald-700 dark:text-emerald-400" aria-hidden="true" />
+              <span data-bi="en">
+                {suggestedWindow === 'morning' ? 'Morning window now' : 'Evening wind-down window'}
+              </span>{' '}
+              <span lang="hi" data-bi="hi" className="font-devanagari text-dharma-muted">
+                {suggestedWindow === 'morning' ? 'प्रातः-स्मरण समय' : 'सायं व शान्ति-पाठ समय'}
+              </span>
+            </span>
+            <button
+              type="button"
+              onClick={() => applySuggestedWindow(suggestedWindow)}
+              className="focus-ring inline-flex min-h-[44px] items-center rounded-lg px-2.5 text-xs font-semibold text-emerald-800 hover:underline dark:text-emerald-300"
+            >
+              <span data-bi="en">Jump to suggested</span>{' '}
+              <span lang="hi" data-bi="hi" className="font-devanagari">
+                {suggestedWindow === 'morning' ? 'प्रातः पाठ खोलें' : 'सायं पाठ खोलें'}
+              </span>
+            </button>
+          </div>
+        )}
+
         <div className="rounded-xl border border-dharma-border/80 bg-dharma-bg/60 p-4">
           <div className="flex items-start justify-between gap-2">
             <div className="min-w-0">
@@ -227,20 +310,34 @@ export function NityaPrarthana() {
                 </span>
               </p>
             </div>
-            <button
-              type="button"
-              onClick={() => setShowIast((prev) => !prev)}
-              aria-pressed={showIast}
-              className={`focus-ring inline-flex min-h-[44px] shrink-0 items-center gap-1 rounded-lg border px-2.5 text-xs font-medium transition-colors ${
-                showIast
-                  ? 'border-emerald-500/60 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
-                  : 'border-dharma-border text-dharma-muted hover:text-dharma-text'
-              }`}
-              title="Toggle transliteration"
-            >
-              <Languages className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>IAST</span>
-            </button>
+            <div className="flex shrink-0 items-center gap-1.5">
+              <button
+                type="button"
+                onClick={handleCopyPrayer}
+                aria-label="प्रार्थना कॉपी करें · Copy prayer text"
+                className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg border border-dharma-border px-2.5 text-xs font-medium text-dharma-muted transition-colors hover:text-dharma-text"
+              >
+                {copied ? <Check className="h-3.5 w-3.5 text-emerald-700 dark:text-emerald-400" aria-hidden="true" /> : <Copy className="h-3.5 w-3.5" aria-hidden="true" />}
+                <span data-bi="en">{copied ? 'Copied' : 'Copy'}</span>{' '}
+                <span lang="hi" data-bi="hi" className="hidden font-devanagari sm:inline">
+                  {copied ? 'कॉपी हुआ' : 'कॉपी'}
+                </span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowIast((prev) => !prev)}
+                aria-pressed={showIast}
+                className={`focus-ring inline-flex min-h-[44px] shrink-0 items-center gap-1 rounded-lg border px-2.5 text-xs font-medium transition-colors ${
+                  showIast
+                    ? 'border-emerald-500/60 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
+                    : 'border-dharma-border text-dharma-muted hover:text-dharma-text'
+                }`}
+                title="Toggle transliteration"
+              >
+                <Languages className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>IAST</span>
+              </button>
+            </div>
           </div>
 
           <blockquote
@@ -289,19 +386,50 @@ export function NityaPrarthana() {
               </span>
             </button>
 
-            {activePrayer.href && (
-              <Link
-                href={activePrayer.href}
-                className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg px-2 text-xs font-medium text-dharma-muted hover:text-emerald-700 dark:hover:text-emerald-300"
+            <div className="flex flex-wrap items-center gap-1.5">
+              <button
+                type="button"
+                onClick={() => stepPrayer(-1)}
+                disabled={visiblePrayers.length <= 1}
+                aria-label="पिछली प्रार्थना · Previous prayer"
+                className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border px-3 text-xs font-medium text-dharma-muted hover:text-dharma-text disabled:opacity-40"
               >
-                <span data-bi="en">Open scripture</span>{' '}
+                <ChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
+                <span data-bi="en">Prev</span>{' '}
                 <span lang="hi" data-bi="hi" className="font-devanagari">
-                  मूल ग्रन्थ देखें
+                  पिछली
                 </span>
-                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-              </Link>
-            )}
+              </button>
+              <button
+                type="button"
+                onClick={() => stepPrayer(1)}
+                disabled={visiblePrayers.length <= 1}
+                aria-label="अगली प्रार्थना · Next prayer"
+                className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-full border border-dharma-border px-3 text-xs font-medium text-dharma-muted hover:text-dharma-text disabled:opacity-40"
+              >
+                <span data-bi="en">Next</span>{' '}
+                <span lang="hi" data-bi="hi" className="font-devanagari">
+                  अगली
+                </span>
+                <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </button>
+              {activePrayer.href && (
+                <Link
+                  href={activePrayer.href}
+                  className="focus-ring inline-flex min-h-[44px] items-center gap-1 rounded-lg px-2 text-xs font-medium text-dharma-muted hover:text-emerald-700 dark:hover:text-emerald-300"
+                >
+                  <span data-bi="en">Open scripture</span>{' '}
+                  <span lang="hi" data-bi="hi" className="font-devanagari">
+                    मूल ग्रन्थ देखें
+                  </span>
+                  <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                </Link>
+              )}
+            </div>
           </div>
+          <p role="status" aria-live="polite" className="sr-only">
+            {copied ? `${activePrayer.titleEn} copied to clipboard` : ''}
+          </p>
         </div>
 
         <ul className="space-y-1" aria-label="Daily prayers list">
