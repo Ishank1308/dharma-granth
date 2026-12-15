@@ -199,7 +199,7 @@ export interface CollectionItemLdInput {
   alt?: string;
   description?: string;
   path?: string;
-  type?: 'DefinedTerm' | 'Person' | 'Thing';
+  type?: 'Book' | 'Article' | 'Place' | 'DefinedTerm' | 'Person' | 'Thing';
 }
 
 /**
@@ -211,6 +211,7 @@ export function collectionPageLd(opts: {
   name: string;
   description: string;
   crumbName: string;
+  parentCrumbs?: Crumb[];
   collectionType?: 'CollectionPage' | 'DefinedTermSet';
   items: CollectionItemLdInput[];
 }) {
@@ -263,5 +264,5 @@ export function collectionPageLd(opts: {
           },
         };
 
-  return pageLd([{ name: opts.crumbName, path: opts.path }], main);
+  return pageLd([...(opts.parentCrumbs ?? []), { name: opts.crumbName, path: opts.path }], main);
 }
