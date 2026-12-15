@@ -114,7 +114,7 @@ export function HeroTodayVerse({
       </div>
 
       {/* Lower chiaroscuro verse & frosted explanation stage */}
-      <div className="relative mt-auto pt-3">
+      <div className="relative mt-auto min-w-0 pt-3">
         <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5">
           <h2 className="inline-flex items-center gap-1.5 rounded-md bg-[#e59a28] px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-[0.1em] text-[#1a0e05] shadow-xs">
             <span data-bi="en">Verse of the day</span>
@@ -124,7 +124,7 @@ export function HeroTodayVerse({
             </span>
           </h2>
           {item.theme && (
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.11em] text-[#f5c97b] [text-shadow:0_1px_8px_rgba(0,0,0,0.85)]">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-200/20 bg-[#160a04]/75 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-[0.11em] text-[#f5c97b] backdrop-blur-md">
               <Sparkles aria-hidden="true" className="h-3.5 w-3.5 shrink-0" />
               {item.theme}
             </span>
@@ -133,7 +133,7 @@ export function HeroTodayVerse({
 
         <p
           lang="sa"
-          className="mt-3 max-w-[34ch] font-devanagari text-[clamp(1.18rem,2vw,1.62rem)] font-semibold leading-[1.68] text-[#fffaf0] [text-shadow:0_2px_14px_rgba(0,0,0,0.85)]"
+          className="mt-3 max-w-[34ch] break-words font-devanagari text-[clamp(1.18rem,2vw,1.62rem)] font-semibold leading-[1.68] text-[#fffaf0] [text-shadow:0_2px_14px_rgba(0,0,0,0.85)]"
         >
           {lines.map((line, i) => (
             <span key={i} className="verse-line block" style={{ '--i': i } as CSSProperties}>

@@ -208,7 +208,7 @@ export function SiteNav({
             <Link
               href="/"
               className="group flex min-h-[44px] min-w-[44px] shrink items-center gap-1.5 rounded-xl pr-0 max-lg:flex-1 sm:gap-2.5 sm:pr-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500/40"
-              aria-label="Dharma Granth Home"
+              aria-label="Dharma Granth धर्म ग्रंथ — Home"
             >
               <span
                 className="chrome-press flex h-8 w-8 shrink-0 overflow-hidden rounded-full bg-[#fdf6ea] ring-1 ring-dharma-border"

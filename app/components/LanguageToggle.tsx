@@ -95,7 +95,7 @@ export function LanguageToggle({
         }}
         aria-expanded={open}
         aria-haspopup="listbox"
-        aria-label={`भाषा प्राथमिकता: ${currentOption.label}`}
+        aria-label={`भाषा प्राथमिकता — ${currentOption.shortLabel} — ${currentOption.label}`}
         title={`भाषा प्राथमिकता: ${currentOption.label}`}
         className="apple-icon-button h-9 gap-1.5 px-2.5 text-footnote"
       >

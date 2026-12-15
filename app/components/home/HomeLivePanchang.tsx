@@ -121,6 +121,8 @@ export function HomeLivePanchang() {
             <MapPin className="h-3.5 w-3.5 shrink-0 text-dharma-saffron" aria-hidden="true" />
             <span className="sr-only">City for these times · शहर</span>
             <select
+              id="home-panchang-city"
+              name="home-panchang-city"
               value={locId ?? ''}
               onChange={(e) => pickCity(e.target.value)}
               className="cursor-pointer appearance-none bg-transparent pr-4 font-devanagari outline-none"

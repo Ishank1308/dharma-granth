@@ -42,11 +42,11 @@ function SizePair({
   };
   return (
     <span className="inline-flex items-center" data-testid={testId} data-size={value}>
-      <button type="button" className={btn} disabled={index <= 0} onClick={() => step(-1)} aria-label={`Smaller ${name} text · ${nameHi} छोटा`} title={`${name} smaller · ${nameHi} छोटा`}>
+      <button type="button" className={btn} disabled={index <= 0} onClick={() => step(-1)} aria-label={`${glyph} − Smaller ${name} text · ${nameHi} छोटा`} title={`${name} smaller · ${nameHi} छोटा`}>
         <span aria-hidden="true" lang={glyphLang} className="text-footnote font-semibold">{glyph}</span>
         <span aria-hidden="true" className="text-caption-2">−</span>
       </button>
-      <button type="button" className={btn} disabled={index >= STEPS.length - 1} onClick={() => step(1)} aria-label={`Larger ${name} text · ${nameHi} बड़ा`} title={`${name} larger · ${nameHi} बड़ा`}>
+      <button type="button" className={btn} disabled={index >= STEPS.length - 1} onClick={() => step(1)} aria-label={`${glyph} + Larger ${name} text · ${nameHi} बड़ा`} title={`${name} larger · ${nameHi} बड़ा`}>
         <span aria-hidden="true" lang={glyphLang} className="text-callout font-semibold">{glyph}</span>
         <span aria-hidden="true" className="text-caption-2">+</span>
       </button>

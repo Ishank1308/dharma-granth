@@ -64,7 +64,7 @@ export function SiteFooter() {
         <div className="grid gap-y-8 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,3fr)] lg:gap-x-12">
           {/* The site in one breath: its name, the Shanti mantra, and what it promises. */}
           <div className="max-w-xs">
-            <Link href="/" className="inline-flex items-center gap-2.5 rounded-lg focus-ring" aria-label="Dharma Granth Home">
+            <Link href="/" className="inline-flex items-center gap-2.5 rounded-lg focus-ring" aria-label="Dharma Granth धर्म ग्रंथ — Home">
               <Image src="/logo-mark.webp" alt="" width={32} height={32} className="h-8 w-8 rounded-full ring-1 ring-dharma-border" />
               <span className="text-body font-semibold tracking-[-0.022em] text-dharma-text">Dharma Granth</span>{' '}
               <span lang="hi" className="font-devanagari text-footnote text-dharma-muted">धर्म ग्रंथ</span>
