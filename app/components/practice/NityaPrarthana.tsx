@@ -217,7 +217,7 @@ export function NityaPrarthana() {
       titleHindi="नित्य प्रार्थना व शान्ति पाठ"
       accent="emerald"
     >
-      <div className="flex h-full flex-col gap-4">
+      <div className="flex h-full min-w-0 flex-col gap-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap gap-1.5" role="group" aria-label="Prayer time filter">
             {WINDOWS.map((w) => {
@@ -262,7 +262,7 @@ export function NityaPrarthana() {
 
         {suggestedWindow && windowFilter !== suggestedWindow && (
           <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/[0.07] px-3 py-1.5 text-xs">
-            <span className="flex items-center gap-1.5 text-dharma-text">
+            <span className="flex min-w-0 flex-wrap items-center gap-1.5 text-dharma-text">
               <Sun className="h-3.5 w-3.5 shrink-0 text-emerald-700 dark:text-emerald-400" aria-hidden="true" />
               <span data-bi="en">
                 {suggestedWindow === 'morning' ? 'Morning window now' : 'Evening wind-down window'}
@@ -284,8 +284,8 @@ export function NityaPrarthana() {
           </div>
         )}
 
-        <div className="rounded-xl border border-dharma-border/80 bg-dharma-bg/60 p-4">
-          <div className="flex items-start justify-between gap-2">
+        <div className="min-w-0 rounded-xl border border-dharma-border/80 bg-dharma-bg/60 p-4">
+          <div className="flex flex-wrap items-start justify-between gap-2">
             <div className="min-w-0">
               <p className="text-sm font-semibold text-dharma-text">
                 <span data-bi="en">{activePrayer.titleEn}</span>{' '}
@@ -310,7 +310,7 @@ export function NityaPrarthana() {
                 </span>
               </p>
             </div>
-            <div className="flex shrink-0 items-center gap-1.5">
+            <div className="flex flex-wrap items-center gap-1.5">
               <button
                 type="button"
                 onClick={handleCopyPrayer}
@@ -342,7 +342,7 @@ export function NityaPrarthana() {
 
           <blockquote
             lang="sa"
-            className="mt-3 whitespace-pre-line font-devanagari text-base leading-relaxed text-dharma-text sm:text-[17px]"
+            className="mt-3 whitespace-pre-line break-words font-devanagari text-base leading-relaxed text-dharma-text sm:text-[17px]"
           >
             {activePrayer.sanskrit}
           </blockquote>
@@ -437,7 +437,7 @@ export function NityaPrarthana() {
             const isSelected = prayer.id === activePrayer.id;
             const isDone = recitedSet.has(prayer.id);
             return (
-              <li key={prayer.id} className="flex items-center gap-1">
+              <li key={prayer.id} className="flex min-w-0 items-center gap-1">
                 <button
                   type="button"
                   onClick={() => toggleRecited(prayer.id)}
@@ -465,7 +465,7 @@ export function NityaPrarthana() {
                       : 'text-dharma-text/85 hover:bg-dharma-text/[0.05]'
                   }`}
                 >
-                  <span className="truncate">
+                  <span className="min-w-0 truncate">
                     <span data-bi="en">{prayer.titleEn}</span>{' '}
                     <span
                       lang="hi"
