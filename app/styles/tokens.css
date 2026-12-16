@@ -172,8 +172,8 @@
 
     --material-ultrathin: color-mix(in srgb, var(--dharma-bg) 44%, transparent);
     --material-thin: color-mix(in srgb, var(--dharma-bg) 56%, transparent);
-    --material-regular: color-mix(in srgb, var(--dharma-card) 62%, rgba(255, 255, 255, 0.22));
-    --material-thick: color-mix(in srgb, var(--dharma-card) 78%, rgba(255, 255, 255, 0.25));
+    --material-regular: color-mix(in srgb, var(--dharma-card) 64%, rgba(255, 255, 255, 0.24));
+    --material-thick: color-mix(in srgb, var(--dharma-card) 80%, rgba(255, 255, 255, 0.26));
     --material-filter: saturate(200%) blur(26px);
 
     /* Translucent Frosted Glass & Fluid UI materials (Dribbble / Behance Liquid Glass 2.0) */
@@ -186,26 +186,57 @@
         rgba(255, 255, 255, 0.16) 50%,
         rgba(255, 248, 236, 0.38) 100%
     );
-    --glass-specular-top: rgba(255, 255, 255, 0.94);
-    --glass-specular-rim: rgba(255, 255, 255, 0.68);
+    --glass-specular-top: rgba(255, 255, 255, 0.96);
+    --glass-specular-rim: rgba(255, 255, 255, 0.72);
+    --glass-specular-bottom: rgba(var(--shadow-ink), 0.045);
     /* Cards are not frosted: a blur under every card re-renders on each scroll frame (66 cards on
        Library) and the aurora under them is already soft. Frosting stays on the chrome only. */
     --glass-blur-card: none;
     --glass-blur-chrome: saturate(210%) blur(30px);
     /* Cards are lit, not frosted: a soft light from above, a warm glow in the far corner, and a
-       crisp edge. All of it is painted once, so it costs nothing while scrolling. */
+       crisp 1px top-edge light catch + inner refraction hairline. All painted once. */
     --card-light:
         linear-gradient(180deg, rgba(255, 255, 255, 0.46) 0%, rgba(255, 255, 255, 0) 40%),
         radial-gradient(130% 90% at 100% 0%, color-mix(in srgb, var(--dharma-saffron) 9%, transparent), transparent 62%);
-    --card-edge: inset 0 1px 0 var(--glass-specular-top), inset 0 0 0 1px var(--glass-specular-rim), 0 0 0 1px rgba(var(--shadow-ink), 0.05);
+    --card-edge:
+        inset 0 1px 0 0 var(--glass-specular-top),
+        inset 0 -1px 0 0 var(--glass-specular-bottom),
+        inset 0 0 0 1px var(--glass-specular-rim),
+        0 0 0 1px rgba(var(--shadow-ink), 0.06);
     /* Under the pointer the edge warms toward saffron. */
-    --card-edge-lit: inset 0 1px 0 var(--glass-specular-top), inset 0 0 0 1px var(--glass-specular-rim), 0 0 0 1px color-mix(in srgb, var(--dharma-saffron) 34%, transparent);
+    --card-edge-lit:
+        inset 0 1px 0 0 var(--glass-specular-top),
+        inset 0 -1px 0 0 color-mix(in srgb, var(--dharma-saffron) 10%, var(--glass-specular-bottom)),
+        inset 0 0 0 1px color-mix(in srgb, var(--dharma-saffron) 18%, var(--glass-specular-rim)),
+        0 0 0 1px color-mix(in srgb, var(--dharma-saffron) 36%, transparent);
+    --material-edge-regular:
+        inset 0 1px 0 0 var(--glass-specular-top),
+        inset 0 -1px 0 0 var(--separator);
+    --material-edge-thick:
+        inset 0 1px 0 0 var(--glass-specular-top),
+        inset 0 0 0 1px var(--glass-specular-rim),
+        inset 0 -1px 0 0 var(--separator);
+    --material-shadow-regular:
+        0 1px 3px rgba(var(--shadow-ink), 0.05),
+        0 8px 24px -10px rgba(var(--shadow-ink), 0.08);
+    --material-shadow-thick:
+        0 2px 6px rgba(var(--shadow-ink), 0.06),
+        0 16px 40px -14px rgba(var(--shadow-ink), 0.14);
 
     /* Shadow colour: neutral on Usha, warm on the paper themes (below). */
     --shadow-ink: 0, 0, 0;
-    --shadow-hairline: 0 1px 2px rgba(var(--shadow-ink), 0.04);
-    --shadow-raised: 0 4px 12px rgba(var(--shadow-ink), 0.05), 0 16px 44px -10px rgba(var(--shadow-ink), 0.08);
-    --shadow-lifted: 0 6px 14px rgba(var(--shadow-ink), 0.06), 0 26px 56px -14px rgba(var(--shadow-ink), 0.22);
+    --shadow-hairline: 0 1px 2px rgba(var(--shadow-ink), 0.05);
+    --shadow-raised:
+        0 1px 2px rgba(var(--shadow-ink), 0.04),
+        0 6px 16px -4px rgba(var(--shadow-ink), 0.06),
+        0 18px 44px -12px rgba(var(--shadow-ink), 0.09);
+    --shadow-lifted:
+        0 2px 4px rgba(var(--shadow-ink), 0.05),
+        0 12px 26px -6px rgba(var(--shadow-ink), 0.1),
+        0 28px 56px -14px rgba(var(--shadow-ink), 0.22);
+    --shadow-pressed:
+        0 1px 2px rgba(var(--shadow-ink), 0.06),
+        0 4px 10px -4px rgba(var(--shadow-ink), 0.08);
     --shadow-overlay: 0 10px 30px rgba(var(--shadow-ink), 0.12), 0 40px 90px -20px rgba(var(--shadow-ink), 0.3);
     --shadow-control: 0 1px 3px rgba(0, 0, 0, 0.12), 0 0 0 0.5px rgba(0, 0, 0, 0.04);
     /* The selected segment of a segmented control. */
@@ -214,6 +245,8 @@
 
 :root[data-theme='sunset'] {
     --shadow-ink: 92, 46, 14;
+    --material-regular: color-mix(in srgb, var(--dharma-card) 66%, rgba(255, 252, 245, 0.24));
+    --material-thick: color-mix(in srgb, var(--dharma-card) 80%, rgba(255, 252, 245, 0.26));
     --glass-surface: color-mix(in srgb, var(--dharma-card) 76%, rgba(255, 255, 255, 0.22));
     --glass-surface-elevated: color-mix(in srgb, var(--dharma-card) 76%, rgba(255, 255, 255, 0.24));
     --glass-sheen: linear-gradient(
@@ -222,14 +255,15 @@
         rgba(255, 252, 245, 0.18) 50%,
         rgba(255, 244, 228, 0.42) 100%
     );
-    --glass-specular-top: rgba(255, 255, 255, 0.95);
-    --glass-specular-rim: rgba(255, 252, 244, 0.72);
+    --glass-specular-top: rgba(255, 255, 255, 0.96);
+    --glass-specular-rim: rgba(255, 252, 244, 0.74);
+    --glass-specular-bottom: rgba(var(--shadow-ink), 0.05);
 }
 
 :root[data-theme='night'] {
     --surface-elevated: var(--dharma-card-soft);
-    --material-regular: color-mix(in srgb, var(--dharma-card) 62%, rgba(255, 255, 255, 0.04));
-    --material-thick: color-mix(in srgb, var(--dharma-card-soft) 76%, rgba(255, 255, 255, 0.06));
+    --material-regular: color-mix(in srgb, var(--dharma-card) 66%, rgba(255, 255, 255, 0.05));
+    --material-thick: color-mix(in srgb, var(--dharma-card-soft) 78%, rgba(255, 255, 255, 0.07));
     --glass-surface: color-mix(in srgb, var(--dharma-card) 74%, rgba(255, 255, 255, 0.05));
     --glass-surface-elevated: color-mix(in srgb, var(--dharma-card-soft) 72%, rgba(255, 255, 255, 0.06));
     --glass-surface-recessed: color-mix(in srgb, var(--dharma-text) 8%, rgba(0, 0, 0, 0.42));
@@ -239,13 +273,35 @@
         rgba(255, 255, 255, 0.02) 52%,
         rgba(251, 146, 60, 0.06) 100%
     );
-    --glass-specular-top: rgba(255, 255, 255, 0.26);
-    --glass-specular-rim: rgba(255, 255, 255, 0.13);
+    --glass-specular-top: rgba(255, 248, 236, 0.28);
+    --glass-specular-rim: rgba(255, 255, 255, 0.12);
+    --glass-specular-bottom: rgba(0, 0, 0, 0.48);
     --card-light:
         linear-gradient(180deg, rgba(255, 255, 255, 0.07) 0%, rgba(255, 255, 255, 0) 42%),
         radial-gradient(130% 90% at 100% 0%, color-mix(in srgb, var(--dharma-saffron) 12%, transparent), transparent 62%);
-    --card-edge: inset 0 1px 0 var(--glass-specular-top), inset 0 0 0 1px var(--glass-specular-rim);
-    --card-edge-lit: inset 0 1px 0 var(--glass-specular-top), inset 0 0 0 1px color-mix(in srgb, var(--dharma-saffron) 40%, transparent);
+    --card-edge:
+        inset 0 1px 0 0 var(--glass-specular-top),
+        inset 0 -1px 0 0 var(--glass-specular-bottom),
+        inset 0 0 0 1px var(--glass-specular-rim),
+        0 0 0 1px rgba(255, 255, 255, 0.045);
+    --card-edge-lit:
+        inset 0 1px 0 0 color-mix(in srgb, var(--dharma-saffron) 28%, var(--glass-specular-top)),
+        inset 0 -1px 0 0 rgba(0, 0, 0, 0.55),
+        inset 0 0 0 1px color-mix(in srgb, var(--dharma-saffron) 32%, var(--glass-specular-rim)),
+        0 0 0 1px color-mix(in srgb, var(--dharma-saffron) 42%, transparent);
+    --material-edge-regular:
+        inset 0 1px 0 0 var(--glass-specular-top),
+        inset 0 -1px 0 0 var(--separator);
+    --material-edge-thick:
+        inset 0 1px 0 0 var(--glass-specular-top),
+        inset 0 0 0 1px var(--glass-specular-rim),
+        inset 0 -1px 0 0 var(--separator);
+    --material-shadow-regular:
+        0 1px 0 rgba(255, 255, 255, 0.04),
+        0 12px 30px -14px rgba(0, 0, 0, 0.72);
+    --material-shadow-thick:
+        0 0 0 1px rgba(255, 255, 255, 0.07),
+        0 20px 48px -16px rgba(0, 0, 0, 0.82);
     --fill-primary: color-mix(in srgb, var(--dharma-text) 18%, transparent);
     --fill-secondary: color-mix(in srgb, var(--dharma-text) 14%, transparent);
     --fill-tertiary: color-mix(in srgb, var(--dharma-text) 10%, transparent);
@@ -255,7 +311,13 @@
     --tint-fill: color-mix(in srgb, var(--dharma-saffron) 18%, transparent);
     --shadow-hairline: none;
     --shadow-raised: none;
-    --shadow-lifted: 0 0 0 1px rgba(255, 255, 255, 0.06), 0 22px 50px -16px rgba(0, 0, 0, 0.8);
+    --shadow-lifted:
+        0 0 0 1px rgba(255, 255, 255, 0.08),
+        0 14px 32px -10px rgba(0, 0, 0, 0.65),
+        0 28px 60px -16px rgba(0, 0, 0, 0.85);
+    --shadow-pressed:
+        0 0 0 1px rgba(255, 255, 255, 0.05),
+        0 4px 12px -4px rgba(0, 0, 0, 0.72);
     --shadow-overlay: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 40px 90px -20px rgba(0, 0, 0, 0.9);
     --shadow-control: 0 1px 3px rgba(0, 0, 0, 0.4);
     --surface-segment: color-mix(in srgb, #636366 78%, rgba(255, 255, 255, 0.14));
@@ -340,6 +402,17 @@
         --motion-standard: 1ms;
         --stagger-time: 0ms;
     }
+}
+:is(:root, [data-motion]):is([data-motion='off'], [data-motion='reduced'], [data-motion='none']),
+:root:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true'], [data-reading-lite='true']) {
+    --duration-instant: 1ms;
+    --duration-fast: 1ms;
+    --duration-standard: 1ms;
+    --duration-base: 1ms;
+    --duration-deliberate: 1ms;
+    --duration-slow: 1ms;
+    --motion-standard: 1ms;
+    --stagger-time: 0ms;
 }
 
 /* Devanagari is never letter-spaced: tracking pulls conjuncts and mātrās apart. Zero

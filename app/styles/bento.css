@@ -55,6 +55,8 @@
 
 /* The tile ───────────────────────────────────────────────────────────── */
 .bento-tile {
+    --bento-pad: var(--space-4);
+    --bento-inner-radius: clamp(var(--radius-chip), calc(var(--radius-card) - var(--bento-pad) + 2px), var(--radius-field));
     position: relative;
     isolation: isolate;
     display: flex;
@@ -62,24 +64,26 @@
     flex-direction: column;
     gap: var(--space-2);
     overflow: hidden;
-    padding: var(--space-4);
+    border-radius: var(--radius-card);
+    padding: var(--bento-pad);
 }
 @media (min-width: 640px) {
     .bento-tile {
-        padding: var(--space-5);
+        --bento-pad: var(--space-5);
     }
 }
 
 /* The lead tile keeps one height on a phone whichever state it shows (a first visit, or
    saved progress read after the page loads), so what follows never moves. */
 .bento-lead {
+    --bento-pad: var(--space-5);
+    --bento-inner-radius: var(--radius-control);
     min-height: var(--bento-lead-min, 15rem);
     gap: var(--space-3);
-    padding: var(--space-5);
 }
 @media (min-width: 768px) {
     .bento-lead {
-        padding: var(--space-6);
+        --bento-pad: var(--space-6);
     }
 }
 
@@ -112,11 +116,15 @@
     -webkit-mask: var(--bento-rings);
     mask: var(--bento-rings);
     pointer-events: none;
-    transition: transform var(--duration-slow) var(--motion-spring);
 }
-@media (hover: hover) {
-    .bento-lead:hover::before {
-        transform: rotate(15deg) scale(1.04);
+@media (prefers-reduced-motion: no-preference) {
+    .bento-lead::before {
+        transition: transform var(--duration-slow) var(--motion-spring);
+    }
+    @media (hover: hover) {
+        .bento-lead:hover::before {
+            transform: rotate(15deg) scale(1.04);
+        }
     }
 }
 
@@ -162,10 +170,14 @@
     margin: 0;
     font-size: var(--text-footnote);
     font-weight: 600;
+    line-height: 1.35;
     color: color-mix(in srgb, var(--card-hue) 58%, var(--label-primary));
 }
+.bento-kicker > [data-bi='en'] {
+    letter-spacing: 0.015em;
+}
 
-/* The row of actions at the foot of a tile. */
+/* The row of actions at the foot of a tile, separated by a crisp subtle hairline. */
 .bento-actions {
     display: flex;
     flex-wrap: wrap;
@@ -173,6 +185,7 @@
     gap: var(--space-2) var(--space-4);
     margin-top: auto;
     padding-top: var(--space-2);
+    border-top: 1px solid color-mix(in srgb, var(--card-hue, var(--tint)) 12%, var(--separator));
 }
 
 /* The tile's title link, stretched over the whole tile so the tile is one target. The
@@ -199,32 +212,50 @@
     text-decoration: underline;
 }
 
-/* A tile that is not itself a link but carries .bento-link lifts like a link card. */
+/* Interactive bento tiles (direct link/button cards and tiles holding .bento-link):
+   crisp top-edge light catch, layered depth shadow transitions, restrained hover lift,
+   and tactile micro-press feedback (scale(0.985)) gated on motion preference. */
+.bento-tile:is(a, button, .apple-card-link),
 .bento-tile:has(.bento-link) {
     -webkit-tap-highlight-color: transparent;
-    transition:
-        transform var(--duration-base) var(--motion-spring),
-        box-shadow var(--duration-standard) var(--ease-out);
 }
-@media (hover: hover) {
-    .bento-tile:has(.bento-link:hover) {
-        transform: translate3d(0, -4px, 0);
-        box-shadow: var(--card-edge-lit), var(--shadow-lifted);
-    }
-}
-.bento-tile:has(.bento-link:active) {
-    transform: translate3d(0, -1px, 0) scale(0.975);
-    transition-duration: var(--duration-instant);
-}
+.bento-tile:is(a, button, .apple-card-link):focus-visible,
 .bento-tile:has(.bento-link:focus-visible) {
-    box-shadow: var(--focus-ring), var(--card-edge), var(--shadow-raised);
+    outline: none;
+    box-shadow: var(--focus-ring), var(--card-edge-lit), var(--shadow-raised);
 }
 .bento-link:focus-visible {
     outline: none;
 }
+@media (prefers-reduced-motion: no-preference) {
+    .bento-tile:is(a, button, .apple-card-link),
+    .bento-tile:has(.bento-link) {
+        transition:
+            transform var(--duration-base) var(--motion-spring),
+            box-shadow var(--duration-standard) var(--ease-out),
+            border-color var(--duration-standard) var(--ease-out);
+    }
+    @media (hover: hover) {
+        .bento-tile:is(a, button, .apple-card-link):hover,
+        .bento-tile:has(.bento-link:hover) {
+            transform: translate3d(0, -3px, 0);
+            box-shadow:
+                var(--card-edge-lit),
+                var(--shadow-lifted),
+                0 24px 48px -22px color-mix(in srgb, var(--card-hue, var(--tint)) calc(var(--tone-glow, 38%) + 10%), transparent);
+        }
+    }
+    .bento-tile:is(a, button, .apple-card-link):active,
+    .bento-tile:has(.bento-link:active) {
+        scale: 1;
+        transform: translate3d(0, -1px, 0) scale(0.985);
+        box-shadow: var(--card-edge), var(--shadow-pressed);
+        transition-duration: var(--duration-instant);
+    }
+}
 
 /* Rows inside a lead tile (today's practices, the festivals after the next one): each a
-   44px target with its state on the right. */
+   44px target with subtle hairline separation, concentric focus/hover radius, and state on the right. */
 .bento-rows {
     position: relative;
     z-index: 2;
@@ -232,9 +263,10 @@
     margin: 0;
     padding: 0;
     list-style: none;
+    border-top: 1px solid color-mix(in srgb, var(--card-hue, var(--tint)) 10%, var(--separator));
 }
 .bento-rows > li + li {
-    border-top: 1px solid var(--separator);
+    border-top: 1px solid color-mix(in srgb, var(--card-hue, var(--tint)) 10%, var(--separator));
 }
 .bento-row {
     display: flex;
@@ -246,6 +278,11 @@
     font-size: var(--text-subhead);
     color: var(--label-primary);
 }
+a.bento-row {
+    margin-inline: calc(var(--space-2) * -1);
+    padding-inline: var(--space-2);
+    border-radius: var(--bento-inner-radius);
+}
 .bento-row-state {
     flex-shrink: 0;
     text-align: right;
@@ -253,12 +290,17 @@
     font-variant-numeric: tabular-nums;
     color: var(--label-secondary);
 }
-a.bento-row:hover .bento-row-label {
-    color: var(--tint);
+@media (hover: hover) {
+    a.bento-row:hover {
+        background-color: var(--fill-quaternary);
+    }
+    a.bento-row:hover .bento-row-label {
+        color: var(--tint);
+    }
 }
 a.bento-row:focus-visible {
     outline: none;
-    border-radius: var(--radius-control);
+    border-radius: var(--bento-inner-radius);
     box-shadow: var(--focus-ring);
 }
 
@@ -272,28 +314,63 @@ a.bento-row:focus-visible {
     border: 1.5px solid var(--label-tertiary);
     border-radius: 50%;
     vertical-align: baseline;
-    transition:
-        background-color var(--duration-standard) var(--ease-out),
-        transform var(--duration-base) var(--motion-spring);
 }
 .bento-mark[data-done='true'] {
     border-color: var(--hue-tulsi);
     background-color: var(--hue-tulsi);
-    transform: scale(1.15);
+}
+@media (prefers-reduced-motion: no-preference) {
+    .bento-mark {
+        transition:
+            background-color var(--duration-standard) var(--ease-out),
+            transform var(--duration-base) var(--motion-spring);
+    }
+    .bento-mark[data-done='true'] {
+        transform: scale(1.15);
+    }
 }
 
 /* Quiet modes and print: the ornament holds still or steps aside. Token durations already
    collapse under reduced motion; these stop the hover turn and the lift as well. */
 @media (prefers-reduced-motion: reduce) {
     .bento-lead:hover::before,
+    .bento-tile:is(a, button, .apple-card-link):hover,
+    .bento-tile:is(a, button, .apple-card-link):active,
     .bento-tile:has(.bento-link:hover),
     .bento-tile:has(.bento-link:active),
     .bento-mark[data-done='true'] {
         transform: none;
+        scale: 1;
+        transition: none;
     }
 }
-:root:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true']) .bento-lead:hover::before {
+:root:is([data-motion='off'], [data-motion='reduced'], [data-motion='none'], [data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true'], [data-reading-lite='true']) :is(
+    .bento-lead::before,
+    .bento-lead:hover::before,
+    .bento-tile:is(a, button, .apple-card-link),
+    .bento-tile:is(a, button, .apple-card-link):hover,
+    .bento-tile:is(a, button, .apple-card-link):active,
+    .bento-tile:has(.bento-link),
+    .bento-tile:has(.bento-link:hover),
+    .bento-tile:has(.bento-link:active),
+    .bento-mark,
+    .bento-mark[data-done='true']
+),
+:is([data-motion='off'], [data-motion='reduced'], [data-motion='none']) :is(
+    .bento-lead::before,
+    .bento-lead:hover::before,
+    .bento-tile:is(a, button, .apple-card-link),
+    .bento-tile:is(a, button, .apple-card-link):hover,
+    .bento-tile:is(a, button, .apple-card-link):active,
+    .bento-tile:has(.bento-link),
+    .bento-tile:has(.bento-link:hover),
+    .bento-tile:has(.bento-link:active),
+    .bento-mark,
+    .bento-mark[data-done='true']
+) {
     transform: none;
+    scale: 1;
+    transition: none;
 }
 @media (forced-colors: active) {
     .bento-lead::before {
