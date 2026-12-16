@@ -45,8 +45,13 @@ export function PageHeader({
   const bi = Boolean(titleHi) && titleLang === 'hi';
   const text = (
     <>
-      <Eyebrow text={eyebrow} hi={eyebrowHi} lang={eyebrowLang} className="eyebrow-capsule" />
-      <h1 id={id} className="title-kinetic mt-3 min-w-0 text-large-title leading-tight font-semibold text-dharma-text [overflow-wrap:anywhere]">
+      <Eyebrow
+        text={eyebrow}
+        hi={eyebrowHi}
+        lang={eyebrowLang}
+        className="eyebrow-capsule shadow-hairline transition-colors duration-fast"
+      />
+      <h1 id={id} className="title-kinetic mt-3.5 min-w-0 text-large-title leading-tight font-semibold text-label-primary [overflow-wrap:anywhere]">
         <span data-bi={bi ? 'en' : undefined}>{inkLastWord(title)}</span>
         {titleHi && (
           <>
@@ -55,25 +60,33 @@ export function PageHeader({
               lang={titleLang}
               data-bi={bi ? 'hi' : undefined}
               data-bi-lead={bi ? '' : undefined}
-              className={`mt-1 block max-w-full text-title-2 font-normal leading-snug text-dharma-muted [overflow-wrap:anywhere] ${titleLang === 'sa' ? 'font-sanskrit' : 'font-devanagari'}`}
+              className={`mt-1.5 block max-w-full text-title-2 font-normal leading-snug text-label-secondary [overflow-wrap:anywhere] ${titleLang === 'sa' ? 'font-sanskrit' : 'font-devanagari'}`}
             >
               {titleHi}
             </span>
           </>
         )}
       </h1>
-      {lead && <div className="mt-4 max-w-2xl text-body leading-relaxed text-dharma-muted">{lead}</div>}
+      {lead && <div className="mt-4 max-w-text text-callout leading-relaxed text-label-secondary sm:text-body">{lead}</div>}
     </>
   );
   return (
-    <header className={`relative mx-auto min-w-0 ${width === 'wide' ? 'max-w-wide px-gutter' : article ? 'max-w-4xl px-4 sm:px-6' : 'max-w-content px-gutter'} pb-2 ${cover ? 'pt-6 sm:pt-10' : 'pt-10 sm:pt-16'}`}>
+    <header className={`relative mx-auto min-w-0 ${width === 'wide' ? 'max-w-wide px-gutter' : article ? 'max-w-4xl px-4 sm:px-6' : 'max-w-content px-gutter'} pb-4 sm:pb-5 ${cover ? 'pt-6 sm:pt-10' : 'pt-10 sm:pt-16'}`}>
       <div className="aura-header pointer-events-none absolute -top-10 left-1/2 -z-10 h-64 w-[90%] -translate-x-1/2 rounded-full opacity-60 blur-3xl transition-opacity duration-deliberate" aria-hidden="true" />
       {cover ? (
         // With a picture: it shows whole (16:9) at every width. On a phone it is a small picture
         // the title and lead wrap around, so the page's own content starts in the first screen;
         // from 1024px it stands beside the title.
         <div className={`page-header-with-cover flow-root lg:grid lg:items-center lg:gap-10 ${article ? 'lg:grid-cols-[minmax(0,1fr)_minmax(0,20rem)]' : 'lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] xl:grid-cols-[minmax(0,1fr)_minmax(0,30rem)]'}`}>
-          <div className="page-header-cover lg:col-start-2 lg:row-start-1">{cover}</div>
+          <div className="page-header-cover lg:col-start-2 lg:row-start-1">
+            <div className="relative overflow-hidden rounded-card border border-separator-strong/70 bg-surface-raised/65 p-1 shadow-raised ring-1 ring-inset ring-tint/15 transition-shadow duration-standard motion-safe:hover:shadow-lifted lg:rounded-panel lg:p-1.5 [:root[data-data-saver='true']_&]:hidden [&_.page-cover]:mb-0">
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-x-4 top-0 z-10 h-px bg-gradient-to-r from-transparent via-tint/45 to-transparent"
+              />
+              {cover}
+            </div>
+          </div>
           <div className="min-w-0 lg:col-start-1 lg:row-start-1">{text}</div>
         </div>
       ) : (
@@ -127,8 +140,8 @@ export function Eyebrow({
       {hi && (
         <>
           {' '}
-          <span aria-hidden="true" data-bi={bi ? 'sep' : undefined}>·</span>{' '}
-          <span lang={lang} data-bi={bi ? 'hi' : undefined} className={lang === 'sa' ? 'font-sanskrit' : 'font-devanagari'}>
+          <span aria-hidden="true" data-bi={bi ? 'sep' : undefined} className="text-label-tertiary">·</span>{' '}
+          <span lang={lang} data-bi={bi ? 'hi' : undefined} className={`text-label-secondary ${lang === 'sa' ? 'font-sanskrit' : 'font-devanagari'}`}>
             {hi}
           </span>
         </>
@@ -174,7 +187,7 @@ export function SectionTitle({
           {titleHi && (
             <>
               {' '}
-              <span lang="hi" data-bi="hi" data-bi-lead className="ml-1 font-devanagari text-title-3 font-normal text-dharma-muted">
+              <span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari text-title-3 font-normal text-dharma-muted">
                 {titleHi}
               </span>
             </>
