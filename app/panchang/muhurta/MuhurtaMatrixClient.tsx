@@ -333,33 +333,33 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
 
             <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 pt-4 text-center">
               <div className="glass-pill p-2.5 rounded-xl border">
-                <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Tithi</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">तिथि</span></span>
+                <span className="text-caption-2 text-dharma-muted uppercase block"><span data-bi="en">Tithi</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">तिथि</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.tithiNameHi}</span>
-                <span className="text-[11px] text-dharma-muted">{livePanchang.pakshaHi}</span>
+                <span className="text-caption-2 text-dharma-muted">{livePanchang.pakshaHi}</span>
               </div>
 
               <div className="glass-pill p-2.5 rounded-xl border">
-                <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Vara</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">वार</span></span>
+                <span className="text-caption-2 text-dharma-muted uppercase block"><span data-bi="en">Vara</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">वार</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.dayOfWeekHi}</span>
-                <span className="text-[11px] text-dharma-muted">{livePanchang.dayOfWeek}</span>
+                <span className="text-caption-2 text-dharma-muted">{livePanchang.dayOfWeek}</span>
               </div>
 
               <div className="glass-pill p-2.5 rounded-xl border">
-                <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Nakshatra</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">नक्षत्र</span></span>
+                <span className="text-caption-2 text-dharma-muted uppercase block"><span data-bi="en">Nakshatra</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">नक्षत्र</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.nakshatraNameHi}</span>
-                <span className="text-[11px] text-dharma-muted">{livePanchang.nakshatraName}</span>
+                <span className="text-caption-2 text-dharma-muted">{livePanchang.nakshatraName}</span>
               </div>
 
               <div className="glass-pill p-2.5 rounded-xl border">
-                <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Karana</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">करण</span></span>
+                <span className="text-caption-2 text-dharma-muted uppercase block"><span data-bi="en">Karana</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">करण</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.karanaNameHi}</span>
-                <span className="text-[11px] text-dharma-muted">{livePanchang.karanaName}</span>
+                <span className="text-caption-2 text-dharma-muted">{livePanchang.karanaName}</span>
               </div>
 
               <div className="glass-pill p-2.5 rounded-xl border col-span-2 sm:col-span-1">
-                <span className="text-[11px] text-dharma-muted uppercase block"><span data-bi="en">Yoga</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">योग</span></span>
+                <span className="text-caption-2 text-dharma-muted uppercase block"><span data-bi="en">Yoga</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">योग</span></span>
                 <span className="font-semibold text-sm text-dharma-text block">{livePanchang.yogaNameHi}</span>
-                <span className="text-[11px] text-dharma-muted">{livePanchang.yogaName}</span>
+                <span className="text-caption-2 text-dharma-muted">{livePanchang.yogaName}</span>
               </div>
             </div>
           </div>
@@ -462,14 +462,14 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                           <h4 className="font-serif font-bold text-sm text-dharma-text leading-tight">
                             {evalItem.endeavor.nameHi}
                           </h4>
-                          <span className="text-[11px] text-dharma-muted">
+                          <span className="text-caption-2 text-dharma-muted">
                             {evalItem.endeavor.name.split('(')[0].trim()}
                           </span>
                         </div>
                       </div>
 
                       <span
-                        className={`text-[11px] font-bold px-2.5 py-1 rounded-full border shrink-0 ${getBadgeClass(
+                        className={`text-caption-2 font-bold px-2.5 py-1 rounded-full border shrink-0 ${getBadgeClass(
                           evalItem.compatibility
                         )}`}
                       >
@@ -717,7 +717,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
 
                 <div className="flex items-center gap-3">
                   <div className="text-right">
-                    <span className="text-[11px] text-dharma-muted block">अनुकूलता अंक</span>
+                    <span className="text-caption-2 text-dharma-muted block">अनुकूलता अंक</span>
                     <strong className="text-lg font-bold text-dharma-text">{simEvaluation.score} / 100</strong>
                   </div>
                   <span
@@ -786,7 +786,7 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                 <div key={tg.id} className="glass-pill p-4 rounded-xl border space-y-2">
                   <div className="flex items-center justify-between">
                     <h4 className="font-serif font-bold text-sm text-dharma-text">{tg.nameHi}</h4>
-                    <span className="text-[11px] px-2 py-0.5 rounded-md bg-saffron-500/10 text-saffron-700 dark:text-saffron-300 font-semibold">
+                    <span className="text-caption-2 px-2 py-0.5 rounded-md bg-saffron-500/10 text-saffron-700 dark:text-saffron-300 font-semibold">
                       अधिष्ठाता: {tg.rulerHi}
                     </span>
                   </div>
@@ -845,8 +845,8 @@ export function MuhurtaMatrixClient({ initialPanchang }: MuhurtaClientProps) {
                 return (
                   <div key={v.slug} className="glass-pill p-3 rounded-xl border">
                     <span className="font-semibold text-dharma-text block">{v.nameHi}</span>
-                    <span className="text-[11px] text-dharma-muted block mb-1">भाग {rk.part}/8</span>
-                    <span className="text-[11px] font-bold text-rose-600 dark:text-rose-400 block leading-tight">
+                    <span className="text-caption-2 text-dharma-muted block mb-1">भाग {rk.part}/8</span>
+                    <span className="text-caption-2 font-bold text-rose-600 dark:text-rose-400 block leading-tight">
                       {rk.window.replace('–', '\n')}
                     </span>
                   </div>

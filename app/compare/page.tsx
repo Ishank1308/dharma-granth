@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
+import { JsonLd } from '@/app/components/JsonLd';
+import { collectionPageLd } from '@/lib/jsonld';
 import Link from '@/app/components/SiteLink';
 import { SCRIPTURE_COMPARISONS } from '@/data/scripture-comparisons';
 
@@ -16,9 +18,24 @@ export const metadata: Metadata = {
   },
 };
 
+const COMPARE_JSON_LD = collectionPageLd({
+  path: '/compare/',
+  crumbName: 'Compare',
+  name: 'शास्त्र साथ-साथ · Scripture pages side by side',
+  description: 'Existing library pages listed beside each other. These notes do not decide a school.',
+  items: SCRIPTURE_COMPARISONS.map((item) => ({
+    id: item.id,
+    name: item.titleEn,
+    alt: item.titleHi,
+    description: item.blurbEn,
+    type: 'Thing',
+  })),
+});
+
 export default function ComparePage() {
   return (
     <main id="main" className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
+      <JsonLd data={COMPARE_JSON_LD} />
       <h1 className="font-serif text-3xl font-bold text-dharma-text">
         <span lang="hi" className="font-devanagari">शास्त्र साथ-साथ</span>
       </h1>

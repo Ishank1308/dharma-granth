@@ -248,7 +248,7 @@ export function PanchangCalendar() {
             </span>
 
             {!location.hasReliableCoordinates && (
-              <span className="inline-flex items-center gap-1 rounded-xl bg-amber-500/15 px-2.5 py-1 text-[11px] font-semibold text-amber-800 dark:text-amber-200">
+              <span className="inline-flex items-center gap-1 rounded-xl bg-amber-500/15 px-2.5 py-1 text-caption-2 font-semibold text-amber-800 dark:text-amber-200">
                 <AlertTriangle className="h-3 w-3" aria-hidden="true" />
                 <span>Coordinates unverified</span>
               </span>
@@ -460,7 +460,7 @@ export function PanchangCalendar() {
                         {dayPanchang.dayOfWeek.slice(0, 3)}
                       </span>
                       {isTodayDay && (
-                        <span className="rounded-full bg-saffron-600 px-1.5 py-0.5 text-[11px] leading-tight font-bold text-white uppercase">
+                        <span className="rounded-full bg-saffron-600 px-1.5 py-0.5 text-caption-2 leading-tight font-bold text-white uppercase">
                           Today
                         </span>
                       )}
@@ -490,21 +490,21 @@ export function PanchangCalendar() {
 
                   <div className="mt-4 pt-3 border-t border-dharma-text/10 flex flex-wrap gap-1">
                     {isEkadashi && (
-                      <span className="rounded bg-purple-500/15 px-1.5 py-0.5 text-[11px] leading-snug font-bold text-purple-700 dark:text-purple-300">
+                      <span className="rounded bg-purple-500/15 px-1.5 py-0.5 text-caption-2 leading-snug font-bold text-purple-700 dark:text-purple-300">
                         एकादशी
                       </span>
                     )}
                     {isPurnima && (
-                      <span className="rounded bg-amber-500/20 px-1.5 py-0.5 text-[11px] leading-snug font-bold text-amber-800 dark:text-amber-200">
+                      <span className="rounded bg-amber-500/20 px-1.5 py-0.5 text-caption-2 leading-snug font-bold text-amber-800 dark:text-amber-200">
                         पूर्णिमा
                       </span>
                     )}
                     {isAmavasya && (
-                      <span className="rounded bg-stone-500/20 px-1.5 py-0.5 text-[11px] leading-snug font-bold text-stone-700 dark:text-stone-300">
+                      <span className="rounded bg-stone-500/20 px-1.5 py-0.5 text-caption-2 leading-snug font-bold text-stone-700 dark:text-stone-300">
                         अमावस्या
                       </span>
                     )}
-                    <span className="text-[11px] leading-snug text-dharma-muted">
+                    <span className="text-caption-2 leading-snug text-dharma-muted">
                       {dayPanchang.paksha.isWaxing ? 'शुक्ल' : 'कृष्ण'}
                     </span>
                   </div>
@@ -530,7 +530,7 @@ export function PanchangCalendar() {
                 <span className="text-xs font-bold uppercase tracking-wider text-saffron-700 dark:text-saffron-400">
                   {panchang.paksha.transliteration}
                 </span>
-                <span className="rounded-full bg-saffron-500/10 px-2 py-0.5 text-[10px] font-bold text-saffron-700 dark:text-saffron-400">
+                <span className="rounded-full bg-saffron-500/10 px-2 py-0.5 text-2xs font-bold text-saffron-700 dark:text-saffron-400">
                   {panchang.paksha.illuminationPercent}% Illumination
                 </span>
               </div>
@@ -557,7 +557,7 @@ export function PanchangCalendar() {
                 style={{ width: `${panchang.tithi.progressPercent}%` }}
               />
             </div>
-            <p className="text-[11px] text-dharma-muted italic">
+            <p className="text-caption-2 text-dharma-muted italic">
               Estimated local completion. Exact tithi ending boundaries depend on local Udaya Tithi reckoning.
             </p>
           </div>
@@ -592,7 +592,7 @@ export function PanchangCalendar() {
             </div>
           </div>
 
-          <span className="text-[11px] font-semibold text-dharma-muted">
+          <span className="text-caption-2 font-semibold text-dharma-muted">
             {panchang.solarTimes.isReliable ? 'Verified Horizon Algorithm' : 'Pending Verification'}
           </span>
         </div>
@@ -608,7 +608,7 @@ export function PanchangCalendar() {
                 <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
                   {panchang.solarTimes.sunrise}
                 </p>
-                <p className="mt-1 text-[11px] text-dharma-muted">
+                <p className="mt-1 text-caption-2 text-dharma-muted">
                   Udaya Tithi determination anchor
                 </p>
               </div>
@@ -621,7 +621,7 @@ export function PanchangCalendar() {
                 <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
                   {panchang.solarTimes.sunset}
                 </p>
-                <p className="mt-1 text-[11px] text-dharma-muted">
+                <p className="mt-1 text-caption-2 text-dharma-muted">
                   Pradosha kala initiation
                 </p>
               </div>
@@ -634,7 +634,7 @@ export function PanchangCalendar() {
                 <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
                   {panchang.solarTimes.dayLength}
                 </p>
-                <p className="mt-1 text-[11px] text-dharma-muted">
+                <p className="mt-1 text-caption-2 text-dharma-muted">
                   Total daylight span (Dina Māna)
                 </p>
               </div>
@@ -647,7 +647,7 @@ export function PanchangCalendar() {
                 <p className="mt-2 whitespace-nowrap tabular-nums text-lg sm:text-2xl font-bold text-dharma-text">
                   {panchang.solarTimes.solarNoon}
                 </p>
-                <p className="mt-1 text-[11px] text-dharma-muted">
+                <p className="mt-1 text-caption-2 text-dharma-muted">
                   Meridian crossing / Abhijit center
                 </p>
               </div>
@@ -715,10 +715,10 @@ export function PanchangCalendar() {
           {/* 1. TITHI CARD */}
           <div className="apple-card p-5">
             <div className="flex items-center justify-between">
-              <span className="text-[11px] font-bold text-saffron-800 dark:text-saffron-300">
+              <span className="text-caption-2 font-bold text-saffron-800 dark:text-saffron-300">
                 <span className="uppercase tracking-wider">1. Tithi</span> · <span lang="hi" className="font-devanagari">तिथि</span>
               </span>
-              <span className="rounded-full bg-saffron-500/10 px-2 py-0.5 text-[10px] font-semibold text-saffron-800 dark:text-saffron-300">
+              <span className="rounded-full bg-saffron-500/10 px-2 py-0.5 text-2xs font-semibold text-saffron-800 dark:text-saffron-300">
                 Lunar Day
               </span>
             </div>
@@ -745,10 +745,10 @@ export function PanchangCalendar() {
           {/* 2. PAKSHA CARD */}
           <div className="apple-card p-5">
             <div className="flex items-center justify-between">
-              <span className="text-[11px] font-bold text-saffron-800 dark:text-saffron-300">
+              <span className="text-caption-2 font-bold text-saffron-800 dark:text-saffron-300">
                 <span className="uppercase tracking-wider">2. Paksha</span> · <span lang="hi" className="font-devanagari">पक्ष</span>
               </span>
-              <span className="rounded-full bg-saffron-500/10 px-2 py-0.5 text-[10px] font-semibold text-saffron-800 dark:text-saffron-300">
+              <span className="rounded-full bg-saffron-500/10 px-2 py-0.5 text-2xs font-semibold text-saffron-800 dark:text-saffron-300">
                 {panchang.paksha.isWaxing ? 'Waxing' : 'Waning'}
               </span>
             </div>
@@ -775,10 +775,10 @@ export function PanchangCalendar() {
           {/* 3. NAKSHATRA CARD */}
           <div className="apple-card p-5">
             <div className="flex items-center justify-between">
-              <span className="text-[11px] font-bold text-saffron-800 dark:text-saffron-300">
+              <span className="text-caption-2 font-bold text-saffron-800 dark:text-saffron-300">
                 <span className="uppercase tracking-wider">3. Nakshatra</span> · <span lang="hi" className="font-devanagari">नक्षत्र</span>
               </span>
-              <span className="rounded-full bg-saffron-500/10 px-2 py-0.5 text-[10px] font-semibold text-saffron-800 dark:text-saffron-300">
+              <span className="rounded-full bg-saffron-500/10 px-2 py-0.5 text-2xs font-semibold text-saffron-800 dark:text-saffron-300">
                 Pada {panchang.nakshatra.pada} of 4
               </span>
             </div>
@@ -797,7 +797,7 @@ export function PanchangCalendar() {
               <span>{panchang.nakshatra.approxSpan}</span>
             </div>
 
-            <div className="mt-2 text-[11px] text-dharma-muted flex items-center gap-2">
+            <div className="mt-2 text-caption-2 text-dharma-muted flex items-center gap-2">
               <span><strong>Deity:</strong> {panchang.nakshatra.deity}</span>
               <span>•</span>
               <span><strong>Lord:</strong> {panchang.nakshatra.rulingPlanet}</span>
@@ -811,11 +811,11 @@ export function PanchangCalendar() {
           {/* 4. YOGA CARD */}
           <div className="apple-card p-5">
             <div className="flex items-center justify-between">
-              <span className="text-[11px] font-bold text-saffron-800 dark:text-saffron-300">
+              <span className="text-caption-2 font-bold text-saffron-800 dark:text-saffron-300">
                 <span className="uppercase tracking-wider">4. Yoga</span> · <span lang="hi" className="font-devanagari">योग</span>
               </span>
               <span
-                className={`rounded-full px-2 py-0.5 text-[10px] font-semibold ${
+                className={`rounded-full px-2 py-0.5 text-2xs font-semibold ${
                   panchang.yoga.nature === 'Auspicious'
                     ? 'bg-emerald-500/15 text-emerald-800 dark:text-emerald-300'
                     : panchang.yoga.nature === 'Neutral'
@@ -849,10 +849,10 @@ export function PanchangCalendar() {
           {/* 5. KARANA CARD */}
           <div className="apple-card p-5">
             <div className="flex items-center justify-between">
-              <span className="text-[11px] font-bold text-saffron-800 dark:text-saffron-300">
+              <span className="text-caption-2 font-bold text-saffron-800 dark:text-saffron-300">
                 <span className="uppercase tracking-wider">5. Karana</span> · <span lang="hi" className="font-devanagari">करण</span>
               </span>
-              <span className="rounded-full bg-saffron-500/10 px-2 py-0.5 text-[10px] font-semibold text-saffron-800 dark:text-saffron-300">
+              <span className="rounded-full bg-saffron-500/10 px-2 py-0.5 text-2xs font-semibold text-saffron-800 dark:text-saffron-300">
                 {panchang.karana.nature}
               </span>
             </div>
@@ -879,10 +879,10 @@ export function PanchangCalendar() {
           {/* 6. RITU (SEASON) CARD */}
           <div className="apple-card p-5">
             <div className="flex items-center justify-between">
-              <span className="text-[11px] font-bold text-saffron-800 dark:text-saffron-300">
+              <span className="text-caption-2 font-bold text-saffron-800 dark:text-saffron-300">
                 <span className="uppercase tracking-wider">6. Ritu</span> · <span lang="hi" className="font-devanagari">वैदिक ऋतु</span>
               </span>
-              <span className="rounded-full bg-saffron-500/10 px-2 py-0.5 text-[10px] font-semibold text-saffron-800 dark:text-saffron-300">
+              <span className="rounded-full bg-saffron-500/10 px-2 py-0.5 text-2xs font-semibold text-saffron-800 dark:text-saffron-300">
                 {panchang.ritu.seasonEn}
               </span>
             </div>
@@ -943,7 +943,7 @@ export function PanchangCalendar() {
 
           <div className="grid gap-3 sm:grid-cols-2 pt-2 border-t border-dharma-text/10 text-xs sm:text-sm">
             <div>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-dharma-muted">
+              <span className="text-caption-2 font-bold uppercase tracking-wider text-dharma-muted">
                 English Translation
               </span>
               <p className="mt-1 text-dharma-text leading-relaxed">
@@ -951,7 +951,7 @@ export function PanchangCalendar() {
               </p>
             </div>
             <div>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-dharma-muted">
+              <span className="text-caption-2 font-bold uppercase tracking-wider text-dharma-muted">
                 हिन्दी भावार्थ
               </span>
               <p lang="hi" className="mt-1 font-devanagari text-dharma-text leading-relaxed">
@@ -967,7 +967,7 @@ export function PanchangCalendar() {
 
             <Link
               href={`/scripture/${panchang.studySuggestion.scriptureId}/`}
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 shrink-0 text-[14px] font-semibold text-saffron-800 dark:text-saffron-300 hover:underline"
+              className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 shrink-0 text-sm font-semibold text-saffron-800 dark:text-saffron-300 hover:underline"
             >
               <span><span data-bi="en">Study in Library</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">ग्रंथालय में अध्ययन करें</span></span>
               <ArrowRight className="h-3.5 w-3.5" />
@@ -1009,7 +1009,7 @@ export function PanchangCalendar() {
               className="flex flex-col justify-between rounded-group bg-dharma-text/[0.04] p-4 transition"
             >
               <div>
-                <span className="rounded bg-dharma-card px-2 py-0.5 text-[10px] font-bold text-saffron-700 dark:text-saffron-400">
+                <span className="rounded bg-dharma-card px-2 py-0.5 text-2xs font-bold text-saffron-700 dark:text-saffron-400">
                   {fest.category}
                 </span>
 
@@ -1020,7 +1020,7 @@ export function PanchangCalendar() {
                   {fest.nameHi}
                 </p>
 
-                <div className="mt-2 text-[11px] text-dharma-muted">
+                <div className="mt-2 text-caption-2 text-dharma-muted">
                   <strong>Tithi Rule:</strong> {fest.tithiRule}
                 </div>
 

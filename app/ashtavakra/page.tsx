@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
+import { JsonLd } from '@/app/components/JsonLd';
+import { collectionPageLd } from '@/lib/jsonld';
 import Link from '@/app/components/SiteLink';
 import { keepDanda, CHAPTERS, getChapterData, getVerse, publishedChapterNumbers, publishedTotals, verseHref } from '@/lib/ashtavakra';
 import { HeroEnvironment, ConceptVisual } from './visuals';
@@ -43,9 +45,26 @@ export default function AshtavakraHome() {
     return getVerse(c, v)!;
   });
   const concepts = getChapterData(1)!.concepts.slice(0, 8);
+  const structuredData = collectionPageLd({
+    path: '/ashtavakra/',
+    parentCrumbs: [{ name: 'Library', path: '/scriptures/' }],
+    crumbName: 'Ashtavakra Gita',
+    name: 'अष्टावक्र गीता: संस्कृत श्लोक, हिंदी अर्थ व व्याख्या',
+    description:
+      'अष्टावक्र गीता के श्लोक: मूल संस्कृत, पुस्तकानुसार हिन्दी भावार्थ, सरल हिन्दी व्याख्या, आधुनिक उदाहरण और English। हर श्लोक पर स्रोत-सत्यापन की स्थिति।',
+    items: CHAPTERS.filter((c) => nums.includes(c.number)).map((c) => ({
+      id: `ch-${c.number}`,
+      name: c.bookTitle,
+      alt: c.title,
+      description: c.essence,
+      path: `/ashtavakra/${c.number}/`,
+      type: 'Article',
+    })),
+  });
 
   return (
     <main id="main">
+      <JsonLd data={structuredData} />
       {/* 1. Hero */}
       <header data-vt-hero className="scripture-vibe-hero relative isolate overflow-hidden border-b border-dharma-border/60 text-dharma-text">
         <HeroEnvironment />

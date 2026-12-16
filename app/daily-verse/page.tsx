@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
+import { JsonLd } from '@/app/components/JsonLd';
+import { webPageLd } from '@/lib/jsonld';
 import { DailyVerseFeed } from './DailyVerseFeed';
 
 export const metadata: Metadata = {
@@ -16,9 +18,18 @@ export const metadata: Metadata = {
   },
 };
 
+const DAILY_VERSE_JSON_LD = webPageLd({
+  path: '/daily-verse/',
+  crumbName: 'Daily Verse',
+  name: 'Daily Verse for WhatsApp · दैनिक श्लोक',
+  description:
+    'Daily Sanskrit verse with Hindi and English meaning, formatted as a ready-to-send WhatsApp message with a direct link to the full shloka.',
+});
+
 export default function DailyVersePage() {
   return (
     <main className="min-h-screen bg-dharma-bg text-dharma-text pb-20">
+      <JsonLd data={DAILY_VERSE_JSON_LD} />
       <section className="border-b border-dharma-border bg-gradient-to-b from-amber-50/70 via-dharma-card to-dharma-bg dark:from-amber-950/20 py-12 px-5 sm:px-8">
         <div className="mx-auto max-w-3xl">
           <p className="text-xs font-bold uppercase tracking-widest text-saffron-700 dark:text-saffron-400">

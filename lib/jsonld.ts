@@ -266,3 +266,28 @@ export function collectionPageLd(opts: {
 
   return pageLd([...(opts.parentCrumbs ?? []), { name: opts.crumbName, path: opts.path }], main);
 }
+
+/**
+ * Shared standalone page JSON-LD builder returning WebPage paired with a
+ * trailing-slash BreadcrumbList via pageLd().
+ */
+export function webPageLd(opts: {
+  path: string;
+  name: string;
+  description: string;
+  crumbName: string;
+  parentCrumbs?: Crumb[];
+  languages?: string[];
+}) {
+  const url = absUrl(opts.path);
+  return pageLd([...(opts.parentCrumbs ?? []), { name: opts.crumbName, path: opts.path }], {
+    '@type': 'WebPage',
+    '@id': `${url}#webpage`,
+    name: opts.name,
+    description: opts.description,
+    url,
+    inLanguage: opts.languages ?? ['en', 'hi', 'sa'],
+    isAccessibleForFree: true,
+    isPartOf: { '@id': `${SITE_URL}/#website` },
+  });
+}
