@@ -44,7 +44,7 @@ function BentoIndexRow({
           {kickerEn}
         </span>
       </span>
-      <span lang="hi" className="font-devanagari text-caption-2 font-medium text-label-tertiary">
+      <span lang="hi" className="font-devanagari text-footnote font-medium text-label-tertiary">
         {kickerHi}
       </span>
     </div>

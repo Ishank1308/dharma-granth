@@ -81,7 +81,7 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
               )}
               <span data-bi="en" className="text-footnote font-semibold">{tab.labelEn}</span>
               <span data-bi="sep" aria-hidden="true" className="text-caption font-normal text-label-tertiary">·</span>
-              <span lang="hi" data-bi="hi" className="font-devanagari text-caption font-normal">
+              <span lang="hi" data-bi="hi" className="font-devanagari text-footnote font-normal">
                 {tab.labelHi}
               </span>
             </button>
@@ -122,7 +122,7 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
               <div className="flex items-center justify-between gap-2">
                 <span
                   lang="hi"
-                  className="inline-flex items-center rounded-chip border border-separator/80 bg-surface-canvas/75 px-2.5 py-0.5 font-devanagari text-caption-2 font-medium text-label-secondary"
+                  className="inline-flex items-center rounded-chip border border-separator/80 bg-surface-canvas/75 px-2.5 py-0.5 font-devanagari text-footnote font-medium text-label-secondary"
                 >
                   {book.categoryTag}
                 </span>

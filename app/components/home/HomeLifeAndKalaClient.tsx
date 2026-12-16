@@ -134,7 +134,7 @@ export function HomeLifeAndKalaClient({
                   01
                 </span>
                 <span className="glass-pill inline-flex max-w-full items-center gap-1.5 rounded-pill border px-3 py-1 text-caption font-semibold text-label-primary">
-                  <span lang="hi" className="truncate font-devanagari">{q.stageHi}</span>
+                  <span lang="hi" className="truncate font-devanagari text-footnote">{q.stageHi}</span>
                   <span aria-hidden="true" className="hidden text-label-tertiary sm:inline">·</span>
                   <span className="hidden truncate text-label-tertiary sm:inline">{q.stageEn}</span>
                 </span>
@@ -192,7 +192,7 @@ export function HomeLifeAndKalaClient({
 
             {q.refs.length > 0 && (
               <div className="mt-4 flex flex-wrap items-center gap-2">
-                <span lang="hi" className="font-devanagari text-caption font-semibold text-label-tertiary">
+                <span lang="hi" className="font-devanagari text-footnote font-semibold text-label-tertiary">
                   मूल सन्दर्भ:
                 </span>
                 {q.refs.map((ref) => (
@@ -214,14 +214,14 @@ export function HomeLifeAndKalaClient({
               href={`/wisdom-pathways/#${q.anchor}`}
               className="focus-ring group/btn inline-flex min-h-[44px] items-center gap-1.5 rounded-pill bg-dharma-saffron px-4 py-2 text-caption font-semibold text-white transition-opacity duration-fast hover:opacity-90 dark:text-black"
             >
-              <span lang="hi" className="font-devanagari">विस्तार से पढ़ें</span>
+              <span lang="hi" className="font-devanagari text-footnote">विस्तार से पढ़ें</span>
               <span aria-hidden="true" className="inline-block motion-safe:transition-transform duration-standard ease-standard motion-safe:group-hover/btn:translate-x-0.5 motion-reduce:transition-none motion-reduce:transform-none">›</span>
             </Link>
             <Link
               href="/wisdom-pathways/#life-questions-heading"
               className="chevron-nudge focus-ring inline-flex min-h-[44px] items-center rounded-pill px-2 text-caption font-semibold text-tint hover:underline sm:text-footnote"
             >
-              <span lang="hi" className="font-devanagari">सभी {totalQuestions} जीवन-प्रश्न</span>
+              <span lang="hi" className="font-devanagari text-footnote">सभी {totalQuestions} जीवन-प्रश्न</span>
               <span aria-hidden="true">&nbsp;›</span>
             </Link>
           </div>
@@ -254,7 +254,7 @@ export function HomeLifeAndKalaClient({
                 Sacred Calendar
               </span>
             </span>
-            <span lang="hi" className="font-devanagari text-caption-2 font-medium text-label-tertiary">
+            <span lang="hi" className="font-devanagari text-footnote font-medium text-label-tertiary">
               संवत्सर · व्रत व पर्व
             </span>
           </div>
@@ -308,7 +308,7 @@ export function HomeLifeAndKalaClient({
                     {chip ? (
                       <span
                         lang="hi"
-                        className={`shrink-0 rounded-pill px-2.5 py-0.5 font-devanagari text-caption-2 font-semibold tabular-nums ${
+                        className={`shrink-0 rounded-pill px-2.5 py-0.5 font-devanagari text-footnote font-semibold tabular-nums ${
                           chip.urgent ? '' : 'border border-separator-strong/80 text-label-secondary'
                         }`}
                         style={chip.urgent ? { backgroundColor: '#9a3412', color: '#ffffff' } : undefined}
@@ -333,18 +333,18 @@ export function HomeLifeAndKalaClient({
               href="/panchang/calendar/"
               className="focus-ring group/btn inline-flex min-h-[44px] items-center gap-1.5 rounded-pill bg-dharma-saffron px-4 py-2 text-caption font-semibold text-white transition-opacity duration-fast hover:opacity-90 dark:text-black"
             >
-              <span lang="hi" className="font-devanagari">पर्व कैलेंडर</span>
+              <span lang="hi" className="font-devanagari text-footnote">पर्व कैलेंडर</span>
               <span aria-hidden="true" className="inline-block motion-safe:transition-transform duration-standard ease-standard motion-safe:group-hover/btn:translate-x-0.5 motion-reduce:transition-none motion-reduce:transform-none">›</span>
             </Link>
             <Link
               href="/festivals/"
               className="chevron-nudge focus-ring inline-flex min-h-[44px] items-center rounded-pill px-2 text-caption font-semibold text-tint hover:underline sm:text-footnote"
             >
-              <span lang="hi" className="font-devanagari">सभी पर्व परिचय</span>
+              <span lang="hi" className="font-devanagari text-footnote">सभी पर्व परिचय</span>
               <span aria-hidden="true">&nbsp;›</span>
             </Link>
           </div>
-          <p lang="hi" className="font-devanagari text-caption-2 leading-snug text-label-tertiary">
+          <p lang="hi" className="font-devanagari text-footnote leading-snug text-label-tertiary">
             भारत में प्रचलित तिथियाँ · स्थानीय पंचांग में एक दिन का अन्तर सम्भव।
           </p>
         </div>

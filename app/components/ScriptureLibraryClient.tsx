@@ -542,7 +542,7 @@ export function ScriptureLibraryClient({
                   className="apple-card focus-ring group flex items-center justify-between gap-4 border border-tint/35 p-4 shadow-raised transition-colors duration-fast hover:border-tint/70 motion-safe:transition-transform motion-safe:duration-standard motion-safe:[@media(hover:hover)]:hover:-translate-y-0.5 motion-reduce:transform-none"
                 >
                   <div className="min-w-0">
-                    <p className="text-caption-2 font-bold text-tint">
+                    <p className="text-footnote font-bold text-tint">
                       <span className="uppercase tracking-[0.14em]">Exact reference</span>{' '}
                       <span aria-hidden="true">·</span>{' '}
                       <span lang="hi" className="font-devanagari">सीधा श्लोक</span>
@@ -550,7 +550,7 @@ export function ScriptureLibraryClient({
                     <p className="mt-1 truncate text-callout font-semibold text-label-primary group-hover:text-tint">
                       {directCitation.title}
                     </p>
-                    <p lang="hi" className="mt-0.5 truncate font-devanagari text-caption text-label-secondary">
+                    <p lang="hi" className="mt-0.5 truncate font-devanagari text-footnote text-label-secondary">
                       {directCitation.subtitle}
                     </p>
                   </div>
@@ -561,7 +561,7 @@ export function ScriptureLibraryClient({
                 </Link>
               </div>
             )}
-            <p lang="hi" className="mb-4 font-devanagari text-caption leading-relaxed text-label-secondary">
+            <p lang="hi" className="mb-4 font-devanagari text-footnote leading-relaxed text-label-secondary">
               भाषा प्रतिशत केवल यहाँ उपलब्ध श्लोकों में भाषा-पाठ की उपलब्धता दिखाते हैं; ये सम्पूर्ण ग्रंथ के प्रकाशन या विद्वत्-सत्यापन का प्रमाण नहीं हैं।
             </p>
             {/* Parent heading for the cards' h3s (the visible Filters h2 is desktop-only). */}
