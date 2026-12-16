@@ -345,7 +345,7 @@ export function DailyDharmaJourneySession({
         <div className="flex items-center justify-between pb-4 border-b border-dharma-border/80 text-xs text-dharma-muted">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-saffron-600" />
-            <span className="font-semibold text-dharma-text uppercase tracking-wider text-[11px]">
+            <span className="font-semibold text-dharma-text uppercase tracking-wider text-caption-2">
               Original Scripture · मूल शास्त्र पाठ
             </span>
           </div>
@@ -374,7 +374,7 @@ export function DailyDharmaJourneySession({
           </p>
 
           {session.meter && (
-            <span className="inline-block text-[11px] font-medium text-stone-600 dark:text-stone-400 bg-dharma-panel px-3 py-1 rounded-full">
+            <span className="inline-block text-caption-2 font-medium text-stone-600 dark:text-stone-400 bg-dharma-panel px-3 py-1 rounded-full">
               छन्द: {session.meter}
             </span>
           )}
@@ -451,14 +451,14 @@ export function DailyDharmaJourneySession({
             <Sparkles className="w-4 h-4 text-saffron-600" />
             Verse in 30 Seconds
           </span>
-          <span className="text-[11px] font-medium text-dharma-muted bg-dharma-bg px-2.5 py-0.5 rounded-full border border-dharma-border">
+          <span className="text-caption-2 font-medium text-dharma-muted bg-dharma-bg px-2.5 py-0.5 rounded-full border border-dharma-border">
             Simplified Editorial Explanation
           </span>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
           <div className="p-3.5 rounded-2xl bg-dharma-card border border-dharma-border space-y-1">
-            <p className="font-bold uppercase tracking-wider text-[10px] text-dharma-muted">
+            <p className="font-bold uppercase tracking-wider text-2xs text-dharma-muted">
               Situation Addressed
             </p>
             <p className="text-dharma-text leading-relaxed font-medium">
@@ -467,7 +467,7 @@ export function DailyDharmaJourneySession({
           </div>
 
           <div className="p-3.5 rounded-2xl bg-dharma-card border border-dharma-border space-y-1">
-            <p className="font-bold uppercase tracking-wider text-[10px] text-emerald-700 dark:text-emerald-400">
+            <p className="font-bold uppercase tracking-wider text-2xs text-emerald-700 dark:text-emerald-400">
               Core Teaching
             </p>
             <p className="text-dharma-text leading-relaxed font-medium">
@@ -476,7 +476,7 @@ export function DailyDharmaJourneySession({
           </div>
 
           <div className="p-3.5 rounded-2xl bg-dharma-card border border-dharma-border space-y-1">
-            <p className="font-bold uppercase tracking-wider text-[10px] text-amber-700 dark:text-amber-400">
+            <p className="font-bold uppercase tracking-wider text-2xs text-amber-700 dark:text-amber-400">
               Clarification
             </p>
             <p className="text-dharma-text leading-relaxed">
@@ -485,7 +485,7 @@ export function DailyDharmaJourneySession({
           </div>
 
           <div className="p-3.5 rounded-2xl bg-dharma-card border border-dharma-border space-y-1">
-            <p className="font-bold uppercase tracking-wider text-[10px] text-saffron-700 dark:text-saffron-400">
+            <p className="font-bold uppercase tracking-wider text-2xs text-saffron-700 dark:text-saffron-400">
               Try This Action
             </p>
             <p className="text-dharma-text leading-relaxed">
@@ -587,9 +587,9 @@ export function DailyDharmaJourneySession({
                     <p className="font-bold text-saffron-800 dark:text-saffron-300 text-sm">
                       {term.pada}
                     </p>
-                    <p className="text-dharma-muted italic text-[11px]">{term.iast}</p>
+                    <p className="text-dharma-muted italic text-caption-2">{term.iast}</p>
                     <p className="text-dharma-text mt-1">{term.meaningEn}</p>
-                    <p lang="hi" className="font-devanagari text-dharma-muted text-[11px]">
+                    <p lang="hi" className="font-devanagari text-dharma-muted text-caption-2">
                       {term.meaningHi}
                     </p>
                   </div>
@@ -605,7 +605,7 @@ export function DailyDharmaJourneySession({
             {/* Sandhi Split */}
             {session.sandhiSplit && (
               <div className="rounded-3xl border border-dharma-border bg-dharma-card p-6 space-y-2">
-                <span className="text-[11px] uppercase tracking-wider font-bold text-dharma-muted">
+                <span className="text-caption-2 uppercase tracking-wider font-bold text-dharma-muted">
                   <span data-bi="en">Word Division & Sandhi Analysis</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">पदच्छेद एवं सन्धि-विच्छेद</span>
                 </span>
                 <p
@@ -625,7 +625,7 @@ export function DailyDharmaJourneySession({
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse">
                   <thead>
-                    <tr className="border-b border-dharma-border text-dharma-muted text-[11px]">
+                    <tr className="border-b border-dharma-border text-dharma-muted text-caption-2">
                       <th className="py-2 pr-4 font-semibold">Word (पद)</th>
                       <th className="py-2 pr-4 font-semibold">Root (धातु/प्रातिपदिक)</th>
                       <th className="py-2 pr-4 font-semibold">Grammatical Form</th>
@@ -654,7 +654,7 @@ export function DailyDharmaJourneySession({
                 <h3 className="font-serif text-sm font-bold text-dharma-text">
                   <span data-bi="en">Classical Traditional Commentary</span><span data-bi="sep"> (</span><span lang="hi" data-bi="hi">पारंपरिक भाष्य</span><span data-bi="sep">)</span>
                 </h3>
-                <span className="text-[10px] text-dharma-muted bg-dharma-bg px-2.5 py-0.5 rounded-full border border-dharma-border">
+                <span className="text-2xs text-dharma-muted bg-dharma-bg px-2.5 py-0.5 rounded-full border border-dharma-border">
                   Canonical Editions
                 </span>
               </div>
@@ -665,17 +665,17 @@ export function DailyDharmaJourneySession({
                     key={c.author}
                     className="p-4 rounded-2xl border border-dharma-border bg-dharma-bg space-y-2"
                   >
-                    <div className="flex items-center justify-between text-[11px]">
+                    <div className="flex items-center justify-between text-caption-2">
                       <span className="font-bold text-dharma-text">{c.author}</span>
                       <span className="text-saffron-700 dark:text-saffron-400 font-medium">
                         {c.tradition}
                       </span>
                     </div>
                     <p className="text-dharma-text italic leading-relaxed">&quot;{c.excerptEn}&quot;</p>
-                    <p lang="hi" className="font-devanagari text-dharma-muted text-[11px]">
+                    <p lang="hi" className="font-devanagari text-dharma-muted text-caption-2">
                       &quot;{c.excerptHi}&quot;
                     </p>
-                    <p className="text-[10px] text-dharma-muted pt-1">Source: {c.citation}</p>
+                    <p className="text-2xs text-dharma-muted pt-1">Source: {c.citation}</p>
                   </div>
                 ))}
               </div>
@@ -694,11 +694,11 @@ export function DailyDharmaJourneySession({
             <span className="text-xs uppercase tracking-wider font-bold text-emerald-700 dark:text-emerald-400">
               Modern Example · आधुनिक परिप्रेक्ष्य
             </span>
-            <span className="text-[11px] font-semibold text-dharma-muted bg-dharma-bg px-2.5 py-0.5 rounded-full border border-dharma-border">
+            <span className="text-caption-2 font-semibold text-dharma-muted bg-dharma-bg px-2.5 py-0.5 rounded-full border border-dharma-border">
               {session.modernExample.contextLabelEn}
             </span>
           </div>
-          <span className="text-[10px] text-dharma-muted">Modern Editorial Example</span>
+          <span className="text-2xs text-dharma-muted">Modern Editorial Example</span>
         </div>
 
         <div className="space-y-3 text-sm leading-relaxed">
@@ -716,7 +716,7 @@ export function DailyDharmaJourneySession({
             <p className="text-dharma-text">{session.modernExample.application}</p>
           </div>
 
-          <p className="text-[11px] text-dharma-muted italic">
+          <p className="text-caption-2 text-dharma-muted italic">
             * {session.modernExample.disclaimer}
           </p>
         </div>
@@ -762,7 +762,7 @@ export function DailyDharmaJourneySession({
           <span className="text-xs uppercase tracking-wider font-bold text-saffron-700 dark:text-saffron-400">
             Quiet Reflection · आत्म-चिंतन
           </span>
-          <span className="text-[11px] text-dharma-muted flex items-center gap-1">
+          <span className="text-caption-2 text-dharma-muted flex items-center gap-1">
             <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
             100% Local · Never Transmitted
           </span>
@@ -788,7 +788,7 @@ export function DailyDharmaJourneySession({
               <PenLine className="w-3.5 h-3.5 text-saffron-600" />
               Write Reflection Privately
             </button>
-            <span className="text-dharma-muted text-[11px]">
+            <span className="text-dharma-muted text-caption-2">
               or simply hold this thought quietly throughout your day.
             </span>
           </div>
@@ -803,7 +803,7 @@ export function DailyDharmaJourneySession({
                 className="w-full p-4 rounded-2xl border border-dharma-border bg-dharma-bg text-dharma-text focus-ring resize-none leading-relaxed"
               />
               {autosaveStatus && (
-                <span className="absolute bottom-3 right-3 text-[11px] text-dharma-muted bg-dharma-card px-2 py-0.5 rounded-md border border-dharma-border">
+                <span className="absolute bottom-3 right-3 text-caption-2 text-dharma-muted bg-dharma-card px-2 py-0.5 rounded-md border border-dharma-border">
                   {autosaveStatus === 'saving' ? 'Autosaving...' : 'Saved locally'}
                 </span>
               )}
@@ -930,7 +930,7 @@ export function DailyDharmaJourneySession({
               className="rounded-2xl border border-dharma-border bg-dharma-bg p-4 flex flex-col justify-between hover:border-saffron-400 transition-colors"
             >
               <div>
-                <span className="text-[10px] uppercase font-bold text-saffron-800 dark:text-saffron-300">
+                <span className="text-2xs uppercase font-bold text-saffron-800 dark:text-saffron-300">
                   {rec.scriptureRef}
                 </span>
                 <h4 className="font-serif text-sm font-bold text-dharma-text mt-1">
@@ -950,7 +950,7 @@ export function DailyDharmaJourneySession({
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
 
-                <div className="flex items-center justify-between text-[11px] text-dharma-muted">
+                <div className="flex items-center justify-between text-caption-2 text-dharma-muted">
                   <button
                     type="button"
                     onClick={() => setActiveWhyId(activeWhyId === rec.id ? null : rec.id)}
@@ -968,7 +968,7 @@ export function DailyDharmaJourneySession({
                 </div>
 
                 {activeWhyId === rec.id && (
-                  <div className="p-2.5 rounded-lg bg-sky-50 dark:bg-sky-950/40 text-[10px] text-sky-950 dark:text-sky-200 mt-2">
+                  <div className="p-2.5 rounded-lg bg-sky-50 dark:bg-sky-950/40 text-2xs text-sky-950 dark:text-sky-200 mt-2">
                     Basis: {rec.basis}. Recommended purely through scholarly links. Nothing
                     leaves your device.
                   </div>
@@ -1028,7 +1028,7 @@ export function DailyDharmaJourneySession({
       </section>
 
       {/* ── 11. SOURCES & PROVENANCE FOOTER ──────────────────────────── */}
-      <footer className="pt-4 border-t border-dharma-border text-[11px] text-dharma-muted space-y-2">
+      <footer className="pt-4 border-t border-dharma-border text-caption-2 text-dharma-muted space-y-2">
         <p>
           <strong>Sources & Edition:</strong> {session.provenance.sourceScripture} ·{' '}
           {session.provenance.primaryEdition} · Reviewer: {session.provenance.editorialReviewer} ·{' '}

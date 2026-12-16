@@ -85,9 +85,6 @@
   "app/components/OfflineIndicator.tsx": {
     "text size": 2
   },
-  "app/components/PanchangCalendar.tsx": {
-    "text size": 31
-  },
   "app/components/PwaInstallCard.tsx": {
     "text size": 1
   },
@@ -112,9 +109,6 @@
   "app/components/cosmos/PanchangCosmos.tsx": {
     "text size": 8,
     "hex colour": 25
-  },
-  "app/components/daily/DailyDharmaJourneySession.tsx": {
-    "text size": 25
   },
   "app/components/dashboard/WellbeingSnapshot.tsx": {
     "text size": 1
@@ -328,9 +322,6 @@
   },
   "app/panchang/karanas/page.tsx": {
     "text size": 1
-  },
-  "app/panchang/muhurta/MuhurtaMatrixClient.tsx": {
-    "text size": 16
   },
   "app/panchang/muhurta/page.tsx": {
     "text size": 5
