@@ -199,19 +199,24 @@ export function SiteNav({
         data-library-verse-count={libraryVerses}
         data-theme-options={THEME_IDS.join(',')}
         data-title-folded={fold.folded && fold.title ? 'true' : undefined}
-        className="apple-bar sticky top-0 z-40 border-b transition-colors duration-fast"
+        className="material-regular apple-bar sticky top-0 z-40 border-b border-separator/80 transition-colors duration-fast"
         aria-label="Primary navigation"
       >
+        {/* Subtle top specular rim across the frosted navigation bar */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-separator-strong/80 to-transparent"
+        />
         <div className="mx-auto max-w-7xl px-3 sm:px-6 2xl:max-w-[1760px]">
           <div className="flex h-[52px] items-center justify-between gap-1 sm:gap-4 lg:gap-1 xl:gap-4">
             {/* Logo */}
             <Link
               href="/"
-              className="group flex min-h-[44px] min-w-[44px] shrink items-center gap-1.5 rounded-xl pr-0 max-lg:flex-1 sm:gap-2.5 sm:pr-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500/40"
+              className="group flex min-h-[44px] min-w-[44px] shrink items-center gap-1.5 rounded-xl pr-0 max-lg:flex-1 sm:gap-2.5 sm:pr-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tint/50"
               aria-label="Dharma Granth धर्म ग्रंथ — Home"
             >
               <span
-                className="chrome-press flex h-8 w-8 shrink-0 overflow-hidden rounded-full bg-[#fdf6ea] ring-1 ring-dharma-border"
+                className="chrome-press flex h-8 w-8 shrink-0 overflow-hidden rounded-full bg-saffron-50 ring-1 ring-separator-strong shadow-hairline dark:bg-surface-elevated motion-safe:transition-transform motion-safe:duration-fast motion-safe:group-hover:scale-105 motion-reduce:transform-none"
                 aria-hidden="true"
               >
                 <Image
@@ -225,7 +230,7 @@ export function SiteNav({
               </span>
               <div className="bar-title-stack grid min-w-0 grid-cols-[minmax(0,1fr)]">
                 <div className="bar-wordmark flex min-w-0 items-baseline gap-2">
-                  <span className="min-w-0 truncate text-body font-semibold tracking-[-0.022em] text-dharma-text max-[359px]:text-[15px] max-[359px]:tracking-[-0.03em]">
+                  <span className="min-w-0 truncate text-body font-semibold tracking-[-0.022em] text-dharma-text max-[359px]:text-subhead max-[359px]:tracking-[-0.03em]">
                     Dharma Granth
                   </span>{' '}
                   <span lang="hi" className="hidden font-devanagari text-footnote text-dharma-muted sm:inline">
@@ -239,29 +244,32 @@ export function SiteNav({
               </div>
             </Link>{' '}
 
-            {/* Desktop primary navigation: plain words on the bar. The current page is marked by its
-                weight and a short dawn bar beneath (colour.css), nothing else. */}
+            {/* Desktop primary navigation: floating frosted pill rail with crisp hover states and
+                a clean active-route capsule + dawn bar beneath (colour.css). */}
             <div className="hidden min-w-0 flex-1 items-center justify-center lg:flex">
-              <div className="inline-flex items-center gap-0.5 xl:gap-1">
-                {desktopPrimaryItems.map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    aria-current={isActive(item.href) ? 'page' : undefined}
-                    className={`relative whitespace-nowrap rounded-lg px-2.5 py-2 text-footnote transition-colors duration-fast 2xl:px-3 ${
-                      isActive(item.href)
-                        ? 'font-semibold text-dharma-text'
-                        : 'text-dharma-text/65 hover:text-dharma-text'
-                    }`}
-                  >
-                    <span className="inline-flex items-baseline gap-1">
-                      <span data-bi="en">{item.label}</span>{' '}
-                      <span lang="hi" data-bi="hi" data-bi-lead className="hidden text-[12.5px] font-devanagari text-dharma-muted 2xl:inline">
-                        {item.labelHi}
-                      </span>{' '}
-                    </span>
-                  </Link>
-                ))}
+              <div className="inline-flex items-center gap-0.5 rounded-pill border border-separator/70 bg-fill-quaternary/70 px-1.5 py-1 shadow-hairline xl:gap-1">
+                {desktopPrimaryItems.map((item) => {
+                  const active = isActive(item.href);
+                  return (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      aria-current={active ? 'page' : undefined}
+                      className={`relative whitespace-nowrap rounded-pill px-3 py-1.5 text-footnote transition-colors duration-fast focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tint/50 motion-safe:active:scale-[0.98] motion-reduce:transform-none 2xl:px-3.5 ${
+                        active
+                          ? 'bg-surface-raised/90 font-semibold text-label-primary shadow-hairline ring-1 ring-separator/80'
+                          : 'text-label-secondary hover:bg-fill-tertiary hover:text-label-primary'
+                      }`}
+                    >
+                      <span className="inline-flex items-baseline gap-1">
+                        <span data-bi="en">{item.label}</span>{' '}
+                        <span lang="hi" data-bi="hi" data-bi-lead className="hidden text-caption font-devanagari text-dharma-muted 2xl:inline">
+                          {item.labelHi}
+                        </span>{' '}
+                      </span>
+                    </Link>
+                  );
+                })}
 
                 <DesktopExploreMenu pathname={pathname} isActive={isActive} />
               </div>
@@ -275,12 +283,12 @@ export function SiteNav({
                 onClick={handleOpenSearchModal}
                 onPointerEnter={() => void loadSearchModal()}
                 onFocus={() => void loadSearchModal()}
-                className="apple-icon-button hidden lg:flex h-9 gap-2 px-2.5 text-footnote text-dharma-muted"
+                className="apple-icon-button hidden lg:inline-flex h-9 gap-2 rounded-pill border border-separator/70 bg-fill-quaternary/80 px-3 text-footnote text-label-secondary hover:border-separator-strong hover:bg-fill-tertiary hover:text-label-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tint/50"
                 aria-label="खोजें (Search)"
                 aria-keyshortcuts="Control+K Meta+K /"
               >
-                <Search className="h-4 w-4 text-dharma-text" aria-hidden="true" />
-                <kbd className="kbd-hint hidden 2xl:inline rounded-md bg-dharma-text/[0.07] px-1.5 py-0.5 font-sans text-[11px] text-dharma-text-secondary">
+                <Search className="h-4 w-4 text-label-primary" aria-hidden="true" />
+                <kbd className="kbd-hint hidden 2xl:inline-flex items-center rounded-chip border border-separator bg-surface-raised/80 px-1.5 py-0.5 font-sans text-caption-2 font-medium text-label-secondary shadow-hairline">
                   {shortcutLabel}
                 </kbd>
               </button>{' '}

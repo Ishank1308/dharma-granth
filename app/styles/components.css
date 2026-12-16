@@ -30,26 +30,47 @@
 
 /* Materials ──────────────────────────────────────────────────────────────
    The canvas made translucent, with the content behind it blurred and its colour lifted.
-   Without backdrop-filter the material falls back to the solid canvas. */
+   Crisp 1px top-edge light catch + layered depth shadows; falls back cleanly to solid
+   canvas without backdrop-filter and in quiet/lite modes. */
 .material-regular,
 .material-thick {
     -webkit-backdrop-filter: var(--material-filter);
     backdrop-filter: var(--material-filter);
-    box-shadow: inset 0 1px 0 var(--glass-specular-top);
 }
-.material-regular { background-color: var(--material-regular); }
-.material-thick { background-color: var(--material-thick); }
+.material-regular {
+    background-color: var(--material-regular);
+    box-shadow: var(--material-edge-regular), var(--material-shadow-regular);
+}
+.material-thick {
+    background-color: var(--material-thick);
+    box-shadow: var(--material-edge-thick), var(--material-shadow-thick);
+}
+@media (prefers-reduced-motion: no-preference) {
+    .material-regular,
+    .material-thick {
+        transition:
+            background-color var(--duration-standard) var(--ease-out),
+            box-shadow var(--duration-standard) var(--ease-out);
+    }
+}
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
     .material-regular,
     .material-thick {
         background-color: var(--surface-canvas);
     }
 }
+:root:is([data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true']) :is(.material-regular, .material-thick) {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background-color: var(--surface-canvas);
+    transition: none;
+}
 @media print {
     .material-regular,
     .material-thick {
         -webkit-backdrop-filter: none;
         backdrop-filter: none;
+        box-shadow: none;
     }
 }
 
@@ -66,34 +87,35 @@
 :where(.apple-card, .apple-group, .scripture-card) {
     background-image: var(--card-light);
 }
-/* A card that can be pressed (.apple-card-link, or an .apple-card that is itself a link): it rises
-   under the pointer, its edge catches the light, and it sinks a little under a tap. Transform and
-   scale run on the compositor, so a hover or tap never repaints the page. */
-:is(.apple-card-link, a.apple-card) {
+/* A card that can be pressed (.apple-card-link, or an .apple-card that is itself a link/button):
+   restrained hover lift on hover-capable pointers, crisp lit edge, and scale(0.985) micro-press
+   feedback, strictly gated on prefers-reduced-motion: no-preference. */
+:is(.apple-card-link, a.apple-card, button.apple-card) {
     -webkit-tap-highlight-color: transparent;
-    transition:
-        transform var(--duration-base) var(--motion-spring),
-        translate var(--duration-base) var(--motion-spring),
-        scale 0.18s var(--ease-out),
-        box-shadow var(--duration-standard) var(--ease-out),
-        border-color var(--duration-standard) var(--ease-out),
-        background-color var(--duration-standard) var(--ease-out);
 }
-@media (hover: hover) {
-    :is(.apple-card-link, a.apple-card):hover {
-        box-shadow: var(--card-edge-lit), var(--shadow-lifted);
+:is(.apple-card-link, a.apple-card, button.apple-card):focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring), var(--card-edge-lit), var(--shadow-raised);
+}
+@media (prefers-reduced-motion: no-preference) {
+    :is(.apple-card-link, a.apple-card, button.apple-card) {
+        transition:
+            transform var(--duration-base) var(--motion-spring),
+            box-shadow var(--duration-standard) var(--ease-out),
+            border-color var(--duration-standard) var(--ease-out),
+            background-color var(--duration-standard) var(--ease-out);
     }
-}
-:is(.apple-card-link, a.apple-card):active {
-    scale: 0.975;
-    transition-duration: var(--duration-base), var(--duration-base), 0.08s, var(--duration-standard), var(--duration-standard), var(--duration-standard);
-}
-:is(.apple-card-link, a.apple-card):focus-visible {
-    box-shadow: var(--focus-ring), var(--card-edge), var(--shadow-raised);
-}
-@media (prefers-reduced-motion: reduce) {
-    :is(.apple-card-link, a.apple-card):active {
+    @media (hover: hover) {
+        :is(.apple-card-link, a.apple-card, button.apple-card):hover {
+            transform: translate3d(0, -3px, 0);
+            box-shadow: var(--card-edge-lit), var(--shadow-lifted);
+        }
+    }
+    :is(.apple-card-link, a.apple-card, button.apple-card):not(:disabled, [aria-disabled='true']):active {
         scale: 1;
+        transform: translate3d(0, -1px, 0) scale(0.985);
+        box-shadow: var(--card-edge), var(--shadow-pressed);
+        transition-duration: var(--duration-instant);
     }
 }
 
@@ -243,10 +265,6 @@ a.apple-row:active,
     border-radius: var(--radius-control);
     font-size: var(--text-footnote);
     color: var(--label-primary);
-    transition:
-        transform var(--duration-base) var(--motion-spring),
-        background-color var(--duration-fast) var(--ease-standard),
-        box-shadow var(--duration-fast) var(--ease-standard);
 }
 /* Narrow phones: tighter segments so a four-way control (All, Beginner, Intermediate, Advanced)
    stays on one row at 360px instead of dropping its last segment to a second line. */
@@ -255,8 +273,18 @@ a.apple-row:active,
         padding: 0 0.625rem;
     }
 }
-.apple-segmented > button:active {
-    transform: scale(0.96);
+@media (prefers-reduced-motion: no-preference) {
+    .apple-segmented > button {
+        transition:
+            transform var(--duration-base) var(--motion-spring),
+            background-color var(--duration-fast) var(--ease-standard),
+            box-shadow var(--duration-fast) var(--ease-standard);
+    }
+    .apple-segmented > button:not(:disabled):active {
+        scale: 1;
+        transform: scale(0.985);
+        transition-duration: var(--duration-instant);
+    }
 }
 .apple-segmented > button[aria-pressed='true'] {
     background-color: var(--surface-segment);
@@ -310,20 +338,67 @@ a.apple-row:active,
     font-size: var(--text-subhead);
     background-color: var(--tint);
     color: var(--on-tint);
-    transition:
-        opacity var(--duration-fast) var(--ease-standard),
-        transform var(--duration-base) var(--motion-spring);
+    -webkit-tap-highlight-color: transparent;
+    box-shadow:
+        inset 0 1px 0 color-mix(in srgb, var(--color-absolute-white) 30%, transparent),
+        inset 0 0 0 1px color-mix(in srgb, var(--color-absolute-white) 14%, transparent),
+        0 2px 6px -1px color-mix(in srgb, var(--tint) 30%, transparent),
+        0 10px 24px -12px color-mix(in srgb, var(--tint) 68%, transparent);
 }
-.apple-pill:hover {
-    opacity: 0.92;
+.apple-pill:focus-visible {
+    outline: none;
+    box-shadow:
+        var(--focus-ring),
+        inset 0 1px 0 color-mix(in srgb, var(--color-absolute-white) 30%, transparent);
 }
-.apple-pill:active {
-    scale: 0.97;
+.apple-pill:disabled,
+.apple-pill[aria-disabled='true'] {
+    opacity: 0.52;
+    cursor: not-allowed;
+    box-shadow: none;
 }
-/* The quiet sibling of the filled button: tinted text on a faint tint. */
+/* The quiet sibling of the filled button: tinted text on a faint tint, with crisp 1px top catch. */
 .apple-pill-tinted {
     background-color: var(--tint-fill);
     color: var(--tint);
+    box-shadow:
+        inset 0 1px 0 var(--glass-specular-top),
+        inset 0 0 0 1px color-mix(in srgb, var(--tint) 18%, transparent),
+        var(--shadow-hairline);
+}
+@media (prefers-reduced-motion: no-preference) {
+    .apple-pill {
+        transition:
+            transform var(--duration-base) var(--motion-spring),
+            box-shadow var(--duration-standard) var(--ease-out),
+            opacity var(--duration-fast) var(--ease-standard),
+            background-color var(--duration-fast) var(--ease-standard),
+            filter var(--duration-fast) var(--ease-standard);
+    }
+    @media (hover: hover) {
+        .apple-pill:not(:disabled, [aria-disabled='true']):hover {
+            opacity: 0.96;
+            transform: translate3d(0, -1px, 0);
+            box-shadow:
+                inset 0 1px 0 color-mix(in srgb, var(--color-absolute-white) 34%, transparent),
+                inset 0 0 0 1px color-mix(in srgb, var(--color-absolute-white) 18%, transparent),
+                0 4px 10px -2px color-mix(in srgb, var(--tint) 34%, transparent),
+                0 16px 32px -12px color-mix(in srgb, var(--tint) 82%, transparent);
+        }
+        .apple-pill.apple-pill-tinted:not(:disabled, [aria-disabled='true']):hover {
+            opacity: 1;
+            background-color: color-mix(in srgb, var(--tint) 16%, transparent);
+            box-shadow:
+                inset 0 1px 0 var(--glass-specular-top),
+                inset 0 0 0 1px color-mix(in srgb, var(--tint) 28%, transparent),
+                var(--shadow-raised);
+        }
+    }
+    .apple-pill:not(:disabled, [aria-disabled='true']):active {
+        scale: 1;
+        transform: translate3d(0, 0, 0) scale(0.985);
+        transition-duration: var(--duration-instant);
+    }
 }
 
 /* Icon tile ──────────────────────────────────────────────────────────── */

@@ -323,8 +323,10 @@ export function ScriptureLibraryClient({
       type="button"
       onClick={() => setViewMode(mode)}
       aria-pressed={viewMode === mode}
-      className={`focus-ring inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-[7px] px-3 text-footnote transition sm:min-h-[32px] ${
-        viewMode === mode ? 'bg-dharma-card font-semibold text-dharma-text shadow-[0_1px_3px_rgba(0,0,0,0.12)]' : 'text-dharma-muted hover:text-dharma-text'
+      className={`focus-ring inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-control px-3 text-footnote transition-colors duration-fast motion-safe:active:scale-[0.98] motion-reduce:transform-none ${
+        viewMode === mode
+          ? 'bg-surface-raised font-semibold text-label-primary shadow-hairline ring-1 ring-separator/80'
+          : 'text-label-secondary hover:text-label-primary'
       }`}
     >
       <Icon className="h-4 w-4" aria-hidden="true" />
@@ -342,22 +344,34 @@ export function ScriptureLibraryClient({
       )}
 
       {/* Sticky search: always in reach while scrolling a long list. */}
-      <div className="apple-bar sticky top-[52px] z-30 -mx-5 border-b px-5 py-3 sm:-mx-6 sm:px-6">
+      <div className="material-regular apple-bar sticky top-[52px] z-30 -mx-5 border-b border-separator/80 px-5 py-3 shadow-hairline transition-colors duration-fast sm:-mx-6 sm:px-6">
         <div className="mx-auto flex max-w-wide items-center gap-3">
-          <label className="relative block min-w-0 flex-1">
-            <span className="sr-only">Search scriptures</span>
-            <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-dharma-muted" aria-hidden="true" />
-            <input
-              type="search"
-              enterKeyHint="search"
-              autoComplete="off"
-              value={filters.q}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search the library…"
-              title="Search a title, topic or verse, for example Gita 2.47 or Yoga Sutra 1.2"
-              className="min-h-[44px] w-full rounded-field border-0 bg-dharma-text/[0.06] py-2.5 pl-11 pr-4 text-body text-dharma-text outline-none transition placeholder:text-dharma-muted focus:ring-2 focus:ring-dharma-saffron/40"
-            />
-          </label>
+          <div className="relative min-w-0 flex-1">
+            <label className="relative block min-w-0 w-full">
+              <span className="sr-only">Search scriptures</span>
+              <Search className="pointer-events-none absolute left-4 top-1/2 z-[1] h-4 w-4 -translate-y-1/2 text-label-tertiary" aria-hidden="true" />
+              <input
+                type="search"
+                enterKeyHint="search"
+                autoComplete="off"
+                value={filters.q}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Search the library…"
+                title="Search a title, topic or verse, for example Gita 2.47 or Yoga Sutra 1.2"
+                className="min-h-[44px] w-full rounded-field border border-separator/80 bg-fill-tertiary/90 py-2.5 pl-11 pr-11 text-body text-label-primary shadow-hairline outline-none transition-colors duration-fast placeholder:text-label-tertiary focus:border-tint/50 focus:bg-surface-raised focus:ring-2 focus:ring-tint/30"
+              />
+            </label>
+            {filters.q.length > 0 && (
+              <button
+                type="button"
+                onClick={() => setQuery('')}
+                aria-label="Clear search"
+                className="focus-ring absolute right-1 top-1/2 flex h-10 w-10 min-h-[44px] min-w-[44px] -translate-y-1/2 items-center justify-center rounded-control text-label-tertiary transition-colors duration-fast hover:text-label-primary"
+              >
+                <X className="h-4 w-4" aria-hidden="true" />
+              </button>
+            )}
+          </div>
           <button
             type="button"
             onClick={() => {
@@ -368,12 +382,12 @@ export function ScriptureLibraryClient({
             onPointerDown={() => void loadFilterSheet()}
             onFocus={() => void loadFilterSheet()}
             aria-haspopup="dialog"
-            className="focus-ring relative inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-field bg-dharma-text/[0.06] px-4 text-subhead text-dharma-text transition lg:hidden"
+            className="focus-ring relative inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-field border border-separator/80 bg-fill-tertiary/90 px-4 text-subhead font-medium text-label-primary shadow-hairline transition-colors duration-fast hover:border-separator-strong hover:bg-fill-secondary lg:hidden"
           >
             <SlidersHorizontal className="h-4 w-4" aria-hidden="true" />
             Filters
             {activeCount > 0 && (
-              <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-dharma-saffron px-1 text-[11px] font-semibold text-dharma-bg" aria-label={`${activeCount} active`}>
+              <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-tint px-1.5 text-caption-2 font-semibold text-on-tint" aria-label={`${activeCount} active`}>
                 {activeCount}
               </span>
             )}
@@ -382,7 +396,7 @@ export function ScriptureLibraryClient({
 
         {/* Quick category pills: a shortcut beside the Filters sheet on phones and tablets. On a wide
             screen the sidebar holds the same choices, so the pills step aside there. */}
-        <div className="mx-auto mt-2.5 flex max-w-wide items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 lg:hidden">
+        <div className="scroll-fade-x mx-auto mt-2.5 flex max-w-wide items-center gap-2 overflow-x-auto no-scrollbar pb-1 lg:hidden">
           {[
             { id: 'all', en: `All ${items.length}`, label: 'सभी' },
             { id: 'vedanta', en: 'Vedanta', label: 'वेदान्त', matchCat: ['vedanta'] },
@@ -414,15 +428,15 @@ export function ScriptureLibraryClient({
                     }));
                   }
                 }}
-                className={`inline-flex shrink-0 items-center rounded-full px-3 py-1 text-xs font-semibold transition active:scale-95 ${
+                className={`focus-ring inline-flex min-h-[44px] shrink-0 items-center rounded-pill px-4 py-2 text-footnote transition-colors duration-fast motion-safe:active:scale-[0.97] motion-reduce:transform-none ${
                   isActive
-                    ? 'bg-saffron-700 text-white shadow-xs font-bold'
-                    : 'bg-dharma-text/[0.06] text-dharma-muted hover:bg-dharma-text/[0.1] hover:text-dharma-text'
+                    ? 'border border-tint/40 bg-tint font-semibold text-on-tint shadow-hairline'
+                    : 'border border-separator/80 bg-surface-raised/85 font-medium text-label-secondary hover:border-separator-strong hover:bg-fill-tertiary hover:text-label-primary'
                 }`}
               >
                 <span data-bi="en">{pill.en}</span>
                 <span data-bi="sep" aria-hidden="true">&nbsp;·&nbsp;</span>
-                <span lang="hi" data-bi="hi" className="font-devanagari font-medium">{pill.label}</span>
+                <span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari font-medium">{pill.label}</span>
               </button>
             );
           })}
@@ -434,13 +448,14 @@ export function ScriptureLibraryClient({
 
       <div className="pt-6 lg:grid lg:grid-cols-[17.5rem_minmax(0,1fr)] lg:gap-10">
         <aside aria-label="Filters" className="hidden lg:block">
-          <div className="sticky top-[136px] max-h-[calc(100dvh-156px)] overflow-y-auto rounded-[18px] bg-dharma-card p-3">
+          <div className="sticky top-[136px] max-h-[calc(100dvh-156px)] overflow-y-auto rounded-card border border-separator/80 bg-surface-raised/90 p-3.5 shadow-raised">
             <div className="flex items-center justify-between px-2 pb-2">
-              <h2 className="text-body font-semibold text-dharma-text">
-                <span data-bi="en">Filters</span> <span lang="hi" data-bi="hi" data-bi-lead className="ml-1 font-devanagari text-sm font-normal text-dharma-muted">फ़िल्टर</span>
+              <h2 className="text-body font-semibold text-label-primary">
+                <span data-bi="en">Filters</span>{' '}
+                <span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari text-subhead font-normal text-label-secondary">फ़िल्टर</span>
               </h2>
               {activeCount > 0 && (
-                <button type="button" onClick={clearFilters} className="focus-ring min-h-[44px] rounded px-2 text-footnote text-dharma-saffron hover:underline">
+                <button type="button" onClick={clearFilters} className="focus-ring min-h-[44px] rounded-control px-2.5 text-footnote font-medium text-tint hover:underline">
                   Clear all
                 </button>
               )}
@@ -451,13 +466,13 @@ export function ScriptureLibraryClient({
 
         <div className="min-w-0">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <p role="status" aria-live="polite" className="text-sm text-dharma-muted">
-              <span className="font-semibold text-dharma-text">{formatNumber(results.length)}</span> of {plural(items.length, 'text')}
+            <p role="status" aria-live="polite" className="text-subhead text-label-secondary">
+              <span className="font-semibold text-label-primary">{formatNumber(results.length)}</span> of {plural(items.length, 'text')}
               <span lang="hi" className="ml-2 font-devanagari">परिणाम</span>
               {hasQuery && (
                 <>
                   {' '}
-                  for <span className="font-semibold text-dharma-text">“{filters.q.trim()}”</span>
+                  for <span className="font-semibold text-label-primary">“{filters.q.trim()}”</span>
                 </>
               )}
             </p>
@@ -467,28 +482,28 @@ export function ScriptureLibraryClient({
                   type="button"
                   onClick={(event) => openGlobalSearch(filters.q.trim(), event.currentTarget)}
                   aria-label={`Search all content for ${filters.q.trim()}`}
-                  className="focus-ring inline-flex min-h-[44px] items-center gap-2 rounded-field border border-dharma-saffron/30 bg-dharma-saffron/10 px-3.5 text-footnote font-semibold text-dharma-text transition hover:border-dharma-saffron/60 hover:bg-dharma-saffron/15"
+                  className="focus-ring inline-flex min-h-[44px] items-center gap-2 rounded-field border border-tint/30 bg-tint-fill px-3.5 text-footnote font-semibold text-label-primary transition-colors duration-fast hover:border-tint/60 hover:bg-tint/15"
                 >
-                  <Search className="h-4 w-4 text-dharma-saffron" aria-hidden="true" />
+                  <Search className="h-4 w-4 text-tint" aria-hidden="true" />
                   <span lang="hi" className="font-devanagari">सभी में खोजें</span>
                   <span className="hidden sm:inline">· Search all</span>
                 </button>
               )}
-              <label className="inline-flex min-h-[36px] min-w-0 items-center gap-2 rounded-[9px] bg-dharma-text/[0.06] pl-3 text-footnote text-dharma-muted">
+              <label className="inline-flex min-h-[44px] min-w-0 items-center gap-2 rounded-track border border-separator/80 bg-fill-tertiary/85 pl-3 text-footnote text-label-secondary shadow-hairline">
                 Sort
                 <select
                   value={sortMode}
                   onChange={(e) => setSortMode(e.target.value as SortMode)}
-                  className="min-h-[36px] cursor-pointer rounded-[9px] bg-transparent py-1.5 pl-1 pr-3 font-semibold text-dharma-text outline-none"
+                  className="min-h-[44px] cursor-pointer rounded-control bg-transparent py-1.5 pl-1 pr-3 font-semibold text-label-primary outline-none"
                 >
                   {SORT_OPTIONS.map((o) => (
-                    <option key={o.id} value={o.id} className="bg-dharma-card text-dharma-text">
+                    <option key={o.id} value={o.id} className="bg-surface-raised text-label-primary">
                       {o.label}
                     </option>
                   ))}
                 </select>
               </label>
-              <div role="group" aria-label="Card view" className="inline-flex rounded-[9px] bg-dharma-text/[0.06] p-0.5">
+              <div role="group" aria-label="Card view" className="inline-flex rounded-track border border-separator/80 bg-fill-tertiary/85 p-0.5 shadow-hairline">
                 {viewButton('compact', 'Compact', LayoutGrid)}
                 {viewButton('detailed', 'Detailed', LayoutList)}
               </div>
@@ -503,7 +518,7 @@ export function ScriptureLibraryClient({
                     type="button"
                     onClick={chip.clear}
                     aria-label={`Remove filter: ${chip.label}`}
-                    className="focus-ring inline-flex min-h-[36px] items-center gap-1.5 rounded-full bg-dharma-saffron/10 pl-3.5 pr-2.5 text-sm text-dharma-saffron transition hover:bg-dharma-saffron/15"
+                    className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-pill border border-tint/25 bg-tint-fill pl-3.5 pr-2.5 text-footnote font-medium text-tint transition-colors duration-fast hover:border-tint/45 hover:bg-tint/15"
                   >
                     {chip.label}
                     <X className="h-3.5 w-3.5" aria-hidden="true" />
@@ -511,7 +526,7 @@ export function ScriptureLibraryClient({
                 </li>
               ))}
               <li>
-                <button type="button" onClick={clearFilters} className="focus-ring min-h-[36px] rounded-full px-3 text-sm font-semibold text-dharma-muted underline-offset-4 hover:text-dharma-text hover:underline">
+                <button type="button" onClick={clearFilters} className="focus-ring min-h-[44px] rounded-pill px-3 text-footnote font-semibold text-label-secondary underline-offset-4 hover:text-label-primary hover:underline">
                   Clear filters
                 </button>
               </li>
@@ -524,29 +539,29 @@ export function ScriptureLibraryClient({
                 <Link
                   href={directCitation.href}
                   data-vt="open"
-                  className="apple-card focus-ring group flex items-center justify-between gap-4 border border-dharma-saffron/35 p-4 transition hover:border-dharma-saffron/70"
+                  className="apple-card focus-ring group flex items-center justify-between gap-4 border border-tint/35 p-4 shadow-raised transition-colors duration-fast hover:border-tint/70 motion-safe:transition-transform motion-safe:duration-standard motion-safe:[@media(hover:hover)]:hover:-translate-y-0.5 motion-reduce:transform-none"
                 >
                   <div className="min-w-0">
-                    <p className="text-[11px] font-bold text-dharma-saffron">
+                    <p className="text-footnote font-bold text-tint">
                       <span className="uppercase tracking-[0.14em]">Exact reference</span>{' '}
                       <span aria-hidden="true">·</span>{' '}
                       <span lang="hi" className="font-devanagari">सीधा श्लोक</span>
                     </p>
-                    <p className="mt-1 truncate text-base font-semibold text-dharma-text group-hover:text-dharma-saffron">
+                    <p className="mt-1 truncate text-callout font-semibold text-label-primary group-hover:text-tint">
                       {directCitation.title}
                     </p>
-                    <p lang="hi" className="mt-0.5 truncate font-devanagari text-xs text-dharma-muted">
+                    <p lang="hi" className="mt-0.5 truncate font-devanagari text-footnote text-label-secondary">
                       {directCitation.subtitle}
                     </p>
                   </div>
-                  <span className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-full bg-dharma-saffron px-3.5 py-2 text-xs font-bold text-dharma-bg shadow-xs transition group-hover:translate-x-0.5">
+                  <span className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-pill bg-tint px-4 py-2 text-caption font-semibold text-on-tint shadow-hairline motion-safe:transition-transform motion-safe:duration-fast motion-safe:group-hover:translate-x-0.5 motion-reduce:transform-none">
                     <span>Open</span>
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </span>
                 </Link>
               </div>
             )}
-            <p lang="hi" className="mb-4 font-devanagari text-xs leading-relaxed text-dharma-muted">
+            <p lang="hi" className="mb-4 font-devanagari text-footnote leading-relaxed text-label-secondary">
               भाषा प्रतिशत केवल यहाँ उपलब्ध श्लोकों में भाषा-पाठ की उपलब्धता दिखाते हैं; ये सम्पूर्ण ग्रंथ के प्रकाशन या विद्वत्-सत्यापन का प्रमाण नहीं हैं।
             </p>
             {/* Parent heading for the cards' h3s (the visible Filters h2 is desktop-only). */}
@@ -569,13 +584,15 @@ export function ScriptureLibraryClient({
               <ul className={`reveal-grid ${viewMode === 'detailed' ? 'fluid-grid-fill-lg' : 'fluid-grid-fill-sm max-sm:gap-2.5'}`}>
                 {results.map((item) => (
                   <li key={item.id} className="fluid-cq min-w-0">
-                    <LibraryCard
-                      item={item}
-                      categoryLabel={categories.find((c) => c.id === item.category)?.label ?? item.category}
-                      view={viewMode}
-                      saved={saved.indexOf(item.id) !== -1}
-                      onToggleSave={toggleSave}
-                    />
+                    <div className="h-full rounded-card motion-safe:transition-transform motion-safe:duration-standard motion-safe:ease-out-soft motion-safe:[@media(hover:hover)]:hover:-translate-y-0.5 motion-reduce:transform-none">
+                      <LibraryCard
+                        item={item}
+                        categoryLabel={categories.find((c) => c.id === item.category)?.label ?? item.category}
+                        view={viewMode}
+                        saved={saved.indexOf(item.id) !== -1}
+                        onToggleSave={toggleSave}
+                      />
+                    </div>
                   </li>
                 ))}
               </ul>

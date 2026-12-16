@@ -382,22 +382,28 @@
             box-shadow 0.4s var(--motion-out),
             opacity 0.2s ease;
     }
-    .cta-primary:hover {
-        transform: translate3d(0, -2px, 0);
-        box-shadow: 0 12px 32px -12px color-mix(in srgb, var(--dharma-saffron) 70%, transparent);
+    @media (hover: hover) {
+        .cta-primary:hover {
+            transform: translate3d(0, -2px, 0);
+            box-shadow: 0 12px 32px -12px color-mix(in srgb, var(--dharma-saffron) 70%, transparent);
+        }
+        .cta-primary:hover::after,
+        .apple-pill:hover::after {
+            transform: translateX(120%);
+            transition: transform var(--duration-slow) var(--motion-out);
+        }
+        .chevron-nudge:hover [aria-hidden='true'] {
+            transform: translateX(4px);
+        }
     }
-    .cta-primary:hover::after,
-    .apple-pill:hover::after {
-        transform: translateX(120%);
-        transition: transform var(--duration-slow) var(--motion-out);
-    }
-    .cta-primary:active {
-        scale: 0.97;
+    .cta-primary:not(:disabled, [aria-disabled='true']):active {
+        scale: 1;
+        transform: translate3d(0, 0, 0) scale(0.985);
+        transition-duration: var(--duration-instant);
     }
     .chevron-nudge [aria-hidden='true'] {
         transition: transform 0.45s var(--motion-spring);
     }
-    .chevron-nudge:hover [aria-hidden='true'],
     .chevron-nudge:focus-visible [aria-hidden='true'] {
         transform: translateX(4px);
     }
@@ -411,9 +417,11 @@
             box-shadow 0.4s var(--motion-out),
             border-color 0.2s ease;
     }
-    .lift-hover:hover {
-        transform: translate3d(0, -2px, 0);
-        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05), 0 22px 50px -16px rgba(0, 0, 0, 0.22);
+    @media (hover: hover) {
+        .lift-hover:hover {
+            transform: translate3d(0, -2px, 0);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05), 0 22px 50px -16px rgba(0, 0, 0, 0.22);
+        }
     }
     .lift-hover:focus-visible {
         box-shadow: 0 0 0 4px color-mix(in srgb, var(--dharma-saffron) 25%, transparent), 0 22px 50px -16px rgba(0, 0, 0, 0.22);
@@ -659,13 +667,15 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
     animation: chrome-icon-in var(--duration-fast) var(--ease-out) backwards;
 }
 /* The logo gives a little under the pointer and the press. */
-.chrome-press {
-    transition: transform var(--duration-standard) var(--motion-spring);
+@media (prefers-reduced-motion: no-preference) {
+    .chrome-press {
+        transition: transform var(--duration-standard) var(--motion-spring);
+    }
+    @media (hover: hover) {
+        .chrome-press:hover { transform: scale(1.05); }
+    }
+    .chrome-press:active { transform: scale(0.95); }
 }
-@media (hover: hover) {
-    .chrome-press:hover { transform: scale(1.05); }
-}
-.chrome-press:active { transform: scale(0.95); }
 
 /* Older markup carries fade entrance names that no stylesheet defined, so those elements snapped
    in with no transition at all. They map onto the shared tokens now: durations still collapse
@@ -836,15 +846,98 @@ nav[aria-label='Mobile quick navigation'] [aria-current='page']::after {
 :root[data-lite-mode='true'] .prana-blob,
 :root[data-low-power='true'] .prana-wave-stream,
 :root[data-data-saver='true'] .prana-wave-stream,
-:root[data-lite-mode='true'] .prana-wave-stream {
+:root[data-lite-mode='true'] .prana-wave-stream,
+:root:is([data-motion='off'], [data-motion='reduced'], [data-motion='none']) :is(.hero-halo-ring, .hero-halo-plane, .hero-halo-aura, .prana-blob, .prana-wave-stream, .reveal, .reveal-grid > *, .section-rule, .title-kinetic > span, .heading-arrive) {
     animation: none !important;
     will-change: auto !important;
 }
-:root[data-low-power='true'] [data-tilt],
-:root[data-data-saver='true'] [data-tilt],
-:root[data-lite-mode='true'] [data-tilt],
-:root[data-reading-lite='true'] [data-tilt] {
+:root:is([data-motion='off'], [data-motion='reduced'], [data-motion='none'], [data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true'], [data-reading-lite='true']) [data-tilt],
+:root:is([data-motion='off'], [data-motion='reduced'], [data-motion='none'], [data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true'], [data-reading-lite='true']) [data-tilt] [data-depth],
+:is([data-motion='off'], [data-motion='reduced'], [data-motion='none']) [data-tilt],
+:is([data-motion='off'], [data-motion='reduced'], [data-motion='none']) [data-tilt] [data-depth] {
     transform: none;
+    scale: 1;
+    transition: none;
+}
+:root:is([data-motion='off'], [data-motion='reduced'], [data-motion='none'], [data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true'], [data-reading-lite='true']) [data-tilt]::after {
+    opacity: 0;
+}
+:root:is([data-motion='off'], [data-motion='reduced'], [data-motion='none'], [data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true'], [data-reading-lite='true']) :is(
+    .apple-card-link,
+    a.apple-card,
+    button.apple-card,
+    .apple-card-link:hover,
+    a.apple-card:hover,
+    button.apple-card:hover,
+    .apple-card-link:active,
+    a.apple-card:active,
+    button.apple-card:active,
+    :is(a, .apple-card-link):hover .apple-tint-chip,
+    .apple-pill,
+    .apple-pill:hover,
+    .apple-pill:active,
+    .apple-pill:not(.apple-pill-tinted):hover,
+    .apple-pill:not(.apple-pill-tinted):active,
+    .apple-segmented > button,
+    .apple-segmented > button:active,
+    .cta-primary,
+    .cta-primary:hover,
+    .cta-primary:active,
+    .lift-hover,
+    .lift-hover:hover,
+    .link-lift,
+    .link-lift:hover,
+    .chevron-nudge [aria-hidden='true'],
+    .chevron-nudge:hover [aria-hidden='true'],
+    .chevron-nudge:focus-visible [aria-hidden='true'],
+    .chrome-press,
+    .chrome-press:hover,
+    .chrome-press:active,
+    nav a[data-limb],
+    nav a[data-limb]:hover,
+    .panchang-limbs > .apple-card,
+    .panchang-limbs > .apple-card:hover,
+    .library-showcase-book:is(:hover, :focus-within) .library-cover-glyph,
+    .library-showcase-link:active,
+    .chapter-highlight-link:is(:hover, :focus-visible) .chapter-highlight-art
+),
+:is([data-motion='off'], [data-motion='reduced'], [data-motion='none']) :is(
+    .apple-card-link,
+    a.apple-card,
+    button.apple-card,
+    .apple-card-link:hover,
+    a.apple-card:hover,
+    button.apple-card:hover,
+    .apple-card-link:active,
+    a.apple-card:active,
+    button.apple-card:active,
+    .apple-pill,
+    .apple-pill:hover,
+    .apple-pill:active,
+    .apple-segmented > button,
+    .apple-segmented > button:active,
+    .cta-primary,
+    .cta-primary:hover,
+    .cta-primary:active,
+    .lift-hover,
+    .lift-hover:hover,
+    .link-lift,
+    .link-lift:hover,
+    .chrome-press,
+    .chrome-press:hover,
+    .chrome-press:active
+) {
+    transform: none;
+    scale: 1;
+    transition: none;
+}
+:root:is([data-motion='off'], [data-motion='reduced'], [data-motion='none'], [data-low-power='true'], [data-data-saver='true'], [data-lite-mode='true'], [data-reading-lite='true']) :is(.cta-primary, .apple-pill):hover::after {
+    transform: translateX(-120%);
+    transition: none;
+}
+:root:is([data-motion='off'], [data-motion='reduced'], [data-motion='none']) .saying {
+    grid-area: auto;
+    animation: none !important;
 }
 @media print {
     .hero-halo,
