@@ -45,7 +45,7 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
       <div
         role="tablist"
         aria-label="ग्रन्थ श्रेणियां · Scripture Categories"
-        className="flex items-center gap-2 overflow-x-auto pb-4 pt-1 scrollbar-none sm:mx-auto sm:w-fit sm:max-w-full sm:gap-1 sm:rounded-full sm:border sm:border-dharma-border/70 sm:bg-dharma-card/55 sm:p-1.5 sm:shadow-[inset_0_1px_0_var(--glass-specular-top)] sm:backdrop-blur-xl"
+        className="flex items-center gap-2 overflow-x-auto pb-4 pt-1 scrollbar-none sm:mx-auto sm:w-fit sm:max-w-full sm:gap-1 sm:rounded-pill sm:border sm:border-separator-strong/80 sm:bg-surface-raised/70 sm:p-1.5 sm:shadow-raised sm:backdrop-blur-xl"
       >
         {CATEGORY_TABS.map((tab, index) => {
           const isSelected = activeTab === tab.id;
@@ -65,10 +65,10 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
                 triggerTactileFeedback('selection', 'softTap');
                 setActiveTab(tab.id);
               }}
-              className={`library-category-tab focus-ring relative isolate inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-full border px-4 py-2 text-xs font-semibold transition-colors sm:px-3 ${
+              className={`library-category-tab focus-ring relative isolate inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-pill border px-4 py-2 text-caption font-semibold motion-safe:transition-all duration-fast ease-out-soft motion-safe:active:scale-95 motion-reduce:transition-none motion-reduce:transform-none sm:px-3.5 ${
                 isSelected
-                  ? 'border-dharma-saffron text-dharma-text'
-                  : 'border-dharma-border/75 bg-dharma-card/65 text-dharma-muted backdrop-blur-md hover:border-dharma-saffron/40 hover:text-dharma-text'
+                  ? 'border-dharma-saffron/80 bg-tint-fill text-label-primary shadow-hairline ring-1 ring-inset ring-dharma-saffron/35'
+                  : 'border-separator-strong/75 bg-surface-raised/75 text-label-tertiary backdrop-blur-md hover:border-dharma-saffron/45 hover:text-label-primary sm:border-transparent sm:bg-transparent sm:backdrop-blur-none sm:hover:bg-fill-quaternary'
               }`}
             >
               {isSelected && (
@@ -76,12 +76,12 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
                 // only thing that made the home page load its 42 KB library.
                 <span
                   aria-hidden="true"
-                  className="library-category-indicator pointer-events-none absolute inset-0 -z-10 rounded-full"
+                  className="library-category-indicator pointer-events-none absolute inset-0 -z-10 rounded-pill"
                 />
               )}
-              <span data-bi="en" className="text-sm">{tab.labelEn}</span>
-              <span data-bi="sep" aria-hidden="true" className="text-xs font-normal">·</span>
-              <span lang="hi" data-bi="hi" className="font-devanagari text-xs font-normal">
+              <span data-bi="en" className="text-footnote font-semibold">{tab.labelEn}</span>
+              <span data-bi="sep" aria-hidden="true" className="text-caption font-normal text-label-tertiary">·</span>
+              <span lang="hi" data-bi="hi" className="font-devanagari text-caption font-normal">
                 {tab.labelHi}
               </span>
             </button>
@@ -101,12 +101,12 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
           <article
             key={`${activeTab}-${book.id}`}
             data-vt-source
-            className="library-showcase-book fluid-cq group relative flex flex-col overflow-hidden rounded-2xl border border-dharma-border/80 bg-dharma-card/75 shadow-raised transition-all hover:border-dharma-saffron/40 hover:shadow-hover p-4 sm:p-6"
+            className="library-showcase-book fluid-cq group relative flex flex-col overflow-hidden rounded-card border border-separator-strong/80 bg-surface-raised/80 p-4 shadow-raised motion-safe:transition-all duration-standard ease-out-soft hover:border-dharma-saffron/55 hover:shadow-lifted motion-safe:hover:-translate-y-1 motion-safe:active:scale-[0.99] motion-reduce:transition-none motion-reduce:transform-none sm:p-6"
           >
             {/* The book's designed cover (showcase-covers.ts, drawn in colour.css .library-cover): its
                 letter over a pattern of its subject, on a ground of its own colour. No image, no script. */}
             <div
-              className="library-book-art library-cover relative mb-3 h-24 shrink-0 overflow-hidden rounded-xl sm:mb-4 sm:h-40"
+              className="library-book-art library-cover relative mb-3.5 h-24 shrink-0 overflow-hidden rounded-field sm:mb-4 sm:h-40"
               style={{ '--cover': book.colour } as CSSProperties}
               data-motif={book.cover?.motif}
               aria-hidden="true"
@@ -118,32 +118,36 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
             </div>
 
             {/* Top row: Tags & Tradition */}
-            <div className="pb-1 sm:pb-5">
+            <div className="pb-2 sm:pb-5">
               <div className="flex items-center justify-between gap-2">
-                <span className="inline-flex items-center rounded-md bg-dharma-bg px-2 py-0.5 text-xs font-medium text-dharma-muted border border-dharma-border/60">
+                <span
+                  lang="hi"
+                  className="inline-flex items-center rounded-chip border border-separator/80 bg-surface-canvas/75 px-2.5 py-0.5 font-devanagari text-caption-2 font-medium text-label-secondary"
+                >
                   {book.categoryTag}
                 </span>
-                <span className="text-xs font-semibold uppercase tracking-wider text-dharma-saffron">
+                <span className="text-caption-2 font-semibold uppercase tracking-wider text-tint">
                   {book.tradition}
                 </span>
               </div>
 
               {/* Title Header */}
               <div className="mt-3.5">
-                <h3 lang="sa" className="font-devanagari text-2xl font-bold text-dharma-text sm:text-[26px]">
+                <h3 lang="sa" className="font-devanagari text-title-2 font-bold leading-snug text-label-primary transition-colors duration-fast group-hover:text-tint">
                   {book.titleSa}
                 </h3>
-                <p className="text-[13px] font-medium text-dharma-text/80">
-                  {book.titleEn} · <span className="tabular-nums font-sans">{book.metrics}</span>
+                <p className="mt-1 text-footnote font-medium text-label-secondary">
+                  {book.titleEn} <span aria-hidden="true" className="text-label-quaternary">·</span>{' '}
+                  <span className="tabular-nums font-sans">{book.metrics}</span>
                 </p>
               </div>
 
               {/* Mahāvākya / Essence Preview */}
-              <div className="mt-4 rounded-xl border border-dharma-border/50 bg-dharma-bg/60 p-3">
-                <p lang="sa" className="font-devanagari text-sm font-medium text-dharma-saffron/90 leading-relaxed">
+              <div className="mt-4 rounded-group border border-separator/75 bg-surface-canvas/65 p-3.5 shadow-hairline">
+                <p lang="sa" className="font-devanagari text-subhead font-medium leading-relaxed text-tint">
                   « {book.essenceQuote} »
                 </p>
-                <p lang="hi" className="mt-1 font-devanagari text-xs text-dharma-muted leading-relaxed">
+                <p lang="hi" className="mt-1.5 font-devanagari text-footnote leading-relaxed text-label-secondary">
                   {book.essenceMeaning}
                 </p>
               </div>
@@ -151,16 +155,21 @@ export function HomeScriptureTabs({ items }: { items: Record<ShowcaseTabId, Show
 
             {/* The whole card opens the book: the link's ::after covers the card (a stretched link),
                 so the card needs no heavy button, only this quiet line. */}
-            <div className="mt-auto flex justify-end">
+            <div className="mt-auto flex items-center justify-end border-t border-separator/60 pt-3">
               <Link
                 href={book.href}
                 data-vt="open"
-                className="library-showcase-link chevron-nudge inline-flex min-h-[44px] items-center gap-1 rounded-lg text-sm font-semibold text-dharma-saffron after:absolute after:inset-0 after:rounded-2xl after:content-[''] focus-ring"
+                className="library-showcase-link chevron-nudge inline-flex min-h-[44px] items-center gap-1.5 rounded-control px-1 text-subhead font-semibold text-tint after:absolute after:inset-0 after:rounded-card after:content-[''] focus-ring"
               >
                 <span data-bi="en">Read</span>
                 <span data-bi="sep" aria-hidden="true"> · </span>
                 <span lang="hi" data-bi="hi">अध्ययन आरम्भ करें</span>{' '}
-                <span aria-hidden="true">›</span>
+                <span
+                  aria-hidden="true"
+                  className="inline-block motion-safe:transition-transform duration-fast ease-out-soft motion-safe:group-hover:translate-x-1 motion-reduce:transition-none motion-reduce:transform-none"
+                >
+                  ›
+                </span>
               </Link>
             </div>
           </article>

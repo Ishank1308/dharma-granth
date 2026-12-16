@@ -4,22 +4,60 @@ import { SectionTitle } from '@/app/components/apple/PageHeader';
 import { HomeLivePanchang } from './HomeLivePanchang';
 
 const CARD =
-  'apple-card group relative isolate flex flex-col justify-between overflow-hidden rounded-panel border border-dharma-border/80 bg-dharma-card/75 p-6 shadow-raised sm:p-7';
+  'apple-card group relative isolate flex flex-col justify-between overflow-hidden rounded-panel border border-separator-strong/80 bg-surface-raised/75 p-6 shadow-raised motion-safe:transition-shadow duration-standard ease-out-soft hover:shadow-lifted motion-reduce:transition-none sm:p-7';
 
 const BUTTON =
-  'focus-ring group/btn inline-flex min-h-[44px] items-center gap-1 rounded-full bg-dharma-saffron px-4 py-2 text-xs font-semibold text-white transition-opacity hover:opacity-90 dark:text-black';
+  'focus-ring group/btn inline-flex min-h-[44px] items-center gap-1.5 rounded-pill bg-dharma-saffron px-4 py-2 text-caption font-semibold text-white transition-opacity duration-fast hover:opacity-90 dark:text-black';
 
 /** Small quick-entry pills that fill a card's quiet middle with real ways in. */
 const PILL =
-  'glass-pill focus-ring inline-flex min-h-[36px] items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs text-dharma-text transition-colors duration-fast ease-standard hover:border-saffron-500/60 hover:text-dharma-saffron';
+  'glass-pill focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-pill border px-3.5 py-2 text-caption text-label-primary motion-safe:transition-all duration-fast ease-out-soft hover:border-dharma-saffron/60 hover:text-tint motion-safe:hover:-translate-y-0.5 motion-safe:active:scale-95 motion-reduce:transition-none motion-reduce:transform-none';
 
 const ARROW = (
-  <span aria-hidden="true" className="inline-block transition-transform duration-standard ease-standard group-hover/btn:translate-x-0.5">›</span>
+  <span
+    aria-hidden="true"
+    className="inline-block motion-safe:transition-transform duration-standard ease-standard motion-safe:group-hover/btn:translate-x-0.5 motion-reduce:transition-none motion-reduce:transform-none"
+  >
+    ›
+  </span>
 );
+
+function BentoIndexRow({
+  index,
+  kickerEn,
+  kickerHi,
+}: {
+  index: string;
+  kickerEn: string;
+  kickerHi: string;
+}) {
+  return (
+    <div className="mb-3.5 flex items-center justify-between gap-2 border-b border-separator/70 pb-3">
+      <span className="inline-flex items-center gap-2">
+        <span
+          aria-hidden="true"
+          className="inline-flex h-6 min-w-6 shrink-0 items-center justify-center rounded-pill bg-tint-fill px-2 font-sans text-caption-2 font-bold tabular-nums text-tint ring-1 ring-inset ring-dharma-saffron/25"
+        >
+          {index}
+        </span>
+        <span className="text-caption-2 font-semibold uppercase tracking-wider text-label-tertiary">
+          {kickerEn}
+        </span>
+      </span>
+      <span lang="hi" className="font-devanagari text-caption-2 font-medium text-label-tertiary">
+        {kickerHi}
+      </span>
+    </div>
+  );
+}
 
 /** One card for each living tradition: a title, one line, a few quick ways in and one main action. */
 function GatewayCard({
   className,
+  chip,
+  index,
+  kickerEn,
+  kickerHi,
   href,
   title,
   titleHi,
@@ -29,6 +67,10 @@ function GatewayCard({
   pills,
 }: {
   className: string;
+  chip: string;
+  index: string;
+  kickerEn: string;
+  kickerHi: string;
   href: string;
   title: string;
   titleHi: string;
@@ -39,25 +81,29 @@ function GatewayCard({
   pills?: Array<{ href: string; hi: string; en: string }>;
 }) {
   return (
-    <article className={`${CARD} ${className}`}>
+    <article
+      style={{ '--chip': chip } as React.CSSProperties}
+      className={`${CARD} ${className}`}
+    >
       <span
         aria-hidden="true"
         lang="sa"
-        className="pointer-events-none absolute -bottom-6 right-3 -z-10 select-none font-devanagari text-9xl font-bold leading-none text-dharma-saffron/[0.07] transition-transform duration-deliberate ease-out-soft group-hover:-translate-y-1 group-hover:scale-105 motion-reduce:transform-none"
+        className="pointer-events-none absolute -bottom-6 right-3 -z-10 select-none font-devanagari text-9xl font-bold leading-none text-dharma-saffron/[0.07] motion-safe:transition-transform duration-deliberate ease-out-soft motion-safe:group-hover:-translate-y-1 motion-safe:group-hover:scale-105 motion-reduce:transition-none motion-reduce:transform-none"
       >
         {glyph}
       </span>
       <div>
-        <h3 className="text-xl font-semibold tracking-[-0.02em] text-dharma-text sm:text-2xl">
-          <Link href={href} className="focus-ring rounded transition-colors hover:text-dharma-saffron">
+        <BentoIndexRow index={index} kickerEn={kickerEn} kickerHi={kickerHi} />
+        <h3 className="text-title-3 font-semibold tracking-[-0.02em] text-label-primary sm:text-title-2">
+          <Link href={href} className="focus-ring rounded-control transition-colors duration-fast hover:text-tint">
             <span data-bi="en">{title}</span>{' '}
-            <span data-bi="sep" aria-hidden="true" className="font-normal text-dharma-muted">· </span>
-            <span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari font-normal text-dharma-muted">
+            <span data-bi="sep" aria-hidden="true" className="font-normal text-label-tertiary">· </span>
+            <span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari font-normal text-label-tertiary">
               {titleHi}
             </span>
           </Link>
         </h3>
-        <p lang="hi" className="mt-2.5 font-devanagari text-sm leading-relaxed text-dharma-muted">
+        <p lang="hi" className="mt-2.5 font-devanagari text-subhead leading-relaxed text-label-secondary">
           {line}
         </p>
         {pills && pills.length > 0 && (
@@ -66,14 +112,14 @@ function GatewayCard({
               <li key={p.href}>
                 <Link href={p.href} className={PILL}>
                   <span lang="hi" className="font-devanagari font-medium">{p.hi}</span>
-                  <span className="text-dharma-muted">{p.en}</span>
+                  <span className="text-label-tertiary">{p.en}</span>
                 </Link>
               </li>
             ))}
           </ul>
         )}
       </div>
-      <div className="mt-5">
+      <div className="mt-5 border-t border-separator/60 pt-4">
         <Link href={href} className={BUTTON}>
           <span lang="hi" className="font-devanagari">{action}</span>
           {ARROW}
@@ -100,9 +146,10 @@ export function HomeSanctuaryGateway() {
           className={`${CARD} md:col-span-2 xl:col-span-7`}
         >
           <div>
+            <BentoIndexRow index="01" kickerEn="Living Time" kickerHi="काल-चक्र" />
             <HomeLivePanchang />
           </div>
-          <div className="mt-5">
+          <div className="mt-5 border-t border-separator/60 pt-4">
             <Link href="/panchang/" className={BUTTON}>
               <span lang="hi" className="font-devanagari">दैनिक पंचांग</span>
               {ARROW}
@@ -112,6 +159,10 @@ export function HomeSanctuaryGateway() {
 
         <GatewayCard
           className="md:col-span-2 xl:col-span-5"
+          chip="var(--hue-peacock)"
+          index="02"
+          kickerEn="Inquiry"
+          kickerHi="ज्ञान-पथ"
           href="/wisdom-pathways/"
           title="Wisdom Pathways"
           titleHi="जीवन-मार्गदर्शन"
@@ -128,6 +179,10 @@ export function HomeSanctuaryGateway() {
         />
         <GatewayCard
           className="xl:col-span-6"
+          chip="var(--hue-indigo)"
+          index="03"
+          kickerEn="Chants"
+          kickerHi="मन्त्र-संग्रह"
           href="/mantras/"
           title="Sacred Mantras"
           titleHi="मन्त्र व शान्ति पाठ"
@@ -142,6 +197,10 @@ export function HomeSanctuaryGateway() {
         />
         <GatewayCard
           className="xl:col-span-6"
+          chip="var(--hue-lotus)"
+          index="04"
+          kickerEn="Practice"
+          kickerHi="दैनिक साधना"
           href="/practice/"
           title="Sadhana & Rituals"
           titleHi="जप, ध्यान व पूजा विधि"
