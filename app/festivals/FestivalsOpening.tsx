@@ -17,9 +17,9 @@ import { upcomingFestivals, type UpcomingFestival } from '@/data/festival-dates'
  */
 
 const VRATAS = [
-  { tile: 'wide', href: '/panchang/ekadashi/', en: 'Ekadashi', hi: 'एकादशी व्रत', sub: 'Every fast day of the year, with parana times', Icon: CalendarDays, chip: '#15803d' },
-  { tile: undefined, href: '/panchang/purnima/', en: 'Purnima', hi: 'पूर्णिमा', sub: 'Full-moon days', Icon: Circle, chip: '#b45309' },
-  { tile: undefined, href: '/panchang/amavasya/', en: 'Amavasya', hi: 'अमावस्या', sub: 'New-moon days', Icon: Moon, chip: '#1f4e8c' },
+  { tile: 'wide', href: '/panchang/ekadashi/', en: 'Ekadashi', hi: 'एकादशी व्रत', sub: 'Every fast day of the year, with parana times', Icon: CalendarDays, chip: 'var(--hue-tulsi)' },
+  { tile: undefined, href: '/panchang/purnima/', en: 'Purnima', hi: 'पूर्णिमा', sub: 'Full-moon days', Icon: Circle, chip: 'var(--hue-gold)' },
+  { tile: undefined, href: '/panchang/amavasya/', en: 'Amavasya', hi: 'अमावस्या', sub: 'New-moon days', Icon: Moon, chip: 'var(--hue-indigo)' },
 ] as const;
 
 const HINDI_MONTHS = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितम्बर', 'अक्टूबर', 'नवम्बर', 'दिसम्बर'];
@@ -63,7 +63,7 @@ export function FestivalsOpening({ festivalIds }: { festivalIds: string[] }) {
           <div
             className="apple-card bento-tile bento-lead"
             data-festival-lead={next ? 'next' : 'calendar'}
-            style={{ '--chip': '#b45309', '--bento-lead-min': '24rem' } as CSSProperties}
+            style={{ '--chip': 'var(--hue-gold)', '--bento-lead-min': '24rem' } as CSSProperties}
           >
             {next && when ? (
               <>
@@ -71,25 +71,27 @@ export function FestivalsOpening({ festivalIds }: { festivalIds: string[] }) {
                 <p className="bento-kicker">
                   {next.daysAway === 0 ? <Bi en="Today" hi="आज का पर्व" /> : <Bi en="Next festival" hi="आगामी पर्व" />}
                 </p>
-                <h3 className="max-w-[18ch] text-title-2 font-semibold leading-tight text-dharma-text [overflow-wrap:anywhere]">
+                <h3 className="max-w-[18ch] text-title-2 font-semibold leading-tight text-label-primary [overflow-wrap:anywhere]">
                   <Link href={pageFor(next)} className="bento-link">
                     <span>{next.name}</span>
                     {next.nameHindi && (
                       <>
                         {' '}
-                        <span lang="hi" className="mt-1 block font-devanagari text-title-3 font-normal text-dharma-muted">{next.nameHindi}</span>
+                        <span lang="hi" className="mt-1 block font-devanagari text-title-3 font-normal text-label-secondary">{next.nameHindi}</span>
                       </>
                     )}
                   </Link>
                 </h3>
-                <p className="text-subhead leading-snug text-dharma-text">
-                  <time dateTime={next.date}>{longDate(next.date)}</time>
+                <p className="inline-flex flex-wrap items-center gap-x-1.5 text-subhead leading-snug text-label-primary">
+                  <time dateTime={next.date} className="font-medium">{longDate(next.date)}</time>
                   {next.daysAway > 0 && (
                     <>
-                      <span aria-hidden="true"> · </span>
-                      <span data-bi="en">{when.en}</span>
-                      <span data-bi="sep" aria-hidden="true"> · </span>
-                      <span lang="hi" data-bi="hi" className="font-devanagari">{when.hi}</span>
+                      <span aria-hidden="true" className="text-label-tertiary"> · </span>
+                      <span className="inline-flex items-center rounded-chip bg-tint-fill px-2 py-0.5 text-footnote font-semibold text-tint">
+                        <span data-bi="en">{when.en}</span>
+                        <span data-bi="sep" aria-hidden="true">&nbsp;·&nbsp;</span>
+                        <span lang="hi" data-bi="hi" className="font-devanagari">{when.hi}</span>
+                      </span>
                     </>
                   )}
                 </p>
@@ -100,7 +102,7 @@ export function FestivalsOpening({ festivalIds }: { festivalIds: string[] }) {
                         <Link href={pageFor(f)} className="bento-row">
                           <span className="bento-row-label min-w-0">
                             <span>{f.name}</span>
-                            {f.nameHindi && <>{' '}<span lang="hi" className="font-devanagari text-dharma-muted">{f.nameHindi}</span></>}
+                            {f.nameHindi && <>{' '}<span lang="hi" className="font-devanagari text-label-secondary">{f.nameHindi}</span></>}
                           </span>
                           <time dateTime={f.date} className="bento-row-state">
                             <span data-bi="en">{shortDate(f.date)}</span>
@@ -112,9 +114,9 @@ export function FestivalsOpening({ festivalIds }: { festivalIds: string[] }) {
                   </ul>
                 )}
                 <div className="bento-actions">
-                  <span className="apple-pill" aria-hidden="true">{detail ? 'Story and rituals' : 'Open the calendar'}</span>
+                  <span className="apple-pill chrome-press" aria-hidden="true">{detail ? 'Story and rituals' : 'Open the calendar'}</span>
                   {detail && (
-                    <Link href="/panchang/calendar/" className="bento-aside">
+                    <Link href="/panchang/calendar/" className="bento-aside chevron-nudge">
                       <span>Full calendar</span>&nbsp;<span aria-hidden="true">›</span>
                     </Link>
                   )}
@@ -123,17 +125,17 @@ export function FestivalsOpening({ festivalIds }: { festivalIds: string[] }) {
             ) : (
               <>
                 <p className="bento-kicker"><Bi en="Festival calendar" hi="पर्व पंचांग" /></p>
-                <h3 className="max-w-[18ch] text-title-2 font-semibold leading-tight text-dharma-text">
+                <h3 className="max-w-[18ch] text-title-2 font-semibold leading-tight text-label-primary">
                   <Link href="/panchang/calendar/" className="bento-link">
                     <span>This year&rsquo;s festival dates</span>{' '}
-                    <span lang="hi" className="mt-1 block font-devanagari text-title-3 font-normal text-dharma-muted">इस वर्ष के पर्व और तिथियाँ</span>
+                    <span lang="hi" className="mt-1 block font-devanagari text-title-3 font-normal text-label-secondary">इस वर्ष के पर्व और तिथियाँ</span>
                   </Link>
                 </h3>
-                <p className="max-w-[36ch] text-subhead leading-snug text-dharma-muted">
+                <p className="max-w-[36ch] text-subhead leading-snug text-label-secondary">
                   Diwali, Holi, Navaratri and the days between them, each with its tithi.
                 </p>
                 <div className="bento-actions">
-                  <span className="apple-pill" aria-hidden="true">Open the calendar</span>
+                  <span className="apple-pill chrome-press" aria-hidden="true">Open the calendar</span>
                 </div>
               </>
             )}
@@ -142,20 +144,26 @@ export function FestivalsOpening({ festivalIds }: { festivalIds: string[] }) {
 
         {VRATAS.map(({ tile, href, en, hi, sub, Icon, chip }) => (
           <BentoCell key={href} tile={tile}>
-            <Link href={href} style={{ '--chip': chip } as CSSProperties} className="apple-card bento-tile">
+            <Link href={href} style={{ '--chip': chip } as CSSProperties} className="apple-card bento-tile group relative isolate overflow-hidden">
+              <Icon
+                aria-hidden="true"
+                strokeWidth={1.25}
+                className="pointer-events-none absolute -bottom-4 -right-4 -z-10 h-24 w-24 opacity-[0.07] motion-safe:transition-transform motion-safe:duration-deliberate motion-safe:ease-out-soft motion-safe:group-hover:-translate-y-1 motion-safe:group-hover:-rotate-6"
+                style={{ color: chip }}
+              />
               <span className="apple-tint-chip" aria-hidden="true">
                 <Icon className="h-4 w-4" />
               </span>
               <span className="mt-auto min-w-0 pt-2 leading-tight">
-                <span className="block text-subhead font-semibold tracking-[-0.01em] text-dharma-text sm:text-body">{en}</span>{' '}
-                <span lang="hi" className="block font-devanagari text-footnote text-dharma-muted">{hi}</span>{' '}
-                <span className={`mt-1 text-[14px] leading-snug text-dharma-muted ${tile === 'wide' ? 'block' : 'hidden sm:block'}`}>{sub}</span>
+                <span className="block text-subhead font-semibold tracking-tight text-label-primary sm:text-body">{en}</span>{' '}
+                <span lang="hi" className="block font-devanagari text-footnote text-label-secondary">{hi}</span>{' '}
+                <span className={`mt-1 text-footnote leading-snug text-label-secondary ${tile === 'wide' ? 'block' : 'hidden sm:block'}`}>{sub}</span>
               </span>
             </Link>
           </BentoCell>
         ))}
       </Bento>
-      <p className="mt-3 text-footnote text-dharma-muted">
+      <p className="mt-3 text-footnote text-label-secondary">
         <span>Dates are the widely published ones for India. Your local panchang may differ by a day.</span>{' '}
         <span lang="hi" className="font-devanagari">तिथियाँ स्थानीय पंचांग से मिला लें।</span>
       </p>

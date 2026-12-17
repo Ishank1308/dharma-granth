@@ -1,7 +1,7 @@
 'use client';
 
 import { FestivalIcon } from './FestivalIcon';
-import { useMemo, useState } from 'react';
+import { useMemo, useState, type CSSProperties } from 'react';
 import type { Festival } from '@/data/festivals';
 
 /** What the list needs of each festival; page.tsx trims the full records so their texts stay on the server. */
@@ -121,6 +121,20 @@ const PARVA_LENSES: Array<{
   },
 ];
 
+const CARD_HUES = [
+  'var(--hue-saffron)',
+  'var(--hue-gold)',
+  'var(--hue-lotus)',
+  'var(--hue-peacock)',
+  'var(--hue-indigo)',
+  'var(--hue-tulsi)',
+] as const;
+
+function formatTimingKicker(timing: string): string {
+  const head = timing.split(/\s*[—(]\s*/)[0]?.trim();
+  return head || timing;
+}
+
 function normalizeLatin(text: string): string {
   return text
     .normalize('NFD')
@@ -206,9 +220,12 @@ export function FestivalsIndex({ festivals }: { festivals: FestivalCard[] }) {
         />
 
         {/* Interactive Parva-Chakra Filter & Search Explorer */}
-        <div className="rounded-card border border-dharma-border/80 bg-dharma-card/85 p-4 sm:p-5 mb-6 shadow-sm space-y-4">
+        <div
+          className="apple-card p-4 sm:p-5 mb-6 space-y-4"
+          style={{ '--chip': 'var(--hue-saffron)' } as CSSProperties}
+        >
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-dharma-saffron">
+            <span className="inline-flex items-center gap-1.5 text-footnote font-semibold text-tint">
               <Sparkles className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span data-bi="en">Parva-Chakra Explorer</span>
               <span data-bi="sep" aria-hidden="true">·</span>
@@ -216,16 +233,16 @@ export function FestivalsIndex({ festivals }: { festivals: FestivalCard[] }) {
             </span>
 
             <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-dharma-border/75 bg-dharma-bg/70 px-3 py-1 text-xs font-semibold text-dharma-text tabular-nums">
+              <span className="inline-flex items-center gap-1.5 rounded-pill border border-separator bg-fill-quaternary px-3 py-1.5 text-footnote font-semibold text-label-primary tabular-nums">
                 <span>{filteredFestivals.length} / {festivals.length}</span>
-                <span lang="hi" data-bi="hi" className="font-devanagari font-normal text-dharma-muted">पर्व</span>
-                <span data-bi="en-only" className="font-normal text-dharma-muted">festivals</span>
+                <span lang="hi" data-bi="hi" className="font-devanagari font-normal text-label-secondary">पर्व</span>
+                <span data-bi="en-only" className="font-normal text-label-secondary">festivals</span>
               </span>
               {isFiltered && (
                 <button
                   type="button"
                   onClick={resetAll}
-                  className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border border-dharma-saffron/45 bg-dharma-saffron/12 px-3.5 py-2 text-xs font-semibold text-dharma-saffron transition-colors hover:bg-dharma-saffron/20"
+                  className="focus-ring apple-pill apple-pill-tinted chrome-press min-h-[44px] px-3.5 py-2 text-footnote font-semibold"
                 >
                   <RotateCcw className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                   <span data-bi="en">Reset</span>
@@ -239,7 +256,7 @@ export function FestivalsIndex({ festivals }: { festivals: FestivalCard[] }) {
           {/* Live Search Input */}
           <div className="relative">
             <Search
-              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-dharma-muted"
+              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-label-tertiary"
               aria-hidden="true"
             />
             <input
@@ -248,14 +265,14 @@ export function FestivalsIndex({ festivals }: { festivals: FestivalCard[] }) {
               onChange={(e) => setQuery(e.target.value)}
               placeholder="पर्व, संस्कृत नाम या देवता खोजें — दीपावली, शिवरात्रि, गीता… · Search festivals…"
               aria-label="पर्व खोजें · Search festivals"
-              className="apple-field focus-ring !pl-10 !pr-11 text-sm"
+              className="apple-field focus-ring !pl-10 !pr-11 text-subhead sm:text-body"
             />
             {query.length > 0 && (
               <button
                 type="button"
                 onClick={() => setQuery('')}
                 aria-label="खोज हटाएँ · Clear search"
-                className="focus-ring absolute right-0.5 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full text-dharma-muted transition-colors hover:bg-dharma-bg/80 hover:text-dharma-text"
+                className="focus-ring chrome-press absolute right-0.5 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-pill text-label-secondary hover:bg-fill-tertiary hover:text-label-primary"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
@@ -272,11 +289,11 @@ export function FestivalsIndex({ festivals }: { festivals: FestivalCard[] }) {
               type="button"
               aria-pressed={selectedCategory === 'all'}
               onClick={() => setSelectedCategory('all')}
-              className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full px-3.5 py-2 text-xs font-semibold transition-colors ${
+              className={
                 selectedCategory === 'all'
-                  ? 'bg-dharma-saffron text-dharma-bg shadow-sm'
-                  : 'border border-dharma-border/80 bg-dharma-bg/65 text-dharma-text hover:border-dharma-saffron/50 hover:text-dharma-saffron'
-              }`}
+                  ? 'focus-ring apple-pill chrome-press min-h-[44px] px-3.5 py-2 text-footnote font-semibold'
+                  : 'focus-ring glass-pill chrome-press inline-flex min-h-[44px] items-center gap-1.5 rounded-pill border px-3.5 py-2 text-footnote font-medium text-label-primary hover:border-tint/45 hover:text-tint'
+              }
             >
               <span data-bi="en">All</span>
               <span data-bi="sep" aria-hidden="true">·</span>
@@ -292,11 +309,11 @@ export function FestivalsIndex({ festivals }: { festivals: FestivalCard[] }) {
                   type="button"
                   aria-pressed={active}
                   onClick={() => setSelectedCategory(active ? 'all' : category)}
-                  className={`focus-ring inline-flex min-h-[44px] items-center rounded-full px-3.5 py-2 text-left text-xs font-medium transition-colors ${
+                  className={
                     active
-                      ? 'bg-dharma-saffron font-semibold text-dharma-bg shadow-sm'
-                      : 'border border-dharma-border/80 bg-dharma-bg/65 text-dharma-text hover:border-dharma-saffron/50 hover:text-dharma-saffron'
-                  }`}
+                      ? 'focus-ring apple-pill chrome-press min-h-[44px] px-3.5 py-2 text-left text-footnote font-semibold'
+                      : 'focus-ring glass-pill chrome-press inline-flex min-h-[44px] items-center rounded-pill border px-3.5 py-2 text-left text-footnote font-medium text-label-primary hover:border-tint/45 hover:text-tint'
+                  }
                 >
                   <span lang="hi" data-bi="hi" className="font-devanagari">{category}</span>
                   <span data-bi="en-only">{CATEGORY_EN[category] ?? category}</span>
@@ -306,7 +323,7 @@ export function FestivalsIndex({ festivals }: { festivals: FestivalCard[] }) {
           </div>
 
           {/* Interactive Season / Masa & Ritual Aspect Lens Strip */}
-          <div className="border-t border-dharma-border/60 pt-3">
+          <div className="border-t border-separator pt-3">
             <div
               role="group"
               aria-label="ऋतु व मास चक्र · Season & ritual lens"
@@ -321,10 +338,10 @@ export function FestivalsIndex({ festivals }: { festivals: FestivalCard[] }) {
                     type="button"
                     aria-pressed={active}
                     onClick={() => setSelectedLens(active && lens.id !== 'all' ? 'all' : lens.id)}
-                    className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-xl px-3 py-2 text-left text-xs transition-colors ${
+                    className={`focus-ring chrome-press inline-flex min-h-[44px] items-center gap-1.5 rounded-field border px-3 py-2 text-left text-footnote ${
                       active
-                        ? 'border border-dharma-saffron/60 bg-dharma-saffron/15 font-semibold text-dharma-text'
-                        : 'border border-dharma-border/70 bg-dharma-bg/45 font-medium text-dharma-muted hover:border-dharma-saffron/40 hover:text-dharma-text'
+                        ? 'border-tint/45 bg-tint-fill font-semibold text-label-primary shadow-hairline'
+                        : 'glass-pill font-medium text-label-secondary hover:border-tint/35 hover:text-label-primary'
                     }`}
                   >
                     {lens.id === 'all' ? (
@@ -339,7 +356,7 @@ export function FestivalsIndex({ festivals }: { festivals: FestivalCard[] }) {
                         <span data-bi="en-only">{lens.en}</span>
                       </>
                     )}
-                    <span className="tabular-nums text-caption text-dharma-saffron">{lensCount}</span>
+                    <span className="tabular-nums text-footnote font-semibold text-tint">{lensCount}</span>
                   </button>
                 );
               })}
@@ -352,17 +369,20 @@ export function FestivalsIndex({ festivals }: { festivals: FestivalCard[] }) {
         </p>
 
         {filteredFestivals.length === 0 ? (
-          <div className="rounded-card border border-dharma-border/80 bg-dharma-card/85 p-8 text-center space-y-3">
-            <p lang="hi" className="font-devanagari text-base font-semibold text-dharma-text">
+          <div
+            className="apple-card p-8 text-center space-y-3"
+            style={{ '--chip': 'var(--hue-saffron)' } as CSSProperties}
+          >
+            <p lang="hi" className="font-devanagari text-callout font-semibold text-label-primary">
               इस चयन से मेल खाता कोई पर्व नहीं मिला।
             </p>
-            <p className="text-xs text-dharma-muted">
+            <p className="text-subhead text-label-secondary">
               No festivals matched your active search or season filters.
             </p>
             <button
               type="button"
               onClick={resetAll}
-              className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-dharma-saffron px-4 py-2 text-xs font-semibold text-dharma-bg transition-opacity hover:opacity-90"
+              className="focus-ring apple-pill chrome-press min-h-[44px] px-4 py-2 text-footnote font-semibold"
             >
               <span data-bi="en">Show all festivals</span>
               <span data-bi="sep" aria-hidden="true">·</span>
@@ -372,28 +392,48 @@ export function FestivalsIndex({ festivals }: { festivals: FestivalCard[] }) {
         ) : (
           /* The cards cascade in as they scroll into view (.reveal-grid, motion.css); the HTML is never hidden. */
           <div className="reveal-grid grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {filteredFestivals.map((festival) => (
+            {filteredFestivals.map((festival, idx) => (
               <div key={festival.id}>
                 <Link
                   href={`/festivals/${festival.id}/`}
                   data-vt="open"
-                  className="focus-ring card-sacred group block relative overflow-hidden rounded-card border border-dharma-border/80 bg-dharma-card/85 p-6 text-left shadow-raised hover:shadow-lifted hover:border-saffron-400/50 hover:-translate-y-0.5 transition-all h-full"
+                  style={{ '--chip': CARD_HUES[idx % CARD_HUES.length] } as CSSProperties}
+                  className="focus-ring apple-card group flex h-full flex-col justify-between relative overflow-hidden p-6 text-left"
                 >
-                  <div className={`absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r ${festival.gradient}`} />
-                  <div className="flex items-start gap-4 mb-3">
-                    <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${festival.gradient} flex items-center justify-center text-white shrink-0 shadow-md`}>
-                      <FestivalIcon id={festival.id} className="h-7 w-7" />
+                  <div aria-hidden="true" className={`absolute top-0 inset-x-0 h-1 bg-gradient-to-r ${festival.gradient} opacity-85`} />
+                  <div>
+                    <div className="flex items-start gap-4 mb-3">
+                      <div className={`w-14 h-14 rounded-field bg-gradient-to-br ${festival.gradient} flex items-center justify-center text-white shrink-0 shadow-raised ring-1 ring-inset ring-white/25 motion-safe:transition-transform motion-safe:duration-base motion-safe:ease-spring motion-safe:group-hover:-rotate-6 motion-safe:group-hover:scale-105`}>
+                        <FestivalIcon id={festival.id} className="h-7 w-7" />
+                      </div>
+                      <div className="flex-1 min-w-0">
+                        {festival.timing && (
+                          <p lang="hi" className="font-devanagari text-footnote font-medium text-tint line-clamp-1 mb-0.5">
+                            {formatTimingKicker(festival.timing)}
+                          </p>
+                        )}
+                        <h3 className="text-title-3 font-semibold text-label-primary group-hover:text-tint transition-colors duration-fast [overflow-wrap:anywhere]">
+                          {festival.name}
+                        </h3>
+                        <p lang="sa" className="font-sanskrit text-subhead text-label-secondary font-semibold mt-0.5">
+                          {festival.sanskrit}
+                        </p>
+                      </div>
                     </div>
-                    <div className="flex-1 min-w-0">
-                      <h3 className="text-lg font-serif font-bold text-dharma-text group-hover:text-saffron-700 dark:group-hover:text-saffron-300 transition">{festival.name}</h3>
-                      <p className="text-sm text-saffron-700 dark:text-saffron-400 font-semibold">{festival.sanskrit}</p>
-                    </div>
+                    <p className="text-subhead text-label-secondary leading-relaxed mb-4">{festival.shortDesc}</p>
                   </div>
-                  <p className="text-sm text-dharma-muted leading-relaxed mb-4">{festival.shortDesc}</p>
-                  <div className="flex items-center justify-between text-xs pt-2 border-t border-dharma-border/60">
-                    <span className="text-dharma-muted">{festival.category}</span>
-                    <span className="font-semibold text-saffron-700 dark:text-saffron-400 group-hover:translate-x-1 transition-transform">
-                      पूरा विवरण व मंत्र देखें &rarr;
+                  <div className="mt-auto flex items-center justify-between gap-2 text-footnote pt-3 border-t border-separator">
+                    <div className="flex items-center gap-1.5 min-w-0">
+                      <span lang="hi" className="font-devanagari text-label-secondary truncate">{festival.category}</span>
+                      {festival.vrata && (
+                        <span lang="hi" className="font-devanagari shrink-0 rounded-chip bg-tint-fill px-2 py-0.5 text-footnote font-medium text-tint">
+                          व्रत
+                        </span>
+                      )}
+                    </div>
+                    <span className="inline-flex items-center gap-1 shrink-0 font-semibold text-tint">
+                      <span lang="hi" className="font-devanagari">पूरा विवरण व मंत्र देखें</span>
+                      <span aria-hidden="true" className="inline-block motion-safe:transition-transform motion-safe:duration-base motion-safe:ease-spring motion-safe:group-hover:translate-x-1">&rarr;</span>
                     </span>
                   </div>
                 </Link>

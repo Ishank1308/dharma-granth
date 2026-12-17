@@ -30,10 +30,10 @@ const PERSPECTIVES: Array<{ id: PerspectiveMode; hi: string; en: string; hint: s
 ];
 
 const segment = (active: boolean) =>
-  `focus-ring inline-flex min-h-[44px] sm:min-h-[38px] flex-1 items-center justify-center gap-1 sm:gap-1.5 rounded-pill px-2 sm:px-3 py-1.5 text-xs transition-all duration-fast select-none sm:flex-none ${
+  `focus-ring inline-flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-pill px-3 py-1.5 text-footnote motion-safe:transition-all duration-fast ease-out-soft select-none sm:flex-none motion-safe:active:scale-[0.985] motion-reduce:transition-none motion-reduce:transform-none ${
     active
-      ? 'bg-surface-elevated text-label-primary font-semibold shadow-xs ring-1 ring-black/5 dark:ring-white/10 scale-[1.01]'
-      : 'text-label-secondary font-medium hover:text-label-primary hover:bg-fill-quaternary/60 active:scale-[0.98]'
+      ? 'bg-surface-elevated text-label-primary font-semibold shadow-raised ring-1 ring-tint/30 dark:ring-white/15'
+      : 'text-label-secondary font-medium hover:text-label-primary hover:bg-fill-quaternary/70'
   }`;
 
 export function ReaderControlBar({
@@ -48,9 +48,17 @@ export function ReaderControlBar({
 
   return (
     <div
-      className="rounded-card border border-separator/80 bg-surface-raised/95 backdrop-blur-md p-2.5 sm:p-3 shadow-xs transition-colors"
+      className="apple-card material-regular relative overflow-hidden rounded-card border border-separator/80 p-2.5 sm:p-3 transition-colors"
     >
-      <div role="group" aria-label="Reading perspective · अध्ययन दृष्टि" className="flex items-center gap-1 rounded-pill bg-fill-tertiary p-1 border border-separator/40">
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-4 top-0 h-px bg-gradient-to-r from-transparent via-white/75 to-transparent dark:via-white/20"
+      />
+      <div
+        role="group"
+        aria-label="Reading perspective · अध्ययन दृष्टि"
+        className="grid grid-cols-2 gap-1.5 rounded-field border border-separator/50 bg-fill-tertiary p-1 sm:flex sm:items-center sm:gap-1 sm:rounded-pill"
+      >
         {PERSPECTIVES.map((p) => (
           <button
             key={p.id}
@@ -64,15 +72,15 @@ export function ReaderControlBar({
             }}
             className={segment(p.id === perspective.id)}
           >
-            <p.Icon className={`h-3.5 w-3.5 shrink-0 ${p.id === perspective.id ? 'text-accent' : 'opacity-70'}`} aria-hidden="true" />
+            <p.Icon className={`h-3.5 w-3.5 shrink-0 ${p.id === perspective.id ? 'text-tint' : 'opacity-70'}`} aria-hidden="true" />
             <span lang="hi" className="font-devanagari">{p.hi}</span>
           </button>
         ))}
       </div>
 
       {/* One line for what the chosen perspective adds */}
-      <div className="mt-2.5 flex items-center gap-2 rounded-xl bg-fill-quaternary/40 px-3 py-1.5 text-caption-1 text-label-secondary border border-separator/20">
-        <span className="h-1.5 w-1.5 rounded-full bg-accent shrink-0" aria-hidden="true" />
+      <div className="mt-2.5 flex items-center gap-2 rounded-field border border-separator/40 bg-fill-quaternary/60 px-3 py-2 text-footnote text-label-secondary">
+        <span className="h-1.5 w-1.5 shrink-0 rounded-pill bg-tint" aria-hidden="true" />
         <p lang="hi" className="font-devanagari leading-snug">
           <span className="font-semibold text-label-primary">{perspective.hi}:</span> {perspective.hint}
         </p>

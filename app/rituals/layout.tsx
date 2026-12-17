@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import { JsonLd } from '@/app/components/JsonLd';
+import { breadcrumbLd } from '@/lib/jsonld';
 
 export const metadata: Metadata = {
   title: { absolute: 'Hindu Rituals & Practices (पूजा, आरती, होम) | Dharma Granth' },
@@ -91,6 +92,7 @@ const jsonLd = {
         },
       ],
     },
+    breadcrumbLd([{ name: 'Rituals', path: '/rituals/' }]),
   ],
 };
 

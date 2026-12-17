@@ -206,22 +206,22 @@ export function ContributeClient() {
         <div className="flex flex-col items-center justify-center rounded-2xl border border-dharma-border/80 bg-dharma-card p-3 shadow-2xs">
           <ShieldCheck className="h-5 w-5 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />
           <span className="mt-1 text-xs font-bold text-dharma-text">100% ऐच्छिक</span>
-          <span className="text-[10px] text-dharma-muted">Reading Is Always Free</span>
+          <span className="text-2xs text-dharma-muted">Reading Is Always Free</span>
         </div>
         <div className="flex flex-col items-center justify-center rounded-2xl border border-dharma-border/80 bg-dharma-card p-3 shadow-2xs">
           <Sparkles className="h-5 w-5 text-saffron-600 dark:text-saffron-400" aria-hidden="true" />
           <span className="mt-1 text-xs font-bold text-dharma-text">शून्य विज्ञापन</span>
-          <span className="text-[10px] text-dharma-muted">Zero Ads Forever</span>
+          <span className="text-2xs text-dharma-muted">Zero Ads Forever</span>
         </div>
         <div className="flex flex-col items-center justify-center rounded-2xl border border-dharma-border/80 bg-dharma-card p-3 shadow-2xs">
           <Smartphone className="h-5 w-5 text-amber-600 dark:text-amber-400" aria-hidden="true" />
           <span className="mt-1 text-xs font-bold text-dharma-text">प्रत्यक्ष UPI</span>
-          <span className="text-[10px] text-dharma-muted">Zero Middlemen Fees</span>
+          <span className="text-2xs text-dharma-muted">Zero Middlemen Fees</span>
         </div>
         <div className="flex flex-col items-center justify-center rounded-2xl border border-dharma-border/80 bg-dharma-card p-3 shadow-2xs">
           <BookOpen className="h-5 w-5 text-indigo-600 dark:text-indigo-400" aria-hidden="true" />
           <span className="mt-1 text-xs font-bold text-dharma-text">सार्वजनिक विद्या</span>
-          <span className="text-[10px] text-dharma-muted">Unconditionally Free</span>
+          <span className="text-2xs text-dharma-muted">Unconditionally Free</span>
         </div>
       </div>
 
@@ -262,14 +262,14 @@ export function ContributeClient() {
                     }`}
                   >
                     {tier.isPopular && (
-                      <span className="absolute -top-2.5 rounded-full bg-gradient-to-r from-saffron-600 to-amber-600 px-2 py-0.5 text-[9px] font-bold text-white shadow-xs">
+                      <span className="absolute -top-2.5 rounded-full bg-gradient-to-r from-saffron-600 to-amber-600 px-2 py-0.5 text-2xs font-bold text-white shadow-xs">
                         शुभ संकल्प
                       </span>
                     )}
                     <span className="font-devanagari text-lg font-bold">
                       {tier.labelHi}
                     </span>
-                    <span className="text-[10px] text-dharma-text-secondary leading-tight mt-0.5 truncate max-w-full">
+                    <span className="text-2xs text-dharma-text-secondary leading-tight mt-0.5 truncate max-w-full">
                       {tier.meaningHi}
                     </span>
                   </button>
@@ -289,7 +289,7 @@ export function ContributeClient() {
                 }`}
               >
                 <span className="text-sm font-bold">अन्य राशि</span>
-                <span className="text-[10px] text-dharma-muted">Custom Amount</span>
+                <span className="text-2xs text-dharma-muted">Custom Amount</span>
               </button>
             </div>
 
@@ -349,7 +349,7 @@ export function ContributeClient() {
                   <ShieldCheck className="h-4 w-4 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />
                   सत्यापित UPI पता · Verified Official UPI ID
                 </span>
-                <span className="text-[11px] font-mono">HDFC Bank</span>
+                <span className="text-caption-2 font-mono">HDFC Bank</span>
               </div>
 
               <div className="mt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-xl border border-dharma-border/80 bg-dharma-card p-3 shadow-2xs">
@@ -357,7 +357,7 @@ export function ContributeClient() {
                   <div className="font-mono text-xs sm:text-sm font-bold text-dharma-text truncate select-all">
                     {UPI_CONFIG.upiId}
                   </div>
-                  <div className="text-[11px] text-dharma-muted">
+                  <div className="text-caption-2 text-dharma-muted">
                     Payee: <strong className="text-dharma-text">{UPI_CONFIG.payeeName}</strong> · Purpose: {UPI_CONFIG.purpose}
                   </div>
                 </div>
@@ -402,14 +402,14 @@ export function ContributeClient() {
                 <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" aria-hidden="true" />
               </a>
 
-              <p className="text-center text-[11px] text-dharma-muted">
+              <p className="text-center text-caption-2 text-dharma-muted">
                 मोबाइल पर टैप करते ही आपका GPay, PhonePe, Paytm अथवा BHIM अपने आप खुल जाएगा।
               </p>
             </div>
 
             {/* Direct App Launchers Bar */}
             <div className="mt-5 border-t border-dharma-border/60 pt-4">
-              <div className="text-[11px] font-semibold text-dharma-muted uppercase tracking-wider mb-2">
+              <div className="text-caption-2 font-semibold text-dharma-muted uppercase tracking-wider mb-2">
                 पसंदीदा ऐप चुनें · Or choose directly:
               </div>
               <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
@@ -491,7 +491,7 @@ export function ContributeClient() {
               <span>QR कोड डाउनलोड करें (Save QR)</span>
             </button>
 
-            <div className="mt-4 border-t border-dharma-border/60 pt-3 text-[11px] text-dharma-muted leading-relaxed">
+            <div className="mt-4 border-t border-dharma-border/60 pt-3 text-caption-2 text-dharma-muted leading-relaxed">
               इस QR कोड को अपने मोबाइल कैमरे या किसी भी UPI ऐप के स्कैनर से स्कैन करके तुरंत सहयोग दे सकते हैं।
             </div>
           </div>
@@ -525,7 +525,7 @@ export function ContributeClient() {
               <h3 className="text-sm font-bold text-dharma-text">
                 {p.titleHi}
               </h3>
-              <p className="text-[11px] font-medium text-dharma-muted mt-0.5">
+              <p className="text-caption-2 font-medium text-dharma-muted mt-0.5">
                 {p.titleEn}
               </p>
               <p className="mt-2 text-xs leading-relaxed text-dharma-muted">

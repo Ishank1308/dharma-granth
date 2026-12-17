@@ -104,49 +104,61 @@ export function PracticeDashboard() {
 
         {/* If PIN is set and dashboard is locked, hide private practices */}
             {/* Streamlined Tool Picker */}
-            <section aria-labelledby="practice-tools-heading">
-              <h2 id="practice-tools-heading" className="text-title-2 font-semibold text-dharma-text">
-                <span data-bi="en">Core practices</span>{' '}
-                <span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari text-base font-normal tracking-normal text-dharma-muted sm:text-[20px]">दैनिक साधन</span>
-              </h2>
-              <p className="mt-1 text-subhead text-dharma-muted">
-                <span data-bi="en">Choose which practices to keep active.</span>{' '}
-                <span lang="hi" data-bi="hi" className="font-devanagari">आवश्यकतानुसार साधन सक्रिय करें।</span>
-              </p>
-              <div className="mt-4 grid gap-x-8 gap-y-4 sm:grid-cols-2">
-                {TOOL_GROUPS.map((group) => (
-                  <fieldset key={group.id} className="min-w-0">
-                    <legend className="mb-2 text-footnote text-dharma-muted">
+            <section
+              aria-labelledby="practice-tools-heading"
+              className="apple-card min-w-0 rounded-card p-5 sm:p-6"
+            >
+              <div className="flex flex-wrap items-end justify-between gap-3 border-b border-separator/70 pb-4">
+                <div className="min-w-0">
+                  <h2 id="practice-tools-heading" className="text-title-2 font-semibold text-dharma-text">
+                    <span data-bi="en">Core practices</span>{' '}
+                    <span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari text-callout font-normal text-dharma-muted sm:text-title-3">दैनिक साधन</span>
+                  </h2>
+                  <p className="mt-1 text-subhead text-dharma-muted">
+                    <span data-bi="en">Choose which practices to keep active.</span>{' '}
+                    <span lang="hi" data-bi="hi" className="font-devanagari">आवश्यकतानुसार साधन सक्रिय करें।</span>
+                  </p>
+                </div>
+                <span aria-hidden="true" className="section-rule mt-0 hidden sm:block" />
+              </div>
+              <div className="mt-5 grid gap-6 sm:grid-cols-2 sm:gap-8">
+                {TOOL_GROUPS.map((group, idx) => (
+                  <fieldset
+                    key={group.id}
+                    className={`min-w-0 ${idx > 0 ? 'border-t border-separator/60 pt-5 sm:border-l sm:border-t-0 sm:pl-8 sm:pt-0' : ''}`}
+                  >
+                    <legend className="mb-3 text-footnote font-medium text-label-secondary">
                       <span data-bi="en">{group.title}</span> <span data-bi="sep" aria-hidden="true">· </span><span lang="hi" data-bi="hi" className="font-devanagari">{group.titleHi}</span>
                     </legend>
-                    <div className="flex flex-wrap gap-2">
+                    <div className="flex flex-wrap gap-2.5">
                       {group.toolIds.map((toolId) => {
                         const tool = TOOLS.find((item) => item.id === toolId);
                         if (!tool) return null;
+                        const active = on(tool.id);
                         return (
                           <button
                             key={tool.id}
                             type="button"
                             onClick={() => toggle(tool.id)}
-                            aria-pressed={on(tool.id)}
-                            className={`practice-tool-chip group inline-flex min-h-11 items-center gap-2 rounded-full pl-2 pr-4 text-[14px] transition-colors duration-fast ease-standard active:scale-[0.97] motion-reduce:active:scale-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dharma-saffron focus-visible:ring-offset-2 ${
-                              on(tool.id)
-                                ? 'practice-tool-chip-on bg-dharma-saffron text-dharma-bg font-medium shadow-xs'
-                                : 'bg-dharma-text/[0.06] text-dharma-text hover:bg-dharma-text/[0.1]'
+                            aria-pressed={active}
+                            className={`practice-tool-chip chrome-press group inline-flex min-h-[44px] items-center gap-2 rounded-pill py-1.5 pl-2.5 pr-4 text-footnote sm:text-subhead motion-reduce:transform-none motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dharma-saffron focus-visible:ring-offset-2 ${
+                              active
+                                ? 'practice-tool-chip-on bg-dharma-saffron text-on-tint font-medium'
+                                : 'glass-pill border border-separator/80 text-label-primary hover:border-tint/50'
                             }`}
                           >
                             {/* Toggle indicator: an empty ring when off, a filled tick when on. */}
                             <span
                               aria-hidden="true"
-                              className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full transition-all duration-standard ease-standard ${
-                                on(tool.id)
-                                  ? 'bg-white/25'
-                                  : 'border-[1.5px] border-dharma-muted/50 group-hover:border-dharma-saffron'
+                              className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-pill transition-colors duration-standard ease-standard motion-reduce:transition-none ${
+                                active
+                                  ? 'bg-white/25 dark:bg-black/15'
+                                  : 'ring-1 ring-inset ring-label-tertiary/50 group-hover:ring-tint'
                               }`}
                             >
                               <svg
                                 viewBox="0 0 16 16"
-                                className={`h-3.5 w-3.5 transition-all duration-standard ease-standard ${on(tool.id) ? 'scale-100 opacity-100' : 'scale-50 opacity-0'}`}
+                                className={`h-3.5 w-3.5 transition-all duration-standard ease-standard motion-reduce:transition-none ${active ? 'scale-100 opacity-100' : 'scale-50 opacity-0'}`}
                                 fill="none"
                                 stroke="currentColor"
                                 strokeWidth={2.4}
@@ -192,23 +204,23 @@ export function PracticeDashboard() {
                 if (off.length === 0) return null;
                 return (
                   <div className="hidden min-w-0 md:grid">
-                    <div className="glass-card flex flex-col items-center justify-center gap-4 rounded-panel border-2 border-dashed p-8 text-center">
-                      <span aria-hidden="true" className="flex h-12 w-12 items-center justify-center rounded-2xl bg-saffron-500/10 text-2xl text-dharma-saffron">+</span>
+                    <div className="glass-card flex flex-col items-center justify-center gap-4 rounded-card border-2 border-dashed border-separator-strong/80 p-8 text-center">
+                      <span aria-hidden="true" className="flex h-12 w-12 items-center justify-center rounded-field border border-tint/20 bg-tint-fill text-title-2 text-tint shadow-hairline">+</span>
                       <p className="text-subhead font-semibold text-dharma-text">
-                        <span>Add a practice</span>{' '}
-                        <span lang="hi" className="block font-devanagari text-footnote font-normal text-dharma-muted">एक और साधन जोड़ें</span>
+                        <span data-bi="en">Add a practice</span>{' '}
+                        <span lang="hi" data-bi="hi" className="mt-0.5 block font-devanagari text-footnote font-normal text-dharma-muted">एक और साधन जोड़ें</span>
                       </p>
-                      <div className="flex flex-wrap justify-center gap-2">
+                      <div className="flex flex-wrap justify-center gap-2.5 border-t border-separator/60 pt-4">
                         {off.map((t) => (
                           <button
                             key={t.id}
                             type="button"
                             onClick={() => toggle(t.id)}
-                            className="glass-pill inline-flex min-h-11 items-center gap-1.5 rounded-full border px-4 text-footnote text-dharma-text transition-colors duration-fast ease-standard hover:border-saffron-500/60 hover:text-dharma-saffron focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dharma-saffron focus-visible:ring-offset-2"
+                            className="apple-pill apple-pill-tinted chrome-press font-medium motion-reduce:transform-none motion-reduce:transition-none"
                           >
                             <span aria-hidden="true">+</span>
-                            <span>{t.sub}</span>{' '}
-                            <span lang="hi" className="font-devanagari text-dharma-muted">{t.label}</span>
+                            <span data-bi="en">{t.sub}</span>{' '}
+                            <span lang="hi" data-bi="hi" className="font-devanagari">{t.label}</span>
                           </button>
                         ))}
                       </div>
