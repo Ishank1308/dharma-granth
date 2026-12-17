@@ -161,11 +161,11 @@ export function PracticeOpening({ active }: { active: (id: TodayPracticeId) => b
                       </span>
                       <span className="bento-row-state" data-practice-state={p.id}>
                         {state ? (
-                          <span className="glass-pill inline-flex items-center rounded-pill border border-tint/30 px-2.5 py-0.5 font-medium text-label-primary">
+                          <span className="glass-pill inline-flex h-6 items-center rounded-pill border border-tint/30 px-2.5 leading-none font-medium text-label-primary">
                             {state}<span className="sr-only"> today</span>
                           </span>
                         ) : today ? (
-                          <span className="inline-flex items-center rounded-pill border border-transparent px-2.5 py-0.5 text-label-tertiary">
+                          <span className="inline-flex h-6 items-center rounded-pill border border-transparent px-2.5 leading-none text-label-tertiary">
                             Not yet<span className="sr-only"> today</span>
                           </span>
                         ) : null}
@@ -180,7 +180,7 @@ export function PracticeOpening({ active }: { active: (id: TodayPracticeId) => b
               <a href="#practice-tools-heading" className="bento-aside">Choose the practices to keep active&nbsp;<span aria-hidden="true">›</span></a>
             </p>
           )}
-          <p className="mt-auto min-h-[1.25rem] border-t border-separator/60 pt-2.5 text-footnote text-dharma-muted">
+          <p className="mt-auto flex min-h-10 items-center border-t border-separator/60 pt-2.5 text-footnote text-dharma-muted">
             {today && rows.length > 0 && (
               doneCount === 0 ? (
                 <span>Begin with any one. Five quiet minutes count.</span>
