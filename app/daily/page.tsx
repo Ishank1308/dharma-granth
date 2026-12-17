@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
+import { JsonLd } from '@/app/components/JsonLd';
+import { webPageLd } from '@/lib/jsonld';
 import { DailyDharmaJourneySession } from '@/app/components/daily/DailyDharmaJourneySession';
 import { PageHeader } from '@/app/components/apple/PageHeader';
 import { PageCover } from '@/app/components/PagePhoto';
@@ -18,9 +20,18 @@ export const metadata: Metadata = {
   },
 };
 
+const DAILY_JSON_LD = webPageLd({
+  path: '/daily/',
+  crumbName: 'Daily Dharma Journey',
+  name: 'Daily Dharma Journey · दैनिक धर्म यात्रा',
+  description:
+    'A calm daily session with one verse: original Sanskrit, slow pronunciation, plain meaning, a modern example and private reflection. No streaks.',
+});
+
 export default function DailyJourneyPage() {
   return (
     <main className="min-h-screen bg-dharma-bg">
+      <JsonLd data={DAILY_JSON_LD} />
       {/* The same header as the other hub pages; the session below names its own lesson. */}
       <PageHeader
         width="article"

@@ -28,21 +28,22 @@ import { EDITORIAL_DRAFT_LABEL } from '@/lib/editorial-terminology';
 import { VerseTreeStructure, type VerseTreeBranch } from '@/app/components/reader/VerseTreeStructure';
 import { ModernContextBody, ReflectionBody, parseModernContext } from '@/app/components/ModernContextBlock';
 import { SACRED_SECTION_LABEL } from '@/lib/sacred-reading-order';
+import { LITE_COMPAT } from './verse-rail-styles';
 
 /* ── Type scale: full class strings so Tailwind keeps them ──────────── */
 
 /** Fluid across phone → tablet → desktop; each setting stays larger than the one below.
  * rem floors respect browser zoom, while caps keep Sanskrit comfortable inside the reading column. */
-const SANSKRIT_SIZE = {
-  sm: 'text-[clamp(1.125rem,calc(0.9rem+1.1vw),1.5rem)]',
-  md: 'text-[clamp(1.25rem,calc(1rem+1.6vw),1.875rem)]',
-  lg: 'text-[clamp(1.45rem,calc(1.05rem+2.1vw),2.25rem)]',
-  xl: 'text-[clamp(1.65rem,calc(1.2rem+2.5vw),2.75rem)]',
+const SANSKRIT_FONT_SIZE = {
+  sm: 'clamp(1.125rem, calc(0.9rem + 1.1vw), 1.5rem)',
+  md: 'clamp(1.25rem, calc(1rem + 1.6vw), 1.875rem)',
+  lg: 'clamp(1.45rem, calc(1.05rem + 2.1vw), 2.25rem)',
+  xl: 'clamp(1.65rem, calc(1.2rem + 2.5vw), 2.75rem)',
 } as const;
 
 const TRANSLATION_SIZE = {
-  sm: 'text-[0.95rem]',
-  md: 'text-base sm:text-[1.075rem]',
+  sm: 'text-subhead',
+  md: 'text-callout sm:text-body',
   lg: 'text-lg sm:text-xl',
   xl: 'text-xl sm:text-2xl',
 } as const;
@@ -78,8 +79,11 @@ const KINDS: Record<Kind, { chip: string; chipHi: string }> = {
 
 function AiBadge({ children, title }: { children: ReactNode; title?: string }) {
   return (
-    <span title={title} className="inline-flex items-center gap-1 rounded-full border border-violet-500/40 bg-violet-100 px-2 py-0.5 text-[11px] font-semibold text-violet-950 dark:border-violet-400/40 dark:bg-violet-900/40 dark:text-violet-100">
-      <Sparkles className="h-3 w-3" aria-hidden="true" />
+    <span
+      title={title}
+      className="inline-flex items-center gap-1 rounded-pill border border-violet-500/35 bg-violet-100/80 px-2.5 py-0.5 text-footnote font-semibold text-violet-950 shadow-hairline dark:border-violet-400/35 dark:bg-violet-900/40 dark:text-violet-100"
+    >
+      <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
       {children}
     </span>
   );
@@ -121,15 +125,15 @@ function Layer({
   const head = (
     <>
       <span className="min-w-0 flex-1">
-        <span className="block text-xs font-semibold text-dharma-muted">
+        <span className="block text-footnote font-semibold text-label-tertiary">
           <span lang="hi" className="font-devanagari">{k.chipHi}</span>
           <span aria-hidden="true"> · </span>
           <span>{k.chip}</span>
         </span>
-        <span className={`mt-0.5 block font-sans font-semibold tracking-[-0.02em] text-dharma-text ${kind === 'source' || quietTitle ? 'sr-only' : 'text-body sm:text-[19px]'}`}>
+        <span className={`mt-0.5 block font-sans font-semibold text-label-primary ${kind === 'source' || quietTitle ? 'sr-only' : 'text-body sm:text-title-3'}`}>
           <span id={`${id}-title`}>{title}</span>{' '}
           {titleHi && (
-            <span lang="hi" className="ml-1 font-devanagari text-[0.95rem] font-normal text-dharma-muted">
+            <span lang="hi" className="ml-1 font-devanagari text-subhead font-normal text-label-tertiary">
               {titleHi}
             </span>
           )}
@@ -143,20 +147,24 @@ function Layer({
     <section
       id={id}
       aria-labelledby={`${id}-title`}
-      className={`relative rounded-card ${kind === 'source' ? 'verse-card single-verse px-3 py-3 sm:px-5 sm:py-4' : 'bg-dharma-card h-full'}`}
+      className={`relative rounded-card ${
+        kind === 'source'
+          ? 'verse-card single-verse px-3 py-3 sm:px-5 sm:py-4'
+          : `apple-card bg-dharma-card h-full ${LITE_COMPAT}`
+      }`}
     >
       {collapsible ? (
         <details ref={ref} open className="group">
-          <summary className="focus-ring flex min-h-[56px] cursor-pointer list-none items-center gap-3 rounded-[18px] px-4 py-3 sm:px-6 [&::-webkit-details-marker]:hidden">
+          <summary className="focus-ring flex min-h-[56px] cursor-pointer list-none items-center gap-3 rounded-card px-4 py-3 motion-safe:transition-colors duration-fast hover:bg-fill-quaternary/60 motion-reduce:transition-none sm:px-6 [&::-webkit-details-marker]:hidden">
             {head}
-            <ChevronDown className="h-5 w-5 shrink-0 text-dharma-muted transition group-open:rotate-180" aria-hidden="true" />
+            <ChevronDown className="h-5 w-5 shrink-0 text-label-tertiary motion-safe:transition-transform duration-fast group-open:rotate-180 motion-reduce:transition-none" aria-hidden="true" />
           </summary>
-          <div className="px-4 pb-5 sm:px-6">{children}</div>
+          <div className="border-t border-separator/50 px-4 pb-5 pt-3.5 sm:px-6">{children}</div>
         </details>
       ) : (
         <>
-          <div className="flex items-center justify-between gap-3 px-3 pt-2 sm:px-4">{head}</div>
-          <div className={kind === 'source' ? 'pt-1' : 'px-4 pb-5 pt-3 sm:px-6'}>{children}</div>
+          <div className={`flex items-center justify-between gap-3 ${kind === 'source' ? 'px-3 pt-2 sm:px-4' : 'border-b border-separator/50 px-4 pb-3 pt-3.5 sm:px-6 sm:pt-4'}`}>{head}</div>
+          <div className={kind === 'source' ? 'pt-1' : 'px-4 pb-5 pt-3.5 sm:px-6'}>{children}</div>
         </>
       )}
     </section>
@@ -171,11 +179,11 @@ const dash = (s: string) => s.replace(/[\s|।॥0-9.]+$/, '');
 const isHi = (s?: string) => /[ऀ-ॿ]/.test(s ?? '');
 
 const aidToggle =
-  'focus-ring inline-flex min-h-[44px] items-center gap-2 rounded-full border border-separator/60 bg-dharma-text/[0.06] px-4 py-2 text-footnote font-medium text-dharma-text transition hover:bg-dharma-text/[0.1] active:scale-[0.98] aria-expanded:border-dharma-saffron/40 aria-expanded:bg-dharma-saffron/15 aria-expanded:text-dharma-saffron';
+  `focus-ring glass-pill inline-flex min-h-[44px] items-center gap-2 rounded-pill border border-separator-strong/70 bg-surface-raised/85 px-4 py-2 text-footnote font-medium text-label-primary shadow-hairline motion-safe:transition-all duration-fast ease-out-soft hover:border-tint/50 hover:bg-surface-elevated motion-safe:active:scale-[0.985] motion-reduce:transition-none motion-reduce:transform-none aria-expanded:border-tint/50 aria-expanded:bg-tint-fill aria-expanded:text-tint aria-expanded:font-semibold ${LITE_COMPAT}`;
 const literalBadge =
-  'inline-flex items-center gap-1 rounded-full border border-saffron-500/40 bg-saffron-100/60 dark:bg-saffron-900/30 px-2.5 py-0.5 text-[11px] font-bold text-saffron-900 dark:text-saffron-200';
-const noticeBox = 'rounded-2xl border border-dharma-border bg-dharma-card px-4 py-3 text-sm text-dharma-muted';
-const sourceDt = 'text-[11px] font-semibold uppercase tracking-[0.12em] text-dharma-muted';
+  'inline-flex items-center gap-1 rounded-pill border border-tint/30 bg-tint-fill px-2.5 py-0.5 text-footnote font-semibold text-label-primary shadow-hairline';
+const noticeBox = 'rounded-field border border-separator bg-surface-raised/80 px-4 py-3 text-subhead text-label-secondary';
+const sourceDt = 'text-footnote font-semibold uppercase tracking-wider text-label-tertiary';
 
 /* ── The layers: root shloka, then the अर्थ → व्याख्या → विज्ञान tree ── */
 
@@ -294,10 +302,10 @@ export function ReaderLayers({
     <article id={`verse-${verse.number}`} className="space-y-3.5 sm:space-y-4" aria-label={`Verse ${verse.number}`}>
       {/* Reading depth and perspective live in the reader's control row (ReaderControlBar). */}
       {settings.liteMode && (
-        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-dharma-border/60 bg-dharma-card/50 px-3.5 py-2 text-xs text-dharma-muted">
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-field border border-separator bg-surface-raised px-3.5 py-2 text-footnote text-label-secondary">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-500" aria-hidden="true" />
-            <span className="font-semibold text-dharma-text">
+            <span className="h-2 w-2 shrink-0 rounded-pill bg-emerald-500" aria-hidden="true" />
+            <span className="font-semibold text-label-primary">
               <span data-bi="en">Reading Lite Mode</span>
               <span data-bi="sep" aria-hidden="true"> · </span>
               <span lang="hi" data-bi="hi" className="font-devanagari">विशुद्ध पाठ</span>
@@ -307,7 +315,7 @@ export function ReaderLayers({
           <button
             type="button"
             onClick={() => onUpdateSetting?.('liteMode', false)}
-            className="focus-ring inline-flex min-h-[44px] items-center rounded-lg px-3 font-semibold text-saffron-700 dark:text-saffron-300 hover:underline"
+            className="focus-ring inline-flex min-h-[44px] items-center rounded-pill px-3 font-semibold text-tint hover:underline"
           >
             <span data-bi="en">Exit Lite Mode</span>
             <span data-bi="sep" aria-hidden="true"> · </span>
@@ -330,7 +338,12 @@ export function ReaderLayers({
       >
         {lines.length > 0 ? (
           <>
-          <p id="sanskrit-text" lang="sa" className={`verse-folio min-w-0 rounded-2xl px-2 py-3.5 text-center font-devanagari font-semibold text-dharma-text sm:px-6 sm:py-5 ${SANSKRIT_SIZE[settings.sanskritSize]} ${devLeading}`}>
+          <p
+            id="sanskrit-text"
+            lang="sa"
+            style={{ fontSize: SANSKRIT_FONT_SIZE[settings.sanskritSize] }}
+            className={`verse-folio min-w-0 rounded-field px-2 py-3.5 text-center font-devanagari font-semibold text-label-primary sm:px-6 sm:py-5 ${devLeading}`}
+          >
             {lines.map((line, i) => (
               <span key={i} className="block">
                 <PadaLine line={line} />
@@ -460,15 +473,15 @@ export function ReaderLayers({
         <section aria-label="अध्ययन साधन · Study tools" className="space-y-2.5">
         {/* Interactive Padachheda word pills: updates selectedWordIndex in StudyCompanionRail without layout shift */}
         {!settings.liteMode && glosses.length > 0 && onSelectWord && (
-          <div className="hidden lg:block mt-3 rounded-2xl border border-amber-700/20 bg-amber-50/45 dark:border-amber-500/20 dark:bg-amber-950/20 px-3 py-2.5 [[data-lite-mode=true]_&]:hidden">
-            <div className="mb-1.5 flex items-center justify-between gap-2 text-[11px] font-semibold text-dharma-muted">
+          <div className="apple-card hidden lg:block mt-3 rounded-card border border-separator/70 px-4 py-3 [[data-lite-mode=true]_&]:hidden">
+            <div className="mb-2 flex items-center justify-between gap-2 text-footnote font-semibold text-label-tertiary">
               <span>
-                <span lang="hi" className="font-devanagari text-dharma-text">पदच्छेद</span>{' '}
+                <span lang="hi" className="font-devanagari text-label-primary">पदच्छेद</span>{' '}
                 <span>· Tap a word to inspect grammar</span>
               </span>
-              <span className="hidden xl:inline-flex items-center gap-1 font-mono text-[10px] text-dharma-muted" aria-hidden="true">
-                <kbd className="rounded border border-amber-700/30 dark:border-amber-500/30 px-1">[</kbd>
-                <kbd className="rounded border border-amber-700/30 dark:border-amber-500/30 px-1">]</kbd>
+              <span className="hidden xl:inline-flex items-center gap-1 font-mono text-caption-2 text-label-tertiary" aria-hidden="true">
+                <kbd className="rounded-chip border border-separator-strong bg-fill-quaternary px-1.5 py-0.5">[</kbd>
+                <kbd className="rounded-chip border border-separator-strong bg-fill-quaternary px-1.5 py-0.5">]</kbd>
                 <span>Jump</span>
               </span>
             </div>
@@ -482,10 +495,10 @@ export function ReaderLayers({
                     type="button"
                     aria-pressed={isSelected}
                     onClick={() => onSelectWord(idx)}
-                    className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
+                    className={`focus-ring chrome-press inline-flex min-h-[44px] items-center gap-1.5 rounded-pill border px-3.5 py-1.5 text-footnote font-semibold motion-safe:transition-all duration-fast ease-out-soft motion-reduce:transition-none motion-reduce:transform-none ${
                       isSelected
-                        ? 'border-amber-700 bg-amber-800 text-amber-50 shadow-2xs dark:border-amber-300 dark:bg-amber-300 dark:text-stone-950'
-                        : 'border-amber-700/30 bg-dharma-card/90 text-dharma-text hover:border-amber-600/60 hover:bg-amber-100/60 dark:border-amber-500/25 dark:hover:bg-amber-900/35'
+                        ? 'border-tint bg-tint text-on-tint shadow-raised'
+                        : 'border-separator-strong/70 bg-surface-raised/85 text-label-primary hover:border-tint/50 hover:bg-tint-fill'
                     }`}
                   >
                     {lex?.termDevanagari ? (
@@ -503,7 +516,7 @@ export function ReaderLayers({
               return (
                 <div
                   aria-live={settings.focusMode ? 'polite' : undefined}
-                  className={`mt-2.5 border-t border-amber-700/15 dark:border-amber-500/15 pt-2 text-xs text-dharma-text ${
+                  className={`mt-2.5 border-t border-separator pt-2.5 text-footnote text-label-primary ${
                     settings.focusMode ? '' : 'lg:sr-only'
                   }`}
                 >
@@ -511,16 +524,16 @@ export function ReaderLayers({
                     {lex?.termDevanagari && (
                       <span lang="sa" className="font-devanagari font-bold mr-1.5">{lex.termDevanagari}</span>
                     )}
-                    <span lang="sa-Latn" className="font-serif italic font-semibold text-amber-900 dark:text-amber-200 mr-1.5">
+                    <span lang="sa-Latn" className="font-serif italic font-semibold text-tint mr-1.5">
                       {active.pada}:
                     </span>
                     <span>{lex?.simpleHindi || lex?.contextualMeaningHi || active.meaning}</span>
                   </p>
                   {lex?.simpleEnglish && lex.simpleEnglish !== active.meaning && (
-                    <p className="mt-0.5 text-[11px] text-dharma-muted">{lex.simpleEnglish}</p>
+                    <p className="mt-0.5 text-footnote text-label-secondary">{lex.simpleEnglish}</p>
                   )}
                   {(lex?.rootDhatu || lex?.grammarCategory) && (
-                    <p className="mt-0.5 text-[11px] text-dharma-muted">
+                    <p className="mt-0.5 text-footnote text-label-secondary">
                       {lex.rootDhatu ? `धातु: ${lex.rootDhatu}` : ''}
                       {lex.rootDhatu && lex.grammarCategory ? ' · ' : ''}
                       {lex.grammarCategory ?? ''}
@@ -589,8 +602,8 @@ export function ReaderLayers({
           title="Word by word"
           titleHi="पदच्छेद व अन्वय"
         >
-          <div className="mb-2.5 flex items-center justify-between text-xs text-dharma-muted">
-            <span>किसी पद को चुनें — उसका अर्थ और व्याकरण देखें:</span>
+          <div className="mb-2.5 flex items-center justify-between text-footnote text-label-secondary">
+            <span lang="hi" className="font-devanagari">किसी पद को चुनें — उसका अर्थ और व्याकरण देखें:</span>
           </div>
           {glosses.length > 1 ? (
             <ul className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
@@ -602,10 +615,10 @@ export function ReaderLayers({
                         whole card, so a click anywhere still opens the gloss. धातु sits above it
                         (relative z-10) instead of being nested inside an interactive element. */}
                     <div
-                      className={`group relative h-full rounded-xl border p-2.5 transition active:scale-[0.99] ${
+                      className={`group relative h-full rounded-field border p-3 motion-safe:transition-all duration-fast ease-out-soft motion-safe:active:scale-[0.99] motion-reduce:transition-none motion-reduce:transform-none ${
                         lexiconMatch
-                          ? 'border-saffron-500/40 bg-saffron-50/20 dark:bg-saffron-950/20 hover:border-saffron-500 hover:shadow-sm'
-                          : 'border-amber-700/20 bg-dharma-card/70 hover:border-amber-500/60 hover:bg-amber-50/10'
+                          ? 'border-tint/35 bg-tint-fill/40 hover:border-tint/70 hover:shadow-hairline'
+                          : 'border-separator/80 bg-surface-raised/70 hover:border-tint/45 hover:bg-fill-quaternary'
                       }`}
                     >
                       <div className="flex items-center justify-between gap-1">
@@ -620,14 +633,14 @@ export function ReaderLayers({
                               lexicon: lexiconMatch || undefined,
                             })
                           }
-                          className="focus-ring flex flex-wrap items-center gap-1.5 rounded-md text-left after:absolute after:inset-0 after:rounded-xl after:content-['']"
+                          className="focus-ring flex flex-wrap items-center gap-1.5 rounded-chip text-left after:absolute after:inset-0 after:rounded-field after:content-['']"
                         >
                           {lexiconMatch?.termDevanagari && (
-                            <span lang="sa" className="font-devanagari text-sm font-bold text-dharma-text">
+                            <span lang="sa" className="font-devanagari text-subhead font-bold text-label-primary">
                               {lexiconMatch.termDevanagari}
                             </span>
                           )}
-                          <span lang="sa-Latn" className="font-serif text-sm font-bold italic text-amber-900 dark:text-amber-200">
+                          <span lang="sa-Latn" className="font-serif text-subhead font-bold italic text-tint">
                             {g.pada}
                           </span>
                         </button>
@@ -639,15 +652,15 @@ export function ReaderLayers({
                                 e.stopPropagation();
                                 handleInspectPada(g.pada);
                               }}
-                              className="focus-ring tap-halo inline-flex min-h-[44px] items-center gap-1 rounded-md border border-saffron-500/40 bg-saffron-100/70 dark:bg-saffron-900/40 px-3 py-1.5 text-[11px] font-bold text-saffron-800 dark:text-saffron-200 hover:border-saffron-600 transition"
+                              className="focus-ring tap-halo chrome-press inline-flex min-h-[44px] items-center gap-1 rounded-control border border-tint/35 bg-tint-fill px-3 py-1.5 text-footnote font-bold text-tint hover:border-tint/60 motion-safe:transition-colors duration-fast motion-reduce:transition-none"
                             >
-                              <Search className="h-3 w-3" />
-                              <span>धातु</span>
+                              <Search className="h-3.5 w-3.5" aria-hidden="true" />
+                              <span lang="hi" className="font-devanagari">धातु</span>
                             </button>
                           </div>
                         )}
                       </div>
-                      <p className={`mt-1 text-sm text-dharma-text ${latinLeading}`}>{g.meaning}</p>
+                      <p className={`mt-1 text-subhead text-label-primary ${latinLeading}`}>{g.meaning}</p>
                     </div>
                   </li>
                 );
@@ -690,14 +703,17 @@ export function ReaderLayers({
             content: (
               <div className="space-y-4">
                 {showMarma && insight?.marma && (
-                  <figure className="border-l-4 border-saffron-500 pl-4 dark:border-saffron-400" data-testid="reader-marma">
-                    <figcaption className="mb-1 flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-saffron-800 dark:text-saffron-300">
-                      <span lang="hi">मर्म</span>
+                  <figure
+                    className="rounded-field border border-tint/25 border-l-4 border-l-tint bg-tint-fill/35 px-4 py-3"
+                    data-testid="reader-marma"
+                  >
+                    <figcaption className="mb-1.5 flex flex-wrap items-center gap-2 text-footnote font-bold text-tint">
+                      <span lang="hi" className="font-devanagari">मर्म</span>
                       <span aria-hidden="true">·</span>
-                      <span lang="en">The Core Shift</span>
-                      <span className="normal-case tracking-normal text-dharma-muted">· Editorial, not scripture</span>
+                      <span lang="en" className="uppercase tracking-wider">The Core Shift</span>
+                      <span className="font-normal text-label-secondary">· Editorial, not scripture</span>
                     </figcaption>
-                    <blockquote lang="en" className="font-serif text-lg font-semibold leading-snug text-dharma-text sm:text-xl">
+                    <blockquote lang="en" className="font-serif text-lg font-semibold leading-snug text-label-primary sm:text-xl">
                       {insight.marma}
                     </blockquote>
                   </figure>
@@ -775,7 +791,7 @@ export function ReaderLayers({
                     >
                       {verse.research}
                     </p>
-                    <p className="mt-3 text-xs text-dharma-muted">
+                    <p className="mt-3 text-footnote text-label-tertiary">
                       A modern parallel offered for reflection. It is not part of the scripture, and it has not been checked against the original
                       sources it may allude to.
                     </p>

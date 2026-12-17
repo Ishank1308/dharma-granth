@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import Link from '@/app/components/SiteLink';
+import { JsonLd } from '@/app/components/JsonLd';
+import { webPageLd } from '@/lib/jsonld';
 import { Suspense } from 'react';
 import { readHref } from '@/lib/verse-paths';
 import { FEATURED_SEEDS } from './network-seeds';
@@ -26,9 +28,18 @@ export const metadata: Metadata = {
   alternates: { canonical: '/network/' },
 };
 
+const NETWORK_JSON_LD = webPageLd({
+  path: '/network/',
+  crumbName: 'Verse Relationship Graph',
+  name: 'Verse Relationship Graph · श्लोक संबंध जाल',
+  description:
+    'Explore cross-scriptural echoes across the Bhagavad Gita, Upanishads, Vedas, and Epics through verified supporting verses and concept links.',
+});
+
 export default function VerseNetworkPage() {
   return (
     <main id="main" className="min-h-screen pb-16 pt-4">
+      <JsonLd data={NETWORK_JSON_LD} />
       <Suspense
         fallback={
           <div className="mx-auto max-w-wide px-4 py-8 sm:px-6 space-y-8">

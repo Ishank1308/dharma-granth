@@ -123,9 +123,26 @@ export function PracticeOpening({ active }: { active: (id: TodayPracticeId) => b
         <div
           ref={tile}
           className="apple-card bento-tile bento-lead"
-          style={{ '--chip': '#c2410c', '--bento-lead-min': '19.5rem' } as CSSProperties}
+          style={{ '--chip': 'var(--hue-saffron)', '--bento-lead-min': '19.5rem' } as CSSProperties}
         >
-          <p className="bento-kicker"><Bi en="Today" hi="आज" /></p>
+          <div className="flex items-center justify-between gap-2">
+            <p className="bento-kicker"><Bi en="Today" hi="आज" /></p>
+            {rows.length > 0 && (
+              <span
+                aria-hidden={!today}
+                className={`glass-pill inline-flex items-center gap-1.5 rounded-pill border px-2.5 py-0.5 text-footnote font-medium tabular-nums transition-opacity duration-fast motion-reduce:transition-none ${
+                  today ? 'opacity-100' : 'opacity-0'
+                } ${
+                  doneCount === rows.length && today
+                    ? 'border-dharma-success/35 text-dharma-success'
+                    : 'border-separator/70 text-label-secondary'
+                }`}
+              >
+                <span className="h-1.5 w-1.5 rounded-pill bg-current" aria-hidden="true" />
+                <span>{today ? `${doneCount}/${rows.length}` : '0/0'}</span>
+              </span>
+            )}
+          </div>
           <h2 id="practice-today-heading" className="text-title-2 font-semibold leading-tight text-dharma-text">
             <span data-bi="en">Today&rsquo;s sadhana</span>{' '}
             <span lang="hi" data-bi="hi" data-bi-lead className="mt-1 block font-devanagari text-title-3 font-normal text-dharma-muted">आज की साधना</span>
@@ -143,7 +160,15 @@ export function PracticeOpening({ active }: { active: (id: TodayPracticeId) => b
                         <span lang="hi" data-bi="hi" className="font-devanagari text-dharma-muted">{p.hi}</span>
                       </span>
                       <span className="bento-row-state" data-practice-state={p.id}>
-                        {state ? <span>{state}<span className="sr-only"> today</span></span> : today ? <span>Not yet<span className="sr-only"> today</span></span> : null}
+                        {state ? (
+                          <span className="glass-pill inline-flex items-center rounded-pill border border-tint/30 px-2.5 py-0.5 font-medium text-label-primary">
+                            {state}<span className="sr-only"> today</span>
+                          </span>
+                        ) : today ? (
+                          <span className="inline-flex items-center rounded-pill border border-transparent px-2.5 py-0.5 text-label-tertiary">
+                            Not yet<span className="sr-only"> today</span>
+                          </span>
+                        ) : null}
                       </span>
                     </a>
                   </li>
@@ -155,14 +180,20 @@ export function PracticeOpening({ active }: { active: (id: TodayPracticeId) => b
               <a href="#practice-tools-heading" className="bento-aside">Choose the practices to keep active&nbsp;<span aria-hidden="true">›</span></a>
             </p>
           )}
-          <p className="mt-auto min-h-[1.25rem] text-footnote text-dharma-muted">
+          <p className="mt-auto min-h-[1.25rem] border-t border-separator/60 pt-2.5 text-footnote text-dharma-muted">
             {today && rows.length > 0 && (
               doneCount === 0 ? (
                 <span>Begin with any one. Five quiet minutes count.</span>
               ) : doneCount === rows.length ? (
-                <span><span>Complete for today.</span> <span lang="hi" className="font-devanagari">आज की साधना पूर्ण।</span></span>
+                <span>
+                  <span data-bi="en">Complete for today.</span>{' '}
+                  <span lang="hi" data-bi="hi" className="font-devanagari">आज की साधना पूर्ण।</span>
+                </span>
               ) : (
-                <span><span>Well begun.</span> <span lang="hi" className="font-devanagari">शुभारम्भ।</span></span>
+                <span>
+                  <span data-bi="en">Well begun.</span>{' '}
+                  <span lang="hi" data-bi="hi" className="font-devanagari">शुभारम्भ।</span>
+                </span>
               )
             )}
           </p>
@@ -180,13 +211,13 @@ export function PracticeOpening({ active }: { active: (id: TodayPracticeId) => b
             ) : (
               <SavedStack count={today?.saved ?? 0} />
             )}
-            <span className="mt-auto min-w-0 pt-2 text-subhead font-semibold tracking-[-0.01em] text-dharma-text leading-tight sm:text-body">
+            <span className="mt-auto min-w-0 pt-2 text-subhead font-semibold leading-tight text-dharma-text sm:text-body">
               <span data-bi="en" className="block">{en}</span>{' '}
-              <span lang="hi" data-bi="hi" data-bi-lead className="block font-devanagari text-footnote font-normal text-dharma-muted">{hi}</span>
-              {sub && <>{' '}<span className="mt-1 block text-sm leading-snug text-dharma-muted">{sub}</span></>}
+              <span lang="hi" data-bi="hi" data-bi-lead className="mt-0.5 block font-devanagari text-footnote font-normal text-dharma-muted">{hi}</span>
+              {sub && <>{' '}<span className="mt-1 block text-footnote leading-snug text-dharma-muted">{sub}</span></>}
               {/* Every tile keeps this line so their titles sit at the same height; only Saved verses fills it. */}
               {href === '/practice/bookmarks/' ? (
-                <>{' '}<span className="mt-1 block min-h-[1.125rem] text-footnote tabular-nums text-dharma-muted" data-saved-count>{today && today.saved > 0 ? `${today.saved} saved` : ''}</span></>
+                <>{' '}<span className="mt-1 block min-h-[1.125rem] text-footnote tabular-nums text-label-secondary" data-saved-count>{today && today.saved > 0 ? `${today.saved} saved` : ''}</span></>
               ) : !sub ? <span className="mt-1 block min-h-[1.125rem]" aria-hidden="true" /> : null}
             </span>
           </Link>
@@ -204,13 +235,13 @@ function SankalpaStrip({ chapters, active }: { chapters: number[]; active: boole
   const read = new Set(chapters);
   return (
     <span className="pointer-events-none absolute right-4 top-4 flex flex-col items-end gap-1.5">
-      <span aria-hidden="true" className="grid grid-cols-9 gap-1">
+      <span aria-hidden="true" className="grid grid-cols-9 gap-1 rounded-field border border-separator/70 bg-surface-raised/70 p-1.5 shadow-hairline">
         {Array.from({ length: 18 }, (_, i) => {
           const filled = read.has(i + 1);
           return (
             <span
               key={i}
-              className={`h-2.5 w-2.5 rounded-sm transition-colors duration-standard ease-standard ${
+              className={`h-2.5 w-2.5 rounded-sm transition-colors duration-standard ease-standard motion-reduce:transition-none ${
                 filled ? 'bg-dharma-saffron' : active ? 'bg-dharma-text/10' : 'border border-dharma-text/15'
               }`}
               style={filled ? { transitionDelay: `${i * 20}ms` } : undefined}
@@ -218,14 +249,14 @@ function SankalpaStrip({ chapters, active }: { chapters: number[]; active: boole
           );
         })}
       </span>
-      <span className="text-caption-2 tabular-nums text-dharma-muted">
+      <span className="glass-pill inline-flex items-center rounded-pill border border-separator/70 px-2 py-0.5 text-footnote font-medium tabular-nums text-label-secondary">
         {active ? (
           <>
             <span aria-hidden="true">{read.size}/18</span>
             <span className="sr-only">{`${read.size} of 18 chapters read in this cycle`}</span>
           </>
         ) : (
-          <span aria-hidden="true">18 अध्याय</span>
+          <span lang="hi" aria-hidden="true" className="font-devanagari">18 अध्याय</span>
         )}
       </span>
     </span>
@@ -236,15 +267,15 @@ function SankalpaStrip({ chapters, active }: { chapters: number[]; active: boole
  *  Once a verse is saved, the top card takes a saffron edge. */
 function SavedStack({ count }: { count: number }) {
   const base =
-    'absolute inset-0 rounded-lg border border-dharma-border/80 bg-dharma-card shadow-xs transition-transform duration-standard ease-out-soft motion-reduce:transition-none';
+    'absolute inset-0 rounded-control border border-separator-strong/80 bg-surface-raised/90 shadow-hairline transition-transform duration-standard ease-out-soft motion-reduce:transform-none motion-reduce:transition-none';
   return (
     <span aria-hidden="true" className="pointer-events-none absolute right-5 top-4 h-12 w-10">
       <span className={`${base} rotate-[-10deg] opacity-60 group-hover:-translate-x-1.5 group-hover:rotate-[-16deg]`} />
       <span className={`${base} rotate-[6deg] opacity-80 group-hover:translate-x-1.5 group-hover:rotate-[12deg]`} />
-      <span className={`${base} flex flex-col items-center justify-center gap-1 group-hover:-translate-y-1 ${count > 0 ? 'border-saffron-500/40' : ''}`}>
-        <span lang="sa" className="font-devanagari text-xs leading-none text-dharma-saffron">॥</span>
-        <span className="h-0.5 w-5 rounded-full bg-dharma-text/10" />
-        <span className="h-0.5 w-3.5 rounded-full bg-dharma-text/10" />
+      <span className={`${base} flex flex-col items-center justify-center gap-1 group-hover:-translate-y-1 ${count > 0 ? 'border-tint/45' : ''}`}>
+        <span lang="sa" className="font-devanagari text-footnote leading-none text-dharma-saffron">॥</span>
+        <span className="h-0.5 w-5 rounded-pill bg-dharma-text/10" />
+        <span className="h-0.5 w-3.5 rounded-pill bg-dharma-text/10" />
       </span>
     </span>
   );

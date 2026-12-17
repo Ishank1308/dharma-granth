@@ -3,6 +3,8 @@ import { DEFAULT_OG_IMAGE } from '@/lib/og';
 import Link from '@/app/components/SiteLink';
 import { PageHeader, SectionTitle } from '@/app/components/apple/PageHeader';
 import { PageCover } from '@/app/components/PagePhoto';
+import { JsonLd } from '@/app/components/JsonLd';
+import { collectionPageLd } from '@/lib/jsonld';
 import { ACADEMY_COURSES, ACADEMY_LEVELS, ACADEMY_ORDERS } from '@/data/academy-index';
 
 export const metadata: Metadata = {
@@ -33,9 +35,26 @@ function AcademyRow({ href, hi, en }: { href: string; hi: string; en: string }) 
   );
 }
 
+const ACADEMY_JSON_LD = collectionPageLd({
+  path: '/learn/academy/',
+  parentCrumbs: [{ name: 'Learn', path: '/learn/' }],
+  crumbName: 'Dharma Academy',
+  name: 'धर्म अकादमी · Dharma Academy',
+  description:
+    'Existing courses grouped by level. Karma Yoga and Meditation are reading orders, not separate courses.',
+  items: ACADEMY_COURSES.map((c) => ({
+    id: c.id,
+    name: c.titleEn,
+    alt: c.titleHi,
+    path: `/learn/${c.id}/`,
+    type: 'Thing',
+  })),
+});
+
 export default function AcademyPage() {
   return (
     <main id="main" className="pb-section">
+      <JsonLd data={ACADEMY_JSON_LD} />
       <PageHeader
         eyebrow="Learn"
         eyebrowHi="सीखें"

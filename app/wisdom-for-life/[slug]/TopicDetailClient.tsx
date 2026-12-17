@@ -467,7 +467,7 @@ export function TopicDetailClient({
                     <>
                   <div className="rounded-2xl border border-amber-200/90 bg-gradient-to-r from-amber-50/95 via-orange-50/70 to-amber-50/95 p-5 dark:border-amber-900/50 dark:from-amber-950/40 dark:via-orange-950/20 dark:to-amber-950/40 shadow-2xs">
                     <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
-                      <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-amber-800 dark:text-amber-300">
+                      <p className="flex items-center gap-1.5 text-caption-2 font-bold uppercase tracking-widest text-amber-800 dark:text-amber-300">
                         <Sparkles className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" aria-hidden="true" />
                         मर्म · In One Breath
                       </p>
@@ -476,7 +476,7 @@ export function TopicDetailClient({
                           <span
                             key={m.id}
                             title={m.descriptionEn}
-                            className="inline-flex items-center gap-1 rounded-full border border-amber-300/70 bg-white/80 px-2.5 py-0.5 text-[11px] font-medium text-amber-950 dark:border-amber-800/60 dark:bg-amber-900/40 dark:text-amber-200"
+                            className="inline-flex items-center gap-1 rounded-full border border-amber-300/70 bg-white/80 px-2.5 py-0.5 text-caption-2 font-medium text-amber-950 dark:border-amber-800/60 dark:bg-amber-900/40 dark:text-amber-200"
                           >
                             <span>{m.emoji}</span>
                             <span>{m.labelHi}</span>
@@ -493,7 +493,7 @@ export function TopicDetailClient({
                       </p>
                     )}
                   </div>
-                    <p className="mt-1.5 text-[10px] font-semibold uppercase tracking-wider text-dharma-muted">{literaryMeta.editorialLabel} · {literaryMeta.editorialStatus}</p>
+                    <p className="mt-1.5 text-2xs font-semibold uppercase tracking-wider text-dharma-muted">{literaryMeta.editorialLabel} · {literaryMeta.editorialStatus}</p>
                     </>
                   )}
 
@@ -503,31 +503,31 @@ export function TopicDetailClient({
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-1">
                     {/* Misreading Box */}
                     <div className="rounded-2xl border border-rose-200/80 bg-rose-50/60 p-4 dark:border-rose-900/40 dark:bg-rose-950/20 shadow-2xs">
-                      <p className="text-[11px] font-bold text-rose-800 dark:text-rose-300 uppercase tracking-wider flex items-center gap-1.5 mb-1.5">
+                      <p className="text-caption-2 font-bold text-rose-800 dark:text-rose-300 uppercase tracking-wider flex items-center gap-1.5 mb-1.5">
                         <span>❌</span> सामान्य भ्रम (What It Does NOT Mean)
                       </p>
                       <p lang="hi" className="font-devanagari text-xs sm:text-sm text-rose-950 dark:text-rose-100 leading-relaxed">
                         {literaryMeta.misreadingHi}
                       </p>
-                      <p className="text-[11px] text-rose-800/80 dark:text-rose-300/70 italic mt-1 font-serif">
+                      <p className="text-caption-2 text-rose-800/80 dark:text-rose-300/70 italic mt-1 font-serif">
                         &ldquo;{literaryMeta.misreadingEn}&rdquo;
                       </p>
                     </div>
 
                     {/* Deeper Truth Box */}
                     <div className="rounded-2xl border border-emerald-200/80 bg-emerald-50/60 p-4 dark:border-emerald-900/40 dark:bg-emerald-950/20 shadow-2xs">
-                      <p className="text-[11px] font-bold text-emerald-800 dark:text-emerald-300 uppercase tracking-wider flex items-center gap-1.5 mb-1.5">
+                      <p className="text-caption-2 font-bold text-emerald-800 dark:text-emerald-300 uppercase tracking-wider flex items-center gap-1.5 mb-1.5">
                         <span>✓</span> वास्तविक दृष्टि (The Deeper Truth)
                       </p>
                       <p lang="hi" className="font-devanagari text-xs sm:text-sm text-emerald-950 dark:text-emerald-100 leading-relaxed font-medium">
                         {literaryMeta.deeperTruthHi}
                       </p>
-                      <p className="text-[11px] text-emerald-800/80 dark:text-emerald-300/70 mt-1 font-serif">
+                      <p className="text-caption-2 text-emerald-800/80 dark:text-emerald-300/70 mt-1 font-serif">
                         {literaryMeta.deeperTruthEn}
                       </p>
                     </div>
                   </div>
-                    <p className="mt-1.5 text-[10px] font-semibold uppercase tracking-wider text-dharma-muted">{literaryMeta.editorialLabel} · {literaryMeta.editorialStatus}</p>
+                    <p className="mt-1.5 text-2xs font-semibold uppercase tracking-wider text-dharma-muted">{literaryMeta.editorialLabel} · {literaryMeta.editorialStatus}</p>
                     </>
                   )}
                 </div>
@@ -738,7 +738,7 @@ export function TopicDetailClient({
           <div className="overflow-x-auto">
             <table className="w-full text-xs sm:text-sm text-left">
               <thead>
-                <tr className="border-b border-dharma-border text-dharma-muted uppercase tracking-wider text-[11px]">
+                <tr className="border-b border-dharma-border text-dharma-muted uppercase tracking-wider text-caption-2">
                   <th className="py-2.5 pr-4">Text</th>
                   <th className="py-2.5 px-4">Where cited</th>
                 </tr>
@@ -839,7 +839,7 @@ export function TopicDetailClient({
             >
               <ArrowLeft className="w-5 h-5 text-dharma-muted group-hover:text-saffron-600 transition group-hover:-translate-x-1" />
               <div>
-                <span className="text-[11px] uppercase tracking-wider font-bold text-dharma-muted block">
+                <span className="text-caption-2 uppercase tracking-wider font-bold text-dharma-muted block">
                   Previous Topic
                 </span>
                 <span className="text-base font-serif font-bold text-dharma-text group-hover:text-saffron-700 transition">
@@ -860,7 +860,7 @@ export function TopicDetailClient({
               className="apple-card p-5 rounded-2xl border hover:border-saffron-300 transition text-right flex items-center justify-end gap-4 group"
             >
               <div>
-                <span className="text-[11px] uppercase tracking-wider font-bold text-dharma-muted block">
+                <span className="text-caption-2 uppercase tracking-wider font-bold text-dharma-muted block">
                   Next Topic
                 </span>
                 <span className="text-base font-serif font-bold text-dharma-text group-hover:text-saffron-700 transition">

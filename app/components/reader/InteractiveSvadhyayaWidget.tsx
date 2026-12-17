@@ -363,7 +363,7 @@ export function InteractiveSvadhyayaWidget({
       <div className="flex items-start justify-between gap-3 border-b border-dharma-border/70 pb-3.5">
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-dharma-muted">
-            <span className="inline-flex items-center gap-1 rounded-full border border-saffron-500/35 bg-saffron-500/10 px-2.5 py-0.5 text-[11px] font-bold text-saffron-800 dark:text-saffron-300">
+            <span className="inline-flex items-center gap-1 rounded-full border border-saffron-500/35 bg-saffron-500/10 px-2.5 py-0.5 text-caption-2 font-bold text-saffron-800 dark:text-saffron-300">
               <Sparkles className="h-3 w-3" aria-hidden="true" />
               <Bi hi="स्वाध्याय पथ" en="Guided Svadhyaya" />
             </span>
@@ -441,7 +441,7 @@ export function InteractiveSvadhyayaWidget({
           </button>
 
           <div className="min-w-0 flex-1 space-y-1">
-            <div className="flex items-center justify-between text-[11px] font-semibold text-dharma-muted">
+            <div className="flex items-center justify-between text-caption-2 font-semibold text-dharma-muted">
               <span>
                 <Bi hi={STAGES[stage].hi} en={STAGES[stage].en} />
               </span>
@@ -494,7 +494,7 @@ export function InteractiveSvadhyayaWidget({
               {sLines.length > 0 ? (
                 <p
                   lang="sa"
-                  className="font-devanagari text-[clamp(1.2rem,calc(0.98rem+1.3vw),1.65rem)] font-semibold leading-[2.05] text-dharma-text"
+                  className="font-devanagari text-title-3 sm:text-title-2 font-semibold leading-[2.05] text-dharma-text"
                 >
                   {sLines.map((line, i) => (
                     <span key={i} className="block">
@@ -607,7 +607,7 @@ export function InteractiveSvadhyayaWidget({
                           {activeLex?.termIast || activeGloss.pada}
                         </span>
                         {activeLex?.rootDhatu && (
-                          <span className="rounded-full border border-dharma-border bg-dharma-bg px-2.5 py-0.5 text-[11px] font-semibold text-dharma-muted">
+                          <span className="rounded-full border border-dharma-border bg-dharma-bg px-2.5 py-0.5 text-caption-2 font-semibold text-dharma-muted">
                             धातु: {activeLex.rootDhatu}
                             {activeLex.grammarCategory ? ` · ${activeLex.grammarCategory}` : ''}
                           </span>
@@ -750,7 +750,7 @@ export function InteractiveSvadhyayaWidget({
                       className={`whitespace-pre-line font-devanagari text-dharma-text ${
                         effectiveLens === 'hi'
                           ? 'text-base leading-[2.1] sm:text-lg'
-                          : 'text-[0.98rem] leading-[2.0] sm:text-base'
+                          : 'text-subhead leading-[2.0] sm:text-base'
                       }`}
                     >
                       {cleanVerseField(verse.hindi)}
@@ -777,7 +777,7 @@ export function InteractiveSvadhyayaWidget({
                       className={`whitespace-pre-line font-serif text-dharma-text ${
                         effectiveLens === 'en'
                           ? 'text-base leading-relaxed sm:text-lg'
-                          : 'text-[0.98rem] leading-relaxed sm:text-base'
+                          : 'text-subhead leading-relaxed sm:text-base'
                       }`}
                     >
                       {cleanVerseField(verse.translation)}
@@ -907,7 +907,7 @@ export function InteractiveSvadhyayaWidget({
                         onClick={() => setActivePillarIdx(idx)}
                         className={pillBtn(active)}
                       >
-                        <span className="font-mono text-[11px] font-bold tabular-nums">
+                        <span className="font-mono text-caption-2 font-bold tabular-nums">
                           {pillar.num}
                         </span>
                         <Bi hi={pillar.hi} en={pillar.en} />
@@ -937,8 +937,8 @@ export function InteractiveSvadhyayaWidget({
                       lang={pillars[safePillarIdx].isHindi ? 'hi' : 'en'}
                       className={`whitespace-pre-line text-dharma-text ${
                         pillars[safePillarIdx].isHindi
-                          ? 'font-devanagari text-[0.98rem] leading-[2.0] sm:text-base'
-                          : 'font-serif text-[0.98rem] leading-relaxed sm:text-base'
+                          ? 'font-devanagari text-subhead leading-[2.0] sm:text-base'
+                          : 'font-serif text-subhead leading-relaxed sm:text-base'
                       }`}
                     >
                       {pillars[safePillarIdx].body}
@@ -984,8 +984,8 @@ export function InteractiveSvadhyayaWidget({
                       lang={pillar.isHindi ? 'hi' : 'en'}
                       className={`whitespace-pre-line text-dharma-text ${
                         pillar.isHindi
-                          ? 'font-devanagari text-[0.98rem] leading-[2.0] sm:text-base'
-                          : 'font-serif text-[0.98rem] leading-relaxed sm:text-base'
+                          ? 'font-devanagari text-subhead leading-[2.0] sm:text-base'
+                          : 'font-serif text-subhead leading-relaxed sm:text-base'
                       }`}
                     >
                       {pillar.body}
@@ -1007,7 +1007,7 @@ export function InteractiveSvadhyayaWidget({
                   en="Editorial Application · Not Scripture"
                 />
               </span>
-              <span className="text-[11px]">
+              <span className="text-caption-2">
                 <Bi
                   hi="केवल आपके उपकरण पर सुरक्षित"
                   en="Saved on this device only"
@@ -1099,7 +1099,7 @@ export function InteractiveSvadhyayaWidget({
                         className="text-saffron-600 dark:text-saffron-400 motion-safe:transition-[stroke-dashoffset] motion-safe:duration-standard motion-reduce:transition-none"
                       />
                     </svg>
-                    <span className="absolute font-mono text-[11px] font-bold tabular-nums text-dharma-text">
+                    <span className="absolute font-mono text-caption-2 font-bold tabular-nums text-dharma-text">
                       {checkCount}/{checkTotal}
                     </span>
                   </div>
@@ -1164,7 +1164,7 @@ export function InteractiveSvadhyayaWidget({
                     &ldquo;{toAsciiDigits(reflectionQuestion)}&rdquo;
                   </blockquote>
                   {isEditorialFallbackQuestion && (
-                    <p className="text-[11px] text-dharma-muted">
+                    <p className="text-caption-2 text-dharma-muted">
                       <Bi
                         hi="स्वाध्याय हेतु संपादकीय चिंतन सूत्र"
                         en="Editorial contemplation prompt for personal inquiry"

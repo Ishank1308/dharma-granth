@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { DEFAULT_OG_IMAGE } from '@/lib/og';
+import { JsonLd } from '@/app/components/JsonLd';
+import { webPageLd } from '@/lib/jsonld';
 import Link from '@/app/components/SiteLink';
 import { timelines } from '@/data/timelines';
 import { StoryClient } from './StoryClient';
@@ -22,11 +24,21 @@ export const metadata: Metadata = {
   },
 };
 
+const STORY_JSON_LD = webPageLd({
+  path: '/story/',
+  crumbName: 'Visual Story Mode',
+  name: 'Visual Story Mode · कथा-दर्शन',
+  description:
+    'Follow the Ramayana and Mahabharata through characters, relationships, events, dialogue and decision points, each labelled by what it is.',
+});
+
 export default function StoryPage() {
   const narratives = timelines.filter((timeline) => timeline.type === 'narrative');
   return (
     // The list of whole stories comes after the page title (it used to sit above the h1).
-    <StoryClient>
+    <>
+      <JsonLd data={STORY_JSON_LD} />
+      <StoryClient>
       <section aria-labelledby="katha-kram" className="mt-8">
         <h2 id="katha-kram" className="font-serif text-2xl font-bold text-dharma-text">
           <span lang="hi" className="font-devanagari">कथा-क्रम</span>
@@ -53,6 +65,7 @@ export default function StoryPage() {
           })}
         </ul>
       </section>
-    </StoryClient>
+      </StoryClient>
+    </>
   );
 }

@@ -198,7 +198,7 @@ export function WisdomOperatingSystem() {
         >
           <HelpCircle className="w-4 h-4 text-amber-300" />
           <span>Ask a Question</span>
-          <span lang="hi" className="text-[11px] opacity-80">(प्रश्न)</span>
+          <span lang="hi" className="text-caption-2 opacity-80">(प्रश्न)</span>
         </button>
 
         <button
@@ -211,7 +211,7 @@ export function WisdomOperatingSystem() {
         >
           <Heart className="w-4 h-4 text-rose-300" />
           <span>Explore by Emotion</span>
-          <span lang="hi" className="text-[11px] opacity-80">(भाव)</span>
+          <span lang="hi" className="text-caption-2 opacity-80">(भाव)</span>
         </button>
 
         <button
@@ -224,7 +224,7 @@ export function WisdomOperatingSystem() {
         >
           <Sun className="w-4 h-4 text-amber-300" />
           <span>Daily Wisdom</span>
-          <span lang="hi" className="text-[11px] opacity-80">(आज का विचार)</span>
+          <span lang="hi" className="text-caption-2 opacity-80">(आज का विचार)</span>
         </button>
 
         <button
@@ -237,7 +237,7 @@ export function WisdomOperatingSystem() {
         >
           <Compass className="w-4 h-4 text-emerald-300" />
           <span>Wisdom Journeys</span>
-          <span lang="hi" className="text-[11px] opacity-80">(साधना पथ)</span>
+          <span lang="hi" className="text-caption-2 opacity-80">(साधना पथ)</span>
         </button>
 
         <button
@@ -250,7 +250,7 @@ export function WisdomOperatingSystem() {
         >
           <Layers className="w-4 h-4 text-indigo-300" />
           <span>Wellbeing Modes</span>
-          <span lang="hi" className="text-[11px] opacity-80">(उपराम)</span>
+          <span lang="hi" className="text-caption-2 opacity-80">(उपराम)</span>
         </button>
 
         <button
@@ -263,7 +263,7 @@ export function WisdomOperatingSystem() {
         >
           <Sparkles className="w-4 h-4 text-amber-400" />
           <span>Self-Study Ledger</span>
-          <span lang="hi" className="text-[11px] opacity-80">(स्वाध्याय)</span>
+          <span lang="hi" className="text-caption-2 opacity-80">(स्वाध्याय)</span>
         </button>
       </nav>
 
@@ -440,7 +440,7 @@ export function WisdomOperatingSystem() {
                     : 'border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 hover:border-rose-300'
                 }`}
               >
-                <span className="text-[10px] uppercase font-bold tracking-wider text-rose-600 dark:text-rose-400 block mb-1">
+                <span className="text-2xs uppercase font-bold tracking-wider text-rose-600 dark:text-rose-400 block mb-1">
                   {emo.sanskritTerm.split(' ')[0]}
                 </span>
                 <span className="text-sm font-serif font-bold block text-stone-900 dark:text-stone-100 mb-1">
@@ -777,7 +777,7 @@ export function WisdomOperatingSystem() {
                 <span className="text-3xl font-serif font-bold text-amber-600 dark:text-amber-400">
                   {analytics.studyHoursTotal}h {analytics.studyMinutesTotal}m
                 </span>
-                <span className="text-[11px] text-stone-400 block mt-1">Consciously confirmed</span>
+                <span className="text-caption-2 text-stone-400 block mt-1">Consciously confirmed</span>
               </div>
 
               <div className="p-5 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-center">
@@ -787,7 +787,7 @@ export function WisdomOperatingSystem() {
                 <span className="text-3xl font-serif font-bold text-stone-900 dark:text-stone-100">
                   {analytics.reflectionsWrittenCount}
                 </span>
-                <span className="text-[11px] text-stone-400 block mt-1">Private journal notes</span>
+                <span className="text-caption-2 text-stone-400 block mt-1">Private journal notes</span>
               </div>
 
               <div className="p-5 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-center">
@@ -797,7 +797,7 @@ export function WisdomOperatingSystem() {
                 <span className="text-3xl font-serif font-bold text-stone-900 dark:text-stone-100">
                   {analytics.questionsExploredCount}
                 </span>
-                <span className="text-[11px] text-stone-400 block mt-1">Existential inquiries</span>
+                <span className="text-caption-2 text-stone-400 block mt-1">Existential inquiries</span>
               </div>
 
               <div className="p-5 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-center">
@@ -807,7 +807,7 @@ export function WisdomOperatingSystem() {
                 <span className="text-3xl font-serif font-bold text-stone-900 dark:text-stone-100">
                   {analytics.emotionsExploredCount}
                 </span>
-                <span className="text-[11px] text-stone-400 block mt-1">Healing pauses taken</span>
+                <span className="text-caption-2 text-stone-400 block mt-1">Healing pauses taken</span>
               </div>
 
               <div className="p-5 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-center">
@@ -817,7 +817,7 @@ export function WisdomOperatingSystem() {
                 <span className="text-3xl font-serif font-bold text-stone-900 dark:text-stone-100">
                   {analytics.activeReadingDaysCount} / 28
                 </span>
-                <span className="text-[11px] text-stone-400 block mt-1">Non-consecutive rhythm</span>
+                <span className="text-caption-2 text-stone-400 block mt-1">Non-consecutive rhythm</span>
               </div>
 
               <div className="p-5 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-center">
@@ -827,7 +827,7 @@ export function WisdomOperatingSystem() {
                 <span className="text-3xl font-serif font-bold text-stone-900 dark:text-stone-100">
                   {analytics.wisdomSessionsCompletedCount}
                 </span>
-                <span className="text-[11px] text-stone-400 block mt-1">Timed sacred immersions</span>
+                <span className="text-caption-2 text-stone-400 block mt-1">Timed sacred immersions</span>
               </div>
             </div>
           )}

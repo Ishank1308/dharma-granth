@@ -238,7 +238,7 @@ export function SvadhyayaSplitDrawer({
             </span>
             <div>
               <h2 className="text-sm font-bold text-dharma-text leading-tight">स्वाध्याय संदंशिका</h2>
-              <p className="text-[10px] text-dharma-muted">Svādhyāya Deep Study Workbench</p>
+              <p className="text-2xs text-dharma-muted">Svādhyāya Deep Study Workbench</p>
             </div>
           </div>
           <button
@@ -339,19 +339,19 @@ export function SvadhyayaSplitDrawer({
                       {activeConceptData.titleEn}
                     </p>
                     <div className="rounded-lg bg-dharma-card/70 p-2.5 border border-saffron-100 dark:border-saffron-900/30 text-xs space-y-1.5">
-                      <p className="text-dharma-text font-serif italic text-[11px] text-dharma-muted">
+                      <p className="text-dharma-text font-serif italic text-caption-2 text-dharma-muted">
                         व्युत्पत्ति: {activeConceptData.etymology}
                       </p>
                       <p className="text-dharma-text leading-relaxed font-devanagari">
                         {activeConceptData.briefDefinitionHi}
                       </p>
-                      <p className="text-dharma-muted leading-relaxed text-[11px]">
+                      <p className="text-dharma-muted leading-relaxed text-caption-2">
                         {activeConceptData.briefDefinitionEn}
                       </p>
                     </div>
 
                     {/* Category Distribution Pills */}
-                    <div className="mt-3 pt-2 border-t border-saffron-200/50 flex flex-wrap gap-1.5 text-[10px]">
+                    <div className="mt-3 pt-2 border-t border-saffron-200/50 flex flex-wrap gap-1.5 text-2xs">
                       <span className="rounded-md bg-amber-100/80 px-2 py-0.5 font-semibold text-amber-900 dark:bg-amber-950/50 dark:text-amber-200">
                         वेद: {activeConceptData.categoryCounts.veda}
                       </span>
@@ -400,11 +400,11 @@ export function SvadhyayaSplitDrawer({
                             {cv.sanskrit}
                           </p>
                           {cv.hindi && (
-                            <p className="font-devanagari text-[11px] text-dharma-muted leading-relaxed mb-1">
+                            <p className="font-devanagari text-caption-2 text-dharma-muted leading-relaxed mb-1">
                               {cv.hindi}
                             </p>
                           )}
-                          <p className="text-[10px] text-saffron-700/90 dark:text-saffron-400 font-medium italic">
+                          <p className="text-2xs text-saffron-700/90 dark:text-saffron-400 font-medium italic">
                             संदर्भ: {cv.contextHi}
                           </p>
                         </div>
@@ -436,7 +436,7 @@ export function SvadhyayaSplitDrawer({
                         <Layers className="h-3.5 w-3.5" />
                         समानांतर शास्त्र संदर्भ
                       </span>
-                      <span className="rounded-md bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-900 dark:bg-emerald-900/50 dark:text-emerald-200">
+                      <span className="rounded-md bg-emerald-100 px-2 py-0.5 text-2xs font-bold text-emerald-900 dark:bg-emerald-900/50 dark:text-emerald-200">
                         {parallelVerse.scriptureTitle} {parallelVerse.chapter}.{parallelVerse.verseNum}
                       </span>
                     </div>
@@ -459,7 +459,7 @@ export function SvadhyayaSplitDrawer({
                     )}
 
                     {parallelVerse.relationNoteHi && (
-                      <p className="text-[11px] text-emerald-800 dark:text-emerald-300 italic">
+                      <p className="text-caption-2 text-emerald-800 dark:text-emerald-300 italic">
                         साम्य: {parallelVerse.relationNoteHi}
                       </p>
                     )}
@@ -469,7 +469,7 @@ export function SvadhyayaSplitDrawer({
                 <div className="rounded-2xl border border-dashed border-dharma-border p-8 text-center text-xs text-dharma-muted space-y-2">
                   <BookOpen className="h-6 w-6 mx-auto text-dharma-muted/60" />
                   <p className="font-semibold text-dharma-text">कोई विशिष्ट समानांतर श्लोक चयनित नहीं है</p>
-                  <p className="text-[11px]">
+                  <p className="text-caption-2">
                     किसी भी श्लोक के समानांतर लिंक पर क्लिक करें ताकि उपनिषदों, गीता और वेदों के बीच दार्शनिक समानता की तुलना यहाँ की जा सके।
                   </p>
                 </div>
@@ -490,7 +490,7 @@ export function SvadhyayaSplitDrawer({
                   <FileText className="h-3.5 w-3.5" />
                   मनन एवं स्वाध्याय टिप्पणी
                 </p>
-                <p className="text-[11px] text-dharma-muted">
+                <p className="text-caption-2 text-dharma-muted">
                   {mananaContext ? (
                     <>
                       श्लोक: <span className="font-semibold text-indigo-700 dark:text-indigo-300">{mananaContext.scriptureTitle} {mananaContext.chapter}.{mananaContext.verseNum}</span>
@@ -503,7 +503,7 @@ export function SvadhyayaSplitDrawer({
 
               {/* Tag Selector */}
               <div>
-                <div className="text-[11px] font-semibold text-dharma-muted mb-1.5 flex items-center gap-1">
+                <div className="text-caption-2 font-semibold text-dharma-muted mb-1.5 flex items-center gap-1">
                   <Tag className="h-3 w-3" aria-hidden="true" /> <span lang="hi" className="font-devanagari">अध्ययन टैग चुनें:</span>
                 </div>
                 <div className="flex flex-wrap gap-1.5">
@@ -539,7 +539,7 @@ export function SvadhyayaSplitDrawer({
                   className="w-full rounded-xl border border-dharma-border bg-dharma-bg p-3 text-xs leading-relaxed text-dharma-text outline-none focus:border-indigo-400 focus:ring-1 focus:ring-indigo-400/20"
                 />
                 <div className="flex items-center justify-between">
-                  <span className="text-[10px] text-dharma-muted">
+                  <span className="text-2xs text-dharma-muted">
                     {noteContent.length} वर्ण · IndexedDB व स्थानीय रूप से सुरक्षित
                   </span>
                   <button
