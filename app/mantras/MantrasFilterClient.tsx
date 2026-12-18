@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import type { SacredMantra } from '@/data/mantras';
 import {
   Copy,
@@ -28,6 +28,14 @@ function preferredScrollBehavior(): ScrollBehavior {
   return window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
 }
 
+const CARD_HUES = [
+  'var(--hue-saffron)',
+  'var(--hue-gold)',
+  'var(--hue-lotus)',
+  'var(--hue-peacock)',
+  'var(--hue-indigo)',
+  'var(--hue-tulsi)',
+] as const;
 
 /** A text's verses: lines gathered up to each closing double danda (॥, or || in IAST). */
 function splitVerses(text: string, end: RegExp): string[] {
@@ -229,11 +237,11 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
 
   return (
     <div>
-      {/* Search + Category Filter Controls */}
-      <div className="mb-8 space-y-4">
+      {/* Search Filter Input */}
+      <div className="mb-6 space-y-4">
         <div className="relative max-w-xl mx-auto">
           <Search
-            className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-dharma-muted"
+            className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-label-tertiary"
             aria-hidden="true"
           />
           <input
@@ -242,24 +250,23 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
             onChange={(e) => setQuery(e.target.value)}
             placeholder="मन्त्र खोजें — गायत्री, महामृत्युंजय, शान्ति पाठ, हनुमान चालीसा…"
             aria-label="मन्त्र खोजें (Search sacred mantras)"
-            className="glass-pill focus-ring w-full min-h-[44px] rounded-2xl border pl-11 pr-11 py-2.5 text-sm text-dharma-text placeholder:text-dharma-muted transition-colors hover:border-saffron-500/50"
+            className="apple-field focus-ring !pl-11 !pr-11 text-subhead sm:text-body"
           />
           {query && (
             <button
               type="button"
               onClick={() => setQuery('')}
               aria-label="खोज साफ़ करें (Clear search)"
-              className="focus-ring absolute right-0.5 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full text-dharma-muted hover:bg-dharma-bg hover:text-dharma-text"
+              className="focus-ring chrome-press absolute right-0.5 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-pill text-label-secondary hover:bg-fill-tertiary hover:text-label-primary"
             >
               <X className="h-4 w-4" aria-hidden="true" />
             </button>
           )}
         </div>
-
       </div>
 
-        {/* Categories and the IAST switch stay in reach while a long list scrolls. */}
-        <div className="apple-bar sticky top-[52px] z-20 -mx-gutter mb-6 flex items-center gap-2 overflow-x-auto px-gutter py-2 no-scrollbar sm:flex-wrap sm:justify-center">
+      {/* Categories and the IAST switch stay in reach while a long list scrolls. */}
+      <div className="apple-bar sticky top-[52px] z-20 -mx-gutter mb-6 flex items-center gap-2 overflow-x-auto border-y border-separator px-gutter py-2.5 no-scrollbar sm:mx-0 sm:flex-wrap sm:justify-center sm:rounded-pill sm:border">
         <div
           className="flex shrink-0 items-center gap-2 sm:flex-wrap sm:justify-center"
           role="group"
@@ -273,37 +280,37 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
                 type="button"
                 aria-pressed={active}
                 onClick={() => setActiveCategory(tab.key)}
-                className={`focus-ring inline-flex min-h-[44px] items-center px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
+                className={
                   active
-                    ? 'bg-saffron-700 text-white shadow-sm hover:bg-saffron-800'
-                    : 'glass-pill border text-dharma-text hover:border-saffron-400'
-                }`}
+                    ? 'focus-ring apple-pill chrome-press min-h-tap shrink-0 px-4 py-2 text-footnote sm:text-subhead font-semibold'
+                    : 'focus-ring glass-pill chrome-press inline-flex min-h-tap shrink-0 items-center rounded-pill border px-4 py-2 text-footnote sm:text-subhead font-medium text-label-primary hover:border-tint/45 hover:text-tint'
+                }
               >
                 <span>
                   <span data-bi="en">{tab.en}</span>
                   <span data-bi="sep" aria-hidden="true"> · </span>
                   <span lang="hi" data-bi="hi" className="font-devanagari">{tab.hi}</span>
                 </span>
-                <span className="ml-1.5 tabular-nums">({tab.count})</span>
+                <span className="ml-1.5 tabular-nums opacity-85">({tab.count})</span>
               </button>
             );
           })}
         </div>
-          <button
-            type="button"
-            aria-pressed={showIast}
-            onClick={toggleIast}
-            className={`focus-ring inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-semibold transition-colors sm:text-sm ${
-              showIast
-                ? 'border-saffron-600 bg-saffron-500/10 text-saffron-800 dark:text-saffron-300'
-                : 'glass-pill text-dharma-muted hover:text-dharma-text'
-            }`}
-          >
-            <span data-bi="en">IAST</span>
-            <span data-bi="sep" aria-hidden="true"> · </span>
-            <span lang="hi" data-bi="hi" className="font-devanagari">लिप्यन्तरण</span>
-          </button>
-        </div>
+        <button
+          type="button"
+          aria-pressed={showIast}
+          onClick={toggleIast}
+          className={
+            showIast
+              ? 'focus-ring apple-pill apple-pill-tinted chrome-press min-h-tap shrink-0 px-3.5 py-2 text-footnote sm:text-subhead font-semibold'
+              : 'focus-ring glass-pill chrome-press inline-flex min-h-tap shrink-0 items-center gap-1.5 rounded-pill border px-3.5 py-2 text-footnote sm:text-subhead font-medium text-label-secondary hover:border-tint/45 hover:text-label-primary'
+          }
+        >
+          <span data-bi="en">IAST</span>
+          <span data-bi="sep" aria-hidden="true"> · </span>
+          <span lang="hi" data-bi="hi" className="font-devanagari">लिप्यन्तरण</span>
+        </button>
+      </div>
 
       <p className="sr-only" role="status" aria-live="polite" aria-atomic="true">
         {filtered.length} मन्त्र मिले।
@@ -316,11 +323,14 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
       />
 
       {filtered.length === 0 ? (
-        <div className="glass-card rounded-3xl border p-10 text-center space-y-3">
-          <p lang="hi" className="font-devanagari text-base font-semibold text-dharma-text">
+        <div
+          className="apple-card p-10 text-center space-y-3"
+          style={{ '--chip': 'var(--hue-saffron)' } as CSSProperties}
+        >
+          <p lang="hi" className="font-devanagari text-callout font-semibold text-label-primary">
             इस खोज से मेल खाता कोई मन्त्र नहीं मिला।
           </p>
-          <p className="text-xs text-dharma-muted">
+          <p className="text-subhead text-label-secondary">
             No mantras matched &ldquo;{query}&rdquo;. Try clearing the search or switching categories.
           </p>
           <button
@@ -329,7 +339,7 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
               setQuery('');
               setActiveCategory('all');
             }}
-            className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-saffron-700 px-4 py-2 text-xs font-semibold text-white transition hover:bg-saffron-800"
+            className="focus-ring apple-pill chrome-press min-h-tap px-4 py-2 text-footnote font-semibold"
           >
             <span data-bi="en">Show all mantras</span>
             <span data-bi="sep" aria-hidden="true">·</span>
@@ -338,7 +348,7 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
         </div>
       ) : (
         <div className="grid gap-6 sm:gap-8">
-          {filtered.map((m) => {
+          {filtered.map((m, idx) => {
             const whatsappText = `${m.titleHi} (${m.title})\n\n${m.sanskrit}\n\nभावार्थ: ${m.hindiMeaning}\n\nEnglish: ${m.englishMeaning}\n\nस्रोत: ${m.sourceCoordinates}\n${shareUrl(m)}`;
             const whatsappHref = `https://wa.me/?text=${encodeURIComponent(whatsappText)}`;
             const isCopied = copiedId === m.id;
@@ -373,57 +383,56 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
                 ref={(el) => {
                   cardRefs.current[m.slug] = el;
                 }}
-                className="apple-card scroll-mt-32 rounded-3xl border p-5 sm:p-8 transition-all duration-standard ease-standard hover:-translate-y-0.5 hover:border-saffron-500/40 hover:shadow-raised motion-reduce:hover:translate-y-0"
+                style={{ '--chip': CARD_HUES[idx % CARD_HUES.length] } as CSSProperties}
+                className="apple-card scroll-mt-32 p-5 sm:p-8"
               >
                 {/* Top row */}
-                <div className="flex flex-wrap items-start justify-between gap-3 border-b border-dharma-border/60 pb-3 mb-4">
+                <div className="flex flex-wrap items-start justify-between gap-3 border-b border-separator pb-3.5 mb-4">
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="inline-flex items-center gap-1 rounded-full border border-saffron-500/30 bg-saffron-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-saffron-800 dark:text-saffron-300">
+                      <span className="glass-pill inline-flex items-center gap-1 rounded-pill border px-3 py-0.5 text-footnote font-semibold text-tint">
                         <span data-bi="en">{m.categoryLabel}</span>
                         <span data-bi="sep" aria-hidden="true">·</span>
                         <span lang="hi" data-bi="hi" className="font-devanagari">{m.categoryLabelHi}</span>
                       </span>
-                      <span className="text-xs text-dharma-muted font-medium">
+                      <span className="text-footnote text-label-secondary font-medium">
                         {m.sourceCoordinates}
                       </span>
                     </div>
-                    <h2 id={headingId} className="mt-2 font-serif text-xl sm:text-2xl font-bold text-dharma-text">
+                    <h2 id={headingId} className="mt-2.5 text-title-2 font-semibold text-label-primary">
                       <button
                         type="button"
                         onClick={() => toggleExpanded(m.slug)}
                         aria-expanded={isExpanded}
                         aria-controls={detailId}
-                        className="focus-ring rounded-lg text-left hover:text-saffron-800 dark:hover:text-saffron-300 transition-colors"
+                        className="focus-ring rounded-control text-left transition-colors duration-fast hover:text-tint"
                       >
                         <span data-bi="en">{m.title}</span>
-                        <span data-bi="sep" aria-hidden="true"> (</span>
-                        <span lang="sa" data-bi="hi" data-bi-lead className="font-devanagari font-normal text-dharma-muted">
+                        <span data-bi="sep" aria-hidden="true"> · </span>
+                        <span lang="sa" data-bi="hi" data-bi-lead className="font-devanagari font-normal text-label-secondary">
                           {m.titleHi}
                         </span>
-                        <span data-bi="sep" aria-hidden="true">)</span>
                       </button>
                     </h2>
                   </div>
-
                 </div>
 
                 {/* Sanskrit Shloka */}
-                <div id={fullId} className="verse-leaf my-4 rounded-2xl border border-dharma-border bg-dharma-bg/70 p-4 sm:p-6 text-center">
+                <div id={fullId} className="verse-leaf my-4 rounded-card border border-separator bg-fill-quaternary p-4 sm:p-6 text-center">
                   {/* Whole verses only: a closed card stops at a verse boundary, never inside a shloka. */}
                   <p
                     lang="sa"
-                    className="shloka-text font-sanskrit text-lg sm:text-2xl font-normal leading-[1.9] text-dharma-text whitespace-pre-line"
+                    className="shloka-text font-sanskrit text-title-3 sm:text-title-2 font-normal leading-[var(--leading-devanagari)] text-label-primary whitespace-pre-line"
                   >
                     {sanskritShown}
                   </p>
                   {showIast && iastShown && (
-                    <p lang="sa-Latn" className="mt-2 font-serif text-xs sm:text-sm italic text-dharma-muted whitespace-pre-line">
+                    <p lang="sa-Latn" className="mt-2.5 font-serif text-subhead italic text-label-secondary whitespace-pre-line">
                       {iastShown}
                     </p>
                   )}
                   {versesNotShown > 0 && (
-                    <p className="mt-3 text-footnote text-dharma-muted">
+                    <p className="mt-3 text-footnote text-label-secondary">
                       <span data-bi="en">{versesNotShown} more {versesNotShown === 1 ? 'verse' : 'verses'}</span>
                       <span data-bi="sep" aria-hidden="true"> · </span>
                       <span lang="hi" data-bi="hi" className="font-devanagari">{versesNotShown} और श्लोक</span>
@@ -433,26 +442,26 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
 
                 {/* Meanings */}
                 <div className="space-y-3 my-4">
-                  <div className="rounded-xl border border-dharma-border/80 bg-dharma-bg/60 p-4">
-                    <span lang="hi" className="font-devanagari text-xs font-bold uppercase tracking-wider text-saffron-800 dark:text-saffron-300 block mb-1">
+                  <div className="rounded-field border border-separator bg-fill-quaternary p-4">
+                    <span lang="hi" className="font-devanagari text-footnote font-semibold text-tint block mb-1">
                       हिन्दी भावार्थ
                     </span>
-                    <p lang="hi" className={`whitespace-pre-line font-devanagari text-sm sm:text-base leading-relaxed text-dharma-text ${showAll ? '' : 'line-clamp-3'}`}>
+                    <p lang="hi" className={`whitespace-pre-line font-devanagari text-subhead sm:text-callout leading-relaxed text-label-primary ${showAll ? '' : 'line-clamp-3'}`}>
                       {m.hindiMeaning}
                     </p>
                   </div>
-                  <div className="rounded-xl border border-dharma-border/80 bg-dharma-bg/60 p-4">
-                    <span className="text-xs font-bold uppercase tracking-wider text-dharma-muted block mb-1">
+                  <div className="rounded-field border border-separator bg-fill-quaternary p-4">
+                    <span className="text-footnote font-semibold text-label-secondary block mb-1">
                       English Translation
                     </span>
-                    <p className={`whitespace-pre-line font-serif text-xs sm:text-sm italic leading-relaxed text-dharma-muted ${showAll ? '' : 'line-clamp-3'}`}>
+                    <p className={`whitespace-pre-line font-serif text-subhead sm:text-callout italic leading-relaxed text-label-secondary ${showAll ? '' : 'line-clamp-3'}`}>
                       {m.englishMeaning}
                     </p>
                   </div>
                   {previewOnly && (
                     <a
                       href={`/mantras/${m.slug}/`}
-                      className="focus-ring inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-xl border border-dharma-border bg-dharma-bg/60 px-4 py-2 text-xs font-semibold text-dharma-text transition-colors hover:border-saffron-500/50"
+                      className="focus-ring glass-pill chrome-press chevron-nudge inline-flex min-h-tap w-full items-center justify-center gap-1.5 rounded-field border px-4 py-2 text-footnote sm:text-subhead font-semibold text-label-primary hover:border-tint/45 hover:text-tint"
                     >
                       <span data-bi="en">{`Read all ${totalVerses} verses`}</span>
                       <span data-bi="sep" aria-hidden="true"> · </span>
@@ -465,7 +474,7 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
                       aria-expanded={isFull}
                       aria-controls={fullId}
                       onClick={() => toggleFull(m.slug)}
-                      className="focus-ring inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-xl border border-dharma-border bg-dharma-bg/60 px-4 py-2 text-xs font-semibold text-dharma-text transition-colors hover:border-saffron-500/50"
+                      className="focus-ring glass-pill chrome-press inline-flex min-h-tap w-full items-center justify-center gap-1.5 rounded-field border px-4 py-2 text-footnote sm:text-subhead font-semibold text-label-primary hover:border-tint/45 hover:text-tint"
                     >
                       <span data-bi="en">{isFull ? 'Show less' : hiddenVerses > 0 ? `Read all ${verses.length} verses` : 'Read the full meaning'}</span>
                       <span data-bi="sep" aria-hidden="true"> · </span>
@@ -476,74 +485,77 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
                 </div>
 
                 {/* Footer row — inline toggle (zero page redirection) */}
-                <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-dharma-border/60 text-xs text-dharma-muted">
+                <div className="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-separator text-footnote text-label-secondary">
                   <div className="flex flex-wrap items-center gap-3">
                     {m.rishi && (
                       <span>
-                        ऋषि: <strong className="text-dharma-text font-normal">{m.rishi}</strong>
+                        <span lang="hi" className="font-devanagari">ऋषि:</span>{' '}
+                        <strong lang="hi" className="font-devanagari text-label-primary font-normal">{m.rishi}</strong>
                       </span>
                     )}
                     {m.devata && (
                       <span>
-                        देवता: <strong className="text-dharma-text font-normal">{m.devata}</strong>
+                        <span lang="hi" className="font-devanagari">देवता:</span>{' '}
+                        <strong lang="hi" className="font-devanagari text-label-primary font-normal">{m.devata}</strong>
                       </span>
                     )}
                     {m.chhandas && (
                       <span>
-                        छन्द: <strong className="text-dharma-text font-normal">{m.chhandas}</strong>
+                        <span lang="hi" className="font-devanagari">छन्द:</span>{' '}
+                        <strong lang="hi" className="font-devanagari text-label-primary font-normal">{m.chhandas}</strong>
                       </span>
                     )}
                   </div>
 
                   <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto">
-                  <button
-                    ref={(el) => {
-                      toggleBtnRefs.current[m.slug] = el;
-                    }}
-                    type="button"
-                    aria-expanded={isExpanded}
-                    aria-controls={detailId}
-                    onClick={() => toggleExpanded(m.slug)}
-                    className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border border-saffron-500/35 bg-saffron-500/10 px-4 py-2 text-xs font-bold text-saffron-800 dark:text-saffron-300 transition hover:bg-saffron-500/15"
-                  >
-                    <span lang="en" data-bi="en">{isExpanded ? 'Hide Explanation' : 'Detailed Explanation'}</span>
-                    <span data-bi="sep" aria-hidden="true">·</span>
-                    <span lang="hi" data-bi="hi" className="font-devanagari">
-                      {isExpanded ? 'व्याख्या छिपाएँ' : 'पदच्छेद व विस्तृत व्याख्या देखें'}
-                    </span>
-                    {isExpanded ? (
-                      <ChevronUp className="h-4 w-4 shrink-0" aria-hidden="true" />
-                    ) : (
-                      <ChevronDown className="h-4 w-4 shrink-0" aria-hidden="true" />
-                    )}
-                  </button>
-                  <div className="ml-auto flex shrink-0 items-center gap-2">
                     <button
+                      ref={(el) => {
+                        toggleBtnRefs.current[m.slug] = el;
+                      }}
                       type="button"
-                      onClick={() => onCopy(m)}
-                      aria-label={`Copy ${m.title}`}
-                      className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-dharma-border bg-dharma-bg px-3.5 py-2 text-xs font-semibold text-dharma-text hover:border-saffron-500 transition"
+                      aria-expanded={isExpanded}
+                      aria-controls={detailId}
+                      onClick={() => toggleExpanded(m.slug)}
+                      className="focus-ring apple-pill apple-pill-tinted chrome-press min-h-tap px-4 py-2 text-footnote font-semibold"
                     >
-                      {isCopied ? <Check className="h-3.5 w-3.5 text-emerald-600" aria-hidden="true" /> : <Copy className="h-3.5 w-3.5" aria-hidden="true" />}
-                      <span className="sr-only sm:not-sr-only">{isCopied ? 'Copied' : 'Copy'}</span>
+                      <span lang="en" data-bi="en">{isExpanded ? 'Hide Explanation' : 'Detailed Explanation'}</span>
+                      <span data-bi="sep" aria-hidden="true">·</span>
+                      <span lang="hi" data-bi="hi" className="font-devanagari">
+                        {isExpanded ? 'व्याख्या छिपाएँ' : 'पदच्छेद व विस्तृत व्याख्या देखें'}
+                      </span>
+                      {isExpanded ? (
+                        <ChevronUp className="h-4 w-4 shrink-0" aria-hidden="true" />
+                      ) : (
+                        <ChevronDown className="h-4 w-4 shrink-0" aria-hidden="true" />
+                      )}
                     </button>
-                    <a
-                      href={whatsappHref}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`Share ${m.title} on WhatsApp`}
-                      className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-dharma-border bg-dharma-bg px-3.5 py-2 text-xs font-semibold text-emerald-800 dark:text-emerald-300 hover:border-emerald-500 transition"
-                    >
-                      <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span className="sr-only sm:not-sr-only">WhatsApp</span>
-                    </a>
-                    <MantraShareImageButton
-                      mantra={m}
-                      url={shareUrl(m)}
-                      compact
-                      className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-dharma-border bg-dharma-bg px-3.5 py-2 text-xs font-semibold text-dharma-text hover:border-saffron-500 transition"
-                    />
-                  </div>
+                    <div className="ml-auto flex shrink-0 items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => onCopy(m)}
+                        aria-label={`Copy ${m.title}`}
+                        className="focus-ring glass-pill chrome-press inline-flex min-h-tap items-center gap-1.5 rounded-pill border px-3.5 py-2 text-footnote font-semibold text-label-primary hover:border-tint/45 hover:text-tint"
+                      >
+                        {isCopied ? <Check className="h-3.5 w-3.5 text-dharma-success" aria-hidden="true" /> : <Copy className="h-3.5 w-3.5" aria-hidden="true" />}
+                        <span className="sr-only sm:not-sr-only">{isCopied ? 'Copied' : 'Copy'}</span>
+                      </button>
+                      <a
+                        href={whatsappHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Share ${m.title} on WhatsApp`}
+                        className="focus-ring glass-pill chrome-press inline-flex min-h-tap items-center gap-1.5 rounded-pill border px-3.5 py-2 text-footnote font-semibold text-dharma-success hover:border-dharma-success/50"
+                      >
+                        <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span className="sr-only sm:not-sr-only">WhatsApp</span>
+                      </a>
+                      <MantraShareImageButton
+                        mantra={m}
+                        url={shareUrl(m)}
+                        compact
+                        className="focus-ring glass-pill chrome-press inline-flex min-h-tap items-center gap-1.5 rounded-pill border px-3.5 py-2 text-footnote font-semibold text-label-primary hover:border-tint/45 hover:text-tint"
+                      />
+                    </div>
                   </div>
                 </div>
 
@@ -553,79 +565,78 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
                     id={detailId}
                     role="region"
                     aria-labelledby={headingId}
-                    className="liquid-reveal mt-6 space-y-8 border-t border-dharma-border pt-6"
+                    className="liquid-reveal mt-6 space-y-6 border-t border-separator pt-6"
                   >
                     {/* 1. Padaccheda & Word-by-Word Meaning */}
                     {m.wordMeanings.length > 0 && (
                       <details aria-label={`पदच्छेद एवं शब्दार्थ — ${m.title}`} className="fold-ease group/pada" data-testid="mantra-padaccheda">
                         {/* Folded until a reader opens it. */}
-                        <summary className="focus-ring flex min-h-[48px] cursor-pointer list-none items-center gap-2 rounded-xl border border-dharma-border bg-dharma-bg/60 px-3.5 py-2.5 [&::-webkit-details-marker]:hidden">
-                          <BookOpen className="h-5 w-5 text-saffron-700 dark:text-saffron-300 shrink-0" aria-hidden="true" />
-                          <h3 className="min-w-0 flex-1 font-serif text-lg sm:text-xl font-bold text-dharma-text">
+                        <summary className="focus-ring glass-pill chrome-press flex min-h-tap cursor-pointer list-none items-center gap-2.5 rounded-field border px-4 py-3 [&::-webkit-details-marker]:hidden">
+                          <BookOpen className="h-5 w-5 text-tint shrink-0" aria-hidden="true" />
+                          <h3 className="min-w-0 flex-1 text-title-3 font-semibold text-label-primary">
                             <span lang="hi" data-bi="hi" className="font-devanagari">
                               पदच्छेद, अन्वय एवं शब्दार्थ
                             </span>{' '}
-                            <span data-bi="sep" className="text-sm font-normal text-dharma-muted">· </span>
-                            <span data-bi="en" data-bi-lead className="text-sm font-normal text-dharma-muted">Word-by-Word Meaning</span>
+                            <span data-bi="sep" className="text-subhead font-normal text-label-secondary">· </span>
+                            <span data-bi="en" data-bi-lead className="text-subhead font-normal text-label-secondary">Word-by-Word Meaning</span>
                           </h3>
-                          <ChevronDown className="h-4 w-4 shrink-0 text-dharma-muted transition-transform group-open/pada:rotate-180" aria-hidden="true" />
+                          <ChevronDown className="h-4 w-4 shrink-0 text-label-secondary transition-transform group-open/pada:rotate-180" aria-hidden="true" />
                         </summary>
 
                         {/* Compact mobile padaccheda: short rows, optional IAST/English on demand. */}
-                        <div className="mt-3 grid gap-1.5 sm:hidden">
-                          {m.wordMeanings.map((w, idx) => (
-                            <details key={idx} className="fold-ease group rounded-xl border border-dharma-border/80 bg-dharma-bg/60 px-3 py-2">
-                              <summary className="focus-ring flex min-h-[44px] cursor-pointer list-none items-center gap-2 rounded-md [&::-webkit-details-marker]:hidden">
-                                <span lang="sa" className="min-w-0 flex-[0_1_42%] font-devanagari text-sm font-semibold leading-snug text-saffron-900 dark:text-saffron-200">
+                        <div className="mt-3 grid gap-2 sm:hidden">
+                          {m.wordMeanings.map((w, wordIdx) => (
+                            <details key={wordIdx} className="fold-ease group rounded-field border border-separator bg-fill-quaternary px-3.5 py-2.5">
+                              <summary className="focus-ring flex min-h-tap cursor-pointer list-none items-center gap-2 rounded-control [&::-webkit-details-marker]:hidden">
+                                <span lang="sa" className="min-w-0 flex-[0_1_42%] font-devanagari text-subhead font-semibold leading-snug text-tint">
                                   {w.sanskrit}
                                 </span>
-                                <span lang="hi" className="min-w-0 flex-1 font-devanagari text-xs leading-snug text-dharma-text">
+                                <span lang="hi" className="min-w-0 flex-1 font-devanagari text-footnote leading-snug text-label-primary">
                                   {w.hindi}
                                 </span>
-                                <ChevronDown className="h-3.5 w-3.5 shrink-0 text-dharma-muted transition-transform group-open:rotate-180" aria-hidden="true" />
+                                <ChevronDown className="h-3.5 w-3.5 shrink-0 text-label-secondary transition-transform group-open:rotate-180" aria-hidden="true" />
                               </summary>
-                              <div className="mt-2 border-t border-dharma-border/60 pt-2 space-y-1">
-                                <p className="font-serif text-xs italic text-dharma-muted">{w.iast}</p>
-                                <p className="font-serif text-xs leading-relaxed text-dharma-muted">{w.english}</p>
+                              <div className="mt-2 border-t border-separator pt-2 space-y-1">
+                                <p className="font-serif text-footnote italic text-label-secondary">{w.iast}</p>
+                                <p className="font-serif text-footnote leading-relaxed text-label-secondary">{w.english}</p>
                               </div>
                             </details>
                           ))}
                         </div>
 
                         {/* Tablet & Desktop 4-column table */}
-                        <div className="mt-3 hidden sm:block overflow-x-auto rounded-2xl border border-dharma-border shadow-xs">
-                          <table className="w-full text-left text-sm">
-                            <thead className="border-b border-dharma-border bg-dharma-bg/80 text-xs font-bold uppercase tracking-wider text-dharma-muted">
+                        <div className="mt-3 hidden sm:block overflow-x-auto rounded-card border border-separator bg-fill-quaternary shadow-hairline">
+                          <table className="w-full text-left text-subhead">
+                            <thead className="border-b border-separator bg-fill-tertiary text-footnote font-semibold text-label-secondary">
                               <tr>
                                 <th scope="col" className="p-3.5 sm:px-4">
                                   <span data-bi="en">Sanskrit</span>
-                                  <span data-bi="sep" aria-hidden="true"> (</span>
+                                  <span data-bi="sep" aria-hidden="true"> · </span>
                                   <span lang="sa" data-bi="hi" className="font-devanagari">पद</span>
-                                  <span data-bi="sep" aria-hidden="true">)</span>
                                 </th>
                                 <th scope="col" className="p-3.5 sm:px-4">IAST</th>
-                                <th scope="col" lang="hi" className="p-3.5 sm:px-4">हिन्दी अर्थ</th>
+                                <th scope="col" lang="hi" className="font-devanagari p-3.5 sm:px-4">हिन्दी अर्थ</th>
                                 <th scope="col" className="p-3.5 sm:px-4">English Meaning</th>
                               </tr>
                             </thead>
-                            <tbody className="divide-y divide-dharma-border/60 bg-dharma-bg/30">
-                              {m.wordMeanings.map((w, idx) => (
-                                <tr key={idx} className="hover:bg-dharma-bg/70 transition-colors">
+                            <tbody className="divide-y divide-separator">
+                              {m.wordMeanings.map((w, wordIdx) => (
+                                <tr key={wordIdx} className="hover:bg-fill-quaternary transition-colors duration-fast">
                                   <td className="p-3.5 sm:px-4 whitespace-nowrap">
                                     <span
                                       lang="sa"
-                                      className="font-devanagari font-bold text-saffron-900 dark:text-saffron-200"
+                                      className="font-devanagari font-semibold text-tint"
                                     >
                                       {w.sanskrit}
                                     </span>
                                   </td>
-                                  <td className="p-3.5 sm:px-4 font-serif text-xs italic text-dharma-muted">
+                                  <td className="p-3.5 sm:px-4 font-serif text-footnote italic text-label-secondary">
                                     {w.iast}
                                   </td>
-                                  <td lang="hi" className="p-3.5 sm:px-4 font-devanagari text-dharma-text">
+                                  <td lang="hi" className="p-3.5 sm:px-4 font-devanagari text-subhead text-label-primary">
                                     {w.hindi}
                                   </td>
-                                  <td className="p-3.5 sm:px-4 font-serif text-xs text-dharma-muted">
+                                  <td className="p-3.5 sm:px-4 font-serif text-footnote text-label-secondary">
                                     {w.english}
                                   </td>
                                 </tr>
@@ -642,22 +653,22 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
                     {/* 3. Spiritual Significance & Contemplation */}
                     <section
                       aria-label={`दार्शनिक रहस्य एवं साधना-महत्त्व — ${m.title}`}
-                      className="rounded-2xl border border-dharma-border bg-dharma-bg/60 p-5 sm:p-6 space-y-3"
+                      className="rounded-card border border-separator bg-fill-quaternary p-5 sm:p-6 space-y-3"
                     >
                       <div className="flex items-center gap-2">
-                        <Sparkles className="h-5 w-5 text-amber-600 shrink-0" aria-hidden="true" />
-                        <h3 className="font-serif text-lg sm:text-xl font-bold text-dharma-text">
+                        <Sparkles className="h-5 w-5 text-tint shrink-0" aria-hidden="true" />
+                        <h3 className="text-title-3 font-semibold text-label-primary">
                           <span lang="hi" data-bi="hi" className="font-devanagari">
                             दार्शनिक रहस्य एवं साधना-महत्त्व
                           </span>{' '}
-                          <span data-bi="sep" className="text-sm font-normal text-dharma-muted">· </span>
-                          <span data-bi="en" data-bi-lead className="text-sm font-normal text-dharma-muted">Spiritual Significance</span>
+                          <span data-bi="sep" className="text-subhead font-normal text-label-secondary">· </span>
+                          <span data-bi="en" data-bi-lead className="text-subhead font-normal text-label-secondary">Spiritual Significance</span>
                         </h3>
                       </div>
-                      <p lang="hi" className="font-devanagari text-sm sm:text-base leading-relaxed text-dharma-text">
+                      <p lang="hi" className="font-devanagari text-subhead sm:text-callout leading-relaxed text-label-primary">
                         {m.significanceHi}
                       </p>
-                      <p className="font-serif text-xs sm:text-sm italic leading-relaxed text-dharma-muted border-t border-dharma-border/60 pt-3">
+                      <p className="font-serif text-subhead italic leading-relaxed text-label-secondary border-t border-separator pt-3">
                         {m.significance}
                       </p>
                     </section>
@@ -666,31 +677,31 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
                     {m.faqs.length > 0 && (
                       <section aria-label={`जिज्ञासा समाधान — ${m.title}`} className="space-y-3">
                         <div className="flex items-center gap-2">
-                          <HelpCircle className="h-5 w-5 text-saffron-700 dark:text-saffron-300 shrink-0" aria-hidden="true" />
-                          <h3 className="font-serif text-lg sm:text-xl font-bold text-dharma-text">
+                          <HelpCircle className="h-5 w-5 text-tint shrink-0" aria-hidden="true" />
+                          <h3 className="text-title-3 font-semibold text-label-primary">
                             <span lang="hi" data-bi="hi" className="font-devanagari">
                               जिज्ञासा समाधान
                             </span>{' '}
-                            <span data-bi="sep" className="text-sm font-normal text-dharma-muted">· </span>
-                            <span data-bi="en" data-bi-lead className="text-sm font-normal text-dharma-muted">Frequently Asked Questions</span>
+                            <span data-bi="sep" className="text-subhead font-normal text-label-secondary">· </span>
+                            <span data-bi="en" data-bi-lead className="text-subhead font-normal text-label-secondary">Frequently Asked Questions</span>
                           </h3>
                         </div>
                         <div className="space-y-2.5">
-                          {m.faqs.map((f, idx) => (
+                          {m.faqs.map((f, faqIdx) => (
                             <details
-                              key={idx}
-                              className="fold-ease group rounded-2xl border border-dharma-border bg-dharma-bg/50 p-4 transition-all"
+                              key={faqIdx}
+                              className="fold-ease group rounded-field border border-separator bg-fill-quaternary p-4 transition-colors duration-fast"
                             >
-                              <summary className="focus-ring rounded-lg font-serif text-sm sm:text-base font-bold text-dharma-text cursor-pointer list-none flex items-center justify-between gap-3">
+                              <summary className="focus-ring rounded-control text-subhead sm:text-callout font-semibold text-label-primary cursor-pointer list-none flex items-center justify-between gap-3">
                                 <span>{f.question}</span>
                                 <span
                                   aria-hidden="true"
-                                  className="text-saffron-700 dark:text-saffron-300 text-lg font-bold shrink-0 transition-transform group-open:rotate-45"
+                                  className="text-tint text-title-3 font-semibold shrink-0 transition-transform duration-fast group-open:rotate-45"
                                 >
                                   +
                                 </span>
                               </summary>
-                              <p className="mt-3 text-sm leading-relaxed text-dharma-muted border-t border-dharma-border/50 pt-3">
+                              <p className="mt-3 text-subhead leading-relaxed text-label-secondary border-t border-separator pt-3">
                                 {f.answer}
                               </p>
                             </details>
@@ -700,13 +711,13 @@ export function MantrasFilterClient({ mantras }: { mantras: IndexMantra[] }) {
                     )}
 
                     {/* Bottom Collapse Control */}
-                    <div className="flex justify-center border-t border-dharma-border/50 pt-4">
+                    <div className="flex justify-center border-t border-separator pt-4">
                       <button
                         type="button"
                         onClick={() => collapseFromBottom(m.slug)}
-                        className="focus-ring inline-flex min-h-[44px] items-center gap-2 rounded-full border border-dharma-border bg-dharma-bg px-4 py-2 text-xs font-semibold text-dharma-muted transition-colors hover:border-saffron-400 hover:text-dharma-text"
+                        className="focus-ring glass-pill chrome-press inline-flex min-h-tap items-center gap-2 rounded-pill border px-4 py-2 text-footnote font-semibold text-label-secondary hover:border-tint/45 hover:text-label-primary"
                       >
-                        <ChevronUp className="h-4 w-4" aria-hidden="true" />
+                        <ChevronUp className="h-4 w-4 shrink-0" aria-hidden="true" />
                         <span lang="en" data-bi="en">Close detailed explanation</span>
                         <span data-bi="sep" aria-hidden="true">·</span>
                         <span lang="hi" data-bi="hi" className="font-devanagari">

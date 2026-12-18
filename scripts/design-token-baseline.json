@@ -27,9 +27,6 @@
   "app/components/AddToCollectionModal.tsx": {
     "text size": 2
   },
-  "app/components/AskDharmaClient.tsx": {
-    "text size": 10
-  },
   "app/components/CalmProgress.tsx": {
     "text size": 3
   },
@@ -116,9 +113,6 @@
   "app/components/library/FilterPanel.tsx": {
     "text size": 3
   },
-  "app/components/library/LibraryCard.tsx": {
-    "text size": 7
-  },
   "app/components/liquid/LiquidGlassDock.tsx": {
     "text size": 1,
     "radius": 1,
@@ -130,23 +124,11 @@
   "app/components/liquid/SpatialShloka.tsx": {
     "duration": 1
   },
-  "app/components/nav/DesktopExploreMenu.tsx": {
-    "text size": 3,
-    "shadow": 2
-  },
   "app/components/nav/MobileBottomTabBar.tsx": {
     "text size": 2
   },
-  "app/components/nav/MobileNavDrawer.tsx": {
-    "text size": 8,
-    "hex colour": 1
-  },
   "app/components/panchang/AccuracyNotice.tsx": {
     "text size": 1
-  },
-  "app/components/panchang/InteractiveKalaStudio.tsx": {
-    "text size": 4,
-    "hex colour": 4
   },
   "app/components/panchang/LocationSettingsModal.tsx": {
     "text size": 3
@@ -213,10 +195,6 @@
   "app/concepts/GraphConceptPage.tsx": {
     "shadow": 1
   },
-  "app/concepts/[id]/page.tsx": {
-    "text size": 9,
-    "shadow": 1
-  },
   "app/concepts/page.tsx": {
     "text size": 1
   },
@@ -256,12 +234,6 @@
   "app/locations/page.tsx": {
     "text size": 1
   },
-  "app/mantras/MantrasFilterClient.tsx": {
-    "text size": 1
-  },
-  "app/mantras/NavagrahaMandalam.tsx": {
-    "text size": 11
-  },
   "app/network/VerseNetworkClient.tsx": {
     "text size": 2
   },
@@ -277,14 +249,8 @@
   "app/panchang/karanas/page.tsx": {
     "text size": 1
   },
-  "app/panchang/muhurta/page.tsx": {
-    "text size": 5
-  },
   "app/panchang/nakshatras/page.tsx": {
     "text size": 1
-  },
-  "app/panchang/solar-vratas/SolarVratasClient.tsx": {
-    "text size": 7
   },
   "app/panchang/tithis/page.tsx": {
     "text size": 3

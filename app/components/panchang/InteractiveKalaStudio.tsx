@@ -1,9 +1,8 @@
 'use client';
 
-import { useRef, useState, type KeyboardEvent } from 'react';
+import { useRef, useState, type CSSProperties, type KeyboardEvent } from 'react';
 import Link from '@/app/components/SiteLink';
 import { ArrowRight, Clock, Compass, Layers, Moon, Sparkles, Star, Sun } from 'lucide-react';
-import { STUDIO_BTN_PRIMARY, studioPillTab } from '@/app/components/studio/studio-classes';
 
 const LIMB_ICONS = [Moon, Clock, Star, Sun, Layers] as const;
 
@@ -11,6 +10,7 @@ interface LimbInfo {
   num: string;
   hi: string;
   en: string;
+  hue: string;
   elementHi: string;
   elementEn: string;
   arcFormula: string;
@@ -26,6 +26,7 @@ const FIVE_LIMBS: LimbInfo[] = [
     num: '01',
     hi: 'तिथि',
     en: 'Tithi',
+    hue: 'var(--hue-indigo)',
     elementHi: 'जल तत्त्व · मन व भावना',
     elementEn: 'Water · Mind & Lunar Feeling',
     arcFormula: 'Moon − Sun = 12° per Tithi (30 Tithis)',
@@ -39,6 +40,7 @@ const FIVE_LIMBS: LimbInfo[] = [
     num: '02',
     hi: 'वार',
     en: 'Vara',
+    hue: 'var(--hue-saffron)',
     elementHi: 'अग्नि तत्त्व · प्राण व तेज',
     elementEn: 'Fire · Solar Vitality',
     arcFormula: 'Sunrise to Next Sunrise (7 Solar Weekdays)',
@@ -52,6 +54,7 @@ const FIVE_LIMBS: LimbInfo[] = [
     num: '03',
     hi: 'नक्षत्र',
     en: 'Nakshatra',
+    hue: 'var(--hue-peacock)',
     elementHi: 'वायु तत्त्व · गति व प्रेरणा',
     elementEn: 'Air · Sidereal Motion',
     arcFormula: '360° ÷ 27 = 13° 20′ Sidereal Mansion',
@@ -65,6 +68,7 @@ const FIVE_LIMBS: LimbInfo[] = [
     num: '04',
     hi: 'योग',
     en: 'Yoga',
+    hue: 'var(--hue-lotus)',
     elementHi: 'आकाश तत्त्व · समरसता व संयोग',
     elementEn: 'Ether · Solar-Lunar Union',
     arcFormula: '(Sun + Moon Longitude) ÷ 13° 20′ (27 Yogas)',
@@ -78,6 +82,7 @@ const FIVE_LIMBS: LimbInfo[] = [
     num: '05',
     hi: 'करण',
     en: 'Karana',
+    hue: 'var(--hue-tulsi)',
     elementHi: 'पार्थिव तत्त्व · कृति व कर्तव्य',
     elementEn: 'Earth · Practical Action',
     arcFormula: 'Half-Tithi = 6° Moon-Sun Arc (11 Karanas)',
@@ -191,17 +196,18 @@ export function InteractiveKalaStudio() {
     <section
       id="panchang-kala-studio"
       aria-labelledby="panchang-kala-studio-heading"
-      className="mt-6 sm:mt-8 apple-card rounded-3xl border border-dharma-border bg-dharma-card p-5 sm:p-7 shadow-raised space-y-5"
+      style={{ '--chip': mode === 'limbs' ? activeLimb.hue : 'var(--hue-gold)' } as CSSProperties}
+      className="mt-6 sm:mt-8 apple-card rounded-panel p-5 sm:p-7 space-y-5"
     >
-      <div className="flex flex-wrap items-start justify-between gap-3 border-b border-dharma-border pb-4">
+      <div className="flex flex-wrap items-start justify-between gap-3 border-b border-separator pb-4">
         <div className="min-w-0 space-y-1">
-          <p className="inline-flex flex-wrap items-center gap-1.5 text-[11px] font-bold text-dharma-saffron">
+          <p className="inline-flex flex-wrap items-center gap-1.5 text-footnote font-semibold text-tint">
             <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            <span data-bi="en" className="uppercase tracking-wider">Interactive Study Aid · Not Personal Astrology</span>
+            <span data-bi="en">Interactive Study Aid · Not Personal Astrology</span>
             <span data-bi="sep" aria-hidden="true"> · </span>
-            <span lang="hi" data-bi="hi" className="font-devanagari normal-case tracking-normal">संवादात्मक अध्ययन सहायक · ज्योतिष भविष्यवाणी नहीं</span>
+            <span lang="hi" data-bi="hi" className="font-devanagari">संवादात्मक अध्ययन सहायक · ज्योतिष भविष्यवाणी नहीं</span>
           </p>
-          <h2 id="panchang-kala-studio-heading" className="text-title-2 font-semibold text-dharma-text">
+          <h2 id="panchang-kala-studio-heading" className="text-title-2 font-semibold text-label-primary">
             <span data-bi="en">Kala-Chakra Study Studio</span>
             <span data-bi="sep" aria-hidden="true"> · </span>
             <span lang="hi" data-bi="hi" className="font-devanagari">काल-चक्र अध्ययन स्टूडियो</span>
@@ -211,7 +217,7 @@ export function InteractiveKalaStudio() {
         <div
           role="tablist"
           aria-label="अध्ययन मोड · Studio mode"
-          className="flex flex-wrap gap-1.5"
+          className="flex flex-wrap gap-2"
         >
           <button
             ref={limbsTabRef}
@@ -223,9 +229,13 @@ export function InteractiveKalaStudio() {
             tabIndex={mode === 'limbs' ? 0 : -1}
             onKeyDown={handleModeKeyDown}
             onClick={() => setMode('limbs')}
-            className={studioPillTab(mode === 'limbs')}
+            className={
+              mode === 'limbs'
+                ? 'focus-ring apple-pill chrome-press min-h-[44px] px-4 text-footnote font-semibold'
+                : 'focus-ring glass-pill chrome-press inline-flex min-h-[44px] items-center gap-1.5 rounded-pill border px-4 text-footnote font-medium text-label-primary hover:border-tint/45 hover:text-tint'
+            }
           >
-            <Compass className="h-3.5 w-3.5" aria-hidden="true" />
+            <Compass className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             <span lang="hi" data-bi="hi" className="font-devanagari">5 अंग तत्त्व</span>
             <span data-bi="en-only">5 Limbs</span>
           </button>
@@ -239,9 +249,13 @@ export function InteractiveKalaStudio() {
             tabIndex={mode === 'ahoratra' ? 0 : -1}
             onKeyDown={handleModeKeyDown}
             onClick={() => setMode('ahoratra')}
-            className={studioPillTab(mode === 'ahoratra')}
+            className={
+              mode === 'ahoratra'
+                ? 'focus-ring apple-pill chrome-press min-h-[44px] px-4 text-footnote font-semibold'
+                : 'focus-ring glass-pill chrome-press inline-flex min-h-[44px] items-center gap-1.5 rounded-pill border px-4 text-footnote font-medium text-label-primary hover:border-tint/45 hover:text-tint'
+            }
           >
-            <Clock className="h-3.5 w-3.5" aria-hidden="true" />
+            <Clock className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             <span lang="hi" data-bi="hi" className="font-devanagari">अहोरात्र साधना चक्र</span>
             <span data-bi="en-only">Solar Day Rhythm</span>
           </button>
@@ -260,30 +274,30 @@ export function InteractiveKalaStudio() {
                   type="button"
                   aria-pressed={selected}
                   onClick={() => setLimbIdx(idx)}
-                  className={`focus-ring flex min-h-[44px] items-center gap-2 rounded-xl border px-3 py-2 text-left text-xs font-semibold transition ${
+                  className={`focus-ring chrome-press flex min-h-[44px] items-center gap-2 rounded-field border px-3 py-2 text-left text-footnote font-semibold transition ${
                     idx === 4 ? 'col-span-2 sm:col-span-1' : ''
                   } ${
                     selected
-                      ? 'border-dharma-saffron bg-dharma-saffron/15 text-dharma-text'
-                      : 'border-dharma-border bg-dharma-bg/60 text-dharma-muted hover:text-dharma-text'
+                      ? 'border-tint/60 bg-tint-fill text-label-primary shadow-hairline'
+                      : 'glass-pill text-label-secondary hover:border-tint/40 hover:text-label-primary'
                   }`}
                 >
-                  <Icon className="h-3.5 w-3.5 shrink-0 text-dharma-saffron" aria-hidden="true" />
-                  <span className="truncate">
-                    <span className="mr-1 font-mono text-[11px] tabular-nums">{limb.num}</span>
-                    <span lang="hi" data-bi="hi" className="font-devanagari">{limb.hi}</span>
-                    <span data-bi="en-only">{limb.en}</span>
+                  <Icon className="h-3.5 w-3.5 shrink-0 text-tint" aria-hidden="true" />
+                  <span className="inline-flex min-w-0 items-baseline gap-1.5 truncate">
+                    <span className="font-mono text-caption-1 tabular-nums text-tint">{limb.num}</span>
+                    <span lang="hi" data-bi="hi" className="truncate font-devanagari">{limb.hi}</span>
+                    <span data-bi="en-only" className="truncate">{limb.en}</span>
                   </span>
                 </button>
               );
             })}
           </div>
 
-          <div className="grid gap-5 md:grid-cols-12 items-center rounded-2xl border border-dharma-border bg-dharma-bg/65 p-4 sm:p-6">
+          <div className="grid gap-5 md:grid-cols-12 items-center rounded-group border border-separator bg-fill-quaternary p-4 sm:p-6">
             <div className="md:col-span-4 flex flex-col items-center text-center gap-2">
               <div className="relative flex h-24 w-24 items-center justify-center">
                 <svg className="h-24 w-24 -rotate-90" viewBox="0 0 96 96" aria-hidden="true">
-                  <circle cx="48" cy="48" r={ringR} fill="none" stroke="currentColor" strokeWidth="6" className="text-dharma-text/20" />
+                  <circle cx="48" cy="48" r={ringR} fill="none" stroke="currentColor" strokeWidth="6" className="text-label-primary/15" />
                   <circle
                     cx="48"
                     cy="48"
@@ -294,41 +308,42 @@ export function InteractiveKalaStudio() {
                     strokeDasharray={ringC}
                     strokeDashoffset={limbDashOffset}
                     strokeLinecap="round"
-                    className="text-dharma-saffron transition-[stroke-dashoffset] duration-standard motion-reduce:transition-none"
+                    style={{ color: activeLimb.hue }}
+                    className="transition-[stroke-dashoffset] duration-standard motion-reduce:transition-none"
                   />
                 </svg>
-                <span lang="hi" className="absolute font-devanagari text-lg font-bold text-dharma-text">
+                <span lang="hi" className="absolute font-devanagari text-title-3 font-bold text-label-primary">
                   {activeLimb.hi}
                 </span>
               </div>
-              <p className="font-mono text-[11px] font-semibold text-dharma-saffron">{activeLimb.arcFormula}</p>
-              <p className="text-xs text-dharma-muted">
+              <p className="font-mono text-caption-1 font-semibold tabular-nums text-tint">{activeLimb.arcFormula}</p>
+              <p className="text-footnote text-label-secondary">
                 <span lang="hi" data-bi="hi" className="font-devanagari">{activeLimb.elementHi}</span>
                 <span data-bi="en-only">{activeLimb.elementEn}</span>
               </p>
             </div>
 
             <div className="md:col-span-8 space-y-2.5">
-              <h3 className="text-title-3 font-semibold text-dharma-text">
-                <span data-bi="en">{activeLimb.num}. {activeLimb.en}</span>
+              <h3 className="text-title-3 font-semibold text-label-primary">
+                <span data-bi="en" className="tabular-nums">{activeLimb.num}. {activeLimb.en}</span>
                 <span data-bi="sep"> · </span>
                 <span lang="hi" data-bi="hi" className="font-devanagari">{activeLimb.hi} तत्त्व-बोध</span>
               </h3>
-              <p lang="hi" className="font-devanagari text-sm leading-loose text-dharma-text">
+              <p lang="hi" className="font-devanagari text-subhead leading-relaxed text-label-primary">
                 {activeLimb.summaryHi}
               </p>
-              <p className="text-xs leading-relaxed text-dharma-muted">{activeLimb.summaryEn}</p>
-              <p lang="hi" className="rounded-xl border border-dharma-border bg-dharma-card px-3.5 py-2 font-devanagari text-xs text-dharma-muted">
-                <strong className="text-dharma-text">स्वाध्याय सूत्र:</strong> {activeLimb.studyAlignHi}
+              <p className="text-footnote leading-relaxed text-label-secondary">{activeLimb.summaryEn}</p>
+              <p lang="hi" className="rounded-field border border-separator bg-surface-raised/75 px-3.5 py-2.5 font-devanagari text-footnote text-label-secondary">
+                <strong className="text-label-primary">स्वाध्याय सूत्र:</strong> {activeLimb.studyAlignHi}
               </p>
-              <div>
+              <div className="pt-1">
                 <Link
                   href={activeLimb.href}
-                  className={STUDIO_BTN_PRIMARY}
+                  className="focus-ring apple-pill chrome-press chevron-nudge min-h-[44px] px-4 text-footnote font-semibold"
                 >
                   <span lang="hi" data-bi="hi" className="font-devanagari">{activeLimb.hi} निर्देशिका खोलें</span>
                   <span data-bi="en-only">Open {activeLimb.en} Directory</span>
-                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -337,11 +352,11 @@ export function InteractiveKalaStudio() {
       ) : (
         <div id="kala-panel-ahoratra" role="tabpanel" aria-labelledby="kala-tab-ahoratra" className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <label htmlFor="ahoratra-slider" className="text-xs font-semibold text-dharma-muted">
+            <label htmlFor="ahoratra-slider" className="text-footnote font-semibold text-label-secondary">
               <span lang="hi" data-bi="hi" className="font-devanagari">सूर्य-चक्र प्रहर चुनें (01 से 06):</span>
               <span data-bi="en-only">Select Vedic daily period (01 to 06):</span>
             </label>
-            <span className="font-mono text-xs font-bold tabular-nums text-dharma-saffron">
+            <span className="apple-stat glass-pill rounded-pill border px-3 py-1 font-mono text-footnote font-semibold tabular-nums text-tint">
               {activeWin.timeLabel}
             </span>
           </div>
@@ -355,7 +370,7 @@ export function InteractiveKalaStudio() {
             value={windowIdx}
             aria-valuetext={`${activeWin.timeLabel}, ${activeWin.en} (${activeWin.hi})`}
             onChange={(e) => setWindowIdx(Number(e.target.value))}
-            className="focus-ring min-h-[44px] w-full accent-[var(--tint)] cursor-pointer rounded-lg"
+            className="focus-ring min-h-[44px] w-full accent-[var(--tint)] cursor-pointer rounded-control"
           />
 
           <div role="group" aria-label="दैनिक प्रहर · Daily windows" className="grid grid-cols-2 gap-2 sm:grid-cols-6">
@@ -365,46 +380,46 @@ export function InteractiveKalaStudio() {
                 type="button"
                 aria-pressed={idx === windowIdx}
                 onClick={() => setWindowIdx(idx)}
-                className={`focus-ring min-h-[44px] rounded-xl border px-2.5 py-1.5 text-left text-xs font-semibold transition ${
+                className={`focus-ring chrome-press min-h-[44px] rounded-field border px-2.5 py-2 text-left text-footnote font-semibold transition ${
                   idx === windowIdx
-                    ? 'border-dharma-saffron bg-dharma-saffron/15 text-dharma-text'
-                    : 'border-dharma-border bg-dharma-bg/60 text-dharma-muted hover:text-dharma-text'
+                    ? 'border-tint/60 bg-tint-fill text-label-primary shadow-hairline'
+                    : 'glass-pill text-label-secondary hover:border-tint/40 hover:text-label-primary'
                 }`}
               >
-                <span className="block font-mono text-[10px] tabular-nums text-dharma-saffron">{w.timeLabel.split(' ')[0]}</span>
+                <span className="block font-mono text-caption-1 tabular-nums text-tint">{w.timeLabel.split(' ')[0]}</span>
                 <span lang="hi" data-bi="hi" className="block truncate font-devanagari">{w.hi}</span>
                 <span data-bi="en-only" className="block truncate">{w.en}</span>
               </button>
             ))}
           </div>
 
-          <div className="grid gap-4 md:grid-cols-12 items-center rounded-2xl border border-dharma-border bg-dharma-bg/65 p-4 sm:p-6">
+          <div className="grid gap-4 md:grid-cols-12 items-center rounded-group border border-separator bg-fill-quaternary p-4 sm:p-6">
             <div className="md:col-span-4 flex flex-col items-center">
               <svg viewBox="0 0 220 110" className="w-full max-w-[210px]" aria-hidden="true">
-                <line x1="16" y1="92" x2="204" y2="92" stroke="currentColor" strokeWidth="1.5" className="text-dharma-text/30" />
+                <line x1="16" y1="92" x2="204" y2="92" stroke="currentColor" strokeWidth="1.5" className="text-label-primary/25" />
                 <path
                   d="M 34 92 A 76 68 0 0 1 186 92"
                   fill="none"
                   stroke="currentColor"
                   strokeDasharray="4 4"
                   strokeWidth="1.5"
-                  className="text-dharma-muted"
+                  className="text-label-tertiary"
                 />
-                <circle cx={sunX} cy={sunY} r="15" className="fill-[#c2410c]/20 dark:fill-[#fbbf24]/25 transition-all duration-standard motion-reduce:transition-none" />
-                <circle cx={sunX} cy={sunY} r="9" className="fill-[#c2410c] dark:fill-[#fbbf24] transition-all duration-standard motion-reduce:transition-none" />
+                <circle cx={sunX} cy={sunY} r="15" className="fill-dharma-saffron/20 dark:fill-dharma-gold/25 transition-all duration-standard motion-reduce:transition-none" />
+                <circle cx={sunX} cy={sunY} r="9" className="fill-dharma-saffron dark:fill-dharma-gold transition-all duration-standard motion-reduce:transition-none" />
               </svg>
-              <span className="font-mono text-xs font-semibold tabular-nums text-dharma-muted">{activeWin.timeLabel}</span>
+              <span className="font-mono text-footnote font-semibold tabular-nums text-label-secondary">{activeWin.timeLabel}</span>
             </div>
             <div className="md:col-span-8 space-y-2">
-              <h3 className="text-title-3 font-semibold text-dharma-text">
+              <h3 className="text-title-3 font-semibold text-label-primary">
                 <span data-bi="en">{activeWin.en}</span>
                 <span data-bi="sep"> · </span>
                 <span lang="hi" data-bi="hi" className="font-devanagari">{activeWin.hi}</span>
               </h3>
-              <p lang="hi" className="font-devanagari text-sm leading-loose text-dharma-text">
+              <p lang="hi" className="font-devanagari text-subhead leading-relaxed text-label-primary">
                 {activeWin.practiceHi}
               </p>
-              <p className="text-xs leading-relaxed text-dharma-muted">{activeWin.practiceEn}</p>
+              <p className="text-footnote leading-relaxed text-label-secondary">{activeWin.practiceEn}</p>
             </div>
           </div>
         </div>

@@ -148,23 +148,29 @@ export function MobileNavDrawer({
         aria-modal="true"
         aria-label="मोबाइल नेविगेशन मेनू"
         data-closing={drawer.closing || undefined}
-        className="chrome-sheet material-thick fixed inset-y-0 right-0 z-[70] flex w-full max-w-[360px] sm:max-w-md flex-col border-l border-dharma-border/80 bg-dharma-card/90 shadow-2xl backdrop-blur-2xl"
+        className="chrome-sheet material-thick fixed inset-y-0 right-0 z-[70] flex w-full max-w-[360px] flex-col rounded-l-panel border-l border-separator/80 sm:max-w-md"
         style={{
           paddingTop: 'max(0.75rem, env(safe-area-inset-top, 0.75rem))',
           paddingBottom: 'max(1rem, env(safe-area-inset-bottom, 1rem))',
         }}
       >
+        {/* Specular top edge highlight */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-4 top-0 h-px bg-gradient-to-r from-transparent via-separator-strong/80 to-transparent"
+        />
+
         {/* Drawer Top Header */}
-        <div className="flex items-center justify-between border-b border-dharma-border/80 px-4 py-3 sm:px-6">
+        <div className="flex items-center justify-between border-b border-separator/80 px-4 py-3 sm:px-6">
           <div className="flex items-center gap-2.5">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#fdf6ea] shadow-sm ring-1 ring-saffron-500/30">
+            <span className="chrome-press flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-pill bg-saffron-50 shadow-hairline ring-1 ring-separator-strong dark:bg-surface-elevated">
               <Image src="/logo-mark.webp" alt="" width={36} height={36} className="h-full w-full object-cover" />
             </span>
             <div>
-              <h2 className="font-serif text-base font-bold text-dharma-text leading-tight">
+              <h2 className="font-serif text-callout font-bold leading-tight text-label-primary">
                 Dharma Granth
               </h2>
-              <p className="font-devanagari text-[11px] text-dharma-muted">
+              <p lang="hi" className="font-devanagari text-footnote text-label-tertiary">
                 ज्ञान, साधना व वैदिक दर्शन
               </p>
             </div>
@@ -175,7 +181,7 @@ export function MobileNavDrawer({
             ref={drawerCloseBtnRef}
             type="button"
             onClick={onClose}
-            className="flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-xl border border-dharma-border bg-dharma-bg text-dharma-text transition active:scale-95 hover:bg-saffron-500/10 hover:text-saffron-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500"
+            className="chrome-press flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-field border border-separator/80 bg-fill-quaternary text-label-primary transition-colors duration-fast hover:bg-tint-fill hover:text-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tint/50"
             aria-label="नेविगेशन बंद करें (Esc)"
             title="नेविगेशन बंद करें (Esc)"
           >
@@ -184,36 +190,36 @@ export function MobileNavDrawer({
         </div>
 
         {/* Drawer Scrollable Content */}
-        <div className="flex-1 overflow-y-auto overscroll-contain px-4 py-3 sm:px-6 space-y-6">
+        <div className="flex-1 space-y-6 overflow-y-auto overscroll-contain px-4 py-3 sm:px-6">
           {/* Quick Search Card (≥ 44px target) */}
           <button
             type="button"
             onClick={onOpenSearch}
-            className="flex h-12 min-h-[48px] w-full items-center justify-between rounded-xl border border-dharma-border bg-dharma-bg px-3.5 text-xs font-semibold text-dharma-muted shadow-sm transition active:scale-[0.99] hover:border-saffron-400 hover:text-dharma-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-500"
+            className="chrome-press flex min-h-[48px] w-full items-center justify-between rounded-field border border-separator/80 bg-fill-quaternary/80 px-3.5 text-footnote font-semibold text-label-secondary shadow-hairline transition-colors duration-fast hover:border-tint/50 hover:bg-fill-tertiary hover:text-label-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tint/50"
           >
             <div className="flex items-center gap-2.5">
-              <Search className="h-4 w-4 text-saffron-600" aria-hidden="true" />
-              <span className="font-devanagari text-sm">ग्रंथ, श्लोक या विषय खोजें...</span>
+              <Search className="h-4 w-4 text-saffron-600 dark:text-saffron-400" aria-hidden="true" />
+              <span lang="hi" className="font-devanagari text-subhead">ग्रंथ, श्लोक या विषय खोजें...</span>
             </div>
-            <kbd className="kbd-hint rounded border border-dharma-border bg-dharma-card px-2 py-0.5 font-mono text-[10px] text-dharma-muted">
+            <kbd className="kbd-hint rounded-chip border border-separator bg-surface-raised/80 px-2 py-0.5 font-mono text-caption-2 text-label-tertiary">
               {shortcutLabel}
             </kbd>
           </button>
 
           {/* ── Main Navigation Sections ─────────────────────────── */}
           <section aria-labelledby="drawer-nav-heading">
-            <div className="flex items-center justify-between mb-2 px-1">
+            <div className="mb-2 flex items-center justify-between px-1">
               <h3
                 id="drawer-nav-heading"
-                className="text-[11px] font-bold text-dharma-muted"
+                className="text-footnote font-bold text-label-tertiary"
               >
-                <span data-bi="en" className="uppercase tracking-wider">Navigation</span>
+                <span data-bi="en" className="text-caption-2 uppercase tracking-wider">Navigation</span>
                 <span data-bi="sep"> · </span>
                 <span lang="hi" data-bi="hi" className="font-devanagari">मुख्य अनुभाग</span>
               </h3>
             </div>
 
-            <div className="space-y-0.5 sm:space-y-1">
+            <div className="space-y-1">
               {drawerSections.map((item) => {
                 const hasMoreSpecificMatch = drawerSections.some(
                   (other) =>
@@ -231,43 +237,43 @@ export function MobileNavDrawer({
                     href={item.href}
                     onClick={onClose}
                     aria-current={active ? 'page' : undefined}
-                    className={`group relative flex min-h-[48px] items-center justify-between rounded-xl px-2.5 py-1.5 transition active:scale-[0.98] sm:px-3 sm:py-2.5 ${
+                    className={`chrome-press group relative flex min-h-[48px] items-center justify-between rounded-field px-3 py-2 transition-colors duration-fast focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tint/50 ${
                       active
-                        ? 'border border-saffron-300 bg-saffron-50 font-bold text-saffron-900 shadow-sm dark:border-saffron-700/60 dark:bg-saffron-950/40 dark:text-saffron-300'
-                        : 'border border-transparent text-dharma-text hover:border-dharma-border hover:bg-dharma-bg'
+                        ? 'border border-saffron-500/35 bg-tint-fill font-bold text-saffron-900 shadow-hairline dark:text-saffron-300'
+                        : 'border border-transparent text-label-primary hover:border-separator/70 hover:bg-fill-quaternary'
                     }`}
                   >
-                    <div className="flex items-center gap-3 min-w-0">
+                    <div className="flex min-w-0 items-center gap-3">
                       <span
-                        className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg transition sm:h-9 sm:w-9 ${
+                        className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-control transition-colors duration-fast ${
                           active
-                            ? 'bg-gradient-to-br from-saffron-500 to-amber-600 text-white shadow-sm'
-                            : 'bg-dharma-bg border border-dharma-border/80 text-dharma-muted group-hover:text-saffron-600'
+                            ? 'bg-gradient-to-br from-saffron-500 to-amber-600 text-on-tint shadow-hairline'
+                            : 'border border-separator/70 bg-fill-quaternary text-label-tertiary group-hover:text-tint'
                         }`}
                       >
                         <Icon className="h-4 w-4" aria-hidden="true" />
                       </span>
 
-                      <div className="flex flex-col min-w-0">
-                        <div className="flex items-center gap-1.5 min-w-0">
-                          <span data-bi="en" className="truncate text-sm font-bold">
+                      <div className="flex min-w-0 flex-col">
+                        <div className="flex min-w-0 items-center gap-1.5">
+                          <span data-bi="en" className="truncate text-subhead font-bold">
                             {item.labelEn}
                           </span>
-                          <span data-bi="sep" aria-hidden="true" className="hidden min-[380px]:inline text-xs font-normal text-dharma-muted">·</span>
-                          <span lang="hi" data-bi="hi" data-bi-lead className="font-devanagari hidden min-[380px]:inline truncate text-xs font-normal text-dharma-muted">{item.label}</span>
+                          <span data-bi="sep" aria-hidden="true" className="hidden text-footnote font-normal text-label-tertiary min-[380px]:inline">·</span>
+                          <span lang="hi" data-bi="hi" data-bi-lead className="hidden truncate font-devanagari text-footnote font-normal text-label-tertiary min-[380px]:inline">{item.label}</span>
                         </div>
-                        <span className="truncate text-[11px] font-normal text-dharma-muted">
+                        <span lang="hi" className="truncate font-devanagari text-footnote font-normal text-label-tertiary">
                           {item.description}
                         </span>
                       </div>
                     </div>
 
-                    <div className="flex items-center gap-2 shrink-0 ml-2">
+                    <div className="ml-2 flex shrink-0 items-center gap-2">
                       <ChevronRight
-                        className={`h-4 w-4 transition-transform ${
+                        className={`h-4 w-4 transition-transform duration-fast ${
                           active
-                            ? 'text-saffron-600 translate-x-0.5'
-                            : 'text-dharma-muted group-hover:translate-x-0.5 group-hover:text-dharma-text'
+                            ? 'translate-x-0.5 text-tint'
+                            : 'text-label-tertiary group-hover:translate-x-0.5 group-hover:text-label-primary'
                         }`}
                         aria-hidden="true"
                       />
@@ -281,16 +287,16 @@ export function MobileNavDrawer({
           {/* ── Language (the theme button sits in the bar itself) ─────────────── */}
           <section
             aria-labelledby="drawer-settings-heading"
-            className="rounded-2xl border border-dharma-border/80 bg-dharma-bg p-3.5 space-y-4"
+            className="space-y-4 rounded-card border border-separator/80 bg-fill-quaternary/70 p-3.5"
           >
             <div className="flex items-center justify-between">
               <h3
                 id="drawer-settings-heading"
-                className="flex items-center gap-1.5 text-[11px] font-bold text-dharma-muted"
+                className="flex items-center gap-1.5 text-footnote font-bold text-label-tertiary"
               >
-                <Settings2 className="h-3.5 w-3.5 text-saffron-600" aria-hidden="true" />
+                <Settings2 className="h-3.5 w-3.5 text-saffron-600 dark:text-saffron-400" aria-hidden="true" />
                 <span>
-                  <span data-bi="en" className="uppercase tracking-wider">Language</span>
+                  <span data-bi="en" className="text-caption-2 uppercase tracking-wider">Language</span>
                   <span data-bi="sep"> · </span>
                   <span lang="hi" data-bi="hi" className="font-devanagari">भाषा</span>
                 </span>
@@ -329,19 +335,19 @@ export function MobileNavDrawer({
                         setPreference(opt.id as LanguagePreference);
                         triggerTactileFeedback('light', 'softTap');
                       }}
-                      className={`focus-ring flex min-h-[44px] flex-col justify-center rounded-xl px-2.5 py-1.5 text-left transition active:scale-95 ${
+                      className={`chrome-press focus-ring flex min-h-[44px] flex-col justify-center rounded-field px-2.5 py-2 text-left transition-colors duration-fast ${
                         isSelected
-                          ? 'border border-saffron-500/50 bg-saffron-500/15 text-saffron-800 dark:text-saffron-200 font-bold shadow-xs'
-                          : 'border border-dharma-border/80 bg-dharma-card text-dharma-text hover:border-saffron-300'
+                          ? 'border border-saffron-500/45 bg-tint-fill font-bold text-saffron-800 shadow-hairline dark:text-saffron-200'
+                          : 'border border-separator/80 bg-surface-raised/80 text-label-primary hover:border-tint/40 hover:bg-fill-tertiary'
                       }`}
                     >
-                      <div className="flex items-center justify-between text-xs">
-                        <span>{opt.shortLabel}</span>
+                      <div className="flex items-center justify-between text-footnote">
+                        <span className="font-devanagari font-semibold">{opt.shortLabel}</span>
                         {isSelected && (
-                          <Check className="h-3 w-3 text-saffron-600" aria-hidden="true" />
+                          <Check className="h-3.5 w-3.5 text-tint" aria-hidden="true" />
                         )}
                       </div>
-                      <span className="text-[10px] text-dharma-muted truncate">
+                      <span className="truncate font-devanagari text-footnote text-label-tertiary">
                         {opt.sub}
                       </span>
                     </button>
@@ -356,10 +362,10 @@ export function MobileNavDrawer({
           <section aria-labelledby="drawer-discover-heading" className="pt-2">
             <h3
               id="drawer-discover-heading"
-              className="mb-2 px-1 text-[11px] font-bold text-dharma-muted"
+              className="mb-2 px-1 text-footnote font-bold text-label-tertiary"
             >
               <span>
-                <span data-bi="en" className="uppercase tracking-wider">More Reference</span>
+                <span data-bi="en" className="text-caption-2 uppercase tracking-wider">More Reference</span>
                 <span data-bi="sep"> · </span>
                 <span lang="hi" data-bi="hi" className="font-devanagari">अतिरिक्त संदर्भ व साधन</span>
               </span>
@@ -369,9 +375,9 @@ export function MobileNavDrawer({
                 const GroupIcon = group.icon;
                 return (
                   <div key={group.name} className="space-y-1.5">
-                    <div className="flex items-center gap-1.5 px-1 text-[10.5px] font-semibold text-saffron-700 dark:text-saffron-300">
-                      <GroupIcon className="h-3 w-3 shrink-0" aria-hidden="true" />
-                      <span data-bi="en" className="uppercase tracking-wider">{group.nameEn}</span>
+                    <div className="flex items-center gap-1.5 px-1 text-footnote font-semibold text-saffron-700 dark:text-saffron-300">
+                      <GroupIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                      <span data-bi="en" className="text-caption-2 uppercase tracking-wider">{group.nameEn}</span>
                       <span data-bi="sep" aria-hidden="true">·</span>
                       <span lang="hi" data-bi="hi" className="font-devanagari">{group.name}</span>
                     </div>
@@ -381,10 +387,10 @@ export function MobileNavDrawer({
                           key={item.href}
                           href={item.href}
                           onClick={onClose}
-                          className={`inline-flex min-h-[44px] items-center gap-1 rounded-xl border px-3 py-2 text-xs font-semibold transition active:scale-95 ${
+                          className={`chrome-press inline-flex min-h-[44px] items-center gap-1.5 rounded-field border px-3 py-2 text-footnote font-semibold transition-colors duration-fast focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tint/50 ${
                             isActive(item.href)
-                              ? 'border-saffron-400 bg-saffron-500/10 text-saffron-700 dark:text-saffron-300 font-bold'
-                              : 'border-dharma-border/80 bg-dharma-bg text-dharma-muted hover:border-saffron-300 hover:text-dharma-text'
+                              ? 'border-saffron-500/45 bg-tint-fill font-bold text-saffron-800 dark:text-saffron-300'
+                              : 'border-separator/80 bg-fill-quaternary text-label-secondary hover:border-tint/40 hover:bg-fill-tertiary hover:text-label-primary'
                           }`}
                         >
                           <span data-bi="en">{item.labelEn}</span>{' '}
@@ -398,8 +404,8 @@ export function MobileNavDrawer({
             </div>
           </section>
 
-          <div className="pt-3 text-center border-t border-dharma-border/60">
-            <p className="font-devanagari text-xs text-dharma-muted">
+          <div className="border-t border-separator/70 pt-3 text-center">
+            <p lang="sa" className="font-devanagari text-footnote text-label-tertiary">
               ॐ असतो मा सद्गमय · तमसो मा ज्योतिर्गमय
             </p>
           </div>

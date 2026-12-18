@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type { CSSProperties } from 'react';
 import Link from '@/app/components/SiteLink';
 import { Compass, Sparkles, ShieldCheck, ChevronRight, BookOpen } from 'lucide-react';
 import { calculateEducationalPanchang, PRESET_LOCATIONS, todayForLocation } from '@/lib/panchang';
@@ -6,6 +7,14 @@ import { MUHURTA_FAQS } from '@/data/muhurta-data';
 import { PanchangLimbSwitcher } from '@/app/panchang/components/PanchangLimbSwitcher';
 import { MuhurtaMatrixClient } from './MuhurtaMatrixClient';
 import { JsonLd } from '@/app/components/JsonLd';
+
+const LIMB_GUIDE_LINKS = [
+  { href: '/panchang/tithis/', hi: 'तिथि दर्शिका', en: '30 Tithi Archetypes', hue: 'var(--hue-indigo)' },
+  { href: '/panchang/varas/', hi: 'वार दर्शिका', en: '7 Planetary Weekdays', hue: 'var(--hue-saffron)' },
+  { href: '/panchang/nakshatras/', hi: 'नक्षत्र दर्शिका', en: '27 Lunar Mansions', hue: 'var(--hue-peacock)' },
+  { href: '/panchang/karanas/', hi: 'करण दर्शिका', en: '11 Karana Energies', hue: 'var(--hue-tulsi)' },
+  { href: '/panchang/yogas/', hi: 'योग दर्शिका', en: '27 Solar-Lunar Yogas', hue: 'var(--hue-lotus)', spanLast: true },
+] as const;
 
 export const metadata: Metadata = {
   title: 'मुहूर्त कैलेंडर · Muhurta Calendar | Dharma Granth',
@@ -87,50 +96,60 @@ export default function MuhurtaPage() {
       <JsonLd data={jsonLd} />
 
       {/* Hero Header */}
-      <section className="relative overflow-hidden border-b border-dharma-border bg-gradient-to-b from-saffron-500/10 via-amber-500/5 to-transparent pt-10 pb-12 z-10">
-        <div className="max-w-content mx-auto px-4 sm:px-6">
+      <section className="relative overflow-hidden border-b border-separator bg-gradient-to-b from-saffron-500/10 via-amber-500/5 to-transparent pt-10 pb-12 z-10">
+        <div className="max-w-content mx-auto px-gutter">
           {/* Breadcrumbs */}
-          <nav className="flex items-center gap-1.5 text-xs text-dharma-muted mb-4">
-            <Link href="/" className="hover:text-saffron-600 transition">
+          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-footnote text-label-secondary mb-4">
+            <Link href="/" className="tap-target inline-flex items-center hover:text-tint transition">
               Home
             </Link>
-            <ChevronRight className="w-3.5 h-3.5" />
-            <Link href="/panchang/" className="hover:text-saffron-600 transition">
-              <span data-bi="en">Panchang</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">पञ्चाङ्ग</span>
+            <ChevronRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+            <Link href="/panchang/" className="tap-target inline-flex items-center hover:text-tint transition">
+              <span data-bi="en">Panchang</span>
+              <span data-bi="sep" aria-hidden="true"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">पञ्चाङ्ग</span>
             </Link>
-            <ChevronRight className="w-3.5 h-3.5" />
-            <span className="text-dharma-text font-medium"><span data-bi="en">Muhurta Matrix</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="font-devanagari">मुहूर्त निर्णय</span></span>
+            <ChevronRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+            <span className="text-label-primary font-medium">
+              <span data-bi="en">Muhurta Matrix</span>
+              <span data-bi="sep" aria-hidden="true"> · </span>
+              <span lang="hi" data-bi="hi" className="font-devanagari">मुहूर्त निर्णय</span>
+            </span>
           </nav>
 
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-saffron-500/10 border border-saffron-500/20 text-xs font-semibold text-saffron-700 dark:text-saffron-300 mb-3">
-              <Compass className="w-3.5 h-3.5" />
-              <span>पञ्चाङ्ग शुद्धि एवं काल-विज्ञान · Vedic Timing Shastra</span>
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-saffron-500/10 border border-saffron-500/20 text-footnote font-semibold text-saffron-700 dark:text-saffron-300 mb-3">
+              <Compass className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+              <span>
+                <span lang="hi" data-bi="hi" className="font-devanagari">पञ्चाङ्ग शुद्धि एवं काल-विज्ञान</span>
+                <span data-bi="sep" aria-hidden="true"> · </span>
+                <span data-bi="en">Vedic Timing Shastra</span>
+              </span>
             </div>
 
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-dharma-text tracking-tight leading-tight mb-4">
-              मुहूर्त कैलेंडर
-              <span className="block text-xl sm:text-2xl font-serif text-saffron-700 dark:text-saffron-400 font-normal mt-1">
-                Muhurta Calendar & Panchang Study
+            <h1 className="text-large-title font-semibold text-label-primary leading-tight mb-4">
+              <span lang="hi" data-bi="hi" className="font-devanagari">मुहूर्त कैलेंडर</span>
+              <span data-bi="en" className="block text-title-2 text-saffron-700 dark:text-saffron-400 font-normal mt-1">
+                Muhurta Calendar &amp; Panchang Study
               </span>
             </h1>
 
-            <p className="text-sm sm:text-base text-dharma-muted leading-relaxed mb-6">
+            <p lang="hi" className="font-devanagari text-subhead sm:text-callout text-label-secondary leading-relaxed mb-6">
               आप तिथि और शहर चुनकर राहुकाल, अभिजीत मुहूर्त और उस दिन के पञ्चाङ्ग को एक साथ देख सकते हैं। विद्यारम्भ, गृहप्रवेश, यात्रा, नवीन कार्य और साधना से जुड़े पारम्परिक नियमों को उदाहरणों के साथ समझें।
             </p>
 
-            <div className="flex flex-wrap items-center gap-4 text-xs text-dharma-muted">
-              <span className="inline-flex items-center gap-1.5 bg-dharma-card px-3 py-1.5 rounded-lg border border-dharma-border">
-                <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                <span>पञ्चाङ्ग शुद्धि सिद्धान्त</span>
+            <div className="flex flex-wrap items-center gap-3 text-footnote text-label-secondary">
+              <span className="glass-pill inline-flex items-center gap-1.5 px-3.5 py-2 rounded-field border">
+                <ShieldCheck className="w-4 h-4 shrink-0 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />
+                <span lang="hi" className="font-devanagari">पञ्चाङ्ग शुद्धि सिद्धान्त</span>
               </span>
-              <span className="inline-flex items-center gap-1.5 bg-dharma-card px-3 py-1.5 rounded-lg border border-dharma-border">
-                <Sparkles className="w-4 h-4 text-amber-500" />
-                <span>5 पारम्परिक कार्य-श्रेणियाँ</span>
+              <span className="glass-pill inline-flex items-center gap-1.5 px-3.5 py-2 rounded-field border tabular-nums">
+                <Sparkles className="w-4 h-4 shrink-0 text-amber-600 dark:text-amber-400" aria-hidden="true" />
+                <span lang="hi" className="font-devanagari">5 पारम्परिक कार्य-श्रेणियाँ</span>
               </span>
-              <span className="inline-flex items-center gap-1.5 bg-dharma-card px-3 py-1.5 rounded-lg border border-dharma-border">
-                <BookOpen className="w-4 h-4 text-blue-500" />
-                <span>संवादात्मक सिम्युलेटर</span>
+              <span className="glass-pill inline-flex items-center gap-1.5 px-3.5 py-2 rounded-field border">
+                <BookOpen className="w-4 h-4 shrink-0 text-indigo-600 dark:text-indigo-400" aria-hidden="true" />
+                <span lang="hi" className="font-devanagari">संवादात्मक सिम्युलेटर</span>
               </span>
             </div>
           </div>
@@ -140,7 +159,7 @@ export default function MuhurtaPage() {
       <PanchangLimbSwitcher activeLimb="muhurta" />
 
       {/* Main Interactive Matrix */}
-      <section className="max-w-content mx-auto px-4 sm:px-6 pt-8 relative z-10" aria-label="Muhurta Decision Matrix">
+      <section className="max-w-content mx-auto px-gutter pt-8 relative z-10" aria-label="Muhurta Decision Matrix">
         <MuhurtaMatrixClient
           initialPanchang={{
             isoDate: panchang.isoDate,
@@ -165,60 +184,48 @@ export default function MuhurtaPage() {
         />
 
         {/* Educational Disclaimer */}
-        <div className="mt-12 p-4 rounded-xl border border-dharma-border/60 bg-dharma-card/60 text-xs text-dharma-muted leading-relaxed">
-          <p>
-            <strong>अध्ययन और गणना · Study and calculation</strong>। इस पृष्ठ पर समय अनुमानित हैं और अनुकूलता अंक पारम्परिक नियमों के अध्ययन के लिए हैं। विवाह, मन्दिर प्रतिष्ठा और अन्य संस्कारों के लिए स्थानीय दृक-पञ्चाङ्ग और अपने आचार्य से समय की पुष्टि करें।
+        <div className="apple-card mt-12 p-5 rounded-card text-footnote text-label-secondary leading-relaxed">
+          <p lang="hi" className="font-devanagari">
+            <strong className="text-label-primary">अध्ययन और गणना · Study and calculation</strong>। इस पृष्ठ पर समय अनुमानित हैं और अनुकूलता अंक पारम्परिक नियमों के अध्ययन के लिए हैं। विवाह, मन्दिर प्रतिष्ठा और अन्य संस्कारों के लिए स्थानीय दृक-पञ्चाङ्ग और अपने आचार्य से समय की पुष्टि करें।
           </p>
-          <p className="mt-2">
-            <a className="underline underline-offset-2 hover:text-dharma-text" href="https://www.drikpanchang.com/panchang/rahu-kaal.html">राहुकाल की गणना · Rahu Kalam method</a>
+          <p className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1">
+            <a className="tap-target inline-flex items-center underline underline-offset-2 hover:text-label-primary" href="https://www.drikpanchang.com/panchang/rahu-kaal.html">
+              <span lang="hi" className="font-devanagari">राहुकाल की गणना</span>&nbsp;· Rahu Kalam method
+            </a>
             <span aria-hidden="true"> · </span>
-            <a className="underline underline-offset-2 hover:text-dharma-text" href="https://www.drikpanchang.com/muhurat/daily/abhijit-muhurat.html">अभिजीत की गणना · Abhijit method</a>
+            <a className="tap-target inline-flex items-center underline underline-offset-2 hover:text-label-primary" href="https://www.drikpanchang.com/muhurat/daily/abhijit-muhurat.html">
+              <span lang="hi" className="font-devanagari">अभिजीत की गणना</span>&nbsp;· Abhijit method
+            </a>
             <span aria-hidden="true"> · </span>
-            <a className="underline underline-offset-2 hover:text-dharma-text" href="https://gml.noaa.gov/grad/solcalc/solareqns.PDF">सौर गणना · NOAA solar equations</a>
+            <a className="tap-target inline-flex items-center underline underline-offset-2 hover:text-label-primary" href="https://gml.noaa.gov/grad/solcalc/solareqns.PDF">
+              <span lang="hi" className="font-devanagari">सौर गणना</span>&nbsp;· NOAA solar equations
+            </a>
           </p>
         </div>
 
         {/* Cross Links to Panchang Limbs */}
-        <div className="mt-8 pt-8 border-t border-dharma-border">
-          <h4 className="text-sm font-serif font-bold text-dharma-text mb-3">
+        <div className="mt-8 pt-8 border-t border-separator">
+          <h4 lang="hi" className="font-devanagari text-title-3 font-semibold text-label-primary mb-3">
             पञ्चाङ्ग के पाँचों अङ्गों का विस्तृत अध्ययन करें:
           </h4>
-          <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 text-xs">
-            <Link
-              href="/panchang/tithis/"
-              className="p-3 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-500/50 transition text-center"
-            >
-              <strong className="block text-dharma-text">तिथि दर्शिका</strong>
-              <span className="text-dharma-muted text-[11px]">30 Tithi Archetypes</span>
-            </Link>
-            <Link
-              href="/panchang/varas/"
-              className="p-3 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-500/50 transition text-center"
-            >
-              <strong className="block text-dharma-text">वार दर्शिका</strong>
-              <span className="text-dharma-muted text-[11px]">7 Planetary Weekdays</span>
-            </Link>
-            <Link
-              href="/panchang/nakshatras/"
-              className="p-3 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-500/50 transition text-center"
-            >
-              <strong className="block text-dharma-text">नक्षत्र दर्शिका</strong>
-              <span className="text-dharma-muted text-[11px]">27 Lunar Mansions</span>
-            </Link>
-            <Link
-              href="/panchang/karanas/"
-              className="p-3 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-500/50 transition text-center"
-            >
-              <strong className="block text-dharma-text">करण दर्शिका</strong>
-              <span className="text-dharma-muted text-[11px]">11 Karana Energies</span>
-            </Link>
-            <Link
-              href="/panchang/yogas/"
-              className="p-3 rounded-xl border border-dharma-border bg-dharma-card hover:border-saffron-500/50 transition text-center col-span-2 sm:col-span-1"
-            >
-              <strong className="block text-dharma-text">योग दर्शिका</strong>
-              <span className="text-dharma-muted text-[11px]">27 Solar-Lunar Yogas</span>
-            </Link>
+          <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
+            {LIMB_GUIDE_LINKS.map((limb) => (
+              <Link
+                key={limb.href}
+                href={limb.href}
+                style={{ '--chip': limb.hue } as CSSProperties}
+                className={`apple-card apple-card-link chevron-nudge flex min-h-[44px] flex-col items-center justify-center rounded-card p-4 text-center ${
+                  'spanLast' in limb && limb.spanLast ? 'col-span-2 sm:col-span-1' : ''
+                }`}
+              >
+                <strong lang="hi" className="block font-devanagari text-subhead font-semibold text-label-primary">
+                  {limb.hi}
+                </strong>
+                <span className="mt-0.5 block text-caption-1 tabular-nums text-label-secondary">
+                  {limb.en}
+                </span>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
