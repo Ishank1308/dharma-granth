@@ -135,6 +135,7 @@ export function SolarVratasClient({ initialSolarTimes }: SolarClientProps) {
           {solarMetrics.map(({ key, en, hi, value, caption, hue, Icon, iconClass }) => (
             <div
               key={key}
+              data-solar-metric={key}
               style={{ '--chip': hue } as CSSProperties}
               className="apple-card rounded-card p-4 space-y-1"
             >
@@ -146,7 +147,7 @@ export function SolarVratasClient({ initialSolarTimes }: SolarClientProps) {
                   <span lang="hi" data-bi="hi" className="font-devanagari">{hi}</span>
                 </span>
               </div>
-              <p className="apple-stat text-title-2 font-semibold text-label-primary tabular-nums">
+              <p data-solar-value className="apple-stat text-title-2 font-semibold text-label-primary tabular-nums">
                 {value}
               </p>
               <p className="text-caption-1 text-label-tertiary">{caption}</p>
