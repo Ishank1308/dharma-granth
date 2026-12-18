@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from 'react';
+import { useEffect, useId, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react';
 import Link from '@/app/components/SiteLink';
 import { useRouter } from 'next/navigation';
 import {
@@ -424,6 +424,7 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
   return (
     <div className="grid gap-8">
       <form
+        style={{ '--chip': 'var(--hue-saffron)' } as CSSProperties}
         className="apple-card grid grid-cols-1 gap-4 p-5 sm:p-7"
         onSubmit={(event) => {
           event.preventDefault();
@@ -431,23 +432,23 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
         }}
       >
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <label htmlFor="ask-dharma-q" className="text-subhead font-semibold">
+          <label htmlFor="ask-dharma-q" className="text-subhead font-semibold text-label-primary">
             <span data-bi="en">Write your question</span>
             <span data-bi="sep"> · </span>
             <span lang="hi" data-bi="hi" className="font-devanagari">अपना प्रश्न लिखें</span>
           </label>
-          <span className="text-caption text-dharma-muted font-mono">
-            <kbd className="rounded border border-dharma-border bg-dharma-bg px-1.5 py-0.5 text-[11px]">/</kbd>{' '}
-            <span lang="hi" className="font-sans">क्रियाएँ</span> ·{' '}
-            <kbd className="rounded border border-dharma-border bg-dharma-bg px-1.5 py-0.5 text-[11px]">@</kbd>{' '}
-            <span lang="hi" className="font-sans">शास्त्र-चयन</span>
+          <span className="text-footnote text-label-secondary font-mono">
+            <kbd className="rounded-chip border border-separator bg-fill-quaternary px-1.5 py-0.5 text-caption">/</kbd>{' '}
+            <span lang="hi" className="font-devanagari text-footnote">क्रियाएँ</span> ·{' '}
+            <kbd className="rounded-chip border border-separator bg-fill-quaternary px-1.5 py-0.5 text-caption">@</kbd>{' '}
+            <span lang="hi" className="font-devanagari text-footnote">शास्त्र-चयन</span>
           </span>
         </div>
 
         {/* @ Scripture Lens Selector Strip */}
-        <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="शास्त्र परिप्रेक्ष्य · Scripture scope">
-          <span className="mr-1 text-caption font-semibold text-dharma-muted">
-            <Compass className="mr-1 inline h-3.5 w-3.5 text-dharma-saffron" aria-hidden="true" />
+        <div className="flex flex-wrap items-center gap-2" role="group" aria-label="शास्त्र परिप्रेक्ष्य · Scripture scope">
+          <span className="mr-1 text-footnote font-semibold text-label-secondary">
+            <Compass className="mr-1 inline h-3.5 w-3.5 text-tint" aria-hidden="true" />
             <span lang="hi" data-bi="hi" className="font-devanagari">शास्त्र दृष्टि:</span>
             <span data-bi="en-only">Scope:</span>
           </span>
@@ -459,13 +460,13 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                 type="button"
                 aria-pressed={selected}
                 onClick={() => setActiveLens(lens.id)}
-                className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border px-3 text-caption font-semibold transition ${
+                className={
                   selected
-                    ? 'border-dharma-saffron bg-dharma-saffron text-white shadow-2xs dark:text-black'
-                    : 'border-dharma-border bg-dharma-bg/70 text-dharma-text hover:border-dharma-saffron/50'
-                }`}
+                    ? 'focus-ring apple-pill chrome-press min-h-tap px-3.5 text-footnote font-semibold'
+                    : 'focus-ring glass-pill chrome-press inline-flex min-h-tap items-center gap-1.5 rounded-pill border px-3.5 text-footnote font-medium text-label-primary hover:border-tint/45 hover:text-tint'
+                }
               >
-                <span className="font-mono text-[11px] opacity-80">{lens.token}</span>
+                <span className="font-mono text-caption opacity-80">{lens.token}</span>
                 <span lang="hi" data-bi="hi" className="font-devanagari">{lens.labelHi}</span>
                 <span data-bi="en-only">{lens.labelEn}</span>
               </button>
@@ -499,9 +500,9 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                 ? `ask-${activePopover}-opt-${popoverIndex}`
                 : undefined
             }
-            className="apple-field"
+            className="apple-field focus-ring"
           />
-          <button type="submit" className="apple-pill shrink-0 min-h-[44px]">
+          <button type="submit" className="apple-pill chrome-press shrink-0 min-h-tap">
             <span lang="hi" data-bi="hi">उत्तर देखें</span>
             <span data-bi="en-only">See answer</span>
           </button>
@@ -512,17 +513,17 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
           <div
             role="region"
             aria-label="त्वरित निर्देश · Quick commands"
-            className="rounded-2xl border border-dharma-border bg-dharma-bg/85 p-2.5 space-y-1.5"
+            className="material-regular rounded-card border border-separator p-3 space-y-2"
           >
-            <div className="flex items-center justify-between px-2 text-[11px] font-semibold text-saffron-800 dark:text-saffron-300">
+            <div className="flex items-center justify-between px-2 text-footnote font-semibold text-tint">
               <span>
-                <span data-bi="en" className="uppercase tracking-wider">Slash Commands</span>
+                <span data-bi="en">Slash Commands</span>
                 <span data-bi="sep" aria-hidden="true"> · </span>
                 <span lang="hi" data-bi="hi" className="font-devanagari">त्वरित निर्देश</span>
               </span>
-              <span className="font-mono text-dharma-muted">↑↓ · Enter</span>
+              <span className="font-mono text-caption text-label-secondary">↑↓ · Enter</span>
             </div>
-            <div id={slashListId} role="listbox" aria-label="Slash commands" className="grid gap-1.5 sm:grid-cols-2">
+            <div id={slashListId} role="listbox" aria-label="Slash commands" className="grid gap-2 sm:grid-cols-2">
               {visibleCommands.map((cmd, idx) => {
                 const highlighted = popoverIndex >= 0 && idx === popoverIndex % visibleCommands.length;
                 return (
@@ -536,21 +537,21 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                   onMouseMove={() => {
                     if (popoverIndex !== idx) setPopoverIndex(idx);
                   }}
-                  className={`focus-ring flex min-h-[44px] items-center justify-between gap-2 rounded-xl border px-3 py-2 text-left transition ${
+                  className={`focus-ring chrome-press flex min-h-tap items-center justify-between gap-2 rounded-field border px-3.5 py-2.5 text-left transition-colors duration-fast ${
                     highlighted
-                      ? 'border-dharma-saffron bg-dharma-saffron/12 ring-1 ring-dharma-saffron/30'
-                      : 'border-dharma-border/80 bg-dharma-card hover:border-dharma-saffron/60'
+                      ? 'border-tint bg-tint-fill ring-1 ring-tint/30'
+                      : 'glass-pill hover:border-tint/45'
                   }`}
                 >
                   <span className="min-w-0">
-                    <span lang="hi" className="block truncate font-devanagari text-xs font-semibold text-dharma-text">
+                    <span lang="hi" className="block truncate font-devanagari text-subhead font-semibold text-label-primary">
                       {cmd.labelHi}
                     </span>
-                    <span lang="hi" className="block truncate font-devanagari text-[11px] text-dharma-muted">
+                    <span lang="hi" className="block truncate font-devanagari text-footnote text-label-secondary">
                       {cmd.detailHi}
                     </span>
                   </span>
-                  <code className="shrink-0 rounded border border-dharma-border bg-dharma-bg px-2 py-0.5 font-mono text-xs text-saffron-800 dark:text-saffron-300">
+                  <code className="shrink-0 rounded-chip border border-separator bg-fill-quaternary px-2 py-0.5 font-mono text-caption text-tint">
                     {cmd.slash}
                   </code>
                 </button>
@@ -565,18 +566,18 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
           <div
             role="region"
             aria-label="शास्त्र चुनें · Select scripture lens"
-            className="rounded-2xl border border-dharma-border bg-dharma-bg/85 p-2.5 space-y-2"
+            className="material-regular rounded-card border border-separator p-3 space-y-2"
           >
-            <div className="flex items-center justify-between px-1 text-xs font-semibold text-dharma-muted">
+            <div className="flex items-center justify-between px-1 text-footnote font-semibold text-label-secondary">
               <span lang="hi" className="font-devanagari">शास्त्र चुनें:</span>
-              <span className="font-mono text-[11px]">↑↓ · Tab / Enter</span>
+              <span className="font-mono text-caption">↑↓ · Tab / Enter</span>
             </div>
             {visibleLenses.length === 0 ? (
-              <p className="px-1 text-xs text-dharma-muted">
+              <p className="px-1 text-footnote text-label-secondary">
                 <span lang="hi" className="font-devanagari">कोई मेल नहीं — </span>
-                <code className="text-saffron-800 dark:text-saffron-300">@gita</code>,{' '}
-                <code className="text-saffron-800 dark:text-saffron-300">@upanishad</code>,{' '}
-                <code className="text-saffron-800 dark:text-saffron-300">@manas</code>
+                <code className="text-tint">@gita</code>,{' '}
+                <code className="text-tint">@upanishad</code>,{' '}
+                <code className="text-tint">@manas</code>
               </p>
             ) : (
               <div id={mentionListId} role="listbox" aria-label="Scripture scope options" className="flex flex-wrap items-center gap-2">
@@ -593,13 +594,13 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                     onMouseMove={() => {
                       if (popoverIndex !== idx) setPopoverIndex(idx);
                     }}
-                    className={`focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full border px-3.5 text-xs font-semibold text-dharma-text transition ${
+                    className={`focus-ring chrome-press inline-flex min-h-tap items-center gap-1.5 rounded-pill border px-3.5 text-footnote font-semibold text-label-primary transition-colors duration-fast ${
                       highlighted
-                        ? 'border-dharma-saffron bg-dharma-saffron/12 ring-1 ring-dharma-saffron/30'
-                        : 'border-dharma-border bg-dharma-card hover:border-dharma-saffron'
+                        ? 'border-tint bg-tint-fill ring-1 ring-tint/30'
+                        : 'glass-pill hover:border-tint/45'
                     }`}
                   >
-                    <span className="font-mono text-saffron-800 dark:text-saffron-300">{lens.token}</span>
+                    <span className="font-mono text-tint">{lens.token}</span>
                     <span lang="hi" data-bi="hi" className="font-devanagari">{lens.labelHi}</span>
                     <span data-bi="en-only">{lens.labelEn}</span>
                   </button>
@@ -617,9 +618,9 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                 key={example.en}
                 type="button"
                 onClick={() => ask(example.hi)}
-                className="min-h-[44px] rounded-full bg-dharma-text/[0.06] px-3.5 text-left text-[14px] text-dharma-text transition hover:bg-dharma-text/[0.1] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dharma-saffron"
+                className="focus-ring glass-pill chrome-press min-h-tap rounded-pill border px-3.5 py-2 text-left text-subhead text-label-primary hover:border-tint/45 hover:text-tint"
               >
-                <span lang="hi">{example.hi}</span>
+                <span lang="hi" className="font-devanagari">{example.hi}</span>
               </button>
             ))}
           </div>
@@ -630,9 +631,9 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
             aria-expanded={studioOpen}
             aria-controls={studioOpen ? 'ask-manana-studio' : undefined}
             onClick={() => setStudioOpen((v) => !v)}
-            className="focus-ring inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-full border border-dharma-saffron/45 bg-dharma-saffron/12 px-4 text-xs font-semibold text-dharma-text transition hover:bg-dharma-saffron/20"
+            className="focus-ring apple-pill apple-pill-tinted chrome-press min-h-tap shrink-0 px-4 text-footnote font-semibold"
           >
-            <Sparkles className="h-3.5 w-3.5 text-dharma-saffron" aria-hidden="true" />
+            <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             <span data-bi="en">3-Step Studio</span>
             <span data-bi="sep"> · </span>
             <span lang="hi" data-bi="hi" className="font-devanagari">मनन स्टूडियो</span>
@@ -646,16 +647,17 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
           ref={studioSectionRef}
           id="ask-manana-studio"
           aria-labelledby="ask-manana-heading"
-          className="apple-card overflow-hidden border border-dharma-saffron/35 p-5 sm:p-7 space-y-5"
+          style={{ '--chip': 'var(--hue-gold)' } as CSSProperties}
+          className="apple-card overflow-hidden p-5 sm:p-7 space-y-5"
         >
-          <div className="flex flex-wrap items-start justify-between gap-3 border-b border-dharma-border pb-4">
+          <div className="flex flex-wrap items-start justify-between gap-3 border-b border-separator pb-4">
             <div>
-              <p className="text-[11px] font-bold text-saffron-800 dark:text-saffron-300">
-                <span data-bi="en" className="uppercase tracking-wider">Editorial Application · Not Scripture</span>
+              <p className="text-footnote font-semibold text-tint">
+                <span data-bi="en">Editorial Application · Not Scripture</span>
                 <span data-bi="sep"> · </span>
                 <span lang="hi" data-bi="hi" className="font-devanagari">संपादकीय अभ्यास · मूल शास्त्र नहीं</span>
               </p>
-              <h2 id="ask-manana-heading" className="mt-1 text-title-3 font-semibold text-dharma-text">
+              <h2 id="ask-manana-heading" className="mt-1 text-title-3 font-semibold text-label-primary">
                 <span data-bi="en">3-Step Dharma Reflection Studio</span>
                 <span data-bi="sep"> · </span>
                 <span lang="hi" data-bi="hi" className="font-devanagari">त्रि-सोपान धर्म मनन स्टूडियो</span>
@@ -665,7 +667,7 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
               type="button"
               onClick={closeStudio}
               aria-label="मनन स्टूडियो बंद करें · Close Reflection Studio"
-              className="focus-ring inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full border border-dharma-border bg-dharma-bg text-dharma-muted hover:text-dharma-text"
+              className="focus-ring glass-pill chrome-press inline-flex min-h-tap min-w-[44px] items-center justify-center rounded-pill border text-label-secondary hover:text-label-primary"
             >
               <X className="h-4 w-4" aria-hidden="true" />
             </button>
@@ -688,13 +690,13 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                   tabIndex={active ? 0 : -1}
                   onKeyDown={(e) => handleStageKeyDown(e, idx)}
                   onClick={() => setStudioStage(idx as 0 | 1 | 2)}
-                  className={`focus-ring flex min-h-[44px] items-center gap-2 rounded-xl border px-3.5 py-2 text-left text-xs font-semibold transition ${
+                  className={`focus-ring chrome-press flex min-h-tap items-center gap-2 rounded-field border px-3.5 py-2 text-left text-footnote font-semibold transition-colors duration-fast ${
                     active
-                      ? 'border-dharma-saffron bg-dharma-saffron/15 text-dharma-text'
-                      : 'border-dharma-border bg-dharma-bg/60 text-dharma-muted hover:text-dharma-text'
+                      ? 'border-tint/45 bg-tint-fill text-label-primary shadow-hairline'
+                      : 'glass-pill text-label-secondary hover:border-tint/35 hover:text-label-primary'
                   }`}
                 >
-                  <span className="font-mono text-[11px] font-bold tabular-nums text-saffron-800 dark:text-saffron-300">{s.num}</span>
+                  <span className="font-mono text-caption font-bold tabular-nums text-tint">{s.num}</span>
                   <span>
                     <span data-bi="en">{s.en}</span>
                     <span data-bi="sep"> · </span>
@@ -714,47 +716,49 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
           {studioStage === 0 && (
             <div className="space-y-4">
               {topMatch ? (
-                <div className="rounded-2xl border border-dharma-border bg-dharma-bg/70 p-4 sm:p-5 space-y-2">
-                  <p className="text-xs font-semibold text-dharma-saffron">
-                    <span lang="hi" className="font-devanagari">चयनित प्रश्न-सार</span> · Matched Guidance
+                <div className="rounded-card border border-separator bg-fill-quaternary p-4 sm:p-5 space-y-2.5">
+                  <p className="text-footnote font-semibold text-tint">
+                    <span lang="hi" data-bi="hi" className="font-devanagari">चयनित प्रश्न-सार</span>
+                    <span data-bi="sep" aria-hidden="true"> · </span>
+                    <span data-bi="en">Matched Guidance</span>
                   </p>
-                  <p lang="hi" className="font-devanagari text-lg font-semibold text-dharma-text">
+                  <p lang="hi" className="font-devanagari text-title-3 font-semibold text-label-primary">
                     {topMatch.questionHi}
                   </p>
-                  <p lang="hi" className="font-devanagari text-base leading-relaxed text-dharma-text">
+                  <p lang="hi" className="font-devanagari text-callout leading-relaxed text-label-primary">
                     {topMatch.sarHi}
                   </p>
                   <Link
                     href={`/ask/${topMatch.slug}/`}
-                    className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 text-sm font-semibold text-dharma-saffron hover:underline"
+                    className="focus-ring chevron-nudge inline-flex min-h-tap items-center gap-1.5 text-subhead font-semibold text-tint hover:underline"
                   >
                     <span lang="hi" className="font-devanagari">पूर्ण श्लोक-उत्तर खोलें</span>
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                   </Link>
                 </div>
               ) : scopedVerses[0] ? (
-                <div className="rounded-2xl border border-dharma-border bg-dharma-bg/70 p-4 sm:p-5 space-y-2.5">
-                  <p className="text-xs font-semibold text-dharma-saffron">{scopedVerses[0].refHi}</p>
-                  <p lang="sa" className="whitespace-pre-line font-devanagari text-lg font-semibold leading-loose text-dharma-text">
+                <div className="rounded-card border border-separator bg-fill-quaternary p-4 sm:p-5 space-y-2.5">
+                  <p lang="hi" className="font-devanagari text-footnote font-semibold text-tint">{scopedVerses[0].refHi}</p>
+                  <p lang="sa" className="shloka-text whitespace-pre-line font-sanskrit text-title-3 font-normal leading-[var(--leading-devanagari)] text-label-primary">
                     {scopedVerses[0].sanskrit}
                   </p>
-                  <p lang="hi" className="font-devanagari text-sm leading-relaxed text-dharma-text">
+                  <p lang="hi" className="font-devanagari text-subhead leading-relaxed text-label-primary">
                     {scopedVerses[0].hindi}
                   </p>
                   <Link
                     href={scopedVerses[0].href}
-                    className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 text-sm font-semibold text-dharma-saffron hover:underline"
+                    className="focus-ring chevron-nudge inline-flex min-h-tap items-center gap-1.5 text-subhead font-semibold text-tint hover:underline"
                   >
                     <span lang="hi" className="font-devanagari">ग्रन्थालय में श्लोक पढ़ें</span>
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                   </Link>
                 </div>
               ) : (
-                <div className="rounded-2xl border border-dharma-border bg-dharma-bg/70 p-4 sm:p-5 space-y-2">
-                  <p lang="sa" className="font-devanagari text-lg font-semibold leading-loose text-dharma-text">
+                <div className="rounded-card border border-separator bg-fill-quaternary p-4 sm:p-5 space-y-2.5">
+                  <p lang="sa" className="shloka-text font-sanskrit text-title-3 font-normal leading-[var(--leading-devanagari)] text-label-primary">
                     कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ॥ (श्रीमद्भगवद्गीता 2.47)
                   </p>
-                  <p lang="hi" className="font-devanagari text-sm leading-relaxed text-dharma-muted">
+                  <p lang="hi" className="font-devanagari text-subhead leading-relaxed text-label-secondary">
                     ऊपर कोई भी जीवन-प्रश्न पूछें — उससे जुड़े प्रमाणित श्लोक यहाँ मनन के लिए स्वतः आ जाएँगे।
                   </p>
                 </div>
@@ -763,7 +767,7 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
           )}
 
           {studioStage === 1 && (
-            <div className="grid gap-4 sm:grid-cols-12 items-center rounded-2xl border border-dharma-border bg-dharma-bg/70 p-4 sm:p-5">
+            <div className="grid gap-4 sm:grid-cols-12 items-center rounded-card border border-separator bg-fill-quaternary p-4 sm:p-5">
               <div className="sm:col-span-5 flex flex-col items-center gap-3">
                 <div className="relative flex h-24 w-24 items-center justify-center">
                   <svg className="h-24 w-24 -rotate-90" viewBox="0 0 76 76" aria-hidden="true">
@@ -774,7 +778,7 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                       fill="none"
                       stroke="currentColor"
                       strokeWidth="5"
-                      className="text-dharma-border"
+                      className="text-separator"
                     />
                     <circle
                       cx="38"
@@ -786,10 +790,10 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                       strokeDasharray={pauseRingC}
                       strokeDashoffset={pauseDashOffset}
                       strokeLinecap="round"
-                      className="text-dharma-saffron transition-[stroke-dashoffset] duration-standard"
+                      className="text-tint transition-[stroke-dashoffset] duration-standard"
                     />
                   </svg>
-                  <span className="absolute font-mono text-lg font-bold tabular-nums text-dharma-text">
+                  <span className="absolute font-mono text-title-3 font-bold tabular-nums text-label-primary">
                     {pauseSeconds}s
                   </span>
                 </div>
@@ -801,7 +805,7 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                       setTimerStatus(pauseRunning ? '' : '30 सेकंड मौन विराम प्रारंभ · Contemplation timer started');
                       setPauseRunning((r) => !r);
                     }}
-                    className="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-dharma-saffron px-4 text-xs font-semibold text-white dark:text-black"
+                    className="focus-ring apple-pill chrome-press min-h-tap px-4 text-footnote font-semibold"
                   >
                     {pauseRunning ? <Pause className="h-3.5 w-3.5" aria-hidden="true" /> : <Play className="h-3.5 w-3.5" aria-hidden="true" />}
                     <span lang="hi" className="font-devanagari">{pauseRunning ? 'विराम' : '30s मौन'}</span>
@@ -814,7 +818,7 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                       setTimerStatus('');
                     }}
                     aria-label="समय पुनः 30 सेकंड करें · Reset 30s timer"
-                    className="focus-ring inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full border border-dharma-border bg-dharma-card text-dharma-text"
+                    className="focus-ring glass-pill chrome-press inline-flex min-h-tap min-w-[44px] items-center justify-center rounded-pill border text-label-primary hover:border-tint/45 hover:text-tint"
                   >
                     <RotateCcw className="h-4 w-4" aria-hidden="true" />
                   </button>
@@ -824,17 +828,17 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                 </p>
               </div>
               <div className="sm:col-span-7 space-y-2">
-                <p className="text-xs font-semibold text-saffron-800 dark:text-saffron-300">
-                  <span data-bi="en" className="uppercase tracking-wider">Self-Inquiry</span>
+                <p className="text-footnote font-semibold text-tint">
+                  <span data-bi="en">Self-Inquiry</span>
                   <span data-bi="sep" aria-hidden="true"> · </span>
                   <span lang="hi" data-bi="hi" className="font-devanagari">आत्म-विवेक प्रश्न</span>
                 </p>
-                <p lang="hi" className="font-devanagari text-base leading-relaxed text-dharma-text">
+                <p lang="hi" className="font-devanagari text-callout leading-relaxed text-label-primary">
                   {asked
                     ? `“${asked}” — इस परिस्थिति में कौन-सा भाग आपके प्रत्यक्ष कर्तव्य में है, और कौन-सी अनावश्यक चिन्ता आप शांत भाव से छोड़ सकते हैं?`
                     : 'आज की परिस्थिति में कौन-सा एक कर्तव्य आपके हाथ में है जिसे आप शांत और स्थिर मन से पूर्ण कर सकते हैं?'}
                 </p>
-                <p className="text-xs text-dharma-muted">
+                <p className="text-footnote text-label-secondary">
                   Take 30 quiet seconds to separate your present duty from anxious attachment to outcomes.
                 </p>
               </div>
@@ -852,21 +856,21 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                         type="button"
                         aria-pressed={done}
                         onClick={() => toggleMananaCheck(idx)}
-                        className={`focus-ring flex min-h-[48px] w-full items-center gap-3 rounded-xl border p-3 text-left transition ${
+                        className={`focus-ring chrome-press flex min-h-[48px] w-full items-center gap-3 rounded-field border p-3.5 text-left transition-colors duration-fast ${
                           done
-                            ? 'border-emerald-600/45 bg-emerald-500/10 text-dharma-text'
-                            : 'border-dharma-border bg-dharma-bg/65 text-dharma-text hover:border-dharma-saffron/50'
+                            ? 'border-dharma-success/45 bg-dharma-success/10 text-label-primary'
+                            : 'glass-pill text-label-primary hover:border-tint/45'
                         }`}
                       >
                         <span
                           aria-hidden="true"
-                          className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-md border ${
-                            done ? 'border-emerald-600 bg-emerald-600 text-white' : 'border-dharma-border bg-dharma-card'
+                          className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-chip border ${
+                            done ? 'border-dharma-success bg-dharma-success text-white' : 'border-separator-strong bg-surface-raised'
                           }`}
                         >
                           {done && <Check className="h-3.5 w-3.5" />}
                         </span>
-                        <span lang="hi" className="font-devanagari text-sm leading-relaxed">
+                        <span lang="hi" className="font-devanagari text-subhead leading-relaxed">
                           {stepText}
                         </span>
                       </button>
@@ -876,12 +880,12 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
               </ul>
 
               <div className="space-y-1.5">
-                <label htmlFor="ask-private-note" className="flex items-center justify-between text-xs font-semibold text-dharma-muted">
+                <label htmlFor="ask-private-note" className="flex items-center justify-between text-footnote font-semibold text-label-secondary">
                   <span>
-                    <Lock className="mr-1 inline h-3 w-3" aria-hidden="true" />
+                    <Lock className="mr-1 inline h-3.5 w-3.5" aria-hidden="true" />
                     <span lang="hi" className="font-devanagari">निजी संकल्प नोट (केवल आपके उपकरण पर सुरक्षित)</span>
                   </span>
-                  <span className="font-mono text-[11px]">Local-only</span>
+                  <span className="font-mono text-caption">Local-only</span>
                 </label>
                 <textarea
                   id="ask-private-note"
@@ -890,7 +894,7 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                   onChange={(e) => handleNoteChange(e.target.value)}
                   placeholder="आज का एक शांत संकल्प लिखें..."
                   lang="hi"
-                  className="apple-field min-h-[68px] py-2.5 text-sm"
+                  className="apple-field focus-ring min-h-[68px] py-2.5 text-subhead"
                 />
               </div>
             </div>
@@ -903,20 +907,22 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
         <section className="grid gap-4" aria-labelledby="granth-matches">
           <Link
             href={`/ask/${matches[0].entry.slug}/`}
-            className="apple-card grid gap-2 p-5 transition hover:-translate-y-0.5 sm:p-7"
+            style={{ '--chip': 'var(--hue-peacock)' } as CSSProperties}
+            className="apple-card chrome-press chevron-nudge grid gap-2 p-5 sm:p-7"
           >
-            <span id="granth-matches" className="text-footnote font-semibold text-dharma-saffron">
+            <span id="granth-matches" className="text-footnote font-semibold text-tint">
               <span data-bi="en">Your answer</span>
               <span data-bi="sep" aria-hidden="true"> · </span>
               <span lang="hi" data-bi="hi" className="font-devanagari">आपका उत्तर</span>
             </span>
-            <span lang="hi" className="font-devanagari text-2xl font-semibold">{matches[0].entry.questionHi}</span>
-            <span className="text-dharma-text-secondary">{matches[0].entry.questionEn}</span>
-            <span lang="hi" className="font-devanagari text-lg leading-relaxed">{matches[0].entry.sarHi}</span>
-            <span className="mt-1 inline-flex items-center gap-1.5 text-dharma-saffron">
+            <span lang="hi" className="font-devanagari text-title-2 font-semibold text-label-primary">{matches[0].entry.questionHi}</span>
+            <span className="text-subhead text-label-secondary">{matches[0].entry.questionEn}</span>
+            <span lang="hi" className="font-devanagari text-callout leading-relaxed text-label-primary">{matches[0].entry.sarHi}</span>
+            <span className="mt-1 inline-flex items-center gap-1.5 text-subhead font-semibold text-tint">
               <span data-bi="en">Read the answer</span>
               <span data-bi="sep" aria-hidden="true"> · </span>
-              <span lang="hi" data-bi="hi" className="font-devanagari">पूरा उत्तर पढ़ें</span> <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <span lang="hi" data-bi="hi" className="font-devanagari">पूरा उत्तर पढ़ें</span>{' '}
+              <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
             </span>
           </Link>
           <div className="flex flex-wrap items-center justify-between gap-2 px-1">
@@ -933,14 +939,14 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
             />
           </div>
           {matches.length > 1 && (
-            <p className="px-1 text-sm text-dharma-text-secondary">
+            <p className="px-1 text-subhead text-label-secondary">
               <span data-bi="en">Close questions:</span>
               <span data-bi="sep" aria-hidden="true"> </span>
               <span lang="hi" data-bi="hi" className="font-devanagari">मिलते‑जुलते प्रश्न:</span>{' '}
               {matches.slice(1, 3).map(({ entry }, i) => (
                 <span key={entry.slug}>
                   {i > 0 && ' · '}
-                  <Link href={`/ask/${entry.slug}/`} lang="hi" className="font-devanagari text-dharma-saffron hover:underline">
+                  <Link href={`/ask/${entry.slug}/`} lang="hi" className="font-devanagari text-tint hover:underline">
                     {entry.questionHi}
                   </Link>
                 </span>
@@ -951,20 +957,24 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
       )}
 
       {matches && matches.length === 0 && !answer && (
-        <p className="apple-card p-5 text-subhead text-dharma-text-secondary">
-          <span lang="hi">इस प्रश्न का उत्तर‑पृष्ठ अभी नहीं बना। नीचे की सूची में मिलता‑जुलता प्रश्न देखें।</span>{' '}
+        <p className="apple-card p-5 text-subhead text-label-secondary">
+          <span lang="hi" className="font-devanagari">इस प्रश्न का उत्तर‑पृष्ठ अभी नहीं बना। नीचे की सूची में मिलता‑जुलता प्रश्न देखें।</span>{' '}
           <span>No answer page for this yet. Look for a close question in the list below.</span>
         </p>
       )}
 
       {answer && !(matches && matches.length > 0) && (
-        <article className="apple-card grid gap-6 p-5 sm:p-8" lang="hi">
+        <article
+          style={{ '--chip': 'var(--hue-saffron)' } as CSSProperties}
+          className="apple-card grid gap-6 p-5 sm:p-8"
+          lang="hi"
+        >
           <header className="grid gap-2">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <p className="text-sm text-dharma-text-secondary">{asked}</p>
+              <p className="text-subhead text-label-secondary">{asked}</p>
               <div className="flex flex-wrap items-center gap-2">
                 {activeLens !== 'all' && (
-                  <span className="rounded-full border border-dharma-saffron/40 bg-dharma-saffron/10 px-2.5 py-0.5 text-xs font-semibold text-saffron-800 dark:text-saffron-300">
+                  <span className="glass-pill rounded-pill border px-3 py-0.5 text-footnote font-semibold text-tint">
                     {currentLensObj.token} · {currentLensObj.labelHi}
                   </span>
                 )}
@@ -996,9 +1006,9 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
                 />
               </div>
             </div>
-            <h2 className="text-2xl font-semibold sm:text-3xl">{answer.titleHi}</h2>
-            {answer.titleEn !== answer.titleHi && <p className="text-dharma-text-secondary">{answer.titleEn}</p>}
-            <p className="flex items-start gap-2 text-sm text-dharma-text-secondary">
+            <h2 className="text-title-2 font-semibold text-label-primary">{answer.titleHi}</h2>
+            {answer.titleEn !== answer.titleHi && <p className="text-label-secondary">{answer.titleEn}</p>}
+            <p className="flex items-start gap-2 text-subhead text-label-secondary">
               <Shield className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
               <span>यह उत्तर पुस्तकालय के श्लोकों और विषय-पृष्ठों से जोड़ा गया है। नई टीका नहीं लिखी जाती। यह दैवीय आदेश नहीं है।</span>
             </p>
@@ -1006,15 +1016,17 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
 
           {scopedVerses.length > 0 && (
             <section className="grid gap-4">
-              <h3 className="flex items-center gap-2 font-bold"><BookOpen className="h-4 w-4" aria-hidden="true" /> संबंधित श्लोक</h3>
+              <h3 className="flex items-center gap-2 text-title-3 font-semibold text-label-primary">
+                <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" /> संबंधित श्लोक
+              </h3>
               {scopedVerses.map((verse) => (
-                <div key={verse.href + verse.refEn} className="grid gap-2 rounded-group bg-dharma-text/[0.04] p-4">
-                  <p className="text-sm font-semibold">{verse.refHi}</p>
-                  <p lang="sa" className="whitespace-pre-line text-lg leading-relaxed">{verse.sanskrit}</p>
-                  <p>{verse.hindi}</p>
-                  <p className="text-sm text-dharma-text-secondary" lang="en">{verse.english}</p>
-                  {verse.noteHi && <p className="text-sm">{verse.noteHi}</p>}
-                  <Link href={verse.href} className="inline-flex min-h-11 items-center font-semibold text-dharma-saffron hover:underline">
+                <div key={verse.href + verse.refEn} className="grid gap-2 rounded-field border border-separator bg-fill-quaternary p-4">
+                  <p className="text-subhead font-semibold text-label-primary">{verse.refHi}</p>
+                  <p lang="sa" className="shloka-text whitespace-pre-line font-sanskrit text-title-3 leading-[var(--leading-devanagari)] text-label-primary">{verse.sanskrit}</p>
+                  <p className="text-callout leading-relaxed text-label-primary">{verse.hindi}</p>
+                  <p className="text-subhead text-label-secondary" lang="en">{verse.english}</p>
+                  {verse.noteHi && <p className="text-subhead text-label-secondary">{verse.noteHi}</p>}
+                  <Link href={verse.href} className="focus-ring chevron-nudge inline-flex min-h-tap items-center font-semibold text-tint hover:underline">
                     श्लोक पृष्ठ खोलें
                   </Link>
                 </div>
@@ -1024,35 +1036,35 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
 
           {answer.simpleHi && (
             <section>
-              <h3 className="font-bold">सरल अर्थ</h3>
-              <p className="mt-1">{answer.simpleHi}</p>
+              <h3 className="text-title-3 font-semibold text-label-primary">सरल अर्थ</h3>
+              <p className="mt-1 text-callout leading-relaxed text-label-primary">{answer.simpleHi}</p>
             </section>
           )}
           {answer.contextHi && (
             <section>
-              <h3 className="font-bold">पुस्तकालय में दर्ज संदर्भ</h3>
-              <p className="mt-1">{answer.contextHi}</p>
+              <h3 className="text-title-3 font-semibold text-label-primary">पुस्तकालय में दर्ज संदर्भ</h3>
+              <p className="mt-1 text-callout leading-relaxed text-label-primary">{answer.contextHi}</p>
             </section>
           )}
           {answer.applicationHi && (
             <section>
-              <h3 className="font-bold">आज के जीवन में</h3>
-              <p className="mt-1">{answer.applicationHi}</p>
+              <h3 className="text-title-3 font-semibold text-label-primary">आज के जीवन में</h3>
+              <p className="mt-1 text-callout leading-relaxed text-label-primary">{answer.applicationHi}</p>
             </section>
           )}
           {answer.dailyHi && (
             <section>
-              <h3 className="font-bold">आज का एक कदम</h3>
-              <p className="mt-1">{answer.dailyHi}</p>
+              <h3 className="text-title-3 font-semibold text-label-primary">आज का एक कदम</h3>
+              <p className="mt-1 text-callout leading-relaxed text-label-primary">{answer.dailyHi}</p>
             </section>
           )}
           {answer.related.length > 0 && (
             <section>
-              <h3 className="font-bold">आगे पढ़ें</h3>
+              <h3 className="text-title-3 font-semibold text-label-primary">आगे पढ़ें</h3>
               <ul className="mt-1 grid gap-1">
                 {answer.related.map((link) => (
                   <li key={link.href + link.labelEn}>
-                    <Link href={link.href} className="inline-flex min-h-11 items-center font-semibold text-dharma-saffron hover:underline">
+                    <Link href={link.href} className="focus-ring chevron-nudge inline-flex min-h-tap items-center font-semibold text-tint hover:underline">
                       {link.labelHi}
                     </Link>
                   </li>
@@ -1060,7 +1072,7 @@ export function AskDharmaClient({ questionBank = [] }: { questionBank?: Question
               </ul>
             </section>
           )}
-          {answer.disclaimerHi && <p className="text-sm text-dharma-text-secondary">{answer.disclaimerHi}</p>}
+          {answer.disclaimerHi && <p className="text-subhead text-label-secondary">{answer.disclaimerHi}</p>}
         </article>
       )}
     </div>

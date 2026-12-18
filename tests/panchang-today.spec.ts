@@ -70,8 +70,8 @@ test.describe('Panchang "today" follows the reader\'s clock', () => {
     // The page is pre-rendered with the build day's times, so wait for the live ones.
     const dayLengthMinutes = async () => {
       const text = await page
-        .locator('section[aria-label="Solar Astronomical Parameters"] div.rounded-2xl', { hasText: 'Day Length' })
-        .locator('p.font-serif')
+        .locator('section[aria-label="Solar Astronomical Parameters"] [data-solar-metric="length"]')
+        .locator('[data-solar-value]')
         .innerText();
       const match = text.match(/(\d+)h (\d+)m/);
       return match ? Number(match[1]) * 60 + Number(match[2]) : Number.NaN;

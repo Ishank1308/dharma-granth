@@ -88,12 +88,12 @@ function LanguageChips({ item }: { item: LibraryItem }) {
           <li
             key={l.id}
             aria-label={coverageText}
-            className="rounded-md bg-dharma-text/[0.06] px-2 py-0.5 text-xs text-dharma-text"
+            className="inline-flex items-baseline gap-1 rounded-chip border border-separator/70 bg-fill-quaternary px-2 py-0.5 text-footnote text-label-primary"
             lang={l.id === 'en' ? 'en' : l.id}
             title={coverageText}
           >
             <span className={l.id === 'en' ? '' : 'font-devanagari'}>{l.native}</span>
-            {percentLabel !== undefined && <span className="ml-1 text-[10px] text-dharma-text-secondary">{percentLabel}</span>}
+            {percentLabel !== undefined && <span className="text-caption text-label-secondary">{percentLabel}</span>}
           </li>
         );
       })}
@@ -104,8 +104,8 @@ function LanguageChips({ item }: { item: LibraryItem }) {
 function Detail({ label, children }: { label: string; children: ReactNode }) {
   return (
     <div className="min-w-0">
-      <dt className="text-[11px] font-semibold uppercase tracking-[0.12em] text-dharma-muted">{label}</dt>
-      <dd className="mt-0.5 text-sm leading-snug text-dharma-text">{children}</dd>
+      <dt className="text-caption-2 font-semibold uppercase tracking-[0.12em] text-label-tertiary">{label}</dt>
+      <dd className="mt-0.5 text-footnote sm:text-subhead leading-snug text-label-primary">{children}</dd>
     </div>
   );
 }
@@ -227,31 +227,36 @@ export function LibraryCard({
         className={`home-book card-sacred sheen-sweep group relative flex h-full flex-col overflow-hidden rounded-card bg-dharma-card p-4 pl-6 shadow-raised sm:p-6 sm:pl-8${row('max-sm:py-3')}`}
       >
         <span aria-hidden="true" className="absolute inset-y-0 left-0 w-1.5 bg-[color:var(--book-ink)]" />
+        <span aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-1.5 w-px bg-separator/60" />
         <header className={`flex items-start justify-between gap-3${row('max-sm:absolute max-sm:right-3 max-sm:top-3 max-sm:z-[2]')}`}>
-          <p className={`text-xs text-dharma-muted${row('max-sm:hidden')}`}>{categoryLabel}</p>
+          <p
+            className={`${detailed ? 'inline-flex' : 'hidden sm:inline-flex'} items-center rounded-chip border border-separator/70 bg-fill-quaternary/80 px-2 py-0.5 text-caption font-medium text-label-secondary`}
+          >
+            {categoryLabel}
+          </p>
           <button
             type="button"
             onClick={() => onToggleSave(item.id)}
             aria-pressed={saved}
             aria-label={saved ? `Remove ${item.title} from saved` : `Save ${item.title}`}
-            className={`apple-icon-button -mr-2 -mt-2 h-11 w-11 shrink-0 ${saved ? 'text-dharma-saffron' : 'text-dharma-muted'}`}
+            className={`apple-icon-button chrome-press -mr-2 -mt-2 h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 ${saved ? 'text-tint' : 'text-label-tertiary'}`}
           >
             <Bookmark className="h-5 w-5" fill={saved ? 'currentColor' : 'none'} aria-hidden="true" />
           </button>
         </header>
 
-        <h3 id={headingId} className={`mt-1${row('max-sm:mt-0 max-sm:pr-10')}`}>
+        <h3 id={headingId} className={`mt-1.5${row('max-sm:mt-0 max-sm:pr-10')}`}>
           {item.titleSanskrit && (
-            <span lang="sa" className={`shloka-text block text-[28px] leading-tight text-[color:var(--book-ink)] ${longSanskritWord ? 'sm:text-[28px]' : 'sm:text-[34px]'}${row('max-sm:text-title-3 max-sm:tracking-normal')}`}>
+            <span lang="sa" className={`shloka-text block leading-snug text-[color:var(--book-ink)] ${longSanskritWord ? 'text-title-2' : 'text-title-2 sm:text-title-1'}${row('max-sm:text-title-3')}`}>
               {item.titleSanskrit}
             </span>
           )}{' '}
-          <span lang="en" className={`mt-2 block text-title-3 font-semibold text-dharma-text${row('max-sm:mt-0.5 max-sm:text-callout')}`}>
+          <span lang="en" className={`mt-2 block text-title-3 font-semibold text-label-primary${row('max-sm:mt-0.5 max-sm:text-callout')}`}>
             {englishTitle}
           </span>
-          {detailed && item.titleIast && <span className="mt-0.5 block font-serif text-sm font-normal italic text-dharma-muted">{item.titleIast}</span>}
+          {detailed && item.titleIast && <span className="mt-0.5 block font-serif text-subhead font-normal italic text-label-tertiary">{item.titleIast}</span>}
         </h3>
-        <p className={`mt-1 text-footnote text-dharma-muted${row('max-sm:mt-0.5 max-sm:pr-6')}`}>
+        <p className={`mt-1 text-footnote text-label-tertiary${row('max-sm:mt-0.5 max-sm:pr-6')}`}>
           {!detailed && <span className="sm:hidden">{categoryLabel} · </span>}
           {item.author ? <span className={row('max-sm:hidden')}>Attributed to {item.author} · </span> : null}
           <span>{countLabel}</span>
@@ -261,7 +266,7 @@ export function LibraryCard({
           <p className={`mt-2 flex flex-wrap items-center gap-1.5${row('max-sm:hidden')}`} data-testid="library-cues">
             {beginner && (
               <span className="library-cue library-cue-start">
-                <span data-bi="en">Good first read</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi">आरम्भ के लिए</span>
+                <span data-bi="en">Good first read</span><span data-bi="sep"> · </span><span lang="hi" data-bi="hi" className="text-footnote">आरम्भ के लिए</span>
               </span>
             )}
             {time && (
@@ -274,11 +279,11 @@ export function LibraryCard({
             )}
           </p>
         )}
-        <p className={`mt-3 text-sm leading-relaxed text-dharma-muted ${detailed ? '' : 'line-clamp-3 max-sm:hidden'}`}>
+        <p className={`mt-3 text-subhead leading-relaxed text-label-secondary ${detailed ? '' : 'line-clamp-3 max-sm:hidden'}`}>
           {detailed ? item.description : summaryOf(item.description)}
         </p>
         {detailed && item.explanation && (
-          <p lang="hi" className="mt-3 font-devanagari text-[0.95rem] leading-[1.75] text-dharma-text/90">
+          <p lang="hi" className="mt-3 font-devanagari text-subhead leading-relaxed text-label-primary">
             {item.explanation.overview.hi}
           </p>
         )}
@@ -287,14 +292,18 @@ export function LibraryCard({
           <LanguageChips item={item} />
           <StatusBadge item={item} />
         </div>
-        {!detailed && <p className="mt-2 text-sm text-dharma-muted max-sm:hidden">Reading level: {level.label}</p>}
+        {!detailed && <p className="mt-2 text-footnote text-label-tertiary max-sm:hidden">Reading level: {level.label}</p>}
 
         {detailed && (
-          <dl className="mt-5 grid grid-cols-1 gap-x-6 gap-y-4 border-t border-dharma-border/70 pt-5 sm:grid-cols-2">
+          <dl className="mt-5 grid grid-cols-1 gap-x-6 gap-y-4 border-t border-separator/80 pt-5 sm:grid-cols-2">
             <Detail label="Author">{item.author ?? missing}</Detail>
             <Detail label="Estimated reading level">
               {level.label}
-              {beginner && <span className="ml-2 rounded bg-saffron-100 px-1.5 py-0.5 text-[11px] font-semibold text-saffron-900 dark:bg-saffron-900/40 dark:text-saffron-200">Beginner friendly</span>}
+              {beginner && (
+                <span className="ml-2 inline-flex items-center rounded-chip border border-saffron-500/25 bg-tint-fill px-2 py-0.5 text-caption-2 font-semibold text-saffron-800 dark:text-saffron-200">
+                  Beginner friendly
+                </span>
+              )}
             </Detail>
             <Detail label="Major themes">
               {themes.length > 0 ? themes.join(' · ') : missing}
@@ -305,13 +314,13 @@ export function LibraryCard({
         )}
 
         {lastReadHref && (
-          <div className={`mt-3 border-t border-dharma-border/60 pt-3${row('max-sm:mt-2 max-sm:flex max-sm:items-center max-sm:gap-3 max-sm:pt-1')}`}>
-            <p className="font-devanagari text-xs text-dharma-muted">
+          <div className={`mt-3 border-t border-separator/70 pt-3${row('max-sm:mt-2 max-sm:flex max-sm:items-center max-sm:gap-3 max-sm:pt-1')}`}>
+            <p lang="hi" className="font-devanagari text-footnote text-label-tertiary">
               हाल में खोला · अध्याय {visitedChapter} / {item.totalChapters}
             </p>
             <Link
               href={lastReadHref}
-              className={`focus-ring mt-1 inline-flex min-h-[44px] items-center text-xs font-semibold text-dharma-saffron hover:underline${row('max-sm:relative max-sm:z-[2] max-sm:mt-0')}`}
+              className={`focus-ring mt-1 inline-flex min-h-[44px] items-center font-devanagari text-footnote font-semibold text-tint hover:underline${row('max-sm:relative max-sm:z-[2] max-sm:mt-0')}`}
             >
               इस अध्याय को खोलें
             </Link>
